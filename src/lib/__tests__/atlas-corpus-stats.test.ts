@@ -11,12 +11,14 @@ import {
 import { getAnnualPrecipMm, meanJanLow, meanSummerHigh, summerDiurnalC } from "../climate-metrics";
 import { makePlace } from "./test-fixtures";
 
+// Shares are of the OTHER atlas places: an atlas place leaves itself out of the denominator.
+let selfInAtlas = false;
 function strictLess(value: number, values: readonly number[]): number {
-  return values.filter(v => v < value).length / values.length;
+  return values.filter(v => v < value).length / (values.length - (selfInAtlas ? 1 : 0));
 }
 
 function strictGreater(value: number, values: readonly number[]): number {
-  return values.filter(v => v > value).length / values.length;
+  return values.filter(v => v > value).length / (values.length - (selfInAtlas ? 1 : 0));
 }
 
 function annualPrecip(place: Place): number {
@@ -24,6 +26,7 @@ function annualPrecip(place: Place): number {
 }
 
 function scanOracle(place: Place): PlaceCorpusRanks {
+  selfInAtlas = PLACES.some(p => p.id === place.id);
   const annualPrecipMm = PLACES.map(annualPrecip);
   const july = PLACES.map(meanSummerHigh);
   const jan = PLACES.map(meanJanLow);
@@ -39,8 +42,11 @@ function scanOracle(place: Place): PlaceCorpusRanks {
     wetterThanAtlasShare: strictLess(annualPrecip(place), annualPrecipMm),
     drierThanAtlasShare: strictGreater(annualPrecip(place), annualPrecipMm),
     coolerSummersThanAtlasShare: strictGreater(meanSummerHigh(place), july),
+    hotterSummersThanAtlasShare: strictLess(meanSummerHigh(place), july),
     milderWintersThanAtlasShare: strictLess(meanJanLow(place), jan),
+    colderWintersThanAtlasShare: strictGreater(meanJanLow(place), jan),
     higherElevationThanAtlasShare: strictLess(place.elevationM, elevationM),
+    lowerElevationThanAtlasShare: strictGreater(place.elevationM, elevationM),
     largerDiurnalThanAtlasShare: strictLess(summerDiurnalC(place), diurnalSummerC),
     higherResilienceShare: strictLess(place.scores.resilience, resilience0_100),
     higherGrowabilityShare: strictLess(place.scores.growability, growability0_100),
@@ -73,6 +79,18 @@ describe("atlas corpus stats", () => {
         expect(actualValue).toBeNull();
       } else {
         expect(actualValue).toBeCloseTo(expectedValue, 12);
+      }
+    }
+  });
+
+  it("an atlas place's shares count only the other places (every place)", () => {
+    for (const place of PLACES) {
+      const expected = scanOracle(place);
+      const actual = getPlaceCorpusRanks(place);
+      for (const key of Object.keys(expected) as (keyof PlaceCorpusRanks)[]) {
+        const e = expected[key];
+        if (e == null) expect(actual[key], `${place.id} ${key}`).toBeNull();
+        else expect(actual[key] as number, `${place.id} ${key}`).toBeCloseTo(e, 12);
       }
     }
   });

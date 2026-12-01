@@ -50,6 +50,7 @@ type Props = {
   onRankingMonthChange?: (monthIndex: number) => void;
   rankingNotice?: { message: string; onUndo: () => void } | null;
   searchPrompt?: string | null;
+  searchPromptExtra?: ReactNode;
   onDismissSearchPrompt?: () => void;
   /** Live count of places matching the current filters, for the "Show n places" button. */
   resultCount?: number;
@@ -104,7 +105,7 @@ function summarizeActiveExplorerLens(
 
 export const ExplorerFilterSheet = memo(
   forwardRef<ExplorerFilterSheetHandle, Props>(function ExplorerFilterSheet(
-    { searchInputId, filters, setFilters, ranking, setRanking, onClearAll, footer, detailOpen, scenario, onScenarioChange, lensScope, onOpenChange, projecting, rankingMonth, onRankingMonthChange, onSearchSubmit, rankingNotice, searchPrompt, onDismissSearchPrompt, resultCount, resultsPending, triggerDock },
+    { searchInputId, filters, setFilters, ranking, setRanking, onClearAll, footer, detailOpen, scenario, onScenarioChange, lensScope, onOpenChange, projecting, rankingMonth, onRankingMonthChange, onSearchSubmit, rankingNotice, searchPrompt, searchPromptExtra, onDismissSearchPrompt, resultCount, resultsPending, triggerDock },
     ref,
   ) {
     const dialogRef = useRef<HTMLDialogElement>(null);
@@ -322,6 +323,7 @@ export const ExplorerFilterSheet = memo(
               onSearchSubmit={onSearchSubmit}
               rankingNotice={rankingNotice}
               searchPrompt={searchPrompt}
+              searchPromptExtra={searchPromptExtra}
               onDismissSearchPrompt={onDismissSearchPrompt}
             />
             {footer ? <div className="mt-3 space-y-0">{footer}</div> : null}

@@ -31,6 +31,7 @@ import RECORDS from "../src/data/generated/climate-v2/records.json" with { type:
 import { assessLiveFit } from "../src/lib/live-fit";
 import { localizeProse } from "../src/lib/units";
 import { projectPlace } from "../src/lib/climate-projection";
+import { getCorpusCardTeaser, getCorpusSynthesisLines } from "../src/lib/atlas-corpus-stats";
 import { SITE_HISTORY } from "../src/data/places.site-history";
 import { PLACES_FULL_BY_ID } from "../src/data/places.full";
 import { SITE_HISTORY_GROUP_BY_ID } from "../src/data/site-history/group-index";
@@ -304,6 +305,31 @@ async function sectionJobs(browser: Browser) {
     }
     const v = `summary ${out.off!.summary} px, first figure ${out.off!.firstFigure} px (trial: ${out.trial!.summary} / ${out.trial!.firstFigure})`;
     record("S2m", "Compare on a phone (390×664): distance to the summary / first figure", v, "summary on first screen (< 664)", (out.off!.summary ?? 1e9) < 664, out);
+  }
+  // J4d Home base from scratch on a phone: "Find home base", type the town, then the
+  //     shortest path to a stored home base (as it is, and with the home-pick trial).
+  {
+    const out: Record<string, string> = {};
+    for (const [tag, q] of [["off", ""], ["trial", "?try=home-pick"]] as const) {
+      const ctx = await newCtx(browser, { viewport: { width: 390, height: 664 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
+      const page = await open(ctx, `/${q}`); await firstCard(page); await page.waitForTimeout(500);
+      let steps = 0;
+      await page.locator("button", { hasText: "Find home base" }).first().click(); steps++;
+      await page.keyboard.type("flagstaff"); steps++;
+      await page.waitForTimeout(1200);
+      const pick = page.getByRole("button", { name: /^Make Flagstaff home/ }).first();
+      if (await pick.count()) { await pick.click(); steps++; }
+      else {
+        await page.getByRole("button", { name: /^Show \d+ places?$/ }).first().click(); steps++;
+        await page.locator('button[aria-label="Open Flagstaff place profile"]').first().click(); steps++;
+        await page.getByRole("dialog").getByRole("button", { name: /Set .*home|home base/i }).first().click(); steps++;
+      }
+      await page.waitForTimeout(500);
+      const stored = await page.evaluate(() => localStorage.getItem("terraclima.home-base.v1"));
+      out[tag] = stored?.includes("flagstaff-az") ? `${steps} steps` : `failed (${stored})`;
+      await ctx.close();
+    }
+    record("S2n", "phone: set home base from scratch (Find home base → Flagstaff), steps", `${out.off} (trial home-pick: ${out.trial})`, "done; trial ≤ 3", /steps/.test(out.off!) && /^[1-3] steps/.test(out.trial!), out);
   }
   // J5 export saved places; figures match the atlas
   {
@@ -676,6 +702,22 @@ async function sectionRecover(browser: Browser) {
     results["profile-fields file fails → profile opens, says sources are missing, no re-download on re-render"] =
       /Bishop/.test(body) && /Climate normals/i.test(body) && /could not be downloaded/.test(body) && hits <= 4 && hits === settled;
     if (hits > 4) console.log(`        profile-fields requests while failing: ${hits}`);
+    await ctx.close();
+  }
+  {
+    // The scout-panels chunk fails (round 7 split it out of first load): a 2050 link still
+    // ranks, the summary says it could not load without taking focus, and cards still open.
+    const ctx = await newCtx(browser);
+    await ctx.route(/ScoutPanels-.*\.js$/, r => r.abort());
+    const page = await open(ctx, "/?scn=ssp245", /Failed to fetch dynamically imported module/);
+    await firstCard(page); await page.waitForTimeout(2000);
+    const st = await page.evaluate(() => ({
+      alert: [...document.querySelectorAll("[role=alert]")].some(e => /Could not load the 2050 summary/.test((e as HTMLElement).innerText)),
+      focusInAlert: !!document.activeElement?.closest("[role=alert]"),
+    }));
+    await page.locator('button[aria-label$=" place profile"]').first().click();
+    const opened = await page.getByRole("dialog").getByText(/Climate normals/i).first().waitFor({ timeout: 10000 }).then(() => true, () => false);
+    results["scout-panels file fails → 2050 list works, summary says it could not load, focus not taken, profiles open"] = st.alert && !st.focusInAlert && opened;
     await ctx.close();
   }
   const passed = Object.values(results).filter(Boolean).length;
@@ -1084,7 +1126,47 @@ function sectionNotes() {
       }
     }
   }
-  record("S7c", "figures in ranking notes that differ from the records (11 rankings, 12 months; tuning half of places)", `${res.tune.bad.length} of ${res.tune.n}`, "0", res.tune.bad.length === 0, { byRanking: countBy(res.tune.bad), errors: res.tune.bad.slice(0, 40) });
+  // S7f: the card line "Against the full atlas: wetter than 88% of places · …" — each
+  //      percentage = share of the OTHER places this one beats, counted here from the records.
+  {
+    const total = (id: string) => recFull.get(id)!.precipMm.reduce((a2, b2) => a2 + b2, 0);
+    const sh = (id: string) => mean(recFull.get(id)!.tempHighC, [5, 6, 7]);
+    const el = (id: string) => PLACES.find(p => p.id === id)!.elevationM;
+    const phrases: Array<[RegExp, (id: string) => number, 1 | -1]> = [
+      [/wetter than (\d+)%/, total, 1], [/drier than (\d+)%/, total, -1],
+      [/hotter summers than (\d+)%/, sh, 1], [/cooler summers than (\d+)%/, sh, -1],
+      [/higher ground than (\d+)%/, el, 1], [/lower ground than (\d+)%/, el, -1],
+    ];
+    for (const p of PLACES) {
+      const t = getCorpusCardTeaser(p); const bucket = held.has(p.id) ? res.held : res.tune;
+      let found = 0;
+      for (const [re, f, dir] of phrases) {
+        const m = re.exec(t); if (!m) continue; found++; bucket.n++;
+        const me = f(p.id); const others = PLACES.filter(o => o.id !== p.id);
+        const want = 100 * others.filter(o => dir * (me - f(o.id)) > 0).length / others.length;
+        const shown = Number(m[1]);
+        if (Math.abs(shown - Math.min(want, 99)) > 0.5 + 1e-9) bucket.bad.push(`atlas-share ${p.id}: "${m[0]}" — records: ${want.toFixed(1)}% of the other places`);
+      }
+      if (found !== 3) { bucket.n++; bucket.bad.push(`atlas-share ${p.id}: expected 3 comparisons in "${t}"`); }
+      // The profile's atlas lines (from review: "hotter than" disagreed with the card).
+      const wl = (id: string) => mean(recFull.get(id)!.tempLowC, [11, 0, 1]);
+      const prof = getCorpusSynthesisLines(p).map(l => l.value).join(" | ");
+      const profPhrases: Array<[RegExp, (id: string) => number, 1 | -1]> = [
+        [/Wetter than (\d+)%/, total, 1], [/drier than (\d+)%/, total, -1],
+        [/Cooler than (\d+)%/, sh, -1], [/hotter than (\d+)%/, sh, 1],
+        [/Milder than (\d+)%/, wl, 1], [/colder than (\d+)%/, wl, -1],
+        [/Higher ground than (\d+)%/, el, 1],
+      ];
+      for (const [re, f, dir] of profPhrases) {
+        const m = re.exec(prof); bucket.n++;
+        if (!m) { bucket.bad.push(`atlas-share ${p.id} profile: ${re.source} not found`); continue; }
+        const me = f(p.id); const others = PLACES.filter(o => o.id !== p.id);
+        const want = 100 * others.filter(o => dir * (me - f(o.id)) > 0).length / others.length;
+        if (Math.abs(Number(m[1]) - Math.min(want, 99)) > 0.5 + 1e-9) bucket.bad.push(`atlas-share ${p.id} profile: "${m[0]}" — records: ${want.toFixed(1)}% of the other places`);
+      }
+    }
+  }
+  record("S7c", "figures in ranking notes and the card's 'Against the full atlas' line that differ from the records (11 rankings, 12 months; tuning half of places)", `${res.tune.bad.length} of ${res.tune.n}`, "0", res.tune.bad.length === 0, { byRanking: countBy(res.tune.bad), errors: res.tune.bad.slice(0, 40) });
   record("S7d", "same, HELD-OUT half of places", `${res.held.bad.length} of ${res.held.n}`, "0", res.held.bad.length === 0, countBy(res.held.bad));
   for (const e of res.tune.bad.slice(0, 8)) console.log(`        ${e}`);
 }
