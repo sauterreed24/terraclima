@@ -1710,25 +1710,33 @@ export default function App() {
   useEffect(() => {
     if (homeBaseId) setHomeBasePromptOpen(false);
   }, [homeBaseId]);
-  const searchPrompt = homeBasePromptOpen && !homeBaseId
-    ? "Search for the place nearest where you live, open it, then choose Set home."
-    : null;
   // Trial home-pick (index.html ?try=): the top matches for the typed place can be
   // made home right here (3 steps instead of 5: no closing the sheet, no profile).
-  const homePicks = searchPrompt && hasSearch && (document.documentElement.dataset.trials ?? "").split(",").includes("home-pick")
-    ? ranked.slice(0, 3)
-    : [];
+  const homePickTrial = (document.documentElement.dataset.trials ?? "").split(",").includes("home-pick");
+  const searchPrompt = homeBasePromptOpen && !homeBaseId
+    ? homePickTrial
+      ? "Type the place nearest where you live, then make it your home below."
+      : "Search for the place nearest where you live, open it, then choose Set home."
+    : null;
+  const homePicks = searchPrompt && hasSearch && homePickTrial ? ranked.slice(0, 3) : [];
   const searchPromptExtra = homePicks.length > 0 ? (
     <div role="group" aria-label="Make one of these places your home base" className="!mt-2 flex flex-wrap gap-2">
       {homePicks.map(row => (
         <button
           key={row.place.id}
           type="button"
-          className="btn-ghost !text-xs !py-1.5"
-          onClick={() => { toggleHomeBase(row.place.id); explorerFilterSheetRef.current?.close(); }}
+          className="btn-ghost !text-xs !py-1.5 !justify-start text-left"
+          onClick={() => {
+            toggleHomeBase(row.place.id);
+            // The search only found home; clear it so the whole atlas shows, now read against home.
+            setFilters(f => ({ ...f, search: "" }));
+            // Phone: closing the sheet returns focus to Filters. Desktop: the buttons go away, keep focus in search.
+            if (explorerDockLg) document.getElementById(SEARCH_INPUT_ID)?.focus({ preventScroll: true });
+            else explorerFilterSheetRef.current?.close();
+          }}
         >
           <Home className="w-3.5 h-3.5 text-[rgba(61,143,85,0.9)]" aria-hidden />
-          Make {row.place.name} home <span className="text-stone">· {row.place.region}</span>
+          <span>Make {row.place.name} home <span className="text-stone">· {row.place.region}</span></span>
         </button>
       ))}
     </div>
