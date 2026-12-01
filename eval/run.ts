@@ -679,6 +679,22 @@ async function sectionRecover(browser: Browser) {
     if (hits > 4) console.log(`        profile-fields requests while failing: ${hits}`);
     await ctx.close();
   }
+  {
+    // The scout-panels chunk fails (round 7 split it out of first load): a 2050 link still
+    // ranks, the summary says it could not load without taking focus, and cards still open.
+    const ctx = await newCtx(browser);
+    await ctx.route(/ScoutPanels-.*\.js$/, r => r.abort());
+    const page = await open(ctx, "/?scn=ssp245", /Failed to fetch dynamically imported module/);
+    await firstCard(page); await page.waitForTimeout(2000);
+    const st = await page.evaluate(() => ({
+      alert: [...document.querySelectorAll("[role=alert]")].some(e => /Could not load the 2050 summary/.test((e as HTMLElement).innerText)),
+      focusInAlert: !!document.activeElement?.closest("[role=alert]"),
+    }));
+    await page.locator('button[aria-label$=" place profile"]').first().click();
+    const opened = await page.getByRole("dialog").getByText(/Climate normals/i).first().waitFor({ timeout: 10000 }).then(() => true, () => false);
+    results["scout-panels file fails → 2050 list works, summary says it could not load, focus not taken, profiles open"] = st.alert && !st.focusInAlert && opened;
+    await ctx.close();
+  }
   const passed = Object.values(results).filter(Boolean).length;
   record("S4a", "failure scenarios where the app stays usable", `${passed}/${Object.keys(results).length}`, "all", passed === Object.keys(results).length, results);
   for (const [k, v] of Object.entries(results)) if (!v) console.log(`        fails: ${k}`);
