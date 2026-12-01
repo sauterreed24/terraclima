@@ -7,6 +7,7 @@ All notable changes to Terraclima are tracked here.
 ### 2050 layer: no double counting
 
 - **2050 figures start from the right baseline:** the 2050 changes are measured from 1991–2020, but they were added to the 1996–2025 averages, which already include the warming since then. They now land on each place's 1991–2020 normals (same Daymet source). Most places' 2050 summers and winters come out about 0.2°C (0.4°F) cooler than before; places whose climate moved more since 1991–2020 shift by up to about 1.4°C or a quarter of their rainfall. The buttons and the Learn page now say how the estimate is built.
+- **"Against the full atlas" on the 2050 layer:** a card's 2050 summer was ranked against everyone's present-day summers (its own included), and its rainfall share was the present-day one. Cards now rank within the 2050 atlas: Sequim on 2050 mid reads "cooler summers than 88%", not 81%. (Found by a code-review bot on the last change.)
 
 ### Faster home base, Compare starts with the answer
 
