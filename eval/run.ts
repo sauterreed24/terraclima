@@ -306,6 +306,31 @@ async function sectionJobs(browser: Browser) {
     const v = `summary ${out.off!.summary} px, first figure ${out.off!.firstFigure} px (trial: ${out.trial!.summary} / ${out.trial!.firstFigure})`;
     record("S2m", "Compare on a phone (390×664): distance to the summary / first figure", v, "summary on first screen (< 664)", (out.off!.summary ?? 1e9) < 664, out);
   }
+  // J4d Home base from scratch on a phone: "Find home base", type the town, then the
+  //     shortest path to a stored home base (as it is, and with the home-pick trial).
+  {
+    const out: Record<string, string> = {};
+    for (const [tag, q] of [["off", ""], ["trial", "?try=home-pick"]] as const) {
+      const ctx = await newCtx(browser, { viewport: { width: 390, height: 664 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
+      const page = await open(ctx, `/${q}`); await firstCard(page); await page.waitForTimeout(500);
+      let steps = 0;
+      await page.locator("button", { hasText: "Find home base" }).first().click(); steps++;
+      await page.keyboard.type("flagstaff"); steps++;
+      await page.waitForTimeout(1200);
+      const pick = page.getByRole("button", { name: /^Make Flagstaff home/ }).first();
+      if (await pick.count()) { await pick.click(); steps++; }
+      else {
+        await page.getByRole("button", { name: /^Show \d+ places?$/ }).first().click(); steps++;
+        await page.locator('button[aria-label="Open Flagstaff place profile"]').first().click(); steps++;
+        await page.getByRole("dialog").getByRole("button", { name: /Set .*home|home base/i }).first().click(); steps++;
+      }
+      await page.waitForTimeout(500);
+      const stored = await page.evaluate(() => localStorage.getItem("terraclima.home-base.v1"));
+      out[tag] = stored?.includes("flagstaff-az") ? `${steps} steps` : `failed (${stored})`;
+      await ctx.close();
+    }
+    record("S2n", "phone: set home base from scratch (Find home base → Flagstaff), steps", `${out.off} (trial home-pick: ${out.trial})`, "done; trial ≤ 3", /steps/.test(out.off!) && /^[1-3] steps/.test(out.trial!), out);
+  }
   // J5 export saved places; figures match the atlas
   {
     const ctx = await newCtx(browser);
