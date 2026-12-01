@@ -1,4 +1,4 @@
-import { memo, useCallback, useEffect, useRef, useState, type Dispatch, type SetStateAction, type SyntheticEvent } from "react";
+import { memo, useCallback, useEffect, useRef, useState, type Dispatch, type SetStateAction, type ReactNode, type SyntheticEvent } from "react";
 import { ARCHETYPE_LABELS, type Country, type MicroclimateArchetype, type RiskLevel, type ScenarioId } from "../types";
 import {
   applyLifestyleBundle,
@@ -152,6 +152,8 @@ interface Props {
   rankingNotice?: { message: string; onUndo: () => void } | null;
   /** One-line prompt under the search box (e.g. how to find a home base). */
   searchPrompt?: string | null;
+  /** Shown under the search tip while it is open (trial home-pick: "Make X home" buttons). */
+  searchPromptExtra?: ReactNode;
   onDismissSearchPrompt?: () => void;
   /** Enter in the search box with a non-empty query: open the first ranked result. */
   onSearchSubmit?: (input: HTMLInputElement) => void;
@@ -191,6 +193,7 @@ export const FilterBar = memo(function FilterBar({
   onSearchArrowDown,
   rankingNotice,
   searchPrompt,
+  searchPromptExtra,
   onDismissSearchPrompt,
 }: Props) {
   const prose = useProse();
@@ -357,6 +360,7 @@ export const FilterBar = memo(function FilterBar({
           ) : null}
         </p>
       ) : null}
+      {searchPrompt ? searchPromptExtra : null}
       {onSearchSubmit ? (
         <p id={`${searchFieldId}-keys`} className="sr-only">
           Press Enter to open the first result{onSearchArrowDown ? ", or the Down arrow to move to the result list" : ""}.

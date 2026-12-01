@@ -1713,6 +1713,26 @@ export default function App() {
   const searchPrompt = homeBasePromptOpen && !homeBaseId
     ? "Search for the place nearest where you live, open it, then choose Set home."
     : null;
+  // Trial home-pick (index.html ?try=): the top matches for the typed place can be
+  // made home right here (3 steps instead of 5: no closing the sheet, no profile).
+  const homePicks = searchPrompt && hasSearch && (document.documentElement.dataset.trials ?? "").split(",").includes("home-pick")
+    ? ranked.slice(0, 3)
+    : [];
+  const searchPromptExtra = homePicks.length > 0 ? (
+    <div role="group" aria-label="Make one of these places your home base" className="!mt-2 flex flex-wrap gap-2">
+      {homePicks.map(row => (
+        <button
+          key={row.place.id}
+          type="button"
+          className="btn-ghost !text-xs !py-1.5"
+          onClick={() => { toggleHomeBase(row.place.id); explorerFilterSheetRef.current?.close(); }}
+        >
+          <Home className="w-3.5 h-3.5 text-[rgba(61,143,85,0.9)]" aria-hidden />
+          Make {row.place.name} home <span className="text-stone">· {row.place.region}</span>
+        </button>
+      ))}
+    </div>
+  ) : null;
 
   const clearSearch = useCallback(() => {
     setFilters(f => (f.search ? { ...f, search: "" } : f));
@@ -2265,6 +2285,7 @@ export default function App() {
                     onSearchArrowDown={focusFirstResult}
                     rankingNotice={rankingNotice}
                     searchPrompt={searchPrompt}
+                    searchPromptExtra={searchPromptExtra}
                     onDismissSearchPrompt={dismissHomeBasePrompt}
                   />
                   <FootprintPanel />
@@ -2351,6 +2372,7 @@ export default function App() {
             onSearchSubmit={submitSearch}
             rankingNotice={rankingNotice}
             searchPrompt={searchPrompt}
+            searchPromptExtra={searchPromptExtra}
             onDismissSearchPrompt={dismissHomeBasePrompt}
             resultCount={ranked.length}
             resultsPending={resultsPending}
