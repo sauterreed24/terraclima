@@ -1148,6 +1148,23 @@ function sectionNotes() {
         if (Math.abs(shown - Math.min(want, 99)) > 0.5 + 1e-9) bucket.bad.push(`atlas-share ${p.id}: "${m[0]}" — records: ${want.toFixed(1)}% of the other places`);
       }
       if (found !== 3) { bucket.n++; bucket.bad.push(`atlas-share ${p.id}: expected 3 comparisons in "${t}"`); }
+      // 2050 layers (from PR #344 review): a projected card ranks within the same layer,
+      // against the other places' 2050 values (independent reference: ref2050).
+      for (const scn of ["ssp245", "ssp585"] as const) {
+        const t2 = getCorpusCardTeaser(projectPlace(p, scn));
+        const fut = (id: string) => ref2050(id, scn).fut;
+        const layer: Array<[RegExp, (id: string) => number, 1 | -1]> = [
+          [/wetter than (\d+)%/, id => fut(id).ap, 1], [/drier than (\d+)%/, id => fut(id).ap, -1],
+          [/hotter summers than (\d+)%/, id => fut(id).sh, 1], [/cooler summers than (\d+)%/, id => fut(id).sh, -1],
+          [/higher ground than (\d+)%/, el, 1], [/lower ground than (\d+)%/, el, -1],
+        ];
+        for (const [re, f, dir] of layer) {
+          const m = re.exec(t2); if (!m) continue; bucket.n++;
+          const me = f(p.id); const others = PLACES.filter(o => o.id !== p.id);
+          const want = 100 * others.filter(o => dir * (me - f(o.id)) > 0).length / others.length;
+          if (Math.abs(Number(m[1]) - Math.min(want, 99)) > 0.5 + 1e-9) bucket.bad.push(`atlas-share ${p.id} ${scn}: "${m[0]}" — 2050 records: ${want.toFixed(1)}% of the other places`);
+        }
+      }
       // The profile's atlas lines (from review: "hotter than" disagreed with the card).
       const wl = (id: string) => mean(recFull.get(id)!.tempLowC, [11, 0, 1]);
       const prof = getCorpusSynthesisLines(p).map(l => l.value).join(" | ");
