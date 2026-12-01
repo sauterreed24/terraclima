@@ -50,7 +50,7 @@ function upperBound(sortedAsc: readonly number[], value: number): number {
  */
 function fracStrictlyLess(value: number, sortedAsc: readonly number[], self = false): number {
   if (sortedAsc.length === 0) return 0.5;
-  // A 2050 copy of an atlas place is ranked against present-day values, its own included: cap at 1.
+  // Guard: a share never exceeds 1 (2050 copies now rank within their own layer).
   return Math.min(1, lowerBound(sortedAsc, value) / Math.max(1, sortedAsc.length - (self ? 1 : 0)));
 }
 
