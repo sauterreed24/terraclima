@@ -1177,7 +1177,9 @@ function sectionNotes() {
 // documented rules applied here to the records: one anomaly per latitude band (IPCC AR6
 // screening table, copied from the spec in climate-projection.ts), Mexico's precipitation
 // nudged 4 points drier, warming eased from the January delta to the July delta along a
-// cosine, monthly values rounded to 0.1 °C / 1 mm.
+// cosine, monthly values rounded to 0.1 °C / 1 mm. The table is change from 1991–2020, so
+// (round 8) it lands on each place's 1991–2020 normals: applied to the 1996–2025 figures as
+// anomaly minus the measured 1991–2020 → 1996–2025 shift (records' recentShift).
 const BAND_DELTAS: Record<"ssp245" | "ssp585", Array<[number, number, number, number]>> = {
   // [max |lat|, ΔJJA high °C, ΔJan low °C, Δprecip %]
   ssp245: [[25, 1.6, 1.4, -5], [35, 1.9, 1.6, -6], [45, 2.0, 1.9, 2], [55, 2.1, 2.4, 5], [65, 2.3, 3.2, 8], [91, 2.6, 4.5, 12]],
@@ -1186,8 +1188,10 @@ const BAND_DELTAS: Record<"ssp245" | "ssp585", Array<[number, number, number, nu
 function ref2050(id: string, scn: "ssp245" | "ssp585") {
   const p = PLACES.find(x => x.id === id)!; const r = recFull.get(id)!;
   const [, dJJA, dJan, dP0] = BAND_DELTAS[scn].find(b => Math.abs(p.lat) < b[0])!;
-  const dP = dP0 + (p.country === "Mexico" ? -4 : 0);
-  const w = (i: number) => dJan + (dJJA - dJan) * (1 - Math.cos(2 * Math.PI * i / 12)) / 2;
+  const shift = (RECORDS as Array<{ placeId: string; recentShift: { jjaHighDeltaC: number; janLowDeltaC: number; annualPrecipDeltaPct: number } }>).find(x => x.placeId === id)!.recentShift;
+  const dJJAe = dJJA - shift.jjaHighDeltaC, dJane = dJan - shift.janLowDeltaC;
+  const dP = ((1 + (dP0 + (p.country === "Mexico" ? -4 : 0)) / 100) / (1 + shift.annualPrecipDeltaPct / 100) - 1) * 100;
+  const w = (i: number) => dJane + (dJJAe - dJane) * (1 - Math.cos(2 * Math.PI * i / 12)) / 2;
   const r1 = (x: number) => Math.round(x * 10) / 10;
   const hi = r.tempHighC.map((v, i) => r1(v + w(i))), lo = r.tempLowC.map((v, i) => r1(v + w(i)));
   const pr = r.precipMm.map(v => Math.max(0, Math.round(v * (1 + dP / 100))));
@@ -1255,10 +1259,13 @@ async function section2050(browser: Browser) {
     if (/change from 1991.2020/i.test(text)) said.push("2050 summary: changes 'from 1991–2020 normals' (they are applied to 1996–2025)");
     const nex = (RECORDS as Array<{ projection?: { modelCount?: number } }>).filter(r => (r.projection?.modelCount ?? 0) > 0).length;
     if (nex === 0 && /ensemble median/i.test(text)) said.push("climate layer: claims an 'ensemble median' but no place has ensemble data");
+    // Round 8: the anomaly (change from 1991–2020) now lands on the 1991–2020 normals.
+    if (/(estimate|outlooks?)[^.]{0,80}applied to the 1996.2025 averages/i.test(text)) said.push("climate layer: says the 2050 estimate is applied to the 1996–2025 averages (it lands on the 1991–2020 normals)");
     // From review: the Learn page said the outlooks "come from" the NASA model set.
     await pg.goto(`${BASE}/?v=learn`); await pg.waitForTimeout(1500);
     const learn = await pg.evaluate(() => document.body.innerText);
     if (nex === 0 && /(come from|use)[^.]{0,20}NEX-GDDP/i.test(learn)) said.push("Learn: says the 2050 outlooks come from NASA NEX-GDDP-CMIP6, but no place has that data");
+    if (/(estimate|outlooks?)[^.]{0,120}applied to the 1996.2025 averages/i.test(learn)) said.push("Learn: says the 2050 outlooks are applied to the 1996–2025 averages");
     await pg.close();
     record("S8c", "2050 layer misdescribes its baseline or source", said.length, "0", said.length === 0, said);
     for (const x of said) console.log(`        ${x}`);
