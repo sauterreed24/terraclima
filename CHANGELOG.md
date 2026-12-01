@@ -4,6 +4,10 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Smaller first download
+
+- **First load is 7 KB smaller (compressed):** the top-picks summary panels and the 2050 summary now download when first shown (and quietly in the background a few seconds after start-up), not with the first screen. If that download fails, the panel says so in place without moving your focus, and the rest of the atlas keeps working.
+
 ### "Against the full atlas" percentages
 
 - **Cards:** the line "wetter than 88% of places · hotter summers than 85% · lower ground than 99%" was a point off for about a third of figures (218 of 678). The "drier / hotter / lower" side was worked out as 100% minus the other side, which also counted the place itself and any ties; and every share divided by all 226 places, the place included. Each side is now counted on its own, out of the other 225 places. The same applies to the other "than N% of places" figures in profiles.
