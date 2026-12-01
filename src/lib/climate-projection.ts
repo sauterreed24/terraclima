@@ -58,13 +58,13 @@ export const SCENARIOS: readonly ScenarioMeta[] = [
     id: "ssp245",
     label: "2050 mid (2041–2060) · SSP2-4.5",
     short: "2050 mid",
-    description: "Mid-century, SSP2-4.5: broad regional estimate (IPCC AR6) applied to the 1996–2025 averages.",
+    description: "Mid-century, SSP2-4.5: broad regional change (IPCC AR6) from 1991–2020, added to each place's 1991–2020 normals.",
   },
   {
     id: "ssp585",
     label: "2050 high (2041–2060) · SSP5-8.5",
     short: "2050 high",
-    description: "Mid-century, SSP5-8.5: broad regional estimate (IPCC AR6) applied to the 1996–2025 averages.",
+    description: "Mid-century, SSP5-8.5: broad regional change (IPCC AR6) from 1991–2020, added to each place's 1991–2020 normals.",
   },
 ] as const;
 
@@ -135,12 +135,26 @@ const COUNTRY_PRECIP_NUDGE_PCT: Record<Country, number> = {
   Mexico: -4,
 };
 
-/** Coarse regional anomaly for a place under a scenario (before override). */
+/**
+ * Coarse regional anomaly for a place under a scenario (before override),
+ * expressed against the place's 1996–2025 figures. The table is change from
+ * 1991–2020, so it should land on the 1991–2020 normals; the app's figures are
+ * 1996–2025, which already hold the warming measured since then. Subtracting
+ * that measured shift (same Daymet source, per place, same anchors: Jun–Aug
+ * high, January low, annual precipitation) stops counting it twice.
+ */
 export function regionalDelta(place: Place, scenario: ScenarioId): ClimateDelta {
   const base = REGIONAL_DELTAS[scenario][latBand(place.lat)];
   if (scenario === "now") return base;
   const nudge = COUNTRY_PRECIP_NUDGE_PCT[place.country] ?? 0;
-  return { ...base, deltaPrecipPct: base.deltaPrecipPct + nudge };
+  const shift = getClimateV2Overlay(place.id)?.recentShift;
+  const precipPct = base.deltaPrecipPct + nudge;
+  if (!shift) return { ...base, deltaPrecipPct: precipPct };
+  return {
+    deltaJJAHighC: base.deltaJJAHighC - shift.jjaHighDeltaC,
+    deltaJANLowC: base.deltaJANLowC - shift.janLowDeltaC,
+    deltaPrecipPct: ((1 + precipPct / 100) / (1 + shift.annualPrecipDeltaPct / 100) - 1) * 100,
+  };
 }
 
 /**
