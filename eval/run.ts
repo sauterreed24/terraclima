@@ -288,10 +288,10 @@ async function sectionJobs(browser: Browser) {
     for (const c of covered.slice(0, 4)) console.log(`        ${c}`);
   }
   // J4c Compare on a phone: how far down the summary and the first figure sit (px from
-  //     the top of the screen), as it is and with the compare-figures-first trial.
+  //     the top of the screen). (Summary-first was trial compare-figures-first, kept round 8.)
   {
     const out: Record<string, { summary: number | null; firstFigure: number | null }> = {};
-    for (const [tag, q] of [["off", ""], ["trial", "try=compare-figures-first&"]] as const) {
+    for (const [tag, q] of [["now", ""]] as const) {
       const ctx = await newCtx(browser, { viewport: { width: 390, height: 664 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
       const page = await open(ctx, `/?${q}cmp=sequim-wa,bishop-ca`);
       await page.locator("#compare-diff-board").waitFor({ timeout: 15000 }).catch(() => {}); await page.waitForTimeout(800);
@@ -303,14 +303,14 @@ async function sectionJobs(browser: Browser) {
       });
       await ctx.close();
     }
-    const v = `summary ${out.off!.summary} px, first figure ${out.off!.firstFigure} px (trial: ${out.trial!.summary} / ${out.trial!.firstFigure})`;
-    record("S2m", "Compare on a phone (390×664): distance to the summary / first figure", v, "summary on first screen (< 664)", (out.off!.summary ?? 1e9) < 664, out);
+    const v = `summary ${out.now!.summary} px, first figure ${out.now!.firstFigure} px`;
+    record("S2m", "Compare on a phone (390×664): distance to the summary / first figure", v, "summary on first screen (< 664)", (out.now!.summary ?? 1e9) < 664, out);
   }
   // J4d Home base from scratch on a phone: "Find home base", type the town, then the
-  //     shortest path to a stored home base (as it is, and with the home-pick trial).
+  //     shortest path to a stored home base. ("Make X home" was trial home-pick, kept round 8.)
   {
     const out: Record<string, string> = {};
-    for (const [tag, q] of [["off", ""], ["trial", "?try=home-pick"]] as const) {
+    for (const [tag, q] of [["now", ""]] as const) {
       const ctx = await newCtx(browser, { viewport: { width: 390, height: 664 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
       const page = await open(ctx, `/${q}`); await firstCard(page); await page.waitForTimeout(500);
       let steps = 0;
@@ -329,7 +329,7 @@ async function sectionJobs(browser: Browser) {
       out[tag] = stored?.includes("flagstaff-az") ? `${steps} steps` : `failed (${stored})`;
       await ctx.close();
     }
-    record("S2n", "phone: set home base from scratch (Find home base → Flagstaff), steps", `${out.off} (trial home-pick: ${out.trial})`, "done; trial ≤ 3", /steps/.test(out.off!) && /^[1-3] steps/.test(out.trial!), out);
+    record("S2n", "phone: set home base from scratch (Find home base → Flagstaff), steps", `${out.now}`, "done in <= 3", /^[1-3] steps/.test(out.now!), out);
   }
   // J5 export saved places; figures match the atlas
   {

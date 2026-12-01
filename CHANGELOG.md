@@ -4,6 +4,11 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Faster home base, Compare starts with the answer
+
+- **Set your home base in three taps:** "Find home base" now lists the matching places as you type, each with a "Make … home" button: no need to close the filters, open the profile and look for Set home (five steps before). If nothing in the atlas matches, it says so and suggests the nearest town or your state.
+- **Compare on a phone opens on the Summary:** with two or more places, the Summary and the figures come first, and the "Compare for" picker, add places and sources follow. The Summary used to start about two screens down.
+
 ### Smaller first download
 
 - **First load is 7 KB smaller (compressed):** the top-picks summary panels and the 2050 summary now download when first shown (and quietly in the background a few seconds after start-up), not with the first screen. If that download fails, the panel says so in place without moving your focus, and the rest of the atlas keeps working.
