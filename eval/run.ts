@@ -31,7 +31,7 @@ import RECORDS from "../src/data/generated/climate-v2/records.json" with { type:
 import { assessLiveFit } from "../src/lib/live-fit";
 import { localizeProse } from "../src/lib/units";
 import { projectPlace } from "../src/lib/climate-projection";
-import { getCorpusCardTeaser } from "../src/lib/atlas-corpus-stats";
+import { getCorpusCardTeaser, getCorpusSynthesisLines } from "../src/lib/atlas-corpus-stats";
 import { SITE_HISTORY } from "../src/data/places.site-history";
 import { PLACES_FULL_BY_ID } from "../src/data/places.full";
 import { SITE_HISTORY_GROUP_BY_ID } from "../src/data/site-history/group-index";
@@ -1148,6 +1148,22 @@ function sectionNotes() {
         if (Math.abs(shown - Math.min(want, 99)) > 0.5 + 1e-9) bucket.bad.push(`atlas-share ${p.id}: "${m[0]}" — records: ${want.toFixed(1)}% of the other places`);
       }
       if (found !== 3) { bucket.n++; bucket.bad.push(`atlas-share ${p.id}: expected 3 comparisons in "${t}"`); }
+      // The profile's atlas lines (from review: "hotter than" disagreed with the card).
+      const wl = (id: string) => mean(recFull.get(id)!.tempLowC, [11, 0, 1]);
+      const prof = getCorpusSynthesisLines(p).map(l => l.value).join(" | ");
+      const profPhrases: Array<[RegExp, (id: string) => number, 1 | -1]> = [
+        [/Wetter than (\d+)%/, total, 1], [/drier than (\d+)%/, total, -1],
+        [/Cooler than (\d+)%/, sh, -1], [/hotter than (\d+)%/, sh, 1],
+        [/Milder than (\d+)%/, wl, 1], [/colder than (\d+)%/, wl, -1],
+        [/Higher ground than (\d+)%/, el, 1],
+      ];
+      for (const [re, f, dir] of profPhrases) {
+        const m = re.exec(prof); bucket.n++;
+        if (!m) { bucket.bad.push(`atlas-share ${p.id} profile: ${re.source} not found`); continue; }
+        const me = f(p.id); const others = PLACES.filter(o => o.id !== p.id);
+        const want = 100 * others.filter(o => dir * (me - f(o.id)) > 0).length / others.length;
+        if (Math.abs(Number(m[1]) - Math.min(want, 99)) > 0.5 + 1e-9) bucket.bad.push(`atlas-share ${p.id} profile: "${m[0]}" — records: ${want.toFixed(1)}% of the other places`);
+      }
     }
   }
   record("S7c", "figures in ranking notes and the card's 'Against the full atlas' line that differ from the records (11 rankings, 12 months; tuning half of places)", `${res.tune.bad.length} of ${res.tune.n}`, "0", res.tune.bad.length === 0, { byRanking: countBy(res.tune.bad), errors: res.tune.bad.slice(0, 40) });
