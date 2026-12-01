@@ -31,6 +31,7 @@ import RECORDS from "../src/data/generated/climate-v2/records.json" with { type:
 import { assessLiveFit } from "../src/lib/live-fit";
 import { localizeProse } from "../src/lib/units";
 import { projectPlace } from "../src/lib/climate-projection";
+import { getCorpusCardTeaser } from "../src/lib/atlas-corpus-stats";
 import { SITE_HISTORY } from "../src/data/places.site-history";
 import { PLACES_FULL_BY_ID } from "../src/data/places.full";
 import { SITE_HISTORY_GROUP_BY_ID } from "../src/data/site-history/group-index";
@@ -1084,7 +1085,31 @@ function sectionNotes() {
       }
     }
   }
-  record("S7c", "figures in ranking notes that differ from the records (11 rankings, 12 months; tuning half of places)", `${res.tune.bad.length} of ${res.tune.n}`, "0", res.tune.bad.length === 0, { byRanking: countBy(res.tune.bad), errors: res.tune.bad.slice(0, 40) });
+  // S7f: the card line "Against the full atlas: wetter than 88% of places · …" — each
+  //      percentage = share of the OTHER places this one beats, counted here from the records.
+  {
+    const total = (id: string) => recFull.get(id)!.precipMm.reduce((a2, b2) => a2 + b2, 0);
+    const sh = (id: string) => mean(recFull.get(id)!.tempHighC, [5, 6, 7]);
+    const el = (id: string) => PLACES.find(p => p.id === id)!.elevationM;
+    const phrases: Array<[RegExp, (id: string) => number, 1 | -1]> = [
+      [/wetter than (\d+)%/, total, 1], [/drier than (\d+)%/, total, -1],
+      [/hotter summers than (\d+)%/, sh, 1], [/cooler summers than (\d+)%/, sh, -1],
+      [/higher ground than (\d+)%/, el, 1], [/lower ground than (\d+)%/, el, -1],
+    ];
+    for (const p of PLACES) {
+      const t = getCorpusCardTeaser(p); const bucket = held.has(p.id) ? res.held : res.tune;
+      let found = 0;
+      for (const [re, f, dir] of phrases) {
+        const m = re.exec(t); if (!m) continue; found++; bucket.n++;
+        const me = f(p.id); const others = PLACES.filter(o => o.id !== p.id);
+        const want = 100 * others.filter(o => dir * (me - f(o.id)) > 0).length / others.length;
+        const shown = Number(m[1]);
+        if (Math.abs(shown - Math.min(want, 99)) > 0.5 + 1e-9) bucket.bad.push(`atlas-share ${p.id}: "${m[0]}" — records: ${want.toFixed(1)}% of the other places`);
+      }
+      if (found !== 3) { bucket.n++; bucket.bad.push(`atlas-share ${p.id}: expected 3 comparisons in "${t}"`); }
+    }
+  }
+  record("S7c", "figures in ranking notes and the card's 'Against the full atlas' line that differ from the records (11 rankings, 12 months; tuning half of places)", `${res.tune.bad.length} of ${res.tune.n}`, "0", res.tune.bad.length === 0, { byRanking: countBy(res.tune.bad), errors: res.tune.bad.slice(0, 40) });
   record("S7d", "same, HELD-OUT half of places", `${res.held.bad.length} of ${res.held.n}`, "0", res.held.bad.length === 0, countBy(res.held.bad));
   for (const e of res.tune.bad.slice(0, 8)) console.log(`        ${e}`);
 }
