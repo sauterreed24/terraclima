@@ -55,6 +55,7 @@ Next bar: S1a is at 77/77 — write held-out search set 3 (landscape names: "big
 - Docked Filters on a real phone: does the jump between the search row and the floating spot feel jarring while scrolling (iOS Safari toolbar collapsing changes the viewport)? VoiceOver: Filters announced once, after the search field.
 
 ## Backlog (top first)
+0. **2050 layer atlas shares (from PR #344 review, confirmed):** a projected copy keeps its id, so its own present-day value stays in the numerator: on SSP2-4.5, 62 of 226 cards' "hotter summers than N%" is a point off (Portal 93% vs 92.4%). Fix: rank a projected copy against the other places' present-day values (drop its own baseline from both counts); add S7c-style check for the 2050 layer first. Pre-existing (old code counted it too, over 226).
 1. Compare on a phone is long: even with the trial the first figure is ~4 screens down (the Summary is ~2,000 px). A compact summary on phones, or a figures table first, after the trial verdict.
 2. 2050 layer: the anomaly table is "vs 1991–2020" but applied to 1996–2025 averages (counts ~0.2°C of warming twice). Needs a decision on method, not a label (S8c covers the wording).
 3. Other text built in metric (round 6 fixed the whole-°C swing in livability and geospatial notes; the rest use one decimal, error ≤ 0.1°F) and converted later by the prose localizer: 15 sites build `…toFixed(n)}°C` / `} mm` text (livability-score 7, compare-workbench-coach 2, home-base, geospatial-analysis, PlaceBioclimaticIndices, PrecipBars, CompareView). Each is a double-rounding risk like the ranking notes; write an S7c-style check per surface first.
@@ -109,6 +110,7 @@ Next bar: S1a is at 77/77 — write held-out search set 3 (landscape names: "big
 - Effects in components that receive callbacks from App must not depend on them unless App memoises them (App re-renders constantly). (round 4, from review)
 - The entry-chunk budget is the binding one: put new features' logic and text in lazy modules; check `npm run check:performance-budget` before committing. (confirmed rounds 2–4)
 - Break-test every new async loader with the file *blocked*, not only offline-after-caching: a resolved-null promise that is dropped makes React's `use` refetch forever. (round 2, from review; provisional)
+- Run `npm run quality:check` (what CI runs) before opening a PR, not only `npm run eval -- --full`: round 7's denominator change broke the hard-coded gold snapshots in `scripts/corpus-rank-gold.ts`, which only CI caught. (round 7)
 - Gate commits on the test command's exit code: `vitest … | grep … && git commit` committed a failing test once. (round 2)
 - Entry-chunk budget is tight (113.5 KB): put new feature logic and its messages in a module loaded on first use. (confirmed round 3: the climate-data-basis helper fit only because it lives with the profile)
 - Read screen figures with `innerText` (keeps line breaks; labels come back uppercased by CSS) and Compare from table cells, never by splitting text: `textContent` glued "100/100" to "47%" and produced false failures twice. (round 3)
