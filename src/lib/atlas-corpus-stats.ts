@@ -42,15 +42,22 @@ function upperBound(sortedAsc: readonly number[], value: number): number {
   return lo;
 }
 
-function fracStrictlyLess(value: number, sortedAsc: readonly number[]): number {
+/**
+ * Share of the OTHER atlas places below / above a value. An atlas place
+ * (`self`) is left out of the denominator: it is never wetter than itself,
+ * and "of places" reads as the others. Ties count on neither side.
+ */
+function fracStrictlyLess(value: number, sortedAsc: readonly number[], self = false): number {
   if (sortedAsc.length === 0) return 0.5;
-  return lowerBound(sortedAsc, value) / sortedAsc.length;
+  return lowerBound(sortedAsc, value) / Math.max(1, sortedAsc.length - (self ? 1 : 0));
 }
 
-function fracStrictlyGreater(value: number, sortedAsc: readonly number[]): number {
+function fracStrictlyGreater(value: number, sortedAsc: readonly number[], self = false): number {
   if (sortedAsc.length === 0) return 0.5;
-  return (sortedAsc.length - upperBound(sortedAsc, value)) / sortedAsc.length;
+  return (sortedAsc.length - upperBound(sortedAsc, value)) / Math.max(1, sortedAsc.length - (self ? 1 : 0));
 }
+
+const ATLAS_IDS = new Set(PLACES.map(p => p.id));
 
 function pct(share: number): string {
   return `${Math.max(0, Math.min(100, Math.round(share * 100)))}%`;
@@ -60,9 +67,10 @@ function pct(share: number): string {
  * "wetter than 72%" reads well; "wetter than 0%" (Death Valley) does not.
  * Below the median, flip to the opposite comparison ("drier than 99%").
  */
-function rankPhrase(share: number, above: string, below: string): string {
-  if (share >= 0.5) return `${above} than ${pct(Math.min(share, 0.99))}`;
-  return `${below} than ${pct(Math.min(1 - share, 0.99))}`;
+function rankPhrase(aboveShare: number, belowShare: number, above: string, below: string): string {
+  // Each side is counted on its own: 1 − share would also count ties (and used to count the place itself).
+  if (aboveShare >= belowShare) return `${above} than ${pct(Math.min(aboveShare, 0.99))}`;
+  return `${below} than ${pct(Math.min(belowShare, 0.99))}`;
 }
 
 export interface AtlasCorpusDistributions {
@@ -173,8 +181,10 @@ export interface PlaceCorpusRanks {
   wetterThanAtlasShare: number;
   drierThanAtlasShare: number;
   coolerSummersThanAtlasShare: number;
+  hotterSummersThanAtlasShare: number;
   milderWintersThanAtlasShare: number;
   higherElevationThanAtlasShare: number;
+  lowerElevationThanAtlasShare: number;
   largerDiurnalThanAtlasShare: number;
   higherResilienceShare: number;
   higherGrowabilityShare: number;
@@ -188,6 +198,7 @@ const PLACE_CORPUS_MAP_HINT_CACHE = new WeakMap<Place, string>();
 const PLACE_CORPUS_CARD_TEASER_CACHE = new WeakMap<Place, string>();
 
 export function getPlaceCorpusRanks(place: Place): PlaceCorpusRanks {
+  const self = ATLAS_IDS.has(place.id);
   const cached = PLACE_CORPUS_RANK_CACHE.get(place);
   if (cached) return cached;
 
@@ -198,22 +209,24 @@ export function getPlaceCorpusRanks(place: Place): PlaceCorpusRanks {
   const el = place.elevationM;
   const di = summerDiurnalC(place);
   const ranks: PlaceCorpusRanks = {
-    wetterThanAtlasShare: fracStrictlyLess(pr, c.annualPrecipMm),
-    drierThanAtlasShare: fracStrictlyGreater(pr, c.annualPrecipMm),
-    coolerSummersThanAtlasShare: fracStrictlyGreater(jh, c.july),
-    milderWintersThanAtlasShare: fracStrictlyLess(jl, c.jan),
-    higherElevationThanAtlasShare: fracStrictlyLess(el, c.elevationM),
-    largerDiurnalThanAtlasShare: fracStrictlyLess(di, c.diurnalSummerC),
-    higherResilienceShare: fracStrictlyLess(place.scores.resilience, c.resilience0_100),
-    higherGrowabilityShare: fracStrictlyLess(place.scores.growability, c.growability0_100),
-    higherUniquenessShare: fracStrictlyLess(place.scores.microclimateUniqueness, c.uniqueness0_100),
+    wetterThanAtlasShare: fracStrictlyLess(pr, c.annualPrecipMm, self),
+    drierThanAtlasShare: fracStrictlyGreater(pr, c.annualPrecipMm, self),
+    coolerSummersThanAtlasShare: fracStrictlyGreater(jh, c.july, self),
+    hotterSummersThanAtlasShare: fracStrictlyLess(jh, c.july, self),
+    milderWintersThanAtlasShare: fracStrictlyLess(jl, c.jan, self),
+    higherElevationThanAtlasShare: fracStrictlyLess(el, c.elevationM, self),
+    lowerElevationThanAtlasShare: fracStrictlyGreater(el, c.elevationM, self),
+    largerDiurnalThanAtlasShare: fracStrictlyLess(di, c.diurnalSummerC, self),
+    higherResilienceShare: fracStrictlyLess(place.scores.resilience, c.resilience0_100, self),
+    higherGrowabilityShare: fracStrictlyLess(place.scores.growability, c.growability0_100, self),
+    higherUniquenessShare: fracStrictlyLess(place.scores.microclimateUniqueness, c.uniqueness0_100, self),
     gddAboveShare:
       place.climate.gdd10 != null && c.gdd10
-        ? fracStrictlyLess(place.climate.gdd10, c.gdd10)
+        ? fracStrictlyLess(place.climate.gdd10, c.gdd10, self)
         : null,
     frostAboveShare:
       place.climate.frostFreeDays != null && c.frostFreeDays
-        ? fracStrictlyLess(place.climate.frostFreeDays, c.frostFreeDays)
+        ? fracStrictlyLess(place.climate.frostFreeDays, c.frostFreeDays, self)
         : null,
   };
   PLACE_CORPUS_RANK_CACHE.set(place, ranks);
@@ -337,6 +350,7 @@ const PLACE_BIOCLIM_CARD_SIGNAL_CACHE = new WeakMap<Place, BioclimCardSignal | n
 const PLACE_BIOCLIM_RANK_CACHE = new WeakMap<Place, PlaceBioclimRanks>();
 
 export function getPlaceBioclimRanks(place: Place): PlaceBioclimRanks {
+  const self = ATLAS_IDS.has(place.id);
   const cached = PLACE_BIOCLIM_RANK_CACHE.get(place);
   if (cached) return cached;
   const c = ATLAS_CORPUS;
@@ -344,17 +358,17 @@ export function getPlaceBioclimRanks(place: Place): PlaceBioclimRanks {
   const ranks: PlaceBioclimRanks = b
     ? {
       deMartonneAboveShare: b.deMartonne.value !== null
-        ? fracStrictlyLess(b.deMartonne.value, c.bioclimDeMartonne)
+        ? fracStrictlyLess(b.deMartonne.value, c.bioclimDeMartonne, self)
         : null,
-      conradAboveShare: fracStrictlyLess(b.conrad.value!, c.bioclimConrad),
+      conradAboveShare: fracStrictlyLess(b.conrad.value!, c.bioclimConrad, self),
       thornthwaitePetAboveShare: b.thornthwaitePet.value > 0
-        ? fracStrictlyLess(b.thornthwaitePet.value, c.bioclimPetMm)
+        ? fracStrictlyLess(b.thornthwaitePet.value, c.bioclimPetMm, self)
         : null,
       selianinovAboveShare: b.selianinov.value !== null
-        ? fracStrictlyLess(b.selianinov.value, c.bioclimSelianinov)
+        ? fracStrictlyLess(b.selianinov.value, c.bioclimSelianinov, self)
         : null,
       unepAridityAboveShare: b.unepAridity.value !== null
-        ? fracStrictlyLess(b.unepAridity.value, c.bioclimUnepAridity)
+        ? fracStrictlyLess(b.unepAridity.value, c.bioclimUnepAridity, self)
         : null,
     }
     : {
@@ -423,7 +437,7 @@ export function getCorpusCardTeaser(place: Place): string {
   if (cached) return cached;
   const r = getPlaceCorpusRanks(place);
   // The bioclim chip sits directly above this line on the card, so it is not repeated here.
-  const teaser = `Against the full atlas: ${rankPhrase(r.wetterThanAtlasShare, "wetter", "drier")} of places · ${rankPhrase(r.coolerSummersThanAtlasShare, "cooler summers", "hotter summers")} · ${rankPhrase(r.higherElevationThanAtlasShare, "higher ground", "lower ground")}.`;
+  const teaser = `Against the full atlas: ${rankPhrase(r.wetterThanAtlasShare, r.drierThanAtlasShare, "wetter", "drier")} of places · ${rankPhrase(r.coolerSummersThanAtlasShare, r.hotterSummersThanAtlasShare, "cooler summers", "hotter summers")} · ${rankPhrase(r.higherElevationThanAtlasShare, r.lowerElevationThanAtlasShare, "higher ground", "lower ground")}.`;
   PLACE_CORPUS_CARD_TEASER_CACHE.set(place, teaser);
   return teaser;
 }
