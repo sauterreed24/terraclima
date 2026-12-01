@@ -10,7 +10,7 @@ All notable changes to Terraclima are tracked here.
 
 ### "Against the full atlas" percentages
 
-- **Cards:** the line "wetter than 88% of places · hotter summers than 85% · lower ground than 99%" was a point off for about a third of figures (218 of 678). The "drier / hotter / lower" side was worked out as 100% minus the other side, which also counted the place itself and any ties; and every share divided by all 226 places, the place included. Each side is now counted on its own, out of the other 225 places. The same applies to the other "than N% of places" figures in profiles.
+- **Cards:** the line "wetter than 88% of places · hotter summers than 85% · lower ground than 99%" was a point off for about a third of figures (218 of 678). The "drier / hotter / lower" side was worked out as 100% minus the other side, which also counted the place itself and any ties; and every share divided by all 226 places, the place included. Each side is now counted on its own, out of the other 225 places. The same applies to the profile's "than N% of places" lines, whose "hotter than / colder than" figures disagreed with the card for 36 places.
 
 ### Ranking notes that match the records (continued)
 

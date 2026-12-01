@@ -1,3 +1,4 @@
+import { SEARCH_TIER, searchPlaces } from "./lib/place-search";
 import { lazy, memo, startTransition, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { ArrowLeftRight, BookmarkCheck, BookOpen, CalendarDays, Clock, Cloud, Compass, Eye, Globe2, HelpCircle, Home, Library, Link2, Map, Menu, MoreHorizontal, Route, Search, ShieldAlert, Shuffle, Snowflake, Sparkles, Target, Upload, X, type LucideIcon } from "lucide-react";
 import { AtlasMap } from "./components/AtlasMap";
@@ -1713,12 +1714,21 @@ export default function App() {
   // Trial home-pick (index.html ?try=): the top matches for the typed place can be
   // made home right here (3 steps instead of 5: no closing the sheet, no profile).
   const homePickTrial = (document.documentElement.dataset.trials ?? "").split(",").includes("home-pick");
+  // Every atlas place (a home base ignores filters), matched by name or region only, best first.
+  const homePicks = homeBasePromptOpen && !homeBaseId && hasSearch && homePickTrial
+    ? [...searchPlaces(PLACES, deferredFilters.search).rankByPlace]
+      .filter(([, rank]) => rank < (SEARCH_TIER.locality + 1) * 100)
+      .sort((x, y) => x[1] - y[1])
+      .slice(0, 3)
+      .map(([place]) => ({ place }))
+    : [];
   const searchPrompt = homeBasePromptOpen && !homeBaseId
     ? homePickTrial
-      ? "Type the place nearest where you live, then make it your home below."
+      ? hasSearch && homePicks.length === 0
+        ? "No atlas place by that name or region. Try the nearest town or your state."
+        : "Type the place nearest where you live, then make it your home below."
       : "Search for the place nearest where you live, open it, then choose Set home."
     : null;
-  const homePicks = searchPrompt && hasSearch && homePickTrial ? ranked.slice(0, 3) : [];
   const searchPromptExtra = homePicks.length > 0 ? (
     <div role="group" aria-label="Make one of these places your home base" className="!mt-2 flex flex-wrap gap-2">
       {homePicks.map(row => (
@@ -3515,8 +3525,10 @@ const HeroCard = memo(function HeroCard({
         />
       ) : null}
 
-      {/* Scout-tool panels load on first use (their own chunk). */}
-      <LazyRouteErrorBoundary routeLabel="the summary panels" inline>
+      {/* Scout-tool panels load on first use (their own chunk). Mounted only while shown, so a
+          failure notice goes away with the panels; on phones the main column says it instead. */}
+      {showHeroSignalRail || showDetailedHeroPanels ? (
+      <LazyRouteErrorBoundary routeLabel="the summary panels" inline silent={!showDetailedHeroPanels}>
       <Suspense fallback={null}>
       {showHeroSignalRail && signatureLeaders.length > 0 ? (
         <ClimateSignalRail
@@ -3556,6 +3568,7 @@ const HeroCard = memo(function HeroCard({
       ) : null}
       </Suspense>
       </LazyRouteErrorBoundary>
+      ) : null}
 
       <div className="hidden min-[1500px]:block">
         <FieldNoteStrip />

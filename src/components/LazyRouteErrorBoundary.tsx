@@ -7,6 +7,8 @@ interface Props {
   routeLabel?: string;
   /** A panel inside a page, not a whole view: the retry button does not take focus. */
   inline?: boolean;
+  /** Render nothing on error (another boundary on screen already says the same). */
+  silent?: boolean;
 }
 
 interface State {
@@ -47,6 +49,7 @@ export class LazyRouteErrorBoundary extends Component<Props, State> {
   render() {
     const { err, chunkError } = this.state;
     if (!err) return this.props.children;
+    if (this.props.silent) return null;
 
     if (!chunkError) {
       return (

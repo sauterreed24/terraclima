@@ -49,12 +49,13 @@ function upperBound(sortedAsc: readonly number[], value: number): number {
  */
 function fracStrictlyLess(value: number, sortedAsc: readonly number[], self = false): number {
   if (sortedAsc.length === 0) return 0.5;
-  return lowerBound(sortedAsc, value) / Math.max(1, sortedAsc.length - (self ? 1 : 0));
+  // A 2050 copy of an atlas place is ranked against present-day values, its own included: cap at 1.
+  return Math.min(1, lowerBound(sortedAsc, value) / Math.max(1, sortedAsc.length - (self ? 1 : 0)));
 }
 
 function fracStrictlyGreater(value: number, sortedAsc: readonly number[], self = false): number {
   if (sortedAsc.length === 0) return 0.5;
-  return (sortedAsc.length - upperBound(sortedAsc, value)) / Math.max(1, sortedAsc.length - (self ? 1 : 0));
+  return Math.min(1, (sortedAsc.length - upperBound(sortedAsc, value)) / Math.max(1, sortedAsc.length - (self ? 1 : 0)));
 }
 
 const ATLAS_IDS = new Set(PLACES.map(p => p.id));
@@ -183,6 +184,7 @@ export interface PlaceCorpusRanks {
   coolerSummersThanAtlasShare: number;
   hotterSummersThanAtlasShare: number;
   milderWintersThanAtlasShare: number;
+  colderWintersThanAtlasShare: number;
   higherElevationThanAtlasShare: number;
   lowerElevationThanAtlasShare: number;
   largerDiurnalThanAtlasShare: number;
@@ -214,6 +216,7 @@ export function getPlaceCorpusRanks(place: Place): PlaceCorpusRanks {
     coolerSummersThanAtlasShare: fracStrictlyGreater(jh, c.july, self),
     hotterSummersThanAtlasShare: fracStrictlyLess(jh, c.july, self),
     milderWintersThanAtlasShare: fracStrictlyLess(jl, c.jan, self),
+    colderWintersThanAtlasShare: fracStrictlyGreater(jl, c.jan, self),
     higherElevationThanAtlasShare: fracStrictlyLess(el, c.elevationM, self),
     lowerElevationThanAtlasShare: fracStrictlyGreater(el, c.elevationM, self),
     largerDiurnalThanAtlasShare: fracStrictlyLess(di, c.diurnalSummerC, self),
@@ -239,9 +242,7 @@ export function getCorpusSynthesisLines(place: Place, displayTemp: TempUnit = "F
   const n = c.n;
   if (n < 2) return [];
 
-  // "Cooler than X" is a strict share; its complement would count the place
-  // itself, so Death Valley read "hotter than 100%" of a set it belongs to.
-  const rest = (share: number) => Math.max(0, 1 - share - 1 / n);
+  // Each side is counted on its own (ties on neither side), like the card line.
   const pct99 = (share: number) => pct(Math.min(share, 0.99));
   const out: { label: string; value: string }[] = [
     {
@@ -250,11 +251,11 @@ export function getCorpusSynthesisLines(place: Place, displayTemp: TempUnit = "F
     },
     {
       label: "Summer mean high vs full atlas (Jun–Aug blend)",
-      value: `Cooler than ${pct99(r.coolerSummersThanAtlasShare)} of places; hotter than ${pct99(rest(r.coolerSummersThanAtlasShare))}`,
+      value: `Cooler than ${pct99(r.coolerSummersThanAtlasShare)} of places; hotter than ${pct99(r.hotterSummersThanAtlasShare)}`,
     },
     {
       label: "Winter mean low vs full atlas (Dec–Feb blend)",
-      value: `Milder than ${pct99(r.milderWintersThanAtlasShare)} of places; colder than ${pct99(rest(r.milderWintersThanAtlasShare))}`,
+      value: `Milder than ${pct99(r.milderWintersThanAtlasShare)} of places; colder than ${pct99(r.colderWintersThanAtlasShare)}`,
     },
     {
       label: "Elevation & diurnal (same atlas set)",

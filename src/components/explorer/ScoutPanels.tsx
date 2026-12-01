@@ -15,7 +15,7 @@ import { fmtDelta, toFixedClean, useProse, useUnits } from "../../lib/units";
 import { COMPARE_LIMIT } from "../../lib/app-url";
 import { outlook2050 } from "../../lib/profile-stats";
 
-/** Hero discovery paths — ranking lenses, archetype screens, or a pinned trip. */
+
 
 export const ClimateSignalRail = memo(function ClimateSignalRail({
   rows,

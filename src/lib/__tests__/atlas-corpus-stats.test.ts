@@ -44,6 +44,7 @@ function scanOracle(place: Place): PlaceCorpusRanks {
     coolerSummersThanAtlasShare: strictGreater(meanSummerHigh(place), july),
     hotterSummersThanAtlasShare: strictLess(meanSummerHigh(place), july),
     milderWintersThanAtlasShare: strictLess(meanJanLow(place), jan),
+    colderWintersThanAtlasShare: strictGreater(meanJanLow(place), jan),
     higherElevationThanAtlasShare: strictLess(place.elevationM, elevationM),
     lowerElevationThanAtlasShare: strictGreater(place.elevationM, elevationM),
     largerDiurnalThanAtlasShare: strictLess(summerDiurnalC(place), diurnalSummerC),
