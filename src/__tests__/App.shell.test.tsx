@@ -403,14 +403,15 @@ describe("App shell", () => {
     expect(screen.getByTestId("atlas-map-stub")).toBeInTheDocument();
   }, APP_SHELL_TIMEOUT_MS);
 
-  it("surfaces the active ranking leaders in the Explorer hero", () => {
+  it("surfaces the active ranking leaders in the Explorer hero", async () => {
     mockViewport(1280);
     window.history.replaceState(null, "", "/?col=places-that-feel-like-another-country&r=live-fit");
 
     renderApp();
     openScoutTools();
 
-    expect(screen.getByText("Top five")).toBeInTheDocument();
+    // The scout panels load on first use (their own chunk).
+    expect(await screen.findByText("Top five")).toBeInTheDocument();
     expect(screen.getByLabelText("Top-picks summary")).toBeInTheDocument();
     expect(document.querySelector(".panel-hero .scout-brief")).toBeNull();
     expect(screen.getByText("Same list, other priorities")).toBeInTheDocument();
@@ -433,10 +434,12 @@ describe("App shell", () => {
     expect(screen.getAllByRole("button", { name: /Rank 1\./ }).length).toBeGreaterThan(0);
   }, APP_SHELL_TIMEOUT_MS);
 
-  it("prioritizes the desktop scout verdict before broader compass diagnostics", () => {
+  it("prioritizes the desktop scout verdict before broader compass diagnostics", async () => {
     mockViewport(1280);
     renderApp();
     openScoutTools();
+    await screen.findByLabelText("Top-picks summary");
+    await screen.findByLabelText(/^Top places for /i);
 
     const scoutBoard = screen.getByLabelText("Top-picks summary");
     const advisorVerdict = screen.getByText("Bottom line");
@@ -564,13 +567,13 @@ describe("App shell", () => {
     expect(await screen.findByRole("dialog", { name: "4 places side by side" }, { timeout: APP_SHELL_TIMEOUT_MS })).toBeInTheDocument();
   }, APP_SHELL_TIMEOUT_MS);
 
-  it("surfaces a future scenario remap when the Explorer opens on a 2050 layer", () => {
+  it("surfaces a future scenario remap when the Explorer opens on a 2050 layer", async () => {
     mockViewport(1280);
     window.history.replaceState(null, "", "/?scn=ssp245&r=live-fit");
 
     renderApp();
 
-    expect(screen.getByText("2050 mid ranking")).toBeInTheDocument();
+    expect(await screen.findByText("2050 mid ranking")).toBeInTheDocument();
     expect(screen.getByText(/Live-here fit re-ranked on projected 2041–2060 climate \(2050 mid\)/i)).toBeInTheDocument();
     expect(screen.getByLabelText("2050 mid ranking summary")).toHaveTextContent(/2050.*SSP2-4\.5/);
     const projectedLeaders = screen.getByLabelText("2050 mid projected top four");
@@ -650,7 +653,7 @@ describe("App shell", () => {
     });
   }, APP_SHELL_TIMEOUT_MS);
 
-  it("keeps the mobile Explorer hero compact and defers dense panels until Scout tools open", () => {
+  it("keeps the mobile Explorer hero compact and defers dense panels until Scout tools open", async () => {
     mockViewport(390);
     renderApp();
 
@@ -687,7 +690,8 @@ describe("App shell", () => {
 
     openScoutTools();
 
-    const currentRank = screen.getByText("Top five");
+    const currentRank = await screen.findByText("Top five");
+    await screen.findByLabelText(/^Top places for /i);
     const scoutBrief = screen.getByRole("region", { name: "Top-picks summary" });
     const signalRail = screen.getByLabelText(/^Top places for /i);
     openHeroMoreMenu();

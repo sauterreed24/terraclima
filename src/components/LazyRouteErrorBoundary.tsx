@@ -5,6 +5,8 @@ interface Props {
   children: ReactNode;
   /** Short label for the route (e.g. "Climate Trips"). */
   routeLabel?: string;
+  /** A panel inside a page, not a whole view: the retry button does not take focus. */
+  inline?: boolean;
 }
 
 interface State {
@@ -52,7 +54,7 @@ export class LazyRouteErrorBoundary extends Component<Props, State> {
           <p className="font-atlas text-lg mb-2 text-ice">Something went wrong</p>
           <p className="text-sm text-stone mb-4 max-w-md">
             {this.props.routeLabel
-              ? `${this.props.routeLabel} ran into an error. Try the view again, or start again from the atlas home.`
+              ? `${this.props.routeLabel.charAt(0).toUpperCase()}${this.props.routeLabel.slice(1)} ran into an error. Try the view again, or start again from the atlas home.`
               : "The atlas ran into an error. Try this view again. If a shared link keeps failing, start again from the atlas home."}
           </p>
           <div className="tc-error-boundary__actions">
@@ -60,7 +62,7 @@ export class LazyRouteErrorBoundary extends Component<Props, State> {
               type="button"
               className="tc-error-boundary__btn"
               // eslint-disable-next-line jsx-a11y/no-autofocus -- intentional error-recovery affordance
-              autoFocus
+              autoFocus={!this.props.inline}
               onClick={this.reloadPage}
             >
               Retry current view
@@ -89,7 +91,7 @@ export class LazyRouteErrorBoundary extends Component<Props, State> {
             type="button"
             className="tc-error-boundary__btn"
             // eslint-disable-next-line jsx-a11y/no-autofocus -- intentional error-recovery affordance
-            autoFocus
+            autoFocus={!this.props.inline}
             onClick={this.reloadPage}
           >
             Retry download
