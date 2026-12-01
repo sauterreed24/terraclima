@@ -357,7 +357,7 @@ describe("App history: profiles, compare and navigation", () => {
       expect(el).not.toBeNull();
       return el!;
     });
-    expect(prompt.textContent).toContain("Search for the place nearest where you live, open it, then choose Set home.");
+    expect(prompt.textContent).toContain("Type the place nearest where you live, then make it your home below.");
     expect(document.activeElement).toBe(
       screen.getAllByLabelText("Search places by name, region, climate type or Köppen code")[0],
     );
