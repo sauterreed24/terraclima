@@ -1195,8 +1195,10 @@ function sectionNotes() {
 // screening table, copied from the spec in climate-projection.ts), Mexico's precipitation
 // nudged 4 points drier, warming eased from the January delta to the July delta along a
 // cosine, monthly values rounded to 0.1 °C / 1 mm. The table is change from 1991–2020, so
-// (round 8) it lands on each place's 1991–2020 normals: applied to the 1996–2025 figures as
-// anomaly minus the measured 1991–2020 → 1996–2025 shift (records' recentShift).
+// (round 8) temperatures land on each place's 1991–2020 normals: applied to the 1996–2025
+// figures as anomaly minus the measured 1991–2020 → 1996–2025 shift (records' recentShift).
+// Precipitation keeps the table's % on today's figures: its 5-year window swap is noise
+// (±25 % in deserts) and flipped the regional drying (review, round 8).
 const BAND_DELTAS: Record<"ssp245" | "ssp585", Array<[number, number, number, number]>> = {
   // [max |lat|, ΔJJA high °C, ΔJan low °C, Δprecip %]
   ssp245: [[25, 1.6, 1.4, -5], [35, 1.9, 1.6, -6], [45, 2.0, 1.9, 2], [55, 2.1, 2.4, 5], [65, 2.3, 3.2, 8], [91, 2.6, 4.5, 12]],
@@ -1207,14 +1209,14 @@ function ref2050(id: string, scn: "ssp245" | "ssp585") {
   const [, dJJA, dJan, dP0] = BAND_DELTAS[scn].find(b => Math.abs(p.lat) < b[0])!;
   const shift = (RECORDS as Array<{ placeId: string; recentShift: { jjaHighDeltaC: number; janLowDeltaC: number; annualPrecipDeltaPct: number } }>).find(x => x.placeId === id)!.recentShift;
   const dJJAe = dJJA - shift.jjaHighDeltaC, dJane = dJan - shift.janLowDeltaC;
-  const dP = ((1 + (dP0 + (p.country === "Mexico" ? -4 : 0)) / 100) / (1 + shift.annualPrecipDeltaPct / 100) - 1) * 100;
+  const dP = dP0 + (p.country === "Mexico" ? -4 : 0);
   const w = (i: number) => dJane + (dJJAe - dJane) * (1 - Math.cos(2 * Math.PI * i / 12)) / 2;
   const r1 = (x: number) => Math.round(x * 10) / 10;
   const hi = r.tempHighC.map((v, i) => r1(v + w(i))), lo = r.tempLowC.map((v, i) => r1(v + w(i)));
   const pr = r.precipMm.map(v => Math.max(0, Math.round(v * (1 + dP / 100))));
   const now = { sh: mean(r.tempHighC, [5, 6, 7]), wl: mean(r.tempLowC, [11, 0, 1]), ap: r.precipMm.reduce((a, b) => a + b, 0) };
   const fut = { sh: mean(hi, [5, 6, 7]), wl: mean(lo, [11, 0, 1]), ap: pr.reduce((a, b) => a + b, 0) };
-  return { now, fut, dSh: fut.sh - now.sh, dWl: fut.wl - now.wl, dPpct: (fut.ap - now.ap) / now.ap * 100 };
+  return { now, fut, dSh: fut.sh - now.sh, dWl: fut.wl - now.wl, dPpct: (fut.ap - now.ap) / now.ap * 100, tablePct: dP };
 }
 async function section2050(browser: Browser) {
   console.log("\nS7e 2050 figures (cards and the 2050 summary = records + documented projection)");
@@ -1286,6 +1288,13 @@ async function section2050(browser: Browser) {
     await pg.close();
     record("S8c", "2050 layer misdescribes its baseline or source", said.length, "0", said.length === 0, said);
     for (const x of said) console.log(`        ${x}`);
+  }
+  // Invariant (review, round 8): 2050 rain moves in the direction of the regional table.
+  for (const scn of ["ssp245", "ssp585"] as const) for (const p of PLACES) {
+    const ref = ref2050(p.id, scn); const c = projectPlace(p, scn).climate; n++;
+    const got = c.precipMm.reduce((a, b) => a + b, 0);
+    const now = recFull.get(p.id)!.precipMm.reduce((a, b) => a + b, 0);
+    if (Math.sign(Math.round(got - now)) !== Math.sign(ref.tablePct) && Math.abs(got - now) > 2) errs.push(`${scn} ${p.id}: 2050 rain ${got.toFixed(0)} mm vs today ${now.toFixed(0)} mm moves against the table's ${ref.tablePct}%`);
   }
   record("S7e", "2050 figures that differ from records + documented projection (all places' projected climate; cards and 2050 summary chips; both scenarios)", `${errs.length} of ${n}`, "0", errs.length === 0 && n > 0, errs.slice(0, 30));
   for (const e of errs.slice(0, 8)) console.log(`        ${e}`);
