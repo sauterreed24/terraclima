@@ -323,10 +323,10 @@ export function CompareView({
     return () => window.clearTimeout(focusTimer);
   }, [occluded, shareFallbackUrl, shareStatus]);
 
-  // Trial compare-figures-first (index.html ?try=): Summary and the figures before the
-  // lens picker, add places and sources. Moved as JSX so reading and focus order follow.
-  // With one place the workbench is how to add a second, so it stays first.
-  const figuresFirst = places.length > 1 && typeof document !== "undefined" && (document.documentElement.dataset.trials ?? "").split(",").includes("compare-figures-first");
+  // Summary and the figures come before the lens picker, add places and sources
+  // (was trial compare-figures-first, kept 2026-12-01). JSX order, so reading and
+  // focus order follow. With one place the workbench is how to add a second: first.
+  const figuresFirst = places.length > 1;
   const workbenchSections = (
     <>
       <section id="compare-candidates" className="compare-workbench" aria-label="Add or swap places">

@@ -5,7 +5,8 @@
 // ============================================================
 
 import type { Place } from "../types";
-import { PLACES, PLACE_ANNUAL_PRECIP } from "../data/places";
+import { PLACES, PLACES_BY_ID, PLACE_ANNUAL_PRECIP } from "../data/places";
+import { projectPlace, projectPool } from "./climate-projection";
 import { getAnnualPrecipMm, meanSummerHigh, meanJanLow, summerDiurnalC } from "./climate-metrics";
 import { computeBioclim, CONRAD_GLOSS, DE_MARTONNE_GLOSS } from "./bioclim";
 import { gddForUnit, type TempUnit } from "./units";
@@ -49,7 +50,7 @@ function upperBound(sortedAsc: readonly number[], value: number): number {
  */
 function fracStrictlyLess(value: number, sortedAsc: readonly number[], self = false): number {
   if (sortedAsc.length === 0) return 0.5;
-  // A 2050 copy of an atlas place is ranked against present-day values, its own included: cap at 1.
+  // Guard: a share never exceeds 1 (2050 copies now rank within their own layer).
   return Math.min(1, lowerBound(sortedAsc, value) / Math.max(1, sortedAsc.length - (self ? 1 : 0)));
 }
 
@@ -96,20 +97,20 @@ export interface AtlasCorpusDistributions {
   bioclimUnepAridity: readonly number[];
 }
 
-function buildDistributions(): AtlasCorpusDistributions {
-  const july = PLACES.map(meanSummerHigh);
-  const jan = PLACES.map(meanJanLow);
-  const annualPrecipMm = PLACES.map(p => PLACE_ANNUAL_PRECIP[p.id]);
-  const elevationM = PLACES.map(p => p.elevationM);
-  const diurnalSummerC = PLACES.map(summerDiurnalC);
-  const resilience0_100 = PLACES.map(p => p.scores.resilience);
-  const growability0_100 = PLACES.map(p => p.scores.growability);
-  const uniqueness0_100 = PLACES.map(p => p.scores.microclimateUniqueness);
+function buildDistributions(pool: readonly Place[] = PLACES, projected = false): AtlasCorpusDistributions {
+  const july = pool.map(meanSummerHigh);
+  const jan = pool.map(meanJanLow);
+  const annualPrecipMm = pool.map(p => annualPrecipFor(p, projected));
+  const elevationM = pool.map(p => p.elevationM);
+  const diurnalSummerC = pool.map(summerDiurnalC);
+  const resilience0_100 = pool.map(p => p.scores.resilience);
+  const growability0_100 = pool.map(p => p.scores.growability);
+  const uniqueness0_100 = pool.map(p => p.scores.microclimateUniqueness);
 
-  const gddRaw = PLACES.map(p => p.climate.gdd10);
+  const gddRaw = pool.map(p => p.climate.gdd10);
   const gdd10 = gddRaw.some(x => x != null) ? sortAsc(gddRaw.filter((x): x is number => x != null)) : null;
 
-  const frostRaw = PLACES.map(p => p.climate.frostFreeDays);
+  const frostRaw = pool.map(p => p.climate.frostFreeDays);
   const frostFreeDays = frostRaw.some(x => x != null) ? sortAsc(frostRaw.filter((x): x is number => x != null)) : null;
 
   // Bioclimatic-index distributions — only include defined values (some
@@ -120,7 +121,7 @@ function buildDistributions(): AtlasCorpusDistributions {
   const bioPet: number[] = [];
   const bioSel: number[] = [];
   const bioUnep: number[] = [];
-  for (const p of PLACES) {
+  for (const p of pool) {
     const b = computeBioclim(p);
     if (!b) continue;
     if (b.deMartonne.value !== null) bioDeM.push(b.deMartonne.value);
@@ -134,7 +135,7 @@ function buildDistributions(): AtlasCorpusDistributions {
   }
 
   return {
-    n: PLACES.length,
+    n: pool.length,
     july: Object.freeze(sortAsc(july)),
     jan: Object.freeze(sortAsc(jan)),
     annualPrecipMm: Object.freeze(sortAsc(annualPrecipMm)),
@@ -153,8 +154,30 @@ function buildDistributions(): AtlasCorpusDistributions {
   };
 }
 
+/** A 2050 copy carries its own projected total; atlas places use the records' total. */
+function annualPrecipFor(p: Place, projected: boolean): number {
+  return (projected ? undefined : PLACE_ANNUAL_PRECIP[p.id]) ?? getAnnualPrecipMm(p);
+}
+
 /** Singleton sorted distributions — do not mutate. */
 export const ATLAS_CORPUS: AtlasCorpusDistributions = buildDistributions();
+
+/**
+ * A 2050 card ranks within its own layer ("against the full atlas" in 2050),
+ * against the other places' projected values. It used to rank its projected
+ * value against present-day values, its own present value included.
+ */
+const LAYER_CORPUS: Partial<Record<"ssp245" | "ssp585", AtlasCorpusDistributions>> = {};
+function corpusFor(place: Place): { c: AtlasCorpusDistributions; projected: boolean } {
+  const base = PLACES_BY_ID[place.id];
+  if (!base || base === place) return { c: ATLAS_CORPUS, projected: false };
+  for (const scn of ["ssp245", "ssp585"] as const) {
+    if (projectPlace(base, scn) !== place) continue;
+    const c = (LAYER_CORPUS[scn] ??= buildDistributions(projectPool(PLACES, scn), true));
+    return { c, projected: true };
+  }
+  return { c: ATLAS_CORPUS, projected: false };
+}
 
 /**
  * Corpus-wide mean of authored monthly humidity (%). Used as a neutral
@@ -204,10 +227,10 @@ export function getPlaceCorpusRanks(place: Place): PlaceCorpusRanks {
   const cached = PLACE_CORPUS_RANK_CACHE.get(place);
   if (cached) return cached;
 
-  const c = ATLAS_CORPUS;
+  const { c, projected } = corpusFor(place);
   const jh = meanSummerHigh(place);
   const jl = meanJanLow(place);
-  const pr = PLACE_ANNUAL_PRECIP[place.id] ?? getAnnualPrecipMm(place);
+  const pr = annualPrecipFor(place, projected);
   const el = place.elevationM;
   const di = summerDiurnalC(place);
   const ranks: PlaceCorpusRanks = {
@@ -354,7 +377,7 @@ export function getPlaceBioclimRanks(place: Place): PlaceBioclimRanks {
   const self = ATLAS_IDS.has(place.id);
   const cached = PLACE_BIOCLIM_RANK_CACHE.get(place);
   if (cached) return cached;
-  const c = ATLAS_CORPUS;
+  const { c } = corpusFor(place);
   const b = computeBioclim(place);
   const ranks: PlaceBioclimRanks = b
     ? {

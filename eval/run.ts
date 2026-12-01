@@ -288,10 +288,10 @@ async function sectionJobs(browser: Browser) {
     for (const c of covered.slice(0, 4)) console.log(`        ${c}`);
   }
   // J4c Compare on a phone: how far down the summary and the first figure sit (px from
-  //     the top of the screen), as it is and with the compare-figures-first trial.
+  //     the top of the screen). (Summary-first was trial compare-figures-first, kept round 8.)
   {
     const out: Record<string, { summary: number | null; firstFigure: number | null }> = {};
-    for (const [tag, q] of [["off", ""], ["trial", "try=compare-figures-first&"]] as const) {
+    for (const [tag, q] of [["now", ""]] as const) {
       const ctx = await newCtx(browser, { viewport: { width: 390, height: 664 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
       const page = await open(ctx, `/?${q}cmp=sequim-wa,bishop-ca`);
       await page.locator("#compare-diff-board").waitFor({ timeout: 15000 }).catch(() => {}); await page.waitForTimeout(800);
@@ -303,14 +303,14 @@ async function sectionJobs(browser: Browser) {
       });
       await ctx.close();
     }
-    const v = `summary ${out.off!.summary} px, first figure ${out.off!.firstFigure} px (trial: ${out.trial!.summary} / ${out.trial!.firstFigure})`;
-    record("S2m", "Compare on a phone (390×664): distance to the summary / first figure", v, "summary on first screen (< 664)", (out.off!.summary ?? 1e9) < 664, out);
+    const v = `summary ${out.now!.summary} px, first figure ${out.now!.firstFigure} px`;
+    record("S2m", "Compare on a phone (390×664): distance to the summary / first figure", v, "summary on first screen (< 664)", (out.now!.summary ?? 1e9) < 664, out);
   }
   // J4d Home base from scratch on a phone: "Find home base", type the town, then the
-  //     shortest path to a stored home base (as it is, and with the home-pick trial).
+  //     shortest path to a stored home base. ("Make X home" was trial home-pick, kept round 8.)
   {
     const out: Record<string, string> = {};
-    for (const [tag, q] of [["off", ""], ["trial", "?try=home-pick"]] as const) {
+    for (const [tag, q] of [["now", ""]] as const) {
       const ctx = await newCtx(browser, { viewport: { width: 390, height: 664 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
       const page = await open(ctx, `/${q}`); await firstCard(page); await page.waitForTimeout(500);
       let steps = 0;
@@ -329,7 +329,7 @@ async function sectionJobs(browser: Browser) {
       out[tag] = stored?.includes("flagstaff-az") ? `${steps} steps` : `failed (${stored})`;
       await ctx.close();
     }
-    record("S2n", "phone: set home base from scratch (Find home base → Flagstaff), steps", `${out.off} (trial home-pick: ${out.trial})`, "done; trial ≤ 3", /steps/.test(out.off!) && /^[1-3] steps/.test(out.trial!), out);
+    record("S2n", "phone: set home base from scratch (Find home base → Flagstaff), steps", `${out.now}`, "done in <= 3", /^[1-3] steps/.test(out.now!), out);
   }
   // J5 export saved places; figures match the atlas
   {
@@ -1148,6 +1148,23 @@ function sectionNotes() {
         if (Math.abs(shown - Math.min(want, 99)) > 0.5 + 1e-9) bucket.bad.push(`atlas-share ${p.id}: "${m[0]}" — records: ${want.toFixed(1)}% of the other places`);
       }
       if (found !== 3) { bucket.n++; bucket.bad.push(`atlas-share ${p.id}: expected 3 comparisons in "${t}"`); }
+      // 2050 layers (from PR #344 review): a projected card ranks within the same layer,
+      // against the other places' 2050 values (independent reference: ref2050).
+      for (const scn of ["ssp245", "ssp585"] as const) {
+        const t2 = getCorpusCardTeaser(projectPlace(p, scn));
+        const fut = (id: string) => ref2050(id, scn).fut;
+        const layer: Array<[RegExp, (id: string) => number, 1 | -1]> = [
+          [/wetter than (\d+)%/, id => fut(id).ap, 1], [/drier than (\d+)%/, id => fut(id).ap, -1],
+          [/hotter summers than (\d+)%/, id => fut(id).sh, 1], [/cooler summers than (\d+)%/, id => fut(id).sh, -1],
+          [/higher ground than (\d+)%/, el, 1], [/lower ground than (\d+)%/, el, -1],
+        ];
+        for (const [re, f, dir] of layer) {
+          const m = re.exec(t2); if (!m) continue; bucket.n++;
+          const me = f(p.id); const others = PLACES.filter(o => o.id !== p.id);
+          const want = 100 * others.filter(o => dir * (me - f(o.id)) > 0).length / others.length;
+          if (Math.abs(Number(m[1]) - Math.min(want, 99)) > 0.5 + 1e-9) bucket.bad.push(`atlas-share ${p.id} ${scn}: "${m[0]}" — 2050 records: ${want.toFixed(1)}% of the other places`);
+        }
+      }
       // The profile's atlas lines (from review: "hotter than" disagreed with the card).
       const wl = (id: string) => mean(recFull.get(id)!.tempLowC, [11, 0, 1]);
       const prof = getCorpusSynthesisLines(p).map(l => l.value).join(" | ");
@@ -1177,7 +1194,11 @@ function sectionNotes() {
 // documented rules applied here to the records: one anomaly per latitude band (IPCC AR6
 // screening table, copied from the spec in climate-projection.ts), Mexico's precipitation
 // nudged 4 points drier, warming eased from the January delta to the July delta along a
-// cosine, monthly values rounded to 0.1 °C / 1 mm.
+// cosine, monthly values rounded to 0.1 °C / 1 mm. The table is change from 1991–2020, so
+// (round 8) temperatures land on each place's 1991–2020 normals: applied to the 1996–2025
+// figures as anomaly minus the measured 1991–2020 → 1996–2025 shift (records' recentShift).
+// Precipitation keeps the table's % on today's figures: its 5-year window swap is noise
+// (±25 % in deserts) and flipped the regional drying (review, round 8).
 const BAND_DELTAS: Record<"ssp245" | "ssp585", Array<[number, number, number, number]>> = {
   // [max |lat|, ΔJJA high °C, ΔJan low °C, Δprecip %]
   ssp245: [[25, 1.6, 1.4, -5], [35, 1.9, 1.6, -6], [45, 2.0, 1.9, 2], [55, 2.1, 2.4, 5], [65, 2.3, 3.2, 8], [91, 2.6, 4.5, 12]],
@@ -1186,14 +1207,16 @@ const BAND_DELTAS: Record<"ssp245" | "ssp585", Array<[number, number, number, nu
 function ref2050(id: string, scn: "ssp245" | "ssp585") {
   const p = PLACES.find(x => x.id === id)!; const r = recFull.get(id)!;
   const [, dJJA, dJan, dP0] = BAND_DELTAS[scn].find(b => Math.abs(p.lat) < b[0])!;
+  const shift = (RECORDS as Array<{ placeId: string; recentShift: { jjaHighDeltaC: number; janLowDeltaC: number; annualPrecipDeltaPct: number } }>).find(x => x.placeId === id)!.recentShift;
+  const dJJAe = dJJA - shift.jjaHighDeltaC, dJane = dJan - shift.janLowDeltaC;
   const dP = dP0 + (p.country === "Mexico" ? -4 : 0);
-  const w = (i: number) => dJan + (dJJA - dJan) * (1 - Math.cos(2 * Math.PI * i / 12)) / 2;
+  const w = (i: number) => dJane + (dJJAe - dJane) * (1 - Math.cos(2 * Math.PI * i / 12)) / 2;
   const r1 = (x: number) => Math.round(x * 10) / 10;
   const hi = r.tempHighC.map((v, i) => r1(v + w(i))), lo = r.tempLowC.map((v, i) => r1(v + w(i)));
   const pr = r.precipMm.map(v => Math.max(0, Math.round(v * (1 + dP / 100))));
   const now = { sh: mean(r.tempHighC, [5, 6, 7]), wl: mean(r.tempLowC, [11, 0, 1]), ap: r.precipMm.reduce((a, b) => a + b, 0) };
   const fut = { sh: mean(hi, [5, 6, 7]), wl: mean(lo, [11, 0, 1]), ap: pr.reduce((a, b) => a + b, 0) };
-  return { now, fut, dSh: fut.sh - now.sh, dWl: fut.wl - now.wl, dPpct: (fut.ap - now.ap) / now.ap * 100 };
+  return { now, fut, dSh: fut.sh - now.sh, dWl: fut.wl - now.wl, dPpct: (fut.ap - now.ap) / now.ap * 100, tablePct: dP };
 }
 async function section2050(browser: Browser) {
   console.log("\nS7e 2050 figures (cards and the 2050 summary = records + documented projection)");
@@ -1255,13 +1278,23 @@ async function section2050(browser: Browser) {
     if (/change from 1991.2020/i.test(text)) said.push("2050 summary: changes 'from 1991–2020 normals' (they are applied to 1996–2025)");
     const nex = (RECORDS as Array<{ projection?: { modelCount?: number } }>).filter(r => (r.projection?.modelCount ?? 0) > 0).length;
     if (nex === 0 && /ensemble median/i.test(text)) said.push("climate layer: claims an 'ensemble median' but no place has ensemble data");
+    // Round 8: the anomaly (change from 1991–2020) now lands on the 1991–2020 normals.
+    if (/(estimate|outlooks?)[^.]{0,80}applied to the 1996.2025 averages/i.test(text)) said.push("climate layer: says the 2050 estimate is applied to the 1996–2025 averages (it lands on the 1991–2020 normals)");
     // From review: the Learn page said the outlooks "come from" the NASA model set.
     await pg.goto(`${BASE}/?v=learn`); await pg.waitForTimeout(1500);
     const learn = await pg.evaluate(() => document.body.innerText);
     if (nex === 0 && /(come from|use)[^.]{0,20}NEX-GDDP/i.test(learn)) said.push("Learn: says the 2050 outlooks come from NASA NEX-GDDP-CMIP6, but no place has that data");
+    if (/(estimate|outlooks?)[^.]{0,120}applied to the 1996.2025 averages/i.test(learn)) said.push("Learn: says the 2050 outlooks are applied to the 1996–2025 averages");
     await pg.close();
     record("S8c", "2050 layer misdescribes its baseline or source", said.length, "0", said.length === 0, said);
     for (const x of said) console.log(`        ${x}`);
+  }
+  // Invariant (review, round 8): 2050 rain moves in the direction of the regional table.
+  for (const scn of ["ssp245", "ssp585"] as const) for (const p of PLACES) {
+    const ref = ref2050(p.id, scn); const c = projectPlace(p, scn).climate; n++;
+    const got = c.precipMm.reduce((a, b) => a + b, 0);
+    const now = recFull.get(p.id)!.precipMm.reduce((a, b) => a + b, 0);
+    if (Math.sign(Math.round(got - now)) !== Math.sign(ref.tablePct) && Math.abs(got - now) > 2) errs.push(`${scn} ${p.id}: 2050 rain ${got.toFixed(0)} mm vs today ${now.toFixed(0)} mm moves against the table's ${ref.tablePct}%`);
   }
   record("S7e", "2050 figures that differ from records + documented projection (all places' projected climate; cards and 2050 summary chips; both scenarios)", `${errs.length} of ${n}`, "0", errs.length === 0 && n > 0, errs.slice(0, 30));
   for (const e of errs.slice(0, 8)) console.log(`        ${e}`);

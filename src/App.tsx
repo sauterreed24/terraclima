@@ -1711,11 +1711,10 @@ export default function App() {
   useEffect(() => {
     if (homeBaseId) setHomeBasePromptOpen(false);
   }, [homeBaseId]);
-  // Trial home-pick (index.html ?try=): the top matches for the typed place can be
-  // made home right here (3 steps instead of 5: no closing the sheet, no profile).
-  const homePickTrial = (document.documentElement.dataset.trials ?? "").split(",").includes("home-pick");
+  // The top matches for the typed place can be made home right here (3 steps
+  // instead of 5: no closing the sheet, no profile). Was trial home-pick, kept 2026-12-01.
   // Every atlas place (a home base ignores filters), matched by name or region only, best first.
-  const homePicks = homeBasePromptOpen && !homeBaseId && hasSearch && homePickTrial
+  const homePicks = homeBasePromptOpen && !homeBaseId && hasSearch
     ? [...searchPlaces(PLACES, deferredFilters.search).rankByPlace]
       .filter(([, rank]) => rank < (SEARCH_TIER.locality + 1) * 100)
       .sort((x, y) => x[1] - y[1])
@@ -1723,11 +1722,9 @@ export default function App() {
       .map(([place]) => ({ place }))
     : [];
   const searchPrompt = homeBasePromptOpen && !homeBaseId
-    ? homePickTrial
-      ? hasSearch && homePicks.length === 0
-        ? "No atlas place by that name or region. Try the nearest town or your state."
-        : "Type the place nearest where you live, then make it your home below."
-      : "Search for the place nearest where you live, open it, then choose Set home."
+    ? hasSearch && homePicks.length === 0
+      ? "No atlas place by that name or region. Try the nearest town or your state."
+      : "Type the place nearest where you live, then make it your home below."
     : null;
   const searchPromptExtra = homePicks.length > 0 ? (
     <div role="group" aria-label="Make one of these places your home base" className="!mt-2 flex flex-wrap gap-2">

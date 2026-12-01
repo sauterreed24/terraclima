@@ -4,6 +4,16 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### 2050 layer: no double counting
+
+- **2050 temperatures start from the right baseline:** the 2050 warming is measured from 1991–2020, but it was added to the 1996–2025 averages, which already include the warming since then. 2050 temperatures now start from each place's 1991–2020 normals (same Daymet source): most places' 2050 summers and winters come out about 0.2°C (0.4°F) cooler than before, up to about 1.4°C where a place warmed faster. Rain keeps the regional percentage change from today's averages, because its 1991–2020 to 1996–2025 change is mostly year-to-year noise and would have turned some deserts' projected drying into wetting. The buttons and the Learn page say how the estimate is built.
+- **"Against the full atlas" on the 2050 layer:** a card's 2050 summer was ranked against everyone's present-day summers (its own included), and its rainfall share was the present-day one. Cards now rank within the 2050 atlas: Sequim on 2050 mid reads "cooler summers than 88%", not 81%. (Found by a code-review bot on the last change.)
+
+### Faster home base, Compare starts with the answer
+
+- **Set your home base in three taps:** "Find home base" now lists the matching places as you type, each with a "Make … home" button: no need to close the filters, open the profile and look for Set home (five steps before). If nothing in the atlas matches, it says so and suggests the nearest town or your state.
+- **Compare on a phone opens on the Summary:** with two or more places, the Summary and the figures come first, and the "Compare for" picker, add places and sources follow. The Summary used to start about two screens down.
+
 ### Smaller first download
 
 - **First load is 7 KB smaller (compressed):** the top-picks summary panels and the 2050 summary now download when first shown (and quietly in the background a few seconds after start-up), not with the first screen. If that download fails, the panel says so in place without moving your focus, and the rest of the atlas keeps working.

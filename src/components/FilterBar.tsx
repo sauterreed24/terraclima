@@ -152,7 +152,7 @@ interface Props {
   rankingNotice?: { message: string; onUndo: () => void } | null;
   /** One-line prompt under the search box (e.g. how to find a home base). */
   searchPrompt?: string | null;
-  /** Shown under the search tip while it is open (trial home-pick: "Make X home" buttons). */
+  /** Shown under the search tip while it is open (the "Make X home" buttons). */
   searchPromptExtra?: ReactNode;
   onDismissSearchPrompt?: () => void;
   /** Enter in the search box with a non-empty query: open the first ranked result. */
