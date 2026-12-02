@@ -1,0 +1,839 @@
+{
+ "note": "Candidate new US places for round 9. `wiki` is the English Wikipedia article whose coordinates anchor the place; the mechanism is the reason it earns a place. Coordinates and elevation are filled in by scripts/corpus/resolve-candidates.ts, never typed by hand.",
+ "candidates": [
+  {
+   "id": "big-sur-ca",
+   "name": "Big Sur",
+   "region": "California",
+   "wiki": "Big Sur Village, California",
+   "mechanism": "Fog-belt coast under the Santa Lucia wall; cold upwelling below, hot ridges above the inversion",
+   "lat": 36.2703,
+   "lon": -121.8075,
+   "wikiTitle": "Big Sur Village, California",
+   "demElevationM": 43,
+   "nearestExisting": {
+    "id": "monterey-ca",
+    "km": 37.5,
+    "elevationDiffM": 20
+   },
+   "status": "ok"
+  },
+  {
+   "id": "mendocino-ca",
+   "name": "Mendocino",
+   "region": "California",
+   "wiki": "Mendocino, California",
+   "mechanism": "Summer fog headlands; redwood fog drip",
+   "lat": 39.3078,
+   "lon": -123.7994,
+   "wikiTitle": "Mendocino, California",
+   "demElevationM": 46,
+   "nearestExisting": {
+    "id": "point-reyes-ca",
+    "km": 162.4,
+    "elevationDiffM": 31
+   },
+   "status": "ok"
+  },
+  {
+   "id": "idyllwild-ca",
+   "name": "Idyllwild",
+   "region": "California",
+   "wiki": "Idyllwild–Pine Cove, California",
+   "mechanism": "San Jacinto sky-island pine forest 1,500 m above the Coachella desert",
+   "lat": 33.7444,
+   "lon": -116.7258,
+   "wikiTitle": "Idyllwild, Pine Cove, and Fern Valley",
+   "demElevationM": 1654,
+   "nearestExisting": {
+    "id": "palm-springs-ca",
+    "km": 19.2,
+    "elevationDiffM": 1508
+   },
+   "status": "ok"
+  },
+  {
+   "id": "yosemite-valley-ca",
+   "name": "Yosemite Valley",
+   "region": "California",
+   "wiki": "Yosemite Village, California",
+   "mechanism": "Glacial canyon floor: cold-air pooling, winter shade, snowmelt-fed spring",
+   "lat": 37.7433,
+   "lon": -119.5758,
+   "wikiTitle": "Yosemite Valley, California",
+   "demElevationM": 1214,
+   "nearestExisting": {
+    "id": "mammoth-lakes-ca",
+    "km": 54.2,
+    "elevationDiffM": -1210
+   },
+   "status": "ok"
+  },
+  {
+   "id": "paso-robles-ca",
+   "name": "Paso Robles",
+   "region": "California",
+   "wiki": "Paso Robles, California",
+   "mechanism": "Templeton Gap marine air: among the largest day-night swings in California wine country",
+   "lat": 35.6285,
+   "lon": -120.6504,
+   "wikiTitle": "Paso Robles, California",
+   "demElevationM": 284,
+   "nearestExisting": {
+    "id": "monterey-ca",
+    "km": 155.5,
+    "elevationDiffM": 261
+   },
+   "status": "ok"
+  },
+  {
+   "id": "mount-shasta-ca",
+   "name": "Mount Shasta",
+   "region": "California",
+   "wiki": "Mount Shasta, California",
+   "mechanism": "Isolated volcano wringing Pacific storms; heavy snow at modest elevation",
+   "lat": 41.3144,
+   "lon": -122.3114,
+   "wikiTitle": "Mount Shasta, California",
+   "demElevationM": 1093,
+   "nearestExisting": {
+    "id": "ashland-or",
+    "km": 103.3,
+    "elevationDiffM": 498
+   },
+   "status": "ok"
+  },
+  {
+   "id": "avalon-ca",
+   "name": "Avalon (Santa Catalina Island)",
+   "region": "California",
+   "wiki": "Avalon, California",
+   "mechanism": "Channel Island maritime mediterranean pocket, sheltered leeward cove",
+   "lat": 33.3408,
+   "lon": -118.3278,
+   "wikiTitle": "Avalon, California",
+   "demElevationM": 9,
+   "nearestExisting": {
+    "id": "ojai-ca",
+    "km": 149.3,
+    "elevationDiffM": -218
+   },
+   "status": "ok"
+  },
+  {
+   "id": "bend-or",
+   "name": "Bend",
+   "region": "Oregon",
+   "wiki": "Bend, Oregon",
+   "mechanism": "Cascade rain-shadow high desert: sunny, dry, frost possible in any month",
+   "lat": 44.0567,
+   "lon": -121.308,
+   "wikiTitle": "Bend, Oregon",
+   "demElevationM": 1109,
+   "nearestExisting": {
+    "id": "hood-river-gorge",
+    "km": 182.3,
+    "elevationDiffM": 1039
+   },
+   "status": "ok"
+  },
+  {
+   "id": "paradise-wa",
+   "name": "Paradise (Mount Rainier)",
+   "region": "Washington",
+   "wiki": "Paradise, Washington",
+   "mechanism": "Maritime alpine snow belt, among the snowiest measured sites on Earth",
+   "lat": 46.7858,
+   "lon": -121.7376,
+   "wikiTitle": "Paradise, Washington",
+   "demElevationM": 1654,
+   "nearestExisting": {
+    "id": "ellensburg-wa",
+    "km": 93.4,
+    "elevationDiffM": 1188
+   },
+   "status": "ok"
+  },
+  {
+   "id": "chelan-wa",
+   "name": "Chelan",
+   "region": "Washington",
+   "wiki": "Chelan, Washington",
+   "mechanism": "Deep glacial lake moderating an arid rain-shadow orchard valley",
+   "lat": 47.8344,
+   "lon": -120.0214,
+   "wikiTitle": "Chelan, Washington",
+   "demElevationM": 354,
+   "nearestExisting": {
+    "id": "wenatchee-wa",
+    "km": 50.6,
+    "elevationDiffM": 124
+   },
+   "status": "ok"
+  },
+  {
+   "id": "palisade-co",
+   "name": "Palisade",
+   "region": "Colorado",
+   "wiki": "Palisade, Colorado",
+   "mechanism": "De Beque Canyon drainage wind that keeps frost off the peach orchards",
+   "lat": 39.1083,
+   "lon": -108.3572,
+   "wikiTitle": "Palisade, Colorado",
+   "demElevationM": 1438,
+   "nearestExisting": {
+    "id": "moab-ut",
+    "km": 119.2,
+    "elevationDiffM": 193
+   },
+   "status": "ok"
+  },
+  {
+   "id": "alamosa-co",
+   "name": "Alamosa (San Luis Valley)",
+   "region": "Colorado",
+   "wiki": "Alamosa, Colorado",
+   "mechanism": "High closed basin cold-air pool; among the coldest winter nights in the lower 48",
+   "lat": 37.4761,
+   "lon": -105.8778,
+   "wikiTitle": "Alamosa, Colorado",
+   "demElevationM": 2300,
+   "nearestExisting": {
+    "id": "taos-nm",
+    "km": 121.9,
+    "elevationDiffM": 176
+   },
+   "status": "ok"
+  },
+  {
+   "id": "st-george-ut",
+   "name": "St. George",
+   "region": "Utah",
+   "wiki": "St. George, Utah",
+   "mechanism": "Mojave Desert edge below the Colorado Plateau; Utah's lowest, hottest corner",
+   "lat": 37.1025,
+   "lon": -113.5771,
+   "wikiTitle": "St. George, Utah",
+   "demElevationM": 817,
+   "nearestExisting": {
+    "id": "page-az",
+    "km": 189.5,
+    "elevationDiffM": -493
+   },
+   "status": "ok"
+  },
+  {
+   "id": "alta-ut",
+   "name": "Alta",
+   "region": "Utah",
+   "wiki": "Alta, Utah",
+   "mechanism": "Little Cottonwood Canyon orographic and Great Salt Lake-effect snow",
+   "lat": 40.5808,
+   "lon": -111.6372,
+   "wikiTitle": "Alta, Utah",
+   "demElevationM": 2840,
+   "nearestExisting": {
+    "id": "logan-ut",
+    "km": 129.6,
+    "elevationDiffM": 1460
+   },
+   "status": "ok"
+  },
+  {
+   "id": "baker-nv",
+   "name": "Baker (Great Basin)",
+   "region": "Nevada",
+   "wiki": "Baker, Nevada",
+   "mechanism": "Basin-and-range sky island: sagebrush valley below bristlecone and a glacier remnant",
+   "lat": 39.0144,
+   "lon": -114.1264,
+   "wikiTitle": "Baker, Nevada",
+   "demElevationM": 1625,
+   "nearestExisting": {
+    "id": "mount-charleston-nv",
+    "km": 328.7,
+    "elevationDiffM": -675
+   },
+   "status": "ok"
+  },
+  {
+   "id": "lewiston-id",
+   "name": "Lewiston",
+   "region": "Idaho",
+   "wiki": "Lewiston, Idaho",
+   "mechanism": "Deep canyon confluence at Idaho's lowest point: the state's banana belt",
+   "lat": 46.41,
+   "lon": -117.02,
+   "wikiTitle": "Lewiston, Idaho",
+   "demElevationM": 266,
+   "nearestExisting": {
+    "id": "joseph-or",
+    "km": 118.5,
+    "elevationDiffM": -1026
+   },
+   "status": "ok"
+  },
+  {
+   "id": "west-glacier-mt",
+   "name": "West Glacier",
+   "region": "Montana",
+   "wiki": "West Glacier, Montana",
+   "mechanism": "Pacific maritime air west of the Continental Divide: inland cedar-hemlock forest",
+   "lat": 48.4931,
+   "lon": -113.9786,
+   "wikiTitle": "West Glacier, Montana",
+   "demElevationM": 1020,
+   "nearestExisting": {
+    "id": "pincher-creek-ab",
+    "km": 110.1,
+    "elevationDiffM": -170
+   },
+   "status": "ok"
+  },
+  {
+   "id": "chisos-basin-tx",
+   "name": "Chisos Basin (Big Bend)",
+   "region": "Texas",
+   "wiki": "Chisos Mountains",
+   "mechanism": "Chihuahuan Desert sky island with a summer monsoon",
+   "lat": 29.2667,
+   "lon": -103.3,
+   "wikiTitle": "Chisos Mountains",
+   "demElevationM": 1706,
+   "nearestExisting": {
+    "id": "marfa-tx",
+    "km": 135.2,
+    "elevationDiffM": 236
+   },
+   "status": "ok"
+  },
+  {
+   "id": "phantom-ranch-az",
+   "name": "Phantom Ranch (Grand Canyon)",
+   "region": "Arizona",
+   "wiki": "Phantom Ranch",
+   "mechanism": "Inner-gorge desert 1,400 m below the forested rim",
+   "lat": 36.1061,
+   "lon": -112.0947,
+   "wikiTitle": "Phantom Ranch",
+   "demElevationM": 775,
+   "nearestExisting": {
+    "id": "page-az",
+    "km": 106.5,
+    "elevationDiffM": -535
+   },
+   "status": "ok"
+  },
+  {
+   "id": "kailua-kona-hi",
+   "name": "Kailua-Kona",
+   "region": "Hawaii",
+   "wiki": "Kailua-Kona, Hawaii",
+   "mechanism": "Leeward coast with a rare summer-afternoon rain regime; the Kona coffee belt above",
+   "lat": 19.65,
+   "lon": -155.9942,
+   "wikiTitle": "Kailua-Kona, Hawaii",
+   "demElevationM": 63,
+   "nearestExisting": {
+    "id": "hilo-hi",
+    "km": 95.3,
+    "elevationDiffM": 45
+   },
+   "status": "ok"
+  },
+  {
+   "id": "hanalei-hi",
+   "name": "Hanalei",
+   "region": "Hawaii",
+   "wiki": "Hanalei, Hawaii",
+   "mechanism": "Trade-wind orographic rain beneath Waiʻaleʻale",
+   "lat": 22.2067,
+   "lon": -159.5008,
+   "wikiTitle": "Hanalei, Hawaii",
+   "demElevationM": 1,
+   "nearestExisting": {
+    "id": "honolulu-hi",
+    "km": 196.9,
+    "elevationDiffM": -4
+   },
+   "status": "ok"
+  },
+  {
+   "id": "kula-hi",
+   "name": "Kula (Upcountry Maui)",
+   "region": "Hawaii",
+   "wiki": "Kula, Hawaii",
+   "mechanism": "Leeward Haleakalā slope: cool, dry upland farms above the trade-wind inversion's reach",
+   "lat": 20.7922,
+   "lon": -156.3269,
+   "wikiTitle": "Kula, Hawaii",
+   "demElevationM": 696,
+   "nearestExisting": {
+    "id": "honolulu-hi",
+    "km": 168.9,
+    "elevationDiffM": 691
+   },
+   "status": "ok"
+  },
+  {
+   "id": "homer-ak",
+   "name": "Homer",
+   "region": "Alaska",
+   "wiki": "Homer, Alaska",
+   "mechanism": "Kachemak Bay maritime moderation in the lee of the Kenai Mountains",
+   "lat": 59.6431,
+   "lon": -151.5258,
+   "wikiTitle": "Homer, Alaska",
+   "demElevationM": 13,
+   "nearestExisting": {
+    "id": "anchorage-ak",
+    "km": 196.5,
+    "elevationDiffM": -17
+   },
+   "status": "ok"
+  },
+  {
+   "id": "juneau-ak",
+   "name": "Juneau",
+   "region": "Alaska",
+   "wiki": "Juneau, Alaska",
+   "mechanism": "Fjord rainforest under the Juneau Icefield; steep rain gradient across town",
+   "lat": 58.3,
+   "lon": -134.4161,
+   "wikiTitle": "Juneau, Alaska",
+   "demElevationM": 8,
+   "nearestExisting": {
+    "id": "atlin-lake-bc",
+    "km": 148.2,
+    "elevationDiffM": -662
+   },
+   "status": "ok"
+  },
+  {
+   "id": "brown-county-in",
+   "name": "Brown County (Nashville)",
+   "region": "Indiana",
+   "wiki": "Nashville, Indiana",
+   "mechanism": "Unglaciated hill country: frost hollows and ridge-top thermal belts",
+   "lat": 39.21,
+   "lon": -86.2444,
+   "wikiTitle": "Nashville, Indiana",
+   "demElevationM": 203,
+   "nearestExisting": {
+    "id": "beverly-shores-in",
+    "km": 282.9,
+    "elevationDiffM": 18
+   },
+   "status": "ok"
+  },
+  {
+   "id": "south-bend-in",
+   "name": "South Bend",
+   "region": "Indiana",
+   "wiki": "South Bend, Indiana",
+   "mechanism": "Lake Michigan snowbelt: the state's heaviest lake-effect snow",
+   "lat": 41.6764,
+   "lon": -86.2694,
+   "wikiTitle": "South Bend, Indiana",
+   "demElevationM": 219,
+   "nearestExisting": {
+    "id": "beverly-shores-in",
+    "km": 58.9,
+    "elevationDiffM": 34
+   },
+   "status": "ok"
+  },
+  {
+   "id": "madison-in",
+   "name": "Madison (Ohio River)",
+   "region": "Indiana",
+   "wiki": "Madison, Indiana",
+   "mechanism": "Ohio River valley floor below 120 m bluffs: river moderation and gorge shade",
+   "lat": 38.7583,
+   "lon": -85.3972,
+   "wikiTitle": "Madison, Indiana",
+   "demElevationM": 264,
+   "nearestExisting": {
+    "id": "paducah-ky",
+    "km": 337.0,
+    "elevationDiffM": 151
+   },
+   "status": "ok"
+  },
+  {
+   "id": "red-river-gorge-ky",
+   "name": "Red River Gorge",
+   "region": "Kentucky",
+   "wiki": "Slade, Kentucky",
+   "mechanism": "Sandstone gorge with cool hemlock coves below drier ridges",
+   "lat": 37.795,
+   "lon": -83.7042,
+   "wikiTitle": "Slade, Kentucky",
+   "demElevationM": 220,
+   "nearestExisting": {
+    "id": "burkes-garden-va",
+    "km": 221.6,
+    "elevationDiffM": -700
+   },
+   "status": "ok"
+  },
+  {
+   "id": "mammoth-cave-ky",
+   "name": "Mammoth Cave (karst plain)",
+   "region": "Kentucky",
+   "wiki": "Cave City, Kentucky",
+   "mechanism": "Sinkhole plain: cold-air pooling in karst depressions",
+   "lat": 37.1372,
+   "lon": -85.9569,
+   "wikiTitle": "Cave City, Kentucky",
+   "demElevationM": 194,
+   "nearestExisting": {
+    "id": "paducah-ky",
+    "km": 234.4,
+    "elevationDiffM": 81
+   },
+   "status": "ok"
+  },
+  {
+   "id": "cumberland-gap-ky",
+   "name": "Cumberland Gap (Middlesboro)",
+   "region": "Kentucky",
+   "wiki": "Middlesboro, Kentucky",
+   "mechanism": "Basin beneath Cumberland Mountain: valley fog and inversions, wet windward ridges",
+   "lat": 36.6103,
+   "lon": -83.7233,
+   "wikiTitle": "Middlesboro, Kentucky",
+   "demElevationM": 350,
+   "nearestExisting": {
+    "id": "gatlinburg-tn",
+    "km": 101.5,
+    "elevationDiffM": -40
+   },
+   "status": "ok"
+  },
+  {
+   "id": "door-county-wi",
+   "name": "Door County (Fish Creek)",
+   "region": "Wisconsin",
+   "wiki": "Fish Creek, Wisconsin",
+   "mechanism": "Peninsula between Green Bay and Lake Michigan: delayed spring protects cherry bloom",
+   "lat": 45.1278,
+   "lon": -87.2469,
+   "wikiTitle": "Fish Creek, Wisconsin",
+   "demElevationM": 183,
+   "nearestExisting": {
+    "id": "traverse-city-mi",
+    "km": 134.3,
+    "elevationDiffM": -7
+   },
+   "status": "ok"
+  },
+  {
+   "id": "put-in-bay-oh",
+   "name": "Put-in-Bay (South Bass Island)",
+   "region": "Ohio",
+   "wiki": "Put-in-Bay, Ohio",
+   "mechanism": "Lake Erie island: Ohio's longest frost-free season",
+   "lat": 41.6531,
+   "lon": -82.8172,
+   "wikiTitle": "Put-in-Bay, Ohio",
+   "demElevationM": 178,
+   "nearestExisting": {
+    "id": "leamington-on",
+    "km": 48.0,
+    "elevationDiffM": -5
+   },
+   "status": "ok"
+  },
+  {
+   "id": "mackinac-island-mi",
+   "name": "Mackinac Island",
+   "region": "Michigan",
+   "wiki": "Mackinac Island, Michigan",
+   "mechanism": "Straits of Mackinac island: lake-cooled summers, late lilac spring",
+   "lat": 45.8806,
+   "lon": -84.6231,
+   "wikiTitle": "Mackinac Island, Michigan",
+   "demElevationM": 177,
+   "nearestExisting": {
+    "id": "grand-marais-mi",
+    "km": 136.2,
+    "elevationDiffM": -13
+   },
+   "status": "ok"
+  },
+  {
+   "id": "medora-nd",
+   "name": "Medora (Badlands)",
+   "region": "North Dakota",
+   "wiki": "Medora, North Dakota",
+   "mechanism": "Little Missouri badlands: sheltered river bottom in open semi-arid steppe",
+   "lat": 46.9113,
+   "lon": -103.5265,
+   "wikiTitle": "Medora, North Dakota",
+   "demElevationM": 690,
+   "nearestExisting": {
+    "id": "bismarck-nd",
+    "km": 208.8,
+    "elevationDiffM": 176
+   },
+   "status": "ok"
+  },
+  {
+   "id": "hermann-mo",
+   "name": "Hermann",
+   "region": "Missouri",
+   "wiki": "Hermann, Missouri",
+   "mechanism": "Missouri River bluff vineyards: slope air drainage on loess",
+   "lat": 38.6992,
+   "lon": -91.4392,
+   "wikiTitle": "Hermann, Missouri",
+   "demElevationM": 167,
+   "nearestExisting": {
+    "id": "eminence-mo",
+    "km": 172.3,
+    "elevationDiffM": -48
+   },
+   "status": "ok"
+  },
+  {
+   "id": "shawnee-hills-il",
+   "name": "Shawnee Hills (Makanda)",
+   "region": "Illinois",
+   "wiki": "Makanda, Illinois",
+   "mechanism": "Unglaciated escarpment: orchard slopes above frost-prone bottoms",
+   "lat": 37.6283,
+   "lon": -89.2431,
+   "wikiTitle": "Makanda, Illinois",
+   "demElevationM": 190,
+   "nearestExisting": {
+    "id": "paducah-ky",
+    "km": 83.1,
+    "elevationDiffM": 77
+   },
+   "status": "ok"
+  },
+  {
+   "id": "wichita-mountains-ok",
+   "name": "Wichita Mountains (Medicine Park)",
+   "region": "Oklahoma",
+   "wiki": "Medicine Park, Oklahoma",
+   "mechanism": "Granite range rising from the southern plains: wind exposure and sheltered canyons",
+   "lat": 34.7242,
+   "lon": -98.4531,
+   "wikiTitle": "Medicine Park, Oklahoma",
+   "demElevationM": 388,
+   "nearestExisting": {
+    "id": "lubbock-tx",
+    "km": 338.0,
+    "elevationDiffM": -592
+   },
+   "status": "ok"
+  },
+  {
+   "id": "mount-magazine-ar",
+   "name": "Mount Magazine",
+   "region": "Arkansas",
+   "wiki": "Mount Magazine",
+   "mechanism": "Highest point between the Appalachians and Rockies: a cool island above the Arkansas valley",
+   "lat": 35.167,
+   "lon": -93.6447,
+   "wikiTitle": "Mount Magazine",
+   "demElevationM": 837,
+   "nearestExisting": {
+    "id": "eureka-springs-ar",
+    "km": 137.5,
+    "elevationDiffM": 407
+   },
+   "status": "ok"
+  },
+  {
+   "id": "tryon-nc",
+   "name": "Tryon",
+   "region": "North Carolina",
+   "wiki": "Tryon, North Carolina",
+   "mechanism": "The textbook thermal belt on the Blue Ridge escarpment",
+   "lat": 35.2086,
+   "lon": -82.2508,
+   "wikiTitle": "Tryon, North Carolina",
+   "demElevationM": 392,
+   "nearestExisting": {
+    "id": "black-mountain-nc",
+    "km": 45.9,
+    "elevationDiffM": -308
+   },
+   "status": "ok"
+  },
+  {
+   "id": "big-meadows-va",
+   "name": "Big Meadows (Shenandoah)",
+   "region": "Virginia",
+   "wiki": "Big Meadows",
+   "mechanism": "Blue Ridge crest meadow: fog, rime ice, and summers 5–8 °C cooler than the valley",
+   "lat": 38.5222,
+   "lon": -78.4369,
+   "wikiTitle": "Big Meadows",
+   "demElevationM": 1076,
+   "nearestExisting": {
+    "id": "canaan-valley-wv",
+    "km": 105.6,
+    "elevationDiffM": 96
+   },
+   "status": "ok"
+  },
+  {
+   "id": "homestead-fl",
+   "name": "Homestead (Everglades edge)",
+   "region": "Florida",
+   "wiki": "Homestead, Florida",
+   "mechanism": "Tropical savanna wet-dry climate on the mainland; winter vegetable country",
+   "lat": 25.4659,
+   "lon": -80.446,
+   "wikiTitle": "Homestead, Florida",
+   "demElevationM": 2,
+   "nearestExisting": {
+    "id": "naples-fl",
+    "km": 154.5,
+    "elevationDiffM": 1
+   },
+   "status": "ok"
+  },
+  {
+   "id": "cumberland-island-ga",
+   "name": "Cumberland Island (St. Marys)",
+   "region": "Georgia",
+   "wiki": "St. Marys, Georgia",
+   "mechanism": "Sea-island maritime forest: Gulf Stream winters, sea-breeze summers",
+   "lat": 30.7206,
+   "lon": -81.5486,
+   "wikiTitle": "St. Marys, Georgia",
+   "demElevationM": 2,
+   "nearestExisting": {
+    "id": "savannah-ga",
+    "km": 157.4,
+    "elevationDiffM": -13
+   },
+   "status": "ok"
+  },
+  {
+   "id": "dauphin-island-al",
+   "name": "Dauphin Island",
+   "region": "Alabama",
+   "wiki": "Dauphin Island, Alabama",
+   "mechanism": "Gulf barrier island: sea-breeze-capped heat, hurricane exposure",
+   "lat": 30.2564,
+   "lon": -88.2114,
+   "wikiTitle": "Dauphin Island, Alabama",
+   "demElevationM": -2,
+   "nearestExisting": {
+    "id": "mobile-al",
+    "km": 51.5,
+    "elevationDiffM": -5
+   },
+   "status": "ok"
+  },
+  {
+   "id": "nantucket-ma",
+   "name": "Nantucket",
+   "region": "Massachusetts",
+   "wiki": "Nantucket",
+   "mechanism": "Offshore fog island: New England's coolest summers and mildest winters",
+   "lat": 41.2828,
+   "lon": -70.0994,
+   "wikiTitle": "Nantucket",
+   "demElevationM": 9,
+   "nearestExisting": {
+    "id": "block-island-ri",
+    "km": 124.3,
+    "elevationDiffM": -11
+   },
+   "status": "ok"
+  },
+  {
+   "id": "lake-placid-ny",
+   "name": "Lake Placid (Adirondacks)",
+   "region": "New York",
+   "wiki": "Lake Placid, New York",
+   "mechanism": "High Peaks basin cold-air pool; long snow season",
+   "lat": 44.2856,
+   "lon": -73.9853,
+   "wikiTitle": "Lake Placid, New York",
+   "demElevationM": 582,
+   "nearestExisting": {
+    "id": "burlington-vt",
+    "km": 65.0,
+    "elevationDiffM": 522
+   },
+   "status": "ok"
+  },
+  {
+   "id": "eastport-me",
+   "name": "Eastport",
+   "region": "Maine",
+   "wiki": "Eastport, Maine",
+   "mechanism": "Bay of Fundy tidal mixing: fog and the coolest summers on the US east coast",
+   "lat": 44.9033,
+   "lon": -67.0033,
+   "wikiTitle": "Eastport, Maine",
+   "demElevationM": 3,
+   "nearestExisting": {
+    "id": "grand-manan-nb",
+    "km": 30.2,
+    "elevationDiffM": -27
+   },
+   "status": "ok"
+  },
+  {
+   "id": "stowe-vt",
+   "name": "Stowe (Mount Mansfield)",
+   "region": "Vermont",
+   "wiki": "Stowe, Vermont",
+   "mechanism": "Green Mountain orographic snow; alpine tundra remnant on the summit ridge",
+   "lat": 44.5006,
+   "lon": -72.7183,
+   "wikiTitle": "Stowe, Vermont",
+   "demElevationM": 388,
+   "nearestExisting": {
+    "id": "burlington-vt",
+    "km": 39.3,
+    "elevationDiffM": 328
+   },
+   "status": "ok"
+  },
+  {
+   "id": "pine-barrens-nj",
+   "name": "Pine Barrens (Chatsworth)",
+   "region": "New Jersey",
+   "wiki": "Chatsworth, New Jersey",
+   "mechanism": "Sandy-soil frost hollows: nights far colder than the surrounding coastal plain",
+   "lat": 39.8175,
+   "lon": -74.535,
+   "wikiTitle": "Chatsworth, New Jersey",
+   "demElevationM": 29,
+   "nearestExisting": {
+    "id": "wilmington-de",
+    "km": 87.0,
+    "elevationDiffM": 1
+   },
+   "status": "ok"
+  },
+  {
+   "id": "st-michaels-md",
+   "name": "St. Michaels (Chesapeake)",
+   "region": "Maryland",
+   "wiki": "St. Michaels, Maryland",
+   "mechanism": "Chesapeake Bay peninsula: water-moderated winters, low-lying tidal exposure",
+   "lat": 38.7836,
+   "lon": -76.2222,
+   "wikiTitle": "Saint Michaels, Maryland",
+   "demElevationM": 3,
+   "nearestExisting": {
+    "id": "washington-dc",
+    "km": 71.9,
+    "elevationDiffM": -12
+   },
+   "status": "ok"
+  }
+ ],
+ "resolved": "Coordinates: English Wikipedia article coordinates. Elevation: Mapzen/AWS terrain tiles at zoom 12. Distances: great-circle to the nearest existing atlas place."
+}
