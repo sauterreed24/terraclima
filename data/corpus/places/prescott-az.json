@@ -23,9 +23,9 @@
    "elevation-lapse-rate",
    "monsoon-lift"
   ],
-  "summaryShort": "Arizona's 'mile-high' pine-belt town — summer afternoons near 31°C instead of mid-40s Phoenix heat.",
-  "summaryImmersive": "Prescott sits at 1636 m among granite hills and ponderosa pine in central Arizona, about 1300 m above Phoenix. That height makes summer afternoons about 10°C cooler than in the desert. They average about 31°C, and nights fall to about 15°C. From July to September, thunderstorms build most afternoons and bring about 40% of the year's 460 mm of precipitation. Winter is sunny, with afternoons near 12°C, nights just below freezing and a few snowfalls that melt within days. May and June are hot, dry and windy, and that is the fire season. Wildfire, smoke and a limited groundwater supply are the main risks.",
-  "whyDistinct": "Granite uplift of the Bradshaws produces a well-defined elevation island in central Arizona, 1000 m above Phoenix valley floor.",
+  "summaryShort": "Arizona's mile-high pine-belt town: July afternoons average about 32°C while Phoenix, 1300 m below, averages about 41°C, and monsoon thunderstorms arrive from July to September.",
+  "summaryImmersive": "Prescott sits at 1636 m among granite hills and ponderosa pine in central Arizona, about 1300 m above Phoenix. That height makes summer afternoons about 10°C cooler than in the desert. They average about 31°C, and nights fall to about 15°C. From July to September, the monsoon brings thunderstorms and about 40% of the year's 460 mm of precipitation. Winter brings afternoons near 12°C, nights just below freezing and light snow that usually melts quickly. May and June are warm and very dry, with about 10 mm of rain each, and the largest recent fires near the city all started in June. Wildfire, smoke and an overdrawn groundwater supply are the main risks.",
+  "whyDistinct": "Elevation does most of the work. Prescott sits about 1300 m above Phoenix, and air is cooler at that height, so July afternoons run about 10°C cooler than on the desert floor. The North American Monsoon also reaches the city from July to September, and those three months bring about 200 mm of rain here against about 60 mm at Phoenix. Dry air lets nights cool about 15°C below the afternoon high, and winter is cold enough for light snow that usually melts quickly.",
   "climate": {
    "tempHighC": [
     10.4,
@@ -80,7 +80,8 @@
     6.2,
     7.2
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The Bradshaw Mountains south of the city consist mainly of Precambrian granite, gneiss and schist, and the Granite Dells to the north are eroded granite. NRCS describes the Cordes series of northern Yavapai County as deep, well-drained soils formed in mixed alluvial materials. The texture, drainage and pH values shown are editorial estimates, not a site survey."
   },
   "growability": {
    "score": 58,
@@ -92,21 +93,25 @@
    ],
    "tricky": [
     "Citrus"
-   ]
+   ],
+   "orchard": "With about 93 frost days a year, temperate fruit trees get a real cold season; late frost is the hazard, because the station's average freeze season runs from 21 October to 1 May and can catch early blossom.",
+   "homeGarden": "About 200 frost-free days on the grid suit tomatoes, squash and beans, but May and June bring only about 10 mm of rain each with humidity near 20–25%, so beds need irrigation and mulch until the monsoon arrives in July."
   },
   "risks": {
    "wildfire": {
     "level": "high",
     "trend": "worsening",
-    "note": "2013 Yarnell Hill tragedy nearby."
+    "note": "Prescott National Forest borders the city. The 2013 Doce Fire burned more than 2700 ha near Granite Mountain and forced the evacuation of several hundred homes, the 2017 Goodwin Fire burned about 11,500 ha in the Bradshaws, and nineteen Prescott hotshots died on the 2013 Yarnell Hill Fire."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Granite Creek runs through the city; two college students died in it during flooding in 2004, and many homes sit in FEMA flood zones A and AE. Monsoon rain on burn scars adds risk: runoff from the Goodwin Fire scar damaged 109 houses in Mayer in July 2017."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Arizona regulates local groundwater as the Prescott Active Management Area, which the state water department determined in January 1999 was no longer at safe yield. A severe drought ran from 1999 to 2009, and the driest rain year on record (July 2020 to June 2021) brought about 190 mm."
    },
    "extremeHeat": {
     "level": "low",
@@ -114,15 +119,18 @@
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The grid shows about 93 frost days a year and the station record low is −29°C (1937). Afternoons nearly always thaw, but hard overnight freezes are routine from late October to the start of May."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Large fires in the surrounding Prescott National Forest put smoke over the area: during the June 2017 Goodwin Fire, Yavapai County officials issued smoke warnings. No local count of smoke days is given here."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The monsoon, officially 15 June to 15 September, brings thunderstorms with hail, strong winds and flash flooding. Dry lightning also starts fires, as it did at Yarnell Hill in 2013."
    },
    "landslide": {
     "level": "low",
@@ -163,79 +171,1486 @@
   "travelFit": [
    "historic downtown"
   ],
-  "whoWouldLove": "Arizona residents who need summer relief without leaving the state.",
-  "whoMightNot": "Fire-averse.",
-  "confidence": "high"
+  "whoWouldLove": "People who want four real seasons without leaving Arizona: desert residents looking for cooler summers, hikers and riders who like granite and ponderosa pine, and anyone content with a small historic city.",
+  "whoMightNot": "Anyone uneasy about living beside fire-prone forest, people who want long-term certainty about groundwater, and those who need a major airport and big-city specialist services close at hand.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Prescott",
+    "role": "hub",
+    "population": "45,827 (2020 census)",
+    "note": "Yavapai County seat, with a central courthouse plaza and Granite Creek running through; it sits just north of the Bradshaw Mountains and east of the Sierra Prieta."
+   },
+   {
+    "name": "Prescott Valley",
+    "role": "town",
+    "population": "46,785 (2020 census)",
+    "note": "About 13 km east and somewhat lower, at about 1543 m; now slightly larger than Prescott itself."
+   },
+   {
+    "name": "Chino Valley",
+    "role": "town",
+    "population": "13,020 (2020 census)",
+    "note": "About 24 km north and lower, at about 1443 m, named for its grama grass; the first site of Arizona's territorial capital before it moved to Prescott in 1864."
+   },
+   {
+    "name": "Dewey–Humboldt",
+    "role": "town",
+    "population": "4,326 (2020 census)",
+    "note": "The adjacent settlements of Dewey and Humboldt in the Agua Fria valley about 24 km east, with a ranching and smelting past, incorporated as one town in 2004."
+   },
+   {
+    "name": "Yavapai-Prescott Indian Tribe reservation",
+    "role": "tribal",
+    "population": "fewer than 200 enrolled members",
+    "note": "About 570 ha beside the city, first set aside in 1935 on land of the former Fort Whipple; Granite Creek crosses it."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Thumb Butte Trail 33",
+    "kind": "trail",
+    "season": "year-round; hot at midday in June and July",
+    "note": "The Forest Service describes a climb of about 180 m in a little over 1.6 km through ponderosa pine, pinyon, scrub oak, manzanita, yucca and cactus, a visible cross-section of the transition zone."
+   },
+   {
+    "label": "Watson Lake and the Granite Dells",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A reservoir on Granite Creek among the granite boulders of the Granite Dells, just north of the city centre, used for rowing and rock climbing. Swimming is not permitted in any of the Prescott lakes."
+   },
+   {
+    "label": "Peavine National Recreation Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A rail trail on the bed of the former Santa Fe, Prescott and Phoenix Railway through the Granite Dells, linking to the Iron King Trail."
+   },
+   {
+    "label": "Lynx Lake",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A 22 ha reservoir in ponderosa forest about 8 km east of Prescott, at about 1690 m, stocked with rainbow trout; bald eagles and osprey are among the wildlife recorded there."
+   },
+   {
+    "label": "Courthouse Plaza and Whiskey Row",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The block of Montezuma Street facing the courthouse, rebuilt after the fire of 1900 and once lined with more than 40 saloons."
+   },
+   {
+    "label": "Sharlot Hall Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "An open-air museum opened in 1928 around the 1864 Governor's Mansion, with eleven exhibit buildings on the history of Arizona's central highlands."
+   },
+   {
+    "label": "Prescott Frontier Days",
+    "kind": "seasonal",
+    "season": "the days leading up to 4 July",
+    "note": "The rodeo has run since 1888 and bills itself as the world's oldest; rodeo week and its parade roughly double the number of people in town."
+   },
+   {
+    "label": "Granite Mountain Wilderness",
+    "kind": "nature",
+    "season": "year-round; climbing typically closed 1 February–15 July",
+    "note": "A 2325 m granite mountain in Prescott National Forest. Its south-face climbing area is typically closed each year while peregrine falcons nest."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "sedona-az",
+    "label": "Sedona (about 260 m lower)",
+    "note": "Summer afternoons average about 35°C against Prescott's 31°C, and winter nights sit near freezing rather than a couple of degrees below it. Annual precipitation is about the same."
+   },
+   {
+    "placeId": "flagstaff-az",
+    "label": "Flagstaff (about 470 m higher)",
+    "note": "Summer afternoons average about 28°C, winter nights about −7°C, and the grid shows snow on the ground for about 84 days a year against four or five in Prescott."
+   },
+   {
+    "label": "Phoenix (about 1300 m lower)",
+    "note": "The low desert that Prescott is usually compared with: the July average high at Phoenix Sky Harbor is about 41°C, roughly 10°C hotter than Prescott's."
+   }
+  ]
  },
  "experience": {
-  "feel": "Prescott feels like Arizona's mile-high pine escape — 1636 m in the Bradshaw Mountains where ponderosa forest replaces desert scrub, summer highs stay near 31°C instead of Phoenix's mid-40s, and monsoon storms build every afternoon in July and August.",
+  "feel": "Prescott feels like Arizona's mile-high pine escape — 1636 m beside the Bradshaw Mountains, in the transition zone between desert and conifer forest, where summer highs stay near 31°C while Phoenix averages about 41°C, and monsoon thunderstorms arrive in July and August.",
   "seasons": {
-   "winter": "Real winter by Arizona standards — afternoons near 12°C, nights near −2°C, occasional snow on the courthouse plaza, and crisp dry air under pine canopy.",
-   "spring": "Bright and windy — wildflowers in the granite hills, afternoons climbing through the teens, and Phoenix residents starting to plan their summer upland escape.",
-   "summer": "The refuge season — highs near 31°C versus Phoenix's mid-40s, reliable monsoon thunderstorms most afternoons, and the historic downtown filling with climate refugees.",
-   "autumn": "Golden and dry — hardwood color in the creeks, the monsoon retreating, and a crisp return to freezing nights by November."
+   "winter": "Real winter by Arizona standards — afternoons near 12°C, nights near −2°C, about 93 frost days a year, and light snow that usually melts away quickly.",
+   "spring": "Dry and steadily warmer — afternoons climb from about 16°C in March to about 25°C in May, May brings only about 10 mm of rain, and nights can still freeze until about 1 May.",
+   "summer": "The refuge season — highs near 31°C against about 41°C in Phoenix, monsoon thunderstorms from July, and the Frontier Days rodeo in the days before 4 July, when visitors nearly double the number of people in town.",
+   "autumn": "Drier and cooler — afternoons average about 22°C, the monsoon season officially ends on 15 September, and freezing nights return from late October, with November lows near 1°C."
   },
-  "travelerFit": "Visitors come for historic downtown Whiskey Row, Bradshaw Mountain trails, and a mile-high climate refuge an easy drive from Phoenix.",
-  "residentFit": "It rewards retirees and Phoenix climate refugees who want four seasons without leaving Arizona — if they accept Yarnell Fire-era wildfire planning and a tightening housing market.",
-  "texture": "Arizona's great summer climate refuge — the main things to weigh are wildfire exposure in the pine belt, water stress, and housing pressure from lowland escapees."
+  "travelerFit": "Visitors come for historic Whiskey Row, trails on Thumb Butte and through the Granite Dells, and a mile-high summer climate about 10°C cooler than Phoenix.",
+  "residentFit": "It suits retirees and people leaving the desert heat who want four seasons without leaving Arizona — the 2020 census put the median age at 60.2 — if they accept wildfire exposure and an unsettled groundwater future.",
+  "texture": "The things to weigh are wildfire exposure beside Prescott National Forest, a groundwater basin that the state classes as out of safe yield, and the FEMA high-risk flood zones that cover many homes."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Prescott AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 — daily 1 km grid, 1996–2025 means (atlas data sheet)",
+    "kind": "daymet"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "Wikipedia — Prescott, Arizona (geography, station climate record, flood history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prescott,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Phoenix weatherbox (Sky Harbor 1991–2020 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Template:Phoenix_weatherbox"
+   },
+   {
+    "label": "Wikipedia — Phoenix, Arizona (elevation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Phoenix,_Arizona"
+   },
+   {
+    "label": "USDA Forest Service — Thumb Butte, Prescott National Forest",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/wildflowers/regions/southwestern/ThumbButte/index.shtml"
+   },
+   {
+    "label": "USGS — Sources of springs supplying base flow to the Verde River headwaters",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/sources-springs-supplying-base-flow-verde-river-headwaters-yavapai-county-arizona"
+   },
+   {
+    "label": "USGS Arizona Water Science Center — Aquifer storage-change monitoring in the Big Chino Subbasin",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/centers/az-water/science/aquifer-storage-change-monitoring-big-chino-subbasin-yavapai-county-arizona"
+   },
+   {
+    "label": "USDA NRCS — Cordes official soil series description",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CORDES.html"
+   },
+   {
+    "label": "Arizona Department of Water Resources — Prescott AMA",
+    "kind": "other",
+    "url": "https://www.azwater.gov/prescott-ama"
+   },
+   {
+    "label": "ADWR — Prescott AMA brochure",
+    "kind": "other",
+    "url": "https://www.azwater.gov/sites/default/files/adwr_meetings_docs/Prescott_AMA_Brochure_7_31.pdf"
+   },
+   {
+    "label": "City of Prescott — 1999 declaration that the AMA is no longer at safe yield",
+    "kind": "other",
+    "url": "https://prescott-az.gov/wp-content/uploads/2023/10/1999-Declaration-of-GW-Mining.pdf"
+   },
+   {
+    "label": "Arizona Revised Statutes 45-562 — management goals for active management areas",
+    "kind": "other",
+    "url": "https://www.azleg.gov/ars/45/00562.htm"
+   },
+   {
+    "label": "City of Prescott — Big Chino project",
+    "kind": "other",
+    "url": "https://prescott-az.gov/water-resource-mgmt/big-chino-project/"
+   },
+   {
+    "label": "KJZZ — Request for major disaster declaration (Doce Fire details)",
+    "kind": "other",
+    "url": "https://media.kjzz.org/s3fs-public/Request%20for%20Major%20Disaster%20Declaration%20for%20Yarnell%20Hill%20Fire.pdf"
+   },
+   {
+    "label": "KJZZ — Doce Fire evacuee report (June 2013)",
+    "kind": "other",
+    "url": "https://www.kjzz.org/2013-06-20/content-4112-doce-fire-evacuee-shares-his-experience"
+   },
+   {
+    "label": "Wikipedia — Goodwin Fire (2017)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Goodwin_Fire"
+   },
+   {
+    "label": "Wikipedia — Yarnell Hill Fire (2013)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yarnell_Hill_Fire"
+   },
+   {
+    "label": "Wikipedia — Prescott Fire Department",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prescott_Fire_Department"
+   },
+   {
+    "label": "Wikipedia — Granite Creek (Arizona)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Granite_Creek_(Arizona)"
+   },
+   {
+    "label": "Wikipedia — Watson Lake (Arizona)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Watson_Lake_(Arizona)"
+   },
+   {
+    "label": "Wikipedia — Lynx Lake (Arizona)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lynx_Lake_(Arizona)"
+   },
+   {
+    "label": "Wikipedia — Granite Mountain (Arizona)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Granite_Mountain_(Arizona)"
+   },
+   {
+    "label": "Wikipedia — Bradshaw Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bradshaw_Mountains"
+   },
+   {
+    "label": "Wikipedia — Prescott Valley, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prescott_Valley,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Chino Valley, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chino_Valley,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Dewey–Humboldt, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dewey%E2%80%93Humboldt,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Yavapai-Prescott Tribe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yavapai-Prescott_Tribe"
+   },
+   {
+    "label": "Wikipedia — Yavapai",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yavapai"
+   },
+   {
+    "label": "Wikipedia — Whiskey Row, Prescott",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Whiskey_Row,_Prescott"
+   },
+   {
+    "label": "Wikipedia — Sharlot Hall Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sharlot_Hall_Museum"
+   },
+   {
+    "label": "Wikipedia — Sharlot Hall",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sharlot_Hall"
+   },
+   {
+    "label": "Wikipedia — Buckey O'Neill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buckey_O%27Neill"
+   },
+   {
+    "label": "Wikipedia — Fort Whipple, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Whipple,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Hassayampa River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hassayampa_River"
+   },
+   {
+    "label": "Wikipedia — John Noble Goodwin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/John_Noble_Goodwin"
+   },
+   {
+    "label": "Wikipedia — Joseph R. Walker",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Joseph_R._Walker"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are 1996–2025 means from the Daymet 1 km grid for the cell containing the town, which sits about 27 m above the authored elevation, and have not yet been validated against a station. Snowfall, record temperatures and freeze dates are quoted from the Prescott station record as published on Wikipedia, and Phoenix figures from the Sky Harbor 1991–2020 normals. Populations are 2020 census counts. Soil values, risk levels and scores are editorial estimates, and the climate-change entries are directional judgments, not downscaled projections. Groundwater and Doce Fire details were read from search results of agency and news pages. The 2025 safe-yield outcome was not confirmed.",
   "climateChange": {
    "outlook2050": "Warmer summers, lengthening fire season.",
    "outlook2100": "Pine-belt stress.",
    "keyShifts": [
     {
      "variable": "Fire risk",
-     "direction": "up"
+     "direction": "up",
+     "note": "Fires in June 2013 and June 2017 forced evacuations around the Prescott area; the grid shows only about 35 mm of rain from April to June, the dry window before the monsoon."
+    },
+    {
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "Grid summer highs for 1996–2025 run about 0.2°C above the 1991–2020 mean; days above 35°C, about eight a year now, are the measure to watch."
+    },
+    {
+     "variable": "Groundwater balance",
+     "direction": "down",
+     "note": "The Prescott Active Management Area has been classed as out of safe yield since 1999, and the state water department says conservation alone will not achieve safe yield."
+    },
+    {
+     "variable": "Monsoon rainfall",
+     "direction": "mixed",
+     "note": "Totals vary widely from year to year and no downscaled projection has been ingested for this entry."
     }
    ],
    "resilienceNote": "Elevation-protected but fire-exposed."
-  }
+  },
+  "deepSections": [
+   {
+    "id": "height-and-monsoon",
+    "title": "How height and the monsoon shape the year",
+    "paragraphs": [
+     "Prescott's climate starts with altitude. At 1636 m it sits about 1300 m above Phoenix, and July afternoons average about 32°C here against about 41°C at Phoenix Sky Harbor. Dry air matters as much as height: June humidity averages near 21%, and summer nights fall about 15°C below the afternoon high, to 15–17°C. Only about eight days a year pass 35°C and about three nights stay above 20°C.",
+     "Rain arrives in two seasons with a gap between. December to March bring about 170 mm, some of it as snow; the station averages about 26 cm of snowfall a season, and snow cover usually melts away quickly. April to June is the dry gap, with about 35 mm in three months and dry spells that average about two months. Then the monsoon arrives, and July to September deliver about 200 mm, more than 40% of the year's 460 mm, much of it in thunderstorms.",
+     "The result is a year with four recognisable seasons. Winter afternoons average about 12°C with nights near −2°C, and the grid counts about 93 frost days. The same data put snow on the ground for only four or five days a year, and the station record agrees that snowfall is typically light and melts quickly, so snow here is an occasional event and not a season."
+    ]
+   },
+   {
+    "id": "creeks-lakes-and-groundwater",
+    "title": "Creeks, small lakes and a strained aquifer",
+    "paragraphs": [
+     "Surface water here is modest. Granite Creek, a 61 km tributary of the Verde River, begins as an intermittent stream in the Bradshaw Mountains and runs north through the city, the Granite Dells and the Little Chino Valley. The lakes around town are reservoirs: Watson Lake was made by an irrigation district's dam on Granite Creek in the early 1900s, and Lynx Lake dates from a dam finished in 1963. Swimming is not allowed in them because of a history of water-quality problems.",
+     "Groundwater is the resource the state regulates here. Arizona manages Prescott, Prescott Valley, Chino Valley and Dewey–Humboldt together as the Prescott Active Management Area, and in January 1999 the state water department determined that it was no longer at safe yield, meaning withdrawals exceed recharge. State law set a goal of reaching safe yield by 2025, and the department has said conservation alone will not achieve it. Whether the goal has formally been met was not confirmed for this entry.",
+     "One planned supply is groundwater from the Big Chino sub-basin to the north: state law allows Prescott-area municipalities to transport it, and the City of Prescott has bought a ranch there. That matters for a physical reason. The US Geological Survey concluded that the interconnected aquifers of Big Chino Valley supply at least 80% of the base flow of the upper Verde River, so pumping there and the river's flow are linked. Anyone planning to move here should treat long-term water supply as an open question."
+    ]
+   },
+   {
+    "id": "fire-then-flood",
+    "title": "Fire, and the floods that follow fire",
+    "paragraphs": [
+     "The dangerous weeks come in June, after the driest months of the year and before the monsoon is established. On 18 June 2013 the Doce Fire started near Granite Mountain, northwest of Prescott; it burned more than 2700 ha and several hundred homes were evacuated. Less than two weeks later, on 30 June, nineteen members of the Granite Mountain Hotshots, a crew of the Prescott Fire Department, died on the Yarnell Hill Fire, which dry lightning had started two days earlier.",
+     "In June 2017 the Goodwin Fire burned about 11,500 ha in the Bradshaw Mountains south of the city, forced about 9000 people to evacuate and destroyed 17 homes. What came next is the pattern to understand: on 19 July monsoon rain ran off the burn scar into Big Bug Creek, which overflowed in Mayer and damaged 109 houses. Burned slopes shed water they would once have absorbed.",
+     "Flooding does not need a fire. Two college students died in Granite Creek during flooding in 2004, and many homes in the city lie in FEMA flood zones A and AE; the city has updated its flood insurance rate maps after several years of notable flooding. For a specific property it is worth checking both the wildfire setting and the flood map, because the two hazards are connected here."
+    ]
+   },
+   {
+    "id": "transition-zone-plants",
+    "title": "What grows in the transition zone",
+    "paragraphs": [
+     "Prescott lies where desert and mountain plant communities overlap. The Forest Service describes the Thumb Butte area, at about 1740–1920 m, as transition zone between the Sonoran Desert to the south and conifer forest to the north, with ponderosa pine, pinyon pine, scrub oak, manzanita, yucca and cactus growing together. Granite Mountain carries montane conifer forest, pinyon and juniper woodland and interior chaparral on one massif.",
+     "For gardeners the limits are frost at one end and drought in the middle. The grid gives about 200 frost-free days and roughly 2000 growing degree days above 10°C, enough for most temperate vegetables and fruit. But the station's average freeze season lasts until 1 May, late enough to catch fruit blossom, and May and June together bring only about 20 mm of rain. Irrigation in early summer is a necessity, in a place where water is the scarce resource."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Granite of the Bradshaw Mountains lifts Prescott some 1,300 metres above the Phoenix basin, into ponderosa and a four-season year by Arizona standards. Elevation lapse rate is the main machine: summer afternoons stay moderate while the desert floor is still a furnace. The monsoon still arrives as stacked afternoon storms. Winter can frost and occasionally snow. It is a transition-zone island, not a different desert, which is why Phoenix residents have used it as a heat refuge since territorial days.",
-  "immersive": "Courthouse plaza shade is a different climate from the paved lot two blocks away: granite, ponderosa, and elevation doing the work air-conditioning does in Phoenix. July builds thunderheads over the Bradshaws every afternoon, then throws a brief cold rain on Whiskey Row. Winter nights can freeze; snow dusts Thumb Butte and is gone from the plaza by noon. That is mile-high Arizona — not alpine, not Sonoran floor. People who summer here from the Valley are following the lapse rate uphill, the same reason the territorial capital sat in timber instead of cactus.",
+  "why": "The Bradshaw Mountains put Prescott some 1,300 metres above Phoenix, in the transition zone between Sonoran Desert and conifer forest, with a four-season year by Arizona standards. Elevation is the main machine: July afternoons average about 32°C against about 41°C at Phoenix. The monsoon still arrives from July to September with thunderstorms. Winter nights freeze, and snow is light and usually melts quickly. It is a transition-zone town, not a different desert.",
+  "immersive": "The courthouse plaza is a lawn under huge old elm trees, at a height where elevation does much of the work that air-conditioning does in Phoenix. July and August each bring about 75 mm of rain as the monsoon sets in, with thunderstorms, hail and wind. Winter nights freeze; snow falls lightly and usually melts away quickly. That is mile-high Arizona, between Sonoran Desert and conifer forest. The territorial capital was placed here in 1864 beside the mining camps on Granite Creek.",
   "seasons": {
-   "summer": "Warm and bright through June — afternoons near 31°C, the forest at peak fire danger — then the monsoon: by July thunderheads build over the Bradshaws most afternoons, a short, cold downpour rattles the elms on the courthouse plaza, and evenings fall to about 15°C. It is the summer escape Phoenix drives up for, with the Fourth of July rodeo as its peak."
+   "summer": "Warm and dry through June — afternoons near 31°C and only about 12 mm of rain — then the monsoon: July and August each bring about 75 mm, with thunderstorms over the elms of the courthouse plaza, and nights fall to about 15°C. Rodeo week, in the days leading up to the Fourth of July, nearly doubles the number of people in town."
   },
   "contrasts": [
    {
-    "label": "Phoenix (≈150 km SE, 1,300 m lower)",
-    "note": "Down in the low desert, summer afternoons run about 10°C hotter, nights barely cool, and the year brings less than half of Prescott's rain."
+    "label": "Phoenix (about 1,300 m lower)",
+    "note": "Down in the low desert, July afternoons average about 41°C, roughly 10°C hotter, July nights average about 29°C, and the year brings about 180 mm of rain, less than half of Prescott's."
    },
    {
-    "label": "Flagstaff (≈140 km NE, ≈470 m higher)",
-    "note": "Up on the Colorado Plateau, Flagstaff runs cooler in summer and buries itself in several times Prescott's snow."
+    "label": "Flagstaff (≈470 m higher)",
+    "note": "Flagstaff's summer afternoons average about 28°C against Prescott's 31°C, and the grid shows snow on the ground there for about 84 days a year against four or five in Prescott."
    }
   ],
   "history": [
-   "On the night of 14 July 1900, a fire broke out in a miners' hotel on Montezuma Street, the row of saloons Prescott calls Whiskey Row, and swept the whole block. The customers of the Palace Saloon did not waste time: they picked up the bar — a massive slab of carved wood — carried it across the street onto the courthouse plaza, and carried on drinking while the town burned. The Palace was rebuilt in brick within a year, the bar was moved back inside, and you can still order a drink at it.",
-   "Prescott owes its existence to gold. In 1863 a party of prospectors led by the frontiersman Joseph Walker found placer gold in the creeks of the Bradshaw Mountains, and the new Arizona Territory's officials — wary of Confederate-leaning Tucson — chose to build their capital beside the strikes. They named it for William H. Prescott, a Boston historian of the Spanish conquest who never came west. Fort Whipple guarded the camp, and the Yavapai people who had lived along Granite Creek for centuries were driven out; in 1875 they were marched to the San Carlos reservation with the Apache. The capital moved to Tucson, came back, and finally left for Phoenix in 1889, but Prescott kept its territorial air: a courthouse square, Victorian houses and a rodeo that claims, since 1888, to be the world's oldest.",
-   "One of its mayors, William Owen 'Bucky' O'Neill, a gambler, sheriff and newspaperman, raised a troop for Theodore Roosevelt's Rough Riders in 1898 and was killed by a sniper in Cuba; his bronze statue on horseback stands on the plaza. In the twentieth century the old fort became a veterans' hospital, the Yavapai-Prescott Tribe regained a small reservation beside it, and retirees discovered the mile-high climate. On 30 June 2013 a wind shift trapped nineteen of the town's Granite Mountain Hotshots in a box canyon near Yarnell, south of town; all of them died, the deadliest day for American wildland firefighters in eighty years."
+   "On 14 July 1900 a fire destroyed five city blocks of Prescott, including most of Whiskey Row, the block of saloons on Montezuma Street; it became known as the Great Fire. As it approached, patrons of the Palace Saloon removed the entire bar and back-bar and carried them across the street to the courthouse plaza, and by legend the drinkers from the other bars simply took their glasses over and watched the row burn. Temporary buildings went up on the plaza, the district was rebuilt by 1901, the bar was reinstalled, and the Palace, opened in 1877, still operates.",
+   "Prescott owes its existence to gold. In 1862–63 a party of prospectors led by the mountain man Joseph R. Walker found gold along Hassayampa Creek and Lynx Creek. The new Arizona Territory's officials, steered away from Tucson by a general who thought it full of Confederate sympathizers, set up first at Fort Whipple and then chose a permanent capital beside the mining camps on Granite Creek, and the fort moved alongside. At a public meeting on 30 May 1864 the town was named for the historian William H. Prescott. The Yavapai were forced onto a reservation at Camp Verde, and in 1875 they were forcibly relocated to the San Carlos reservation. The capital moved to Tucson in 1867, came back in 1877 and finally left for Phoenix in 1889, but Prescott kept its courthouse square and a rodeo that has billed itself, since 1888, as the world's oldest.",
+   "One of its mayors, William Owen 'Buckey' O'Neill, a gambler, sheriff and newspaper editor, became captain of Troop A of Theodore Roosevelt's Rough Riders in 1898 and was killed in action in Cuba on 1 July that year; a monument to him by Solon Borglum stands at the courthouse. Fort Whipple, in army use until 1913, became a veterans' hospital, and in 1935 the Yavapai were given a small reservation beside it. On 30 June 2013 a sudden shift in the weather cut off nineteen of the city's Granite Mountain Hotshots near Yarnell, south of Prescott; all of them died, the greatest loss of firefighters in a wildfire since 1933."
   ],
   "deepTitle": "Gold and Whiskey Row",
   "deep": [
-   "The Walker party's discovery set off one of the classic western rushes, with miners panning Lynx Creek and the Hassayampa River, which according to local legend makes anyone who drinks from it incapable of telling the truth. The territorial governor, John Goodwin, took the officials north to the diggings in early 1864 rather than risk Tucson, and they laid out a town of wooden buildings in the pines. The log Governor's Mansion survives today on the grounds of the Sharlot Hall Museum.",
-   "Sharlot Hall herself is one of Prescott's best stories: a ranch girl who came to Arizona by wagon in 1882, became a poet and historian, and in 1909 was appointed territorial historian, the first woman to hold a salaried territorial office in Arizona. She spent years collecting the stories and artefacts of pioneer families, and in the 1920s she rescued the abandoned governor's mansion and turned it into the museum that bears her name.",
-   "Prescott Frontier Days, held around the Fourth of July since 1888, started as a contest among cowboys from local ranches and has run almost every year since. Whiskey Row, rebuilt after the 1900 fire, kept its reputation through Prohibition and beyond, and the courthouse plaza, shaded by elms planted in the nineteenth century, is still where the town gathers for parades, concerts and the Christmas lights.",
-   "The Granite Mountain Hotshots were a city fire crew, unusual for an elite wildland team, and the loss of nineteen of its twenty members devastated the town. A memorial state park now follows the trail to the place where they died. The tragedy changed how crews are trained to watch for wind shifts in chaparral and focused attention on the thousands of houses built among the ponderosa pines around Prescott, where a growing population has moved into forests that evolved to burn."
+   "The Walker party's discovery drew miners to Lynx Creek and the Hassayampa River, which according to local legend leaves anyone who drinks from it unable to tell the truth again. The territorial governor, John Goodwin, reached Fort Whipple with his officials on 22 January 1864, toured the territory, and chose the site on Granite Creek. The 1864 Governor's Mansion survives on the grounds of the Sharlot Hall Museum.",
+   "Sharlot Hall herself is one of Prescott's best stories: her family followed the Santa Fe Trail from Kansas to Arizona Territory in late 1881 and settled on a ranch on Lynx Creek. She became a journalist, poet and historian, and in 1909 was appointed territorial historian, the first woman to hold an office in the Arizona territorial government. She collected photographs and artefacts of Arizona pioneers, acquired the cabin that had served as the first governors' mansion, and in 1928 opened it as the museum that now bears her name.",
+   "Prescott Frontier Days, held in the days leading up to the Fourth of July, has run continuously since 1888; older rodeos exist, but Prescott claims it was the first to charge admission and turn the contest into a spectator sport. Whiskey Row was rebuilt after the 1900 fire, and the courthouse plaza, a lawn under huge old elm trees, is still where the town gathers for summer performances and the courthouse lighting.",
+   "The Granite Mountain Hotshots belonged to the Prescott Fire Department, the first municipal fire department in the United States to have a hotshot-qualified crew. Nineteen died; the one survivor had been posted as a lookout. Granite Mountain Hotshots Memorial State Park now has a path of about 4.8 km to an observation deck, and a trail on to the place where they died. The tragedy is attributed mainly to an extreme and sudden shift in the weather that intensified the fire and cut off the crew's escape route."
   ]
  },
  "hero": {
   "file": "WatsonLake,US-AZ(11.11).jpg",
   "alt": "Granite Dells and Watson Lake in Arizona's mile-high central highlands"
+ },
+ "verification": {
+  "checkedOn": "2026-12-02",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "July afternoons average about 32°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC July 31.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Phoenix July average high about 41°C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Template:Phoenix_weatherbox",
+    "quote": "Mean daily maximum °F (°C) ... July 106.5 (41.4)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Phoenix lies about 1300 m below Prescott (1636 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phoenix,_Arizona",
+    "quote": "Elevation 1,086 ft (331 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons average about 31°C and nights about 15°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal summer meanHighC 31, meanLowC 15.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July to September bring about 40% of the year's 460 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Jul 77, Aug 75.5, Sep 47.4; annual precipMm 459",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons near 12°C, nights just below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC 11.9, meanLowC -2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Light snow that usually melts quickly",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "Snowfall is typically light and snow cover usually melts away quickly",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "May and June bring about 10 mm of rain each",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly precipMm May 9.4, June 11.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "July to September bring about 200 mm here against about 60 mm at Phoenix",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Template:Phoenix_weatherbox",
+    "quote": "Average precipitation inches (mm) ... 0.91 (23) 0.93 (24) 0.57 (14)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Nights cool about 15°C below the afternoon high in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet annual summerDayNightSwingC = 15.6 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "North American Monsoon gives Prescott a pronounced summer wet season",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "there is a pronounced summer wet season due to the North American Monsoon",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Prescott is in the granite Bradshaw Mountains of central Arizona",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "Prescott is in the Bradshaw Mountains of central Arizona, at an elevation of 5,400 feet",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Bradshaw Mountains consist mainly of Precambrian granite, gneiss and schist",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bradshaw_Mountains",
+    "quote": "The Bradshaw Mountains consist primarily of Precambrian granite, gneiss and schist",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Cordes series: deep, well-drained soils formed in mixed alluvial materials, northern Yavapai County",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CORDES.html",
+    "quote": "deep, well-drained soils that formed in mixed alluvial materials ... Northern Yavapai County, Arizona",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Average freeze season runs 21 October to 1 May; about 93 frost days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "The average season for freezing temperatures is October 21 through May 1",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 200 frost-free days; June humidity near 20–25%",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays 204; humidityPct May 25.4, June 20.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Doce Fire (2013) burned more than 2700 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://media.kjzz.org/s3fs-public/Request%20for%20Major%20Disaster%20Declaration%20for%20Yarnell%20Hill%20Fire.pdf",
+    "quote": "the fire has burned more than 6,700 acres and is 100 percent contained",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Doce Fire forced the evacuation of several hundred homes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kjzz.org/2013-06-20/content-4112-doce-fire-evacuee-shares-his-experience",
+    "quote": "the fire has forced the evacuation of some 460 homes",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Goodwin Fire (2017) burned about 11,500 ha in the Bradshaws",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Goodwin_Fire",
+    "quote": "The Goodwin Fire was a wildfire that burned 28,516 acres (11,540 ha)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Nineteen Prescott hotshots died on the 2013 Yarnell Hill Fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yarnell_Hill_Fire",
+    "quote": "killed 19 members of the Granite Mountain Hotshots, a group of firefighters within the Prescott Fire Department, on June 30",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Two college students died in Granite Creek during 2004 flooding",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "Two Prescott area college students died in Granite Creek during flooding in 2004",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Many homes in FEMA flood zones A and AE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "A large number of homes in Prescott are located within FEMA designated \"high risk flood zones A and AE\"",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Goodwin scar runoff damaged 109 houses in Mayer in July 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Goodwin_Fire",
+    "quote": "On July 19, rainwater drained from the Goodwin Fire burn scar into Big Bug Creek ... The flood damaged 109 houses",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Prescott AMA determined no longer at safe yield in January 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://prescott-az.gov/wp-content/uploads/2023/10/1999-Declaration-of-GW-Mining.pdf",
+    "quote": "ADWR issued a final determination on January 12, 1999 that the AMA was no longer in safe-yield",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Severe drought 1999–2009; driest rain year July 2020–June 2021 about 190 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "the driest from July 2020 to June 2021 with 7.39 inches or 187.7 millimetres ... severe drought from 1999 to 2009",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Station record low −29°C in 1937; about 93 frost days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "The coldest low was measured in 1937 and stood at −21 °F (−29 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "County smoke warnings during the June 2017 Goodwin Fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Goodwin_Fire",
+    "quote": "Yavapai County officials issued warnings about the smoke billowing from the fire on June 29",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Monsoon season 15 June–15 September with hail, wind, thunderstorms, flooding",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "Monsoon season is June 15 – Sep 15, and brings significant rain, wind, hail, thunderstorms, and flooding",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Yarnell Hill Fire was started by dry lightning",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yarnell_Hill_Fire",
+    "quote": "ignited by dry lightning on June 28, 2013",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Prescott: 45,827 (2020), Yavapai County seat, north of the Bradshaws and east of the Sierra Prieta",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "county seat of Yavapai County ... population was 45,827 ... just north of the Bradshaw Mountains and east of the Sierra Prieta range",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Prescott Valley: 46,785 (2020), about 13 km east, about 1543 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott_Valley,_Arizona",
+    "quote": "approximately 8 miles (13 km) east of Prescott ... population of 46,785 ... Elevation 5,063 ft (1,543 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Chino Valley: 13,020 (2020), 24 km north, first territorial capital site, named for grama grass",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chino_Valley,_Arizona",
+    "quote": "site of the first Territorial Capital of Arizona. The capital moved to Prescott, 15 miles (24 km) away, in 1864 ... curly grama grass",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Dewey–Humboldt: 4,326 (2020), incorporated 2004, Agua Fria valley 24 km east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dewey%E2%80%93Humboldt,_Arizona",
+    "quote": "incorporated on December 20, 2004 ... in the Agua Fria River Valley, 15 miles east of Prescott",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Yavapai-Prescott reservation about 570 ha, first set aside 1935 from Fort Whipple; fewer than 200 enrolled",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yavapai-Prescott_Tribe",
+    "quote": "approximately 1,413 acres ... In 1935, 75 acres of the former Fort Whipple, Arizona were set aside ... Fewer than 200 people are enrolled",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Granite Creek crosses the reservation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Granite_Creek_(Arizona)",
+    "quote": "passing through the Yavapai-Prescott Indian Reservation",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Trail 33 climbs about 180 m in a little over 1.6 km through ponderosa, pinyon, scrub oak, manzanita, yucca, cactus",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/southwestern/ThumbButte/index.shtml",
+    "quote": "Trail 33, climbs Thumb Butte gaining about 600 feet in elevation in a little more than a mile",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Watson Lake: reservoir on Granite Creek in the Granite Dells, rowing and rock climbing; no swimming in Prescott lakes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Watson_Lake_(Arizona)",
+    "quote": "formed in the early 1900s when the Chino Valley Irrigation District built a dam on Granite Creek ... rockclimbers use the granite cliffs",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Swimming not permitted in the Prescott lakes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "None of these lakes permit swimming due to a history of water quality problems",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Peavine trail follows the former Santa Fe, Prescott and Phoenix Railway bed and links to the Iron King Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "The Peavine National Recreation Trail follows what was the former rail bed of the Santa Fe, Prescott and Phoenix Railway",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Lynx Lake: 22 ha reservoir about 8 km east at about 1690 m, rainbow trout, bald eagles, osprey",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lynx_Lake_(Arizona)",
+    "quote": "55-acre reservoir ... approximately 5 miles (8.0 km) east of Prescott ... located at 5,530 feet (1,690 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Whiskey Row on Montezuma Street, rebuilt after 1900 fire, once more than 40 saloons",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whiskey_Row,_Prescott",
+    "quote": "At one point, there were more than 40 saloons standing next to one another in the district",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Sharlot Hall Museum: open-air, opened 1928, 1864 Governor's Mansion, eleven exhibit buildings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sharlot_Hall_Museum",
+    "quote": "Opened in 1928 by Sharlot M. Hall ... includes 11 exhibit buildings ... Governor's Mansion built at its site in 1864",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Rodeo since 1888 in the days before 4 July; roughly doubles the population",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "running continuously since 1888 ... drew over 35,000 tourists a year, nearly doubling Prescott's population for the rodeo week",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Granite Mountain 2325 m; south-face climbing typically closed 1 February–15 July for peregrines",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Granite_Mountain_(Arizona)",
+    "quote": "7,628-foot (2,325 m) mountain ... periodically closed to rock climbing, typically from February 1 until July 15 each year",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Sedona about 260 m lower; summer highs about 35°C, winter nights near freezing, similar precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "sedona-az sheet: authoredM 1372; summer meanHighC 35.2; winter meanLowC 0.3; seasonal precip sums to 457",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Flagstaff about 470 m higher; summer highs about 28°C, winter nights −7°C, snow on ground about 84 days vs 4–5",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "flagstaff-az sheet: authoredM 2106; summer meanHighC 27.6; winter meanLowC -7.4; snowpackDays 83.9; prescott 4.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons climb from about 16°C in March to about 25°C in May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC March 16, April 19.7, May 24.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Autumn afternoons about 22°C; November lows near 1°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal autumn meanHighC 22.1; monthly lowC November 1.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Median age 60.2 at the 2020 census",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "As of the 2020 census, Prescott had a population of 45,827. The median age was 60.2 years",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "June humidity near 21%; about eight days above 35°C and three nights above 20°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "humidityPct June 20.7; daysAbove35C 8.3; nightsAbove20C 3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "December–March about 170 mm; April–June about 35 mm; dry spells about two months",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Dec 39.8 Jan 43.6 Feb 48.7 Mar 38.2; Apr 14.3 May 9.4 Jun 11.9; longestDrySpellDays 62.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Station averages about 26 cm of snowfall a season",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "the average seasonal total is 10.2 inches (0.26 m)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "About 93 frost days; snow on the ground four or five days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostDays 92.8; snowpackDays 4.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Granite Creek: 61 km Verde tributary, intermittent start in the Bradshaws",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Granite_Creek_(Arizona)",
+    "quote": "Granite Creek is a 38-mile (61 km) tributary of the Verde River ... begins in the Prescott National Forest as an intermittent stream",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Lynx Lake dam finished 1963",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lynx_Lake_(Arizona)",
+    "quote": "The lake was formed in 1963 when Arizona Game and Fish completed a dam in Lynx Creek",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Prescott AMA includes Prescott, Prescott Valley, Chino Valley and Dewey–Humboldt",
+    "verdict": "supported",
+    "sourceUrl": "https://www.azwater.gov/sites/default/files/adwr_meetings_docs/Prescott_AMA_Brochure_7_31.pdf",
+    "quote": "includes Prescott, Prescott Valley, Chino Valley, Dewey, and Humboldt",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Statutory goal of safe yield by 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.azleg.gov/ars/45/00562.htm",
+    "quote": "The management goal of the Tucson, Phoenix and Prescott active management areas is safe-yield by January 1, 2025",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "State water department: conservation alone will not achieve safe yield",
+    "verdict": "supported",
+    "sourceUrl": "https://www.azwater.gov/prescott-ama",
+    "quote": "conservation alone will not result in the achievement of safe-yield in the Prescott AMA",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "State law allows transport of Big Chino groundwater; City of Prescott bought a ranch there",
+    "verdict": "supported",
+    "sourceUrl": "https://prescott-az.gov/water-resource-mgmt/big-chino-project/",
+    "quote": "allows for the transportation of groundwater by Prescott AMA municipalities from the Big Chino Sub-basin ... City purchases lands known as the Big Chino Water Ranch",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "Big Chino aquifers supply at least 80% of upper Verde base flow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/sources-springs-supplying-base-flow-verde-river-headwaters-yavapai-county-arizona",
+    "quote": "interconnected aquifers in Big Chino Valley are the primary source of Big Chino Springs, presently supplying at least 80 percent of the upper Verde",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "Big Chino groundwater discharges to wells and to the upper Verde River springs",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/az-water/science/aquifer-storage-change-monitoring-big-chino-subbasin-yavapai-county-arizona",
+    "quote": "Groundwater in the Big Chino Valley discharges to wells (by pumping), by evapotranspiration, and to the upper Verde River springs",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Doce Fire started on 18 June 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://media.kjzz.org/s3fs-public/Request%20for%20Major%20Disaster%20Declaration%20for%20Yarnell%20Hill%20Fire.pdf",
+    "quote": "the Doce Fire began burning in north-central Yavapai County on June 18, 2013",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Goodwin Fire forced about 9000 evacuations and destroyed 17 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Goodwin_Fire",
+    "quote": "The fire destroyed 17 homes ... forced the evacuation of 9,000 people",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "Thumb Butte at about 1740–1920 m is transition zone between Sonoran Desert and conifer forest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/southwestern/ThumbButte/index.shtml",
+    "quote": "At elevations of 5,700-6,300 feet, it is in the transition zone, between Sonoran Desert to the south and conifer forests to the north",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "Granite Mountain carries montane conifer forest, pinyon-juniper woodland and interior chaparral",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Granite_Mountain_(Arizona)",
+    "quote": "biotic communities at Granite Mountain range from montane conifer forest and juniper pinyon woodland, to interior chaparral",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "About 2000 growing degree days above 10°C; May and June together about 20 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 2002; precipMm May 9.4, June 11.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "claim": "Grid summer highs about 0.2°C above the 1991–2020 mean",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet changeSince1991to2020 jjaHighDeltaC = 0.2 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "claim": "Phoenix July nights about 29°C; about 180 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Template:Phoenix_weatherbox",
+    "quote": "Mean daily minimum ... 84.5 (29.2) ... Average precipitation inches (mm) ... 7.22 (183)",
+    "via": "page"
+   },
+   {
+    "field": "history.immersive",
+    "claim": "Courthouse plaza is a lawn under huge old elm trees",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "The central courthouse plaza, a lawn under huge old elm trees, is a gathering and meeting place",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "14 July 1900 fire destroyed five blocks including most of Whiskey Row; rebuilt by 1901; Palace opened 1877",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whiskey_Row,_Prescott",
+    "quote": "On July 14, 1900, another major fire struck Prescott, destroying five full city blocks, including most of Whiskey Row",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Patrons removed the Palace bar and back-bar to the square",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "patrons removed the entire bar and back-bar of the Palace Restaurant & Saloon to the square as the fire approached, re-installing it",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Walker party found gold along Hassayampa Creek and Lynx Creek in 1862–63",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Joseph_R._Walker",
+    "quote": "In 1862–63, Walker led a gold-hunting expedition ... discovered gold along the Hassayampa Creek and Lynx Creek",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Tucson passed over on a general's view that it was full of Confederate sympathizers; site near Granite Creek chosen; named 30 May 1864",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/John_Noble_Goodwin",
+    "quote": "General James H. Carleton who viewed Tucson as full of Mexicans and Confederate sympathizers ... on May 30, 1864, the new capital was named Prescott",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Yavapai forced to Camp Verde, relocated to San Carlos in 1875",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yavapai",
+    "quote": "In 1875, they were forcibly relocated to the San Carlos Reservation in the March of Tears",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Capital to Tucson 1867, back 1877, to Phoenix 1889",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "The territorial capital was moved to Tucson in 1867. Prescott again became the territorial capital in 1877, until Phoenix became the capital in 1889",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Buckey O'Neill: mayor, sheriff, newspaper editor, gambler; captain of Troop A; killed in action 1 July 1898; Borglum monument",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buckey_O%27Neill",
+    "quote": "O'Neill joined the Rough Riders and became Captain of Troop A ... Buckey O'Neill was killed in action",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Fort Whipple in use 1863–1913, now a VA hospital site",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Whipple,_Arizona",
+    "quote": "In use 1863–1913 ... located on the grounds of the VA Hospital in Prescott, Arizona",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Greatest loss of firefighters in a wildfire since 1933",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yarnell_Hill_Fire",
+    "quote": "it was the greatest loss of life for firefighters in a wildfire since the 1933 Griffith Park fire",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Hassayampa legend: drinkers can never again tell the truth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hassayampa_River",
+    "quote": "A local legend purports that anyone who drinks from the river can never again tell the truth",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Goodwin's party reached Fort Whipple on 22 January 1864",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Whipple,_Arizona",
+    "quote": "The Governor's Party arrived at Fort Whipple on January 22, 1864",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Sharlot Hall: family came via Santa Fe Trail in November 1881; territorial historian 1909; first woman to hold territorial office",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sharlot_Hall",
+    "quote": "In November 1881, her family followed the Santa Fe Trail to Arizona Territory ... In 1909, Hall was appointed Territorial Historian",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Prescott claims first rodeo to charge admission",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott,_Arizona",
+    "quote": "Prescott claims it was the first to charge admission and turn it into a spectator sport",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "First municipal fire department in the US with a hotshot-qualified crew",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prescott_Fire_Department",
+    "quote": "It was the first municipal fire dept. in the US to have a hotshot qualified fire crew",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Memorial state park path of about 4.8 km; tragedy attributed to sudden weather shift; one survivor was lookout",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yarnell_Hill_Fire",
+    "quote": "A three-mile (4.8 km) path leads from a parking area on Highway 89 up to an observation deck",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "Arizona's mile-high pine-belt town: July afternoons average about 32°C while Phoenix, 1300 m below, averages about 41°C, and monsoon thunderstorms cool many summer afternoons.",
+    "now": "Arizona's mile-high pine-belt town: July afternoons average about 32°C while Phoenix, 1300 m below, averages about 41°C, and monsoon thunderstorms arrive from July to September.",
+    "why": "No source for thunderstorms cooling 'many summer afternoons'; kept to the sourced monsoon season."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Prescott sits at 1636 m among granite hills and ponderosa pine in central Arizona, about 1300 m above Phoenix. That height makes summer afternoons about 10°C cooler than in the desert. They average about 31°C, and nights fall to about 15°C. From July to September, thunderstorms build on many afternoons and bring about 40% of the year's 460 mm of precipitation. Winter is sunny, with afternoons near 12°C, nights just below freezing and a few snowfalls that melt within days. May and June are hot, dry and windy, and that is the fire season. Wildfire, smoke and a limited groundwater supply are the main risks.",
+    "now": "Prescott sits at 1636 m among granite hills and ponderosa pine in central Arizona, about 1300 m above Phoenix. That height makes summer afternoons about 10°C cooler than in the desert. They average about 31°C, and nights fall to about 15°C. From July to September, the monsoon brings thunderstorms and about 40% of the year's 460 mm of precipitation. Winter brings afternoons near 12°C, nights just below freezing and light snow that usually melts quickly. May and June are warm and very dry, with about 10 mm of rain each, and the largest recent fires near the city all started in June. Wildfire, smoke and an overdrawn groundwater supply are the main risks.",
+    "why": "Removed unsourced 'sunny' winter, 'windy' spring and thunderstorm-frequency wording; snow and fire-season statements tied to the station record and the dated fires."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Elevation does most of the work. Prescott sits about 1300 m above Phoenix, and air cools as it rises, so July afternoons run about 10°C cooler than on the desert floor. The Bradshaw Mountains and Sierra Prieta also force moist monsoon air upward from July to September, wringing out thunderstorms that the lowlands often miss. Dry air and clear skies let nights cool about 15°C below the afternoon high, and winter Pacific storms arrive cold enough to bring occasional snow that melts quickly.",
+    "now": "Elevation does most of the work. Prescott sits about 1300 m above Phoenix, and air is cooler at that height, so July afternoons run about 10°C cooler than on the desert floor. The North American Monsoon also reaches the city from July to September, and those three months bring about 200 mm of rain here against about 60 mm at Phoenix. Dry air lets nights cool about 15°C below the afternoon high, and winter is cold enough for light snow that usually melts quickly.",
+    "why": "No source for orographic forcing by the Bradshaws and Sierra Prieta, for clear skies, or for Pacific storm origin; replaced with sourced rainfall comparison."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Soils here weather largely from the granite and schist of the Bradshaw Mountains, which gives coarse, fast-draining ground that holds little water. NRCS describes the Cordes series, between Prescott and Chino Valley, as formed in mixed alluvium from granite, schist and basalt. The texture and pH values shown are editorial estimates, not a site survey.",
+    "now": "The Bradshaw Mountains south of the city consist mainly of Precambrian granite, gneiss and schist, and the Granite Dells to the north are eroded granite. NRCS describes the Cordes series of northern Yavapai County as deep, well-drained soils formed in mixed alluvial materials. The texture, drainage and pH values shown are editorial estimates, not a site survey.",
+    "why": "The Cordes series description says 'mixed alluvial materials' in northern Yavapai County; it does not name granite, schist and basalt or place the series between Prescott and Chino Valley."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Apples, pears and cherries get ample winter chill; late frost is the hazard, because the station's average freeze season runs from 21 October to 1 May and can catch early blossom.",
+    "now": "With about 93 frost days a year, temperate fruit trees get a real cold season; late frost is the hazard, because the station's average freeze season runs from 21 October to 1 May and can catch early blossom.",
+    "why": "'Ample winter chill' for apples, pears and cherries had no source; replaced with the grid frost-day count."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Ponderosa pine and chaparral surround the city. The 2013 Doce Fire burned about 2700 ha on Granite Mountain and forced hundreds of home evacuations, the 2017 Goodwin Fire burned about 11,500 ha in the Bradshaws, and nineteen Prescott hotshots died on the 2013 Yarnell Hill Fire.",
+    "now": "Prescott National Forest borders the city. The 2013 Doce Fire burned more than 2700 ha near Granite Mountain and forced the evacuation of several hundred homes, the 2017 Goodwin Fire burned about 11,500 ha in the Bradshaws, and nineteen Prescott hotshots died on the 2013 Yarnell Hill Fire.",
+    "why": "'Ponderosa pine and chaparral surround the city' unsourced; Doce Fire sources say more than 6,700 acres near Granite Mountain and 460–500 homes evacuated."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Granite Creek runs through the city; two students died in its 2004 flood, and many homes sit in FEMA flood zones A and AE. Monsoon rain on burn scars adds risk: runoff from the Goodwin Fire scar damaged 109 houses in Mayer in July 2017.",
+    "now": "Granite Creek runs through the city; two college students died in it during flooding in 2004, and many homes sit in FEMA flood zones A and AE. Monsoon rain on burn scars adds risk: runoff from the Goodwin Fire scar damaged 109 houses in Mayer in July 2017.",
+    "why": "Matched to source wording (college students)."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The supply is groundwater, and Arizona declared the Prescott Active Management Area out of safe yield in 1999, meaning more is pumped than recharged. A severe drought ran from 1999 to 2009, and the driest rain year on record (July 2020 to June 2021) brought about 190 mm.",
+    "now": "Arizona regulates local groundwater as the Prescott Active Management Area, which the state water department determined in January 1999 was no longer at safe yield. A severe drought ran from 1999 to 2009, and the driest rain year on record (July 2020 to June 2021) brought about 190 mm.",
+    "why": "'The supply is groundwater' was not confirmed as an absolute; restated to the sourced 1999 determination."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke comes from fires in the surrounding Prescott National Forest and elsewhere in Arizona, mainly in the dry weeks before the monsoon. No local count of smoke days is given here.",
+    "now": "Large fires in the surrounding Prescott National Forest put smoke over the area: during the June 2017 Goodwin Fire, Yavapai County officials issued smoke warnings. No local count of smoke days is given here.",
+    "why": "Generic claim about smoke timing and statewide sources had no source; replaced with a documented event."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "The monsoon, officially 15 June to 15 September, brings thunderstorms with lightning, hail, strong winds and flash flooding. Dry lightning also starts fires, as it did at Yarnell Hill in 2013.",
+    "now": "The monsoon, officially 15 June to 15 September, brings thunderstorms with hail, strong winds and flash flooding. Dry lightning also starts fires, as it did at Yarnell Hill in 2013.",
+    "why": "Trimmed to the hazards the source lists."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "Yavapai County seat, built around a courthouse plaza beside Granite Creek, with the Bradshaw Mountains to the south and the Sierra Prieta to the west.",
+    "now": "Yavapai County seat, with a central courthouse plaza and Granite Creek running through; it sits just north of the Bradshaw Mountains and east of the Sierra Prieta.",
+    "why": "Reworded to what the source states about the setting."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "About 13 km east and somewhat lower, in more open country; now slightly larger than Prescott itself.",
+    "now": "About 13 km east and somewhat lower, at about 1543 m; now slightly larger than Prescott itself.",
+    "why": "'More open country' unsourced; replaced with the sourced elevation."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "About 24 km north in lower, open grassland named for its grama grass; the first site of Arizona's territorial capital before it moved to Prescott in 1864.",
+    "now": "About 24 km north and lower, at about 1443 m, named for its grama grass; the first site of Arizona's territorial capital before it moved to Prescott in 1864.",
+    "why": "'Open grassland' unsourced; replaced with sourced elevation."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "Two old ranching and smelter settlements in the Agua Fria valley about 24 km east, incorporated as one town in 2004.",
+    "now": "The adjacent settlements of Dewey and Humboldt in the Agua Fria valley about 24 km east, with a ranching and smelting past, incorporated as one town in 2004.",
+    "why": "Reworded to source."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "A reservoir on Granite Creek among rounded granite boulders just north of the city centre, used for paddling and rock climbing. Swimming is not permitted in any of the Prescott lakes.",
+    "now": "A reservoir on Granite Creek among the granite boulders of the Granite Dells, just north of the city centre, used for rowing and rock climbing. Swimming is not permitted in any of the Prescott lakes.",
+    "why": "Source mentions a rowing crew and rock climbing, not paddling."
+   },
+   {
+    "field": "place.thingsToDo[7].season",
+    "was": "autumn to spring; climbing closed 1 February–15 July",
+    "now": "year-round; climbing typically closed 1 February–15 July",
+    "why": "'Autumn to spring' had no source; closure is 'typically' those dates."
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "was": "A 2325 m granite mountain in Prescott National Forest. Its south-face climbing area closes each year while peregrine falcons nest.",
+    "now": "A 2325 m granite mountain in Prescott National Forest. Its south-face climbing area is typically closed each year while peregrine falcons nest.",
+    "why": "Source says 'periodically closed, typically'."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "In red-rock canyon country, summer afternoons average about 35°C against Prescott's 31°C, and winter nights sit near freezing rather than a couple of degrees below it. Annual precipitation is about the same.",
+    "now": "Summer afternoons average about 35°C against Prescott's 31°C, and winter nights sit near freezing rather than a couple of degrees below it. Annual precipitation is about the same.",
+    "why": "Removed unverified landscape descriptor."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "On the Colorado Plateau, summer afternoons average about 28°C, winter nights about −7°C, and the grid shows snow on the ground for about 84 days a year against four or five in Prescott.",
+    "now": "Summer afternoons average about 28°C, winter nights about −7°C, and the grid shows snow on the ground for about 84 days a year against four or five in Prescott.",
+    "why": "Removed unverified landscape descriptor."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Prescott feels like Arizona's mile-high pine escape — 1636 m beside the Bradshaw Mountains, where ponderosa forest replaces desert scrub, summer highs stay near 31°C while Phoenix averages about 41°C, and monsoon storms build on many July and August afternoons.",
+    "now": "Prescott feels like Arizona's mile-high pine escape — 1636 m beside the Bradshaw Mountains, in the transition zone between desert and conifer forest, where summer highs stay near 31°C while Phoenix averages about 41°C, and monsoon thunderstorms arrive in July and August.",
+    "why": "Storm-frequency wording unsourced; vegetation claim tied to the Forest Service description."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Real winter by Arizona standards — afternoons near 12°C, nights near −2°C, occasional snow on the courthouse plaza, and crisp dry air under pine canopy.",
+    "now": "Real winter by Arizona standards — afternoons near 12°C, nights near −2°C, about 93 frost days a year, and light snow that usually melts away quickly.",
+    "why": "'Crisp dry air under pine canopy' and plaza snow unsourced."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Bright and windy — wildflowers in the granite hills, afternoons climbing through the teens, and Phoenix residents starting to plan their summer upland escape.",
+    "now": "Dry and steadily warmer — afternoons climb from about 16°C in March to about 25°C in May, May brings only about 10 mm of rain, and nights can still freeze until about 1 May.",
+    "why": "'Bright and windy', wildflowers and Phoenix residents' plans had no source."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "The refuge season — highs near 31°C against about 41°C in Phoenix, monsoon thunderstorms on many afternoons from July, and the historic downtown filling with visitors escaping the desert heat.",
+    "now": "The refuge season — highs near 31°C against about 41°C in Phoenix, monsoon thunderstorms from July, and the Frontier Days rodeo in the days before 4 July, when visitors nearly double the number of people in town.",
+    "why": "Storm frequency and 'downtown filling with visitors escaping the heat' unsourced; replaced with sourced rodeo figure."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Golden and dry — hardwood color in the creeks, the monsoon retreating, and a crisp return to freezing nights by November.",
+    "now": "Drier and cooler — afternoons average about 22°C, the monsoon season officially ends on 15 September, and freezing nights return from late October, with November lows near 1°C.",
+    "why": "'Hardwood color in the creeks' unsourced; November mean low on the grid is 1.2°C, not below freezing."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "Visitors come for historic downtown Whiskey Row, Bradshaw Mountain trails, and a mile-high climate refuge an easy drive from Phoenix.",
+    "now": "Visitors come for historic Whiskey Row, trails on Thumb Butte and through the Granite Dells, and a mile-high summer climate about 10°C cooler than Phoenix.",
+    "why": "'Easy drive from Phoenix' and 'Bradshaw Mountain trails' unsourced."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "It rewards retirees and Phoenix climate refugees who want four seasons without leaving Arizona — if they accept Yarnell Fire-era wildfire planning and a tightening housing market.",
+    "now": "It suits retirees and people leaving the desert heat who want four seasons without leaving Arizona — the 2020 census put the median age at 60.2 — if they accept wildfire exposure and an unsettled groundwater future.",
+    "why": "'Tightening housing market' had no source."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The things to weigh are wildfire exposure in the pine belt, a groundwater supply that the state classes as overdrawn, and housing pressure from people moving up from the desert.",
+    "now": "The things to weigh are wildfire exposure beside Prescott National Forest, a groundwater basin that the state classes as out of safe yield, and the FEMA high-risk flood zones that cover many homes.",
+    "why": "'Housing pressure from people moving up from the desert' had no source."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "Fires in 2013 and 2017 already reached the edges of the settled area; a hotter, drier pre-monsoon period lengthens the window.",
+    "now": "Fires in June 2013 and June 2017 forced evacuations around the Prescott area; the grid shows only about 35 mm of rain from April to June, the dry window before the monsoon.",
+    "why": "'Reached the edges of the settled area' and 'lengthens the window' not sourced."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "The Prescott Active Management Area has been classed as out of safe yield since 1999; warming raises demand and evaporation.",
+    "now": "The Prescott Active Management Area has been classed as out of safe yield since 1999, and the state water department says conservation alone will not achieve safe yield.",
+    "why": "'Warming raises demand and evaporation' had no source."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Prescott's climate starts with altitude. At 1636 m it sits about 1300 m above Phoenix, and July afternoons average about 32°C here against about 41°C at Phoenix Sky Harbor. Dry air matters as much as height: June humidity averages near 21%, skies are usually clear, and summer nights fall about 15°C below the afternoon high, to 15–17°C. Only about eight days a year pass 35°C and about three nights stay above 20°C.",
+    "now": "Prescott's climate starts with altitude. At 1636 m it sits about 1300 m above Phoenix, and July afternoons average about 32°C here against about 41°C at Phoenix Sky Harbor. Dry air matters as much as height: June humidity averages near 21%, and summer nights fall about 15°C below the afternoon high, to 15–17°C. Only about eight days a year pass 35°C and about three nights stay above 20°C.",
+    "why": "'Skies are usually clear' is a sunshine claim with no measured source."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Rain arrives in two seasons with a gap between. Pacific storms from December to March bring about 170 mm, some of it as snow; the station averages about 26 cm of snowfall a season, and it usually melts within days. April to June is the dry gap, with about 35 mm in three months and dry spells that average about two months. Then the monsoon turns the wind, and July to September deliver about 200 mm, more than 40% of the year's 460 mm, mostly in short afternoon thunderstorms.",
+    "now": "Rain arrives in two seasons with a gap between. December to March bring about 170 mm, some of it as snow; the station averages about 26 cm of snowfall a season, and snow cover usually melts away quickly. April to June is the dry gap, with about 35 mm in three months and dry spells that average about two months. Then the monsoon arrives, and July to September deliver about 200 mm, more than 40% of the year's 460 mm, much of it in thunderstorms.",
+    "why": "Pacific storm origin, 'turns the wind' and 'short afternoon' storms unsourced."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The result is a year with four recognisable seasons at a latitude better known for two. Winter afternoons average about 12°C with nights near −2°C, and the grid counts about 93 frost days. The same data put snow on the ground for only four or five days a year, which is why residents treat snow as an event and not as a season.",
+    "now": "The result is a year with four recognisable seasons. Winter afternoons average about 12°C with nights near −2°C, and the grid counts about 93 frost days. The same data put snow on the ground for only four or five days a year, and the station record agrees that snowfall is typically light and melts quickly, so snow here is an occasional event and not a season.",
+    "why": "Removed unsourced latitude comparison and claim about how residents regard snow."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "Surface water here is modest. Granite Creek, a 61 km tributary of the Verde River, begins as an intermittent stream in the Bradshaw Mountains and runs north through the city, the Granite Dells and the Little Chino Valley. The lakes around town are reservoirs: Watson Lake was made by an irrigation district's dam on Granite Creek in the early 1900s, and Lynx Lake dates from a dam finished in 1963. Swimming is not allowed in them because of past water-quality problems.",
+    "now": "Surface water here is modest. Granite Creek, a 61 km tributary of the Verde River, begins as an intermittent stream in the Bradshaw Mountains and runs north through the city, the Granite Dells and the Little Chino Valley. The lakes around town are reservoirs: Watson Lake was made by an irrigation district's dam on Granite Creek in the early 1900s, and Lynx Lake dates from a dam finished in 1963. Swimming is not allowed in them because of a history of water-quality problems.",
+    "why": "Matched wording to source."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The water people drink is mostly pumped from the ground. Arizona manages Prescott, Prescott Valley, Chino Valley and Dewey–Humboldt together as the Prescott Active Management Area, and the state water department declared it out of safe yield in 1999, meaning withdrawals exceed recharge. State law set a goal of reaching safe yield by 2025, and the department has said conservation alone will not achieve it. Whether the goal has formally been met was not confirmed for this entry.",
+    "now": "Groundwater is the resource the state regulates here. Arizona manages Prescott, Prescott Valley, Chino Valley and Dewey–Humboldt together as the Prescott Active Management Area, and in January 1999 the state water department determined that it was no longer at safe yield, meaning withdrawals exceed recharge. State law set a goal of reaching safe yield by 2025, and the department has said conservation alone will not achieve it. Whether the goal has formally been met was not confirmed for this entry.",
+    "why": "'The water people drink is mostly pumped from the ground' was not confirmed in a source."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The proposed fix is to import groundwater from the Big Chino sub-basin to the north, and that is contested for a physical reason. The US Geological Survey concluded that the interconnected aquifers of Big Chino Valley supply at least 80% of the base flow of the upper Verde River, so pumping there and the river's summer flow are linked. Anyone planning to move here should treat long-term water supply as an open question.",
+    "now": "One planned supply is groundwater from the Big Chino sub-basin to the north: state law allows Prescott-area municipalities to transport it, and the City of Prescott has bought a ranch there. That matters for a physical reason. The US Geological Survey concluded that the interconnected aquifers of Big Chino Valley supply at least 80% of the base flow of the upper Verde River, so pumping there and the river's flow are linked. Anyone planning to move here should treat long-term water supply as an open question.",
+    "why": "'Contested' and 'summer flow' not in the sources; restated to the statute and city purchase."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "The dangerous weeks are late spring and early summer, when the forest is at its driest and the monsoon has not yet arrived. In June 2013 the Doce Fire burned about 2700 ha on Granite Mountain, northwest of town, and several hundred homes were evacuated. Less than two weeks later, on 30 June, nineteen members of the Granite Mountain Hotshots, a crew of the Prescott Fire Department, died on the Yarnell Hill Fire, which dry lightning had started two days earlier.",
+    "now": "The dangerous weeks come in June, after the driest months of the year and before the monsoon is established. On 18 June 2013 the Doce Fire started near Granite Mountain, northwest of Prescott; it burned more than 2700 ha and several hundred homes were evacuated. Less than two weeks later, on 30 June, nineteen members of the Granite Mountain Hotshots, a crew of the Prescott Fire Department, died on the Yarnell Hill Fire, which dry lightning had started two days earlier.",
+    "why": "Doce Fire details matched to sources (near, not on, Granite Mountain; more than 6,700 acres)."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "Flooding does not need a fire. Two students died when Granite Creek flooded in 2004, and many homes in the city lie in FEMA flood zones A and AE; the city has updated its flood insurance rate maps after several years of notable flooding. For a specific property it is worth checking both the wildfire setting and the flood map, because the two hazards are connected here.",
+    "now": "Flooding does not need a fire. Two college students died in Granite Creek during flooding in 2004, and many homes in the city lie in FEMA flood zones A and AE; the city has updated its flood insurance rate maps after several years of notable flooding. For a specific property it is worth checking both the wildfire setting and the flood map, because the two hazards are connected here.",
+    "why": "Matched to source wording."
+   },
+   {
+    "field": "history.why",
+    "was": "Granite of the Bradshaw Mountains lifts Prescott some 1,300 metres above the Phoenix basin, into ponderosa and a four-season year by Arizona standards. Elevation lapse rate is the main machine: summer afternoons stay moderate while the desert floor is still a furnace. The monsoon still arrives as stacked afternoon storms. Winter can frost and occasionally snow. It is a transition-zone island, not a different desert, which is why Phoenix residents have used it as a heat refuge since territorial days.",
+    "now": "The Bradshaw Mountains put Prescott some 1,300 metres above Phoenix, in the transition zone between Sonoran Desert and conifer forest, with a four-season year by Arizona standards. Elevation is the main machine: July afternoons average about 32°C against about 41°C at Phoenix. The monsoon still arrives from July to September with thunderstorms. Winter nights freeze, and snow is light and usually melts quickly. It is a transition-zone town, not a different desert.",
+    "why": "No source for Phoenix residents using Prescott as a heat refuge 'since territorial days' or for 'stacked afternoon storms'."
+   },
+   {
+    "field": "history.immersive",
+    "was": "Courthouse plaza shade is a different climate from the paved lot two blocks away: granite, ponderosa, and elevation doing the work air-conditioning does in Phoenix. July builds thunderheads over the Bradshaws every afternoon, then throws a brief cold rain on Whiskey Row. Winter nights can freeze; snow dusts Thumb Butte and is gone from the plaza by noon. That is mile-high Arizona — not alpine, not Sonoran floor. People who summer here from the Valley are following the lapse rate uphill, the same reason the territorial capital sat in timber instead of cactus.",
+    "now": "The courthouse plaza is a lawn under huge old elm trees, at a height where elevation does much of the work that air-conditioning does in Phoenix. July and August each bring about 75 mm of rain as the monsoon sets in, with thunderstorms, hail and wind. Winter nights freeze; snow falls lightly and usually melts away quickly. That is mile-high Arizona, between Sonoran Desert and conifer forest. The territorial capital was placed here in 1864 beside the mining camps on Granite Creek.",
+    "why": "The capital was sited for the gold camps and to avoid Tucson, not for the climate; thunderheads 'every afternoon', plaza-versus-car-park contrast and snow 'gone by noon' had no source."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "Warm and bright through June — afternoons near 31°C, the forest at peak fire danger — then the monsoon: by July thunderheads build over the Bradshaws most afternoons, a short, cold downpour rattles the elms on the courthouse plaza, and evenings fall to about 15°C. It is the summer escape Phoenix drives up for, with the Fourth of July rodeo as its peak.",
+    "now": "Warm and dry through June — afternoons near 31°C and only about 12 mm of rain — then the monsoon: July and August each bring about 75 mm, with thunderstorms over the elms of the courthouse plaza, and nights fall to about 15°C. Rodeo week, in the days leading up to the Fourth of July, nearly doubles the number of people in town.",
+    "why": "Storm frequency ('most afternoons'), 'short, cold downpour' and 'peak fire danger' unsourced."
+   },
+   {
+    "field": "history.contrasts[0].label",
+    "was": "Phoenix (≈150 km SE, 1,300 m lower)",
+    "now": "Phoenix (about 1,300 m lower)",
+    "why": "'≈150 km SE' is wrong: Phoenix lies south-southeast at roughly 125 km straight-line; no source states the distance, so it was dropped."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "Down in the low desert, summer afternoons run about 10°C hotter, nights barely cool, and the year brings less than half of Prescott's rain.",
+    "now": "Down in the low desert, July afternoons average about 41°C, roughly 10°C hotter, July nights average about 29°C, and the year brings about 180 mm of rain, less than half of Prescott's.",
+    "why": "'Nights barely cool' replaced with the station figure."
+   },
+   {
+    "field": "history.contrasts[1].label",
+    "was": "Flagstaff (≈140 km NE, ≈470 m higher)",
+    "now": "Flagstaff (≈470 m higher)",
+    "why": "'≈140 km NE' not supported; straight-line distance is nearer 105 km and no source states it."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "Up on the Colorado Plateau, Flagstaff runs cooler in summer and buries itself in several times Prescott's snow.",
+    "now": "Flagstaff's summer afternoons average about 28°C against Prescott's 31°C, and the grid shows snow on the ground there for about 84 days a year against four or five in Prescott.",
+    "why": "'Several times Prescott's snow' is a snowfall claim without a station source; replaced with grid snow-cover days."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "On the night of 14 July 1900, a fire broke out in a miners' hotel on Montezuma Street, the row of saloons Prescott calls Whiskey Row, and swept the whole block. The customers of the Palace Saloon did not waste time: they picked up the bar — a massive slab of carved wood — carried it across the street onto the courthouse plaza, and carried on drinking while the town burned. The Palace was rebuilt in brick within a year, the bar was moved back inside, and you can still order a drink at it.",
+    "now": "On 14 July 1900 a fire destroyed five city blocks of Prescott, including most of Whiskey Row, the block of saloons on Montezuma Street; it became known as the Great Fire. As it approached, patrons of the Palace Saloon removed the entire bar and back-bar and carried them across the street to the courthouse plaza, and by legend the drinkers from the other bars simply took their glasses over and watched the row burn. Temporary buildings went up on the plaza, the district was rebuilt by 1901, the bar was reinstalled, and the Palace, opened in 1877, still operates.",
+    "why": "No source for the fire starting in a miners' hotel at night or for the Palace being rebuilt 'within a year'; 'carried on drinking' is described by the source as legend."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Prescott owes its existence to gold. In 1863 a party of prospectors led by the frontiersman Joseph Walker found placer gold in the creeks of the Bradshaw Mountains, and the new Arizona Territory's officials — wary of Confederate-leaning Tucson — chose to build their capital beside the strikes. They named it for William H. Prescott, a Boston historian of the Spanish conquest who never came west. Fort Whipple guarded the camp, and the Yavapai people who had lived along Granite Creek for centuries were driven out; in 1875 they were marched to the San Carlos reservation with the Apache. The capital moved to Tucson, came back, and finally left for Phoenix in 1889, but Prescott kept its territorial air: a courthouse square, Victorian houses and a rodeo that claims, since 1888, to be the world's oldest.",
+    "now": "Prescott owes its existence to gold. In 1862–63 a party of prospectors led by the mountain man Joseph R. Walker found gold along Hassayampa Creek and Lynx Creek. The new Arizona Territory's officials, steered away from Tucson by a general who thought it full of Confederate sympathizers, set up first at Fort Whipple and then chose a permanent capital beside the mining camps on Granite Creek, and the fort moved alongside. At a public meeting on 30 May 1864 the town was named for the historian William H. Prescott. The Yavapai were forced onto a reservation at Camp Verde, and in 1875 they were forcibly relocated to the San Carlos reservation. The capital moved to Tucson in 1867, came back in 1877 and finally left for Phoenix in 1889, but Prescott kept its courthouse square and a rodeo that has billed itself, since 1888, as the world's oldest.",
+    "why": "Unsourced details removed or corrected: 'placer' gold, Prescott as 'a Boston historian of the Spanish conquest who never came west', Yavapai living 'along Granite Creek for centuries', 'marched with the Apache', 'Victorian houses'."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "One of its mayors, William Owen 'Bucky' O'Neill, a gambler, sheriff and newspaperman, raised a troop for Theodore Roosevelt's Rough Riders in 1898 and was killed by a sniper in Cuba; his bronze statue on horseback stands on the plaza. In the twentieth century the old fort became a veterans' hospital, the Yavapai-Prescott Tribe regained a small reservation beside it, and retirees discovered the mile-high climate. On 30 June 2013 a wind shift trapped nineteen of the town's Granite Mountain Hotshots in a box canyon near Yarnell, south of town; all of them died, the deadliest day for American wildland firefighters in eighty years.",
+    "now": "One of its mayors, William Owen 'Buckey' O'Neill, a gambler, sheriff and newspaper editor, became captain of Troop A of Theodore Roosevelt's Rough Riders in 1898 and was killed in action in Cuba on 1 July that year; a monument to him by Solon Borglum stands at the courthouse. Fort Whipple, in army use until 1913, became a veterans' hospital, and in 1935 the Yavapai were given a small reservation beside it. On 30 June 2013 a sudden shift in the weather cut off nineteen of the city's Granite Mountain Hotshots near Yarnell, south of Prescott; all of them died, the greatest loss of firefighters in a wildfire since 1933.",
+    "why": "Source says O'Neill was 'killed in action' (no sniper) and became captain of Troop A (not 'raised a troop'); spelling is Buckey; 'box canyon' and 'wind shift' not in the source; retirees claim unsourced."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "The Walker party's discovery set off one of the classic western rushes, with miners panning Lynx Creek and the Hassayampa River, which according to local legend makes anyone who drinks from it incapable of telling the truth. The territorial governor, John Goodwin, took the officials north to the diggings in early 1864 rather than risk Tucson, and they laid out a town of wooden buildings in the pines. The log Governor's Mansion survives today on the grounds of the Sharlot Hall Museum.",
+    "now": "The Walker party's discovery drew miners to Lynx Creek and the Hassayampa River, which according to local legend leaves anyone who drinks from it unable to tell the truth again. The territorial governor, John Goodwin, reached Fort Whipple with his officials on 22 January 1864, toured the territory, and chose the site on Granite Creek. The 1864 Governor's Mansion survives on the grounds of the Sharlot Hall Museum.",
+    "why": "Goodwin did not go 'north to the diggings rather than risk Tucson'; he arrived at Fort Whipple and chose the site after a tour. 'Wooden buildings in the pines' and 'log' mansion unsourced."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Sharlot Hall herself is one of Prescott's best stories: a ranch girl who came to Arizona by wagon in 1882, became a poet and historian, and in 1909 was appointed territorial historian, the first woman to hold a salaried territorial office in Arizona. She spent years collecting the stories and artefacts of pioneer families, and in the 1920s she rescued the abandoned governor's mansion and turned it into the museum that bears her name.",
+    "now": "Sharlot Hall herself is one of Prescott's best stories: her family followed the Santa Fe Trail from Kansas to Arizona Territory in late 1881 and settled on a ranch on Lynx Creek. She became a journalist, poet and historian, and in 1909 was appointed territorial historian, the first woman to hold an office in the Arizona territorial government. She collected photographs and artefacts of Arizona pioneers, acquired the cabin that had served as the first governors' mansion, and in 1928 opened it as the museum that now bears her name.",
+    "why": "Source gives November 1881 (not 1882), does not say 'by wagon', 'salaried' or that the mansion was 'abandoned' and 'rescued in the 1920s'."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Prescott Frontier Days, held around the Fourth of July since 1888, started as a contest among cowboys from local ranches and has run almost every year since. Whiskey Row, rebuilt after the 1900 fire, kept its reputation through Prohibition and beyond, and the courthouse plaza, shaded by elms planted in the nineteenth century, is still where the town gathers for parades, concerts and the Christmas lights.",
+    "now": "Prescott Frontier Days, held in the days leading up to the Fourth of July, has run continuously since 1888; older rodeos exist, but Prescott claims it was the first to charge admission and turn the contest into a spectator sport. Whiskey Row was rebuilt after the 1900 fire, and the courthouse plaza, a lawn under huge old elm trees, is still where the town gathers for summer performances and the courthouse lighting.",
+    "why": "No source for a contest among local ranch cowboys, 'almost every year', Prohibition-era reputation, or elms 'planted in the nineteenth century'."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "The Granite Mountain Hotshots were a city fire crew, unusual for an elite wildland team, and the loss of nineteen of its twenty members devastated the town. A memorial state park now follows the trail to the place where they died. The tragedy changed how crews are trained to watch for wind shifts in chaparral and focused attention on the thousands of houses built among the ponderosa pines around Prescott, where a growing population has moved into forests that evolved to burn.",
+    "now": "The Granite Mountain Hotshots belonged to the Prescott Fire Department, the first municipal fire department in the United States to have a hotshot-qualified crew. Nineteen died; the one survivor had been posted as a lookout. Granite Mountain Hotshots Memorial State Park now has a path of about 4.8 km to an observation deck, and a trail on to the place where they died. The tragedy is attributed mainly to an extreme and sudden shift in the weather that intensified the fire and cut off the crew's escape route.",
+    "why": "No source for changed training on wind shifts, 'thousands of houses' among the pines, or forests 'that evolved to burn'."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter is sunny",
+    "why": "Sunshine is not measured in the data sheet and no station source was found."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "May and June are ... windy",
+    "why": "No wind source."
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The Bradshaw Mountains and Sierra Prieta force moist monsoon air upward, wringing out thunderstorms that the lowlands often miss",
+    "why": "Causal mechanism with no source page."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Cordes series lies between Prescott and Chino Valley and formed in alluvium from granite, schist and basalt",
+    "why": "Official series description does not say this."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apples, pears and cherries get ample winter chill",
+    "why": "No source for chill hours or these crops."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "wildflowers in the granite hills; Phoenix residents planning their summer upland escape",
+    "why": "No source."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "hardwood color in the creeks",
+    "why": "No source."
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "a tightening housing market",
+    "why": "No source found in the pages read."
+   },
+   {
+    "field": "experience.texture",
+    "claim": "housing pressure from people moving up from the desert",
+    "why": "No source."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "skies are usually clear",
+    "why": "Sunshine claim without a measured source."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "The water people drink is mostly pumped from the ground",
+    "why": "Not confirmed on a source page."
+   },
+   {
+    "field": "history.why",
+    "claim": "Phoenix residents have used it as a heat refuge since territorial days",
+    "why": "No source."
+   },
+   {
+    "field": "history.immersive",
+    "claim": "the territorial capital sat in timber instead of cactus for the same (lapse-rate) reason",
+    "why": "Contradicted: sources give gold camps and distrust of Tucson as the reasons."
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "fire broke out at night in a miners' hotel; Palace rebuilt in brick within a year",
+    "why": "No source."
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "William H. Prescott, a Boston historian of the Spanish conquest who never came west",
+    "why": "Not checked on a source page; reduced to the sourced naming."
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "O'Neill was killed by a sniper; hotshots trapped in a box canyon by a wind shift",
+    "why": "Not stated on the pages read."
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "first woman to hold a salaried territorial office",
+    "why": "Source says first woman to hold an office in the territorial government."
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "elms planted in the nineteenth century; Whiskey Row kept its reputation through Prohibition",
+    "why": "No source."
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The tragedy changed how crews are trained to watch for wind shifts in chaparral; thousands of houses built among the ponderosa pines",
+    "why": "No source."
+   },
+   {
+    "field": "history.contrasts",
+    "claim": "Phoenix ≈150 km SE; Flagstaff ≈140 km NE",
+    "why": "Distances not supported; coordinates imply roughly 125 km and 105 km."
+   }
+  ]
  }
 }
