@@ -1,0 +1,283 @@
+{
+ "id": "forks-wa",
+ "group": "usa-2",
+ "place": {
+  "id": "forks-wa",
+  "tier": "C",
+  "country": "USA",
+  "region": "Washington",
+  "municipality": "Forks",
+  "name": "Forks & the Hoh Rainforest",
+  "lat": 47.9507,
+  "lon": -124.3852,
+  "elevationM": 105,
+  "reliefContext": "Olympic Peninsula west slope — the wettest corner of the contiguous United States.",
+  "biome": "Temperate rainforest (Sitka spruce–western hemlock)",
+  "koppen": "Cfb",
+  "archetypes": [
+   "hyper-maritime",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "marine-layer"
+  ],
+  "summaryShort": "The rainforest to Sequim's rain shadow — about 2,800 mm of rain a year in town and 3,500+ mm up the Hoh, in one of North America's greatest orographic sinks.",
+  "summaryImmersive": "Forks and the Hoh Valley sit at the foot of the Olympics on the Pacific-facing side. Storms hit the west slope first, unleashing their moisture as they climb — producing one of the wettest climates in the contiguous US. Moss drips from every surface; temperatures barely vary from about 2 to 22°C; sunshine is rare and precious. And yet the same storm system that gives Forks 400 mm in December gives Sequim, 95 km away, less than 30 mm.",
+  "whyDistinct": "Direct Pacific exposure plus Olympic orographic lift produces persistent, heavy precipitation year-round — the windward twin of Sequim's rain shadow.",
+  "climate": {
+   "tempHighC": [
+    7.9,
+    9.1,
+    10.8,
+    13.2,
+    16.4,
+    19.3,
+    21.9,
+    22.4,
+    20.6,
+    15.4,
+    10.4,
+    8.1
+   ],
+   "tempLowC": [
+    1.3,
+    1.8,
+    2.8,
+    4.2,
+    6.9,
+    9.4,
+    11.1,
+    11.2,
+    9.6,
+    6.6,
+    3.4,
+    1.7
+   ],
+   "precipMm": [
+    455,
+    362,
+    346,
+    240,
+    146,
+    108,
+    62,
+    72,
+    138,
+    332,
+    496,
+    492
+   ],
+   "humidity": [
+    82,
+    80,
+    78,
+    77,
+    80,
+    82,
+    83,
+    83,
+    82,
+    82,
+    83,
+    83
+   ],
+   "sunshinePct": [
+    28,
+    32,
+    38,
+    48,
+    55,
+    58,
+    62,
+    60,
+    52,
+    38,
+    30,
+    26
+   ],
+   "annualPrecipMm": 3249,
+   "frostFreeDays": 240,
+   "hardinessZone": "8b"
+  },
+  "soil": {
+   "texture": "Deep organic over glacial till",
+   "drainage": "moderate",
+   "phRange": [
+    4.8,
+    5.8
+   ],
+   "waterHolding": "high",
+   "notes": "Podzols under heavy leaching."
+  },
+  "growability": {
+   "score": 44,
+   "hardinessZone": "8b",
+   "growsWell": [
+    "Moss-tolerant everything",
+    "Ferns",
+    "Berries",
+    "Conifer seedlings"
+   ],
+   "tricky": [
+    "Tomatoes",
+    "Stone fruit",
+    "Mediterranean herbs"
+   ],
+   "homeGarden": "Drainage discipline and microshelter against wind are everything."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Rising — 2015 Paradise Fire surprised everyone."
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "mixed"
+   }
+  },
+  "scores": {
+   "hiddenGem": 44,
+   "microclimateUniqueness": 92,
+   "comfort": 46,
+   "resilience": 72,
+   "growability": 44,
+   "tradeoff": 68
+  },
+  "liveSignals": {
+   "costPressure": 30,
+   "accessFriction": 78,
+   "note": "Logging-economy town with limited services; nearest staffed hospital is in Port Angeles and Sea-Tac is a 5-hour drive plus ferry; persistent overcast and rainy summers temper the climate score.",
+   "sources": [
+    {
+     "label": "Niche — Forks WA",
+     "url": "https://www.niche.com/places-to-live/forks-clallam-wa/"
+    },
+    {
+     "label": "NOAA — Forks climate normals",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "solitude-seekers",
+   "rainforest people"
+  ],
+  "travelFit": [
+   "Hoh Rainforest",
+   "Rialto Beach"
+  ],
+  "whoWouldLove": "People who find rain meditative and want to live inside a green cathedral.",
+  "whoMightNot": "Sun-dependent moods. Anyone reliant on dense daily services — Forks sits hours from a major hospital, airport, or specialty retailer.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Forks feels like living inside a green cathedral — the wettest corner of the contiguous US where moss drips from every surface, temperatures barely wander between about 2 and 22°C, and a single December can bring 400 mm of rain while Sequim, 95 km east, gets roughly 60 mm.",
+  "seasons": {
+   "winter": "Soaking and mild — highs near 8°C, nights near 2°C, and rain that falls as steady sheets rather than bursts; the Hoh stays green when the rest of the peninsula freezes.",
+   "spring": "Still wet, brightening — lengthening days lift highs into the low teens, the rainforest floor erupts in sword fern and moss, and dry windows are measured in hours not weeks.",
+   "summer": "Cool and precious — highs near 22°C on the rare sunny afternoon, marine layer returning by evening, and July the driest month that still feels like a rainforest.",
+   "autumn": "The big rains return — October and November can each exceed 300 mm, rivers swell, and the valley reads as the Pacific's receiving basin."
+  },
+  "travelerFit": "Visitors come for the Hoh Rainforest, Rialto Beach, and the Twilight-country mood of perpetual green.",
+  "residentFit": "It rewards solitude-seekers who find rain meditative — if they accept Port Angeles hospitals, Sea-Tac five hours away, and logging-economy services.",
+  "texture": "A real-tradeoff place: access friction dominates daily life, and the 2015 Paradise Fire reminded everyone that even rainforests are not fire-proof anymore."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Forks 1A2",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "NPS Olympic Climate Data",
+    "kind": "other"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Slightly warmer; slightly drier summers.",
+   "outlook2100": "Summer drought stress on lower-elevation rainforest.",
+   "keyShifts": [
+    {
+     "variable": "Summer dry-spell length",
+     "direction": "up"
+    },
+    {
+     "variable": "Winter warmth",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Extraordinary hydrological reservoir; ecosystem climate-resilient."
+  }
+ },
+ "history": {
+  "why": "Pacific storms hit the Olympic west slope first. Moist marine air is forced up the range and drops extraordinary rain on the Hoh, Bogachiel, and Quillayute drainages before the same air dries in the Sequim rain shadow a short drive east. Cool sea-surface temperatures and persistent onshore flow keep summer from becoming a heat story. Sitka spruce, western hemlock, and moss are the vegetation of that orographic sink, not a decoration applied to a generic coast. Forks sits at the foot of the lift, so the climate is the mountain's windward machine rather than a Seattle average copied westward.",
+  "immersive": "Forks and the Hoh Valley sit at the foot of the Olympics on the Pacific-facing side. Storms hit the west slope first, unleashing their moisture as they climb — producing one of the wettest climates in the contiguous US. Moss drips from every surface; temperatures barely vary from about 2 to 22°C; sunshine is rare and precious. Sitka spruce and western hemlock hold that rain as a dripping interior, especially along the Hoh, where maple and nurse logs stay wet even in July. And yet the same storm system that gives Forks about 400 mm in December gives Sequim, about 95 km east, roughly 60 mm. Fire is less the daily story than windthrow, flood, and a two-lane highway that winter storms can close. Drainage, not drought, is what a garden here has to solve.",
+  "seasons": {
+   "winter": "Rain by the metre — afternoons near 8°C, nights just above freezing, and storm after storm off the Pacific; a single winter can bring well over a metre of rain. Days are short and the light comes filtered through cloud and moss. Snow rarely lasts at the town's low elevation, while the Olympics behind it pile it deep, and the rivers run brown and fast for the winter steelhead.",
+   "summer": "The dry season, by Forks standards — afternoons near 20°C, nights near 10°C, ocean fog in the mornings, and a few weeks in July and August when the moss actually dries out. It still rains now and then, but the rainforest trails are at their most inviting and the sea stacks at Rialto Beach and La Push glow at sunset."
+  },
+  "contrasts": [
+   {
+    "label": "Sequim (≈100 km E by road)",
+    "note": "On the dry side of the same mountains, Sequim gets roughly a fifth of Forks's rain and far more summer sun."
+   },
+   {
+    "label": "Hoh Rain Forest (≈50 km SE)",
+    "note": "Up the Hoh valley, deeper into the mountain wall, yearly rain climbs past 3,500 mm and the mossed maples drip even in summer."
+   }
+  ],
+  "history": [
+   "The Quileute say their first people were made from wolves. In the old story the Transformer, K'wati, came to the mouth of the Quillayute River, found no people there, and changed a pair of wolves into the ancestors of the nation. For thousands of years the Quileute and their Hoh relatives lived along these rivers and beaches, fishing salmon and smelt, hunting seals and the occasional whale from cedar canoes, and gathering camas on the prairie where Forks now stands. In 1889, while many Quileute families were away working the hop harvest inland, a settler who coveted the village site at La Push burned it to the ground. That same year the government finally reserved a single square mile there for them.",
+   "Homesteaders reached Forks Prairie in the 1870s and named the settlement for the river forks that drain the west side of the Olympics. Farming was a losing battle with rain and stumps; logging paid. In the First World War the army sent soldiers into the peninsula's forests to cut Sitka spruce, a light, strong wood prized for building warplanes, and built a railroad to haul it out — finishing the line just after the war ended. Theodore Roosevelt had already protected the high country as a national monument in 1909, partly to save the elk that had been named for him in 1897, and in 1938 his cousin Franklin signed Olympic National Park into law. Forks itself stayed a timber town and proudly called itself the logging capital of the world.",
+   "The listing of the northern spotted owl as a threatened species in 1990 and the end of big federal timber sales hit Forks hard. Then, in 2005, a novelist named Stephenie Meyer set a vampire romance called Twilight in the rainiest town she could find on a map, and gave her werewolves to the Quileute. Tourists arrived by the busload looking for characters who had never existed. The Quileute and Hoh tribes, meanwhile, have spent recent decades moving their villages away from the tsunami zone and fighting to protect the rivers they have fished since K'wati's time. The town remains a long, wet drive from the nearest hospital, airport or big store."
+  ],
+  "deepTitle": "Wolves and spruce",
+  "deep": [
+   "The fire at La Push in September 1889 destroyed some two dozen houses and generations of carved and woven belongings. The settler responsible had filed a claim on the village land, and the burning was meant to drive the Quileute out for good. It failed: families rebuilt on the same beach, and the reservation set aside that year — tiny, wedged between river and ocean — has remained their home. In 2012 Congress transferred more upland to the tribe so that the school and houses could move above the reach of a tsunami.",
+   "The Spruce Production Division was one of the strangest military projects of the First World War. Tens of thousands of soldiers were sent into Northwest logging camps to cut the clear, straight-grained spruce that aircraft frames required, and in the Olympics the army built a railroad around Lake Crescent toward the west-end forests at breakneck speed. The Armistice came before the first trainload of spruce rolled. Part of the old grade is now the Spruce Railroad Trail.",
+   "Forks's logging years left a culture of chainsaws, log trucks and gyppo outfits that still shapes the town's sense of itself, along with memories of a 1951 forest fire that came close enough to send residents fleeing toward the coast. When the spotted owl rules arrived, the conflict was personal: bumper stickers, protests and a long decline in mill jobs. Some forests regrew; much of the land around town is still worked as timber plantations on a short rotation.",
+   "The Twilight boom brought an unlikely revival. Shops sold vampire souvenirs, the chamber of commerce hosted a festival on the fictional heroine's birthday, and fans flew in from around the world. The Quileute Nation used the attention to tell its own story, insisting that the real people of La Push be seen as more than a novelist's werewolves. When the tourists go home, the rain stays — close to three metres of it in an average year."
+  ]
+ },
+ "hero": {
+  "file": "Hoh Rain Forest Olympic June 2018 002.jpg",
+  "alt": "Hoh Rain Forest moss and Sitka spruce near Forks"
+ }
+}

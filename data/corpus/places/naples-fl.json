@@ -1,0 +1,245 @@
+{
+ "id": "naples-fl",
+ "group": "usa-6",
+ "place": {
+  "id": "naples-fl",
+  "tier": "C",
+  "country": "USA",
+  "region": "Florida",
+  "municipality": "Naples",
+  "name": "Naples (Gulf Barrier)",
+  "lat": 26.142,
+  "lon": -81.7948,
+  "elevationM": 1,
+  "reliefContext": "Collier County barrier islands and mangrove-lined estuaries; gentle continental shelf.",
+  "biome": "Subtropical mangrove and palm coastal",
+  "koppen": "Aw border",
+  "archetypes": [
+   "hurricane-coast",
+   "tropical-isothermal"
+  ],
+  "drivers": [
+   "sea-breeze",
+   "hurricane-track",
+   "marine-layer"
+  ],
+  "summaryShort": "Gulf-side luxury microclimate — warm wet summers, mild dry winters, and sea-breeze caps on peak heat.",
+  "summaryImmersive": "Naples lies on the Gulf coast of southwest Florida, on low sandy ground between the beach and the mangrove estuaries at the edge of the Everglades. Winter is the season people come for: dry and sunny, with afternoons near 25°C and nights near 14°C. Summer is hot and humid, with afternoons near 33°C, nights near 24°C and a thunderstorm on most afternoons. About 1480 mm of rain falls in a year, nearly all of it from June to September. The city stands only a metre or two above the sea, and hurricane storm surge is the major risk. Hurricane Ian flooded much of it in 2022.",
+  "whyDistinct": "Gulf bathymetry and low latitude yield narrow annual range relative to interior Florida.",
+  "climate": {
+   "tempHighC": [
+    24,
+    25,
+    27,
+    28,
+    31,
+    32,
+    33,
+    33,
+    32,
+    30,
+    27,
+    25
+   ],
+   "tempLowC": [
+    13,
+    14,
+    16,
+    18,
+    21,
+    23,
+    24,
+    24,
+    23,
+    21,
+    17,
+    15
+   ],
+   "precipMm": [
+    45,
+    48,
+    62,
+    72,
+    110,
+    220,
+    230,
+    235,
+    210,
+    100,
+    55,
+    48
+   ],
+   "annualPrecipMm": 1435,
+   "frostFreeDays": 365,
+   "hardinessZone": "10b"
+  },
+  "soil": {
+   "texture": "Sandy marl and mangrove peat",
+   "drainage": "poor",
+   "phRange": [
+    7,
+    8.5
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 78,
+   "hardinessZone": "10b",
+   "growsWell": [
+    "Coconut",
+    "Mangrove restoration species",
+    "Tropical ornamentals"
+   ],
+   "tricky": [
+    "Temperate bulbs"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 24,
+   "microclimateUniqueness": 56,
+   "comfort": 72,
+   "resilience": 36,
+   "growability": 78,
+   "tradeoff": 58
+  },
+  "relocationFit": [
+   "retirees",
+   "second-home owners"
+  ],
+  "travelFit": [
+   "Everglades",
+   "beaches"
+  ],
+  "whoWouldLove": "Gulf-coast warmth without Atlantic surf culture.",
+  "whoMightNot": "Hurricane-averse; flood-risk skeptics.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Naples",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Naples feels like a polished Gulf beach town on the edge of the Everglades. Winter is the dry season, with afternoons near 24°C and January nights near 13°C; from June, the afternoon sea breeze pushes inland and sets off almost daily thunderstorms, so about 1,000 mm of its roughly 1,480 mm falls from June to September, while August afternoons hold near 33°C and hurricane season runs its course.",
+  "seasons": {
+   "winter": "The reason people are here. Dry, sunny afternoons near 25°C and nights near 14°C, with an occasional front bringing a cool, breezy day.",
+   "spring": "Warming and still mostly dry, with afternoons near 29°C. The Gulf is calm and clear, and the seasonal residents begin to leave after Easter.",
+   "summer": "Sea-breeze thunderstorms on most afternoons, about 730 mm of rain in three months. It is 33°C by day, 24°C at night, and very humid.",
+   "autumn": "The wet season runs through September, and hurricane risk stays high into October. By November the humidity breaks and afternoons ease to about 28°C."
+  },
+  "travelerFit": "Visitors come for the Gulf beaches and the pier, golf, and day trips into the Everglades and the Ten Thousand Islands.",
+  "residentFit": "Retirees and winter residents dominate, and the cost of housing reflects it. Those who stay the summer live mostly indoors.",
+  "texture": "Storm surge is the great hazard on this flat coast. Ian in 2022 pushed the Gulf through beachfront neighborhoods, and Irma made landfall nearby in 2017. Insurance costs follow."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Naples",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Higher surge reach; wetter hurricanes.",
+   "outlook2100": "Coastal squeeze on infrastructure.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Insurance and drainage define livability."
+  }
+ },
+ "history": {
+  "why": "Southwest Florida’s Gulf shelf is shallow and warm, so Naples has a narrow annual temperature range compared with interior Florida: sea-breeze caps on peak heat, humid nights, and only brief cool-front interruptions. Most rain falls in a summer convective season; winter is the dry tourist pulse. Elevation near 1 m means tide, surge, and sheet-flow flooding are not rare events but the coastal condition. Mangrove estuaries and barrier beaches are the landform. The luxury surface sits on that hydrology.",
+  "immersive": "Gulf water in late summer is bath-warm; the air at night does not dry. Sea-breeze storms build inland while the beach can stay brighter, a daily migration of cloud. Winter is the season people buy: fronts are short, afternoons in the mid-20s °C, and light that makes mangrove edges look sharp. You smell sulfur mud at low tide and jasmine in Old Naples. Sand is everywhere, including in the politics of whose ground floor will take the next surge. Hurricanes are not a theme. They are a rebuilding calendar. Between storms the place feels slow and expensive, a barrier-island quiet that depends on pumps, insurance, and a road out through the Glades.",
+  "feel": "Naples feels like a polished beach town at the edge of a wilderness. On one side lie the white sands and calm turquoise waters of the Gulf of Mexico, with sunsets that draw crowds to the old pier every evening; on the other, the mangroves, cypress swamps and sawgrass of the Everglades stretch away to the horizon. Winters are dry, sunny and warm — the reason everyone comes — while summers are hot and drenched by daily thunderstorms, with hurricanes the great threat.",
+  "seasons": {
+   "winter": "The dry, golden season — afternoons near 25°C, nights around 14°C, and sunshine on most days, with only the occasional cold front bringing a cool, breezy spell. The Gulf is cool but swimmable on warm days, the snowbirds fill the town, and wading birds crowd the drying wetlands of the Everglades.",
+   "spring": "Warm, dry and bright — afternoons rising from about 27°C in March to 31°C by late May, with clear skies, calm Gulf waters and rain still scarce until the wet season begins in late May. The winter visitors drift away after Easter, and the Gulf warms for swimming.",
+   "summer": "Hot, humid and thunderous — afternoons near 33°C, nights around 24°C, and towering thunderstorms that build almost every afternoon, dumping much of the year's rain in torrential bursts. Mosquitoes thrive, the Gulf is as warm as bathwater, and the town is quiet, with many winter residents gone north.",
+   "autumn": "Hurricane season at its peak, then the return of the dry season — August through October bring the greatest risk of tropical storms and the heaviest rains, but by November the humidity drops, afternoons ease to about 28°C, and the snowbirds begin to return."
+  },
+  "travelerFit": "Visitors come for Gulf beaches and sunsets, the boutiques of Fifth Avenue South, golf, boating among the Ten Thousand Islands and airboat rides and wildlife in the Everglades and Big Cypress swamps.",
+  "contrasts": [
+   {
+    "label": "Immokalee (≈55 km NE, inland)",
+    "note": "Away from the Gulf breeze, summer afternoons run a little hotter, and on clear winter nights the inland farm country can drop close to freezing."
+   },
+   {
+    "label": "Miami (≈170 km E, Atlantic side)",
+    "note": "Across the Everglades, Miami's winters are slightly warmer and its summers similar, with Atlantic trade winds instead of Gulf breezes."
+   }
+  ],
+  "history": [
+   "In the early 1920s, an advertising millionaire named Barron Collier, who had made his fortune selling ads on streetcars, began buying land in southwest Florida — so much of it that he became the largest landowner in the state, with more than half a million hectares. In 1923 he struck a deal with the Florida legislature: if they would create a new county and name it after him, he would pay to finish the Tamiami Trail, a highway across the Everglades from Tampa to Miami that had stalled in the swamps. The legislature agreed. Workers blasted their way through the limestone and sawgrass with dynamite, battling mosquitoes, snakes and heat, and the road opened in 1928. Collier County and Naples were finally connected to the world.",
+   "For centuries this coast belonged to the Calusa, a powerful people who built towns on huge mounds of shell, ruled much of South Florida and resisted the Spanish for two hundred years. In 1896 archaeologists digging at Key Marco, just south of Naples, found a trove of Calusa wooden objects preserved in the mud, including a beautifully carved figure of a panther-like cat now in the Smithsonian. After the Calusa vanished in the 1700s, Seminole and Miccosukee people took refuge in the Everglades. In 1885 two Kentuckians, a newspaper publisher and a former Confederate general, laid out a winter resort here, comparing the bay to the Bay of Naples in Italy, and built a pier in 1888.",
+   "For decades Naples remained a tiny resort reachable mainly by boat. After the Tamiami Trail and the railroad arrived in the late 1920s, it slowly grew, and after the Second World War, pilots who had trained at its airfield came back to retire. The town became one of the wealthiest communities in America, known for its beaches, golf courses and luxury homes. Hurricanes have repeatedly battered it: Donna in 1960, Wilma in 2005, Irma in 2017 and Ian in 2022, whose storm surge flooded much of the town."
+  ],
+  "deepTitle": "Swamp highway",
+  "deep": [
+   "The Tamiami Trail took thirteen years to build. Engineers used dredges to dig canals alongside the route and piled the dredged limestone into a raised roadbed, while workers lived in camps in the swamp. In 1923, to promote the project, a group of motorists called the Trail Blazers tried to drive across the unfinished route; they got lost in the Everglades for weeks, and newspapers reported them missing before they emerged.",
+   "The Calusa were among the most complex societies in Native North America. They built their power on the rich fisheries of the estuaries rather than on farming, constructed canals and shell islands, and collected tribute from other towns across South Florida. Disease and slave raids destroyed them in the eighteenth century. The Key Marco cat, a small wooden figure about 15 cm tall, is one of the finest pieces of Native American art ever found.",
+   "The Naples Pier, built in 1888 to bring passengers and freight to the town, has been destroyed and rebuilt several times by hurricanes and fire. It is the town's best-known landmark and a favourite place to watch the sunset and spot dolphins. Hurricane Ian damaged it badly in 2022, and the city set about rebuilding it once more.",
+   "The Everglades, just east of Naples, are a vast, slow-moving river of grass that once covered much of South Florida. Draining and development shrank them by half, and Collier County's farms grow tomatoes and other winter vegetables on land that was once wetland. Conservation efforts, including Big Cypress National Preserve and Everglades National Park, now protect much of what remains."
+  ]
+ },
+ "hero": {
+  "file": "Gulf of Mexico from Naples FL pier.jpg",
+  "alt": "Gulf of Mexico from the Naples fishing pier"
+ }
+}

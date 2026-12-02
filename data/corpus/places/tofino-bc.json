@@ -1,0 +1,308 @@
+{
+ "id": "tofino-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "tofino-bc",
+  "tier": "B",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Tofino",
+  "name": "Tofino",
+  "lat": 49.153,
+  "lon": -125.9066,
+  "elevationM": 10,
+  "reliefContext": "Exposed outer coast of Vancouver Island; full Pacific exposure with no shelter.",
+  "biome": "Temperate rainforest",
+  "koppen": "Cfb",
+  "archetypes": [
+   "hyper-maritime",
+   "fog-belt-coast"
+  ],
+  "drivers": [
+   "marine-layer",
+   "orographic-lift"
+  ],
+  "summaryShort": "One of the most ocean-dominated climates in North America — 3000+ mm of rain and almost no seasonal swing.",
+  "summaryImmersive": "Tofino sits on the outer coast of Vancouver Island, fully exposed to the Pacific. About 3050 mm of rain falls in a year, and November, December and January each bring more than 400 mm. Winter storms arrive with heavy surf and gale-force wind, and watching them has become a reason to visit. The ocean keeps the temperature in a narrow range: winter afternoons average about 8°C and summer afternoons only about 18°C. Summer is the drier season, though fog is common in August. Old-growth cedar, hemlock and spruce grow down to the beaches. The town is small, costly to live in and a long drive from a hospital.",
+  "whyDistinct": "Full Pacific exposure + coastal orographic lift + no rain-shadow shelter produces the maximum Canadian expression of hyper-maritime climate.",
+  "climate": {
+   "tempHighC": [
+    7.1,
+    7.7,
+    8.7,
+    10.2,
+    12.4,
+    14.5,
+    16.6,
+    17.2,
+    16.1,
+    13.2,
+    9.7,
+    7.4
+   ],
+   "tempLowC": [
+    2.9,
+    2.9,
+    3.5,
+    4.6,
+    6.8,
+    8.9,
+    10.9,
+    11.4,
+    10,
+    7.7,
+    4.8,
+    3.1
+   ],
+   "precipMm": [
+    458,
+    370,
+    368,
+    239,
+    143,
+    104,
+    70,
+    102,
+    164,
+    427,
+    554,
+    481
+   ],
+   "humidity": [
+    82,
+    80,
+    78,
+    77,
+    78,
+    80,
+    82,
+    83,
+    84,
+    85,
+    83,
+    82
+   ],
+   "sunshinePct": [
+    28,
+    32,
+    36,
+    42,
+    48,
+    52,
+    55,
+    52,
+    45,
+    38,
+    32,
+    28
+   ],
+   "annualPrecipMm": 3480,
+   "frostFreeDays": 270,
+   "gdd10": 800,
+   "hardinessZone": "8b",
+   "chillHours": 1400,
+   "diurnalSummerC": 6,
+   "diurnalWinterC": 4
+  },
+  "soil": {
+   "texture": "Deep organic loam over glacial till; acidic",
+   "drainage": "moderate",
+   "phRange": [
+    4.6,
+    5.6
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 52,
+   "growsWell": [
+    "Rainforest natives",
+    "Salal",
+    "Cool-season leafy greens",
+    "Hardy apples"
+   ],
+   "tricky": [
+    "Heat lovers",
+    "Mediterranean drylovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 86,
+   "comfort": 54,
+   "resilience": 70,
+   "growability": 52,
+   "tradeoff": 60
+  },
+  "liveSignals": {
+   "costPressure": 84,
+   "accessFriction": 70,
+   "note": "Tofino housing has been one of BC's most extreme tourism-driven markets; only Highway 4 in (frequent washouts), no major airport, full-service medical on the mainland.",
+   "sources": [
+    {
+     "label": "BC Stats — Alberni-Clayoquot housing",
+     "url": "https://www2.gov.bc.ca/gov/content/data/statistics"
+    },
+    {
+     "label": "ECCC — Tofino climate normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  },
+  "relocationFit": [
+   "surfers",
+   "rainforest people"
+  ],
+  "travelFit": [
+   "storm watching",
+   "surfing"
+  ],
+  "whoWouldLove": "Ocean-obsessed souls.",
+  "whoMightNot": "Sun lovers; cost-sensitive relocators; anyone whose work or family logistics cannot survive a Highway-4 closure.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Tofino feels like the Pacific at full volume — 3300 mm of rain a year, winter storms that shake the windows, and a temperature range so narrow that January and July differ by only about 9°C.",
+  "seasons": {
+   "winter": "Storm season — afternoons near 7°C, nights near 3°C, and some of the continent's most dramatic wave-watching as 10 m swells hammer the outer coast. Rain is constant and the forest is soaked green.",
+   "spring": "Still wet but brightening — surf season ramps up, whale migrations pass offshore, and the first dry-ish stretches appear in late May.",
+   "summer": "Cool and fog-prone — highs near 17°C, damp mornings, and long evenings on the beach that feel more like autumn than summer anywhere else.",
+   "autumn": "The second storm season — rainfall surges again in October and November, the town quiets after tourist peak, and the rainforest returns to its default state of perpetual drizzle."
+  },
+  "travelerFit": "Visitors come for storm-watching, surfing, whale watching, and the raw outer-coast experience that no sheltered inner-coast town can replicate.",
+  "residentFit": "It rewards surfers, rainforest people, and ocean-obsessed souls who can tolerate Highway 4 washouts, tourism-driven housing costs, and mainland medical access.",
+  "texture": "A genuine hyper-maritime life on the edge of the continent — the main things to weigh are relentless rain, extreme housing pressure, and a single road in that closes when the coast erodes."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Tofino A 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "Climate Atlas of Canada — Pacific coast profiles",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   },
+   {
+    "label": "Canadian Disaster Database — Pacific coastal storm context",
+    "kind": "other",
+    "url": "https://www.publicsafety.gc.ca/cnt/rsrcs/cndn-dsstr-dtbs/index-en.aspx"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because ECCC normals, federal terrain/soil context, and atlas relief reasoning agree; site exposure, wildfire smoke, and winter maintenance still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer winters; possibly slightly drier summers.",
+   "outlook2100": "Sea level rise is the defining issue.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    },
+    {
+     "variable": "Storm intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Hyper-maritime climate buffers heat extremes excellently."
+  },
+  "deepSections": [
+   {
+    "id": "tofino-open-pacific",
+    "title": "Open-Pacific exposure",
+    "paragraphs": [
+     "Tofino faces the Pacific without the inner-coast buffers that protect Vancouver, Victoria, or the Gulf Islands. Winter storms arrive with long fetch, high wave energy, and enough moisture to make rainforest the default vegetation.",
+     "The same exposure that makes storm-watching dramatic also keeps summer heat muted. Air has recently crossed cold water before it reaches town."
+    ]
+   },
+   {
+    "id": "tofino-rainforest-water",
+    "title": "Rainforest hydrology and soil",
+    "paragraphs": [
+     "High rainfall, acidic organic soils, and conifer canopy produce a water-rich landscape that is excellent for rainforest species and poor for drought-loving plants. Drainage and root disease matter more than irrigation for many home gardens.",
+     "When looking at land, check the stability of the slope and the access in the wet season."
+    ]
+   },
+   {
+    "id": "tofino-heat-resilience",
+    "title": "Cool in a heat wave, exposed in a storm",
+    "paragraphs": [
+     "Tofino stays cool when the rest of the region is hot. Even regional heat events arrive diluted by ocean air compared with inland Vancouver Island or the Lower Mainland.",
+     "The cool air comes with exposure to storms, erosion and tsunami. August afternoons average 19°C, and the year's rain comes to about 3000 mm."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Nothing stands between Tofino and the open North Pacific. Winter storms arrive with open-ocean fetch, orographic lift on Vancouver Island's spine, and no rain-shadow shelter. Annual precipitation exceeds 3000 mm. January and July mean highs differ by only about 9°C because the ocean sets the thermostat. Victoria, in the Olympic lee, is a different climate class; even Ucluelet, a short drive south, is slightly more inlet-sheltered. The hyper-maritime pattern is the whole story, not a scenic overlay. Storm surge, Highway 4 closures, and housing cost are how that story is lived.",
+  "immersive": "A winter afternoon on Chesterman Beach is wind, salt, and a sky that does not so much rain as occupy the air. Swells stack against the outer reefs; Sitka spruce lean inland; the temperature sits in a narrow band that makes January feel less like a Canadian winter than a long, loud March. Summer is cool and often fog-bound, the ocean still in charge. People come for surf and storm-watching, then discover that errands, school, and clinic visits all run through a single mountain highway that washes out. The rainforest is not a backdrop. It is the hydrology made visible, dripping from every surface, filling ditches, and reminding anyone who gardens that drainage matters more than drought.",
+  "seasons": {
+   "summer": "Cool, misty and occasionally glorious — afternoons near 18°C, nights around 11°C, and mornings that often begin in thick sea fog that may or may not burn off by noon. Rain eases off, but drizzle is never far away. When the sun breaks through, the long beaches fill with surfers, the rainforest steams, and grey whales feed just offshore."
+  },
+  "contrasts": [
+   {
+    "label": "Port Alberni (≈90 km E, at the head of an inlet)",
+    "note": "Inland behind the mountains, summer afternoons can run 10°C warmer, and the town gets far less fog."
+   },
+   {
+    "label": "Vancouver (≈190 km E, across the Strait of Georgia)",
+    "note": "Sheltered by Vancouver Island, Vancouver gets less than half of Tofino's rain and noticeably warmer summers."
+   }
+  ],
+  "history": [
+   "In June 1811 the Tonquin, a ship sent by the New York fur magnate John Jacob Astor to trade for sea-otter pelts, anchored in Clayoquot Sound near today's Tofino. Its captain, Jonathan Thorn, was a hot-tempered naval officer with little patience for bargaining. When a Tla-o-qui-aht chief pressed him over prices, Thorn lost his temper and struck him in the face with a pelt. The next morning, warriors came aboard as if to trade, then attacked, killing most of the crew. The following day, as people swarmed over the ship to loot it, the Tonquin blew up in a huge explosion — probably set off by a wounded crewman who lit the gunpowder magazine — killing many of those on board. The wreck has never been conclusively found.",
+   "Clayoquot Sound, a maze of inlets, islands and rainforest on the west coast of Vancouver Island, is the territory of the Tla-o-qui-aht and other Nuu-chah-nulth nations, who have lived here for thousands of years, hunting whales from cedar canoes, fishing salmon and herring and building great plank houses. Spanish explorers named the area after the hydrographer Vicente Tofiño in 1792. Settlers from Norway, Britain, China and Japan arrived in the 1890s to fish and log, but the area stayed remote until a gravel road was pushed through from the east coast of the island in 1959.",
+   "In the 1960s and 1970s, surfers and counterculture drifters discovered the long beaches south of Tofino, and in 1970 Pacific Rim National Park Reserve was created to protect them. In 1984 the Tla-o-qui-aht declared Meares Island, across the harbour from Tofino, a tribal park to stop it being logged. In the summer of 1993, protesters blockaded logging roads in Clayoquot Sound to stop the clear-cutting of ancient forests; more than 800 people were arrested, at the time the largest act of civil disobedience in Canadian history. In 2000 the sound became a UNESCO biosphere reserve, and Tofino is now Canada's surfing capital."
+  ],
+  "deepTitle": "Surf and rainforest",
+  "deep": [
+   "The fate of the Tonquin became one of the most famous stories of the Pacific fur trade. Most of what is known comes from an interpreter from the Quinault nation who survived and told the story later. The disaster ended Astor's plans to dominate the trade on the northwest coast, and for decades few European ships ventured into Clayoquot Sound.",
+   "The protests of 1993, known as the War in the Woods, began after the British Columbia government decided to allow logging in two-thirds of Clayoquot Sound. Protesters gathered at the Kennedy River bridge every morning to block the logging trucks, and the arrests drew international attention. The government later created a scientific panel that recommended more careful logging, and much of the sound's old-growth forest now stands protected.",
+   "Tofino's rainforest is home to giant western red cedars, some more than a thousand years old, and Sitka spruces that rise more than 70 m. The forest floor is thick with moss and ferns, and the trees drip with rain for much of the year. Meares Island's Big Tree Trail leads visitors to some of the largest cedars in the world.",
+   "Winter storms along the outer coast are so spectacular that storm watching has become a tourist season of its own. Waves 6 m high or more come crashing against the rocks at Cox Bay and Chesterman Beach, and visitors gather in hotels with big windows to watch. Tofino's surf is best in the stormy months, when the swells roll in from the open Pacific."
+  ]
+ },
+ "hero": {
+  "file": "Tofino sunset blue hour.jpg",
+  "alt": "Pink blue-hour sky over the tidal flats and forested islets of Tofino"
+ }
+}

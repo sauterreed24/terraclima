@@ -1,0 +1,298 @@
+{
+ "id": "stanley-id",
+ "group": "usa-3",
+ "place": {
+  "id": "stanley-id",
+  "tier": "C",
+  "country": "USA",
+  "region": "Idaho",
+  "municipality": "Stanley",
+  "name": "Stanley (Sawtooth Valley)",
+  "lat": 44.2157,
+  "lon": -114.9319,
+  "elevationM": 1947,
+  "reliefContext": "High enclosed valley east of the Sawtooth Mountains; the valley floor is a classic cold sink drained by the Salmon River.",
+  "biome": "Montane sagebrush / lodgepole",
+  "koppen": "Dfc",
+  "archetypes": [
+   "cold-air-pool",
+   "frost-hollow",
+   "alpine-tundra"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "inversion",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "Often the coldest place in the Lower 48 — a high valley so effective at radiative cooling that summer frosts happen any month of the year.",
+  "summaryImmersive": "Stanley sits in the Sawtooth Valley at nearly 2,000 m, ringed by 3,000 m peaks. The valley's shape — broad, flat, ringed — is textbook cold-air pool geometry. On clear calm nights, any time of year, cold air drains off the peaks into the valley and settles under an inversion lid. Summer highs can hit 27°C while the following dawn reaches −4°C. The town has recorded a frost in every calendar month; its July minimum averages only about 2°C. In winter, the national news regularly picks up Stanley's overnight low on cold outbreaks — sometimes colder than points in Montana or North Dakota.",
+  "whyDistinct": "Small enclosed high-altitude valley + dry, clear continental-interior air + lack of nighttime mixing = near-perfect radiative cooling. Same mechanism as Peter Sinks, Utah and Rogers Pass, Montana (world-record cold), but inhabited.",
+  "climate": {
+   "tempHighC": [
+    -2,
+    1,
+    6,
+    11,
+    16,
+    21,
+    27,
+    26,
+    21,
+    13,
+    4,
+    -2
+   ],
+   "tempLowC": [
+    -17,
+    -15,
+    -9,
+    -5,
+    -1,
+    2,
+    4,
+    2,
+    -2,
+    -5,
+    -10,
+    -16
+   ],
+   "precipMm": [
+    55,
+    40,
+    40,
+    45,
+    55,
+    50,
+    30,
+    30,
+    35,
+    40,
+    50,
+    60
+   ],
+   "snowCm": [
+    55,
+    38,
+    30,
+    18,
+    5,
+    1,
+    0,
+    0,
+    2,
+    15,
+    40,
+    55
+   ],
+   "humidity": [
+    70,
+    65,
+    55,
+    50,
+    50,
+    45,
+    42,
+    44,
+    50,
+    60,
+    70,
+    72
+   ],
+   "annualPrecipMm": 530,
+   "frostFreeDays": 28,
+   "hardinessZone": "3a",
+   "chillHours": 3500,
+   "diurnalSummerC": 22,
+   "diurnalWinterC": 15
+  },
+  "soil": {
+   "texture": "Glacial till, silt loam, gravelly",
+   "drainage": "good",
+   "phRange": [
+    6.2,
+    7.2
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 24,
+   "growsWell": [
+    "Hardy greens",
+    "Potatoes (short-season)",
+    "Root vegetables",
+    "Arctic raspberry"
+   ],
+   "tricky": [
+    "Tomatoes, peppers, most garden staples"
+   ],
+   "homeGarden": "Frost-free season is sometimes under 30 days. Short-season cultivars and season extension are mandatory."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 25,
+    "winterLowDeltaC": -8,
+    "note": "vs surrounding ridges during inversion events."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "gunnison-co",
+    "label": "Gunnison, CO",
+    "note": "Same cold-pool archetype at similar elevation — Stanley's basin is tighter, though Gunnison's winter nights run colder still."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 72,
+   "microclimateUniqueness": 94,
+   "comfort": 38,
+   "resilience": 52,
+   "growability": 24,
+   "tradeoff": 74
+  },
+  "relocationFit": [
+   "extreme-cold enthusiasts",
+   "river guides",
+   "off-grid homesteaders"
+  ],
+  "travelFit": [
+   "Sawtooth backpacking",
+   "Salmon River rafting",
+   "dark-sky observers (Central Idaho DSR)"
+  ],
+  "whoWouldLove": "People who find 30°C diurnal swings clarifying and silence medicinal.",
+  "whoMightNot": "Gardeners; anyone whose knees mind persistent cold.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 56,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Stanley",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Stanley feels like the bottom of a cold bowl: the Sawtooth Valley, at almost 2,000 m, traps cold air on calm nights, so even July mornings flirt with frost and winter lows rank among the coldest in the lower 48 — beneath peaks and lakes that make it one of the most beautiful high valleys in the West.",
+  "seasons": {
+   "winter": "Bitter at night. Afternoons average −2°C, but nights average −18°C and plunge much further when the sky clears over fresh snow. About 150 cm falls over the three months.",
+   "spring": "Snow lingers on the valley floor into April or May. Afternoons average 10°C, nights −7°C, and the road over Galena Summit can still be wintry.",
+   "summer": "Days are warm and dry, near 25°C, yet the nights average barely above freezing, so frost is possible in any week. The Salmon River runs clear, and the Sawtooths keep their snow patches.",
+   "autumn": "Gold aspens, empty trails and hard frost. Afternoons average 13°C and nights −7°C, and snow closes the high country by late October."
+  },
+  "travelerFit": "Visitors come for Redfish Lake, backpacking in the Sawtooths, rafting on the Salmon and its Middle Fork, hot springs, and very dark night skies.",
+  "residentFit": "Only a handful of people stay the winter. They are guides, innkeepers and others who want exactly this much solitude and cold.",
+  "texture": "Cold is the defining fact, with frost in every month and a growing season too short for a garden. Wildfire smoke now fills the valley in many late summers, and services are an hour or more away."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Stanley Ranger Station records",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Idaho Climate Office — Sawtooth Valley cold-pool analysis",
+    "kind": "academic"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Shorter snow season; summer highs warmer by ~3°C; frost frequency slightly reduced but cold-pool geometry persists.",
+   "outlook2100": "Cold-pool mechanism is geometric, not meteorological — the valley will continue producing extreme lows even as averages warm.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack depth",
+     "direction": "down"
+    },
+    {
+     "variable": "Summer heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Fire season",
+     "direction": "up"
+    },
+    {
+     "variable": "Extreme cold frequency",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Geographic drivers of cold are robust; dependent economy (fishing, skiing, tourism) is more climate-exposed than the climate itself."
+  }
+ },
+ "history": {
+  "why": "Stanley sits in a broad, high valley at nearly 2,000 m, ringed by the Sawtooths and drained by the Salmon. On clear, calm nights, cold air slides off 3,000 m peaks and ponds on the valley floor under an inversion lid. Dry continental air radiates heat to space efficiently; peat and grass do not store it. Frost can occur in any month, and winter readings often undercut much of the northern Plains. The town is an inhabited cold sink of the same family as other Rocky Mountain frost hollows, tightened by elevation and enclosure.",
+  "seasons": {
+   "winter": "Brutally cold on clear nights — afternoons hovering around freezing, nights near −18°C, and still mornings when cold air pools in the basin and the thermometer can plunge below −35°C, making Stanley the coldest spot in the lower forty-eight on the national weather map. Snow piles up steadily, the Sawtooths glitter, and the town of barely a hundred people hunkers down while snowmobilers and backcountry skiers come for the powder.",
+   "spring": "A slow thaw — afternoons climbing from about 5°C in March to 15°C by late May, but nights stay well below freezing well into May, and snow lingers in the forests into June. The Salmon River swells with snowmelt, elk and deer return to the valley meadows, and the first wildflowers appear in the sagebrush.",
+   "summer": "Warm, dry days and freezing nights — afternoons near 26°C, but nights that can drop to around 0°C even in July, with frost possible any month. Clear skies and thin air make for brilliant stargazing. River rafters and hikers fill the valley, and wildfire smoke can drift in from late July.",
+   "autumn": "Short, golden and frosty — September afternoons near 21°C but nights already below freezing, aspens and willows turning gold along the river, and the first snow often dusting the Sawtooths by late September. By November afternoons barely reach 5°C, snow is settling in, and the town empties until the snowmobilers arrive."
+  },
+  "history": [
+   "In the summer of 1992, biologists at Redfish Lake, just south of Stanley, waited for the year's run of sockeye salmon to return from the Pacific. These fish make the longest and highest migration of any sockeye in the world, swimming some 1,450 km up the Columbia, Snake and Salmon rivers and climbing nearly 2,000 m higher to reach the lake where they were born. The lake got its name because in the nineteenth century so many spawning salmon crowded its shallows that the water seemed to turn red. That year, only one fish came back: a male that the biologists nicknamed Lonesome Larry. His genes went into a captive-breeding program that has kept the run alive, and in good years, hundreds of sockeye now make it home.",
+   "The Sawtooth Valley was the home of the Tukudeka, the Mountain Shoshone known as Sheepeaters for the bighorn sheep they hunted; they fished salmon and moved with the seasons through the mountains. Fur trappers crossed the basin in the 1820s but found few beaver. In 1863 a party of gold prospectors led by Captain John Stanley, a Civil War veteran, explored the valley and left behind his name. Mining camps sprang up in the surrounding hills — Custer, Bonanza, Vienna — and in 1879 the army fought the Sheepeater War, forcing the Tukudeka onto reservations. When the mines played out, the camps were abandoned, and a few ranchers stayed on in the cold valley.",
+   "Stanley stayed tiny; its streets were not even surveyed until 1919, and it still has only about a hundred year-round residents. In the late 1960s a mining company proposed a huge open-pit molybdenum mine in the White Cloud Mountains east of the valley, and the fight against it helped elect an Idaho governor and persuaded Congress to protect the area. In 1972 President Nixon signed the law creating the Sawtooth National Recreation Area, which preserves both the mountains and the ranching character of the valley. In 2017 the region became the first International Dark Sky Reserve in the United States, protecting the brilliant starry skies above Stanley."
+  ],
+  "deepTitle": "Salmon and sawteeth",
+  "deep": [
+   "The decline of Idaho's sockeye was caused largely by the dams built on the Snake and Columbia rivers in the twentieth century. Young salmon heading downstream to the sea must pass eight dams, and many die along the way. In 1991 the Snake River sockeye became the first salmon in the Columbia basin listed as endangered under the Endangered Species Act. Debates over whether to breach the four lower Snake River dams to help the salmon have gone on for decades, and Stanley's own future as a fishing destination is tied to their outcome.",
+   "The mining camp of Custer, in the Yankee Fork valley north of Stanley, boomed in the 1880s and was abandoned by 1911; its buildings are preserved as a ghost-town museum. Nearby sits the Yankee Fork Gold Dredge, a giant floating machine that worked the river from 1940 to 1952, leaving behind kilometres of gravel tailings. The dredge is now a museum too, and the river is being restored for salmon.",
+   "The Sheepeater War of 1879 began after the deaths of several Chinese miners and two settlers were blamed on the Tukudeka, though the evidence was thin. Army troops chased small bands through some of the most rugged country in the West for months; the Sheepeaters, numbering only a few dozen fighters, eventually surrendered and were sent to the Fort Hall reservation. It was one of the last Indian wars in the Pacific Northwest.",
+   "The fight over the White Clouds in the late 1960s made Cecil Andrus, who opposed the mine, governor of Idaho in 1970; he later served as Secretary of the Interior. Senator Frank Church guided the Sawtooth bill through Congress. The White Clouds themselves were finally protected as wilderness in 2015. Stanley's ranches, rustic lodges and view of the jagged Sawtooths, rising more than 1,000 m above the valley floor, have changed little since."
+  ]
+ },
+ "hero": {
+  "file": "McGown Peak reflected on Stanley Lake, Idaho.jpg",
+  "alt": "McGown Peak reflected in Stanley Lake in the Sawtooths",
+  "focusY": 22
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "id": "eminence-mo",
+ "group": "usa-5",
+ "place": {
+  "id": "eminence-mo",
+  "tier": "C",
+  "country": "USA",
+  "region": "Missouri",
+  "municipality": "Eminence",
+  "name": "Eminence (Ozark Current River)",
+  "lat": 37.1506,
+  "lon": -91.3579,
+  "elevationM": 215,
+  "reliefContext": "Dissected Ozark plateau on the Jacks Fork / Current River — spring-fed corridors with groundwater-dominated microclimates.",
+  "biome": "Oak–hickory forest and karst springs",
+  "koppen": "Cfa",
+  "archetypes": [
+   "limestone-karst",
+   "river-valley-moderation",
+   "canyon-sheltered"
+  ],
+  "drivers": [
+   "karst-infiltration",
+   "river-moderation",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "Spring water at near-constant temperatures threads through humid Ozark summers — a natural cooling network in dissected terrain.",
+  "summaryImmersive": "Eminence sits in the Ozark hills of southern Missouri, where the Jacks Fork meets the Current River. Both rivers are fed by large springs that come out of the limestone at about 14°C all year. On summer mornings that cold water lays fog along the valleys and cools the air beside the river, while the ridges above are hot. Summer afternoons average about 31°C and winter nights about −4°C. About 1210 mm of rain falls in a year, with the most in April and May. The rivers rise fast after heavy rain, and flooding is the main hazard. The town is small and a long drive from a city.",
+  "whyDistinct": "Large spring discharge and karst topography create localized cold-air pooling and persistent riparian humidity — a hydrogeologic microclimate superimposed on humid continental summers.",
+  "climate": {
+   "tempHighC": [
+    6,
+    9,
+    15,
+    21,
+    26,
+    30,
+    32,
+    32,
+    28,
+    22,
+    14,
+    8
+   ],
+   "tempLowC": [
+    -5,
+    -3,
+    3,
+    9,
+    14,
+    18,
+    20,
+    19,
+    15,
+    8,
+    2,
+    -2
+   ],
+   "precipMm": [
+    55,
+    60,
+    110,
+    110,
+    120,
+    105,
+    100,
+    100,
+    95,
+    95,
+    100,
+    85
+   ],
+   "annualPrecipMm": 1145,
+   "frostFreeDays": 185,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Cherty limestone residuum; thin upland soils",
+   "drainage": "excessive",
+   "phRange": [
+    5,
+    6.8
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 64,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Pasture",
+    "Cool greens",
+    "Blackberries",
+    "River cane restoration"
+   ],
+   "tricky": [
+    "Irrigation without groundwater awareness"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 54,
+   "microclimateUniqueness": 72,
+   "comfort": 64,
+   "resilience": 56,
+   "growability": 64,
+   "tradeoff": 42
+  },
+  "relocationFit": [
+   "paddlers",
+   "remote workers"
+  ],
+  "travelFit": [
+   "Ozark NS rivers",
+   "caving"
+  ],
+  "whoWouldLove": "River people who want geology and misty mornings.",
+  "whoMightNot": "Those needing dry air or flat farmland.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Eminence",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Eminence feels like a hot Ozark summer with a cold river running through it. Springs welling out of the limestone feed the Current and Jacks Fork at a near-constant chill, so mist hangs on the water at dawn while the oak–hickory ridges bake toward 32°C on July afternoons; winters are short, with January nights near −5°C, and spring storms bring the heaviest of its roughly 1,210 mm of rain, sending the rivers up fast.",
+  "seasons": {
+   "winter": "Quiet and cool, with afternoons near 9°C and nights near −4°C. On cold mornings the spring-fed rivers steam, because the water stays far warmer than the air.",
+   "spring": "Dogwood and redbud bloom on the hillsides, and about 410 mm of rain falls in three months. The rivers can rise quickly and turn brown after a storm.",
+   "summer": "Afternoons near 31°C send everyone to the water, which stays cold all summer. Nights cool to about 18°C in the hollows.",
+   "autumn": "Dry, clear weeks, with oak and hickory color peaking in late October. Afternoons average 21°C and the rivers run low and transparent."
+  },
+  "travelerFit": "People come to float the Current and Jacks Fork rivers, to see Alley Spring and Blue Spring, and to look for the wild horses along the river bottoms.",
+  "residentFit": "A very small Ozark town. It fits river guides, retirees and remote workers who want quiet and are comfortable far from hospitals and shopping.",
+  "texture": "The town sits on the Jacks Fork floodplain, and the 2017 flood put much of it under water. Severe spring storms and summer humidity are the regular costs."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Eminence",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "USGS — Ozark Plateau springs",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Heavier convective rain; flashier streams.",
+   "outlook2100": "Groundwater sensitivity to land-use change.",
+   "keyShifts": [
+    {
+     "variable": "Flash flood frequency",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Springs buffer some warming but not land-use stress."
+  }
+ },
+ "history": {
+  "why": "Eminence is a karst town. Springs dump near-constant-temperature water into the Current and Jacks Fork, so summer paddling is a cold-pool experience that ordinary Ozark creeks cannot match. Fog hangs on the water while ridges bake. Elevation is modest; hydrologic complexity is not. Dissected plateau, losing streams, and cave air create a linear oasis climate inside humid Cfa summers. Nearby ridge towns share the oak-hickory heat without the spring-fed air-conditioning. The rivers, not the hills, set the felt temperature, and floods remain the risk that matches the beauty.",
+  "immersive": "Dawn on the Jacks Fork is a cold breath even in July. Spring water, crystal to the gravel, throws fog that fills the bluff line like a lid, then shreds when the sun hits the oak-hickory ridge. By afternoon the gravel bars radiate heat while the river still bites at wading legs. Nights in town are quieter and less cold than the water, but hollows hold damp. Winter is hunting-gray, with the Current running spring-green against bare sycamores. Gravel shifts in the riffles. Wet limestone is the smell. The whole place is louder with water than a map of 215 m elevation would ever suggest.",
+  "feel": "Eminence feels like the heart of the Ozarks, a small town on a clear, cold river surrounded by forested hills. The springs that feed the Current and Jacks Fork rivers flow out of the limestone at an almost constant chill all year, so even on the hottest summer days the rivers are cool enough to take your breath away. Summers are hot and humid, winters short and mild with occasional ice, and the hills blaze with colour in autumn.",
+  "seasons": {
+   "winter": "Mild and changeable — afternoons near 9°C, nights a few degrees below freezing, and a mix of rain, light snow and the occasional ice storm. Mist rises from the springs and rivers on cold mornings, because the spring water is so much warmer than the air. The town is quiet, and bald eagles winter along the rivers.",
+   "spring": "Lush and stormy — afternoons warming from about 16°C in March to 26°C by late May, dogwoods and redbuds blooming in the forests, and the wettest season of the year, with thunderstorms that can send the rivers surging out of their banks.",
+   "summer": "Hot and humid — afternoons near 32°C, nights around 18°C, and afternoon thunderstorms. The rivers are the escape: canoes, kayaks and inner tubes fill the Current and Jacks Fork, and the spring-fed water stays cool enough to refresh even in July.",
+   "autumn": "Mellow and colourful — September afternoons near 28°C easing to about 15°C by November, with long spells of settled, sunny weather, and a blaze of oak, hickory and maple colour across the hills by late October."
+  },
+  "travelerFit": "Visitors come for the clear spring-fed rivers of the Ozark National Scenic Riverways, canoeing and float trips on the Jacks Fork and Current rivers, wild horses, caves and huge springs such as Alley and Big Spring.",
+  "contrasts": [
+   {
+    "label": "Big Spring & the Current River (≈60 km SE)",
+    "note": "The great springs pour out water at about 14°C all year, so the river corridors feel cool in summer and steam on cold winter mornings."
+   },
+   {
+    "label": "Springfield (≈190 km W, ≈200 m higher)",
+    "note": "Up on the Ozark Plateau, Springfield runs slightly cooler and windier, without the shelter of the deep river valleys."
+   }
+  ],
+  "history": [
+   "In the 1990s the National Park Service announced that it planned to remove a herd of wild horses that had roamed the hills and river bottoms around Eminence for decades, descendants of farm horses turned loose during the Depression. The people of Shannon County were outraged. They formed a group to defend the horses, held rallies and lobbied their congressman, who took the case to Washington. In 1996 Congress passed a law protecting the wild horses of the Ozark National Scenic Riverways, overruling the Park Service. Today a few dozen horses still roam free in the area, and visitors come hoping to glimpse them along the rivers.",
+   "Shannon County was named after George Shannon, the youngest member of the Lewis and Clark expedition, who got lost twice on the journey — once for sixteen days, nearly starving before he rejoined the party. The Osage hunted these hills before settlers arrived in the early 1800s, mostly from Tennessee and Kentucky, to farm the narrow valleys and raise hogs in the woods. The first county seat was burned during the Civil War, when guerrillas and bushwhackers fought a vicious war in the Ozarks, and in 1868 a new town of Eminence was laid out on the Jacks Fork River.",
+   "From the 1880s to the 1910s, lumber companies stripped the Ozark hills of their shortleaf pine forests, building railroads and mills; one company built one of the largest sawmills in the country at nearby Grandin. When the forests were gone, the companies left, and the region slipped into poverty. In the 1930s the Civilian Conservation Corps built parks and replanted forests, and in 1964 Congress created the Ozark National Scenic Riverways, the first national park area in the country set aside to protect a river system. Today Eminence lives on canoeing, horseback riding and tourism."
+  ],
+  "deepTitle": "Springs and horses",
+  "deep": [
+   "The springs of the Ozarks are among the largest in the world. Big Spring, near Van Buren, pours out more than 1,000 million litres of water a day on average, and Alley Spring, near Eminence, feeds a pool beside a red mill built in 1894. The water flows from underground caves and passages in the limestone, emerging a striking blue-green colour.",
+   "The Civil War in the Ozarks was a war of raids and ambushes, with both Union and Confederate sympathisers forming guerrilla bands that burned farms, robbed travellers and killed their enemies. Many families fled, and the region was left devastated. Old Eminence, the first county seat, was burned, and the county records were lost.",
+   "The Ozark National Scenic Riverways protects about 215 km of the Current and Jacks Fork rivers. Its creation was controversial: many local landowners did not want to sell their land to the government, and some still resent the park. But it brought tourism and protected the clear rivers from dams that had been proposed for them.",
+   "The free-roaming horses of Shannon County are managed by a local association, which works with the Park Service to keep the herd healthy and limited in size. They are often seen near Round Spring and along the Jacks Fork, grazing on the river bottoms, and have become a symbol of the independent spirit of the Ozarks."
+  ]
+ },
+ "hero": {
+  "file": "Current River MO 2009-06-15 n65 below Welch Spring.jpg",
+  "alt": "The clear, spring-fed upper Current River in the Ozark hills of Shannon County, Missouri"
+ }
+}

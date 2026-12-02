@@ -1,0 +1,270 @@
+{
+ "id": "sutton-qc",
+ "group": "canada-2",
+ "place": {
+  "id": "sutton-qc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Quebec",
+  "municipality": "Sutton",
+  "name": "Sutton & the Eastern Townships",
+  "lat": 45.1087,
+  "lon": -72.6153,
+  "elevationM": 210,
+  "reliefContext": "Village at the foot of the Sutton Mountains in Quebec's Appalachian uplands.",
+  "biome": "Northern hardwood and maple-beech forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "piedmont-transition",
+   "frost-hollow",
+   "orchard-valley"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "cold-air-drainage",
+   "aspect-slope"
+  ],
+  "summaryShort": "An Eastern Townships hill-and-valley climate where maple slopes, ski snow, and orchard pockets sit within a few minutes of each other.",
+  "summaryImmersive": "Sutton lies at the foot of the Sutton Mountains in Quebec's Eastern Townships, a few kilometres from the Vermont border. The Appalachian hills make it wetter and snowier than Montreal: about 1280 mm of precipitation falls in a year, including about 250 cm of snow. Winter is cold, with afternoons near −2°C and nights near −12°C. Summer is warm and green, with afternoons near 25°C. On clear nights the valley floors cool quickly and catch frost, while the slopes above stay milder, and that is where the orchards, vineyards and maple woods are. The frost-free season is about 150 days. Winter cold is the main thing to weigh.",
+  "whyDistinct": "Modest Appalachian relief creates a dense pattern of frost pockets, snowier uplands, and protected agricultural slopes in a compact settlement landscape.",
+  "climate": {
+   "tempHighC": [
+    -6,
+    -4,
+    2,
+    10,
+    17,
+    22,
+    25,
+    24,
+    19,
+    12,
+    5,
+    -2
+   ],
+   "tempLowC": [
+    -16,
+    -15,
+    -9,
+    -2,
+    4,
+    9,
+    12,
+    11,
+    7,
+    1,
+    -4,
+    -12
+   ],
+   "precipMm": [
+    75,
+    65,
+    75,
+    85,
+    95,
+    110,
+    120,
+    105,
+    100,
+    95,
+    85,
+    80
+   ],
+   "snowCm": [
+    60,
+    50,
+    40,
+    12,
+    1,
+    0,
+    0,
+    0,
+    0,
+    6,
+    28,
+    55
+   ],
+   "annualPrecipMm": 1090,
+   "frostFreeDays": 140,
+   "hardinessZone": "5a"
+  },
+  "soil": {
+   "texture": "Stony loam and glacial till on Appalachian slopes",
+   "drainage": "good",
+   "phRange": [
+    5.3,
+    6.6
+   ],
+   "organicMatterPct": [
+    3,
+    7
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 60,
+   "growsWell": [
+    "Apples",
+    "Cold-hardy grapes",
+    "Maple",
+    "Berries",
+    "Cool greens"
+   ],
+   "tricky": [
+    "Tender stone fruit",
+    "Warm-season crops without protection"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 68,
+   "microclimateUniqueness": 64,
+   "comfort": 58,
+   "growability": 60,
+   "resilience": 58,
+   "tradeoff": 42
+  },
+  "relocationFit": [
+   "remote workers",
+   "maple-country smallholders"
+  ],
+  "travelFit": [
+   "fall color",
+   "ski weekends",
+   "wine routes"
+  ],
+  "whoWouldLove": "People who want village-scale Quebec Appalachians with real snow and orchard-maple culture.",
+  "whoMightNot": "People seeking low-maintenance winter or hot summers.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 56,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Sutton",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Sutton feels like a maple-wood village at the foot of its own mountains. Just north of the Vermont border, the Sutton Mountains lift passing storms into about 1,280 mm of rain and snow a year, so winters are long and white, with January nights near −13°C and skiing on the slopes above town; summers are green and comfortable, with July afternoons near 26°C, and autumn sets the sugar-maple hillsides ablaze.",
+  "seasons": {
+   "winter": "Snowy and steady, with afternoons near −2°C and nights near −12°C. About 165 cm falls from December to February in the village, and more in the glades on the mountain.",
+   "spring": "Sugaring season comes first, in March and early April, when nights freeze and days thaw. Afternoons average 11°C across the season, and the snow is gone by May.",
+   "summer": "Green and comfortable, about 25°C by day and 13°C at night. Thunderstorms are frequent, and the rivers are good for swimming.",
+   "autumn": "Sugar maples turn red and orange from late September. Afternoons average 14°C, apples and grapes come in around Dunham and Frelighsburg, and frost arrives early in the hollows."
+  },
+  "travelerFit": "Visitors come for glade skiing at Mont Sutton, autumn color, cycling, and the Brome-Missisquoi wine route.",
+  "residentFit": "A bilingual village with many weekend residents from Montreal. It suits remote workers and anyone who wants ski hills and maple woods at the door.",
+  "texture": "Long, cold winters are the cost, and ice storms and summer thunderstorms cut power. Spring flooding affects the valley bottoms."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC Canadian Climate Normals — Eastern Townships station context",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "Climate Atlas of Canada — southern Quebec projections",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — local topography creates strong site effects; use ECCC and Climate Atlas as regional scaffolding, then verify parcel exposure.",
+  "climateChange": {
+   "outlook2050": "Longer shoulder seasons; more freeze-thaw and heavier rain.",
+   "outlook2100": "Hardiness improves, but snow reliability and forest composition shift.",
+   "keyShifts": [
+    {
+     "variable": "Freeze-thaw",
+     "direction": "up"
+    },
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Topographic options help, but winter recreation and forest health are climate-exposed."
+  }
+ },
+ "history": {
+  "why": "Modest Appalachian relief at the Vermont border wrings extra snow on Mont Sutton while valley floors pond cold air on clear nights. South-facing benches carry apples, vines, and maple. The village is wetter and hillier than Montréal, less severe than the Laurentian north. Orographic lift, drainage, and aspect pack several microclimates into a few minutes’ drive. A ski hill and an orchard bench can be different climates at dawn. This is a piedmont town, not a generic Eastern Townships average, and frost hollows in the flats are why growers still map by elevation as carefully as by variety.",
+  "immersive": "Maple on the slope and a frost hollow in the flats can be the same dawn in Sutton, with Mont Sutton holding cloud while the village street is already in sun. Winter snow at the ski hill is a different climate than the orchard benches. Summer is humid and green, not hot in the Montréal-island sense. Autumn colour is a topographic event: elevation and hardwoods, not a marketing week. This is a bilingual hill town with Loyalist street memory and a ski economy, in Appalachians that still behave like mountains even when the map calls them modest.",
+  "feel": "Sutton feels like a mountain village of maple woods and covered bridges in Quebec's Eastern Townships. Its main street of old brick and clapboard houses, cafés and galleries sits at the foot of the Sutton Mountains, part of the Appalachians, a few kilometres from the Vermont border, among sugar shacks, vineyards and rolling farmland. The climate is snowy and four-seasoned: winters cold and white, perfect for skiing, summers warm and green, and autumns brilliant with maple colour.",
+  "seasons": {
+   "winter": "Cold, snowy and bright — afternoons a little below freezing, nights near −12°C, and plenty of snow, especially on Mont Sutton, where the ski area is known for its gladed runs through the forest. Cold air sinks into the valleys on clear nights, making the village colder than the slopes above. Cross-country skiers and snowshoers explore the trails.",
+   "spring": "Sugaring season, then mud — afternoons rising from about 3°C in March to 19°C by late May. In March and April, freezing nights and thawing days set the maple sap running, and the sugar shacks fill with families eating pancakes and maple taffy poured on snow. The snow melts slowly, the back roads turn to mud, and the forests leaf out in May.",
+   "summer": "Warm, green and leafy — afternoons near 25°C, nights around 13°C, and afternoon thunderstorms building over the hills. Hikers climb the Sutton Mountains, cyclists ride the quiet roads, and the vineyards and orchards in the valleys ripen.",
+   "autumn": "Brilliant and crisp — September afternoons near 21°C, and the maple forests on the hills turning red, orange and gold by early October, among the best displays in Quebec. Orchards fill with apple pickers, and the first snow arrives in November."
+  },
+  "contrasts": [
+   {
+    "label": "Mont Sutton summit (≈5 km E, ≈750 m higher)",
+    "note": "At the top of the ski area, winters are much snowier and colder, and the snow lasts into April."
+   },
+   {
+    "label": "Montreal (≈100 km NW)",
+    "note": "On the St. Lawrence lowlands, Montreal's summers are a little warmer and its winters bring less snow."
+   }
+  ],
+  "history": [
+   "In June 1866 about a thousand Irish-American veterans of the US Civil War, members of the Fenian Brotherhood, crossed the border from Vermont into Quebec at Pigeon Hill, some 25 km west of Sutton. They hoped to capture Canada and trade it back to Britain for Irish independence. They looted farms and taverns in the area for a few days, but when British troops and Canadian militia approached and the US government cut off their supplies, they retreated across the border. Four years later, in 1870, the Fenians tried again at Eccles Hill nearby and were driven back in a short battle. The raids helped persuade the British colonies to unite in Confederation in 1867.",
+   "The hills around Sutton were part of Ndakina, the homeland of the Western Abenaki, who hunted, fished and travelled through the valleys between Missisquoi Bay and the St. Lawrence. After the American Revolution, Loyalists and other settlers from New England moved north into the area, which became known as the Eastern Townships. They cleared the forests for farms, raised dairy cattle and built villages in a New England style, with white churches and covered bridges. Sutton was surveyed in 1792 and settled in the early 1800s.",
+   "For much of the twentieth century, the Sutton area was a quiet farming region, close to the border and to Vermont. In 1960 the Boulanger family opened the Mont Sutton ski area, which became known for its natural glade skiing through the trees, and the village became a destination for skiers, artists and city people seeking a country home. Today Sutton is a mostly French-speaking town with an English-speaking heritage, surrounded by forests, vineyards and orchards."
+  ],
+  "deepTitle": "Fenians and maples",
+  "deep": [
+   "The Fenian Brotherhood, founded in the United States in 1858, aimed to free Ireland from British rule. After the Civil War, thousands of Irish-American veterans joined, and the organisation launched several raids into Canada between 1866 and 1871. Although they failed, the raids alarmed Canadians and helped build support for a united Canada able to defend itself.",
+   "The Eastern Townships, or Cantons-de-l'Est, were settled largely by English-speaking Loyalists and New Englanders, unlike the rest of Quebec, which was settled by the French under the seigneurial system. Over the twentieth century, French-speaking Quebecers moved into the area, and today it is mostly French-speaking, but the old English names, churches and cemeteries remain.",
+   "Maple syrup is a major product of the Sutton hills. Each spring, when warm days follow cold nights, sap flows in the maple trees, and producers collect it and boil it down in sugar shacks, or cabanes à sucre, where families gather for traditional meals of ham, eggs and pancakes covered in syrup. Quebec produces most of the world's maple syrup.",
+   "Mont Sutton's ski area pioneered glade skiing, in which skiers weave through the trees rather than on cleared runs, preserving the forest. Its trails wind through maple and birch forests, offering a quieter, more natural skiing experience than larger resorts."
+  ]
+ },
+ "hero": {
+  "file": "View at Mont SUTTON.jpg",
+  "alt": "Snow-covered Eastern Townships ridges from Mont Sutton in winter"
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "id": "eureka-ca",
+ "group": "usa-2",
+ "place": {
+  "id": "eureka-ca",
+  "tier": "B",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Eureka",
+  "name": "Eureka (Humboldt Bay)",
+  "lat": 40.8021,
+  "lon": -124.1637,
+  "elevationM": 6,
+  "reliefContext": "Humboldt Bay, the only deepwater port between San Francisco and Coos Bay, Oregon; squeezed against the Coast Range.",
+  "biome": "Coastal redwood / Sitka spruce margin",
+  "koppen": "Csb (oceanic edge)",
+  "archetypes": [
+   "hyper-maritime",
+   "cool-summer-maritime",
+   "fog-belt-coast",
+   "coastal-upwelling"
+  ],
+  "drivers": [
+   "upwelling",
+   "marine-layer",
+   "orographic-lift"
+  ],
+  "summaryShort": "The continental US's most hyper-maritime climate — annual range of only 6°C, thanks to relentless cold-water upwelling.",
+  "summaryImmersive": "Eureka's climate is an outlier. The annual temperature range (coldest month mean to warmest month mean) is a spread of about 6°C — comparable to tropical coasts — because the adjacent California Current is cold year-round and the prevailing wind is onshore. July afternoons average 17°C; January afternoons average 12°C. Fog and stratus dominate the summer; winter brings steadier rain but never real cold. The redwood coast culture, the lumber history, the Victorian townscapes all trace to the unchanging coolness.",
+  "whyDistinct": "Strong summer upwelling keeps sea-surface temperatures in the 10–12°C range; persistent onshore flow transfers that cold to the land; the Coast Range walls back the marine influence.",
+  "climate": {
+   "tempHighC": [
+    12.1,
+    12.6,
+    13.3,
+    13.9,
+    15.1,
+    16.4,
+    16.8,
+    17.3,
+    17.9,
+    16.4,
+    14,
+    12
+   ],
+   "tempLowC": [
+    5.4,
+    5.7,
+    6.2,
+    6.9,
+    8.6,
+    10.2,
+    10.8,
+    10.9,
+    10.2,
+    8.7,
+    6.7,
+    5.1
+   ],
+   "precipMm": [
+    186,
+    160,
+    154,
+    72,
+    42,
+    22,
+    6,
+    10,
+    24,
+    66,
+    168,
+    182
+   ],
+   "humidity": [
+    78,
+    78,
+    78,
+    77,
+    79,
+    82,
+    84,
+    85,
+    82,
+    78,
+    75,
+    76
+   ],
+   "sunshinePct": [
+    48,
+    52,
+    55,
+    58,
+    60,
+    52,
+    48,
+    52,
+    58,
+    55,
+    48,
+    45
+   ],
+   "annualPrecipMm": 1092,
+   "frostFreeDays": 320,
+   "hardinessZone": "9b",
+   "diurnalSummerC": 6
+  },
+  "soil": {
+   "texture": "Sandy loam / alluvium over marine terrace",
+   "drainage": "moderate",
+   "phRange": [
+    5.4,
+    6.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 60,
+   "hardinessZone": "9b",
+   "growsWell": [
+    "Coastal berries",
+    "Brassicas",
+    "Lettuce year-round",
+    "Artichokes"
+   ],
+   "tricky": [
+    "Tomatoes (marginal)",
+    "Stone fruit"
+   ],
+   "homeGarden": "Cool-maritime gardening; heat-lovers need season extension."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Tsunami hazard plus SLR."
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 40,
+    "summerHighDeltaC": -10,
+    "note": "vs. Willow Creek inland — redwoods to oak savanna in 40 km"
+   }
+  ],
+  "scores": {
+   "hiddenGem": 64,
+   "microclimateUniqueness": 92,
+   "comfort": 50,
+   "resilience": 80,
+   "growability": 60,
+   "tradeoff": 62
+  },
+  "liveSignals": {
+   "costPressure": 38,
+   "accessFriction": 52,
+   "note": "Eureka ranks among California's higher violent-crime cities and resident reviews flag visible street distress; the small Arcata–Eureka airport (ACV) is the only commercial link, so hub access means a connection or a long drive to Sacramento or the Bay Area.",
+   "sources": [
+    {
+     "label": "Niche — Eureka CA reviews",
+     "url": "https://www.niche.com/places-to-live/eureka-humboldt-ca/reviews/"
+    },
+    {
+     "label": "TravelSafe Abroad — Pros & Cons of Living in Eureka, CA 2026",
+     "url": "https://www.travelsafe-abroad.com/pros-and-cons-of-living-in-eureka-ca/"
+    },
+    {
+     "label": "Home & Money — Pros & Cons of Living in Eureka, CA",
+     "url": "https://homeandmoney.com/blog/moving-to-eureka-c/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "heat-averse families",
+   "serious writers",
+   "redwood-forest people"
+  ],
+  "travelFit": [
+   "redwood parks",
+   "Lost Coast"
+  ],
+  "whoWouldLove": "Those who want cool year-round with a real maritime rhythm.",
+  "whoMightNot": "Sun-dependent; summer-heat-seekers. Residents also report persistent street-level social stress and limited access to major-airport / specialty-care infrastructure.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Eureka feels like the Pacific set the thermostat and walked away. Cold upwelling offshore holds the air in a tiny band — summer afternoons near 17°C, winter near 12°C — so the redwood coast stays cool, gray, and astonishingly even all year.",
+  "seasons": {
+   "winter": "Mild and wet — afternoons near 12°C, nights rarely near freezing, and steady Pacific rain rolling through under low skies. Real cold simply never arrives.",
+   "spring": "Cool and slowly brightening — afternoons in the low teens, the rain easing, and the redwood understory greening in the persistent damp.",
+   "summer": "Paradoxically cool and foggy — afternoons barely past 17°C, stratus pouring over the coast, and fog drip feeding the tallest trees on Earth. Bring a fleece in August.",
+   "autumn": "Often the clearest, friendliest stretch — calm, mild afternoons, the fog relenting, and the best beach light of the year before winter's rains return."
+  },
+  "travelerFit": "Visitors come for the redwood parks, the Lost Coast, and Humboldt Bay's Victorian port towns.",
+  "residentFit": "It rewards heat-averse people, writers, and redwood-forest lovers who want cool, even, maritime air year-round.",
+  "texture": "An extraordinarily stable climate with real frictions: the main things to weigh are gray, sunless stretches, coastal and tsunami exposure on the bay, and documented local social-fabric stress."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Eureka/Woodley Island",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Humboldt State Schatz Energy climate notes",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Fog may decline but ocean upwelling continues to buffer heat.",
+   "outlook2100": "Sea-level encroachment on Humboldt Bay flats.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    },
+    {
+     "variable": "Summer fog frequency",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Upwelling-driven cool is one of the most climate-resilient regimes in North America; the main vulnerability is sea-level rise on bay margins."
+  },
+  "deepSections": [
+   {
+    "id": "eureka-upwelling-narrow-range",
+    "title": "California Current upwelling and the continent’s narrowest annual temperature range",
+    "paragraphs": [
+     "Eureka’s mean monthly highs span only ~6°C from January to August because cold offshore water and onshore flow cap summer warming while marine air limits winter cooling. The climate behaves more like coastal Ireland than like latitude-matched inland California — upwelling, not latitude, is the thermostat."
+    ]
+   },
+   {
+    "id": "eureka-redwood-fog-drip",
+    "title": "Redwood fog drip and hidden summer moisture",
+    "paragraphs": [
+     "Coast redwoods intercept stratus droplets that never register in rain gauges — a supplementary hydrologic input that sustains alluvial aquifers and stream baseflow through the dry season. Timber history and modern conservation both depend on that fog budget."
+    ]
+   },
+   {
+    "id": "eureka-humboldt-bay-slr",
+    "title": "Humboldt Bay, tsunami exposure, and sea-level rise",
+    "paragraphs": [
+     "The bay’s mudflats and low industrial waterfront face joint pressures from Pacific storms, Cascadia tsunami risk, and accelerating SLR — climate resilience here is coastal engineering as much as temperature trend."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Cold California Current water wells up offshore all summer, and onshore wind pastes that chill onto Humboldt Bay. The Coast Range walls the marine layer in place, so Eureka's annual temperature range stays tiny: fog and stratus in July, rain rather than frost in January. Redwood and Sitka spruce on the nearby slopes are fog-drip forests, not heat-driven woodland. Upwelling is the engine; the bay is the harbor that let mills ship the trees; the range is the fence that keeps inland heat from rewriting the waterfront.",
+  "immersive": "Summer stratus slides over Humboldt Bay until the Victorian cupolas on Second Street disappear. Gulls stand on cannery roofs, and the air smells of mudflat and diesel rather than dust. Afternoon does not warm into a California beach day; the upwelling keeps the water in the low teens °C and the wind onshore, so sweaters stay on the chair. Winter is the rain season, not a freeze. That unchanging cool is why redwood lumber could be worked year-round here and why heat-seeking travelers often last a weekend, then drive inland for sunshine.",
+  "history": [
+   "For more than two centuries, ships sailed past Humboldt Bay without noticing it. The entrance is narrow, the bar is rough, and summer fog hides the coast for weeks at a time; an American fur trader slipped inside in 1806, and his discovery was promptly forgotten. It was found again from the land side, in December 1849, by a half-starved party of explorers led by Josiah Gregg, who had struggled for weeks through the redwoods from the Trinity River gold fields. Within months, ships loaded with gold seekers and merchants were crossing the bar, and Eureka — named from the Greek for I have found it — was laid out on the shore in 1850.",
+   "The Wiyot had found it long before. Their villages ringed the bay, and on Tuluwat, the island at its centre, they held the World Renewal ceremony that marked the centre of their world. On the night of 26 February 1860, as families slept after the ceremony, a group of settlers crossed to the island and murdered dozens of people, mostly women, children and elders, with hatchets and knives; other villages around the bay were attacked the same night. A young newspaper editor in nearby Arcata named Bret Harte wrote a furious condemnation of the killings and was forced to flee to San Francisco, where he went on to become one of the most famous writers in America.",
+   "Fort Humboldt had been built above the bay in 1853 to control the region's Native peoples. One of its officers, a homesick and hard-drinking captain named Ulysses S. Grant, resigned from the army there in 1854. Redwood made the city rich: mills lined the shore, and the lumber baron William Carson built the gingerbread mansion on Second Street that is now one of the most photographed Victorian houses in the country. As the old-growth forests were cut out, Eureka leaned on fishing, then on the university, then — in the hills behind it — on cannabis. In 2019 the city returned Tuluwat to the Wiyot Tribe, one of the first voluntary land returns by an American city."
+  ],
+  "deepTitle": "Fog bay",
+  "deep": [
+   "Josiah Gregg was a famous author of Santa Fe trade lore who had come west for gold, and his expedition to find a seaport for the mines nearly killed everyone in it. The men quarrelled constantly — Gregg insisted on stopping to take scientific measurements while the others starved — and after they reached the bay the party split up. Gregg died of exhaustion and hunger on the return journey in 1850, before the town that grew from his discovery had even been named.",
+   "The Wiyot have spent decades working to get Tuluwat back. After the massacre the island was diked for a dairy and later used as a shipyard, leaving toxic waste in the ancient shell mounds. In 2000 the tribe bought back a first small piece with money it raised itself; the city returned forty acres in 2004 and the rest of its holdings in 2019, and the World Renewal ceremony was held on the island again in 2014 for the first time since 1860.",
+   "Grant's months at Fort Humboldt were among the unhappiest of his life. Separated from his wife and children by thousands of kilometres and bored by frontier garrison duty, he drank, clashed with his commanding officer and resigned his captain's commission in April 1854, leaving the army apparently for good. He returned to it seven years later at the start of the Civil War and ended it as the general who won the war and later president.",
+   "The Carson Mansion took a hundred men more than two years to build in the 1880s, largely to keep the mill crews employed during a slow season, and it was finished in redwood throughout. It now houses a private club and cannot be toured, which has only made it more famous. Across the bay, the Samoa Cookhouse still serves lumber-camp breakfasts at long tables, the last of the great logging cookhouses on the West Coast."
+  ]
+ },
+ "hero": {
+  "file": "Samoa Beach near Eureka, California.jpg",
+  "alt": "Samoa Beach dunes and Pacific fog-belt light near Eureka"
+ }
+}

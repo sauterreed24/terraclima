@@ -1,0 +1,251 @@
+{
+ "id": "moab-ut",
+ "group": "usa-3",
+ "place": {
+  "id": "moab-ut",
+  "tier": "C",
+  "country": "USA",
+  "region": "Utah",
+  "municipality": "Moab",
+  "name": "Moab (Canyon Oasis)",
+  "lat": 38.5733,
+  "lon": -109.5498,
+  "elevationM": 1245,
+  "reliefContext": "Colorado River canyon with Arches and Canyonlands national parks adjacent.",
+  "biome": "Cold-desert shrubland / riparian",
+  "koppen": "BWk",
+  "archetypes": [
+   "desert-oasis",
+   "canyon-sheltered",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "river-moderation"
+  ],
+  "summaryShort": "Colorado River oasis in red-rock desert — hot summers, mild winters, and perfect spring/fall climate.",
+  "summaryImmersive": "Moab sits at 1245 m on the floor of a red-rock valley beside the Colorado River, next to Arches and Canyonlands national parks. The cliffs soak up the sun and give it back in the evening, so summer is hot: afternoons average about 36°C and July reaches about 38°C. The same walls shelter the town in winter, when afternoons reach about 8°C and nights fall to about −5°C. Spring and autumn are the comfortable seasons, with warm days and cool nights. Only about 220 mm of precipitation falls in a year, yet a single thunderstorm over the slickrock can send a flash flood through town. Drought and summer heat are the main risks.",
+  "whyDistinct": "Canyon-floor position plus river moderation produces unusually mild winters for the elevation; summer heat is amplified by radiating rock walls.",
+  "climate": {
+   "tempHighC": [
+    6.9,
+    11.8,
+    17.9,
+    23.6,
+    29.1,
+    34.8,
+    37.9,
+    36.2,
+    30.9,
+    22.8,
+    13.4,
+    7.1
+   ],
+   "tempLowC": [
+    -7.1,
+    -3.2,
+    1.4,
+    5.4,
+    10.4,
+    15.6,
+    19.1,
+    18.2,
+    13.1,
+    5.8,
+    -0.8,
+    -6.2
+   ],
+   "precipMm": [
+    16,
+    18,
+    22,
+    22,
+    18,
+    12,
+    18,
+    26,
+    30,
+    28,
+    22,
+    20
+   ],
+   "annualPrecipMm": 252,
+   "frostFreeDays": 190,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Sandy loam over sandstone",
+   "drainage": "good",
+   "phRange": [
+    7.4,
+    8.2
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 52,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Stone fruit",
+    "Grapes",
+    "Drought-adapted"
+   ],
+   "tricky": [
+    "Humidity lovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Flash flooding in slot canyons."
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 16,
+   "microclimateUniqueness": 60,
+   "comfort": 56,
+   "resilience": 36,
+   "growability": 52,
+   "tradeoff": 54
+  },
+  "relocationFit": [
+   "adventure sports"
+  ],
+  "travelFit": [
+   "Arches",
+   "Canyonlands",
+   "mountain biking"
+  ],
+  "whoWouldLove": "Climbers and mountain bikers.",
+  "whoMightNot": "Heat-intolerant.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Moab",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Moab feels like a cottonwood oasis at the bottom of a red-rock oven. The Colorado River keeps the canyon floor green, but the sandstone walls soak up sun all day and give it back all night, so July runs near 38°C by afternoon and only about 20°C by dawn; spring and autumn are the prize, with snow on the La Sals above warm slickrock.",
+  "seasons": {
+   "winter": "Quiet, cold at night and often sunny. Afternoons average 8°C, nights −5°C, and a light snow on red sandstone rarely lasts past midday.",
+   "spring": "The high season. Afternoons near 22°C, cool nights near 6°C, wind in April, and snow still bright on the La Sal Mountains above the rim.",
+   "summer": "Too hot for midday exertion: afternoons average 36°C and the rock radiates heat into the evening. People hike at dawn and then go to the river, and late-summer storms send flash floods down the washes.",
+   "autumn": "A second prime season, with afternoons back near 22°C. Cottonwoods along the Colorado turn yellow in late October."
+  },
+  "travelerFit": "Arches and Canyonlands national parks are both minutes away, and the slickrock trails, river trips and jeep routes fill the town from March to May and again in autumn.",
+  "residentFit": "Guides, outfitters and service workers keep the town going, and many struggle to find housing. Outside the two busy seasons it is quiet and far from any city.",
+  "texture": "Summer heat is dangerous for the unprepared, and every year visitors need rescue. Water is limited in this desert valley, and flash floods run through town along Mill Creek."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Moab 1991–2020",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Hotter summers; more fire pressure.",
+   "outlook2100": "Intensifying aridity.",
+   "keyShifts": [
+    {
+     "variable": "Summer heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Colorado River flow",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Water is the ultimate constraint."
+  }
+ },
+ "history": {
+  "why": "Spanish Valley is a canyon-floor oasis cut by the Colorado River through stacked Mesozoic sandstones. Afternoon sun heats Entrada and Navajo cliff faces; the rock then re-radiates, so the floor runs hotter than the plateau above. In winter those same walls, plus the river’s thermal mass, blunt Arctic air that scours the La Sals. Moisture is scarce because successive high plateaus wring Pacific storms before they arrive. The lived climate is therefore a rain-shadow desert with a riparian ribbon, milder January days than elevation alone would suggest, and summer heat that is a wall-amplified basin effect rather than a simple latitude story.",
+  "immersive": "Red-rock walls close around the Colorado’s crossing at Moab, and the stone keeps working after sunset. Heat stored in the cliffs returns to the valley floor on summer nights, while winter mornings stay milder than the open Colorado Plateau a few hundred meters higher. Cottonwoods mark the river and Mill Creek; beyond them, slickrock and saltbush take over. Spring and autumn are the usable outdoor seasons, when canyon shade and dry air make long days on stone possible. Drought, flash floods in side washes, and the press of park traffic are the practical limits. The place is a desert oasis only as long as the river and the canyon geometry hold.",
+  "feel": "Moab feels like a green ribbon stitched into a sea of red stone. The Colorado River and Mill Creek keep a strip of cottonwoods alive on the valley floor, while the sandstone walls soak up the sun all day and give it back all night — so summer evenings stay warm, winter mornings stay milder than the plateau above, and spring and autumn are about as close to perfect as desert weather gets.",
+  "seasons": {
+   "winter": "Cold nights and bright, mild days — afternoons near 7°C and nights a few degrees below freezing, with a dusting of snow that often melts off the red rock by noon and leaves the La Sal Mountains gleaming white above the valley. The trails empty out, the light is low and golden, and an icy morning on the slickrock can give way to shirtsleeve sun.",
+   "spring": "Moab's high season — afternoons climbing from about 17°C in March to near 28°C by late May, nights cool and clear, cottonwoods leafing out along the river and snow still on the La Sals. Wind is the catch: spring storms passing to the north can whip up red dust for a day at a time. Over Easter thousands of jeeps descend on the trails for the Jeep Safari.",
+   "summer": "A furnace between cool canyon walls — afternoons near 38°C in July, nights that only fall to about 20°C as the rock radiates the day's heat, and almost no humidity. Hikers start at dawn and the river becomes the place to be. From late July, monsoon storms can build over the canyons, sending flash floods roaring down dry washes, sometimes from a storm the people in the canyon never see.",
+   "autumn": "The second golden season and the wettest — afternoons near 30°C in September easing to about 14°C by November, nights cool and starry, and occasional storms that dump the year's most rain in a few downpours. Cottonwoods along the river and aspens on the La Sals turn gold together, and the red rock glows in the low light."
+  },
+  "travelerFit": "Visitors come for Arches and Canyonlands, slickrock mountain biking, rafting the Colorado and jeep trails that climb into sandstone fins, and night skies as dark as any in the lower forty-eight.",
+  "residentFit": "It suits climbers, river guides, mountain bikers and desert lovers who can live with blistering summers, a tourist-season town that roars from March to October, and housing that seasonal workers struggle to afford.",
+  "contrasts": [
+   {
+    "label": "La Sal Mountains (≈25 km E, peaks ≈2,600 m higher)",
+    "note": "The snowy range on Moab's skyline holds snowfields into June, and summer afternoons up on the loop road run about 15°C cooler than in town."
+   },
+   {
+    "label": "Island in the Sky (≈30 km SW, ≈550 m higher)",
+    "note": "Up on the mesa top in Canyonlands, summers run a few degrees cooler but windier, and winter nights fall colder than on the sheltered valley floor."
+   }
+  ],
+  "history": [
+   "In the summer of 1952, a broke geologist named Charlie Steen was living with his wife and four sons in a tarpaper shack at Cisco, northeast of Moab, chasing uranium in a stretch of desert that the government's experts had written off. He had borrowed money from his mother to buy a worn-out drilling rig. In July his drill bit snapped at about 60 m, and when he pulled up the core he found it streaked with black rock he did not recognise. A gas station Geiger counter told him what it was: pitchblende, high-grade uranium ore. His Mi Vida mine made him a millionaire almost overnight. He built a hilltop mansion above town, threw parties to which everyone in Moab was invited, and set off the biggest uranium rush in American history.",
+   "People had lived in this valley for thousands of years before that. Ancestral Puebloan and Fremont farmers grew corn along the creeks and left granaries and rock art on the canyon walls; the Utes and Southern Paiutes followed, and the Old Spanish Trail crossed the Colorado River here on its way from Santa Fe to Los Angeles. In 1855 Mormon missionaries built a stone fort by the ford, but after Ute raids killed three of their men that September, they abandoned it. Farmers and ranchers returned for good in the late 1870s, and the town took its name from the biblical land of Moab, a kingdom at the edge of the promised land.",
+   "Uranium crowded the valley with prospectors, mills and motels in the 1950s, but the boom faded by the 1960s, and Moab found a new fortune in its scenery. Arches had become a national monument in 1929 and turned into a national park in 1971; Canyonlands was created in 1964. Hollywood had been coming since John Ford shot westerns here in 1949, and later the opening of Indiana Jones and the Last Crusade and the final plunge of Thelma and Louise were filmed nearby. In the 1980s mountain bikers discovered the Slickrock Trail, laid out in 1969 for motorcycles, and Moab became the most famous trail town in the world."
+  ],
+  "deepTitle": "Uranium to arches",
+  "deep": [
+   "Steen's success turned the Colorado Plateau into a frenzy. The Atomic Energy Commission paid bonuses for new discoveries and bulldozed roads into the canyons to bring out the ore, and weekend prospectors with Geiger counters bought claims by the thousand. Steen built a uranium mill beside the river at Moab in 1956, served in the state senate, and later lost most of his fortune in bad investments. His mill, later run by the Atlas company, left a pile of some sixteen million tonnes of radioactive tailings on the riverbank, which the federal government has been hauling by train to a safe site north of town since 2009.",
+   "Edward Abbey worked two seasons as a ranger at Arches in the late 1950s, living in a trailer at the end of a dirt road. His book about those years, Desert Solitaire, published in 1968, attacked what he called industrial tourism and became a founding text of the environmental movement. Abbey's dirt road is now paved, and Arches receives so many visitors that it has used a timed-entry reservation system to manage the crowds.",
+   "Delicate Arch, now on Utah's licence plates, stands above the ranch that a Civil War veteran named John Wesley Wolfe homesteaded in 1898 with his son. Wolfe's log cabin, the petroglyphs of horsemen on a nearby rock panel and the trail to the arch make one of the classic walks of the Southwest. The arches themselves are made from Entrada Sandstone eroded along cracks into fins and windows; Wall Arch collapsed in 2008, and geologists say others will follow.",
+   "Moab's modern economy is built on jeeps, bikes, rafts and climbing, and the Easter Jeep Safari, held since 1967, draws thousands of vehicles to the backcountry trails. Growth has brought problems familiar to every popular western town — expensive housing, crowded trails, and a long debate about how much water the valley's aquifer can spare. Through it all, the cottonwoods along the river still mark the line between the oasis and the slickrock beyond."
+  ]
+ },
+ "hero": {
+  "file": "Delicate Arch, Arches National Park (15468451289).jpg",
+  "alt": "Delicate Arch sandstone with the La Sal Mountains beyond Moab"
+ }
+}

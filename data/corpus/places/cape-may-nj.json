@@ -1,0 +1,261 @@
+{
+ "id": "cape-may-nj",
+ "group": "usa-5",
+ "place": {
+  "id": "cape-may-nj",
+  "tier": "C",
+  "country": "USA",
+  "region": "New Jersey",
+  "municipality": "Cape May",
+  "name": "Cape May (Atlantic Tip)",
+  "lat": 38.9351,
+  "lon": -74.906,
+  "elevationM": 3,
+  "reliefContext": "Peninsula tip between Delaware Bay and open Atlantic; convergent sea breezes and tropical cyclone recurvature exposure.",
+  "biome": "Maritime holly forest and dune scrub",
+  "koppen": "Cfa",
+  "archetypes": [
+   "hurricane-coast",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "sea-breeze",
+   "hurricane-track",
+   "marine-layer"
+  ],
+  "summaryShort": "The Mid-Atlantic’s most maritime resort climate — moderated peaks, persistent humidity, and nor’easter drama.",
+  "summaryImmersive": "Cape May stands at the southern tip of New Jersey, with Delaware Bay on one side and the Atlantic on the other. Water on three sides slows every change of season. Spring is cool and late, summer afternoons average about 29°C with a sea breeze and humid nights, and the ocean stays warm enough for swimming into September. Winter is mild for the region, with afternoons near 8°C and nights near −1°C, though Arctic air breaks through a few times a season. About 1140 mm of precipitation falls evenly through the year. The town is barely above sea level, and coastal flooding from nor'easters and hurricanes is the main risk.",
+  "whyDistinct": "Triple-water exposure + narrow landmass = stronger diurnal sea-breeze modulation than mainland New Jersey at the same latitude.",
+  "climate": {
+   "tempHighC": [
+    5,
+    6,
+    9,
+    14,
+    19,
+    24,
+    28,
+    27,
+    24,
+    18,
+    12,
+    8
+   ],
+   "tempLowC": [
+    -2,
+    -1,
+    2,
+    7,
+    12,
+    17,
+    20,
+    20,
+    16,
+    10,
+    5,
+    1
+   ],
+   "precipMm": [
+    90,
+    85,
+    100,
+    90,
+    90,
+    90,
+    115,
+    110,
+    95,
+    95,
+    90,
+    100
+   ],
+   "humidity": [
+    72,
+    72,
+    74,
+    74,
+    76,
+    78,
+    80,
+    80,
+    78,
+    76,
+    74,
+    72
+   ],
+   "annualPrecipMm": 1150,
+   "frostFreeDays": 240,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Sandy dune soils with peat in swales",
+   "drainage": "excessive",
+   "phRange": [
+    4.8,
+    6.2
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 60,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Beach plum",
+    "Hydrangea",
+    "Irrigated perennials"
+   ],
+   "tricky": [
+    "Drought herbs without watering"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 60,
+   "comfort": 70,
+   "resilience": 46,
+   "growability": 60,
+   "tradeoff": 50
+  },
+  "liveSignals": {
+   "costPressure": 58,
+   "accessFriction": 40,
+   "note": "Cape May County housing tightens in summer but stays below Northeast metro medians; Philadelphia and Atlantic City are the usual specialist and airport anchors.",
+   "sources": [
+    {
+     "label": "NOAA — Cape May County AP climate normals",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    },
+    {
+     "label": "Cape May County — municipal services",
+     "url": "https://www.capemaycountynj.gov/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "historic-home restorers",
+   "retirees"
+  ],
+  "travelFit": [
+   "Victorian architecture",
+   "bird migration"
+  ],
+  "whoWouldLove": "Beach-town people who want walkable scale.",
+  "whoMightNot": "Dry-air or mountain-climate seekers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Cape May feels like the very end of New Jersey, with Delaware Bay and the Atlantic closing in on three sides. Breezes off both waters keep July afternoons near 30°C, a few degrees cooler than inland, the ocean holds its warmth deep into autumn, and winters are raw and windy but seldom bitter — though nor'easters and hurricanes have a clear shot.",
+  "seasons": {
+   "winter": "Off-season quiet. Afternoons average 8°C and nights −1°C, snow is light and brief, and nor'easters do more damage with tide and wind than with cold.",
+   "spring": "Cool water on three sides slows the season, holding afternoons near 17°C. In May horseshoe crabs spawn on the Delaware Bay beaches and migrating shorebirds arrive to feed on the eggs.",
+   "summer": "Beach weather with a breeze: afternoons near 29°C, nights near 19°C, humid but rarely stifling. The ocean is comfortable for swimming from late June.",
+   "autumn": "The ocean holds September warm, and autumn afternoons average 20°C. Northwest winds push migrating hawks, songbirds and monarch butterflies down the peninsula until they run out of land."
+  },
+  "travelerFit": "Summer visitors come for the Victorian streets and the beach. Birders come in May and again from September to November, when the cape concentrates migrants in remarkable numbers.",
+  "residentFit": "It suits retirees and people willing to keep up an old house in salt air. The town is busy for four months and very quiet for the rest.",
+  "texture": "The whole town is low. Nor'easters and hurricanes push tide into the streets, flood insurance is part of the cost of ownership, and rising sea level makes each decade's high water a little higher."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Cape May County AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Surge and nuisance flooding increase.",
+   "outlook2100": "Barrier migration and beach nourishment costs rise.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Tourism economy is storm-exposed."
+  }
+ },
+ "history": {
+  "why": "Cape May is almost an island of water: Delaware Bay on one side, Atlantic on the other, a narrow peninsula in between. Sea breezes converge; heat waves that cook inland New Jersey arrive late and weaker. Humidity does not take a holiday. Autumn ocean swimming can outlast inland warmth. Winters flip between marine mildness and Appalachian-channel Arctic air. Tropical cyclones recurving up the coast have a clean shot. Triple-water exposure is the mechanism, not Victorian trim.",
+  "immersive": "Salt is the weather in Cape May. It films porch screens, holly leaves, and the lips of anyone who walks the promenade. On a July afternoon the sea breeze can make 29°C feel usable while Philadelphia wilts; at night the same air just sits, cricket-loud and wet. Autumn keeps the ocean warm enough that locals swim after inlanders have packed sweaters. A nor’easter is a horizontal event: sand on streets, thunder of surf, ferry grounded. In the quiet after, painted ladies look freshly rinsed and slightly out of scale against a sky that still belongs to ships.",
+  "feel": "Cape May feels like a Victorian seaside resort that never quite left the nineteenth century. Its streets are lined with hundreds of gingerbread-trimmed houses painted in candy colours, with wide porches facing the sea, at the southern tip of New Jersey, where Delaware Bay meets the Atlantic. Water on three sides softens the climate: summers are warm and breezy, cooler than inland, winters raw and damp but rarely bitter, and in autumn the peninsula becomes one of the great crossroads of bird migration in North America.",
+  "seasons": {
+   "winter": "Raw, damp and windswept — afternoons near 8°C, nights around −1°C, and nor'easters that drive rain, wind and high tides across the beaches. Snow is occasional and rarely heavy, thanks to the surrounding water. The Victorian town glows with Christmas candlelight tours, and migrating seabirds gather offshore.",
+   "spring": "Cool and slow to warm — afternoons rising from about 12°C in March to 22°C by late May, but cold sea breezes and fog often chill the beaches while inland New Jersey basks. Migrating songbirds pour through in May, and the town reopens its porches and inns for the season.",
+   "summer": "Warm and sea-breezy — afternoons near 29°C, nights around 19°C, and breezes off the ocean and the bay that keep the town several degrees cooler than inland New Jersey. Humidity is high, and the occasional thunderstorm rolls in. The beaches, porches and trolleys are packed with visitors, and the ocean is warm enough for swimming.",
+   "autumn": "The bird season — September stays warm, with afternoons near 25°C and a warm ocean, then October brings crisp, clear days and one of the great migration spectacles in North America, as hawks, songbirds and monarch butterflies funnel down the peninsula. Hurricanes and nor'easters are a risk, and the crowds thin after Labor Day."
+  },
+  "travelerFit": "Visitors come for the painted Victorian houses and inns, quiet beaches, the lighthouse, and one of the greatest bird migrations in North America, when hawks, songbirds and monarch butterflies funnel through the peninsula in autumn.",
+  "residentFit": "It suits retirees, historic-home lovers, birders and innkeepers who want a walkable seaside town with milder winters than inland New Jersey, and who can accept summer crowds and a very quiet off-season.",
+  "contrasts": [
+   {
+    "label": "Philadelphia (≈130 km NW)",
+    "note": "Inland, summer afternoons run about 3°C hotter, and winters are colder, with more snow."
+   },
+   {
+    "label": "Lewes, DE (≈27 km across the bay)",
+    "note": "Across the mouth of Delaware Bay, Lewes has a nearly identical climate, slightly warmer in summer with less ocean on its doorstep."
+   }
+  ],
+  "history": [
+   "In the summer of 1852, a woman named Harriet Tubman worked as a cook in the hotels of Cape May. She had escaped slavery in Maryland three years earlier, and she was saving her wages to fund her trips back south to lead other enslaved people to freedom. Cape May, at the southern tip of New Jersey, was then America's most fashionable seaside resort, where wealthy families from Philadelphia and the South came to bathe in the sea and parade on the boardwalks; the presence of Southern slaveholders made it a dangerous place for her. She used the money to return to Maryland on one of the missions that earned her the name Moses.",
+   "The Kechemeche, a Lenape people, hunted and fished on this peninsula between the bay and the ocean. Henry Hudson sailed past in 1609, and the Dutch captain Cornelius Jacobsen Mey charted the area soon after, giving the cape its name. Whalers from New England settled here in the late 1600s, and by the 1760s Philadelphians were coming to Cape May for the sea air, making it one of the oldest seaside resorts in America. In the nineteenth century, presidents including Abraham Lincoln, Franklin Pierce and Ulysses S. Grant visited, and Benjamin Harrison made Cape May Point his summer White House.",
+   "In 1878 a fire destroyed about fourteen hectares of the town's hotels and houses. Cape May rebuilt in the fashionable styles of the day, with gingerbread trim, turrets and wide porches, and when the resort's popularity faded in the twentieth century, these buildings survived because no one could afford to tear them down. In 1976 the whole town was designated a National Historic Landmark, one of the largest collections of Victorian buildings in America. Today Cape May is a beach resort and a mecca for birdwatchers, who come to see the spring and autumn migrations."
+  ],
+  "deepTitle": "Victorian seaside",
+  "deep": [
+   "Off Sunset Beach, at Cape May Point, lie the remains of the SS Atlantus, a ship built of concrete in 1918, when steel was scarce during the First World War. After the war it was used briefly, then abandoned. In 1926 it was being towed to Cape May to be sunk as part of a ferry dock when it broke loose in a storm and ran aground. Its broken hull has been sinking slowly into the sand ever since, and only a small part now shows above the water.",
+   "Sunset Beach is also famous for Cape May diamonds, pebbles of clear quartz that wash down the Delaware River from the mountains and are polished by the waves. Visitors comb the beach for them, and when cut and polished they sparkle like real diamonds. Every evening in summer, a flag ceremony is held on the beach at sunset, honouring American veterans.",
+   "Cape May is one of the best places in North America to watch bird migration. Birds flying south along the coast are funnelled down the peninsula and gather at its tip before crossing Delaware Bay, so huge numbers can be seen in a single day. The Cape May Bird Observatory counts tens of thousands of hawks each autumn, and monarch butterflies stop here in their thousands on the way to Mexico.",
+   "The town's Victorian houses, many of them bed-and-breakfasts, are painted in bright colours and decorated with intricate woodwork. The Emlen Physick Estate, a mansion built in 1879 and designed by the architect Frank Furness, is now a museum. Preservationists fought hard in the 1960s and 1970s to stop the town's old buildings from being demolished, and their success made Cape May a model for historic preservation."
+  ]
+ },
+ "hero": {
+  "file": "Cape May Lighthouse September 2020 002.jpg",
+  "alt": "Cape May Lighthouse at the Atlantic tip of New Jersey"
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "id": "grand-marais-mn",
+ "group": "usa-1",
+ "place": {
+  "id": "grand-marais-mn",
+  "tier": "B",
+  "country": "USA",
+  "region": "Minnesota",
+  "municipality": "Grand Marais",
+  "name": "Grand Marais & the Lake Superior North Shore",
+  "lat": 47.7506,
+  "lon": -90.3343,
+  "elevationM": 185,
+  "reliefContext": "North shore of Lake Superior at the base of the Sawtooth Mountains; lake ~300 m deep offshore.",
+  "biome": "Boreal–northern hardwood transition",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-moderated",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "lake-effect",
+   "aspect-slope"
+  ],
+  "summaryShort": "A cool-summer maritime pocket on the Canadian Shield — Lake Superior acts as a giant inland ocean.",
+  "summaryImmersive": "Grand Marais sits on the north shore of Lake Superior, whose sheer thermal mass behaves like a small ocean. Summer highs along the immediate shore often run several degrees below inland Minnesota — July afternoons near 22°C are normal — while winters are milder than the surrounding Boundary Waters plateau. Inland just 20 km, the boreal forest stretches away into genuinely continental climate. Along the shore, fog belts drift, apples ripen late, and the rocky headlands feel closer to Nova Scotia than to Minneapolis.",
+  "whyDistinct": "Lake Superior's cold mass dominates everything. Summer shore highs are maritime-cool; winter shore lows are lake-moderated; fog forms offshore on warm days and drifts inland.",
+  "climate": {
+   "tempHighC": [
+    -6.6,
+    -4.2,
+    0.9,
+    7.3,
+    13.2,
+    17.8,
+    21.2,
+    20.7,
+    16.8,
+    10.4,
+    2.9,
+    -3.7
+   ],
+   "tempLowC": [
+    -15.9,
+    -14.2,
+    -8.3,
+    -1.4,
+    3.7,
+    8.6,
+    12.3,
+    12.1,
+    8.2,
+    2.8,
+    -4.4,
+    -12.2
+   ],
+   "precipMm": [
+    30,
+    24,
+    44,
+    50,
+    68,
+    85,
+    88,
+    95,
+    78,
+    62,
+    44,
+    32
+   ],
+   "snowCm": [
+    36,
+    28,
+    30,
+    14,
+    1,
+    0,
+    0,
+    0,
+    0,
+    3,
+    19,
+    36
+   ],
+   "humidity": [
+    72,
+    72,
+    73,
+    70,
+    68,
+    70,
+    72,
+    75,
+    77,
+    73,
+    76,
+    75
+   ],
+   "sunshinePct": [
+    26,
+    32,
+    40,
+    48,
+    54,
+    58,
+    62,
+    58,
+    50,
+    42,
+    30,
+    24
+   ],
+   "annualPrecipMm": 700,
+   "frostFreeDays": 130,
+   "gdd10": 1100,
+   "hardinessZone": "4a",
+   "chillHours": 2500,
+   "diurnalSummerC": 9,
+   "diurnalWinterC": 9
+  },
+  "soil": {
+   "texture": "Thin acidic loam on Canadian Shield granite/gneiss",
+   "drainage": "good",
+   "phRange": [
+    5.2,
+    6.2
+   ],
+   "organicMatterPct": [
+    4,
+    8
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 44,
+   "hardinessZone": "4a",
+   "growsWell": [
+    "Apples (hardy)",
+    "Blueberries",
+    "Native perennials",
+    "Cool-season vegetables"
+   ],
+   "tricky": [
+    "Most heat-loving crops",
+    "Long-season fruit"
+   ],
+   "orchard": "Very limited; some apple cultivation."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Superior lake-level oscillation."
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 25,
+    "summerHighDeltaC": -6,
+    "winterLowDeltaC": 4,
+    "note": "vs Gunflint Trail plateau inland."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Ely / Gunflint plateau",
+    "note": "Continental; far colder winters, warmer summers."
+   },
+   {
+    "label": "Thunder Bay (ON, shore)",
+    "note": "Similar lake-moderated."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 78,
+   "microclimateUniqueness": 84,
+   "comfort": 60,
+   "resilience": 72,
+   "growability": 44,
+   "tradeoff": 45
+  },
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 64,
+   "note": "North Shore housing is modest by Twin Cities standards but the full-service hospital and major-airport run are long; winter road maintenance and seasonal tourism swings shape daily logistics.",
+   "sources": [
+    {
+     "label": "Cook County Minnesota — community resources",
+     "url": "https://www.co.cook.mn.us/"
+    },
+    {
+     "label": "City of Grand Marais — municipal services",
+     "url": "https://grandmarais.gov/"
+    },
+    {
+     "label": "Minnesota Department of Health — rural health context",
+     "url": "https://www.health.state.mn.us/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "cool-summer lovers",
+   "writers/artists",
+   "boreal enthusiasts"
+  ],
+  "travelFit": [
+   "summer shore escape",
+   "northern lights",
+   "boreal fall color"
+  ],
+  "whoWouldLove": "Those who want cool dry summers, huge-lake atmosphere, and genuine boreal feel.",
+  "whoMightNot": "Gardeners needing warmth; those who dislike long hard winters.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Grand Marais feels like Nova Scotia transplanted onto the Canadian Shield — a cool, fog-softened shore town where Lake Superior acts as an inland ocean, keeping July afternoons near 22°C while inland Minnesota bakes several degrees warmer.",
+  "seasons": {
+   "winter": "Long and luminous under low sun — afternoons near −7°C, nights near −16°C, but the lake keeps shore lows milder than the Boundary Waters plateau 20 km inland. Lake-effect snow and ice-fog mornings are part of the rhythm.",
+   "spring": "Slow and late — ice lingers on Superior into May, then the shore wakes in a rush of birch green and the first boat traffic on the harbor.",
+   "summer": "The payoff season — afternoons in the high teens to low 20s, fog belts drifting off cold water on warm mornings, rocky headlands and boreal forest within a short drive. This is why people drive hours from Minneapolis.",
+   "autumn": "Boreal color on the Sawtooth escarpment, the first gales on Superior, and a crisp return to single-digit afternoons by November."
+  },
+  "travelerFit": "Visitors come for the North Shore drive, boreal fall color, storm-watching on Superior, and a cool summer escape from the Midwest heat.",
+  "residentFit": "It rewards writers, artists, and boreal enthusiasts who want a genuine lake-shore life — cool summers, strong community, and wilderness at the doorstep.",
+  "texture": "A rare cool-summer maritime pocket in the interior — the main things to weigh are a long, hard winter, limited growing warmth, and the remoteness of full-service care."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Grand Marais coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "MN State Climatology",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer summers on the shore; reduced lake ice.",
+   "outlook2100": "Boreal forest transition begins; ecosystem northward shift.",
+   "keyShifts": [
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    },
+    {
+     "variable": "Boreal forest stress",
+     "direction": "up"
+    },
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Lake moderation weakens as Superior warms but remains the dominant climate signal."
+  },
+  "deepSections": [
+   {
+    "id": "grand-marais-mn-superior-mass",
+    "title": "Lake Superior as inland ocean — summer chill and winter moderation",
+    "paragraphs": [
+     "Superior’s immense volume and depth keep summer afternoon highs along the shore near 22°C while inland Minnesota climbs toward the high twenties. In winter, open-water heat flux and cloud cover raise minimums relative to the Boundary Waters plateau — the classic maritime versus continental split within one county."
+    ]
+   },
+   {
+    "id": "grand-marais-mn-fog",
+    "title": "Fog belts, sea breeze analogs, and the Sawtooth escarpment",
+    "paragraphs": [
+     "Warm air over cold water produces stratus and fog that can linger mornings — a Nova-Scotia rhythm on Minnesota bedrock. Local topography channels drainage winds and fog penetration; trail runners learn micro-variation by cove."
+    ]
+   },
+   {
+    "id": "grand-marais-mn-boreal-edge",
+    "title": "Boreal transition, lake ice, and changing seasonality",
+    "paragraphs": [
+     "The north shore is an ecological tension zone between boreal forest and northern hardwoods. Ice-cover decline on Superior shifts spring onset and storm tracks — with uncertain long-term effects on lake-effect snow that skiers and loggers both depend on."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Grand Marais faces the longest fetch of cold water in the Lower 48: Lake Superior delays spring, knocks the top off summer heat, and can throw fog and gales on a schedule that inland Minnesota never sees. Summer highs along the immediate shore often sit on the order of 10 °C below inland counties. The highland behind town is boreal. The harbor is a climate machine. Fog forms offshore on warm days and drifts inland; gales and seiches remind a small town that the lake is also a hazard, not only a view.",
+  "history": [
+   "Every summer in the late 1700s, the shore 50 km east of Grand Marais became the busiest place in the North American interior. At Grand Portage, voyageurs paddling birchbark freight canoes up from Montreal met the northern crews who had wintered in the fur country beyond Lake Superior, and for a few frantic weeks the North West Company's stockade swarmed with clerks, traders, Ojibwe families and partners dining on wine and beef in the great hall. Then everyone shouldered packs of 40 kg and carried the trade goods up a 13-km trail around the falls of the Pigeon River — the grand portage itself.",
+   "Grand Marais was a smaller stop on that world, a sheltered double harbour whose Ojibwe name is usually translated as great double water; the French name — great marsh — came from the wetland behind the beach. After the treaties of the 1850s opened the North Shore to settlement, Norwegian and Swedish fishermen built shacks along the harbour and hauled herring and lake trout from water so cold that bodies of the drowned rarely surface. Logging camps stripped the pine from the hills, and in the 1890s a rough wagon road began pushing inland toward the lakes along the Canadian border. It became the Gunflint Trail, named for the flinty chert along its route, and it opened the canoe country that is now the Boundary Waters.",
+   "In 1947 a painter named Birney Quick started a summer art school on the harbour, now the Grand Marais Art Colony, the oldest in Minnesota, and artists have been chasing the North Shore light ever since. The North House Folk School, founded in 1997 in a row of old fishing buildings, teaches boatbuilding, timber framing and other northern crafts. The lake and forest still write the town's calendar: on 4 July 1999 a derecho flattened hundreds of thousands of acres of forest along the border, and in 2007 the Ham Lake Fire roared down the Gunflint Trail and burned well over a hundred homes, cabins and outbuildings."
+  ],
+  "deepTitle": "Harbour and portage",
+  "deep": [
+   "The Grand Portage Band of Lake Superior Chippewa has lived on this shore throughout every one of those chapters, and its reservation still surrounds the old fur post, which is now a national monument staffed partly by band members. The band kept its land in the 1854 treaty by insisting on it, and today its lodge, casino and businesses are much of the economy at the tip of the state. The reconstructed great hall and canoe warehouse sit beside a living community, not a ghost town.",
+   "Commercial fishing on the North Shore boomed until the 1950s, when overfishing and the arrival of the parasitic sea lamprey through the shipping canals crashed the lake trout population. Fisheries managers spent decades poisoning lamprey larvae and restocking trout before the native populations recovered. A few licensed families still set nets for herring off Grand Marais, and smoked fish is sold from the same harbour where the old net houses stood.",
+   "The Gunflint Trail made legends of a few people who refused to leave. Justine Kerfoot ran Gunflint Lodge on the border lakes for most of the twentieth century, guiding, trapping and dog-sledding through winters when the road was impassable for weeks. Canoe outfitters along the trail still send thousands of paddlers into the Boundary Waters every summer, and Grand Marais is where they buy their last groceries.",
+   "Lake Superior holds about 10 percent of the world's fresh surface water and stays cold enough at depth that its shore feels like the sea. On summer mornings fog can sit on the harbour while the hills behind town bake in sunshine; in November, gales build waves several metres high that break over the breakwall to the lighthouse. Ice cover on the lake has become less reliable in recent decades, which changes winter storms and the fishing season — and the town watches the lake the way coastal towns watch the ocean."
+  ]
+ },
+ "hero": {
+  "file": "BreakwaterGrandMaraisMN.jpg",
+  "alt": "Grand Marais breakwater on the Lake Superior north shore"
+ }
+}

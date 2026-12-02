@@ -1,0 +1,243 @@
+{
+ "id": "real-catorce-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "real-catorce-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "San Luis Potosí",
+  "municipality": "Real de Catorce",
+  "name": "Real de Catorce",
+  "lat": 23.6879,
+  "lon": -100.8886,
+  "elevationM": 2756,
+  "reliefContext": "Mining ghost-town on the Sierra de Catorce, a Chihuahuan-steppe mountain refuge.",
+  "biome": "Semi-arid montane / desert matorral",
+  "koppen": "BSk (high montane)",
+  "archetypes": [
+   "sky-island-refuge",
+   "high-desert-escape",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "continentality"
+  ],
+  "summaryShort": "A silver ghost-town at 2756 m in the deep Chihuahuan steppe — cool, thin air and otherworldly desert stillness.",
+  "summaryImmersive": "Real de Catorce sits at 2756 m in the Sierra de Catorce, high above the Chihuahuan Desert of San Luis Potosí. The only road in passes through the Ogarrio Tunnel, 2.3 km long, cut for the silver mines. The town emptied when the mines closed and has been partly resettled. Altitude keeps it cool: afternoons reach about 17°C in winter and about 25°C in May, and winter nights fall close to freezing. Only about 380 mm of rain falls in a year, most of it from June to September. The air is thin and dry and the sky very clear. The desert below is Wirikuta, sacred land of the Wixárika people. Water is scarce.",
+  "whyDistinct": "Extreme elevation combined with deep Chihuahuan steppe surround creates a mountain-refuge climate on a desert island.",
+  "climate": {
+   "tempHighC": [
+    14.8,
+    16.1,
+    18.4,
+    20.6,
+    21.1,
+    20.1,
+    19.1,
+    19.2,
+    18.4,
+    18.1,
+    16.8,
+    14.9
+   ],
+   "tempLowC": [
+    0.4,
+    1.4,
+    3.6,
+    6.2,
+    8.1,
+    9.4,
+    9.1,
+    8.8,
+    8.6,
+    6.1,
+    3.1,
+    1.2
+   ],
+   "precipMm": [
+    8,
+    6,
+    6,
+    8,
+    16,
+    48,
+    58,
+    52,
+    44,
+    18,
+    8,
+    10
+   ],
+   "annualPrecipMm": 282,
+   "frostFreeDays": 240,
+   "hardinessZone": "9a equiv."
+  },
+  "soil": {
+   "texture": "Stony thin loam",
+   "drainage": "excessive",
+   "phRange": [
+    7,
+    8
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 28,
+   "hardinessZone": "9a equiv.",
+   "growsWell": [
+    "Desert natives",
+    "Nopal"
+   ],
+   "tricky": [
+    "Almost everything cultivated"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 90,
+   "microclimateUniqueness": 84,
+   "comfort": 60,
+   "resilience": 48,
+   "growability": 28,
+   "tradeoff": 54
+  },
+  "liveSignals": {
+   "costPressure": 28,
+   "accessFriction": 88,
+   "note": "Housing in the ghost town is cheap but services are minimal; the 2.3 km tunnel and Matehuala/Saltillo drives are the real live-here filter for groceries, fuel, and care.",
+   "sources": [
+    {
+     "label": "SMN — Catorce station climate normals",
+     "url": "https://smn.conagua.gob.mx/es/"
+    },
+    {
+     "label": "INAH — Real de Catorce cultural heritage context",
+     "url": "https://www.inah.gob.mx/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "artists",
+   "pilgrims"
+  ],
+  "travelFit": [
+   "Wirikuta pilgrimage",
+   "ghost-town tourism"
+  ],
+  "whoWouldLove": "Travelers drawn to remote, thin-air silence.",
+  "whoMightNot": "Services-dependent.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Real de Catorce feels like a ghost town floating above the desert. At about 2,750 m in the Sierra de Catorce, reached through a tunnel bored through the mountain, the thin, dry air keeps even May afternoons near 25°C, while January nights fall close to 2°C; only about 380 mm of rain arrives, mostly in summer and September storms, and below the stone ruins the Wirikuta plain bakes in the sun.",
+  "seasons": {
+   "winter": "Sunny and cool, about 17°C at midday, and cold as soon as the sun goes: nights near 2°C in unheated stone houses. Snow is rare but not unknown.",
+   "spring": "Dry and clear, warming to about 23°C by day. The surrounding hills are brown, and the desert far beneath them shimmers with heat.",
+   "summer": "The warmest it gets is about 23°C. Afternoon storms bring cloud down onto the ridges, along with most of the year's rain.",
+   "autumn": "After September's peak the rain stops. In early October the feast of St. Francis brings pilgrims by the thousand, and afternoons average 20°C."
+  },
+  "travelerFit": "Visitors come through the Ogarrio tunnel to walk the half-ruined silver town, ride horses into the hills, and look out over the Wirikuta desert, sacred to the Wixárika people.",
+  "residentFit": "A small community of local families, artisans and innkeepers. Services are basic, the altitude is serious, and the nearest city is hours away.",
+  "texture": "Altitude and cold nights catch visitors off guard. Water is scarce on this dry mountain, and access depends on one cobbled road and a one-lane tunnel."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Catorce station",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; water stress.",
+   "outlook2100": "Drying.",
+   "keyShifts": [
+    {
+     "variable": "Water stress",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation provides some buffer."
+  }
+ },
+ "history": {
+  "why": "At 2756 m the Sierra de Catorce is a sky island in Chihuahuan steppe: thin air, cool days, winter nights near freezing, and little rain. Surrounding basins bake; the town does not. Continentality keeps skies clear and diurnal swing wide. The Ogarrio tunnel is access, not climate, but the mountain’s elevation lapse is why a desert state holds a cold town. Wirikuta below is hotter and spiritually central. The refuge is orographic.",
+  "feel": "Real de Catorce feels like a silver boomtown that the world forgot on a mountaintop. At about 2,750 m in the Sierra de Catorce, reached only through a single-lane tunnel bored through the mountain, its cobbled streets climb between roofless stone mansions, an old mint and a great parish church, while far below the Chihuahuan Desert stretches flat and pale to the horizon. The air is thin, cool and very dry, the light dazzling and the night sky packed with stars. Days are mild all year, the nights cold, and the silence, broken by the clatter of horses' hooves, is the loudest thing in town.",
+  "seasons": {
+   "winter": "Bright and chilly — afternoons near 17°C in the sun, but nights dropping to about 2°C, often below freezing, and wind whistling through the ruins. Skies are clear almost every day, and a dusting of snow is not unheard of. Bring a heavy coat for the evenings.",
+   "spring": "Mild, dry and windy — afternoons reaching about 23°C by May, the warmest month, with dust blowing off the desert below and the cactus and yuccas flowering. It is dry and clear, second only to midwinter, and the stars at night are spectacular.",
+   "summer": "Cool and stormy — afternoons near 23°C, nights around 9°C, and thunderstorms building over the sierra by afternoon, sometimes with hail. The mountainsides turn green, the desert below blooms after the rains, and the town escapes the heat of the lowlands entirely.",
+   "autumn": "Crisp and clear — afternoons near 20°C, the last rains falling in September, and cold nights returning by November. Early October brings the pilgrimage of San Francisco, when tens of thousands of the faithful climb the mountain to the church."
+  },
+  "contrasts": [
+   {
+    "label": "Matehuala (≈25 km E, ≈1,150 m lower)",
+    "note": "Down in the plain below the sierra, the busy market town of Matehuala is hotter and drier, with hot summers and mild winters."
+   },
+   {
+    "label": "Wirikuta desert floor (≈10 km W, ≈1,000 m lower)",
+    "note": "On the flat, cactus-covered plain beneath the mountain, sacred to the Wixárika, days are much hotter and the desert more exposed to wind and sun."
+   }
+  ],
+  "history": [
+   "In 2000 Brad Pitt and Julia Roberts came to a half-ruined silver-mining town high in the mountains of San Luis Potosí to film The Mexican, and the crews had to squeeze their trucks through a 2.3 km tunnel just wide enough for a single vehicle. The town's residents watched Hollywood transform their streets. It was not the first time Real de Catorce had been invaded by strangers. For centuries, the Wixárika, or Huichol, people have made pilgrimages here from the mountains of Jalisco and Nayarit, several hundred kilometres away, to Wirikuta, the sacred desert at the foot of the mountain where they believe the sun was born. There they gather hikuri, the peyote cactus, and climb the peak of Cerro Quemado to leave offerings.",
+   "The Guachichil, a nomadic Chichimec people, roamed the desert and resisted the Spanish for decades. In 1772 prospectors struck silver on the mountain, and within a few years thousands of miners had rushed in; the town was formally founded in 1779 as the Real de Minas de la Purísima Concepción de los Catorce. The name, say legends, came from fourteen soldiers, or fourteen bandits, killed in the mountains. The silver made it one of the richest mines in New Spain, and by the late nineteenth century Real de Catorce had perhaps 15,000 inhabitants, a cockfighting arena, a theatre, a mint and shops selling imported luxuries from Europe. In 1901 the Ogarrio tunnel was opened through the mountain to bring in machinery and haul out ore.",
+   "Then the price of silver collapsed, the Mexican Revolution swept through the region, and the mines closed. Within a few decades the population had fallen to a few hundred, and Real de Catorce became a ghost town, its mansions roofless and its streets empty. What kept it alive was faith: pilgrims kept coming to the church to venerate its statue of Saint Francis, and in the late twentieth century artists, hippies and travellers came too, some in search of peyote. The town was named a Pueblo Mágico in 2001, and today hotels and restaurants occupy its restored buildings, though many ruins remain. When a Canadian company acquired silver-mining concessions in Wirikuta around 2010, the Wixárika and their supporters launched a national campaign, and the mining plans were largely frozen."
+  ],
+  "deepTitle": "Wirikuta's silver",
+  "deep": [
+   "The parish church of the Purísima Concepción is home to a statue of Saint Francis of Assisi, known affectionately as Panchito, believed to perform miracles. Its walls are covered with retablos, small paintings on tin offered by the faithful in thanks for miracles: survivors of car crashes, illnesses, shootings and migrations to the United States. On the saint's feast day, 4 October, tens of thousands of pilgrims fill the town.",
+   "Peyote, called hikuri by the Wixárika, is a small spineless cactus containing mescaline, a powerful hallucinogen. For the Wixárika it is a sacred plant, eaten during ceremonies to commune with the gods, and their pilgrimage to Wirikuta, on foot and by road, is one of the oldest surviving religious traditions in the Americas. Its collection by outsiders is illegal and deeply resented.",
+   "The Ogarrio tunnel, named after the Spanish home village of the mine owners who built it, runs straight through the mountain. Traffic passes in one direction at a time, controlled by attendants with radios. Before it was opened, the only way into the town was a steep mule track over the mountain.",
+   "Old Willys jeeps, some dating from the 1950s, carry visitors down a steep, rocky track from Real de Catorce to the desert below and the old railway town of Estación de Catorce. Others ride on horseback up the mountain to the Pueblo Fantasma, the roofless ruins of a mining settlement, with the desert spread out beneath them."
+  ]
+ },
+ "hero": {
+  "file": "Panorámica de Real de Catorce.jpg",
+  "alt": "Real de Catorce high-desert mining town in the Sierra de Catorce"
+ }
+}

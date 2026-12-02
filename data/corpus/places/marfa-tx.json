@@ -1,0 +1,339 @@
+{
+ "id": "marfa-tx",
+ "group": "usa-2",
+ "place": {
+  "id": "marfa-tx",
+  "tier": "C",
+  "country": "USA",
+  "region": "Texas",
+  "municipality": "Marfa",
+  "name": "Marfa",
+  "lat": 30.3094,
+  "lon": -104.0205,
+  "elevationM": 1470,
+  "reliefContext": "High Chihuahuan grassland plain between the Davis and Chinati Mountains.",
+  "biome": "Chihuahuan high-desert grassland",
+  "koppen": "BSk",
+  "archetypes": [
+   "high-desert-escape",
+   "badland-steppe",
+   "monsoon-edge"
+  ],
+  "drivers": [
+   "continentality",
+   "monsoon-lift",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "High-desert grassland plain at 1470 m — cool nights, explosive monsoon skies, and mysteriously flat distances.",
+  "summaryImmersive": "Marfa sits on a high grassland at 1470 m, some 650 m above the Rio Grande at Presidio. The altitude tempers what would otherwise be desert heat; summer afternoons peak near 33°C while nights drop to around 17°C. Winter brings occasional snow and freezing fog. The Mystery Lights aside, the climate's signature is the sky itself — the biggest of the West Texas big skies, with monsoon-season thunderstorms that climb 15 km high.",
+  "whyDistinct": "High-plain elevation in deep continental latitude produces strong diurnal swings, cool nights, monsoon convection.",
+  "climate": {
+   "tempHighC": [
+    14.7,
+    17,
+    21,
+    24.9,
+    28.5,
+    29.8,
+    28.5,
+    27.8,
+    25.6,
+    22.8,
+    18.1,
+    14.4
+   ],
+   "tempLowC": [
+    -1.7,
+    0.3,
+    3.6,
+    7.6,
+    11.9,
+    14.6,
+    15.8,
+    15,
+    12.1,
+    7.1,
+    1.8,
+    -1.3
+   ],
+   "precipMm": [
+    12,
+    10,
+    8,
+    14,
+    36,
+    56,
+    78,
+    72,
+    58,
+    34,
+    14,
+    18
+   ],
+   "humidity": [
+    46,
+    42,
+    36,
+    34,
+    40,
+    44,
+    56,
+    58,
+    56,
+    46,
+    44,
+    46
+   ],
+   "sunshinePct": [
+    74,
+    76,
+    80,
+    82,
+    80,
+    80,
+    70,
+    70,
+    74,
+    78,
+    76,
+    72
+   ],
+   "annualPrecipMm": 410,
+   "frostFreeDays": 190,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Sandy loam over caliche",
+   "drainage": "good",
+   "phRange": [
+    7.2,
+    8.2
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 46,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Native grasses",
+    "Xeric natives"
+   ],
+   "tricky": [
+    "Most garden crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Chihuahuan basin floor",
+    "note": "Off the high plateau the surrounding basins run hotter with weaker overnight cooling and a shorter cold season."
+   },
+   {
+    "label": "Davis Mountains crest",
+    "note": "The Davis high country just north is cooler and noticeably wetter, catching orographic storms the grassland misses."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 64,
+   "microclimateUniqueness": 66,
+   "comfort": 72,
+   "resilience": 58,
+   "growability": 46,
+   "tradeoff": 40
+  },
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 66,
+   "note": "The sky, art scene, and cool nights are exceptional; housing cost, long drives, limited services, and water limits are the real live-here filter.",
+   "sources": [
+    {
+     "label": "City of Marfa - local government",
+     "url": "https://www.cityofmarfa.com/"
+    },
+    {
+     "label": "Presidio County - services context",
+     "url": "https://www.co.presidio.tx.us/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Marfa",
+    "role": "town",
+    "population": "~1,700",
+    "note": "The cultural anchor on the high grassland plain, with the strongest identity and the highest housing pressure."
+   },
+   {
+    "name": "Alpine",
+    "role": "hub",
+    "population": "~6,000",
+    "note": "The nearby service fallback for groceries, college energy, clinics, and broader housing stock."
+   },
+   {
+    "name": "Fort Davis",
+    "role": "village",
+    "population": "~1,000",
+    "note": "Higher Davis Mountains contrast with cooler nights, observatory access, and a more sheltered mountain-valley feel."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Chinati Foundation light check",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Minimalist art and desert light make Marfa's clear-sky climate visible indoors and out."
+   },
+   {
+    "label": "Davis Mountains day trip",
+    "kind": "vista",
+    "season": "spring and fall",
+    "note": "A fast altitude contrast for checking cooler pockets, tree cover, and observatory-grade sky clarity."
+   },
+   {
+    "label": "Monsoon sky watch",
+    "kind": "seasonal",
+    "season": "late summer",
+    "note": "Thunderheads over the grassland are the seasonal drama behind the otherwise dry score."
+   },
+   {
+    "label": "Night-sky drive",
+    "kind": "stargazing",
+    "season": "dry season",
+    "note": "Sparse settlement and clean air are part of the place's livability identity, not just a tourist asset."
+   }
+  ],
+  "relocationFit": [
+   "artists",
+   "high-desert romantics"
+  ],
+  "travelFit": [
+   "art pilgrimages",
+   "dark sky"
+  ],
+  "whoWouldLove": "Writers, artists, and big-sky people.",
+  "whoMightNot": "Services/infrastructure-dependent.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Marfa feels like altitude on a grassland stage — 1470 m of Chihuahuan high desert where summer afternoons peak near 33°C but nights drop to around 17°C, monsoon towers climb 15 km, and the Chinati light is the real attraction.",
+  "seasons": {
+   "winter": "Bright and cold — highs near 15°C, nights that dip below freezing, occasional snow, and the big-sky clarity that draws artists and stargazers.",
+   "spring": "Wind and bloom — highs in the low 20s, desert wildflowers after sparse winter rains, and dust that can turn the horizon apricot before a front.",
+   "summer": "Monsoon drama — highs near 30°C, afternoon towers building over the Davis Mountains, nights that recover into the mid-teens, and dry air that makes heat feel manageable.",
+   "autumn": "Golden grassland — highs retreat into the high teens, first cold fronts, and the light that made minimalism famous."
+  },
+  "travelerFit": "Visitors come for Chinati Foundation, Mystery Lights lore, and some of the darkest night skies in Texas.",
+  "residentFit": "It rewards artists and solitude-seekers who accept housing pressure, long drives to Alpine for services, and water limits on the grassland.",
+  "texture": "It is an easy place to settle into for the right person — but cost pressure and access friction are the lived filter behind the climate score."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Marfa 1991–2020",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/",
+    "note": "Cross-checks the high-desert aridity and the late-summer monsoon pulse."
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer, drier.",
+   "outlook2100": "Grassland stress.",
+   "keyShifts": [
+    {
+     "variable": "Heat waves",
+     "direction": "up"
+    },
+    {
+     "variable": "Monsoon variability",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation buys time; water is the long-term issue."
+  },
+  "deepSections": [
+   {
+    "id": "marfa-sky-and-distance",
+    "title": "Sky, distance, and the high-grassland feel",
+    "paragraphs": [
+     "Marfa is on an open grassland plateau at about 1470 m, with the Davis Mountains to the north and the Chinati Mountains to the southwest. Height brings cool nights: after a 32°C July afternoon the temperature falls to about 17°C. The plain has few trees, and wind and glare are constant.",
+     "The air is dry and clear, which is why the McDonald Observatory was built in the Davis Mountains nearby. Winter nights average −4 to −3°C under the same clear sky. There is little shade in town and a great deal of empty country around it."
+    ]
+   },
+   {
+    "id": "marfa-services-water-and-cost",
+    "title": "Services, water and cost",
+    "paragraphs": [
+     "Marfa has about 1,800 people. The nearest hospital is in Alpine, about 40 km east. The nearest airports with regular flights are at Midland–Odessa and El Paso, each about three hours' drive. Many repairs and most specialist appointments mean a day on the road.",
+     "The art world that followed Donald Judd to Marfa in the 1970s has pushed house prices far above local wages. Water comes from wells. The year's rain is about 370 mm, most of it from thunderstorms between June and September. Weigh the house prices, the water supply and the drive to a doctor against the evenings."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Marfa occupies a high Chihuahuan plain between the Davis and Chinati mountains, some 650 m above the Rio Grande. Elevation takes the edge off basin heat; nights radiate hard through dry air, so diurnal swings are large. Summer monsoon cells build into anvils you can watch from the courthouse lawn because the horizon is empty. Continentality, not a marine layer, sets the climate. The famous sky is a function of altitude, aridity, and sparse light — the same ingredients that draw astronomers a half hour north to Fort Davis.",
+  "immersive": "Marfa sits on a high grassland at 1470 m, some 650 m above the Rio Grande at Presidio. The altitude tempers what would otherwise be desert heat; summer afternoons peak near 33°C while nights drop to around 17°C as dry air radiates through a sky with almost no lid. Winter brings occasional snow and freezing fog. From the courthouse lawn you can watch monsoon cells build into anvils because the horizon is empty. That sky is altitude, aridity, and sparse light — the same ingredients that draw astronomers a half hour north to Fort Davis — with thunderstorms that can climb 15 km. Continentality, not a marine layer, sets the year. Water on the high plain is limited; Alpine remains the grocery-and-hospital fallback.",
+  "seasons": {
+   "winter": "Sunny days and freezing nights — afternoons near 17°C under a sky with hardly a cloud, then a plunge toward 0°C after dark as the dry air lets the day's warmth escape. Now and then a blue norther or a rare dusting of snow sweeps across the grassland; wind and dust are the more common nuisances.",
+   "summer": "Hot, dry June days near 34°C give way in July to the monsoon: anvil clouds tower over the Chinati and Davis mountains by afternoon, curtains of rain sweep across the grassland where you can watch them for kilometres, and evenings cool to about 18°C under a sky scrubbed clean."
+  },
+  "history": [
+   "In 1883 a cowhand named Robert Reed Ellison, driving cattle across the grassland east of town, saw lights flickering on the horizon toward the Chinati Mountains and assumed they were Apache campfires. When he rode out to look, there was nothing there. The Marfa Lights have been reported ever since — glowing orbs that bob, split, and vanish — and explained by everything from ghosts to swamp gas to car headlights on a distant highway refracted through layers of cold and warm air. The town built them a viewing area on the highway, and on any clear night there is someone parked there, waiting.",
+   "Marfa itself began that same year as a water stop on the railroad being pushed across West Texas, in Apache and Comanche country that Spanish and Mexican ranchers had never managed to hold. A railroad executive's wife chose the name from a novel she was reading — local legend says The Brothers Karamazov, though later researchers think it was a Jules Verne adventure. The town became the county seat, built a grand domed courthouse, and grew around ranching and the army post of Fort D.A. Russell, which housed cavalry during the Mexican Revolution and became a training post and prisoner-of-war camp in the Second World War. In 1955 Hollywood arrived: Elizabeth Taylor, Rock Hudson and James Dean stayed at the Hotel Paisano while filming Giant.",
+   "When the army left in 1946, Marfa shrank. Then in the 1970s the minimalist sculptor Donald Judd, fed up with New York's galleries, came looking for space and light. He bought ranch land, an old bank and much of the abandoned fort, and filled its artillery sheds with a hundred gleaming aluminium boxes and its fields with giant concrete ones, all aligned with the horizon. The Chinati Foundation opened in 1986, Judd died in 1994, and the art pilgrims kept coming. Today a town of under two thousand people has galleries, a famous radio station and food trucks — and a short drive northwest, a fake Prada boutique sits alone in the desert as an art installation."
+  ],
+  "deepTitle": "Lights and boxes",
+  "deep": [
+   "Scientists have studied the Marfa Lights more seriously than you might expect. Students from the University of Texas set up instruments in 2004 and found that most of the lights they recorded matched the headlights of cars on U.S. 67 many kilometres away, bent and magnified by the sharp temperature layers that form over the grassland on still nights. The explanation has not dented the legend, and nobody has convincingly explained Ellison's sighting, made long before there were cars.",
+   "Fort D.A. Russell began as Camp Marfa during the border troubles of the 1910s, when cavalry patrolled against raids during the Mexican Revolution, and grew into a major post; in the Second World War, the nearby Marfa Army Air Field trained thousands of pilots on the high, clear plain. After both were closed, the buildings sat empty until Judd and the Dia Art Foundation bought them. That accident — a rancher's county inheriting enormous empty military buildings — is why art on Judd's scale could land here at all.",
+   "Giant made Marfa briefly famous. The cast and crew filled the hotel and rented rooms in local homes during the summer of 1955, and townspeople worked as extras. James Dean was killed in a car crash weeks after filming ended, before the movie came out. Later directors returned for the same big, empty landscape: parts of No Country for Old Men and There Will Be Blood were filmed nearby in 2006.",
+   "The Prada Marfa installation, built in 2005 by the artists Elmgreen and Dragset outside the hamlet of Valentine, was meant to slowly decay in the desert as a comment on consumerism. Instead it was broken into within days, repaired, and became one of the most photographed sites in Texas. Back in town, the old Hispanic neighbourhoods south of the tracks, with their adobe houses, are older than the art scene and have felt the rising rents most sharply."
+  ]
+ },
+ "hero": {
+  "file": "The Chinati Foundation La Fundación Chinati, Marfa, Texas 06.JPG",
+  "alt": "Donald Judd concrete works on the high-desert grassland at Chinati in Marfa"
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "id": "puerto-vallarta-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "puerto-vallarta-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Jalisco",
+  "municipality": "Puerto Vallarta",
+  "name": "Puerto Vallarta (Banderas Bay)",
+  "lat": 20.6534,
+  "lon": -105.2253,
+  "elevationM": 10,
+  "reliefContext": "Banderas Bay south shore; Sierra Madre inlandshed with sea-breeze modulation.",
+  "biome": "Tropical dry forest transitioning to humid tropical near shore",
+  "koppen": "Aw",
+  "archetypes": [
+   "tropical-isothermal",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "sea-breeze",
+   "hurricane-track",
+   "orographic-lift"
+  ],
+  "summaryShort": "Pacific resort climate — warm winter escape, humid summer with tropical cyclone watches.",
+  "summaryImmersive": "Puerto Vallarta lies on the Bay of Banderas, with the forested Sierra Madre rising directly behind the city. Winter is dry and sunny, with afternoons near 30°C and nights near 16°C, and that is the busy season. Summer is hot and very humid, with afternoons near 34°C and nights near 23°C. About three-quarters of the year's 1070 mm of rain falls from July to September, usually in heavy evening storms that come down off the mountains. Hurricanes pass offshore in most years and sometimes strike, as Kenna did in 2002. Flooding rivers and landslides on the steep slopes are the other hazards.",
+  "whyDistinct": "Bay geometry + tropical cyclone recurvature zone + strong vertical relief just inland.",
+  "climate": {
+   "tempHighC": [
+    29,
+    29,
+    30,
+    31,
+    32,
+    33,
+    33,
+    33,
+    33,
+    32,
+    31,
+    29
+   ],
+   "tempLowC": [
+    16,
+    16,
+    17,
+    18,
+    20,
+    22,
+    23,
+    23,
+    23,
+    22,
+    20,
+    17
+   ],
+   "precipMm": [
+    25,
+    15,
+    8,
+    5,
+    15,
+    180,
+    220,
+    240,
+    280,
+    110,
+    35,
+    25
+   ],
+   "annualPrecipMm": 1161,
+   "frostFreeDays": 365,
+   "hardinessZone": "11"
+  },
+  "soil": {
+   "texture": "Coastal sand and tropical alfisol",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7.5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 72,
+   "growsWell": [
+    "Coconut",
+    "Tropical ornamentals",
+    "Chile peppers"
+   ],
+   "tricky": [
+    "Temperate bulbs"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 22,
+   "microclimateUniqueness": 58,
+   "comfort": 62,
+   "growability": 72,
+   "resilience": 36,
+   "tradeoff": 52
+  },
+  "relocationFit": [
+   "hospitality retirees",
+   "remote workers"
+  ],
+  "travelFit": [
+   "whale watching",
+   "beaches"
+  ],
+  "whoWouldLove": "Tropical beach life with mountain backdrop.",
+  "whoMightNot": "Dry-climate seekers; hurricane-anxious buyers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Puerto Vallarta municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Puerto Vallarta feels like a town caught between jungle and bay. The Sierra Madre drops straight into the Bahía de Banderas here, with green hills behind the cobbled streets and warm water in front. Winter is dry and sunny, with afternoons near 30°C; summer brings heavy humidity and about 650 mm of rain in three months.",
+  "seasons": {
+   "winter": "Dry and sunny, about 30°C by day and 16°C at night. Humpback whales are in the bay from December to March.",
+   "spring": "The driest months, warming to about 32°C. The hills behind town turn brown and leafless before the rains.",
+   "summer": "Hot, humid and wet. Storms build over the mountains in the afternoon and break in the evening with heavy rain and lightning, and nights stay near 23°C.",
+   "autumn": "Rain continues through September and into October, the height of hurricane season. November brings back dry air while the hills are still green."
+  },
+  "travelerFit": "The beaches and the malecón bring most visitors, along with whale watching in winter, the old town's cobbled streets, and boat trips to the coves on the bay's south shore.",
+  "residentFit": "A resort city with a large foreign and retiree community. Winter is the season; summer residents live with heat, humidity and afternoon storms.",
+  "texture": "Hurricanes usually pass offshore, but not always: Kenna in 2002 drove the sea through the waterfront. Summer rains flood the rivers that cross town."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Puerto Vallarta",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Stronger hurricane rain rates; coral bleaching stress.",
+   "outlook2100": "Coastal tourism infrastructure at surge risk.",
+   "keyShifts": [
+    {
+     "variable": "Hurricane intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Tourism economy is storm-exposed."
+  }
+ },
+ "history": {
+  "why": "Banderas Bay’s curve and the Sierra Madre immediately inland focus afternoon convection and trap a warm, humid marine layer. Winter is the dry high season; summer is muggy and sits on a Pacific hurricane track. Sea breezes keep the beach cooler than inland Guadalajara, but they do not cancel storm surge or slope runoff. About 1,070 mm of rain falls mostly in those wet months. Mismaloya and the southern coves show how quickly headlands change exposure. Bay geometry plus cyclone exposure is the whole coastal mechanism, and the mountain wall is scenery and a rainfall engine at once.",
+  "immersive": "Warm Pacific water is the winter argument for Puerto Vallarta, and humidity is the summer one. Dry-season days feel golden and walkable; once the rains lock in, afternoons near 34 °C come with a wet weight and thunderstorms that build against the sierra. About 1,070 mm of rain falls mostly in those months. The malecón can be ten degrees kinder than inland Jalisco at the same hour, thanks to a bay breeze, while Mismaloya and the southern coves show how quickly headlands change exposure. Hurricane watches are not theoretical on this coast. The mountain wall is scenery and a rainfall engine at once.",
+  "feel": "Puerto Vallarta feels like a Mexican village that Hollywood turned into a resort without quite erasing the village. White houses with red-tiled roofs and bougainvillea climb the steep, jungle-covered hills above a cobbled old town, the Río Cuale tumbles down to the sea, and a long seaside promenade, the malecón, curves along the edge of the Bay of Banderas, one of the largest bays in Mexico. It is warm and sunny every month: the winters are dry, breezy and close to perfect, and the summers hot, humid and stormy, with towering thunderclouds over the Sierra Madre and the threat of hurricanes in the autumn.",
+  "seasons": {
+   "winter": "The high season — afternoons near 30°C, nights cooling to about 15°C, almost no rain, and steady sunshine with a fresh sea breeze. Humpback whales arrive in the bay to breed and give birth, and the town is crowded with visitors escaping the northern winter.",
+   "spring": "Warm, dry and calm — afternoons near 32°C, nights around 18°C, and clear blue skies. The hills behind town turn brown and dusty, the whales head north in March, and the sea warms up for swimming.",
+   "summer": "Hot, sticky and stormy — afternoons near 34°C, nights around 23°C, and the rainy season in full swing from late June, with thunderstorms most evenings that drench the streets and turn the jungle on the hills a vivid green. The humidity is oppressive, and the town is quiet.",
+   "autumn": "Wet then wonderful — September is the rainiest month and the peak of the hurricane season, before the rains end in October and the town greens, dries and fills with visitors again by November."
+  },
+  "travelerFit": "Visitors come for the malecón and its sculptures, the beaches of the Bay of Banderas, humpback whales in winter, the Zona Romántica, boat trips to Los Arcos and Yelapa, and the jungle-covered mountains behind town.",
+  "contrasts": [
+   {
+    "label": "San Sebastián del Oeste (≈40 km NE, ≈1,400 m higher)",
+    "note": "Up in the pine-clad Sierra Madre, the old silver-mining village is cool and misty, with chilly nights even in summer."
+   },
+   {
+    "label": "Guadalajara (≈200 km E, ≈1,560 m higher)",
+    "note": "Up on the central plateau, Jalisco's capital has a mild, dry highland climate, with cool nights and none of the coast's humidity."
+   }
+  ],
+  "history": [
+   "In the autumn of 1963 the director John Huston brought a film crew to a remote cove called Mismaloya, south of the small fishing town of Puerto Vallarta, to shoot The Night of the Iguana, based on the play by Tennessee Williams, starring Richard Burton and Ava Gardner. The real drama, however, was off the set. Burton was accompanied by Elizabeth Taylor, who was still married to someone else, and the scandalous affair between the two most famous stars in the world drew reporters and photographers from around the globe to a town that, until a few years before, could only be reached by boat, plane or mule. Burton bought Taylor a house in the hills above the town, Casa Kimberly, and built a bridge connecting it to his own house across the street. The world discovered Puerto Vallarta, and it has been coming ever since.",
+   "The Bay of Banderas was home to Indigenous peoples who fished, farmed and traded along the coast and in the river valleys long before the Spanish arrived. In the colonial era, the bay was visited by Spanish ships and pirates, but no town was founded on its shores. On 12 December 1851, the feast of the Virgin of Guadalupe, a man named Guadalupe Sánchez Torres founded a settlement at the mouth of the Río Cuale, called Las Peñas de Santa María de Guadalupe, to supply salt to the silver mines in the mountains, which used it to refine ore.",
+   "In 1918 the town was renamed Puerto Vallarta in honour of Ignacio L. Vallarta, a liberal lawyer and former governor of Jalisco. For decades it remained a quiet village of fishermen and farmers, connected to the rest of Mexico only by sea and air. After the success of The Night of the Iguana, roads and an international airport were built, and hotels spread along the shores of the bay. Today Puerto Vallarta is one of Mexico's most popular resorts, with a large community of foreign residents, and it is known as one of the most welcoming destinations in Latin America for gay travellers."
+  ],
+  "deepTitle": "The Iguana effect",
+  "deep": [
+   "The church of Our Lady of Guadalupe, the symbol of Puerto Vallarta, has a tower topped by a large crown held up by angels, said to be modelled on the crown of the Empress Carlota, wife of Maximilian. The original crown fell in an earthquake in 1995 and was replaced by a lighter copy. Every December, pilgrims parade to the church for the feast of the Virgin.",
+   "Each winter, from December to March, humpback whales migrate from the cold waters of the North Pacific to the warm waters of the Bay of Banderas to mate and give birth. Whale-watching boats leave from the marinas, and the whales can sometimes be seen leaping from the water from the beaches and the malecón.",
+   "In October 2002 Hurricane Kenna, one of the most powerful hurricanes to strike Mexico's Pacific coast, made landfall north of the bay and sent huge waves crashing over Puerto Vallarta's malecón, damaging hotels and restaurants. The malecón was later rebuilt and is now lined with sculptures, including a famous bronze of a boy riding a seahorse.",
+   "The village of Mismaloya, where The Night of the Iguana was filmed, has become a tourist attraction, and the ruins of the film set still stand on the headland. Nearby is Los Arcos, a group of granite islands with natural arches, a marine park where visitors snorkel and dive among tropical fish."
+  ]
+ },
+ "hero": {
+  "file": "Playa de Los Muertos.jpg",
+  "alt": "Los Muertos Beach and bay light at Puerto Vallarta"
+ }
+}

@@ -1,0 +1,264 @@
+{
+ "id": "yellowknife-nt",
+ "group": "canada-2",
+ "place": {
+  "id": "yellowknife-nt",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Northwest Territories",
+  "municipality": "Yellowknife",
+  "name": "Yellowknife",
+  "lat": 62.454,
+  "lon": -114.3718,
+  "elevationM": 206,
+  "reliefContext": "Great Slave Lake's north shore; on the Canadian Shield; subarctic continental.",
+  "biome": "Boreal-taiga transition",
+  "koppen": "Dfc",
+  "archetypes": [
+   "subarctic-continental",
+   "lake-moderated",
+   "frost-hollow"
+  ],
+  "drivers": [
+   "continentality",
+   "polar-jet-exposure",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "One of the coldest capitals in the world — winter means drop to −26°C, summer days reach 22°C, and the aurora runs 240 nights a year.",
+  "summaryImmersive": "Yellowknife sits on bare rock on the north shore of Great Slave Lake, at about 62° north. Winter is long, dark and very cold: afternoons average about −18°C and nights about −27°C, and colder spells come every year. The air is dry and the sky often clear, which makes this one of the most reliable places in the world to see the aurora. The lake is frozen for about half the year. Summer is short and bright, with afternoons near 20°C and daylight nearly all night. Only about 290 mm of precipitation falls in a year. Wildfire is the summer risk. The whole city was evacuated in August 2023.",
+  "whyDistinct": "Deep continental subarctic position with major freshwater lake moderation only during ice-free months.",
+  "climate": {
+   "tempHighC": [
+    -21.9,
+    -18.7,
+    -12.1,
+    -1.4,
+    9.6,
+    17.8,
+    21.1,
+    18.6,
+    11.1,
+    1.6,
+    -10.9,
+    -18.6
+   ],
+   "tempLowC": [
+    -30.1,
+    -28.1,
+    -22.8,
+    -11.1,
+    -0.4,
+    8.1,
+    12.4,
+    10.4,
+    3.8,
+    -4.8,
+    -18.6,
+    -26.9
+   ],
+   "precipMm": [
+    16,
+    14,
+    14,
+    10,
+    18,
+    26,
+    38,
+    37,
+    38,
+    34,
+    23,
+    21
+   ],
+   "snowCm": [
+    22,
+    18,
+    20,
+    14,
+    8,
+    0,
+    0,
+    0,
+    6,
+    30,
+    32,
+    26
+   ],
+   "annualPrecipMm": 289,
+   "frostFreeDays": 100,
+   "hardinessZone": "2a"
+  },
+  "soil": {
+   "texture": "Thin till over Shield bedrock",
+   "drainage": "moderate",
+   "phRange": [
+    5.6,
+    6.6
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 24,
+   "hardinessZone": "2a",
+   "growsWell": [
+    "Tundra-hardy greens",
+    "Short-season potatoes"
+   ],
+   "tricky": [
+    "Almost everything"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "2014 and 2023 massive fire seasons."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "mixed"
+   }
+  },
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 82,
+   "comfort": 34,
+   "resilience": 32,
+   "growability": 24,
+   "tradeoff": 72
+  },
+  "relocationFit": [
+   "aurora-centric life",
+   "northern service workers"
+  ],
+  "travelFit": [
+   "aurora",
+   "ice road"
+  ],
+  "whoWouldLove": "Northern dreamers.",
+  "whoMightNot": "Cold-sensitive anyone.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 78,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Yellowknife",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Yellowknife feels like a frontier city built on bare granite beside a lake that freezes over. Once Great Slave Lake ices up it no longer softens the cold, so January nights average about −28°C through long, aurora-lit darkness; then the light swings back, June and July bring days that barely end and afternoons near 22°C, and the dry continental air yields only about 290 mm of precipitation a year.",
+  "seasons": {
+   "winter": "Dark, dry and very cold: afternoons average −18°C and nights −27°C. The lake ice grows thick enough for an ice road to Dettah, and aurora is visible on most clear nights.",
+   "spring": "Bright and still frozen. Afternoons average right at freezing, the snow glares under long daylight, and the lake ice lasts into late May or June.",
+   "summer": "No real darkness in June, warm days near 20°C, and nights near 9°C. Houseboats float on Yellowknife Bay, and the mosquitoes are fierce.",
+   "autumn": "Over quickly. Birch turn yellow in early September, aurora returns with the dark, and by October afternoons hover near 2°C with snow on the ground."
+  },
+  "travelerFit": "Visitors come mainly for the aurora, in late summer and again in deep winter, and for fishing, paddling and the ice road.",
+  "residentFit": "A government and mining city, far from any other. It suits people who earn northern wages and are at ease with cold and dark.",
+  "texture": "Cold is the constant. Wildfire is the newer threat: in August 2023 the entire city was evacuated as fires approached. Everything costs more this far north."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Yellowknife AP",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Rapid winter warming; permafrost degradation.",
+   "outlook2100": "Major ecosystem shifts.",
+   "keyShifts": [
+    {
+     "variable": "Permafrost",
+     "direction": "down"
+    },
+    {
+     "variable": "Winter cold",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Most rapidly warming climate region in North America."
+  }
+ },
+ "history": {
+  "why": "Great Slave Lake is a thermal flywheel only while it is open. Once ice locks the north arm, Yellowknife is a dry continental subarctic station at 62° north, with January darkness and severe cold. Short, warm summers and a huge annual range follow. Shield bedrock and lake fetch shape wind and ice fog. Aurora frequency is a sky consequence of that dry, dark winter, not a separate climate. Inland muskeg without the lake is even harsher in autumn; the locked lake is why January feels fully continental. Open-water autumn and locked-ice winter are two different towns on the same rocks.",
+  "immersive": "Old Town’s rock and ice roads sit on Shield knobs that drop straight into Great Slave Lake, and in January the lake is a white plain rather than a moderating sea. Woodsmoke and ice fog hang on still mornings; the sun sketches a low arc and leaves. Summer reverses the script: long light, warm afternoons, and mosquitoes in every muskeg pocket. Dettah’s lights across the ice are a reminder that this is Dene water first. The aurora is statistically generous here because the air is dry and the nights are long, not because the cold is decorative.",
+  "feel": "Yellowknife feels like a frontier city on the edge of the Arctic. The capital of the Northwest Territories stands on the rocky shore of Great Slave Lake, among stunted spruce and ancient granite, where gold miners, Dene families, bush pilots and government workers live in a mix of glass offices, houseboats and the shacks of Old Town. The climate is extreme: winters are long, dark and brutally cold, with some of the best northern lights on earth, and summers short but bright, with the sun barely setting in June.",
+  "seasons": {
+   "winter": "Brutally cold and dark — afternoons near −18°C, nights near −27°C, and cold snaps that drop the thermometer below −40°C. The days shrink to about five hours of light around the solstice, but the long nights are lit by the aurora borealis, which dances overhead on most clear nights. Great Slave Lake freezes thick enough to carry ice roads, and houseboats on the bay are locked in the ice.",
+   "spring": "Late but bright — afternoons rising from about −10°C in March to 15°C by late May, with sunshine returning in force and snow lingering into May. March and April bring long, sunny days of snowmobiling and ice fishing, while the ice on the lake doesn't break up until June.",
+   "summer": "Short, warm and endless — afternoons near 20°C, nights around 10°C, and nearly twenty hours of daylight around the summer solstice, when the sun barely sets. Boaters and paddlers take to the lake, and the town celebrates with festivals. Wildfire smoke is a growing threat.",
+   "autumn": "Brief and colourful — September afternoons near 10°C, the tundra and birches turning gold and red, and the first snow by early October. The aurora returns as the nights lengthen, and the lake begins to freeze by late November."
+  },
+  "travelerFit": "Visitors come for some of the best aurora viewing on earth from late August to April, dog sledding, the ice road across Great Slave Lake in winter, the houseboats and fish fry of Old Town and the midnight sun in June.",
+  "contrasts": [
+   {
+    "label": "Fort Smith (≈300 km S, on the Alberta border)",
+    "note": "Further south, Fort Smith's summers are warmer and its winters a little milder, though still bitterly cold."
+   },
+   {
+    "label": "Inuvik (≈1,100 km NW, above the Arctic Circle)",
+    "note": "In the far north, Inuvik has colder winters with weeks of polar night and a true midnight sun in summer."
+   }
+  ],
+  "history": [
+   "On 24 January 1978, a Soviet satellite called Kosmos 954 fell out of orbit and broke up over northern Canada, scattering radioactive debris across a long swathe of the Northwest Territories, from Great Slave Lake east into the Barrens. The satellite had been powered by a small nuclear reactor. Canadian and American teams launched Operation Morning Light, searching the frozen wilderness by plane and on foot in temperatures far below zero, and recovered dozens of radioactive fragments, some of them dangerously hot. Canada billed the Soviet Union for the cleanup, which eventually paid about half. Yellowknife, as the base for the search, briefly found itself at the centre of a Cold War drama.",
+   "The Dene shore of Great Slave Lake was home to the T'atsaot'ine, known to traders as the Yellowknives for the copper knives they made, and to the Tłı̨chǫ, or Dogrib, people. A Yellowknives leader named Akaitcho guided the British explorer John Franklin on his first Arctic expedition in 1820. Gold was found on the shore of Yellowknife Bay in the 1930s, and prospectors and mining companies rushed in; the Con Mine opened in 1938 and the Giant Mine in 1948, and the town grew around them. In 1967 Yellowknife became the capital of the Northwest Territories.",
+   "The gold mines closed in the early 2000s, but by then diamonds had been discovered in the Barrens north of Yellowknife, and the city became the supply base for some of the world's richest diamond mines, reached in winter by ice roads hundreds of kilometres long. In August 2023, as wildfires approached, the entire city of about 20,000 people was evacuated, by road and air, in one of the largest evacuations in northern Canadian history; the fires stopped short, and residents returned weeks later. Today Yellowknife is a government and mining city, and a destination for visitors from around the world who come to see the northern lights."
+  ],
+  "deepTitle": "Gold and diamonds",
+  "deep": [
+   "The Giant Mine left one of the worst environmental legacies in Canada. Roasting the gold ore released arsenic, and about 237,000 tonnes of toxic arsenic trioxide dust was stored in underground chambers. To keep it from leaking into the groundwater and Great Slave Lake, the government is freezing the ground around the chambers, a solution that will need to be maintained indefinitely. The cleanup is expected to cost billions of dollars.",
+   "Diamonds were discovered north of Yellowknife in 1991 by two prospectors, Chuck Fipke and Stewart Blusson, after years of searching for the tiny indicator minerals that trace diamond-bearing rock. The Ekati mine opened in 1998, followed by others, making Canada one of the world's leading diamond producers. The mines are supplied by winter ice roads, built across frozen lakes, which featured in the television series Ice Road Truckers.",
+   "Yellowknife sits under the auroral oval, a ring around the North Pole where the northern lights are most frequent, and visitors can see them on about 240 nights a year. Thousands of tourists, many from Japan and China, come each winter to watch the lights from heated cabins and teepees outside the city.",
+   "The houseboats of Yellowknife Bay are home to a small, independent community that lives on the water in summer and on the ice in winter, reaching shore by boat, snowmobile or on foot. The Old Town, on a rocky peninsula, preserves the cabins and shacks of the gold-rush era, and the bush planes that serve the North take off from the bay."
+  ]
+ },
+ "hero": {
+  "file": "Prince of Wales Northern Heritage Centre, Yellowknife, NT, from city hall.jpg",
+  "alt": "Frame Lake and the Prince of Wales Northern Heritage Centre on a summer day in Yellowknife, Northwest Territories"
+ }
+}

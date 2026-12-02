@@ -1,0 +1,245 @@
+{
+ "id": "lone-pine-ca",
+ "group": "usa-4",
+ "place": {
+  "id": "lone-pine-ca",
+  "tier": "C",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Lone Pine",
+  "name": "Lone Pine (Owens Valley)",
+  "lat": 36.606,
+  "lon": -118.0629,
+  "elevationM": 1130,
+  "reliefContext": "Owens Valley floor between the Sierra Nevada and Inyo/White mountains; one of the deepest continental basins in North America.",
+  "biome": "Saltbush desert scrub and alluvial fans",
+  "koppen": "BWk",
+  "archetypes": [
+   "basin-inversion",
+   "gap-wind-corridor",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "inversion",
+   "gap-winds",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "Sierra front-row seats — howling easterlies, blazing sun, and the tallest escarpment in the Lower 48 looming west.",
+  "summaryImmersive": "Lone Pine lies on the floor of the Owens Valley at 1130 m, directly below Mount Whitney and the highest part of the Sierra Nevada. The range takes nearly all the moisture from Pacific storms, and the valley floor is desert. Summer is hot, with afternoons near 36°C and nights near 19°C. Winter days are sunny and mild, near 14°C, with nights around freezing. The road to Whitney Portal climbs about 1400 m in 20 km, into air about 10°C cooler. Wind is frequent, and it raises dust from the dry bed of Owens Lake. Drought, summer heat and wildfire smoke are the main risks.",
+  "whyDistinct": "Extreme rain shadow plus basin geometry yields persistent inversions and frequent gap winds through passes.",
+  "climate": {
+   "tempHighC": [
+    12,
+    14,
+    18,
+    22,
+    27,
+    33,
+    37,
+    36,
+    31,
+    24,
+    16,
+    12
+   ],
+   "tempLowC": [
+    -3,
+    -1,
+    2,
+    5,
+    9,
+    13,
+    16,
+    15,
+    10,
+    4,
+    -1,
+    -3
+   ],
+   "precipMm": [
+    28,
+    25,
+    20,
+    8,
+    6,
+    3,
+    8,
+    10,
+    8,
+    10,
+    12,
+    22
+   ],
+   "annualPrecipMm": 159,
+   "frostFreeDays": 200,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Sandy alkaline alluvium",
+   "drainage": "excessive",
+   "phRange": [
+    7.5,
+    8.5
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 42,
+   "growsWell": [
+    "Native desert perennials with drip"
+   ],
+   "tricky": [
+    "Most fruit without heavy amendment"
+   ],
+   "homeGarden": "Windbreaks essential; alkaline water common."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 64,
+   "microclimateUniqueness": 88,
+   "comfort": 38,
+   "growability": 42,
+   "resilience": 40,
+   "tradeoff": 68
+  },
+  "relocationFit": [
+   "climbers",
+   "desert photographers"
+  ],
+  "travelFit": [
+   "Alabama Hills",
+   "Whitney"
+  ],
+  "whoWouldLove": "High-desert aesthetes and peak baggers.",
+  "whoMightNot": "Humidity seekers; noise-sensitive — freight trains run the valley.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Lone Pine",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Lone Pine feels like living at the foot of a granite wall. Mount Whitney and the High Sierra rise some 3,300 m above the valley floor beyond the Alabama Hills and strip the Pacific storms dry, leaving the Owens Valley floor sunny, gusty and parched — July afternoons near 37°C, crisp winter days in the low teens, and snow on the crest that glows pink at dawn.",
+  "seasons": {
+   "winter": "Crisp, sunny days near 14°C and nights near 1°C. Nearly all the year's moisture arrives now, as rain or a little snow on the valley floor and deep snow on the crest above.",
+   "spring": "Afternoons warm to about 23°C and the wind picks up, raising dust from the dry bed of Owens Lake. Snowmelt fills the creeks that cross the Alabama Hills.",
+   "summer": "Hot and bone dry, about 36°C by day, with only about 12 mm of rain all season. Nights cool to 19°C, and the high Sierra trailheads above are far milder.",
+   "autumn": "The finest season on the valley floor. Afternoons average 25°C, the air is still, and cottonwoods along the creeks turn yellow in late October."
+  },
+  "travelerFit": "Climbers and hikers come for Mount Whitney; photographers and film fans come for the Alabama Hills. Death Valley is a couple of hours east.",
+  "residentFit": "A small highway town with few services. It fits climbers, photographers and retirees who want desert light and can drive a long way for most things.",
+  "texture": "Heat and aridity are the baseline, and the valley's water has been exported to Los Angeles for a century. Dust off the Owens Lake bed and wildfire smoke both affect the air."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Lone Pine 8 SW",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Hotter summers; dust events may increase with playa dynamics.",
+   "outlook2100": "Water stress absolute.",
+   "keyShifts": [
+    {
+     "variable": "Heat",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Tourism to public lands is economically dominant."
+  }
+ },
+ "history": {
+  "why": "Lone Pine’s climate is extreme rain shadow plus a basin deep enough to invert. The Sierra wrings Pacific storms; the valley floor gets about 255 mm of precipitation, howling gap winds, and summer heat near 37°C while Whitney’s summit holds snow. Cold air pools in winter. Dust from the desiccated Owens Lake and smoke from Sierra fires ride the same trapped air. Neighboring west-slope Sequoia country is a rainforest by comparison. The Alabama Hills sit on the same fault that broke in 1872. Nowhere else in the Lower 48 stacks a 4,000-metre wall, a saltbush floor, and a city aqueduct in one view.",
+  "immersive": "Morning in Lone Pine often starts with wind already working the saltbush and a wall of granite so close it distorts scale. Mount Whitney hangs nine thousand feet above the Alabama Hills, which themselves are only the tips of a buried scarp. Summer afternoons on the floor push past 37°C; a short drive to Whitney Portal drops the temperature as if someone opened a cellar door. Winter nights pool cold in the basin while the peaks stay brighter. About 255 mm of rain and snow fall in a year. Dust from Owens Lake and smoke from somewhere over the crest are the haze that makes sunsets red and lungs cautious. This is desert in the hydraulic shadow of the highest Sierra.",
+  "feel": "Lone Pine feels like the front row of the most dramatic stage in America. The Sierra Nevada rises almost 3,300 m straight up from the town's back yard to the summit of Mount Whitney, catching the Pacific's storms and leaving the Owens Valley sunny, windy and dry. Summers are desert-hot, winters brisk and brilliant, and the light on the granite at dawn turns the whole escarpment pink. Across the valley, the dried bed of Owens Lake is a reminder of where the water went.",
+  "seasons": {
+   "winter": "Crisp, sunny and windy — afternoons near 14°C, nights just above freezing, and the Sierra crest above town buried in snow. Strong winds can whip through the valley ahead of storms, and occasionally a light snow dusts the Alabama Hills. Most days are cloudless, and the snowy peaks glow pink at sunrise.",
+   "spring": "Warm and gusty — afternoons climbing from about 19°C in March to 28°C by late May, the desert blooming with wildflowers in good years, and strong winds that can raise great clouds of dust from the dry bed of Owens Lake. Snow still caps the high peaks, and climbers start their attempts on Mount Whitney.",
+   "summer": "Hot, dry and blazing — afternoons near 36°C, nights cooling to about 19°C, and very little rain, though thunderstorms can build over the Sierra and the White Mountains on monsoon afternoons. Hikers flock to Whitney Portal, 2,500 m up, to escape the heat and begin the climb to the highest summit in the lower forty-eight.",
+   "autumn": "Warm, clear and golden — September afternoons near 32°C easing to about 18°C by November, cool nights and very little rain. Aspens turn gold in the canyons below the Sierra crest in October, the air is still and clear, and it is one of the best seasons for climbing Mount Whitney before the first snows close the high trails."
+  },
+  "travelerFit": "Visitors come for the Alabama Hills, where hundreds of westerns were filmed, the trailhead to Mount Whitney, the highest peak in the lower forty-eight, and the Manzanar National Historic Site just up the road.",
+  "contrasts": [
+   {
+    "label": "Mount Whitney summit (≈20 km W, ≈3,300 m higher)",
+    "note": "The highest peak in the lower forty-eight is an arctic world above town, with freezing nights even in July and snow most of the year."
+   },
+   {
+    "label": "Death Valley (≈100 km E, ≈1,200 m lower)",
+    "note": "Over the Inyo Mountains and down in the sub-sea-level basin, summer afternoons run about 10°C hotter."
+   }
+  ],
+  "history": [
+   "At 2:30 in the morning on 26 March 1872, one of the largest earthquakes in California's history tore along the base of the Sierra Nevada and dropped the Owens Valley floor several metres in seconds. Lone Pine's adobe buildings collapsed, and 27 of the town's roughly 250 people were killed; many of them were buried together in a mass grave that can still be seen north of town. In Yosemite Valley, more than 150 km away, the naturalist John Muir was thrown from his bed in his cabin, ran outside and shouted, by his own account, A noble earthquake! The fault scarp it left is still visible along the edge of the Alabama Hills.",
+   "The Owens Valley Paiute, who call themselves Nüümü and their land Payahuunadü, the land of flowing water, had diverted streams from the Sierra for centuries to irrigate fields of wild seed plants and roots. Settlers came in the 1860s, using the Paiute ditches for their own ranches, and conflict led to the army marching about a thousand Paiute out of the valley in 1863. Many later returned. In 1873, a year after the earthquake, three fishermen from Lone Pine made the first recorded ascent of the highest mountain in the United States, which surveyors had named for the geologist Josiah Whitney; the fishermen, unimpressed, called it Fisherman's Peak.",
+   "In the early 1900s Los Angeles quietly bought up land and water rights in the Owens Valley and built an aqueduct to carry the water 375 km south; when it opened in 1913 its engineer, William Mulholland, told the crowd: There it is. Take it. Owens Lake dried up within a decade, and in 1924 angry ranchers seized the aqueduct's spillway near Lone Pine and released the water back into the valley. Los Angeles won. During the Second World War, more than ten thousand Japanese Americans were held at the Manzanar camp a few kilometres north. Meanwhile Hollywood had discovered the Alabama Hills, and since 1920 hundreds of films have been shot among their rounded boulders."
+  ],
+  "deepTitle": "Quake, water, film",
+  "deep": [
+   "The 1872 earthquake was so powerful that it was felt across most of California and Nevada. Along the fault, the ground dropped and shifted sideways by several metres, and a fence near Lone Pine was offset by about 5 m. The same fault system has lifted the Sierra Nevada and dropped the Owens Valley over millions of years, which is why the escarpment above Lone Pine is the steepest and tallest mountain front in the lower forty-eight.",
+   "The California water wars were among the bitterest conflicts in western history. Los Angeles agents posed as ranchers to buy water rights in the valley, and once the aqueduct was built, the city pumped more and more groundwater. Ranchers dynamited the aqueduct repeatedly in the 1920s. Owens Lake, once a large salt lake that supported steamboats, became one of the biggest sources of dust pollution in the country; since the 2000s, Los Angeles has spent billions spreading water and gravel over the lake bed to control the dust.",
+   "The Manzanar War Relocation Center held Japanese Americans from 1942 to 1945 in rows of tarpaper barracks under the Sierra. The photographer Ansel Adams documented life in the camp, and the site is now a national historic site with a reconstructed mess hall and barracks. A white memorial obelisk, built by internees in 1943, stands in the camp cemetery and is the site of an annual pilgrimage.",
+   "The Alabama Hills, named by Confederate sympathisers after a Confederate warship, became Hollywood's favourite backdrop for westerns. Gunga Din, How the West Was Won and countless Hopalong Cassidy films were shot here, as were scenes from Tremors, Iron Man and Django Unchained. The Museum of Western Film History in Lone Pine tells the story, and each autumn a film festival brings back fans of the old westerns."
+  ]
+ },
+ "hero": {
+  "file": "View of Mt. Whitney from Lone Pine, CA.jpg",
+  "alt": "Mount Whitney rising above Lone Pine and the Owens Valley",
+  "focusY": 35
+ }
+}

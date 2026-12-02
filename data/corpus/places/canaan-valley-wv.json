@@ -1,0 +1,311 @@
+{
+ "id": "canaan-valley-wv",
+ "group": "usa-3",
+ "place": {
+  "id": "canaan-valley-wv",
+  "tier": "B",
+  "country": "USA",
+  "region": "West Virginia",
+  "municipality": "Davis / Canaan Valley",
+  "name": "Canaan Valley",
+  "lat": 39.05,
+  "lon": -79.45,
+  "elevationM": 980,
+  "reliefContext": "High Allegheny plateau basin; the highest valley east of the Mississippi, ringed by ridges, with cold-air pooling unusual for the Appalachians.",
+  "biome": "Boreal relict: balsam fir, red spruce, cranberry bogs",
+  "koppen": "Dfb (near-subarctic anomaly)",
+  "archetypes": [
+   "cold-air-pool",
+   "frost-hollow",
+   "alpine-tundra"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "inversion",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "The coldest valley east of the Mississippi — a boreal-relict bog basin with January means near −6°C at 39° latitude.",
+  "summaryImmersive": "Canaan Valley is a geological and climatic anomaly: a 980-meter-high plateau basin in West Virginia that behaves meteorologically like northern Maine or eastern Canada. Summer afternoons rarely exceed 23°C; winter lows routinely fall below −25°C; frost is possible every month. The flora reflects this: red spruce, balsam fir, cranberry bogs, and sphagnum moss — Appalachian remnants of Pleistocene climate. The cold pool forms because the valley is surrounded by higher ridges that trap clear-night radiative cooling, and because the peat soils conduct poorly.",
+  "whyDistinct": "Combination of high plateau elevation, closed basin geometry, boreal peat soils, and exposure to Canadian air masses produces an anomalously cold climate at southern latitude.",
+  "climate": {
+   "tempHighC": [
+    -0.4,
+    0.8,
+    6.4,
+    13.1,
+    19.1,
+    22.6,
+    24.4,
+    23.4,
+    19.4,
+    13.2,
+    7.4,
+    2.4
+   ],
+   "tempLowC": [
+    -11.3,
+    -11.1,
+    -6.6,
+    -2,
+    3.6,
+    8.1,
+    10.6,
+    9.8,
+    5.8,
+    0.1,
+    -4.6,
+    -9.1
+   ],
+   "precipMm": [
+    100,
+    88,
+    108,
+    102,
+    108,
+    110,
+    120,
+    112,
+    88,
+    94,
+    102,
+    100
+   ],
+   "snowCm": [
+    60,
+    60,
+    50,
+    18,
+    2,
+    0,
+    0,
+    0,
+    0,
+    4,
+    28,
+    56
+   ],
+   "sunshinePct": [
+    32,
+    38,
+    44,
+    50,
+    54,
+    58,
+    62,
+    60,
+    52,
+    42,
+    30,
+    28
+   ],
+   "humidity": [
+    82,
+    78,
+    72,
+    68,
+    72,
+    75,
+    78,
+    76,
+    72,
+    68,
+    75,
+    82
+   ],
+   "annualPrecipMm": 1232,
+   "frostFreeDays": 95,
+   "hardinessZone": "4b",
+   "diurnalSummerC": 15
+  },
+  "soil": {
+   "texture": "Peaty histosols over sandstone",
+   "drainage": "poor",
+   "phRange": [
+    4.2,
+    5.4
+   ],
+   "waterHolding": "high",
+   "notes": "Cranberry bog muck; strongly acid."
+  },
+  "growability": {
+   "score": 30,
+   "hardinessZone": "4b",
+   "growsWell": [
+    "Blueberries",
+    "Cranberries",
+    "Cool-crops",
+    "Boreal natives"
+   ],
+   "tricky": [
+    "Most conventional crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 50,
+    "winterLowDeltaC": -6,
+    "summerHighDeltaC": -5,
+    "note": "vs. surrounding lower-elevation Appalachian valleys"
+   }
+  ],
+  "scores": {
+   "hiddenGem": 90,
+   "microclimateUniqueness": 94,
+   "comfort": 46,
+   "resilience": 58,
+   "growability": 30,
+   "tradeoff": 54
+  },
+  "liveSignals": {
+   "costPressure": 38,
+   "accessFriction": 52,
+   "note": "Canaan Valley State Park and ski tourism anchor the economy, but Tucker County's remote Allegheny plateau location, limited specialty care beyond Elkins, and short growing season are the live-here filter behind the boreal cold-pool fame.",
+   "sources": [
+    {
+     "label": "Canaan Valley Resort State Park",
+     "url": "https://wvstateparks.com/park/canaan-valley-resort-state-park/"
+    },
+    {
+     "label": "Tucker County — community profile",
+     "url": "https://tuckercountycommission.com/"
+    },
+    {
+     "label": "Davis Health System — regional hospital",
+     "url": "https://www.davishealthsystem.org/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "boreal-ecosystem lovers",
+   "writers who want solitude"
+  ],
+  "travelFit": [
+   "Blackwater Falls",
+   "cross-country skiing"
+  ],
+  "whoWouldLove": "Anyone fascinated by climate anomalies and deep ecological rarity.",
+  "whoMightNot": "Those who want a predictable growing season.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Canaan Valley feels like northern Maine dropped into West Virginia — a 980 m plateau basin where summer afternoons rarely exceed 24°C, winter nights often fall well below −15°C, and red spruce, balsam fir, and cranberry bogs survive as Pleistocene relicts at 39° north.",
+  "seasons": {
+   "winter": "Severe and boreal — afternoons near freezing, nights near −11°C and often far colder as cold pools form on clear nights, with cross-country skiing on some of the East's best Nordic terrain.",
+   "spring": "Late and cautious — frost possible into May, bogs greening slowly, and the first warm afternoons in June feeling like a gift after a long cold season.",
+   "summer": "Cool and lush — highs near 24°C, evenings in the low teens, and a mountain-biking and hiking season that never overheats even in August.",
+   "autumn": "Brief and golden — hardwood color on the surrounding ridges, the first hard frosts arriving early, and boreal relict ecosystems preparing for another long winter."
+  },
+  "travelerFit": "Visitors come for Blackwater Falls, Canaan Valley Resort cross-country skiing, and one of the most ecologically rare cold-pool basins in eastern North America.",
+  "residentFit": "It rewards boreal-ecosystem lovers and solitude seekers who accept a frost-free season of under five months and remote Allegheny plateau logistics.",
+  "texture": "An Appalachian climate anomaly of global conservation value — the main things to weigh are brutal winter cold, a very short growing season, and limited specialty care beyond Elkins."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Davis 3SE coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "USGS Allegheny relict bogs",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer winters, longer growing seasons; boreal relict ecosystems under stress.",
+   "outlook2100": "Risk of losing spruce-fir community; climate shifting out of cold-pool regime.",
+   "keyShifts": [
+    {
+     "variable": "Winter cold extremes",
+     "direction": "down"
+    },
+    {
+     "variable": "Ecosystem composition",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "An increasingly rare climate pocket; conservation value is high."
+  },
+  "deepSections": [
+   {
+    "id": "canaan-boreal-basin",
+    "title": "A boreal basin inside the central Appalachians",
+    "paragraphs": [
+     "Canaan Valley behaves colder than its latitude because elevation and shape work together. The basin floor radiates freely on clear nights, while surrounding ridges slow the export of dense air. Peat and wetland surfaces then reinforce the cool, damp microclimate.",
+     "That is why red spruce, balsam fir, sphagnum, and cranberry bog communities persist here while warmer Appalachian valleys nearby support very different forests. The anomaly is ecological, not just statistical."
+    ]
+   },
+   {
+    "id": "canaan-conservation-pressure",
+    "title": "Cold refuge under a warming ceiling",
+    "paragraphs": [
+     "Warming does not erase the basin shape, but it does raise the background climate that the cold pool starts from. Snowpack duration, spruce-fir stress, and wetland hydrology become the key variables to watch.",
+     "For visitors and residents, the practical trade is solitude and cool summer air in exchange for a short growing season, persistent wet ground, and winter conditions that can feel much farther north than West Virginia suggests."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Canaan is a high Allegheny plateau basin, a canoe-shaped trough near 980 m ringed by Cabin, Canaan, and Brown mountains. Cold air drains off those ridges on clear nights and ponds on the peat-rich floor, where sphagnum and cranberry muck conduct heat poorly. The geometry is a frost hollow more typical of boreal country than of 39° north. Elevation already cuts summer warmth; the closed basin then adds inversions that can frost any month. Relict red spruce, balsam fir, and bog plants persist because this cold pool has outlasted the retreat of Pleistocene climate from the surrounding ridges.",
+  "immersive": "Walk the valley boardwalks and the air feels a latitude farther north: red spruce, yellow birch, and cranberry in standing water, with fog hanging after a clear night. Ridges around the basin trap radiatively cooled air so that dawn on the peat flats can be sharp even in July. Davis, on the Blackwater rim, sits slightly above the deepest pool, yet the same Allegheny height keeps afternoons modest. Snow lingers on north-facing Cabin Mountain slopes into spring, which is why downhill skiing took root here. The tradeoff is a short, uncertain growing season and a wetland complex that floods, freezes, and stores water in ways a typical Appalachian cove does not.",
+  "seasons": {
+   "summer": "Cool and green, with a northern edge — afternoons near 24°C, but nights that drop to about 12°C on the valley floor and occasionally flirt with frost even in July, when cold air drains off the ridges into the bogs. Thunderstorms roll through often, mist lifts off the wetlands at dawn, and wild blueberries ripen on the high ground by August."
+  },
+  "history": [
+   "In October 1746 a survey party struggled across these mountains to mark the western boundary of Lord Fairfax's vast Virginia estate, and planted a stone at the source of the Potomac's North Branch. One surveyor, Thomas Lewis, kept a journal that is one of the best complaints ever written about the Alleghenies: endless rain, laurel thickets so dense the men had to crawl, horses tumbling down rocks, and the general impression of a country nobody in their right mind would try to settle. For a long time, nobody did. The high valley beside his route stayed a wilderness of red spruce, bogs and rhododendron for more than a century, and the settlers who eventually ventured in named it, perhaps hopefully, Canaan — the promised land.",
+   "The Shawnee and Seneca had hunted these ridges, but the cold, wet valley floor never held villages; the last elk in the eastern mountains survived here until the nineteenth century. Then came the railroad. In 1884 the West Virginia Central reached the Blackwater River, and the coal baron Henry Gassaway Davis — later, at eighty, the oldest major-party candidate for vice president in American history — laid out a town named after himself. Lumber companies cut the great spruce forests of the valley in a few decades, and fires that followed burned not only the slash but the thick organic soil beneath it, leaving bare rock and stumps where the forest had stood for millennia.",
+   "By the 1920s the timber was gone and the valley was a burnt-over pasture with a few farms and hunting camps. Its revival came slowly: a state park in 1963, a state-park ski resort in 1971 (private ski areas had run in the valley since 1951), and a long fight in the 1970s and 1980s over an electric utility's plan to flood the valley for a pumped-storage power project. The plan was defeated, and in 1994 Canaan Valley became the five-hundredth national wildlife refuge in the country, protecting the largest wetland in West Virginia — and the coldest, most northern-feeling valley in the eastern United States."
+  ],
+  "deepTitle": "Spruce, fire, refuge",
+  "deep": [
+   "The Fairfax Stone, which Lewis's party set up in 1746, marked one of the strangest boundaries in colonial history. Thomas, Lord Fairfax, owned some 21,000 square kilometres of northern Virginia granted to his family by the king, and the stone fixed the western end of a line that defined his empire. A young surveyor named George Washington worked for Fairfax a few years later, and the stone's site is now a tiny state park a short drive north of Davis.",
+   "Henry Gassaway Davis built a fortune in coal, timber and railroads and served as a U.S. senator from West Virginia. His company towns of Davis and Thomas boomed with mills and miners, and his railroad carried the valley's spruce out by the trainload. In 1904, already eighty years old, he was the Democratic nominee for vice president alongside Alton Parker; they lost in a landslide to Theodore Roosevelt.",
+   "Logging on the scale practised here destroyed more than the trees. Without the dense canopy, the deep humus that had built up over centuries dried out and burned, sometimes smouldering underground for months. The Blackwater River, stained dark as tea by the tannins of hemlock and spruce, still pours over Blackwater Falls just outside Davis, and red spruce has slowly returned to parts of the valley, but ecologists consider the forests only partly recovered a century later.",
+   "The battle over the pumped-storage project ran for nearly two decades. Allegheny Power wanted to dam the Blackwater and turn much of the valley into a reservoir; conservationists argued that the wetlands were irreplaceable. Federal agencies eventually denied the key permit, and the land passed to the Fish and Wildlife Service. Today the refuge protects woodcock, beaver, and boreal plants such as cranberry, which persist this far south only because the valley's cold-air pool keeps nights so chilly — a refuge that warming summers may test."
+  ]
+ },
+ "hero": {
+  "file": "CanaanValley3.JPG",
+  "alt": "The northern half of Canaan Valley seen from Harmon Knob, West Virginia"
+ }
+}

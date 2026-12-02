@@ -1,0 +1,242 @@
+{
+ "id": "xilitla-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "xilitla-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "San Luis Potosí",
+  "municipality": "Xilitla",
+  "name": "Xilitla (Huasteca Cloud Forest)",
+  "lat": 21.3858,
+  "lon": -98.9919,
+  "elevationM": 600,
+  "reliefContext": "Windward Sierra Madre Oriental; reliably cloud-fed.",
+  "biome": "Montane cloud forest",
+  "koppen": "Cfa",
+  "archetypes": [
+   "cloud-forest"
+  ],
+  "drivers": [
+   "orographic-lift"
+  ],
+  "summaryShort": "Cloud-forest refuge in the Huasteca Potosina — windward Gulf moisture keeps slopes eternally green and wet.",
+  "summaryImmersive": "Xilitla sits at about 600 m on the slope of the Sierra Madre Oriental that faces the Gulf of Mexico, in the Huasteca region of San Luis Potosí. Moist air from the Gulf rises against the mountains and keeps the hillsides wet and densely forested. About 1520 mm of rain falls in a year, and September alone brings about 330 mm. It is warm and humid: afternoons average about 26°C in winter and 32°C in summer. In winter, cold fronts from the north bring days of mist and drizzle. The English poet Edward James built Las Pozas here, a garden of concrete towers and stairways among the waterfalls. Floods and landslides are the main hazards.",
+  "whyDistinct": "Gulf moisture + windward slope = reliable cloud forest.",
+  "climate": {
+   "tempHighC": [
+    21.6,
+    23.4,
+    26.1,
+    28.4,
+    29.6,
+    29,
+    28.3,
+    28.8,
+    28.2,
+    26.9,
+    24.4,
+    22
+   ],
+   "tempLowC": [
+    12.3,
+    13.6,
+    15.6,
+    17.8,
+    19.2,
+    19.6,
+    19.1,
+    19.1,
+    19,
+    17.8,
+    15.4,
+    13.1
+   ],
+   "precipMm": [
+    78,
+    56,
+    52,
+    86,
+    162,
+    330,
+    298,
+    286,
+    342,
+    248,
+    142,
+    96
+   ],
+   "annualPrecipMm": 2176,
+   "frostFreeDays": 365,
+   "hardinessZone": "12a equiv."
+  },
+  "soil": {
+   "texture": "Leached forest loam on karst limestone",
+   "drainage": "moderate",
+   "phRange": [
+    5,
+    6
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 68,
+   "growsWell": [
+    "Coffee",
+    "Citrus",
+    "Sugarcane",
+    "Tropical fruit"
+   ],
+   "tricky": [
+    "Cool-season crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 80,
+   "microclimateUniqueness": 82,
+   "comfort": 68,
+   "resilience": 60,
+   "growability": 68,
+   "tradeoff": 42
+  },
+  "relocationFit": [
+   "cloud-forest dwellers"
+  ],
+  "travelFit": [
+   "Las Pozas",
+   "cascades"
+  ],
+  "whoWouldLove": "Cloud-forest dreamers.",
+  "whoMightNot": "Those wanting sunshine.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Xilitla municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Xilitla feels like a hillside the Gulf never stops watering. Moist air from the Gulf of Mexico runs into the Sierra Madre Oriental here and wrings out about 1,500 mm of rain, mostly June to October, so the Huasteca slopes drip with ferns, orchids and coffee; summer afternoons still reach the low 30s, while winter nortes bring mist, drizzle and nights near 12°C.",
+  "seasons": {
+   "winter": "Nortes bring days of mist and fine drizzle to a season of mild afternoons near 26°C and cool nights near 12°C, and the coffee harvest is under way.",
+   "spring": "The hottest and haziest months, with afternoons near 32°C. The rivers of the Huasteca run their clearest turquoise before the rains.",
+   "summer": "Heavy rain on most afternoons and nights, about 630 mm over the season. It is hot and close, near 33°C by day, and the forest drips.",
+   "autumn": "September is by far the wettest month. Rivers run brown and high, afternoons average 29°C, and the rain eases only in November."
+  },
+  "travelerFit": "Visitors come for Las Pozas, Edward James's surrealist concrete garden in the forest, and for the waterfalls, rivers and caves of the Huasteca Potosina.",
+  "residentFit": "A small hill town of Nahua and Tének communities, coffee growers and guesthouses. It suits people comfortable with humidity, steep streets and a long road to any city.",
+  "texture": "Landslides and road closures follow heavy rain on these slopes, and rivers rise quickly. Mold and damp are part of living in a cloud forest."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Xilitla station",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warming; cloud base rises.",
+   "outlook2100": "Cloud-forest stress.",
+   "keyShifts": [
+    {
+     "variable": "Cloud base",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Cloud ecosystems vulnerable."
+  }
+ },
+ "history": {
+  "why": "Windward Sierra Madre Oriental at 600 m still intercepts Gulf moisture hard enough to drip. Cloud forest, waterfalls, and 1500 mm-class rainfall follow. Afternoons can be warm-humid, nights mild; this is not a cool highland at 2,000 m. Orographic lift is the whole trick: the same latitude’s interior is far drier. Landslide and flood risk ride with the green. Las Pozas is a garden in that machine, not the machine itself.",
+  "immersive": "Gulf air hits the Huasteca escarpment and turns into noise: water on leaves, water in gullies, water on the convent’s old stone. Xilitla’s streets stay slick when the interior plateau is dust. At 600 m the heat never fully leaves—summer afternoons in the low 30s °C are real—but cloud and shade cut the burn, and nights hold in the teens. Orchids, ferns, and coffee tell the same story as the ruined Augustinian fortress: this slope is wet enough to rot wood and grow almost anything. When a norte or a stalled tropical wave sits on the range, the forest drips for days. Sun is a break, not a default. Bring mold strategy along with the walking shoes.",
+  "feel": "Xilitla feels like a dream lost in the jungle. Perched on the steep, green slopes of the Sierra Madre Oriental, where moist air from the Gulf of Mexico rises and condenses into clouds, the town is surrounded by cloud forest, coffee plantations and waterfalls. The air is warm and humid all year, mist drifts through the trees in the mornings, and heavy rains fall from late spring to autumn. Hidden in the forest nearby is one of the strangest creations in the world: a surrealist garden of concrete towers and staircases leading nowhere.",
+  "seasons": {
+   "winter": "Mild and misty — afternoons near 26°C on clear days, nights around 12°C, and periods of fog and drizzle brought by cold northern winds. The forest stays green, and the coffee harvest is under way on the slopes around town.",
+   "spring": "Warm and gradually wetter — afternoons rising from about 29°C in March to 33°C by May, with the first heavy rains arriving in late spring. Orchids and bromeliads bloom in the forest, and the rivers are clear and blue.",
+   "summer": "Hot, humid and very wet — afternoons near 33°C, nights around 20°C, and heavy rain most afternoons, sometimes with tropical storms from the Gulf. The waterfalls roar, the jungle is at its lushest, and the paths through Las Pozas are slick with moss.",
+   "autumn": "Wet then clearing — September and October bring some of the heaviest rains of the year, with the risk of floods and landslides, before the weather cools and dries in November. The coffee berries ripen red on the bushes."
+  },
+  "travelerFit": "Visitors come for Las Pozas, Edward James's surreal concrete garden in the jungle, along with the turquoise rivers, waterfalls and swallow-filled pit caves of the Huasteca Potosina.",
+  "residentFit": "It suits artists, coffee growers and nature lovers who want a small town in the cloud forest, and who accept heavy rains, muggy summers and a long, winding road to the nearest city.",
+  "contrasts": [
+   {
+    "label": "Ciudad Valles (≈90 km N, in the lowlands)",
+    "note": "Down on the coastal plain, Ciudad Valles is hotter and drier, without the mist of the cloud forest."
+   },
+   {
+    "label": "Jalpan de Serra (≈50 km SW, in the Sierra Gorda)",
+    "note": "In a valley on the drier side of the mountains, Jalpan's climate is warmer and less rainy, with dry scrub on the hills."
+   }
+  ],
+  "history": [
+   "In the 1940s an eccentric British millionaire named Edward James, who had been a patron of the surrealist painters Salvador Dalí and René Magritte, came to Mexico looking for orchids and found Xilitla, a small town in the cloud forest of the Huasteca. He bought a coffee plantation in a valley full of waterfalls and pools, and for nearly forty years, until his death in 1984, he spent much of his fortune building a surreal garden in the jungle. With local workers, he built concrete sculptures shaped like giant flowers, columns, arches, staircases that spiral into the sky and lead nowhere, and buildings with no walls. He called it Las Pozas, the pools, and he lived in a house in the town, surrounded by parrots, snakes and other animals.",
+   "The Teenek, or Huastec, people lived in the mountains and valleys of the Huasteca for centuries before the Aztecs reached the region, and Nahua peoples later settled in the area; the name Xilitla comes from Nahuatl. After the Spanish conquest, Augustinian friars arrived in 1537, and in the mid-sixteenth century they built a fortified convent in Xilitla, one of the oldest colonial buildings in the state of San Luis Potosí. The mountainous region remained remote, and its Teenek and Nahua communities kept much of their culture and language.",
+   "Through the nineteenth and twentieth centuries, coffee and citrus became the region's main crops, grown on the steep slopes around the town. After Edward James's death, Las Pozas fell into disrepair, until a foundation bought it in 2007 and began restoring it. In 2012 the Mexican government declared it an artistic monument, and it has become one of the most visited sites in the Huasteca. Today Xilitla is a Pueblo Mágico, a base for exploring the region's waterfalls, rivers and caves."
+  ],
+  "deepTitle": "Surrealist jungle",
+  "deep": [
+   "Edward James was born in 1907 into one of the richest families in Britain, and rumoured to be an illegitimate grandson of King Edward VII. He funded the surrealist movement in the 1930s, buying works by Dalí and Magritte, who painted him in a famous portrait showing the back of his head reflected in a mirror. He sold much of his art collection to pay for Las Pozas.",
+   "Las Pozas covers about 30 hectares of forest, with more than thirty sculptures and structures built of reinforced concrete, many of them shaped like flowers, bamboo and other plants. Water from waterfalls flows through the garden into a series of natural pools. The concrete structures, overgrown with moss and vines, seem to blend into the forest.",
+   "The Sótano de las Golondrinas, the Cave of Swallows, about 40 km from Xilitla, is one of the deepest open-air pit caves in the world, a vertical shaft about 370 m deep. Every morning, thousands of white-collared swifts and green parakeets spiral out of the pit in a huge flock, and every evening they dive back in, a spectacle that draws visitors from around the world.",
+   "The Huasteca Potosina, the region around Xilitla, is famous for its turquoise rivers and waterfalls, such as Tamul, which plunges more than 100 m into a canyon, and the pools of Micos and Minas Viejas. The water's colour comes from limestone dissolved from the surrounding mountains."
+  ]
+ },
+ "hero": {
+  "file": "Las Pozas, Xilitla (7159081639).jpg",
+  "alt": "Las Pozas pools and cloud-forest vegetation at Xilitla"
+ }
+}

@@ -1,0 +1,340 @@
+{
+ "id": "victoria-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "victoria-bc",
+  "tier": "B",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Victoria",
+  "name": "Victoria & Saanich Peninsula",
+  "lat": 48.4284,
+  "lon": -123.3656,
+  "elevationM": 23,
+  "reliefContext": "Southern tip of Vancouver Island in the lee of the Olympic Range; rain shadow + marine moderation.",
+  "biome": "Garry oak meadow / Douglas-fir coast",
+  "koppen": "Csb",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "cool-summer-maritime",
+   "mediterranean-pocket",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "marine-layer"
+  ],
+  "summaryShort": "Canada's mildest major city — a Mediterranean-leaning rain-shadow pocket on the Pacific.",
+  "summaryImmersive": "Victoria sits in the rain shadow of the Olympic Mountains, 60 km south across the Strait of Juan de Fuca. Annual precipitation is a half to two-thirds of Vancouver's across the strait. Summers are dry and mild; winters are the softest in Canada — rare freezes, almost no snow, daffodils in February. The Garry oak meadows and arbutus on southern Vancouver Island are the northernmost examples of a Mediterranean-adjacent plant community in North America.",
+  "whyDistinct": "The Olympic rain shadow extends across the Strait of Juan de Fuca and up onto the Saanich Peninsula. Marine influence moderates temperature in every season.",
+  "climate": {
+   "tempHighC": [
+    7.6,
+    9.1,
+    11.2,
+    13.6,
+    16.5,
+    18.9,
+    21.4,
+    21.6,
+    19.7,
+    14.6,
+    9.9,
+    7.1
+   ],
+   "tempLowC": [
+    1.4,
+    1.8,
+    3.1,
+    4.7,
+    7.3,
+    9.8,
+    11.6,
+    11.7,
+    9.8,
+    7,
+    3.8,
+    1.6
+   ],
+   "precipMm": [
+    125,
+    95,
+    77,
+    44,
+    37,
+    28,
+    16,
+    20,
+    30,
+    64,
+    127,
+    146
+   ],
+   "snowCm": [
+    10,
+    5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    8
+   ],
+   "humidity": [
+    78,
+    72,
+    66,
+    58,
+    56,
+    56,
+    54,
+    56,
+    62,
+    72,
+    78,
+    80
+   ],
+   "sunshinePct": [
+    26,
+    35,
+    42,
+    53,
+    58,
+    62,
+    72,
+    68,
+    58,
+    40,
+    27,
+    23
+   ],
+   "annualPrecipMm": 809,
+   "frostFreeDays": 240,
+   "gdd10": 1150,
+   "hardinessZone": "8b",
+   "chillHours": 1600,
+   "diurnalSummerC": 10,
+   "diurnalWinterC": 6
+  },
+  "soil": {
+   "texture": "Sandy loam over glacial outwash; pockets of clay",
+   "drainage": "good",
+   "phRange": [
+    5.8,
+    6.6
+   ],
+   "organicMatterPct": [
+    3,
+    6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 82,
+   "hardinessZone": "8b",
+   "growsWell": [
+    "Mediterranean herbs",
+    "Grapes (cool-climate)",
+    "Apples",
+    "Pears",
+    "Figs",
+    "Garlic",
+    "Camellia"
+   ],
+   "tricky": [
+    "Heat-loving crops",
+    "Citrus (marginal)"
+   ],
+   "orchard": "Emerging cool-climate wine production; mild chill-hour climates."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Island interior fires; 2023 was severe regionally."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "2021 heat dome hit ~40°C."
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 100,
+    "precipDeltaPct": -50,
+    "note": "vs Vancouver across the strait."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Vancouver, BC",
+    "note": "Wetter, cloudier, cooler summer mornings."
+   },
+   {
+    "label": "Tofino, BC",
+    "note": "Hyper-maritime; 3x precipitation."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 24,
+   "microclimateUniqueness": 82,
+   "comfort": 86,
+   "resilience": 74,
+   "growability": 82,
+   "tradeoff": 34
+  },
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 28,
+   "note": "Capital-region housing market has tightened sharply since 2020; major airport and BC Ferries integrate Victoria into the south-coast services hub.",
+   "sources": [
+    {
+     "label": "CMHC — Victoria housing market report",
+     "url": "https://www.cmhc-schl.gc.ca/"
+    },
+    {
+     "label": "Capital Regional District — Victoria housing",
+     "url": "https://www.crd.bc.ca/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "retirees",
+   "climate refugees",
+   "heat-averse"
+  ],
+  "travelFit": [
+   "gardens",
+   "cool-summer escape"
+  ],
+  "whoWouldLove": "Canadians seeking the mildest climate in their country.",
+  "whoMightNot": "Those wanting hot summers or real snow. Housing-cost-sensitive relocators — Greater Victoria has been one of Canada's tightest markets since 2020.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Victoria feels like the softest corner of Canada. Tucked in the Olympic rain shadow across the strait, it gets a half to two-thirds of Vancouver's rain, almost no snow, and daffodils in February — a Garry-oak, Mediterranean-leaning pocket on the Pacific.",
+  "seasons": {
+   "winter": "The mildest in the country — afternoons near 8°C, frost rare, snow rarer still, and the rain arriving soft and gray rather than harsh. Gardens never fully shut down.",
+   "spring": "Famously early: blossoms by February, afternoons climbing through the teens, and the rain easing as the dry season builds while the rest of Canada thaws.",
+   "summer": "Dry, mild, and bright — afternoons near 21°C with low humidity and long northern daylight. Air conditioning is an afterthought; the sea keeps the heat honest.",
+   "autumn": "Gentle and golden before the wet returns — mild afternoons, the arbutus peeling, and the first big Pacific fronts rolling in by November."
+  },
+  "travelerFit": "Visitors come for the Inner Harbour and Butchart Gardens, whale watching, and Vancouver Island's mild outdoor life.",
+  "residentFit": "It rewards retirees, gardeners, and mild-weather seekers who want walkable city life with the gentlest winter in Canada.",
+  "texture": "An easy maritime life with a catch: the main things to weigh are gray, wet winters, island access and ferry logistics, and high coastal housing costs."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Victoria Gonzales Heights 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "Climate Atlas of Canada — Victoria",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   },
+   {
+    "label": "AAFC Canadian Soil Information Service — Soil Landscapes of Canada",
+    "kind": "other",
+    "url": "https://sis.agr.gc.ca/cansis/nsdb/slc/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because ECCC normals, federal terrain/soil context, and atlas relief reasoning agree; site exposure, wildfire smoke, and winter maintenance still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer drier summers; irrigation demand up; milder winters.",
+   "outlook2100": "Mediterranean character intensifies; water stress emerges.",
+   "keyShifts": [
+    {
+     "variable": "Summer drought",
+     "direction": "up"
+    },
+    {
+     "variable": "Winter warmth",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Among Canada's most climate-resilient major cities for heat."
+  },
+  "deepSections": [
+   {
+    "id": "victoria-olympic-shadow",
+    "title": "Olympic rain shadow at city scale",
+    "paragraphs": [
+     "Victoria's mildness is not just latitude or ocean. The Olympic Mountains remove a large share of Pacific moisture before air crosses the Strait of Juan de Fuca, leaving the Saanich Peninsula brighter and drier than most nearby coastlines.",
+     "That rain-shadow geometry explains why gardens, Garry oak meadows, and dry-summer trails sit within sight of much wetter Vancouver Island forests."
+    ]
+   },
+   {
+    "id": "victoria-marine-limits",
+    "title": "Marine limits on heat and cold",
+    "paragraphs": [
+     "The surrounding straits limit both extremes. Winter air arriving over water is softened before reaching the city, while summer sea breezes and cool water suppress the worst afternoon heat compared with inland British Columbia.",
+     "Heat domes can still break through, but the baseline remains one of Canada's strongest low-heat urban climates."
+    ]
+   },
+   {
+    "id": "victoria-garden-water",
+    "title": "Garden privilege with a water bill",
+    "paragraphs": [
+     "The long frost-free season supports an unusual mix of figs, palms, camellias, garlic, apples, and Mediterranean herbs. Summer drought is the main garden constraint, not winter cold.",
+     "The best sites use soil depth, mulch, and rain storage to carry plants across the dry season. Without that planning, the same rain shadow that creates comfort becomes a water-management problem."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Olympic Mountains stand sixty kilometres south across the Strait of Juan de Fuca and wring Pacific storms before the air reaches southern Vancouver Island. Victoria therefore takes roughly half Vancouver's rain while sitting in the same marine bath: summers dry and mild, winters rarely below freezing, snow a brief interruption. The Saanich Peninsula extends that rain-shadow pocket northward into Garry oak and camas meadow, the northern edge of a Mediterranean-adjacent plant community. Marine air caps heat that the Interior cannot escape. The mildness is purchased with cloud, housing cost, and a summer that never truly bakes.",
+  "immersive": "Victoria sits in the rain shadow of the Olympic Mountains, 60 km south across the Strait of Juan de Fuca. Annual precipitation is a half to two-thirds of Vancouver's across the strait. Summers are dry and mild; winters are the softest in Canada — rare freezes, almost no snow, daffodils in February. Garry oak meadows and arbutus on southern Vancouver Island are the northernmost examples of a Mediterranean-adjacent plant community in North America, a camas landscape Lekwungen families managed with fire. The Inner Harbour still smells of salt and kelp on a still morning. The mildness is real, and it is purchased with cloud, a housing market among Canada's tightest, and a summer that never truly bakes.",
+  "history": [
+   "On a Sunday morning in April 1858, the people of Victoria, then a quiet Hudson's Bay Company fort town of a few hundred people, were coming out of church when the American steamer Commodore pulled into the harbour and landed some 450 men with picks, shovels and gold pans. Word had reached San Francisco that gold had been found on the Fraser River, on the mainland of what would become British Columbia, and Victoria was the only port of entry. Over the next few months, tens of thousands of gold seekers poured through the town, buying supplies and mining licences. Tents and shacks sprang up everywhere, prices soared, and Victoria was transformed almost overnight from a fur-trading outpost into a busy colonial city.",
+   "The Lekwungen people — today the Songhees and Esquimalt Nations — lived around the harbour for thousands of years, harvesting camas bulbs from the oak meadows they managed with fire, and fishing for salmon and herring. In 1843 James Douglas of the Hudson's Bay Company chose the site for a new fort, worried that the company's headquarters on the Columbia River would fall to the United States. Between 1850 and 1854 he signed treaties with the local nations, among the few treaties ever made in British Columbia, paying them mostly in blankets for their lands. In 1871 British Columbia joined Canada, with Victoria as its capital.",
+   "The young architect Francis Rattenbury designed the Parliament Buildings, completed in 1898, and the grand Empress Hotel, opened in 1908, which together frame the Inner Harbour. But the railway went to Vancouver, which soon outgrew its rival, and Victoria settled into its role as a government town and a retirement haven with a famously English flavour of gardens, afternoon teas and double-decker buses. The painter Emily Carr was born here in 1871, and Jennie Butchart turned her husband's exhausted limestone quarry into the world-famous Butchart Gardens. Today Victoria is known for its mild climate, the mildest of any major Canadian city."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Francis Rattenbury's own story ended in tragedy. After designing many of British Columbia's finest buildings, his reputation and fortune declined, and he moved to England with his second wife, Alma. In 1935 he was beaten to death at their home in Bournemouth by the couple's young chauffeur, George Stoner, who was having an affair with Alma. Stoner was sentenced to death but reprieved; Alma, who was acquitted, took her own life days after the trial.",
+   "Emily Carr, Victoria's most famous artist, travelled up the coast of British Columbia painting the totem poles and villages of the First Nations and the dense, swirling rainforests. Her work was little appreciated for much of her life, and she ran a boarding house in Victoria to support herself. Recognition came only in her later years, and she is now one of Canada's most celebrated painters.",
+   "Jennie Butchart began planting around her husband's limestone quarry in 1904, and from 1909 turned the worked-out pit itself into a garden. Using soil brought in by horse and cart, she created a sunken garden on the floor of the quarry, and over the years the gardens grew to include Japanese, Italian and rose gardens. More than a million visitors come each year, and the gardens are a National Historic Site of Canada.",
+   "Victoria's mild climate comes from its position in the rain shadow of the Olympic Mountains of Washington State and the mountains of Vancouver Island, which block much of the rain carried by Pacific storms. The city gets less than half the rainfall of Vancouver and much more sunshine, and its winters are so mild that flowers bloom in February, when the city holds an annual flower count to show off to the rest of snowbound Canada."
+  ]
+ },
+ "hero": {
+  "file": "British Columbia Parliament Buildings - Pano - HDR.jpg",
+  "alt": "The British Columbia Parliament Buildings on Victoria's Inner Harbour, British Columbia"
+ }
+}

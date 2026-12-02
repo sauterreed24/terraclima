@@ -1,4 +1,5 @@
 import { useMemo } from "react";
+import { deferredSearchProseVersion } from "../data/places";
 import { searchPlaces, suggestPlaceSearches } from "../lib/place-search";
 import type { Place } from "../types";
 
@@ -16,6 +17,8 @@ export default function SearchSuggestions({ query, pool, resultCount, onPick, cl
   className?: string;
 }) {
   const q = query.trim();
+  // Experience and chapter text join search after first paint; re-read then.
+  const proseVersion = deferredSearchProseVersion();
   const { lead, picks } = useMemo(() => {
     const close = q !== "" && searchPlaces(pool, q).mode === "fuzzy";
     if (!close && (q === "" || resultCount > 0)) return { lead: "", picks: [] as string[] };
@@ -26,7 +29,8 @@ export default function SearchSuggestions({ query, pool, resultCount, onPick, cl
       ? `No exact match for “${q}”. Showing close matches.`
       : picks.length > 0 ? `No places match “${q}”.` : "";
     return { lead, picks };
-  }, [q, pool, resultCount]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- proseVersion: same query, more search text
+  }, [q, pool, resultCount, proseVersion]);
 
   return (
     <>

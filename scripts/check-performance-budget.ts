@@ -171,6 +171,21 @@ if (largestEntry && largestEntry.gz > BUDGETS.largestEntryJsGzip) {
   );
 }
 
+// Experience copy (feel, seasons, fit, texture) is profile-only. The byte
+// ceiling alone would not notice it riding in first load again, so look for it.
+{
+  const corpusDir = join(ROOT, "data/corpus/places");
+  const sample = readdirSync(corpusDir).filter(f => f.endsWith(".json")).slice(0, 40);
+  const sentences = sample
+    .map(f => (JSON.parse(readFileSync(join(corpusDir, f), "utf8")) as { experience?: { texture?: string } }).experience?.texture)
+    .filter((t): t is string => typeof t === "string" && t.length > 60)
+    .map(t => t.slice(10, 50));
+  const initialText = initialJsHrefs.map(href => readFileSync(resolveAssetPath(href), "utf8")).join("\n");
+  const leaked = sentences.filter(fragment => initialText.includes(fragment));
+  if (sentences.length < 20) violations.push(`Experience-copy check found only ${sentences.length} sample sentences`);
+  if (leaked.length > 0) violations.push(`Experience copy is in first-load JS again (${leaked.length} of ${sentences.length} sampled sentences), e.g. "${leaked[0]}"`);
+}
+
 const atlasData = findAssetByStem("atlas-data");
 if (atlasData) {
   const raw = statSync(atlasData).size;

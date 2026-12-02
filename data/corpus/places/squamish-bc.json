@@ -1,0 +1,260 @@
+{
+ "id": "squamish-bc",
+ "group": "canada-2",
+ "place": {
+  "id": "squamish-bc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Squamish",
+  "name": "Squamish (Howe Sound)",
+  "lat": 49.7016,
+  "lon": -123.1558,
+  "elevationM": 5,
+  "reliefContext": "Head of Howe Sound fjord where Squamish River fresh water meets Georgia Strait marine air.",
+  "biome": "Coastal western hemlock–cedar forest",
+  "koppen": "Cfb",
+  "archetypes": [
+   "fjord-inlet",
+   "cool-summer-maritime",
+   "gap-wind-corridor"
+  ],
+  "drivers": [
+   "marine-layer",
+   "orographic-lift",
+   "gap-winds"
+  ],
+  "summaryShort": "Wet Coast winters, mild summers, and notorious Squamish Valley outflow winds when interior high pressure builds.",
+  "summaryImmersive": "Squamish lies at the head of Howe Sound, a fjord north of Vancouver, beneath the granite wall of the Stawamus Chief. Mountains on both sides wring out Pacific storms, and about 2240 mm of precipitation falls in a year, most of it from October to March. Winter is mild at sea level, with afternoons near 6°C, though Arctic air sometimes pours down the valley from the interior as a strong, cold north wind. On summer afternoons the wind blows the other way, up the sound, steady enough to make the town a centre for kiteboarding. Summer afternoons reach about 24°C. Floods, landslides and debris flows on steep ground are the main hazards.",
+  "whyDistinct": "Fjord head + narrow valley alignment creates focused gap winds and cloud transitions unlike open coast or interior.",
+  "climate": {
+   "tempHighC": [
+    5,
+    7,
+    10,
+    13,
+    17,
+    20,
+    23,
+    23,
+    19,
+    14,
+    8,
+    5
+   ],
+   "tempLowC": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    11,
+    13,
+    13,
+    10,
+    6,
+    2,
+    0
+   ],
+   "precipMm": [
+    280,
+    220,
+    200,
+    150,
+    120,
+    95,
+    60,
+    70,
+    110,
+    220,
+    320,
+    310
+   ],
+   "humidity": [
+    82,
+    80,
+    78,
+    76,
+    76,
+    78,
+    80,
+    82,
+    82,
+    82,
+    84,
+    84
+   ],
+   "annualPrecipMm": 2155,
+   "frostFreeDays": 240,
+   "hardinessZone": "8b"
+  },
+  "soil": {
+   "texture": "Alluvium and glacial outwash near river; thin podzols upslope",
+   "drainage": "good",
+   "phRange": [
+    5.2,
+    6.5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 58,
+   "growsWell": [
+    "Cool brassicas",
+    "Berries",
+    "Hemlock-shade natives"
+   ],
+   "tricky": [
+    "Heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 76,
+   "comfort": 70,
+   "growability": 58,
+   "resilience": 54,
+   "tradeoff": 44
+  },
+  "relocationFit": [
+   "climbers",
+   "wind-sport athletes"
+  ],
+  "travelFit": [
+   "Stawamus Chief",
+   "Sea to Sky Gondola"
+  ],
+  "whoWouldLove": "Mountain–ocean people who commute to Vancouver occasionally.",
+  "whoMightNot": "Budget renters; sun-belt seekers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Squamish",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Squamish feels like the sea and the Coast Mountains squeezed into one fjord. At the head of Howe Sound, Pacific storms pile against the granite walls and drop about 2,200 mm of rain, mostly from October to March; summers turn warm and sunny, with afternoons near 25°C and a steady sea wind up the sound, while winter outflow winds can howl down the valley.",
+  "seasons": {
+   "winter": "Rain, and a great deal of it: about 830 mm from December to February, with snow close above town. Afternoons average 6°C, and bald eagles gather along the rivers to feed on spawned-out salmon.",
+   "spring": "Showery and brightening, with afternoons averaging about 15°C. The waterfalls are at full volume, and the granite begins to dry out for climbing.",
+   "summer": "Warm, dry spells near 24°C by day and 13°C at night. A thermal wind blows up Howe Sound on nearly every sunny afternoon, which is what the kiteboarders come for.",
+   "autumn": "The storms return in October, and November is often the wettest month of the year. Afternoons average 14°C, and salmon fill the Cheakamus and Mamquam."
+  },
+  "travelerFit": "Climbers come for the Stawamus Chief, and everyone else for the gondola, Shannon Falls, mountain-bike trails and kiteboarding on the sound.",
+  "residentFit": "A former logging town turned outdoor base, an hour from Vancouver. It suits people who climb, ride and paddle and can live with months of rain.",
+  "texture": "The town sits on a river delta beneath steep, unstable mountains, so floods and debris flows are the natural hazards. Winter rain is relentless, and smoke drifts in during bad fire summers."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Squamish Airport",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer storms; landslide risk increases on saturated slopes.",
+   "outlook2100": "Snowline rises; rain-on-snow events more frequent.",
+   "keyShifts": [
+    {
+     "variable": "Pine beetle pressure",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Terrain-focused hazards dominate."
+  }
+ },
+ "history": {
+  "why": "Howe Sound is a fjord. At its head, Squamish River freshwater meets Strait of Georgia marine air in a narrow valley that funnels outflow winds when interior high pressure builds. Orographic lift on the surrounding granite dumps heavy winter rain and, sometimes, snow. Summers are mild and marine. Vancouver, a short drive south, is wet too but lacks the gap-wind corridor and the floodplain pinch. The Chief’s granite and the estuary together make a climate of rain, outflow, and flood risk. The gap-wind corridor is why kite sailors and cloud watchers use the same spit.",
+  "immersive": "The Chief’s granite wall throws afternoon shade onto the valley floor while Howe Sound still glints to the south, and the outflow can arrive as a wall of cold air that kite sailors wait for. Winter is the Wet Coast: long rain, low cloud, and occasional Arctic outbreaks that stick snow on the Chief while the town sits in a mix of slush and wind. Summer warmth is real by coastal standards and still maritime. Logging trucks and climbing vans share the highway. This is a fjord-head town, not a Vancouver suburb that happens to have a monolith.",
+  "feel": "Squamish feels like a mountain town at the head of a fjord, where the sea, the rivers and the granite walls meet. The Stawamus Chief, a huge granite dome, towers over the town; snowy peaks rise all around; and Howe Sound stretches south toward Vancouver. Winters are wet and grey, with heavy rain and snow on the mountains, while summers are warm and sunny, made for climbing, biking and kiteboarding in the strong winds that funnel up the sound.",
+  "seasons": {
+   "winter": "Wet, grey and sometimes wild — afternoons near 6°C, nights near freezing, and heavy rain from Pacific storms, with snow on the surrounding peaks and occasionally in town. When cold, dry air builds over the interior, fierce outflow winds roar down the Squamish valley toward the sea. Thousands of bald eagles gather along the rivers to feed on spawning salmon.",
+   "spring": "Fresh and dramatic — afternoons warming from about 10°C in March to 19°C by late May, waterfalls thundering off the cliffs with snowmelt, and frequent showers. Climbers return to the granite walls as soon as they dry.",
+   "summer": "Warm, sunny and breezy — afternoons near 25°C, nights around 13°C, and a strong afternoon wind that blows up Howe Sound from the sea, making it one of the best kiteboarding spots in Canada. Climbers swarm the Chief, mountain bikers fill the trails, and smoke from interior wildfires sometimes drifts in.",
+   "autumn": "Wet and colourful — September stays warm and sunny, but by October the heavy rains return. Salmon run up the rivers, and the eagles begin to arrive. The first snow dusts the peaks by late October."
+  },
+  "travelerFit": "Visitors come for climbing the granite of the Stawamus Chief, riding the Sea to Sky Gondola, kitesurfing on Howe Sound, mountain biking and watching thousands of bald eagles gather in winter at Brackendale.",
+  "residentFit": "It suits climbers, mountain bikers, kiters and young families who commute or work remotely from Vancouver, and who accept heavy winter rain, rising prices and a fast-growing town.",
+  "contrasts": [
+   {
+    "label": "Whistler (≈60 km N, ≈670 m higher)",
+    "note": "Up the Sea-to-Sky Highway, Whistler gets deep snow in winter and slightly cooler summers, with less rain in town but much more on the mountains."
+   },
+   {
+    "label": "Vancouver (≈45 km S)",
+    "note": "At the mouth of Howe Sound, Vancouver gets a good deal less rain than Squamish, which sits where storms pile up against the mountains."
+   }
+  ],
+  "history": [
+   "In the summer of 1961 two climbers, Jim Baldwin and Ed Cooper, set out to climb the Grand Wall of the Stawamus Chief, a sheer granite cliff more than 500 m high that rises directly above the highway into Squamish. Using pitons and bolts, they inched their way up over more than forty days spread across several weeks, sleeping on ledges and returning to the ground to rest. Crowds gathered on the highway to watch, and traffic jams formed as drivers stopped to stare. When the two men reached the summit, they became celebrities, and their climb launched Squamish's reputation as one of the great rock-climbing centres of North America.",
+   "The Skwxwú7mesh, or Squamish, people have lived at the head of Howe Sound for thousands of years, fishing for salmon in the rivers and gathering in villages along the estuary. In their stories, the Stawamus Chief is Siy̓ám̓ Smánit, a longhouse turned to stone by the Transformer Brothers. In the late nineteenth century, settlers began logging the forests, and in 1914 the Pacific Great Eastern Railway was built north from Squamish into the interior. It took decades to finish, and people joked that its initials stood for Please Go Easy or Prince George Eventually. In 1923 sixteen Squamish villages joined together as one nation.",
+   "For most of the twentieth century, Squamish was a logging and mill town, cut off from Vancouver by the steep cliffs of Howe Sound until a highway was blasted along the shore in 1958. The Sea-to-Sky Highway was rebuilt for the 2010 Winter Olympics in Whistler, and Squamish began to grow rapidly as an outdoor recreation town and a commuter suburb for Vancouver. Today it is famous for climbing, mountain biking, kiteboarding and its winter gathering of bald eagles."
+  ],
+  "deepTitle": "Granite and eagles",
+  "deep": [
+   "The Stawamus Chief is one of the largest granite monoliths in the world, rising about 700 m above Howe Sound. More than a thousand climbing routes now cover its walls, and hikers can reach its three summits by a steep trail. The rock was formed about 100 million years ago, and glaciers of the last ice age sculpted it into its present shape.",
+   "Each winter, thousands of bald eagles gather near the village of Brackendale, just north of Squamish, to feed on chum salmon that have spawned and died in the rivers. In 1994 volunteers counted 3,769 eagles in a single day, one of the largest gatherings of bald eagles ever recorded. The area is now protected as the Brackendale Eagles Provincial Park.",
+   "A squamish is a word used on the British Columbia coast for a strong, cold wind that blows down a mountain inlet from the interior in winter. These outflow winds can reach gale force and drop temperatures sharply. In summer, the opposite happens: the sun heats the land, and cool air rushes up Howe Sound from the sea, creating the steady afternoon winds that kiteboarders and windsurfers love.",
+   "The Woodfibre pulp mill, across Howe Sound from Squamish, operated for nearly a century before closing in 2006, and its waste had polluted the sound for decades. Since its closure, the waters have recovered remarkably, and orcas, dolphins and humpback whales have returned to Howe Sound after decades of absence."
+  ]
+ },
+ "hero": {
+  "file": "Howe Sound, Squamish.jpg",
+  "alt": "Howe Sound fjord water and mountains at Squamish"
+ }
+}

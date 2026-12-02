@@ -1,0 +1,335 @@
+{
+ "id": "guanajuato-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "guanajuato-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Guanajuato",
+  "municipality": "Guanajuato",
+  "name": "Guanajuato",
+  "lat": 21.019,
+  "lon": -101.2574,
+  "elevationM": 2000,
+  "reliefContext": "Steep canyon town in the Sierra de Guanajuato, a colonial silver-mining landscape.",
+  "biome": "Pine-oak / semi-arid highland",
+  "koppen": "BSk / Cwb margin",
+  "archetypes": [
+   "eternal-spring-highland",
+   "canyon-sheltered"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "aspect-slope"
+  ],
+  "summaryShort": "A steep colonial silver-mining canyon town at 2000 m — mild year-round, dry, and photogenic.",
+  "summaryImmersive": "Guanajuato is built along a narrow ravine at about 2000 m in the Sierra de Guanajuato, a silver-mining city of steep lanes and terraced houses. The slopes matter here: a house on the sunny side of the ravine warms quickly in the morning while the other side stays in shade. Afternoons are mild all year, from about 23°C in winter to 30°C in May, and winter nights fall to about 6°C. The year's 530 mm of rain comes mostly from June to September, in afternoon storms. The rest of the year is dry and sunny. Floods once ran down the ravine through the city, and the old riverbed is now a road tunnel.",
+  "whyDistinct": "Steep canyon geometry produces dramatic local variation in sun exposure and temperature at small scales; highland elevation governs overall regime.",
+  "climate": {
+   "tempHighC": [
+    22.1,
+    24.1,
+    26.4,
+    27.8,
+    28.1,
+    25.9,
+    23.8,
+    23.9,
+    23.4,
+    23.4,
+    22.8,
+    21.6
+   ],
+   "tempLowC": [
+    6.4,
+    7.8,
+    9.4,
+    11.8,
+    12.9,
+    13.1,
+    12.4,
+    12.1,
+    11.9,
+    10.4,
+    8.1,
+    6.8
+   ],
+   "precipMm": [
+    12,
+    8,
+    8,
+    14,
+    28,
+    118,
+    146,
+    138,
+    110,
+    44,
+    14,
+    10
+   ],
+   "humidity": [
+    52,
+    46,
+    42,
+    44,
+    52,
+    64,
+    70,
+    70,
+    66,
+    58,
+    52,
+    52
+   ],
+   "sunshinePct": [
+    74,
+    76,
+    78,
+    74,
+    68,
+    58,
+    56,
+    58,
+    62,
+    70,
+    74,
+    74
+   ],
+   "annualPrecipMm": 650,
+   "frostFreeDays": 330,
+   "hardinessZone": "9b equiv."
+  },
+  "soil": {
+   "texture": "Rocky loam over volcanic tuff",
+   "drainage": "good",
+   "phRange": [
+    6.6,
+    7.4
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 70,
+   "hardinessZone": "9b equiv.",
+   "growsWell": [
+    "Nopal",
+    "Agaves",
+    "Hardy fruit"
+   ],
+   "tricky": [
+    "Humidity lovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Flash-flood-prone canyon."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 58,
+   "comfort": 84,
+   "resilience": 58,
+   "growability": 70,
+   "tradeoff": 32
+  },
+  "liveSignals": {
+   "costPressure": 42,
+   "accessFriction": 36,
+   "note": "A real university/culture town, but steep streets, tourist pressure, canyon drainage, and car access can dominate daily comfort.",
+   "sources": [
+    {
+     "label": "INEGI - Guanajuato municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "Municipio de Guanajuato - local services",
+     "url": "https://www.guanajuatocapital.gob.mx/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Guanajuato",
+    "role": "town",
+    "population": "~195,000 municipality",
+    "note": "The canyon-city core where shade, stairs, tunnels, and services define daily life."
+   },
+   {
+    "name": "Marfil",
+    "role": "town",
+    "note": "Lower corridor contrast with more road access and less postcard canyon texture."
+   },
+   {
+    "name": "Santa Rosa de Lima",
+    "role": "village",
+    "note": "Higher Sierra edge where pine-oak air and colder nights sharpen the gradient."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Canyon-stair neighborhood walk",
+    "kind": "urban",
+    "season": "dry season",
+    "note": "The practical test for mobility, shade, and daily errands."
+   },
+   {
+    "label": "Tunnel and drainage route",
+    "kind": "historic",
+    "season": "wet season",
+    "note": "Guanajuato's water-management history is part of the lived climate story."
+   },
+   {
+    "label": "Sierra de Santa Rosa drive",
+    "kind": "vista",
+    "season": "spring and fall",
+    "note": "A nearby cooler forest contrast to the urban basin."
+   },
+   {
+    "label": "Market morning",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Checks service density and heat before the visitor crowds arrive."
+   }
+  ],
+  "relocationFit": [
+   "cultural expats"
+  ],
+  "travelFit": [
+   "colonial sightseeing"
+  ],
+  "whoWouldLove": "Those who love stone cities at altitude.",
+  "whoMightNot": "Anyone with mobility limitations.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Guanajuato feels like a city poured into a ravine. Its houses climb the walls of a narrow canyon in the Sierra de Guanajuato at about 2,000 m, and that height keeps the year mild: winter afternoons near 23°C, the warmest days in May at about 30°C, and summer rains that cool the afternoons. Sun and shade trade places quickly in streets this steep.",
+  "seasons": {
+   "winter": "Dry, sunny days near 23°C and cold nights near 6°C. Houses are unheated, so the shady side of the canyon feels wintry indoors.",
+   "spring": "The warmest and driest season, with afternoons averaging 29°C before the rains. Jacarandas flower in March and April.",
+   "summer": "Rain arrives in June, mostly as late-afternoon storms, about 320 mm over three months. Days ease to about 28°C and nights to 13°C.",
+   "autumn": "The rains end in early October, in time for the Cervantino festival. Afternoons average 25°C and the hills stay green for a few weeks."
+  },
+  "travelerFit": "Visitors come for the tunnels, plazas, alleys and silver-era churches of a city best seen on foot, and for the Cervantino arts festival each October.",
+  "residentFit": "It fits students, artists and retirees who are happy walking steep alleys and stairs every day. Cars are more trouble than help.",
+  "texture": "The canyon that makes the city handsome also funnels storm water, and floods shaped its history; the old riverbed now carries traffic through tunnels. Water supply is tight in dry years."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Guanajuato station",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer with stressed water.",
+   "outlook2100": "Drying pressure.",
+   "keyShifts": [
+    {
+     "variable": "Water stress",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation protects temperature; water is the issue."
+  },
+  "deepSections": [
+   {
+    "id": "guanajuato-canyon-microclimate",
+    "title": "A city built in a ravine",
+    "paragraphs": [
+     "Guanajuato fills a narrow ravine at about 2000 m. Houses climb both walls, the old riverbed runs underneath as a road tunnel, and most of the center is reached on foot by lanes and stairs. Slopes that face the sun warm early. The lanes at the bottom stay in shade and hold cool air into late morning.",
+     "Afternoons average 23 to 30°C and nights 5 to 14°C. Where a house stands on the slope decides the rest: the steps to the nearest road, the winter sun and where storm water goes. The river was put underground after repeated floods, and downpours still send water down the lanes."
+    ]
+   },
+   {
+    "id": "guanajuato-services-and-mobility",
+    "title": "Stairs, tunnels and festival crowds",
+    "paragraphs": [
+     "The University of Guanajuato and the state government keep the city busy all year, and there are hospitals, markets and theaters in the center. Getting around is the difficulty. Cars use the tunnels and a few through streets, parking is scarce, and many houses can only be reached by stairs.",
+     "The Festival Internacional Cervantino fills the city for about three weeks each October. Larger shops, the city of León and the international airport at Silao are 30 to 60 minutes away by road. Before renting, carry groceries home on foot and walk the route once in the rain."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "A steep canyon at about 2000 m in the Sierra de Guanajuato creates block-by-block sun and shade that a flat Bajío city never sees. Elevation supplies the mild highland regime: dry most of the year, wet from June to September, afternoons often in the 20s °C. South-facing stairs bake; tunnel mouths stay cool. Continentality is modest compared with Zacatecas farther north. The geometry is the local climate. The mines explain why anyone built inside that geometry.",
+  "immersive": "Shade and sun trade every few dozen steps. A callejón can hold last night’s cool air while the next landing, turned to the afternoon, radiates stored heat from painted walls. At 2000 m the sky is hard; dry-season dust hangs in the cañada until a summer cell dumps on the hills and the subterranean streets show why they exist. Nights drop into jumper weather most of the year. Stairs are the daily climate test as much as the thermometer: mobility, shade, and lungs. When the rain comes, you hear it first in the tunnels. The town is a highland mine camp folded into a ravine, and you feel the fold all day.",
+  "feel": "Guanajuato feels like a city poured into a ravine. Its brightly painted houses climb the steep walls of a narrow canyon, linked by tiny alleys and stairways, and its main roads run through tunnels beneath the city where a river once flowed. At 2,000 m, the air is dry and the light brilliant; winters are mild and sunny, spring hot and dusty, and summer brings afternoon storms. Students, musicians and the ghosts of silver barons fill the plazas.",
+  "seasons": {
+   "winter": "Dry, sunny and crisp — afternoons near 23°C, nights cooling to about 6°C, and clear skies nearly every day. The plazas fill with students and visitors in the afternoon sun, and the evenings call for a jacket.",
+   "spring": "Hot and dry — afternoons climbing to about 30°C by May, the hills around the city brown and dusty, and jacarandas blooming purple. It is the warmest and driest time of the year, before the rains arrive.",
+   "summer": "The rainy season — afternoons near 27°C, nights around 13°C, and thunderstorms building over the sierra by afternoon, sometimes sending torrents down the steep streets. The surrounding hills turn green, and the evenings are cool and fresh.",
+   "autumn": "Mild and lively — afternoons near 25°C, the rains easing in October, and the city bursting with music and theatre during the Festival Internacional Cervantino, which draws artists and crowds from around the world."
+  },
+  "travelerFit": "Visitors come for the colourful houses climbing the canyon, the tunnels beneath the city, the Mummy Museum, the Alley of the Kiss and the Cervantino festival, which fills the city with music and theatre each October.",
+  "residentFit": "It suits students, artists and cultural expats who love a compact, walkable university city with a mild climate, and who are happy to climb steep stairways and lanes every day.",
+  "contrasts": [
+   {
+    "label": "León (≈50 km W, ≈200 m lower)",
+    "note": "Out on the open plains of the Bajío, the industrial city of León is a little warmer and windier, without the shelter of the canyon."
+   },
+   {
+    "label": "San Miguel de Allende (≈55 km E)",
+    "note": "On a hillside above a broad valley, San Miguel has a similar mild highland climate, slightly drier."
+   }
+  ],
+  "history": [
+   "In 1865 the city of Guanajuato introduced a tax on graves: families had to pay a fee to keep their relatives buried in the municipal cemetery, and if they could not pay, the bodies were dug up. When workers exhumed the first bodies, they found that many had been naturally mummified by the dry soil and minerals of the ground, preserving their skin, hair and even clothes. The mummies were stored in a building at the cemetery, and by the early twentieth century people were paying to see them. Today the Museo de las Momias displays more than a hundred of them, including a mummified baby said to be the world's smallest mummy, and the American writer Ray Bradbury, who visited in 1945, was so horrified that he wrote a story about it.",
+   "The Otomí and Chichimec peoples lived in the region before the Spanish arrived. In the 1550s Spanish prospectors found rich silver deposits in the mountains, and a mining camp grew up in the narrow canyon. By the eighteenth century Guanajuato was one of the richest cities in the world: the La Valenciana mine, which began producing in the 1760s, was for a time the most productive silver mine on earth. Its owners built magnificent churches, including La Valenciana, with its gilded altarpieces, and grand houses lining the canyon.",
+   "On 28 September 1810, at the start of the war of independence, Miguel Hidalgo's rebel army attacked the Alhóndiga de Granaditas, a granary where the Spanish of Guanajuato had taken refuge. According to legend, a miner nicknamed El Pípila tied a stone slab to his back to protect himself from bullets and set fire to the door, letting the rebels storm in and massacre those inside. The following year, after Hidalgo and three other leaders were executed, their heads were hung in cages at the corners of the Alhóndiga, where they remained for ten years. The painter Diego Rivera was born in Guanajuato in 1886, and the city was declared a UNESCO World Heritage Site in 1988."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Guanajuato's underground streets were originally the channel of the Guanajuato River, which flowed through the canyon and flooded the city repeatedly. After a disastrous flood in 1905, the river was diverted, and its old tunnels were later turned into roads, which now carry most of the city's traffic beneath the historic centre.",
+   "The Callejón del Beso, the Alley of the Kiss, is so narrow that the balconies of houses on opposite sides almost touch. According to legend, two lovers, a rich young woman and a poor miner, kissed across the balconies, until her father discovered them and killed her. Couples who kiss on the third step of the alley are said to be guaranteed years of happiness.",
+   "The Festival Internacional Cervantino, founded in 1972, grew out of the tradition of students performing short plays by Miguel de Cervantes in the city's plazas. It is now one of the largest arts festivals in Latin America, with music, theatre and dance from around the world filling the city every October.",
+   "Diego Rivera, born in Guanajuato in 1886, became one of the most famous painters of the twentieth century, known for his murals of Mexican history and workers. His family left Guanajuato when he was a boy, but his childhood home is now a museum displaying his early works."
+  ]
+ },
+ "hero": {
+  "file": "Guanajuato 2018 06.jpg",
+  "alt": "Colourful hillside cityscape of Guanajuato"
+ }
+}

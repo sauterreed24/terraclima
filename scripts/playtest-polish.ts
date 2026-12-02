@@ -4,7 +4,7 @@
  * shortlist exporters on a real corpus slice, and share clipboard fallback.
  */
 import { parseAppSearch, formatAppRelativeUrl } from "../src/lib/app-url";
-import { PLACES } from "../src/data/places";
+import { PLACES_FULL as PLACES } from "../src/data/places.full";
 import {
   applyFilters,
   countActiveExplorerFilterSignals,

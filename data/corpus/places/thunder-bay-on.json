@@ -1,0 +1,256 @@
+{
+ "id": "thunder-bay-on",
+ "group": "canada-2",
+ "place": {
+  "id": "thunder-bay-on",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Ontario",
+  "municipality": "Thunder Bay",
+  "name": "Thunder Bay",
+  "lat": 48.3809,
+  "lon": -89.2477,
+  "elevationM": 183,
+  "reliefContext": "North shore of Lake Superior; port city sheltered by Sibley Peninsula.",
+  "biome": "Boreal forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-moderated",
+   "subarctic-continental"
+  ],
+  "drivers": [
+   "lake-effect",
+   "continentality"
+  ],
+  "summaryShort": "Lake Superior's port at the boundary of Great Lakes moderation and boreal continentality — some of Ontario's most dramatic climate contrasts.",
+  "summaryImmersive": "Thunder Bay lies on the northwest shore of Lake Superior, with boreal forest at its back and the long mesa of the Sleeping Giant across the harbour. The lake cools the shore in summer, when afternoons average about 24°C and nights about 10°C, and takes a little off the cold in early winter. Winter is long and severe all the same. Afternoons average about −6°C and nights about −17°C, with about 195 cm of snow. About 680 mm of precipitation falls in a year, with the most in June and July. The frost-free season is about four months. Winter cold is the main thing to weigh, and smoke from northern forest fires reaches the city in some summers.",
+  "whyDistinct": "Lake Superior acts as a thermal flywheel at continental-climate latitude; local shoreline is significantly milder than inland Shield.",
+  "climate": {
+   "tempHighC": [
+    -7.3,
+    -5,
+    0.8,
+    8.2,
+    15.4,
+    20.1,
+    23.1,
+    22.1,
+    16.8,
+    9.8,
+    1.2,
+    -5.4
+   ],
+   "tempLowC": [
+    -18.4,
+    -17.2,
+    -10.1,
+    -2.4,
+    3.4,
+    8.6,
+    11.8,
+    11.1,
+    6.4,
+    0.8,
+    -5.4,
+    -13.6
+   ],
+   "precipMm": [
+    28,
+    22,
+    36,
+    44,
+    72,
+    84,
+    88,
+    86,
+    92,
+    66,
+    52,
+    38
+   ],
+   "snowCm": [
+    40,
+    28,
+    32,
+    14,
+    2,
+    0,
+    0,
+    0,
+    0,
+    4,
+    32,
+    44
+   ],
+   "annualPrecipMm": 708,
+   "frostFreeDays": 110,
+   "hardinessZone": "3b"
+  },
+  "soil": {
+   "texture": "Sandy loam over glacial till",
+   "drainage": "moderate",
+   "phRange": [
+    5.4,
+    6.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 44,
+   "hardinessZone": "3b",
+   "growsWell": [
+    "Cold-hardy perennials",
+    "Cool-season crops"
+   ],
+   "tricky": [
+    "Heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "mixed"
+   }
+  },
+  "scores": {
+   "hiddenGem": 44,
+   "microclimateUniqueness": 54,
+   "comfort": 50,
+   "resilience": 62,
+   "growability": 44,
+   "tradeoff": 40
+  },
+  "relocationFit": [
+   "boreal families"
+  ],
+  "travelFit": [
+   "Sleeping Giant Park"
+  ],
+  "whoWouldLove": "Boreal-lake devotees.",
+  "whoMightNot": "Heat-needing.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 18,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Thunder Bay",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Thunder Bay feels like the boreal north looking out over a cold inland sea. Lake Superior keeps summer gentle, with afternoons near 25°C, cool nights and chilly fog when the wind comes off the water, but it cannot hold back winter: January nights average near −19°C, snow lies from November into April, and the Sleeping Giant turns white across the bay.",
+  "seasons": {
+   "winter": "Long, cold and bright. Afternoons average −6°C and nights −17°C, snow cover is reliable, and the harbor freezes.",
+   "spring": "Late and gradual. Afternoons average 9°C, nights keep freezing into May, and ice can linger on the bay.",
+   "summer": "Long evenings, warm days near 24°C and cool nights near 10°C. Onshore winds bring chilly fog off Superior.",
+   "autumn": "Birch and aspen turn yellow in late September. Afternoons average 11°C, nights sit at freezing, and November gales raise big seas on the lake."
+  },
+  "travelerFit": "Visitors come for Sleeping Giant Provincial Park, Kakabeka Falls, Fort William Historical Park, and the drive along Superior's north shore.",
+  "residentFit": "The service city for northwestern Ontario, with a university, a hospital and a port. It suits people who like winter sports and do not mind being a day's drive from anywhere larger.",
+  "texture": "The main cost is winter, with cold spells near −30°C. Forest-fire smoke drifts in during bad summers, and a 2012 rainstorm flooded parts of the city."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Thunder Bay AP",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Less lake ice; more rain, less snow; milder winters.",
+   "outlook2100": "Boreal shift.",
+   "keyShifts": [
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Superior buffers extremes."
+  }
+ },
+ "history": {
+  "why": "Lake Superior is a cold inland sea. At Thunder Bay it delays freeze, delays spring, and throws lake-effect snow when winds are right, so the shoreline is milder than the Shield a few kilometres inland. Continentality still wins the long winter. The Sibley Peninsula and the Kaministiquia mouth add shelter that Port Arthur and Fort William used as harbours. The result is a boreal port climate, not a generic northwestern Ontario average.",
+  "immersive": "Sleeping Giant’s mesa sits across the bay like a breakwater of diabase, and the grain elevators still read as a second skyline. Superior stays cold enough that July afternoons on the waterfront feel marine while the boreal forest behind town is already full of mosquitoes and fireweed. Winter is long; the lake only softens the edge. When northwest flow is right, snow squalls stream off open water onto the shore communities. This is a working harbour at the seam of Great Lakes moderation and Shield continentality, with Fort William First Nation as neighbour, not backdrop.",
+  "feel": "Thunder Bay feels like a frontier city at the top of the Great Lakes. Its harbour faces the vast cold expanse of Lake Superior, guarded by the long, rocky peninsula of the Sleeping Giant, and behind the city the boreal forest stretches north for a thousand kilometres. Winters are long, snowy and bitterly cold, as arctic air pours down from the north, while summers are short, pleasant and cooled by the lake. Grain elevators line the waterfront, and the city's Finnish saunas and pancakes are part of its character.",
+  "seasons": {
+   "winter": "Long, cold and snowy — afternoons near −5°C, nights near −15°C, and arctic outbreaks that can push the thermometer below −30°C. Snow covers the ground from November into April, and the harbour freezes over. Skiers and snowmobilers head into the hills, and the Sleeping Giant lies white across the bay.",
+   "spring": "Late and chilly — afternoons warming from about 1°C in March to 15°C by late May, with snow possible into May and the cold lake keeping the shore chilly and foggy when the wind blows off the water. The ice breaks up in April and the first ships arrive.",
+   "summer": "Mild and pleasant — afternoons near 23°C, nights around 11°C, and a lake breeze that keeps the city comfortable. Long evenings, cool nights and occasional thunderstorms. Hikers climb the Sleeping Giant for views over the lake, and the blueberries ripen in the bush by August.",
+   "autumn": "Crisp and colourful — September afternoons near 18°C cooling quickly, the boreal forest turning gold with aspens and birches, and the first snow arriving by late October. The last grain ships of the season hurry out before the Seaway closes."
+  },
+  "travelerFit": "Visitors come for the Sleeping Giant rising out of Lake Superior, Kakabeka Falls, Fort William Historical Park and its fur-trade re-enactments, amethyst mines, and Finnish pancakes at the Hoito.",
+  "residentFit": "It suits outdoor families, students and workers in health care, mining and forestry who love the boreal forest and the lake, and who accept long, cold winters and distance from other cities.",
+  "contrasts": [
+   {
+    "label": "Duluth, Minnesota (≈300 km SW)",
+    "note": "At the western tip of Lake Superior, Duluth has a similar climate, slightly milder in winter and with more lake-effect snow."
+   },
+   {
+    "label": "Nipigon (≈100 km NE)",
+    "note": "Further from the lake's influence, Nipigon has colder winter nights and warmer summer afternoons."
+   }
+  ],
+  "history": [
+   "On 1 September 1980, a 22-year-old named Terry Fox stopped running on the Trans-Canada Highway just east of Thunder Bay. Fox had lost his right leg to cancer three years earlier, and in April he had dipped his artificial leg in the Atlantic at St. John's, Newfoundland, and set out to run across Canada to raise money for cancer research, covering about 42 km — a marathon — every day. After 143 days and some 5,373 km, he felt pain in his chest; the cancer had spread to his lungs. He was forced to end his Marathon of Hope near Thunder Bay, and he died the following June. Terry Fox runs held each year around the world have since raised hundreds of millions of dollars for cancer research, and a monument stands on the highway near where his run ended.",
+   "The mouth of the Kaministiquia River has been a gathering place for the Anishinaabe for thousands of years. In 1803 the North West Company, the great fur-trading rival of the Hudson's Bay Company, built a huge post here called Fort William, which became the scene of an annual summer rendezvous where canoe brigades from Montreal met the traders from the far northwest to exchange goods and furs, with weeks of feasting and dancing. After the two companies merged in 1821, the rendezvous faded. The Fort William First Nation still holds a reserve on the city's southern edge.",
+   "In the late nineteenth century, the town of Port Arthur grew up beside Fort William, and the two became rival ports, shipping grain from the prairies down the Great Lakes to the East; their waterfronts filled with enormous grain elevators. Finnish immigrants arrived in large numbers, creating one of the largest Finnish communities outside Finland. In 1970 the two towns merged to form Thunder Bay, a name chosen by the residents in a vote. The port still ships grain, and the city remains the main centre of northwestern Ontario."
+  ],
+  "deepTitle": "Giant and grain",
+  "deep": [
+   "The Sleeping Giant, a long rocky peninsula across the bay from the city, looks like a giant lying on its back. According to Anishinaabe legend, it is Nanabijou, a spirit who was turned to stone after the location of a rich silver mine, which he had revealed to his people, was discovered by white men. The peninsula is now a provincial park, and the trail to the top of the giant's chest offers spectacular views from cliffs more than 200 m above the lake.",
+   "Fort William Historical Park, a reconstruction of the North West Company post on the Kaministiquia River, is one of the largest living history sites in North America. Costumed interpreters re-create the life of the fur traders, voyageurs and Indigenous people at the time of the great rendezvous, and each summer the park re-enacts the gathering.",
+   "The Hoito, a restaurant in the basement of the Finnish Labour Temple, has served thin Finnish pancakes since 1918, when it was opened as a co-operative to feed Finnish workers. The Finnish community also brought saunas, which are found all over the city. Many Finnish immigrants worked as lumberjacks and miners and were active in labour unions and socialist movements.",
+   "Kakabeka Falls, west of the city, makes a plunge about 40 m high over a cliff into a gorge on the Kaministiquia River, and is sometimes called the Niagara of the North. Voyageurs had to carry their canoes around the falls on their way west. Anishinaabe legend tells of a chief's daughter who led an attacking war party over the falls to save her people."
+  ]
+ },
+ "hero": {
+  "file": "Sleeping Giant Provincial Park Cliffs - Amethyst Harbour - Ontario - Canada in Autumn.jpg",
+  "alt": "Autumn cliffs over Lake Superior in Sleeping Giant Provincial Park near Thunder Bay"
+ }
+}

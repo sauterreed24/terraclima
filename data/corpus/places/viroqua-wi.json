@@ -1,0 +1,286 @@
+{
+ "id": "viroqua-wi",
+ "group": "usa-3",
+ "place": {
+  "id": "viroqua-wi",
+  "tier": "C",
+  "country": "USA",
+  "region": "Wisconsin",
+  "municipality": "Viroqua",
+  "name": "Viroqua (Driftless Area)",
+  "lat": 43.5559,
+  "lon": -90.8876,
+  "elevationM": 395,
+  "reliefContext": "Driftless Area — unglaciated uplands with deep valleys, spring creeks, and sharp ridge-valley microclimates.",
+  "biome": "Oak savanna / maple-basswood coves",
+  "koppen": "Dfb",
+  "archetypes": [
+   "driftless-relief",
+   "thermal-belt",
+   "frost-hollow"
+  ],
+  "drivers": [
+   "aspect-slope",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "The Driftless Area's organic-farming heartland — a landscape of deep dissected coulees producing dense microclimate variety on small farms.",
+  "summaryImmersive": "Viroqua sits on a ridge at about 395 m in the Driftless Area of southwest Wisconsin, hill country that the glaciers never flattened. Ridges, steep valleys and cold spring-fed creeks give it more varied ground than most of the Midwest. Frost settles in the valleys while the ridge tops stay clear, and south-facing slopes green up well before north-facing ones. Summer afternoons average about 26°C. Winter is cold, with afternoons near −2°C, nights near −12°C and about 110 cm of snow. About 1030 mm of precipitation falls in a year, with the most in June and July. The county has one of the highest concentrations of organic farms in the country. Flash floods in the narrow valleys are the main hazard.",
+  "whyDistinct": "Unglaciated relief produces steep, complex terrain with sharp local climate gradients — unusual in the Midwest.",
+  "climate": {
+   "tempHighC": [
+    -3.4,
+    -1.6,
+    4.8,
+    13.6,
+    20.6,
+    25.4,
+    27.4,
+    26.4,
+    22.1,
+    14.8,
+    5.6,
+    -1.8
+   ],
+   "tempLowC": [
+    -14.4,
+    -12.6,
+    -6.4,
+    0.8,
+    7.6,
+    13.2,
+    15.3,
+    14.2,
+    9.4,
+    2.8,
+    -3.8,
+    -11.2
+   ],
+   "precipMm": [
+    28,
+    30,
+    60,
+    90,
+    112,
+    130,
+    118,
+    112,
+    92,
+    70,
+    48,
+    34
+   ],
+   "snowCm": [
+    24,
+    22,
+    20,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    12,
+    24
+   ],
+   "humidity": [
+    76,
+    74,
+    72,
+    70,
+    74,
+    78,
+    80,
+    82,
+    80,
+    76,
+    78,
+    78
+   ],
+   "sunshinePct": [
+    42,
+    48,
+    52,
+    58,
+    62,
+    65,
+    68,
+    66,
+    62,
+    55,
+    45,
+    38
+   ],
+   "annualPrecipMm": 924,
+   "frostFreeDays": 140,
+   "hardinessZone": "5a"
+  },
+  "soil": {
+   "texture": "Deep loess / Fayette silt loam",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 82,
+   "hardinessZone": "5a",
+   "growsWell": [
+    "Organic vegetables",
+    "Orchard fruit",
+    "Dairy pasture",
+    "Cider apples"
+   ],
+   "tricky": [
+    "Long-season heat-lovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Flash flooding in coulees."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 76,
+   "microclimateUniqueness": 72,
+   "comfort": 58,
+   "resilience": 68,
+   "growability": 82,
+   "tradeoff": 34
+  },
+  "liveSignals": {
+   "costPressure": 40,
+   "accessFriction": 48,
+   "note": "Vernon County's organic-farming reputation keeps housing modest but services thin; Gundersen Health System in La Crosse is the practical specialty-care anchor. Flash flooding in coulees and Driftless road geometry define daily access friction.",
+   "sources": [
+    {
+     "label": "Gundersen Health System — La Crosse",
+     "url": "https://www.gundersenhealth.org/"
+    },
+    {
+     "label": "Vernon County — emergency management",
+     "url": "https://www.vernoncounty.org/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "organic farmers",
+   "homesteaders"
+  ],
+  "travelFit": [
+   "trout fishing",
+   "Amish country"
+  ],
+  "whoWouldLove": "Small-farm idealists.",
+  "whoMightNot": "Mild-winter seekers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Viroqua feels like the Driftless made farmable — unglaciated coulees where ridge tops shed frost weeks before north-facing hollows, spring creeks hold trout water, and the organic-farming movement found a climate-soil-topography permutation rare in the Upper Midwest.",
+  "seasons": {
+   "winter": "Cold and variable — highs near −3°C, nights near −14°C, frost pooling in coulees while south-facing ridges stay a few degrees warmer on clear nights.",
+   "spring": "Green explosion — highs climbing through the teens, morel season in the hardwood coves, and wildflowers on sunnier slopes weeks ahead of the valley floor.",
+   "summer": "Humid but workable — highs near 27°C, thunderstorm afternoons, and the growing season long enough for organic vegetables and cider apples.",
+   "autumn": "Harvest and color — highs retreating into the mid-teens, maples and oaks flaring in the coulees, and the first frost hollows reminding everyone topography matters here."
+  },
+  "travelerFit": "Visitors come for trout streams, Amish country drives, and the Driftless food co-op culture.",
+  "residentFit": "It rewards small-farm idealists and homesteaders who accept flash-flood coulee risk and La Crosse as the specialty-care anchor.",
+  "texture": "It asks for a few compromises: flash flooding in coulees and moderate smoke from regional fires are the main filters behind the fertile baseline."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Viroqua coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "USDA NRCS Driftless soils",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "More intense rainfall events; longer growing seasons.",
+   "outlook2100": "Agricultural advantage may shift.",
+   "keyShifts": [
+    {
+     "variable": "Extreme rain",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Deep soils and diverse topography provide real buffer."
+  }
+ },
+ "history": {
+  "why": "The Driftless Area escaped the Pleistocene ice sheets, so southwestern Wisconsin keeps a dissected maze of ridges and coulees instead of glacial till plains. Cold air drains into valley bottoms on still nights; south-facing slopes green up weeks before north faces. Spring creeks fed by limestone hold steady temperatures for trout. Viroqua sits in that relief, where a few hundred feet of local elevation and aspect create farm-scale climates unusual in the Midwest. Unglaciated topography, not a different air mass, is why orchards, organic vegetables, and dairy can occupy neighboring folds of the same county.",
+  "immersive": "From a Vernon County ridge the land falls away into wooded coulees, not the table-flat corn country to the east. Morning fog sits in the Kickapoo folds while ridgetop barns are already in sun; frost collects in the bottoms and spares the benches. Spring creeks stay cold and clear enough for trout because they are groundwater, not snowmelt ditches. Amish buggies, organic vegetable trucks, and conventional dairy tanks share the same narrow roads. Flooding in the Kickapoo remains the honest seasonal risk. The Driftless does not offer a mild winter; it offers terrain that lets small farms pick their aspect.",
+  "seasons": {
+   "winter": "Cold and quiet, with the valleys colder still — afternoons below freezing, nights near −12°C, and on clear, calm mornings the coulee bottoms can run 5 to 10°C colder than the ridgetop town as frigid air drains downhill and pools in the hollows. Snow is moderate, the spring creeks steam in the cold, and Amish buggies leave narrow tracks along the ridge roads.",
+   "summer": "Warm, humid and lush — afternoons near 27°C, nights around 15°C, and the wettest stretch of the year, with thunderstorms that can pour several centimetres into the steep coulees in an hour and send the Kickapoo over its banks. Morning fog fills the valleys while the ridges sit in sunshine, and farmers' markets overflow with organic vegetables."
+  },
+  "contrasts": [
+   {
+    "label": "Kickapoo valley bottoms (≈15 km E, ≈100 m lower)",
+    "note": "Down in the winding valleys, cold air pools on still nights, so frosts come weeks earlier in autumn and later in spring than on Viroqua's ridge."
+   },
+   {
+    "label": "La Crosse (≈45 km NW, on the Mississippi)",
+    "note": "Down on the broad river floodplain, summer afternoons run a little hotter and muggier, and river fog is a regular morning visitor."
+   }
+  ],
+  "history": [
+   "On the morning of 2 August 1832, a band of exhausted Sauk and Meskwaki families reached the Mississippi at the mouth of the Bad Axe River, about 30 km west of today's Viroqua, and tried to cross to safety in Iowa. They were what remained of the followers of the war leader Black Hawk, who had been chased across Illinois and Wisconsin all summer. A steamboat, the Warrior, blocked the river and fired on them with cannon, and soldiers attacking from the bluffs shot those who tried to swim. Hundreds of people, many of them women and children, were killed. Black Hawk escaped, only to be handed over to the army by Ho-Chunk men weeks later. The killing at the Bad Axe ended the Black Hawk War, the last Native war fought in the old Northwest.",
+   "The ridges and coulees around Viroqua had long been Ho-Chunk country, and after the war the Ho-Chunk were pressured into ceding it and removed again and again, though many families kept slipping back. The first settlers, from Ohio and New York, arrived in 1846, and the county seat went through several names before settling on Viroqua in 1854 — most likely borrowed from the heroine of a sentimental novel published a few years earlier. Norwegian immigrants filled the surrounding valleys, growing tobacco and raising dairy cattle, and a community of free Black and mixed-race farmers settled the Cheyenne Valley nearby in the 1850s, one of the most remarkable rural communities in nineteenth-century Wisconsin.",
+   "Viroqua's land is unusual: the glaciers of the last ice ages flowed around this corner of the Midwest but never covered it, leaving a maze of ridges, deep coulees and cold spring creeks instead of flat plains. That terrain was hard to farm on a big scale, so small family farms survived here longer than elsewhere. In 1988 seven farmers in the Kickapoo Valley founded a cooperative to sell their organic produce; it grew into Organic Valley, one of the largest farmer-owned organic cooperatives in North America. Amish families moving in since the 1960s have added produce auctions and horse-drawn ploughs, and Viroqua has become one of the most surprising rural food towns in America."
+  ],
+  "deepTitle": "Driftless coulees",
+  "deep": [
+   "The Driftless Area covers some 40,000 square kilometres of Wisconsin, Minnesota, Iowa and Illinois. Geologists still debate exactly why the ice sheets missed it — the deep valley of the Mississippi and the hard rocks of northern Wisconsin may have diverted the ice — but the result is a landscape that looks older and steeper than anything around it. Its limestone-fed spring creeks stay cold and clear all year, making it one of the best trout-fishing regions in the Midwest.",
+   "In the 1960s the Army Corps of Engineers began building a flood-control dam on the Kickapoo River at La Farge, buying up farms and moving families out of the valley. By 1975, with the dam half-built, rising costs and protests from environmentalists halted the project, leaving an unfinished concrete tower standing in the woods. In 1996 Congress handed the land to the state and the Ho-Chunk Nation, and today the Kickapoo Valley Reserve is managed jointly, a rare example of land returned to a tribe after being taken for a public project.",
+   "The Cheyenne Valley settlement, near Hillsboro, was founded by free Black families from the East who bought land and farmed alongside European immigrants and Native neighbours; marriages across those lines were common. The community built churches and schools, and its farmers became respected members of the county — a story of rural integration that was largely forgotten until historians revived it.",
+   "In August 2018 storms dropped record rain on the Kickapoo watershed, and several small flood-control dams built in the coulees decades earlier failed, sending torrents through farms and villages. The floods were a reminder that the steep, beautiful landscape that protects small farms can also turn violent in a warming climate. Many farmers responded by planting more grass and trees on slopes to hold the soil, a practice the area's conservationists had been urging for nearly a century."
+  ]
+ },
+ "hero": {
+  "file": "Driftless Area - panoramio - Corey Coyle.jpg",
+  "alt": "Forested bluff and winding road in Wisconsin's Driftless hill country near Viroqua"
+ }
+}

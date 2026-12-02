@@ -1,0 +1,344 @@
+{
+ "id": "fort-davis-tx",
+ "group": "usa-2",
+ "place": {
+  "id": "fort-davis-tx",
+  "tier": "B",
+  "country": "USA",
+  "region": "Texas",
+  "municipality": "Fort Davis",
+  "name": "Fort Davis & the Davis Mountains",
+  "lat": 30.5882,
+  "lon": -103.8955,
+  "elevationM": 1478,
+  "reliefContext": "Davis Mountains volcanic sky island — the highest range between the Rockies and the Sierra Madre Oriental at this latitude.",
+  "biome": "Madrean pine-oak / juniper-oak savanna",
+  "koppen": "BSk",
+  "archetypes": [
+   "sky-island-refuge",
+   "high-desert-escape",
+   "monsoon-edge",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "monsoon-lift",
+   "rain-shadow"
+  ],
+  "summaryShort": "West Texas's cool island in the sky — a volcanic range with oak forest, McDonald Observatory, and summer afternoons near 32°C at 1500 m.",
+  "summaryImmersive": "Fort Davis sits in a volcanic massif that rises 800 m above the Chihuahuan Desert floor, carrying pine-oak forest and genuine winter into a region where 43°C days are the lowland norm. McDonald Observatory, perched on nearby Mount Locke, chose the site for exceptional dark skies — among the darkest in the continental US. Summer afternoon highs stay near 30°C rather than the desert's 40°C; nights drop to 12°C. The North American monsoon reaches here reliably, producing dramatic August thunderstorms.",
+  "whyDistinct": "Volcanic uplift lifts the Davis Mountains into a cooler, moister microclimate; the range is effectively a Madrean archipelago island; exceptional atmospheric transparency enables world-class astronomy.",
+  "climate": {
+   "tempHighC": [
+    14.9,
+    17.6,
+    21.4,
+    25.1,
+    28.9,
+    30.2,
+    29.1,
+    28.3,
+    26.2,
+    23.3,
+    18.4,
+    14.8
+   ],
+   "tempLowC": [
+    -1.4,
+    0.6,
+    3.9,
+    7.8,
+    12.1,
+    15.1,
+    16.2,
+    15.4,
+    12.6,
+    7.4,
+    2.1,
+    -1
+   ],
+   "precipMm": [
+    14,
+    14,
+    10,
+    16,
+    38,
+    64,
+    82,
+    80,
+    72,
+    38,
+    16,
+    18
+   ],
+   "sunshinePct": [
+    72,
+    74,
+    76,
+    80,
+    82,
+    84,
+    82,
+    80,
+    78,
+    76,
+    72,
+    70
+   ],
+   "humidity": [
+    50,
+    48,
+    42,
+    38,
+    42,
+    45,
+    52,
+    55,
+    48,
+    42,
+    48,
+    52
+   ],
+   "annualPrecipMm": 462,
+   "frostFreeDays": 200,
+   "hardinessZone": "7b",
+   "diurnalSummerC": 15
+  },
+  "soil": {
+   "texture": "Volcanic loam",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    7.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 54,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Drought-tolerant stone fruit",
+    "Agave cultivars",
+    "Xeric perennials"
+   ],
+   "tricky": [
+    "Water-demanding crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Flash flooding in canyons."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 35,
+    "summerHighDeltaC": -1,
+    "note": "vs. the Marfa plains — much the same high-desert climate, with a little more shade and cloud off the Davis Mountains."
+   },
+   {
+    "radiusKm": 100,
+    "summerHighDeltaC": -8,
+    "note": "vs. the Chihuahuan Desert floor along the Rio Grande at Presidio, where summer afternoons run near 40°C."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 84,
+   "microclimateUniqueness": 84,
+   "comfort": 74,
+   "resilience": 62,
+   "growability": 54,
+   "tradeoff": 40
+  },
+  "liveSignals": {
+   "costPressure": 34,
+   "accessFriction": 72,
+   "note": "Fort Davis has an exceptional sky-island climate, but it is a very small service base: groceries, specialists, airport access, water, and wildfire planning require patience.",
+   "sources": [
+    {
+     "label": "Jeff Davis County - local government context",
+     "url": "https://www.jeffdaviscounty.texas.gov/"
+    },
+    {
+     "label": "Texas Parks and Wildlife - Davis Mountains State Park",
+     "url": "https://tpwd.texas.gov/state-parks/davis-mountains"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Fort Davis",
+    "role": "village",
+    "population": "~1,000",
+    "note": "The small service and dark-sky anchor inside the mountains."
+   },
+   {
+    "name": "Alpine",
+    "role": "town",
+    "population": "~6,000",
+    "note": "Regional errands, college, hospital, and rail access about a half-hour away."
+   },
+   {
+    "name": "Marfa",
+    "role": "town",
+    "note": "High-plains contrast with more art tourism, less mountain shelter, and similar remoteness."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Davis Mountains Scenic Loop",
+    "kind": "vista",
+    "season": "spring and fall",
+    "note": "The best quick read on elevation, aspect, monsoon clouds, and road remoteness."
+   },
+   {
+    "label": "McDonald Observatory night check",
+    "kind": "stargazing",
+    "season": "clear dry season",
+    "note": "Dark-sky quality is the climate asset made visible."
+   },
+   {
+    "label": "Fort Davis town errand loop",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "A practical check on how small the service base feels day to day."
+   },
+   {
+    "label": "Monsoon canyon watch",
+    "kind": "seasonal",
+    "season": "July to September",
+    "note": "Thunderstorm runoff and road exposure show why flash flooding matters even in dry country."
+   }
+  ],
+  "relocationFit": [
+   "astronomers",
+   "dark-sky devotees",
+   "heat-averse West Texans"
+  ],
+  "travelFit": [
+   "McDonald Observatory",
+   "Big Bend access"
+  ],
+  "whoWouldLove": "Anyone who values sky and silence above almost anything else.",
+  "whoMightNot": "People needing services or summer humidity.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Fort Davis feels like West Texas with the heat turned down and the stars turned up. The volcanic Davis Mountains lift the town nearly a kilometre above the Chihuahuan floor, so summer afternoons hold near 29°C instead of the desert's 40s, and the dark skies drew an observatory to the ridge above.",
+  "seasons": {
+   "winter": "Sunny and sharply diurnal — afternoons near 15°C, frosty nights near −1°C, and the rare dusting of snow under brilliant, transparent high-desert skies.",
+   "spring": "Dry, bright, and windy — afternoons climbing through the 20s, the grasslands waiting on the monsoon, and the fire-watch season at its peak.",
+   "summer": "Mild for West Texas — afternoons near 29°C rather than the basin's 40s, with the North American monsoon building dramatic August thunderstorms against the range and cooling the nights.",
+   "autumn": "Golden and calm — warm days, crisp nights, the monsoon fading, and some of the year's clearest skies over McDonald Observatory."
+  },
+  "travelerFit": "Visitors come for McDonald Observatory's star parties, the Davis Mountains scenic loop, and Big Bend country access.",
+  "residentFit": "It rewards astronomers, dark-sky devotees, and heat-averse West Texans who want sky, silence, and a mountain island above the desert.",
+  "texture": "A remote, sky-first life: the main things to weigh are a very small service base, wildfire in the grasslands, and water in dry country."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Fort Davis coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "McDonald Observatory climate notes",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer; fire risk rising in pine-oak.",
+   "outlook2100": "Potential conversion of higher elevations to desert scrub if drought persists.",
+   "keyShifts": [
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    },
+    {
+     "variable": "Monsoon reliability",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Elevation provides real protection; aquifer health is the long-term concern."
+  },
+  "deepSections": [
+   {
+    "id": "fort-davis-sky-island",
+    "title": "Volcanic sky-island lift above the Chihuahuan floor",
+    "paragraphs": [
+     "The Davis Mountains are a true elevation island: volcanic uplands rise from hot desert basins into oak, juniper, and pine-oak pockets. That lift is enough to turn West Texas summer from a survival problem into a dry, breezy highland climate with cool nights and monsoon cloud towers.",
+     "The same isolation makes the range ecologically important. Species track slope, aspect, and drainage, so a north-facing canyon and a sun-baked bajada can feel like different counties even when they sit minutes apart."
+    ]
+   },
+   {
+    "id": "fort-davis-dark-sky-water",
+    "title": "Dark skies, transparency, and the water tradeoff",
+    "paragraphs": [
+     "McDonald Observatory is not here by accident: thin dry air, sparse settlement, and low aerosol load give the Davis Mountains some of the best optical seeing in the country. Clear sky is a climate asset as much as a scenery asset.",
+     "The constraint is water. High elevation softens heat but does not create a large watershed; ranching, tourism, and gardening all depend on careful groundwater use and drought-tolerant expectations."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Davis Mountains are a volcanic pile lifted hundreds of metres above the Chihuahuan floor, so pine-oak and cooler nights appear where the basins still bake. Elevation near 1478 m is the first control; monsoon moisture lifting over the massif is the second, yielding August storms the desert flats miss. Atmospheric transparency on this isolated range is why astronomers claimed Mount Locke. The sky island is therefore a temperature and humidity island, not a metaphor, with a dry grassland sea around it.",
+  "immersive": "Evening on the scenic loop smells of juniper and warm basalt after a monsoon cell dies over Mount Livermore. The desert floor to the south still holds the day's heat, but in town the air has already slipped toward sweater weather. Stars come on hard because the range sits far from city light and above much of the basin dust. That is volcanic uplift plus isolation: a Madrean woodland perched in West Texas, with McDonald Observatory's domes as the obvious monuments to the same clear, dry column of air. Ranch gates along the loop still outnumber hotels, which is the point of the isolation.",
+  "history": [
+   "In 1880 a second lieutenant named Henry Ossian Flipper reported for duty at Fort Davis. Born into slavery in Georgia, he had just become the first Black graduate of West Point, and he was the only Black officer in a post whose enlisted ranks were full of Black cavalrymen. He served well — he engineered a drainage ditch that kept malaria at bay at another fort — but in 1881 he was accused of embezzling commissary funds, acquitted of the charge, and dismissed from the army anyway for conduct unbecoming an officer. He spent the rest of his life as a surveyor and engineer, trying to clear his name. In 1999, nearly sixty years after his death, President Clinton granted him a full pardon.",
+   "The fort he served at was built in 1854 to guard the road from San Antonio to El Paso, where the springs of Limpia Creek offered water, grass and timber in a land controlled by Mescalero Apache and Comanche raiders. It was named for the Secretary of War, Jefferson Davis, who would later lead the Confederacy. In 1859 the army even tested camels in these mountains, marching a caravan through the Trans-Pecos to see if they could replace mules in the desert; they could, but the Civil War ended the experiment. Abandoned during that war, the post was rebuilt in stone after 1867 and garrisoned by the Black regiments known as Buffalo Soldiers until the raiding ended and the army closed it in 1891.",
+   "In 1926 a reclusive banker from Paris, Texas, named William Johnson McDonald left most of his fortune to the University of Texas to build an astronomical observatory. His relatives sued, arguing that a man who left his money to stargazing must have been insane; the university won. Astronomers chose the summit of Mount Locke above Fort Davis for its dark, dry, steady air, and in 1939 the McDonald Observatory dedicated what was then the second-largest telescope in the world. The ruined fort became a national historic site in 1961, and today the tiny town lives on stargazers, birders, and travellers on the scenic loop through the highest mountains in Texas outside the Guadalupes."
+  ],
+  "deepTitle": "Camels and stars",
+  "deep": [
+   "The Buffalo Soldiers of the 9th and 10th Cavalry and the 24th and 25th Infantry spent much of their time at Fort Davis building, scouting and escorting mail and wagons. In 1880 they played a central role in the campaign against the Apache leader Victorio, guarding the water holes of the Trans-Pecos so that his band could not survive in Texas; Victorio was driven back into Mexico and killed there that October. Their barracks, officers' row and hospital, rebuilt by the National Park Service, now form one of the best-preserved frontier forts in the Southwest.",
+   "The camel experiment was the brainchild of Jefferson Davis himself, who believed the animals could carry supplies across the deserts of the new Southwest. The army imported them from the Mediterranean in 1856 and tested them in Texas and California; one 1859 expedition passed through Fort Davis on its way to the Rio Grande, where the camels outlasted the mules on long dry marches. After the war the herd was sold off or turned loose, and feral camels were reportedly sighted in the desert for decades.",
+   "McDonald Observatory grew from that disputed bequest into one of the world's major research sites. The 82-inch Otto Struve telescope of 1939 was followed by larger instruments, including the Hobby-Eberly Telescope, one of the largest optical telescopes in the world. To protect the dark that makes all this possible, the surrounding counties adopted lighting ordinances, and the observatory's public star parties now draw tens of thousands of visitors a year to a town of about a thousand people.",
+   "The Davis Mountains are an old volcanic range lifted high enough to catch summer storms and support oaks and pines above the desert. In the 1930s the Civilian Conservation Corps built Indian Lodge, a pueblo-style hotel in Davis Mountains State Park that still takes guests. Most of the mountains remain private ranch land, which is one reason the night sky is so dark — and why the scenic loop drive, rather than hiking trails, is how most visitors see them."
+  ]
+ },
+ "hero": {
+  "file": "A scenic view from outside Fort Davis, Texas. (24745840379).jpg",
+  "alt": "High-desert cottonwoods and volcanic hills outside Fort Davis in the Davis Mountains"
+ }
+}

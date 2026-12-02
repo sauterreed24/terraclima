@@ -1,0 +1,341 @@
+{
+ "id": "queretaro-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "queretaro-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Querétaro",
+  "municipality": "Santiago de Querétaro",
+  "name": "Querétaro",
+  "lat": 20.5888,
+  "lon": -100.3899,
+  "elevationM": 1820,
+  "reliefContext": "Central Mexican highland basin on the Bajío edge, with semiarid plains and volcanic hills.",
+  "biome": "Highland semiarid scrub and urban valley",
+  "koppen": "BSk/Cwb transition",
+  "archetypes": [
+   "eternal-spring-highland",
+   "high-desert-escape",
+   "urban-heat-contrast"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "continentality",
+   "inversion"
+  ],
+  "summaryShort": "A fast-growing Bajío highland city with dry bright winters, summer thunderstorms, and cool nights at elevation.",
+  "summaryImmersive": "Querétaro lies at 1820 m on the edge of the Bajío, the high plain of central Mexico. It is warmer and drier than Mexico City. Afternoons run from about 24°C in winter to 30°C in May, and winter nights fall to about 7°C. Only about 480 mm of rain falls in a year, nearly all from June to September in afternoon storms that can briefly flood streets in the newer districts. The dry season is long and sunny, with cool mornings. The city has grown fast as an industrial centre, and its water is the long-term concern: the aquifer is overdrawn and supply is piped in from far away.",
+  "whyDistinct": "Highland elevation moderates a semiarid interior basin while urban growth amplifies nighttime heat and air-quality concerns.",
+  "climate": {
+   "tempHighC": [
+    22,
+    25,
+    28,
+    30,
+    30,
+    28,
+    26,
+    26,
+    25,
+    25,
+    24,
+    22
+   ],
+   "tempLowC": [
+    6,
+    7,
+    9,
+    12,
+    14,
+    15,
+    14,
+    14,
+    13,
+    11,
+    8,
+    6
+   ],
+   "precipMm": [
+    8,
+    5,
+    5,
+    15,
+    45,
+    110,
+    135,
+    120,
+    95,
+    35,
+    10,
+    8
+   ],
+   "humidity": [
+    54,
+    48,
+    44,
+    46,
+    54,
+    66,
+    70,
+    70,
+    68,
+    60,
+    56,
+    54
+   ],
+   "sunshinePct": [
+    72,
+    74,
+    76,
+    72,
+    68,
+    58,
+    56,
+    58,
+    60,
+    68,
+    72,
+    72
+   ],
+   "annualPrecipMm": 591,
+   "frostFreeDays": 350,
+   "hardinessZone": "10a equiv."
+  },
+  "soil": {
+   "texture": "Clay loam and volcanic alluvium",
+   "drainage": "moderate",
+   "phRange": [
+    6.8,
+    8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 70,
+   "growsWell": [
+    "Drought-tolerant herbs",
+    "Agave",
+    "Grapes nearby",
+    "Vegetables with irrigation"
+   ],
+   "tricky": [
+    "High-chill fruit",
+    "Unirrigated gardens"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 24,
+   "microclimateUniqueness": 60,
+   "comfort": 74,
+   "growability": 70,
+   "resilience": 52,
+   "tradeoff": 42
+  },
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 18,
+   "note": "One of the easiest service bases in the Bajio, with airport and industry; growth pressure, water stress, and fringe heat are the counterweights.",
+   "sources": [
+    {
+     "label": "INEGI - Queretaro municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "Municipio de Queretaro - local services",
+     "url": "https://municipiodequeretaro.gob.mx/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Santiago de Queretaro",
+    "role": "hub",
+    "population": "~1.5M metro",
+    "note": "The full-service urban base with hospitals, airport access, universities, and major job markets."
+   },
+   {
+    "name": "Juriquilla",
+    "role": "town",
+    "note": "Northern growth edge where planned development, heat, water use, and car dependence are clearer."
+   },
+   {
+    "name": "El Marques",
+    "role": "town",
+    "note": "Industrial-airport corridor useful for reading commute and air-quality tradeoffs."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Historic centre dry-season walk",
+    "kind": "culture",
+    "season": "dry season",
+    "note": "Shows the highland light and walkable core before fringe growth enters the picture."
+   },
+   {
+    "label": "Juriquilla service loop",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "Checks modern housing, heat exposure, traffic, and water-hungry landscaping."
+   },
+   {
+    "label": "Bernal / wine-route contrast",
+    "kind": "food-drink",
+    "season": "cool season",
+    "note": "A nearby dry highland edge that reveals how semiarid the broader region is."
+   },
+   {
+    "label": "Wet-season drainage check",
+    "kind": "seasonal",
+    "season": "summer",
+    "note": "Storms cool the city but test expanding roads and low spots."
+   }
+  ],
+  "relocationFit": [
+   "professionals",
+   "families"
+  ],
+  "travelFit": [
+   "historic center",
+   "wine route"
+  ],
+  "whoWouldLove": "People who want a dry highland Mexican city with strong services and broad mobility.",
+  "whoMightNot": "People seeking lush scenery or low-growth quiet.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Querétaro feels like the Bajío's bright, dry edge. At about 1,820 m, elevation trims the subtropical heat into mild, sunny winter days near 23°C and nights cool enough for a jacket; May warms to about 30°C under dusty skies, and a short season of afternoon storms brings most of the city's modest 480 mm of rain before the hills fade back to beige.",
+  "seasons": {
+   "winter": "Bright and dry, with afternoons near 24°C and nights near 7°C. Mornings call for a coat and middays for shirtsleeves.",
+   "spring": "The hot, dusty season, averaging 29°C by day. Jacarandas bloom in March and the hills are at their driest.",
+   "summer": "Afternoon storms arrive in June and bring most of the year's rain. Days hold near 28°C and nights near 14°C.",
+   "autumn": "By early October the storms are over. Afternoons average 26°C, skies clear, and the grape harvest wraps up at the vineyards toward Tequisquiapan."
+  },
+  "travelerFit": "Visitors come for the baroque historic center and its aqueduct, and for the wine and cheese route through the countryside to the east.",
+  "residentFit": "One of Mexico's fastest-growing cities, with aerospace and manufacturing jobs. It suits professionals and families who want a well-run city and a dry climate.",
+  "texture": "Water is the limit. The aquifer is overdrawn, growth is rapid, and dry years bring rationing. Flash floods hit low districts during the summer storms."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Querétaro normals",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+   },
+   {
+    "label": "INEGI digital map — Querétaro basin relief and urban context",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/app/mapas/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — city-scale climate is well supported; neighborhood heat and flood exposure vary strongly.",
+  "climateChange": {
+   "outlook2050": "More heat stress and water pressure in a rapidly growing metro.",
+   "outlook2100": "Urban heat and supply constraints dominate comfort more than the regional climate envelope.",
+   "keyShifts": [
+    {
+     "variable": "Urban heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Water stress",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation helps, but growth management decides lived resilience."
+  },
+  "deepSections": [
+   {
+    "id": "queretaro-service-ease",
+    "title": "A dry highland city with everything close",
+    "paragraphs": [
+     "Querétaro lies at about 1820 m on the dry northern side of the central highlands. Afternoons run from 23°C in winter to 30°C in May, nights from 6 to 14°C, and only about 480 mm of rain falls in a year. It is drier and browner than Morelia or the Jalisco highlands, and for eight months the sky is mostly clear.",
+     "The city is one of Mexico's main manufacturing centers, with aerospace and car plants, universities, large hospitals and an international airport. Mexico City is about 200 km away by highway. Everyday services are closer here than in the smaller highland towns."
+    ]
+   },
+   {
+    "id": "queretaro-growth-water-heat",
+    "title": "Fast growth, less shade, short water",
+    "paragraphs": [
+     "The city has grown quickly since the 1990s. The historic center has narrow streets, stone buildings and plazas with trees. The newer districts to the north, around Juriquilla, and along the industrial corridors have wide roads and little shade, are hotter in the afternoon and need a car.",
+     "Water limits that growth. The local aquifer is overdrawn, and since 2011 much of the city's supply has come through the Acueducto II from springs more than 100 km away. Ask about water service and pressure in any neighborhood."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Highland elevation near 1,820 m on the Bajío’s dry edge yields bright winters, large day-night swings, and only about 484 mm of rain, most of it in afternoon storms. That is drier and often warmer than Mexico City, less humid than the lowland tropics. Urban growth now stores nighttime heat and loads winter air with traffic. The BSk/Cwb label is the average; the lived pattern is a fast-growing basin modifying its own nights.",
+  "immersive": "Clear dry-season light is Querétaro’s first impression: sharp shadows on cantera, laundry that dries by noon, nights that fall toward 6–7 °C. Summer afternoons near 28–30 °C break when storms build, then the streets smell of wet dust and strained drains. Annual rain is only about 484 mm, so the green is seasonal and the hills go beige again. Juriquilla’s lawns are an irrigated climate, not the Bajío’s. The centro’s walkable core still belongs to a highland city; the ring road belongs to a heat-island metro. Services are unusually complete for this dryness. Water is the quiet argument.",
+  "feel": "Querétaro feels like a colonial city that went to work in a factory and did very well out of it. Its historic centre is a calm, prosperous grid of pink-stone churches, Baroque mansions, shady plazas and pedestrian streets, crossed by a monumental aqueduct, while all around it sprawl new suburbs, industrial parks and aerospace plants. At about 1,800 m on the edge of the central plateau, the air is dry and the sun bright; winters are mild and sunny, spring is the warm season, and summer brings afternoon thunderstorms.",
+  "seasons": {
+   "winter": "Dry, sunny and mild — afternoons near 24°C, nights cooling to about 7°C, and clear blue skies almost every day. The evenings are chilly enough for a jacket, and the plazas glow with Christmas lights.",
+   "spring": "Warm and dry — afternoons climbing to about 30°C by May, the warmest of the year, with hazy skies, dusty winds and jacarandas blooming purple along the avenues. The first storms arrive in late May.",
+   "summer": "The rainy season — afternoons near 28°C, nights around 14°C, and thunderstorms most afternoons, sometimes with hail. The surrounding hills turn green, and the evenings are fresh and cool.",
+   "autumn": "Mild and clear — afternoons near 26°C, the rains ending in October, and crisp, sunny days returning by November, with cooler nights."
+  },
+  "contrasts": [
+   {
+    "label": "San Miguel de Allende (≈50 km NW, ≈90 m higher)",
+    "note": "The artists' town in the hills has a very similar highland climate, a touch cooler at night."
+   },
+   {
+    "label": "Jalpan de Serra (≈120 km NE, ≈1,050 m lower)",
+    "note": "Down in the Sierra Gorda, Jalpan is hot and humid, surrounded by tropical forest, a world away from the dry plateau."
+   }
+  ],
+  "history": [
+   "At dawn on 19 June 1867, Maximilian of Habsburg, the Austrian archduke who had been installed as emperor of Mexico by the French, was led up the Cerro de las Campanas, the hill of the bells, outside Querétaro, with two of his generals, Miguel Miramón and Tomás Mejía. Abandoned by the French army, he had been besieged in the city for months by the republican forces of Benito Juárez, and captured when it fell. Before the firing squad, Maximilian gave each soldier a gold coin and asked them to aim at his heart, not his face, so that his mother could recognise him. His last words were reported as a hope that his blood would bring peace to Mexico. A small chapel built by the Austrian government now stands on the spot, beside a giant statue of Juárez.",
+   "Querétaro was founded, according to tradition, in 1531, when an Otomí leader named Conín, baptised Fernando de Tapia, allied with the Spanish to subdue the Chichimec peoples of the region. Legend says that the battle was fought with fists, not weapons, and that it ended when the apostle Saint James appeared in the sky during an eclipse. The town grew into a rich centre of textiles and trade on the road to the silver mines of the north, and in the eighteenth century it built splendid churches and an aqueduct of 74 arches. In 1810 Querétaro was the centre of a conspiracy for independence, and when the plot was discovered, Josefa Ortiz de Domínguez, the wife of the town's magistrate, managed to warn the conspirators, who launched the revolt early.",
+   "The city played a central role in Mexican history again and again. In 1848 the Mexican congress, meeting in Querétaro, ratified the treaty that ended the war with the United States and gave up half of Mexico's territory. In 1917 the constitution that still governs Mexico was signed in its theatre. In 1996 the historic centre was declared a UNESCO World Heritage Site, and in recent decades Querétaro has become one of the fastest-growing cities in Mexico, home to car, appliance and aerospace factories, including plants that build parts for airliners."
+  ],
+  "deepTitle": "An emperor's end",
+  "deep": [
+   "The aqueduct of Querétaro, built between 1726 and 1738, carried water from springs in the hills to the city across 74 stone arches, some of them more than 20 m high. It was paid for by the Marquis of the Villa del Villar del Águila, and legend says he built it out of love for a nun of the convent of Santa Clara, who had complained of the city's bad water.",
+   "Josefa Ortiz de Domínguez, known as La Corregidora, was locked in her room by her husband, the magistrate, when the conspiracy was discovered, but, according to legend, she stamped on the floor to signal to a trusted messenger to ride and warn the rebels. Her warning reached Miguel Hidalgo in Dolores, who launched the war of independence on 16 September 1810.",
+   "The Peña de Bernal, about 60 km northeast of Querétaro, is one of the largest monoliths in the world, a huge tower of volcanic rock rising above a small, colourful village. Climbers scale its sheer walls, and the village is known for its wool weavers and its sweets.",
+   "Querétaro's vineyards and cheese makers, in the valleys around Tequisquiapan and Ezequiel Montes, form a wine and cheese route that has become popular with weekend visitors from Mexico City, and the region is known for its sparkling wines, which suit the cool highland nights."
+  ]
+ },
+ "hero": {
+  "file": "Acueducto 20170917p3.jpg",
+  "alt": "Historic aqueduct of Santiago de Querétaro on the Bajío plateau"
+ }
+}

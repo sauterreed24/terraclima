@@ -1,0 +1,293 @@
+{
+ "id": "astoria-or",
+ "group": "usa-2",
+ "place": {
+  "id": "astoria-or",
+  "tier": "C",
+  "country": "USA",
+  "region": "Oregon",
+  "municipality": "Astoria",
+  "name": "Astoria (Columbia Mouth)",
+  "lat": 46.1879,
+  "lon": -123.8313,
+  "elevationM": 7,
+  "reliefContext": "Southern lip of the Columbia River estuary; mouth of the great river corridor.",
+  "biome": "Sitka spruce coast",
+  "koppen": "Cfb",
+  "archetypes": [
+   "hyper-maritime",
+   "cool-summer-maritime",
+   "river-valley-moderation"
+  ],
+  "drivers": [
+   "marine-layer",
+   "river-moderation",
+   "orographic-lift"
+  ],
+  "summaryShort": "One of the cloudiest towns in the lower 48: a cool, misty port at the mouth of the Columbia, with a narrow annual temperature range.",
+  "summaryImmersive": "Astoria stands at the mouth of the Columbia River, where the river, the Pacific and the Coast Range meet. The ocean holds the temperature in a narrow band: winter afternoons near 10°C, summer afternoons near 20°C. Rain is the main fact of life. About 1790 mm falls in a year, and November, December and January each bring about 275 mm, while July gets under 20 mm. Low cloud and fog are common even in summer, and winter storms come straight off the Pacific across the Columbia Bar. People who like a working port, big weather and green hills do well here. People who need sun do not.",
+  "whyDistinct": "River-mouth exposure to Pacific storms combined with marine layer and Coast Range orographic lift produces sustained cool wetness.",
+  "climate": {
+   "tempHighC": [
+    9.2,
+    10.4,
+    12.1,
+    13.8,
+    16.3,
+    18.7,
+    20.9,
+    21.3,
+    20.6,
+    16.8,
+    12.3,
+    9.6
+   ],
+   "tempLowC": [
+    3.2,
+    3.7,
+    4.4,
+    5.8,
+    8.4,
+    11,
+    12.8,
+    13.1,
+    11.7,
+    8.6,
+    5.4,
+    3.1
+   ],
+   "precipMm": [
+    262,
+    196,
+    188,
+    136,
+    96,
+    72,
+    34,
+    42,
+    84,
+    180,
+    298,
+    302
+   ],
+   "humidity": [
+    82,
+    80,
+    78,
+    77,
+    80,
+    82,
+    83,
+    83,
+    82,
+    82,
+    83,
+    83
+   ],
+   "sunshinePct": [
+    25,
+    30,
+    38,
+    48,
+    52,
+    58,
+    62,
+    60,
+    52,
+    38,
+    28,
+    24
+   ],
+   "annualPrecipMm": 1890,
+   "frostFreeDays": 290,
+   "hardinessZone": "8b"
+  },
+  "soil": {
+   "texture": "Silty loam over marine sediments",
+   "drainage": "moderate",
+   "phRange": [
+    5,
+    6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 56,
+   "hardinessZone": "8b",
+   "growsWell": [
+    "Cool-maritime berries",
+    "Brassicas",
+    "Rhododendrons"
+   ],
+   "tricky": [
+    "Heat-loving crops",
+    "Stone fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 76,
+   "comfort": 50,
+   "resilience": 66,
+   "growability": 56,
+   "tradeoff": 58
+  },
+  "liveSignals": {
+   "costPressure": 50,
+   "accessFriction": 56,
+   "note": "Columbia-mouth weather is famously dim and wet; Portland International is a 100-mile drive and the local economy still leans on a thinning port and tourism base.",
+   "sources": [
+    {
+     "label": "Niche — Astoria OR",
+     "url": "https://www.niche.com/places-to-live/astoria-clatsop-or/"
+    },
+    {
+     "label": "NOAA — Astoria climate normals",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "maritime-loving remote workers"
+  ],
+  "travelFit": [
+   "Goonies tourism",
+   "Columbia bar",
+   "port food"
+  ],
+  "whoWouldLove": "People who romanticize storm-coast ports.",
+  "whoMightNot": "Sun-seekers; relocators reliant on metro-scale services or a major airport at the door.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Astoria feels like a storm-lashed river mouth — one of the continent's narrowest annual temperature ranges, fewer than 70 sunny days a year, and a persistent marine gloom that makes summer highs of 20°C feel like a gift.",
+  "seasons": {
+   "winter": "Mild and wet — highs near 9°C, nights near 3°C, and Pacific systems stacking against the Columbia bar with fog that can sit for days.",
+   "spring": "Slow brightening — highs climb through the low teens, rhododendrons along the hills, and the first clear afternoons that reveal the river mouth in full.",
+   "summer": "The gentle season — highs near 21°C, the driest months still carry marine layer mornings, and locals treat a sunny August week like a festival.",
+   "autumn": "Return of the storms — October rains exceed 180 mm, gales rake the headlands, and the port character reasserts itself."
+  },
+  "travelerFit": "Visitors come for Goonies nostalgia, Columbia bar drama, and the romance of a working storm coast.",
+  "residentFit": "It suits maritime-loving remote workers who can tolerate Portland International 160 km away and an economy still tied to port and tourism.",
+  "texture": "It asks for a few compromises: coastal and storm exposure rank high, and sea-level rise presses the estuary edges."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Astoria 1991–2020",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "City of Astoria — municipal context",
+    "kind": "other",
+    "url": "https://www.astoriaor.gov/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Slightly drier summers, rising seas pressuring estuary.",
+   "outlook2100": "Continued marine ecosystem reorganization.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    },
+    {
+     "variable": "Summer dry spells",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Climate moderation is profound; coastal exposure is the vulnerability."
+  },
+  "deepSections": [
+   {
+    "id": "astoria-columbia-mouth-and-pacific-fog-machine",
+    "title": "River mouth, ocean air and the grey season",
+    "paragraphs": [
+     "Astoria faces the Columbia estuary a few kilometres from the open Pacific. Marine air moves in over the water with nothing to stop it, so winters are grey and wet for weeks at a time and summers are cool. Summer mornings often start in low cloud or fog that clears back to the beaches by afternoon.",
+     "The town climbs a steep hill between the Columbia and Youngs Bay. The waterfront is windier and stays cool almost all year. Streets higher on the hill get a little more sun when the fog is shallow, and they take the full force of winter gales. Seaside and Cannon Beach, on the open coast to the south, are foggier in summer."
+    ]
+   },
+   {
+    "id": "astoria-fishing-port-and-rainy-season-flood",
+    "title": "A working port, winter storms and tsunami ground",
+    "paragraphs": [
+     "Astoria still works for a living. Fishing, seafood processing, the river pilots and the Coast Guard keep people employed when tourism is slow, and housing has stayed cheaper than in the resort towns down the coast. Columbia Memorial Hospital handles everyday care. Specialists and the nearest major airport are in Portland, about two hours away.",
+     "Winter storms are the regular hazard. The Great Coastal Gale of December 2007 brought hurricane-force gusts, and it cut power and road links for days. Steep, wet slopes in town are prone to landslides. The low waterfront lies in the tsunami zone for a Cascadia earthquake. For any address, look at the slope, the elevation and the evacuation route."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "River, ocean, and Coast Range meet at a single bar. Pacific storms ride the Columbia estuary inland while marine stratus and fog stall against the coastal hills, so sunshine is scarce and the annual temperature range stays unusually tight. Orographic lift on the Coast Range wrings extra rain from the same systems that soak the Olympic west slope farther north. The bar itself, where river current collides with swell, is why the town still feels like a working storm port rather than a mild Cfb average copied from inland Oregon.",
+  "seasons": {
+   "winter": "Storm season on the bar — afternoons near 10°C, nights just above freezing, and Pacific gales that drive rain sideways up the hillside streets. Daylight is short and sunshine scarcer still; ships wait offshore for the bar to calm, and storm-watchers gather at the jetties to see waves explode against the rocks. Snow is a rare novelty.",
+   "summer": "Mild and breezy — afternoons near 20°C, evenings near 11°C, and a marine layer that often hangs over the river mouth until midday before burning back. Air conditioning is almost unknown: when Portland bakes, Astoria is a sweater town, and the long evenings belong to the waterfront trolley and the sea lions on the docks."
+  },
+  "contrasts": [
+   {
+    "label": "Portland (≈150 km E, up the Columbia)",
+    "note": "Behind the Coast Range, summers run far hotter and sunnier, winters a little colder, and the year brings well under half of Astoria's rain."
+   },
+   {
+    "label": "Long Beach Peninsula (across the river mouth)",
+    "note": "The open-ocean shore north of the bar takes the Pacific wind and storm surf head-on — the same mild temperatures with even more exposure."
+   }
+  ],
+  "history": [
+   "Lewis and Clark spent the winter of 1805–06 in a log stockade a few kilometres from present-day Astoria, and they did not enjoy it. By their count it rained on all but a dozen of the hundred-odd days they spent at Fort Clatsop; their clothes rotted, fleas infested their furs, and they lived largely on elk and on fish and roots bought from their Clatsop neighbours, who had been trading with European ships at the river mouth for years. Chinook and Clatsop villages controlled the lower Columbia, and their headman Comcomly was a shrewd broker for everyone who arrived by sea.",
+   "Five years later the fur magnate John Jacob Astor sent the ship Tonquin around Cape Horn to found a trading post at the river's mouth. Eight men drowned trying to find a channel across the bar, and after landing the colonists the Tonquin sailed north to trade, where its abrasive captain insulted a local chief; attackers swarmed the ship, and a wounded crewman blew up its powder magazine, killing everyone aboard. Fort Astoria survived — the first American settlement on the Pacific coast — but during the War of 1812 Astor's partners sold it to the British North West Company. When a British warship arrived to capture it, the captain found the fort had already changed hands and could only run up his flag.",
+   "In the late nineteenth century salmon made Astoria rich. Dozens of canneries lined the waterfront on pilings, staffed largely by Chinese crews and supplied by Finnish, Swedish and Norwegian fishermen who filled the hillside neighbourhoods with churches, saunas and union halls. The salmon runs collapsed under overfishing and dams, the canneries closed one by one, and Astoria settled into its role as a small, steep port with a lot of history and a famous view. Hollywood found it in the 1980s — The Goonies was filmed here — and the Columbia River Maritime Museum now tells the story of the bar that has sunk around two thousand ships."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Washington Irving immortalised the Astor venture in his 1836 book Astoria, turning a commercial failure into an epic of the frontier. The Tonquin disaster happened at Clayoquot Sound on Vancouver Island, where the Tla-o-qui-aht people had reason to resent the captain's contempt. The fur post at the river mouth, renamed Fort George under the British, became a minor depot of the Hudson's Bay Company after it moved its headquarters upriver to Fort Vancouver, and the United States only gained clear title when the boundary was settled in 1846.",
+   "The Columbia River Bar, where the river's current collides with Pacific swells over shifting sand, earned the name Graveyard of the Pacific. Since 1846 a specialised corps of bar pilots has met every large ship offshore and guided it across. The rusted ribs of the Peter Iredale, a British sailing ship driven ashore in 1906, still stick out of the sand at Fort Stevens, and the Coast Guard trains its surf rescue crews on the bar because there is no harder water in the country.",
+   "On the night of 21 June 1942 a Japanese submarine, I-25, surfaced off the river mouth and fired seventeen shells at Fort Stevens, the old army post guarding the Columbia's south shore. Nobody was hurt and the fort's commander chose not to fire back, but it made Fort Stevens the only military installation in the contiguous United States attacked by an enemy during the Second World War.",
+   "Astoria's Victorian houses climb a hill so steep that some streets are staircases, and the Astoria Column on top, built in 1926 with a painted spiral frieze of local history, gives a view across the estuary to Washington. The 1966 Astoria–Megler Bridge, more than six kilometres long, ended the town's days as a dead end. Today the docks host sea lions, fishing boats and cruise ships, and the town's main worry is less the bar than the housing squeeze as remote workers discover a cool, cheap-ish, foggy port."
+  ]
+ },
+ "hero": {
+  "file": "Astoria-Megler Bridge.jpg",
+  "alt": "Astoria–Megler Bridge spanning the Columbia River mouth"
+ }
+}

@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 
 // The file holding Sequim fails to load, as offline or after a deploy removed it.
-vi.mock("../../data/site-history/usa-1", () => {
+vi.mock("../../data/generated/corpus/history-usa-1.json", () => {
   throw new Error("Failed to fetch dynamically imported module: site-history-usa-1.js");
 });
 

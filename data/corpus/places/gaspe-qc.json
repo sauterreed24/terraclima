@@ -1,0 +1,274 @@
+{
+ "id": "gaspe-qc",
+ "group": "canada-2",
+ "place": {
+  "id": "gaspe-qc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Quebec",
+  "municipality": "Gaspé",
+  "name": "Gaspé Peninsula Tip",
+  "lat": 48.8313,
+  "lon": -64.4857,
+  "elevationM": 10,
+  "reliefContext": "Tip of the Gaspé Peninsula, where Appalachian ridges drop into the Gulf of St. Lawrence.",
+  "biome": "Boreal-Acadian transition with salt-spray flora",
+  "koppen": "Dfb (maritime-modified)",
+  "archetypes": [
+   "cool-summer-maritime",
+   "hyper-maritime",
+   "fjord-inlet"
+  ],
+  "drivers": [
+   "marine-layer",
+   "orographic-lift",
+   "continentality"
+  ],
+  "summaryShort": "Where the Appalachians meet the Gulf — a maritime peninsula with cool foggy summers and hard Atlantic winters.",
+  "summaryImmersive": "The town of Gaspé sits near the eastern tip of the Gaspé Peninsula, where the Appalachian ridges run out into the Gulf of St. Lawrence. The Gulf is cold for most of the year. Summer afternoons average about 22°C, nights are cool, and fog is common along the outer shore. Winter is long, windy and snowy: afternoons average about −4°C, nights about −14°C, and about 320 cm of snow falls. Even so, the sea makes it milder than inland Quebec at the same latitude. About 1200 mm of precipitation falls through the year. The frost-free season lasts about 130 days. Autumn and winter storms off the Gulf are the main hazard.",
+  "whyDistinct": "Maritime modification of otherwise boreal climate produces an Atlantic-temperate character with cool-summer signature.",
+  "climate": {
+   "tempHighC": [
+    -5.3,
+    -4.1,
+    0.4,
+    6.1,
+    12.8,
+    18.1,
+    21.4,
+    20.6,
+    15.8,
+    9.4,
+    3.1,
+    -2.4
+   ],
+   "tempLowC": [
+    -14.9,
+    -13.9,
+    -9.1,
+    -2.4,
+    3.1,
+    7.8,
+    11.4,
+    11.1,
+    6.8,
+    1.8,
+    -3.6,
+    -10.1
+   ],
+   "precipMm": [
+    82,
+    64,
+    68,
+    72,
+    90,
+    96,
+    98,
+    92,
+    110,
+    108,
+    110,
+    96
+   ],
+   "snowCm": [
+    72,
+    54,
+    48,
+    24,
+    2,
+    0,
+    0,
+    0,
+    0,
+    6,
+    40,
+    74
+   ],
+   "humidity": [
+    80,
+    80,
+    80,
+    78,
+    78,
+    80,
+    82,
+    84,
+    84,
+    82,
+    82,
+    82
+   ],
+   "annualPrecipMm": 1086,
+   "frostFreeDays": 120,
+   "hardinessZone": "4b"
+  },
+  "soil": {
+   "texture": "Thin till over sedimentary bedrock",
+   "drainage": "moderate",
+   "phRange": [
+    5.2,
+    6.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 44,
+   "hardinessZone": "4b",
+   "growsWell": [
+    "Berries",
+    "Potatoes",
+    "Short-season veg"
+   ],
+   "tricky": [
+    "Heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 74,
+   "microclimateUniqueness": 74,
+   "comfort": 48,
+   "resilience": 58,
+   "growability": 44,
+   "tradeoff": 46
+  },
+  "relocationFit": [
+   "maritime romantics"
+  ],
+  "travelFit": [
+   "Forillon",
+   "fishing villages"
+  ],
+  "whoWouldLove": "Those who want wild Atlantic Canada.",
+  "whoMightNot": "Anyone needing warmth.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 58,
+   "accessFriction": 56,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Gaspé",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Gaspé feels like the place where the mainland gives up. The last Appalachian ridges run out into the Gulf of St. Lawrence at Forillon, and the cold Gulf sets the terms: summers are cool and bright, with July afternoons near 24°C, and winters are long and snowy, with about 320 cm in a typical year.",
+  "seasons": {
+   "winter": "Deep snow and steady cold. Afternoons average −4°C and nights −14°C, about 200 cm falls from December to February, and ice fills the bay.",
+   "spring": "Slow and raw. Snow lasts into April, afternoons average only 7°C, and drifting ice in the Gulf keeps the coast cold into May.",
+   "summer": "Cool and clear, about 22°C by day and 9°C at night. Whales feed off Forillon, gannets crowd Bonaventure Island down the coast, and the sea is too cold for most swimmers.",
+   "autumn": "Color comes early, by late September, on the hills behind the bay. Afternoons average 12°C, and autumn storms arrive with strong wind off the Gulf."
+  },
+  "travelerFit": "Travelers come for Forillon National Park, whale watching, salmon rivers and the coastal road around the peninsula, with Percé Rock about an hour south.",
+  "residentFit": "Life here suits people attached to the sea and to a small French-speaking regional town, and prepared for a long winter far from Quebec's cities.",
+  "texture": "Autumn and winter storms bring surge and erosion to the shoreline roads, a problem that grows as winter sea ice thins. Distance is the other cost: Quebec City is a full day's drive."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Gaspé AP",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Milder winters; stronger storms.",
+   "outlook2100": "Sea-level pressure on coast.",
+   "keyShifts": [
+    {
+     "variable": "Storm intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Wind and storm exposure is primary concern."
+  }
+ },
+ "history": {
+  "why": "Gulf of St. Lawrence water stays cold well into summer, so Gaspé’s tip keeps fog, wind, and cool afternoons that an inland 48° latitude station would not. Appalachian ridges wring extra snow and rain from Atlantic systems. Winter is still long; the sea only blunts the worst continental outbreaks. Forillon’s cliffs and Gaspé Bay’s fetch make wind the daily variable. This is maritime-modified Dfb, not a generic Québec interior winter.",
+  "immersive": "Salt spray and boreal krummholz meet on Forillon’s headlands, where the Appalachians finally drop into the Gulf. Summer fog can sit on Gaspé Bay for days while the Chic-Chocs, a few valleys inland, are already in bright sun. Winter storms arrive as wind-driven snow and ice, not as a quiet boreal hush. Cap-des-Rosiers and the bay villages still smell of tide and diesel. The peninsula’s eastern tip is one of eastern Canada’s sharpest land-sea climate borders: cool, wet, and windy enough that gardens and fishing stages have always shared the same short season.",
+  "feel": "Gaspé feels like the end of the road in eastern Quebec, a place where the Appalachian Mountains finally run into the sea. Sheer cliffs drop into the Gulf of St. Lawrence, fishing villages cling to the coves, and the cold ocean keeps summers cool and often foggy, while winters are long, snowy and stormy. The light is clear and the air smells of salt and spruce; whales feed in the bay, and seabirds wheel around the great rock at Percé.",
+  "seasons": {
+   "winter": "Long, cold and snowy — afternoons near −4°C, nights near −12°C, and storms off the Gulf that bring heavy snow and fierce winds. The bay freezes, the villages hunker down, and snowmobiles replace cars on many trails. The mountains inland collect deep snow for skiers.",
+   "spring": "Late and grudging — afternoons warming from about 0°C in March to 12°C by late May, with snow on the ground into April and ice lingering in the Gulf. Fog rolls in off the cold water, and the first whales return to the bay in May.",
+   "summer": "Cool, bright and foggy by turns — afternoons near 20°C, nights around 11°C, and sea fog that can roll in suddenly from the Gulf. Visitors flock to Percé, the gannet colony on Bonaventure Island and the cliffs of Forillon, where whales feed close to shore.",
+   "autumn": "Crisp and colourful — September afternoons near 17°C, the forests turning red and gold against the sea, and the first storms of the season rolling in. Fishing boats bring in the last catch, and the first snow falls in the mountains by late October."
+  },
+  "travelerFit": "Visitors come for Forillon National Park at the end of the Appalachians, the Percé Rock and the gannet colony of Bonaventure Island, whale watching, seafood and the fishing villages of the Gaspé coast.",
+  "residentFit": "It suits people who love the sea and the quiet, including fishermen, artists and remote workers, and who can live with long, snowy winters, a short tourist season and great distances from Quebec City and Montreal.",
+  "contrasts": [
+   {
+    "label": "Chic-Choc Mountains (≈150 km W, ≈1,250 m higher)",
+    "note": "In the Gaspésie's high mountains, snow lingers into June, the summits are alpine tundra, and the last caribou herd south of the St. Lawrence survives."
+   },
+   {
+    "label": "Quebec City (≈600 km W, inland up the river)",
+    "note": "Up the St. Lawrence, summers run several degrees hotter, and winters are colder but less stormy."
+   }
+  ],
+  "history": [
+   "On 24 July 1534, the French explorer Jacques Cartier, on his first voyage to North America, landed on the shore of Gaspé Bay and planted a wooden cross about 10 m tall, bearing a shield with the fleur-de-lis and the words Long live the King of France. He was claiming the land for France. Watching was a party of Iroquoian people from Stadacona, near today's Quebec City, who had come to the bay to fish; their leader, Donnacona, made it clear by gestures that the land was his, and that the strangers should not have erected the cross without permission. Cartier persuaded, or forced, two of Donnacona's sons to sail back to France with him. The landing is remembered as the birthplace of New France, and a granite cross stands near the spot in Gaspé today.",
+   "The Mi'gmaq call this land Gespe'gewa'gi, the last land, and it forms one of the seven districts of their traditional territory; the Mi'gmaq communities of Gespeg, Gesgapegiag and Listuguj still live on the peninsula. Long before Cartier, Basque, Breton and Norman fishermen crossed the Atlantic to catch the cod that swarmed in these waters. After the British conquest of New France in 1760, merchants from the island of Jersey, led by Charles Robin, built a fishing empire on the Gaspé coast, buying salted cod from local fishermen and exporting it to Europe and the Caribbean.",
+   "For centuries the peninsula's villages lived on the cod fishery, and Gaspé grew into the region's port and commercial centre. In 1970 the federal government created Forillon National Park on the peninsula's tip, expropriating about two hundred families from their homes and villages, a painful episode still remembered in the region. The cod fishery collapsed in the early 1990s, and Gaspé turned to tourism, attracting visitors to its cliffs, whales and the famous pierced rock at Percé. In 2024 the Mi'gmaq of Gespeg and the government signed an agreement to share the management of the park."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Percé Rock, a huge limestone block about 400 m long and nearly 90 m high, rises from the sea off the village of Percé, south of Gaspé. Waves have carved an arch through it, which gives it its name, the pierced rock. At low tide, visitors can walk out to the rock along a sandbar. The rock is slowly crumbling; a second arch collapsed in 1845.",
+   "Bonaventure Island, a short boat ride from Percé, is home to one of the largest colonies of northern gannets in the world, more than 100,000 birds nesting on its cliffs each summer. Visitors can walk among the nesting birds and watch them dive into the sea from great heights to catch fish.",
+   "The Robin company, founded by Charles Robin of Jersey in the 1760s, controlled much of the Gaspé fishery for more than a century. It advanced supplies to fishermen on credit and bought their catch at prices it set, leaving many families permanently in debt. The company's buildings at Paspébiac are now a historic site.",
+   "The Forillon expropriations of 1970 forced families out of villages such as Grande-Grave, Petit-Gaspé and Cap-des-Rosiers, many of whom had lived there for generations. Former residents and their descendants have long campaigned for recognition of the injustice. Today the park's restored buildings at Grande-Grave tell the story of the fishing families who once lived there."
+  ]
+ },
+ "hero": {
+  "file": "Rocher Percé – Percé, QC – (2018-07-19).jpg",
+  "alt": "Percé Rock at the Gaspé Peninsula tip in the Gulf of St. Lawrence"
+ }
+}

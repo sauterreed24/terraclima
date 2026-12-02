@@ -1,0 +1,432 @@
+{
+ "id": "valentine-ne",
+ "group": "usa-3",
+ "place": {
+  "id": "valentine-ne",
+  "tier": "B",
+  "country": "USA",
+  "region": "Nebraska",
+  "municipality": "Valentine",
+  "name": "Valentine & the Nebraska Sandhills",
+  "lat": 42.8725,
+  "lon": -100.5503,
+  "elevationM": 775,
+  "reliefContext": "Grass-stabilized dune sea covering roughly 50,000 km² — the largest sand-dune formation in the western hemisphere — dissected by the Niobrara River canyon, which drops ~90 m below the surrounding dune surface.",
+  "biome": "Mixed-grass prairie on stabilized aeolian sand; Niobrara canyon gallery forest",
+  "koppen": "BSk",
+  "archetypes": [
+   "badland-steppe",
+   "high-desert-escape",
+   "thermal-belt"
+  ],
+  "drivers": [
+   "continentality",
+   "aspect-slope",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "A grass-anchored dune sea of some 50,000 km² — abnormally hilly for the Plains, with one of the darkest night skies in the Lower 48.",
+  "summaryImmersive": "The Sandhills are one of North America's great hidden landscapes — roughly 50,000 square kilometers of late-Pleistocene dunes held in place by a thin skin of prairie grass. Ride north out of Valentine and the topography keeps unfolding: rolling 40–90 m dunes, hundreds of interdune lakes fed by the Ogallala Aquifer, and almost no people. The Niobrara River has carved a steep-walled canyon across the region's northern edge, producing a remarkable biological crossroads where six distinct biomes meet — eastern deciduous, northern boreal, Rocky Mountain coniferous, and three prairie types. Climate is semi-arid continental: hot windy summers, cold dry winters with Colorado-low snowstorms, and cobalt-clear nights most of the year.",
+  "whyDistinct": "Stabilized dune topography is nationally rare and produces the strongest topographic relief in the central Plains. Interdune blowouts trap cold air in winter and create strong micro-scale thermal differences. The Ogallala Aquifer surfaces as springs and lakes, supporting wetland mosaics inside an otherwise dry grassland. Skies are among the darkest in the Lower 48 thanks to sparse settlement (Cherry County has ~1 person/km²).",
+  "climate": {
+   "tempHighC": [
+    0.6,
+    3.1,
+    9.4,
+    16.2,
+    22,
+    28.2,
+    31.4,
+    30.6,
+    25.8,
+    18.4,
+    8.8,
+    1.9
+   ],
+   "tempLowC": [
+    -15.1,
+    -12.3,
+    -6.8,
+    -0.4,
+    6.3,
+    12.1,
+    14.8,
+    13.6,
+    7.4,
+    0.3,
+    -6.6,
+    -12.8
+   ],
+   "precipMm": [
+    10,
+    12,
+    28,
+    50,
+    82,
+    96,
+    74,
+    58,
+    40,
+    28,
+    14,
+    10
+   ],
+   "snowCm": [
+    22,
+    18,
+    20,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    14,
+    22
+   ],
+   "humidity": [
+    72,
+    72,
+    68,
+    64,
+    68,
+    72,
+    72,
+    72,
+    70,
+    66,
+    70,
+    72
+   ],
+   "sunshinePct": [
+    62,
+    64,
+    65,
+    66,
+    66,
+    70,
+    78,
+    76,
+    72,
+    68,
+    60,
+    58
+   ],
+   "annualPrecipMm": 502,
+   "frostFreeDays": 132,
+   "gdd10": 1650,
+   "hardinessZone": "4b",
+   "chillHours": 2500,
+   "diurnalSummerC": 16,
+   "diurnalWinterC": 13
+  },
+  "soil": {
+   "texture": "Valentine fine sand (deeply drained aeolian sand) over Ogallala Aquifer",
+   "drainage": "excessive",
+   "phRange": [
+    6.4,
+    7.8
+   ],
+   "organicMatterPct": [
+    1,
+    3
+   ],
+   "waterHolding": "low",
+   "notes": "Sand cover is thin over the Ogallala; surface hydrology is fragile. Interdune wetlands are groundwater expressions, not surface-fed, so they rise and fall with the aquifer."
+  },
+  "growability": {
+   "score": 48,
+   "hardinessZone": "4b",
+   "growsWell": [
+    "Cold-hardy hay species",
+    "Windbreak trees (pine, cedar)",
+    "Short-season kitchen garden",
+    "Pumpkins and squash (strong summer GDD)"
+   ],
+   "tricky": [
+    "Anything frost-sensitive",
+    "Clay-loving perennials",
+    "Irrigation-dependent orchards"
+   ],
+   "homeGarden": "Sandy, fast-draining soils demand irrigation and organic-matter building for vegetable gardens. Windbreaks are almost mandatory. North-facing dune leeward slopes produce significantly more vigorous gardens than wind-exposed crests."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Grass-fire season lengthening; 2012 and 2022 fire seasons were large by regional standards."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving",
+    "note": "Arctic outbreaks remain; deep-winter frequency declining."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable",
+    "note": "Severe convective storms and April blizzards."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 20,
+    "summerHighDeltaC": -1.5,
+    "winterLowDeltaC": -2,
+    "growingSeasonDeltaDays": -8,
+    "note": "Niobrara canyon floor is cooler at night (cold-air pooling) but measurably warmer on sunny winter afternoons in the lee of its walls."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Ainsworth, NE",
+    "note": "About 70 km east, edge of Sandhills — rainier, flatter, less topographic drama."
+   },
+   {
+    "label": "Chadron, NE",
+    "note": "200 km west — Pine Ridge escarpment and ponderosa; cooler and drier."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 86,
+   "microclimateUniqueness": 82,
+   "comfort": 56,
+   "resilience": 62,
+   "growability": 48,
+   "tradeoff": 46
+  },
+  "liveSignals": {
+   "costPressure": 34,
+   "accessFriction": 58,
+   "note": "Cherry County's sparse Sandhills ranch country keeps housing relatively affordable, but Niobrara River canyon logistics, long drives to North Platte specialty care, and wind-driven winter road closures are the live-here filter.",
+   "sources": [
+    {
+     "label": "City of Valentine — municipal services",
+     "url": "https://www.valentine-ne.com/"
+    },
+    {
+     "label": "Cherry County Hospital — regional healthcare",
+     "url": "https://www.cherrycountyhospital.com/"
+    },
+    {
+     "label": "NPS Niobrara National Scenic River",
+     "url": "https://www.nps.gov/niob/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "dark-sky lovers",
+   "ranchers",
+   "remote-living self-starters"
+  ],
+  "travelFit": [
+   "dark-sky stargazing",
+   "river floats",
+   "wildlife viewing",
+   "landscape photography"
+  ],
+  "whoWouldLove": "Anyone who wants genuine emptiness, unlimited horizons, and a surprising amount of relief for the Plains.",
+  "whoMightNot": "Mild-winter seekers, those needing dense amenities or humid greenery.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Valentine",
+    "role": "hub",
+    "population": "~2,600",
+    "note": "County seat of Cherry County; the cultural center of the Sandhills."
+   },
+   {
+    "name": "Ainsworth",
+    "role": "town",
+    "population": "~1,600",
+    "note": "Eastern gateway; classic plains ranch-country downtown."
+   },
+   {
+    "name": "Thedford",
+    "role": "village",
+    "population": "~180",
+    "note": "Improbable Sandhills crossroads at the Thomas County courthouse."
+   },
+   {
+    "name": "Mullen",
+    "role": "village",
+    "population": "~490",
+    "note": "Heart of the dune country on the Sandhills Journey Byway; base for Dismal River canoeing."
+   },
+   {
+    "name": "Cody",
+    "role": "hamlet",
+    "population": "~140",
+    "note": "Home of the iconic 'Cody Store' on the Bridges to Buttes Byway (US 20)."
+   },
+   {
+    "name": "Merriman",
+    "role": "ranching",
+    "population": "~100",
+    "note": "Arthur Bowring Sandhills Ranch state historical park nearby."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Float the Niobrara National Scenic River from Cornell Bridge to Rocky Ford",
+    "kind": "water",
+    "season": "late May – early September",
+    "note": "One of the most beloved river trips in the Great Plains; tubes, kayaks, or canoes."
+   },
+   {
+    "label": "Watch sandhill cranes stage on the Platte to the south in spring",
+    "kind": "wildlife",
+    "season": "mid-March – early April",
+    "note": "500,000+ cranes funnel through central Nebraska roosting on sandbars at dusk."
+   },
+   {
+    "label": "Stargaze the Sandhills dark-sky region (Bortle 1–2)",
+    "kind": "stargazing",
+    "season": "year-round; best October – April",
+    "note": "Merritt Reservoir and Samuel R. McKelvie Forest offer near-zero light pollution."
+   },
+   {
+    "label": "Hike Smith Falls State Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Nebraska's tallest waterfall (~20 m) in a cool side-canyon of the Niobrara."
+   },
+   {
+    "label": "Drive the Sandhills Journey Scenic Byway (Hwy 2 from Grand Island to Alliance)",
+    "kind": "vista",
+    "season": "year-round; vivid greens May – early July",
+    "note": "BNSF coal trains follow this corridor day and night — a highly underrated rail viewpoint."
+   },
+   {
+    "label": "Visit Fort Niobrara National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Free-ranging bison, elk, and prairie dogs in a restored Sandhills ecosystem."
+   },
+   {
+    "label": "Tour the Arthur Bowring Sandhills Ranch State Historical Park",
+    "kind": "historic",
+    "season": "May – September",
+    "note": "Working cattle ranch preserved as a window into early 20th-century Sandhills life."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Valentine feels like a grass-anchored dune sea of some 50,000 km² — rolling 40–90 m dunes held in place by prairie grass, interdune lakes fed by the Ogallala Aquifer, and cobalt-clear nights under some of the darkest skies in the Lower 48.",
+  "seasons": {
+   "winter": "Cold and dry — afternoons near 2°C, nights near −10°C, Colorado-low snowstorms punctuating long clear stretches, and blowouts trapping cold air in interdune hollows.",
+   "spring": "Windy and awakening — the Niobrara canyon greening, prairie birds returning, and afternoons climbing through the teens as the dune sea turns gold.",
+   "summer": "Hot, windy, and bright — highs near 31°C, dry continental air, and the biological crossroads of the Niobrara canyon where six biomes meet within a short drive.",
+   "autumn": "Crisp and empty — cottonwoods along the Niobrara turning, the first hard frosts in October, and a landscape so sparsely settled the Milky Way dominates most nights."
+  },
+  "travelerFit": "Visitors come for the Niobrara River canyon, dark-sky stargazing, Sandhills prairie ecology, and one of North America's great hidden landscapes.",
+  "residentFit": "It rewards solitude seekers, prairie ecologists, and outdoor workers who accept semi-arid continental extremes and Cherry County's ~1 person/km² isolation.",
+  "texture": "A nationally rare stabilized dune landscape — the main things to weigh are Ogallala aquifer drawdown, wind-exposed gardening, and long drives to specialty care."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA Valentine Lake 4SSW — 1991–2020 normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "USDA NRCS — Valentine Series soil type description",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/"
+   },
+   {
+    "label": "Nebraska Sandhills Task Force — ecological assessments",
+    "kind": "academic"
+   },
+   {
+    "label": "Niobrara National Scenic River — NPS",
+    "kind": "other",
+    "url": "https://www.nps.gov/niob/"
+   }
+  ],
+  "confidenceNotes": "Climate values based on NOAA Valentine Lake 4SSW normals 1991–2020 and nearby Ainsworth station. Soil description follows USDA Valentine Series type location.",
+  "climateChange": {
+   "outlook2050": "Warmer summers with rising evapotranspiration; Ogallala recharge pressure intensifies. Winter snow events fewer but more disruptive when they occur.",
+   "outlook2100": "Dune-stabilizing prairie grass cover is climate-sensitive; prolonged drought could reactivate portions of the dune field — a process observed repeatedly in the Holocene.",
+   "keyShifts": [
+    {
+     "variable": "Aquifer pressure",
+     "direction": "up"
+    },
+    {
+     "variable": "Dune mobilization risk",
+     "direction": "up"
+    },
+    {
+     "variable": "Growing season length",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "The Sandhills ecosystem depends on a thin grass cover holding dunes in place; moderate warming is absorbable, but sustained megadrought would be existential."
+  },
+  "deepSections": [
+   {
+    "id": "valentine-dune-grass-water",
+    "title": "Grass, sand, and the Ogallala water table",
+    "paragraphs": [
+     "The Sandhills look permanent because prairie grass holds the dunes in place, but the stability is biological. Deep roots bind loose sand, while the Ogallala Aquifer sits close enough to feed interdune lakes, wet meadows, and spring-fed streams.",
+     "That makes drought more consequential than annual rainfall alone implies. If grass cover weakens and groundwater drops, the landscape can shift from quiet ranch country toward moving sand and stressed wetlands."
+    ]
+   },
+   {
+    "id": "valentine-niobrara-crossroads",
+    "title": "The Niobrara canyon as a climate crossroads",
+    "paragraphs": [
+     "The Niobrara slices through the dune country and creates shaded walls, seep lines, and protected benches that host species from several biomes in one corridor. A float trip is therefore also a climate transect: prairie, ponderosa, deciduous woodland, and cool ravines repeat in quick succession.",
+     "For travelers and land scouts, the canyon is the most legible microclimate. It can feel cooler and more humid than the surrounding grass sea at midday, then collect colder air after sunset."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Stabilized dune topography is nationally rare and produces the strongest relief in the central Plains. Interdune blowouts trap cold air in winter and create sharp micro-scale thermal differences. The Ogallala Aquifer surfaces as springs and lakes, supporting wetland mosaics inside an otherwise dry grassland. Skies stay among the darkest in the Lower 48 because Cherry County is so thinly settled. Elevation near 775 m stretches the diurnal range. The inhabited wonder is topographic: a grass-anchored dune sea dissected by a spring canyon, not a generic High Plains grid.",
+  "seasons": {
+   "summer": "Hot days, storm-filled evenings — afternoons near 31°C in July, nights cooling to about 16°C, and dramatic thunderstorms building over the grasslands in the late afternoon, sometimes with hail and spectacular lightning. The Niobrara is busy with canoes and inner tubes, the grass is green after the spring rains, and on clear nights the Milky Way blazes over one of the darkest skies in the country."
+  },
+  "history": [
+   "In July 1906 the soldiers of the 25th Infantry, a Black regiment, were transferred from Fort Niobrara, a few kilometres east of Valentine, to Fort Brown in Brownsville, Texas. Within weeks, after a night of gunfire in Brownsville in which a white bartender was killed, the town blamed the Black soldiers. There was no real evidence, and their white officers testified that the men had been in their barracks, but President Theodore Roosevelt dishonourably discharged 167 of them without a trial. It was not until 1972 that the army reversed the discharges, after a congressman reopened the case; by then only one of the soldiers was still alive. The Brownsville Affair remains one of the great injustices in the history of the US Army — and it began in the quiet Sandhills of Nebraska.",
+   "The Niobrara valley was home to the Ponca, who built earth-lodge villages and grew corn along the river, and the surrounding grasslands were hunting grounds for the Lakota, Pawnee and others. The Sandhills themselves are a sea of grass-covered sand dunes, the largest in the Western Hemisphere, formed by wind-blown sand at the end of the last ice age and held in place by the prairie grasses. In 1880 the army built Fort Niobrara to watch over the Lakota at the nearby Rosebud reservation, and in 1882 the town of Valentine was laid out a few kilometres west, named for a Nebraska congressman. The railroad arrived in 1883, bringing cattle ranchers and homesteaders.",
+   "Most homesteaders soon discovered that 65 hectares of sandy grassland would not support a farm; in 1904 Congress passed the Kinkaid Act, allowing settlers in western Nebraska to claim 260 hectares, and the Sandhills became ranching country. Fort Niobrara closed in 1906, and in 1912 its land became a wildlife refuge with bison and elk. In 1991 Congress designated part of the Niobrara as a National Scenic River. Today Valentine is a ranching and tourist town, known for its canoeing, its dark skies and its name — every February, people from around the country send their valentines to be remailed with a heart-shaped postmark."
+  ],
+  "deepTitle": "Dunes and soldiers",
+  "deep": [
+   "The Brownsville Affair grew out of a Texas town's resentment of Black soldiers. After the shooting, local officials produced spent cartridges they said came from army rifles, but investigators later suggested they had been planted. Roosevelt's decision, announced after the 1906 elections to avoid losing Black votes, caused outrage across the country, and Senator Joseph Foraker of Ohio fought the discharges for years. In 1972 the army cleared the soldiers' records, and the last surviving soldier, Dorsie Willis, received $25,000 in compensation.",
+   "The Sandhills hold one of the largest stores of fresh water in North America, the Ogallala Aquifer, which lies just below the dunes and rises to the surface in thousands of lakes and wetlands. The sand absorbs rain like a sponge, so few streams flood. That water makes the Sandhills a haven for migrating birds and allows ranchers to raise cattle on the grass; the debate over drilling more wells for irrigation is one of the most important in the region.",
+   "The Niobrara River valley is a biological crossroads where eastern deciduous forest, northern boreal forest and western pine forest meet, along with several types of prairie. Paper birch, a tree of the north woods, survives in shaded side canyons, a relic of the ice age. Smith Falls, the tallest waterfall in Nebraska, pours over a cliff into the river. Fossil beds along the river have yielded rhinoceroses, camels and horses that roamed the region millions of years ago.",
+   "Fort Niobrara National Wildlife Refuge began with a gift: in 1912 a Nebraska rancher donated six bison and a herd of elk to restock the land, at a time when bison were nearly extinct. Today the refuge's bison herd numbers several hundred, and visitors can watch them grazing on the hills above the river. Cattle ranching still dominates Cherry County, which is larger than the state of Connecticut and has fewer than six thousand people."
+  ]
+ },
+ "hero": {
+  "file": "Fort Niobrara National Wildlife Refuge (51535322291).jpg",
+  "alt": "Niobrara River valley grasslands and pine breaks near Valentine, Nebraska"
+ }
+}

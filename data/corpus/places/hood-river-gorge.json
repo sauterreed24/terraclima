@@ -1,0 +1,277 @@
+{
+ "id": "hood-river-gorge",
+ "group": "usa-2",
+ "place": {
+  "id": "hood-river-gorge",
+  "tier": "C",
+  "country": "USA",
+  "region": "Oregon",
+  "municipality": "Hood River (Gorge East)",
+  "name": "Columbia Gorge Gap Corridor",
+  "lat": 45.695,
+  "lon": -121.238,
+  "elevationM": 70,
+  "reliefContext": "The 130-km Columbia Gorge slicing the Cascades east–west at sea level.",
+  "biome": "Steep transition — rainforest to shrub-steppe over 80 km",
+  "koppen": "Csb → BSk gradient",
+  "archetypes": [
+   "gap-wind-corridor",
+   "rain-shadow-sanctuary",
+   "river-valley-moderation"
+  ],
+  "drivers": [
+   "gap-winds",
+   "rain-shadow",
+   "river-moderation"
+  ],
+  "summaryShort": "One of the continent's most abrupt climate transects — about 2,000 mm of rain to 350 mm in 80 km of gorge.",
+  "summaryImmersive": "The Columbia River Gorge is the only sea-level route through the Cascade Range. Cool marine air west of the mountains and hot, dry air to the east are always trying to trade places through it, and the result is strong, steady wind: from the west on most summer days, from the east in winter cold snaps. The climate changes quickly along the river. Cascade Locks gets about 1900 mm of rain a year and stands in mossy forest; The Dalles, about 65 km east, gets under 400 mm and is grassland. Summer afternoons in the middle of the gorge average about 30°C. Wildfire, smoke and winter ice storms are the main risks.",
+  "whyDistinct": "Sea-level mountain gap combined with cross-Cascade pressure gradients produces persistent, predictable wind and one of the steepest climate gradients in North America.",
+  "climate": {
+   "tempHighC": [
+    5.1,
+    8.4,
+    13.4,
+    17.6,
+    22.4,
+    26.4,
+    30.6,
+    30.1,
+    25.1,
+    17.4,
+    9.4,
+    4.6
+   ],
+   "tempLowC": [
+    -1.4,
+    0.4,
+    2.8,
+    5.4,
+    9.2,
+    12.6,
+    14.9,
+    14.4,
+    10.6,
+    5.6,
+    1.4,
+    -1.6
+   ],
+   "precipMm": [
+    152,
+    108,
+    96,
+    62,
+    42,
+    32,
+    14,
+    18,
+    34,
+    82,
+    172,
+    178
+   ],
+   "humidity": [
+    82,
+    78,
+    72,
+    66,
+    62,
+    58,
+    52,
+    54,
+    58,
+    68,
+    78,
+    84
+   ],
+   "sunshinePct": [
+    28,
+    38,
+    48,
+    58,
+    68,
+    76,
+    84,
+    82,
+    72,
+    55,
+    35,
+    25
+   ],
+   "annualPrecipMm": 990,
+   "frostFreeDays": 200,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Volcanic loess over basalt",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 76,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Pears",
+    "Apples",
+    "Cherries",
+    "Wine grapes"
+   ],
+   "tricky": [
+    "Wind-sensitive high crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "2017 Eagle Creek Fire."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 36,
+   "microclimateUniqueness": 88,
+   "comfort": 70,
+   "resilience": 60,
+   "growability": 76,
+   "tradeoff": 46
+  },
+  "liveSignals": {
+   "costPressure": 58,
+   "accessFriction": 42,
+   "note": "Hood River orchard and wind-sport tourism have tightened housing along the east-gorge corridor; the 2017 Eagle Creek Fire burned the west rim and keeps smoke-season salient. Mid-Columbia Medical Center and Portland access cover daily needs, but wind-exposed sites and fire insurance are parcel-level checks.",
+   "sources": [
+    {
+     "label": "City of Hood River — housing & community development",
+     "url": "https://www.hoodriver.or.us/community/page/housing"
+    },
+    {
+     "label": "USFS — Eagle Creek Fire recovery",
+     "url": "https://www.fs.usda.gov/detail/columbiariver/home/?cid=fseprd555444"
+    },
+    {
+     "label": "Mid-Columbia Medical Center",
+     "url": "https://www.mcmc.net/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "windsurfers",
+   "orchardists"
+  ],
+  "travelFit": [
+   "windsurfing",
+   "waterfalls",
+   "wine tasting"
+  ],
+  "whoWouldLove": "Kinetic outdoor people who want wind, sun, and Pacific access.",
+  "whoMightNot": "Fire- or smoke-sensitive.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "The Columbia Gorge feels like a wind tunnel with a climate dial — from moss-dripping rainforest at Bonneville to sagebrush steppe 80 km east, with world-famous gap winds and a transect so steep that about 2,000 mm of rain becomes 350 mm before you've finished a drive.",
+  "seasons": {
+   "winter": "Wet west, dry east — highs near 5°C in the gap mouth, Pacific storms stacking on the rainforest flank while the east corridor sees clearer cold spells and occasional ice.",
+   "spring": "Wind season builds — highs climbing through the teens, orchard bloom on the Hood River bench, and predictable afternoon pressure-gradient winds that draw kiteboarders from around the world.",
+   "summer": "Hot, windy, smoky — highs near 31°C on the east-gorge bench, irrigation ditches running full, and wildfire smoke that can pool when high pressure locks the corridor.",
+   "autumn": "Harvest and first gales — October rains return to the west rim, east-side orchards finish pear and apple picks, and the Eagle Creek scar reminds everyone fire crosses the gorge too."
+  },
+  "travelerFit": "Visitors come for windsurfing, waterfall hikes, and the continent's steepest climate transect in a single afternoon drive.",
+  "residentFit": "It rewards orchardists and wind-sport athletes who accept smoke-season air quality and parcel-level wind exposure checks.",
+  "texture": "It asks for a few compromises: wildfire smoke ranks high and the 2017 Eagle Creek Fire burned the west rim — insurance and air-quality seasons are real filters."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — The Dalles 1991–2020",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "USGS Gorge Climate Transect",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Stronger summer heat domes; smoky late summers from Cascade fires.",
+   "outlook2100": "Continued warming with gorge wind patterns largely stable.",
+   "keyShifts": [
+    {
+     "variable": "Wildfire smoke days",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "The physical wind corridor is a geological constant; heat and smoke are the emerging concerns."
+  }
+ },
+ "history": {
+  "why": "A sea-level gap through the Cascades is the rarest kind of mountain pass: the Columbia cut a trench the weather can use. West of Hood River, marine air and gorge cliffs still feel like a rainforest edge; east toward The Dalles, the same corridor opens onto shrub-steppe. Pressure differences between cool coast and hot interior drive the famous gap winds. Orchards sit in that transect because irrigation and river-moderated winters work, while the wind that fills sails is the same gradient that dries the east end and funnels summer fire weather.",
+  "seasons": {
+   "winter": "The gap works in reverse — cold air from the interior plateau pours west through the gorge on east winds, so winter here can bite harder than either Portland or the high desert suggests: afternoons near 5°C, nights below freezing, and the occasional ice storm when Pacific rain falls through that river of cold air and glazes every branch. Some winters it closes the interstate; between storms, fog lies along the water.",
+   "summer": "Hot, dry, and wind-whipped — afternoons near 28°C, nights near 12°C, and a west wind that strengthens through the afternoon as the interior heats, filling the river with windsurf and kite sails. Rain almost disappears from late June to September, and in bad fire years smoke fills the corridor for days at a time."
+  },
+  "contrasts": [
+   {
+    "label": "Bonneville & Multnomah Falls (west gorge)",
+    "note": "Marine air keeps the western gorge wet and green, with two to three times the rain and mossy cliffs dripping year-round."
+   },
+   {
+    "label": "The Dalles (east gorge, ≈30 km E)",
+    "note": "Already sagebrush country — around 350 mm of rain a year, hotter summer afternoons, and colder, clearer winter nights."
+   }
+  ],
+  "history": [
+   "Around 15,000 years ago, an ice dam in what is now the Idaho Panhandle gave way and released a lake holding more water than Lake Ontario in a matter of days. The water roared across eastern Washington and funnelled into the Columbia Gorge in a flood hundreds of metres deep, stripping the walls down to bare basalt and leaving its side streams to pour off the cliffs as waterfalls high above the river. It happened again and again, perhaps dozens of times. When a geologist named J Harlen Bretz proposed the idea in the 1920s, his colleagues laughed at him; it took forty years for aerial photographs and giant ripple marks to prove him right.",
+   "People have lived in the gorge since the floods receded, and its rapids made it the greatest fishing and trading corridor in the Northwest. Around 1450 an enormous landslide off the north wall dammed the river near today's Cascade Locks; the river eventually cut through, and the Cascades rapids that resulted lie behind the legend of the Bridge of the Gods, a land bridge that the Klickitat say collapsed when two mountain brothers fought over a beautiful third. Lewis and Clark lowered their canoes through those rapids in 1805. Oregon Trail families later tried to float their wagons down the Columbia on rafts, and so many drowned that a new road around Mount Hood opened in 1846 to give them a safer choice.",
+   "Engineers spent the next century taming the gap. The first steam locomotive in the Northwest, the little Oregon Pony, hauled freight around the Cascades rapids in 1862; locks opened in 1896; the Columbia River Highway hung a road of stone bridges and tunnels on the cliffs by 1922. Then in 1938 Bonneville Dam drowned the rapids for good. Three years later the government hired a young folk singer named Woody Guthrie for a month to write songs promoting the dams' cheap power; he produced twenty-six, including Roll On, Columbia. In 1986 Congress made the whole gorge a National Scenic Area, freezing its cliffs against development — and the wind that blows through it every summer afternoon turned it into a world capital of windsurfing."
+  ],
+  "deepTitle": "Floods and dams",
+  "deep": [
+   "Bretz first described the scablands of eastern Washington in 1923 — channels and dry falls and gravel bars far too big for any river. He argued that only a single catastrophic flood could explain them, which sounded like biblical catastrophism to geologists trained to believe in slow, gradual change. The missing piece was the source: glacial Lake Missoula, whose ancient shorelines are still visible as horizontal lines on the hills above Missoula. When the evidence finally convinced the profession, Bretz was in his nineties; he was awarded the Geological Society of America's highest honour in 1979.",
+   "The Bonneville landslide, which geologists date to around the mid-1400s, pushed the river south and created a dam of rock and debris. Native accounts describe a time when people could cross the river on dry land. The story of Wy'east and Pahto — Mount Hood and Mount Adams — quarrelling over Loowit, Mount St. Helens, and destroying the bridge in their anger, joined the geology so neatly that it is now told at the steel Bridge of the Gods, a toll bridge built across the river at Cascade Locks in 1926.",
+   "Woody Guthrie's month with the Bonneville Power Administration in 1941 is one of the oddest episodes in American music. The agency drove him around the Northwest to see the dams and the farms they would water, and he wrote at a furious pace — Pastures of Plenty, Grand Coulee Dam, Roll On, Columbia. The film the songs were meant for was delayed by the war, but the songs outlived it, and Roll On, Columbia is now Washington's official folk song.",
+   "The National Scenic Area Act of 1986 drew a line around 1,200 square kilometres of gorge and gave towns like Hood River, The Dalles and Cascade Locks room to grow while keeping new houses off the cliffs. The Eagle Creek Fire of 2017 burned across the west gorge for months and closed the historic highway; the slopes it scorched have since sent rockfalls and debris flows onto the roads below. The climate gradient that makes the gorge so dramatic — rainforest at one end, sagebrush at the other — is now also a fire gradient."
+  ]
+ },
+ "hero": {
+  "file": "Crown Point Vista House - Columbia River Gorge Oregon (35476869624).jpg",
+  "alt": "Columbia River Gorge from Crown Point and the Vista House"
+ }
+}

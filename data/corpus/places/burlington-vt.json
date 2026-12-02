@@ -1,0 +1,280 @@
+{
+ "id": "burlington-vt",
+ "group": "usa-4",
+ "place": {
+  "id": "burlington-vt",
+  "tier": "C",
+  "country": "USA",
+  "region": "Vermont",
+  "municipality": "Burlington",
+  "name": "Burlington (Lake Champlain)",
+  "lat": 44.4759,
+  "lon": -73.2121,
+  "elevationM": 60,
+  "reliefContext": "Eastern shore of Lake Champlain with Adirondack rain shadow to the west.",
+  "biome": "Northern hardwood forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-moderated",
+   "cold-air-pool",
+   "rain-shadow-sanctuary"
+  ],
+  "drivers": [
+   "lake-effect",
+   "rain-shadow",
+   "inversion"
+  ],
+  "summaryShort": "Lake Champlain delays spring and softens summer heat compared to interior New England.",
+  "summaryImmersive": "Burlington sits on the eastern shore of Lake Champlain, facing the Adirondacks across the water. The lake delays the first frost and gives early-winter snow squalls while it is still unfrozen, and a lake breeze cools summer afternoons, which average about 26°C. Winter is cold: afternoons hover around freezing and nights average about −10°C. About 1030 mm of precipitation falls in a year, with the most in June and July, and the frost-free season runs a little over five months. Autumn colour arrives with the first clear, cold air from Canada. Spring is slow and muddy, and the lake sometimes floods low ground along the shore.",
+  "whyDistinct": "Large north-south lake axis organizes local breezes and snow bands that do not occur inland in Vermont.",
+  "climate": {
+   "tempHighC": [
+    -2,
+    0,
+    5,
+    12,
+    19,
+    24,
+    27,
+    26,
+    22,
+    14,
+    7,
+    1
+   ],
+   "tempLowC": [
+    -11,
+    -10,
+    -4,
+    2,
+    8,
+    13,
+    16,
+    15,
+    11,
+    4,
+    -1,
+    -7
+   ],
+   "precipMm": [
+    55,
+    50,
+    60,
+    80,
+    95,
+    110,
+    110,
+    100,
+    95,
+    90,
+    75,
+    70
+   ],
+   "humidity": [
+    72,
+    70,
+    68,
+    64,
+    64,
+    68,
+    70,
+    73,
+    75,
+    72,
+    75,
+    76
+   ],
+   "sunshinePct": [
+    40,
+    48,
+    50,
+    52,
+    56,
+    60,
+    64,
+    62,
+    56,
+    48,
+    32,
+    34
+   ],
+   "annualPrecipMm": 990,
+   "frostFreeDays": 145,
+   "hardinessZone": "5a"
+  },
+  "soil": {
+   "texture": "Calcareous clay loam on Champlain Valley",
+   "drainage": "moderate",
+   "phRange": [
+    6.5,
+    7.5
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 62,
+   "growsWell": [
+    "Apples",
+    "Maple syrup",
+    "Cold-hardy grapes"
+   ],
+   "tricky": [
+    "Peaches without sites"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 46,
+   "microclimateUniqueness": 68,
+   "comfort": 64,
+   "growability": 62,
+   "resilience": 58,
+   "tradeoff": 40
+  },
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 18,
+   "note": "Burlington is service-rich for a cold-climate small city - airport, academic medical center, universities, and transit - but the city itself is openly treating housing supply and affordability as the central 2026 live-here constraint.",
+   "sources": [
+    {
+     "label": "City of Burlington VT - 2026 Housing Strategy",
+     "url": "https://www.burlingtonvt.gov/CivicAlerts.aspx?AID=3805"
+    },
+    {
+     "label": "Patrick Leahy Burlington International Airport",
+     "url": "https://www.btv.aero/"
+    },
+    {
+     "label": "University of Vermont Medical Center - regional referral care",
+     "url": "https://www.uvmhealth.org/medcenter/about-uvm-medical-center"
+    }
+   ]
+  },
+  "relocationFit": [
+   "remote tech workers",
+   "ski commuters"
+  ],
+  "travelFit": [
+   "Champlain Islands",
+   "ski resorts"
+  ],
+  "whoWouldLove": "Small-city New England with lake recreation.",
+  "whoMightNot": "Those who need warm winters.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Burlington feels like a lakeside college town wedged between two mountain ranges. Lake Champlain stretches west toward the Adirondacks and the Green Mountains rise to the east; the cold lake delays spring and its breezes soften summer, when afternoons reach about 28°C, but arctic air funnels down the Champlain Valley in winter, January nights average near −11°C, and about 1,030 mm of rain and snow falls in a year.",
+  "seasons": {
+   "winter": "Cold and often gray until Lake Champlain freezes. Afternoons hover around 0°C and nights near −10°C, and the ski areas in the Green Mountains collect far more snow than the lakeshore does.",
+   "spring": "Mud season first, then a quick green-up in May. Afternoons average about 13°C, and the waterfront stays chilly until the lake warms.",
+   "summer": "Warm and green, with afternoons near 27°C and nights near 15°C. Lake breezes help on the hot days, and thunderstorms come off the Adirondacks and across the water.",
+   "autumn": "Foliage peaks in early October on the hills and a little later beside the lake, which holds its heat. Afternoons average 15°C, and snow dusts Mount Mansfield well before it reaches town."
+  },
+  "travelerFit": "People come for the lakefront, the Champlain Islands, autumn color and the ski areas an hour or less away.",
+  "residentFit": "It suits remote workers, university people and skiers who want a small city with a lake in front and mountains behind, and who can handle a long, dark winter.",
+  "texture": "No single hazard dominates. The costs are a long winter, a muddy early spring and occasional flooding on the rivers that feed the lake."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Burlington Intl",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/",
+    "note": "Cross-checks the Champlain Valley precipitation and lake-moderated normals."
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "More ice-free lake days in winter; wetter extremes.",
+   "outlook2100": "Shorter ice season changes lake-effect snow.",
+   "keyShifts": [
+    {
+     "variable": "Lake ice duration",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Lake moderation may weaken as ice declines."
+  }
+ },
+ "history": {
+  "why": "Burlington’s climate is Lake Champlain’s north–south fetch plus a lee relative to the Adirondacks. While the lake is open, early-winter air picks up moisture and dumps snow bands on the Vermont shore that inland towns do not see. Spring is delayed by cold water and fog. Summer afternoons, near 28°C, are milder than Boston or Hartford because of lake breezes. Once ice covers the lake, moderation weakens and continental cold returns. Nearby Stowe is colder and snowier in the mountains; the Champlain Islands are even more maritime. The lake is why this Dfb city does not feel like interior New England.",
+  "immersive": "November on the Burlington waterfront can feel like a fifth season: lake fog in the morning, a squall of lake-effect snow by afternoon, the Adirondacks appearing and vanishing as if on a dimmer. Summer is the reward, breezes off Champlain keeping the eighties honest, sails on the water, Intervale farms in full green. Winter nights near −11°C still bite once the lake ices and the buffer thins. About 1,030 mm of precipitation falls in a year, some of it as that early-season lake snow. Fall color hits hard behind Canadian fronts. Life here runs by the lake’s calendar, not the mainland’s, and the lake is never in a hurry to become spring.",
+  "feel": "Burlington feels like a small city with a lake for a front yard and mountains for a back yard. Lake Champlain stretches west to the Adirondacks, softening the summer heat and delaying spring, while the Green Mountains rise to the east. Winters are long, cold and snowy, but the city is a college town that embraces them, with ski slopes less than an hour away. Summer evenings on the waterfront, watching the sun set over the Adirondacks, are the reward.",
+  "seasons": {
+   "winter": "Cold, snowy and bright on the clear days — afternoons near 0°C, nights near −10°C, and arctic outbreaks that can push the thermometer below −25°C. Snow covers the ground from December to March, the lake freezes over in cold winters, and skiers head for the Green Mountains, where Stowe and Sugarbush get far more snow than the city.",
+   "spring": "Late and muddy — afternoons warming from about 3°C in March to 20°C by late May, with snowstorms possible into April and a muddy thaw that Vermonters call mud season. Maple sap runs in March, and by May the lilacs bloom and the lake warms slowly.",
+   "summer": "Warm and pleasant — afternoons near 27°C, nights around 15°C, and breezes off the lake that take the edge off hot days. Thunderstorms roll across the lake, sailboats fill the bay, and the waterfront bike path and farmers' markets are full.",
+   "autumn": "Spectacular — September afternoons near 22°C, crisp nights, and a blaze of red and orange foliage across the hills by early October. The lake stays warm into the autumn, and the first snow arrives on the mountains by late October."
+  },
+  "travelerFit": "Visitors come for Lake Champlain sunsets over the Adirondacks, the pedestrian Church Street Marketplace, the lakefront bike path and the Champlain Islands, and the ski resorts of the Green Mountains within an hour's drive.",
+  "residentFit": "It suits university people, remote workers and outdoor families who want a small, progressive city with a lake and mountains on its doorstep, and who can manage long, cold winters and expensive housing.",
+  "contrasts": [
+   {
+    "label": "Mount Mansfield (≈35 km E, ≈1,280 m higher)",
+    "note": "Vermont's highest peak above Stowe gets several metres of snow a year and runs about 8°C cooler than the lakeshore."
+   },
+   {
+    "label": "Montpelier (≈55 km SE, in the mountains)",
+    "note": "Away from the lake's moderating influence, the state capital has colder winter nights, more snow and a shorter growing season."
+   }
+  ],
+  "history": [
+   "In October 1776, a makeshift American fleet of gunboats and galleys, hastily built on the shores of Lake Champlain, met a much larger British fleet in the narrow channel behind Valcour Island, about 25 km across the lake from today's Burlington. The Americans were commanded by Benedict Arnold, then one of the Continental Army's most daring generals. His fleet was badly beaten, but in the night Arnold slipped his surviving boats past the British line in the fog, and the fight had delayed the British invasion from Canada for a crucial year. Arnold later turned traitor, but his doomed little fleet is still celebrated by historians as one of the most important battles of the Revolution.",
+   "The Western Abenaki had farmed the Winooski River valley and fished Lake Champlain for centuries; their name for the river meant land of wild onions. The French explorer Samuel de Champlain sailed down the lake in 1609 and gave it his own name. After the British won the region, New Hampshire's governor chartered Burlington in 1763, and Ethan Allen and his brother Ira, leaders of the rebellious Green Mountain Boys, bought up land and settled here. Ira founded the University of Vermont in 1791, the same year Vermont joined the United States. Ethan, famous for capturing Fort Ticonderoga in 1775, died in Burlington in 1789.",
+   "In the nineteenth century, canals linking the lake to the Hudson River and the Erie Canal made Burlington one of the busiest lumber ports in the country, and French-Canadian and Irish immigrants came to work in its mills. In the twentieth century IBM opened a plant nearby, and the city became a liberal college town. In 1978 two friends, Ben Cohen and Jerry Greenfield, opened an ice cream shop in an old gas station downtown; in 1981 a socialist named Bernie Sanders won the mayor's race by ten votes; and in 1983 a band called Phish formed at the university. Today Burlington is Vermont's largest city, with fewer than fifty thousand people."
+  ],
+  "deepTitle": "Lake of battles",
+  "deep": [
+   "Lake Champlain was a highway of war for two centuries. French, British and American armies sailed up and down its waters, and forts such as Ticonderoga and Crown Point guarded its narrows. In the War of 1812 an American fleet defeated the British at the Battle of Plattsburgh in 1814, across the lake from Burlington, ending a British invasion. The lake bottom is littered with shipwrecks, including Arnold's gunboat Spitfire, discovered in 1997.",
+   "Lake Champlain has its own legendary monster, Champ, said to be a large, long-necked creature like the Loch Ness monster. Sightings date back to the nineteenth century, and in 1977 a woman named Sandra Mansi took a famous photograph of what appears to be a head and neck rising from the water. Scientists have offered many explanations, from logs to large fish, but the legend thrives, and Burlington's minor-league baseball team once had a mascot named Champ.",
+   "Ben & Jerry's started with a five-dollar correspondence course in ice-cream making. The first scoop shop, in a renovated gas station on the corner of St. Paul and College streets, celebrated its first anniversary by giving away free cones, a tradition that became the company's annual free cone day. The company grew into an international brand, known for its odd flavours and its social activism.",
+   "Burlington has been a laboratory for progressive politics. Bernie Sanders served four terms as mayor in the 1980s, and the city became known for its community land trust, its public waterfront and its bike path, built along an old railroad line. In 2014 Burlington became the first city in the United States to get all of its electricity from renewable sources."
+  ]
+ },
+ "hero": {
+  "file": "Burlington, Vermont Waterfront (30308921845).jpg",
+  "alt": "Burlington waterfront on Lake Champlain"
+ }
+}

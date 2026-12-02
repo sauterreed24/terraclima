@@ -1,0 +1,253 @@
+{
+ "id": "international-falls-mn",
+ "group": "usa-4",
+ "place": {
+  "id": "international-falls-mn",
+  "tier": "C",
+  "country": "USA",
+  "region": "Minnesota",
+  "municipality": "International Falls",
+  "name": "International Falls",
+  "lat": 48.6011,
+  "lon": -93.4101,
+  "elevationM": 340,
+  "reliefContext": "Rainy River lowland on the Canadian border; cold-air pooling along river corridors and lakes.",
+  "biome": "Boreal mixed forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "cold-air-pool",
+   "subarctic-continental",
+   "lake-moderated"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "lake-effect",
+   "polar-jet-exposure"
+  ],
+  "summaryShort": "Nicknamed 'Icebox of the Nation' — among the coldest mean annual temperatures of any US first-order station.",
+  "summaryImmersive": "International Falls sits on the Rainy River, facing Ontario, in flat forest and lake country. Nothing stands between it and the Arctic, and on calm winter nights cold air settles into the river lowland. Winter afternoons average about −7°C and nights about −18°C, and far colder spells come every year. The town trades on the nickname “Icebox of the Nation”. Summer is short and pleasant, with afternoons near 25°C, cool nights and long evenings. About 700 mm of precipitation falls in a year, most of it as summer rain. The frost-free season lasts about four months. Winter cold is the thing to weigh; little else here is extreme.",
+  "whyDistinct": "Continental northern interior position + river/lake network that organizes persistent cold pools in calm winter highs.",
+  "climate": {
+   "tempHighC": [
+    -9,
+    -6,
+    0,
+    8,
+    16,
+    21,
+    24,
+    23,
+    18,
+    10,
+    2,
+    -6
+   ],
+   "tempLowC": [
+    -22,
+    -19,
+    -12,
+    -3,
+    4,
+    10,
+    12,
+    11,
+    6,
+    0,
+    -8,
+    -17
+   ],
+   "precipMm": [
+    15,
+    12,
+    20,
+    38,
+    72,
+    105,
+    100,
+    88,
+    75,
+    50,
+    32,
+    23
+   ],
+   "annualPrecipMm": 630,
+   "frostFreeDays": 122,
+   "hardinessZone": "3b"
+  },
+  "soil": {
+   "texture": "Glacial lacustrine clay to loam",
+   "drainage": "imperfect",
+   "phRange": [
+    5.8,
+    7
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 34,
+   "growsWell": [
+    "Potatoes",
+    "Hay",
+    "Cold-hardy berries"
+   ],
+   "tricky": [
+    "Long-season crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 82,
+   "comfort": 36,
+   "growability": 34,
+   "resilience": 62,
+   "tradeoff": 72
+  },
+  "relocationFit": [
+   "snowmobilers",
+   "boreal researchers"
+  ],
+  "travelFit": [
+   "Voyageurs NP",
+   "ice fishing"
+  ],
+  "whoWouldLove": "Hardy winter people who want true northern seasons.",
+  "whoMightNot": "Heat-lovers; thin-blood snowbirds.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 56,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for International Falls",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "International Falls feels like a border town that wears its cold as a badge. In the low Rainy River country deep in the continent, arctic air settles in on still, clear winter nights, so January lows average near −20°C and can plunge toward −40°C; then summer arrives in a rush, with lakes opening, long northern evenings and July afternoons near 26°C.",
+  "seasons": {
+   "winter": "Snow squeaks underfoot and car engines are plugged in overnight. Afternoons average −7°C and nights −18°C, and the calm, clear nights after a snowfall are the coldest.",
+   "spring": "Ice leaves Rainy Lake around early May. Afternoons average 10°C, nights still freeze, and snowmelt turns the bogs and forest roads to mud.",
+   "summer": "Warm days near 25°C, cool nights near 11°C, and light until well past nine. June is the wettest month, and the lakes fill with houseboats and fishing boats.",
+   "autumn": "Brief. Birch and aspen turn in late September, afternoons average 11°C, nights hover at freezing, and the lakes begin to skim over in November."
+  },
+  "travelerFit": "Visitors come for Voyageurs National Park, a park of water best reached by boat, for walleye fishing, and in winter for ice roads, snowmobiling and ice fishing.",
+  "residentFit": "A small paper-mill and border town. It suits people who fish, hunt and ride snowmobiles, and who regard a week of deep cold as weather, not an emergency.",
+  "texture": "Cold is the whole question: nights of −30°C arrive in most winters, and −40°C is on the record books. The town is also remote, hours from a major hospital or airport."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — International Falls Intl AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "GLISA — International Falls station summary",
+    "kind": "academic"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer winters; ice season shorter on Rainy River.",
+   "outlook2100": "Boreal shift pressures forest composition.",
+   "keyShifts": [
+    {
+     "variable": "Winter severity",
+     "direction": "down"
+    },
+    {
+     "variable": "Precipitation intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Winter warming may reduce energy costs but increase ice-road hazard variability."
+  }
+ },
+ "history": {
+  "why": "International Falls sits where Arctic air masses arrive unimpeded at a river-and-lake outlet on the Canadian border. The Rainy system organizes persistent cold pools in calm winter highs, so the town’s mean annual temperature ranks among the lowest of any U.S. first-order station. Lakes shave the worst extremes only slightly and add some lake-effect snow. Summer is short and actually mild, which is the surprise the nickname erases. Nearby Duluth is lake-moderated; nearby interior muskeg is even harsher. The Icebox label is marketing built on a real mechanism: northern-interior continentality plus a lowland that collects cold air and holds it.",
+  "immersive": "January in International Falls is a study in dry cold. Breath loudens, the Rainy River becomes a road, and nights in the normals near −20°C feel like a floor, not a novelty. Steam from the mill hangs in a line over town. Then May arrives all at once: long evening light, blackflies, water opening, afternoons that can reach the middle twenties. Summer is brief enough to be cherished and warm enough to garden in a hurry. About 700 mm of precipitation falls across the year, much of the winter portion as snow that the lakes help wring. The Icebox nickname is earned. The pleasant July is real too, and both belong to the same continental interior.",
+  "feel": "International Falls feels like a border town at the edge of the boreal north, where winter is not just a season but an identity. On still January nights, cold air settles into the Rainy River lowland and the thermometer plunges toward −40°C; steam from the paper mill rises in white columns, and the snow squeaks. Then summer arrives — short, green, and full of long northern evenings on the lakes of Voyageurs National Park — and the town that calls itself the Icebox of the Nation turns surprisingly pleasant.",
+  "seasons": {
+   "winter": "Bitter and long — afternoons near −7°C, nights near −18°C, and arctic air masses that can push the thermometer below −40°C for several nights in a row. Snow covers the ground from November to April, the lakes freeze thick enough for ice roads and fishing houses, and automakers test their cars and parts in the cold. Clear, frozen nights often bring the northern lights.",
+   "spring": "Late and grudging — afternoons climbing from about 0°C in March to near 18°C by late May, with snowstorms possible into April and ice lingering on the lakes until early May. Then the ice goes out in a rush, the birch and aspen leaf out, and the fishing season opens.",
+   "summer": "Short, green and pleasant — afternoons near 25°C, nights cooling to about 12°C, and long northern evenings when the light lasts past ten o'clock. Thunderstorms are common, and so are mosquitoes. Rainy Lake and the waters of Voyageurs National Park fill with boaters and anglers chasing walleye.",
+   "autumn": "Brief and colourful — September afternoons near 18°C with crisp, clear air, aspens and birches turning gold, and the first frosts by mid-month. By late October the snow begins, and the lakes freeze in November."
+  },
+  "travelerFit": "Visitors come for Voyageurs National Park, boating and fishing on Rainy Lake in summer, ice fishing, snowmobiling and the bragging rights of a winter in the self-styled Icebox of the Nation.",
+  "contrasts": [
+   {
+    "label": "Duluth (≈230 km SE)",
+    "note": "On Lake Superior's shore, Duluth's winters are a few degrees milder, though the lake brings more cloud and lake-effect snow."
+   },
+   {
+    "label": "Minneapolis (≈400 km S)",
+    "note": "In the south of the state, January runs about 6°C warmer on average, and summers are notably hotter and more humid."
+   }
+  ],
+  "history": [
+   "International Falls has spent decades arguing over who owns the cold. For generations the town has called itself the Icebox of the Nation, but so did Fraser, Colorado, a mountain town that often recorded even lower temperatures. The two towns traded claims, letters and legal threats for years: International Falls once paid Fraser to give up the title, then let its own registration lapse, and Fraser tried to take it back. In 2008 International Falls finally secured the federal trademark for itself. Today the town's water tower, its Icebox Days winter festival — complete with frozen turkey bowling — and its thermometer-shaped sign all celebrate a climate that most places would rather hide.",
+   "The Ojibwe, who call the place Koochiching, lived along the lakes and rivers of the border country, travelling by canoe and harvesting wild rice. In the 1600s French voyageurs began paddling the border lakes, which formed a great water highway for the fur trade between Montreal and the far northwest; in 1731 the explorer La Vérendrye's men built a fort on Rainy Lake. The falls where Rainy Lake drains into the Rainy River threw up a mist that gave the lake and the town their names. A short-lived gold rush to Rainy Lake in the 1890s brought prospectors, and the town grew up around the falls.",
+   "In the early 1900s a lumber baron named Edward Backus saw the power in the falls and built a dam across them, drowning the waterfall and using its power to run a giant paper mill on the American side and another across the river in Fort Frances, Ontario. Backus wanted to dam the whole chain of border lakes, but a conservationist named Ernest Oberholtzer led a long fight against him, helping to protect the wilderness that later became the Boundary Waters and Voyageurs National Park. The paper mill still dominates the town's economy and its skyline, and the bridge to Canada keeps it busy with border traffic."
+  ],
+  "deepTitle": "Icebox of the Nation",
+  "deep": [
+   "The cold of International Falls comes from its location in the heart of the continent, far from any ocean, and from its low-lying river valley, where cold air pools on calm nights. The town's average temperature is among the lowest of any major weather station in the lower forty-eight. The extreme cold has made it a testing ground for car companies, which bring prototypes north each winter to see how batteries, engines and plastics cope.",
+   "Ernest Oberholtzer spent much of his life on a small island in Rainy Lake, where he lived among books and Ojibwe friends. In the 1920s he became the leading voice against Backus's plan to raise the levels of the border lakes, testifying before Congress and the International Joint Commission. The fight led to the Shipstead-Nolan Act of 1930, which protected the shorelines of the border lakes, and to later wilderness protections. His island home, Mallard Island, is now a retreat for writers and artists.",
+   "Voyageurs National Park, established in 1975 just east of International Falls, protects the lakes and islands of the old fur-trade route. It is a park best explored by boat in summer and by ski, snowshoe or snowmobile in winter, when ice roads are ploughed across the frozen lakes. The park's name honours the French-Canadian canoemen who paddled these waters with loads of furs and trade goods.",
+   "International Falls is also the hometown of Bronko Nagurski, one of the strongest and most feared football players in history, who starred for the University of Minnesota and the Chicago Bears in the 1930s. A museum in the town honours him. The town's giant statue of Smokey Bear, erected in 1954, reflects its long ties to forestry and fire prevention."
+  ]
+ },
+ "hero": {
+  "file": "Voyageurs rainy lake.JPG",
+  "alt": "Rocky pine islands on Rainy Lake in Voyageurs country near International Falls"
+ }
+}

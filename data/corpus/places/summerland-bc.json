@@ -1,0 +1,292 @@
+{
+ "id": "summerland-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "summerland-bc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Summerland",
+  "name": "Summerland (Central Okanagan)",
+  "lat": 49.5997,
+  "lon": -119.672,
+  "elevationM": 453,
+  "reliefContext": "Mid-Okanagan lakeside; orchard-and-vineyard terraces on benches above Okanagan Lake.",
+  "biome": "Interior Douglas-fir / bunchgrass",
+  "koppen": "BSk",
+  "archetypes": [
+   "orchard-valley",
+   "rain-shadow-sanctuary",
+   "lake-moderated"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "lake-effect",
+   "aspect-slope"
+  ],
+  "summaryShort": "Okanagan Lake thermal moderation plus rain-shadow dryness — the heart of BC wine country.",
+  "summaryImmersive": "Summerland sits on terraces above the west shore of Okanagan Lake, about midway along the valley. The Coast and Cascade ranges take most of the Pacific rain, and only about 370 mm of precipitation falls in a year. Summer is hot and sunny, with afternoons near 27°C and nights near 13°C. The deep lake softens winter, when afternoons average about 2°C and nights about −4°C, with about 70 cm of snow. Orchards and vineyards cover the benches, where cold air drains away toward the lake on spring nights. A federal research station here has studied fruit growing since 1914. Wildfire, smoke and drought are the main risks.",
+  "whyDistinct": "Combination of deep-lake moderation and rain-shadow aridity; south-facing benches enjoy thermal-belt advantages.",
+  "climate": {
+   "tempHighC": [
+    -0.8,
+    2.4,
+    9.6,
+    15.4,
+    20.3,
+    24.6,
+    28.6,
+    28.3,
+    22.7,
+    13.6,
+    4.9,
+    -0.5
+   ],
+   "tempLowC": [
+    -6.8,
+    -5.2,
+    -1.1,
+    2.8,
+    7,
+    10.7,
+    13.1,
+    12.7,
+    8.4,
+    3.2,
+    -2.1,
+    -5.9
+   ],
+   "precipMm": [
+    26,
+    18,
+    20,
+    24,
+    35,
+    44,
+    32,
+    28,
+    24,
+    22,
+    28,
+    30
+   ],
+   "snowCm": [
+    25,
+    12,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    8,
+    22
+   ],
+   "humidity": [
+    80,
+    72,
+    62,
+    52,
+    50,
+    50,
+    46,
+    48,
+    54,
+    66,
+    78,
+    82
+   ],
+   "sunshinePct": [
+    25,
+    38,
+    52,
+    60,
+    66,
+    70,
+    80,
+    78,
+    66,
+    46,
+    28,
+    22
+   ],
+   "annualPrecipMm": 333,
+   "frostFreeDays": 170,
+   "hardinessZone": "6a"
+  },
+  "soil": {
+   "texture": "Sandy loam on glacial benches",
+   "drainage": "excessive",
+   "phRange": [
+    6.8,
+    7.6
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 84,
+   "growsWell": [
+    "Apples (heritage)",
+    "Cherries",
+    "Wine grapes (cool-climate)",
+    "Pears",
+    "Apricots"
+   ],
+   "tricky": [
+    "Humidity lovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 32,
+   "microclimateUniqueness": 80,
+   "comfort": 74,
+   "resilience": 54,
+   "growability": 84,
+   "tradeoff": 42
+  },
+  "relocationFit": [
+   "viticulturalists",
+   "orchardists"
+  ],
+  "travelFit": [
+   "wine tours"
+  ],
+  "whoWouldLove": "Wine-country people.",
+  "whoMightNot": "Smoke-sensitive.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Summerland",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Summerland feels like the Okanagan in miniature: orchards and vineyards on benches above Okanagan Lake, a rain shadow that brings hot, dry summers, and a lake that keeps winters milder than the interior around it.",
+  "seasons": {
+   "winter": "Quiet and cloudy, with afternoons near 2°C and nights near −4°C. The lake seldom freezes, and it keeps the benches a little warmer than the hills behind.",
+   "spring": "Apricots bloom first, then cherries, peaches and apples through April and May. Afternoons average 15°C.",
+   "summer": "Cherries, then peaches, then the first grapes. Days are hot and dry, about 27°C, and nights cool to about 13°C on the benches.",
+   "autumn": "Apple and grape harvest in clear, mild weather. Afternoons average 14°C before the valley cloud settles in again."
+  },
+  "travelerFit": "Visitors come for the wineries along Bottleneck Drive, fruit stands, the Kettle Valley Steam Railway, and the walk up Giant's Head Mountain.",
+  "residentFit": "An orchard town with a long-established agricultural research station. It suits growers, retirees and people who find Kelowna too big.",
+  "texture": "Fire is the main risk, as everywhere in the Okanagan, with smoke in many Augusts. Spring frost and extreme cold snaps occasionally damage fruit buds and vines."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Summerland CDA",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Hotter drier summers; water pressure.",
+   "outlook2100": "Warmer analog.",
+   "keyShifts": [
+    {
+     "variable": "Heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Fire",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Agricultural adaptation ongoing; water is the constraint."
+  }
+ },
+ "history": {
+  "why": "Mid-Okanagan benches sit above a deep lake that slows winter cold, under a rain shadow that keeps summers dry and sunny. South-facing slopes add thermal-belt advantage: cold air drains to the lake while the benches stay a few degrees kinder on radiation nights. Osoyoos is hotter and more desert; Kelowna is larger and a little cooler. Summerland is the orchard-and-vineyard middle, still BSk at heart, still irrigation-dependent. Wildfire is the seasonal tax on that arrangement.",
+  "immersive": "From the Giant's Head side, Okanagan Lake is a long blue trench and the benches are a stacked geometry of orchards, vines, and sage. Summer light is hard; shade is a design problem. Winter is short by Canadian standards, with the lake delaying the worst cold, then giving it back as a damp inversion on still days. Packing-house towns used to smell of apples in September. Now the harvest calendar includes wine grapes and a smoke season that can shut the same patios the climate was supposed to guarantee.",
+  "feel": "Summerland feels like a sunny orchard town perched above a long blue lake. Spread over benches and terraces on the west shore of Okanagan Lake, among orchards, vineyards and dry hillsides of sagebrush and ponderosa pine, it lives up to its name for much of the year, for summers in the Okanagan are hot, dry and brilliant. Winters are a different story, grey and cool, with fog and low cloud trapped over the lake for weeks at a time, though snow rarely lies long on the valley floor.",
+  "seasons": {
+   "winter": "Grey, quiet and mild for the interior — afternoons near 2°C, nights a few degrees below freezing, and long spells of low cloud trapped over the valley by temperature inversions, while the hills above sit in sunshine. Snow falls lightly and the lake rarely freezes, and nearby ski hills draw residents up into the sunshine.",
+   "spring": "Blossom time — afternoons warming from about 10°C in March to 21°C by late May, the orchards of cherries, apricots, peaches and apples bursting into bloom in April, and occasional late frosts that send growers scrambling to protect their trees. The hills turn green briefly before the summer drought.",
+   "summer": "Hot, dry and sunny — afternoons near 29°C in July and often above 35°C, nights cooling to about 14°C, and very little rain. The lake warms for swimming, cherries and apricots ripen in the orchards, and the vineyards on the benches grow heavy with grapes. Wildfire smoke is the season's great risk.",
+   "autumn": "Harvest season — September afternoons near 23°C, cooling to about 6°C by November, apples and grapes coming in from the orchards and vineyards, and the hills turning gold. The first valley fog of winter creeps in by November."
+  },
+  "travelerFit": "Visitors come for the wineries and fruit stands of the Bottleneck Drive, swimming in Okanagan Lake, the steam train of the Kettle Valley Railway and hot, dry summer days that feel more Californian than Canadian.",
+  "contrasts": [
+   {
+    "label": "Penticton (≈15 km S)",
+    "note": "At the south end of Okanagan Lake, Penticton is slightly warmer and drier, with the hot South Okanagan just beyond."
+   },
+   {
+    "label": "Osoyoos (≈60 km S)",
+    "note": "At the bottom of the valley, in Canada's pocket desert, summer afternoons run a few degrees hotter and the land is far drier."
+   }
+  ],
+  "history": [
+   "In the early twentieth century, the Canadian Pacific Railway wanted a line through the mountains of southern British Columbia to carry ore from the mines of the Kootenays to the coast and keep American railways out. The job of building it fell to an engineer named Andrew McCulloch, and the Kettle Valley Railway he completed in 1915 was a feat so daring that people called it McCulloch's Wonder. It climbed and twisted through canyons on trestles and tunnels, and at Summerland it crossed Trout Creek on a steel bridge some 73 m high. Most of the line was abandoned in the 1980s, but a stretch near Summerland still runs as a heritage steam railway, crossing the great bridge, and much of the rest has become a cycling trail.",
+   "Summerland lies in the territory of the Syilx, or Okanagan, people, who fished the lake, gathered roots and berries and wintered in villages along the shore. Their stories tell of N'ha-a-itk, a spirit of the lake, which settlers turned into the legend of the Ogopogo, a lake monster said to live in Okanagan Lake. In 1902 a promoter named John Moore Robinson, backed by the president of the Canadian Pacific Railway, laid out the town, dividing the benches above the lake into small orchard lots and bringing water from the creeks to irrigate them. He named it Summerland for its sunny climate.",
+   "Orchards spread across the hills, and in 1914 the federal government opened an experimental farm in Summerland to help settlers learn to grow fruit. Its scientists went on to breed some of the world's most important fruit varieties, including the Spartan apple and the Lapins and Sweetheart cherries, now planted in orchards around the world. In recent decades vineyards have replaced many orchards, and Summerland is now part of one of Canada's leading wine regions, its benches dotted with wineries overlooking the lake."
+  ],
+  "deepTitle": "Orchards and Ogopogo",
+  "deep": [
+   "The Summerland Research and Development Centre, as the experimental farm is now known, has bred dozens of fruit varieties suited to the Okanagan's climate. Its cherries, developed to be self-pollinating and to ripen late, extended the cherry season and opened export markets in Asia. The farm's ornamental gardens, laid out in the early twentieth century, are open to visitors.",
+   "Giant's Head Mountain, which rises just behind Summerland's town centre, is the eroded core of an ancient volcano. Seen from certain angles, it resembles a giant face lying on its back. A road and trail lead to the summit, with sweeping views of Okanagan Lake.",
+   "The Ogopogo has been reported in Okanagan Lake since the nineteenth century, usually described as a long, dark, serpent-like creature with humps. Early settlers, following Syilx tradition, sometimes carried a small animal on their boats to offer to the spirit when crossing the lake. The legend is a popular tourist attraction, and sightings are still reported.",
+   "The Kettle Valley Railway's route through the mountains included the Myra Canyon near Kelowna, where eighteen trestles cling to the walls of a canyon. Many of those trestles burned in the 2003 Okanagan Mountain Park fire but were rebuilt, and the rail trail is now one of the most popular cycling routes in British Columbia."
+  ]
+ },
+ "hero": {
+  "file": "Lake Okanagan - Summerland - panoramio.jpg",
+  "alt": "Okanagan Lake benches and orchards at Summerland"
+ }
+}

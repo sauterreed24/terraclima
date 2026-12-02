@@ -1,0 +1,251 @@
+{
+ "id": "bacalar-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "bacalar-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Quintana Roo",
+  "municipality": "Bacalar",
+  "name": "Bacalar (Laguna de los Siete Colores)",
+  "lat": 18.6794,
+  "lon": -88.395,
+  "elevationM": 10,
+  "reliefContext": "Freshwater-stromatolite lagoon on the Yucatán Caribbean slope.",
+  "biome": "Tropical freshwater lagoon / karst",
+  "koppen": "Aw",
+  "archetypes": [
+   "tropical-dry",
+   "limestone-karst",
+   "tropical-isothermal",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "karst-infiltration",
+   "hurricane-track",
+   "trade-wind"
+  ],
+  "summaryShort": "A tropical-isothermal freshwater lagoon where limestone chemistry produces seven shades of blue — and the climate barely changes.",
+  "summaryImmersive": "Bacalar sits beside a long freshwater lagoon in the limestone of the southern Yucatán Peninsula. Groundwater filtered through the rock gives the water its bands of pale turquoise and deep blue. The climate hardly changes through the year: afternoons run 30–34°C and nights 18–23°C. The dry season, from about December to April, has steady easterly trade winds that make the heat easier to bear. The rains come from June to October and bring most of the year's 1170 mm or so, in heavy bursts between hot, humid spells. Those are also the hurricane months. Heat and humidity in summer are the main thing to weigh.",
+  "whyDistinct": "Rare freshwater-stromatolite lagoon in tropical karst; isothermal climate plus trade-wind exposure.",
+  "climate": {
+   "tempHighC": [
+    28.4,
+    29.4,
+    31.6,
+    33.2,
+    33.6,
+    32.1,
+    32.1,
+    31.9,
+    31.4,
+    30.6,
+    29.4,
+    28.6
+   ],
+   "tempLowC": [
+    16.8,
+    17.4,
+    19.2,
+    21.6,
+    22.8,
+    22.9,
+    22.4,
+    22.6,
+    22.6,
+    21.2,
+    19.6,
+    17.4
+   ],
+   "precipMm": [
+    52,
+    38,
+    32,
+    38,
+    78,
+    176,
+    164,
+    172,
+    202,
+    146,
+    82,
+    62
+   ],
+   "annualPrecipMm": 1242,
+   "frostFreeDays": 365,
+   "hardinessZone": "12 equiv."
+  },
+  "soil": {
+   "texture": "Thin rendzina over karst",
+   "drainage": "excessive",
+   "phRange": [
+    7.6,
+    8.2
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 56,
+   "hardinessZone": "12 equiv.",
+   "growsWell": [
+    "Tropical fruit",
+    "Cacao",
+    "Vanilla"
+   ],
+   "tricky": [
+    "Temperate"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 70,
+   "microclimateUniqueness": 78,
+   "comfort": 68,
+   "resilience": 44,
+   "growability": 56,
+   "tradeoff": 40
+  },
+  "relocationFit": [
+   "tropical expats"
+  ],
+  "travelFit": [
+   "lagoon tourism",
+   "stromatolites"
+  ],
+  "whoWouldLove": "Caribbean-adjacent freshwater lovers.",
+  "whoMightNot": "Hurricane-averse.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Bacalar municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Bacalar feels like a sleepy town beside a lagoon of impossible blues. Groundwater seeping through the Yucatán's limestone fills the long freshwater lagoon with bands of turquoise and cobalt; afternoons run 30–34°C all year and January nights average about 18°C, easterly trade winds make the dry spring bearable, and from June to October the rains bring most of the year's roughly 1,170 mm, along with hurricane season.",
+  "seasons": {
+   "winter": "The dry, breezy season. Afternoons reach about 31°C, nights drop to 19°C, and the lagoon keeps its colors because little runoff is clouding it.",
+   "spring": "March and April are the driest months, and the heat builds to about 34°C. The easterly trade wind across the water is what keeps the docks comfortable.",
+   "summer": "Rain arrives in June, the wettest month, in heavy bursts between hot, humid spells. Afternoons stay near 34°C and nights hold around 23°C.",
+   "autumn": "September and October bring steady rain and the peak of hurricane season on the Caribbean side of the Yucatán. Temperatures hardly move: about 33°C by day, 22°C at night."
+  },
+  "travelerFit": "Visitors come to swim, paddle and sail on the lagoon and to see its living stromatolites, which are fragile and should not be touched or stood on.",
+  "residentFit": "A good fit for anyone after a small, slow lagoon town and tropical warmth in every month, provided they can accept humidity, limited services and a close watch on storm forecasts from June to November.",
+  "texture": "Heat and humidity are constant rather than seasonal, and this coast is exposed to hurricanes. The lagoon itself is under pressure: runoff and visitor numbers affect the water color the town depends on."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Chetumal (nearest station)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; more hurricane stress.",
+   "outlook2100": "Lagoon salinization risk.",
+   "keyShifts": [
+    {
+     "variable": "Hurricane intensity",
+     "direction": "up"
+    },
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Freshwater ecosystem is hurricane-vulnerable."
+  }
+ },
+ "history": {
+  "why": "A long freshwater lagoon on Yucatán’s Caribbean slope sits in tropical wet–dry weather with little annual temperature range. Trade winds in the dry months keep humidity tolerable; wet-season storms and hurricane remnants arrive from either coast. Karst water chemistry, not dye, makes the color banding. Stromatolites and a shallow basin store heat. Chetumal’s bay is saltier and more urban; the reef coast is saltier still. Fresh water at 18°N is the local exception.",
+  "immersive": "Morning on the lagoon is a sheet of stacked blues, almost still, the town a thin limestone edge. Air stays warm at night; a dry-season easterly is what makes the heat usable. After a wet-season cell the surface chops, the jetty smells of rain on warm stone, and the seven colors go milky until the silt drops. There is no hill and no cold month. Shade, water, and a fan are the toolkit. Hurricane weeks empty the malecón and fill the radio. When the weather is ordinary, the lagoon is the air conditioner—narrow, local, and only as healthy as the septic tanks and mangrove fringe around it.",
+  "feel": "Bacalar feels like a sleepy village beside a lagoon painted in impossible blues. On the southern edge of the Yucatán Peninsula, near the border with Belize, a long, narrow lagoon of fresh water shimmers in bands of turquoise, cobalt and ink, so clear that the white limestone bottom shines through. Wooden docks, hammocks and palm-thatched huts line its shore, and an old Spanish fort guards the town on its low bluff. It is hot and humid every month of the year, with afternoons above 30°C, but the trade winds keep the dry season comfortable, and the summer rains arrive in thunderous bursts.",
+  "seasons": {
+   "winter": "Warm, breezy and mostly dry — afternoons near 30°C, nights around 19°C, and a steady trade wind rippling the lagoon. Occasional cold fronts from the north bring cloud and showers, but most days are bright and the water is at its clearest.",
+   "spring": "Hot and increasingly humid — afternoons climbing to about 34°C by April and May, the lagoon still and glassy in the mornings, and the first heavy showers arriving in late May. It is the peak of the heat, best spent floating in the water.",
+   "summer": "Hot, sticky and very wet — afternoons near 34°C, nights around 23°C, and thunderstorms rolling in most afternoons, sometimes clouding the lagoon with runoff from the surrounding jungle. The forest is lush and loud with birds and insects.",
+   "autumn": "Wet and stormy — September and October bring heavy rains and the peak of the hurricane season, which can drive storms in from the Caribbean. By November the rains ease, the trade winds return and the lagoon clears again."
+  },
+  "travelerFit": "Visitors come for the Lagoon of Seven Colours, kayaking and paddleboarding at dawn, the stromatolites, Cenote Azul, the Fuerte de San Felipe and a slower, quieter alternative to the Riviera Maya.",
+  "residentFit": "It suits tropical lovers, small hotel owners and remote workers who want a lakeside village with warm weather all year, and who accept humidity, mosquitoes, hurricanes and the strain tourism puts on the lagoon.",
+  "contrasts": [
+   {
+    "label": "Chetumal (≈25 km S, on the Bay of Chetumal)",
+    "note": "The state capital, on a shallow bay of the Caribbean at the Belize border, has a similar hot climate with sea breezes, and a long history of hurricane damage."
+   },
+   {
+    "label": "Mahahual (≈70 km E, on the Caribbean coast)",
+    "note": "Out on the open Caribbean, the fishing village of Mahahual is a little cooler and breezier, with the coral of the Mesoamerican Reef just offshore."
+   }
+  ],
+  "history": [
+   "In February 1858, in the middle of the long war that the Maya of Yucatán had launched against the white and mestizo population, an army of Maya rebels stormed the fort of San Felipe at Bacalar and took the town. The rebels were followers of the Talking Cross, a cross in the jungle town of Chan Santa Cruz that was said to speak to its believers and give them orders. Many of the town's surviving residents were taken prisoner. When British envoys came from Belize, across the border, with money to ransom the captives, the Maya commander refused the deal, and most of the prisoners were killed. The Maya rebels held Bacalar and the lagoon for decades, and the war did not officially end until the Mexican army took Chan Santa Cruz in 1901.",
+   "The Maya called the place Bakhalal, which is often translated as surrounded by reeds, and its lagoon was part of a canoe route linking the Caribbean coast with the interior of the peninsula. The Spanish founded a town here, Salamanca de Bacalar, in the 1540s, but it was so isolated that it barely survived, and in the seventeenth century it was repeatedly attacked by pirates and finally abandoned. In the 1720s and 1730s the Spanish rebuilt the town and constructed the Fuerte de San Felipe, a small stone fort with a moat and bastions, to guard against pirates and the British logwood cutters who had settled in what is now Belize.",
+   "After the Caste War, Bacalar was a quiet village in the jungle, living on timber, chicle and fishing, in the remote territory of Quintana Roo, which became a state only in 1974. In the late twentieth century, travellers began to discover its lagoon, and it was named a Pueblo Mágico in 2006. Today hotels, hostels and kayak tours line the shore, and since 2024 a station on the Tren Maya has brought even more visitors, raising fears for the fragile lagoon."
+  ],
+  "deepTitle": "Seven-colour lagoon",
+  "deep": [
+   "The Laguna de Bacalar, more than 40 km long, is famous for its seven colours, which come from the varying depth of the water over a bottom of white limestone sand. It is also home to some of the largest freshwater stromatolites in the world: rock-like structures built up over thousands of years by microbes, related to some of the oldest life forms on earth. Boat traffic, pollution and runoff threaten them.",
+   "The Cenote Azul, just south of the town, is a huge circular sinkhole about 90 m deep, filled with deep blue water and fringed by jungle, while the Cenote Negro, inside the lagoon itself, plunges to a similar depth. In 2020 heavy rains from tropical storms washed sediment into the lagoon and turned its famous blues a murky brown for months, a warning of how fragile it is.",
+   "Gonzalo Guerrero, a Spanish sailor shipwrecked off the coast of Yucatán in 1511, was enslaved by the Maya, but he won his freedom, married the daughter of a Maya lord at Chetumal, south of Bacalar, and became a war leader. When Cortés's expedition offered to rescue him in 1519, he refused to leave his wife and children, and he is said to have died fighting the Spanish. In Mexico he is honoured as the father of the first mestizo family.",
+   "The Fuerte de San Felipe, completed in the 1730s, is now a museum of the history of the region, with exhibits on the pirates who once raided the coast, the logwood trade and the Caste War. From its walls there are sweeping views over the lagoon, especially at sunset."
+  ]
+ },
+ "hero": {
+  "file": "Laguna de Bacalar, México, 2025-12-16, DD 25-27 HDR.jpg",
+  "alt": "Sunset palapa over Laguna de Bacalar's still lagoon on the Yucatán Caribbean"
+ }
+}

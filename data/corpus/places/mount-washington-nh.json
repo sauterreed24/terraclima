@@ -1,0 +1,283 @@
+{
+ "id": "mount-washington-nh",
+ "group": "usa-3",
+ "place": {
+  "id": "mount-washington-nh",
+  "tier": "C",
+  "country": "USA",
+  "region": "New Hampshire",
+  "municipality": "Mt. Washington Summit",
+  "name": "Mount Washington Summit",
+  "lat": 44.2706,
+  "lon": -71.3033,
+  "elevationM": 1917,
+  "reliefContext": "Highest peak in the northeastern US, rising above a ridge system that acts as a convergence zone for three storm tracks.",
+  "biome": "Alpine tundra (above treeline)",
+  "koppen": "ET",
+  "archetypes": [
+   "alpine-tundra",
+   "gap-wind-corridor"
+  ],
+  "drivers": [
+   "polar-jet-exposure",
+   "gap-winds",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "Officially the 'home of the world's worst weather' — wind gust of 372 km/h once held the world record, and July averages just 9°C.",
+  "summaryImmersive": "Mount Washington stands alone as one of the great weather superlatives of North America. Its latitude places it in the convergence path of three major storm tracks; its altitude places it in the free troposphere; and the regional terrain focuses wind over the summit like a nozzle. The result is a climate more characteristic of a Labrador cape than a New England mountain — January highs near −11°C, July highs near 13°C, fog on 60% of days, freezing fog riming the summit observatory year-round. In April 1934, before weather stations in Antarctica, the summit measured a 372 km/h gust that held the world surface-wind record for 62 years. Hikers die here from exposure in any month.",
+  "whyDistinct": "Convergence of three storm tracks + regional ridge geometry that channels wind over a single summit + altitude into the free troposphere. No other US peak combines all three.",
+  "climate": {
+   "tempHighC": [
+    -11,
+    -11,
+    -8,
+    -2,
+    5,
+    10,
+    13,
+    12,
+    8,
+    2,
+    -4,
+    -9
+   ],
+   "tempLowC": [
+    -18,
+    -19,
+    -16,
+    -9,
+    -2,
+    3,
+    7,
+    6,
+    2,
+    -3,
+    -10,
+    -16
+   ],
+   "precipMm": [
+    150,
+    140,
+    170,
+    180,
+    180,
+    200,
+    200,
+    190,
+    180,
+    190,
+    180,
+    170
+   ],
+   "snowCm": [
+    145,
+    135,
+    160,
+    95,
+    15,
+    1,
+    0,
+    0,
+    5,
+    50,
+    140,
+    160
+   ],
+   "humidity": [
+    82,
+    82,
+    80,
+    80,
+    80,
+    82,
+    84,
+    85,
+    84,
+    82,
+    82,
+    82
+   ],
+   "annualPrecipMm": 2130,
+   "frostFreeDays": 45,
+   "hardinessZone": "4b",
+   "diurnalSummerC": 6
+  },
+  "soil": {
+   "texture": "Thin lithosol on granite; much bare rock",
+   "drainage": "excessive",
+   "phRange": [
+    4.5,
+    5.5
+   ],
+   "waterHolding": "low",
+   "notes": "Alpine tundra, minimal soil — plant community is Arctic-Alpine relict."
+  },
+  "growability": {
+   "score": 8,
+   "growsWell": [
+    "Alpine / Arctic tundra plants"
+   ],
+   "tricky": [
+    "Everything else"
+   ],
+   "homeGarden": "Not applicable — no human habitation except observatory."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "very-high",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "boone-nc",
+    "label": "Boone, NC",
+    "note": "Similar Appalachian high-country climate, but Mt Washington is ~900 m higher and in a much harsher wind regime."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 46,
+   "microclimateUniqueness": 98,
+   "comfort": 6,
+   "resilience": 54,
+   "growability": 8,
+   "tradeoff": 96
+  },
+  "relocationFit": [
+   "observatory staff"
+  ],
+  "travelFit": [
+   "weather enthusiasts",
+   "Cog Railway",
+   "summer hiking",
+   "winter mountaineering training"
+  ],
+  "whoWouldLove": "Meteorology obsessives. Alpine climbers seeking training terrain.",
+  "whoMightNot": "Essentially everyone else, as a residence; as a visit, it's magnificent.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 18,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Mt. Washington Summit",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Mount Washington's summit feels like a scrap of the Arctic set on top of New England. At 1,917 m, above the treeline of the Presidential Range, it stands in the path of storms converging on the Northeast, and the ridges funnel wind across the top: fog hides it most days, rime feathers every surface, July afternoons reach only about 14°C, January nights sink near −18°C, and about 2,100 mm of precipitation falls a year.",
+  "seasons": {
+   "winter": "Arctic by any measure. Afternoons average −8°C and nights −17°C, hurricane-force winds blow on many days, and about 440 cm of snow falls from December to February, much of it scoured into the ravines.",
+   "spring": "Winter continues above treeline. Afternoons average barely above freezing, and skiers climb to Tuckerman Ravine for the snow the wind has packed into it.",
+   "summer": "Afternoons reach only about 13°C, and the summit is in cloud more often than not. Snow has fallen in every month of the year, and the alpine flowers bloom in June.",
+   "autumn": "Ice and rime return by October. Afternoons average 5°C, the auto road and cog railway wind down, and the summit goes back to its winter crew."
+  },
+  "travelerFit": "Visitors reach the top by the auto road, the cog railway or on foot, mostly from late May to October, for the view and for the observatory's weather.",
+  "residentFit": "Nobody lives here except rotating observatory and state park crews. The nearest towns are in the valleys below, in a far gentler climate.",
+  "texture": "The weather kills. Hikers die of exposure on this mountain in summer as well as winter, because conditions on top bear no relation to those at the trailhead."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Mount Washington Observatory records (continuous since 1932)",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA — historical wind records",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warming slightly less pronounced than surrounding lowlands; wind regime robust to climate change; rime frequency changing.",
+   "outlook2100": "Alpine tundra ecosystem at risk from warming; extreme wind events may increase in frequency.",
+   "keyShifts": [
+    {
+     "variable": "Treeline elevation",
+     "direction": "up"
+    },
+    {
+     "variable": "Fog frequency",
+     "direction": "mixed"
+    },
+    {
+     "variable": "Winter extremes",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "The summit is weather's own laboratory; ecological change is real and measurable."
+  }
+ },
+ "history": {
+  "why": "The summit stands in the Presidential Range where three storm tracks converge, at an altitude that reaches into the free troposphere, on a ridge that nozzles wind like a venturi. No other peak in the northeastern United States combines that traffic of lows, that height, and that terrain focusing. The result is alpine tundra, rime, and hurricane-force winds at a latitude that grows hardwoods only a few vertical kilometers below. Elevation lapse rate starts the cold; geometry and jet-stream exposure do the rest. It is a maritime-arctic mountain climate stranded in New England.",
+  "feel": "Mount Washington feels like a piece of the Arctic dropped onto New England. Its summit sits where three storm tracks converge and the jet stream often roars overhead, and with no higher ground anywhere nearby to block the wind, it gets the full force of every storm that passes. Fog hides the top most days, rime ice grows like feathers on every surface, and the weather can change from pleasant to deadly within an hour — even in July.",
+  "seasons": {
+   "winter": "Arctic and violent — afternoons near −8°C, nights near −17°C, and winds that reach hurricane force on many winter days, pushing windchills far below −40°C. Rime ice coats the summit buildings in thick feathers that grow into the wind. Fog and blowing snow make visibility near zero for days at a time, and the observatory staff work in shifts, venturing outside only roped up.",
+   "spring": "Winter in disguise — afternoons climbing from about −5°C in March to near 7°C by late May, storms still dropping heavy snow, and fog clinging to the summit. On the mountain's flanks, Tuckerman Ravine fills with deep snow that draws daring skiers to its steep headwall into June.",
+   "summer": "Cool, foggy and changeable — afternoons near 13°C, nights around 6°C, and fog covering the summit on most days. Thunderstorms and cold fronts can bring hail, sleet and dangerous winds without warning. On clear days the view stretches to the Atlantic and into Canada, and hikers, cog railway riders and drivers crowd the summit.",
+   "autumn": "Fast and harsh — the first snow can fall in September, and by October the summit is back in winter, with afternoons near freezing and ice already forming. Below, the valleys blaze with autumn colour while the summit wears a white cap. Storms grow more frequent and the Auto Road closes for the season by late October."
+  },
+  "travelerFit": "Visitors come to ride the Cog Railway or drive the Auto Road to the summit, hike the Presidential Range, visit the Mount Washington Observatory's weather museum and see for themselves the place once famed for the fastest surface wind ever recorded.",
+  "residentFit": "Nobody lives on the summit except the observers of the Mount Washington Observatory, who work week-long shifts in one of the harshest weather stations on earth; the valley towns below suit hikers, skiers and mountain guides.",
+  "history": [
+   "On the afternoon of 12 April 1934, three men in a small wooden building on the summit of Mount Washington watched their wind instruments with growing disbelief. A storm had been strengthening all day, and the gusts kept climbing. Wendell Stephenson, Alex McKenzie and Salvatore Pagliuca took readings again and again, iced over their instruments, chipped them clear, and checked the calibration. At 1:21 pm a gust hit 372 km/h — the fastest wind speed ever recorded on the surface of the earth. It held the world record for more than sixty years, until a cyclone off Australia beat it in 1996, and it is still the highest wind ever measured by people watching the instrument.",
+   "The Abenaki called the mountain Agiocochook and considered it the home of the Great Spirit, and they were in no hurry to climb it. In 1642 a colonist named Darby Field made the first recorded ascent, with a few Abenaki guides who stopped short of the top. The mountain was named for George Washington in 1784, five years before he became president. In the nineteenth century tourists began to come in large numbers: a stone hotel, the Tip-Top House, opened on the summit in 1853, a road for horse-drawn carriages was completed in 1861, and in 1869 the Mount Washington Cog Railway, the first mountain-climbing rack railway in the world, began carrying passengers to the top. Its inventor, Sylvester Marsh, had been told by the state legislature that he might as well build a railway to the moon.",
+   "Scientists spent the winter of 1870–71 on the summit to see if a person could survive there, and in 1932 the Mount Washington Observatory was founded to staff the summit year-round. More than 160 people have died on the mountain, many of them hikers caught by sudden storms. At the mountain's foot, in the grand Mount Washington Hotel in Bretton Woods, delegates from 44 nations met in July 1944 to design the postwar financial system, creating the International Monetary Fund and the World Bank. Today the summit is a state park with a modern weather station, and the observatory's crew, along with its resident cat, still record some of the world's worst weather."
+  ],
+  "deepTitle": "Worst weather",
+  "deep": [
+   "The first recorded death on the mountain came in 1849, when an English traveller named Frederick Strickland lost his way in a storm. In 1855 a young woman named Lizzie Bourne died of exposure just a few hundred metres from the summit hotel while climbing with her uncle and cousin; a memorial marks the spot. The mountain's weather can turn from calm and sunny to freezing, foggy and windy in minutes, and its many deaths have made it one of the most dangerous small mountains in the world.",
+   "The Cog Railway was a marvel of engineering when it opened. Its little locomotives, tilted so that their boilers stay level on the steep slope, push carriages up a toothed track with grades of more than 37 per cent on the steepest trestle, known as Jacob's Ladder. The railway still runs every summer, now with biodiesel locomotives as well as steam.",
+   "The 1944 Bretton Woods conference brought together economists and diplomats, including John Maynard Keynes, to plan how the world's money would work after the Second World War. They agreed to tie currencies to the US dollar and the dollar to gold, a system that lasted until 1971. The hotel, built in 1902, still stands at the foot of the mountain, its red roof bright against the green forests.",
+   "The observatory's summit crew lives in a building designed to withstand winds well beyond the 1934 record. Its resident cats have become minor celebrities — the most famous, Marty, lived there from 2008 to 2020. Researchers study icing, clouds and climate, and the mountain's long weather records are among the most valuable anywhere for understanding how the climate of the northeastern mountains is changing."
+  ]
+ },
+ "hero": {
+  "file": "White Mountains 12 30 09 81.jpg",
+  "alt": "Presidential Range and Mount Washington in the White Mountains"
+ }
+}

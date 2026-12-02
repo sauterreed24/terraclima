@@ -1,0 +1,248 @@
+{
+ "id": "jackson-wy",
+ "group": "usa-6",
+ "place": {
+  "id": "jackson-wy",
+  "tier": "C",
+  "country": "USA",
+  "region": "Wyoming",
+  "municipality": "Jackson",
+  "name": "Jackson (Jackson Hole)",
+  "lat": 43.4799,
+  "lon": -110.7624,
+  "elevationM": 1901,
+  "reliefContext": "Flat-floored valley between the Tetons and Gros Ventre — iconic cold pool and orographic snow.",
+  "biome": "Montane sage and conifer",
+  "koppen": "Dfc",
+  "archetypes": [
+   "cold-air-pool",
+   "basin-inversion",
+   "alpine-tundra"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "orographic-lift",
+   "inversion",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "World-famous ski basin — deep snow, strong inversions, and summer perfection at altitude.",
+  "summaryImmersive": "Jackson sits at about 1900 m at the south end of Jackson Hole, a flat-floored valley between the Teton and Gros Ventre ranges. Pacific storms are lifted by the Tetons and leave deep snow on the mountains. Cold air collects on the valley floor in winter, when afternoons average about −1°C and nights about −13°C. Summer days are warm, near 26°C, but nights drop to about 6°C and frost can come in any month; the frost-free season is under three months. The valley floor gets only about 470 mm of precipitation a year. Late-summer wildfire smoke and winter cold are the main things to weigh, along with very high housing costs.",
+  "whyDistinct": "High-elevation enclosed basin with extreme vertical relief nearby — a textbook mountain meteorology classroom.",
+  "climate": {
+   "tempHighC": [
+    -2,
+    0,
+    5,
+    11,
+    17,
+    22,
+    27,
+    26,
+    21,
+    13,
+    4,
+    -2
+   ],
+   "tempLowC": [
+    -15,
+    -13,
+    -8,
+    -3,
+    2,
+    5,
+    7,
+    6,
+    1,
+    -3,
+    -10,
+    -14
+   ],
+   "precipMm": [
+    55,
+    50,
+    55,
+    45,
+    65,
+    55,
+    40,
+    45,
+    45,
+    50,
+    55,
+    60
+   ],
+   "annualPrecipMm": 640,
+   "frostFreeDays": 90,
+   "hardinessZone": "4b"
+  },
+  "soil": {
+   "texture": "Alluvium and glacial outwash",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7.2
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 42,
+   "hardinessZone": "4b",
+   "growsWell": [
+    "Short-season greens",
+    "Hay"
+   ],
+   "tricky": [
+    "Tree fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 30,
+   "microclimateUniqueness": 78,
+   "comfort": 58,
+   "resilience": 48,
+   "growability": 42,
+   "tradeoff": 56
+  },
+  "relocationFit": [
+   "hospitality",
+   "outdoor industry"
+  ],
+  "travelFit": [
+   "Grand Teton NP",
+   "skiing"
+  ],
+  "whoWouldLove": "Mountain-town life with global name recognition.",
+  "whoMightNot": "Affordable-housing seekers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 58,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Jackson",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Jackson feels like a high-mountain bowl that holds onto cold. On the flat floor of Jackson Hole at about 1,900 m, beneath the Tetons, frigid air pools on still winter nights, sometimes leaving town colder than the ski slopes above; summer is short and brilliant, with dry afternoons near 28°C and nights that can still flirt with frost.",
+  "seasons": {
+   "winter": "Snow piles deep and the valley floor traps cold. Afternoons average −1°C and nights −13°C, and during inversions the top of the ski lifts is warmer than town.",
+   "spring": "Mud season. The ski areas close in April, the valley thaws slowly, and afternoons average 11°C while nights keep freezing.",
+   "summer": "Dry, sunny afternoons near 26°C fall to about 6°C at night, so a jacket is needed after dark even in July. Thunderstorms build over the Tetons.",
+   "autumn": "Aspens and cottonwoods turn gold in late September and elk bugle on the flats. Afternoons average 13°C, and snow reaches the valley floor by late October."
+  },
+  "travelerFit": "Visitors come for Grand Teton and Yellowstone in summer and for steep, deep skiing in winter. Both seasons are busy and expensive.",
+  "residentFit": "Most residents work in hospitality, guiding or construction. Housing is among the most expensive in the country, and many workers commute over Teton Pass.",
+  "texture": "Cost, not climate, is the hard part. On the weather side there are long cold winters, avalanche closures on the passes, and wildfire smoke in late summer."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Jackson AWOS",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Earlier snowmelt; longer fire season.",
+   "outlook2100": "Tourism economy stressed by low-snow winters.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Wildlife migration corridors are climate-sensitive."
+  }
+ },
+ "history": {
+  "why": "Jackson Hole is a high, flat-floored valley between the Teton and Gros Ventre ranges. Cold air drains to the floor and sits; inversions make town colder than some ski bases. Orographic lift on the Tetons loads snow that feeds the Snake. Elevation near 1,900 m shortens the growing season to greens and hay. The Dfc label is the broad stroke; the cold pool plus a wall of rock is the local climate. Summer is the brief reward. Winter is the identity.",
+  "immersive": "January mornings in town can be −20 °C under a lid of ice fog while the Teton peaks shine in sun. Snow squeaks. Elk move through the refuge on the north edge of town. Summer is short and luminous: 25 °C afternoons, big-sky thunderstorms, and a green sage floor that smells like after-rain. You hear the elk bugle in autumn and the rumble of avalanche control in winter. Altitude thins sleep until you adapt. Housing sticker shock is part of the weather now. The valley is a postcard that inverts, freezes, and then briefly becomes perfect.",
+  "feel": "Jackson feels like a cowboy town with a billionaire's address book. Its wooden boardwalks, antler arches and saloons sit at the southern end of Jackson Hole, a high, flat valley ringed by mountains beneath the jagged wall of the Grand Tetons, close to Yellowstone and some of the wildest country in the lower forty-eight. At about 1,900 m, the climate is mountain-cold: winters are long, snowy and bitterly cold on the valley floor, summers short, bright and glorious, with frosty nights possible even in July.",
+  "seasons": {
+   "winter": "Deep, cold and brilliant — afternoons below freezing, nights near −13°C, and on still, clear nights cold air sinks to the valley floor and pushes the thermometer below −30°C. Snow piles up steadily in town and far deeper on the mountains, where the ski resort averages around 11 m a season. Thousands of elk winter on the refuge at the edge of town, and the antler arches on the town square wear caps of snow.",
+   "spring": "Late, muddy and fickle — afternoons rising from about 5°C in March to 16°C by late May, with snow still falling into April and nights below freezing well into May. The ski resorts close in early April, the elk leave the National Elk Refuge, and the valley floor greens slowly as bears emerge in Grand Teton.",
+   "summer": "Short, bright and glorious — afternoons near 27°C, but nights that drop to around 6°C, with frost possible even in July on the valley floor. Afternoon thunderstorms build over the Tetons, wildflowers fill the meadows, and the Snake River and the national parks draw crowds. Wildfire smoke can haze the views in late summer.",
+   "autumn": "Brief and golden — September afternoons near 21°C with frosty nights, aspens and cottonwoods turning gold, and elk bugling in the meadows. By late October the first lasting snows arrive, and by November afternoons barely reach 5°C as the valley braces for winter."
+  },
+  "travelerFit": "Visitors come for Grand Teton and Yellowstone national parks, wildlife in the valley — elk, bison, moose and bears — the steep skiing of Jackson Hole Mountain Resort and the cowboy bars around the town square.",
+  "residentFit": "It suits skiers, climbers, guides and the very wealthy who love mountain wilderness and are willing to pay some of the highest housing costs in the country for it, and to endure long, bitterly cold winters.",
+  "contrasts": [
+   {
+    "label": "Rendezvous Mountain summit (≈20 km NW, ≈1,300 m higher)",
+    "note": "At the top of the ski resort's aerial tram, winter brings around 11 m of snow and the air runs about 8°C colder than in town."
+   },
+   {
+    "label": "Teton Valley, Idaho (≈40 km W, over Teton Pass)",
+    "note": "On the far side of the Tetons, Driggs and Victor share the same cold winters and high-altitude summers, at far lower housing costs."
+   }
+  ],
+  "history": [
+   "In May 1920 the voters of Jackson, Wyoming, did something almost no American town had done before: they elected an all-woman town government. Grace Miller became mayor, and four women won seats on the town council; the town marshal was a woman too. The press called it the petticoat government. Wyoming Territory had been the first in the nation to give women the vote, in 1869, and the women of Jackson took their election seriously, collecting unpaid taxes, building a cemetery road, installing culverts and cracking down on loose livestock. They served until 1923, and their success helped convince the nation that women could govern.",
+   "For thousands of years, the Shoshone, Bannock, Crow and other nations came to the high valley beneath the Tetons in summer to hunt elk and bighorn sheep and gather plants, retreating to lower country in winter. Fur trappers arrived in the early 1800s, calling such mountain basins holes, and the valley took the name of one of them, David Jackson. Homesteaders settled in the 1880s and 1890s, raising cattle and hay. As settlement blocked the elk's traditional winter migration routes, thousands starved in hard winters, and in 1912 Congress created the National Elk Refuge on the edge of town to feed and protect them.",
+   "In the 1920s the oil heir John D. Rockefeller Jr. visited the valley and, alarmed by the gas stations and shacks springing up beneath the Tetons, began secretly buying up ranch land through a front company, intending to donate it to the government. When the plan became public, many locals were furious. In 1943 President Franklin Roosevelt created Jackson Hole National Monument, and ranchers protested by driving cattle across it, led by the film star Wallace Beery. In 1950 the land was added to Grand Teton National Park. The ski resort opened in 1965, and Jackson is now one of the wealthiest resort towns in America."
+  ],
+  "deepTitle": "Antler arches",
+  "deep": [
+   "The four arches on Jackson's town square, built from thousands of elk antlers, have become the town's most famous landmark. The antlers are shed naturally each spring by the elk on the refuge, and Boy Scouts gather them and sell them at an annual auction, raising money to help feed the herd. The first arch was built in 1953.",
+   "The National Elk Refuge supports one of the largest elk herds in North America through the winter, with thousands of animals feeding on the grasslands and supplemental hay. Visitors can take horse-drawn sleigh rides among the elk. Biologists worry that crowding so many animals together spreads disease, and the feeding programme is debated.",
+   "Rockefeller's Snake River Land Company bought some 14,000 hectares of land in the valley in the late 1920s and 1930s, often from ranchers struggling in the Depression. When he offered to donate the land to the government, Wyoming's congressmen blocked the gift for years. Rockefeller threatened to sell it, and Roosevelt's monument proclamation followed. The national park that resulted protects the valley floor that makes the Teton view so famous.",
+   "The Grand Teton, rising to 4,199 m, towers some 2,100 m above the valley floor without foothills, which is why the range looks so dramatic. The mountains are among the youngest in the Rockies, lifted along a fault that is still active. The famous barns of Mormon Row, built by Mormon homesteaders around 1900, stand in front of the range and are among the most photographed buildings in the West."
+  ]
+ },
+ "hero": {
+  "file": "Grand Teton from the Snake River Overlook.jpg",
+  "alt": "Grand Teton rising above the Snake River in Jackson Hole",
+  "focusY": 22
+ }
+}

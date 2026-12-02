@@ -8,20 +8,19 @@
 // ============================================================
 
 import type { Citation, Place } from "../types";
-import { PLACES, polishProfileFields } from "./places";
-import { PROFILE_EXTRAS_USA } from "./profile-extras/usa";
-import { PROFILE_EXTRAS_CANADA } from "./profile-extras/canada";
-import { PROFILE_EXTRAS_MEXICO } from "./profile-extras/mexico";
+import type { AuthoredProfileExtras } from "./profile-extras/types";
+import { PLACES } from "./places";
 import { mergeProfileExtras } from "./profile-extras/merge";
 import { primeProfileExtras } from "./profile-extras/registry";
 import { profileFieldsOf } from "../lib/profile-stats-compute";
+import profileAuthoredJson from "./generated/corpus/profile-authored.json";
 import citationsOverlayJson from "./generated/research/citations-overlay.json";
 
 const RESEARCH_CITATIONS = (citationsOverlayJson as { byId: Record<string, Citation[]> }).byId;
-const AUTHORED = { ...PROFILE_EXTRAS_USA, ...PROFILE_EXTRAS_CANADA, ...PROFILE_EXTRAS_MEXICO };
+const AUTHORED = profileAuthoredJson as unknown as Record<string, AuthoredProfileExtras>;
 
 export const PLACES_FULL: Place[] = PLACES.map(p =>
-  mergeProfileExtras(p, AUTHORED[p.id], polishProfileFields(p.id), RESEARCH_CITATIONS[p.id]),
+  mergeProfileExtras(p, AUTHORED[p.id], RESEARCH_CITATIONS[p.id]),
 );
 
 export const PLACES_FULL_BY_ID: Record<string, Place> = Object.fromEntries(PLACES_FULL.map(p => [p.id, p]));

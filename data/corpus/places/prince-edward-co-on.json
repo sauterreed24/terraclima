@@ -1,0 +1,259 @@
+{
+ "id": "prince-edward-co-on",
+ "group": "canada-2",
+ "place": {
+  "id": "prince-edward-co-on",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Ontario",
+  "municipality": "Prince Edward County",
+  "name": "Prince Edward County",
+  "lat": 43.9469,
+  "lon": -77.2353,
+  "elevationM": 95,
+  "reliefContext": "Peninsula into Lake Ontario; near-island status produces strong lake moderation.",
+  "biome": "Carolinian-boreal transition on limestone",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-moderated",
+   "limestone-karst",
+   "orchard-valley"
+  ],
+  "drivers": [
+   "lake-effect",
+   "karst-infiltration"
+  ],
+  "summaryShort": "Lake-moderated Ontario peninsula where limestone soils, cool nights, and cool-climate vineyards define a rising wine region.",
+  "summaryImmersive": "Prince Edward County is a limestone peninsula, nearly an island, reaching into the eastern end of Lake Ontario. Water on almost every side delays spring and lengthens autumn, and the frost-free season is about 180 days. Summer afternoons average about 25°C and nights about 15°C. The thin soil over limestone drains fast and warms early. Winter is cold, with afternoons around freezing and nights near −8°C, cold enough that growers bury their grapevines in soil each autumn to protect them. About 970 mm of precipitation falls evenly through the year, with about 140 cm of snow. Pinot Noir and Chardonnay are the main wine grapes, and summer drought on shallow soil is the growers' main worry.",
+  "whyDistinct": "Peninsula geometry maximizes lake influence; limestone substrate + thin soils accelerate spring warming.",
+  "climate": {
+   "tempHighC": [
+    -2.4,
+    -1.4,
+    3.3,
+    10.8,
+    17.6,
+    23.1,
+    25.9,
+    24.9,
+    20.5,
+    13.6,
+    6.4,
+    0.2
+   ],
+   "tempLowC": [
+    -10.1,
+    -10,
+    -5.2,
+    1.1,
+    6.8,
+    12,
+    14.8,
+    14.2,
+    10.1,
+    4.6,
+    -0.4,
+    -5.8
+   ],
+   "precipMm": [
+    64,
+    54,
+    62,
+    74,
+    80,
+    76,
+    72,
+    74,
+    88,
+    82,
+    80,
+    70
+   ],
+   "snowCm": [
+    44,
+    32,
+    20,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    32
+   ],
+   "annualPrecipMm": 876,
+   "frostFreeDays": 170,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Thin loam over limestone (Hillier loam)",
+   "drainage": "good",
+   "phRange": [
+    7.2,
+    8.1
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 78,
+   "growsWell": [
+    "Pinot Noir",
+    "Chardonnay",
+    "Riesling",
+    "Stone fruit"
+   ],
+   "tricky": [
+    "Heat-loving long-season crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "mixed"
+   }
+  },
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 70,
+   "comfort": 68,
+   "resilience": 64,
+   "growability": 78,
+   "tradeoff": 34
+  },
+  "relocationFit": [
+   "winemakers"
+  ],
+  "travelFit": [
+   "wine trail",
+   "beaches"
+  ],
+  "whoWouldLove": "Cool-climate wine people.",
+  "whoMightNot": "Those wanting mild winters.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Prince Edward County",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Prince Edward County feels like an island of farmland in Lake Ontario: water on almost every side cools the spring, warms the autumn and stretches the season for its vineyards, while winter brings cold winds off the lake.",
+  "seasons": {
+   "winter": "Cold, with wind off the lake: afternoons near 1°C and nights near −8°C. Growers bury their vines in soil each autumn to get them through.",
+   "spring": "Late, because Lake Ontario is cold. Afternoons average 12°C, and the thin limestone soils warm quickly once the sun is high.",
+   "summer": "Lake breezes temper the warm days, which average 25°C, and nights settle near 15°C. The dunes and beaches of Sandbanks fill with visitors.",
+   "autumn": "The lake holds its warmth into October, giving a long, mild harvest. Afternoons average 15°C."
+  },
+  "travelerFit": "Sandbanks' beaches and dunes are the main draw, followed by wineries, farm stands and the small towns of Picton, Wellington and Bloomfield.",
+  "residentFit": "Farmers, winemakers and retirees share the county with a growing number of second homes. Winter is quiet, and many businesses close.",
+  "texture": "Hazards are modest. High lake levels flooded shorelines in 2017 and 2019, wells can run low in dry summers, and winter is hard on the vines."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Point Petre 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Longer growing season; more extreme rain.",
+   "outlook2100": "Warmer varietal shift.",
+   "keyShifts": [
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Emerging climate advantage for cool-climate wine."
+  }
+ },
+ "history": {
+  "why": "A near-island in Lake Ontario, cut off in practice by the Murray Canal, sits in lake air on a limestone plateau that warms and drains fast in spring. Cool nights and thin soils favour Pinot Noir, Chardonnay, and Riesling more than inland heat. Lake-effect snow and freeze–thaw still define winter. Inland Quinte is hotter in summer and colder on still spring nights; the County’s benches get Ontario’s thermal mass and a frost delay that is real and incomplete. Peninsula geometry, not a marketing wine trail, is the climate mechanism. Wind machines in May are the honest proof.",
+  "immersive": "Sandbanks’ dunes and the County’s limestone backroads share one lake. On still May mornings the water is a pale sheet and the vineyards on shallow soils are already fighting frost with wind machines. Picton’s harbour and Wellington’s shore sit only a few metres above Ontario, so humidity and lake breeze are daily, not occasional. Winter is still Ontario-cold, just delayed and snowier when the lake is open. This is a working limestone peninsula with beaches, barns, and a young cool-climate wine industry, not a mild-coast transplant.",
+  "feel": "Prince Edward County feels like an island of farms, vineyards and beaches floating in Lake Ontario. Almost entirely surrounded by water, this rolling peninsula of limestone fields, old stone farmhouses, small villages and wineries has become one of Ontario's favourite escapes, with the great sand dunes of Sandbanks at its western edge. The lake moderates the climate: summers are warm and breezy, autumns long, and winters cold and snowy but a little milder than inland.",
+  "seasons": {
+   "winter": "Cold, grey and lake-tempered — afternoons around freezing, nights near −8°C, and snow from storms and lake-effect bands when cold winds cross Lake Ontario. The lake keeps temperatures a little milder than inland Ontario, but the wind across the open fields bites. The wineries and inns are quiet, and the vines are buried in soil to protect them from the cold.",
+   "spring": "Slow and lake-chilled — afternoons rising from about 5°C in March to 18°C by late May, with the lake keeping the shore cool and frost lingering into May. The vineyards bud late, the apple orchards bloom in May, and migrating birds rest on the peninsula on their way north.",
+   "summer": "Warm and breezy — afternoons near 25°C, nights around 15°C, and lake breezes that keep the peninsula comfortable. The beaches and great sand dunes of Sandbanks fill with swimmers, the wineries and farm stands are busy, and cyclists pedal the quiet country roads.",
+   "autumn": "Long and mellow — the lake keeps September afternoons near 22°C and holds off frost into October, while the grape harvest fills the wineries and the maples blaze. By November afternoons cool to about 8°C, and the winds off the lake turn raw."
+  },
+  "travelerFit": "Visitors come for the beaches and great sand dunes of Sandbanks, wineries and farm stands along the county roads, cycling the Millennium Trail and the restaurants and galleries of Picton and Wellington.",
+  "residentFit": "It suits winemakers, farmers, chefs, artists and retirees who want a rural, lake-moderated way of life within reach of Toronto, and who accept rising prices and quiet, windy winters.",
+  "contrasts": [
+   {
+    "label": "Kingston (≈60 km E)",
+    "note": "At the eastern end of Lake Ontario, Kingston has a similar climate, slightly colder in winter and windier off the lake."
+   },
+   {
+    "label": "Toronto (≈200 km W)",
+    "note": "The big city is a little warmer year-round, thanks to its size and its more southerly position on the lake."
+   }
+  ],
+  "history": [
+   "In the 1860s and 1870s, the farmers of Prince Edward County discovered that their limestone soils and lake-moderated climate grew superb barley, exactly the kind American brewers wanted for beer. Schooners carried the barley across Lake Ontario to Oswego and other New York ports, and the County grew rich; farmers built the grand brick and stone farmhouses that still dot its roads, and the era became known as the Barley Days. Then, in 1890, the United States passed the McKinley Tariff, which placed a heavy duty on imported barley, and the trade collapsed almost overnight. The County turned to canning tomatoes, corn and peas, and by the early twentieth century it had dozens of canning factories and called itself the Garden County of Canada.",
+   "The County, as it is known, is a peninsula almost surrounded by Lake Ontario, and its shores were the territory of the Mississauga people, part of the Anishinaabe, with the Haudenosaunee also using the area. After the American Revolution, Loyalists who had fought for Britain arrived in 1784 and settled the townships, clearing farms and building towns such as Picton and Wellington. The Loyalist heritage is still visible in the County's old houses, churches and cemeteries, and in the names of its roads and villages.",
+   "In the twentieth century, the canning industry declined, and the County's young people moved away. Then, around 2000, winemakers discovered that the limestone soils and cool climate were ideal for growing Pinot Noir and Chardonnay, and dozens of wineries opened; in 2007 Prince Edward County became an official wine region. Artists, chefs and city dwellers followed, and the County is now one of the most popular getaways from Toronto, famous for its wineries, its farm-to-table restaurants and the sand dunes of Sandbanks Provincial Park."
+  ],
+  "deepTitle": "Barley and dunes",
+  "deep": [
+   "Lake on the Mountain, near the village of Glenora, is a small lake perched about 60 m above the Bay of Quinte, with no obvious source of water. For centuries people wondered how it was fed; the Mohawk believed it was the home of spirits, and settlers thought it might be connected to the Great Lakes by underground channels. Geologists now believe it is fed by underground springs. The view from the lake over the bay below is one of the most striking in Ontario.",
+   "The dunes of Sandbanks Provincial Park are the largest freshwater baymouth bar and dune system in the world, rising more than 25 m above the lake. They were formed by winds blowing sand from the lake bottom onto the shore, and they continue to shift. The park's long, sandy beaches are among the most popular in Ontario.",
+   "Grapevines in Prince Edward County must be protected from the winter cold, which can kill them. Growers bury the vines under soil in the autumn, a technique called hilling, and dig them out again in the spring. The extra work, along with the cool climate and limestone soil, gives the County's wines their distinctive character.",
+   "The County's canning industry once employed thousands of people, and its factories processed tomatoes, peas and corn for markets across Canada. The last canning factories closed in the 1990s, but the County's farm heritage lives on in its farmers' markets, its local produce and its restaurants that celebrate the land."
+  ]
+ },
+ "hero": {
+  "file": "Limestone shore at Sandbanks Provincial Park.jpg",
+  "alt": "Limestone shore and dunes at Sandbanks in Prince Edward County"
+ }
+}

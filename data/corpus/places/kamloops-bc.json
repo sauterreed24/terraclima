@@ -1,0 +1,286 @@
+{
+ "id": "kamloops-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "kamloops-bc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Kamloops",
+  "name": "Kamloops",
+  "lat": 50.6745,
+  "lon": -120.3273,
+  "elevationM": 345,
+  "reliefContext": "Confluence of Thompson rivers in the BC Interior Plateau — one of Canada's driest climates.",
+  "biome": "Bunchgrass / sage steppe",
+  "koppen": "BSk",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "river-valley-moderation",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "river-moderation"
+  ],
+  "summaryShort": "The Thompson River's 'Canada's semi-desert' — sagebrush slopes, hot dry summers, and genuine four-season character.",
+  "summaryImmersive": "Kamloops sits where the North and South Thompson rivers meet, in the rain shadow of the Coast Mountains. It is one of the driest cities in Canada, with about 320 mm of precipitation a year, and the hills around it are sagebrush, bunchgrass and scattered ponderosa pine. Summer is hot and sunny: afternoons average about 28°C, and heat waves push well beyond that. Winter is cold but often clear, with afternoons just above freezing, nights near −5°C and only about 65 cm of snow. June is the wettest month. Wildfire and smoke are the serious risks in summer, and in some recent years smoke has filled the valley for weeks.",
+  "whyDistinct": "Double rain-shadow (Coast Range + southern Interior Plateau) produces one of Canada's most arid climates; river confluence concentrates settlement and farming.",
+  "climate": {
+   "tempHighC": [
+    -0.6,
+    3.4,
+    10.1,
+    16.1,
+    21.1,
+    25.4,
+    29.8,
+    29.4,
+    22.8,
+    13.6,
+    5.1,
+    -0.9
+   ],
+   "tempLowC": [
+    -7.8,
+    -5.4,
+    -1.6,
+    2.4,
+    6.8,
+    10.6,
+    13.2,
+    12.8,
+    8.1,
+    2.4,
+    -2.8,
+    -7.2
+   ],
+   "precipMm": [
+    26,
+    18,
+    14,
+    12,
+    28,
+    36,
+    32,
+    28,
+    24,
+    18,
+    22,
+    28
+   ],
+   "snowCm": [
+    22,
+    10,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    22
+   ],
+   "humidity": [
+    78,
+    68,
+    56,
+    46,
+    44,
+    44,
+    38,
+    40,
+    48,
+    60,
+    74,
+    80
+   ],
+   "sunshinePct": [
+    28,
+    42,
+    56,
+    62,
+    66,
+    68,
+    78,
+    76,
+    66,
+    48,
+    30,
+    24
+   ],
+   "annualPrecipMm": 286,
+   "frostFreeDays": 160,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Silt loam on glacio-lacustrine",
+   "drainage": "good",
+   "phRange": [
+    7,
+    7.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 68,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Hardy fruit",
+    "Tomatoes (with water)",
+    "Hay"
+   ],
+   "tricky": [
+    "Acid-loving plants"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "2021 heat dome 47°C."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 34,
+   "microclimateUniqueness": 72,
+   "comfort": 58,
+   "resilience": 42,
+   "growability": 68,
+   "tradeoff": 52
+  },
+  "relocationFit": [
+   "sun-seeking Canadians"
+  ],
+  "travelFit": [
+   "desert hiking",
+   "fly-fishing"
+  ],
+  "whoWouldLove": "Dry-climate-loving British Columbians.",
+  "whoMightNot": "Fire-smoke-sensitive.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 18,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Kamloops",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Kamloops feels like Canada's semi-desert: where the Thompson rivers meet in the dry interior, sagebrush hills and hoodoos surround a city with hot, sunny summers and only about 300 mm of precipitation a year.",
+  "seasons": {
+   "winter": "Often gray under valley cloud, with afternoons near 2°C and nights near −5°C. Snow is light in town and plentiful at Sun Peaks, less than an hour up the hill.",
+   "spring": "Early and dry. Balsamroot flowers yellow across the grassland hills in April and May, and afternoons average 16°C.",
+   "summer": "Sunny and hot, around 28°C on average and well beyond that in heat waves. Nights cool to about 13°C, and the rivers and lakes do the work of air conditioning.",
+   "autumn": "September stays warm and clear. Afternoons average 14°C over the season, and in October sockeye return to the Adams River to the east."
+  },
+  "travelerFit": "People come for grassland hiking and mountain biking, fly-fishing on the plateau lakes, and skiing at Sun Peaks.",
+  "residentFit": "It appeals to Canadians who want sun, dry air and a four-season outdoor life in a mid-sized city with a university and a hospital.",
+  "texture": "Wildfire is the central risk: recent summers have brought evacuation alerts and weeks of smoke. Heat waves in this valley are severe, as the 2021 heat dome showed."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Kamloops AP",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Hotter, longer fire seasons.",
+   "outlook2100": "Intensifying aridity.",
+   "keyShifts": [
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Fire and drought are primary concerns."
+  }
+ },
+ "history": {
+  "why": "Kamloops sits at the confluence of the North and South Thompson in a double rain shadow: Coast Mountains first, then the Interior Plateau. Annual precipitation is among the lowest of any Canadian city, often near 300 mm. Sage, bunchgrass, and ponderosa replace coastal forest. Rivers concentrate settlement and a little irrigated green; the hills remain a hot, dry steppe. Summer afternoons commonly reach the low to mid 30s °C. Winters are cold and bright. Fire weather is not a rare exception.",
+  "immersive": "From the Aberdeen hills, Kamloops is a grid in a sage bowl, two rivers meeting in a brown trench, the air smelling of dust and, in July, distant smoke. Heat lifts off the pavement by late morning. Winter can be sharp and blue, the bunchgrass pale, the rivers steaming. This is one of the few Canadian cities where a short hike from downtown enters true steppe. People who love it talk about light and space. People who leave talk about the 2021 heat, the fires, and a summer when the sky did not turn blue for weeks.",
+  "feel": "Kamloops feels like a corner of the American West tucked into British Columbia. It sits where the North and South Thompson rivers meet, in a broad valley of sagebrush, bunchgrass and bare, eroded hills that look more like Nevada than the green forests most people picture in BC. Summers are hot, dry and bright, among the hottest in Canada, while winters are cold but relatively mild, with modest snow and long spells of valley fog.",
+  "seasons": {
+   "winter": "Cold, grey and dry — afternoons near 2°C, nights a few degrees below freezing, and long spells of low cloud and fog trapped in the valley, broken by cold snaps of arctic air. Snow is light compared with the mountains, and skiers head up to Sun Peaks, where the sun shines above the cloud.",
+   "spring": "Fresh and warming — afternoons rising from about 11°C in March to 22°C by late May, the hills turning briefly green and dotted with wildflowers, and the rivers swelling with snowmelt from the mountains. Rain is light, and the dry season is never far away.",
+   "summer": "Hot, dry and blazing — afternoons near 29°C and often above 35°C, nights around 14°C, and very little rain. The rivers and lakes are the escape, with fishing for rainbow trout and swimming in the lakes around the city. Wildfire smoke and record heat waves have become common.",
+   "autumn": "Mild and golden — September afternoons near 23°C cooling to about 5°C by November, cottonwoods turning gold along the rivers, and clear, calm days before the first snow. The salmon return up the Thompson in early autumn."
+  },
+  "contrasts": [
+   {
+    "label": "Sun Peaks (≈45 km NE, ≈1,500 m higher)",
+    "note": "Up at the ski resort in the mountains, winters bring deep snow and summer afternoons run much cooler."
+   },
+   {
+    "label": "Vancouver (≈250 km SW, on the coast)",
+    "note": "On the wet side of the Coast Mountains, Vancouver gets more than four times Kamloops's rain, with milder winters and cooler summers."
+   }
+  ],
+  "history": [
+   "Late on 8 May 1906, three masked men stopped a Canadian Pacific Railway train at a place called Ducks, east of Kamloops, and robbed the mail car. Their leader was a soft-spoken, silver-haired American named Bill Miner, who had spent much of his life in prison for robbing stagecoaches and trains and was famous for his politeness to his victims. This time, the robbers missed the money and got away with only about fifteen dollars. They were tracked down and arrested by the Royal North-West Mounted Police and the BC Provincial Police a few days later, and Miner was sentenced to life in prison. The next year he escaped from the penitentiary in New Westminster, perhaps with help from people who had come to admire the Gentleman Bandit, and fled to the United States.",
+   "The meeting of the North and South Thompson rivers has been the heart of Secwépemcúl'ecw, the territory of the Secwépemc, or Shuswap, people, for thousands of years; Tk'emlúps, the name from which Kamloops comes, means the meeting of the waters. Fur traders built a post here in 1812, and it became the Hudson's Bay Company's Fort Kamloops. In 1862 a party of settlers called the Overlanders, who had travelled from Ontario across the prairies and the Rockies, arrived at Kamloops after a gruelling journey; one of them, Catherine Schubert, gave birth to a daughter the day after they arrived. The Canadian Pacific Railway reached Kamloops in 1885, and the town grew as a ranching and railway centre.",
+   "In 1890 the Kamloops Indian Residential School opened on the Tk'emlúps reserve, and it became one of the largest residential schools in Canada, where thousands of Indigenous children were taken from their families. It operated until 1978. In May 2021 the Tk'emlúps te Secwépemc announced that ground-penetrating radar had detected about 200 potential unmarked burials on the school grounds, a finding that shook Canada and led to a national reckoning with the residential school system. Today Kamloops is a regional centre for the interior of British Columbia."
+  ],
+  "deepTitle": "Where rivers meet",
+  "deep": [
+   "Bill Miner had been released from San Quentin in California in 1901 after serving more than twenty years for stagecoach robbery. He moved to British Columbia, where he lived under the name George Edwards and became popular with local ranchers. He is often credited with coining the phrase Hands up! during his robberies. After his escape in 1907, he returned to the United States, where he robbed another train and was caught again. He died in a Georgia prison in 1913. His story inspired the 1982 Canadian film The Grey Fox.",
+   "The Overlanders of 1862 were a group of about 150 settlers who set out from Ontario to reach the gold fields of the Cariboo. Their journey across the prairies and the Rockies took months, and some drowned rafting down the Fraser and Thompson rivers. Catherine Schubert, who made the journey with three small children while pregnant, became a legend, and her daughter Rose was one of the first children of European descent born in the interior of British Columbia.",
+   "Kamloops trout, a strain of rainbow trout, are famous among anglers for their fighting spirit, and the region has hundreds of lakes stocked with them. Kamloops calls itself the Tournament Capital of Canada for the many sports events it hosts, and its dry, sunny climate has made it a centre for outdoor recreation, from mountain biking in the hills to skiing at Sun Peaks.",
+   "The 2021 announcement at the Kamloops Indian Residential School led to searches at other residential school sites across Canada and to a new national day of observance, the National Day for Truth and Reconciliation, held each year on 30 September. The Tk'emlúps te Secwépemc continue to investigate the site and to support survivors and their families."
+  ]
+ },
+ "hero": {
+  "file": "Kamloops summer sunset (52782962539).jpg",
+  "alt": "Summer sunset over the dry Thompson country at Kamloops"
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "id": "churchill-mb",
+ "group": "canada-2",
+ "place": {
+  "id": "churchill-mb",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Manitoba",
+  "municipality": "Churchill",
+  "name": "Churchill (Hudson Bay)",
+  "lat": 58.7684,
+  "lon": -94.165,
+  "elevationM": 29,
+  "reliefContext": "Western Hudson Bay coast; at the subarctic-Arctic transition on a fully exposed bay.",
+  "biome": "Subarctic coastal tundra / boreal edge",
+  "koppen": "Dfc / Dfd",
+  "archetypes": [
+   "subarctic-continental",
+   "hyper-maritime"
+  ],
+  "drivers": [
+   "polar-jet-exposure",
+   "continentality",
+   "marine-layer"
+  ],
+  "summaryShort": "The polar-bear capital of the world — where Hudson Bay's open water produces unusually heavy snowfall at a brutally continental subarctic latitude.",
+  "summaryImmersive": "Churchill sits on the west shore of Hudson Bay at nearly 59° north, where the boreal forest gives way to tundra. The bay freezes over completely in winter, and with no open water nearby the cold is severe: afternoons average about −19°C and nights about −27°C. Summer is brief, cool and buggy, with afternoons near 16°C. From July to November the bay is open and it holds back the autumn chill and feeds snow squalls along the shore. Polar bears gather near town in October and November, waiting for the ice to form. Only about 350 mm of precipitation falls in a year. There is no road in.",
+  "whyDistinct": "Hudson Bay's annual cycle of freeze and open water produces a bimodal climate: continental-extreme in winter, maritime-moderate in autumn.",
+  "climate": {
+   "tempHighC": [
+    -21.2,
+    -19.4,
+    -13.4,
+    -3.6,
+    4.8,
+    13.4,
+    18.1,
+    17.1,
+    10.4,
+    2.4,
+    -7.6,
+    -16.8
+   ],
+   "tempLowC": [
+    -30.4,
+    -28.8,
+    -23.6,
+    -13.1,
+    -3.4,
+    3.4,
+    8.6,
+    8.8,
+    3.8,
+    -3.4,
+    -12.9,
+    -24.6
+   ],
+   "precipMm": [
+    18,
+    14,
+    18,
+    18,
+    23,
+    42,
+    56,
+    66,
+    58,
+    47,
+    32,
+    20
+   ],
+   "snowCm": [
+    20,
+    16,
+    20,
+    16,
+    14,
+    2,
+    0,
+    0,
+    8,
+    34,
+    32,
+    24
+   ],
+   "annualPrecipMm": 412,
+   "frostFreeDays": 70,
+   "hardinessZone": "1a"
+  },
+  "soil": {
+   "texture": "Peat over permafrost",
+   "drainage": "poor",
+   "phRange": [
+    4.6,
+    5.8
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 14,
+   "hardinessZone": "1a",
+   "growsWell": [
+    "Arctic-adapted greens"
+   ],
+   "tricky": [
+    "Almost everything"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 68,
+   "microclimateUniqueness": 94,
+   "comfort": 22,
+   "resilience": 28,
+   "growability": 14,
+   "tradeoff": 78
+  },
+  "relocationFit": [
+   "subarctic researchers"
+  ],
+  "travelFit": [
+   "polar bears",
+   "beluga whales",
+   "aurora"
+  ],
+  "whoWouldLove": "Polar-ecosystem pilgrims.",
+  "whoMightNot": "Virtually everyone else permanently.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 58,
+   "accessFriction": 56,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Churchill",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Churchill feels like the edge of the Arctic in Manitoba: on the shore of Hudson Bay, ice and open water decide the seasons — long, wind-blasted winters with nights near −30°C, a short cool summer, and polar bears waiting along the coast each autumn for the bay to freeze.",
+  "seasons": {
+   "winter": "Dark, dry and wind-scoured. Afternoons average −19°C and nights −27°C, and wind across the frozen bay makes it feel far worse. Clear nights often bring aurora.",
+   "spring": "Still winter by any southern measure, with afternoons near −6°C and Hudson Bay locked in ice. The light returns quickly, and snow lasts into May.",
+   "summer": "Brief and cool, around 16°C by day and 6°C at night. The ice breaks up, belugas move into the Churchill River estuary by the thousand, and the tundra flowers in a hurry.",
+   "autumn": "Afternoons hover near 2°C and snow returns in October. Polar bears gather along the coast waiting for the bay to freeze, usually in November, which makes this the main visitor season."
+  },
+  "travelerFit": "People travel here for polar bears in October and November, belugas in July and August, and aurora in late winter. No road reaches the town; you arrive by train or by air.",
+  "residentFit": "Staying through the winter suits a small community of researchers, guides and people rooted here, with supplies arriving by rail, air and summer sealift at northern prices.",
+  "texture": "Extreme cold and blizzards are routine for half the year, and the rail line is the only surface link. When floods washed it out in 2017, the town was cut off by land for well over a year."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Churchill AP",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Sea ice decline dramatically reshaping local climate.",
+   "outlook2100": "Bay freeze increasingly absent; polar bear habitat collapse.",
+   "keyShifts": [
+    {
+     "variable": "Sea ice",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Among fastest-changing regimes on Earth."
+  }
+ },
+ "history": {
+  "why": "Hudson Bay is a seasonal ocean. In winter it freezes and Churchill becomes brutally continental; from late summer into autumn open water feeds moisture, fog, and heavy snow at a latitude that would otherwise be dry. Polar bears wait on the coast for freeze-up because that is when the ice platform returns. Inland boreal Manitoba is drier and lacks the autumn marine pulse. The town sits at a tundra–boreal edge where marine and continental air take turns. There is no road. The freeze calendar, not a single mean, is the climate residents actually use.",
+  "immersive": "Grain elevators and a short main street sit between boreal outposts and the open bay, and in October the coast belongs to bears walking the tidal flats. Summer is brief, cool, and loud with insects; belugas use the Churchill River estuary when the water is open. Winter erases the maritime feeling: the bay is ice, the wind is dry and severe, and darkness is long. There is no road. The train and the plane are the town’s climate as much as the thermometer. This is a meeting shore — Cree, Dene, Inuit, Métis, and a port — not a wilderness set.",
+  "feel": "Churchill feels like a town at the edge of the world, where the boreal forest gives way to the tundra and the land meets the vast, frozen expanse of Hudson Bay. There are no roads in; you arrive by train or plane. Winters are fiercely cold and dark, with blizzards sweeping off the frozen bay, and the polar bears that gather each autumn to wait for the ice wander right through town. Summers are short and cool, with belugas filling the river and wildflowers carpeting the tundra.",
+  "seasons": {
+   "winter": "Arctic in all but name — afternoons near −19°C, nights near −27°C, and blizzards that whip off the frozen bay with windchills below −45°C. Days are short, about six hours of light at the solstice, and the northern lights blaze across the long nights, among the best displays in the world.",
+   "spring": "Arctic until late — afternoons rising from about −13°C in March to 5°C by late May, blizzards still possible into May, and the bay frozen solid. The days lengthen fast, mother polar bears lead their cubs out of their dens toward the sea ice, and the river ice finally breaks up in late May or June.",
+   "summer": "Short, cool and alive — afternoons near 17°C, nights around 7°C, and nearly eighteen hours of daylight. Thousands of beluga whales gather in the mouth of the Churchill River to feed and calve, the tundra blooms with wildflowers, and birdwatchers come for the nesting shorebirds. Mosquitoes and black flies are fierce. Cold winds off the ice can drop the temperature sharply.",
+   "autumn": "Polar bear season — afternoons falling from about 10°C in September to below freezing by late October, and hundreds of polar bears gathering along the coast near town to wait for the bay to freeze so they can hunt seals on the ice. Tourists ride tundra buggies to watch them. The first snow arrives in October, and the bay freezes by mid-November."
+  },
+  "travelerFit": "Visitors come to see polar bears gathering along the coast in October and November, thousands of beluga whales in the Churchill River in July and August, the northern lights in winter, and the history of the fur trade at Prince of Wales Fort.",
+  "contrasts": [
+   {
+    "label": "Thompson (≈400 km SW, in the boreal forest)",
+    "note": "Inland in the forest, Thompson's summers are warmer and its winters similarly cold, but without the bay's fierce winds."
+   },
+   {
+    "label": "Arviat, Nunavut (≈250 km N, up the bay)",
+    "note": "Further north on the treeless tundra, Arviat's winters are even colder and longer, with less snow-sheltering forest."
+   }
+  ],
+  "history": [
+   "In the autumn of 1619, a Danish expedition of two ships and 64 men under Captain Jens Munk, searching for a route to Asia, sailed into the mouth of the Churchill River and prepared to spend the winter. It was a catastrophe. Scurvy and other diseases, made worse by the bitter cold and poor food, killed the crew one by one. By the spring of 1620 only Munk and two others were still alive. Somehow, the three survivors managed to sail the smaller of the two ships back across the Atlantic to Norway, arriving in September. Munk wrote an account of the voyage, one of the most harrowing in the history of Arctic exploration, and archaeologists have found remains of the expedition near Churchill.",
+   "People have lived along this coast for some four thousand years, hunting caribou, seals and whales and fishing the rivers. Cree, Dene, Inuit and Métis families have all met here, where the Churchill River enters Hudson Bay. In 1717 the Hudson's Bay Company built a trading post at the river mouth, and in 1731 it began building Prince of Wales Fort, a massive stone fortress, to guard the fur trade. When a French fleet under the Comte de Lapérouse arrived in 1782, the governor, the explorer Samuel Hearne, with only a few dozen men, surrendered without firing a shot. The French spiked the cannons and partly destroyed the walls, which still stand.",
+   "In 1929 the Hudson Bay Railway reached Churchill, and a port was built to ship prairie grain to Europe. During and after the Second World War, the United States and Canada built a military base and a rocket research range near the town. In 1956 the government forcibly moved the Sayisi Dene from their homeland at Little Duck Lake to Churchill, where they suffered terrible poverty; Manitoba and the federal government later formally apologised. Today Churchill, a town of fewer than a thousand people, is famous as the polar bear capital of the world, drawing visitors from around the globe each autumn."
+  ],
+  "deepTitle": "Polar bear capital",
+  "deep": [
+   "Samuel Hearne was one of the great explorers of the Canadian North. In 1770–72, guided by the Dene leader Matonabbee, he walked from Churchill to the mouth of the Coppermine River on the Arctic Ocean and back, a journey of thousands of kilometres, becoming the first European to reach the Arctic coast of North America overland. His surrender of Prince of Wales Fort was criticised in Britain, but with so few men he had little choice.",
+   "Polar bears come ashore along the western coast of Hudson Bay each summer when the ice melts, and spend the following months fasting on land. In autumn they gather near Churchill, where the ice forms earliest, waiting to return to the bay. Bears that wander into town are captured and held in a polar bear holding facility, nicknamed the polar bear jail, until the ice forms and they can be released.",
+   "Each summer about three thousand beluga whales gather in the mouth of the Churchill River, attracted by the warmer water and the fish. Visitors watch them from boats or kayaks, and the whales often come close, their white backs gleaming in the water. Churchill is one of the best places in the world to see belugas.",
+   "The Hudson Bay Railway, Churchill's only land link to the south, was cut by severe flooding in 2017, leaving the town without a rail connection for more than a year. Food and fuel had to be flown in at great cost. The railway was repaired and reopened in 2018, and the port and railway are now owned by a group of First Nations and northern communities."
+  ]
+ },
+ "hero": {
+  "file": "Polar Bears - Churchill, Manitoba (39489485710).jpg",
+  "alt": "Hudson Bay tundra and polar-bear country near Churchill"
+ }
+}

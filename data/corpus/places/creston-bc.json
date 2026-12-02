@@ -1,0 +1,242 @@
+{
+ "id": "creston-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "creston-bc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Creston",
+  "name": "Creston Valley",
+  "lat": 49.0968,
+  "lon": -116.5135,
+  "elevationM": 600,
+  "reliefContext": "Broad valley between the Selkirks and Purcells; fertile floor with wetland complex.",
+  "biome": "Interior cedar-hemlock",
+  "koppen": "Dfb / BSk transition",
+  "archetypes": [
+   "orchard-valley",
+   "river-valley-moderation"
+  ],
+  "drivers": [
+   "river-moderation",
+   "rain-shadow"
+  ],
+  "summaryShort": "A quiet BC orchard valley with fertile soils and protected climate — Kootenay fruit country.",
+  "summaryImmersive": "Creston lies at about 600 m in a broad valley between the Selkirk and Purcell mountains, at the south end of Kootenay Lake. The ranges to the west take some of the rain, and the valley gets about 630 mm of precipitation a year, most of it from November to January. Summer is warm and fairly dry, with afternoons near 27°C and cool nights. Winter is mild for the British Columbia interior, with afternoons just above freezing and nights near −5°C. Deep silt soils and long summer days support cherries, apples and grain, and the valley floor holds a large wetland. Wildfire smoke is the main summer drawback.",
+  "whyDistinct": "Valley position between Selkirks and Purcells provides partial shelter and fertile alluvial soils.",
+  "climate": {
+   "tempHighC": [
+    -1.2,
+    2.4,
+    8.4,
+    14.6,
+    19.8,
+    23.4,
+    27.2,
+    26.8,
+    21.2,
+    13.2,
+    4.2,
+    -1.6
+   ],
+   "tempLowC": [
+    -7.8,
+    -5.3,
+    -1.9,
+    2.1,
+    6.4,
+    10.2,
+    12.4,
+    12,
+    7.8,
+    2.8,
+    -2.6,
+    -6.9
+   ],
+   "precipMm": [
+    36,
+    26,
+    30,
+    36,
+    52,
+    62,
+    42,
+    36,
+    36,
+    46,
+    50,
+    50
+   ],
+   "annualPrecipMm": 502,
+   "frostFreeDays": 155,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Silt loam on lake-bottom deposits",
+   "drainage": "moderate",
+   "phRange": [
+    6.2,
+    7
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 80,
+   "growsWell": [
+    "Apples (heritage)",
+    "Cherries",
+    "Hardy grapes",
+    "Grain"
+   ],
+   "tricky": [
+    "Heat lovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 70,
+   "microclimateUniqueness": 66,
+   "comfort": 68,
+   "resilience": 58,
+   "growability": 80,
+   "tradeoff": 32
+  },
+  "relocationFit": [
+   "small-farm families"
+  ],
+  "travelFit": [
+   "wildlife area",
+   "orchards"
+  ],
+  "whoWouldLove": "Quiet Kootenay folk.",
+  "whoMightNot": "Urbanites.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Creston",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Creston feels like orchard country reclaimed from a river marsh. On the broad Kootenay River flats, walled by the Selkirks to the west and the Purcells to the east, summers run hot and dry, with July afternoons near 29°C ripening cherries on the benches, while winters settle in grey and damp under low valley cloud.",
+  "seasons": {
+   "winter": "Gray and damp under low valley cloud, with afternoons near 2°C and nights near −5°C. Snow comes and goes on the flats while the Selkirks and Purcells keep theirs.",
+   "spring": "Blossom opens on the orchard benches in late April and May as afternoons climb to about 14°C on average. Waterfowl crowd the Kootenay River wetlands on their way north.",
+   "summer": "Cherries ripen in July. Afternoons run hot and dry, near 27°C, nights cool to about 11°C, and July and August see little rain.",
+   "autumn": "Apples come in through September and October under clear skies. Afternoons average 14°C; by November the rain and the valley cloud are back."
+  },
+  "travelerFit": "Travelers stop for fruit stands, the marsh boardwalks of the Creston Valley wildlife area, and a quiet base between Kootenay Lake and the Rockies.",
+  "residentFit": "Small-scale growers, retirees and people after a slow Kootenay town do well here. The nearest larger towns are an hour or more away, one of them over a high pass.",
+  "texture": "Summer's risk is wildfire and its smoke, as across the southern interior, and some Augusts are hazy for weeks. Winters are mild but short on sun."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Creston CDA",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer, drier summers.",
+   "outlook2100": "More fire.",
+   "keyShifts": [
+    {
+     "variable": "Fire",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Agricultural valley with good adaptation options."
+  }
+ },
+ "history": {
+  "why": "Creston occupies a broad valley between the Selkirks and Purcells, a partial rain shadow with long summer days and a floor of silt left by the Kootenay River. The river's old flood regime built the soil; dykes and dams now suppress that flood, which is why orchards and grain can occupy former wetland. It is not the Okanagan's heat, and not the West Kootenay's deep-lake gloom. Fertile, sheltered, and still frost-prone, the valley is orchard country by hydrology as much as by sunshine.",
+  "immersive": "Morning on the Creston flats can be a low fog over grain and wetland, the Purcells a wall to the east, the Selkirks to the west. By afternoon the valley is bright and agricultural, cherries dark on the benches, hawks over the reclaimed marsh. Winter is colder than Nelson's lake shore, with inversion nights that pool on the floor. The Wildlife Management Area's boardwalks make the old floodplain visible again: this quiet fruit district is a drained wetland held in place by pumps, dykes, and a river that no longer behaves as it did.",
+  "feel": "Creston feels like a fertile basket set between mountain ranges. In the broad, flat valley of the Kootenay River in southeastern British Columbia, just north of the American border, orchards, farms and one of Canada's most important wetlands spread across the valley floor, ringed by the forested Selkirk and Purcell mountains. The climate is a mild version of the interior: summers hot, sunny and dry enough to ripen cherries and peaches, winters cold and grey with moderate snow, and spring and autumn alive with migrating birds.",
+  "seasons": {
+   "winter": "Cold and often grey — afternoons near 2°C, nights a few degrees below freezing, and moderate snow that lingers on the valley floor, while the surrounding mountains collect far more. Fog and low cloud settle in the valley on still days. Tundra swans and other waterfowl gather on the open water of the wetlands.",
+   "spring": "Blossom and birdsong — afternoons warming from about 9°C in March to 20°C by late May, cherry and apple orchards bursting into bloom, and the wetlands filling with migrating ducks, geese and swans. The Kootenay River rises with the snowmelt, and late frosts are a risk on clear nights.",
+   "summer": "Hot, sunny and dry — afternoons near 28°C and sometimes above 35°C, nights cooling to around 11°C, and fruit stands piled with cherries in July and peaches and apples later. Thunderstorms build over the mountains in the afternoons, and wildfire smoke can fill the valley in August.",
+   "autumn": "Harvest and migration — September afternoons near 22°C, with apples and pears coming off the trees, cooling to about 5°C by November as the rains return and low cloud settles into the valley. Tens of thousands of ducks, geese and swans stop in the wetlands on their way south."
+  },
+  "contrasts": [
+   {
+    "label": "Kootenay Pass (≈40 km W, ≈1,170 m higher)",
+    "note": "On the highway over the Selkirks, one of the highest passes in Canada, snow piles metres deep and the road is often closed in winter storms."
+   },
+   {
+    "label": "Nelson (≈80 km NW)",
+    "note": "Deeper in the Selkirk Mountains, Nelson gets more rain and snow and slightly cooler summers."
+   }
+  ],
+  "history": [
+   "The Ktunaxa people of the Creston Valley built a canoe unlike any other in North America. Made of a frame covered in pine or birch bark, it had long, pointed ends that sloped down into the water at both bow and stern, a shape known as the sturgeon-nose canoe. Its design was so stable in rough water and so easy to handle in the marshes that it was perfectly suited to the shallow lakes and wetlands of the Kootenay. Strangely, the only other people known to have built canoes of the same shape lived along the Amur River, on the other side of the Pacific in Siberia, and how the two traditions came to resemble each other remains a mystery.",
+   "The Yaqan Nukiy, the Lower Kootenay Band of the Ktunaxa Nation, lived along the slow, winding Kootenay River where it spreads into wetlands south of Kootenay Lake, fishing, hunting and harvesting roots and berries. In the 1880s an Austrian-English adventurer named William Baillie-Grohman tried to drain the wetlands for farming by diverting part of the Kootenay River into the Columbia through a canal he built at Canal Flats, far to the north. The scheme failed, and the canal was used by only a couple of boats. In the twentieth century, settlers built dykes along the river and drained much of the floodplain, turning it into fields of grain and orchards.",
+   "Creston grew as a fruit-growing and farming town, shipping cherries, apples and grain across Canada. In 1968 the province created the Creston Valley Wildlife Management Area to protect the remaining wetlands, the first of its kind in British Columbia, and it has become one of the most important stopovers for migrating birds in the interior. The town is also home to the brewery that makes Kokanee beer, named after the landlocked salmon of the region's lakes."
+  ],
+  "deepTitle": "Sturgeon-nose canoes",
+  "deep": [
+   "The Creston Valley Wildlife Management Area covers some 7,000 hectares of marshes, lakes and river channels at the south end of Kootenay Lake. More than 300 species of birds have been recorded there, including ospreys and herons, and the wetlands also shelter the endangered northern leopard frog. Boardwalks and canoe routes allow visitors to explore the wetlands.",
+   "Baillie-Grohman's canal at Canal Flats was completed in 1889 but was never really used, because the government, fearing floods downstream, insisted on locks that made it nearly impassable. Only a couple of steamers ever passed through it, and one had to be dismantled to fit. His grand plans to drain the Kootenay flats came to nothing, but he wrote vivid books about hunting and travelling in the region.",
+   "The Ktunaxa language is an isolate, unrelated to any other language in the world, and the Ktunaxa people's territory spans the mountains of southeastern British Columbia, Alberta, Montana and Idaho. The Yaqan Nukiy community near Creston has worked to restore wetlands and bring back species such as the white sturgeon, which once thrived in the Kootenay River.",
+   "Creston's orchards benefit from the valley's sheltered location and hot summers, but they are vulnerable to late spring frosts. The town's Blossom Festival celebrates the flowering of the orchards each spring, and fruit stands along the highway sell cherries, peaches and apples in summer and autumn."
+  ]
+ },
+ "hero": {
+  "file": "Duck Lake and Kootenay Lake aerial.jpg",
+  "alt": "Creston Valley farmland meeting Duck Lake and snowy Kootenay ranges"
+ }
+}

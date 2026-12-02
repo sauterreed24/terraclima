@@ -1,0 +1,385 @@
+{
+ "id": "santa-fe-nm",
+ "group": "usa-1",
+ "place": {
+  "id": "santa-fe-nm",
+  "tier": "B",
+  "country": "USA",
+  "region": "New Mexico",
+  "municipality": "Santa Fe",
+  "name": "Santa Fe",
+  "lat": 35.687,
+  "lon": -105.9378,
+  "elevationM": 2194,
+  "reliefContext": "Base of the Sangre de Cristo Mountains at ~2200 m; the highest state capital in the US.",
+  "biome": "Piñon-juniper woodland transitioning to ponderosa pine upslope",
+  "koppen": "BSk / Dsb transition",
+  "archetypes": [
+   "high-desert-escape",
+   "mild-winter-foothills",
+   "piedmont-transition"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "monsoon-lift"
+  ],
+  "summaryShort": "Clear high-altitude light, dry air, and four sharp seasons on the edge of the Sangres.",
+  "summaryImmersive": "Santa Fe sits on a sloping bench at the foot of the Sangre de Cristos, elevation alone transforming what could be desert into something closer to mountain plateau. Summers are warm but dry — highs in the high 20s, afternoon monsoon thunder rolling in from the mountains, nights cooling into the mid-teens. Winters are sunny and cold, with reliable snow on the Sangre peaks above and intermittent snow in town. The famous New Mexico 'painter's light' owes as much to altitude and humidity as to any artistic romance — the air here is genuinely clearer, with harder-edged shadows than almost any city at sea level.",
+  "whyDistinct": "At 2200 m, Santa Fe is high enough to sit comfortably cool in July and cold in January. The monsoon arrives reliably; the Sangre de Cristos amplify both winter precipitation and orographic shower activity.",
+  "climate": {
+   "tempHighC": [
+    6.7,
+    8.9,
+    12.9,
+    17.4,
+    22.6,
+    28.1,
+    29.4,
+    28.1,
+    25.1,
+    19.3,
+    12.2,
+    7.3
+   ],
+   "tempLowC": [
+    -8.9,
+    -6.2,
+    -3.2,
+    0.6,
+    5.3,
+    10.2,
+    13.4,
+    12.7,
+    8.9,
+    2.8,
+    -3.6,
+    -8.3
+   ],
+   "precipMm": [
+    15,
+    14,
+    18,
+    19,
+    25,
+    29,
+    70,
+    69,
+    45,
+    37,
+    19,
+    20
+   ],
+   "snowCm": [
+    15,
+    14,
+    15,
+    7,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    8,
+    14
+   ],
+   "humidity": [
+    54,
+    50,
+    42,
+    34,
+    33,
+    38,
+    56,
+    60,
+    56,
+    48,
+    50,
+    54
+   ],
+   "sunshinePct": [
+    70,
+    72,
+    76,
+    80,
+    82,
+    80,
+    70,
+    70,
+    76,
+    78,
+    72,
+    68
+   ],
+   "annualPrecipMm": 380,
+   "frostFreeDays": 160,
+   "gdd10": 1500,
+   "hardinessZone": "6b",
+   "chillHours": 2200,
+   "diurnalSummerC": 16,
+   "diurnalWinterC": 16
+  },
+  "soil": {
+   "texture": "Sandy loam; rocky in places",
+   "drainage": "good",
+   "phRange": [
+    7,
+    8
+   ],
+   "organicMatterPct": [
+    1,
+    3
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 56,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Lavender",
+    "Apples",
+    "Chile",
+    "Grapes (hardy)",
+    "Cool-season vegetables"
+   ],
+   "tricky": [
+    "Humid-climate plants",
+    "Long-season heat crops"
+   ],
+   "orchard": "Apples and hardy stone fruit succeed; marginal elsewhere."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 50,
+    "summerHighDeltaC": -4,
+    "note": "vs Albuquerque at 1500 m."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Albuquerque (1500 m)",
+    "note": "Warmer, drier, less monsoonal."
+   },
+   {
+    "label": "Los Alamos (2230 m)",
+    "note": "Similar climate on a mesa; colder winter nights."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 34,
+   "microclimateUniqueness": 72,
+   "comfort": 76,
+   "resilience": 58,
+   "growability": 56,
+   "tradeoff": 42
+  },
+  "liveSignals": {
+   "costPressure": 70,
+   "accessFriction": 24,
+   "note": "Santa Fe is service-rich for a high-desert city, but housing pressure, water limits, winter cold, smoke, and hillside fire exposure keep the climate appeal grounded.",
+   "sources": [
+    {
+     "label": "City of Santa Fe - municipal services",
+     "url": "https://santafenm.gov/"
+    },
+    {
+     "label": "City of Santa Fe - water conservation context",
+     "url": "https://santafenm.gov/public-utilities/water/water-demand-and-conservation"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Santa Fe",
+    "role": "hub",
+    "population": "~89,000",
+    "note": "The full-service cultural and government anchor on the high-desert bench."
+   },
+   {
+    "name": "Tesuque",
+    "role": "village",
+    "note": "Foothill contrast for shade, acequia history, and wildland-interface exposure."
+   },
+   {
+    "name": "Eldorado at Santa Fe",
+    "role": "town",
+    "note": "Open high-desert edge where wind, water, commuting, and solar gain are clearer."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Plaza-to-acequia walk",
+    "kind": "culture",
+    "season": "spring and fall",
+    "note": "Reads thermal mass, shade, water history, and daily walkability in one loop."
+   },
+   {
+    "label": "Sangre foothill snowline check",
+    "kind": "vista",
+    "season": "winter",
+    "note": "Shows why the city can be dry while the mountains hold snow above it."
+   },
+   {
+    "label": "Eldorado high-desert service loop",
+    "kind": "urban",
+    "season": "summer",
+    "note": "A practical test of wind, car dependence, water-conscious landscaping, and exposure."
+   },
+   {
+    "label": "Monsoon arroyo watch",
+    "kind": "seasonal",
+    "season": "July to September",
+    "note": "Afternoon storms reveal runoff paths, cooling, and flash-flood behavior."
+   }
+  ],
+  "relocationFit": [
+   "artists",
+   "retirees",
+   "remote workers wanting culture + altitude"
+  ],
+  "travelFit": [
+   "art markets",
+   "Rio Grande rafting",
+   "ski country",
+   "food tourism"
+  ],
+  "whoWouldLove": "Those craving altitude light, strong culture, and four true seasons without brutal humidity.",
+  "whoMightNot": "Sea-level romantics, humidity-lovers, water-intensive gardeners.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Santa Fe feels like altitude transformed into culture — clear high-desert light at 2200 m, adobe walls holding warmth through cold nights, and afternoon monsoon thunder rolling off the Sangre de Cristos while the plaza stays dry enough to walk in open sandals.",
+  "seasons": {
+   "winter": "Sunny and sharp — afternoons near 7°C, nights near −9°C, intermittent snow in town and reliable powder on the Sangre peaks above. The famous painter's light is hardest-edged in winter.",
+   "spring": "Dry and windy until the monsoon — afternoons climbing through the teens, lilacs and fruit trees breaking bud, and water anxiety building until July storms arrive.",
+   "summer": "Warm but never swampy — highs near 29°C, afternoon monsoon cells building against the mountains, nights cooling into the low teens. This is open-window, no-AC weather at altitude.",
+   "autumn": "Golden and crisp — cottonwoods along the acequias, the first hard frosts in October, and chile-roasting smoke drifting through the plaza."
+  },
+  "travelerFit": "Visitors come for art markets, adobe architecture, high-desert light, Rio Grande rafting, and ski country an hour from the plaza.",
+  "residentFit": "It rewards artists, retirees, and remote workers who want four true seasons, strong culture, and altitude without brutal humidity — if they accept water limits.",
+  "texture": "One of North America's most culturally rich high-desert cities — the main things to weigh are water scarcity, wildfire and smoke on surrounding slopes, and housing pressure."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Santa Fe County Muni AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "NM State Climatologist",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer, drier, increasing wildfire risk.",
+   "outlook2100": "Water stress is the key variable — Sangre snowpack decline matters.",
+   "keyShifts": [
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    },
+    {
+     "variable": "Monsoon variability",
+     "direction": "up"
+    },
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Elevation helps but water is tight."
+  },
+  "deepSections": [
+   {
+    "id": "santa-fe-sangre-orography",
+    "title": "Sangre de Cristo lifting and bimodal precipitation",
+    "paragraphs": [
+     "Santa Fe’s bench lies where moisture approaches from both Gulf return flow in summer and southwesterly mid-latitude systems in winter. The Sangre de Cristos provide sharp orographic enhancement — enough for skiable snow above town while the plaza stays comparatively dry.",
+     "Monsoon storms in July and August are the horticultural lifeline for native landscapes; May and June remain desiccating until convection organizes."
+    ]
+   },
+   {
+    "id": "santa-fe-rio-grande-water",
+    "title": "Rio Grande compact, acequia culture, and high-desert supply",
+    "paragraphs": [
+     "Surface water in the Middle Rio Grande is fully spoken for across municipalities, pueblos, and agriculture — a legal and hydrologic context that frames every discussion of trees, turf, and development. Traditional acequia irrigation embedded water-sharing norms long before climate stress intensified.",
+     "Snowpack in the Sangres is the natural reservoir; earlier melt tightens late-summer stress even when annual totals look adequate."
+    ]
+   },
+   {
+    "id": "santa-fe-adobe-thermal",
+    "title": "Adobe massing, solar gain, and high-desert building physics",
+    "paragraphs": [
+     "Santa Fe’s architectural vernacular — thick earthen walls, small east-west exposures, courtyards — is climate technology. Daily temperature swings are large; thermal mass smooths interior comfort without mechanical cooling for much of the summer."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Santa Fe's high-desert bench at 2,194 m cuts heat that Albuquerque's lower Rio Grande corridor still feels, while the Sangre de Cristo range wrings extra moisture and throws cold air toward the piñon foothills. Nights drop fast. July stays warm rather than brutal; January is honestly cold. The monsoon arrives with some reliability, and the mountains amplify both winter snow and afternoon showers. The light is high-elevation light, not a marketing slogan. Drought, fire in the Sangres, and a shrinking snowpack are the capital-city constraints on that amenity.",
+  "seasons": {
+   "summer": "June is the dry, windy, brilliant month — afternoons near 29°C and the mountains on fire watch. Then in early July the monsoon arrives: clouds pile over the Sangre de Cristos by early afternoon, a short hard storm rattles the rain spouts on adobe roofs, and the town smells of wet piñon and damp earth. Evenings fall back to around 12°C — sweater weather for the open-air opera."
+  },
+  "history": [
+   "On 10 August 1680, runners carrying knotted cords reached every pueblo along the Rio Grande. Each knot counted down a day, and when the last one was untied, the Pueblo peoples rose together against Spanish rule. The revolt, organised by a Tewa leader named Po'pay of Ohkay Owingeh, besieged Santa Fe for days, drove the colonists all the way back to El Paso and kept them out for twelve years. It is the most successful Indigenous uprising in North American history, and it happened on the plaza where tourists now buy turquoise from Pueblo artists under the portal of the Palace of the Governors.",
+   "That palace was already seventy years old by then. Santa Fe was founded as the capital of the Spanish province of New Mexico around 1610, which makes it the oldest capital city in the United States, and the adobe building on the north side of the plaza is the oldest public building in continuous use in the country. Diego de Vargas led the Spanish back in 1692, and the city still celebrates its fiesta every September, complete since 1924 with the burning of Zozobra, a towering puppet stuffed with residents' written worries. After Mexican independence the Santa Fe Trail opened in 1821, and wagons from Missouri rolled into the plaza loaded with calico and hardware; in 1846 General Stephen Kearny marched in and claimed the city for the United States without firing a shot.",
+   "The railroad snubbed Santa Fe in 1880 — the main line went through Lamy, about 30 km away — and for a while the capital looked like a backwater. It reinvented itself after statehood in 1912 by deliberately rebuilding in an adobe Pueblo-Spanish style and writing that style into law, drawing painters, writers and eventually opera lovers. During the Second World War the city kept one of the century's great secrets: every scientist bound for the Manhattan Project checked in at an unmarked office at 109 East Palace Avenue before being driven up to Los Alamos. Today the city's water still depends on snow in the Sangre de Cristos, and recent megafires have shown how close the forest is to the capital."
+  ],
+  "deepTitle": "Revolt and adobe",
+  "deep": [
+   "The Pueblo Revolt was a war of ideas as well as arms. Po'pay called for a return to traditional ways — churches were burned, Christian names abandoned, and Spanish crops and livestock rejected in some places — but the alliance of dozens of pueblos speaking several languages proved hard to hold together once the Spanish were gone. When de Vargas returned, some pueblos made terms and others fought; the colony that followed was more cautious, and the Franciscans never again wielded quite the same power.",
+   "Fiesta de Santa Fe began in 1712 as a commemoration of the reconquest, and its meaning has been contested ever since. The Entrada pageant re-enacting de Vargas's return was quietly dropped in 2018 after years of protests from Native residents. Zozobra, invented by the artist Will Shuster in 1924 as a lighthearted send-up, has grown into a crowd of tens of thousands cheering as Old Man Gloom burns.",
+   "The Manhattan Project's front door was run by Dorothy McKibbin, a Santa Fe widow who greeted physicists, handed out passes and fielded questions she could not answer from 1943 until the end of the war. Klaus Fuchs, the physicist who passed atomic secrets to the Soviet Union, met his courier on a Santa Fe bridge. Few residents knew what was going on up on the mesa until the news of Hiroshima.",
+   "Santa Fe's look is a deliberate twentieth-century creation. After 1912 museum director Edgar Lee Hewett and his allies promoted the Pueblo-Spanish Revival style, and a 1957 ordinance made it compulsory in the historic district — flat roofs, earth tones, projecting vigas. Underneath the style the older system still runs: acequias, communal irrigation ditches managed by elected mayordomos, still water gardens and small farms along the river in a tradition that goes back to the first Spanish settlers and the Pueblo irrigation they adapted."
+  ]
+ },
+ "hero": {
+  "file": "Palace of the Governors.jpg",
+  "alt": "Adobe Palace of the Governors and plaza light in Santa Fe"
+ }
+}

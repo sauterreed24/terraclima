@@ -1,0 +1,359 @@
+{
+ "id": "ajijic-lake-chapala-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "ajijic-lake-chapala-mx",
+  "tier": "B",
+  "country": "Mexico",
+  "region": "Jalisco",
+  "municipality": "Chapala / Ajijic",
+  "name": "Ajijic & Lake Chapala",
+  "lat": 20.2992,
+  "lon": -103.2577,
+  "elevationM": 1530,
+  "reliefContext": "North shore of Lake Chapala, backed by the Sierra de San Juan Cosalá and facing Mexico's largest lake.",
+  "biome": "Highland subtropical lake basin with dry forest slopes",
+  "koppen": "Cwa",
+  "archetypes": [
+   "eternal-spring-highland",
+   "lake-moderated",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "lake-effect",
+   "aspect-slope"
+  ],
+  "summaryShort": "Mexico's classic lake-tempered expat climate: highland spring temperatures, a large water body, and mountain-backed afternoon airflow.",
+  "summaryImmersive": "Ajijic lies on the north shore of Lake Chapala, Mexico's largest lake, at about 1530 m, with the Sierra de San Juan Cosalá rising directly behind the village. Altitude takes the edge off the tropical sun and the lake evens out day and night. Winter afternoons reach about 25°C and nights fall to about 8°C. May is the hottest month, near 32°C, and then the rains arrive: most of the year's 780 mm or so falls from June to September, usually in evening storms that turn the hillsides green. The village is smaller and breezier than Guadalajara, an hour to the north, and has a large community of foreign retirees.",
+  "whyDistinct": "Large-lake thermal inertia, highland elevation, and mountain slope exposure combine to produce a lived climate that is warmer than San Cristóbal, less urban than Guadalajara, and less dry than the interior Bajío.",
+  "climate": {
+   "tempHighC": [
+    24,
+    26,
+    29,
+    31,
+    31,
+    29,
+    27,
+    27,
+    27,
+    27,
+    26,
+    24
+   ],
+   "tempLowC": [
+    8,
+    9,
+    11,
+    14,
+    16,
+    17,
+    16,
+    16,
+    16,
+    14,
+    11,
+    8
+   ],
+   "precipMm": [
+    8,
+    5,
+    4,
+    8,
+    28,
+    180,
+    230,
+    210,
+    170,
+    60,
+    15,
+    8
+   ],
+   "sunshinePct": [
+    70,
+    72,
+    74,
+    76,
+    72,
+    62,
+    66,
+    68,
+    64,
+    70,
+    72,
+    70
+   ],
+   "humidity": [
+    55,
+    52,
+    48,
+    50,
+    58,
+    78,
+    82,
+    80,
+    75,
+    62,
+    55,
+    52
+   ],
+   "annualPrecipMm": 926,
+   "frostFreeDays": 365,
+   "hardinessZone": "10b equiv.",
+   "chillHours": 80,
+   "diurnalSummerC": 11,
+   "diurnalWinterC": 16
+  },
+  "soil": {
+   "texture": "Volcanic loam and lake-basin alluvium",
+   "drainage": "moderate",
+   "phRange": [
+    6.4,
+    7.6
+   ],
+   "organicMatterPct": [
+    2,
+    5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 84,
+   "growsWell": [
+    "Avocado",
+    "Citrus",
+    "Mango in protected spots",
+    "Bougainvillea",
+    "Herbs",
+    "Maize"
+   ],
+   "tricky": [
+    "High-chill fruit",
+    "Wet-foot crops"
+   ],
+   "homeGarden": "A highly forgiving home-garden climate if drainage and water supply are handled well."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Guadalajara",
+    "note": "Warmer urban nights, more heat island, less direct lake moderation."
+   },
+   {
+    "label": "Mazamitla",
+    "note": "Higher, cooler, pine-forest climate south of the lake basin."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 36,
+   "microclimateUniqueness": 72,
+   "comfort": 88,
+   "growability": 84,
+   "resilience": 60,
+   "tradeoff": 34
+  },
+  "liveSignals": {
+   "costPressure": 62,
+   "accessFriction": 24,
+   "note": "The service base is unusually easy for a lake village, but expat demand, traffic, water quality, and hillside drainage keep the live-here score grounded.",
+   "sources": [
+    {
+     "label": "INEGI - Chapala municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "Municipio de Chapala - local services",
+     "url": "https://www.chapala.gob.mx/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Ajijic",
+    "role": "village",
+    "population": "~11,000",
+    "note": "The walkable expat and lakeshore core where comfort, cost pressure, and traffic are all visible."
+   },
+   {
+    "name": "Chapala",
+    "role": "town",
+    "population": "~22,000",
+    "note": "The municipal service anchor with more errands, transit, and public waterfront."
+   },
+   {
+    "name": "San Juan Cosala",
+    "role": "village",
+    "note": "Warmer slope-and-lakeshore contrast where hot springs, hillside drainage, and road access matter."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ajijic malecon climate walk",
+    "kind": "urban",
+    "season": "dry season",
+    "note": "Lake breeze, sun angle, foot traffic, and services are readable in one pass."
+   },
+   {
+    "label": "Chapala errand loop",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "A practical check for groceries, clinics, bus links, and daily-life friction."
+   },
+   {
+    "label": "Sierra de San Juan Cosala trail edge",
+    "kind": "trail",
+    "season": "cool season",
+    "note": "Shows how quickly slope, drainage, and exposure change above the village."
+   },
+   {
+    "label": "Wet-season lake watch",
+    "kind": "seasonal",
+    "season": "summer",
+    "note": "Lake level, runoff, and storm rhythm are central to the real resilience story."
+   }
+  ],
+  "relocationFit": [
+   "retirees",
+   "remote workers",
+   "gardeners"
+  ],
+  "travelFit": [
+   "lake villages",
+   "winter sun",
+   "birding"
+  ],
+  "whoWouldLove": "People who want Mexican highland warmth without desert dryness or lowland humidity.",
+  "whoMightNot": "People who want undiscovered places or who are sensitive to lake water-quality concerns.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Ajijic feels like the climate so many people retire for. On Lake Chapala's north shore at 1,530 m, Mexico's largest lake and a highland elevation hold the temperature remarkably steady — bright warm dry seasons, green wet-season afternoons, and one of the country's best-known year-round comfort climates.",
+  "seasons": {
+   "winter": "Dry-season near-perfection — warm, sunny afternoons near 24°C, cool nights near 8°C, and clear lake light day after day.",
+   "spring": "The warmest, driest stretch — afternoons near 31°C, the slopes browning, and the lake basin awaiting the rains.",
+   "summer": "Mild and green under the wet season — afternoons easing to near 27°C, humid air, and reliable late-afternoon storms that green the surrounding sierras before clearing.",
+   "autumn": "Rains tapering into bright warm days — afternoons near 27°C, the countryside lush, and the comfortable dry season returning."
+  },
+  "travelerFit": "Visitors come for the lakeshore arts-and-expat town, the malecón and village markets, and easy Guadalajara access.",
+  "residentFit": "It rewards retirees and remote workers who want one of Mexico's most temperature-stable, lake-tempered comfort climates with a large established community.",
+  "texture": "An exceptionally comfortable climate; the things to weigh are lake-watershed and water-quality stress, rising cost pressure from its popularity, and wet-season humidity."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Jalisco normals and Chapala regional context",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+   },
+   {
+    "label": "INEGI digital map — Lake Chapala basin and relief",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/app/mapas/"
+   },
+   {
+    "label": "WorldClim 2.1 — Chapala highland gridded climate",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Ajijic itself is lake- and slope-specific; normals rely on Chapala/Guadalajara regional station context plus gridded climate and terrain sources.",
+  "climateChange": {
+   "outlook2050": "Warmer dry seasons and higher lake-management stress.",
+   "outlook2100": "Comfort advantage persists but water quality and watershed pressure dominate.",
+   "keyShifts": [
+    {
+     "variable": "Dry-season heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Lake stress",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation and lake moderation help human comfort; watershed health is the binding constraint."
+  },
+  "deepSections": [
+   {
+    "id": "ajijic-lake-moderation",
+    "title": "Lake Chapala as a thermal flywheel",
+    "paragraphs": [
+     "Lake Chapala is large enough to matter at daily scale. It softens nighttime cold, limits some dry-season heat at the shore, and helps organize local breezes against the north-shore slopes.",
+     "The moderation is strongest near the water and weakens into surrounding hills and urbanized corridors, so neighborhood selection can change the lived climate more than the regional average suggests."
+    ]
+   },
+   {
+    "id": "ajijic-expat-comfort",
+    "title": "Why so many people retire here",
+    "paragraphs": [
+     "Ajijic is on the north shore of Lake Chapala at about 1530 m. Afternoons run from 25°C in January to 32°C in May and nights from 8 to 16°C, so most houses have neither heating nor air conditioning. The village can be covered on foot, and the rains from June to September turn the hills behind it green.",
+     "Foreign retirees have settled here since the mid-twentieth century, and the place is well known. That has brought traffic on the one lakeshore road, higher rents and pressure on local services."
+    ]
+   },
+   {
+    "id": "ajijic-watershed-risk",
+    "title": "The lake is also the risk",
+    "paragraphs": [
+     "Lake health, wastewater, algal blooms, and watershed demand are not side issues; they are the core long-term resilience question for the Chapala basin.",
+     "Before buying, check the water source, the drainage, the shade and the slope above the lot. The lake's level has swung widely, and in the early 2000s the shore lay far out from the village."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Lake Chapala’s thermal mass, 1,530 m of elevation, and a mountain wall on the north shore combine to trim tropical heat and blunt night extremes. The lake is warmer and less urban than Guadalajara, less dry than the Bajío, and far less cold than Mazamitla’s pine belt. Afternoon storms in the wet season green the Sierra de San Juan Cosalá. Water quality and lake level are part of the climate, not a separate civic topic.",
+  "history": [
+   "In May 1923 the English novelist D. H. Lawrence and his wife Frieda rented a house in the lakeside town of Chapala, a few kilometres east of Ajijic, and Lawrence sat under the trees by the water every morning writing the first draft of a novel about a revolution in Mexico led by the reborn Aztec gods. Published in 1926 as The Plumed Serpent, it is one of his strangest books. Lawrence stayed only a couple of months, but he was not the last writer or artist to fall for the light on Lake Chapala. Twenty years later an American adventurer and travel writer named Neill James, recovering from an injury, came to Ajijic, then a village of fishermen and farmers with dirt streets and no electricity, and stayed for the rest of her life. She wrote a book about it, Dust on My Heart, and the foreigners began to follow.",
+   "Ajijic, from a Nahuatl name meaning the place where the water springs forth, stands on the north shore of Lake Chapala, the largest lake in Mexico, in a land where the Coca and other peoples fished the lake and farmed its shores for centuries. Franciscan friars arrived in the 1530s, and the village grew up around its chapel and plaza, living on fishing, farming and weaving. In the early twentieth century the president, Porfirio Díaz, spent holidays at Chapala, and wealthy families from Guadalajara built lakeside villas there, but Ajijic remained a quiet village.",
+   "Neill James helped start a local embroidery and weaving industry, opened a library and a school of art, and after her death left her house and garden to the Lake Chapala Society, which became the heart of a growing community of foreign residents. From the 1950s, American and Canadian retirees, drawn by the mild climate, the low cost of living and the beauty of the lake, settled in Ajijic and the nearby villages, which now host one of the largest communities of foreign retirees in the world. The village has kept its cobbled streets, colourful murals and festivals, though rising prices and traffic have changed it, and the lake itself has suffered from pollution and falling water levels."
+  ],
+  "deepTitle": "Lawrence's lake",
+  "deep": [
+   "Lake Chapala, about 80 km long but only a few metres deep on average, supplies much of the drinking water for Guadalajara, Mexico's second city. In the drought of the early 2000s, it shrank alarmingly, its shoreline retreating hundreds of metres, before heavy rains refilled it. Water hyacinth, a floating weed, periodically chokes its shores.",
+   "Every winter, flocks of American white pelicans fly south from Canada and the northern United States to spend the season on Lake Chapala, and they gather in huge numbers near the town of Petatán, on the southern shore, where fishermen feed them the remains of their catch.",
+   "Ajijic's streets are decorated with murals painted by local and foreign artists, depicting the history, legends and wildlife of the lake. The village's patron saint, Saint Andrew, is celebrated at the end of November with nine days of processions, fireworks and dances.",
+   "Lake Chapala's mild climate, often described as one of the best in the world, comes from its altitude, about 1,500 m above sea level, and from the lake itself, which tempers the heat of the day and the cold of the night. The dry season, from November to May, is sunny and warm, and the rainy season brings afternoon thunderstorms and green hills."
+  ]
+ },
+ "hero": {
+  "file": "Ajijic Malecon Sunset.jpg",
+  "alt": "Lake Chapala malecón sunset near Ajijic"
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "id": "redfield-ny",
+ "group": "usa-3",
+ "place": {
+  "id": "redfield-ny",
+  "tier": "B",
+  "country": "USA",
+  "region": "New York",
+  "municipality": "Redfield / Tug Hill",
+  "name": "Tug Hill Plateau",
+  "lat": 43.545,
+  "lon": -75.892,
+  "elevationM": 540,
+  "reliefContext": "Elevated plateau east of Lake Ontario — the landfall for the continent's most extreme lake-effect snow.",
+  "biome": "Northern hardwood-conifer forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-effect-snowbelt"
+  ],
+  "drivers": [
+   "lake-effect",
+   "orographic-lift"
+  ],
+  "summaryShort": "The snowiest place east of the Rockies — the Tug Hill plateau routinely receives over 6 meters of snow a winter.",
+  "summaryImmersive": "Tug Hill is the textbook lake-effect amplifier. Cold continental air sweeps southeast across 250 km of unfrozen Lake Ontario, picks up moisture and heat from the relatively warm water, then is forced to rise over the plateau's 500 m uplift. The result: among the heaviest snowfalls in North America outside of the Pacific mountain ranges. Redfield and Boylston routinely record 6 m of annual snowfall; single storms of 1.5 m are not unusual. Summers are mild and wet.",
+  "whyDistinct": "Combination of long water fetch (Lake Ontario), cold continental outbreaks, and Tug Hill orographic lift produces prodigious, persistent lake-effect snow.",
+  "climate": {
+   "tempHighC": [
+    -3.1,
+    -2.4,
+    2.4,
+    9.6,
+    16.4,
+    21.8,
+    24.4,
+    23.6,
+    19.4,
+    12.8,
+    5.4,
+    -1.2
+   ],
+   "tempLowC": [
+    -11.2,
+    -11.8,
+    -7.6,
+    -1.8,
+    3.4,
+    8.6,
+    11.4,
+    10.8,
+    7.1,
+    1.8,
+    -3.4,
+    -8.6
+   ],
+   "precipMm": [
+    86,
+    66,
+    78,
+    82,
+    96,
+    96,
+    104,
+    102,
+    108,
+    112,
+    112,
+    96
+   ],
+   "snowCm": [
+    160,
+    130,
+    108,
+    40,
+    4,
+    0,
+    0,
+    0,
+    0,
+    12,
+    90,
+    160
+   ],
+   "sunshinePct": [
+    32,
+    36,
+    42,
+    48,
+    52,
+    56,
+    58,
+    56,
+    50,
+    42,
+    28,
+    26
+   ],
+   "humidity": [
+    78,
+    76,
+    72,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    80,
+    82,
+    80
+   ],
+   "annualPrecipMm": 1138,
+   "frostFreeDays": 120,
+   "hardinessZone": "4b"
+  },
+  "soil": {
+   "texture": "Glacial till over shale",
+   "drainage": "moderate",
+   "phRange": [
+    5.4,
+    6.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 36,
+   "hardinessZone": "4b",
+   "growsWell": [
+    "Cool-tolerant crops",
+    "Maple syrup"
+   ],
+   "tricky": [
+    "Warm-season crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 40,
+    "note": "vs. Lake Ontario shoreline: similar cold, 3x less snow."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 80,
+   "microclimateUniqueness": 96,
+   "comfort": 40,
+   "resilience": 58,
+   "growability": 36,
+   "tradeoff": 58
+  },
+  "liveSignals": {
+   "costPressure": 32,
+   "accessFriction": 58,
+   "note": "Tug Hill snow records draw die-hards, but Oswego County's remote plateau roads, roof-load winters, and Syracuse-or-Watertown specialty-care distance are the lived-friction story behind the lake-effect superlatives.",
+   "sources": [
+    {
+     "label": "NWS Buffalo — lake-effect climatology",
+     "url": "https://www.weather.gov/buf/lakeeffect"
+    },
+    {
+     "label": "Oswego County — emergency management",
+     "url": "https://www.oswegocounty.com/departments/emergency_management/"
+    },
+    {
+     "label": "NYS DOT — Tug Hill winter travel advisories",
+     "url": "https://www.dot.ny.gov/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "serious winter people",
+   "snowmobilers"
+  ],
+  "travelFit": [
+   "snowmobiling",
+   "snow-record chasing"
+  ],
+  "whoWouldLove": "Anyone who finds 6 m of annual snow romantic rather than punishing.",
+  "whoMightNot": "Anyone else.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Tug Hill feels like the snowiest place east of the Rockies — a 540 m plateau where cold air crosses 250 km of open Lake Ontario, picks up moisture, then gets forced upward into bands that routinely bury Redfield under 6 m of snow a winter.",
+  "seasons": {
+   "winter": "The defining season — afternoons near −3°C, nights near −11°C, and lake-effect bands that can drop 1.5 m in a single storm. Roof loads, snowmobile trails, and plow schedules are the rhythm of life.",
+   "spring": "Slow and soggy — snowpack lingers into April, then the plateau greens in a rush as afternoons climb through the low teens.",
+   "summer": "Mild and wet by eastern standards — highs near 24°C, humid afternoons, and a brief window when the snow machine finally stops.",
+   "autumn": "Lake-effect ramps back up — the first heavy bands in November, hardwood color on the plateau, and a crisp return to single-digit afternoons by December."
+  },
+  "travelerFit": "Visitors come for snowmobiling, snow-record chasing, and one of the continent's most extreme lake-effect snow climates outside the Pacific ranges.",
+  "residentFit": "It rewards serious winter people and snowmobilers who find 6 m of annual snow romantic rather than punishing — and almost no one else.",
+  "texture": "A snow superlative with a volatile future — the main things to weigh are roof-load winters, remote plateau roads, and lake-ice decline shifting snow toward rain-on-snow."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Redfield coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "NWS Buffalo lake-effect research",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Lake-effect intensifies near-term (less ice on Ontario); longer-term snow shifts to rain.",
+   "outlook2100": "Decline in persistent snowpack.",
+   "keyShifts": [
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    },
+    {
+     "variable": "Snowfall",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Snow-economy increasingly volatile."
+  },
+  "deepSections": [
+   {
+    "id": "redfield-fetch-lift",
+    "title": "Lake Ontario fetch plus plateau lift",
+    "paragraphs": [
+     "The Tug Hill machine starts over open water. Cold air crosses Lake Ontario long enough to pick up heat and moisture, then reaches the plateau and is forced upward. That final lift turns lake-effect bands from heavy snow into extreme snow.",
+     "Small wind-direction changes decide who gets buried. A band parked over Redfield can miss Syracuse or Watertown entirely, which is why regional snowfall maps look streaked rather than smooth."
+    ]
+   },
+   {
+    "id": "redfield-snow-economy",
+    "title": "A snow economy with a volatile future",
+    "paragraphs": [
+     "Deep snow supports snowmobiling, forestry access rhythms, and a winter identity that few eastern towns can match. It also loads roofs, narrows roads, and makes emergency logistics a climate design problem.",
+     "Near-term warming can intensify lake-effect events while Lake Ontario stays ice-free longer, but the late-century signal points toward more rain-on-snow and shorter continuous snowpack. Tug Hill is likely to keep its heavy snow for now and lose its continuous snowpack later."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Tug Hill is a cuesta of sedimentary rock rising east of Lake Ontario, a plateau that intercepts northwest flow after a long over-water fetch. Cold air crossing unfrozen Ontario picks up heat and moisture, then is forced upward over several hundred meters of uplift. That orographic kick turns lake-effect bands into some of the heaviest persistent snows east of the Rockies. Redfield sits on the snowy core rather than the milder lake plain. Poor soils and a short growing season follow from the same height and cloudiness that make winter the region’s defining season.",
+  "immersive": "Tug Hill is the textbook lake-effect amplifier. Cold continental air sweeps southeast across 250 km of unfrozen Lake Ontario, picks up moisture and heat from the relatively warm water, then is forced to rise over the plateau's 500 m uplift. The result is among the heaviest snowfalls in North America outside of the Pacific mountain ranges. Redfield and Boylston routinely record 6 m of annual snowfall; single storms of 1.5 m are not unusual. Summers are mild and wet, with a short growing season on thin soils. Hamlets here budget for unplowed roads, snowmobile traffic, and isolation when a band stalls. The plateau is a cuesta first and a community second, and the weather still writes the budget.",
+  "seasons": {
+   "summer": "Mild, green and quietly humid — afternoons near 25°C, nights around 14°C, frequent thunderstorms, and forests so lush it is hard to picture the snowbanks that buried the road signs a few months earlier. Black flies and mosquitoes own June; by July the streams run clear, the Salmon River draws anglers, and the hamlet's only traffic jam is a logging truck."
+  },
+  "history": [
+   "On 11 and 12 January 1997, a lake-effect snow band parked over the village of Montague, in the heart of the Tug Hill Plateau a few kilometres from Redfield. A local weather observer measured the snowfall six times as it piled up and reported 196 cm of snow in twenty-four hours, which would have been a North American record. A national panel of experts examined the claim and threw it out, not because they doubted the snow had fallen but because the observer had measured it too often, so that the settling of the fresh snow did not count against him. The episode only confirmed what the people of Tug Hill already knew: nowhere east of the Rockies gets snow quite like this.",
+   "The plateau was hunting and fishing ground for the Oneida and Onondaga nations of the Haudenosaunee, who kept their villages on the lakes and rivers below. After the American Revolution the state sold their lands to speculators such as Alexander Macomb and William Constable, whose giant purchase of 1791 covered most of northern New York, and settlers began trickling up onto the hill. Redfield, named after one of its first settlers, was organised as a town in 1800. Farmers cleared the forest, cut timber, and raised dairy cattle and sheep, and the population of the surrounding region peaked around 1870. Some say the name Tug Hill comes from the long tug it took a team of horses to haul a wagon up the slope.",
+   "The farms never had much of a chance. Thin soils, short summers and the snow drove most families off the high plateau by 1930, and the state bought many of their abandoned fields to plant as state forests. In 1913 a dam on the Salmon River flooded some of Redfield's best farmland to create a reservoir. Today the hill is one of the largest unbroken forests in New York outside the Adirondacks, and Redfield's winter economy runs on the snow itself — snowmobile trails, hunting camps, and a stream of visitors coming to see what it looks like when a lake-effect band unloads. In February 2007 an unofficial 358 cm fell on Redfield in ten days."
+  ],
+  "deepTitle": "The snow machine",
+  "deep": [
+   "Lake-effect snow happens when frigid air sweeps across Lake Ontario's unfrozen water, soaking up heat and moisture over some 250 km of open lake. When that air reaches the shore and is forced up the slope of Tug Hill, it cools and dumps its load in narrow bands that can drop several centimetres an hour while places a few kilometres away see sunshine. The snowiest parts of the plateau average somewhere around 5 to 6 m of snow a year, and in the great winter of 1976–77 the hamlet of Hooker measured nearly 12 m of snow.",
+   "Living with that much snow is a craft. Roofs are built steep and strong, plough crews work around the clock during storms, and residents keep their cars stocked with shovels and sand. Schools close rarely; roads close more often, especially Route 177 across the top of the plateau, when whiteouts make driving impossible. The snow's depth turns ordinary houses into snow caves and mailboxes into buried treasure.",
+   "The Salmon River below Redfield is famous among anglers for its runs of Chinook and coho salmon and steelhead, which come up from Lake Ontario every autumn. The salmon are not native: they were stocked by the state from the 1960s to replace the Atlantic salmon that had disappeared from the lake in the nineteenth century, and the river's hatchery at Altmar keeps the fishery going. On peak days the riverbanks near Pulaski are lined with anglers shoulder to shoulder.",
+   "The Tug Hill Commission, created by the state in 1972, helps the plateau's small towns plan together rather than see the hill carved into scattered lots or locked up as a park. Much of the land remains working forest, managed for timber and open to hunters and snowmobilers. The future hangs partly on the lake: as Lake Ontario freezes less often in a warming climate, the lake-effect machine may run even longer into the winter, bringing more snow to Tug Hill before it brings less."
+  ]
+ },
+ "hero": {
+  "file": "North Branch Salmon River, Tug Hill region, NY (winter).JPG",
+  "alt": "Winter river ice on Tug Hill, the lake-effect snow engine of upstate New York"
+ }
+}

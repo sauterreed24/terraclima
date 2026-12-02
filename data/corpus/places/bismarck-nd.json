@@ -1,0 +1,342 @@
+{
+ "id": "bismarck-nd",
+ "group": "usa-5",
+ "place": {
+  "id": "bismarck-nd",
+  "tier": "C",
+  "country": "USA",
+  "region": "North Dakota",
+  "municipality": "Bismarck",
+  "name": "Bismarck (Northern Great Plains)",
+  "lat": 46.8083,
+  "lon": -100.7837,
+  "elevationM": 514,
+  "reliefContext": "Missouri River valley cut through rolling High Plains; open to Arctic outbreaks and dryline storms.",
+  "biome": "Northern mixed grass prairie",
+  "koppen": "Dfb",
+  "archetypes": [
+   "subarctic-continental",
+   "lake-effect-snowbelt",
+   "chinook-corridor"
+  ],
+  "drivers": [
+   "continentality",
+   "polar-jet-exposure",
+   "lake-effect",
+   "chinook-foehn"
+  ],
+  "summaryShort": "Cold, sunny, windy continental climate — scorching summer days and bitter subzero winter nights both occur.",
+  "summaryImmersive": "Bismarck lies in the Missouri River valley on the northern Great Plains, about as far from an ocean as a North American city gets. The seasons are far apart: summer afternoons average about 28°C and winter nights about −15°C, and Arctic air can push readings far lower under clear, dry skies. Winter is sunny and cold, and the snow is dry and powdery. Most of the year's 490 mm of precipitation comes from May to July, much of it in thunderstorms that can bring hail. Now and then a chinook reaches this far east and lifts a winter day above freezing. Cold and drought are the two risks to weigh.",
+  "whyDistinct": "Central position in North America maximizes contrast between maritime air masses — rarely seen — and dry continental polar or tropical air advected from the Gulf in summer.",
+  "climate": {
+   "tempHighC": [
+    -5,
+    -2,
+    4,
+    13,
+    20,
+    26,
+    30,
+    29,
+    23,
+    14,
+    4,
+    -4
+   ],
+   "tempLowC": [
+    -16,
+    -14,
+    -7,
+    1,
+    7,
+    12,
+    15,
+    14,
+    7,
+    0,
+    -7,
+    -14
+   ],
+   "precipMm": [
+    12,
+    12,
+    22,
+    45,
+    65,
+    95,
+    75,
+    60,
+    45,
+    35,
+    18,
+    15
+   ],
+   "annualPrecipMm": 474,
+   "frostFreeDays": 145,
+   "hardinessZone": "4b",
+   "humidity": [
+    78,
+    76,
+    72,
+    64,
+    62,
+    65,
+    68,
+    70,
+    70,
+    70,
+    76,
+    80
+   ],
+   "sunshinePct": [
+    50,
+    56,
+    62,
+    64,
+    66,
+    68,
+    70,
+    68,
+    64,
+    58,
+    48,
+    44
+   ]
+  },
+  "soil": {
+   "texture": "Mollisols and glacial till loams",
+   "drainage": "good",
+   "phRange": [
+    6,
+    8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 68,
+   "growsWell": [
+    "Hard red spring wheat",
+    "Soybeans",
+    "Sunflowers"
+   ],
+   "tricky": [
+    "Long-season corn without heat units"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 44,
+   "microclimateUniqueness": 56,
+   "comfort": 48,
+   "resilience": 60,
+   "growability": 68,
+   "tradeoff": 52
+  },
+  "liveSignals": {
+   "costPressure": 34,
+   "accessFriction": 28,
+   "note": "State-capital services, hospital access, and a real metro job base offset the winter-driving burden and Great Plains wind exposure.",
+   "sources": [
+    {
+     "label": "City of Bismarck - services",
+     "url": "https://www.bismarcknd.gov/1606/Services"
+    },
+    {
+     "label": "U.S. Census QuickFacts - Bismarck city",
+     "url": "https://www.census.gov/quickfacts/fact/table/bismarckcitynorthdakota/POP010220"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Bismarck",
+    "role": "hub",
+    "population": "~75,000",
+    "note": "State-capital service base on the east side of the Missouri River."
+   },
+   {
+    "name": "Mandan",
+    "role": "town",
+    "note": "Across the river, useful for comparing commute, wind, floodplain, and everyday-service tradeoffs."
+   },
+   {
+    "name": "Lincoln",
+    "role": "town",
+    "note": "Suburban prairie edge where exposure and driving distances become more obvious."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Missouri River trail check",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "Reads wind, river humidity, cottonwood shade, and floodplain siting in one loop."
+   },
+   {
+    "label": "Fort Abraham Lincoln State Park",
+    "kind": "historic",
+    "season": "shoulder seasons",
+    "note": "Open prairie exposure and river-bluff terrain make the continentality tangible."
+   },
+   {
+    "label": "January cold-start test",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "A practical relocation check for vehicles, errands, school mornings, and tolerance for subzero wind."
+   },
+   {
+    "label": "Prairie storm watch",
+    "kind": "vista",
+    "season": "late spring",
+    "note": "Dryline storms, hail, and big-sky convective structure are a core part of the local climate identity."
+   }
+  ],
+  "relocationFit": [
+   "energy sector",
+   "remote workers"
+  ],
+  "travelFit": [
+   "Lewis & Clark",
+   "prairie reserves"
+  ],
+  "whoWouldLove": "Wide-open plains people who own a good parka.",
+  "whoMightNot": "Mild-winter seekers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Bismarck feels like a cottonwood-lined river capital under an enormous prairie sky. Far from any ocean, the Missouri River country swings between extremes: arctic air sweeps down from Canada with nothing to slow it, so January nights average near −16°C, while July afternoons reach about 29°C under towering thunderstorms; only about 490 mm of precipitation falls a year, most of it from May to August.",
+  "seasons": {
+   "winter": "Bright, dry cold. Afternoons average −3°C and nights −15°C, with modest snowfall but plenty of wind to move what there is. Arctic outbreaks run a good deal harsher.",
+   "spring": "It arrives late and all at once. Ice goes out on the Missouri, afternoons reach about 12°C, and May brings the first good rains to the prairie.",
+   "summer": "Hot days and comfortable nights: about 28°C in the afternoon and 13°C by dawn, in dry air. Most of the year's rain falls now, much of it in evening thunderstorms.",
+   "autumn": "Clear and short. September stays warm, the cottonwoods along the river turn yellow, and by November afternoons are near 5°C with hard frost every night."
+  },
+  "travelerFit": "Visitors come for the Missouri River, Fort Abraham Lincoln and the Lewis and Clark sites nearby, and for open prairie. June through September is the practical window.",
+  "residentFit": "It suits people with work in state government, energy or agriculture, or with remote jobs, who like sun and space and take a long, cold winter as a given.",
+  "texture": "Winter cold is the main cost, with wind chill that makes exposed skin a real concern for weeks at a time. Drought is the other: this is semi-arid grassland, and dry years hit farms and the river hard."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA - Bismarck Municipal climate normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "City of Bismarck - municipal services",
+    "kind": "other",
+    "url": "https://www.bismarcknd.gov/1606/Services"
+   },
+   {
+    "label": "U.S. Census QuickFacts - Bismarck city",
+    "kind": "oss-data",
+    "url": "https://www.census.gov/quickfacts/fact/table/bismarckcitynorthdakota/POP010220"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Wetter springs; more crop-damaging hail days.",
+   "outlook2100": "Winter warming faster than summer.",
+   "keyShifts": [
+    {
+     "variable": "Frost-free season",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Agriculture adapts via cultivar shifts."
+  },
+  "deepSections": [
+   {
+    "id": "bismarck-continentality-is-logistics",
+    "title": "Planning around the extremes",
+    "paragraphs": [
+     "Bismarck is far from any ocean, and no mountain range shelters it. January afternoons average −5°C and nights −16°C, and July afternoons 29°C. Winter errands depend on the car starting, on the wind chill and on whether the roads are open, and blizzards close schools and highways several times in most winters.",
+     "The open setting has advantages. The air dries quickly after a storm, summer nights cool to about 15°C, and winter days are often sunny. The Missouri River runs in a wooded valley along the west side of the city and breaks up the plain."
+    ]
+   },
+   {
+    "id": "bismarck-capital-service-counterweight",
+    "title": "A state capital on the plains",
+    "paragraphs": [
+     "Bismarck is the capital of North Dakota and the service center for a wide stretch of the northern plains. Two hospital systems, the state offices, large shops and an airport with flights to Minneapolis and Denver are all in the city.",
+     "The climate is harsher than in lake-moderated or mountain towns. Living with it is far easier here than in a small prairie town with the same wind and cold and a long drive to a hospital."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Bismarck occupies the middle of the continent, so maritime air is a visitor, not a climate. Arctic highs deliver brilliant dry cold; Gulf tropical air in summer is equally temporary and often explosive along the dryline. The Missouri trench and Lake Sakakawea nibble at the edges of that range without canceling it. Chinook warmth can interrupt a January cold spell after crossing the Rockies, then vanish overnight. The lived difference from Fargo or Minneapolis is less snow-lake theater and more wind, sun, and a temperature swing that makes vehicle, garden, and heating decisions feel like logistics rather than lifestyle.",
+  "feel": "Bismarck feels like a capital set down in the middle of an ocean of grass. The Missouri River winds through a broad valley lined with cottonwoods, and beyond it the prairie rolls to the horizon in every direction under a huge sky. The climate is one of extremes: summers are hot, dry and stormy, while winters bring arctic air that sweeps down from Canada with nothing to stop it, pushing temperatures far below zero. Spring and autumn are brief, windy and beautiful.",
+  "seasons": {
+   "winter": "Bitter and bright — afternoons near −3°C, nights near −15°C, and arctic outbreaks that can push the thermometer below −30°C, with windchills colder still. Snow is light but blows and drifts in the prairie wind, and blizzards can close the interstates. Sunny days are common, and the Missouri freezes over.",
+   "spring": "Windy and abrupt — afternoons climbing from about 3°C in March to 20°C by late May, with late snowstorms possible into April and strong winds that dry the prairie. Snowmelt swells the rivers, migrating geese and cranes stream north, and the grass greens almost overnight in May.",
+   "summer": "Warm, sunny and stormy — afternoons near 29°C, nights cooling to about 14°C in the dry air, and evening thunderstorms that roll across the plains with hail and spectacular lightning. Long days, cool evenings and the river make it a pleasant season. Sunflower fields bloom in late July.",
+   "autumn": "Crisp, golden and short — September afternoons near 23°C cooling to about 5°C by November, cottonwoods turning gold along the river, and the harvest of wheat and sunflowers. The first snow usually falls in October."
+  },
+  "travelerFit": "Visitors come for the Missouri River and Fort Abraham Lincoln, where Custer rode out in 1876, the Lewis and Clark trail, the North Dakota Heritage Center and the open prairie under an enormous sky.",
+  "residentFit": "It suits families, state government and energy workers who want a safe, affordable small city, and who accept long, bitterly cold winters with blizzards and arctic air in exchange for bright, sunny summers.",
+  "contrasts": [
+   {
+    "label": "Fargo (≈310 km E, Red River Valley)",
+    "note": "In the flat Red River Valley, Fargo gets more rain and more humid summers, and is just as cold in winter."
+   },
+   {
+    "label": "Rapid City, SD (≈360 km SSW)",
+    "note": "Near the Black Hills, chinook winds give Rapid City noticeably milder winter afternoons and less bitter cold."
+   }
+  ],
+  "history": [
+   "On 17 May 1876, the Seventh Cavalry rode out of Fort Abraham Lincoln, just across the Missouri from Bismarck, with its band playing The Girl I Left Behind Me. At its head was Lieutenant Colonel George Armstrong Custer. Five weeks later, on 25 June, Custer and more than 260 of his men were killed by Lakota and Cheyenne warriors at the Little Bighorn in Montana. The news came back down the Yellowstone and the Missouri aboard the steamboat Far West, carrying wounded soldiers; its captain, Grant Marsh, drove it some 1,140 km in about 54 hours, a record, reaching Bismarck late on 5 July. A telegraph operator in Bismarck tapped out the news to a stunned nation.",
+   "For centuries before that, the Mandan people had lived along the Missouri in villages of large, round earth lodges, farming corn, beans and squash on the river bottoms and trading with peoples from across the plains. On-a-Slant Village, south of today's city, was home to perhaps a thousand people before smallpox devastated the Mandan in the late 1700s. Lewis and Clark spent the winter of 1804–05 among the Mandan and Hidatsa upstream, where they met Sacagawea. In 1873 the Northern Pacific Railway reached the river here, at a townsite platted the year before, and renamed it Bismarck, after the German chancellor Otto von Bismarck, hoping to attract German investors to buy its bonds.",
+   "The discovery of gold in the Black Hills in 1874 turned Bismarck into a boomtown, the jumping-off point for prospectors. In 1883 it became the capital of Dakota Territory, and in 1889 the capital of the new state of North Dakota. When the old capitol burned in 1930, the state built a nineteen-storey Art Deco tower, known as the Skyscraper of the Prairie, which can be seen for kilometres across the plains. In the 1950s the Garrison Dam upriver flooded the homelands of the Mandan, Hidatsa and Arikara, forcing hundreds of families from their land. Today Bismarck is a government, medical and energy centre for the region."
+  ],
+  "deepTitle": "Custer and capitol",
+  "deep": [
+   "Elizabeth Custer, Custer's wife, was waiting at Fort Abraham Lincoln when the news of the Little Bighorn arrived on 6 July. She and the other officers' wives were told of their husbands' deaths that morning. She spent the rest of her long life defending her husband's reputation, writing books that portrayed him as a hero. The Custer house has been rebuilt at the fort, now a state park, along with a reconstruction of the Mandan earth lodges at On-a-Slant.",
+   "Bismarck's name was a business decision. The Northern Pacific Railway had financed its construction partly by selling bonds in Europe, and it hoped that naming the town after the famous chancellor would attract German investors. The bonds did not sell well, and the railroad went bankrupt in the Panic of 1873, but the name stuck. Bismarck himself never visited.",
+   "The Garrison Dam, completed in 1953, created Lake Sakakawea, one of the largest reservoirs in the United States. It flooded some 62,000 hectares of the Fort Berthold Reservation, including the fertile river bottoms where the Mandan, Hidatsa and Arikara had farmed for centuries. George Gillette, the tribal chairman, wept openly as he watched the agreement being signed in 1948; a photograph of that moment became a symbol of the costs of the dam.",
+   "Bismarck's climate is one of the most continental in the United States, with a range of more than 60°C between its hottest summer days and coldest winter nights. In the twenty-first century, the oil boom of the Bakken formation to the west brought growth and traffic, and the city has also coped with floods on the Missouri, especially in 2011, when record releases from the dams upstream pushed the river over its banks."
+  ]
+ },
+ "hero": {
+  "file": "North Dakota State Capitol 02.jpg",
+  "alt": "North Dakota capitol tower above the Missouri River plains at Bismarck"
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "id": "wenatchee-wa",
+ "group": "usa-1",
+ "place": {
+  "id": "wenatchee-wa",
+  "tier": "B",
+  "country": "USA",
+  "region": "Washington",
+  "municipality": "Wenatchee",
+  "name": "Wenatchee",
+  "lat": 47.4235,
+  "lon": -120.3103,
+  "elevationM": 230,
+  "reliefContext": "At the confluence of the Columbia and Wenatchee rivers, deep in the Cascade rain shadow along the range's eastern foot.",
+  "biome": "Shrub-steppe / Ponderosa pine transition",
+  "koppen": "BSk / Dfb margin",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "orchard-valley",
+   "river-valley-moderation",
+   "gap-wind-corridor"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "river-moderation",
+   "gap-winds"
+  ],
+  "summaryShort": "The apple capital of America — a sunny, dry, river-moderated valley in the deep Cascade rain shadow.",
+  "summaryImmersive": "Fifty miles downwind of the Cascade crest — but in climate terms a different continent. Wenatchee sees around 240 mm of annual precipitation where Stevens Pass, 80 km upwind, gets over 2500 mm. The Columbia and Wenatchee rivers converge here in a broad valley whose thermal mass moderates the worst extremes while the surrounding terraces gather every bit of sunshine the Pacific Northwest can spare. The result is one of the continent's great tree-fruit regions: apples, cherries, pears, and increasingly wine grapes thrive where Seattle's weather cannot.",
+  "whyDistinct": "Cascade rain shadow suppresses precipitation by ~90%; Columbia River moderates temperature; clear skies maximize radiative cooling at night, producing the diurnal swings that set fruit sugars.",
+  "climate": {
+   "tempHighC": [
+    1.6,
+    5.9,
+    12.3,
+    17.8,
+    23.4,
+    27.9,
+    31.8,
+    30.9,
+    25.4,
+    17.2,
+    8.1,
+    2.3
+   ],
+   "tempLowC": [
+    -4.8,
+    -2.6,
+    0.9,
+    4.5,
+    9.1,
+    12.9,
+    15.8,
+    15.1,
+    10.9,
+    5.2,
+    0.4,
+    -3.9
+   ],
+   "precipMm": [
+    28,
+    20,
+    18,
+    16,
+    18,
+    18,
+    10,
+    12,
+    14,
+    20,
+    32,
+    34
+   ],
+   "snowCm": [
+    22,
+    10,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    22
+   ],
+   "humidity": [
+    80,
+    72,
+    60,
+    50,
+    48,
+    46,
+    38,
+    40,
+    48,
+    60,
+    76,
+    82
+   ],
+   "sunshinePct": [
+    30,
+    44,
+    58,
+    66,
+    72,
+    72,
+    84,
+    82,
+    72,
+    52,
+    32,
+    26
+   ],
+   "annualPrecipMm": 240,
+   "frostFreeDays": 180,
+   "hardinessZone": "6b",
+   "chillHours": 1400,
+   "diurnalSummerC": 16
+  },
+  "soil": {
+   "texture": "Deep loess over glaciofluvial gravels",
+   "drainage": "good",
+   "phRange": [
+    6.4,
+    7.8
+   ],
+   "waterHolding": "moderate",
+   "notes": "Iconic 'Wenatchee Heights' orchard soils."
+  },
+  "growability": {
+   "score": 88,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Apples (all major cultivars)",
+    "Cherries",
+    "Pears",
+    "Wine grapes",
+    "Stone fruit"
+   ],
+   "tricky": [
+    "Humidity-dependent crops"
+   ],
+   "orchard": "The historic heart of Washington's apple belt — the state grows about 60% of US apples."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Surrounding foothills burn regularly."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "2021 heat dome brought 43°C."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 80,
+    "precipDeltaPct": -88,
+    "summerHighDeltaC": 6,
+    "note": "vs. Stevens Pass at Cascade crest"
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Leavenworth (35 km W)",
+    "note": "Transitional — wetter, colder, alpine character."
+   },
+   {
+    "label": "Ellensburg (50 km S)",
+    "note": "Windier rain-shadow analog on Kittitas side."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 32,
+   "microclimateUniqueness": 80,
+   "comfort": 74,
+   "resilience": 58,
+   "growability": 88,
+   "tradeoff": 48
+  },
+  "liveSignals": {
+   "costPressure": 52,
+   "accessFriction": 38,
+   "note": "Apple-belt housing has climbed with Seattle spillover; Confluence Health's Wenatchee hospital and Pangborn Airport cover daily needs, but wildfire smoke inversions and irrigation/water-right stress are seasonal relocation realities.",
+   "sources": [
+    {
+     "label": "City of Wenatchee — municipal services",
+     "url": "https://www.wenatcheewa.gov/"
+    },
+    {
+     "label": "Chelan-Douglas Health District — regional health context",
+     "url": "https://www.cdhd.wa.gov/"
+    },
+    {
+     "label": "Wenatchee Valley College — community profile",
+     "url": "https://www.wvc.edu/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "orchardists",
+   "dry-climate seekers",
+   "outdoor families"
+  ],
+  "travelFit": [
+   "orchard tours",
+   "Lake Chelan access",
+   "wine trail"
+  ],
+  "whoWouldLove": "People who want sun, dry air, four real seasons, and fruit trees in their backyard.",
+  "whoMightNot": "Anyone needing mild winters or cool summers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Wenatchee feels like the dry side of the Cascades distilled into an orchard. Fifty miles downwind of the crest it banks sun and warmth where Seattle banks rain — the apple capital of America, with the Columbia and Wenatchee rivers moderating the extremes.",
+  "seasons": {
+   "winter": "Cold and often gray in the valley fog — afternoons near 2°C, frosty nights, and modest snow, with the surrounding ridges far whiter than the river bottom.",
+   "spring": "Blossom season: the orchards flower as afternoons climb through the teens into the 20s, the sun returns hard, and the rivers run high with snowmelt.",
+   "summer": "Hot, dry, and brilliant — afternoons near 31°C with low humidity and big diurnal cooling that sweetens the fruit. Wildfire smoke is the season's recurring intruder.",
+   "autumn": "Harvest and color — warm golden days easing through the 20s into the teens, cool nights setting the apples, and dry skies holding into October."
+  },
+  "travelerFit": "Visitors come for orchard and wine country, Lake Chelan, and a sunny basecamp on the dry side of the Cascades.",
+  "residentFit": "It rewards orchardists, dry-climate seekers, and outdoor families who want four real seasons with far more sun than the coast.",
+  "texture": "A sunny, four-season life with caveats: the main things to weigh are hot summers and wildfire smoke, winter valley inversions, and irrigation-dependent water."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Wenatchee 1991–2020 normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM 30-year precipitation",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   },
+   {
+    "label": "WSU Tree Fruit Research",
+    "kind": "academic"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer summers with heightened heat events; longer growing season stretching the bloom-frost risk window.",
+   "outlook2100": "Chill-hour decline may force apple-cultivar migration to higher elevations.",
+   "keyShifts": [
+    {
+     "variable": "Summer heat extremes",
+     "direction": "up"
+    },
+    {
+     "variable": "Chill hours",
+     "direction": "down"
+    },
+    {
+     "variable": "Fire smoke days",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Irrigation infrastructure and cold-chain storage buffer agricultural vulnerability; fire-smoke air quality is the emerging risk."
+  },
+  "deepSections": [
+   {
+    "id": "wenatchee-cascade-shadow",
+    "title": "Deep Cascade lee and the Columbia River moderation wedge",
+    "paragraphs": [
+     "Wenatchee sits multiple tens of kilometres east of the crest in one of the continent’s strongest rain shadows — annual precipitation near 240 mm while windward slopes measure ten times that or more. The Columbia River’s thermal mass and valley airflow blunt the most extreme diurnal swings that would otherwise characterize pure steppe.",
+     "Irrigation from Bureau of Reclamation infrastructure and snowmelt-fed tributaries converts climatic dryness into agricultural productivity — the climate story is incomplete without the plumbing."
+    ]
+   },
+   {
+    "id": "wenatchee-fruit-chill",
+    "title": "Chill hours, diurnal swing, and the Washington apple economy",
+    "paragraphs": [
+     "Cold nights and hot days during fruit fill raise sugar and color in apples and cherries while winter chill satisfies cultivar requirements — for now. Warming pushes bloom earlier into riskier alignment with spring frosts; breeders and growers track hourly chill models as closely as rainfall."
+    ]
+   },
+   {
+    "id": "wenatchee-smoke-pressure",
+    "title": "Interior smoke corridors and heat domes",
+    "paragraphs": [
+     "Eastern Washington lies downwind of Cascades fires and interior lightning ignitions; stable summer highs trap smoke in the basin. The 2021 heat dome showed how synoptic blocking can overwhelm local river moderation — a preview of tail risks orchard insurance now prices explicitly."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Wenatchee occupies the Columbia–Wenatchee confluence in a deep Cascade rain shadow: summers are hot, dry, and brilliant while the river and irrigation keep orchards alive. Precipitation falls to around 240 mm here where Stevens Pass, 80 km upwind, can take more than 2,500 mm. Clear skies maximize radiative cooling at night, producing the diurnal swings that set fruit sugars. The mountains to the west take the rain. The trench takes the sun. Climate here is a production input, with smoke weeks as the honest addendum.",
+  "history": [
+   "On the morning of 5 October 1931, a battered orange monoplane called Miss Veedol came out of the sky over East Wenatchee with no landing gear and skidded to a halt on its belly on a hilltop. The pilots, Clyde Pangborn and Hugh Herndon, had just flown 41 hours non-stop from northern Japan — the first non-stop flight across the Pacific Ocean. Pangborn had grown up in the area, and he chose to land in the dry, open hills he knew. The local airport is named for him, and a piece of Misawa, the Japanese town where the flight began, is a sister city.",
+   "For thousands of years before that, the confluence of the Wenatchee and Columbia rivers was a gathering place. The Wenatchi, or P'squosa, people fished for salmon at the river mouth and at the forks upstream where Icicle Creek joins the Wenatchee, and each spring their neighbours came to share the first salmon and the first roots. The 1855 treaty promised them a small reservation at that upstream fishery; it was never set aside, and most Wenatchi families eventually moved to the Colville Reservation to the north. Their fishing rights on the river remain a matter of law and memory.",
+   "James J. Hill's Great Northern Railway arrived in 1892, irrigation canals soon carried water from the rivers onto the dry benches, and apple trees transformed sagebrush into one of the most famous orchard districts in the world. Wenatchee started calling itself the Apple Capital of the World and has held an Apple Blossom Festival every spring since 1919. In 1933 Rock Island Dam, just downstream, became the first dam to span the Columbia, followed by the great federal dams that remade the river. The orchards still depend on cold winters, warm dry summers and an army of seasonal workers, and in recent decades wildfire — including the 2015 Sleepy Hollow Fire, which burned homes inside the city — has become part of the summer."
+  ],
+  "deepTitle": "Apples and the river",
+  "deep": [
+   "Miss Veedol's flight was a gamble from start to finish. Pangborn and Herndon had been detained and fined in Japan for photographing military areas without permission, and they jettisoned their landing gear after take-off to cut drag so the plane could carry enough fuel to cross the ocean. Fog and cloud closed in over their first choices of landing field, so they turned toward Wenatchee, where Pangborn's mother watched him slide to a stop on the sandy hilltop.",
+   "The Wenatchapam fishery at the mouth of Icicle Creek was promised to the Wenatchi in the 1855 Yakama Treaty and then simply never surveyed. Settlers filed homesteads on the land instead. In the twenty-first century Wenatchi descendants have pressed for the fishing rights the treaty guaranteed, and the river's dams and hatcheries now shape what salmon remain.",
+   "Apple country was a product of engineering. The Highline Canal, finished in the early 1900s, carried water along the hillsides above the valley floor so that gravity could irrigate the benches, and packing houses and cold-storage warehouses rose beside the railroad tracks. Generations of Mexican and Mexican-American families have done much of the picking and packing since the mid-twentieth century, and their communities now make up a large share of the valley's population.",
+   "The valley's geography concentrates both sun and smoke. The Cascades block Pacific storms, so summers are hot and almost rainless, but when fires burn in the forests to the north and west, smoke drains into the river trench and can sit there for days under a lid of warm air. Heat waves stress both pickers and fruit, and growers have begun planting newer apple varieties and installing shade netting to cope."
+  ]
+ },
+ "hero": {
+  "file": "Columbia River 5129.JPG",
+  "alt": "The Columbia River at its confluence with the Wenatchee River below dry hills, Wenatchee, Washington"
+ }
+}

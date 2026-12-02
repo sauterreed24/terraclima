@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { PLACES } from "../../data/places";
+import { PLACES, getPlaceSearchFields } from "../../data/places";
 import { PLACES_FULL } from "../../data/places.full";
 import { withProfileExtras } from "../../data/profile-extras/registry";
 import statsJson from "../../data/profile-extras/stats.json";
@@ -19,6 +19,35 @@ const NOW = new Date(Date.UTC(2026, 5, 15));
 /** Drop embedded place objects so results compare by value, not by which fields the place carried. */
 const values = (x: unknown): unknown => JSON.parse(JSON.stringify(x, (k, v) => (k === "place" ? v?.id : v)));
 
+describe("experience copy (feel, seasons, fit, texture) is profile-only", () => {
+  it("every full place carries the whole block", () => {
+    for (const p of PLACES_FULL) {
+      const e = p.experience;
+      expect(e?.feel, p.id).toBeTruthy();
+      for (const season of ["winter", "spring", "summer", "autumn"] as const) expect(e?.seasons?.[season], `${p.id} ${season}`).toBeTruthy();
+      expect(e?.travelerFit, p.id).toBeTruthy();
+      expect(e?.residentFit, p.id).toBeTruthy();
+      expect(e?.texture, p.id).toBeTruthy();
+    }
+  });
+
+  it("search reads the same text for an atlas place (once its profile file has arrived) as for the full place", () => {
+    // Importing places.full primed the registry, as the downloads do in the app.
+    const fullById = new Map(PLACES_FULL.map(p => [p.id, p]));
+    for (const p of PLACES) {
+      expect(getPlaceSearchFields(p), p.id).toEqual(getPlaceSearchFields(fullById.get(p.id)!));
+    }
+  });
+
+  it("finds places by words that only their experience copy uses", () => {
+    for (const [query, id] of [["jacarandas", "cuernavaca-mx"], ["lavender light", "sequim-wa"]] as const) {
+      const ids = [...searchPlaces(PLACES, query).rankByPlace.keys()].map(p => p.id);
+      expect(ids, query).toContain(id);
+    }
+    expect([...searchPlaces(PLACES, "big sur").rankByPlace.keys()].map(p => p.id)).toEqual(["monterey-ca"]);
+  });
+});
+
 describe("profile-only fields (citations, confidence notes, climate-change outlook, In depth chapters)", () => {
   it("atlas places do not carry them; the full list does", () => {
     for (const p of PLACES) {
@@ -26,6 +55,7 @@ describe("profile-only fields (citations, confidence notes, climate-change outlo
       expect(p.climateChange, p.id).toBeUndefined();
       expect(p.confidenceNotes, p.id).toBeUndefined();
       expect(p.deepSections, p.id).toBeUndefined();
+      expect(p.experience, p.id).toBeUndefined();
     }
     for (const p of PLACES_FULL) {
       expect(p.citations?.length, p.id).toBeGreaterThan(0);

@@ -1,0 +1,283 @@
+{
+ "id": "joseph-or",
+ "group": "usa-3",
+ "place": {
+  "id": "joseph-or",
+  "tier": "C",
+  "country": "USA",
+  "region": "Oregon",
+  "municipality": "Joseph",
+  "name": "Joseph (Wallowa Mountains)",
+  "lat": 45.3546,
+  "lon": -117.2301,
+  "elevationM": 1292,
+  "reliefContext": "Wallowa Valley at the foot of the Wallowa Mountains — the 'Alps of Oregon' in the state's remote northeast.",
+  "biome": "Ponderosa pine / subalpine meadow / high sage",
+  "koppen": "Dfb",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "mild-winter-foothills",
+   "alpine-tundra"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "Oregon's best-kept alpine secret — a Wallowa Valley ranch town with Swiss-Alps geography and a dry continental climate.",
+  "summaryImmersive": "Joseph sits at about 1290 m at the foot of the Wallowa Mountains in the far northeast of Oregon, beside the glacial basin of Wallowa Lake. The peaks behind it reach nearly 3000 m. The valley is dry and sunny, with about 440 mm of precipitation a year. Summer afternoons average about 26°C and nights cool to about 9°C. Winter brings about 160 cm of snow, with afternoons near 3°C and nights near −6°C, less severe than in the Rockies farther east. It is ranching country, and it is remote: the nearest interstate highway is more than an hour away. Wildfire and smoke in late summer are the main risks.",
+  "whyDistinct": "Remote continental valley position with exceptional scenic relief; rain-shadow of the Wallowas delivers less precipitation than latitude suggests.",
+  "climate": {
+   "tempHighC": [
+    0.8,
+    4.1,
+    9.2,
+    13.6,
+    18.8,
+    23.6,
+    28.6,
+    28.1,
+    22.6,
+    15.4,
+    6.2,
+    0.2
+   ],
+   "tempLowC": [
+    -10.3,
+    -8.6,
+    -5.1,
+    -1.8,
+    2.1,
+    5.4,
+    7.6,
+    6.9,
+    2.6,
+    -2.4,
+    -6.8,
+    -10.4
+   ],
+   "precipMm": [
+    36,
+    26,
+    28,
+    32,
+    46,
+    46,
+    26,
+    26,
+    30,
+    30,
+    40,
+    42
+   ],
+   "snowCm": [
+    38,
+    26,
+    18,
+    8,
+    2,
+    0,
+    0,
+    0,
+    0,
+    4,
+    22,
+    40
+   ],
+   "humidity": [
+    72,
+    68,
+    58,
+    52,
+    48,
+    42,
+    38,
+    40,
+    46,
+    54,
+    64,
+    72
+   ],
+   "sunshinePct": [
+    42,
+    52,
+    62,
+    68,
+    72,
+    78,
+    84,
+    82,
+    76,
+    64,
+    48,
+    38
+   ],
+   "annualPrecipMm": 408,
+   "frostFreeDays": 80,
+   "hardinessZone": "5a"
+  },
+  "soil": {
+   "texture": "Silt loam on glacial outwash",
+   "drainage": "good",
+   "phRange": [
+    6.4,
+    7.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 48,
+   "hardinessZone": "5a",
+   "growsWell": [
+    "Cool-season crops",
+    "Hardy perennials"
+   ],
+   "tricky": [
+    "Heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 82,
+   "microclimateUniqueness": 68,
+   "comfort": 62,
+   "resilience": 56,
+   "growability": 48,
+   "tradeoff": 46
+  },
+  "liveSignals": {
+   "costPressure": 38,
+   "accessFriction": 62,
+   "note": "Wallowa County's ranch-and-tourism economy keeps housing modest but services thin; Grande Ronde Hospital in La Grande is the practical acute-care anchor — Joseph itself is a gallery town, not a medical hub. Regional wildfire smoke and long winter drives define daily quality-of-life math.",
+   "sources": [
+    {
+     "label": "Grande Ronde Hospital — La Grande",
+     "url": "https://www.grh.org/"
+    },
+    {
+     "label": "Wallowa County — community profile",
+     "url": "https://www.co.wallowa.or.us/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "ranchers",
+   "alpine romantics"
+  ],
+  "travelFit": [
+   "Wallowa Lake",
+   "Hells Canyon"
+  ],
+  "whoWouldLove": "Those who want alpine beauty without Colorado prices.",
+  "whoMightNot": "Service-dependent.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Joseph feels like the Alps misplaced in Oregon's northeast — a Wallowa Valley ranch town at 1292 m where rain-shadow sunshine and Swiss-grade peaks meet dry continental winters without Rocky Mountain brutality, and smoke from regional fires is the summer caveat.",
+  "seasons": {
+   "winter": "Cold and clear — highs near 1°C, nights near −10°C, reliable valley snow without deep-continental intensity, and the Wallowas framing every horizon in white.",
+   "spring": "Slow greening — highs climbing through the teens, irrigation ditches waking, and the first warm afternoons that make ranch work feel possible again.",
+   "summer": "Warm-dry-brilliant — highs near 29°C under deep blue skies, Wallowa Lake crowded with visitors, and wildfire smoke that can tint August sunsets copper.",
+   "autumn": "Harvest gold — highs retreating into the mid-teens, aspen and larch flaring on the slopes, and the first frost reminding everyone the valley sits high."
+  },
+  "travelerFit": "Visitors come for Wallowa Lake, Hells Canyon overlooks, and bronze-sculpture gallery culture.",
+  "residentFit": "It rewards ranchers and alpine romantics who accept La Grande as the specialty-care anchor and a thin year-round service base.",
+  "texture": "It asks for a few compromises: wildfire smoke and remote access are the main things to weigh against the dry-sunny baseline."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Enterprise 2S coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; reduced snowpack.",
+   "outlook2100": "Snow-tourism shifts.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Elevation buffers."
+  }
+ },
+ "history": {
+  "why": "Wallowa Valley lies at about 1,290 m in Oregon’s remote northeast, a glacial trough at the foot of the Wallowa Mountains. Those peaks wring Pacific moisture, so the valley floor is sunnier and drier than the state’s west-side forests. Continentality is real—warm summers, cold winters—but the basin is less severe than the Snake River Plain or the open Rockies because ridges block the worst wind and trap a bit of heat. Ranch irrigation from the Wallowa River and lake, not rainfall, greens the hay fields. Rain-shadow sanctuary with alpine relief is the climate, not a Swiss import.",
+  "immersive": "Wallowa Lake’s moraine dams a cold blue trough, and the peaks behind Joseph rise with a sharpness that explains every Alps comparison without needing one. The valley floor is ranch grass and irrigation ditches, dry enough that summer smells of sage and hay rather than moss. Winter snow is reliable on the high lakes and passes, yet the town itself is a sunny basin, not a cloud forest. Bronze sculptures on Main Street catch that light. Services are thin; Enterprise and a long drive to La Grande are the practical geography. The Wallowas make their own weather in the cirques, while the valley lives in the rain shadow those cirques create.",
+  "seasons": {
+   "winter": "Cold, snowy and still — afternoons around 3°C, nights near −6°C, and enough snow to bury the valley in white from December to March, with much deeper drifts in the Wallowas above. Cold air settles on the valley floor on calm nights and fog can linger for days. The lake freezes at the edges, cross-country skiers take to the meadows, and the peaks glow pink at sunset.",
+   "summer": "Dry, sunny and spacious — afternoons near 28°C in July and August, nights cooling to about 10°C, and almost no rain once the June thunderstorms have passed. Wildflowers fill the high basins of the Eagle Cap, Wallowa Lake fills with kayaks, and the rodeo comes to town in late July. Smoke from wildfires is the season's wild card."
+  },
+  "contrasts": [
+   {
+    "label": "Eagle Cap high country (≈20 km S, peaks ≈1,700 m higher)",
+    "note": "The granite peaks above Wallowa Lake hold snow well into summer, and their high basins see frost even in July."
+   },
+   {
+    "label": "Hells Canyon floor (≈50 km E, ≈800 m lower)",
+    "note": "Down in the deepest river gorge in North America, summer afternoons can top 38°C while Joseph enjoys mountain air."
+   }
+  ],
+  "history": [
+   "On 5 October 1877, after a fighting retreat of more than 1,800 km across Idaho and Montana, the Nez Perce leader Heinmot Tooyalakekt — known to Americans as Chief Joseph — surrendered to the US Army in the Bears Paw Mountains, just short of the Canadian border. The words attributed to him there are among the most famous ever spoken by a Native American: From where the sun now stands, I will fight no more forever. He had been fighting for this valley. His father, Old Joseph, had refused to sign away the Wallowa country and told his son never to sell the land where his parents were buried. The son never saw it as his home again.",
+   "The Wallowa Valley was the summer and autumn home of the Wallowa band of the Nimiipuu, or Nez Perce, who fished the lake for red salmon, hunted in the mountains and raised famous herds of horses. A treaty in 1855 reserved the valley for them, but after gold was found in Idaho, a new treaty in 1863 shrank the reservation and left the Wallowa outside it; Old Joseph's band never signed it. Settlers began moving in during the 1870s, and in 1877 the army ordered the band onto the reservation in Idaho. Killings of settlers by a few young warriors set off a war, and the band's long retreat toward Canada ended in surrender. Joseph was sent into exile and never allowed to return to live in the valley.",
+   "The town that took his name was laid out in 1883, and its people lived on cattle, sheep and timber. In 1896 three men robbed the town's bank, and a gunfight broke out in the street as citizens chased them down; the robbery is reenacted every summer. The mills closed in the 1980s, and in 1982 a bronze foundry opened in town, giving laid-off millworkers new jobs casting sculpture. Joseph now has galleries and bronze statues on its main street. The Nez Perce have returned too, buying back land near the town and holding an annual powwow in the valley."
+  ],
+  "deepTitle": "The Wallowa band",
+  "deep": [
+   "Old Joseph, Tuekakas, had been one of the first Nez Perce to become a Christian, but when the 1863 treaty took his land he tore up his New Testament and refused to deal with the government again. He died in 1871 and was buried near the Wallowa River. In 1926 his remains were moved to a burial ground at the north end of Wallowa Lake, where his grave can still be visited.",
+   "The Nez Perce War of 1877 was one of the most remarkable military campaigns in American history. About 750 people, including women, children and elders, with some 2,000 horses, outmanoeuvred several US Army columns over three months, winning several battles and travelling through what is now Yellowstone National Park. Their surrender came only after General Nelson Miles cut them off with a fresh force. Joseph spent his later years on the Colville Reservation in Washington. In 1899 he visited the Wallowa and asked to buy a small piece of land; the settlers refused. He died in 1904.",
+   "Wallowa Lake, a glacial lake enclosed by enormous moraines, has been a summer resort since the early twentieth century. The Wallowa Lake Tramway, opened in 1970, carries visitors up to the summit of Mount Howard, more than 1,000 m above the lake, and is one of the steepest gondolas in North America.",
+   "To the east, Hells Canyon, carved by the Snake River, is the deepest river gorge in North America, more than 2,400 m deep in places. In the spring of 1877, obeying the order to move to the reservation, the Wallowa band swam their families and herds across the flooding Snake at its edge, weeks before the war began; it remains one of the wildest places in the American West. The area's remoteness, which kept industry small, now draws visitors looking for quiet mountain towns and empty trails."
+  ]
+ },
+ "hero": {
+  "file": "Hurwal Divide and Chief Joseph Mountain.jpg",
+  "alt": "Wallowa Mountains above Joseph, Oregon"
+ }
+}

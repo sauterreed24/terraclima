@@ -1,0 +1,250 @@
+{
+ "id": "merida-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "merida-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Yucatán",
+  "municipality": "Mérida",
+  "name": "Mérida",
+  "lat": 20.9674,
+  "lon": -89.5926,
+  "elevationM": 9,
+  "reliefContext": "Central Yucatán limestone plateau; a karst tropical lowland.",
+  "biome": "Tropical deciduous / thorn forest",
+  "koppen": "Aw",
+  "archetypes": [
+   "tropical-dry",
+   "limestone-karst",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "karst-infiltration",
+   "hurricane-track",
+   "trade-wind"
+  ],
+  "summaryShort": "The colonial capital of the Yucatán limestone plateau — hot, dry-winter, wet-summer tropical with cenote-karst hydrology.",
+  "summaryImmersive": "Mérida stands on the flat limestone plain of the northern Yucatán, about 35 km inland from the Gulf of Mexico. There are no rivers; water lies underground and reaches the surface in cenotes, the sinkholes of the region. It is hot all year. Winter afternoons reach about 30°C with dry air and cooler nights near 17°C. April and May are the hottest months, near 36°C. Rain comes from June to October, in afternoon downpours that bring most of the year's 960 mm, and the humidity stays high. Being inland takes the worst edge off hurricanes, though not their rain. Summer heat is the thing to weigh.",
+  "whyDistinct": "Karst limestone geology produces unique hydrology; inland-tropical position softens but doesn't eliminate hurricane exposure.",
+  "climate": {
+   "tempHighC": [
+    28.8,
+    30.4,
+    33.1,
+    34.8,
+    35.8,
+    34.1,
+    33.4,
+    33.4,
+    32.4,
+    31.2,
+    29.9,
+    28.8
+   ],
+   "tempLowC": [
+    16.8,
+    17.9,
+    20.1,
+    22.6,
+    23.8,
+    23.6,
+    22.9,
+    22.9,
+    22.8,
+    21.4,
+    19.4,
+    17.4
+   ],
+   "precipMm": [
+    24,
+    18,
+    22,
+    32,
+    82,
+    156,
+    144,
+    158,
+    178,
+    108,
+    44,
+    30
+   ],
+   "annualPrecipMm": 996,
+   "frostFreeDays": 365,
+   "hardinessZone": "12 equiv."
+  },
+  "soil": {
+   "texture": "Thin rendzina over limestone",
+   "drainage": "excessive",
+   "phRange": [
+    7.4,
+    8.2
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 58,
+   "hardinessZone": "12 equiv.",
+   "growsWell": [
+    "Henequen (agave)",
+    "Citrus",
+    "Mango",
+    "Papaya"
+   ],
+   "tricky": [
+    "Temperate crops",
+    "Water-needy plants without irrigation"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 30,
+   "microclimateUniqueness": 52,
+   "comfort": 62,
+   "resilience": 50,
+   "growability": 58,
+   "tradeoff": 42
+  },
+  "relocationFit": [
+   "colonial-city expats"
+  ],
+  "travelFit": [
+   "Maya sites",
+   "cenotes"
+  ],
+  "whoWouldLove": "Tropical-dry + culture seekers.",
+  "whoMightNot": "Summer-heat-averse.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Mérida municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Mérida feels like heat held in white stone: a flat limestone plain with no rivers, where rain sinks straight into cenotes, afternoons sit in the 30s °C most of the year, and life moves to shaded courtyards and evening plazas. The wet season brings short, heavy storms from June.",
+  "seasons": {
+   "winter": "The pleasant season. Afternoons reach about 30°C, nights cool to 17°C, and a norte occasionally brings a gray, breezy day.",
+   "spring": "The hardest heat of the year comes before the rain: afternoons average 34°C, and May is the hottest month. The air is dry and the forest leafless.",
+   "summer": "Afternoon downpours begin in June, heavy but short, with about 460 mm over three months. It stays near 34°C by day, now with humidity.",
+   "autumn": "Rain continues through October alongside hurricane watches. By November afternoons ease to about 30°C and the dry season begins."
+  },
+  "travelerFit": "Visitors come for the colonial center, Yucatecan food, cenotes, and Maya sites including Uxmal and Chichén Itzá within a day's reach.",
+  "residentFit": "A large regional capital with good hospitals and a sizable community of foreign residents. Living here means planning each day around the heat for half the year.",
+  "texture": "Heat is the constant, with April and May the worst. Hurricanes weaken before they reach this far inland but still bring wind and flooding."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Mérida 1991–2020",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; stronger hurricanes; rainfall volatility.",
+   "outlook2100": "Heat-stress on habitability.",
+   "keyShifts": [
+    {
+     "variable": "Hurricane intensity",
+     "direction": "up"
+    },
+    {
+     "variable": "Heat stress",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Inland position gives some hurricane buffer; heat is the concern."
+  }
+ },
+ "history": {
+  "why": "A flat limestone plateau a few metres above sea level has no orographic coolness. Winters are warm and dry; summers are hotter and humid with afternoon rains from May through October. Cenotes and caves swallow surface water, so hydrology is underground. Inland position weakens some hurricane winds relative to Cancún or the Campeche coast without removing the risk. Trade-wind dryness in winter is the comfort season. Karst, not elevation, is the local mechanism.",
+  "immersive": "January in the centro is glare and a dry easterly, shirtsleeves at night, the limestone still giving back day’s heat from church walls built of older Maya stone. June turns the same streets into a wet-season machine: 34 °C afternoons, a hard shower, steam rising off the calzada. There is no hill to catch a breeze except the one you make with a fan. Cenote air, when you drop into it, is the only reliably cool indoor-outdoor climate. Hurricane weeks are a shutter-and-wait practice even this far inland. The year divides into drinkable evenings and endurance middays. Shade trees on Paseo de Montejo are infrastructure.",
+  "feel": "Mérida feels like a colonial city slowly baking on a limestone griddle. Built on the flat, scrubby plain of the Yucatán Peninsula, with no mountains, rivers or lakes in sight, the White City is a grid of pastel houses, shady plazas, grand old mansions and horse-drawn carriages, where Maya is spoken in the markets and the water lies underground in cenotes. It is hot all year: winters are warm and mostly dry, spring is blistering, and the summer rains bring sticky, steaming afternoons. Life slows to a crawl at midday and comes alive in the evenings, when the plazas fill with music and dancing.",
+  "seasons": {
+   "winter": "Warm and pleasant — afternoons near 30°C, nights around 17°C, and mostly dry, sunny weather, broken by cold fronts from the north, called nortes, which bring wind, a little rain and a couple of refreshingly cool days. It is the most comfortable time of year, and the busiest with visitors.",
+   "spring": "Blistering — afternoons climbing to about 36°C by May, the hottest month, and heat waves that can push the thermometer past 40°C. The countryside is parched, the cenotes are the best place to be, and everyone who can escapes to the beach at Progreso.",
+   "summer": "Hot, humid and stormy — afternoons near 34°C, nights around 23°C, and heavy thunderstorms most afternoons, followed by steamy evenings. The jungle around the city turns green, and the hurricane season is under way.",
+   "autumn": "Steamy then easing — September and October are wet and humid, with the greatest risk of hurricanes, before the first nortes arrive in November, bringing drier, fresher weather and afternoons near 30°C."
+  },
+  "contrasts": [
+   {
+    "label": "Progreso (≈35 km N, on the Gulf coast)",
+    "note": "On the shore of the Gulf of Mexico, Mérida's beach town is cooled by sea breezes, a few degrees less brutal on summer afternoons."
+   },
+   {
+    "label": "Valladolid (≈160 km E)",
+    "note": "Deeper in the peninsula toward the Caribbean, Valladolid is a little wetter and greener, with forest closer to town and the ruins of Chichén Itzá nearby."
+   }
+  ],
+  "history": [
+   "On 12 July 1562, in the town square of Maní, south of Mérida, a Franciscan friar named Diego de Landa staged a great ceremony to punish Maya nobles accused of secretly worshipping their old gods. Before the assembled crowd he burned thousands of sacred images and the painted hieroglyphic books of the Maya, which recorded their history, astronomy and religion. The Maya, Landa wrote, regretted it to an amazing degree and it caused them much affliction. Only four Maya books are known to have survived the conquest. Landa was sent back to Spain to face charges over his brutality, but he was cleared and returned as bishop of Yucatán. The great irony is that the account he wrote of Maya life and writing, including a garbled Maya alphabet, later became one of the keys used by scholars in the twentieth century to decipher the very script he had tried to destroy.",
+   "Mérida was founded on 6 January 1542 by the conquistador Francisco de Montejo the Younger on the site of the Maya city of T'Hó, whose stone pyramids reminded the Spaniards of the Roman ruins of Mérida in Spain. The Spaniards tore down the pyramids and used their stones to build the cathedral, one of the oldest on the American mainland, and the houses around the main square. For three centuries Mérida was the capital of a Spanish colony where the Maya worked the land under forced labour, and revolts were crushed; in 1761 the rebel leader Jacinto Canek was publicly executed in the main square. In 1847 the Maya rose in the Caste War, and in 1848 their armies came so close to Mérida that the city prepared to flee, when, the story goes, the Maya soldiers went home to plant their maize.",
+   "In the late nineteenth century Mérida grew rich on henequen, the fibre of an agave grown on vast plantations around the city, which was made into twine for the harvesting machines of the American Midwest. The fibre was called green gold, and the city was said to have more millionaires per head than anywhere in the world; its planters built French-style mansions along the Paseo de Montejo. The workers, mostly Maya, lived in near-slavery. In 1937 President Lázaro Cárdenas broke up the plantations, and synthetic fibres later destroyed the henequen trade. Today Mérida is one of the safest and fastest-growing cities in Mexico, popular with retirees and digital nomads, and Maya is still spoken in its streets."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Felipe Carrillo Puerto, the socialist governor of Yucatán in the early 1920s, gave land to Maya peasants, gave women the vote and promoted the Maya language. He fell in love with an American journalist, Alma Reed, and commissioned the song Peregrina for her, which is still one of the most beloved songs in Yucatán. They planned to marry, but in January 1924, during a military rebellion, Carrillo Puerto was captured and shot.",
+   "The Casa de Montejo, built in 1549 on the main square for the family of the conquistador, has a carved stone façade showing armoured Spanish soldiers standing on the heads of defeated figures, a vivid and unsettling image of conquest. It is one of the finest examples of colonial civil architecture in Mexico, and is now a museum.",
+   "The cenotes of Yucatán, natural wells formed when the limestone collapses into underground rivers, were the only source of fresh water for the Maya, and many were sacred. Around Mérida they form a great arc, called the Ring of Cenotes, which traces the buried rim of the Chicxulub crater, the scar left by the asteroid that struck here 66 million years ago and wiped out the dinosaurs.",
+   "In 1905 more than a thousand Korean immigrants arrived in Yucatán to work on the henequen plantations, recruited with promises of good pay but bound by contracts that left them in near-slavery. By the time their contracts ended, Korea had fallen under Japanese rule, and few could go home. Many of their descendants still live in Yucatán, and a small museum in Mérida tells their story."
+  ]
+ },
+ "hero": {
+  "file": "Museo de Arte Contemporáneo Ateneo de Yucatán, Mérida, Yucatán (02).JPG",
+  "alt": "The arcaded Ateneo de Yucatán, home of the MACAY museum, on Mérida's main square, Yucatán"
+ }
+}

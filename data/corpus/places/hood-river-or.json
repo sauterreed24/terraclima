@@ -1,0 +1,391 @@
+{
+ "id": "hood-river-or",
+ "group": "usa-1",
+ "place": {
+  "id": "hood-river-or",
+  "tier": "B",
+  "country": "USA",
+  "region": "Oregon",
+  "municipality": "Hood River",
+  "name": "Hood River & the Columbia Gorge Orchard Belt",
+  "lat": 45.7054,
+  "lon": -121.5215,
+  "elevationM": 49,
+  "reliefContext": "South bank of the Columbia Gorge; Mt. Hood (3429 m) rises south, Cascade crest divides marine and continental climates.",
+  "biome": "Transitional coniferous-oak woodland",
+  "koppen": "Csb / Dsb transition",
+  "archetypes": [
+   "orchard-valley",
+   "river-valley-moderation",
+   "thermal-belt",
+   "rain-shadow-sanctuary"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "river-moderation",
+   "gap-winds",
+   "aspect-slope"
+  ],
+  "summaryShort": "One of North America's finest fruit belts, on the east-of-crest edge of the Cascades.",
+  "summaryImmersive": "The Columbia River carves the only sea-level gap through the Cascades, and climate tags along. On the west side of the crest, Portland sits in drizzly Pacific maritime. Sixty miles east, Hood River sees more sun, warmer summers, and reliable cold winter nights — perfect for pears, apples, and cherries. Orchards climb the south-facing Hood River Valley slope for miles, each bench a different thermal belt. Mt. Hood stands cloud-capped south; summer winds roar through the Gorge at 30 knots; winters are crisp, dry, and bright.",
+  "whyDistinct": "The Cascade rain shadow begins right at Hood River — rainfall drops from ~1,900 mm at Cascade Locks to ~800 mm at Hood River to ~350 mm at The Dalles, 30 km east. Meanwhile, river-valley moderation, gap winds, and mid-slope thermal belts all converge on a small, famous orchard landscape.",
+  "climate": {
+   "tempHighC": [
+    6.4,
+    9.2,
+    13,
+    16.6,
+    20.9,
+    24.8,
+    29.4,
+    29.1,
+    24.7,
+    17.2,
+    10.4,
+    6.1
+   ],
+   "tempLowC": [
+    -1.2,
+    0.4,
+    2.6,
+    4.7,
+    8.2,
+    11.6,
+    13.9,
+    13.6,
+    10.6,
+    6.1,
+    2.4,
+    -0.8
+   ],
+   "precipMm": [
+    110,
+    90,
+    80,
+    48,
+    35,
+    25,
+    10,
+    15,
+    30,
+    68,
+    120,
+    130
+   ],
+   "snowCm": [
+    15,
+    7,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    12
+   ],
+   "sunshinePct": [
+    32,
+    42,
+    52,
+    62,
+    68,
+    74,
+    82,
+    80,
+    72,
+    58,
+    40,
+    30
+   ],
+   "humidity": [
+    75,
+    70,
+    65,
+    58,
+    52,
+    45,
+    38,
+    40,
+    48,
+    58,
+    72,
+    78
+   ],
+   "annualPrecipMm": 761,
+   "frostFreeDays": 195,
+   "gdd10": 1600,
+   "hardinessZone": "8a",
+   "chillHours": 1900,
+   "diurnalSummerC": 14,
+   "diurnalWinterC": 7
+  },
+  "soil": {
+   "texture": "Deep volcanic loess on basalt",
+   "drainage": "good",
+   "phRange": [
+    5.6,
+    6.6
+   ],
+   "organicMatterPct": [
+    3,
+    6
+   ],
+   "waterHolding": "moderate",
+   "notes": "Among the best orchard soils in the Pacific Northwest — deep, well-drained, moderately fertile."
+  },
+  "growability": {
+   "score": 86,
+   "hardinessZone": "8a",
+   "growsWell": [
+    "Pears (world-class)",
+    "Apples",
+    "Cherries",
+    "Peaches",
+    "Grapes (Pinot Gris, Chardonnay)",
+    "Hops"
+   ],
+   "tricky": [
+    "Citrus",
+    "Subtropical perennials"
+   ],
+   "orchard": "Among the most productive pear-growing regions globally. Thermal-belt siting on the slopes of the Hood River Valley is textbook."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "2021 dome hit 45°C here."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 50,
+    "precipDeltaPct": -50,
+    "summerHighDeltaC": 3,
+    "note": "vs Cascade Locks / Portland side."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Portland (90 km W)",
+    "note": "Cloudier, wetter, cooler summers."
+   },
+   {
+    "label": "The Dalles (30 km E)",
+    "note": "Already dry sagebrush country; orchard belt ends."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 84,
+   "comfort": 80,
+   "resilience": 68,
+   "growability": 86,
+   "tradeoff": 35
+  },
+  "liveSignals": {
+   "costPressure": 60,
+   "accessFriction": 26,
+   "note": "Hood River tracks Portland metro housing pressure; PDX is about an hour on I-84, but Gorge wind, fire/smoke, winter road closures, and orchard-water issues are part of daily life.",
+   "sources": [
+    {
+     "label": "City of Hood River - local services",
+     "url": "https://cityofhoodriver.gov/"
+    },
+    {
+     "label": "Hood River County - emergency management context",
+     "url": "https://www.hoodriversheriff.com/what-we-do/emergency-management/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Hood River",
+    "role": "town",
+    "population": "~8,300",
+    "note": "The riverfront service, school, hospital, and wind-sport anchor."
+   },
+   {
+    "name": "Odell",
+    "role": "village",
+    "note": "Orchard-valley settlement where frost pockets, labor housing, and irrigation are easier to see."
+   },
+   {
+    "name": "Parkdale",
+    "role": "village",
+    "note": "Higher Hood River Valley reference point near Mt. Hood, with cooler nights and sharper snow/smoke gradients."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Fruit Loop orchard circuit",
+    "kind": "food-drink",
+    "season": "spring bloom and harvest",
+    "note": "Tracks bloom timing, slope benches, irrigation, and the practical orchard economy."
+   },
+   {
+    "label": "Waterfront wind check",
+    "kind": "water",
+    "season": "summer",
+    "note": "The Gorge pressure gradient becomes physical here; great for wind sports, tiring for some daily routines."
+   },
+   {
+    "label": "Parkdale elevation run",
+    "kind": "vista",
+    "season": "summer",
+    "note": "A fast test of temperature, smoke pooling, snow edge, and Mt. Hood cloud exposure."
+   },
+   {
+    "label": "I-84 winter corridor check",
+    "kind": "urban",
+    "season": "winter",
+    "note": "A relocation scout should know how east wind, ice, and closures affect Portland access."
+   }
+  ],
+  "relocationFit": [
+   "orchardists",
+   "active outdoor families",
+   "wind/kite sports lovers"
+  ],
+  "travelFit": [
+   "fruit loop",
+   "windsurfing",
+   "Mt. Hood access",
+   "wildflowers"
+  ],
+  "whoWouldLove": "Fruit-growing obsessives; active families; those who want sun and mountains from a river-town base.",
+  "whoMightNot": "People who hate wind (the Gorge is relentless in summer).",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Hood River feels like the exact seam where wet Oregon becomes dry Oregon. The Columbia cuts the only sea-level gap through the Cascades, so the town banks more sun and warmer summers than Portland downriver — a world-class pear-and-cherry belt under a cloud-capped Mt. Hood, with gorge winds that built a windsurfing culture.",
+  "seasons": {
+   "winter": "Crisp and dry by Northwest standards — afternoons near 6°C, frosty nights, modest valley snow, and an often-clear sky over dormant orchards while the coast drowns.",
+   "spring": "Blossom season in the orchard benches — afternoons climbing through the teens, the gorge greening, and the famous winds picking back up as the pressure gradient builds.",
+   "summer": "Warm, dry, and breezy — afternoons near 29°C, low humidity, and relentless gorge wind that draws windsurfers from everywhere. Wildfire smoke is the season's wildcard.",
+   "autumn": "Harvest and gold — warm days easing through the 20s into the teens, cool nights setting the fruit, and the rains returning in earnest by November."
+  },
+  "travelerFit": "Visitors come for windsurfing and kiteboarding, the Fruit Loop orchards and cideries, and Mt. Hood and Gorge waterfalls.",
+  "residentFit": "It rewards orchardists, kinetic outdoor people, and remote workers who want sun, wind, and Pacific access on the dry edge of the Cascades.",
+  "texture": "A sunny, active gorge life with caveats: the main things to weigh are relentless summer wind, wildfire smoke, and tight, tourism-driven housing."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Hood River Experiment Station",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "OSU Hood River Extension research",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Hotter, drier summers; wildfire smoke increasingly affects fruit quality. Winter chill hours decline.",
+   "outlook2100": "Continued chill hour erosion may stress some apple cultivars; crop shift toward later-bloom and heat-tolerant varieties.",
+   "keyShifts": [
+    {
+     "variable": "Chill hours",
+     "direction": "down"
+    },
+    {
+     "variable": "Smoke days",
+     "direction": "up"
+    },
+    {
+     "variable": "Irrigation demand",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Orchard economy is adapting but chill-hour decline is a structural concern."
+  },
+  "deepSections": [
+   {
+    "id": "hood-river-cascade-gap",
+    "title": "The Cascade sea-level gap and the Columbia as climate conveyor",
+    "paragraphs": [
+     "The Columbia River is the only continuous low-elevation breach of the Cascades for hundreds of kilometres. Marine air spills through the gap, while interior continental air spills west — producing the Gorge’s famous pressure-driven winds and a precipitation gradient that drops from rainforest to orchard steppe within tens of kilometres.",
+     "Hood River sits just east of the crest’s rain-shadow onset: wet enough for dryland orchards with supplemental irrigation, sunny enough for sugar development in pears and cherries."
+    ]
+   },
+   {
+    "id": "hood-river-thermal-belts",
+    "title": "South-facing orchard benches and the Hood River Valley stack",
+    "paragraphs": [
+     "Orchards climb the north side of the valley in terrace bands — each elevation a different bloom date and frost exposure. Thermal belts here are economically legible: early sites risk bloom frost; mid-slopes trade a week of spring safety for slightly cooler nights at harvest.",
+     "Cold-air drainage still pools in low pockets during radiative freezes — the same geometry Black Mountain illustrates, transplanted to Pacific fruit country."
+    ]
+   },
+   {
+    "id": "hood-river-east-wind",
+    "title": "Outflow winds, smoke, and heat domes from the interior",
+    "paragraphs": [
+     "When interior high pressure builds, the Gorge becomes a nozzle for hot easterly winds — a pattern that brought record 2021 heat east of the crest. Wildfire smoke from Cascade and interior fires follows the same channel, occasionally trapping under stable layers.",
+     "Fruit growers watch these episodes closely: sun scald, tainted wine grapes, and worker heat protocols all spike together."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Cascade rain shadow begins right at Hood River. Rainfall drops from about 1,900 mm at Cascade Locks to about 800 mm here to about 350 mm at The Dalles, only 30 km east. The Columbia's only sea-level gap through the range funnels a venturi wind that cools the waterfront and sells the kite scene, while river-valley moderation and mid-slope thermal belts keep orchard country from behaving like the dry plateau. Mount Hood's glacial stream supplies irrigation the rain shadow withholds. It is a hinge climate: marine air still leaks from the west, and continental dryness is already visible down-gorge.",
+  "history": [
+   "For thousands of years the Columbia Gorge was one of the great fishing grounds of North America. Wasco, Wishram, Yakama, Umatilla and Warm Springs fishermen stood on wooden scaffolds over the falls at Celilo, east of Hood River, dipping nets into the spring salmon run, and traders came from across the West to meet them. Lewis and Clark floated through in 1805 and described the noise and the crowds. In 1792 a British lieutenant, William Broughton, had already sighted the great volcano to the south and named it for Admiral Samuel Hood; the river that drains it into the gorge eventually took the same name — though local tradition says early pioneers called it Dog River, after a hungry winter when they ate their own dogs.",
+   "The first settler family, the Coes, arrived in 1854, and in the following decades homesteaders discovered that the valley's volcanic soil, sunny summers and cold winter nights grew superb fruit. Irrigation ditches drew on glacial water from Mount Hood, and Hood River apples won prizes across the country until a savage freeze in 1919 killed thousands of trees; many growers replanted in pears, which is why the valley is now one of the largest winter-pear districts in the world. Japanese immigrants cleared land and built some of the most productive orchards in the valley — and then, in 1942, were sent to incarceration camps. In 1944 the local American Legion post struck the names of sixteen Japanese American servicemen from the county's honour roll, a gesture so shameful that it drew national condemnation and was reversed the following year.",
+   "The gorge changed again in the twentieth century. The Columbia River Highway, opened in stages from 1916, made the waterfalls a tourist route; Bonneville Dam in 1938 and The Dalles Dam in 1957 tamed the river and drowned Celilo Falls in a single afternoon. In the early 1980s windsurfers discovered that the summer wind howling through the gorge — the same pressure-driven gale that makes the waterfront feel cool — was among the best sailing wind on the continent, and Hood River became a world capital of the sport, later of kiteboarding. In 2017 a teenager's fireworks started the Eagle Creek Fire, which burned across the gorge for months."
+  ],
+  "deepTitle": "Pears and gorge wind",
+  "deep": [
+   "Celilo Falls fell silent on 10 March 1957, when the gates of The Dalles Dam closed and the reservoir rose over the fishing platforms in a matter of hours. Thousands of people gathered on the banks to watch. For the river nations, it was the loss of a place that had been a fishery, a market and a meeting ground for at least ten thousand years; treaty fishing rights survived on paper and in the courts, and tribal fishers still work platforms and set nets along the Columbia today.",
+   "The 1919 freeze was the kind of event that reshapes a valley. Temperatures in the orchards plunged far below anything the apple trees could survive, and growers who replanted chose pears — Anjou, Bosc, Bartlett — that suited the cold nights and long sunny days. The valley's packing houses and fruit-stand Fruit Loop still follow that pivot a century later.",
+   "The honour-roll scandal of 1944 involved soldiers who were, at that very moment, fighting in Europe and the Pacific. One of them, Frank Hachiya, an army interpreter, was killed in the Philippines only weeks after his name was erased. After the war many Japanese American families came home to find their land sold or neglected and their neighbours hostile; some stayed and rebuilt orchards that their grandchildren still farm.",
+   "The windsurfing boom of the 1980s brought gear shops, board builders and a new kind of resident, and the money that followed has priced many farmworkers out of the town their labour sustains. The gorge's geography sets the pattern: marine air from the west, dry continental air from the east, and a funnel between them that blows hardest on the warmest summer days. In recent summers it has also funnelled smoke from fires burning across the Cascades."
+  ]
+ },
+ "hero": {
+  "file": "Hood River OR - aerial.jpg",
+  "alt": "Hood River, the Columbia, and snow-capped Mount Hood above orchard country",
+  "focusY": 12
+ }
+}

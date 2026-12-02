@@ -1,0 +1,263 @@
+{
+ "id": "truckee-ca",
+ "group": "usa-2",
+ "place": {
+  "id": "truckee-ca",
+  "tier": "C",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Truckee",
+  "name": "Truckee (Tahoe Basin)",
+  "lat": 39.328,
+  "lon": -120.1833,
+  "elevationM": 1810,
+  "reliefContext": "Truckee River basin just east of the Sierra crest, about 15 km north of Lake Tahoe.",
+  "biome": "Sierra mixed conifer",
+  "koppen": "Dsb",
+  "archetypes": [
+   "cold-air-pool",
+   "frost-hollow",
+   "lake-moderated",
+   "alpine-tundra"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "inversion",
+   "elevation-lapse-rate",
+   "lake-effect"
+  ],
+  "summaryShort": "One of California's true cold pools — a Sierra basin where summer nights still freeze and winter lows hit −30°C.",
+  "summaryImmersive": "Truckee lies at 1810 m in a basin just east of the Sierra Nevada crest, about 15 km north of Lake Tahoe. On clear nights cold air drains off the surrounding peaks and collects on the basin floor, and on summer mornings the town is often the coldest spot in the contiguous United States. Summer afternoons reach about 27°C and nights fall to about 6°C, with frost possible in any month. Winter afternoons average about 6°C and nights about −8°C. Storms crossing Donner Pass bring about 680 cm of snow in an average winter. The frost-free season is only about 90 days. Wildfire, smoke and heavy snow are the main risks.",
+  "whyDistinct": "Basin geometry plus clear Sierra nights produce strong radiative cooling and persistent cold-air pooling; Lake Tahoe adjacent provides a striking contrast.",
+  "climate": {
+   "tempHighC": [
+    4.2,
+    5.8,
+    8.4,
+    11.8,
+    16.2,
+    21.6,
+    27.1,
+    26.8,
+    22.4,
+    15.8,
+    8.6,
+    4.1
+   ],
+   "tempLowC": [
+    -10.2,
+    -9.6,
+    -7.8,
+    -4.9,
+    -1.6,
+    1.8,
+    4.9,
+    4.2,
+    0.8,
+    -3.4,
+    -7.1,
+    -10.1
+   ],
+   "precipMm": [
+    156,
+    138,
+    112,
+    52,
+    34,
+    18,
+    8,
+    12,
+    24,
+    58,
+    108,
+    148
+   ],
+   "snowCm": [
+    150,
+    130,
+    100,
+    45,
+    10,
+    0,
+    0,
+    0,
+    0,
+    15,
+    90,
+    140
+   ],
+   "annualPrecipMm": 868,
+   "frostFreeDays": 60,
+   "hardinessZone": "5b",
+   "diurnalSummerC": 22
+  },
+  "soil": {
+   "texture": "Granitic sandy loam",
+   "drainage": "excessive",
+   "phRange": [
+    5.8,
+    6.8
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 32,
+   "hardinessZone": "5b",
+   "growsWell": [
+    "Season-extension cool crops",
+    "Alpine perennials"
+   ],
+   "tricky": [
+    "Almost everything warm-season"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "2021 Caldor Fire came close."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 32,
+   "microclimateUniqueness": 80,
+   "comfort": 54,
+   "resilience": 48,
+   "growability": 32,
+   "tradeoff": 54
+  },
+  "liveSignals": {
+   "costPressure": 78,
+   "accessFriction": 58,
+   "note": "Tahoe-basin housing pressure and short-term-rental rules dominate Truckee's live-here math; the 2021 Caldor Fire approached the basin from the south. Tahoe Forest Hospital covers acute care, but Reno and Sacramento remain the specialty-care and major-airport anchors.",
+   "sources": [
+    {
+     "label": "Town of Truckee — housing",
+     "url": "https://www.truckee.ca.gov/departments/community-development/housing"
+    },
+    {
+     "label": "Tahoe Forest Health System",
+     "url": "https://www.tfhd.com/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "snow people",
+   "alpine aesthetes"
+  ],
+  "travelFit": [
+   "Tahoe",
+   "Mt. Rose skiing"
+  ],
+  "whoWouldLove": "People who want deep mountain winters.",
+  "whoMightNot": "Heat/garden people.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Truckee feels like one of California's true cold pools — a Sierra basin at 1810 m where summer frosts happen in any month, winter lows can approach −30°C, and a 20-minute drive to Tahoe's shore buys 6–10°C of moderation on a winter night.",
+  "seasons": {
+   "winter": "Deep and snowy — afternoons near 4°C, nights near −10°C, metres of Sierra cement, and the Caldor Fire memory still shaping basin evacuation planning.",
+   "spring": "Late thaw — snowpack lingering into May, the Truckee River swelling, and afternoons climbing through the teens as the basin wakes slowly.",
+   "summer": "Warm days, cold nights — highs near 27°C but nights often near 5°C, frost possible in any month, and Tahoe a short drive away for lake-moderated relief.",
+   "autumn": "Golden and smoky — aspen turning along the river, the first hard frosts in September, and regional wildfire smoke settling into the basin on bad years."
+  },
+  "travelerFit": "Visitors come for Tahoe access, Mt. Rose skiing, and a textbook cold-pool versus lake-moderation contrast within one watershed.",
+  "residentFit": "It rewards snow people and alpine aesthetes who accept a frost-free season of under three months, Tahoe-basin housing pressure, and Reno or Sacramento as specialty-care anchors.",
+  "texture": "Deep mountain winter with a cold-pool identity — the main things to weigh are short-term-rental politics, wildfire smoke, and a growing season measured in weeks not months."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Truckee Ranger Station",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Snowpack decline; more rain, less snow; fire season lengthened.",
+   "outlook2100": "Major snowpack loss; ecosystem stress on Sierra conifers.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    },
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation cooling remains but snow economy at risk."
+  }
+ },
+ "history": {
+  "why": "Truckee sits in a high Sierra basin where cold air drains off granite and lodges on the river flats. Clear nights radiate heat away; surrounding ridges can be markedly warmer than the town on still winter mornings. Lake Tahoe, a short drive south, stores heat and breaks up that pooling, which is why lakeshore nights feel different from the depot. Elevation near 1810 m sets the snow climate; basin geometry sets the frost. Wildfire on the surrounding mixed-conifer slopes is the summer counterpart to that winter machine.",
+  "immersive": "Dawn frost silvers the Truckee River while the depot clock is still in shadow and the ridges already catch sun. Exhaust from idling snowplows hangs in the inversion until a breeze down canyon tears it. Twenty minutes toward Tahoe's shore, the same night is milder because the lake holds heat the basin floor cannot. That contrast is cold-air drainage, not a forecast quirk. Summer can still freeze in the hollows, which is why gardens are a gamble and why the town's identity is winter — rail, snow, and a valley that keeps the cold overnight.",
+  "seasons": {
+   "summer": "Warm, dry afternoons near 27°C and nights that crash to around 7°C — on the stillest mornings in the river flats, frost is possible even in July. Thunderstorms build over the crest some afternoons; the rest is clear mountain air, cold river swims, and a fire season that keeps everyone watching the ridgelines."
+  },
+  "contrasts": [
+   {
+    "label": "Lake Tahoe shore (≈25 km S)",
+    "note": "The lake stores heat and stirs the night air, so lakeshore mornings run several degrees milder than the frost-prone basin floor at Truckee."
+   },
+   {
+    "label": "Reno (≈50 km NE, down the Truckee River canyon)",
+    "note": "About 440 m lower in the Sierra rain shadow, Reno gets a fraction of Truckee's snow, under a quarter of its precipitation, and hotter summer afternoons."
+   }
+  ],
+  "history": [
+   "In the first days of November 1846, a wagon train of Midwestern families reached the lake just below the pass west of Truckee and found the way blocked by snow. They were late, having taken a disastrous shortcut, and the storm that caught them was the first of many in one of the snowiest winters on record. Over the next four months the Donner Party starved in crude cabins and tents; a desperate party on snowshoes tried to cross the mountains, and survivors on both sides of the pass ate the dead. Of the eighty-seven people in the party, roughly half survived to be rescued. The lake and the pass have carried their name ever since.",
+   "The Washoe had lived around Lake Tahoe and the Truckee River for thousands of years, fishing the lake in summer and moving to lower valleys in winter, and they knew exactly how much snow the pass could hold. The river itself was named for a Northern Paiute leader, called Truckee by the emigrants, who guided the first wagon party over the Sierra in 1844. Two decades later Chinese crews working for the Central Pacific Railroad blasted tunnels through the granite at the summit and laid track down the canyon, and in 1868 the railroad camp at Coburn's Station became the town of Truckee. Lumber, ice cut from ponds and shipped to Sacramento and San Francisco, and railroad work kept it alive — along with a famously rough main street of saloons.",
+   "The town's darker chapter came in 1886, when a local newspaper editor, Charles McGlashan, led a boycott that drove Truckee's large Chinese community out of town — a campaign so effective that it was copied across the West as the Truckee Method. The same McGlashan had written the first serious history of the Donner Party. In the twentieth century Truckee became a Hollywood stand-in for Alaska — Charlie Chaplin filmed scenes for The Gold Rush here in 1924 — and then a gateway to skiing after the 1960 Winter Olympics at nearby Squaw Valley. Interstate 80 and Bay Area money transformed it into a mountain town of second homes; it incorporated in 1993."
+  ],
+  "deepTitle": "Pass and railroad",
+  "deep": [
+   "The Donner Party's ordeal was largely a matter of timing and bad advice. Leaving Illinois in the spring of 1846, they took Lansford Hastings's untested cut-off across the Wasatch and the Great Salt Lake desert, lost weeks and wagons, and reached the Sierra just as winter came early. The pioneer cabin site is now part of Donner Memorial State Park, where a monument's pedestal stands as high as the snow lay that winter: about 6.7 m deep.",
+   "Building the Central Pacific over Donner Pass was one of the great engineering feats of the century. Thousands of Chinese labourers drilled the Summit Tunnel through solid granite, working through winters in which avalanches buried camps; snowsheds kilometres long were later built over the tracks to keep the line open. The labourers were paid less than white workers and are barely named in the company records, but the tunnels they cut are still in use, and the old ones can be walked.",
+   "The pass has never stopped testing travellers. In January 1952 the luxury streamliner City of San Francisco was trapped by drifts near Donner Pass with more than two hundred people aboard; it took three days to dig them out, and two railroad men died in the rescue effort. Interstate 80 still closes in big storms, with chain controls and spun-out trucks a winter ritual.",
+   "Truckee regularly records some of the coldest temperatures in the lower forty-eight. The town sits in a basin where cold air slides off the surrounding mountains on still nights and pools along the river, so a clear winter morning can be far colder than the lake shore just over the hill. The ice ponds of the nineteenth century were built to exploit exactly that."
+  ]
+ },
+ "hero": {
+  "file": "DSC02806-8 panorama, South Lake Tahoe, Nevada, USA (6958076412).jpg",
+  "alt": "Lake Tahoe high-Sierra water near the Truckee basin"
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "id": "morelia-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "morelia-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Michoacán",
+  "municipality": "Morelia",
+  "name": "Morelia",
+  "lat": 19.706,
+  "lon": -101.195,
+  "elevationM": 1920,
+  "reliefContext": "Bajío highland basin at the western edge of the Trans-Mexican Volcanic Belt.",
+  "biome": "Subtropical montane pine-oak transition",
+  "koppen": "Cwb",
+  "archetypes": [
+   "eternal-spring-highland",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "Michoacán's colonial capital at 1920 m — a classic Mexican eternal-spring climate with distinct wet/dry seasons.",
+  "summaryImmersive": "Morelia lies at 1920 m in a highland valley of Michoacán, a colonial city built of pink stone. Afternoons are warm in every month, from about 26°C in winter to 32°C in May, but nights are cool. Winter nights average about 4°C, which is colder than visitors expect, and light frost can occur. The year turns on the rains. From June to September, storms build in the afternoon and bring most of the year's 650 mm; from November to April the sky is clear and hardly any rain falls. Nights are often more than 16°C cooler than the afternoons. Few houses have heating.",
+  "whyDistinct": "Trans-Volcanic Belt elevation plus subtropical latitude produces the signature Mexican highland climate; surrounded by significant relief amplifies local variation.",
+  "climate": {
+   "tempHighC": [
+    22.8,
+    24.6,
+    27.2,
+    28.6,
+    28.3,
+    25.6,
+    23.4,
+    23.4,
+    23.2,
+    23.8,
+    23.6,
+    22.4
+   ],
+   "tempLowC": [
+    5.6,
+    7.1,
+    9.2,
+    11.6,
+    12.9,
+    13.1,
+    12.4,
+    12.4,
+    12.2,
+    10.6,
+    7.9,
+    6.1
+   ],
+   "precipMm": [
+    10,
+    8,
+    10,
+    20,
+    52,
+    148,
+    178,
+    168,
+    146,
+    64,
+    18,
+    10
+   ],
+   "annualPrecipMm": 832,
+   "frostFreeDays": 340,
+   "hardinessZone": "9b equiv.",
+   "diurnalSummerC": 14
+  },
+  "soil": {
+   "texture": "Volcanic andisol",
+   "drainage": "good",
+   "phRange": [
+    6.2,
+    7
+   ],
+   "waterHolding": "high",
+   "notes": "Deep, fertile volcanic soils characteristic of the Bajío."
+  },
+  "growability": {
+   "score": 82,
+   "hardinessZone": "9b equiv.",
+   "growsWell": [
+    "Avocado",
+    "Stone fruit",
+    "Berries",
+    "Greens year-round"
+   ],
+   "tricky": [
+    "Tropical lowland crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 60,
+   "comfort": 88,
+   "resilience": 66,
+   "growability": 82,
+   "tradeoff": 24
+  },
+  "liveSignals": {
+   "costPressure": 38,
+   "accessFriction": 24,
+   "note": "Full-service state capital with airport, universities, hospitals, and a colonial core; neighborhood selection matters more than the climate grid suggests.",
+   "sources": [
+    {
+     "label": "INEGI - Morelia municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "Ayuntamiento de Morelia - city services",
+     "url": "https://www.morelia.gob.mx/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Morelia",
+    "role": "hub",
+    "population": "~850,000 metro",
+    "note": "The practical base: hospitals, universities, airport access, and a large historic core inside the same highland comfort envelope."
+   },
+   {
+    "name": "Tarimbaro",
+    "role": "town",
+    "note": "Northern peri-urban edge where the basin opens, traffic and subdivision growth are more visible, and heat feels less romantic."
+   },
+   {
+    "name": "Charo",
+    "role": "town",
+    "note": "Eastern hill-edge reference for drier slopes, commuter access, and orchard/garden scouting."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Historic centre evening walk",
+    "kind": "culture",
+    "season": "dry season",
+    "note": "Crisp highland nights, cantera stone, plazas, and cafe life make the comfort case tangible."
+   },
+   {
+    "label": "Patzcuaro day trip",
+    "kind": "culture",
+    "season": "dry season",
+    "note": "A nearby higher-lake contrast that shows how quickly the Meseta Tarasca changes the feel."
+   },
+   {
+    "label": "Orchard and avocado-belt scouting",
+    "kind": "food-drink",
+    "season": "harvest windows",
+    "note": "The region's agriculture is field evidence for frost-light volcanic uplands."
+   },
+   {
+    "label": "Monarch reserve gateway",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "A cold-season trip that reveals the broader Trans-Mexican Volcanic Belt context."
+   }
+  ],
+  "relocationFit": [
+   "Latin-American urbanites",
+   "retirees"
+  ],
+  "travelFit": [
+   "colonial architecture",
+   "Monarch reserve gateway"
+  ],
+  "whoWouldLove": "Eternal-spring seekers who also want urban amenities.",
+  "whoMightNot": "Anyone seeking seasonal drama.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Morelia feels like a city of pink stone under a high, clear sky. It sits at about 1,900 m in the volcanic highlands of Michoacán, where altitude trims tropical heat to afternoons of 26–30°C for most of the year and lets nights fall near 4°C in January. Rain belongs to summer; the rest of the year is dry and bright.",
+  "seasons": {
+   "winter": "Dry, cloudless days near 26°C followed by cold nights near 4°C. In the fir forests of the mountains to the east, monarch butterflies are overwintering by the million.",
+   "spring": "The warmest, driest months. Afternoons average 30°C and peak in May, jacarandas bloom, and haze from field burning can dull the sky.",
+   "summer": "Rain falls on most afternoons, about 420 mm over the season. Days ease to about 29°C, nights hold near 12°C, and the hills turn green.",
+   "autumn": "The rains taper off in October. Afternoons average 28°C, the air clears, and Day of the Dead brings visitors through on their way to Lake Pátzcuaro."
+  },
+  "travelerFit": "Visitors come for the cathedral and the long colonial streets of pink cantera stone, and use the city as a base for Pátzcuaro and the monarch butterfly reserves.",
+  "residentFit": "A university city and state capital with a mild climate and moderate costs. It suits people who want a large, traditional Mexican city on its own terms.",
+  "texture": "The weather poses few hazards beyond summer street flooding in the low parts of the city. The wide swing between warm afternoons and cold nights is what newcomers have to dress for."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Morelia 1991–2020",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; more variable monsoon.",
+   "outlook2100": "Drying concern on dry-side flanks.",
+   "keyShifts": [
+    {
+     "variable": "Rainfall variability",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation-based climate signature is geographically stable."
+  },
+  "deepSections": [
+   {
+    "id": "morelia-urban-highland-feel",
+    "title": "A state capital at 1920 m",
+    "paragraphs": [
+     "Morelia is the capital of Michoacán and lies at about 1920 m in the Guayangareo valley. Hospitals, universities, an international airport, groceries and repair trades are all in the city, so the mild highland weather does not come with the long drives for services that smaller highland towns require.",
+     "Which part of the city you are in matters. The historic center is built of pink cantera stone, with arcades and thick walls that stay cool through the afternoon. The newer districts on the edges have less shade and more pavement, are hotter in April and May, and depend on a car."
+    ]
+   },
+   {
+    "id": "morelia-rainy-season-rhythm",
+    "title": "Rainy-season rhythm and dry-season light",
+    "paragraphs": [
+     "From November to March the days are dry and clear. Afternoons reach 25 to 29°C and mornings start at 4 to 7°C, so a jacket is needed early and the plazas are comfortable in the evening. April and May are the hottest months, with afternoons of 30 to 32°C before the rains begin.",
+     "June to September brings about 530 mm of the year's 650 mm, mostly as afternoon and evening thunderstorms. The storms cool the valley, and afternoons drop back to about 28°C. They also flood low streets, slow traffic and find the leaks in old flat roofs. See how water drains from a street before choosing a house on it."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Guayangareo valley at about 1920 m on the western Trans-Mexican Volcanic Belt sits in the classic Mexican highland band: afternoons often 24–28 °C, nights 7–13 °C, a June–September thunderstorm season, and a long dry-bright winter. Surrounding relief sharpens local variation, but the city itself is a basin climate, not a canyon microclimate like Guanajuato. Pátzcuaro’s lake sits higher and cooler; Uruapan drops toward avocado heat. Elevation plus subtropical latitude is the whole mechanism.",
+  "immersive": "Pink cantera takes the dry-season sun and gives it back as a warm wall at dusk, while the air itself stays highland-thin and easy to walk. Winter nights bite enough for a jacket in the plaza; they do not bury the city in frost the way Toluca can. From June, towering clouds build over the volcanic rim and drop hard, short rains that leave the cathedral wet and the rest of the evening clear. Dust and brilliance rule the other eight months. Street trees and the aqueduct’s arches make shade, not a forest climate. You feel a capital’s traffic in the same envelope that makes outdoor dinners ordinary. The comfort is real. So is the dry-season thirst of a growing basin.",
+  "feel": "Morelia feels like a city carved from rose-coloured stone. Its cathedral, palaces and arcaded plazas, built of pink volcanic cantera in the colonial era, glow in the clear highland light, and an old aqueduct of 253 arches marches into the centre. At nearly 2,000 m, the climate is mild all year: dry, sunny winters with cool nights, a hot, dusty spring, and a rainy summer when afternoon storms wash the streets and turn the surrounding hills green.",
+  "seasons": {
+   "winter": "Dry, sunny and mild — afternoons near 25°C, nights cooling to about 6°C, and clear blue skies almost every day. Frosts occasionally touch the outskirts. It is the season for visiting the monarch butterfly sanctuaries to the east, where millions of butterflies spend the winter in the fir forests.",
+   "spring": "Hot, dry and dusty — afternoons climbing to about 31°C by May, the warmest of the year, with hazy skies, jacaranda trees blooming purple in the plazas, and the countryside parched as everyone waits for the rains.",
+   "summer": "The rainy season — afternoons near 27°C, nights around 13°C, and clouds building by midday into heavy afternoon thunderstorms, often with hail. The hills turn green, the air is fresh after the rains, and the evenings are cool.",
+   "autumn": "Green and gentle — afternoons near 26°C, the rains easing in October, and clear, crisp days returning by November. The Morelia International Film Festival fills the city's theatres in October, and Day of the Dead brings candlelit vigils to the region's cemeteries."
+  },
+  "travelerFit": "Visitors come for the pink-stone cathedral and colonial centre, the aqueduct, the Morelia film festival in October and the monarch butterfly sanctuaries a few hours to the east in winter.",
+  "residentFit": "It suits students, families, professionals and retirees who want a mild, eternal-spring climate in a beautiful colonial city with universities and good food, and who accept the security concerns that affect parts of Michoacán.",
+  "contrasts": [
+   {
+    "label": "Pátzcuaro (≈55 km SW, ≈220 m higher)",
+    "note": "Up in the lake basin, Pátzcuaro is a little cooler, with chillier nights and frequent winter frosts."
+   },
+   {
+    "label": "Uruapan (≈110 km W, ≈300 m lower)",
+    "note": "On the wetter slopes descending toward the coast, Uruapan is warmer and much rainier, the heart of Mexico's avocado country."
+   }
+  ],
+  "history": [
+   "In 1785 a terrible drought and frost destroyed the harvests of central Mexico, and famine spread across the region. In the city then called Valladolid, the bishop, Fray Antonio de San Miguel, decided to give the starving people work by paying them to rebuild the city's old aqueduct. The result was a magnificent stone aqueduct of 253 arches, about 1.7 km long, which carried water into the city until the early twentieth century and still stands as one of its landmarks. The bishop's project was an early example of public works used to relieve hunger, and it helped make Valladolid one of the most beautiful cities in New Spain.",
+   "The valley where Morelia stands was on the edge of the Purépecha empire, and there was no large Indigenous city on the site when the Spanish arrived. In 1541 the viceroy of New Spain ordered a new Spanish town founded here, called Valladolid, as a rival to Vasco de Quiroga's Pátzcuaro, and it became the capital of the province of Michoacán. Its wealthy Spanish families built churches, convents, palaces and the great cathedral, completed in 1744, all of pink stone. In 1765 a boy named José María Morelos was born in the city; he became a priest and, after Miguel Hidalgo's capture in 1811, the leader of the war for Mexican independence.",
+   "Valladolid was a centre of the independence movement: in 1809 conspirators met there to plan a revolt, and in October 1810, after Hidalgo's rebel army took the city, its intendant issued one of the first decrees abolishing slavery in the Americas. Morelos was captured and executed by the Spanish in 1815, and in 1828 the city was renamed Morelia in his honour. Today Morelia is the capital of Michoacán and a university city, and its historic centre, with more than a thousand historic buildings, was declared a UNESCO World Heritage Site in 1991."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "José María Morelos was the son of a carpenter and studied at the Colegio de San Nicolás in Valladolid, where Miguel Hidalgo was rector. After Hidalgo's execution, Morelos led the independence war for four years, winning many battles and calling a congress that declared Mexico's independence in 1813. His Sentiments of the Nation called for the abolition of slavery and the caste system. He was captured in 1815 and shot.",
+   "Morelia's cathedral, built between 1660 and 1744, combines Baroque, Herrerian and Neoclassical styles, and its twin towers stand nearly 67 m high. On Saturday evenings, the cathedral is lit up and fireworks are set off from its towers. The city's churches and convents house fine collections of colonial art.",
+   "Michoacán is the heart of the monarch butterfly's winter range. Each autumn millions of monarchs fly up to 4,500 km from Canada and the United States to the oyamel fir forests in the mountains east of Morelia, where they cluster on the trees until spring. The Monarch Butterfly Biosphere Reserve is a UNESCO World Heritage Site.",
+   "Morelia is famous for its sweets, especially ate, a firm fruit paste made from guava, quince and other fruits, and for its colonial-era candy shops. The Museo del Dulce displays traditional sweet-making, and the city's markets sell candied fruits, milk sweets and chongos zamoranos, a dessert of curdled milk in syrup."
+  ]
+ },
+ "hero": {
+  "file": "Morelia panorama DSC 0400 ed AD.jpg",
+  "alt": "Morelia's colonial core on the Michoacán highland"
+ }
+}

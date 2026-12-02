@@ -1,0 +1,274 @@
+{
+ "id": "winthrop-wa",
+ "group": "usa-4",
+ "place": {
+  "id": "winthrop-wa",
+  "tier": "C",
+  "country": "USA",
+  "region": "Washington",
+  "municipality": "Winthrop",
+  "name": "Winthrop (Methow Valley)",
+  "lat": 48.4779,
+  "lon": -120.1777,
+  "elevationM": 520,
+  "reliefContext": "Methow River trench east of the North Cascades crest; deep rain shadow of the Pacific.",
+  "biome": "Ponderosa pine–dry forest and sagebrush steppe ecotone",
+  "koppen": "Dsb",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "basin-inversion",
+   "cold-air-pool"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "inversion",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "Sunny and dry in the lee of the North Cascades — bitter inversions in winter, but summers are warm and star-filled.",
+  "summaryImmersive": "Winthrop lies at about 520 m in the Methow Valley, east of the North Cascades. The mountains take most of the Pacific moisture, and the valley is sunny, with pine on the slopes and sagebrush on the benches. Winter is cold and snowy. Cold air settles on the valley floor, afternoons average around freezing and nights about −8°C, and Washington's all-time record low was measured here and at nearby Mazama in December 1968. The snow supports one of the largest cross-country ski trail networks in North America. Summer is hot and dry, with afternoons near 29°C and cool nights near 10°C. Wildfire and smoke are the serious risks, and large fires have burned in the valley several times since 2014.",
+  "whyDistinct": "Combination of interior rain shadow + north-south valley geometry that traps cold air and smoke alike.",
+  "climate": {
+   "tempHighC": [
+    -1,
+    2,
+    8,
+    14,
+    20,
+    24,
+    29,
+    28,
+    23,
+    14,
+    5,
+    -1
+   ],
+   "tempLowC": [
+    -9,
+    -7,
+    -3,
+    1,
+    5,
+    8,
+    10,
+    9,
+    5,
+    0,
+    -4,
+    -8
+   ],
+   "precipMm": [
+    45,
+    35,
+    25,
+    20,
+    25,
+    25,
+    15,
+    18,
+    20,
+    35,
+    50,
+    55
+   ],
+   "humidity": [
+    78,
+    72,
+    58,
+    48,
+    42,
+    38,
+    32,
+    34,
+    42,
+    55,
+    68,
+    80
+   ],
+   "sunshinePct": [
+    32,
+    45,
+    58,
+    68,
+    74,
+    80,
+    86,
+    84,
+    76,
+    58,
+    38,
+    28
+   ],
+   "annualPrecipMm": 368,
+   "frostFreeDays": 120,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Glacial outwash and loess over valley floor",
+   "drainage": "good",
+   "phRange": [
+    6.2,
+    7.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 52,
+   "growsWell": [
+    "Apples on slopes",
+    "Native dryland perennials"
+   ],
+   "tricky": [
+    "Frost-tender citrus"
+   ],
+   "homeGarden": "Short season; favor cold-hardy fruit and quick greens."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 72,
+   "microclimateUniqueness": 80,
+   "comfort": 58,
+   "growability": 52,
+   "resilience": 54,
+   "tradeoff": 52
+  },
+  "liveSignals": {
+   "costPressure": 52,
+   "accessFriction": 46,
+   "note": "Methow Valley tourism and second-home demand have tightened housing in Winthrop; regional wildfire smoke and cold-air inversions are daily quality-of-life variables. Mid-Valley Hospital in Omak and Confluence Health in Wenatchee cover acute care — not walkable from every parcel.",
+   "sources": [
+    {
+     "label": "Mid-Valley Hospital — Omak",
+     "url": "https://www.midvalleyhospital.org/"
+    },
+    {
+     "label": "Town of Winthrop — community",
+     "url": "https://www.townofwinthrop.com/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "Nordic skiers",
+   "dark-sky photographers"
+  ],
+  "travelFit": [
+   "North Cascades Highway",
+   "Methow Trails"
+  ],
+  "whoWouldLove": "Dry-side Washington seekers who want alpine access without Seattle drizzle.",
+  "whoMightNot": "Those needing mild winters or humidity.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Winthrop feels like western Washington's sunny alter ego — a Methow Valley rain shadow where storms unload on the Cascades westward, leaving star-filled summers and bitter cold-air inversions in winter that can trap smoke as effectively as Arctic air.",
+  "seasons": {
+   "winter": "Inversion season — highs near −1°C, nights near −9°C, stagnant valley air during Arctic outbreaks, and world-class Nordic skiing when snow arrives.",
+   "spring": "Slow brightening — highs climbing through the teens, apple buds breaking on south slopes, and the first warm afternoons that feel earned after months of cold.",
+   "summer": "Hot, dry, smoky — highs near 29°C under deep blue skies, irrigation ditches running full, and regional wildfire smoke that can pool for days when high pressure locks the trench.",
+   "autumn": "Harvest gold — highs retreating into the mid-teens, larch and aspen flaring on the slopes, and the first frost reminding everyone the valley sits on the dry side."
+  },
+  "travelerFit": "Visitors come for Methow Trails Nordic skiing, North Cascades Highway access, and dark-sky stargazing.",
+  "residentFit": "It rewards dry-side Washington seekers who accept smoke-season air quality and Wenatchee as the specialty-care anchor.",
+  "texture": "It asks for a few compromises: wildfire smoke ranks high and cold-air inversions can dominate winter comfort — mild-winter seekers need a different pin."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Winthrop COOP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Earlier snowmelt; longer fire season.",
+   "outlook2100": "Winter cold extremes may soften slightly.",
+   "keyShifts": [
+    {
+     "variable": "Fire smoke",
+     "direction": "up"
+    },
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Water for irrigation is finite."
+  }
+ },
+ "history": {
+  "why": "Winthrop’s climate is the North Cascades rain shadow plus a north–south trench that traps whatever air falls into it. Storms spend their water on the crest; the Methow gets sun, dry snow, and only about 480 mm of precipitation a year. In winter, cold air drains to the valley floor and stagnates, so nights in town can undercut the benches. In summer the same lid holds wildfire smoke. Nearby western-slope towns drown in rain; the Columbia Plateau is windier and less alpine. The Methow is the pocket where mountain recreation and high-desert dryness occupy the same address, which is why the place feels so unlike Seattle at the same latitude.",
+  "immersive": "A clear January in Winthrop can be bitterly still: valley-floor air pooled below the ponderosa benches, woodsmoke hanging in a line, the Methow steaming at the riffles. Snow here is dry, the kind Nordic skiers travel for, under a sky that goes truly dark once the highway over the crest is gated. July flips the ledger. Afternoons near 30°C, sagebrush scent, and a sun that would be coastal heresy. Then a plume from somewhere in the interior turns the peaks into silhouettes and the air into a throat problem. About 480 mm of water falls in a year. The rest of the weather is rain shadow, inversion, and fire, in that order.",
+  "seasons": {
+   "winter": "Snowy, sunny and sharply cold — afternoons around freezing, nights near −6°C, and on clear, calm nights cold air pools on the valley floor and pushes the thermometer below −20°C. A deep, dry snowpack covers the valley from December to March, and the groomed Nordic trails, among the largest network in North America, fill with skiers. Highway 20 over the Cascades closes for the winter, turning the valley into a quiet cul-de-sac.",
+   "summer": "Hot, dry and brilliant — afternoons near 30°C in July and August, nights cooling to about 12°C, and barely any rain from June to September. The Methow River runs cold and clear for floating, the North Cascades Highway reopens, and the night skies are full of stars. Wildfire is the season's great threat; smoke can fill the valley for weeks."
+  },
+  "contrasts": [
+   {
+    "label": "Washington Pass (≈50 km W, ≈1,150 m higher)",
+    "note": "Up on the North Cascades crest, snow piles so deep that the highway closes from November to spring, and summer afternoons run much cooler."
+   },
+   {
+    "label": "The west slope at Marblemount (≈90 km W)",
+    "note": "On the wet side of the Cascades, the forest gets roughly four times Winthrop's rain, with grey winters and few hard frosts."
+   }
+  ],
+  "history": [
+   "In October 1939, a group of daredevils jumped out of an airplane over the Methow Valley to find out whether parachutists could reach forest fires faster than crews on foot. They practised dozens of jumps into the steep timber of the North Cascades, testing parachutes and padded suits; one of them, Francis Lufkin, a local Forest Service man, became a founder of the new profession. The experiment worked. The Forest Service began using smokejumpers on fires the following year, and the North Cascades Smokejumper Base near Winthrop still calls itself the birthplace of smokejumping.",
+   "The Methow people, Salish speakers, fished salmon in the Methow and Chewuch rivers, gathered roots and berries, and traded across the Cascades with the coastal peoples. After treaties in the 1850s and later executive orders, they were moved onto the Colville Reservation. Prospectors arrived in the 1880s and 1890s hoping for gold, and in the early 1890s a Harvard-educated trader named Guy Waring opened a store at the junction of the Methow and Chewuch rivers. The town was named after Theodore Winthrop, a writer who had travelled the region in the 1850s and been killed early in the Civil War. Waring's college friend Owen Wister visited on his honeymoon in 1898, and local legend holds that the valley helped inspire his novel The Virginian, the first great cowboy novel.",
+   "For most of the twentieth century Winthrop was a small ranching and logging village. When the state announced that the North Cascades Highway would finally open in 1972, local businessmen, backed by a wealthy couple named Kathryn and Otto Wagner, decided to rebuild the town's main street in the style of an Old West frontier town to attract the coming traffic. It worked, and Winthrop is now a popular year-round destination for hikers, cross-country skiers, mountain bikers and fishermen. Wildfires have become its great challenge: the Carlton Complex fire of 2014 burned more than 1,000 square kilometres in the valley, and in 2015 three firefighters died in the Twisp River fire."
+  ],
+  "deepTitle": "Jumpers and cowboys",
+  "deep": [
+   "Smokejumpers revolutionised firefighting in the rugged forests of the West, where crews could take days to hike to a remote fire. The first jump onto a real fire was made in Idaho in 1940, and during the Second World War, conscientious objectors made up much of the force. The Winthrop base still trains jumpers who are dispatched across the West each summer, and visitors can tour it.",
+   "Guy Waring was a New Englander who came west to make his fortune and found the Methow a tough place to do it. His store, the Methow Trading Company, served miners, ranchers and Native people, and his log house, which he called the Castle, is now the heart of the Shafer Historical Museum. Waring's Duck Brand Saloon, built in 1891, now serves as Winthrop's town hall.",
+   "The North Cascades Highway, State Route 20, was the last major mountain highway built across the Cascades. Proposed in the 1890s, it took until 1972 to complete because the terrain was so difficult and the snow so heavy. The road crosses Washington Pass beneath the granite spire of Liberty Bell Mountain and closes each winter because of avalanches; its reopening each spring is a celebrated event in the valley.",
+   "The Methow Valley's cross-country ski trails, built and maintained by a local non-profit since the 1970s, grew into one of the largest groomed trail systems in North America. In summer the same trails are used by mountain bikers and runners. The valley's population has grown with remote workers and second-home owners, and debates over housing, water and fire protection now shape its future."
+  ]
+ },
+ "hero": {
+  "file": "Winthrop (29822638388).jpg",
+  "alt": "Winthrop in the Methow Valley rain shadow of the North Cascades"
+ }
+}

@@ -151,21 +151,19 @@ export default defineConfig({
         manualChunks(id) {
           // Place data — per country, so we get three parallel downloads
           // instead of one 500 kB blob.
-          if (id.includes("/data/places.usa")) return "places-usa";
-          if (id.includes("/data/places.canada")) return "places-canada";
-          if (id.includes("/data/places.mexico")) return "places-mexico";
-          // Site history: one chunk per file, so a profile downloads only the
+          const atlasCountry = /\/data\/generated\/corpus\/atlas-(usa|canada|mexico)\.json$/.exec(id)?.[1];
+          if (atlasCountry) return `places-${atlasCountry}`;
+          // Site history: one chunk per group file, so a profile downloads only the
           // file holding its place (src/data/site-history/registry.ts).
-          const siteHistoryFile = /\/data\/site-history\/((?:usa|canada|mexico)-\d+)\.ts$/.exec(id)?.[1];
+          const siteHistoryFile = /\/data\/generated\/corpus\/history-((?:usa|canada|mexico)-\d+)\.json$/.exec(id)?.[1];
           if (siteHistoryFile) return `site-history-${siteHistoryFile}`;
-          // Its id → file index: a few KB, fetched when a profile opens, never on first load.
-          if (/\/data\/site-history\/(?:registry|group-index)\.ts$/.test(id)) return "site-history-index";
-          if (id.includes("/data/places.site-history")) return "site-history";
+          // Its id → file index and loaders: a few KB, fetched when a profile opens, never on first load.
+          if (/\/data\/site-history\/(?:registry|group-index)\.ts$/.test(id) || /\/data\/generated\/corpus\/groups\.ts$/.test(id)) return "site-history-index";
           // Profile-only place fields: one chunk per generated group file, loaded with profiles.
           const profileFile = /\/data\/profile-extras\/generated\/((?:usa|canada|mexico)-\d+)\.json$/.exec(id)?.[1];
           if (profileFile) return `profile-fields-${profileFile}`;
           // Hero photo table — only the place page reads it; ships beside it.
-          if (id.includes("/data/place-hero-photos")) return "hero-photos";
+          if (id.includes("/data/place-hero-photos") || id.includes("/data/generated/corpus/hero.json")) return "hero-photos";
           // Natural Earth rivers + lakes for the atlas map — decorative, lazy.
           if (id.includes("/data/geo/")) return "atlas-hydro";
           // Compact climate overlay rides with place assembly; full provenance

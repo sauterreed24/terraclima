@@ -1,0 +1,368 @@
+{
+ "id": "fairbanks-ak",
+ "group": "usa-3",
+ "place": {
+  "id": "fairbanks-ak",
+  "tier": "B",
+  "country": "USA",
+  "region": "Alaska",
+  "municipality": "Fairbanks",
+  "name": "Fairbanks",
+  "lat": 64.8378,
+  "lon": -147.7164,
+  "elevationM": 135,
+  "reliefContext": "Interior Alaska basin between the Alaska Range (south) and Yukon-Tanana Uplands (north); Tanana River floodplain.",
+  "biome": "Boreal forest / taiga",
+  "koppen": "Dfc",
+  "archetypes": [
+   "subarctic-continental",
+   "cold-air-pool",
+   "basin-inversion"
+  ],
+  "drivers": [
+   "continentality",
+   "inversion",
+   "cold-air-drainage",
+   "polar-jet-exposure"
+  ],
+  "summaryShort": "One of the most extreme annual temperature swings on the continent — summer highs near 23°C, winter lows near −27°C, with ice fog when inversions lock in.",
+  "summaryImmersive": "Fairbanks sits 200 km south of the Arctic Circle in the trapped bowl of the Tanana Valley, and the Tanana Valley does things to air. In summer, nearly 22 hours of daylight drive highs into the low 20s °C; gardens explode, cabbages reach absurd sizes, and midnight softball is a civic fixture. In winter, the valley fills with air that has radiated heat to space for months — persistent inversions clamp temperatures near −40 °C under a ceiling of ice fog that forms above the river and along arterial roads. A drive from the valley floor to the top of Chena Ridge can move you 15 °C warmer in 10 minutes. Aurora dances overhead an average 200+ nights per year.",
+  "whyDistinct": "Deep-interior continentality + basin geometry + polar-jet positioning. Far from any moderating ocean, with the Alaska Range blocking Pacific moisture and the Brooks Range blocking Arctic storms, the valley radiates heat freely and stratifies strongly. The diurnal sun-latitude flip (21 hrs daylight → 4 hrs daylight) amplifies both extremes.",
+  "climate": {
+   "tempHighC": [
+    -16,
+    -10,
+    -2,
+    7,
+    16,
+    22,
+    23,
+    20,
+    13,
+    2,
+    -10,
+    -15
+   ],
+   "tempLowC": [
+    -27,
+    -23,
+    -17,
+    -6,
+    3,
+    10,
+    11,
+    8,
+    2,
+    -7,
+    -19,
+    -24
+   ],
+   "precipMm": [
+    14,
+    12,
+    10,
+    8,
+    18,
+    44,
+    54,
+    53,
+    32,
+    20,
+    18,
+    16
+   ],
+   "snowCm": [
+    25,
+    20,
+    15,
+    8,
+    1,
+    0,
+    0,
+    0,
+    3,
+    18,
+    30,
+    28
+   ],
+   "humidity": [
+    70,
+    65,
+    60,
+    55,
+    55,
+    60,
+    68,
+    75,
+    78,
+    77,
+    78,
+    72
+   ],
+   "sunshinePct": [
+    30,
+    50,
+    60,
+    65,
+    55,
+    50,
+    50,
+    48,
+    40,
+    35,
+    25,
+    20
+   ],
+   "annualPrecipMm": 299,
+   "frostFreeDays": 96,
+   "hardinessZone": "1b",
+   "chillHours": 3000,
+   "diurnalSummerC": 12,
+   "diurnalWinterC": 9
+  },
+  "soil": {
+   "texture": "Silt loam over permafrost; discontinuous permafrost throughout",
+   "drainage": "imperfect",
+   "phRange": [
+    5,
+    6.5
+   ],
+   "organicMatterPct": [
+    4,
+    10
+   ],
+   "waterHolding": "moderate",
+   "notes": "Loess deposits make for fertile but permafrost-vulnerable soils; thermokarst is widespread."
+  },
+  "growability": {
+   "score": 52,
+   "growsWell": [
+    "Cabbages (giant)",
+    "Potatoes",
+    "Carrots",
+    "Hardy berries (raspberry, haskap)",
+    "Cold-hardy greens",
+    "Rhubarb"
+   ],
+   "tricky": [
+    "Any warm-season crop",
+    "Tree fruit",
+    "Over-wintering perennials outside zone-1"
+   ],
+   "orchard": "Hardy cherries and zone-1 apples possible with careful siting above the inversion layer.",
+   "homeGarden": "Long-daylight summers drive spectacular vegetable size in roughly 110–120 frost-free days. Winter gardening is under plastic with backup heat or not at all."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Interior AK has the largest wildfire burn in USA."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Interior smoke trapped by same inversions that trap cold."
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Thaw-triggered slope failures increasing."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 25,
+    "winterLowDeltaC": -12,
+    "note": "vs Chena Ridge (about 150 m higher) during strong inversions."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Chena Ridge (elevation 300 m)",
+    "note": "Winter nights often 10–18°C warmer than the valley floor; no ice fog."
+   },
+   {
+    "placeId": "whitehorse-yt",
+    "label": "Whitehorse, YT",
+    "note": "Similar latitude but milder due to Pacific moisture penetration via the Alaska Highway corridor."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 92,
+   "comfort": 36,
+   "resilience": 42,
+   "growability": 52,
+   "tradeoff": 78
+  },
+  "liveSignals": {
+   "costPressure": 46,
+   "accessFriction": 52,
+   "note": "Fairbanks is Alaska's interior hub with a regional hospital and airport, but ice-fog inversions, permafrost-thaw infrastructure, extreme cold logistics, and long smoke seasons define the lived filter.",
+   "sources": [
+    {
+     "label": "Fairbanks North Star Borough — community resources",
+     "url": "https://www.fnsb.gov/"
+    },
+    {
+     "label": "Foundation Health Partners — Fairbanks Memorial Hospital",
+     "url": "https://www.foundationhealth.org/"
+    },
+    {
+     "label": "Alaska DEC — interior air quality programs",
+     "url": "https://dec.alaska.gov/air/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "extreme-climate devotees",
+   "aurora researchers",
+   "off-grid homesteaders",
+   "long-daylight gardeners"
+  ],
+  "travelFit": [
+   "aurora viewing (Aug–Apr)",
+   "summer solstice festivals",
+   "cold-weather sports"
+  ],
+  "whoWouldLove": "Anyone chasing the continent's most extreme seasonal range — long bright summers and long dark winters aren't for most, but for some they're transformative.",
+  "whoMightNot": "Sunlight-sensitive; winter-depression prone; those needing mild winters or moderate summers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Fairbanks feels like climatic extremes pressed into one valley. Two hundred kilometres south of the Arctic Circle, the trapped Tanana basin swings from near-endless summer daylight to deep, ice-fog winter cold — and throws the aurora overhead more than 200 nights a year.",
+  "seasons": {
+   "winter": "Severe and still — afternoons far below freezing, lows near −27°C and often plunging toward −40°C as inversions clamp ice fog over the valley for days. The cold is dry and defining; a short drive uphill can be far warmer.",
+   "spring": "A fast, dramatic break-up — the river ice goes out, daylight balloons, and afternoons climb from frozen to mild over a few exuberant weeks.",
+   "summer": "Brief and almost manic — nearly 22 hours of daylight drive afternoons near 23°C, gardens and cabbages explode, midnight softball is a civic fixture, and wildfire smoke can drift in for stretches.",
+   "autumn": "Short and luminous — birches turning gold, the first hard frosts arriving early, and the aurora season ramping back up under lengthening nights."
+  },
+  "travelerFit": "Visitors come for the aurora, the midnight-sun summer, hot springs, and a true Interior-Alaska basecamp.",
+  "residentFit": "It rewards genuinely cold-hardy, self-reliant northerners who treasure long summer light and deep winter dark in equal measure.",
+  "texture": "An extreme northern life: the main things to weigh are brutal, prolonged winter cold and ice fog, summer wildfire smoke, and deep subarctic isolation."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Fairbanks Int'l Airport NORMAL 1991–2020",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Alaska Climate Research Center — interior inversion studies",
+    "kind": "academic"
+   },
+   {
+    "label": "UAF Geophysical Institute — aurora statistics",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer winters (+3 to +5°C) likely fastest on Earth for any populated city; permafrost destabilization; a growing season stretching past four months.",
+   "outlook2100": "Permafrost retreat and boreal forest transition; wildfire smoke season extending into June and September; ice fog events may decrease as winters warm past critical threshold.",
+   "keyShifts": [
+    {
+     "variable": "Winter minimum",
+     "direction": "up",
+     "note": "Extreme cold events becoming rarer."
+    },
+    {
+     "variable": "Wildfire season length",
+     "direction": "up"
+    },
+    {
+     "variable": "Permafrost thaw",
+     "direction": "up"
+    },
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Climate change is reshaping this place faster than almost anywhere in North America. Infrastructure built on permafrost is at substantial risk."
+  },
+  "deepSections": [
+   {
+    "id": "fairbanks-basin",
+    "title": "Tanana basin geometry and interior continentality",
+    "paragraphs": [
+     "Fairbanks sits in a broad lowland rimmed by uplands — a shape that favors both pooling of cold air and long sight lines for radiative cooling through the long subarctic night. The Alaska Range to the south blocks mild Pacific air much of the year; the Brooks Range to the north filters Arctic outbreaks differently by season. The practical result is a climate dominated by continental air masses and by the valley’s own nocturnal stratification rather than by maritime moderation.",
+     "Distance from ocean heat storage is the macro control; basin geometry is the micro-scale amplifier. That combination produces one of North America’s largest honest annual temperature ranges for a populated place."
+    ]
+   },
+   {
+    "id": "fairbanks-ice-fog",
+    "title": "Ice fog, inversions, and the Chena Ridge escape",
+    "paragraphs": [
+     "When temperatures fall far below freezing and moisture sources remain — open water, vehicle exhaust, combustion plumes — supersaturated air near the surface nucleates into tiny ice crystals: ice fog. It is not merely aesthetic; it marks a stable layer where mixing is weak and pollutants can accumulate under the same inversion that holds cold air down.",
+     "A short climb to hilltops above the fog often lands in dramatically warmer air — sometimes a difference large enough to change road traction, visibility, and even effective plant hardiness for exposed landscaping. Locals treat elevation as a vertical evacuation route from the valley’s winter worst."
+    ]
+   },
+   {
+    "id": "fairbanks-midnight-sun",
+    "title": "Midnight sun, growing season compression, and agriculture",
+    "paragraphs": [
+     "Summer’s extremely long photoperiod concentrates photosynthesis into a short frost-free window. Cool-season crops can reach remarkable size because daily integrated light is high even when afternoon temperatures are modest by lower-latitude standards.",
+     "The constraint is not daytime warmth alone — it is the abrupt shoulder seasons and the short count of frost-free days. Greenhouse culture and season-extension techniques are part of ordinary gardening here, not hobbyist excess."
+    ]
+   },
+   {
+    "id": "fairbanks-permafrost",
+    "title": "Permafrost thaw, infrastructure, and accelerating change",
+    "paragraphs": [
+     "Discontinuous permafrost underlies much of the Fairbanks area; buildings, roads, and utilities were often engineered for frozen ground that now warms and consolidates unevenly. Thermokarst and frost-heave risk are not abstract climate topics — they show up as cracked foundations, dipping pavement, and shifting water lines.",
+     "Winter warming is among the fastest signals on Earth in this region. For residents, that can mean fewer historically extreme cold events — but also more freeze–thaw cycling, changing snowpack, longer wildfire smoke seasons, and ecological transitions from boreal forest toward shrubbier or deciduous-dominated systems on favorable sites."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Deep-interior continentality, basin geometry, and polar-jet access make Fairbanks a trapped bowl. Far from any moderating ocean, with the Alaska Range blocking Pacific moisture and the Brooks Range blocking Arctic storms, the Tanana Valley radiates heat freely in summer and stratifies into ice fog in winter. The sun-latitude flip — from about twenty-one hours of daylight to about four — amplifies both extremes. January nights routinely plunge far below anything a coastal Alaskan town of the same latitude would see. The ridge above town is a different climate from the floodplain. Continentality is the whole engine.",
+  "history": [
+   "In August 1901 a trader named E.T. Barnette was trying to get a load of goods up the Tanana River to set up a trading post where the trail to the Yukon gold fields crossed it. The river was low, and the steamer he had chartered, the Lavelle Young, turned into a shallow side stream, the Chena, and ran aground. The captain refused to go any further and put Barnette, his wife and their supplies ashore on the riverbank, in the middle of nowhere. Barnette was furious. Then, eleven months later, an Italian prospector named Felix Pedro struck gold on a creek about 25 km away, and Barnette's stranded trading post became the only store for hundreds of kilometres. Fairbanks was born of a bad-tempered steamboat captain and a lucky strike.",
+   "The Lower Tanana Dene, Athabascan people who had lived along these rivers for thousands of years, fished, hunted and trapped across the valley; the ridge where the University of Alaska now stands was a place they called Troth Yeddha', where they gathered wild potato roots. After Pedro's strike, thousands of miners poured in. A federal judge, James Wickersham, persuaded Barnette to name the camp after Charles Fairbanks, a senator from Indiana who later became vice president. Barnette became the first mayor and founded a bank, which collapsed in 1911 with the depositors' money; by then he had left town, and he was eventually acquitted of all but a minor charge.",
+   "Gold dredges worked the creeks for decades, and in 1923 President Warren Harding came north to drive the golden spike on the Alaska Railroad at Nenana; he died just a few weeks later. In the Second World War, American pilots ferried nearly eight thousand Lend-Lease warplanes north to Ladd Field in Fairbanks and handed them to Soviet crews, who flew them across Siberia to the Eastern Front. Then came oil. In the 1970s, Fairbanks was the base for building the Trans-Alaska Pipeline, and the town boomed again. Today it is a university, military and research town that lives with some of the most extreme temperatures in North America — summer days of endless sunlight, and winters where the thermometer can drop below −40°C."
+  ],
+  "deepTitle": "Gold, ice and light",
+  "deep": [
+   "The University of Alaska was founded in 1917 as an agricultural college and school of mines, and opened in 1922 with six students. It has become one of the world's leading centres for the study of permafrost, the aurora borealis and the Arctic climate. Its location, beneath the auroral oval, makes the northern lights a regular winter visitor, and in recent years tourists, especially from Asia, have come in their thousands to see them.",
+   "Since 1906 the town has celebrated the summer solstice with a baseball game that starts late in the evening and is played without artificial lights. The Midnight Sun Game, played by the Alaska Goldpanners in recent decades, has never needed them; the sun barely sets. In winter the opposite holds: on the shortest days the sun is above the horizon for less than four hours.",
+   "Fairbanks's worst disaster was not cold but water. In August 1967, heavy rains sent the Chena River over its banks and flooded most of the town; thousands of people were evacuated, many to the university on its ridge. The flood led to the building of a dam and flood-control project upstream, which has protected the city ever since.",
+   "Living through a Fairbanks winter takes special skills. Below about −35°C, the moisture from cars, houses and power plants freezes into ice fog that can hang over the city for days. Cars must be plugged into electric heaters overnight, and people learn to dress in many layers. The Yukon Quest sled-dog race, run between Fairbanks and Whitehorse since 1984, and the World Ice Art Championships, where carvers sculpt giant blocks of ice so clear it is called Arctic diamond, celebrate the cold rather than flee it."
+  ]
+ },
+ "hero": {
+  "file": "Aurora in Fairbanks 20120411.jpg",
+  "alt": "Northern lights over Fairbanks in interior Alaska"
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "id": "wolfville-ns",
+ "group": "canada-1",
+ "place": {
+  "id": "wolfville-ns",
+  "tier": "B",
+  "country": "Canada",
+  "region": "Nova Scotia",
+  "municipality": "Wolfville",
+  "name": "Wolfville & the Annapolis Valley",
+  "lat": 45.0908,
+  "lon": -64.3636,
+  "elevationM": 14,
+  "reliefContext": "Between North and South Mountains, sheltered from Atlantic fog; fronting Bay of Fundy tides.",
+  "biome": "Acadian forest / maritime fruit valley",
+  "koppen": "Dfb",
+  "archetypes": [
+   "orchard-valley",
+   "cool-summer-maritime",
+   "thermal-belt"
+  ],
+  "drivers": [
+   "river-moderation",
+   "aspect-slope"
+  ],
+  "summaryShort": "Canada's Atlantic fruit belt — apples and vines between two sheltering ridges.",
+  "summaryImmersive": "Wolfville lies in the Annapolis Valley of Nova Scotia, on the shore of the Minas Basin, where the Bay of Fundy's tides are the highest in the world. The long ridge of North Mountain shelters the valley from the fog and cold wind off the bay. That shelter gives it some of the warmest summers in the province, with afternoons near 24°C, enough to ripen apples, which have been grown here since the 1600s, and now wine grapes. Winter is cold and snowy, with afternoons near 1°C, nights near −8°C and about 185 cm of snow. About 1300 mm of precipitation falls in a year. Autumn storms, sometimes the remains of hurricanes, are the main risk to the orchards.",
+  "whyDistinct": "North Mountain shelters from Fundy fog; south-facing slopes catch sun; river-valley moderation extends the season.",
+  "climate": {
+   "tempHighC": [
+    -1.6,
+    -0.8,
+    3.9,
+    11.4,
+    18.1,
+    22.7,
+    25.3,
+    24.9,
+    20.5,
+    14.1,
+    7.4,
+    1.6
+   ],
+   "tempLowC": [
+    -10.9,
+    -10.4,
+    -5.6,
+    0.1,
+    5.4,
+    10.2,
+    13.3,
+    12.8,
+    8.7,
+    3.2,
+    -1.3,
+    -7.4
+   ],
+   "precipMm": [
+    94,
+    78,
+    88,
+    82,
+    92,
+    90,
+    88,
+    80,
+    94,
+    98,
+    102,
+    98
+   ],
+   "snowCm": [
+    55,
+    42,
+    28,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    11,
+    40
+   ],
+   "sunshinePct": [
+    48,
+    52,
+    54,
+    58,
+    62,
+    66,
+    68,
+    66,
+    60,
+    54,
+    46,
+    44
+   ],
+   "humidity": [
+    78,
+    76,
+    72,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    80,
+    82,
+    80
+   ],
+   "annualPrecipMm": 1084,
+   "frostFreeDays": 155,
+   "gdd10": 1700,
+   "hardinessZone": "6a",
+   "chillHours": 2200
+  },
+  "soil": {
+   "texture": "Sandy loam on basaltic glacial drift",
+   "drainage": "good",
+   "phRange": [
+    5.8,
+    6.8
+   ],
+   "organicMatterPct": [
+    3,
+    6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 78,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Apples",
+    "Pears",
+    "Cool-climate wine grapes (l'Acadie Blanc)",
+    "Stone fruit (limited)",
+    "Berries"
+   ],
+   "tricky": [
+    "Heat-loving vegetables"
+   ],
+   "orchard": "Canada's oldest orchard region (Acadian settlement)."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Fiona 2022 hit the Maritimes hard."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Fundy tides + SLR threaten low-lying farmland."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Halifax region",
+    "note": "Foggier, cooler summers, Atlantic-dominated."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 62,
+   "comfort": 66,
+   "resilience": 62,
+   "growability": 78,
+   "tradeoff": 35
+  },
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 36,
+   "note": "Acadia University and the Annapolis Valley fruit belt anchor a walkable town, but Fundy fog, hurricane remnants, and Halifax specialty backup are the lived-friction story behind the sheltered valley comfort.",
+   "sources": [
+    {
+     "label": "Town of Wolfville — municipal services",
+     "url": "https://www.wolfville.ca/"
+    },
+    {
+     "label": "AAFC Kentville Research and Development Centre",
+     "url": "https://agriculture.canada.ca/en/science/agriculture-and-agri-food-research-centres-and-collections/kentville-research-and-development-centre"
+    },
+    {
+     "label": "Climate Atlas of Canada — Nova Scotia projections",
+     "url": "https://climateatlas.ca/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "small-farm families",
+   "university communities"
+  ],
+  "travelFit": [
+   "wine trails",
+   "tidal bore",
+   "apple blossom"
+  ],
+  "whoWouldLove": "Fruit-country romantics; Maritimes lovers.",
+  "whoMightNot": "Those wanting mild winters.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Wolfville feels like Canada's Atlantic orchard belt sheltered between two ridges — North Mountain blocking Fundy fog, south-facing slopes banking sun, and a valley floor where apples have ripened since the 1600s and cool-climate wine is now finding its voice.",
+  "seasons": {
+   "winter": "Maritime-cold but valley-sheltered — afternoons near freezing, nights near −11°C, and less Fundy fog than the coast thanks to the North Mountain barrier.",
+   "spring": "Late bloom in the fruit belt — orchards waking slowly, the Annapolis Valley greening, and the first wine-country weekends when afternoons climb into the low teens.",
+   "summer": "Warm enough to ripen — highs near 25°C, Bay of Fundy tides moderating extremes, and long evenings in a walkable university town.",
+   "autumn": "Harvest season — apple picking, grape crush, hardwood color on the ridges, and hurricane-remnant rains that remind you this is still Atlantic Canada."
+  },
+  "travelerFit": "Visitors come for the Annapolis Valley wine trail, apple orchards, Acadia University culture, and Fundy tide watching.",
+  "residentFit": "It rewards fruit growers, winemakers, and families who want a sheltered maritime valley with walkable town life and Acadia's cultural anchor.",
+  "texture": "Canada's oldest orchard region in a fog-sheltered valley — the main things to weigh are hurricane and tropical-remnant storm exposure, Fundy fog on exposed sites, and Halifax as the specialty-care backup."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Kentville CDA 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "AAFC Kentville Research and Development Centre",
+    "kind": "other",
+    "url": "https://agriculture.canada.ca/en/science/agriculture-and-agri-food-research-centres-and-collections/kentville-research-and-development-centre"
+   },
+   {
+    "label": "Climate Atlas of Canada — Nova Scotia climate projections",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because ECCC normals, federal terrain/soil context, and atlas relief reasoning agree; site exposure, wildfire smoke, and winter maintenance still need local checks.",
+  "climateChange": {
+   "outlook2050": "Longer growing season; more extreme rain events; storm intensification.",
+   "outlook2100": "Hurricane/tropical remnant threat grows.",
+   "keyShifts": [
+    {
+     "variable": "Storm intensity",
+     "direction": "up"
+    },
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Agricultural adaptation is ongoing; storm exposure rising."
+  },
+  "deepSections": [
+   {
+    "id": "wolfville-ridge-shelter",
+    "title": "A valley between two sheltering ridges",
+    "paragraphs": [
+     "The Annapolis Valley is protected by North Mountain and South Mountain, which block some fog and wind from the Bay of Fundy and Atlantic coast. That shelter gives Wolfville more reliable warmth and sun than the open shoreline would suggest.",
+     "The fruit belt is therefore a terrain corridor: small enough to miss on a continental map, large enough to support generations of orchards and vineyards."
+    ]
+   },
+   {
+    "id": "wolfville-fundy-moderation",
+    "title": "Fundy tides as climate context",
+    "paragraphs": [
+     "The Bay of Fundy does not make Wolfville warm in a simple way. It delays spring, moderates autumn, adds fog and storm moisture, and raises coastal flood stakes on low ground.",
+     "That mix is why apple bloom, grape ripening, and stormwater design all depend on local siting rather than regional averages alone."
+    ]
+   },
+   {
+    "id": "wolfville-orchard-future",
+    "title": "Old orchard country entering a warmer century",
+    "paragraphs": [
+     "Longer seasons help wine grapes and some tender fruit, but warmer winters can reduce chill reliability and increase pest pressure. Heavy rain events also stress valley soils and drainage systems.",
+     "Wolfville's advantage is adaptive capacity: a research and farm culture that already understands micro-sites, cultivar shifts, and the difference between valley floor and slope."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "North Mountain, a basalt ridge, stands between the Annapolis Valley floor and the Bay of Fundy's fog factory. South Mountain closes the other side. The result is a sheltered fruit trench: more sun, less fog, and enough summer heat to ripen apples and cool-climate grapes at a latitude that the open Atlantic would keep too raw. Fundy tides still set the regional clock, pushing and pulling huge volumes of water past the valley mouth. Halifax, about an hour's drive southeast, is foggier and more ocean-dominated. The valley is a climatic interior on a maritime peninsula.",
+  "immersive": "Blossom week in the Annapolis Valley smells of apple and wet earth, with North Mountain a dark wall to the north and the Minas Basin a mud-and-silver sheet at low tide. The dykelands are ruler-straight, a seventeenth-century technology still holding back some of the world's highest tides. Summer afternoons can feel almost inland-warm; winter is a proper freeze, not Victoria's shrug. Wine trails and university lawns give Wolfville a soft public face. The honest climate includes ice storms, heavy rain on valley soils, and a Fundy wind that finds any gap in the ridges.",
+  "seasons": {
+   "summer": "Warm, green and pleasant — afternoons near 24°C, nights around 13°C, and sunny days in the valley while fog often hangs over the Bay of Fundy coast just to the north. Apples swell in the orchards, the vineyards ripen, and the farm markets overflow. The world's highest tides surge in and out of the Minas Basin twice a day."
+  },
+  "history": [
+   "On 5 September 1755, the men and boys of the Acadian village of Grand-Pré, just east of today's Wolfville, were ordered into their parish church to hear an announcement from the British commander, Lieutenant-Colonel John Winslow. He read them an order from the colonial government: their lands, houses and livestock were forfeited to the Crown, and they and their families were to be deported. Over the following weeks, more than two thousand people from the Minas Basin were loaded onto ships and scattered to the British colonies along the Atlantic coast; across Nova Scotia, some ten thousand Acadians were expelled. The Grand Dérangement, as the Acadians call it, became the subject of Henry Wadsworth Longfellow's 1847 poem Evangeline, and Grand-Pré is now a UNESCO World Heritage Site.",
+   "The Mi'kmaq have lived in this part of Nova Scotia, Mi'kma'ki, for thousands of years. French Acadian settlers arrived at Grand-Pré around 1680 and built dykes with clever one-way sluice gates called aboiteaux, which let fresh water drain out of the marshes at low tide but kept the salt tides of the Bay of Fundy from flowing in. Over generations they turned the salt marshes into some of the richest farmland in North America. After the expulsion, the British gave the empty farms to settlers from New England, known as the Planters, who arrived in 1760.",
+   "One of the Planter families, the DeWolfs, gave their name to the village of Mud Creek, which was renamed Wolfville in 1830, according to local legend because the ladies of the town were embarrassed to write Mud Creek on their letters. Horton Academy, founded in 1828, grew into Acadia University, which still dominates the town. The Annapolis Valley became famous for its apples, shipped by the barrel to Britain, and the Apple Blossom Festival has been held each spring since 1933. In recent decades, vineyards have spread across the valley, and Nova Scotia's crisp white wines have won a following."
+  ],
+  "deepTitle": "Dykes and tides",
+  "deep": [
+   "The Bay of Fundy has the highest tides in the world, and in the Minas Basin near Wolfville the difference between high and low tide can exceed 15 m. At low tide the harbour at Wolfville empties completely, leaving boats sitting on the red mud. The aboiteau dykes built by the Acadians are still maintained, protecting farmland that lies below the level of the highest tides.",
+   "Longfellow's Evangeline tells the story of a young Acadian woman separated from her fiancé on their wedding day by the expulsion, and her lifelong search for him across America. The poem was enormously popular and made Grand-Pré famous; a statue of Evangeline stands in the memorial park there, beside a church built in 1922 on the site of the original.",
+   "Many of the deported Acadians eventually made their way to Louisiana, then a French and later Spanish colony, where their descendants became known as Cajuns. Others returned to the Maritimes after the war, settling in new communities because their old farms had been given to the Planters. Today Acadian culture thrives in New Brunswick, Nova Scotia and Prince Edward Island.",
+   "The Annapolis Valley's climate, sheltered by North Mountain from the cold, foggy Bay of Fundy and by South Mountain from Atlantic storms, gives it a longer, warmer growing season than most of Nova Scotia. Apples, pears, cherries and grapes thrive, and Nova Scotia's wineries created a province-wide appellation, Tidal Bay, for crisp white wines that suit the cool climate."
+  ]
+ },
+ "hero": {
+  "file": "Cape Blomidon-mid-day.jpg",
+  "alt": "Cape Blomidon above the Annapolis Valley near Wolfville"
+ }
+}

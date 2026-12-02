@@ -1,0 +1,282 @@
+{
+ "id": "cloudcroft-nm",
+ "group": "usa-2",
+ "place": {
+  "id": "cloudcroft-nm",
+  "tier": "C",
+  "country": "USA",
+  "region": "New Mexico",
+  "municipality": "Cloudcroft",
+  "name": "Cloudcroft (Sacramento Mountains)",
+  "lat": 32.9548,
+  "lon": -105.742,
+  "elevationM": 2667,
+  "reliefContext": "Sacramento Mountains sky island above the Tularosa Basin white sands.",
+  "biome": "Mixed conifer / aspen",
+  "koppen": "Dfb / Dfc",
+  "archetypes": [
+   "sky-island-refuge",
+   "monsoon-edge",
+   "alpine-tundra"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "monsoon-lift"
+  ],
+  "summaryShort": "Cool pine-aspen forest at 2700 m above White Sands — the biggest elevation-driven climate contrast in New Mexico.",
+  "summaryImmersive": "Drive from Alamogordo to Cloudcroft — 25 km on the map, over 1800 vertical meters on the ground, and 15°C cooler at the top. The Sacramento Mountains rise abruptly from the Tularosa Basin desert, carrying mixed-conifer forest, aspen, and real winter into a region where gypsum dunes bake below. Summer afternoons stay at 20–24°C; monsoon thunderstorms build over the range daily in July and August; winter brings reliable, skiable snow.",
+  "whyDistinct": "Sharp elevation gradient from desert floor to forested ridge; classic Madrean sky-island behavior with abundant monsoon moisture.",
+  "climate": {
+   "tempHighC": [
+    4.2,
+    5.4,
+    8.6,
+    12.8,
+    17.6,
+    22.4,
+    22.8,
+    21.6,
+    19.2,
+    14.6,
+    9.1,
+    4.4
+   ],
+   "tempLowC": [
+    -8.4,
+    -7.1,
+    -4.8,
+    -1.4,
+    2.8,
+    7.2,
+    9.8,
+    9.2,
+    6.4,
+    1.1,
+    -3.8,
+    -7.8
+   ],
+   "precipMm": [
+    46,
+    40,
+    42,
+    26,
+    30,
+    48,
+    122,
+    112,
+    72,
+    46,
+    32,
+    44
+   ],
+   "snowCm": [
+    30,
+    28,
+    34,
+    12,
+    4,
+    0,
+    0,
+    0,
+    0,
+    5,
+    18,
+    32
+   ],
+   "humidity": [
+    52,
+    50,
+    48,
+    46,
+    48,
+    52,
+    58,
+    60,
+    56,
+    52,
+    50,
+    52
+   ],
+   "sunshinePct": [
+    72,
+    74,
+    76,
+    78,
+    80,
+    82,
+    76,
+    74,
+    78,
+    80,
+    74,
+    72
+   ],
+   "annualPrecipMm": 660,
+   "frostFreeDays": 120,
+   "hardinessZone": "6a"
+  },
+  "soil": {
+   "texture": "Forest loam over limestone/sandstone",
+   "drainage": "good",
+   "phRange": [
+    6.2,
+    7.2
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 40,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Short-season greens",
+    "Alpine flowers"
+   ],
+   "tricky": [
+    "Heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 72,
+   "microclimateUniqueness": 78,
+   "comfort": 64,
+   "resilience": 52,
+   "growability": 40,
+   "tradeoff": 42
+  },
+  "liveSignals": {
+   "costPressure": 46,
+   "accessFriction": 68,
+   "note": "The Sacramento Mountains sky island is a dramatic climate escape, but Cloudcroft's year-round population is tiny and Alamogordo handles groceries, clinics, and major errands. Monsoon flash flooding on the mountain highway is a seasonal access check.",
+   "sources": [
+    {
+     "label": "Village of Cloudcroft — community profile",
+     "url": "https://www.villageofcloudcroft.com/"
+    },
+    {
+     "label": "Gerald Champion Regional Medical Center — Alamogordo",
+     "url": "https://www.gcrmc.org/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "summer-climate refugees"
+  ],
+  "travelFit": [
+   "skiing",
+   "cool escape"
+  ],
+  "whoWouldLove": "High-elevation forest seekers.",
+  "whoMightNot": "Service-dependent.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Cloudcroft feels like a sky island above White Sands — 2700 m of pine-aspen forest where a 26 km drive from Alamogordo climbs some 1,300 vertical metres and drops about 13°C, and July thunderstorms build over the Sacramento crest every afternoon.",
+  "seasons": {
+   "winter": "Snowy and crisp — highs near 4°C, nights near −8°C, reliable ski snow on the ridge, and the Tularosa Basin baking visible below.",
+   "spring": "Melt and green-up — highs climb through the low teens, aspen leaf-out, and the first hikers arrive before monsoon season.",
+   "summer": "Monsoon paradise — highs near 23°C, daily afternoon storms, cool nights in the mid-teens, and an escape from basin heat that can exceed 38°C.",
+   "autumn": "Golden aspen — highs retreat into the mid-teens, first snow on the peaks, and the highway down to the desert closing briefly after heavy storms."
+  },
+  "travelerFit": "Visitors come for summer cool escape, skiing, and the shock of forest above gypsum dunes.",
+  "residentFit": "It rewards summer-climate refugees who accept a tiny year-round population and Alamogordo for groceries and clinics.",
+  "texture": "It asks for a few compromises: wildfire and smoke on drought cycles, monsoon flash flooding on the mountain highway, and access friction."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Cloudcroft coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; fire pressure rising in drought cycles.",
+   "outlook2100": "Conifer stress possible.",
+   "keyShifts": [
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation helps; water and fire are concerns."
+  }
+ },
+ "history": {
+  "why": "The Sacramento Mountains rise in one steep pitch from the Tularosa Basin, so Cloudcroft's mixed conifer and aspen sit more than 1300 vertical metres above the Tularosa floor. Elevation lapse rate does most of the work: summer afternoons stay mild while Alamogordo bakes. The range also lifts monsoon moisture, stacking thunderstorms on the crest that the gypsum basin below barely receives. It is classic Madrean sky-island behavior — a forest island over a desert sea — which is why El Paso once rode a train uphill for blankets in July.",
+  "immersive": "Switchbacks off Alamogordo trade creosote for ponderosa in half an hour, and the air in the village smells of resin and woodsmoke even in July. Clouds snag on the Sacramento crest the way the railroad's name promised. Afternoon monsoon turrets build over the ridge while the Tularosa Basin stays a white glare far below. That contrast is the whole place: a 2667 m forest balcony over gypsum desert. Winter actually snows here. People come up from the basin for that reversal, then discover how thin the grocery shelves are when the highway ices.",
+  "seasons": {
+   "winter": "Real mountain winter above the desert — afternoons near 6°C, nights near −5°C, and snow that piles up in the pines and lingers on north-facing slopes, with the little ski hill open when the storms cooperate. Between storms the sky is the hard blue of high altitude; down on the basin floor, Alamogordo stays bare and sunny.",
+   "summer": "The great escape from desert heat — afternoons near 22°C while the basin below tops 35°C, nights near 10°C, and almost daily monsoon thunderstorms from July that soak the meadows; summer brings close to half of the year's rain. Mornings are clear and pine-scented; by afternoon, carry a raincoat."
+  },
+  "contrasts": [
+   {
+    "label": "Alamogordo (≈25 km W, ≈1,300 m lower)",
+    "note": "On the Tularosa Basin floor, summer afternoons run about 13°C hotter and the year brings roughly half of Cloudcroft's rain."
+   },
+   {
+    "label": "White Sands (basin floor)",
+    "note": "A sea of gypsum dunes glaring in the heat, seen from the village overlooks as a pale band far below the pines."
+   }
+  ],
+  "history": [
+   "In 1898 the railroad builder Charles Eddy needed timber for his line across the desert from El Paso, and the nearest big trees grew on the crest of the Sacramento Mountains, more than 1,300 m above the Tularosa Basin. So he built a railroad straight up the mountain. The Alamogordo and Sacramento Mountain Railway climbed grades as steep as six per cent, doubled back on itself through a switchback and crossed some fifty-eight wooden trestles to reach the top in 1900, where a survey party had camped in the clouds and named the spot Cloudcroft — a croft being a clearing. Locals called it the Cloud-Climbing Railroad.",
+   "The mountains were the homeland of the Mescalero Apache, a high refuge above the desert where families hunted deer and elk and gathered piñon and the agave they roasted in pits; their reservation still covers much of the range to the north. Eddy, however, saw a second business in the cool air. Alongside the log trains he ran excursions for El Paso families escaping the summer heat, and built a grand resort hotel, The Lodge, on the summit. It burned in 1909 and was rebuilt, and in the 1930s it was owned for a time by Conrad Hilton. Beside it lies one of the highest golf courses in the country.",
+   "Trucks replaced the trains, and the last run down the mountain came in 1947. Cloudcroft settled into life as a summer village of cabins and a small ski hill, with Lincoln National Forest all around. In 1947 the government also began studying the sun from nearby Sacramento Peak, where the clear air made a solar observatory possible. In September 2018 that observatory, at the village of Sunspot, was suddenly evacuated and closed for eleven days with FBI agents on site, setting off a worldwide frenzy of alien conspiracy theories; the real reason turned out to be a criminal investigation into a janitor. Fire is the mountain's more serious threat, and the winding highway down to the basin is the only easy way out."
+  ],
+  "deepTitle": "Rails to the clouds",
+  "deep": [
+   "The Mexican Canyon trestle, a curving timber span about 100 m long, is the best-preserved piece of the old railroad and can be seen from an overlook beside the highway. The line was a feat of mountain engineering built in about a year, with gangs of workers hand-laying track on grades that would have been impossible for most railroads. Logging trains brought timber down; excursion trains brought people up, and passengers sometimes got off on the steepest grades to walk alongside.",
+   "The Lodge has a resident ghost. According to the hotel's story, a red-haired chambermaid named Rebecca vanished in the 1930s after her lumberjack lover found her with another man, and she has been seen and heard in the building ever since; the hotel restaurant is named after her. The story is told with relish, and nobody has ever been able to identify the real Rebecca.",
+   "The Mescalero Apache Nation's lands to the north of the village hold Sierra Blanca, a sacred mountain whose summit rises above 3,600 m, and the tribe runs its own ski area and resort. In the nineteenth century the Mescalero were confined to a reservation at Bosque Redondo with the Navajo in the 1860s, escaped, and won a reservation in their own mountains in 1873. Their history of the range is far longer than the railroad's.",
+   "The road up from Alamogordo passes through the only highway tunnel in New Mexico, and in thirty minutes climbs from creosote and dunes to pine and aspen — one of the most dramatic climate transects in the Southwest. That same road is the village's lifeline. Ice, snow and fire can close it, and when the forest burns on the slopes below, smoke climbs straight up into the village from the basin."
+  ]
+ },
+ "hero": {
+  "file": "Mexican Canyon Trestle from the lookout (5032007085).jpg",
+  "alt": "The timber Mexican Canyon Trestle in the mountain forest just outside Cloudcroft, New Mexico"
+ }
+}

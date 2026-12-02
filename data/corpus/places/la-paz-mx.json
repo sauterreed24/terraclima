@@ -1,0 +1,250 @@
+{
+ "id": "la-paz-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "la-paz-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Baja California Sur",
+  "municipality": "La Paz",
+  "name": "La Paz (Sea of Cortez)",
+  "lat": 24.1426,
+  "lon": -110.3128,
+  "elevationM": 10,
+  "reliefContext": "Sheltered Bahía de La Paz on the Sea of Cortez side of Baja Sur.",
+  "biome": "Sonoran desert coast / mangrove",
+  "koppen": "BWh",
+  "archetypes": [
+   "desert-oasis",
+   "humidity-refuge",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "sea-breeze",
+   "hurricane-track"
+  ],
+  "summaryShort": "A warm desert coast facing the Sea of Cortez — winter perfection, hurricane-season heat, and clear turquoise water.",
+  "summaryImmersive": "La Paz sits on a sheltered bay of the Gulf of California, near the southern end of the Baja California peninsula. Winter is the season people come for, with sunny afternoons near 26°C and nights near 12°C. Summer is hot, with afternoons near 37°C, and it turns humid from August as the Gulf warms. On many summer evenings a breeze known as the Coromuel crosses the peninsula from the Pacific and cools the city. Only about 160 mm of rain falls in a year, and nearly half of it comes in September, usually from a passing tropical storm. Water is scarce, and hurricanes are the main hazard.",
+  "whyDistinct": "Cortez warm-water surround produces a distinctly humid summer signature not found on the Pacific-facing Baja coast.",
+  "climate": {
+   "tempHighC": [
+    23.6,
+    25.1,
+    27.4,
+    29.8,
+    32.4,
+    34.6,
+    34.4,
+    34.8,
+    34.1,
+    31.6,
+    27.9,
+    24.8
+   ],
+   "tempLowC": [
+    12.4,
+    12.6,
+    14.1,
+    16.4,
+    19.1,
+    22.1,
+    24.4,
+    24.8,
+    23.8,
+    20.1,
+    16.1,
+    13.4
+   ],
+   "precipMm": [
+    14,
+    6,
+    2,
+    1,
+    1,
+    4,
+    20,
+    30,
+    48,
+    12,
+    6,
+    14
+   ],
+   "annualPrecipMm": 158,
+   "frostFreeDays": 365,
+   "hardinessZone": "11 equiv."
+  },
+  "soil": {
+   "texture": "Sandy alluvial / coastal",
+   "drainage": "excessive",
+   "phRange": [
+    7.4,
+    8.2
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 46,
+   "hardinessZone": "11 equiv.",
+   "growsWell": [
+    "Date palms",
+    "Mango",
+    "Citrus"
+   ],
+   "tricky": [
+    "Temperate crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 38,
+   "microclimateUniqueness": 62,
+   "comfort": 72,
+   "resilience": 44,
+   "growability": 46,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "snowbirds",
+   "marine-adjacent"
+  ],
+  "travelFit": [
+   "whale sharks",
+   "island tourism"
+  ],
+  "whoWouldLove": "Those wanting winter perfection on clear turquoise water.",
+  "whoMightNot": "Year-round heat-averse.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — La Paz municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "La Paz feels like a desert city with its feet in warm water. Its sheltered bay on the Sea of Cortez sees barely 160 mm of rain a year, so winters are bright, dry and near 25°C, while summer pushes afternoons toward 37°C and warms the bay like bathwater, with the evening coromuel breeze off the Pacific bringing relief until hurricane season peaks in September.",
+  "seasons": {
+   "winter": "Clear and dry, afternoons near 26°C and nights near 12°C. Northerly winds can blow for days down the gulf, and gray whales are in the Pacific lagoons across the peninsula.",
+   "spring": "No rain to speak of, and afternoons climbing to about 31°C. The sea is calm and clearing, and the islands offshore are at their best.",
+   "summer": "Hot, near 37°C by day, and increasingly humid as the gulf warms. The evening breeze across the peninsula is what makes the malecón usable after dark.",
+   "autumn": "September is the one wet month and the heart of hurricane season. By November the humidity breaks, afternoons fall to about 30°C, and whale sharks gather in the bay."
+  },
+  "travelerFit": "Visitors come for Isla Espíritu Santo, swimming with whale sharks and sea lions, Balandra's shallow bay, and a waterfront city that still belongs to its residents.",
+  "residentFit": "Winter residents, sailors and divers settle in well. Staying through August and September takes tolerance for heat and a plan for storms.",
+  "texture": "Fresh water is scarce in a desert this dry, and the city leans on a limited aquifer. Hurricanes are infrequent but serious, and late-summer heat and humidity are a yearly trial."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — La Paz 1991–2020",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Intensifying heat; stronger hurricanes.",
+   "outlook2100": "Habitability constrained in summer.",
+   "keyShifts": [
+    {
+     "variable": "Heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Hurricane intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Winter climate stable; summer pressure mounting."
+  }
+ },
+ "history": {
+  "why": "Bahía de La Paz faces the warm Gulf of California, so winter days stay near 25 °C and nights mild, while summer puts 35 °C afternoons together with rising humidity. Pacific-side Baja, including Todos Santos, stays cooler in the same months because of upwelling. Hurricane tracks from August into October are a real season, not a footnote. At 10 m elevation there is no lapse-rate rescue. The bay’s shelter helps boats; it does not cancel heat.",
+  "immersive": "Winter light on the malecón is the easy Mexico people advertise: dry, bright, water in view, a sweater at night. By July the same bay feels close and hot; the Cortez does not cool like the Pacific, and the breeze can arrive already warm. Mangroves at the margins smell of salt mud at low tide. Storm season is a calendar you watch, not a rumor—choppy water, then the long wait on a forecast. Most years the rain still totals little, so dust and desalination talk never leave. Espíritu Santo sits on the horizon as a marine fact: clear water, sea lions, and a city that lives between desert and a warm gulf.",
+  "feel": "La Paz feels like the desert running straight into a turquoise bay. The capital of Baja California Sur sits on a sheltered inlet of the Sea of Cortez, ringed by bare, rust-coloured mountains and cactus-studded hills, and its long seafront promenade, the malecón, faces west across the water, so the sun sets over the bay every evening. It almost never rains. Winters are warm, dry and glorious; summers are fiercely hot, tempered on good evenings by a cool southerly breeze the locals call the coromuel, and late summer and autumn bring the threat of hurricanes.",
+  "seasons": {
+   "winter": "Near-perfect — afternoons near 26°C, nights around 12°C, almost no rain, and day after day of clear blue sky. Northwesterly winds sometimes whip the bay into whitecaps, and whale sharks gather in the plankton-rich water, drawing snorkellers from around the world.",
+   "spring": "Hot and parched — afternoons climbing from about 29°C in March to 34°C by May, with almost no rain at all and the desert at its driest. The evening coromuel breeze starts to blow in from the Pacific, and the water clears to its most dazzling blue.",
+   "summer": "Scorching — afternoons near 37°C, nights around 24°C, and the bay as warm as bathwater. The coromuel cools the evenings, and the town lives outdoors after dark, but by August the air grows humid and the first tropical storms can roll up from the south.",
+   "autumn": "Hot and storm-watched — September is the wettest and most dangerous month, when hurricanes from the Pacific can bring a year's rain in a single night. By November afternoons ease to about 30°C, the skies clear and the snowbirds and sailors return."
+  },
+  "travelerFit": "Visitors come for swimming with whale sharks in the bay, playing with sea lions at Espíritu Santo, kayaking and sailing in the Sea of Cortez, sunsets on the malecón and fish tacos.",
+  "residentFit": "It suits snowbirds, sailors, divers, marine biologists and retirees who want a relaxed, safe seaside capital with glorious winters, and who accept blistering summers, scarce water and the risk of hurricanes.",
+  "contrasts": [
+   {
+    "label": "Todos Santos (≈75 km S, on the Pacific coast)",
+    "note": "Across the peninsula on the Pacific side, the cold California Current keeps Todos Santos several degrees cooler in summer, with fresher, foggier mornings."
+   },
+   {
+    "label": "Cabo San Lucas (≈140 km S, at the tip of the peninsula)",
+    "note": "At the meeting of the Pacific and the Sea of Cortez, Cabo has slightly milder summers but sits more squarely in the path of hurricanes."
+   }
+  ],
+  "history": [
+   "In 1940 the novelist John Steinbeck sailed into the bay of La Paz aboard a sardine boat with his friend, the marine biologist Ed Ricketts, on a voyage to collect specimens in the Sea of Cortez. In the town, he heard a story about a poor Indian boy who found an enormous pearl, thought that it would make him rich and free, and discovered that it brought him only greed, violence and grief, until he threw it back into the sea. Steinbeck turned the tale into a novella, The Pearl, published in 1947, which has been read by generations of schoolchildren. The story touched something real. For four centuries the pearls of La Paz had drawn adventurers, merchants and divers to this desert bay, and made a few men rich at the expense of many others.",
+   "The Pericú and Guaycura peoples fished and gathered pearls in the bay long before Europeans arrived. In 1533 a Spanish mutineer named Fortún Ximénez landed here and was killed by the locals, but his surviving crew brought pearls back to the mainland, and in 1535 Hernán Cortés himself came to found a colony, which failed within two years for lack of food and water. The explorer Sebastián Vizcaíno named the bay La Paz, peace, in 1596, for the friendly welcome he received, and a Jesuit mission was finally founded in 1720, only to be destroyed in the great Pericú revolt of 1734. In 1830, after a hurricane damaged the old capital of Loreto, La Paz became the capital of the territory.",
+   "In November 1853 an American adventurer named William Walker, a filibuster who dreamed of carving out his own empire, captured La Paz with a small private army and proclaimed himself president of the Republic of Lower California. He soon moved his headquarters north, and within a few months his ragged force had been driven back across the border. Through the nineteenth century the pearl beds of the bay made fortunes, as divers in heavy copper helmets harvested the oysters, until overfishing and disease wiped them out by the 1940s. Baja California Sur became a state in 1974, with La Paz as its capital, and today the city lives on government, fishing and tourism, the pearls replaced by whale sharks, sea lions and the islands of the bay."
+  ],
+  "deepTitle": "Pearls of the bay",
+  "deep": [
+   "In the early twentieth century a local businessman named Gastón Vives founded what is often called the world's first commercial pearl farm, on the island of Espíritu Santo, raising millions of pearl oysters in a system of canals and cages. The farm produced pearls for the markets of Europe, but it was destroyed during the Mexican Revolution, and the ruins of its canals can still be seen on the island.",
+   "Espíritu Santo, a short boat ride from La Paz, is a desert island of red cliffs, white beaches and turquoise coves, protected as part of a UNESCO World Heritage Site covering the islands of the Gulf of California. Visitors swim with a colony of playful sea lions at Los Islotes, and the explorer Jacques Cousteau is said to have called the Gulf the aquarium of the world.",
+   "The coromuel, the breeze that cools La Paz on spring and summer evenings, blows from the Pacific across the narrow neck of the peninsula. Legend says it is named after an English pirate, or a ship, called Cromwell, which used the wind to slip in and out of the bay. Without it, the summer nights would be far more oppressive.",
+   "On 1 October 1976 Hurricane Liza struck La Paz, and the earthen dam of El Cajoncito, above the city, burst, sending a wall of water and mud through the poor neighbourhoods built in the dry streambed below. Hundreds of people were killed, making it one of the deadliest disasters in the history of Baja California."
+  ]
+ },
+ "hero": {
+  "file": "Playa Balandra, Baja California Sur, México.jpg",
+  "alt": "Turquoise shallows of Playa Balandra on the Bay of La Paz, Sea of Cortez"
+ }
+}

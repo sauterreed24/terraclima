@@ -1,0 +1,246 @@
+{
+ "id": "wilmington-de",
+ "group": "usa-6",
+ "place": {
+  "id": "wilmington-de",
+  "tier": "C",
+  "country": "USA",
+  "region": "Delaware",
+  "municipality": "Wilmington",
+  "name": "Wilmington (Brandywine–Piedmont)",
+  "lat": 39.7447,
+  "lon": -75.5484,
+  "elevationM": 28,
+  "reliefContext": "Fall-line zone where Piedmont meets coastal plain; Brandywine Creek gorge adds local relief.",
+  "biome": "Temperate mixed forest",
+  "koppen": "Cfa",
+  "archetypes": [
+   "piedmont-transition",
+   "river-valley-moderation",
+   "urban-heat-contrast"
+  ],
+  "drivers": [
+   "river-moderation",
+   "continentality",
+   "aspect-slope"
+  ],
+  "summaryShort": "Corporate capital on a humid-subtropical margin — hotter summers than Philadelphia shore, cooler than DC on some synoptic days.",
+  "summaryImmersive": "Wilmington lies where Brandywine Creek and the Christina River meet the Delaware, on the line between the rolling Piedmont and the flat coastal plain. Summer is warm and humid, with afternoons near 29°C and nights near 19°C. Winter is cool, with afternoons near 7°C and nights near −2°C, and storms often bring a mix of rain and snow. About 1250 mm of precipitation falls evenly through the year. On clear nights the Brandywine valley north of the city runs colder than the built-up riverfront. Flooding is the main risk. The remains of Hurricane Ida pushed the Brandywine to a record height in 2021 and flooded the city's low-lying neighbourhoods.",
+  "whyDistinct": "Small elevation changes and urban fabric interact with Chesapeake–Delaware moisture sources.",
+  "climate": {
+   "tempHighC": [
+    5,
+    7,
+    12,
+    18,
+    24,
+    29,
+    31,
+    30,
+    26,
+    20,
+    13,
+    8
+   ],
+   "tempLowC": [
+    -3,
+    -2,
+    2,
+    7,
+    13,
+    18,
+    21,
+    20,
+    16,
+    9,
+    4,
+    0
+   ],
+   "precipMm": [
+    85,
+    75,
+    100,
+    95,
+    95,
+    110,
+    120,
+    110,
+    105,
+    90,
+    85,
+    95
+   ],
+   "annualPrecipMm": 1165,
+   "frostFreeDays": 200,
+   "hardinessZone": "7a"
+  },
+  "soil": {
+   "texture": "Schist residuum and floodplain silt",
+   "drainage": "moderate",
+   "phRange": [
+    5.5,
+    7
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 70,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Native woodland plants",
+    "Cool greens",
+    "Dogwood"
+   ],
+   "tricky": [
+    "Mediterranean drought herbs"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 30,
+   "microclimateUniqueness": 48,
+   "comfort": 62,
+   "resilience": 54,
+   "growability": 70,
+   "tradeoff": 42
+  },
+  "relocationFit": [
+   "commuters to Philly",
+   "families"
+  ],
+  "travelFit": [
+   "Nemours",
+   "Longwood nearby"
+  ],
+  "whoWouldLove": "Mid-Atlantic suburban life with nearby gorge parks.",
+  "whoMightNot": "Mountain-air seekers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Wilmington",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Wilmington feels like the line where the Piedmont meets the coastal plain: the Brandywine tumbles down the fall line here, the Delaware River and bay moderate the city, summers are humid and winters changeable but mostly mild.",
+  "seasons": {
+   "winter": "Cold but rarely severe, with afternoons near 7°C and nights near −2°C. Storms often bring a mix of snow, sleet and rain.",
+   "spring": "Mild and showery, averaging 18°C by day. The gardens of the Brandywine Valley are at their best in April and May.",
+   "summer": "Humid and warm, about 29°C by day and 19°C at night, with thunderstorms on many afternoons.",
+   "autumn": "Dry, clear days in October, with afternoons averaging 20°C over the season and good color along the Brandywine."
+  },
+  "travelerFit": "Visitors come for the du Pont estates and gardens: Longwood, Winterthur, Nemours and Hagley, all within a short drive.",
+  "residentFit": "A small banking and corporate city within commuting distance of Philadelphia. It suits families and professionals who want the Northeast Corridor without big-city scale.",
+  "texture": "Flooding is the main hazard: the remnants of Ida in 2021 sent the Brandywine to a record crest through the city's east side. Summer storms and humidity are routine."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — New Castle County AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Wetter extremes; longer pollen season.",
+   "outlook2100": "Urban heat intensifies.",
+   "keyShifts": [
+    {
+     "variable": "Heavy rain",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "River flooding remains the acute hazard."
+  }
+ },
+ "history": {
+  "why": "Wilmington occupies the fall line, where Piedmont rock meets coastal-plain sediments and Brandywine Creek cuts a gorge steep enough to power mills. The Christina and Delaware rivers bring estuarine moisture; the city is slightly more continental than the New Jersey shore and slightly less hot than interior Piedmont towns on some summer days. Small hills and the gorge organize night drainage. Urban fabric and Chesapeake–Delaware humidity do the rest. It is a Cfa hinge, not a mountain climate and not quite the open bay.",
+  "immersive": "Humidity arrives from the Delaware and the Chesapeake even when the Brandywine gorge feels a degree cooler. Summer afternoons near 30 °C, winter nights that can drop below −3 °C, and a long green season in mixed forest. After rain the creek runs the color of Piedmont clay. You smell tidewater mud downtown and leaf mold in the parks above the millrace. Nor’easters and remnant tropical rains both flood the same low streets. The corporate towers are a dry indoor climate; the lived city is a wet Mid-Atlantic terrace with a rocky creek as its original engine.",
+  "feel": "Wilmington feels like a small city with old money in its hills. Delaware's largest city grew up where Brandywine Creek tumbles off the Piedmont into the Christina River, and the du Pont family's gunpowder mills along the Brandywine became the root of one of America's great industrial fortunes, leaving grand estates, gardens and museums scattered through the wooded valley. The climate is humid and four-seasoned: summers hot and sticky, winters cold, grey and changeable, and spring and autumn long and lovely.",
+  "seasons": {
+   "winter": "Cold, grey and changeable — afternoons near 7°C, nights just below freezing, and a mix of rain, sleet and snow from nor'easters and clipper storms. Snow comes several times a winter, though it often melts quickly. The Brandywine's gorge holds ice and the bare trees reveal the old mill ruins along its banks.",
+   "spring": "Fresh and flowering — afternoons warming from about 12°C in March to 24°C by late May, the gardens of the Brandywine Valley — Winterthur, Nemours and nearby Longwood — bursting into bloom, and frequent rain showers. Late frosts are possible into April.",
+   "summer": "Hot and humid — afternoons near 30°C, nights around 19°C, and afternoon thunderstorms that roll across the Piedmont. Heat waves can push temperatures above 35°C. The shady Brandywine Park and the riverfront are the city's cool retreats.",
+   "autumn": "Mild and colourful — September afternoons near 26°C easing to about 13°C by November, with crisp, clear days and the forests of the Brandywine Valley turning red and gold by late October."
+  },
+  "travelerFit": "Visitors come for the du Pont estates and gardens of the Brandywine Valley — Winterthur, Nemours, Hagley and nearby Longwood — the Delaware Art Museum and the riverfront, within easy reach of Philadelphia.",
+  "contrasts": [
+   {
+    "label": "Philadelphia (≈45 km NE)",
+    "note": "The bigger city up the Delaware has a nearly identical climate, with slightly warmer nights from its larger urban heat island."
+   },
+   {
+    "label": "Lewes & the Delaware beaches (≈150 km S)",
+    "note": "Down on the coast, ocean and bay breezes keep summer afternoons a couple of degrees cooler, and winters are milder."
+   }
+  ],
+  "history": [
+   "For more than forty years, a Quaker merchant named Thomas Garrett ran a hardware store in Wilmington and helped people escaping slavery find their way north. Wilmington was the last major stop before the free state of Pennsylvania, and Garrett sheltered, fed, clothed and guided around 2,700 people to freedom, including many brought by Harriet Tubman, who considered him one of her closest friends. In 1848 a court fined him so heavily for helping a family escape that he was left bankrupt. As he left the courtroom, he reportedly told the judge that if anyone knew of a fugitive who needed help, they should send them to him. When Garrett died in 1871, Black residents of Wilmington carried his coffin through the streets.",
+   "In 1638 two Swedish ships, the Kalmar Nyckel and the Fogel Grip, landed at a rocky point on the Christina River, and Swedish and Finnish settlers built Fort Christina, the first permanent European settlement in the Delaware Valley. They are credited with bringing the log cabin to America. The Dutch seized the colony in 1655, and the English took it in 1664. A town grew around the fort and was named Wilmington in 1739. In 1802 a French immigrant named Éleuthère Irénée du Pont built a gunpowder mill on the Brandywine River just outside the city, founding a company that would shape Wilmington's history for two centuries.",
+   "The DuPont company grew from gunpowder into chemicals, and in 1935 its researchers in Wilmington invented nylon, which made its debut in women's stockings in 1939. The city became a corporate capital, especially after Delaware's business-friendly laws made it the legal home of most of America's largest corporations. After the assassination of Martin Luther King Jr. in 1968, riots broke out, and the National Guard occupied the city for nine months, the longest such occupation of an American city since Reconstruction. Wilmington is also the hometown of President Joe Biden, who commuted daily by train to Washington during his decades in the Senate."
+  ],
+  "deepTitle": "Powder and nylon",
+  "deep": [
+   "Making gunpowder was dangerous work. The du Pont mills on the Brandywine were built with thick stone walls on three sides and light wooden roofs facing the river, so that any explosion would be directed out over the water. Explosions still happened; one in 1818 killed about forty workers. The mills and the du Pont family home are now part of the Hagley Museum.",
+   "Nylon was developed by a team led by the chemist Wallace Carothers at DuPont's Experimental Station on the Brandywine. When nylon stockings went on sale nationwide in 1940, women lined up to buy them, and millions of pairs sold in days. During the Second World War, nylon was used for parachutes and ropes, and stockings became scarce.",
+   "The Swedish and Finnish settlers of New Sweden built their homes from round logs notched at the corners, a technique they brought from the forests of Scandinavia. The log cabin spread across the American frontier and became a symbol of pioneer life. A replica of the Kalmar Nyckel, launched in 1997, sails from Wilmington as Delaware's tall ship.",
+   "The du Pont family built grand estates around Wilmington, including Winterthur, now a museum of American decorative arts with vast gardens, and Nemours, with formal French gardens. Pierre S. du Pont created Longwood Gardens just over the Pennsylvania line. These estates and gardens make the Brandywine Valley one of the great garden regions of the United States."
+  ]
+ },
+ "hero": {
+  "file": "Brandywine Park River.JPG",
+  "alt": "The Brandywine running through Brandywine Park in Wilmington"
+ }
+}

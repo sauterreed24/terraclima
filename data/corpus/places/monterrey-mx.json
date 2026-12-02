@@ -1,0 +1,247 @@
+{
+ "id": "monterrey-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "monterrey-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Nuevo León",
+  "municipality": "Monterrey",
+  "name": "Monterrey (Sierra Madre Foothills)",
+  "lat": 25.6866,
+  "lon": -100.3161,
+  "elevationM": 540,
+  "reliefContext": "Northeastern Mexico at the foot of the Sierra Madre Oriental; semi-arid basin opening to Gulf moisture.",
+  "biome": "Tamaulipan thornscrub and urban heat island",
+  "koppen": "BSh",
+  "archetypes": [
+   "monsoon-edge",
+   "basin-inversion",
+   "urban-heat-contrast"
+  ],
+  "drivers": [
+   "monsoon-lift",
+   "continentality",
+   "elevation-lapse-rate",
+   "inversion"
+  ],
+  "summaryShort": "Hot continental city where summer monsoon storms break afternoon heat and winter cold fronts occasionally reach the tropics of Cancer.",
+  "summaryImmersive": "Monterrey lies at about 540 m at the foot of the Sierra Madre Oriental, in a valley framed by the saddle-shaped Cerro de la Silla. The lowlands are semi-arid and hot. Summer afternoons average about 36°C and the heat lasts from May to September. Winter is mild, with afternoons near 23°C and nights near 8°C, broken by short, sharp cold fronts from the north. About 480 mm of rain falls in a year, and September brings nearly a third of it, often from tropical storms off the Gulf that flood the dry bed of the Santa Catarina River. Drought empties the reservoirs in other years. The forested slopes of Chipinque, above the city, are much cooler.",
+  "whyDistinct": "Strong elevation contrast between basin floor and summits within a one-hour drive creates tourist-popular microclimates (Chipinque, Garcia).",
+  "climate": {
+   "tempHighC": [
+    20,
+    22,
+    26,
+    29,
+    32,
+    34,
+    35,
+    35,
+    31,
+    28,
+    24,
+    21
+   ],
+   "tempLowC": [
+    8,
+    10,
+    13,
+    16,
+    19,
+    21,
+    22,
+    22,
+    19,
+    16,
+    11,
+    9
+   ],
+   "precipMm": [
+    18,
+    18,
+    22,
+    35,
+    70,
+    95,
+    80,
+    85,
+    120,
+    55,
+    25,
+    20
+   ],
+   "annualPrecipMm": 643,
+   "frostFreeDays": 365,
+   "hardinessZone": "10a"
+  },
+  "soil": {
+   "texture": "Alluvium and limestone residuum",
+   "drainage": "good",
+   "phRange": [
+    7,
+    8.2
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 58,
+   "growsWell": [
+    "Citrus (protected)",
+    "Agave",
+    "Xeriscape natives"
+   ],
+   "tricky": [
+    "Cool-climate fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 32,
+   "microclimateUniqueness": 64,
+   "comfort": 52,
+   "growability": 58,
+   "resilience": 44,
+   "tradeoff": 56
+  },
+  "relocationFit": [
+   "manufacturing",
+   "startup scene"
+  ],
+  "travelFit": [
+   "Chipinque",
+   "Cola de Caballo"
+  ],
+  "whoWouldLove": "Business travelers who want mountain access near a major hub.",
+  "whoMightNot": "Clean-air purists on stagnant inversion days.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Monterrey municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Monterrey feels like a hot industrial valley pressed against a mountain wall. The Sierra Madre Oriental rises abruptly on the south side of the city, with the saddle-shaped Cerro de la Silla above it, and the basin traps heat: summer afternoons average 36°C. Rain is scarce until September, when Gulf moisture and tropical systems bring the wettest month of the year.",
+  "seasons": {
+   "winter": "Mostly mild and sunny, near 23°C by day and 8°C at night, but changeable. A norte can drop the temperature sharply in an afternoon and leave drizzle for days.",
+   "spring": "Heat arrives early. Afternoons average 31°C and can run far higher by May, with dry wind off the plateau.",
+   "summer": "For three months the afternoons average 36°C and the nights stay near 22°C. Rain is sparse, and people escape to the canyons and pine forest of Chipinque above the city.",
+   "autumn": "By a wide margin the wettest month is September, often because of tropical systems coming off the Gulf. October and November are the reward: clear, with afternoons near 29°C and easing."
+  },
+  "travelerFit": "Business brings most visitors. Those with time go to Chipinque, the Huasteca canyon, the Cola de Caballo waterfall and the city's museums.",
+  "residentFit": "Mexico's main industrial city pays well by national standards and has first-rate hospitals and universities. The price is heat, traffic and poor air.",
+  "texture": "Water supply failed for months in the 2022 drought, when taps ran dry across the city. Hurricanes do the opposite: Gilbert in 1988 and Alex in 2010 sent the Santa Catarina River through town in flood."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Monterrey / INEGI climate summaries",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "More heat-wave days; variable monsoon.",
+   "outlook2100": "Water stress dominates regional planning.",
+   "keyShifts": [
+    {
+     "variable": "Urban heat",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Sierra reservoirs buffer but compete with growth."
+  }
+ },
+ "history": {
+  "why": "A semi-arid basin at 540 m opens toward Gulf moisture while the Sierra Madre Oriental walls the west. Summer convection slams into that escarpment; winter norte fronts can still arrive near the Tropic of Cancer. Urban heat and industrial inversions make nights warmer than the surrounding thornscrub. Annual rain is only about 475 mm, so most of the year is bright, dusty, and thirsty. Chipinque, an hour uphill, is oak-pine, a different climate, which is the local relief in a single sentence. The sierra does not cool the valley floor. It only offers an exit.",
+  "immersive": "Cerro de la Silla’s saddle is the first thing the eye reads, but the skin reads heat. Monterrey’s basin floor spends long stretches with afternoon highs in the mid-30s °C, then a summer storm against the sierra that can throw hail and a flash of cool air. Winter nights near 7 °C feel like a norte, not like highland Mexico. Inversion mornings smear the skyline. The Santa Catarina channel is dry until it is not. Elevation contrast, not a sea breeze, is the escape hatch.",
+  "feel": "Monterrey feels like an industrial powerhouse built in a frying pan. Mexico's wealthiest big city spreads across a basin at the foot of the Sierra Madre Oriental, ringed by jagged limestone mountains, among them the twin-humped Cerro de la Silla, the saddle, which towers over the skyline of glass office towers, steelworks and breweries. The heat is the defining fact: summers are long and blistering, often humid, and the mountains trap the haze, while winters are mild and dry, interrupted by sudden, biting cold fronts from Texas. Late summer and autumn bring the year's rain, sometimes in torrents.",
+  "seasons": {
+   "winter": "Mild and changeable — afternoons near 23°C on most days, nights around 8°C, but every so often a cold front sweeps down from Texas and drops the temperature sharply, with grey skies, wind and drizzle. Between fronts, it is sunny and pleasant.",
+   "spring": "Hot and getting hotter — afternoons climbing from about 28°C in March to 34°C by May, with dry, dusty air, the occasional violent thunderstorm, and the long summer heat already arriving by late spring.",
+   "summer": "Blistering — afternoons near 36°C, nights around 22°C, and spells of humid heat that push the thermometer past 40°C. The mountains trap the haze, the air conditioners hum, and occasional thunderstorms bring brief relief.",
+   "autumn": "Hot then wet — September is the rainiest month, when tropical storms and hurricanes from the Gulf can unleash floods down the Santa Catarina River, before the weather cools to about 25°C by November."
+  },
+  "travelerFit": "Visitors come for the dramatic mountains around the city — Cerro de la Silla, the Huasteca canyon, the García caves and Cola de Caballo waterfall — Parque Fundidora, cabrito and the city's football rivalries.",
+  "residentFit": "It suits professionals, engineers and families drawn by one of the strongest job markets in Mexico and excellent universities, and who can handle long, blistering summers, smog and traffic.",
+  "contrasts": [
+   {
+    "label": "Saltillo (≈85 km W, ≈1,050 m higher)",
+    "note": "Up on the high desert beyond the mountains, Saltillo is several degrees cooler on summer afternoons, with drier air and cooler nights."
+   },
+   {
+    "label": "Chipinque (≈10 km S, ≈800 m higher)",
+    "note": "Up on the forested slopes of the Sierra Madre above the city, the park of Chipinque is cooler and greener, a refuge from the heat of the basin."
+   }
+  ],
+  "history": [
+   "In 1579 King Philip II of Spain granted a Portuguese-born adventurer named Luis de Carvajal y de la Cueva a vast territory in the northeast of New Spain, called the New Kingdom of León, and Carvajal brought with him settlers from Spain and Portugal, many of them conversos, Jews who had been forced to convert to Christianity. Some secretly kept their old faith. The Inquisition arrested Carvajal for failing to denounce them, and he died in prison in 1591. In December 1596 his nephew, Luis de Carvajal the Younger, his mother and several of his sisters were burned at the stake in Mexico City for practising Judaism. That same year, on 20 September 1596, Carvajal's former lieutenant, Diego de Montemayor, founded a small town beside the springs of Santa Lucía, at the foot of the Sierra Madre, and named it Monterrey.",
+   "For two centuries Monterrey was a small, isolated frontier town, threatened by floods from the Santa Catarina River and by the nomadic peoples of the north, who fought the Spanish slave raids and settlements. In September 1846, during the war with the United States, the American general Zachary Taylor attacked the city, and after three days of house-to-house fighting, its defenders surrendered. In the second half of the nineteenth century, Monterrey grew rich from trade with Texas, especially during the American Civil War, when Confederate cotton was smuggled across the border.",
+   "With the arrival of the railway in the 1880s, Monterrey became Mexico's first great industrial city. In 1890 the Cuauhtémoc brewery was founded, followed by glassworks, cement plants and, in 1900, the Fundidora, the first steelworks in Latin America. Its business families built powerful companies that still dominate the Mexican economy. The Fundidora closed in 1986, and its site is now a park, its old blast furnaces turned into a museum. Today Monterrey's metropolitan area is Mexico's second-largest, home to multinational companies, universities and a booming manufacturing industry."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "In September 1988 Hurricane Gilbert dumped torrential rain on the mountains around Monterrey, and the normally dry bed of the Santa Catarina River became a raging torrent that swept away buses, cars and people. Hundreds of people died across the region. In 2010 Hurricane Alex brought similar floods, and the river, now lined with roads and parks, is a constant reminder of the danger.",
+   "The Cerro de la Silla, the saddle mountain, rises east of the city to about 1,800 m, its two peaks resembling a horse's saddle. It is the symbol of Monterrey, and hikers climb its steep trails for views over the city. To the west, the Huasteca canyon and the caves of García offer dramatic limestone landscapes within an hour's drive.",
+   "Monterrey's signature dish is cabrito, young goat roasted slowly over coals, a tradition that some trace to the Sephardic conversos who settled the region. The city is also famous for its carne asada, eaten at weekend barbecues, and for its beer, brewed in the city since the nineteenth century.",
+   "Monterrey's heat comes from its position in a low basin, far from the sea, shielded by mountains. In summer the air stagnates, and haze and pollution are trapped against the mountains, making Monterrey one of the most polluted cities in Mexico. The same mountains, though, offer relief: the forested heights of Chipinque are only a short drive from the city centre."
+  ]
+ },
+ "hero": {
+  "file": "View of Monterrey (2015).jpg",
+  "alt": "Cerro de la Silla rising above Monterrey"
+ }
+}

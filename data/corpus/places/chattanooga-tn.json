@@ -1,0 +1,272 @@
+{
+ "id": "chattanooga-tn",
+ "group": "usa-4",
+ "place": {
+  "id": "chattanooga-tn",
+  "tier": "C",
+  "country": "USA",
+  "region": "Tennessee",
+  "municipality": "Chattanooga",
+  "name": "Chattanooga (Tennessee River Gap)",
+  "lat": 35.0456,
+  "lon": -85.3097,
+  "elevationM": 210,
+  "reliefContext": "Tennessee River gorge through Cumberland Plateau; valley wind channeling and urban heat island.",
+  "biome": "Oak–hickory forest and riparian corridor",
+  "koppen": "Cfa",
+  "archetypes": [
+   "river-valley-moderation",
+   "gap-wind-corridor",
+   "urban-heat-contrast"
+  ],
+  "drivers": [
+   "river-moderation",
+   "gap-winds",
+   "aspect-slope"
+  ],
+  "summaryShort": "River-gorge city where summer humidity is serious but gorge winds and elevation dips add local variety.",
+  "summaryImmersive": "Chattanooga lies where the Tennessee River cuts through the Cumberland Plateau, with Lookout Mountain and Signal Mountain standing above the city. Summer is hot and humid, with afternoons near 31°C and nights near 19°C, and the valley holds heat and haze on still days. Winter is short and mild, with afternoons near 12°C and nights just above freezing, and snow is light and mostly on the ridges. About 1450 mm of rain falls in a year, with the most from December to March. Spring and late autumn bring severe thunderstorms and the occasional tornado. The plateau tops, 300 m or more above the river, are noticeably cooler.",
+  "whyDistinct": "Gorge topography + long north-south valley alignment organizes diurnal breezes and storm tracks differently than flat Gulf South.",
+  "climate": {
+   "tempHighC": [
+    10,
+    13,
+    18,
+    23,
+    27,
+    31,
+    33,
+    32,
+    29,
+    23,
+    17,
+    12
+   ],
+   "tempLowC": [
+    0,
+    2,
+    6,
+    11,
+    16,
+    20,
+    22,
+    21,
+    18,
+    11,
+    5,
+    2
+   ],
+   "precipMm": [
+    120,
+    115,
+    130,
+    110,
+    110,
+    105,
+    120,
+    95,
+    90,
+    85,
+    110,
+    120
+   ],
+   "humidity": [
+    72,
+    68,
+    66,
+    66,
+    72,
+    74,
+    76,
+    78,
+    78,
+    74,
+    72,
+    73
+   ],
+   "sunshinePct": [
+    50,
+    54,
+    58,
+    64,
+    64,
+    64,
+    62,
+    62,
+    62,
+    64,
+    56,
+    48
+   ],
+   "annualPrecipMm": 1320,
+   "frostFreeDays": 210,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Residuum and alluvium on shale/sandstone",
+   "drainage": "moderate",
+   "phRange": [
+    5.8,
+    7
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 72,
+   "growsWell": [
+    "Dogwood",
+    "Azaleas",
+    "Warm-season vegetables"
+   ],
+   "tricky": [
+    "Dry-loving Mediterranean herbs"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 42,
+   "microclimateUniqueness": 62,
+   "comfort": 58,
+   "growability": 72,
+   "resilience": 52,
+   "tradeoff": 44
+  },
+  "relocationFit": [
+   "outdoor families",
+   "logistics workers"
+  ],
+  "travelFit": [
+   "Lookout Mountain",
+   "riverfront"
+  ],
+  "whoWouldLove": "Southeastern urban life with real topography.",
+  "whoMightNot": "Dry-climate devotees.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Chattanooga",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Chattanooga feels like a river city cut into the mountains: the Tennessee River loops through a gorge in the Cumberland Plateau, and the ridges that wall it in — Lookout, Signal, Missionary — hold summer humidity on the valley floor while their crests run a few degrees cooler. Summers are long and steamy; winters are short and mostly mild.",
+  "seasons": {
+   "winter": "Short, wet and mild. Afternoons average 12°C and nights hover just above freezing, with about 410 mm of rain over three months and snow only now and then, more often on the ridge tops.",
+   "spring": "Warm by April, with afternoons near 23°C and dogwoods out along the ridges. It is also the main season for severe thunderstorms and tornado watches.",
+   "summer": "Steamy in the valley: about 31°C by day, nights near 19°C, and haze held in by the ridges. The tops of Lookout and Signal mountains catch more breeze.",
+   "autumn": "The driest, clearest stretch. October afternoons run near 23°C, and color comes down the walls of the Tennessee River Gorge into early November."
+  },
+  "travelerFit": "Visitors come for Lookout Mountain, the riverfront and the aquarium, and for rock climbing and trails that start minutes from downtown.",
+  "residentFit": "It suits families and outdoor people who want a mid-sized city with climbing, paddling and trails close by, and who accept humid summers.",
+  "texture": "River and creek flooding is the main hazard, managed but not removed by the TVA dams upstream. Summer heat and humidity sit in the valley, and spring storms can be violent."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Chattanooga AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/",
+    "note": "Cross-checks the winter-and-spring precipitation maximum in the Tennessee Valley."
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "More intense summer rainfall; longer pollen season.",
+   "outlook2100": "Humid heat stress rises.",
+   "keyShifts": [
+    {
+     "variable": "Heavy rain",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "River flooding is the acute hazard."
+  }
+ },
+ "history": {
+  "why": "Chattanooga is a humid subtropical river city threaded through a plateau gap, not a generic Gulf South grid. The Tennessee’s gorge channels diurnal breezes and storm tracks, while Lookout and Signal mountains add aspect contrasts the valley floor then wraps in urban heat. Summers are as sticky as Birmingham’s; the difference is topography that creates overlooks, gap winds, and cooler ridge nights a short drive from the basin. About 1,450 mm of rain and a flood history come with the same river that supplies the scenery. Nearby plateau towns are cooler and foggier; nearby flatlands lack the notch. The gap is the climate mechanism and the historical one.",
+  "immersive": "Summer in Chattanooga is a wet weight. The Tennessee slides through downtown under a haze that the plateau walls seem to hold in place, afternoons near 32°C, nights that do not truly cool in the basin. Drive up Lookout and the air thins a little; the river becomes a silver bend at Moccasin. Spring and fall are the living seasons, thunderstorms marching the fronts, dogwoods and then color on the ridges. Winter is short, with a dusting on the high rims more often than in the streets. About 1,450 mm of rain falls in a year. Humidity is the climate. The gorge is what makes that humidity feel like a room with a view.",
+  "seasons": {
+   "winter": "Mild, damp and changeable — afternoons near 12°C, nights just above freezing, and long stretches of grey rain broken by bright, crisp days. A light snow or ice storm comes once or twice in most winters and briefly paralyses the city. The ridges around town show their rock outcrops through the bare trees, and fog often fills the river gorge on cold mornings.",
+   "spring": "Lush and stormy — afternoons warming from about 17°C in March to 28°C by late May, dogwoods and redbuds blooming on the ridges, and strong thunderstorms that can bring hail and the risk of tornadoes. Rain is frequent, and the river runs high. By May, the climbers and paddlers are out in force.",
+   "summer": "Hot and steamy — afternoons near 32°C, nights around 20°C, humidity that hangs in the river valley, and afternoon thunderstorms that rumble over the ridges. The river, the climbing crags and the cool caves of Lookout Mountain are the escapes, and summer evenings come alive with fireflies.",
+   "autumn": "Warm then glorious — September afternoons near 29°C give way to cooler, drier days by October, with afternoons around 23°C and leaves turning red and gold on the ridges by late in the month. It's the best season for hiking and for views from the mountaintops."
+  },
+  "contrasts": [
+   {
+    "label": "Lookout Mountain summit (≈10 km SW, ≈450 m higher)",
+    "note": "Up on the mountain above the city, afternoons run a few degrees cooler, and the occasional winter snow that misses downtown sticks around."
+   },
+   {
+    "label": "Monteagle, Cumberland Plateau (≈70 km NW, ≈380 m higher)",
+    "note": "Up on the plateau, summers are noticeably cooler and fog and ice are more common than in the river valley."
+   }
+  ],
+  "history": [
+   "On 24 November 1863, Union troops climbed the steep, wooded slopes of Lookout Mountain above Chattanooga to attack the Confederate soldiers dug in near the top. A thick fog clung to the mountain that day, and the soldiers fighting in the mist could barely see each other; from the valley below, the battle could only be heard, not seen. When the fog lifted the next morning, Union soldiers raised a giant American flag on the summit. Newspapers called it the Battle Above the Clouds. Later that day Union troops stormed Missionary Ridge and broke the Confederate siege of Chattanooga, opening the way for General Sherman's march into Georgia.",
+   "Chattanooga stands where the Tennessee River cuts through the mountains, a natural gateway that made it valuable to every power that came. The land south of the river belonged to the Cherokee, and in 1816 John Ross, who would become the Cherokee Nation's principal chief, opened a trading post and ferry here called Ross's Landing. In 1838 Ross's Landing became one of the main departure points for the forced removal of the Cherokee to Oklahoma, the Trail of Tears. A city grew on the site, and the railroads that converged here made it a prize in the Civil War.",
+   "After the war Chattanooga became an industrial city of iron foundries and mills. In 1899 two local lawyers bought the right to bottle Coca-Cola for almost nothing from the company's owner, who did not believe bottling had a future; their bottling business made them, and Coca-Cola, rich. By the 1960s the city's factories had made its air so polluted that a federal report named it among the dirtiest in America. Chattanooga cleaned up, rebuilt its riverfront around an aquarium and a pedestrian bridge, and reinvented itself as an outdoor-sports city and, as one of the first American cities to offer gigabit internet to every home, as Gig City."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The fighting around Chattanooga in the autumn of 1863 began with a Confederate victory at Chickamauga in September, the bloodiest battle of the war in the West, after which the defeated Union army retreated into Chattanooga and was besieged. General Grant arrived in October, opened a supply route called the Cracker Line, and in late November launched the attacks that broke the siege. In 1890 Congress made the battlefields the first national military park in the United States.",
+   "The Coca-Cola bottlers, Benjamin Thomas and Joseph Whitehead, signed their contract with Asa Candler, the owner of Coca-Cola, in 1899. Candler reportedly charged them a single dollar for the rights, believing the future of the drink lay in soda fountains. The two men set up a system of franchised bottlers across the country, and by the time the company realised its mistake, the bottling system had made Coca-Cola available everywhere.",
+   "Chattanooga's famous song, the Chattanooga Choo Choo, was recorded by Glenn Miller's orchestra in 1941 and became the first record ever awarded a gold disc for selling more than a million copies. The blues singer Bessie Smith, the Empress of the Blues, was born in Chattanooga in 1894 and sang on its street corners as a child. A museum and cultural centre in the city honour her.",
+   "Lookout Mountain has drawn tourists since the nineteenth century. The Incline Railway, opened in 1895, is one of the steepest passenger railways in the world, and in 1928 a cave explorer named Leo Lambert found an underground waterfall deep inside the mountain and named it Ruby Falls, after his wife. Rock City, a garden of giant boulders on the mountaintop, was advertised on the roofs of hundreds of barns across the South with the words See Rock City, one of the most famous roadside campaigns in America."
+  ]
+ },
+ "hero": {
+  "file": "Chattanooga, Tennessee (2023).jpg",
+  "alt": "Downtown Chattanooga and the Tennessee River valley seen from a mountainside above the city"
+ }
+}

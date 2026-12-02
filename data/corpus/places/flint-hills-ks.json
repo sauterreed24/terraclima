@@ -1,0 +1,444 @@
+{
+ "id": "flint-hills-ks",
+ "group": "usa-4",
+ "place": {
+  "id": "flint-hills-ks",
+  "tier": "B",
+  "country": "USA",
+  "region": "Kansas",
+  "municipality": "Cottonwood Falls",
+  "name": "Flint Hills",
+  "lat": 38.3706,
+  "lon": -96.5428,
+  "elevationM": 400,
+  "reliefContext": "A ~320 km north–south band of chert-capped Permian limestone rising 60–100 m above adjacent lowlands — the rock was too hard and cherty to be plowed, which is the entire reason the prairie survived here.",
+  "biome": "Tallgrass prairie (big bluestem, Indiangrass, switchgrass) — the largest intact tract remaining in North America",
+  "koppen": "Cfa",
+  "archetypes": [
+   "thermal-belt",
+   "badland-steppe"
+  ],
+  "drivers": [
+   "aspect-slope",
+   "continentality",
+   "river-moderation"
+  ],
+  "summaryShort": "The last great tallgrass prairie — 1.6 million hectares of chert-uplifted limestone that plow-and-cornfield agriculture could not conquer.",
+  "summaryImmersive": "The Flint Hills exist because the rock beneath them won. When 19th-century settlers tried to break the sod, their plows broke instead — the Permian limestone here is shot through with chert nodules that shatter steel. So one of the continent's great ecosystems survived almost by accident: roughly 1.6 million hectares of unbroken tallgrass prairie, the single largest remnant of what once covered some 69 million hectares of mid-North America. Climate is continental humid subtropical, on the cusp of Dfa territory to the north — hot muggy summers, mild sunny winters broken by periodic arctic outbreaks, and a spring wildfire season that the ranching community has turned into a cultural event. Ride the Tallgrass Prairie Preserve at dawn in June and the grass is already chest-high; by September it's taller than a person on horseback.",
+  "whyDistinct": "The Flint Hills preserve the only remaining tallgrass prairie of landscape scale — the ecosystem, the deep-rooted soil, and the Permian-limestone topographic break that drives steep aspect-driven contrasts at fine scale. Fire is part of the climate: the April–May 'range burning' window produces some of the most intense managed-fire atmospheric signatures observed in North America.",
+  "climate": {
+   "tempHighC": [
+    5.6,
+    8.4,
+    14.3,
+    20.2,
+    25.1,
+    30.4,
+    33.2,
+    32.6,
+    28.2,
+    21,
+    13.2,
+    7.2
+   ],
+   "tempLowC": [
+    -7.3,
+    -4.8,
+    0.3,
+    6.8,
+    12.9,
+    18.3,
+    20.8,
+    19.6,
+    14.2,
+    6.8,
+    0.2,
+    -5.4
+   ],
+   "precipMm": [
+    28,
+    42,
+    78,
+    96,
+    128,
+    132,
+    108,
+    96,
+    94,
+    82,
+    48,
+    32
+   ],
+   "snowCm": [
+    10,
+    8,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    8
+   ],
+   "humidity": [
+    70,
+    70,
+    66,
+    64,
+    68,
+    70,
+    68,
+    70,
+    70,
+    66,
+    68,
+    70
+   ],
+   "sunshinePct": [
+    58,
+    60,
+    62,
+    64,
+    64,
+    70,
+    76,
+    74,
+    68,
+    66,
+    58,
+    56
+   ],
+   "annualPrecipMm": 964,
+   "frostFreeDays": 188,
+   "gdd10": 2700,
+   "hardinessZone": "6b",
+   "chillHours": 1600,
+   "diurnalSummerC": 13,
+   "diurnalWinterC": 12
+  },
+  "soil": {
+   "texture": "Florence / Clime cherty silt loam over Permian limestone",
+   "drainage": "good",
+   "phRange": [
+    6.6,
+    7.6
+   ],
+   "organicMatterPct": [
+    3,
+    5
+   ],
+   "waterHolding": "moderate",
+   "notes": "The cherty soil profile is precisely why the prairie was never plowed — the same reason it still sequesters some of the deepest carbon of any soil in North America."
+  },
+  "growability": {
+   "score": 60,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Native prairie forage",
+    "Sorghum",
+    "Hay and grass-fed beef",
+    "Hardy fruit (peach on valley slopes)",
+    "Market-garden vegetables on limestone-flat ground"
+   ],
+   "tricky": [
+    "Anything needing deep tillage on the uplands",
+    "Acid-loving plants",
+    "Blueberries"
+   ],
+   "homeGarden": "Valley farms on Cottonwood River alluvium are productive; uplands are for grazing. Peaches on south-facing limestone benches can outperform nominal hardiness zone by a solid half-step."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Prescribed fire is central to management; wildfire risk rises with cured fuel load under drought."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Flash flooding on Cottonwood and Kansas River tributaries."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Prescribed-burn smoke creates regionally notable air-quality events in April."
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable",
+    "note": "Supercell thunderstorms; tornado risk squarely on the western side of Tornado Alley."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 25,
+    "summerHighDeltaC": -1,
+    "winterLowDeltaC": 1.5,
+    "note": "Upland prairie runs a degree cooler in afternoon than bottomlands; valleys trap cold air at night but warm faster in sun."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Manhattan, KS",
+    "note": "About 90 km north — Kansas State and the Konza Prairie Biological Station; same ecosystem, bigger amenities."
+   },
+   {
+    "label": "Emporia, KS",
+    "note": "50 km east — edge of the Hills; flatter, more farmable, less distinctive."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 78,
+   "microclimateUniqueness": 74,
+   "comfort": 64,
+   "resilience": 68,
+   "growability": 60,
+   "tradeoff": 40
+  },
+  "liveSignals": {
+   "costPressure": 38,
+   "accessFriction": 44,
+   "note": "Cottonwood Falls and the Tallgrass Preserve anchor a quiet ranch economy, but spring burn smoke, limited specialty care beyond Manhattan or Emporia, and a thin winter job market are the live-here filter.",
+   "sources": [
+    {
+     "label": "Tallgrass Prairie National Preserve — NPS",
+     "url": "https://www.nps.gov/tapr/"
+    },
+    {
+     "label": "Chase County — community profile",
+     "url": "https://www.chasecountyks.com/"
+    },
+    {
+     "label": "Konza Prairie Biological Station LTER",
+     "url": "https://konza.k-state.edu/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "ranchers",
+   "prairie-restoration researchers",
+   "quiet-country remote workers"
+  ],
+  "travelFit": [
+   "spring burning season",
+   "wildflower pilgrimages",
+   "dark-sky stargazing",
+   "symphony-in-the-flint-hills attendees"
+  ],
+  "whoWouldLove": "Anyone who romances big-sky silence and tallgrass ecology; anyone who wants to see what the middle of the continent looked like in 1820.",
+  "whoMightNot": "Mountain-topography seekers; those needing Pacific-cool summers.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Manhattan",
+    "role": "hub",
+    "population": "~54,000",
+    "note": "Northern anchor; home of Kansas State and the Konza Prairie; the urban doorway to the Hills."
+   },
+   {
+    "name": "Council Grove",
+    "role": "town",
+    "population": "~2,100",
+    "note": "Santa Fe Trail waypoint with preserved 19th-century stone storefronts."
+   },
+   {
+    "name": "Cottonwood Falls",
+    "role": "town",
+    "population": "~880",
+    "note": "Chase County seat; French-Second-Empire courthouse anchors a storybook main street."
+   },
+   {
+    "name": "Strong City",
+    "role": "village",
+    "population": "~440",
+    "note": "Gateway to the Tallgrass Prairie National Preserve at Spring Hill Ranch."
+   },
+   {
+    "name": "Matfield Green",
+    "role": "hamlet",
+    "population": "~50",
+    "note": "Tiny ranching hamlet on the Flint Hills Scenic Byway (K-177); the symbolic heart of quiet-Hills ranching culture."
+   },
+   {
+    "name": "Cassoday",
+    "role": "hamlet",
+    "population": "~130",
+    "note": "'Prairie Chicken Capital of the World'; famed Sunday motorcycle gathering."
+   },
+   {
+    "name": "Elmdale",
+    "role": "ranching",
+    "population": "~50",
+    "note": "Historic stone ranch headquarters dot the surrounding Cottonwood River valley."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Tour the Tallgrass Prairie National Preserve (Spring Hill Ranch)",
+    "kind": "nature",
+    "season": "year-round; June – September for tall grass",
+    "note": "4,400-hectare national preserve with a free-ranging bison herd and restored 1880s limestone ranch buildings."
+   },
+   {
+    "label": "Attend Symphony in the Flint Hills",
+    "kind": "culture",
+    "season": "one Saturday evening in June",
+    "note": "Kansas City Symphony performs on the open prairie; tickets lottery-allocated."
+   },
+   {
+    "label": "Hike Konza Prairie's Nature Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "KSU biological station with three loop distances; one of the continent's most-studied grasslands."
+   },
+   {
+    "label": "Drive the Flint Hills Scenic Byway (K-177)",
+    "kind": "vista",
+    "season": "year-round; most vivid late April and September",
+    "note": "~75 km of ridgetop two-lane between Council Grove and Cassoday."
+   },
+   {
+    "label": "Watch prescribed range burning",
+    "kind": "seasonal",
+    "season": "late March – mid April",
+    "note": "The night-time burn lines from I-35 overpasses are one of the great under-reported American natural spectacles."
+   },
+   {
+    "label": "Stargaze at Chase State Fishing Lake",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "Short drive from Cottonwood Falls into genuinely Bortle-2 skies."
+   },
+   {
+    "label": "Attend the Flint Hills Rodeo at Strong City",
+    "kind": "culture",
+    "season": "first weekend of June",
+    "note": "Oldest consecutively-held rodeo in Kansas, since 1937."
+   },
+   {
+    "label": "Explore Pioneer Bluffs historic ranch at Matfield Green",
+    "kind": "historic",
+    "season": "April – October",
+    "note": "Restored early-20th-century ranch site preserving Flint Hills cattle culture."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "The Flint Hills feel like the last great tallgrass prairie that geology saved — 1.6 million hectares of chert-studded limestone that broke settlers' plows, leaving big bluestem and Indiangrass standing taller than a person on horseback by September.",
+  "seasons": {
+   "winter": "Mild by Plains standards — afternoons near 6°C, nights near −7°C, periodic arctic outbreaks, and the range waiting for the April burning window.",
+   "spring": "Fire season — the managed range-burning window in March and April producing some of the continent's most intense fire atmospheric signatures, then grass greening fast as afternoons climb through the 20s.",
+   "summer": "Hot and humid — highs near 33°C, muggy afternoons, and chest-high prairie grass on the largest intact tallgrass remnant in North America.",
+   "autumn": "Golden and wind-scoured — bluestem turning, the first hard frosts in October, and a landscape that reads as timeless because the rock beneath it refused to be plowed."
+  },
+  "travelerFit": "Visitors come for the Tallgrass Prairie Preserve, spring range-burning spectacle, and the largest intact tallgrass prairie on the continent.",
+  "residentFit": "It rewards ranching families, prairie ecologists, and people who want continental humid-subtropical seasons tied to a working grassland economy.",
+  "texture": "A landscape-scale prairie survivor — the main things to weigh are hot humid summers, declining chill hours for fruit, and fire-weather windows shifting earlier in spring."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Cottonwood Falls & Manhattan normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Konza Prairie Biological Station LTER",
+    "kind": "academic"
+   },
+   {
+    "label": "Tallgrass Prairie National Preserve — NPS",
+    "kind": "other",
+    "url": "https://www.nps.gov/tapr/"
+   },
+   {
+    "label": "USDA NRCS — Florence Series",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/"
+   }
+  ],
+  "confidenceNotes": "Values reflect NOAA Cottonwood Falls 1S and Manhattan stations, 1991–2020; ecosystem descriptions follow Konza Prairie LTER and TNC Tallgrass Prairie Preserve literature.",
+  "climateChange": {
+   "outlook2050": "Hotter and more humid summers with declining chill hours; fire-weather windows shifting earlier in spring.",
+   "outlook2100": "Growing season pushes toward Dfa-to-Cfa transition; aridity at the western edge of the Hills rises.",
+   "keyShifts": [
+    {
+     "variable": "Fire-weather window",
+     "direction": "up"
+    },
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    },
+    {
+     "variable": "Chill hours",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "The prairie itself is highly climate-resilient — it evolved under continental variability. The pressure is on the rural ranching economy that maintains it."
+  },
+  "deepSections": [
+   {
+    "id": "flint-hills-chert-prairie",
+    "title": "Why the tallgrass survived here",
+    "paragraphs": [
+     "The Flint Hills are not spared prairie by chance. Cherty limestone made the uplands difficult to plow, so grazing and fire remained the dominant land uses while flatter neighboring counties converted to row crops.",
+     "That accident of geology preserves one of the continent's largest intact tallgrass systems. Climate, soil, and ranch economics are inseparable: the same thin rocky ground that frustrates corn supports deep-rooted prairie and cattle range."
+    ]
+   },
+   {
+    "id": "flint-hills-fire-season",
+    "title": "Fire, smoke, and continental storm energy",
+    "paragraphs": [
+     "Prescribed fire is the management heartbeat of the Hills. Spring burns remove woody encroachment, recycle nutrients, and keep grassland open, but they also create regional smoke events that make climate visible to people far beyond the pasture fence.",
+     "Summer then shifts to continental volatility: heat, humidity, supercells, and flash flood risk along creek bottoms. The prairie is resilient to that variability; roads, fences, and rural emergency systems are the parts under pressure."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Flint Hills preserve the only remaining tallgrass prairie of landscape scale because the Permian limestone is shot through with chert that broke plows. That rock, fire, and grazing together kept the grass unplowed. Aspect-driven contrasts at fine scale sit on a 60–100 m topographic break. The March–April range-burning window produces some of the most intense managed-fire atmospheric signatures in North America. The climate is ordinary continental grassland. The reason the prairie survived here is the rock, and fire is still part of the year, not an interruption.",
+  "seasons": {
+   "summer": "Hot, windy and storm-charged — afternoons near 33°C, nights around 20°C, and humid air that builds into towering thunderstorms in late afternoon, with lightning, hail and the occasional tornado sweeping across the open grass. The tallgrass grows shoulder-high by August, wildflowers bloom in waves, and cattle grow fat on the bluestem. Evenings are glorious when the wind drops and the storms pass."
+  },
+  "history": [
+   "On the morning of 31 March 1931, a Fokker airliner carrying the most famous football coach in America, Knute Rockne of Notre Dame, took off from Kansas City bound for Los Angeles. Over the Flint Hills near the village of Bazaar, the wooden wing broke apart in the air, and the plane plunged into a pasture. All eight people on board were killed. The death of Rockne stunned the nation and set off an investigation that led to stricter aircraft inspections and the end of wooden wings in commercial aviation. A stone memorial now stands in the middle of the tallgrass where the plane came down, on private ranch land that visitors can reach only by arrangement with the family that owns it.",
+   "The Flint Hills got their name from the explorer Zebulon Pike, who crossed them in 1806 and complained of their rough flinty soil. The chert in the limestone is what saved them. The Kaw, Osage, Pawnee and Wichita had hunted bison here for centuries and made tools from the flint, but when settlers arrived with steel ploughs, they found the rocky soil impossible to break. Most of the tallgrass prairie that once covered the Great Plains from Texas to Canada was ploughed under; in the Flint Hills, it survived, and today the region holds most of the tallgrass prairie left on earth.",
+   "Council Grove, where a treaty with the Osage in 1825 opened the Santa Fe Trail, became the last major outfitting stop for wagon trains heading west, and the Kaw were moved onto a reservation there in 1847, before being removed again to Oklahoma in 1873. Cattlemen took over the grasslands, and the Flint Hills became one of America's great grazing regions, with ranchers buying Texas cattle to fatten on the summer grass. In 1996 Congress created the Tallgrass Prairie National Preserve around the historic Spring Hill Ranch, and since 2006 a symphony orchestra has played each June in the middle of the open prairie."
+  ],
+  "deepTitle": "Fire and bluestem",
+  "deep": [
+   "The Flint Hills prairie depends on fire. For thousands of years, lightning and Native hunters set the grass alight, burning off the dead growth and keeping trees from invading. Ranchers continue the tradition each spring, setting controlled burns across hundreds of thousands of hectares; at night the lines of flame stretch across the hills, and the smoke can drift as far as Kansas City and Omaha. Within weeks, fresh green grass sprouts from the blackened ground.",
+   "Spring Hill Ranch was built in 1881 by Stephen Jones, a cattleman who had made his fortune in Texas and Colorado. Its three-storey limestone mansion, barn and stone fences, built by skilled stonemasons, showed off the wealth that could be made from grass. After decades of private ownership, the ranch was bought by a conservation trust and became the heart of the national preserve, which reintroduced bison in 2009.",
+   "Chase County, at the centre of the hills, has one of the oldest courthouses in Kansas, a French Second Empire building of 1873 still in use. In 1991 the writer William Least Heat-Moon published PrairyErth, a long, rambling portrait of Chase County built from walks across its grid of townships, and it made the county a literary landmark. Its population is still under three thousand.",
+   "The Konza Prairie Biological Station near Manhattan, managed by Kansas State University, has studied how fire, grazing and climate shape the tallgrass since 1971. Its researchers burn different patches on different schedules and track how grasses, flowers, bison and birds respond. Their findings have helped ranchers and conservationists manage the prairie, and as the climate warms, the region's long records are watched closely for changes in rain and grass."
+  ]
+ },
+ "hero": {
+  "file": "Flint Hills - 51424666164.jpg",
+  "alt": "Rolling tallgrass prairie and grazing country in the Flint Hills of Kansas"
+ }
+}

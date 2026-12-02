@@ -1,0 +1,282 @@
+{
+ "id": "point-reyes-ca",
+ "group": "usa-2",
+ "place": {
+  "id": "point-reyes-ca",
+  "tier": "C",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Point Reyes Station",
+  "name": "Point Reyes Peninsula",
+  "lat": 38.0697,
+  "lon": -122.8069,
+  "elevationM": 15,
+  "reliefContext": "Windward face of the Point Reyes Peninsula; separated from the mainland by the San Andreas Fault.",
+  "biome": "Coastal prairie / Bishop pine / Douglas-fir",
+  "koppen": "Csb (cool oceanic)",
+  "archetypes": [
+   "fog-belt-coast",
+   "cool-summer-maritime",
+   "coastal-upwelling",
+   "mediterranean-pocket"
+  ],
+  "drivers": [
+   "upwelling",
+   "marine-layer",
+   "aspect-slope"
+  ],
+  "summaryShort": "The foggiest point on the US West Coast — summer upwelling holds the outer headland near 13–15°C in August, while Point Reyes Station, 20 km inland in the lee of Inverness Ridge, reaches the mid 20s.",
+  "summaryImmersive": "The Point Reyes Peninsula reaches about 15 km into the Pacific north of San Francisco, into cold water that wells up along the coast. The outer headland and its lighthouse are among the foggiest and windiest places on the Pacific coast, and summer there stays cold. The figures in this profile are for Point Reyes Station, the village on the sheltered inland side. Summer afternoons there average about 24°C once the fog lifts, and nights fall to about 11°C. Winter is mild and wet, with afternoons near 15°C, and brings nearly all of the year's 830 mm of rain. Dairy ranches have worked these cool pastures since the 1850s.",
+  "whyDistinct": "Peninsula geometry maximizes exposure to cold-water upwelling and marine stratus; San Andreas-fault origins give steep aspect variability.",
+  "climate": {
+   "tempHighC": [
+    13.9,
+    14.4,
+    14.8,
+    15.3,
+    16.1,
+    17,
+    17.1,
+    17.4,
+    18.3,
+    17.9,
+    16.1,
+    13.8
+   ],
+   "tempLowC": [
+    5.2,
+    5.7,
+    6.2,
+    6.8,
+    8.1,
+    9.6,
+    10.2,
+    10.4,
+    10.1,
+    8.9,
+    7.2,
+    5.3
+   ],
+   "precipMm": [
+    210,
+    180,
+    154,
+    80,
+    30,
+    12,
+    4,
+    4,
+    14,
+    56,
+    156,
+    212
+   ],
+   "humidity": [
+    78,
+    78,
+    78,
+    77,
+    79,
+    82,
+    84,
+    85,
+    82,
+    78,
+    75,
+    76
+   ],
+   "sunshinePct": [
+    48,
+    52,
+    58,
+    62,
+    65,
+    68,
+    72,
+    70,
+    68,
+    62,
+    52,
+    48
+   ],
+   "annualPrecipMm": 1112,
+   "frostFreeDays": 320,
+   "hardinessZone": "10a"
+  },
+  "soil": {
+   "texture": "Sandy loam over serpentine in places",
+   "drainage": "moderate",
+   "phRange": [
+    5.4,
+    6.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 58,
+   "hardinessZone": "10a",
+   "growsWell": [
+    "Artichokes",
+    "Organic dairy pasture",
+    "Coastal herbs"
+   ],
+   "tricky": [
+    "Tomatoes",
+    "Peppers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "2020 Woodward Fire."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 48,
+   "microclimateUniqueness": 88,
+   "comfort": 56,
+   "resilience": 80,
+   "growability": 58,
+   "tradeoff": 58
+  },
+  "liveSignals": {
+   "costPressure": 78,
+   "accessFriction": 72,
+   "note": "Second-foggiest place in North America (~200 fog days/yr) with 40+ mph headland winds; 50-minute drive to staffed services; Marin housing market sits well above state median.",
+   "sources": [
+    {
+     "label": "NPS — Point Reyes weather & climate",
+     "url": "https://www.nps.gov/pore/learn/nature/weather.htm"
+    },
+    {
+     "label": "NPS — Point Reyes climate brief PDF",
+     "url": "https://www.nps.gov/pore/learn/upload/sitebulletin_climate.pdf"
+    }
+   ]
+  },
+  "relocationFit": [
+   "dairy ranchers",
+   "heat-averse"
+  ],
+  "travelFit": [
+   "wildflowers",
+   "elk viewing",
+   "beaches"
+  ],
+  "whoWouldLove": "Those drawn to cool fog and big skies.",
+  "whoMightNot": "Sun-cravers and anyone who needs daily access to dense services — Point Reyes residents drive 50+ minutes for full-service hospitals and major-airport links.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Point Reyes feels like upwelling made habitable — the foggiest stretch of the US West Coast where August ridges sit at 12–15°C, dairy ranches thrive on unchanging cool, and stepping inland 8 km can add 8°C on a summer afternoon.",
+  "seasons": {
+   "winter": "Cool and wet — highs near 14°C, nights near 5°C, and Pacific fronts that keep grass green when inland California browns.",
+   "spring": "Fog and wildflowers — coastal prairie erupts in color, elephant seals depart, and marine layer still dominates afternoon highs in the low teens.",
+   "summer": "The fog season — outer lighthouse highs barely reach 17°C under stratus, the village of Point Reyes Station in the lee warms to about 25°C, and upwelling keeps the ocean painfully cold.",
+   "autumn": "Clear windows — September and October bring the year's best sun, tule elk rut on the pastures, and the first storms that close Highway 1."
+  },
+  "travelerFit": "Visitors come for elk, wildflower hikes, and the shock of cool fog 50 km from San Francisco heat.",
+  "residentFit": "It rewards heat-averse people who accept Marin housing costs and 50-minute drives to full-service hospitals.",
+  "texture": "It asks for a few compromises: wildfire on the 2020 Woodward scar, coastal exposure, and access friction for daily services."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Pt Reyes lighthouse",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "NPS Pt Reyes climate monitoring",
+    "kind": "other"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Some fog decline expected, upwelling may intensify.",
+   "outlook2100": "Sea-level reshaping of estuary and beaches.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    },
+    {
+     "variable": "Fog",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Among the most heat-resilient climates on the continent."
+  }
+ },
+ "history": {
+  "why": "The peninsula juts into the California Current, so upwelling and marine stratus hit the outer ridges first. Summer fog frequency at the lighthouse is among the highest on the West Coast; a few kilometres inland, Olema Valley can be sunlit and several degrees warmer on the same afternoon. The San Andreas Fault is the reason for that geometry: the point is a granitic block sliding northwest, with steep aspects and a narrow neck at the fault trough. Dairy pasture persists because the cool never really lifts.",
+  "immersive": "Dairy fog drips from bishop pine onto a ridge fence while the outer beach is a white roar you hear before you see. Tule elk graze Tomales Point in wind that never quite dries the grass. Drive eight kilometres toward Point Reyes Station and the stratus tears; cowbirds and sun appear as if a different county began. That gradient is peninsula geometry plus upwelling, not a mood. The ranches work because summer stays forage-cool, and the lighthouse keeps its reputation because the point sticks into the current like a pier into a refrigerator.",
+  "seasons": {
+   "winter": "The green season — afternoons near 15°C, nights near 6°C, and Pacific storms that turn the dry gold hills emerald within a few weeks. Between storms the air is the clearest of the year. From the lighthouse in January you can watch grey whales migrating south, and elephant seals haul out to fight and give birth on the beaches below Chimney Rock."
+  },
+  "contrasts": [
+   {
+    "label": "Point Reyes Lighthouse (outer headland)",
+    "note": "Often buried in fog and wind on summer afternoons when the village is sunny — one of the foggiest, windiest spots on the Pacific coast."
+   },
+   {
+    "label": "Petaluma (≈35 km E, inland)",
+    "note": "Past the coastal ridges the marine layer thins; summer afternoons run several degrees warmer and clear nights fall colder."
+   }
+  ],
+  "history": [
+   "In June 1579 Francis Drake, halfway through his voyage around the world and with his ship the Golden Hind leaking and crammed with Spanish treasure, put into a bay on this coast to repair her. He stayed about five weeks, traded with the local people, claimed the land for Queen Elizabeth as Nova Albion, and nailed a brass plate to a post. Historians have argued over exactly where he landed for four centuries, but many believe it was Drakes Bay, under the white cliffs of Point Reyes — the cliffs, Drake's men wrote, reminded them of England. Sixteen years later a Spanish galleon, the San Agustín, was wrecked in the same bay; the Coast Miwok salvaged its Chinese porcelain, and shards still turn up in their village sites.",
+   "The Coast Miwok had lived around Tomales Bay and the peninsula for thousands of years. The mission at San Rafael, founded in 1817, drew most of them away within a few years, and Mexican land grants carved the peninsula into ranchos. After the American conquest a San Francisco law firm, Shafter, Shafter, Park and Heydenfeldt, won the long fight over titles and in the 1860s divided the land into dairy ranches it leased to tenants, named alphabetically from A to Z. Butter from Point Reyes, carried by schooner across the bay, became famous in San Francisco.",
+   "On 18 April 1906 the San Andreas Fault, which runs right through the valley beside Point Reyes Station, ruptured and threw the peninsula several metres northwest in seconds; a fence near Olema was famously offset by about five metres. In 1962 President John F. Kennedy signed the bill creating Point Reyes National Seashore, protecting the peninsula from the subdivisions planned for it, and the park bought out the ranches but leased many back to the families who worked them. In 1979 the Point Reyes Light, a tiny weekly newspaper, won the Pulitzer Prize for exposing the violent Synanon cult. Today the tension is over elk, cattle and water quality, and over who the seashore is really for."
+  ],
+  "deepTitle": "Drake's bay",
+  "deep": [
+   "In 1936 a brass plate inscribed with Drake's claim was found near San Francisco Bay and hailed as the greatest relic in California history. Decades later scientific tests showed it was a modern forgery, made as a prank by members of a historical society to fool a gullible professor — the joke got out of hand when he announced it to the world. The real plate, if it existed, has never been found, and the landing site debate continues; in 2012 the government listed Drakes Bay as a National Historic Landmark for the landing anyway.",
+   "The San Agustín was a Manila galleon commanded by Sebastián Rodríguez Cermeño, sent to scout the California coast for a safe harbour. When it sank in a storm in November 1595, Cermeño and his crew sailed a small open boat all the way to Mexico. A few years later, on the feast of the Epiphany in 1603, the explorer Sebastián Vizcaíno named the headland for the Three Kings — Punta de los Reyes.",
+   "Point Reyes Station was a railroad town for the North Pacific Coast line, which carried passengers and milk until the 1930s, and the village still has the feel of a cow town with good coffee. The Point Reyes Light's Synanon investigation, by the husband-and-wife owners Dave and Cathy Mitchell and the Berkeley sociologist Richard Ofshe, ran when the cult was still powerful and threatening; soon afterward a Synanon member left a rattlesnake in the mailbox of a lawyer suing the group.",
+   "Tule elk were reintroduced to Tomales Point in 1978, more than a century after hunters wiped them out, and the herd grew until droughts trapped many behind the fence that kept them off the ranches. In 1995 the Vision Fire burned through Inverness and destroyed dozens of homes, and in 2014 the Drakes Bay oyster farm closed after a long legal fight over its lease in a wilderness area. Through it all the fog keeps coming: the lighthouse at the end of the point, built in 1870, sits in one of the foggiest and windiest places on the Pacific coast."
+  ]
+ },
+ "hero": {
+  "file": "Chimney Rock Trail Point Reyes December 2016 panorama 2.jpg",
+  "alt": "Pacific headlands and surf along the Chimney Rock Trail at Point Reyes"
+ }
+}

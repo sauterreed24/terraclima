@@ -1,0 +1,246 @@
+{
+ "id": "leavenworth-wa",
+ "group": "usa-4",
+ "place": {
+  "id": "leavenworth-wa",
+  "tier": "C",
+  "country": "USA",
+  "region": "Washington",
+  "municipality": "Leavenworth",
+  "name": "Leavenworth (Cascade East Slope)",
+  "lat": 47.5962,
+  "lon": -120.6615,
+  "elevationM": 350,
+  "reliefContext": "Wenatchee River valley at the eastern foothills of the Cascades; strong rain shadow from Pacific storms.",
+  "biome": "Dry Douglas-fir forest and orchard valleys",
+  "koppen": "Dsa",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "orchard-valley",
+   "chinook-corridor"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "chinook-foehn",
+   "river-moderation"
+  ],
+  "summaryShort": "Bavarian-themed town, real interior climate — hot summers, cold snowy winters, and orchard country.",
+  "summaryImmersive": "Leavenworth sits at about 350 m in the Wenatchee River valley on the east slope of the Cascades. It is dry in summer and snowy in winter. Pacific storms that cross the crest leave most of the year's 650 mm of precipitation between November and February, much of it as snow, while July and August are nearly rainless. Summer afternoons average about 29°C and often pass 30°C, with cool nights. Winter afternoons average about 3°C and nights about −4°C. Pear and apple orchards fill the valley below town, watered from the river. Wildfire and smoke are the serious risks in late summer, and the valley has been evacuated more than once.",
+  "whyDistinct": "Sharp east-slope transition from wet western Cascades to semi-arid interior within one mountain range.",
+  "climate": {
+   "tempHighC": [
+    1,
+    4,
+    10,
+    16,
+    22,
+    26,
+    31,
+    30,
+    25,
+    16,
+    7,
+    1
+   ],
+   "tempLowC": [
+    -6,
+    -4,
+    0,
+    3,
+    7,
+    10,
+    12,
+    11,
+    6,
+    1,
+    -2,
+    -5
+   ],
+   "precipMm": [
+    55,
+    45,
+    35,
+    25,
+    30,
+    20,
+    10,
+    12,
+    18,
+    35,
+    55,
+    65
+   ],
+   "annualPrecipMm": 406,
+   "frostFreeDays": 155,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Alluvial sandy loam",
+   "drainage": "good",
+   "phRange": [
+    6.4,
+    7.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 78,
+   "growsWell": [
+    "Apples",
+    "Pears",
+    "Stone fruit",
+    "Hops nearby"
+   ],
+   "tricky": [
+    "Acid peat lovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 48,
+   "microclimateUniqueness": 70,
+   "comfort": 68,
+   "growability": 78,
+   "resilience": 50,
+   "tradeoff": 44
+  },
+  "relocationFit": [
+   "ski families",
+   "orchardists"
+  ],
+  "travelFit": [
+   "Oktoberfest",
+   "Enchantment peaks"
+  ],
+  "whoWouldLove": "Four-season mountain-town lovers without Colorado altitude.",
+  "whoMightNot": "Cool-summer maritime purists.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Leavenworth",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Leavenworth feels like the sunny side of the Cascades: the Wenatchee River leaves the mountains here, the rain shadow takes hold, and hot, dry summer days give way to deep, reliable winter snow in the canyon. Larch-lit autumns in the high country and a Bavarian-styled main street complete the picture.",
+  "seasons": {
+   "winter": "Snow country. About 320 mm of precipitation falls from December to February, most of it as snow, with afternoons near 3°C and nights near −4°C.",
+   "spring": "Pear and apple blossom fills the valley in April while snowmelt roars down Icicle Creek and the Wenatchee. Afternoons average 16°C.",
+   "summer": "Hot, dry and bright: afternoons near 29°C, only about 33 mm of rain all season, and nights that cool to about 12°C as air drains out of the canyons.",
+   "autumn": "Larches turn gold in the Enchantments in early October. In the valley, afternoons average 16°C, and the rain and snow return in November."
+  },
+  "travelerFit": "Visitors come for the Bavarian-styled village and its festivals, river rafting and rock climbing, and the Enchantments, where overnight permits are rationed by lottery.",
+  "residentFit": "Tourism and orchards support the valley. It fits skiers and climbers who can handle busy festival weekends and a single highway over Stevens Pass.",
+  "texture": "Wildfire is the serious risk in the dry forest that surrounds the town, and smoke can fill the valley for weeks in August and September."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Leavenworth area",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "More heat stress in July–August; fire risk increases.",
+   "outlook2100": "Snowpack reliability declines.",
+   "keyShifts": [
+    {
+     "variable": "Fire weather",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "River-fed irrigation helps but competes with ecosystem flow."
+  }
+ },
+ "history": {
+  "why": "Leavenworth occupies the sharpest climate step on the Highway 2 crossing of the Cascades. West of the crest, forests drip; here, a few dozen kilometres later, summers are hot, skies are often clear, and annual precipitation drops to about 650 mm. Chinooks add a foehn that can erase snow in hours. The Wenatchee River supplies irrigation that the rain shadow withholds, which is why apples and pears still ring the town. Nearby Stevens Pass is a different planet of snow and cloud. The Bavarian overlay is recent. The east-slope rain-shadow hinge is the older, and truer, reason the place feels unlike western Washington.",
+  "immersive": "Summer in Leavenworth can feel inland in a way the peaks deny: 31°C on Front Street, granite walls glaring, the Wenatchee sliding cold through town as if it had not noticed the heat. Winter returns the mountains to the story, snow on the false fronts, then a chinook that strips the streets to wet pavement overnight. Spring is orchard blossom on irrigated terraces. Autumn is larch on the high slopes and a crush of visitors for color and festivals. About 650 mm of precipitation falls in a year, much of it as snow, little of it in July. Wildfire smoke is the August asterisk. The climate is east-slope continental, not Bavarian, and it asserts itself the moment you leave the painted block.",
+  "seasons": {
+   "winter": "Snowy and storybook — afternoons a few degrees above freezing, nights near −4°C and colder on still mornings, and snow piling deep on the steep roofs of the Bavarian-style buildings. The town strings up half a million Christmas lights, Stevens Pass skiers pass through, and east winds can sweep cold air through the valley from the interior. Now and then a chinook melts the snow almost overnight.",
+   "spring": "Bright and quickly warming — afternoons rising from about 11°C in March to 21°C by late May, nights still near freezing early in the season, and snowmelt roaring down the Wenatchee River and Icicle Creek. The orchards down the valley blossom in April, balsamroot paints the hillsides yellow, and the town celebrates with its Maifest in May.",
+   "summer": "Hot, dry and sunny — afternoons near 30°C, nights cooling to about 13°C, and almost no rain from late June to September. The Wenatchee River offers rafting and tubing, the trails to the Enchantments fill with hikers, and wildfire smoke is a common late-summer visitor.",
+   "autumn": "Crisp, bright and festive — September afternoons near 24°C cooling to about 8°C by November, apples and pears ripening in the orchards, larches turning gold in the high country, and Oktoberfest filling the streets with lederhosen and brass bands. The first snow usually arrives on the mountains by October."
+  },
+  "travelerFit": "Visitors come for the Bavarian-style village and its Oktoberfest and Christmas lights, rafting the Wenatchee River, climbing in Icicle Canyon, and hiking toward the Enchantments, one of the most beautiful alpine basins in the Cascades.",
+  "residentFit": "It suits skiers, climbers, orchardists and families who want hot, dry summers and snowy winters in a mountain town, and who can live with tourist crowds, high housing prices and wildfire smoke in late summer.",
+  "contrasts": [
+   {
+    "label": "Stevens Pass (≈40 km W, ≈900 m higher)",
+    "note": "Up on the Cascade crest, the ski area averages more than 10 m of snow a year, and Pacific storms hit with full force."
+   },
+   {
+    "label": "Wenatchee (≈35 km SE, ≈150 m lower)",
+    "note": "Out where the valley opens onto the Columbia, Wenatchee gets barely a third of Leavenworth's precipitation, and its summers run a little hotter."
+   }
+  ],
+  "history": [
+   "In 1962 Leavenworth was a dying town. Its sawmill had closed, the railroad had moved away decades before, and its main street was lined with empty storefronts. A committee of local businesspeople, working with the University of Washington, came up with an unusual idea: they would turn the town into a Bavarian village. The inspiration was partly the alpine scenery and partly the success of Solvang, a Danish-themed town in California. One by one, the buildings on Front Street were given steep roofs, painted wooden balconies and murals. The idea worked spectacularly. Today Leavenworth attracts millions of visitors a year for its Christmas lights, Oktoberfest and German food — even the fast-food restaurants must follow the Bavarian design rules.",
+   "The Wenatchi people had lived at the meeting of Icicle Creek and the Wenatchee River for centuries, catching salmon and gathering camas. An 1855 treaty promised them a fishing reservation here that the government never created, and most were moved to the Colville and Yakama reservations. In 1892 the Great Northern Railway built its line over Stevens Pass, and Leavenworth became a division headquarters, a busy town of railroad workers and sawmill hands. Orchards spread across the valley, irrigated from the river.",
+   "In 1922 the railroad moved its division point to Wenatchee and rerouted the line, and in 1929 a new 12.5-km Cascade Tunnel, then the longest railroad tunnel in North America, bypassed the old route. The mill closed, and Leavenworth fell into decline. In the 1930s a ski jump on the hills above town drew crowds to championship competitions, but the town's real revival came only with the Bavarian makeover of the 1960s. Behind the costumes, Leavenworth is a real east-slope town of orchards, snowy winters and hot, dry summers."
+  ],
+  "deepTitle": "Instant Bavaria",
+  "deep": [
+   "On 1 March 1910, an avalanche swept two snowbound passenger trains off the tracks at Wellington, just west of Stevens Pass, and down into the canyon below. The trains had been stranded for days by a blizzard, and 96 people died — the deadliest avalanche in American history. The Great Northern renamed Wellington as Tye to escape the bad publicity and later built snowsheds and the new tunnel to avoid the dangerous slopes. The ruins can be reached by trail.",
+   "The Leavenworth Winter Sports Club built a ski jump in the hills above town in 1929, and through the 1930s to the 1960s, it hosted national championships. Norwegian immigrants brought jumping skills to the town, and some jumps set North American distance records. The hill closed in 1978, but the club still runs cross-country and alpine skiing near town.",
+   "The Enchantments, a basin of granite peaks, larches and turquoise lakes in the Alpine Lakes Wilderness above Leavenworth, are among the most coveted backcountry destinations in the country. Overnight permits are allotted by lottery because demand is so high. The larches, conifers that turn gold and drop their needles each autumn, draw crowds of hikers every October.",
+   "Leavenworth's Bavarian theme has been both a triumph and a source of tension. The town's population is only about two thousand, but on festival weekends tens of thousands of visitors pack its streets, and housing has become scarce and expensive for workers. Wildfires in the surrounding forests, and the smoke they bring, have become a growing threat to the summer and autumn season."
+  ]
+ },
+ "hero": {
+  "file": "Between Perfection and Leprechaun Lakes, Enchantments (11 October 2024).jpg",
+  "alt": "Alpine lakes in the Enchantments above Leavenworth"
+ }
+}

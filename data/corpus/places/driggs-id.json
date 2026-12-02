@@ -1,0 +1,340 @@
+{
+ "id": "driggs-id",
+ "group": "usa-1",
+ "place": {
+  "id": "driggs-id",
+  "tier": "B",
+  "country": "USA",
+  "region": "Idaho",
+  "municipality": "Driggs",
+  "name": "Teton Valley (Driggs)",
+  "lat": 43.7232,
+  "lon": -111.1111,
+  "elevationM": 1866,
+  "reliefContext": "Closed basin west of the Tetons; a textbook cold-air pool in winter.",
+  "biome": "High-elevation sagebrush steppe",
+  "koppen": "Dfb / Dsc transition",
+  "archetypes": [
+   "basin-inversion",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "inversion",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "One of the coldest winter basins in the lower 48 — by topographic design.",
+  "summaryImmersive": "Teton Valley is a lesson in cold-air pooling written in capital letters. Enclosed by the Tetons to the east and the Big Hole Mountains west, the basin traps dense cold air on every clear calm winter night. Calm, clear mornings sink well below −15°C, and in a real arctic outbreak the valley floor can bottom out near −35°C. Daytime sun partially warms the valley, but inversions can linger for days, leaving the basin floor a gray freezer while Grand Targhee, 1000 m higher, bakes in February sunshine. Summers are glorious — mild, dry, and long-lit — with July highs in the mid-20s and wildflower meadows that rival anywhere in the Rockies.",
+  "whyDistinct": "Cold air drains off the Tetons and Big Hole range into a closed basin; there is no outlet for it to escape. Winter inversions are among the most reliable in North America.",
+  "climate": {
+   "tempHighC": [
+    -2.4,
+    0.1,
+    5.8,
+    11.6,
+    16.9,
+    21.7,
+    26.7,
+    26.1,
+    21.2,
+    13.8,
+    4.3,
+    -2.1
+   ],
+   "tempLowC": [
+    -16.4,
+    -14.8,
+    -9.7,
+    -4.6,
+    -0.4,
+    3.3,
+    6.6,
+    5.8,
+    1.4,
+    -3.8,
+    -8.9,
+    -15.2
+   ],
+   "precipMm": [
+    34,
+    28,
+    26,
+    36,
+    52,
+    44,
+    28,
+    30,
+    32,
+    34,
+    38,
+    36
+   ],
+   "snowCm": [
+    48,
+    36,
+    28,
+    18,
+    4,
+    0,
+    0,
+    0,
+    0,
+    5,
+    32,
+    52
+   ],
+   "sunshinePct": [
+    42,
+    48,
+    55,
+    62,
+    68,
+    78,
+    82,
+    80,
+    72,
+    58,
+    45,
+    38
+   ],
+   "humidity": [
+    78,
+    72,
+    62,
+    52,
+    48,
+    42,
+    38,
+    40,
+    45,
+    55,
+    68,
+    76
+   ],
+   "annualPrecipMm": 418,
+   "frostFreeDays": 60,
+   "gdd10": 650,
+   "hardinessZone": "4b",
+   "chillHours": 2500,
+   "diurnalSummerC": 22,
+   "diurnalWinterC": 14
+  },
+  "soil": {
+   "texture": "Alluvial gravelly loam",
+   "drainage": "good",
+   "phRange": [
+    6.5,
+    7.4
+   ],
+   "organicMatterPct": [
+    2,
+    4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 32,
+   "hardinessZone": "4b",
+   "growsWell": [
+    "Short-season cool-weather vegetables",
+    "Potatoes",
+    "Hardy perennials",
+    "Native wildflowers"
+   ],
+   "tricky": [
+    "Most tree fruit",
+    "Tomatoes without greenhouse",
+    "Anything requiring a long warm season"
+   ],
+   "orchard": "Very limited; cherry and apple only with serious thermal-belt siting."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 25,
+    "winterLowDeltaC": -7,
+    "note": "vs Grand Targhee ridge — valley floor far colder overnight during inversions."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Jackson, WY (other side of Tetons)",
+    "note": "Similar elevation; slightly less extreme cold pooling."
+   },
+   {
+    "label": "Grand Targhee ski area",
+    "note": "Higher elevation; warmer overnight in inversions, colder days."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 66,
+   "microclimateUniqueness": 82,
+   "comfort": 54,
+   "resilience": 62,
+   "growability": 32,
+   "tradeoff": 60
+  },
+  "liveSignals": {
+   "costPressure": 62,
+   "accessFriction": 58,
+   "note": "Teton Valley housing has tightened with Jackson spillover; daily services sit in Driggs/Victor but specialty care and a major airport require the Jackson Hole drive over Teton Pass.",
+   "sources": [
+    {
+     "label": "Teton County Idaho — community profile",
+     "url": "https://www.tetoncountyidaho.gov/"
+    },
+    {
+     "label": "City of Driggs — municipal services",
+     "url": "https://www.driggsidaho.org/"
+    },
+    {
+     "label": "Eastern Idaho Public Health — Teton County",
+     "url": "https://eiph.idaho.gov/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "ski mountaineers",
+   "true-winter lovers",
+   "big-sky obsessives"
+  ],
+  "travelFit": [
+   "powder skiing",
+   "backcountry",
+   "summer wildflowers"
+  ],
+  "whoWouldLove": "People who fall in love with clear, bitter-cold mountain winters and long golden summers.",
+  "whoMightNot": "Anyone who can't tolerate −25°C mornings; gardeners needing long season; inversion-affected asthma.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Driggs feels like the cold-air bottom of the Tetons. On the quiet back side of the range the valley is a closed bowl, so still winter nights pour dense cold onto the floor — mornings well below −15°C are routine, and arctic outbreaks push toward −35°C — while summers turn glorious: mild, dry, long-lit, and wildflowered.",
+  "seasons": {
+   "winter": "Reliably, architecturally cold — afternoons struggling near freezing, mornings near −12°C and often far colder as the basin pools air, with deep snow and inversions that can gray the valley for days while the ski hill above bakes in sun.",
+   "spring": "Late and muddy — snow lingers through April, afternoons finally climbing through the teens, and the Tetons holding white well into the green-up.",
+   "summer": "The payoff season — warm, dry afternoons near 26°C, cool nights, endless evening light, and wildflower meadows that rival anywhere in the Rockies.",
+   "autumn": "Short, crisp, and golden — aspens turning under the peaks, frosty mornings arriving early, and the first snows dusting the high country by October."
+  },
+  "travelerFit": "Visitors come for the quiet back side of the Tetons, Grand Targhee powder, and summer hiking and fly-fishing without the Jackson crowds.",
+  "residentFit": "It rewards skiers, anglers, and cold-hardy mountain people who will trade a brutal winter for big-peak summers and small-town quiet.",
+  "texture": "A demanding winter climate to settle into: the main things to weigh are deep, persistent cold and inversions, a short growing season, and snow-country isolation."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Driggs-Reed Memorial AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Idaho Climate-Economy Impacts Assessment",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Shorter ski season, warmer winter extremes, longer frost-free growing season.",
+   "outlook2100": "Inversions weaken slightly; snowpack variability increases; fire risk in surrounding forests grows.",
+   "keyShifts": [
+    {
+     "variable": "Winter inversion frequency",
+     "direction": "down"
+    },
+    {
+     "variable": "Snowpack",
+     "direction": "mixed"
+    },
+    {
+     "variable": "Wildfire risk",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Warming is a net positive for habitability but net negative for water and ski economy."
+  },
+  "deepSections": [
+   {
+    "id": "driggs-teton-basin-pool",
+    "title": "Closed-basin cold-air pooling and multi-day valley inversions",
+    "paragraphs": [
+     "Teton Valley has no low outlet for dense nocturnal air — cold drains from the Tetons and Big Hole summits and accumulates on the floor until sun angle or synoptic mixing breaks the lid. Multi-day inversions are common; wood smoke and particulates can accumulate under the same stable layer that holds −30°C mornings.",
+     "Ski-area operations and valley agriculture literally occupy different air masses during the coldest weeks — the microclimate story is vertical as much as horizontal."
+    ]
+   },
+   {
+    "id": "driggs-targhee-contrast",
+    "title": "Grand Targhee versus valley floor — skiing above the inversion",
+    "paragraphs": [
+     "Resort elevations often sit above the inversion ceiling — warmer overnight in mid-winter than the valley, paradoxically, while receiving far more snow from orographic lift. The contrast is economically central: powder skiing above, ice fog below."
+    ]
+   },
+   {
+    "id": "driggs-growing-season",
+    "title": "Compressed frost-free season and high-UV horticulture",
+    "paragraphs": [
+     "Summers are glorious but frost-free days are few; growing seasons rely on cold-hardy cultivars, season extension, and careful siting on benches that drain cold air. Intense solar UV at 1860 m speeds growth but also stresses tender transplants."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Teton Valley sits in a high, west-of-the-range pocket at 1,866 m: Pacific storms are lifted against the Tetons just above town, burying the range's west slope in snow, while the valley floor, partly shadowed by the Big Hole and Snake River ranges upwind, stays far drier; cold air drains off the Tetons and the Big Hole Mountains into a closed basin with no easy outlet. Winter inversions are among the most reliable in North America. Summers stay sharp; nights cool hard. It feels like the Tetons' quieter back door because it is. The pass is still a weather gate, and the basin still traps dense cold on clear, still nights.",
+  "history": [
+   "In July 1832 this quiet hay valley hosted one of the wildest gatherings in the history of the American West. Trappers, traders and hundreds of Nez Perce and Salish families converged on what the mountain men called Pierre's Hole — named for an Iroquois trapper, Pierre Tevanitagon — for the annual fur-trade rendezvous: weeks of trading pelts for powder, coffee and whiskey, horse races and brawls. As the parties broke up, a band of Gros Ventre ran into a group of trappers at the south end of the valley, and the Battle of Pierre's Hole left dozens dead on both sides. French-speaking trappers, looking at the peaks from this side, had already given the range its cheeky name: Les Trois Tétons.",
+   "The valley belonged to Shoshone and Bannock bands long before the trappers came, part of a seasonal round that took families to camas meadows, buffalo country and the hot springs of Yellowstone. The 1868 Fort Bridger Treaty confined them to the Fort Hall reservation on the Snake River plain, and in the late 1880s Latter-day Saint settlers arrived to plough the high, frost-prone flats. They named their main town for Benjamin Driggs, a church leader, and laid it out on the wide-streeted Mormon grid. Life ran on hay, dairy cattle and seed potatoes — crops that can survive a growing season in which a hard frost is possible in almost any month.",
+   "For most of the twentieth century Teton Valley was the quiet back side of famous mountains. That began to change in 1969, when Grand Targhee ski area opened on the Wyoming slope above town, selling deep powder at lower prices than Jackson Hole. Then Jackson's property prices exploded, and workers, climbers and second-home buyers began crossing Teton Pass to live on the Idaho side. Today Driggs is part farm town and part bedroom community for one of the most expensive resort valleys in America, with the old drive-in, the grain elevators and the potato fields still in view of new subdivisions."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The 1832 rendezvous drew the biggest names of the mountain fur trade: William Sublette, Jim Bridger, Nathaniel Wyeth's party of greenhorn New Englanders and agents of the rival American and Rocky Mountain fur companies. When the Gros Ventre group was spotted, a trapper and a Flathead ally rode out under a show of truce and shot the Gros Ventre leader; the fight that followed lasted most of a day around a willow fort in the creek bottom. Sublette was wounded. Accounts disagree about the death toll, but the battle passed into mountain-man legend and the valley's name stuck to maps for decades.",
+   "The Shoshone-Bannock tribes at Fort Hall retained treaty hunting rights on unoccupied federal land, and families still hunt and gather in the mountains around the valley. Grand Targhee itself is named for Targhee, a nineteenth-century Bannock leader. The settler grid, the irrigation ditches and the wooden churches came later and filled in the valley floor; the high country above stayed public land.",
+   "The Teton River drains the valley north through a deep canyon, and in June 1976 the newly built Teton Dam on that canyon failed as its reservoir filled for the first time. The flood that poured out swept through Rexburg and Sugar City downstream, killing eleven people and destroying thousands of homes. The dam was never rebuilt, and its broken abutments are still visible from the canyon rim — a sobering monument in a landscape usually admired for its peaks.",
+   "Driggs's climate is famously extreme for its elevation. The valley floor is a closed basin, so on clear, calm winter nights dense cold air drains off the mountains and pools on the flats, and the town can be one of the coldest places in the lower forty-eight while the ski hill above sits in milder air. Summers are the reward: dry, sunny, wildflower-bright and cool at night, which is exactly what drew the newcomers — and why housing in a hay valley now costs what it does."
+  ]
+ },
+ "hero": {
+  "file": "Grand Teton - panoramio.jpg",
+  "alt": "Grand Teton from the Idaho side of Teton Valley"
+ }
+}

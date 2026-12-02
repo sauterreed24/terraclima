@@ -1,0 +1,255 @@
+{
+ "id": "mammoth-lakes-ca",
+ "group": "usa-2",
+ "place": {
+  "id": "mammoth-lakes-ca",
+  "tier": "C",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Mammoth Lakes",
+  "name": "Mammoth Lakes (Eastern Sierra)",
+  "lat": 37.6485,
+  "lon": -118.9721,
+  "elevationM": 2424,
+  "reliefContext": "Eastern flank of the Sierra at the edge of the Long Valley Caldera.",
+  "biome": "Subalpine lodgepole / red fir",
+  "koppen": "Dfc / Dsb",
+  "archetypes": [
+   "alpine-tundra",
+   "rain-shadow-sanctuary",
+   "high-desert-escape",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "rain-shadow",
+   "orographic-lift"
+  ],
+  "summaryShort": "Highest major ski town in California — subalpine Sierra with deep snow, big sun, and volcanic geology.",
+  "summaryImmersive": "Mammoth sits at 2424 m on the east side of the Sierra crest where storms deposit their snow before descending to the Owens Valley rain shadow. The climate is subalpine — 30 inches of water equivalent in an average winter, 300+ sunny days, intense UV, and summer afternoons that average 25–26°C. The volcanic geology (still an active caldera) adds geothermal features that shape local micro-microclimates.",
+  "whyDistinct": "East-Sierra position captures snow but sits in the partial rain shadow of higher peaks immediately to the west; extreme elevation dominates.",
+  "climate": {
+   "tempHighC": [
+    3.2,
+    4.1,
+    6.7,
+    10.1,
+    15.2,
+    20.6,
+    25.1,
+    24.3,
+    20.1,
+    13.6,
+    7.1,
+    3.1
+   ],
+   "tempLowC": [
+    -11.2,
+    -10.4,
+    -8.8,
+    -5.9,
+    -1.9,
+    1.8,
+    5.4,
+    4.7,
+    1,
+    -3.6,
+    -7.9,
+    -10.9
+   ],
+   "precipMm": [
+    136,
+    118,
+    102,
+    48,
+    26,
+    12,
+    10,
+    14,
+    22,
+    48,
+    92,
+    128
+   ],
+   "snowCm": [
+    135,
+    115,
+    95,
+    40,
+    10,
+    0,
+    0,
+    0,
+    0,
+    14,
+    80,
+    125
+   ],
+   "annualPrecipMm": 756,
+   "frostFreeDays": 45,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Pumice over glacial till",
+   "drainage": "excessive",
+   "phRange": [
+    6,
+    7
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 20,
+   "hardinessZone": "5b",
+   "growsWell": [
+    "Alpine perennials"
+   ],
+   "tricky": [
+    "Most garden crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 28,
+   "microclimateUniqueness": 76,
+   "comfort": 52,
+   "resilience": 50,
+   "growability": 20,
+   "tradeoff": 58
+  },
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 70,
+   "note": "Resort-town worker housing and seasonal employment dominate Mammoth's lived economy; Mammoth Hospital covers basics but Bishop and Reno handle most specialty care. Smoke from Sierra fires and shrinking snowpack are the long-tail climate-relocation risks.",
+   "sources": [
+    {
+     "label": "Town of Mammoth Lakes — housing",
+     "url": "https://www.townofmammothlakes.ca.gov/departments/housing"
+    },
+    {
+     "label": "Mammoth Hospital",
+     "url": "https://www.mammothhospital.org/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "ski bums",
+   "alpine workers"
+  ],
+  "travelFit": [
+   "skiing",
+   "hot springs"
+  ],
+  "whoWouldLove": "Serious skiers and mountain lovers.",
+  "whoMightNot": "Garden lovers, heat lovers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Mammoth feels like California's highest major ski town — 2424 m on the east Sierra flank where storms dump deep snow, 300+ sunny days burn intense UV, and summer afternoons average 25–26°C above a still-active volcanic caldera.",
+  "seasons": {
+   "winter": "The reason the town exists — metres of snow, afternoons near 3°C, nights near −11°C, and a resort economy built around one of the deepest snowpacks in the Sierra.",
+   "spring": "Corn-snow season — snowpack retreating slowly, the first bare-ground days in June, and geothermal features steaming in the partial rain shadow.",
+   "summer": "Subalpine perfection for outdoor people — highs near 25°C, cool nights, intense UV, and wildflower meadows above the Long Valley Caldera.",
+   "autumn": "Brief and golden — aspen turning, the first snow on Mammoth Mountain in October, and resort-town quiet between summer and ski season."
+  },
+  "travelerFit": "Visitors come for Mammoth Mountain skiing, hot springs, and subalpine Sierra hiking with volcanic geology underfoot.",
+  "residentFit": "It rewards serious skiers and alpine workers who accept resort-town worker housing, a frost-free season of barely three and a half months, and Bishop or Reno for specialty care.",
+  "texture": "Extreme-elevation ski-town life — the main things to weigh are seasonal employment economics, shrinking snowpack, and Sierra wildfire smoke."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Mammoth Lakes Ranger Station",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Snow declining; fire and bark beetle stress increasing.",
+   "outlook2100": "Subalpine ecosystem migration upward.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Extreme elevation buys time; fire risk is the watch-item."
+  }
+ },
+ "history": {
+  "why": "Mammoth sits on the Sierra's east flank, high enough to catch Pacific storms as snow before the air drops into the Owens Valley rain shadow. Elevation near 2424 m dominates temperature; the partial lee of higher crests to the west keeps the sky oftener clear than the west slope. Long Valley Caldera's volcanic plateau adds pumice soils, geothermal seeps, and a rain-shadow steppe a few minutes downhill. UV is intense, nights are cold, and the ski hill is simply the place where orographic snow still stacks on that eastern ramp.",
+  "immersive": "Chairlift cables tick over pumice while the Minarets hold a hard blue that west-side forests rarely see. Snowpack is the water here, not summer rain, and the sun at this elevation is a physical weight on snow and skin. Down-canyon toward Bishop the sage begins in minutes; uphill, lodgepole and red fir still own the caldera rim. That is east-Sierra geography in one drive: storm snow on the ramp, rain shadow in the valley, volcanic ground underfoot. Night cold arrives fast when the sky clears, which it often does after the flakes stop.",
+  "seasons": {
+   "summer": "Bright and thin-aired — afternoons near 25°C, nights near 6°C, and a sun at 2,400 m that burns faster than the thermometer suggests. Snow lingers on the high peaks into July while the lakes open for fishing and the shuttle runs down to Devils Postpile. Thunderheads sometimes build over the crest in the afternoon, and smoke from Sierra fires is the season's wildcard."
+  },
+  "contrasts": [
+   {
+    "label": "Bishop (≈65 km SE, 1,200 m lower)",
+    "note": "Down in the Owens Valley rain shadow, summer afternoons run about 10°C hotter and the year brings roughly a third of Mammoth's precipitation."
+   },
+   {
+    "label": "Yosemite Valley (across the crest)",
+    "note": "On the west slope and far lower, Yosemite catches more Pacific rain but little lasting snow on the valley floor, and its summers run much hotter."
+   }
+  ],
+  "history": [
+   "About 760,000 years ago, the ground under Mammoth Lakes blew apart in one of the largest volcanic eruptions in North American history. Hundreds of cubic kilometres of ash and pumice spread across the West, and the roof of the emptied magma chamber collapsed into a basin 30 km long — the Long Valley Caldera, whose rim the ski area now sits on. The volcano is not entirely asleep. In May 1980 four magnitude-6 earthquakes rattled the town within two days, the ground bulged, and the county built a new road, still called the Scenic Loop, as an emergency escape route. In the 1990s carbon dioxide seeping from below began killing trees around Horseshoe Lake.",
+   "For thousands of years Paiute and Mono families came up into these mountains in summer to hunt, gather pine nuts and quarry obsidian, the volcanic glass that made the sharpest arrowheads in the West and was traded far across the Sierra. Prospectors arrived chasing the legend of the Lost Cement Mine, a vein supposedly studded with gold nuggets, and in 1878 a boomtown called Mammoth City sprang up with a mill, hotels and a thousand hopeful miners. Within a few years the ore had run out and the town was abandoned. In 1911, President Taft protected the great columns of basalt at Devils Postpile, which had been slated to be blasted for a dam.",
+   "Mammoth's modern history belongs largely to one man. Dave McCoy, a Los Angeles water department hydrographer who measured the snowpack on skis, began running rope tows in the eastern Sierra in the 1930s and won a Forest Service permit for Mammoth Mountain in 1953, after other investors had decided it was too high, too windy and too remote. His first chairlift opened in 1955. The family company grew into one of the biggest ski areas in America, McCoy sold it in 2005, and he lived to be 104. The town incorporated in 1984 and still lives on snow, Southern California weekends and summer visitors to the lakes and hot springs."
+  ],
+  "deepTitle": "Caldera ski town",
+  "deep": [
+   "The eruption that formed Long Valley left a layer of welded ash called the Bishop Tuff across the Owens Valley, and its ash has been found as far away as Nebraska. Geologists have watched the caldera closely since the 1980 earthquakes, and the U.S. Geological Survey still runs a volcano observatory network here. The hot springs and geothermal power plants around Mammoth exist because the heat is still close to the surface.",
+   "Mammoth City's boom attracted a mill hauled in at great expense, a newspaper, and plans for a railroad that never came. Its brief life is typical of the high-Sierra mining camps: optimistic claims, hard winters, thin ore and quick abandonment. A few ruins and the name of Mammoth Rock survive; the Lost Cement Mine has never been found.",
+   "McCoy's partner in building the mountain was his wife, Roma, and his early crew included local ski racers and returning soldiers. The family ran the area informally for decades, with McCoy known for driving the snowcats himself. Mammoth became famous as one of the few places in California where people could ski into June or even July in big snow years.",
+   "The town sits right at the edge where Pacific storms drop their last snow before the Owens Valley rain shadow begins, so a winter can bring towering snowbanks while Bishop, an hour south, sees almost none. That makes Mammoth's economy hostage to the snowpack: drought winters leave thin seasons and empty condos, while giant winters like 2023 bury cars and close roads for days."
+  ]
+ },
+ "hero": {
+  "file": "Lake Mary Mammoth September 2016.jpg",
+  "alt": "Lake Mary in the Mammoth Lakes Basin, ringed by conifers and granite ridges, California"
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "id": "crested-butte-co",
+ "group": "usa-2",
+ "place": {
+  "id": "crested-butte-co",
+  "tier": "C",
+  "country": "USA",
+  "region": "Colorado",
+  "municipality": "Crested Butte",
+  "name": "Crested Butte",
+  "lat": 38.8697,
+  "lon": -106.9878,
+  "elevationM": 2707,
+  "reliefContext": "Upper East River valley above Gunnison; surrounded by 3500 m peaks.",
+  "biome": "Subalpine spruce-fir and aspen",
+  "koppen": "Dfc",
+  "archetypes": [
+   "alpine-tundra",
+   "cold-air-pool"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "Colorado's wildflower capital — a subalpine basin with deep powder, crystalline summers, and near-alpine lows.",
+  "summaryImmersive": "Crested Butte sits at 2707 m near the head of the East River valley, surrounded by peaks of about 3500 m. Winter is long and deep. About 400 cm of snow falls in a year, afternoons average about −3°C and nights about −20°C. Even so, on calm winter mornings the town is often warmer than Gunnison, 45 km down the valley, where the coldest air collects. Summer is short and cool, with afternoons near 23°C and nights near 3°C, and July is known for wildflower meadows. Frost can come in any month and the frost-free season is about 74 days. Altitude and winter cold are the things to weigh.",
+  "whyDistinct": "Combination of extreme elevation and subalpine basin geometry; paradoxically warmer than Gunnison downvalley on strong inversion nights.",
+  "climate": {
+   "tempHighC": [
+    -0.4,
+    1.1,
+    4.8,
+    8.9,
+    14.8,
+    20.6,
+    22.4,
+    21.6,
+    18.4,
+    12.6,
+    4.2,
+    -0.8
+   ],
+   "tempLowC": [
+    -14.8,
+    -12.7,
+    -9.1,
+    -5,
+    -0.9,
+    3.6,
+    6.8,
+    5.8,
+    1.9,
+    -3.2,
+    -9.2,
+    -13.8
+   ],
+   "precipMm": [
+    72,
+    62,
+    68,
+    52,
+    44,
+    40,
+    64,
+    70,
+    52,
+    48,
+    54,
+    68
+   ],
+   "snowCm": [
+    72,
+    62,
+    68,
+    40,
+    14,
+    0,
+    0,
+    0,
+    5,
+    22,
+    54,
+    68
+   ],
+   "humidity": [
+    58,
+    56,
+    54,
+    52,
+    54,
+    56,
+    58,
+    60,
+    58,
+    56,
+    58,
+    60
+   ],
+   "sunshinePct": [
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    76,
+    74,
+    76,
+    74,
+    68,
+    66
+   ],
+   "annualPrecipMm": 694,
+   "frostFreeDays": 40,
+   "hardinessZone": "4a"
+  },
+  "soil": {
+   "texture": "Glacial till / mountain loam",
+   "drainage": "good",
+   "phRange": [
+    6,
+    6.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 18,
+   "hardinessZone": "4a",
+   "growsWell": [
+    "Hardy alpine perennials"
+   ],
+   "tricky": [
+    "Most gardens"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 24,
+   "microclimateUniqueness": 68,
+   "comfort": 52,
+   "resilience": 46,
+   "growability": 18,
+   "tradeoff": 58
+  },
+  "liveSignals": {
+   "costPressure": 74,
+   "accessFriction": 62,
+   "note": "Resort-town worker housing and seasonal employment dominate Crested Butte's lived economy; Gunnison Valley Health and a long winter drive to Montrose handle most medical needs. Smoke from West Slope fires and shrinking snowpack are the long-tail climate risks.",
+   "sources": [
+    {
+     "label": "Town of Crested Butte — housing",
+     "url": "https://www.crestedbutte-co.gov/170/Housing"
+    },
+    {
+     "label": "Gunnison Valley Health",
+     "url": "https://www.gunnisonvalleyhealth.org/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "skiers",
+   "alpine devotees"
+  ],
+  "travelFit": [
+   "wildflowers",
+   "powder skiing"
+  ],
+  "whoWouldLove": "Alpine people.",
+  "whoMightNot": "Anyone needing accessible services.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Crested Butte feels like a subalpine flower bowl — 2707 m in its own valley where July highs sit in the low 20s, wildflower blooms rival anywhere in the Rockies, and winter mornings can paradoxically run warmer than Gunnison's cold pool below.",
+  "seasons": {
+   "winter": "Deep powder — highs near 0°C, nights near −15°C, snow that defines the ski economy, and inversions that occasionally lift the basin above Gunnison's freezer.",
+   "spring": "Mud and anticipation — highs climb through single digits into the low teens, snowpack retreating, and locals counting days to wildflower season.",
+   "summer": "Wildflower capital — highs near 22°C, afternoon thunderstorms, and alpine meadows that peak in July when the rest of Colorado swelters.",
+   "autumn": "Brief gold — aspen flare against 3500 m peaks, first snow on the ridges, and the resort town exhaling after summer crowds."
+  },
+  "travelerFit": "Visitors come for wildflower hikes, powder skiing, and one of Colorado's most intact Victorian downtowns.",
+  "residentFit": "It rewards alpine devotees who accept resort-town housing costs, seasonal employment, and Gunnison Valley Health for most medical needs.",
+  "texture": "A real-tradeoff place: worker housing and smoke from West Slope fires are the lived concerns behind the crystalline summers."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Crested Butte 3W coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Snowpack decline; longer summers.",
+   "outlook2100": "Tree-line migration up-slope.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Elevation protects temperature but snow industry threatened."
+  }
+ },
+ "history": {
+  "why": "Crested Butte occupies a higher East River pocket, about 360 m above Gunnison, surrounded by peaks near 3500 m. Elevation makes summers short and winters deep; orographic snow on the west Elk Range feeds the ski hill. Paradoxically, on strong inversion nights the village can sit above Gunnison's colder pool. Monsoon-fed wildflower meadows are a July fact of snowmelt plus summer rain. The climate is subalpine Dfc, not a softer marketing season pasted onto a mining town.",
+  "immersive": "July paintbrush and lupine crowd the Gothic Road while the butte's namesake summit still holds a snow seam. The air is thin enough that afternoon walking is a slower gear, then a thunderstorm erases the sun for twenty minutes and the petals steam. Winter reverses the palette to spruce, powder, and a grid of colored miners' houses. That swing is elevation in a closed high valley. Gunnison, downriver, can be colder at dawn; here the snow is deeper. The flowers are not a festival logo. They are snowpack plus monsoon on subalpine till.",
+  "seasons": {
+   "winter": "Deep and frozen — afternoons hovering around freezing, nights near −20°C and far colder on still mornings, and snow that stacks up all winter until banks bury the miners' cabins to the eaves. Storms rolling in from the west unload on the Elk Mountains; between them the sky turns a thin, brilliant blue. The road over Kebler Pass closes for the season, and the valley becomes a cul-de-sac.",
+   "summer": "Short, cool, and flowering — afternoons near 23°C, nights near 6°C with frost never quite ruled out, and meadows that erupt in lupine, paintbrush and mule's ears through July. Thunderstorms roll over the peaks most monsoon afternoons, so hikers and bikers aim to be off the ridges by early afternoon."
+  },
+  "contrasts": [
+   {
+    "label": "Gunnison (≈45 km S, ≈360 m lower)",
+    "note": "Down in the broad basin, Gunnison gets less than half the precipitation and far less snow, warmer summer afternoons — and, on still winter nights, the colder pool."
+   },
+   {
+    "label": "Aspen (≈30 km N across the Elk Mountains)",
+    "note": "Just over the range as the crow flies — a long hike or a very long drive — with a similar subalpine climate and a far bigger resort economy."
+   }
+  ],
+  "history": [
+   "In the autumn of 1976 a group of Crested Butte locals took their battered old balloon-tyred bicycles over Pearl Pass, a rough 3,800-m mining road, and coasted down the other side into Aspen, partly to prove that they could and partly to tweak the swankier town's nose. Riders from Marin County in California joined them in 1978, and the Pearl Pass Tour became one of the founding rides of mountain biking. For a quarter of a century the town was home to the Mountain Bike Hall of Fame, which opened here in 1988 — an unexpected legacy for a place that had nearly been a ghost town thirty years before.",
+   "The East River valley was Ute summer country until the 1870s, when silver and gold strikes in the Elk Mountains filled the hills with prospectors and the Utes were pushed out of western Colorado. Crested Butte was founded as a supply town for the mining camps, and in 1881 the Denver and Rio Grande arrived to haul away something more durable than silver: high-quality coal for the steel mills in Pueblo. On 24 January 1884 an explosion in the Jokerville Mine killed fifty-nine men, many of them boys. The town survived on coal anyway. Welsh, Italian, Slovenian and Croatian miners built lodges, saloons and the brightly painted wooden houses that line the streets today, and the Big Mine ran from 1894 until it closed in 1952.",
+   "When the mine closed, the railroad tore up its tracks and the town nearly died. Then in 1961 two businessmen, Fred Rice and Dick Eflin, bought a ranch below the mountain and started a ski area. Through the 1970s the town fought off a giant molybdenum mine planned for Mount Emmons, the peak locals call the Red Lady, which overlooks Main Street. The poverty of the 1950s left the Victorian mining town intact, and it became a National Historic District in 1974. In 1990 the state legislature named Crested Butte the Wildflower Capital of Colorado; in 2018 the ski area was sold to Vail Resorts."
+  ],
+  "deepTitle": "Coal, bikes, flowers",
+  "deep": [
+   "The Jokerville disaster was one of the worst mining accidents in Colorado's history. Coal dust and methane exploded early in the morning shift, and rescuers spent days bringing out bodies; the dead were buried in the town cemetery, where their graves are still visited. The mine was reopened but never prospered, and the disaster fed the labour organising that made Crested Butte a union town for the rest of its coal years.",
+   "The Big Mine, run by the Colorado Fuel and Iron Company, produced coking coal that fed blast furnaces across the state. At its peak hundreds of men worked underground, and the company dominated the town's life until steelmaking changed and the need for Crested Butte coal disappeared almost overnight. By the mid-1950s many storefronts were empty — which is exactly why so many nineteenth-century buildings were still standing when skiers and artists arrived to save them.",
+   "The Red Lady fight became a model for small-town environmental campaigns in the West. When the mining company AMAX proposed a molybdenum mine on Mount Emmons in the late 1970s, residents organised, lobbied and sued, arguing that the mine would poison the water and destroy the town's character. The company eventually withdrew, and decades later the mineral claims were permanently retired in a deal that protected the mountain.",
+   "Gothic, an abandoned silver camp a few kilometres up the valley, has been home since 1928 to the Rocky Mountain Biological Laboratory, where scientists study wildflowers, marmots and pollinators. Their long records are among the best evidence anywhere of how mountain springs are arriving earlier: snow is melting and flowers are blooming weeks ahead of where they were half a century ago, which has consequences for every hummingbird and bee that depends on them."
+  ]
+ },
+ "hero": {
+  "file": "Crested Butte.jpg",
+  "alt": "Crested Butte mountain town in the high Elk Mountains",
+  "focusY": 30
+ }
+}

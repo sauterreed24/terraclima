@@ -1,0 +1,309 @@
+{
+ "id": "gunnison-co",
+ "group": "usa-2",
+ "place": {
+  "id": "gunnison-co",
+  "tier": "B",
+  "country": "USA",
+  "region": "Colorado",
+  "municipality": "Gunnison",
+  "name": "Gunnison (Cold Pool)",
+  "lat": 38.5458,
+  "lon": -106.9253,
+  "elevationM": 2347,
+  "reliefContext": "Upper Gunnison Basin — a high-elevation closed valley with ideal geometry for cold-air pooling.",
+  "biome": "Sage-grass high basin",
+  "koppen": "Dfc / BSk margin",
+  "archetypes": [
+   "cold-air-pool",
+   "basin-inversion",
+   "alpine-tundra",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "inversion",
+   "continentality",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "One of the coldest regularly-inhabited valleys in the Lower 48 — Gunnison's winter inversion pools air to −40°C.",
+  "summaryImmersive": "Gunnison's upper basin is a textbook cold pool: high elevation, closed topography, clear Rocky Mountain skies, and light winds that allow cold air to drain from surrounding peaks and settle against the valley floor. Winter mornings well below −20°C are routine and arctic outbreaks reach toward −35°C; the US record low for that month's date has been set here repeatedly. Ridgetops above can be 20°C warmer. The ecological and human consequences are everywhere — from the lack of deciduous trees to the insulation of every wall in town. Summers are brief, brilliant, and punctuated by monsoon storms.",
+  "whyDistinct": "Closed high-elevation basin geometry produces some of the most intense winter inversions in North America; clear-sky radiative cooling builds −30°C layers over weeks.",
+  "climate": {
+   "tempHighC": [
+    0.6,
+    3.2,
+    8.2,
+    13.6,
+    19.4,
+    25.1,
+    27.4,
+    26.2,
+    22.6,
+    15.8,
+    6.9,
+    0.4
+   ],
+   "tempLowC": [
+    -21.8,
+    -17.9,
+    -11.4,
+    -5.4,
+    0.4,
+    4.8,
+    8.1,
+    7.2,
+    2.2,
+    -3.4,
+    -11.2,
+    -20.4
+   ],
+   "precipMm": [
+    24,
+    18,
+    22,
+    22,
+    28,
+    26,
+    48,
+    44,
+    28,
+    28,
+    18,
+    22
+   ],
+   "snowCm": [
+    24,
+    18,
+    22,
+    16,
+    4,
+    0,
+    0,
+    0,
+    0,
+    5,
+    18,
+    22
+   ],
+   "sunshinePct": [
+    62,
+    68,
+    72,
+    76,
+    78,
+    82,
+    84,
+    82,
+    78,
+    72,
+    58,
+    55
+   ],
+   "humidity": [
+    72,
+    68,
+    58,
+    48,
+    45,
+    40,
+    38,
+    40,
+    42,
+    50,
+    62,
+    70
+   ],
+   "annualPrecipMm": 328,
+   "frostFreeDays": 70,
+   "hardinessZone": "4a",
+   "diurnalSummerC": 20
+  },
+  "soil": {
+   "texture": "Sandy loam over glacial till",
+   "drainage": "good",
+   "phRange": [
+    6.4,
+    7.4
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 20,
+   "hardinessZone": "4a",
+   "growsWell": [
+    "Hardiest perennials",
+    "Season-extended greens"
+   ],
+   "tricky": [
+    "Virtually all fruit and warm-season vegetables"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 40,
+    "winterLowDeltaC": -18,
+    "note": "vs. Crested Butte ridgetops on inversion mornings"
+   }
+  ],
+  "scores": {
+   "hiddenGem": 76,
+   "microclimateUniqueness": 92,
+   "comfort": 40,
+   "resilience": 52,
+   "growability": 20,
+   "tradeoff": 68
+  },
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 44,
+   "note": "Western Colorado University anchors services, but −30°C inversion mornings, limited specialty care beyond Montrose, and a thin winter job market are the lived-friction story behind the cold-pool fame.",
+   "sources": [
+    {
+     "label": "City of Gunnison — municipal services",
+     "url": "https://www.cityofgunnison.com/"
+    },
+    {
+     "label": "Gunnison Valley Health — hospital services",
+     "url": "https://www.gunnisonvalleyhealth.org/"
+    },
+    {
+     "label": "Western Colorado University — community profile",
+     "url": "https://www.western.edu/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "hardy winter enthusiasts",
+   "climate-phenomenon nerds"
+  ],
+  "travelFit": [
+   "skiing",
+   "Black Canyon"
+  ],
+  "whoWouldLove": "Cold-weather obsessives; climate students.",
+  "whoMightNot": "Anyone with thin winter tolerance.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Gunnison feels like one of the coldest addresses in the Lower 48 — by design. High, closed, and clear, the basin drains mountain cold onto its floor until mornings far below −15°C are simply winter, while ridgetops a few hundred metres up sit far warmer.",
+  "seasons": {
+   "winter": "Severely, famously cold — afternoons hovering just below freezing, mornings near −18°C and routinely far lower in the pooled basin air, under brilliant, bone-dry Rocky Mountain sun. The cold is the town's defining fact.",
+   "spring": "Slow and brown before the green — afternoons climbing through the teens, snow receding from the sage, and the valley waking for raft and ranch season.",
+   "summer": "Brief and brilliant — warm afternoons near 26°C, crisp nights that can still frost, and monsoon thunderstorms building over the surrounding peaks most July afternoons.",
+   "autumn": "A fast, golden turn — aspens blazing, hard frosts arriving early, and the first snows reclaiming the high country by October."
+  },
+  "travelerFit": "Visitors come for Crested Butte and the upper Gunnison, Black Canyon access, and big-mountain hiking, fishing, and powder.",
+  "residentFit": "It rewards college-town and ranching folk and cold-hardy outdoor people who treat a fierce winter as the price of a spectacular valley.",
+  "texture": "One of the most demanding winter climates in the corpus: the main things to weigh are extreme cold and a very short frost-free season, plus snow-country isolation."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Gunnison 1991–2020",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "UC Boulder cold-pool studies",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Winters warming faster than summers; snowpack decline.",
+   "outlook2100": "Cold-pool signature weakens; growing season expands.",
+   "keyShifts": [
+    {
+     "variable": "Extreme cold frequency",
+     "direction": "down"
+    },
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Elevation resilient; cold-pool character softening."
+  },
+  "deepSections": [
+   {
+    "id": "gunnison-cold-pool-engine",
+    "title": "Why the cold pool gets so strong",
+    "paragraphs": [
+     "Gunnison combines nearly every ingredient cold-air pooling needs: a high enclosed basin, clear dry air, weak winter sun, snow cover, and limited nighttime mixing. Dense air drains off the surrounding slopes, settles on the floor, and can sit there for days beneath an inversion cap.",
+     "The result is counterintuitive for visitors: a sunny ridge or ski slope above town may be dramatically warmer than the valley floor. January nights in town average about −21°C, among the coldest of any town in the lower forty-eight states."
+    ]
+   },
+   {
+    "id": "gunnison-brief-summer",
+    "title": "Brief summer, big diurnal range",
+    "paragraphs": [
+     "Summer is the release valve. The same dry basin air that radiates heat away in January lets July afternoons warm quickly, then drop hard after sunset. Gardens can grow fast under high sun, but frost risk still brackets the season tightly.",
+     "Monsoon storms add another pulse: short, bright mornings, tower-building afternoons, and localized rain that matters more to rangeland and fire behavior than annual totals suggest."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The upper Gunnison is a high, broad valley with an outlet too small to flush winter air. Cold drains off the West Elk and Sawatch ranges and pools on the sage floor under clear Rocky Mountain skies. Light winds let the inversion thicken for days. Ridges can be dramatically warmer than town on those mornings. Elevation near 2347 m sets a short summer; basin geometry sets the famous cold. Monsoon storms punctuate July, then the pool rebuilds as soon as the nights lengthen.",
+  "history": [
+   "Captain John Williams Gunnison never saw the town that bears his name. In the late summer of 1853 he led an army survey across these high sage flats, looking for a route for a railroad to the Pacific, and pronounced the canyon below the valley too rough for tracks. A few weeks later, camped beside the Sevier River in Utah, his party was attacked at dawn by Pahvant Ute warriors avenging a killing by emigrants; Gunnison and seven of his men died. The river he had surveyed kept his name, and so did the county and the town that grew up beside it a generation later.",
+   "This was Ute country — the hunting grounds of the Tabeguache and other bands, who followed elk and bison across the basin and wintered in the lower valleys. Gold and silver strikes in the surrounding mountains in the 1870s brought prospectors pouring in; treaties carved the land away piece by piece, and after the Meeker Massacre of 1879 the cry 'the Utes must go' ended with most of the bands marched off to Utah in 1881. That same year the Denver and Rio Grande's narrow-gauge line climbed over Marshall Pass and reached Gunnison, which became a supply centre for mining camps and the cattle ranches that outlasted them. The upper Gunnison country also produced Colorado's most infamous tale: in the spring of 1874 the prospector Alferd Packer walked alone out of the snowbound mountains near what became Lake City, having set out with five companions, and was later convicted of killing them — and suspected of eating them.",
+   "In 1901 the state founded a teachers' college here; it became Western Colorado University, and its giant W, laid out in white stone on Tenderfoot Mountain, looks down on the town. Biologists from the college helped start the Rocky Mountain Biological Laboratory in the ghost town of Gothic in 1928. In the 1960s federal dams downstream created Blue Mesa Reservoir, the largest body of water entirely in Colorado. Through it all the basin's real claim to fame has stayed constant: on still winter nights, cold air drains off the surrounding ranges and pools on the valley floor, making Gunnison one of the coldest towns in the lower forty-eight."
+  ],
+  "deepTitle": "Survey and sage",
+  "deep": [
+   "Gunnison's survey party was part of the great Pacific Railroad Surveys that mapped possible routes across the West in the 1850s. His men measured the Black Canyon downstream and concluded no railroad could follow it; when the Denver and Rio Grande did eventually squeeze a narrow-gauge line partway through in 1882, it was hailed as an engineering marvel. The deepest part of the canyon, now a national park, is so narrow and sheer that some stretches of the river see only minutes of direct sunlight a day.",
+   "The Packer case has never quite let go of the region. Packer said he killed only one man, in self-defence, after another had killed the rest; he was convicted of murder at Lake City in 1883, retried and convicted of manslaughter, and eventually paroled. A legend grew that the judge sentenced him by saying there had been only a handful of Democrats in the county and Packer had eaten them — the line was invented by a saloon wit, but it is still quoted. The University of Colorado named its student cafeteria grill after him.",
+   "The basin's wildlife includes one of America's rarest birds. The Gunnison sage-grouse, recognised as a separate species only in 2000, lives almost entirely in the sagebrush around Gunnison; in spring the males gather on leks at dawn to puff out white chests and pop air sacs in a strutting display that birders travel across the country to watch. The species is federally protected, and ranchers and the county have spent years negotiating how to keep its habitat intact.",
+   "Living in Gunnison means respecting January. Temperatures far below −30°C are not unusual on clear, calm mornings, cars need block heaters, and wood smoke hangs in the inversion over town. Summers, by contrast, are dry, sunny and mild, with cool nights that make the town a base for fishing on the Gunnison and Taylor rivers and for the ski and bike trails up the valley at Crested Butte."
+  ]
+ },
+ "hero": {
+  "file": "Blue Mesa Landscape.jpg",
+  "alt": "Blue Mesa Reservoir in Gunnison's high cold-pool country"
+ }
+}

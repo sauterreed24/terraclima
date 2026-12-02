@@ -1,0 +1,270 @@
+{
+ "id": "grand-manan-nb",
+ "group": "canada-1",
+ "place": {
+  "id": "grand-manan-nb",
+  "tier": "C",
+  "country": "Canada",
+  "region": "New Brunswick",
+  "municipality": "Grand Manan",
+  "name": "Grand Manan Island",
+  "lat": 44.6737,
+  "lon": -66.7984,
+  "elevationM": 30,
+  "reliefContext": "Island in the Bay of Fundy; extreme tidal moderation.",
+  "biome": "Acadian coastal forest",
+  "koppen": "Dfb / Cfb transition",
+  "archetypes": [
+   "hyper-maritime",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "marine-layer"
+  ],
+  "summaryShort": "Bay of Fundy tides create one of the Maritimes' most moderated climates.",
+  "summaryImmersive": "Grand Manan lies in the mouth of the Bay of Fundy, off the coast of New Brunswick. The bay's tides, among the largest in the world, move cold water past the island twice a day, and the sea stays cold all summer. Afternoons reach only about 22°C in July and August, and fog is frequent when warmer air drifts over the water. Winter is milder than on the mainland, with afternoons just above freezing and nights near −8°C. About 1340 mm of precipitation falls in a year, with the most from October to December. Islanders fish lobster and gather dulse. A ferry is the only regular link, and winter storms can stop it.",
+  "whyDistinct": "The Fundy tidal engine keeps local SSTs cool in summer and warm(er) than air in winter.",
+  "climate": {
+   "tempHighC": [
+    -1.4,
+    -1.1,
+    2.1,
+    7.4,
+    13.4,
+    18.1,
+    21.6,
+    21.8,
+    18.4,
+    12.9,
+    7.1,
+    1.9
+   ],
+   "tempLowC": [
+    -7.6,
+    -7.9,
+    -4.3,
+    0.3,
+    5,
+    10.1,
+    13.6,
+    13.7,
+    10.3,
+    5.6,
+    1.1,
+    -4.6
+   ],
+   "precipMm": [
+    110,
+    92,
+    100,
+    92,
+    94,
+    82,
+    78,
+    78,
+    98,
+    112,
+    122,
+    126
+   ],
+   "humidity": [
+    80,
+    78,
+    76,
+    74,
+    76,
+    78,
+    80,
+    82,
+    82,
+    80,
+    80,
+    82
+   ],
+   "sunshinePct": [
+    35,
+    40,
+    48,
+    55,
+    58,
+    62,
+    65,
+    62,
+    55,
+    45,
+    35,
+    30
+   ],
+   "annualPrecipMm": 1184,
+   "frostFreeDays": 170,
+   "hardinessZone": "6a"
+  },
+  "soil": {
+   "texture": "Thin sandy loam on metamorphic bedrock",
+   "drainage": "good",
+   "phRange": [
+    5.2,
+    6
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 56,
+   "growsWell": [
+    "Native perennials",
+    "Cool-season vegetables",
+    "Berries"
+   ],
+   "tricky": [
+    "Long-season fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 84,
+   "microclimateUniqueness": 76,
+   "comfort": 58,
+   "resilience": 58,
+   "growability": 56,
+   "tradeoff": 40
+  },
+  "liveSignals": {
+   "costPressure": 46,
+   "accessFriction": 55,
+   "note": "Island groceries and year-round services are limited; Saint John and Calais are the usual ferry-linked anchors for specialists and flights.",
+   "sources": [
+    {
+     "label": "ECCC — Grand Manan climate data",
+     "url": "https://climate.weather.gc.ca/"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  },
+  "relocationFit": [
+   "hardy maritime families"
+  ],
+  "travelFit": [
+   "whales",
+   "puffins"
+  ],
+  "whoWouldLove": "Deep-Fundy lovers.",
+  "whoMightNot": "Fog-intolerant.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Grand Manan feels like the Bay of Fundy made island — tides of 5 to 6 metres cycling enormous volumes of cold water past the shore, cool wet summers, mild winters, relentless fog, and a salt-scrubbed plant community that reads more maritime than mainland New Brunswick.",
+  "seasons": {
+   "winter": "Mild and foggy — highs near −1°C, nights near −8°C, and Fundy storms that can stack snow before the tides moderate the air again.",
+   "spring": "Slow brightening — puffins returning to the cliffs, afternoons climbing through the single digits, and the first whale-watch boats leaving North Head.",
+   "summer": "Cool and precious — highs near 22°C on the best days, fog that can sit for days, and whale-watching season at its peak.",
+   "autumn": "Storm and color — hardwoods flare on the headlands, gales rake the island, and ferry schedules become the daily weather report."
+  },
+  "travelerFit": "Visitors come for whales, puffins, and the experience of a Fundy island where tides define daily life.",
+  "residentFit": "It rewards hardy maritime families who accept ferry-linked groceries and Saint John as the specialty-care anchor.",
+  "texture": "It asks for a few compromises: fog intolerance and island access friction are real filters — sun-seekers need a different pin."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Grand Manan",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer, wetter, stormier.",
+   "outlook2100": "SLR and storm exposure rise.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    },
+    {
+     "variable": "Storms",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Maritime moderation persists; storms intensify."
+  }
+ },
+ "history": {
+  "why": "Twelve-metre Fundy tides move enormous volumes of cold water past Grand Manan, so summer sea-surface temperatures stay low and winter water stays relatively warm. The island's climate is fog, wind, and a small temperature range: cool summers, milder winters than inland New Brunswick, and rain that rarely becomes a drought. Mainland Charlotte County heats and freezes harder. The tidal engine is the reason puffins, weirs, and dulse share a shore that feels more oceanic than the latitude suggests.",
+  "immersive": "Fog takes the cliffs and then the road, a wet wool that smells of rockweed and diesel from the ferry at North Head. On a clear evening the Bay of Fundy is a moving plane of cold water, tidal rips drawing lines offshore where whales feed. Winter is raw rather than arctic; summer rarely commits to heat. Herring weirs still stand in a few coves like wooden ribs. The island is 90 minutes of ferry from Blacks Harbour, and that crossing is the climate's other fact: you live here only as far as the sailing allows.",
+  "seasons": {
+   "winter": "Cold, raw and stormy — afternoons near 1°C, nights near −8°C, and nor'easters that sweep across the Bay of Fundy with snow, sleet and gale-force winds, sometimes cancelling the ferry for days. The surrounding sea keeps the island a little milder than the mainland, but the wind makes it feel colder. Fishing boats wait out the storms in the harbours.",
+   "summer": "Cool, foggy and fresh — afternoons near 22°C, nights around 12°C, and fog that rolls in off the cold Bay of Fundy and can wrap the island for days. When the fog lifts, the views from the cliffs are spectacular. Whales feed in the rich waters, puffins nest on nearby islands, and the beaches at Dark Harbour are covered with dulse drying in the sun."
+  },
+  "contrasts": [
+   {
+    "label": "Saint John (≈75 km NE, on the mainland)",
+    "note": "Across the bay, Saint John is one of the foggiest cities in Canada, with similar cool summers but colder winter nights."
+   },
+   {
+    "label": "Fredericton (≈170 km N, inland)",
+    "note": "Away from the sea, Fredericton's summers run several degrees hotter and its winters are much colder and snowier."
+   }
+  ],
+  "history": [
+   "In 1922 the American novelist Willa Cather, already famous for books such as My Ántonia, came to Grand Manan for a summer holiday, and fell in love with the island. She and her companion, Edith Lewis, built a simple cottage above Whale Cove, and Cather returned almost every summer for nearly twenty years, writing in the quiet of the island and walking its cliffs and beaches. The cottage was the only house she ever owned. In 1833 another famous visitor, the naturalist John James Audubon, had spent time on the island studying its birds, and Grand Manan has been a destination for birdwatchers and nature lovers ever since.",
+   "The Passamaquoddy people, whose territory spans the border between Maine and New Brunswick, came to Grand Manan for centuries to fish, hunt seals and gather seaweed. Loyalists fleeing the American Revolution arrived in 1784, led by Moses Gerrish, and settled on the island to fish. Over the following century, fishermen built weirs, large circular traps of stakes and nets in the shallow coves, to catch the herring that swarmed the bay. By the late nineteenth century, Grand Manan had dozens of weirs and canneries packing sardines, and it became one of the herring capitals of the Atlantic.",
+   "The herring fishery declined in the late twentieth century, and only a few weirs are still worked today. Grand Manan has turned to lobster fishing, aquaculture and tourism, drawing visitors for its whales, birds and cliffs. The island is also famous for dulse, an edible red seaweed harvested at Dark Harbour on its western shore, where the cliffs shelter one of the best dulse beds in the world. Today about 2,500 people live on the island, reached by a ferry ride of about ninety minutes from Blacks Harbour on the mainland."
+  ],
+  "deepTitle": "Weirs and dulse",
+  "deep": [
+   "Herring weirs are among the oldest fishing techniques in North America, adapted from methods used by the Passamaquoddy. Fishermen drive tall poles into the seabed in a heart-shaped pattern and hang nets or brush between them; herring swim in on the rising tide and become trapped. Each weir has its own name, some of them dating back more than a century.",
+   "Machias Seal Island, a small rocky island about 20 km southwest of Grand Manan, is home to a large colony of Atlantic puffins and is one of the last places where Canada and the United States still dispute ownership of land. A Canadian lighthouse has stood there since 1832, and both countries claim the island and the rich fishing waters around it. Boat tours from Grand Manan take visitors to see the puffins.",
+   "The Swallowtail Lighthouse, built in 1860 on a rocky point near the island's ferry terminal, is one of the most photographed lighthouses in Canada. Visitors reach it by a footbridge and stairs over the cliffs, and from its point they can watch whales, seals and seabirds in the Bay of Fundy.",
+   "Dulse, a red seaweed eaten dried as a salty snack, is harvested by hand at low tide. Harvesters pick it from the rocks and spread it on the beach or on nets to dry in the sun. Grand Manan dulse is considered among the best in the world, and it is sold across the Maritimes and beyond."
+  ]
+ },
+ "hero": {
+  "file": "Swallowtail Lighthouse and Pettes Cove.jpg",
+  "alt": "Swallowtail Lighthouse and Fundy water on Grand Manan"
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "id": "ellensburg-wa",
+ "group": "usa-1",
+ "place": {
+  "id": "ellensburg-wa",
+  "tier": "C",
+  "country": "USA",
+  "region": "Washington",
+  "municipality": "Ellensburg",
+  "name": "Ellensburg (Kittitas Valley)",
+  "lat": 46.9965,
+  "lon": -120.5478,
+  "elevationM": 466,
+  "reliefContext": "Kittitas Valley, a broad basin on the east slope of the Cascades at the Yakima River's entry from Snoqualmie Pass.",
+  "biome": "Shrub-steppe",
+  "koppen": "Dsb",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "gap-wind-corridor",
+   "river-valley-moderation"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "gap-winds",
+   "river-moderation"
+  ],
+  "summaryShort": "One of the windiest rain-shadow valleys in the Northwest — a cold-sunny climate paradox.",
+  "summaryImmersive": "Ellensburg sits in the Kittitas Valley on the dry side of the Cascades, where the Yakima River comes down from Snoqualmie Pass. Only about 270 mm of precipitation falls in a year, most of it in winter, and the unirrigated hills are sagebrush. The town is known for wind. Cool marine air west of the mountains pushes through the pass toward the hot interior, and in spring and summer it blows from the northwest for days at a time. Wind turbines line the ridges and the valley exports timothy hay. Summer afternoons average about 28°C and winter nights about −4°C, with about 80 cm of snow. Wildfire smoke is the main summer risk.",
+  "whyDistinct": "Cross-Cascade pressure gradient plus broad valley geometry accelerate winds through an otherwise ordinary rain-shadow basin.",
+  "climate": {
+   "tempHighC": [
+    2.4,
+    7.1,
+    12.6,
+    17.8,
+    22.7,
+    26.9,
+    30.8,
+    30.3,
+    24.7,
+    16.2,
+    7.2,
+    2.2
+   ],
+   "tempLowC": [
+    -6.1,
+    -4.4,
+    -1.4,
+    1.6,
+    5.2,
+    8.7,
+    10.9,
+    10.1,
+    5.8,
+    1.4,
+    -2.6,
+    -5.9
+   ],
+   "precipMm": [
+    36,
+    22,
+    20,
+    18,
+    26,
+    20,
+    10,
+    10,
+    14,
+    22,
+    38,
+    42
+   ],
+   "snowCm": [
+    28,
+    12,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    28
+   ],
+   "humidity": [
+    82,
+    74,
+    62,
+    52,
+    50,
+    48,
+    38,
+    40,
+    48,
+    62,
+    78,
+    84
+   ],
+   "sunshinePct": [
+    28,
+    42,
+    58,
+    66,
+    70,
+    72,
+    84,
+    82,
+    72,
+    52,
+    30,
+    24
+   ],
+   "annualPrecipMm": 278,
+   "frostFreeDays": 150,
+   "hardinessZone": "6a"
+  },
+  "soil": {
+   "texture": "Silt loam over gravel",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    7.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 66,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Timothy hay (world-class)",
+    "Cool-season crops",
+    "Hardy fruit"
+   ],
+   "tricky": [
+    "Heat-loving long-season crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 54,
+   "microclimateUniqueness": 72,
+   "comfort": 64,
+   "resilience": 58,
+   "growability": 66,
+   "tradeoff": 44
+  },
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 54,
+   "note": "Central Washington University anchors a modest service base, but persistent gap winds and smoke-season inversions are daily quality-of-life variables. Kittitas Valley Healthcare covers acute care; Seattle-Tacoma remains the specialty-care and major-airport anchor.",
+   "sources": [
+    {
+     "label": "Kittitas Valley Healthcare",
+     "url": "https://www.kvhealthcare.org/"
+    },
+    {
+     "label": "City of Ellensburg — community profile",
+     "url": "https://www.ci.ellensburg.wa.us/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "remote workers",
+   "wind-tolerant outdoor people"
+  ],
+  "travelFit": [
+   "rodeo",
+   "central WA gateway"
+  ],
+  "whoWouldLove": "People who love wind, sun, and big sky.",
+  "whoMightNot": "Anyone irritated by persistent wind.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Ellensburg feels like wind made geography — a Kittitas Valley gap where cross-Cascade pressure turns rain-shadow sunshine into howling afternoons, ranchers joke about doctor visits when the wind stops, and smoke-season inversions share the basin with hay fields.",
+  "seasons": {
+   "winter": "Cold and clear — highs near 2°C, nights near −6°C, chinook-thaw days that erase snow, and gap winds that can rattle windows for days.",
+   "spring": "Windy brightening — highs climbing through the teens, hay greening, and persistent afternoon breezes that define field work schedules.",
+   "summer": "Hot, dry, windy — highs near 31°C under deep blue skies, irrigation ditches running full, and wildfire smoke that can pool when high pressure locks the valley.",
+   "autumn": "Harvest and first frost — highs retreating into the mid-teens, golden timothy fields, and the wind often the most reliable constant."
+  },
+  "travelerFit": "Visitors come for Central Washington University events, rodeo culture, and a rain-shadow contrast to Seattle under two hours west.",
+  "residentFit": "It rewards hay growers and wind-tolerant residents who accept smoke-season air quality and Seattle-Tacoma as the specialty-care anchor.",
+  "texture": "It asks for a few compromises: wildfire smoke and elevated heat are the main things to weigh against the sunny rain-shadow baseline."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Ellensburg 1991–2020",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer summers, marginal precipitation change.",
+   "outlook2100": "Continued warming; potential shift in wind patterns.",
+   "keyShifts": [
+    {
+     "variable": "Heat waves",
+     "direction": "up"
+    },
+    {
+     "variable": "Chill hours",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Yakima-basin irrigation dependency is the watch-item."
+  }
+ },
+ "history": {
+  "why": "The Kittitas Valley is a wind gap: pressure differences between wet western Washington and the Columbia Plateau drive air through Ellensburg until the town's personality is the blow. Cross-Cascade geometry plus a broad basin accelerate winds through an otherwise ordinary rain-shadow valley. Summers are bright and hot-dry in a way Seattle never is; winters are colder and clearer, with snow that the wind redistributes rather than politely stacks. Rain-shadow dryness and that corridor wind make a climate you hear as much as you feel. Gap winds also turn grass into a fuse.",
+  "immersive": "Ellensburg sits at a classic gap: the Kittitas Valley funnels pressure differences between the wet west side and the dry Columbia Plateau into persistent, often howling wind. Summers are hot-dry-sunny and winters are cold but clearer than west of the crest. The wind is the signature — ranchers joke that the day it stops blowing everyone in town goes to see a doctor. Rain-shadow dryness and that corridor blow make a climate you hear as much as you feel. Grass and sage become a fuse when the same wind throws embers; the 2012 Taylor Bridge fire was a local lesson. Irrigation greened parts of the shrub-steppe, but the gap has not quieted. The wind dries laundry, wrecks fences, and drives fire weather.",
+  "seasons": {
+   "winter": "Cold and often grey — afternoons a few degrees above freezing, nights near −5°C, and valley inversions that trap low cloud and freezing fog for days while the ridges above sit in sunshine. Snow comes in modest helpings, and the wind that defines the town turns an ordinary cold day into a bitter one; on the breezy days, at least, the fog blows out.",
+   "summer": "Hot, dry, and breezy — afternoons near 28°C, nights cooling quickly to around 12°C, and almost no rain from late June to September. The westerly wind through the Cascade gap picks up most afternoons, drying hay and laundry in an hour and fanning any spark in the grass; heat waves can push past 38°C."
+  },
+  "contrasts": [
+   {
+    "label": "Snoqualmie Pass (Cascade crest, ≈90 km W)",
+    "note": "At the crest the storms that miss Ellensburg unload many metres of snow, and the year's precipitation is several times the Kittitas Valley's."
+   },
+   {
+    "label": "Yakima (≈60 km S)",
+    "note": "Lower and deeper in the rain shadow, Yakima runs hotter in summer, gets less snow, and sits in calmer air than the wind gap at Ellensburg."
+   }
+  ],
+  "history": [
+   "Ellensburg's first store was a log trading post opened around 1870 and nicknamed Robbers' Roost, which gives a fair idea of the clientele. When John Shoudy laid out a proper town a few years later, he named it for his wife, Mary Ellen — Ellen's burgh. The valley he built it in was home to the Kittitas people, whose name survives on the county; they had long harvested roots in the spring meadows, fished the Yakima River, and traded with neighbours across the passes. Under the 1855 Yakama Treaty most of their land passed to the United States, and many Kittitas families joined the Yakama Nation to the south.",
+   "In 1889 Ellensburg was booming. The Northern Pacific Railroad had arrived, the town was a cattle and hay shipping centre, and its boosters were campaigning to become the capital of the new state of Washington. Then, on the Fourth of July, a fire started in a grocery store and destroyed most of the downtown. Olympia led the capital vote that autumn and won the runoff in 1890. The town rebuilt in brick — much of it still standing — and the consolation prize arrived in 1891: a state normal school that grew into Central Washington University.",
+   "Two things have defined Ellensburg since. One is the rodeo, held every Labor Day weekend since 1923, which fills the town and brings members of the Yakama Nation in to dance at the grounds. The other is wind. The Kittitas Valley sits at the eastern end of a gap through the Cascades, and air pouring from the cool, moist west side toward the hot interior makes it one of the windiest towns in the Northwest — now lined with wind turbines on the ridges. In 2012 that wind drove the Taylor Bridge Fire through dozens of homes west of town. And for more than two decades, the university was home to Washoe, the first chimpanzee taught to communicate in American Sign Language."
+  ],
+  "deepTitle": "Wind, hay, and rodeo",
+  "deep": [
+   "The 1889 fire started on the evening of 4 July in a building on Main Street and spread through the wooden business district in hours, helped by a stiff wind and a water system that could not keep up. Around ten blocks burned. Merchants rebuilt quickly in brick and stone, and the Davidson Building and other ornate commercial blocks from that rebuilding still give downtown its late-Victorian look.",
+   "Washoe arrived at Central Washington University in 1980 with the researchers Roger and Deborah Fouts, who founded a chimpanzee and human communication institute there. Washoe and her adopted son Loulis, along with several other chimps, signed with one another and with their human companions; Loulis was observed learning signs from Washoe rather than from people. Washoe died in Ellensburg in 2007, and the remaining chimpanzees were later moved to a sanctuary.",
+   "The valley's other treasure is a stone. Ellensburg Blue, a rare sky-blue agate, is found only in the hills north of town and has been prized by collectors since the early twentieth century; it sells for many times the price of ordinary agate. Rockhounds still walk the ridges after spring thaws looking for it.",
+   "Irrigation from the Yakima Project turned much of the valley floor into fields of timothy hay, much of it pressed into bales and shipped across the Pacific to feed livestock in Asia. The same dry, windy climate that cures hay so well also makes the grasslands around town quick to burn, and the wind that powers the turbines on the ridges is the one that throws embers ahead of a fire."
+  ]
+ },
+ "hero": {
+  "file": "2008-1019-01-Ellensburg01.jpg",
+  "alt": "The 1890 Davidson Building on a street corner in historic downtown Ellensburg, Washington"
+ }
+}

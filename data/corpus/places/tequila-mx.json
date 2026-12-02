@@ -1,0 +1,312 @@
+{
+ "id": "tequila-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "tequila-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Jalisco",
+  "municipality": "Tequila",
+  "name": "Tequila (Agave Country)",
+  "lat": 20.8833,
+  "lon": -103.8333,
+  "elevationM": 1180,
+  "reliefContext": "Valley at the northern foot of the Tequila Volcano, in western Jalisco's agave landscape.",
+  "biome": "Pine-oak / agave plantations",
+  "koppen": "Aw (tropical-dry highland)",
+  "archetypes": [
+   "volcanic-upland",
+   "eternal-spring-highland",
+   "monsoon-edge"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "monsoon-lift"
+  ],
+  "summaryShort": "The blue-agave heartland — a volcanic highland where a specific combination of sun, soil, and altitude makes tequila possible.",
+  "summaryImmersive": "Tequila lies at about 1180 m in a valley at the foot of the Tequila Volcano in western Jalisco. Fields of blue agave cover the red volcanic soils around it; the landscape, about 35,000 hectares, is a UNESCO World Heritage site. Days are hot for much of the year: afternoons average about 28°C in winter and reach about 35°C in May. Nights are much cooler, about 10°C in winter. About 820 mm of rain falls in a year, half of it in July and August, and winter and spring are dry. Agave takes six years or more to mature and tolerates the long dry season well.",
+  "whyDistinct": "Volcanic-upland climate with strong diurnal swing and distinct monsoon rhythm enables blue-agave cultivation at scale.",
+  "climate": {
+   "tempHighC": [
+    26.1,
+    27.9,
+    30.2,
+    31.4,
+    30.9,
+    28.1,
+    25.6,
+    25.8,
+    25.9,
+    26.6,
+    26.2,
+    25.3
+   ],
+   "tempLowC": [
+    10.2,
+    11.4,
+    13.6,
+    15.6,
+    16.8,
+    16.8,
+    16.1,
+    16.1,
+    16,
+    14.4,
+    12.1,
+    10.4
+   ],
+   "precipMm": [
+    8,
+    4,
+    4,
+    8,
+    32,
+    186,
+    242,
+    220,
+    154,
+    38,
+    10,
+    8
+   ],
+   "annualPrecipMm": 914,
+   "frostFreeDays": 360,
+   "hardinessZone": "10b equiv."
+  },
+  "soil": {
+   "texture": "Volcanic tepetate / andisol",
+   "drainage": "good",
+   "phRange": [
+    6.2,
+    7
+   ],
+   "waterHolding": "moderate",
+   "notes": "Mineral-rich red volcanic soil — the specific terroir of tequila."
+  },
+  "growability": {
+   "score": 76,
+   "hardinessZone": "10b equiv.",
+   "growsWell": [
+    "Blue agave (of course)",
+    "Citrus",
+    "Stone fruit at higher elevations"
+   ],
+   "tricky": [
+    "Cool-climate crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 36,
+   "microclimateUniqueness": 72,
+   "comfort": 78,
+   "resilience": 54,
+   "growability": 76,
+   "tradeoff": 32
+  },
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 30,
+   "note": "Close to Guadalajara and highly legible for visitors; tourism demand and harvest/distillery traffic matter more than service scarcity.",
+   "sources": [
+    {
+     "label": "INEGI - Tequila municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "UNESCO - Agave Landscape and Ancient Industrial Facilities of Tequila",
+     "url": "https://whc.unesco.org/en/list/1209/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Tequila",
+    "role": "town",
+    "population": "~45,000",
+    "note": "The service and tourism anchor inside the agave landscape."
+   },
+   {
+    "name": "Amatitan",
+    "role": "town",
+    "note": "Agave-valley settlement where distillery logistics, heat, and road exposure become clearer."
+   },
+   {
+    "name": "Magdalena",
+    "role": "town",
+    "note": "Nearby upland contrast for drier fields, mining heritage, and less touristic daily texture."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Agave field dawn check",
+    "kind": "food-drink",
+    "season": "dry season",
+    "note": "Cool nights, volcanic soil, and sun exposure explain the crop better than a tasting room does."
+   },
+   {
+    "label": "Tequila Volcano slope drive",
+    "kind": "vista",
+    "season": "dry season",
+    "note": "A quick way to read elevation, drainage, and the monsoon-facing slopes."
+   },
+   {
+    "label": "Distillery logistics loop",
+    "kind": "urban",
+    "season": "harvest windows",
+    "note": "Tour buses, trucks, and town traffic are part of the lived climate economy."
+   },
+   {
+    "label": "Wet-season field edge",
+    "kind": "seasonal",
+    "season": "summer",
+    "note": "Storm runoff and field access show where the monsoon helps and where it complicates movement."
+   }
+  ],
+  "relocationFit": [
+   "agrotourism"
+  ],
+  "travelFit": [
+   "agave fields",
+   "distillery tours"
+  ],
+  "whoWouldLove": "Terroir-obsessed travelers.",
+  "whoMightNot": "Cool-climate seekers.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Tequila feels like a valley given over to one blue-grey plant. Beneath the Tequila volcano, rows of agave stripe the volcanic soils of western Jalisco; at about 1,180 m the dry season is bright and nearly rainless, warming from January afternoons near 28°C to about 35°C in May, with January nights near 9°C, before the summer monsoon delivers most of the year's 820 mm from June to September and turns the hills green.",
+  "seasons": {
+   "winter": "Dry and sunny, with warm afternoons near 28°C and cool nights near 10°C. This is the comfortable season for walking the agave fields.",
+   "spring": "Hot and dry, averaging 33°C by day and peaking in May. The fields are dusty and the volcano is hazy.",
+   "summer": "The rains arrive in June and peak in July, about 540 mm over three months. Days ease to about 32°C, nights stay near 18°C, and the hills turn green around the blue agave.",
+   "autumn": "Rain fades in October and the air clears. Afternoons average 30°C, with nights cooling to about 15°C."
+  },
+  "travelerFit": "Visitors come to tour distilleries, watch jimadores harvest agave, and ride the tourist trains from Guadalajara through the UNESCO-listed agave landscape.",
+  "residentFit": "A small working town organized around one industry. It suits people employed in tequila and tourism; Guadalajara is about an hour away.",
+  "texture": "Weather hazards are limited to heat in April and May and heavy summer downpours. The risks here are agricultural, tied to a single crop that takes years to mature."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Tequila station",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "UNESCO agave landscape",
+    "kind": "other"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; water-stressed summers.",
+   "outlook2100": "Agave cultivation range shifting.",
+   "keyShifts": [
+    {
+     "variable": "Heat",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Agave is drought-resilient; the cultural infrastructure is the asset."
+  },
+  "deepSections": [
+   {
+    "id": "tequila-agave-terroir",
+    "title": "Volcanic soil and blue agave",
+    "paragraphs": [
+     "Tequila lies at about 1180 m on the north side of the Volcán de Tequila, an extinct volcano of roughly 2900 m. The slopes are red volcanic soil that drains fast. Blue agave suits them: about 700 mm of rain falls from June to September, the other eight months are dry and sunny, and frost is rare.",
+     "Fields of spiky blue-grey plants run for kilometers around the town, and the agave landscape and its old distilleries were made a UNESCO World Heritage Site in 2006."
+    ]
+   },
+   {
+    "id": "tequila-tourism-and-heat-check",
+    "title": "Close to Guadalajara, hot before the rains",
+    "paragraphs": [
+     "Guadalajara is about 60 km to the southeast, around an hour by road, and has the hospitals, airport and large shops that Tequila lacks. Day visitors come out from the city by bus and tourist train, and on weekends the streets near the distilleries are crowded and loud.",
+     "Heat is the thing to check. April and May afternoons average 34 to 35°C under a clear sky, and the streets have little shade. From July to September afternoons are near 31°C. Storm runoff from the fields runs through town, so look at the drainage on any street away from the center."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Blue agave concentrates on volcanic slopes around Volcán de Tequila, where mineral-rich soils, warm days, cool nights, and a summer monsoon let the plant store sugars over a multi-year cycle. Elevation near 1,180 m strips tropical heat without pushing the crop into regular frost. That envelope is why the fields occupy a band between the volcano and the Río Grande de Santiago, and why the same plant fails at meaningful scale only a short drive into wetter or cooler country.",
+  "feel": "Tequila feels like a whole landscape devoted to a single plant. On the slopes of an extinct volcano in western Jalisco, row after row of spiky blue-grey agave marches across red volcanic soil to the horizon, and the cobbled town at the centre smells of roasting agave hearts from its distillery chimneys. At about 1,180 m, the days are warm to hot and the nights cool; winter and spring are bone-dry and brilliant, and from June the summer rains roll in, turning the hillsides between the agave rows a vivid green.",
+  "seasons": {
+   "winter": "Warm, dry and golden — afternoons near 28°C, nights cooling to about 10°C, and clear skies almost every day. It is harvest season in the fields, where the jimadores cut the agave in the cool of the morning, and the best time to walk among the rows.",
+   "spring": "Hot and parched — afternoons climbing from about 32°C in March to 35°C by May, almost no rain, and the hills around the agave fields brown and dusty, with the volcano hazy behind. Distillery courtyards and shady plazas are the places to be by midday.",
+   "summer": "The rainy season — afternoons near 32°C, nights around 18°C, and thunderstorms building over the volcano most afternoons, bringing nearly two-thirds of the year's rain. The landscape turns lush green, the air smells of wet earth and cooking agave, and rivers rush through the barrancas.",
+   "autumn": "Green and gently warm — afternoons near 30°C, the rains tapering through October, and clear, fresh days returning by November, when the fields are at their most beautiful, the blue agave set against green grass and the volcano sharp on the horizon."
+  },
+  "travelerFit": "Visitors come for the blue agave fields, distillery tours and tastings at Cuervo, Sauza and smaller houses, the tequila train from Guadalajara and the cobbled streets of a UNESCO-listed landscape.",
+  "residentFit": "It suits agave growers, distillery workers and families tied to the tequila trade, and newcomers who want small-town life in a warm, sunny valley within easy reach of Guadalajara.",
+  "contrasts": [
+   {
+    "label": "Guadalajara (≈55 km SE, ≈380 m higher)",
+    "note": "Up on the Atemajac plateau, Jalisco's capital is a touch milder, with slightly cooler afternoons in the hot spring months."
+   },
+   {
+    "label": "Volcán de Tequila summit (≈10 km S, ≈1,700 m higher)",
+    "note": "Up on the flanks of the volcano, pine and oak forest replaces the agave, and nights are cold enough for frost in winter."
+   }
+  ],
+  "history": [
+   "In 1795 King Carlos IV of Spain granted a man named José María Guadalupe de Cuervo the first official licence to produce vino mezcal, a spirit distilled from the roasted hearts of the blue agave, in the town of Tequila. The Spanish crown had spent decades trying to suppress the drink, which competed with imported Spanish brandy, but it was impossible to stop: the people of the region had been making it, legally or not, for generations. Cuervo's family had been granted land for agave fields in 1758, and the company still bearing their name became one of the largest spirit makers in the world. Over the next century the drink from Tequila became so famous that it took the town's name, and by the 1870s a rival, Cenobio Sauza, was shipping it across the border to the United States.",
+   "The people of this valley had been fermenting agave and using its fibres for thousands of years. Some two thousand years ago, the people of the Teuchitlán tradition built remarkable circular temples, called guachimontones, in the hills to the south, and buried their dead in deep shaft tombs. After the Spanish conquest in the 1530s, Franciscan friars founded the town of Santiago de Tequila at the foot of the volcano. The Spanish brought the copper still, and Indigenous knowledge of cooking and fermenting agave combined with European distilling to produce a new drink. By the seventeenth century, large plantations of agave were being planted around the town.",
+   "In the nineteenth and twentieth centuries the haciendas of Tequila grew into great distilleries, with brick ovens, stone mills and tall chimneys. In 1974 Mexico declared a denomination of origin, which means that only spirit made from blue agave in Jalisco and a few neighbouring regions may legally be called tequila. In 2006 UNESCO declared the agave landscape and the old distilleries of Tequila a World Heritage Site, and the town, named a Pueblo Mágico in 2003, now receives hundreds of thousands of visitors a year, many arriving from Guadalajara on a tequila train."
+  ],
+  "deepTitle": "Blue agave country",
+  "deep": [
+   "The blue agave takes six to eight years to mature, storing sugars in its heart, or piña, which can weigh as much as a grown man. When the plant is ready, a skilled worker called a jimador cuts away the long spiky leaves with a sharp, round-bladed tool called a coa. The piñas are slowly roasted in ovens, crushed, fermented and distilled twice to make tequila.",
+   "The Guachimontones, near the town of Teuchitlán, are unlike any other ancient sites in Mexico: concentric circles of platforms around a stepped central pyramid, thought to have been used for ceremonies in which a priest climbed a pole at the centre. They were rediscovered by the American archaeologist Phil Weigand, who spent decades studying them.",
+   "The blue agave's botanical name, Agave tequilana, was published in 1902 by the French botanist Frédéric Weber, whose name follows it as the author. Agave fields can be harvested only once, as the plant dies when its heart is cut, and growing plants from cuttings of a single variety has left the crop vulnerable to disease, prompting scientists to seek more genetically diverse plants.",
+   "Tequila's climate, with warm days, cool nights, a long dry season and summer rains, suits the agave perfectly. The plant stores water in its thick leaves to survive the dry months, and the volcanic soil, rich in minerals and iron, drains quickly. Growers say the soil and altitude give each region's tequila a different flavour, sweeter from the highlands and earthier from the valley around the town."
+  ]
+ },
+ "hero": {
+  "file": "Agave fields hill.jpg",
+  "alt": "Rows of blue agave covering the hills around Tequila, Jalisco"
+ }
+}

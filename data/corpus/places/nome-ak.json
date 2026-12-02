@@ -1,0 +1,293 @@
+{
+ "id": "nome-ak",
+ "group": "usa-4",
+ "place": {
+  "id": "nome-ak",
+  "tier": "C",
+  "country": "USA",
+  "region": "Alaska",
+  "municipality": "Nome",
+  "name": "Nome (Seward Peninsula)",
+  "lat": 64.5011,
+  "lon": -165.4064,
+  "elevationM": 6,
+  "reliefContext": "Bering Sea coast at the mouth of the Snake River; sea ice in winter, open water in late summer; Seward Peninsula lowlands.",
+  "biome": "Tundra and dwarf-shrub coastal plain",
+  "koppen": "Dfc",
+  "archetypes": [
+   "subarctic-continental",
+   "fjord-inlet",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "polar-jet-exposure",
+   "continentality",
+   "marine-layer"
+  ],
+  "summaryShort": "Subarctic maritime — bitter cold when Siberian highs meet Bering ice; brief cool summers with near-midnight sun.",
+  "summaryImmersive": "Nome is where North America’s cold air masses exit toward the Bering Sea. Winter is long and dark: sea ice damps temperature extremes near shore but storms still rake the coast with wind-driven snow. Spring break-up turns rivers to slush highways; summer brings fog, berries, and cool but pleasant afternoons — t-shirt weather by local standards. The Bering Strait’s proximity means climate teleconnections to both the Pacific and Arctic oscillations show up in storm tracks.",
+  "whyDistinct": "Coastal subarctic with seasonal sea-ice cover creates a narrower annual temperature range than interior Alaska at the same latitude, but still delivers extreme wind chill when continental air crosses open leads in the ice.",
+  "climate": {
+   "tempHighC": [
+    -13,
+    -11,
+    -6,
+    1,
+    7,
+    12,
+    14,
+    13,
+    8,
+    1,
+    -6,
+    -10
+   ],
+   "tempLowC": [
+    -20,
+    -19,
+    -15,
+    -8,
+    -1,
+    4,
+    6,
+    5,
+    0,
+    -8,
+    -14,
+    -18
+   ],
+   "precipMm": [
+    18,
+    16,
+    14,
+    18,
+    22,
+    28,
+    50,
+    65,
+    48,
+    32,
+    24,
+    20
+   ],
+   "snowCm": [
+    38,
+    32,
+    28,
+    20,
+    8,
+    0,
+    0,
+    0,
+    5,
+    22,
+    35,
+    40
+   ],
+   "humidity": [
+    78,
+    76,
+    74,
+    72,
+    74,
+    76,
+    78,
+    80,
+    80,
+    78,
+    76,
+    74
+   ],
+   "annualPrecipMm": 355,
+   "frostFreeDays": 85,
+   "hardinessZone": "2b"
+  },
+  "soil": {
+   "texture": "Permafrost-influenced silts and organic soils near coast; rocky inland",
+   "drainage": "imperfect",
+   "phRange": [
+    5,
+    7
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 28,
+   "growsWell": [
+    "Cool-season greenhouse crops",
+    "Berry picking (wild)"
+   ],
+   "tricky": [
+    "Tree fruit",
+    "Field crops without season extension",
+    "Dry-farmed row crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 78,
+   "comfort": 38,
+   "resilience": 48,
+   "growability": 28,
+   "tradeoff": 62
+  },
+  "relocationFit": [
+   "mining logistics",
+   "research"
+  ],
+  "travelFit": [
+   "Iditarod finish",
+   "Bering land bridge archaeology"
+  ],
+  "whoWouldLove": "Arctic coastal culture and long-light summers.",
+  "whoMightNot": "Anyone needing mild winters or tree cover.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 50,
+   "accessFriction": 78,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Nome",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Nome feels like a gold-rush beach at the edge of a frozen sea. On the Bering Sea coast, where the Snake River meets Norton Sound, winter locks the shore in sea ice, January nights average about −18°C and storms drive snow across the treeless tundra; summer is short, cool and often foggy, with July afternoons near 15°C, long light evenings, and more than half of the year's modest 390 mm falling from July to September.",
+  "seasons": {
+   "winter": "Sea ice locks the shore, and the wind rarely stops. Afternoons average −10°C and nights −17°C, and in March the Iditarod finishes on Front Street.",
+   "spring": "Still winter in March and April. Afternoons average just under freezing, the ice breaks up in late May, and migrating birds arrive on the tundra.",
+   "summer": "Cool and often gray, with afternoons near 14°C and nights near 6°C. Daylight is almost continuous in June, and the rain increases through August.",
+   "autumn": "Storm season on the Bering Sea. Afternoons average 3°C, and until the ice forms the town is exposed to surge from autumn gales."
+  },
+  "travelerFit": "Visitors come for the Iditarod finish, spring and early-summer birding along the three gravel roads, and gold-rush history.",
+  "residentFit": "A regional hub for the villages of the Seward Peninsula, reached only by air or sea. Freight costs make everything expensive.",
+  "texture": "Autumn storms are the worst hazard: the remnant of Typhoon Merbok flooded the waterfront in 2022. Winter cold with wind is severe, and no road leads out."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Nome Airport",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Later freeze-up and earlier break-up; more open-water storms.",
+   "outlook2100": "Coastal erosion accelerates; ice road season shortens.",
+   "keyShifts": [
+    {
+     "variable": "Sea ice duration",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Subsistence and transport systems tightly coupled to ice timing."
+  },
+  "deepSections": [
+   {
+    "id": "nome-ice-season",
+    "title": "Living with the ice calendar",
+    "paragraphs": [
+     "Sea ice is a travel surface, a hunting platform and a buffer that steadies winter temperatures. When the pack is solid, cold air sitting over Siberia does not translate into quite the same shock at the shoreline as it does over open ocean. When ice is thin or absent, the same wind can feel brutally raw.",
+     "Break-up turns logistics on its head: barges replace ice roads, river mouths become debris jams, and coastal erosion accelerates where permafrost bluffs thaw. For any property, ask about flood insurance, the setback from the shore, and whether the foundation is on piles or thermosyphons."
+    ]
+   },
+   {
+    "id": "nome-light-work",
+    "title": "Summer light, winter dark, and daily rhythm",
+    "paragraphs": [
+     "Summer weeks bring usable light deep into the evening — gardeners and construction crews stretch schedules naturally. Winter reverses the bargain: short daylight concentrates errands and social life into a few bright hours, while artificial light becomes a mental-health variable as much as a utility bill.",
+     "On the shortest day the sun is up for less than four hours, and in late June for more than twenty-one. At this latitude the light governs the working year as much as the temperature does."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Nome is a coastal subarctic town whose seasonal sea ice both buffers and betrays. Compared with interior Alaska at 64°N, the Bering shore has a narrower annual temperature range: summers stay cool, near 15°C, and winters, while severe, are less extremely cold than Fairbanks when ice and water moderate the air. When ice is thin or leads are open, Siberian wind delivers vicious chill. Storms rake the treeless coast. About 390 mm of precipitation and deep midwinter darkness complete a climate that is maritime by Arctic standards and harsh by any temperate one. The ice calendar, not the thermometer mean, is the mechanism residents actually use.",
+  "immersive": "Nome is where North America's cold air masses exit toward the Bering Sea. Winter is long and dark: sea ice damps temperature extremes near shore but storms still rake the coast with wind-driven snow. Front Street faces that fetch; when leads are open, Siberian wind makes the same thermometer reading feel rawer than Fairbanks cold. Spring break-up turns rivers to slush highways; summer brings fog, berries, and cool but pleasant afternoons — t-shirt weather by local standards, near 15°C. The Bering Strait's proximity means climate teleconnections to both the Pacific and Arctic oscillations show up in storm tracks. There is no road out. Freeze-up, break-up, and the first barge are the seasons that matter.",
+  "feel": "Nome feels like the edge of the continent, a gold-rush town perched on a beach at the end of the road — except there is no road; it can only be reached by air or by sea. Winter is long, dark and bitterly cold, with the Bering Sea frozen solid to the horizon and the sun barely rising. Summer is short and cool, with days that seem never to end, and miners still pan for gold on the beach. The town's frontier spirit, and its role at the finish of the Iditarod, give it a character all its own.",
+  "seasons": {
+   "winter": "Long, dark and bitterly cold — afternoons near −10°C, nights near −17°C, and arctic air from Siberia that can push the thermometer below −35°C, made worse by winds off the frozen sea. The Bering Sea freezes solid to the horizon, and in December the sun is up for only about four hours. The northern lights blaze across the sky on clear nights.",
+   "spring": "Still winter for most of it — afternoons climbing from about −8°C in March to near 7°C by late May, with snow on the ground into May and the sea ice lingering offshore until late spring. Days lengthen rapidly. In March the town fills with crowds for the end of the Iditarod sled-dog race.",
+   "summer": "Short, cool and bright — afternoons near 14°C, nights around 6°C, and nearly endless daylight in June, when the sun barely dips below the horizon. Rain and fog are common, the tundra blooms with wildflowers, and miners and tourists pan for gold on the beach. Storms can sweep in from the Bering Sea even in summer.",
+   "autumn": "Brief and stormy — September afternoons near 10°C dropping to below freezing by late October, with the year's strongest storms sweeping in off the open sea and driving waves against the seawall. The tundra turns red and gold, the first snow falls, and the sea begins to freeze by November."
+  },
+  "travelerFit": "Visitors come to watch the Iditarod sled dogs finish on Front Street in March, see musk oxen and migrating birds along the roads in summer, pan for gold on the beach and see the aurora over the Bering Sea.",
+  "residentFit": "It suits Iñupiat families, miners, researchers and adventurous public servants who are at home in a remote Arctic town with no road to the outside world, months of darkness and fierce winter storms.",
+  "contrasts": [
+   {
+    "label": "Fairbanks (≈850 km E, Interior)",
+    "note": "In the heart of Alaska, far from the sea, summer afternoons run about 8°C warmer and winter nights are even colder."
+   },
+   {
+    "label": "Kotzebue (≈290 km N, above the Arctic Circle)",
+    "note": "Further north, the sea ice lasts longer, winters are colder, and the sun truly does not set at midsummer."
+   }
+  ],
+  "history": [
+   "In January 1925 a doctor in Nome found that children in the town were dying of diphtheria, a highly contagious disease, and that his supply of antitoxin was out of date. The nearest supply was in Anchorage, more than 1,000 km away, and the only planes in Alaska had been taken apart for the winter. So the serum was sent by train to Nenana, then relayed to Nome by dog sled — twenty mushers and about 150 dogs racing through blizzards and temperatures below −40°C, covering some 1,085 km in five and a half days. Leonhard Seppala and his lead dog Togo ran the longest and most dangerous stretch, but it was Gunnar Kaasen and his lead dog Balto who brought the serum into Nome, and Balto who became famous; a statue of him was unveiled in New York's Central Park that same year. The Iditarod sled-dog race, which since 1973 has run more than 1,500 km from Anchorage to Nome every March, honours the serum run.",
+   "The Iñupiaq and Yupik peoples have lived along this coast for thousands of years, hunting seals, walrus and whales and fishing the rivers. In 1898 three Scandinavian prospectors, guided by Iñupiaq men, found gold on Anvil Creek, and a year later prospectors discovered that the beach itself was full of gold dust — anyone with a shovel and a pan could get rich. By 1900 some 20,000 people were camped along the beach, making Nome the largest city in Alaska. Among them was Wyatt Earp, of O.K. Corral fame, who ran a saloon here for two years. The name Nome, according to a popular story, came from a mapmaker's mistake: a British officer wrote ? Name next to an unnamed cape, and a later draughtsman read it as C. Nome.",
+   "The gold rush faded, but mining companies used giant dredges to work the creeks for decades. Fires in 1905 and 1934 destroyed much of the town, and storms off the Bering Sea have repeatedly flooded it, so few gold-rush buildings remain. Today Nome is a town of about 3,700 people, a supply hub for the villages of the Bering Strait region, and a meeting place of Iñupiaq, Yupik and non-Native cultures. As the sea ice shrinks, Nome has become a candidate for a deep-water Arctic port, and cruise ships now sail through the Northwest Passage to its harbour."
+  ],
+  "deepTitle": "Gold on the beach",
+  "deep": [
+   "The gold rush brought lawlessness on a grand scale. In 1900 a politician named Alexander McKenzie and a corrupt federal judge, Arthur Noyes, conspired to seize the richest claims on Anvil Creek from their owners, with McKenzie installed as the court-appointed receiver. The miners appealed to a higher court in San Francisco, which ordered the claims returned, and McKenzie was jailed. The scandal inspired Rex Beach's bestselling novel The Spoilers, which was filmed five times.",
+   "The three prospectors who struck gold at Anvil Creek, Jafet Lindeberg, Erik Lindblom and John Brynteson, became known as the Three Lucky Swedes, though Lindeberg was actually Norwegian. The Iñupiaq men who had guided them to the creek, including Constantine Uparazuck and Gabriel Adams, were denied claims of their own because Native people were not considered citizens under the mining law. Their contribution has only recently been recognised.",
+   "Leonhard Seppala, a Norwegian immigrant, was the most famous musher in Alaska. He and Togo covered about 420 km of the serum run, including a dangerous crossing of the sea ice of Norton Sound in a storm. Many mushers and historians believe Togo was the true hero, and in recent years books and a film have told his story. Balto and Togo were both later preserved; Togo's mounted body is displayed at the Iditarod headquarters in Wasilla.",
+   "Nome is one of the last places in America where you can still prospect for gold on a public beach. Each summer recreational miners camp on the sand and dig, and offshore, small dredges vacuum the seabed for gold, a scene featured on reality television. In winter, the frozen sea becomes a highway for snowmachines, and hunters travel across the ice as their ancestors did by dog team."
+  ]
+ },
+ "hero": {
+  "file": "Sunset over Norton Sound, Nome (4104507629).jpg",
+  "alt": "Sunset over the icy shore of Norton Sound at Nome, Alaska"
+ }
+}

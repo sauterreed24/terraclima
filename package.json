@@ -26,6 +26,7 @@
     "check:performance-budget": "tsx scripts/check-performance-budget.ts",
     "audit:corpus": "tsx scripts/audit-corpus.ts",
     "sanity": "tsx scripts/sanity-check.ts",
+    "corpus:build": "tsx scripts/corpus/build.ts && tsx scripts/generate-profile-stats.ts",
     "corpus:coverage": "tsx scripts/corpus-coverage-report.ts",
     "test:corpus-gold": "tsx scripts/corpus-rank-gold.ts",
     "dump:corpus-rank": "tsx scripts/dump-corpus-ranks.ts",

@@ -1,0 +1,347 @@
+{
+ "id": "traverse-city-mi",
+ "group": "usa-1",
+ "place": {
+  "id": "traverse-city-mi",
+  "tier": "B",
+  "country": "USA",
+  "region": "Michigan",
+  "municipality": "Traverse City",
+  "name": "Traverse City & the Leelanau Fruit Belt",
+  "lat": 44.7631,
+  "lon": -85.6206,
+  "elevationM": 190,
+  "reliefContext": "Bay-indented eastern Lake Michigan shore; lake moderation is strong year-round.",
+  "biome": "Northern hardwood-conifer / Great Lakes fruit belt",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-moderated",
+   "orchard-valley",
+   "lake-effect-snowbelt"
+  ],
+  "drivers": [
+   "lake-effect",
+   "river-moderation"
+  ],
+  "summaryShort": "North America's most famous cherry country — Lake Michigan's moderation makes fruit possible this far north.",
+  "summaryImmersive": "Traverse City's climate is written by Lake Michigan. The deep bay and the open lake to the west delay spring bloom past the last frost, then stretch the autumn into October. This narrow band of lake-moderated shoreline — the Leelanau and Old Mission peninsulas — is the heart of Michigan's tart-cherry belt (the state grows about 70% of the US crop) and is quietly becoming one of North America's great cool-climate wine regions. Winters are properly snowy with lake-effect bands, but the lake also pulls winter's cold punch; the coldest nights are never as deep as inland Michigan.",
+  "whyDistinct": "The lake is the engine — moderating temperature, delaying spring bloom until after frost, lengthening autumn, and producing lake-effect snow that insulates soil in winter.",
+  "climate": {
+   "tempHighC": [
+    -2.8,
+    -1.3,
+    3.9,
+    11.1,
+    17.8,
+    22.9,
+    25.3,
+    24.4,
+    20.1,
+    13.3,
+    5.7,
+    -0.4
+   ],
+   "tempLowC": [
+    -10.6,
+    -10.6,
+    -6.2,
+    -0.8,
+    4.1,
+    9.3,
+    12.4,
+    11.8,
+    7.9,
+    2.7,
+    -2.6,
+    -7.8
+   ],
+   "precipMm": [
+    55,
+    40,
+    48,
+    65,
+    76,
+    74,
+    74,
+    88,
+    103,
+    82,
+    80,
+    60
+   ],
+   "snowCm": [
+    65,
+    44,
+    26,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    27,
+    60
+   ],
+   "humidity": [
+    78,
+    76,
+    74,
+    70,
+    68,
+    70,
+    71,
+    74,
+    76,
+    76,
+    80,
+    81
+   ],
+   "sunshinePct": [
+    28,
+    38,
+    46,
+    54,
+    60,
+    66,
+    70,
+    66,
+    56,
+    44,
+    26,
+    24
+   ],
+   "annualPrecipMm": 843,
+   "frostFreeDays": 155,
+   "gdd10": 1500,
+   "hardinessZone": "6a",
+   "chillHours": 2400,
+   "diurnalSummerC": 12,
+   "diurnalWinterC": 7
+  },
+  "soil": {
+   "texture": "Sandy loam on glacial moraines",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7
+   ],
+   "organicMatterPct": [
+    2,
+    5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 82,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Tart cherries (world-class)",
+    "Sweet cherries",
+    "Apples",
+    "Cold-climate wine grapes (Riesling, Chardonnay)",
+    "Blueberries",
+    "Hops"
+   ],
+   "tricky": [
+    "Heat-loving crops without warm microsites",
+    "Long-season peppers"
+   ],
+   "orchard": "The eastern continental fruit belt's centerpiece."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Great Lakes storms and occasional derechos."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Lake-level extremes affect shoreline."
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 50,
+    "winterLowDeltaC": 4,
+    "growingSeasonDeltaDays": 25,
+    "note": "vs inland northern Michigan."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Cadillac / inland Michigan",
+    "note": "Colder winters, shorter growing season."
+   },
+   {
+    "label": "Lake-front Leelanau tip",
+    "note": "Even more moderated; wine country sweet spot."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 56,
+   "microclimateUniqueness": 82,
+   "comfort": 70,
+   "resilience": 66,
+   "growability": 82,
+   "tradeoff": 38
+  },
+  "liveSignals": {
+   "costPressure": 64,
+   "accessFriction": 18,
+   "note": "A strong regional hospital, commercial airport, and year-round services make Traverse City unusually practical for a small northern climate refuge; resort-town housing pressure, short-term-rental politics, and summer congestion are the real frictions.",
+   "sources": [
+    {
+     "label": "City of Traverse City - CDBG housing and community needs plan",
+     "url": "https://www.traversecitymi.gov/projects/cdbg-entitlement-community.html"
+    },
+    {
+     "label": "Cherry Capital Airport - 2026 air service",
+     "url": "https://tvcairport.com/"
+    },
+    {
+     "label": "Munson Medical Center - regional referral center",
+     "url": "https://www.munsonhealthcare.org/munson-medical-center/about-us"
+    }
+   ]
+  },
+  "relocationFit": [
+   "fruit growers",
+   "winemakers",
+   "families wanting four real seasons"
+  ],
+  "travelFit": [
+   "cherry blossom",
+   "wine country",
+   "summer lake season"
+  ],
+  "whoWouldLove": "Those drawn to working fruit country and cold, bright Great Lakes winters.",
+  "whoMightNot": "Anyone unwilling to endure serious lake-effect winter.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Traverse City feels like cherry country written by Lake Michigan — a deep bay and open lake to the west delay spring bloom past the last frost, stretch autumn into October, and keep July afternoons in the mid-20s while inland Michigan roasts.",
+  "seasons": {
+   "winter": "Properly snowy but lake-moderated — afternoons near freezing, nights near −11°C, and lake-effect bands that blanket orchards in an insulating snowpack the growers actually depend on.",
+   "spring": "Late and deliberate — the lake holds cold until bloom timing is safe, then the Leelanau and Old Mission peninsulas erupt in cherry blossom and the first wine-country patio days.",
+   "summer": "The glory season — highs near 25°C, long evenings on the bay, cherry harvest in July, and a tourist town that earns its resort reputation without ever overheating.",
+   "autumn": "Extended and golden — lake heat stretching hang-time for wine grapes, hardwood color on the peninsulas, and a crisp return to single-digit afternoons by November."
+  },
+  "travelerFit": "Visitors come for cherry blossom, the Leelanau wine trail, summer lake season, and North America's most famous tart-cherry country.",
+  "residentFit": "It rewards fruit growers, winemakers, and families who want four real seasons with unusually strong regional services for a small northern town.",
+  "texture": "Working fruit country with resort-town energy — the main things to weigh are serious lake-effect winter, housing pressure, and declining lake ice shifting bloom timing."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Cherry Capital AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "MSU Extension fruit research",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Longer growing season, warmer winters, lake-ice decline.",
+   "outlook2100": "Lake moderation weakens as Great Lakes warm; ecosystem shifts north.",
+   "keyShifts": [
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    },
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    },
+    {
+     "variable": "Extreme rainfall",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Fruit belt is adapting toward wine grapes; warming helps viticulture but threatens tart-cherry chill reliability."
+  },
+  "deepSections": [
+   {
+    "id": "traverse-city-lake-delay",
+    "title": "Lake Michigan thermal inertia and bloom-delay horticulture",
+    "paragraphs": [
+     "The bay’s water volume delays spring warming along shore — pushing bloom until after the riskiest advective frosts from continental cold-air outbreaks. That timing is the economic foundation of tart cherries: late flowers, reliable pollination windows, and harvest compressed into July.",
+     "Autumn moderation extends hang-time for wine grapes and color for tourism — the same heat storage that frustrates early-season beachgoers rewards growers."
+    ]
+   },
+   {
+    "id": "traverse-city-lake-effect",
+    "title": "Lake-effect snow as soil-insulating winter precipitation",
+    "paragraphs": [
+     "Heavy lake-effect snow blankets orchards with an insulating layer that moderates soil freeze–thaw and protects roots — a counterintuitive benefit of otherwise arduous winter maintenance."
+    ]
+   },
+   {
+    "id": "traverse-city-ice-decline",
+    "title": "Declining Great Lakes ice and the future of moderation",
+    "paragraphs": [
+     "As Lake Michigan loses winter ice cover, spring water temperatures rise earlier — potentially advancing bloom into riskier alignment with late frosts. Fruit breeders and growers watch chill-hour trends and bloom phenology together; climate change here is measured in degree-days and bloom date, not annual rainfall alone."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Grand Traverse Bay holds summer heat and winter cold in a lake-effect engine: cherries survive because the water delays bloom past frost, then buffers July, while west winds off Lake Michigan can bury the same slopes in snow that insulates soil. The deep bay and the open lake to the west stretch autumn into October. The fruit belt is a thermal trick of shoreline geometry, a narrow band of lake-moderated country that inland counties a few kilometres away do not get. Ice-cover decline is a slow-motion threat to the same frost protection that made cherries rational.",
+  "seasons": {
+   "summer": "Long, bright, and lake-cooled — afternoons near 26°C, nights near 14°C, and a breeze off Grand Traverse Bay that keeps inland humidity at arm's length. July is cherry month: shaker machines strip the tart Montmorency trees on the peninsulas and the National Cherry Festival takes over the waterfront. By August the shallow East Bay is warm enough for long swims, and thunderstorms roll in off Lake Michigan a few evenings a month."
+  },
+  "history": [
+   "In 1852 a Presbyterian missionary named Peter Dougherty planted a few cherry trees beside his mission house on the long finger of land that splits Grand Traverse Bay. Everyone said it was too far north for fruit. The trees thrived, because the deep water on both sides of the peninsula holds back spring bloom until the danger of frost has passed and keeps autumn mild into October. A century and a half later Traverse City calls itself the Cherry Capital of the World, and Michigan grows most of America's tart cherries on the same lake-tempered slopes.",
+   "The bay's first name was Anishinaabe. Odawa and Ojibwe families fished, planted and gathered maple sugar here, and French voyageurs crossing the wide mouth of the bay by canoe called the passage la grande traverse — the long crossing. Treaties in 1836 and 1855 took most of the land. Then came the lumbermen. Perry Hannah, the 'father of Traverse City', made a fortune cutting the white pine forests, and his firm laid out the town and built its brick downtown. In 1885 the state opened the Northern Michigan Asylum here, a vast Italianate hospital whose superintendent believed that beauty was therapy and surrounded patients with gardens, farms and a prize-winning dairy herd.",
+   "When the pines were gone, the cutover land went to orchards, and by the 1920s the town was celebrating its blossoms with a festival that became the National Cherry Festival. In 1980 the Grand Traverse Band of Ottawa and Chippewa Indians became the first tribe to win federal acknowledgement under the government's new recognition process. Wine followed cherries on the same slopes from the 1970s, the old asylum was restored into shops and apartments, and Sleeping Bear Dunes to the west drew summer crowds. The lake still sets the terms: in 2012 a freakish March heatwave coaxed the trees into bloom and an April freeze killed most of the state's tart cherry crop."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The Old Mission Peninsula is barely three kilometres wide in places and more than 30 km long, with water on both sides — about as close as a farm can get to living on a ship. Cold air drains downhill into the bays on spring nights instead of settling on the orchards, and the lake's slow warm-up delays buds until late frosts are less likely. The same geography made the peninsula one of the first places in Michigan to grow European wine grapes, starting in the 1970s.",
+   "Dougherty's mission was itself a casualty of the treaties. After 1852 the Odawa families he served moved across the bay to the Leelanau Peninsula, where they could buy land, and he followed them to found a new mission at Omena. The community that stayed rooted there became the core of the Grand Traverse Band, whose federal recognition in 1980 restored a government that had been dissolved on paper since the 1870s.",
+   "The asylum, later Traverse City State Hospital, was a world unto itself, with its own power plant, greenhouses and herd of Holsteins — one of whom, a champion milk producer named Traverse Colantha Walker, was honoured with a gravestone on the grounds. The hospital closed in 1989 and sat empty for years before a developer restored the yellow-brick buildings as the Village at Grand Traverse Commons, now one of the largest historic-preservation projects in the Midwest.",
+   "Sleeping Bear Dunes takes its name from an Anishinaabe story: a mother bear and two cubs swam across Lake Michigan to escape a forest fire; the mother reached shore and lay down to wait, becoming the great dune, while the exhausted cubs drowned and became the North and South Manitou Islands. The dunes rise more than 100 m above the lake, and the national lakeshore protecting them was created in 1970."
+  ]
+ },
+ "hero": {
+  "file": "Boardman River - Traverse City, Michigan (22410904091).jpg",
+  "alt": "Autumn colour along the Boardman River in Traverse City, Michigan"
+ }
+}

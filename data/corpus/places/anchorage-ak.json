@@ -1,0 +1,355 @@
+{
+ "id": "anchorage-ak",
+ "group": "usa-6",
+ "place": {
+  "id": "anchorage-ak",
+  "tier": "C",
+  "country": "USA",
+  "region": "Alaska",
+  "municipality": "Anchorage",
+  "name": "Anchorage (Cook Inlet)",
+  "lat": 61.2181,
+  "lon": -149.9003,
+  "elevationM": 30,
+  "reliefContext": "Head of Cook Inlet with Chugach Mountains to the east — marine-modified subarctic.",
+  "biome": "Boreal forest and coastal mudflats",
+  "koppen": "Dfc",
+  "archetypes": [
+   "subarctic-continental",
+   "fjord-inlet",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "marine-layer",
+   "orographic-lift",
+   "polar-jet-exposure"
+  ],
+  "summaryShort": "Alaska’s largest city — colder than Juneau in winter but milder than Fairbanks; mountain–inlet geometry organizes wind and snow.",
+  "summaryImmersive": "Anchorage stands at the head of Cook Inlet with the Chugach Mountains directly behind it. The inlet keeps winter milder than interior Alaska, with afternoons near −4°C and nights near −11°C, and the mountains catch much of the Gulf of Alaska's rain, so the city gets only about 430 mm of precipitation a year. Snow totals about 200 cm, more on the hillside neighbourhoods to the east. Summer is long-lit and cool, with afternoons near 19°C, and August and September are the wettest months. Winter darkness is a bigger adjustment than the cold for most newcomers, and smoke from interior wildfires drifts in during dry summers.",
+  "whyDistinct": "Maritime subarctic at population scale — rare globally.",
+  "climate": {
+   "tempHighC": [
+    -5,
+    -2,
+    2,
+    8,
+    14,
+    18,
+    20,
+    19,
+    14,
+    6,
+    -1,
+    -4
+   ],
+   "tempLowC": [
+    -12,
+    -9,
+    -6,
+    0,
+    6,
+    10,
+    12,
+    11,
+    6,
+    -1,
+    -8,
+    -10
+   ],
+   "precipMm": [
+    18,
+    20,
+    18,
+    15,
+    22,
+    38,
+    58,
+    82,
+    78,
+    50,
+    28,
+    24
+   ],
+   "snowCm": [
+    37,
+    33,
+    18,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    14,
+    41,
+    47
+   ],
+   "humidity": [
+    81,
+    81,
+    74,
+    76,
+    74,
+    74,
+    77,
+    80,
+    79,
+    80,
+    76,
+    80
+   ],
+   "sunshinePct": [
+    38,
+    45,
+    56,
+    57,
+    49,
+    50,
+    45,
+    38,
+    33,
+    31,
+    31,
+    28
+   ],
+   "annualPrecipMm": 451,
+   "frostFreeDays": 120,
+   "hardinessZone": "4a"
+  },
+  "soil": {
+   "texture": "Glacial till and alluvium",
+   "drainage": "moderate",
+   "phRange": [
+    5.5,
+    7
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 48,
+   "hardinessZone": "4a",
+   "growsWell": [
+    "Cool greens",
+    "Potatoes",
+    "Birch"
+   ],
+   "tricky": [
+    "Tree fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 28,
+   "microclimateUniqueness": 62,
+   "comfort": 54,
+   "resilience": 56,
+   "growability": 48,
+   "tradeoff": 48
+  },
+  "liveSignals": {
+   "costPressure": 56,
+   "accessFriction": 48,
+   "note": "Anchorage is the rare Alaska comparison that has true city services: the state's largest hospital, Alaska's gateway airport, and the primary inbound-cargo port. The lived friction is not isolation inside town; it is winter darkness, snow labor, earthquake and ground-failure diligence, smoke episodes, and higher freight-linked costs than most lower-48 cities.",
+   "sources": [
+    {
+     "label": "U.S. Census QuickFacts - Anchorage municipality",
+     "url": "https://www.census.gov/quickfacts/fact/table/anchoragemunicipalityalaska/PST045224"
+    },
+    {
+     "label": "Providence Alaska Medical Center",
+     "url": "https://www.providence.org/locations/ak/alaska-medical-center"
+    },
+    {
+     "label": "Ted Stevens Anchorage International Airport",
+     "url": "https://dot.alaska.gov/anc/"
+    },
+    {
+     "label": "Don Young Port of Alaska",
+     "url": "https://www.portofalaska.com/"
+    },
+    {
+     "label": "Alaska Department of Labor - rental costs",
+     "url": "https://live.laborstats.alaska.gov/housing/rentall.html"
+    },
+    {
+     "label": "Municipality of Anchorage All-Hazards Mitigation Plan",
+     "url": "https://www.muni.org/Departments/OEM/Plans/SiteAssets/pages/oem-mitigation-plan/MOA%20All%20Hazards%20Mitigation%20Plan%202022%20updated%20Jan%2026.pdf"
+    }
+   ]
+  },
+  "relocationFit": [
+   "logistics",
+   "outdoor workers"
+  ],
+  "travelFit": [
+   "Chugach access",
+   "flightseeing"
+  ],
+  "whoWouldLove": "Subarctic life with city services.",
+  "whoMightNot": "Dark-winter–averse newcomers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Anchorage feels like a working city set down at the edge of the subarctic. It sits at the head of Cook Inlet with the Chugach Mountains rising directly behind the eastern neighborhoods; the inlet's water keeps winters milder than Fairbanks, and the range blocks much of the Gulf of Alaska's rain. January afternoons average about −5°C, and July reaches about 20°C under daylight that barely ends.",
+  "seasons": {
+   "winter": "Snow settles in by November and stays. Afternoons hold near −4°C and nights near −11°C, moderate by Alaska standards because Cook Inlet never lets the cold go as deep as it does in the Interior.",
+   "spring": "Breakup season: the snowpack turns to slush and gravel, daylight gains several minutes every day, and afternoons reach about 8°C while most nights still freeze.",
+   "summer": "Long, cool and bright, with afternoons near 19°C and a dusk that lasts past midnight in June. August turns wetter as Gulf moisture finds its way over the Chugach.",
+   "autumn": "Brief and fast. Birch on the hillsides goes yellow in September, afternoons drop to about 6°C on average, and the snow line works its way down the Chugach to the city by late October."
+  },
+  "travelerFit": "Most visitors use Anchorage as the gateway it is: trails in Chugach State Park start at the city's edge, and small planes leave daily for glaciers and the Alaska Range.",
+  "residentFit": "It suits people who want city jobs, a major airport and full hospitals alongside ski trails and moose in the yard, and who can live with five months of snow and short winter light.",
+  "texture": "The costs are winter's length and darkness more than outright cold; December daylight runs under six hours. Wildfire smoke drifts in during dry summers."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA - Anchorage International normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Weather Spark - Anchorage average weather",
+    "kind": "other",
+    "url": "https://weatherspark.com/y/252/Average-Weather-in-Anchorage-Alaska-United-States-Year-Round"
+   },
+   {
+    "label": "Climate-Data.org - Anchorage humidity",
+    "kind": "other",
+    "url": "https://en.climate-data.org/north-america/united-states-of-america/alaska/anchorage-1419/"
+   },
+   {
+    "label": "U.S. Climate Data - Anchorage sunshine hours",
+    "kind": "other",
+    "url": "https://usclimatedata.com/climate/anchorage/alaska/united-states/usak0012",
+    "note": "Monthly sunshinePct is approximated from reported monthly sunshine hours divided by Weather Spark monthly daylight hours."
+   },
+   {
+    "label": "Providence Alaska Medical Center",
+    "kind": "other",
+    "url": "https://www.providence.org/locations/ak/alaska-medical-center"
+   },
+   {
+    "label": "Ted Stevens Anchorage International Airport",
+    "kind": "other",
+    "url": "https://dot.alaska.gov/anc/"
+   },
+   {
+    "label": "Don Young Port of Alaska",
+    "kind": "other",
+    "url": "https://www.portofalaska.com/"
+   },
+   {
+    "label": "Municipality of Anchorage All-Hazards Mitigation Plan",
+    "kind": "other",
+    "url": "https://www.muni.org/Departments/OEM/Plans/SiteAssets/pages/oem-mitigation-plan/MOA%20All%20Hazards%20Mitigation%20Plan%202022%20updated%20Jan%2026.pdf"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer winters; more rain vs snow.",
+   "outlook2100": "Permafrost issues limited at coast but glacier loss visible.",
+   "keyShifts": [
+    {
+     "variable": "Snow fraction",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Landslide risk rises on thawing slopes."
+  },
+  "deepSections": [
+   {
+    "id": "anchorage-alaska-city-services",
+    "title": "Alaska scale, city services",
+    "paragraphs": [
+     "Anchorage holds about 290,000 people, roughly two in five Alaskans. Providence Alaska Medical Center is the largest hospital in the state, Ted Stevens Anchorage International Airport is its main air gateway, and much of the state's freight arrives through the Port of Alaska.",
+     "It is still a long way from anywhere else. Nearly everything is shipped or flown in, and prices show it. On the shortest day the sun is up for about five and a half hours. Snow totals about 200 cm in a winter and lies from late autumn into April."
+    ]
+   },
+   {
+    "id": "anchorage-cook-inlet-hazard-homework",
+    "title": "Milder than the interior, with earthquakes and avalanches",
+    "paragraphs": [
+     "Cook Inlet and the Chugach Mountains keep Anchorage milder than interior Alaska. January nights average about −12°C here and about −25°C in Fairbanks. Summer afternoons average 19 to 20°C, with daylight late into the evening.",
+     "The ground is the main hazard. The 1964 earthquake, magnitude 9.2, destroyed parts of downtown and the Turnagain neighborhood where the clay beneath them gave way, and a magnitude 7.1 earthquake in 2018 damaged roads and buildings. Hillside neighborhoods face wildfire and strong winds off the Chugach, and avalanches close the Seward Highway in some winters."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Anchorage is a maritime-modified subarctic city at the head of Cook Inlet, with Chugach peaks immediately east. Inlet water and occasional sea ice moderate winter compared with Fairbanks; mountains wring snow on the hillside neighborhoods. Summer days are long and mild, not hot. Smoke from interior fires can pool when the inlet inversion sets. Few places combine a 300,000-person metro with Dfc winters and a tide flat at the door. That combination is the climate identity.",
+  "immersive": "November light is a low, blue hour that lasts all afternoon. Inlet mudflats at minus tide look like another country; the Chugach wall is close enough to hold alpenglow on a workday commute. Winter nights near −12 °C in town, colder in hollows, with wind off Turnagain Arm that can shut the highway. Summer is 19 °C and twenty hours of usable light, fireweed, and the smell of mud and spruce. You hear ravens and, some years, the tick of freezing rain. Earthquake drills are not theoretical. The 1964 scars are still a map of which bluffs liquefy.",
+  "feel": "Anchorage feels like a city on the edge of wilderness. Its tidy grid of streets sits between the grey waters of Cook Inlet and the jagged Chugach Mountains, and moose wander through the neighbourhoods. Winters are long and dark but milder than the Alaskan interior, thanks to the nearby ocean, while summers are cool, green and nearly endless in their daylight. On clear days the great white mass of Denali floats on the northern horizon, more than 200 km away.",
+  "seasons": {
+   "winter": "Long, dark and snowy — afternoons below freezing, nights near −11°C, and only about five and a half hours of daylight at the solstice. Snow covers the ground from October to April, and the cross-country ski trails through the city are among the best anywhere. Warm chinook winds from the mountains occasionally melt the snow, followed by icy streets.",
+   "spring": "Late and bright — afternoons climbing from about 2°C in March to 15°C by late May, rapidly lengthening days, and the snow melting into muddy break-up. Spring is the driest season, and the birch and alder leaf out in a rush in late May.",
+   "summer": "Cool, green and endless — afternoons near 19°C, nights around 10°C, and almost twenty hours of daylight in June. Salmon run in Ship Creek in the middle of town, gardens grow giant vegetables, and residents hike, fish and camp late into the bright evenings. Rain increases in August.",
+   "autumn": "Brief and colourful — birch and aspen turn gold in early September, the first snow dusts the Chugach peaks, and afternoons fall from about 13°C to below freezing by late October. Autumn is the wettest season."
+  },
+  "travelerFit": "Visitors come for the Chugach Mountains on the edge of town, moose on the bike trails, flightseeing over Denali and the glaciers, the start of the Iditarod and the long, light-filled summer days.",
+  "residentFit": "It suits outdoor lovers, military families and oil, aviation and logistics workers who want city services with wilderness at the door, and who can live with dark winters and the risk of earthquakes.",
+  "contrasts": [
+   {
+    "label": "Fairbanks (≈420 km N, in the Interior)",
+    "note": "Far from the sea, Fairbanks has much colder winters and warmer summers, with even greater swings in daylight."
+   },
+   {
+    "label": "Whittier & Prince William Sound (≈60 km SE)",
+    "note": "On the wet side of the Chugach Mountains, Whittier gets several times Anchorage's rain and snow."
+   }
+  ],
+  "history": [
+   "In April 1915, the US government chose the mouth of Ship Creek, a fishing camp at the head of Cook Inlet, as the construction headquarters for the new Alaska Railroad, and within weeks a tent city of some two thousand people had sprung up on the mudflats. On 10 July 1915 the government auctioned off lots in a new townsite on the bluff above, and the city of Anchorage was born almost overnight, with streets laid out on a neat grid. The railroad took eight years to build, and when it was finished in 1923, Anchorage was a small but busy railroad town.",
+   "The Dena'ina Athabascans lived around Cook Inlet for centuries, fishing salmon at Ship Creek and hunting in the mountains. In 1778 the British explorer James Cook sailed up the inlet looking for the Northwest Passage. When he discovered that one arm of it led only to mountains and mud, he had to turn back again, and named it Turnagain Arm. During the Second World War the army built Fort Richardson and Elmendorf Field, and Anchorage boomed as a military town. On 27 March 1964 the Good Friday earthquake, the strongest ever recorded in North America, shook the city for about four and a half minutes; neighbourhoods slid into the inlet, and much of downtown was wrecked.",
+   "Anchorage rebuilt quickly, and the discovery of oil at Prudhoe Bay in 1968 and the construction of the Trans-Alaska Pipeline made it the business and transport centre of the state. Its airport became one of the busiest cargo hubs in the world, a refuelling stop for planes flying between Asia and North America. Today about two in five Alaskans live in the Anchorage area, and the city is the starting point for the Iditarod sled-dog race to Nome each March."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The 1964 earthquake caused some of its worst damage in Anchorage's Turnagain neighbourhood, where the clay beneath the bluff gave way and houses slid toward the sea in a jumble of earth and broken streets. Downtown, a section of Fourth Avenue dropped several metres. The area of the Turnagain slide is now Earthquake Park, where the hummocky ground still shows the scars.",
+   "Anchorage shares its streets with about 1,500 moose, which browse in yards, wander across roads and occasionally block the doors of schools. Black and brown bears also roam the city's greenbelts and creeks, and residents learn to be careful on trails. Beluga whales feed in the waters of Turnagain Arm, and salmon run up creeks in the city.",
+   "The Fur Rendezvous winter festival, held each February since 1935, began as a celebration of the return of trappers bringing furs to sell. It now features sled-dog races, a running of the reindeer through downtown streets and other events. The Iditarod's ceremonial start in early March brings mushers and dogs through the city's snowy streets.",
+   "Turnagain Arm has one of the largest tidal ranges in the United States, rising and falling more than 9 m, and at times a bore tide — a wall of water up to 2 m high — rushes up the inlet with the incoming tide, and surfers ride it for kilometres. The mudflats left by the falling tide are dangerous quicksand, and signs warn people not to walk on them."
+  ]
+ },
+ "hero": {
+  "file": "Chugach mountains over Anchorage rooftops.jpg",
+  "alt": "Chugach front rising over Anchorage rooftops"
+ }
+}

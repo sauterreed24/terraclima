@@ -4,7 +4,6 @@
 // Every place with its profile-only fields (sources, outlook, chapters).
 import { PLACES_FULL as PLACES } from "../../src/data/places.full";
 import { BANNED_VOICE_PHRASES } from "../../src/lib/research/contracts";
-import * as tierCPolish from "../../src/data/places.tier-c-polish";
 import { SITE_HISTORY } from "../../src/data/places.site-history";
 
 const STRICT = process.argv.includes("--strict");
@@ -33,14 +32,6 @@ function skeleton(s: string): string {
 function main() {
   const errors: string[] = [];
   const warns: string[] = [];
-
-  // TIER_C_POLISH_GENERATED has been retired; guard against it silently
-  // coming back (e.g. a bad merge) without requiring the export to exist.
-  const generatedExport = (tierCPolish as Record<string, unknown>).TIER_C_POLISH_GENERATED;
-  const generatedKeys = generatedExport ? Object.keys(generatedExport as Record<string, unknown>) : [];
-  if (generatedKeys.length > 0) {
-    errors.push(`TIER_C_POLISH_GENERATED still ships ${generatedKeys.length} entries — must be retired`);
-  }
 
   const paraSeen = new Map<string, string[]>();
   const skeletonSeen = new Map<string, string[]>();

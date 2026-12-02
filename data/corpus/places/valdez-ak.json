@@ -1,0 +1,295 @@
+{
+ "id": "valdez-ak",
+ "group": "usa-3",
+ "place": {
+  "id": "valdez-ak",
+  "tier": "C",
+  "country": "USA",
+  "region": "Alaska",
+  "municipality": "Valdez",
+  "name": "Valdez (Prince William Sound)",
+  "lat": 61.1308,
+  "lon": -146.3483,
+  "elevationM": 10,
+  "reliefContext": "Head of a deep fjord at the base of the Chugach Mountains; 3000+ m peaks immediately north.",
+  "biome": "Coastal temperate rainforest",
+  "koppen": "Dfc",
+  "archetypes": [
+   "fjord-inlet",
+   "hyper-maritime",
+   "lake-effect-snowbelt"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "katabatic-flow",
+   "marine-layer"
+  ],
+  "summaryShort": "The snowiest city in the USA — averaging 8 meters of snow per year where Pacific moisture slams into the Chugach Mountains.",
+  "summaryImmersive": "Valdez sits at the head of a fjord where the mountains rise straight out of the sea to 3,000 m. When moist Pacific air meets that wall, it has nowhere to go but up, and everything condenses in a hurry. The result is one of the most prodigious snowfall totals anywhere — Thompson Pass, just 40 km inland, has measured more than 24 meters in a single winter. Valdez itself averages roughly 8 meters annually. Winters are dark, snowy, and mild by Alaskan standards; summers cool and often overcast. The fjord funnels katabatic winds off the Chugach icefield on calm clear winter nights.",
+  "whyDistinct": "Orographic maximum on a collision slope: Pacific moisture + 3000 m vertical rise + abundant winter cold-season events = one of the highest snow-water equivalents anywhere on the continent.",
+  "climate": {
+   "tempHighC": [
+    -2,
+    -1,
+    2,
+    6,
+    11,
+    15,
+    17,
+    17,
+    13,
+    6,
+    1,
+    -1
+   ],
+   "tempLowC": [
+    -8,
+    -7,
+    -5,
+    -1,
+    3,
+    7,
+    9,
+    9,
+    6,
+    1,
+    -4,
+    -7
+   ],
+   "precipMm": [
+    170,
+    150,
+    110,
+    80,
+    70,
+    80,
+    120,
+    180,
+    280,
+    290,
+    210,
+    200
+   ],
+   "snowCm": [
+    180,
+    150,
+    120,
+    50,
+    5,
+    0,
+    0,
+    0,
+    10,
+    70,
+    160,
+    170
+   ],
+   "humidity": [
+    82,
+    80,
+    78,
+    78,
+    80,
+    82,
+    85,
+    86,
+    85,
+    84,
+    83,
+    82
+   ],
+   "sunshinePct": [
+    22,
+    28,
+    35,
+    42,
+    48,
+    52,
+    48,
+    42,
+    35,
+    28,
+    22,
+    18
+   ],
+   "annualPrecipMm": 1940,
+   "frostFreeDays": 140,
+   "hardinessZone": "6a",
+   "diurnalSummerC": 8
+  },
+  "soil": {
+   "texture": "Silt loam on glacial outwash, rocky in places",
+   "drainage": "good",
+   "phRange": [
+    5,
+    6.5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 48,
+   "growsWell": [
+    "Potatoes",
+    "Greens",
+    "Berries"
+   ],
+   "tricky": [
+    "Most warm-season crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Steep snowy slopes; Barry Arm unstable-slope concern."
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 54,
+   "microclimateUniqueness": 90,
+   "comfort": 44,
+   "resilience": 58,
+   "growability": 48,
+   "tradeoff": 78
+  },
+  "liveSignals": {
+   "costPressure": 52,
+   "accessFriction": 82,
+   "note": "Single Richardson-Highway in/out (and a long ferry), record-setting snowfall and avalanche closures, limited specialty medical access; small, oil-economy town.",
+   "sources": [
+    {
+     "label": "Niche — Valdez AK",
+     "url": "https://www.niche.com/places-to-live/valdez-valdez-cordova-ak/"
+    },
+    {
+     "label": "NWS Anchorage — Thompson Pass snowfall",
+     "url": "https://www.weather.gov/afc/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "extreme-snow enthusiasts",
+   "fishing industry",
+   "backcountry skiers"
+  ],
+  "travelFit": [
+   "heli-skiing",
+   "glacier tours",
+   "Prince William Sound kayaking"
+  ],
+  "whoWouldLove": "Anyone for whom 8 m of snow a year is a feature rather than a warning.",
+  "whoMightNot": "Drivers; those with avalanche fears; anyone needing sun.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Valdez feels like the snow capital of America — a Prince William Sound fjord where Pacific moisture slams into the Chugach for 8 m of snow a year on average (Thompson Pass has measured 24 m in a season), katabatic winds roar off the icefield on clear nights, and the single Richardson Highway is the lived measure of winter isolation.",
+  "seasons": {
+   "winter": "Dark and prodigious — highs near −2°C, nights near −8°C, snow measured in metres, and the highway the only thread out when avalanches close the pass.",
+   "spring": "Slow thaw and rain — highs climbing through the single digits, rain mixing with snow on the lower slopes, and the first boats returning to the sound.",
+   "summer": "Cool and overcast — highs near 17°C, long daylight but frequent low cloud, and the fjord at its most accessible for kayaking and glacier tours.",
+   "autumn": "Return of the snow — September storms bring the first heavy snow to the passes, gales rake the sound, and the community braces for another 8-metre winter."
+  },
+  "travelerFit": "Visitors come for heli-skiing, glacier tours, Prince William Sound kayaking, and the sheer quantity of snow.",
+  "residentFit": "It rewards extreme-snow enthusiasts and fishing-industry workers who accept single-highway access, avalanche closures, and limited specialty care.",
+  "texture": "A real-tradeoff place: record snowfall, high landslide/avalanche risk, and extreme access friction define daily life — the snow is the feature and the filter."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Valdez WSO",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Thompson Pass snowfall records (NWS Anchorage)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/afc/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer winters; possible shift of more precipitation to rain; Chugach glaciers continuing mass loss.",
+   "outlook2100": "Snowpack totals trending down as winter warms past critical thresholds at low elevation; high elevation continues to capture heavy snowfall.",
+   "keyShifts": [
+    {
+     "variable": "Winter mean temp",
+     "direction": "up"
+    },
+    {
+     "variable": "Rain/snow ratio",
+     "direction": "up"
+    },
+    {
+     "variable": "Extreme precip events",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Marine moderation buffers temperature but amplifies storminess. Community is highly accustomed to weather extremes."
+  }
+ },
+ "history": {
+  "why": "Valdez occupies the head of a deep fjord where the Chugach Mountains rise more than 3,000 m almost from tidewater. Pacific storms hit that wall and have nowhere to go but up, wringing prodigious snow; Thompson Pass inland is even snowier. Katabatic air can drain off the icefields on clear winter nights, funneling down the fjord. Summers stay cool and often overcast because the same marine fetch persists. Orographic collision, not lake effect, is the engine. The port is ice-free relative to the Interior, which is why oil and gold rushes both needed this particular hole in the coast.",
+  "seasons": {
+   "winter": "Buried — afternoons a little below freezing, nights near −8°C, and snow that comes in astonishing quantities as Pacific storms slam into the Chugach Mountains: several metres fall in town over a winter, and much more up on Thompson Pass. Cold winds pour down the valleys from the interior, roofs must be shovelled, and the town's snow-removal crews are among the best in the world.",
+   "summer": "Cool and rainy but magnificent — afternoons near 17°C, nights around 9°C, and frequent rain that keeps hundreds of waterfalls pouring off the mountains around the fjord. Long days of nearly nineteen hours of light at the solstice bring salmon runs, fishing derbies, glacier kayaking and wildlife cruises on Prince William Sound."
+  },
+  "contrasts": [
+   {
+    "label": "Thompson Pass (≈40 km NE, ≈850 m higher)",
+    "note": "The pass above town holds the Alaskan records for snow — about 25 m in the winter of 1952–53 — and draws heli-skiers from around the world."
+   },
+   {
+    "label": "Glennallen (≈190 km N, across the Chugach)",
+    "note": "In the dry interior basin beyond the mountains, winters are far colder, often below −30°C, but bring only a fraction of Valdez's snow."
+   }
+  ],
+  "history": [
+   "At 5:36 in the afternoon of Good Friday, 27 March 1964, the freighter Chena was unloading at the Valdez dock while townspeople watched from the pier, as they often did. Then the strongest earthquake ever recorded in North America began — magnitude 9.2. The ground under the waterfront, built on loose glacial silt, slid into the fjord, taking the dock and everyone on it with it. A wave lifted the Chena high in the air, dropped it into the hole where the dock had been, and then lifted it again; the ship's crew managed to get it out to sea. Thirty-two people on the dock were killed. The townsite was condemned, and over the next few years the people of Valdez moved their entire town about 6 km west to firmer ground.",
+   "The fjord had been travelled by Sugpiaq (Chugach) people for thousands of years, and the Ahtna came down from the Copper River country to trade with them. Spanish explorers named the port in 1790 after Spain's navy minister, Antonio Valdés. In 1898, during the Klondike gold rush, steamship companies promoted an all-American route to the gold fields through Valdez, and some four thousand people arrived to cross the Valdez Glacier. Many suffered snow blindness, frostbite and scurvy, and few reached the gold fields. But a trail was built north to the interior, later becoming the Richardson Highway, and Valdez became a gateway to Alaska.",
+   "Just after the town rebuilt, it was chosen as the southern terminus of the Trans-Alaska Pipeline, which carries oil 1,300 km from Prudhoe Bay on the Arctic coast. The first tanker sailed from Valdez in 1977. On 24 March 1989 one of those tankers, the Exxon Valdez, ran aground on Bligh Reef, about 40 km from town, spilling some 41 million litres of crude oil into Prince William Sound — one of the worst environmental disasters in American history. Valdez became the base for the cleanup. Today the town lives on oil, fishing and tourism, and every winter on staggering amounts of snow."
+  ],
+  "deepTitle": "Quake, oil, snow",
+  "deep": [
+   "The 1964 earthquake shook the ground for about four and a half minutes, and its effects were felt across Alaska; Anchorage lost much of its downtown and the tsunami killed people as far away as California. In Valdez, landslides beneath the water also triggered waves that swept the waterfront. The new town of Valdez, built in the late 1960s, won national recognition for the way its people had rebuilt, but the old townsite still lies abandoned east of the modern town.",
+   "The gold rush of 1898 was a case of false advertising. The route over the Valdez Glacier was promoted as an easy way to reach the Klondike without passing through Canada, but in reality it meant hauling supplies over a vast field of ice and crevasses in deep snow. Men died of exposure and disease. The army sent expeditions to find a better route, and their trail through Keystone Canyon and over Thompson Pass laid the foundation for the road north.",
+   "The Exxon Valdez spill spread across about 2,000 km of coastline, killing hundreds of thousands of seabirds, thousands of sea otters and hundreds of seals. Thousands of workers spent months scrubbing beaches by hand and with hot water. Some species have never fully recovered; the herring fishery in Prince William Sound collapsed a few years later and has not come back. The disaster led to new laws requiring double-hulled tankers and escort tugs, which now shepherd every tanker out of Valdez.",
+   "Valdez's snow has made it a destination for extreme sports. The World Extreme Skiing Championships were held here in the 1990s, and heli-skiers and snowboarders from around the world come to ride the steep, snow-loaded Chugach peaks. In winter, frozen waterfalls in Keystone Canyon become a classic destination for ice climbers."
+  ]
+ },
+ "hero": {
+  "file": "View of the Worthington Glacier from the Richardson Highway outside of Valdez, Alaska.jpg",
+  "alt": "Worthington Glacier descending between green coastal mountains outside Valdez"
+ }
+}

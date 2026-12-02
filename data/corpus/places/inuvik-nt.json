@@ -1,0 +1,271 @@
+{
+ "id": "inuvik-nt",
+ "group": "canada-2",
+ "place": {
+  "id": "inuvik-nt",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Northwest Territories",
+  "municipality": "Inuvik",
+  "name": "Inuvik",
+  "lat": 68.3607,
+  "lon": -133.723,
+  "elevationM": 68,
+  "reliefContext": "Mackenzie River Delta, 200 km north of the Arctic Circle; surrounded by taiga-tundra transition.",
+  "biome": "Subarctic taiga-tundra transition",
+  "koppen": "Dfc",
+  "archetypes": [
+   "subarctic-continental"
+  ],
+  "drivers": [
+   "continentality",
+   "polar-jet-exposure"
+  ],
+  "summaryShort": "North of the Arctic Circle — experiences 56 days of continuous daylight in summer and 30 days of polar night in winter.",
+  "summaryImmersive": "Inuvik, the largest Canadian community north of the Arctic Circle, sits in the great northern swampland of the Mackenzie River Delta. Summer here brings 56 consecutive days of sun above the horizon — by late June, direct midnight sunlight streams into kitchens. Winter reverses entirely: from early December to early January, the sun does not rise at all, though twilight persists at midday. Winter temperatures drop below −40°C routinely; summer highs can reach 28°C on the warmest days. The annual temperature range is among the largest on the planet — roughly 70°C between summer maxima and winter minima.",
+  "whyDistinct": "Polar latitude + continental position + Mackenzie Delta microenvironment. The delta's innumerable lakes marginally moderate summer; in winter everything is frozen solid for 7 months and continentality dominates fully.",
+  "climate": {
+   "tempHighC": [
+    -23,
+    -24,
+    -17,
+    -5,
+    9,
+    21,
+    23,
+    20,
+    11,
+    -1,
+    -14,
+    -20
+   ],
+   "tempLowC": [
+    -32,
+    -32,
+    -28,
+    -18,
+    -3,
+    8,
+    10,
+    8,
+    2,
+    -8,
+    -22,
+    -29
+   ],
+   "precipMm": [
+    16,
+    10,
+    11,
+    12,
+    18,
+    30,
+    40,
+    42,
+    30,
+    24,
+    20,
+    17
+   ],
+   "snowCm": [
+    18,
+    12,
+    13,
+    14,
+    10,
+    2,
+    0,
+    0,
+    8,
+    22,
+    25,
+    20
+   ],
+   "annualPrecipMm": 240,
+   "frostFreeDays": 60,
+   "hardinessZone": "1a"
+  },
+  "soil": {
+   "texture": "Organic soils over permafrost; peat dominant",
+   "drainage": "poor",
+   "phRange": [
+    4.5,
+    6
+   ],
+   "waterHolding": "high",
+   "notes": "Continuous permafrost at 1–2 m depth."
+  },
+  "growability": {
+   "score": 12,
+   "growsWell": [
+    "Hardy greens (short season)",
+    "Some potatoes",
+    "Berries"
+   ],
+   "tricky": [
+    "Almost everything"
+   ],
+   "homeGarden": "Community greenhouses operate during the long-daylight growing season."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 42,
+   "microclimateUniqueness": 88,
+   "comfort": 22,
+   "resilience": 30,
+   "growability": 12,
+   "tradeoff": 84
+  },
+  "relocationFit": [
+   "Arctic researchers",
+   "Gwich'in/Inuvialuit residents"
+  ],
+  "travelFit": [
+   "midnight-sun photography",
+   "aurora (Aug–Apr)",
+   "Dempster Highway journey"
+  ],
+  "whoWouldLove": "Arctic enthusiasts willing to embrace both extremes.",
+  "whoMightNot": "Almost everyone else.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 50,
+   "accessFriction": 78,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Inuvik",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Inuvik feels like a town run by the Arctic's light switch. On the edge of the Mackenzie Delta, about 200 km north of the Arctic Circle, the sun stays up for nearly two months in summer and July afternoons reach about 20°C; then it vanishes for roughly a month, January afternoons hover near −21°C, and houses stand on piles above the permafrost.",
+  "seasons": {
+   "winter": "The sun does not rise for about a month around the solstice. Afternoons average −20°C and nights −28°C, and ice roads replace the summer ferries.",
+   "spring": "Sunlight floods back while the cold holds on; afternoons average −5°C and April still feels like winter. The Mackenzie breaks up in late May.",
+   "summer": "Continuous daylight from late May to late July, afternoons near 18°C, and clouds of mosquitoes on the delta. Nights, such as they are, cool to about 7°C.",
+   "autumn": "Short. The tundra turns red in early September, darkness and aurora return, and by October the afternoons no longer thaw and the river is closing."
+  },
+  "travelerFit": "Most visitors arrive up the Dempster Highway, the gravel road across the Arctic Circle, and continue to Tuktoyaktuk on the Arctic Ocean. Midnight sun and aurora are the other draws.",
+  "residentFit": "Home mainly to Gwich'in and Inuvialuit families, government staff and researchers. Everything is shipped a long way, and prices show it.",
+  "texture": "Seven months of hard cold and a month without sun are the obvious costs. Thawing permafrost is the growing one, shifting the ground under roads and buildings."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Inuvik Climate A 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Among the fastest-warming places on Earth; permafrost thaw destabilizing infrastructure; longer shoulder seasons.",
+   "outlook2100": "Tree-line moving north; community infrastructure facing significant adaptation needs.",
+   "keyShifts": [
+    {
+     "variable": "Permafrost integrity",
+     "direction": "down"
+    },
+    {
+     "variable": "Summer warmth",
+     "direction": "up"
+    },
+    {
+     "variable": "Fire season",
+     "direction": "up"
+    },
+    {
+     "variable": "Sea-ice access",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Permafrost is structural — as it thaws, roads, buildings, and ecosystems all reorganize."
+  }
+ },
+ "history": {
+  "why": "North of the Arctic Circle on the Mackenzie Delta, Inuvik has polar day and polar night as calendar facts. Continentality dominates once the delta freezes; innumerable lakes only slightly ease summer. The range between warmest and coldest extremes is among the largest on the planet. Permafrost at shallow depth forces utilidors and piles. Yellowknife is south of the Circle and on a Shield lake, not a delta of silt and ice. This is a planned subarctic town in a taiga–tundra mosaic, not a slightly colder Yellowknife. Fifty-six days of sun above the horizon is a work calendar, not a novelty.",
+  "feel": "Inuvik feels like a town built for the extremes of the Arctic. Perched on the edge of the vast Mackenzie Delta, a maze of channels and lakes, it lies about 200 km north of the Arctic Circle, where the sun does not set for nearly two months in summer and does not rise for about a month in winter. Its houses stand on stilts above the permafrost, linked by insulated pipes called utilidors, and its round church is shaped like an igloo. Winters are long and fiercely cold, summers short, bright and surprisingly warm.",
+  "seasons": {
+   "winter": "Dark and bitterly cold — afternoons near −20°C, nights near −28°C, and cold snaps that drop the thermometer below −45°C. For about a month around the winter solstice, the sun does not rise at all, and the only light is a twilight glow at midday and the aurora at night. Ice roads are built across the frozen delta, connecting the communities.",
+   "spring": "Bright and frozen — afternoons climbing from about −15°C in March to 5°C by late May, the sun returning with astonishing speed until it never sets. The ice road season ends, and the town celebrates the return of the sun with festivals and snowmobile races. The river ice breaks up with a roar in late May or June.",
+   "summer": "Short, warm and endless — afternoons near 17°C and sometimes reaching 30°C, nights that never get dark, and fifty-six days of continuous sunlight from late May to July. The tundra and willows burst into green, mosquitoes swarm, and the community greenhouse grows vegetables in the long light.",
+   "autumn": "Fast and fleeting — September afternoons near 8°C, the tundra turning red and gold, and the first snow by late September. The days shorten rapidly, the delta channels freeze, and by early December the sun sets for the last time until January."
+  },
+  "travelerFit": "Visitors come for the drive up the Dempster Highway, the midnight sun, the Igloo Church, the Gwich'in and Inuvialuit cultural festivals, the Mackenzie Delta, and now the road on to Tuktoyaktuk and the Arctic Ocean.",
+  "residentFit": "It suits Gwich'in and Inuvialuit families, researchers and public servants at home in the Far North, who can handle a month without sunrise in winter, extreme cold and long distances to the south.",
+  "contrasts": [
+   {
+    "label": "Tuktoyaktuk (≈140 km N, on the Arctic Ocean)",
+    "note": "On the treeless coast, Tuktoyaktuk's summers are much cooler and foggier, and winter winds off the frozen ocean bite even harder."
+   },
+   {
+    "label": "Dawson City, Yukon (≈760 km S by the Dempster Highway)",
+    "note": "Further south in the Yukon's interior, Dawson's summers are warmer and its days shorter, with real nights in midsummer."
+   }
+  ],
+  "history": [
+   "In the winter of 1931–32, a mysterious trapper who called himself Albert Johnson became the target of the most famous manhunt in Canadian history in the Mackenzie Delta country. When two Mounties came to his cabin on the Rat River to question him about tampering with Indigenous traplines, he shot one of them. Over the following weeks, in temperatures as low as −40°C, a posse of police, trappers and Gwich'in guides pursued him through the mountains and frozen rivers; he killed another Mountie and evaded them by walking backwards in his own tracks and crossing the mountains in a blizzard. For the first time in a Canadian manhunt, the police used an aircraft to track him. He was finally cornered and shot dead on the Eagle River in February 1932. Who he really was has never been confirmed.",
+   "The Mackenzie Delta has been home to the Gwich'in and the Inuvialuit for thousands of years, hunting caribou, muskrat and whales and fishing in the rivers and lakes. The main settlement in the delta was Aklavik, a trading post on a channel of the river. But Aklavik was built on unstable ground, prone to flooding and erosion, and in the 1950s the government decided to build a new town on higher ground. Construction began in 1954, and Inuvik, from an Inuvialuktun word meaning place of people, was officially opened in 1961. Many of Aklavik's residents refused to move, and their town adopted the motto Never Say Die.",
+   "Inuvik was built as a model Arctic town, with buildings on piles to keep the heat from melting the permafrost and utilidors to carry water and sewage above ground. It became a centre for government, the military and, during booms, oil and gas exploration in the Beaufort Sea. The Dempster Highway, completed in 1979, connected it to the Yukon, and in 2017 a new all-weather road reached Tuktoyaktuk on the Arctic Ocean, the first public road in Canada to reach the ocean's shore. Today Inuvik is a town of about 3,000 people, mostly Gwich'in and Inuvialuit."
+  ],
+  "deepTitle": "Town on stilts",
+  "deep": [
+   "Our Lady of Victory Church, known as the igloo church, was built by Catholic missionaries in 1960 in the shape of a giant igloo. Its round wooden dome sits on a gravel pad that keeps the permafrost beneath it frozen. Inside, its walls are decorated with paintings of the Stations of the Cross by the Inuvialuk artist Mona Thrasher, showing Christ in an Arctic setting.",
+   "The Inuvik Community Greenhouse, converted from an old hockey arena in the late 1990s, is one of the most northerly commercial greenhouses in North America. In the long summer days, residents grow vegetables, herbs and flowers in the twenty-four-hour sunlight, a welcome alternative to expensive food flown in from the south.",
+   "The Inuvik to Tuktoyaktuk Highway, about 140 km long, was built across the tundra on a thick bed of gravel to protect the permafrost below. Before it opened in 2017, Tuktoyaktuk could be reached by land only in winter, on an ice road built across the frozen Mackenzie River and Arctic Ocean. The road allows visitors to drive all the way from southern Canada to the Arctic Ocean.",
+   "The Mackenzie River, Canada's longest, ends in a huge delta of channels, lakes and islands before flowing into the Beaufort Sea. Its waters, warmer than the surrounding land, help explain why Inuvik's summers can be surprisingly warm. The delta is a rich habitat for muskrat, fish and birds, and the Gwich'in and Inuvialuit still hunt and trap there."
+  ]
+ },
+ "hero": {
+  "file": "View up Mackenzie River east channel to Inuvik, NT.jpg",
+  "alt": "Mackenzie Delta channels looking toward Inuvik"
+ }
+}

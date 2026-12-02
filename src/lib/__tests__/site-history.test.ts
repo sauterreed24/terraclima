@@ -6,16 +6,16 @@ import { composePlaceExperience } from "../place-overview";
 import { mergeDeepSections } from "../place-appendix-sections";
 import { SITE_HISTORY_GROUP_BY_ID } from "../../data/site-history/group-index";
 import * as groups from "../../data/site-history/registry";
+import { PLACE_GROUPS } from "../../data/generated/corpus/groups";
 
 describe("site-history per-profile loading", () => {
   it("the id → file index matches the files exactly", async () => {
-    const files = ["usa-1", "usa-2", "usa-3", "usa-4", "usa-5", "usa-6", "canada-1", "canada-2", "mexico-1", "mexico-2"] as const;
     const actual: Record<string, string> = {};
-    for (const f of files) {
-      const mod = await import(`../../data/site-history/${f}.ts`) as Record<string, Record<string, unknown>>;
-      for (const id of Object.keys(Object.values(mod)[0]!)) actual[id] = f;
+    for (const group of PLACE_GROUPS) {
+      const mod = await import(`../../data/generated/corpus/history-${group}.json`) as { default: Record<string, unknown> };
+      for (const id of Object.keys(mod.default)) actual[id] = group;
     }
-    // If this fails, regenerate group-index.ts from the files (one line per id).
+    // If this fails, run `npm run corpus:build`.
     expect(SITE_HISTORY_GROUP_BY_ID).toEqual(actual);
   });
 

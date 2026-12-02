@@ -1,0 +1,307 @@
+{
+ "id": "burkes-garden-va",
+ "group": "usa-6",
+ "place": {
+  "id": "burkes-garden-va",
+  "tier": "B",
+  "country": "USA",
+  "region": "Virginia",
+  "municipality": "Tazewell County",
+  "name": "Burkes Garden (Cold-Air Pool)",
+  "lat": 37.0921,
+  "lon": -81.3548,
+  "elevationM": 920,
+  "reliefContext": "Large limestone sinkhole-like valley (the ‘God’s Garden’) surrounded by ridges — one of the best-known cold-air pools in the eastern US.",
+  "biome": "Pasture and hay in a high-elevation basin",
+  "koppen": "Dfb",
+  "archetypes": [
+   "frost-hollow",
+   "cold-air-pool",
+   "basin-inversion"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "inversion",
+   "aspect-slope"
+  ],
+  "summaryShort": "A meteorological celebrity: a nearly circular basin that traps cold air so effectively it can rival much higher Appalachians for frost timing.",
+  "summaryImmersive": "Burkes Garden is an oval basin at about 920 m in the mountains of southwest Virginia, enclosed by one continuous ridge with a single gap. On clear, calm nights cold air drains off the ridge and fills the bowl, so the valley floor is colder at dawn than the slopes around it and frost comes later in spring and earlier in autumn. Summer is cool for Virginia, with afternoons near 26°C and nights near 14°C. Winter afternoons average about 6°C and nights about −5°C, with about 150 cm of snow. The basin is pasture and hay land with few services, and about 1270 mm of precipitation falls in a year.",
+  "whyDistinct": "Basin geometry + radiative cooling + limited ventilation = extreme nocturnal stratification — a documented natural laboratory for cold-pool processes in humid eastern terrain.",
+  "climate": {
+   "tempHighC": [
+    4,
+    6,
+    11,
+    17,
+    22,
+    25,
+    27,
+    26,
+    22,
+    16,
+    10,
+    6
+   ],
+   "tempLowC": [
+    -8,
+    -6,
+    -2,
+    3,
+    9,
+    13,
+    15,
+    14,
+    10,
+    4,
+    -2,
+    -6
+   ],
+   "precipMm": [
+    75,
+    70,
+    95,
+    95,
+    110,
+    115,
+    120,
+    110,
+    95,
+    85,
+    75,
+    80
+   ],
+   "snowCm": [
+    40,
+    35,
+    25,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    30
+   ],
+   "sunshinePct": [
+    38,
+    42,
+    48,
+    54,
+    58,
+    62,
+    64,
+    62,
+    56,
+    48,
+    36,
+    32
+   ],
+   "humidity": [
+    75,
+    72,
+    68,
+    65,
+    72,
+    76,
+    78,
+    78,
+    76,
+    72,
+    68,
+    74
+   ],
+   "annualPrecipMm": 1125,
+   "frostFreeDays": 150,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Deep limestone-derived loams on pasture floor",
+   "drainage": "moderate",
+   "phRange": [
+    6,
+    7.2
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 66,
+   "hardinessZone": "5b",
+   "growsWell": [
+    "Hay and pasture",
+    "Apples (with site selection)",
+    "Potatoes"
+   ],
+   "tricky": [
+    "Early spring crops on basin floor without frost protection"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 3,
+    "winterLowDeltaC": -6,
+    "growingSeasonDeltaDays": -14,
+    "note": "vs rim — floor remains colder on radiative nights; growing season shorter on floor."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 78,
+   "microclimateUniqueness": 90,
+   "comfort": 54,
+   "resilience": 60,
+   "growability": 66,
+   "tradeoff": 44
+  },
+  "liveSignals": {
+   "costPressure": 34,
+   "accessFriction": 55,
+   "note": "Burkes Garden is a single-road agricultural bowl with almost no commercial core; Tazewell County services and Bluefield-or-Roanoke specialty care are the lived-friction story behind the cold-pool microclimate fame.",
+   "sources": [
+    {
+     "label": "Tazewell County — community profile",
+     "url": "https://tazewellcounty.org/"
+    },
+    {
+     "label": "Virginia Cooperative Extension — southwest Virginia agriculture",
+     "url": "https://ext.vt.edu/"
+    },
+    {
+     "label": "NOAA NCEI — U.S. Climate Normals",
+     "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    }
+   ]
+  },
+  "relocationFit": [
+   "ranching families",
+   "remote workers"
+  ],
+  "travelFit": [
+   "ridge vistas",
+   "spring frost photography"
+  ],
+  "whoWouldLove": "Atmospheric science nerds and pastoral landscapes.",
+  "whoMightNot": "Frost-sensitive orchardists on the basin floor.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Burkes Garden feels like a meteorological sinkhole — a nearly circular Appalachian basin where katabatic drainage fills the bowl with dense cold air on clear nights, making the floor systematically colder than the rim at the same elevation and turning agronomists into microclimate cartographers.",
+  "seasons": {
+   "winter": "Cold-pool season — afternoons near 4°C, nights near −8°C on the floor but often colder as radiative cooling traps dense air, with frost timing that can rival much higher Appalachians.",
+   "spring": "Late on the floor, early on the rim — orchardists and hay farmers treating basin floor and ridge as different climates, bloom staggered by the cold pool's persistence.",
+   "summer": "Warm enough for pasture — highs near 27°C on the rim, slightly cooler on the floor, and a green bowl of hay and cattle surrounded by continuous ridges.",
+   "autumn": "Frost photography season — the first hard frosts arriving early on the floor, hardwood color on the surrounding ridges, and atmospheric scientists treating the basin as an eastern cold-pool laboratory."
+  },
+  "travelerFit": "Visitors come for ridge vistas, spring frost photography, and one of the best-documented cold-air pools in the eastern United States.",
+  "residentFit": "It rewards ranching families and remote workers who accept a single-road agricultural bowl with almost no commercial core and treat floor-vs-rim as different farms.",
+  "texture": "A meteorological celebrity in a pastoral bowl — the main things to weigh are extreme nocturnal cold on the floor, a 14-day-shorter growing season than the rim, and Tazewell County remoteness."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — nearby Tazewell County stations",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Journal of Applied Meteorology — Appalachian cold pools (regional synthesis)",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Earlier spring warming alters pool frequency.",
+   "outlook2100": "Cold-pool intensity may weaken with fewer clear, calm nights.",
+   "keyShifts": [
+    {
+     "variable": "Frost-free season",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Agricultural calendars must track floor vs rim separately."
+  },
+  "deepSections": [
+   {
+    "id": "burkes-pool-dynamics",
+    "title": "Ventilation, pooling, and humidity",
+    "paragraphs": [
+     "Cold-air pools in humid eastern climates differ from intermountain-west basins: longwave cooling still drives surface stratification, but soil moisture and cloud feedbacks can either reinforce or erode the pool depending on synoptic wind.",
+     "Burkes Garden’s nearly closed geometry limits horizontal ventilation until pressure gradients strengthen — a situation where a few meters of elevation change can mean the difference between liquid dew and rime on crops."
+    ]
+   },
+   {
+    "id": "burkes-agriculture",
+    "title": "Floor vs rim farming",
+    "paragraphs": [
+     "Hay and pasture dominate the floor because risk management is simpler at scale than tree fruit with late-spring radiation freezes. Rim sites catch earlier spring sun and avoid the deepest pools — classic thermal-belt logic transposed onto a sinkhole landform.",
+     "Climate change does not remove the pool; it changes the frequency of destructive freeze events relative to phenological advance — the central problem of eastern orchardists everywhere."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Garden Mountain is a nearly continuous rim. On clear, calm nights, air cooled on the slopes drains into the limestone bowl and has only Wolf Creek’s gap as an easy exit, so the floor becomes a reservoir of dense air while the rim stays milder. Humidity and soil moisture in this eastern cove change how long the pool lasts, but they do not cancel the geometry. Hay fields on the floor and wooded slopes a few hundred feet up are different climates on the same farm map. Western basin cold pools are famous; this is the humid Appalachian analog, compact enough to walk from frost to thermal belt in a short drive.",
+  "seasons": {
+   "summer": "Mild days and cool, misty nights — afternoons near 26°C, but after sunset the cold air drains off the encircling ridges and settles on the valley floor, so nights fall to around 14°C and sometimes below 10°C even in July. Fog lies in the meadows at dawn, hay is cut on the green fields, and the Amish farms bustle with work."
+  },
+  "history": [
+   "In 1748 a party of surveyors working for a land speculator named James Patton camped in a high, oval valley in the mountains of southwest Virginia. One of the men, an Irishman named James Burke, threw the peelings of the potatoes he had cooked into the campfire ashes. When the surveyors returned the next year, they found a crop of potatoes growing where the peelings had been, and they jokingly called the valley Burke's Garden. The name stuck, and so did the valley's reputation for fertility. According to a local story, more than a century later the millionaire George Vanderbilt wanted to buy land here for his country estate, but the farmers refused to sell, and he built Biltmore in North Carolina instead.",
+   "The valley is a geological curiosity. It sits nearly 1,000 m above sea level, completely surrounded by Garden Mountain, a ring of ridges that forms its rim, and from the air it looks like a giant thumbprint pressed into the mountains, which is why it is sometimes called God's Thumbprint. Millions of years ago, the valley was the top of a dome of rock; the softer limestone at its centre eroded away, leaving the harder sandstone rim. The only natural entrance is a narrow gap where a creek leaves the valley.",
+   "German farmers settled the valley in the early nineteenth century and built the Lutheran church that still stands in the centre. The fertile limestone soil made Burkes Garden ideal for grazing cattle, and its farmers prospered, building large farmhouses. Isolated by the mountains, the community kept to itself, and in the late twentieth century Amish families moved in, adding their buggies to the country roads. The valley's cold-air pooling gives it some of the coldest temperatures recorded in Virginia, and the Appalachian Trail follows the ridge along its southern rim."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Burkes Garden is the highest valley in Virginia and the largest rural historic district in the state. Its floor, some 80 square kilometres of farmland, is so enclosed by mountains that on calm, clear nights cold air drains down from the ridges and collects there like water in a bowl. As a result, the valley often records frost when surrounding areas do not, and winter nights can be bitterly cold.",
+   "The story of Vanderbilt and Burkes Garden is popular locally but hard to prove. George Vanderbilt did search the southern mountains for the site of his estate in the 1880s, and Burkes Garden's beauty would have appealed to him; in the end he chose Asheville, where he built the largest private house in America. Whether he ever made an offer in Burkes Garden, the farmers there are proud to tell the tale.",
+   "The Central Lutheran Church, built in 1875, is the heart of the community. The valley's German settlers came largely from Pennsylvania and the Shenandoah Valley, and their descendants still farm much of the land. The Amish, who began arriving in the 1980s, farm with horses and run small businesses selling baked goods and furniture.",
+   "The valley's single road enters through a narrow gap, and in winter it can be closed by snow and ice. Hikers on the Appalachian Trail, which runs along the ridge above, look down on the patchwork of fields and woods, and the view from the rim is one of the most celebrated on the trail."
+  ]
+ },
+ "hero": {
+  "file": "Panorama of Burkes Garden - panoramio.jpg",
+  "alt": "Farmland across the floor of Burke's Garden, a high mountain bowl in southwest Virginia"
+ }
+}

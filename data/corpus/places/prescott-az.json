@@ -1,0 +1,241 @@
+{
+ "id": "prescott-az",
+ "group": "usa-2",
+ "place": {
+  "id": "prescott-az",
+  "tier": "C",
+  "country": "USA",
+  "region": "Arizona",
+  "municipality": "Prescott",
+  "name": "Prescott",
+  "lat": 34.54,
+  "lon": -112.4685,
+  "elevationM": 1636,
+  "reliefContext": "Bradshaw Mountains granite uplift on the central Arizona transition zone.",
+  "biome": "Ponderosa pine transition",
+  "koppen": "Csa / BSk margin",
+  "archetypes": [
+   "high-desert-escape",
+   "mild-winter-foothills",
+   "monsoon-edge"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "monsoon-lift"
+  ],
+  "summaryShort": "Arizona's 'mile-high' pine-belt town — summer afternoons near 31°C instead of mid-40s Phoenix heat.",
+  "summaryImmersive": "Prescott sits at 1636 m among granite hills and ponderosa pine in central Arizona, about 1300 m above Phoenix. That height makes summer afternoons about 10°C cooler than in the desert. They average about 31°C, and nights fall to about 15°C. From July to September, thunderstorms build most afternoons and bring about 40% of the year's 460 mm of precipitation. Winter is sunny, with afternoons near 12°C, nights just below freezing and a few snowfalls that melt within days. May and June are hot, dry and windy, and that is the fire season. Wildfire, smoke and a limited groundwater supply are the main risks.",
+  "whyDistinct": "Granite uplift of the Bradshaws produces a well-defined elevation island in central Arizona, 1000 m above Phoenix valley floor.",
+  "climate": {
+   "tempHighC": [
+    10.4,
+    12.2,
+    15.6,
+    19.6,
+    24.4,
+    29.9,
+    31.1,
+    29.8,
+    27.2,
+    21.7,
+    15.3,
+    10.6
+   ],
+   "tempLowC": [
+    -4.8,
+    -3.2,
+    -0.6,
+    2.4,
+    6.8,
+    11.6,
+    15.6,
+    14.8,
+    11.1,
+    5.3,
+    0,
+    -4.1
+   ],
+   "precipMm": [
+    42,
+    50,
+    44,
+    22,
+    14,
+    12,
+    66,
+    84,
+    48,
+    38,
+    28,
+    46
+   ],
+   "annualPrecipMm": 494,
+   "frostFreeDays": 180,
+   "hardinessZone": "7a"
+  },
+  "soil": {
+   "texture": "Granitic sandy loam",
+   "drainage": "good",
+   "phRange": [
+    6.2,
+    7.2
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 58,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Apples",
+    "Cherries",
+    "Tomatoes (short season)"
+   ],
+   "tricky": [
+    "Citrus"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "2013 Yarnell Hill tragedy nearby."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 32,
+   "microclimateUniqueness": 58,
+   "comfort": 76,
+   "resilience": 54,
+   "growability": 58,
+   "tradeoff": 38
+  },
+  "liveSignals": {
+   "costPressure": 58,
+   "accessFriction": 44,
+   "note": "Phoenix climate refugees and retirees have tightened Prescott's mile-high housing market; the 2013 Yarnell Hill Fire nearby keeps wildfire planning salient. Yavapai Regional Medical Center and Prescott Regional Airport cover most daily needs.",
+   "sources": [
+    {
+     "label": "City of Prescott — housing",
+     "url": "https://www.prescott-az.gov/government/departments/community-development/housing/"
+    },
+    {
+     "label": "Yavapai Regional Medical Center",
+     "url": "https://www.yavapairegional.org/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "retirees",
+   "Phoenix climate refugees"
+  ],
+  "travelFit": [
+   "historic downtown"
+  ],
+  "whoWouldLove": "Arizona residents who need summer relief without leaving the state.",
+  "whoMightNot": "Fire-averse.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Prescott feels like Arizona's mile-high pine escape — 1636 m in the Bradshaw Mountains where ponderosa forest replaces desert scrub, summer highs stay near 31°C instead of Phoenix's mid-40s, and monsoon storms build every afternoon in July and August.",
+  "seasons": {
+   "winter": "Real winter by Arizona standards — afternoons near 12°C, nights near −2°C, occasional snow on the courthouse plaza, and crisp dry air under pine canopy.",
+   "spring": "Bright and windy — wildflowers in the granite hills, afternoons climbing through the teens, and Phoenix residents starting to plan their summer upland escape.",
+   "summer": "The refuge season — highs near 31°C versus Phoenix's mid-40s, reliable monsoon thunderstorms most afternoons, and the historic downtown filling with climate refugees.",
+   "autumn": "Golden and dry — hardwood color in the creeks, the monsoon retreating, and a crisp return to freezing nights by November."
+  },
+  "travelerFit": "Visitors come for historic downtown Whiskey Row, Bradshaw Mountain trails, and a mile-high climate refuge an easy drive from Phoenix.",
+  "residentFit": "It rewards retirees and Phoenix climate refugees who want four seasons without leaving Arizona — if they accept Yarnell Fire-era wildfire planning and a tightening housing market.",
+  "texture": "Arizona's great summer climate refuge — the main things to weigh are wildfire exposure in the pine belt, water stress, and housing pressure from lowland escapees."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Prescott AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer summers, lengthening fire season.",
+   "outlook2100": "Pine-belt stress.",
+   "keyShifts": [
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation-protected but fire-exposed."
+  }
+ },
+ "history": {
+  "why": "Granite of the Bradshaw Mountains lifts Prescott some 1,300 metres above the Phoenix basin, into ponderosa and a four-season year by Arizona standards. Elevation lapse rate is the main machine: summer afternoons stay moderate while the desert floor is still a furnace. The monsoon still arrives as stacked afternoon storms. Winter can frost and occasionally snow. It is a transition-zone island, not a different desert, which is why Phoenix residents have used it as a heat refuge since territorial days.",
+  "immersive": "Courthouse plaza shade is a different climate from the paved lot two blocks away: granite, ponderosa, and elevation doing the work air-conditioning does in Phoenix. July builds thunderheads over the Bradshaws every afternoon, then throws a brief cold rain on Whiskey Row. Winter nights can freeze; snow dusts Thumb Butte and is gone from the plaza by noon. That is mile-high Arizona — not alpine, not Sonoran floor. People who summer here from the Valley are following the lapse rate uphill, the same reason the territorial capital sat in timber instead of cactus.",
+  "seasons": {
+   "summer": "Warm and bright through June — afternoons near 31°C, the forest at peak fire danger — then the monsoon: by July thunderheads build over the Bradshaws most afternoons, a short, cold downpour rattles the elms on the courthouse plaza, and evenings fall to about 15°C. It is the summer escape Phoenix drives up for, with the Fourth of July rodeo as its peak."
+  },
+  "contrasts": [
+   {
+    "label": "Phoenix (≈150 km SE, 1,300 m lower)",
+    "note": "Down in the low desert, summer afternoons run about 10°C hotter, nights barely cool, and the year brings less than half of Prescott's rain."
+   },
+   {
+    "label": "Flagstaff (≈140 km NE, ≈470 m higher)",
+    "note": "Up on the Colorado Plateau, Flagstaff runs cooler in summer and buries itself in several times Prescott's snow."
+   }
+  ],
+  "history": [
+   "On the night of 14 July 1900, a fire broke out in a miners' hotel on Montezuma Street, the row of saloons Prescott calls Whiskey Row, and swept the whole block. The customers of the Palace Saloon did not waste time: they picked up the bar — a massive slab of carved wood — carried it across the street onto the courthouse plaza, and carried on drinking while the town burned. The Palace was rebuilt in brick within a year, the bar was moved back inside, and you can still order a drink at it.",
+   "Prescott owes its existence to gold. In 1863 a party of prospectors led by the frontiersman Joseph Walker found placer gold in the creeks of the Bradshaw Mountains, and the new Arizona Territory's officials — wary of Confederate-leaning Tucson — chose to build their capital beside the strikes. They named it for William H. Prescott, a Boston historian of the Spanish conquest who never came west. Fort Whipple guarded the camp, and the Yavapai people who had lived along Granite Creek for centuries were driven out; in 1875 they were marched to the San Carlos reservation with the Apache. The capital moved to Tucson, came back, and finally left for Phoenix in 1889, but Prescott kept its territorial air: a courthouse square, Victorian houses and a rodeo that claims, since 1888, to be the world's oldest.",
+   "One of its mayors, William Owen 'Bucky' O'Neill, a gambler, sheriff and newspaperman, raised a troop for Theodore Roosevelt's Rough Riders in 1898 and was killed by a sniper in Cuba; his bronze statue on horseback stands on the plaza. In the twentieth century the old fort became a veterans' hospital, the Yavapai-Prescott Tribe regained a small reservation beside it, and retirees discovered the mile-high climate. On 30 June 2013 a wind shift trapped nineteen of the town's Granite Mountain Hotshots in a box canyon near Yarnell, south of town; all of them died, the deadliest day for American wildland firefighters in eighty years."
+  ],
+  "deepTitle": "Gold and Whiskey Row",
+  "deep": [
+   "The Walker party's discovery set off one of the classic western rushes, with miners panning Lynx Creek and the Hassayampa River, which according to local legend makes anyone who drinks from it incapable of telling the truth. The territorial governor, John Goodwin, took the officials north to the diggings in early 1864 rather than risk Tucson, and they laid out a town of wooden buildings in the pines. The log Governor's Mansion survives today on the grounds of the Sharlot Hall Museum.",
+   "Sharlot Hall herself is one of Prescott's best stories: a ranch girl who came to Arizona by wagon in 1882, became a poet and historian, and in 1909 was appointed territorial historian, the first woman to hold a salaried territorial office in Arizona. She spent years collecting the stories and artefacts of pioneer families, and in the 1920s she rescued the abandoned governor's mansion and turned it into the museum that bears her name.",
+   "Prescott Frontier Days, held around the Fourth of July since 1888, started as a contest among cowboys from local ranches and has run almost every year since. Whiskey Row, rebuilt after the 1900 fire, kept its reputation through Prohibition and beyond, and the courthouse plaza, shaded by elms planted in the nineteenth century, is still where the town gathers for parades, concerts and the Christmas lights.",
+   "The Granite Mountain Hotshots were a city fire crew, unusual for an elite wildland team, and the loss of nineteen of its twenty members devastated the town. A memorial state park now follows the trail to the place where they died. The tragedy changed how crews are trained to watch for wind shifts in chaparral and focused attention on the thousands of houses built among the ponderosa pines around Prescott, where a growing population has moved into forests that evolved to burn."
+  ]
+ },
+ "hero": {
+  "file": "WatsonLake,US-AZ(11.11).jpg",
+  "alt": "Granite Dells and Watson Lake in Arizona's mile-high central highlands"
+ }
+}

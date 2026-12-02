@@ -1,0 +1,267 @@
+{
+ "id": "dawson-city-yt",
+ "group": "canada-2",
+ "place": {
+  "id": "dawson-city-yt",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Yukon",
+  "municipality": "Dawson City",
+  "name": "Dawson City",
+  "lat": 64.0601,
+  "lon": -139.432,
+  "elevationM": 320,
+  "reliefContext": "Yukon River and Klondike River confluence in a cold interior basin under long subarctic daylight.",
+  "biome": "Boreal spruce and river alluvium",
+  "koppen": "Dfc",
+  "archetypes": [
+   "subarctic-continental",
+   "river-valley-moderation",
+   "frost-hollow"
+  ],
+  "drivers": [
+   "continentality",
+   "river-moderation",
+   "cold-air-drainage",
+   "polar-jet-exposure"
+  ],
+  "summaryShort": "Klondike gold-rush town with one of Canada's clearest continental subarctic signals: deep winter, bright dry air, and explosive short summers.",
+  "summaryImmersive": "Dawson City sits at the meeting of the Klondike and Yukon rivers, about 280 km south of the Arctic Circle. Cold air settles in the river valley in winter: afternoons average about −17°C and nights about −26°C, and the sun barely clears the hills in December. Summer is short and surprisingly warm, with afternoons near 22°C and daylight almost around the clock, and gardens grow fast. Only about 320 mm of precipitation falls in a year. The frost-free season is under three months, and autumn colour arrives by late August. Winter cold, isolation and summer wildfire smoke are the things to weigh.",
+  "whyDistinct": "Interior continentality, river valley cold pooling, and extreme daylight seasonality combine into a highly legible subarctic settlement climate.",
+  "climate": {
+   "tempHighC": [
+    -22,
+    -16,
+    -5,
+    6,
+    15,
+    21,
+    23,
+    19,
+    11,
+    -1,
+    -14,
+    -20
+   ],
+   "tempLowC": [
+    -31,
+    -28,
+    -19,
+    -7,
+    1,
+    7,
+    10,
+    7,
+    1,
+    -7,
+    -22,
+    -29
+   ],
+   "precipMm": [
+    18,
+    14,
+    12,
+    10,
+    18,
+    38,
+    55,
+    45,
+    35,
+    25,
+    20,
+    18
+   ],
+   "snowCm": [
+    24,
+    18,
+    14,
+    6,
+    2,
+    0,
+    0,
+    0,
+    4,
+    16,
+    28,
+    26
+   ],
+   "annualPrecipMm": 308,
+   "frostFreeDays": 70,
+   "hardinessZone": "1b"
+  },
+  "soil": {
+   "texture": "River alluvium and silty loam over discontinuous permafrost",
+   "drainage": "moderate",
+   "phRange": [
+    5.8,
+    7
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 28,
+   "growsWell": [
+    "Potatoes",
+    "Hardy greens",
+    "Rhubarb",
+    "Short-season peas"
+   ],
+   "tricky": [
+    "Tree fruit",
+    "Warm-season crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 82,
+   "microclimateUniqueness": 86,
+   "comfort": 30,
+   "growability": 28,
+   "resilience": 36,
+   "tradeoff": 76
+  },
+  "relocationFit": [
+   "northern history workers",
+   "aurora seekers"
+  ],
+  "travelFit": [
+   "Klondike history",
+   "midnight sun",
+   "aurora"
+  ],
+  "whoWouldLove": "People who want northern history and can treat winter as a serious lifestyle commitment.",
+  "whoMightNot": "Anyone needing easy logistics or mild dark-season weather.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 50,
+   "accessFriction": 78,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Dawson City",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Dawson City feels like a gold-rush town caught between two extremes of light. At the Klondike's mouth deep in the Yukon interior, cold air pools in the river valley through long winter nights, so January lows average about −28°C and ice fog hangs over the town; summer flips the switch, with the sun barely setting in June, July afternoons near 23°C, and permafrost heaving the boardwalks and tilting the old false-fronted buildings.",
+  "seasons": {
+   "winter": "A few hours of low sun, afternoons that average −17°C, and nights near −26°C. Woodsmoke rises straight up in the still air, and the frozen Yukon River becomes a road.",
+   "spring": "Light returns faster than warmth. Afternoons average about 7°C while nights stay near −9°C, and the town runs a long-standing guessing pool on the moment the river ice breaks, usually in early May.",
+   "summer": "Warm, dry days near 22°C under a sun that barely sets, with nights near 7°C. Wildfire smoke is common in hot years.",
+   "autumn": "Short and decisive. September turns the birch gold, afternoons fall to about 1°C on average for the season, and the ferry stops when ice begins running in the river."
+  },
+  "travelerFit": "Visitors come for the gold-rush streets and dredges, the midnight sun in June, and aurora once darkness returns in late August.",
+  "residentFit": "Staying the winter takes commitment: a small, close community, deep cold, and a long road to Whitehorse. Many jobs are seasonal, in tourism and placer mining.",
+  "texture": "Cold and darkness define half the year, and wildfire and smoke are a regular part of summer. Permafrost complicates anything built on the ground."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC Canadian Climate Normals — Dawson station context",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "Government of Yukon — Climate change in Yukon",
+    "kind": "other",
+    "url": "https://yukon.ca/en/climate-change-yukon"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — regional station coverage is strong enough for settlement-scale climate screening, but permafrost and flood diligence are parcel-specific.",
+  "climateChange": {
+   "outlook2050": "Rapid winter warming and permafrost stress.",
+   "outlook2100": "Major boreal ecosystem shift; river ice and ground stability change.",
+   "keyShifts": [
+    {
+     "variable": "Permafrost",
+     "direction": "down"
+    },
+    {
+     "variable": "Fire weather",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Heat refuge value exists, but infrastructure is ground-ice exposed."
+  }
+ },
+ "history": {
+  "why": "Far inland near the Arctic Circle, Dawson sits at the Yukon–Klondike confluence where cold air pools in a basin and summer daylight is extreme. Continentality is the main driver; the rivers only slightly ease the edges. Winters are severe and dark; summers are short, dry, and biologically frantic. Permafrost underpins the wooden streets. Whitehorse, down-territory, is milder in services and slightly less of a frost hollow. This is a frost-hollow subarctic town, drier and more seasonal than any coastal north, and the midnight sun does not cancel a basin that holds severe cold until a breeze mixes it.",
+  "immersive": "Permafrost heaves the old boardwalks, and on a June midnight the Yukon still holds a low sun while swallows work the river. Winter is another country: ice fog, squeaking snow, and a cold that pools in the basin until a breeze mixes it. Dust at breakup, mosquitoes at green-up, and an early gold autumn complete a year with almost no mild middle. The town is small, historic, and expensive to keep level on thawing ground. This is a Hän river junction with a gold-rush grid on top, not a theme park that happens to be cold.",
+  "feel": "Dawson City feels like a gold-rush town frozen in time. Its dirt streets, wooden boardwalks and false-fronted buildings, some tilting as the permafrost beneath them shifts, look much as they did in 1898, when tens of thousands of people poured in seeking fortune. The climate is one of extremes: winters are long, dark and bitterly cold, with temperatures plunging toward −40°C, while summers are short, warm and bright, with the sun barely setting at midnight.",
+  "seasons": {
+   "winter": "Long, dark and brutally cold — afternoons near −17°C, nights near −26°C, and cold snaps that push the thermometer below −40°C, with ice fog hanging over the town. Days shrink to about four hours of light. The Yukon River freezes solid, and an ice bridge carries traffic across it to the west bank.",
+   "spring": "Bright and slushy — afternoons warming from about −5°C in March to 15°C by late May, with snow melting quickly in April and May. The ice on the Yukon River breaks up with a roar in early May, an event so eagerly awaited that townspeople bet on the exact time it will happen.",
+   "summer": "Short, warm and endless — afternoons near 22°C and sometimes above 30°C, nights cool, and nearly twenty-four hours of daylight around the solstice, when the sun barely dips below the hills. Tourists fill the boardwalks, the saloons and the casino, and miners work the creeks around the clock.",
+   "autumn": "Brief and brilliant — September afternoons near 12°C, the birches and aspens turning gold, and the first snow arriving by late September. The river ferry stops running in October, and the town settles in for winter."
+  },
+  "travelerFit": "Visitors come for the Klondike gold rush streets and saloons, Diamond Tooth Gerties' gambling hall, the Sourtoe Cocktail, the Midnight Dome at midsummer, the drive along the Top of the World Highway and the aurora in autumn.",
+  "contrasts": [
+   {
+    "label": "Whitehorse (≈530 km S)",
+    "note": "In the rain shadow of the Coast Mountains, Whitehorse has milder winters and slightly cooler summers."
+   },
+   {
+    "label": "Old Crow (≈450 km N, above the Arctic Circle)",
+    "note": "In the Yukon's far north, Old Crow's winters are even colder and longer, with weeks of polar night."
+   }
+  ],
+  "history": [
+   "On 16 August 1896, three men panning for gold in a creek off the Klondike River found a nugget-rich streak so thick that, as one of them later said, it lay between the flat pieces of rock like cheese in a sandwich. They were George Carmack, an American, and two Tagish men, Skookum Jim and Dawson Charlie. They staked their claims on the creek, which they renamed Bonanza, and the news spread. When ships carrying miners and their gold reached San Francisco and Seattle in July 1897, the Klondike gold rush began. Some 100,000 people set out for the Klondike, struggling over the Chilkoot and White passes and floating down the Yukon River, and perhaps 30,000 or 40,000 reached Dawson City, which in 1898 was briefly one of the largest cities in western Canada.",
+   "The Hän people, the Tr'ondëk Hwëch'in, had a fishing camp called Tr'ochëk at the mouth of the Klondike River, where they caught salmon each summer. When the gold seekers arrived, they were pushed aside, and Chief Isaac moved his people downriver to a new village at Moosehide. Dawson City, named after the geologist George Mercer Dawson, became the capital of the new Yukon Territory in 1898. It was a town of saloons, dance halls, gambling houses and theatres, where gold dust was the currency and prices were astronomical. The North-West Mounted Police kept order, requiring each gold seeker to bring a year's supply of food, about a tonne of goods, into the country.",
+   "The rush ended almost as quickly as it began; in 1899 news of gold at Nome, Alaska, drew many miners away. Large companies took over the creeks with giant dredges, and Dawson shrank to a small town. In 1953 the territorial capital moved to Whitehorse. But the old buildings survived, preserved by the cold, and the town became a historic site and a tourist destination. In 2023 Tr'ondëk-Klondike, including Tr'ochëk and Moosehide, was designated a UNESCO World Heritage Site, recognising the Hän people's history alongside the gold rush."
+  ],
+  "deepTitle": "Klondike gold",
+  "deep": [
+   "Writers made the Klondike famous. Jack London spent the winter of 1897–98 near Dawson, and his stories of the North, such as The Call of the Wild, drew on his experiences there. Robert Service, who came to Dawson as a bank clerk in 1908, wrote poems about the gold rush in a small cabin that still stands. Pierre Berton, one of Canada's most popular historians, grew up in Dawson, and his childhood home is now a writers' residence.",
+   "In 1978 construction workers digging in Dawson City found more than five hundred reels of silent films, buried in an old swimming pool that had been filled in and used as a hockey rink. The films, from the 1910s and 1920s, had been sent to Dawson at the end of their distribution chain and never returned, and they had been preserved by the permafrost. Many were the only surviving copies, and the Dawson City Film Find has been called one of the greatest discoveries in film history.",
+   "The Downtown Hotel in Dawson serves the Sourtoe Cocktail, a drink containing a real, mummified human toe. The tradition began in 1973 when a local man found a frostbitten toe preserved in a jar in an old cabin. Customers who drink the cocktail and let the toe touch their lips join the Sourtoe Club. Over the years several toes have been swallowed or stolen, and replacements have been donated.",
+   "Diamond Tooth Gertie's, which opened in 1971, was the first legal casino in Canada. It features can-can dancers and gambling in the style of the gold rush, and its profits help fund the town's heritage. Dawson's old buildings, including the Palace Grand Theatre and the Commissioner's Residence, are preserved by Parks Canada as part of a national historic site."
+  ]
+ },
+ "hero": {
+  "file": "Quinta Avenida, Dawson City, Yukón, Canadá, 2017-08-27, DD 30.jpg",
+  "alt": "Colourful Klondike-era storefronts on Fifth Avenue in Dawson City beneath northern hills"
+ }
+}

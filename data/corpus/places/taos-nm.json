@@ -1,0 +1,288 @@
+{
+ "id": "taos-nm",
+ "group": "usa-2",
+ "place": {
+  "id": "taos-nm",
+  "tier": "C",
+  "country": "USA",
+  "region": "New Mexico",
+  "municipality": "Taos",
+  "name": "Taos",
+  "lat": 36.4072,
+  "lon": -105.5734,
+  "elevationM": 2124,
+  "reliefContext": "Taos Plateau at the southern Sangre de Cristos; Rio Grande gorge nearby.",
+  "biome": "Pinyon-juniper / sage steppe",
+  "koppen": "BSk / Dfb margin",
+  "archetypes": [
+   "high-desert-escape",
+   "volcanic-upland",
+   "monsoon-edge"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "monsoon-lift",
+   "continentality"
+  ],
+  "summaryShort": "High-desert artist town at 2100 m — crystalline air, genuine four-season character, strong monsoon.",
+  "summaryImmersive": "Taos sits at 2124 m on a high plateau between the Sangre de Cristo Mountains and the gorge of the Rio Grande. The air is thin, dry and very clear. Summer afternoons reach about 28°C and nights fall to about 9°C. Winter is sunny and cold, with afternoons near 7°C, nights near −9°C and about 120 cm of snow in town. Thunderstorms in July and August bring the largest share of the year's 360 mm of precipitation. Painters have come for the light since 1898, and Taos Pueblo has been lived in for about a thousand years. Wildfire, smoke and drought are the main risks.",
+  "whyDistinct": "High-desert plateau elevation, low humidity, and clear skies combine for an almost alpine sensory signature at temperate latitude.",
+  "climate": {
+   "tempHighC": [
+    5.7,
+    8.4,
+    13.2,
+    17.4,
+    22.3,
+    27.6,
+    29.2,
+    28.1,
+    24.6,
+    19.1,
+    11.4,
+    5.6
+   ],
+   "tempLowC": [
+    -11.3,
+    -8.9,
+    -4.6,
+    -0.8,
+    3.6,
+    8.4,
+    11.4,
+    10.8,
+    6.8,
+    0.6,
+    -5.4,
+    -10.6
+   ],
+   "precipMm": [
+    22,
+    18,
+    22,
+    24,
+    32,
+    38,
+    70,
+    76,
+    44,
+    36,
+    22,
+    24
+   ],
+   "snowCm": [
+    25,
+    20,
+    22,
+    10,
+    3,
+    0,
+    0,
+    0,
+    0,
+    5,
+    15,
+    22
+   ],
+   "humidity": [
+    56,
+    52,
+    44,
+    36,
+    35,
+    40,
+    58,
+    62,
+    57,
+    50,
+    52,
+    56
+   ],
+   "sunshinePct": [
+    68,
+    70,
+    74,
+    78,
+    80,
+    80,
+    70,
+    70,
+    76,
+    76,
+    70,
+    66
+   ],
+   "annualPrecipMm": 428,
+   "frostFreeDays": 130,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Sandy loam over basalt",
+   "drainage": "good",
+   "phRange": [
+    6.6,
+    7.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 50,
+   "hardinessZone": "5b",
+   "growsWell": [
+    "Cool-season veg",
+    "Hardy fruit",
+    "Lavender"
+   ],
+   "tricky": [
+    "Heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Rio Grande Gorge floor",
+    "note": "Below town the gorge runs hotter and drier by day yet pools cold air on calm nights, a sharper swing than the plateau benches."
+   },
+   {
+    "label": "Sangre de Cristo crest",
+    "note": "The peaks east of town stay alpine-cold and hold snowpack into early summer while the plateau bakes."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 36,
+   "microclimateUniqueness": 64,
+   "comfort": 72,
+   "resilience": 54,
+   "growability": 50,
+   "tradeoff": 42
+  },
+  "liveSignals": {
+   "costPressure": 64,
+   "accessFriction": 58,
+   "note": "Taos art-market housing and short-term-rental pressure sit atop tight high-desert water governance; Holy Cross Medical Center covers basics but Albuquerque handles most specialty care. Smoke from Sangre de Cristo fires is the summer air-quality variable.",
+   "sources": [
+    {
+     "label": "Town of Taos — housing & community development",
+     "url": "https://www.taosgov.com/170/Housing"
+    },
+    {
+     "label": "Holy Cross Medical Center — Taos",
+     "url": "https://www.holycrossmedicalcenter.org/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "artists",
+   "dry-climate retirees"
+  ],
+  "travelFit": [
+   "Taos Pueblo",
+   "skiing"
+  ],
+  "whoWouldLove": "Those seeking high-desert clarity.",
+  "whoMightNot": "Humidity-loving gardeners.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Taos feels like high-desert clarity at 2124 m — crystalline light on a basalt plateau below the southern Sangres, dramatic diurnal swings, sharp winter cold interrupted by bright sun, and monsoon thunderstorms that have drawn painters here for a century.",
+  "seasons": {
+   "winter": "Cold and luminous — afternoons near 6°C, nights near −11°C, Sangre de Cristo snow visible above town, and adobe walls holding warmth through freezing nights.",
+   "spring": "Dry and windy until monsoon — afternoons climbing through the teens, the Rio Grande Gorge opening below town, and water anxiety building until July storms arrive.",
+   "summer": "Monsoon drama — highs near 29°C, afternoon cells building against the peaks, nights cooling into the low teens, and the famous atmosphere-of-air quality at its most vivid.",
+   "autumn": "Golden and crisp — cottonwoods along the Rio Grande, the first hard frosts in October, and art-market season under crystalline high-desert light."
+  },
+  "travelerFit": "Visitors come for Taos Pueblo, skiing in the Sangres, the art-market culture, and high-desert light that defined a century of Southwest painting.",
+  "residentFit": "It rewards artists and dry-climate retirees who want four genuine seasons at altitude — if they accept tight water governance and Albuquerque as specialty-care anchor.",
+  "texture": "High-desert artist-town clarity — the main things to weigh are art-market housing pressure, Sangre de Cristo wildfire smoke, and high-plateau water limits."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Taos 1991–2020",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/",
+    "note": "Cross-checks the monsoon-weighted summer precipitation and high-plateau aridity."
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer, drier.",
+   "outlook2100": "Snowpack-based water stress.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    },
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation helps; water tight."
+  }
+ },
+ "history": {
+  "why": "Taos sits on a basalt plateau at 2124 m beneath the southern Sangre de Cristo range, with the Rio Grande gorge cut nearby. Elevation and dry air make huge day-to-night swings; monsoon moisture hitting the mountains yields the dramatic afternoon storms. Winter is genuine at this height, then erased by intense sun. The famous light is thin, dry atmosphere over pale adobe and sage, not a gallery invention. Continentality plus altitude is the mechanism; the gorge and peaks are the local modifiers.",
+  "seasons": {
+   "summer": "Hot sun and cool nights — afternoons near 28°C in thin, dry air, then a plunge to around 9°C after dark, a swing of nearly 20°C that makes evenings jacket weather even in July. Monsoon storms build over the Sangre de Cristos most afternoons from July, sending lightning and short, drenching downpours across the sage plateau, and the smell of wet sage drifts through the plaza."
+  },
+  "history": [
+   "In 1898 two young painters heading from Denver to Mexico, Ernest Blumenschein and Bert Phillips, broke a wagon wheel on a mountain road north of Taos. They flipped a coin to decide who would ride into town to get it fixed; Blumenschein lost and made the ride, and the light, the mountains and Taos Pueblo so overwhelmed him that the two never left — or at least kept coming back. By 1915 they and their friends had formed the Taos Society of Artists, and their paintings of adobe, cottonwoods and Pueblo people helped sell the American Southwest to the rest of the country.",
+   "Taos Pueblo was already ancient by then. Its multistorey adobe houses, home to the Northern Tiwa people, have stood beside the stream from Blue Lake for many centuries, and the pueblo held trade fairs where Comanche, Apache and Spanish traders met long before the United States existed. It was at Taos that the leader Po'pay planned much of the Pueblo Revolt of 1680. In January 1847, soon after the American conquest, Pueblo and Hispano rebels killed the new territorial governor, Charles Bent, in his house in Taos; American troops answered by shelling the pueblo's church, where many had taken refuge, and killed more than a hundred and fifty people. Kit Carson's house stands a short walk from Bent's.",
+   "In 1917 the New York heiress and salon hostess Mabel Dodge arrived, married a man from the pueblo named Tony Lujan, and drew a stream of famous guests: D.H. Lawrence, Georgia O'Keeffe, Ansel Adams, Willa Cather. Decades later, after filming scenes of Easy Rider nearby, Dennis Hopper bought her house. The pueblo, meanwhile, fought for sixty years to recover Blue Lake, its most sacred site, which the government had absorbed into a national forest in 1906; in 1970 President Nixon signed a law returning it. In 1992 the pueblo became a UNESCO World Heritage Site, and it is still a living town with no electricity or running water inside its historic walls."
+  ],
+  "deepTitle": "Pueblo and painters",
+  "deep": [
+   "Blumenschein and Phillips arrived at a town that was already a crossroads of cultures: the Tiwa pueblo three kilometres to the north, the Hispano plaza of Don Fernando de Taos, and a scattering of Anglo traders and mountain men. Kit Carson had made Taos his home base for decades, marrying into a local Hispano family; his house is now a museum. The painters' Taos was romantic and often staged — they posed Pueblo models in costumes and invented scenes — but it made the town an art colony that still has dozens of galleries.",
+   "D.H. Lawrence lived on a ranch in the mountains north of Taos in the mid-1920s, a gift from Mabel Dodge to his wife Frieda, and wrote there about the light and the pueblo. He died in France in 1930. Years later Frieda had his ashes brought to the ranch and, by the most persistent local story, mixed them into the cement of the small memorial shrine on the hillside so that nobody could steal them. The ranch now belongs to the University of New Mexico.",
+   "The return of Blue Lake was a landmark. For decades Taos leaders petitioned Washington, insisting the lake was the source of their life and religion and could not be paid for with money. The 1970 law returned some 19,000 hectares of mountain watershed to the pueblo — the first time the federal government returned a large area of land to a tribe for religious reasons — and it became a turning point for Native rights across the country.",
+   "Since then Taos has grown in layers. Ernie Blake, a German-Swiss immigrant who scouted the mountains from a small plane, opened Taos Ski Valley in 1955. Michael Reynolds began building off-grid Earthships from tyres and bottles on the mesa west of town in the 1970s, and the Rio Grande Gorge Bridge, opened in 1965, carries traffic about 200 m above the river. Through it all the pueblo keeps its own calendar, closing to visitors for ceremonies, and its people still farm with water carried in the old acequias."
+  ]
+ },
+ "hero": {
+  "file": "Taos_Pueblo.jpg",
+  "alt": "Multi-story adobe buildings at Taos Pueblo beneath the Sangre de Cristo"
+ }
+}

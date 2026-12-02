@@ -1,0 +1,245 @@
+{
+ "id": "tucson-az",
+ "group": "usa-6",
+ "place": {
+  "id": "tucson-az",
+  "tier": "C",
+  "country": "USA",
+  "region": "Arizona",
+  "municipality": "Tucson",
+  "name": "Tucson (Sonoran Basin)",
+  "lat": 32.2226,
+  "lon": -110.9747,
+  "elevationM": 728,
+  "reliefContext": "Santa Cruz River basin ringed by sky-island ranges — core North American Monsoon convection zone.",
+  "biome": "Sonoran desert scrub and palo verde woodland",
+  "koppen": "BWh",
+  "archetypes": [
+   "monsoon-edge",
+   "high-desert-escape",
+   "urban-heat-contrast"
+  ],
+  "drivers": [
+   "monsoon-lift",
+   "elevation-lapse-rate",
+   "aspect-slope"
+  ],
+  "summaryShort": "Lower-elevation desert city with dramatic monsoon storms and winter snow visible on the Catalina crest above town.",
+  "summaryImmersive": "Tucson lies at about 730 m in a desert basin ringed by mountain ranges. Summer is very hot, with afternoons near 39°C from June to August. June is the hottest and driest month. In July the monsoon arrives, and afternoon thunderstorms bring about half of the year's 270 mm of rain by the end of September, along with humidity, dust storms and flash floods in the washes. Winter is sunny and mild, with afternoons near 20°C and nights near 4°C. The road up Mount Lemmon climbs from saguaro desert to fir forest in about an hour, into air about 15°C cooler. Extreme heat and a water supply that depends on the Colorado River are the main risks.",
+  "whyDistinct": "Basin geometry + monsoon + 900 m+ mountains within minutes’ drive equals extreme vertical climate diversity.",
+  "climate": {
+   "tempHighC": [
+    18,
+    20,
+    24,
+    28,
+    33,
+    38,
+    38,
+    37,
+    35,
+    30,
+    24,
+    18
+   ],
+   "tempLowC": [
+    4,
+    6,
+    8,
+    11,
+    16,
+    21,
+    24,
+    23,
+    20,
+    14,
+    8,
+    4
+   ],
+   "precipMm": [
+    22,
+    22,
+    18,
+    8,
+    5,
+    8,
+    120,
+    130,
+    45,
+    20,
+    18,
+    28
+   ],
+   "annualPrecipMm": 444,
+   "frostFreeDays": 300,
+   "hardinessZone": "9b"
+  },
+  "soil": {
+   "texture": "Desert alluvium and caliche",
+   "drainage": "excessive",
+   "phRange": [
+    7.5,
+    8.5
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 62,
+   "hardinessZone": "9b",
+   "growsWell": [
+    "Citrus (protected)",
+    "Desert natives",
+    "Mesquite"
+   ],
+   "tricky": [
+    "Cool-climate berries"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 24,
+   "microclimateUniqueness": 68,
+   "comfort": 52,
+   "resilience": 44,
+   "growability": 62,
+   "tradeoff": 58
+  },
+  "relocationFit": [
+   "retirees",
+   "remote workers"
+  ],
+  "travelFit": [
+   "Saguaro NP",
+   "Kitt Peak"
+  ],
+  "whoWouldLove": "Desert–mountain contrast lovers.",
+  "whoMightNot": "Humidity-seekers; water-abundance expecters.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 18,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Tucson",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Tucson feels like the Sonoran Desert in two seasons: long, dry, brutally hot early summers, then the July–August monsoon, when afternoon thunderstorms boil up over the sky-island ranges around the basin and the air smells of creosote and rain. Winters are mild, sunny and bright.",
+  "seasons": {
+   "winter": "Sunny and mild, about 20°C by day, with cold desert nights near 4°C. Snow sits on Mount Lemmon above the saguaros.",
+   "spring": "Dry and warming fast, averaging 30°C by day. Palo verde trees turn yellow in April, and the saguaros flower in May.",
+   "summer": "June is the driest heat, near 39°C. The monsoon arrives in early July with towering storms, lightning and sudden floods in the washes, and nights stay near 23°C.",
+   "autumn": "The heat lingers through September. By late October afternoons are near 31°C and the desert is comfortable again."
+  },
+  "travelerFit": "Visitors come for Saguaro National Park, the Desert Museum, Sabino Canyon, the road up Mount Lemmon, and Sonoran food.",
+  "residentFit": "A university city with a large retired population. It suits people who love desert and mountains and can treat May to September as an indoor season.",
+  "texture": "Heat is the hazard that kills, with afternoons near 39°C for three months. Water depends on the Colorado River and a managed aquifer, and monsoon floods close roads every summer."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Tucson Intl",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Hotter; uncertain monsoon moisture totals.",
+   "outlook2100": "Heat stress dominates urban design.",
+   "keyShifts": [
+    {
+     "variable": "Heat extremes",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Water banking is existential."
+  }
+ },
+ "history": {
+  "why": "Tucson occupies a Sonoran basin at about 730 m, ringed by sky-island ranges that can hold snow while the floor stays frost-light. Summer is a two-act play: foresummer heat, then North American Monsoon storms when Gulf of California moisture hits orographic and urban triggers. Winters are cool and brilliant. Elevation-lapse and aspect turn a twenty-minute drive into a different hardiness zone. It is not Phoenix’s lower oven, and it is not a mountain town. It is the basin in between.",
+  "immersive": "June is a dry glare; pavement stores 39 °C afternoons and gives them back after dark. Then July humidity arrives like a rumor, and the Catalinas grow anvil clouds that collapse into dust-first microbursts. The smell of creosote after rain is the city’s signature. Winter mornings can be 4 °C in the basin, colder in washes, with snow visible on Mount Lemmon. Saguaros and palo verde set the silhouette. You hear doves at dawn and monsoon thunder that uses the whole basin as a drum. Hard freezes are uncommon on the floor and ordinary a few hundred meters up.",
+  "feel": "Tucson feels like a desert city that has made peace with its desert. Forests of giant saguaro cactus cover the hills around it, and five mountain ranges ring the valley, one of them high enough to wear snow in winter. The climate is hot and dry for most of the year, with brilliant sunshine and enormous skies, but every July the monsoon arrives, bringing dramatic thunderstorms, the smell of rain on creosote, and a second season of green.",
+  "seasons": {
+   "winter": "Mild, sunny and lovely — afternoons near 20°C, nights cooling to about 4°C, and occasional Pacific storms that bring gentle rain to the valley and snow to the peaks of the Santa Catalinas above the city. Frosts are possible on clear nights. Visitors flock to Tucson for the gem and mineral show in February.",
+   "spring": "The desert in bloom — afternoons rising from about 25°C in March to 34°C by late May, almost no rain, and the Sonoran Desert flowering: poppies and lupines after a wet winter, then the yellow palo verdes and, by May, the white crowns of the saguaros. By late May the heat is building toward summer.",
+   "summer": "Hot, then stormy — June brings searing, dry heat with afternoons often above 40°C, until the monsoon arrives in early July. Then humid air from the south builds towering thunderstorms over the mountains almost every afternoon, with lightning, wind, dust storms and torrential downpours that flood the washes. Nights stay warm, around 24°C, and the desert turns green.",
+   "autumn": "Warm and golden — September is still hot, with the last monsoon storms, but by November afternoons ease to about 25°C, the skies are clear and calm, and the desert is at its most comfortable. Occasional remnants of Pacific hurricanes bring heavy rain."
+  },
+  "contrasts": [
+   {
+    "label": "Mount Lemmon (≈30 km NE, ≈2,000 m higher)",
+    "note": "At the top of the Santa Catalinas, temperatures run about 15°C cooler, pine forests grow, and the southernmost ski area in the United States opens in snowy winters."
+   },
+   {
+    "label": "Phoenix (≈170 km NW, ≈390 m lower)",
+    "note": "Down in the lower Valley of the Sun, summer afternoons run a few degrees hotter, and nights stay warmer."
+   }
+  ],
+  "history": [
+   "On 22 January 1934, a fire broke out at the Hotel Congress in downtown Tucson. Firefighters helped two guests rescue their heavy luggage from a room upstairs, and were well tipped for their trouble. A few days later, one of the firemen recognised the guests in a detective magazine: they were members of John Dillinger's gang, the most wanted criminals in America, who had come to Tucson to lie low. Within days, Tucson police had arrested the whole gang, including Dillinger himself, without firing a shot. Dillinger escaped from jail in Indiana a few weeks later, but the hotel still celebrates the arrest every January with Dillinger Days.",
+   "The Tohono O'odham and their ancestors had farmed the Santa Cruz River valley for thousands of years, growing corn, beans and squash at the foot of a black volcanic hill they called Cuk Ṣon, from which the name Tucson comes. The Jesuit missionary Eusebio Kino arrived in 1692 and founded the mission of San Xavier del Bac, whose gleaming white church, completed in 1797, is known as the White Dove of the Desert. In 1775 an Irish officer serving Spain, Hugo O'Conor, founded a walled fort, the Presidio of San Agustín del Tucson. The town passed to Mexico in 1821 and to the United States with the Gadsden Purchase in 1854.",
+   "Tucson was the capital of Arizona Territory from 1867 to 1877. The railroad arrived in 1880; the University of Arizona was founded in 1885 and held its first classes in 1891. After the Second World War, air-conditioning and the clear desert air drew people and industries, and Davis-Monthan Air Force Base and the astronomical observatories on the surrounding mountains became major employers. Today Tucson is a large university city that keeps a strong Mexican-American heritage, and in 2015 it became the first city in the United States named a UNESCO City of Gastronomy."
+  ],
+  "deepTitle": "Saguaro and stars",
+  "deep": [
+   "Davis-Monthan Air Force Base is home to the boneyard, where more than three thousand retired military aircraft are stored in long rows in the desert. The dry air and alkaline soil prevent rust, so the planes can be preserved for spare parts or returned to service. The neighbouring Pima Air and Space Museum displays hundreds of aircraft.",
+   "Tucson is one of the world's great centres of astronomy. Kitt Peak National Observatory, west of the city, has more than twenty telescopes, and the University of Arizona's mirror laboratory, built under the stands of its football stadium, casts some of the largest telescope mirrors in the world in a spinning furnace. The city has strict lighting rules to keep its night skies dark.",
+   "The saguaro cactus, which grows only in the Sonoran Desert, can live for more than 150 years and grow over 12 m tall, sprouting its first arms only after fifty years or more. Saguaro National Park protects two forests of them on either side of Tucson. For the Tohono O'odham, the saguaro's fruit harvest in June marks the start of the new year, and its syrup is used to make a wine for the ceremony to bring the rain.",
+   "The Tucson Gem and Mineral Show, held every February since 1955, has grown into the largest event of its kind in the world, with dealers from dozens of countries setting up in hotels, tents and parking lots across the city to sell minerals, fossils, meteorites and jewellery."
+  ]
+ },
+ "hero": {
+  "file": "Saguaro National Park East, Arizona, USA 2024 3.jpg",
+  "alt": "Saguaro cactus forest and desert hills east of Tucson"
+ }
+}

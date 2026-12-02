@@ -1,0 +1,294 @@
+{
+ "id": "apalachicola-fl",
+ "group": "usa-1",
+ "place": {
+  "id": "apalachicola-fl",
+  "tier": "C",
+  "country": "USA",
+  "region": "Florida",
+  "municipality": "Apalachicola",
+  "name": "Apalachicola",
+  "lat": 29.7258,
+  "lon": -84.9852,
+  "elevationM": 3,
+  "reliefContext": "Florida Panhandle Gulf coast; bay moderation and river-delta proximity.",
+  "biome": "Subtropical coastal pine flatwoods / estuarine",
+  "koppen": "Cfa",
+  "archetypes": [
+   "river-valley-moderation",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "river-moderation",
+   "marine-layer"
+  ],
+  "summaryShort": "Gulf estuary town moderated by bay, bay breezes, and one of the US's great river systems.",
+  "summaryImmersive": "Apalachicola sits where the Apalachicola River enters its bay, behind a chain of barrier islands on the Florida Panhandle. The bay and the Gulf breeze keep summer afternoons near 32°C, a little below the inland Panhandle, though nights stay warm and humid at about 23°C. Winter is mild, with afternoons near 19°C and an occasional frost. Rain is heavy, about 1530 mm a year, and August and September are the wettest months. Tupelo swamps, pine flatwoods and salt marsh surround the town. The serious risk is hurricane storm surge on very low ground: Hurricane Michael came ashore just to the west in 2018.",
+  "whyDistinct": "Bay moderation and river-delta breezes buffer both extreme heat and cold relative to interior panhandle.",
+  "climate": {
+   "tempHighC": [
+    17.2,
+    18.9,
+    22,
+    25.2,
+    28.6,
+    31.1,
+    31.9,
+    31.7,
+    30.3,
+    26.7,
+    22.2,
+    18.3
+   ],
+   "tempLowC": [
+    7.1,
+    8.6,
+    11.6,
+    15.1,
+    19.1,
+    22.4,
+    23.4,
+    23.3,
+    21.8,
+    17.1,
+    12.2,
+    8.3
+   ],
+   "precipMm": [
+    90,
+    105,
+    130,
+    88,
+    80,
+    150,
+    200,
+    190,
+    180,
+    100,
+    80,
+    95
+   ],
+   "humidity": [
+    72,
+    70,
+    68,
+    66,
+    68,
+    72,
+    74,
+    74,
+    72,
+    70,
+    72,
+    72
+   ],
+   "sunshinePct": [
+    58,
+    62,
+    68,
+    72,
+    70,
+    62,
+    58,
+    60,
+    62,
+    68,
+    62,
+    56
+   ],
+   "annualPrecipMm": 1488,
+   "frostFreeDays": 280,
+   "hardinessZone": "9a"
+  },
+  "soil": {
+   "texture": "Sandy with pockets of organic muck",
+   "drainage": "moderate",
+   "phRange": [
+    5,
+    6.5
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 64,
+   "growsWell": [
+    "Citrus (marginal)",
+    "Okra",
+    "Sweet potato",
+    "Southern greens",
+    "Figs"
+   ],
+   "tricky": [
+    "Cool-climate apples",
+    "Mediterranean drylovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "2018 Michael devastated nearby."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 50,
+   "comfort": 56,
+   "resilience": 30,
+   "growability": 64,
+   "tradeoff": 68
+  },
+  "liveSignals": {
+   "costPressure": 42,
+   "accessFriction": 74,
+   "note": "Franklin County's estuary economy still carries Hurricane Michael (2018) recovery stress; Gulf storm surge and insurance friction dominate long-term relocation math. Tallahassee Memorial and Panama City are the practical specialty-care anchors — not Apalachicola itself.",
+   "sources": [
+    {
+     "label": "Franklin County, FL — emergency management",
+     "url": "https://www.franklincountyflorida.com/departments/emergency-management/"
+    },
+    {
+     "label": "NOAA — Hurricane Michael summary",
+     "url": "https://www.ncei.noaa.gov/access/monitoring/monthly-report/hurricane/201810"
+    }
+   ]
+  },
+  "relocationFit": [
+   "coastal-water lovers"
+  ],
+  "travelFit": [
+   "oysters",
+   "dark-sky"
+  ],
+  "whoWouldLove": "Estuary romantics.",
+  "whoMightNot": "Storm-averse families.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Apalachicola feels like a Gulf estuary made habitable — subtropical heat tempered by bay breezes and river-delta air, with oyster reefs and tupelo swamps framing a climate softer than the Deep South interior.",
+  "seasons": {
+   "winter": "Mild and breezy — highs near 17°C, nights near 7°C, and Gulf fronts that rarely bite as hard as inland Tallahassee.",
+   "spring": "Building warmth — highs climbing from the low 20s toward 30°C, thunderheads returning, and the river swamps humming with the white tupelo bloom.",
+   "summer": "Humid but moderated — highs near 32°C with afternoon Gulf breezes that keep afternoons below the interior inferno; hurricane season is the background hum.",
+   "autumn": "Storm season peak — highs retreating into the high 20s, tropical systems the existential wildcard, and drier, calmer days arriving by late October."
+  },
+  "travelerFit": "Visitors come for oysters, dark-sky Gulf beaches, and estuary kayaking.",
+  "residentFit": "It rewards coastal-water lovers who accept Hurricane Michael-era recovery stress and specialty care an hour away in Tallahassee or Panama City.",
+  "texture": "A real-tradeoff place: coastal and storm exposure rank very high, and insurance friction dominates long-term relocation math."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Apalachicola",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "City of Apalachicola — municipal context",
+    "kind": "other",
+    "url": "https://www.cityofapalachicola.com/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Sea-level rise, stronger hurricanes, warmer summers.",
+   "outlook2100": "Coastal retreat pressure; ecosystem reconfiguration.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    },
+    {
+     "variable": "Hurricane intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Exposure is the primary vulnerability."
+  },
+  "deepSections": [
+   {
+    "id": "apalachicola-river-delta-and-gulf-maritime",
+    "title": "River, bay and Gulf: why the air stays humid",
+    "paragraphs": [
+     "Apalachicola stands where its river enters a shallow bay behind St. George and St. Vincent islands. Water lies on three sides of the town, and the air comes off it in every season. Monthly humidity averages 74–79%, and no month is dry.",
+     "The bay breeze keeps summer afternoons a little cooler in town than in the inland Panhandle. The same water keeps nights warm and damp, near 23°C in summer. The barrier islands face the open Gulf and have more wind and more salt spray. The islands and the town also differ in their storm-surge exposure, so check each separately."
+    ]
+   },
+   {
+    "id": "apalachicola-fisheries-water-and-storm-read",
+    "title": "Oysters, river water and hurricanes",
+    "paragraphs": [
+     "The town grew up on oysters and shrimp. The oyster beds need fresh water from the Apalachicola, Chattahoochee and Flint rivers to keep the bay's salinity down, and when upstream use and drought cut the flow, the fishery suffered. The bay's wild oyster harvest collapsed in 2012 and the state closed it in 2020 to let the reefs recover.",
+     "Hurricanes are the other fact to weigh. Hurricane Michael came ashore about 60 km to the west in 2018 as a Category 5 storm and pushed a surge into the waterfront. Much of the town is only a few metres above the bay. Look at the elevation and flood zone of a specific lot, and get an insurance quote, before relying on the mild averages."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Apalachicola sits where a great alluvial river meets a shallow, marsh-fringed bay: sea breezes knock a few degrees off Gulf heat, while the estuary — not the beach — sets humidity, smell, and storm surge. Bay moderation and river-delta air buffer both extreme heat and cold relative to the interior panhandle. It is maritime Florida without the resort geometry. The town is a working waterfront first. A single Gulf hurricane can still rearrange the whole ledger, which Hurricane Michael already demonstrated next door.",
+  "immersive": "Apalachicola sits where the Apalachicola River meets its eponymous bay — one of the most productive estuaries on the Gulf. The climate is subtropical but the marine moderation and onshore breezes keep summer afternoons below the Deep-South interior inferno. Oyster reefs, tupelo-honey swamps, and pine flatwoods together paint a distinctly regional picture. Humidity is the medium; the bay, not a resort beach, sets the smell and the surge line. A single Gulf hurricane can still rearrange the ledger, as Hurricane Michael already showed next door at Mexico Beach. The town remains a working waterfront first: oysters, shrimp, and a slower main street on a river that Georgia dams still argue over. St. Vincent and St. George islands are the storm buffers and the real-estate temptation.",
+  "seasons": {
+   "winter": "Soft and changeable — afternoons near 19°C, nights near 7°C, and cold fronts that sweep through every few days with a day of rain and a hard north wind that drains the bay down to its oyster bars. Behind them come bright, cool, bugless days; frost is rare but not unknown. Winter has always been the working season on the water.",
+   "summer": "Hot, heavy, and thundery — afternoons near 33°C, nights that barely dip below 23°C, and humidity you can wear. Sea breezes off the Gulf grow into towering afternoon storms most days, so summer rain runs to well over 500 mm and the early morning is the time to be on the water. Hurricane season runs right through it."
+  },
+  "travelerFit": "Visitors come for oysters shucked on the dock, empty barrier-island beaches on St. George and St. Vincent, kayaking the estuary, and an old cotton port that still moves at the pace of the tide.",
+  "contrasts": [
+   {
+    "label": "Tallahassee (≈110 km NE, inland)",
+    "note": "Away from the Gulf, summer afternoons run hotter and winter nights noticeably colder, with far more frost — the bay breeze that softens Apalachicola never reaches it."
+   },
+   {
+    "label": "St. George Island (across the bay)",
+    "note": "The barrier island takes the full Gulf breeze, runs a touch cooler on summer afternoons, and is first in line when a hurricane's surge comes ashore."
+   }
+  ],
+  "history": [
+   "In the 1840s an Apalachicola doctor named John Gorrie, trying to cool his feverish yellow-fever patients in the stifling Gulf summer, built a machine that compressed air, let it expand and froze water into ice. He patented the first mechanical ice machine in 1851 and died a few years later, ridiculed and broke, never knowing that he had invented the principle behind refrigeration and air conditioning — the technology that would make the modern American South livable. His museum stands a few blocks from the waterfront, in a town that still knows exactly what he was up against.",
+   "Gorrie's Apalachicola was a boomtown. Cotton from the plantations of Georgia and Alabama floated down the Chattahoochee and Apalachicola rivers on steamboats and was loaded onto ocean ships here, and by the 1830s and 1840s the town was one of the largest cotton ports on the Gulf, lined with brick warehouses whose walls still stand. The river had a darker history too. In 1816, upstream at Prospect Bluff, an American gunboat's red-hot cannonball struck the magazine of a fort held by some three hundred formerly enslaved people and their Choctaw allies, killing most of them in a single explosion — the bloodiest single shot in American military history.",
+   "The railroads bypassed the town after the Civil War, and Apalachicola turned to the bay. Sponge divers, lumber schooners and, above all, oyster tongers kept it alive; by the late twentieth century the bay produced most of Florida's oysters and a sizeable share of the nation's. Then the reefs failed. Drought, low river flows held back by upstream dams in Georgia, and disease brought the harvest to collapse in the 2010s, and the state closed the wild fishery entirely in 2020. Florida's long lawsuit against Georgia over the river's water reached the Supreme Court and was lost in 2021, and Hurricane Michael's Category 5 landfall at nearby Mexico Beach in 2018 showed what the Gulf can do."
+  ],
+  "deepTitle": "Ice, cotton, oysters",
+  "deep": [
+   "The fort at Prospect Bluff was built by the British during the War of 1812 and left to the Black people and Native allies who had fought with them. To slaveholders in Georgia it was an intolerable beacon of freedom — runaways knew where to go — and General Andrew Jackson ordered it destroyed. After the explosion on 27 July 1816, survivors were returned to slavery. The site, later known as Fort Gadsden, is now marked in the Apalachicola National Forest.",
+   "Gorrie was a physician, postmaster and mayor of Apalachicola who believed, like many in his time, that tropical fevers came from bad air. His machine cooled hospital rooms by blowing air over buckets of ice, and he imagined a future of artificial cold for every home. Investors were scarce and newspapers in the North mocked a crank who thought he could make ice better than God. Florida later chose Gorrie as one of its two statues in the US Capitol, where he has stood since 1914.",
+   "Apalachicola's oysters grew in a rare balance of salt water from the Gulf and fresh water from one of the largest rivers in the Southeast. When too little river water arrived — in droughts, and as Atlanta's growing thirst drew down the reservoirs upstream — the bay grew salty, predators and disease moved in, and the reefs died. Watermen who had tonged oysters from small boats for generations lost their livelihood. Restoration crews are now rebuilding reefs with shell and limestone in the hope of reopening the fishery.",
+   "The river swamps above town produce one of the world's most prized honeys. White tupelo trees bloom for a few weeks each spring, and beekeepers move their hives onto platforms and barges along the river to catch the flow; pure tupelo honey is so high in fructose that it barely crystallises. The 1997 film Ulee's Gold, starring Peter Fonda as a tupelo beekeeper, was set in these swamps and made the trade briefly famous."
+  ]
+ },
+ "hero": {
+  "file": "Apalachicolastreet1.jpg",
+  "alt": "Brick storefronts and the Dixie Theatre on a downtown street in Apalachicola, Florida"
+ }
+}

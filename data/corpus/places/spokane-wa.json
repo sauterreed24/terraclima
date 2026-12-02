@@ -1,0 +1,259 @@
+{
+ "id": "spokane-wa",
+ "group": "usa-6",
+ "place": {
+  "id": "spokane-wa",
+  "tier": "C",
+  "country": "USA",
+  "region": "Washington",
+  "municipality": "Spokane",
+  "name": "Spokane (Inland Empire)",
+  "lat": 47.6588,
+  "lon": -117.426,
+  "elevationM": 562,
+  "reliefContext": "Spokane River valley on the Columbia Plateau east of the Cascades; lee of the range with occasional chinook intrusions.",
+  "biome": "Ponderosa pine–steppe transition",
+  "koppen": "Dsb",
+  "archetypes": [
+   "chinook-corridor",
+   "river-valley-moderation",
+   "piedmont-transition"
+  ],
+  "drivers": [
+   "chinook-foehn",
+   "river-moderation",
+   "continentality"
+  ],
+  "summaryShort": "Inland Northwest hub where Cascade rain shadow meets occasional warm downslope winds — four sharp seasons and dry summer afternoons.",
+  "summaryImmersive": "Spokane lies at about 560 m on the Spokane River in eastern Washington, where the dry Columbia Basin meets the pine-covered foothills of the Rockies. The Cascades take most of the Pacific rain, and the city gets about 440 mm of precipitation a year, roughly half of Seattle's. Summer is dry and sunny, with afternoons near 29°C and cool nights near 12°C. Winter is cold and often grey, with afternoons near 4°C, nights near −3°C and about 135 cm of snow. Most of the year's moisture arrives between November and January. Wildfire smoke in August and September is the main drawback.",
+  "whyDistinct": "Mid-latitude interior position + rain-shadow dryness + episodic chinook warming produces larger winter temperature swings than coastal Washington at the same latitude.",
+  "climate": {
+   "tempHighC": [
+    1,
+    4,
+    9,
+    15,
+    20,
+    25,
+    30,
+    29,
+    24,
+    15,
+    6,
+    0
+   ],
+   "tempLowC": [
+    -6,
+    -4,
+    -1,
+    2,
+    6,
+    9,
+    12,
+    11,
+    6,
+    1,
+    -3,
+    -6
+   ],
+   "precipMm": [
+    55,
+    45,
+    55,
+    45,
+    55,
+    45,
+    20,
+    20,
+    25,
+    40,
+    60,
+    65
+   ],
+   "snowCm": [
+    35,
+    25,
+    15,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20,
+    35
+   ],
+   "annualPrecipMm": 530,
+   "frostFreeDays": 165,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Loess and glacial outwash over basalt",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 68,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Apples",
+    "Cherries",
+    "Cool greens",
+    "Lilacs"
+   ],
+   "tricky": [
+    "Citrus"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 38,
+   "microclimateUniqueness": 58,
+   "comfort": 62,
+   "resilience": 54,
+   "growability": 68,
+   "tradeoff": 44
+  },
+  "relocationFit": [
+   "families",
+   "remote workers"
+  ],
+  "travelFit": [
+   "Riverfront Park",
+   "ski within 2 hrs"
+  ],
+  "whoWouldLove": "Those wanting dry-summer four-season life without Seattle gloom.",
+  "whoMightNot": "Mild-winter seekers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 18,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Spokane",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Spokane feels like a pine-ringed river city on the dry side of the mountains. The Cascades wring most of the moisture out of Pacific storms, leaving about 435 mm a year, so July afternoons reach about 31°C under clear, nearly rainless skies before cooling off at night; winters are grey, with freezing fog and snow and January nights near −3°C, while the Spokane River crashes over its falls right downtown.",
+  "seasons": {
+   "winter": "Gray, with snow and freezing fog. Afternoons average 4°C and nights −3°C, and about 95 cm of snow falls over the three months.",
+   "spring": "Lilacs bloom in May, the falls roar with snowmelt, and afternoons average 15°C. Balsamroot covers the dry hillsides.",
+   "summer": "Sunny and nearly rainless, about 29°C by day and cooling to 13°C at night. Only about 50 mm of rain falls all season, and there are lakes within an hour's drive in most directions.",
+   "autumn": "Crisp and clear through October, with afternoons averaging 16°C. Rain and low cloud return in November."
+  },
+  "travelerFit": "Visitors come for Riverfront Park and the falls, the Centennial Trail, and nearby lakes and ski hills in Idaho and Washington.",
+  "residentFit": "The largest city between Seattle and Minneapolis on the northern route, with hospitals and universities. It suits families who want four seasons and reasonable costs.",
+  "texture": "Wildfire smoke is the main recent change, with some late summers hazy for weeks. Fires at the city's edge, like those near Medical Lake in 2023, are the sharper risk."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Spokane Intl",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Hotter, drier late summers; longer fire season.",
+   "outlook2100": "Snowpack-dependent water stress rises.",
+   "keyShifts": [
+    {
+     "variable": "Wildfire smoke",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "River supply buffers some drought years."
+  }
+ },
+ "history": {
+  "why": "East of the Cascades, Spokane receives Pacific storms in modified, rain-shadowed form and still takes Arctic punches that Seattle rarely feels at the same latitude. The Spokane River corridor adds a second layer: valley neighborhoods pool cold air at night while the urban fabric holds heat, so winter minima and summer nights diverge block by block. Occasional chinook intrusions swing winter days harder than a coastal catalog would suggest. Dry summers, a real freeze season, and river-organized drainage are the Inland Empire’s climate, not a milder copy of Puget Sound.",
+  "feel": "Spokane feels like the capital of a dry inland empire. Shielded from the Pacific's rain by the Cascades, it has four distinct seasons: hot, dry summers with clear skies and cool evenings, snowy winters with freezing fog, and short, lovely springs and autumns. The Spokane River runs through the middle of downtown, crashing over a series of waterfalls that gave the city its first purpose, and pine-covered hills and lakes surround it.",
+  "seasons": {
+   "winter": "Cold, grey and snowy — afternoons near 3°C, nights near −4°C, and long spells of freezing fog and low cloud trapped in the valley, broken by snowstorms and occasional ice storms. The ski areas in the surrounding mountains are a short drive away, and the falls downtown become curtains of ice on cold days.",
+   "spring": "Fresh and quickly greening — afternoons rising from about 10°C in March to 20°C by late May, frosty mornings into April, and passing showers between bright, breezy days. Lilacs bloom in May, when Spokane holds its Lilac Festival, and the river roars over the falls downtown with snowmelt.",
+   "summer": "Hot, dry and sunny — afternoons near 30°C in July and August, but nights cool to around 12°C in the dry air, and rain almost disappears. Wildfire smoke from the Cascades and Canada can fill the sky in bad years. The river, the lakes and the long evenings are the city's summer treasures.",
+   "autumn": "Crisp and golden — September afternoons near 24°C cooling to about 8°C by November, larches turning gold on the mountains and the first rains returning in October. The first snow usually falls in November."
+  },
+  "contrasts": [
+   {
+    "label": "Coeur d'Alene, ID (≈50 km E)",
+    "note": "Closer to the mountains, Coeur d'Alene gets more rain and snow and is a little cooler in summer, beside its big lake."
+   },
+   {
+    "label": "Seattle (≈370 km W, across the Cascades)",
+    "note": "On the wet side of the mountains, Seattle has milder, rainier winters and much cooler summers."
+   }
+  ],
+  "history": [
+   "In 1909 a woman named Sonora Smart Dodd sat in a Spokane church listening to a sermon on Mother's Day, then a new idea, and thought of her father, a Civil War veteran named William Smart, who had raised her and her five brothers alone after their mother died in childbirth. Why, she wondered, was there no day to honour fathers? She persuaded local churches and the YMCA to support the idea, and on 19 June 1910, Spokane celebrated the first Father's Day. The idea spread slowly across the country, and Father's Day finally became a national holiday in 1972.",
+   "For thousands of years the Spokane people, whose name is often translated as Children of the Sun, gathered at the falls of the Spokane River to catch salmon, joined each season by neighbouring nations. In 1810 the British fur trader David Thompson built Spokane House, one of the first trading posts in the region. In 1858, after a series of clashes, the US Army under Colonel George Wright defeated the Spokane and their allies, slaughtered some 800 of their horses and hanged several of their leaders. The tribes were pushed onto reservations, and settlers moved in. In 1873 James Glover bought a claim at the falls, betting the Northern Pacific Railway would come; it arrived in 1881.",
+   "On 4 August 1889 a fire destroyed about 32 blocks of downtown Spokane Falls. The city rebuilt in brick and stone, shortened its name to Spokane, and boomed as the centre of a rich region of wheat farms, timber and mines. The singer Bing Crosby grew up here and attended Gonzaga University. In 1974 Spokane, then a city of about 170,000, became the smallest city ever to host a world's fair, Expo '74, which had an environmental theme; railroads removed the tangle of tracks that had covered the riverfront, and the site became Riverfront Park, where the falls are once again the city's centrepiece."
+  ],
+  "deepTitle": "Falls and fire",
+  "deep": [
+   "Spokane Falls, a series of cascades in the heart of downtown, drop some 40 m over basalt ledges. The river was harnessed for hydroelectric power early in the city's history, and the Washington Water Power Company built dams right in the city. In spring, when the snowmelt swells the river, the falls roar, and a gondola carries visitors over them.",
+   "Colonel Wright's 1858 campaign was brutal. After defeating the tribes at the Battle of Four Lakes and the Battle of Spokane Plains, his men rounded up the Palouse and Spokane horse herds and shot them over two days, a calculated blow to the tribes' way of life. He then hanged several leaders at a creek south of the city, which became known as Hangman Creek. The site of the horse slaughter is marked by a monument east of Spokane.",
+   "The Davenport Hotel, opened in 1914 by the restaurateur Louis Davenport, was one of the most luxurious hotels in America, with a grand lobby, ballrooms and modern comforts that were the talk of the West. It closed in 1985 and was saved from demolition and restored in 2002. Bing Crosby, born in Tacoma in 1903, grew up in Spokane, and his childhood home now houses a museum at Gonzaga.",
+   "Expo '74 was opened by President Richard Nixon, and some 5.2 million visitors came. Its theme, celebrating the fresh new environment, was the first environmental theme for a world's fair. The US Pavilion, with its distinctive cable-supported roof, still stands in Riverfront Park, and a giant garbage-eating goat sculpture, built for the fair, still swallows trash in the park today."
+  ]
+ },
+ "hero": {
+  "file": "Spokane Washington Spokane River.jpg",
+  "alt": "Sunset over the Spokane River and Monroe Street Bridge in inland Washington"
+ }
+}

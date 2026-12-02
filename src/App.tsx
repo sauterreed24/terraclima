@@ -955,10 +955,20 @@ export default function App() {
   // a few seconds after start-up otherwise (not on save-data), and with a
   // profile. Their chapter text then joins search: re-run filtering.
   const [searchEpoch, setSearchEpoch] = useState(0);
+  // Until that text has arrived a search can rank the wrong place first, so
+  // results count as pending (Enter waits). Capped: a stalled download must not block.
+  const [searchTextSettled, setSearchTextSettled] = useState(false);
   const hasSearch = (deferredFilters.search ?? "").trim() !== "";
   useEffect(() => {
-    const fetchAll = () => void loadProfileFieldsFor(PLACES).then(() => setSearchEpoch(n => n + 1));
-    if (hasSearch) return fetchAll();
+    const fetchAll = () => void loadProfileFieldsFor(PLACES).then(() => {
+      setSearchEpoch(n => n + 1);
+      setSearchTextSettled(true);
+    });
+    if (hasSearch) {
+      fetchAll();
+      const cap = window.setTimeout(() => setSearchTextSettled(true), 4000);
+      return () => window.clearTimeout(cap);
+    }
     if ((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData) return;
     // The scout panels' chunk warms here too, so opening them is instant.
     const timer = window.setTimeout(() => { fetchAll(); void scoutPanels().catch(() => {}); }, 5000);
@@ -995,7 +1005,8 @@ export default function App() {
     disableWorker: climateScenario === "now",
     searchEpoch,
   });
-  const resultsPending = explorerResultsPending(filters, deferredFilters, processor.projecting);
+  const resultsPending = explorerResultsPending(filters, deferredFilters, processor.projecting)
+    || (!searchTextSettled && (filters.search ?? "").trim() !== "");
   const resultsPendingRef = useRef(resultsPending);
   resultsPendingRef.current = resultsPending;
   // NB: `Map` is shadowed by the lucide-react `Map` icon imported above, so a

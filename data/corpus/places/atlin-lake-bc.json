@@ -1,0 +1,389 @@
+{
+ "id": "atlin-lake-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "atlin-lake-bc",
+  "tier": "B",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Atlin",
+  "name": "Atlin & Atlin Lake",
+  "lat": 59.5786,
+  "lon": -133.6896,
+  "elevationM": 670,
+  "reliefContext": "Remote northern lake basin east of the Coast Mountains, with glacier-fed Atlin Lake moderating a subarctic interior setting.",
+  "biome": "Boreal spruce, dry interior slopes, and cold mountain lake shore",
+  "koppen": "Dfc",
+  "archetypes": [
+   "lake-moderated",
+   "subarctic-continental",
+   "frost-hollow",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "continentality",
+   "river-moderation",
+   "cold-air-drainage",
+   "orographic-lift"
+  ],
+  "summaryShort": "A remote lake-country microclimate: dry northern light, severe winter, brief vivid summer, and a giant cold lake softening the edges.",
+  "summaryImmersive": "Atlin is for people who mean it when they say they want remote. The town sits beside a long, glacier-fed lake in a northern rain-shadow pocket, so the air is clearer and drier than many coastal BC places while winter still arrives with subarctic force. Summer is short but bright, with mountain lake light, long evenings, and cool nights. The climate is not broadly easy; it is particular, beautiful, and logistical. The lake moderates, but it does not erase darkness, distance, or cold.",
+  "whyDistinct": "Atlin Lake adds thermal inertia inside a northern interior basin, while the Coast Mountains strip moisture from Pacific flow. The result is a dry, lake-moderated subarctic settlement climate with sharper seasonal contrast than coastal BC and softer edges than treeless interior basins.",
+  "climate": {
+   "tempHighC": [
+    -8,
+    -4,
+    1,
+    7,
+    13,
+    17,
+    20,
+    19,
+    13,
+    5,
+    -3,
+    -7
+   ],
+   "tempLowC": [
+    -17,
+    -15,
+    -10,
+    -4,
+    1,
+    6,
+    8,
+    7,
+    3,
+    -3,
+    -10,
+    -15
+   ],
+   "precipMm": [
+    28,
+    22,
+    20,
+    18,
+    24,
+    38,
+    55,
+    50,
+    45,
+    40,
+    34,
+    30
+   ],
+   "snowCm": [
+    35,
+    28,
+    20,
+    8,
+    1,
+    0,
+    0,
+    0,
+    3,
+    12,
+    28,
+    35
+   ],
+   "sunshinePct": [
+    52,
+    58,
+    62,
+    68,
+    72,
+    76,
+    78,
+    74,
+    64,
+    52,
+    42,
+    38
+   ],
+   "humidity": [
+    72,
+    68,
+    58,
+    48,
+    45,
+    48,
+    55,
+    58,
+    55,
+    52,
+    65,
+    72
+   ],
+   "annualPrecipMm": 404,
+   "frostFreeDays": 90,
+   "hardinessZone": "3a",
+   "diurnalSummerC": 12,
+   "diurnalWinterC": 9
+  },
+  "soil": {
+   "texture": "Glacial till, gravelly loam, and lake alluvium",
+   "drainage": "good",
+   "phRange": [
+    5.8,
+    7
+   ],
+   "organicMatterPct": [
+    2,
+    6
+   ],
+   "waterHolding": "moderate",
+   "notes": "Cold soils, slope, and drainage determine usable garden pockets."
+  },
+  "growability": {
+   "score": 32,
+   "hardinessZone": "3a",
+   "growsWell": [
+    "Potatoes",
+    "Hardy greens",
+    "Rhubarb",
+    "Peas",
+    "Cold-tolerant berries"
+   ],
+   "tricky": [
+    "Tree fruit",
+    "Warm-season crops",
+    "Anything needing a long frost-free season"
+   ],
+   "homeGarden": "Use raised beds, wind shelter, and long-day crops; the growing season is vivid but unforgiving."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 80,
+    "summerHighDeltaC": -4,
+    "winterLowDeltaC": 5,
+    "note": "vs more exposed Yukon interior basins; the lake softens extremes but keeps nights cool."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Whitehorse, YT",
+    "note": "Larger and drier urban anchor with more continental basin behavior."
+   },
+   {
+    "label": "Coast Mountains west of Atlin",
+    "note": "Much wetter, snowier, and more maritime."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 92,
+   "microclimateUniqueness": 84,
+   "comfort": 36,
+   "resilience": 60,
+   "growability": 32,
+   "tradeoff": 70
+  },
+  "liveSignals": {
+   "costPressure": 32,
+   "accessFriction": 78,
+   "note": "Atlin's ~400-person lake village is genuinely remote: Whitehorse is hours away, winter darkness is severe, and healthcare and supply logistics are the lived-friction story behind the northern lake comfort.",
+   "sources": [
+    {
+     "label": "ECCC Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    },
+    {
+     "label": "British Columbia — rural and northern community services",
+     "url": "https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services"
+    },
+    {
+     "label": "Climate Atlas of Canada — northern projections",
+     "url": "https://climateatlas.ca/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "remote artists",
+   "northern lake people",
+   "summer field workers",
+   "heat-refuge absolutists"
+  ],
+  "travelFit": [
+   "Atlin Lake",
+   "glacier views",
+   "aurora",
+   "long-day summer paddling"
+  ],
+  "whoWouldLove": "People who want a quiet northern lake town, real solitude, and light that feels almost arctic in summer.",
+  "whoMightNot": "Anyone needing easy healthcare, mild winter, cheap logistics, or a long garden season.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Atlin",
+    "role": "village",
+    "population": "~400",
+    "note": "The lived anchor on the lake shore, with services and remoteness intertwined."
+   },
+   {
+    "name": "Surprise Lake area",
+    "role": "hamlet",
+    "note": "Nearby upland/lake pockets with colder drainage and more site-specific winter exposure."
+   },
+   {
+    "name": "Jakes Corner",
+    "role": "waypoint",
+    "note": "Road-access reference point toward Yukon, useful for understanding logistics."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Atlin Lake paddling",
+    "kind": "water",
+    "season": "summer",
+    "note": "The lake is the climate moderator and the emotional center of the place."
+   },
+   {
+    "label": "Monarch Mountain views",
+    "kind": "vista",
+    "season": "summer",
+    "note": "High-relief terrain makes the lake-basin setting legible."
+   },
+   {
+    "label": "Northern lights",
+    "kind": "stargazing",
+    "season": "winter",
+    "note": "Cold dark-season clarity is part of the appeal and the difficulty."
+   },
+   {
+    "label": "Local arts and summer gatherings",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Small-community life is concentrated and seasonal."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Atlin feels like remote northern lake country at the edge of habitation — a glacier-fed lake softening subarctic winters and cool summers in a rain-shadow pocket where the air is clearer and drier than coastal BC, but darkness, distance, and cold remain defining.",
+  "seasons": {
+   "winter": "Severe and luminous — afternoons near −8°C, nights near −17°C, northern lights on clear nights, and a ~400-person village where Whitehorse is hours away and healthcare is the lived-friction story.",
+   "spring": "Fast break-up — lake ice going out, daylight ballooning, and a vivid but brief green-up as afternoons climb from frozen to mild.",
+   "summer": "Brief and bright — highs near 20°C, long evenings on Atlin Lake, mountain light that feels almost arctic, and a growing season vivid but unforgiving at only about 100 frost-free days.",
+   "autumn": "Short and golden — birches turning, the first hard frosts arriving early, and the community concentrating before winter isolation returns."
+  },
+  "travelerFit": "Visitors come for Atlin Lake paddling, glacier views, aurora, and long-day summer light in one of BC's most remote lake villages.",
+  "residentFit": "It rewards remote artists, northern lake people, and heat-refuge absolutists who accept ~400-person isolation, severe winter darkness, and no mild-season guarantee.",
+  "texture": "A dry lake-moderated subarctic settlement — the main things to weigh are remoteness, severe winter, limited healthcare, and wildfire smoke reaching northern basins."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC Canadian Climate Normals",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "Climate Atlas of Canada northern projections",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   },
+   {
+    "label": "Natural Resources Canada topographic context",
+    "kind": "other",
+    "url": "https://natural-resources.canada.ca/maps-tools-and-publications/maps"
+   }
+  ],
+  "confidenceNotes": "This moderate-confidence profile is grounded in ECCC northern normals and terrain context, but station sparsity and local lake effects require on-site verification.",
+  "climateChange": {
+   "outlook2050": "Warmer winters and longer shoulder seasons, with wildfire smoke and glacier-fed hydrology changes increasing.",
+   "outlook2100": "Lake and glacier systems shift while the settlement remains cold-season limited.",
+   "keyShifts": [
+    {
+     "variable": "Winter cold",
+     "direction": "down"
+    },
+    {
+     "variable": "Smoke",
+     "direction": "up"
+    },
+    {
+     "variable": "Glacier melt timing",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Heat refuge value is strong, but remoteness, cold, and smoke can dominate livability."
+  },
+  "deepSections": [
+   {
+    "id": "atlin-lake-moderation",
+    "title": "A huge cold lake in a dry northern basin",
+    "paragraphs": [
+     "Atlin Lake is the largest natural lake in British Columbia and is fed by glaciers of the Juneau Icefield. It is cold all year. Near the shore it holds back the first autumn frosts and keeps spring late, and it freezes over in winter.",
+     "The town is in the rain shadow of the Coast Mountains and gets about 460 mm of precipitation a year. Winters are cold and fairly dry, with January nights near −16°C. In summer the afternoons reach 17 to 18°C, and in June it hardly gets dark."
+    ]
+   },
+   {
+    "id": "atlin-remoteness-filter",
+    "title": "At the end of a 100 km road",
+    "paragraphs": [
+     "Atlin has a few hundred residents and is reached by a single road, about 100 km long, from the Alaska Highway in Yukon. Whitehorse, about two and a half hours away, has the nearest hospital, airport and large shops. Winter days are short, heating runs for most of the year, and supplies need planning.",
+     "People who live here have chosen the quiet and the distance. The same distance means a long drive for a dentist or a spare part, on a road that can be icy from October to April."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Atlin Lake is a long, glacier-fed body of water on the lee side of the Coast Mountains, so the air is drier than coastal British Columbia and less brutally continental than a treeless Yukon basin. The lake stores cold and delays freeze and breakup, softening the edges of a Dfc climate without erasing darkness, wind, or a short growing season. Whitehorse is larger, drier, and more basin-like; the coast west of the icefields is a different world of snow and rain. Remoteness is part of the climate: the only highway arrives through Yukon, and services thin out as soon as you leave the shore.",
+  "immersive": "Evening light on Atlin Lake lasts, in June, until the idea of night feels theoretical, the water a cold sheet under mountains that still hold snow. Winter is another country: dry cold, aurora, and a town of a few hundred people whose road to anywhere else runs north into Yukon before it can run south. The air is clearer than a coastal rainforest, the silence larger. Gardens happen in raised beds and against south walls. The lake is the reason the settlement exists and the reason it feels less severe than maps of 59°N suggest, without ever becoming gentle.",
+  "seasons": {
+   "summer": "Brief, bright and vivid — afternoons near 18°C, nights cooling to about 7°C, and nearly twenty hours of daylight around the solstice. The lake, fed by glaciers, stays bone-chillingly cold, but the slopes above town blaze with fireweed and the light lingers golden late into the evening. A sudden storm can blow up on the lake in minutes, and smoke from wildfires sometimes drifts in from the north."
+  },
+  "history": [
+   "In the summer of 1898, while tens of thousands of gold seekers were struggling over the passes toward the Klondike, two prospectors named Fritz Miller and Kenneth McLaren turned off the trail and headed east to a remote lake, following a rumour of gold. They found it in Pine Creek, just above the lake shore, and by the following year several thousand miners had rushed to Atlin, building a boomtown of hotels, saloons and banks in the wilderness. Unlike most gold-rush towns, Atlin never quite died. Its gold creeks are still being worked today, and the town remains one of the most remote communities in British Columbia.",
+   "The lake, called Áa Tlein, the big lake, by the Taku River Tlingit, is the largest natural lake in British Columbia, stretching some 130 km north until its tip crosses into the Yukon. The Tlingit and their ancestors used it for hunting, fishing and travel between the interior and the coast for thousands of years, and their village, Wéinaa, stands on the eastern shore. In the 1920s and 1930s, tourists came by steamer and train from Skagway, Alaska, to stay at the Atlin Inn and cruise the lake aboard the MV Tarahne, a passenger boat that now sits on the shore in town as a museum.",
+   "Atlin is so remote that it is connected to the rest of the world only by a gravel road north to the Alaska Highway in the Yukon, completed in 1950; there is no road south into the rest of British Columbia. In 1973 the province created Atlin Provincial Park, protecting the southern end of the lake and the vast Llewellyn Glacier, part of the Juneau Icefield. Today the town of a few hundred people attracts artists, adventurers and summer visitors, who call it the Switzerland of the North."
+  ],
+  "deepTitle": "Gold on the big lake",
+  "deep": [
+   "The Atlin gold rush was complicated by the question of who owned the claims. The BC government passed a law in 1899 banning foreigners from staking claims, aimed at the many Americans who had rushed in, and some disputes dragged on for years. The rush also drew Chinese and Japanese miners. Placer mining tore up the creeks, and the piles of gravel left by hydraulic mining and dredges can still be seen.",
+   "The MV Tarahne, built in Atlin in 1917, carried tourists across the lake to Scotia Bay, where they boarded a short railway to Taku Arm and continued their journey. It was retired in 1936 and hauled onto the shore, where it has been restored. Visitors can walk its decks and imagine the days when Atlin was a fashionable destination for travellers to the north.",
+   "The Llewellyn Glacier, which flows into the southern end of Atlin Lake from the Juneau Icefield, is one of the largest glaciers in British Columbia. Its meltwater gives the lake its milky turquoise colour, and the cold water keeps the air around the lake cool even in summer. The glacier has been retreating rapidly in recent decades.",
+   "Atlin's climate is a blend of the cold, dry interior and the moist coast. The Coast Mountains to the west block most Pacific storms, so the town is sunnier and drier than the coast, but the huge lake moderates the temperature, keeping winters a little milder than other places this far north."
+  ]
+ },
+ "hero": {
+  "file": "ATLIN, BRITISH COLUMBIA.jpg",
+  "alt": "Atlin settlement beside the long glacial lake in northwestern British Columbia"
+ }
+}

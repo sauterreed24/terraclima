@@ -1,0 +1,281 @@
+{
+ "id": "leadville-co",
+ "group": "usa-2",
+ "place": {
+  "id": "leadville-co",
+  "tier": "C",
+  "country": "USA",
+  "region": "Colorado",
+  "municipality": "Leadville",
+  "name": "Leadville (Highest City)",
+  "lat": 39.2508,
+  "lon": -106.2925,
+  "elevationM": 3094,
+  "reliefContext": "Upper Arkansas Valley at the foot of the Sawatch Range, the highest incorporated city in the US.",
+  "biome": "Subalpine / alpine transition",
+  "koppen": "Dfc (alpine edge)",
+  "archetypes": [
+   "alpine-tundra",
+   "cold-air-pool"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "The highest incorporated city in North America — thin air, long winter, brilliant UV, summer frost any month.",
+  "summaryImmersive": "Leadville perches at 3094 m in the upper Arkansas Valley between the Sawatch and Mosquito Ranges. The air carries only 70% of sea-level oxygen. Summer highs average only about 21°C; nights fall to 2°C even in July, and frost is possible any month. Winters are long and deep; skiing conditions around the town are among the most reliable in the Rockies. The old mining downtown exists because silver was worth living this cold for.",
+  "whyDistinct": "Extreme elevation dominates every climate variable; basin geometry adds secondary cold-pool effect.",
+  "climate": {
+   "tempHighC": [
+    -0.2,
+    1.1,
+    4.8,
+    8.2,
+    13.6,
+    19.8,
+    21.4,
+    20.3,
+    17.6,
+    11.9,
+    4.1,
+    -1
+   ],
+   "tempLowC": [
+    -14.9,
+    -13.4,
+    -10.2,
+    -6.4,
+    -2.1,
+    2,
+    5.1,
+    4.2,
+    0.4,
+    -4.4,
+    -10.1,
+    -14.1
+   ],
+   "precipMm": [
+    18,
+    16,
+    24,
+    34,
+    38,
+    40,
+    62,
+    60,
+    38,
+    30,
+    20,
+    18
+   ],
+   "snowCm": [
+    44,
+    44,
+    48,
+    53,
+    22,
+    2,
+    0,
+    0,
+    2,
+    26,
+    44,
+    39
+   ],
+   "humidity": [
+    68,
+    62,
+    54,
+    48,
+    44,
+    42,
+    48,
+    50,
+    52,
+    58,
+    64,
+    68
+   ],
+   "sunshinePct": [
+    58,
+    62,
+    68,
+    72,
+    74,
+    78,
+    76,
+    74,
+    72,
+    68,
+    58,
+    55
+   ],
+   "annualPrecipMm": 398,
+   "frostFreeDays": 25,
+   "hardinessZone": "3b"
+  },
+  "soil": {
+   "texture": "Glacial till, rocky",
+   "drainage": "excessive",
+   "phRange": [
+    6,
+    7
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 14,
+   "hardinessZone": "3b",
+   "growsWell": [
+    "Alpine natives only"
+   ],
+   "tricky": [
+    "Virtually everything cultivated"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 42,
+   "microclimateUniqueness": 86,
+   "comfort": 32,
+   "resilience": 54,
+   "growability": 14,
+   "tradeoff": 72
+  },
+  "liveSignals": {
+   "costPressure": 38,
+   "accessFriction": 64,
+   "note": "North America's highest incorporated city trades altitude clarity for thin-air daily life and a small service base; St. Vincent Hospital covers acute care but Denver handles most specialty needs. Winter isolation on US-24 is a seasonal relocation reality.",
+   "sources": [
+    {
+     "label": "City of Leadville — community profile",
+     "url": "https://www.leadville-co.gov/"
+    },
+    {
+     "label": "St. Vincent Hospital — Leadville",
+     "url": "https://www.svhealthcare.org/locations/st-vincent-hospital-leadville"
+    }
+   ]
+  },
+  "relocationFit": [
+   "extreme-sport athletes",
+   "altitude trainers"
+  ],
+  "travelFit": [
+   "climbing fourteeners",
+   "mining history"
+  ],
+  "whoWouldLove": "People who thrive at altitude.",
+  "whoMightNot": "Anyone oxygen-limited.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Leadville feels like altitude made municipal — North America's highest incorporated city at 3094 m where the air carries 70% of sea-level oxygen, summer highs average only about 21°C, frost is possible any month, and the old mining downtown exists because silver was worth living this cold for.",
+  "seasons": {
+   "winter": "Long and deep — highs near 0°C, nights near −15°C, reliable valley snow around town, and skiing conditions among the most dependable in the Rockies.",
+   "spring": "Slow thaw — snow lingers on north faces, afternoons climb through the single digits, and the first warm day feels like a festival.",
+   "summer": "Brilliant but thin — highs near 21°C with UV that burns fast, nights falling to 2°C even in July, and afternoon thunderstorms building over the Sawatch.",
+   "autumn": "First frost and first snow — highs retreating into the teens, aspen gold on the slopes, and the valley reminding everyone the frost-free season is measured in weeks."
+  },
+  "travelerFit": "Visitors come for fourteeners, mining history, and the surreal experience of America's highest city.",
+  "residentFit": "It rewards extreme-sport athletes and altitude trainers who accept Denver as the specialty-care anchor and US-24 winter isolation.",
+  "texture": "A real-tradeoff place: extreme cold and thin-air daily life dominate — oxygen-limited people need a different pin."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Leadville Lake County AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warming measurable; treeline rising.",
+   "outlook2100": "Alpine ecosystem shift.",
+   "keyShifts": [
+    {
+     "variable": "Winter warmth",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Extreme elevation buys decades of buffer."
+  }
+ },
+ "history": {
+  "why": "Leadville occupies the upper Arkansas Valley at 3094 m, between the Sawatch and Mosquito ranges, so every climate variable starts with thin air. Oxygen is about seventy percent of sea level; UV is intense; summer nights freeze easily because the basin still radiates under clear skies. Snow lasts. The surrounding fourteeners make their own weather, but the town's daily feel is elevation first, cold-air drainage second. Nothing about this is a typical Colorado ski-town climate — it is alpine-edge inhabited.",
+  "immersive": "Harrison Avenue's brick cornices sit under a sky that always feels closer than in Denver. Walking two blocks at 3094 m is a lung lesson; July shade can still bite after sundown. The Sawatch wall to the west holds snow into summer while the valley floor tries to grow a lawn and mostly fails. Winter is the default season, long and bright. People lived here because silver and molybdenum paid for the thin air. The downtown is a mining ledger in masonry, not a resort invented for the altitude. Afternoon UV on brick can feel like a high desert even when the peaks still hold snow.",
+  "seasons": {
+   "winter": "Long, bright, and brutally cold at night — afternoons barely reaching freezing, nights near −14°C and far lower on still mornings, and a sun at 3,100 m strong enough to melt a south-facing step while the shade stays frozen. Snow falls in steady instalments from October into May, the passes in and out ice over, and the brick storefronts on Harrison Avenue wear icicles for months.",
+   "summer": "Brief and brilliant — afternoons near 20°C, nights near 4°C with frost possible in any month, and monsoon thunderstorms building over the Sawatch fourteeners nearly every afternoon. The thin air makes a stroll up Harrison Avenue feel like exercise, and by late August the aspens are already thinking about autumn."
+  },
+  "contrasts": [
+   {
+    "label": "Denver (≈120 km E, ≈1,500 m lower)",
+    "note": "Down on the plains summer afternoons run about 10°C hotter, winters are milder, and every breath carries noticeably more oxygen."
+   },
+   {
+    "label": "Climax & Fremont Pass (≈20 km NE)",
+    "note": "Higher still on the Continental Divide, the molybdenum mine at Climax sits in one of the coldest and snowiest spots in Colorado."
+   }
+  ],
+  "history": [
+   "In April 1882 Oscar Wilde, on a lecture tour of America, came to Leadville and talked about art to a hall full of silver miners. They took him down a mine shaft in a bucket, he ate supper at the bottom with the miners, and in a saloon afterwards he saw a sign over the piano that he later claimed was the most rational art criticism he had ever met: Please do not shoot the pianist. He is doing his best. Leadville in 1882 was the wildest town in America — a silver city of perhaps thirty thousand people at more than 3,000 m, with dozens of saloons, a brand-new opera house, and Doc Holliday soon to arrive.",
+   "It had started with gold. Prospectors found placer gold in California Gulch in 1860 and built a camp called Oro City, but the gold ran out and miners cursed the heavy black sand that clogged their sluices. In 1877 someone thought to have the sand assayed: it was lead carbonate laced with silver. Within two years the most famous boom in Colorado history had built Leadville. A shopkeeper named Horace Tabor, who had grubstaked two prospectors in exchange for a share of whatever they found, became one of the richest men in America when they struck the Little Pittsburg mine. He built the Tabor Opera House, divorced his wife Augusta, and married a young divorcée known as Baby Doe in a wedding attended by the President.",
+   "When Congress stopped propping up the silver price in 1893, the fortunes vanished. Tabor died broke in 1899; Baby Doe moved into a cabin beside his played-out Matchless Mine and lived there in poverty for more than thirty years, until she was found frozen to death in 1935. Leadville survived on zinc, lead and later molybdenum from the vast Climax mine on Fremont Pass, which supplied much of the world's molybdenum until a price collapse shut it down in 1982 and threw thousands out of work. In the Second World War the army's ski troops of the 10th Mountain Division trained at nearby Camp Hale, and after the war its veterans went on to found much of the American ski industry. Today the town calls itself the highest incorporated city in the United States and hosts a famously brutal hundred-mile mountain race."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Margaret Tobin arrived in Leadville in 1886 as a teenager from Missouri, married a mining engineer named J.J. Brown, and became rich when his mine struck gold in 1893. Years later, as Molly Brown, she survived the sinking of the Titanic, helped row and rally the passengers of Lifeboat 6, and organised aid for other survivors once they reached New York — earning the nickname the Unsinkable Molly Brown. Her small house in Leadville is a reminder that the town made more than one legend.",
+   "Doc Holliday drifted to Leadville in 1882 after the gunfight at the O.K. Corral, dealing faro and sinking deeper into tuberculosis and debt. In 1884 he shot a bartender who had threatened him over a five-dollar loan, and was acquitted of attempted murder. The thin, cold air did his lungs no favours; he left for the hot springs at Glenwood Springs, where he died in 1887.",
+   "In the winter of 1895–96, desperate to revive the town after the silver crash, Leadville's businessmen built an ice palace: a castle of blocks cut from frozen lakes, with towers nearly 30 m high, an indoor skating rink and a ballroom. It opened on New Year's Day 1896 to great fanfare, but a warm spell in March began to melt it, the crowds never matched the hopes, and by summer it was gone.",
+   "Camp Hale, built in 1942 in a valley north of town, housed some fifteen thousand soldiers training to fight on skis and climb in the mountains. The 10th Mountain Division later fought in the Apennines in Italy; its veterans returned to build ski areas such as Vail and Arapahoe Basin and to found ski schools across the country. In 2022 the camp and surrounding mountains became a national monument. A century of mining, meanwhile, left acid drainage and metals in the gulches around Leadville, and the cleanup of California Gulch as a federal Superfund site has run since 1983."
+  ]
+ },
+ "hero": {
+  "file": "Mount Massive and Leadville from 7th Street.jpg",
+  "alt": "Leadville, Colorado, beneath snow-covered Mount Massive"
+ }
+}

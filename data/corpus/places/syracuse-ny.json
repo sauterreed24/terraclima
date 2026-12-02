@@ -1,0 +1,284 @@
+{
+ "id": "syracuse-ny",
+ "group": "usa-3",
+ "place": {
+  "id": "syracuse-ny",
+  "tier": "C",
+  "country": "USA",
+  "region": "New York",
+  "municipality": "Syracuse",
+  "name": "Syracuse",
+  "lat": 43.0481,
+  "lon": -76.1474,
+  "elevationM": 125,
+  "reliefContext": "Central New York; directly downwind of Lake Ontario for northwest flow.",
+  "biome": "Eastern hardwood forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-effect-snowbelt",
+   "lake-moderated"
+  ],
+  "drivers": [
+   "lake-effect"
+  ],
+  "summaryShort": "America's snowiest major city — over 3 m of annual lake-effect snow from Lake Ontario.",
+  "summaryImmersive": "Syracuse lies about 55 km southeast of Lake Ontario, in the path of the northwest winds that cross the lake in winter. Those winds bring about 380 cm of snow in an average year, which makes it the snowiest large city in the United States in most winters. The snow comes in bursts, a few intense days at a time, and winter skies are grey between them. Winter afternoons average about 2°C and nights about −7°C. Summer is warm and humid, with afternoons near 27°C. About 1090 mm of precipitation falls evenly through the year. The city is well equipped for snow, and the roads usually reopen quickly.",
+  "whyDistinct": "Classic lake-effect setup with no terrain lift needed — just cold NW flow over open Ontario.",
+  "climate": {
+   "tempHighC": [
+    -1.6,
+    -0.4,
+    4.8,
+    12.6,
+    19.3,
+    23.9,
+    26.3,
+    25.4,
+    21.4,
+    14.8,
+    7.4,
+    1.1
+   ],
+   "tempLowC": [
+    -9.4,
+    -9.6,
+    -5.2,
+    1.2,
+    7.1,
+    12.3,
+    15.2,
+    14.4,
+    10.4,
+    4.6,
+    -0.4,
+    -6.4
+   ],
+   "precipMm": [
+    82,
+    62,
+    78,
+    90,
+    94,
+    100,
+    96,
+    94,
+    102,
+    102,
+    108,
+    98
+   ],
+   "snowCm": [
+    92,
+    68,
+    56,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    50,
+    94
+   ],
+   "humidity": [
+    74,
+    72,
+    70,
+    66,
+    68,
+    72,
+    74,
+    78,
+    80,
+    76,
+    78,
+    78
+   ],
+   "sunshinePct": [
+    34,
+    40,
+    44,
+    50,
+    54,
+    58,
+    60,
+    58,
+    52,
+    44,
+    28,
+    26
+   ],
+   "annualPrecipMm": 1106,
+   "frostFreeDays": 170,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Silty clay loam",
+   "drainage": "moderate",
+   "phRange": [
+    6.4,
+    7.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 60,
+   "hardinessZone": "5b",
+   "growsWell": [
+    "Apples",
+    "Concord grapes",
+    "Cool-climate veg"
+   ],
+   "tricky": [
+    "Long-season heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 32,
+   "microclimateUniqueness": 58,
+   "comfort": 56,
+   "resilience": 66,
+   "growability": 60,
+   "tradeoff": 38
+  },
+  "relocationFit": [
+   "snow-resilient families"
+  ],
+  "travelFit": [
+   "Finger Lakes gateway"
+  ],
+  "whoWouldLove": "Snow-happy city folk.",
+  "whoMightNot": "Sun-dependent.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 18,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Syracuse",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Syracuse feels like a city parked directly downwind of a snow machine. When cold northwest winds cross Lake Ontario, bands of lake-effect snow stall over town — about 3 m in a typical winter — under some of the grayest November and December skies in the country; then summer flips to green, humid warmth near 28°C, with thunderstorms rolling across the lake plain.",
+  "seasons": {
+   "winter": "In some weeks it snows every day: about 250 cm falls from December to February. Afternoons average 2°C, nights −7°C, and the sun is scarce.",
+   "spring": "Slow, and often snowy into April. Afternoons average 14°C, and the first truly warm days come in May.",
+   "summer": "Warm and humid, with afternoons near 27°C and nights near 15°C. The New York State Fair closes out the season at the end of August.",
+   "autumn": "Pleasant in September and early October, with afternoons averaging 16°C and apple orchards busy to the south. Lake-effect cloud and the first snow arrive in November."
+  },
+  "travelerFit": "Visitors come for Syracuse University sports, the state fair, and as the gateway to the Finger Lakes and their wineries.",
+  "residentFit": "A university and medical city with low housing costs. It suits people who are untroubled by snow and gray skies and enjoy the summers that follow.",
+  "texture": "Snow is a burden more than a danger, and the city is practiced at clearing it. The larger cost is the cloud: winter here is among the least sunny in the country."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Syracuse Hancock AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Lake-effect intensification short-term, decline long-term.",
+   "outlook2100": "Shorter, milder winters.",
+   "keyShifts": [
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Structural climate resilience relatively high."
+  }
+ },
+ "history": {
+  "why": "Syracuse sits on the Ontario plain about 50 km south of the lake, in the path of northwest flow that needs no mountain to make snow. Open water supplies heat and moisture; the city is simply downstream. Onondaga Lake is too small to drive the snow machine, yet it adds local humidity and, in the industrial era, a chemical history. Compared with Tug Hill, there is little orographic lift, so totals are large for a major city but smaller than the plateau. Summer humidity and lake-moderated cold are the other half of the same water-body geometry.",
+  "immersive": "Lake-effect bands slide off Ontario and stall over Syracuse as if the city were a catcher’s mitt: wet snow on cinder streets, lake cloud on otherwise dry cold days, and a downtown that learned to move regardless. Onondaga Lake lies at the north edge, a sacred Haudenosaunee water that later became a chemical sump and is now a Superfund recovery. Summers are humid and milder than interior snowbelt towns farther from water. The Finger Lakes sit just south, a different lake story of deep troughs and vineyards. Living here means treating snow as a municipal utility and the lake as both origin story and cleanup site.",
+  "feel": "Syracuse feels like a city that has made a civic religion out of snow. Lake Ontario sits upwind, and every cold northwest wind that crosses its open water arrives loaded — so winter here is not a storm now and then but a season of steady, soft snow that the plough fleets attack day and night. The payoff comes in summer and autumn: humid green summers, long golden Septembers, and some of the best fall colour in the East.",
+  "seasons": {
+   "winter": "The snowiest big city in America — afternoons barely above freezing, nights near −8°C, and lake-effect bands off Ontario that can drop 30 cm in an afternoon on one side of town and nothing on the other. Grey skies are the norm and the sun a rare event. The city keeps moving anyway: sidewalks ploughed, schools rarely closed, and a long-running rivalry with Buffalo and Rochester over who got the most.",
+   "spring": "Late, raw and grudging — afternoons climbing from about 5°C in March to near 20°C by late May, with April snowstorms still possible and plenty of chilly rain in between. Then everything turns green almost at once: magnolias bloom on the campus hill, the lake breeze softens, and by Memorial Day the city's cafés are out on the sidewalks.",
+   "summer": "Warm, humid and green — afternoons near 28°C, nights around 16°C, and frequent thunderstorms rolling off the lake plain. Heat waves are short and the evenings are long. The State Fair fills the end of August, and the Finger Lakes, just to the southwest, offer wineries, waterfalls and cold, clear swimming.",
+   "autumn": "The best season — September afternoons near 23°C, nights crisp, and a blaze of maple and oak colour across the hills by mid-October. The lake stays warm long after the land cools, so the first lake-effect showers arrive with the November winds, and by Thanksgiving the plough trucks are back on the roads."
+  },
+  "travelerFit": "Visitors come for the Finger Lakes wineries and gorges to the south, the Erie Canal heritage, the New York State Fair in late summer and Syracuse University basketball under the roof of the JMA Wireless Dome.",
+  "residentFit": "It suits families and university people who want an affordable, four-season city and genuinely enjoy snow, because Syracuse gets more of it than almost any other large city in the United States.",
+  "contrasts": [
+   {
+    "label": "Tug Hill Plateau (≈70 km N)",
+    "note": "Where the Ontario snow bands slam into rising ground, the snowiest hamlets on the plateau can get roughly twice Syracuse's snow."
+   },
+   {
+    "label": "Ithaca & the Finger Lakes (≈80 km SW)",
+    "note": "Sheltered from the main lake-effect bands, Ithaca gets about half Syracuse's snow, with slightly warmer summers in the deep lake valleys."
+   }
+  ],
+  "history": [
+   "In October 1869 two well diggers on a farm in Cardiff, a few kilometres south of Syracuse, struck something hard about a metre down. It was a man — a giant over 3 m tall, apparently turned to stone. Within days thousands of people were paying fifty cents a head to see the Cardiff Giant, and preachers proclaimed it proof that giants had walked the earth in biblical times. It was a hoax: a cigar maker named George Hull had it carved from a block of gypsum in Chicago and buried on his cousin's farm, apparently to mock a Methodist preacher who had insisted to him that the Bible's giants were literally true. When P.T. Barnum could not buy the giant, he made a copy and exhibited it as the real thing, and the two fakes ended up drawing crowds in the same city at the same time.",
+   "The land around Syracuse is the heart of the Haudenosaunee world. By Onondaga tradition, on the shore of Onondaga Lake the Peacemaker and Hiawatha united five warring nations into the Haudenosaunee Confederacy, and the Onondaga have kept the Confederacy's council fire ever since. They showed the French Jesuits the lake's salt springs in 1654, and those brine springs built the city. The state seized the springs after the Revolution, and by the mid-1800s Syracuse — incorporated in 1825 beside the new Erie Canal — was producing much of the nation's salt. It was also a stronghold of abolition. In October 1851 a crowd broke into the city police office and freed William Henry, known as Jerry, a man arrested as a fugitive slave, and smuggled him to Canada; the Jerry Rescue became one of the most famous acts of defiance against the Fugitive Slave Act.",
+   "Salt gave way to soda ash, typewriters, cars, air conditioners and electronics. The Solvay Process Company opened beside the lake in 1884, Carrier moved its air-conditioning business to the city in the 1930s, and Syracuse University, founded in 1870, grew into a major research school. In 1954 Danny Biasone, the owner of the Syracuse Nationals basketball team, invented the 24-second shot clock to keep teams from stalling, and arguably saved professional basketball. Heavy industry left the lake so poisoned with mercury and chemical waste that it was placed on the Superfund list in 1994. The cleanup has brought it slowly back to life."
+  ],
+  "deepTitle": "Salt and snow",
+  "deep": [
+   "In 1656 French Jesuits and soldiers built a mission called Sainte-Marie among the Iroquois on the shore of Onondaga Lake. Two years later, hearing rumours of a plot against them, they decided to leave without being stopped. They secretly built boats, then threw a huge feast at which, by custom, guests were expected to eat everything served. When their Onondaga hosts fell asleep stuffed, the French slipped away down the river at night. The mission site on the lakeshore is now the Skä•noñh Great Law of Peace Center, which tells the story from the Onondaga side.",
+   "Salt boiling made the shore of Onondaga Lake an industrial landscape of kettles, vats and solar evaporation sheds. The state leased the springs to manufacturers and collected a tax on every bushel, and that revenue helped pay for the Erie Canal, which in turn carried Syracuse salt across the country to pack pork and preserve fish. Production peaked during the Civil War, when Union armies needed salt and Southern supplies were cut off, and the city still calls itself the Salt City.",
+   "The Cardiff Giant now lies in a pit at the Farmers' Museum in Cooperstown, while Barnum's copy has toured fairs and museums for more than a century. The hoax gave American English one of its most famous lines: the remark that there is a sucker born every minute, often credited to Barnum, was probably first said by David Hannum, one of the bankers who owned the original giant, about the crowds lining up to see Barnum's fake.",
+   "The Onondaga Nation remains a sovereign nation on its territory just south of the city, with its own government and the council fire of the Confederacy. In 2005 it filed a land rights action asking the courts to recognise that its lands had been illegally taken and to order the cleanup of Onondaga Lake; the courts dismissed it, but the nation continues to press its case, and it has become a strong voice in the effort to restore the lake it considers sacred."
+  ]
+ },
+ "hero": {
+  "file": "Syracuse NY (cropped).jpg",
+  "alt": "Downtown Syracuse, New York, from the air with Onondaga Lake beyond"
+ }
+}

@@ -1,0 +1,285 @@
+{
+ "id": "haida-gwaii-bc",
+ "group": "canada-2",
+ "place": {
+  "id": "haida-gwaii-bc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Queen Charlotte / Skidegate",
+  "name": "Haida Gwaii",
+  "lat": 53.2533,
+  "lon": -132.0813,
+  "elevationM": 15,
+  "reliefContext": "Archipelago 100+ km off the BC mainland; exposed to North Pacific, with the Queen Charlotte Mountains rising to 1,100 m on the west coast.",
+  "biome": "Hyper-maritime temperate rainforest",
+  "koppen": "Cfb",
+  "archetypes": [
+   "hyper-maritime",
+   "cool-summer-maritime",
+   "cloud-forest"
+  ],
+  "drivers": [
+   "marine-layer",
+   "orographic-lift",
+   "upwelling"
+  ],
+  "summaryShort": "An archipelago in the Gulf of Alaska where July highs rarely exceed 17°C and winter rarely freezes — one of the most climatologically moderated places in Canada.",
+  "summaryImmersive": "Haida Gwaii (the Queen Charlotte Islands) sits in the open Pacific 100 km west of the British Columbia mainland, and the ocean fully owns the climate. Summers never warm past the mid-teens on the west coast; winters rarely freeze on the east. Fog, swell, and Sitka spruce rainforest define everyday life. The west coast receives more than 4,000 mm of rain annually — among the wettest places in Canada. The east coast, in the islands' own rain shadow, receives closer to 1,300 mm. The islands are home to unique subspecies found nowhere else, the product of post-glacial refugium isolation.",
+  "whyDistinct": "Deeply oceanic position + Queen Charlotte Mountains creating a strong internal rain shadow. The Sitka-spruce rainforests on the west coast are among the wettest and most intact on the continent.",
+  "climate": {
+   "tempHighC": [
+    5,
+    6,
+    7,
+    10,
+    13,
+    15,
+    17,
+    17,
+    15,
+    11,
+    7,
+    5
+   ],
+   "tempLowC": [
+    1,
+    1,
+    2,
+    4,
+    6,
+    9,
+    11,
+    12,
+    9,
+    6,
+    3,
+    1
+   ],
+   "precipMm": [
+    250,
+    180,
+    160,
+    130,
+    100,
+    85,
+    80,
+    100,
+    180,
+    320,
+    300,
+    280
+   ],
+   "humidity": [
+    82,
+    80,
+    78,
+    77,
+    78,
+    80,
+    82,
+    83,
+    84,
+    85,
+    83,
+    82
+   ],
+   "sunshinePct": [
+    28,
+    32,
+    38,
+    45,
+    52,
+    55,
+    58,
+    55,
+    42,
+    32,
+    28,
+    25
+   ],
+   "annualPrecipMm": 2165,
+   "frostFreeDays": 265,
+   "hardinessZone": "8a",
+   "diurnalSummerC": 6
+  },
+  "soil": {
+   "texture": "Podzolic forest soils over glacial till",
+   "drainage": "imperfect",
+   "phRange": [
+    4.5,
+    5.5
+   ],
+   "organicMatterPct": [
+    8,
+    15
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 56,
+   "growsWell": [
+    "Potatoes",
+    "Greens",
+    "Berries",
+    "Apples (some)"
+   ],
+   "tricky": [
+    "Heat-loving crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 74,
+   "microclimateUniqueness": 82,
+   "comfort": 50,
+   "resilience": 70,
+   "growability": 56,
+   "tradeoff": 60
+  },
+  "liveSignals": {
+   "costPressure": 50,
+   "accessFriction": 86,
+   "note": "Archipelago accessible only by Inland-Passage ferry or air; medical and supply logistics are a defining daily reality.",
+   "sources": [
+    {
+     "label": "BC Stats — North Coast region",
+     "url": "https://www2.gov.bc.ca/gov/content/data/statistics"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  },
+  "relocationFit": [
+   "rainforest residents",
+   "Haida Nation community",
+   "cool-climate purists"
+  ],
+  "travelFit": [
+   "Gwaii Haanas National Park",
+   "Haida cultural tourism",
+   "ancient cedar forests"
+  ],
+  "whoWouldLove": "Those who love cool, wet, remote rainforest country.",
+  "whoMightNot": "Anyone requiring sun, warmth, or easy travel.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Haida Gwaii feels like the Pacific made archipelago — 100 km off the BC mainland where July highs rarely exceed 17°C, winter rarely freezes, fog and swell define daily life, and the west coast receives more than 4000 mm while the east coast sits in the islands' own rain shadow.",
+  "seasons": {
+   "winter": "Mild and wet — highs near 5°C, nights near 1°C, storms stacking against the Queen Charlotte Mountains, and snow rare at sea level.",
+   "spring": "Slow brightening — highs climbing through the low teens, salmonberry greening the forest floor, and the first dry windows measured in days not weeks.",
+   "summer": "Cool and precious — highs near 17°C on the west coast, marine layer most mornings, and locals treat a sunny August week like a gift.",
+   "autumn": "The big rains return — October and November can each exceed 300 mm on the west coast, rivers swell, and Gwaii Haanas closes for the season."
+  },
+  "travelerFit": "Visitors come for Gwaii Haanas, Haida cultural tourism, and ancient cedar forests in one of Canada's most remote archipelagos.",
+  "residentFit": "It rewards rainforest residents and cool-climate purists who accept ferry-or-flight-only access and medical logistics as daily reality.",
+  "texture": "A real-tradeoff place: access friction ranks among the highest in the atlas — warmth and easy travel seekers need a different pin."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Sandspit A normal 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Modest warming; ocean acidification significant; storm intensity rising.",
+   "outlook2100": "Hyper-maritime character persists; long-term impacts on salmon, forests.",
+   "keyShifts": [
+    {
+     "variable": "Storm intensity",
+     "direction": "up"
+    },
+    {
+     "variable": "Ocean pH",
+     "direction": "down"
+    },
+    {
+     "variable": "Winter rain intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Climatic moderation is robust; cultural/ecological pressures from ocean change are real."
+  }
+ },
+ "history": {
+  "why": "A hundred kilometres off the British Columbia mainland, Haida Gwaii is owned by the North Pacific. The Queen Charlotte Mountains lift west-coast rain past 4,000 mm in places while the east shore sits in a local rain shadow nearer 1,300 mm. Summers stay cool; east-coast winters rarely hard-freeze. Fog, swell, and Sitka spruce are the daily facts. Vancouver Island’s west coast is a cousin, not a twin: these islands sit farther offshore, with unique subspecies from post-glacial isolation. This is hyper-maritime rainforest, not a slightly wetter Vancouver Island, and ferry schedules are part of the climate.",
+  "seasons": {
+   "winter": "Mild, wet and stormy — afternoons near 7°C, nights just above freezing, and Pacific storms that bring gales, torrential rain and huge seas, especially on the exposed west coast. Snow falls occasionally on the mountains but rarely at sea level. The ferries to the mainland are often cancelled, and the islands turn inward.",
+   "summer": "Cool, misty and green — afternoons near 16°C, nights around 11°C, and frequent fog and drizzle, broken by sunny spells when the islands glow. Bald eagles perch everywhere, whales pass offshore, and kayakers paddle the remote coasts of Gwaii Haanas to visit ancient village sites."
+  },
+  "contrasts": [
+   {
+    "label": "The west coast of Moresby Island (≈60 km SW)",
+    "note": "Facing the open Pacific, the outer coast takes the full force of the storms and gets roughly twice the rain of the sheltered east-coast villages."
+   },
+   {
+    "label": "Prince Rupert (≈150 km NE, on the mainland)",
+    "note": "Across Hecate Strait, Prince Rupert is wetter still and a little colder in winter, at the foot of the Coast Mountains."
+   }
+  ],
+  "history": [
+   "In the autumn of 1985, Haida elders stood on a logging road on Lyell Island, in the south of Haida Gwaii, and refused to move. Logging companies were clear-cutting the island's ancient forests of cedar and spruce, and the Haida, who had lived on the islands for more than ten thousand years, were determined to stop them. Over the following weeks, Mounties arrested seventy-two people, including elders, some in their seventies and eighties, who wept as they were led away. The protest made headlines across Canada. In 1993 the Haida and the federal government agreed to create Gwaii Haanas, a national park reserve and Haida heritage site managed jointly by both, a model for cooperation between Indigenous nations and the government.",
+   "The Haida built a remarkable civilisation on these islands, with large villages of cedar plank houses, towering carved totem poles and great ocean-going canoes in which they travelled hundreds of kilometres to trade and raid. European fur traders arrived in the 1780s, and in 1862 a smallpox epidemic swept up the coast, killing most of the Haida; their population fell from perhaps ten thousand or more to fewer than a thousand. The survivors gathered in two villages, Skidegate and Old Massett, and many of the old villages were abandoned, their totem poles left to the forest or carried off to museums.",
+   "In the late twentieth century the Haida led a cultural renaissance, carving new poles and canoes and reclaiming their history. The sculptor Bill Reid, whose mother was Haida, created works such as The Spirit of Haida Gwaii, a huge bronze canoe filled with mythical creatures, which appeared on the Canadian twenty-dollar bill. In 2010 the islands' colonial name, the Queen Charlotte Islands, was officially changed to Haida Gwaii, islands of the people; the Haida formally returned the old name to the province in a carved bentwood box."
+  ],
+  "deepTitle": "Island people",
+  "deep": [
+   "SGang Gwaay, an abandoned Haida village on a small island at the southern tip of the archipelago, has some of the finest standing totem poles in the world. Its mortuary poles, which once held the remains of high-ranking Haida, stand weathered and grey along the shore. In 1981 it was named a UNESCO World Heritage Site, and Haida watchmen live there in summer to protect it.",
+   "Haida Gwaii's long isolation, at the edge of the continental shelf, has produced unique species found nowhere else, earning the islands the nickname the Galápagos of the North. They include a subspecies of black bear larger than mainland bears, a distinctive saw-whet owl and several plants that survived the ice age on small unglaciated areas.",
+   "For centuries a rare golden-needled Sitka spruce, known to the Haida as K'iid K'iyaas, grew beside the Yakoun River. The tree, sacred to the Haida, was about three hundred years old when, in 1997, a forest engineer named Grant Hadwin cut it down in protest against the logging industry. He vanished while kayaking to his trial and was never found. Cuttings from the tree have been grown into new saplings.",
+   "On 27 October 2012, a magnitude 7.8 earthquake struck off the west coast of Haida Gwaii, one of the largest ever recorded in Canada. It triggered a small tsunami and briefly stopped the flow of some hot springs in Gwaii Haanas, which had been a sacred place for the Haida. The springs later partly recovered."
+  ]
+ },
+ "hero": {
+  "file": "Gwaii Haanas (28210876994).jpg",
+  "alt": "Coastal forest and water in Gwaii Haanas on Haida Gwaii"
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "id": "clayton-ga",
+ "group": "usa-5",
+ "place": {
+  "id": "clayton-ga",
+  "tier": "C",
+  "country": "USA",
+  "region": "Georgia",
+  "municipality": "Clayton",
+  "name": "Clayton (Blue Ridge Front)",
+  "lat": 34.8781,
+  "lon": -83.404,
+  "elevationM": 590,
+  "reliefContext": "Northeast Georgia mountains at the Blue Ridge escarpment; sharp relief toward the Piedmont.",
+  "biome": "Cove hardwood and mesic forest",
+  "koppen": "Cfb",
+  "archetypes": [
+   "mild-winter-foothills",
+   "thermal-belt",
+   "cloud-forest"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "elevation-lapse-rate",
+   "aspect-slope"
+  ],
+  "summaryShort": "A Georgia mountain town where July afternoons stay closer to the upper 20s than the low 30s — rare in the Deep South.",
+  "summaryImmersive": "Clayton lies at about 590 m in the northeast corner of Georgia, at the foot of the Blue Ridge. Moist air from the Gulf is forced up the mountain front, and about 1810 mm of rain falls in a year, which makes this one of the wettest parts of Georgia. Elevation and cloud keep summer afternoons near 29°C, a few degrees below Atlanta, and nights cool to about 17°C. Winter is mild, with afternoons near 11°C, nights around freezing and a little snow. Waterfalls and shaded north-facing coves stay cool all summer. Heavy rain is the main risk, bringing floods and landslides on steep ground.",
+  "whyDistinct": "Orographic enhancement + escarpment elevation produces a montane island climate inside the humid subtropical belt — one of the strongest latitude–elevation decouplings in the Southeast.",
+  "climate": {
+   "tempHighC": [
+    11,
+    13,
+    17,
+    22,
+    26,
+    29,
+    30,
+    29,
+    26,
+    22,
+    16,
+    12
+   ],
+   "tempLowC": [
+    0,
+    1,
+    5,
+    9,
+    14,
+    17,
+    18,
+    18,
+    15,
+    9,
+    4,
+    1
+   ],
+   "precipMm": [
+    140,
+    125,
+    150,
+    120,
+    125,
+    130,
+    145,
+    130,
+    120,
+    110,
+    120,
+    135
+   ],
+   "snowCm": [
+    18,
+    14,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    10
+   ],
+   "annualPrecipMm": 1520,
+   "frostFreeDays": 180,
+   "hardinessZone": "7a"
+  },
+  "soil": {
+   "texture": "Acidic loam in coves; thin on ridges",
+   "drainage": "good",
+   "phRange": [
+    4.8,
+    6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 70,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Apples",
+    "Brassicas",
+    "Blueberries",
+    "Trout-lily natives"
+   ],
+   "tricky": [
+    "Heat-loving peppers without greenhouse"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 48,
+   "microclimateUniqueness": 72,
+   "comfort": 74,
+   "resilience": 54,
+   "growability": 70,
+   "tradeoff": 38
+  },
+  "relocationFit": [
+   "remote workers",
+   "hikers"
+  ],
+  "travelFit": [
+   "Bartram Trail",
+   "waterfalls"
+  ],
+  "whoWouldLove": "Southerners who want mountain climate without West Coast prices.",
+  "whoMightNot": "Those who need reliable hot summers for crops.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Clayton",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Clayton feels like Georgia's mountain refuge. Here the Blue Ridge escarpment rises abruptly from the Piedmont, wringing about 1,800 mm a year from moist Gulf air forced up its slopes, and at about 590 m July afternoons stay near 30°C, a few degrees cooler than the lowlands, under frequent afternoon thunderstorms; winter brings the occasional snow that closes the steep roads.",
+  "seasons": {
+   "winter": "Wet more than cold: about 500 mm of rain falls from December to February. Afternoons average 11°C, nights slip just under freezing, and a few snowfalls whiten the ridges each year.",
+   "spring": "Waterfalls run full, and the coves fill with wildflowers under still-bare hardwoods. Afternoons average about 21°C, with cool nights near 8°C.",
+   "summer": "Around 29°C in the afternoon and 17°C at night, with a thunderstorm building on many days. It is green, humid and noticeably easier than Atlanta.",
+   "autumn": "The driest months, though still not dry. Color peaks from late October into early November, with afternoons near 21°C and crisp mornings."
+  },
+  "travelerFit": "Visitors come for waterfalls, the Bartram Trail, Black Rock Mountain and the Chattooga River, usually as a weekend out of Atlanta.",
+  "residentFit": "It suits hikers, retirees and remote workers who want a small mountain town within about two hours of Atlanta, and who do not mind rain on a large share of days.",
+  "texture": "Rabun County is the wettest part of Georgia, and on steep slopes that means flash floods and washed-out roads, while thunderstorms bring down trees and power. Summers are milder than the lowlands, not cool."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Clayton 1 WSW",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Heavier extreme rain on slopes.",
+   "outlook2100": "Species migration upslope.",
+   "keyShifts": [
+    {
+     "variable": "Flash flood risk",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Forested slopes buffer erosion if kept intact."
+  }
+ },
+ "history": {
+  "why": "Clayton sits on the Blue Ridge escarpment, so moist southern flow has to rise, cool, and often rain before it ever reaches Atlanta’s heat island. Elevation near 590 m knocks July peaks out of the Deep South’s low-30s habit. North coves stay shockingly cool; south ridges take sun enough for experimental vines. It is still humid. It is not Atlanta. That latitude–elevation decoupling is the whole local climate, audible in waterfall gorges and visible in the cloud cap on Rabun Bald.",
+  "immersive": "Summer afternoons in Clayton often look like a storm is being assembled on purpose. Cloud builds on the escarpment, the air smells of wet rock and cove hardwood, and a shower can drop the temperature while the Piedmont stays white-hot an hour south. Mornings in north-facing hollows carry a chill that feels misplaced until the elevation is noticed. Winters are brief but real, with icing on 441 grades. The town is a crossroads: log trucks, leaf-season traffic, and a courthouse square that still behaves like a county seat rather than a theme village.",
+  "feel": "Clayton feels like the Deep South's mountain hideaway. High on the Blue Ridge in the northeast corner of Georgia, it gets cooler summers than the rest of the state, frequent rain from storms forced up the mountains, and the occasional real snow. Forests of oak, hickory and rhododendron cover the steep slopes, wild rivers rush through the gorges, and the old-time mountain culture of the Appalachians runs deep.",
+  "seasons": {
+   "winter": "Cool, wet and sometimes snowy — afternoons near 11°C, nights just below freezing, and frequent rain from storms pushing up the mountains, with a few snowfalls a year that can close the steep roads. On clear days the views from the ridges stretch for many kilometres through the bare trees.",
+   "spring": "Lush and rainy — afternoons warming from about 16°C in March to 25°C by late May, with dogwoods, rhododendrons and flame azaleas blooming in waves up the mountainsides. Rivers run high and the waterfalls are at their best.",
+   "summer": "Warm but tempered — afternoons near 29°C, nights around 17°C, and almost daily afternoon thunderstorms. The mountains offer relief from the heat of Atlanta, and rafters and kayakers head for the Chattooga River.",
+   "autumn": "Glorious — September afternoons near 26°C easing to about 16°C by November, crisp nights, and a riot of red, orange and gold leaves on the mountains by late October. Apples and pumpkins fill the roadside stands."
+  },
+  "travelerFit": "Visitors come for the waterfalls and trails of the Blue Ridge, the Chattooga River, where Deliverance was filmed, Tallulah Gorge, apple orchards and the cooler mountain summers of Rabun County.",
+  "contrasts": [
+   {
+    "label": "Highlands, NC (≈20 km NE, ≈650 m higher)",
+    "note": "Up on the plateau, summer afternoons run about 4°C cooler, and the rainfall is among the highest in the eastern United States."
+   },
+   {
+    "label": "Atlanta (≈150 km SW, ≈300 m lower)",
+    "note": "Down on the Piedmont, summer afternoons run several degrees hotter and muggier, and snow is rare."
+   }
+  ],
+  "history": [
+   "On 18 July 1970, the high-wire artist Karl Wallenda, sixty-five years old, stepped onto a cable some 300 m long stretched across Tallulah Gorge, just south of Clayton. About 210 m below him, the river roared over the rocks. Some thirty thousand people watched as he walked across, stopping twice in the middle to stand on his head. It took him about twenty minutes. Wallenda had been performing such stunts for decades, and the gorge was one of his most famous. Eight years later, at seventy-three, he fell to his death from a wire in Puerto Rico. Tallulah Gorge, once called the Niagara of the South for its waterfalls, is now a state park.",
+   "Five Cherokee trails met at the place where Clayton now stands, a crossroads in the mountains surrounded by Cherokee towns along the creeks. The naturalist William Bartram walked through in 1775, describing the plants and the people. Georgia took the land in an 1819 treaty with the Cherokee, created Rabun County, and gave the land away by lottery to settlers, who farmed the narrow valleys and raised cattle and hogs. In 1882 a railroad reached Tallulah Falls, and trainloads of tourists from Atlanta came to see the gorge. In 1913 the Georgia Railway and Power Company built a dam at the top of the falls, despite a long campaign to save them led by Helen Dortch Longstreet, the widow of the Confederate general James Longstreet.",
+   "In 1966 a young English teacher named Eliot Wigginton at the Rabun Gap–Nacoochee School, near Clayton, had his students interview elderly mountain people about their crafts, skills and stories, and publish their findings in a magazine they called Foxfire. The project became a series of bestselling books that preserved the knowledge of Appalachian life, from making soap to building log cabins. A few years later, the film Deliverance was shot on the Chattooga River and in Tallulah Gorge, bringing fame — and some unwanted stereotypes — to Rabun County."
+  ],
+  "deepTitle": "Foxfire country",
+  "deep": [
+   "The Foxfire books, beginning with The Foxfire Book in 1972, sold millions of copies and inspired a national movement of students recording local history. The Foxfire Museum and Heritage Center near Clayton preserves log cabins, tools and crafts collected by the students. The project's founder later left after a scandal, but the books remain a treasured record of Appalachian folk life.",
+   "Deliverance, released in 1972, starred Burt Reynolds and Jon Voight as city men whose canoe trip down a wild river turns deadly. The film made the Chattooga famous, and thousands of rafters and canoeists flocked to the river, some unprepared for its rapids; several drowned in the following years. Today the Chattooga is protected as a National Wild and Scenic River, and commercial rafting trips run its rapids every summer.",
+   "Helen Dortch Longstreet, who married the elderly General Longstreet in 1897, was a pioneering conservationist. She fought for years in the courts and the legislature to stop the Tallulah Falls dam and preserve the falls, which she considered one of the natural wonders of the South. She lost, but her campaign is remembered as one of the first major conservation battles in Georgia.",
+   "Black Rock Mountain State Park, just north of Clayton, is the highest state park in Georgia, with its summit at about 1,100 m. Its overlooks have views of four states on clear days. The Appalachian Trail passes through Rabun County, and the Bartram Trail follows the route of the eighteenth-century naturalist through the forests."
+  ]
+ },
+ "hero": {
+  "file": "Clayton, Georgia, is a city in Rabun County in the Blue Ridge Mountains 01.jpg",
+  "alt": "Main street storefronts in Clayton, Georgia, with Blue Ridge mountains behind"
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "id": "toluca-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "toluca-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Estado de México",
+  "municipality": "Toluca de Lerdo",
+  "name": "Toluca (Highest Major Mexican City)",
+  "lat": 19.2925,
+  "lon": -99.6532,
+  "elevationM": 2663,
+  "reliefContext": "Valley of Toluca at 2,663 m, the highest major valley in Mexico; Nevado de Toluca volcano (4,680 m) rises about 22 km southwest.",
+  "biome": "Pine-fir montane on volcanic ash",
+  "koppen": "Cwb",
+  "archetypes": [
+   "volcanic-upland",
+   "frost-hollow",
+   "basin-inversion"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "cold-air-drainage",
+   "inversion"
+  ],
+  "summaryShort": "At 2,663 m, the highest large city in North America — where winter nights commonly drop below freezing and summer afternoons rarely pass 23°C, even at 19°N.",
+  "summaryImmersive": "Toluca sits in one of the highest basins on Earth with a population over a million, more than 1,000 m higher than Denver and 400 m higher than Mexico City. The elevation alone strips nearly 20°C from what the tropical latitude would otherwise suggest. Afternoons rarely top 25°C even at peak sun; winter nights regularly drop to −4°C, with frost on car windows 30–60 mornings per year. Despite the latitude, snow falls lightly on some winter days. On clear mornings, the snow-capped Nevado de Toluca volcano looms over the valley. The basin geometry creates pronounced nocturnal inversions that trap cold air and urban emissions.",
+  "whyDistinct": "Extreme elevation (one of the highest major cities on Earth) + basin geometry + tropical latitude = the coldest-feeling city in Mexico despite its subtropical position.",
+  "climate": {
+   "tempHighC": [
+    19.8,
+    21.4,
+    23.4,
+    24.6,
+    24.8,
+    22.8,
+    21.4,
+    21.4,
+    21.2,
+    21.1,
+    20.8,
+    19.6
+   ],
+   "tempLowC": [
+    -0.4,
+    1.2,
+    3.8,
+    6.6,
+    8.4,
+    10.2,
+    9.8,
+    9.6,
+    9.2,
+    6.4,
+    2.6,
+    0.2
+   ],
+   "precipMm": [
+    12,
+    6,
+    10,
+    22,
+    62,
+    140,
+    176,
+    168,
+    142,
+    56,
+    18,
+    8
+   ],
+   "snowCm": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "humidity": [
+    60,
+    55,
+    50,
+    48,
+    54,
+    68,
+    74,
+    74,
+    72,
+    66,
+    62,
+    60
+   ],
+   "annualPrecipMm": 820,
+   "frostFreeDays": 200,
+   "hardinessZone": "9b",
+   "diurnalSummerC": 12,
+   "diurnalWinterC": 20
+  },
+  "soil": {
+   "texture": "Volcanic andisol, deep",
+   "drainage": "good",
+   "phRange": [
+    5.6,
+    6.8
+   ],
+   "waterHolding": "moderate",
+   "notes": "Fertile volcanic soils supporting some of Mexico's most productive agriculture."
+  },
+  "growability": {
+   "score": 58,
+   "growsWell": [
+    "Maize",
+    "Potatoes",
+    "Oats",
+    "Stone fruit",
+    "Mexican highland vegetables"
+   ],
+   "tricky": [
+    "Heat-loving crops",
+    "Frost-tender perennials in open valleys"
+   ],
+   "homeGarden": "Cool-season gardening year-round with frost protection December–February."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Basin traps urban emissions and regional smoke; frequent PM2.5 peaks."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Mexico City (2,240 m)",
+    "note": "Toluca is 400 m higher — 2–3°C cooler year-round and noticeably frostier in winter."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 48,
+   "microclimateUniqueness": 74,
+   "comfort": 62,
+   "resilience": 52,
+   "growability": 58,
+   "tradeoff": 46
+  },
+  "relocationFit": [
+   "altitude-loving urbanites"
+  ],
+  "travelFit": [
+   "Nevado de Toluca hiking",
+   "colonial architecture",
+   "traditional markets"
+  ],
+  "whoWouldLove": "Altitude enthusiasts, cool-climate seekers in Mexico.",
+  "whoMightNot": "Anyone sensitive to thin air or winter cold.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Toluca de Lerdo municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Toluca feels like the tropics with the heat switched off. At about 2,660 m, higher than Mexico City, the thin air makes the sun sharp and the shade chilly: winter afternoons near 20°C fall to frosty dawns, May tops out near 25°C, and the summer rains, often with hail, turn the maize valley green beneath the Nevado de Toluca.",
+  "seasons": {
+   "winter": "Frost whitens the valley on many mornings. Nights average 2°C, and sunny afternoons recover to about 21°C. The Nevado de Toluca is often white at the summit.",
+   "spring": "The warmest season, though only about 25°C by day. Skies turn hazy, and the first storms arrive in May.",
+   "summer": "Rain on most afternoons, often with hail, about 490 mm over three months. Days reach only about 22°C and nights fall to 9°C.",
+   "autumn": "When the rains stop in October the air sharpens. Afternoons average 22°C, nights 7°C, and frost returns in November."
+  },
+  "travelerFit": "Visitors come for the Cosmovitral, a botanical garden under stained glass, the arcades of the center, and the crater lakes of the Nevado de Toluca.",
+  "residentFit": "An industrial state capital an hour west of Mexico City. It suits people who work in manufacturing or government and prefer cool weather.",
+  "texture": "The cold is modest by northern standards but hard to escape in unheated buildings. Air quality in the basin is often poor, with smoke from seasonal burning adding to industrial and traffic pollution."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Toluca observatory 1991–2020",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warming moderated by elevation; frost nights decreasing; summer afternoon highs rising 1–2°C.",
+   "outlook2100": "Valley may lose its frost character; basin-inversion pollution events may change character.",
+   "keyShifts": [
+    {
+     "variable": "Frost nights",
+     "direction": "down"
+    },
+    {
+     "variable": "Urban heat + pollution",
+     "direction": "up"
+    },
+    {
+     "variable": "Monsoon intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation is a buffer; the basin pollution problem is the most immediate risk."
+  }
+ },
+ "history": {
+  "why": "At 2,663 m, Toluca is high enough to subtract roughly a climate zone from its 19 °N latitude. Peak-sun afternoons often stay near or below 23 °C; winter nights regularly frost, with tens of mornings a year glazing windshields. Basin inversions pond cold air and urban emissions until the sun breaks them. Mexico City, 400 m lower, is the nearest lesson that a few hundred metres of elevation is a different winter.",
+  "feel": "Toluca feels like a city on the roof of Mexico. At about 2,660 m, it is the highest major city in North America, sprawling across a broad, flat valley of maize fields and factories beneath the great volcano of the Nevado de Toluca, whose summit is often dusted with snow. The air is thin, cool and bright, the sun burns but the shade is chilly, and every evening the temperature plunges. Winters are dry and frosty, summers cool and rainy, and no month is ever truly hot.",
+  "seasons": {
+   "winter": "Cold, dry and brilliant — afternoons near 21°C in the strong sun, but nights dropping to about 2°C and often below freezing, with heavy frosts in the valley and the occasional dusting of snow. The Nevado gleams white on the horizon. Houses are rarely heated, so residents bundle up at night.",
+   "spring": "Mild and windy — afternoons near 25°C, the warmest of the year, nights still chilly, and dust blowing across the dry fields until the first thunderstorms arrive in May.",
+   "summer": "Cool and wet — afternoons near 22°C, nights around 9°C, and heavy rain most afternoons, often with hail. The valley turns green, the maize grows tall, and the city sees more grey skies than sunshine.",
+   "autumn": "Fresh and gradually drying — afternoons near 22°C, the rains easing in October, and cold, clear nights returning by November, when the first frosts touch the fields."
+  },
+  "residentFit": "It suits families, factory and government workers who want a cool, high-altitude city near Mexico City without its prices, and who are content with cold nights, frosty winters and summer rains.",
+  "history": [
+   "In the 1470s the Aztec emperor Axayácatl led his armies over the mountains from Tenochtitlan into the Toluca valley, a land of lakes and maize fields shared by the Matlatzinca, Otomí, Mazahua and Nahua peoples. At the town of Xiquipilco an Otomí warrior wounded the emperor in the leg, and he barely escaped with his life. But the Aztecs conquered the valley, and its people were forced to pay tribute in maize, beans and warriors. Flushed with victory, Axayácatl then marched west against the Purépecha empire, and suffered one of the worst defeats in Aztec history. The Matlatzinca capital, Calixtlahuaca, with its circular temple to the wind god Ehécatl, still stands on a hill just outside Toluca.",
+   "After the Spanish conquest, the Toluca valley became part of the vast estates granted to Hernán Cortés by the king, and Franciscan friars built churches and converted its people in the 1520s. The town grew into a market centre and granary for Mexico City, and in 1830 it became the capital of the State of Mexico. In 1861 it added the name of the liberal politician Miguel Lerdo de Tejada, becoming Toluca de Lerdo. Its long arcaded streets, the portales, built in the nineteenth century, still shelter shops selling local sweets, cheeses and the famous chorizo of Toluca.",
+   "In the twentieth century, highways and railways linked Toluca to Mexico City, only about 60 km away, and the valley filled with factories, including car plants, breweries and food processors. Its population boomed, and today it is the centre of one of the largest metropolitan areas in Mexico. The Nevado de Toluca, which looms over the valley, was declared a national park in 1936, and every weekend crowds of city dwellers drive up its slopes to walk around the lakes in its crater."
+  ],
+  "deepTitle": "Under the Nevado",
+  "deep": [
+   "The Nevado de Toluca, or Xinantécatl, rises to about 4,680 m, the fourth highest peak in Mexico. Its crater holds two lakes, the Lake of the Sun and the Lake of the Moon, at more than 4,200 m above sea level. Archaeologists diving in the icy water have found ancient offerings of copal incense, carved wooden sceptres and other objects, left by people who believed the lakes were sacred.",
+   "The Cosmovitral, in the centre of Toluca, is an old market hall transformed in 1980 into a botanical garden, its walls filled with huge stained-glass windows designed by the artist Leopoldo Flores. The windows, covering thousands of square metres of glass, depict the struggle between light and darkness, and as the sun moves through the sky they bathe the garden's plants in coloured light.",
+   "Toluca's chorizo is famous across Mexico, especially the green chorizo, coloured with chillies, tomatillos and herbs, and the city's sweets, such as candied fruits and alfeñique, sugar figures made for the Day of the Dead, are sold under the portales. The Alfeñique Fair, held each October, fills the arcades with sugar skulls and animals.",
+   "Toluca's cool climate comes from its great height. At about 2,660 m, it is some 400 m higher than Mexico City and a few degrees colder, with frosts on many winter nights. The valley's rich volcanic soil and cool, wet summers are ideal for growing maize, and also for flowers, which are grown in greenhouses in the surrounding towns and sent all over the country."
+  ]
+ },
+ "hero": {
+  "file": "Toluca a los pies del nevado.jpg",
+  "alt": "Toluca at the foot of the Nevado on the high Mexican volcanic belt"
+ }
+}

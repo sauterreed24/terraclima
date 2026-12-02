@@ -1,0 +1,272 @@
+{
+ "id": "port-townsend-wa",
+ "group": "usa-2",
+ "place": {
+  "id": "port-townsend-wa",
+  "tier": "C",
+  "country": "USA",
+  "region": "Washington",
+  "municipality": "Port Townsend",
+  "name": "Port Townsend",
+  "lat": 48.117,
+  "lon": -122.7604,
+  "elevationM": 30,
+  "reliefContext": "Northeast tip of the Olympic Peninsula, at the hinge between Puget Sound and the Strait of Juan de Fuca.",
+  "biome": "Douglas-fir / madrone woodland",
+  "koppen": "Csb / Cfb margin",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "cool-summer-maritime",
+   "gap-wind-corridor"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "marine-layer",
+   "gap-winds"
+  ],
+  "summaryShort": "Sequim's Victorian cousin — a rain-shadow port where summer actually arrives, with 16-hour solstice days.",
+  "summaryImmersive": "Port Townsend sits in the same Olympic rain shadow as Sequim but with an exposed hinge-point character: the Strait of Juan de Fuca channels both sun and wind in from the west. The result is a mild, partly-sunny maritime climate with roughly half the rainfall of Seattle only 60 km south. The preserved Victorian downtown is a byproduct of the place's late-19th-century boomtown misfire; the climate is the daily reason people stay.",
+  "whyDistinct": "Double geography — Olympic rain shadow plus Strait gap — produces unusual mildness and relative sun for 48° north latitude.",
+  "climate": {
+   "tempHighC": [
+    7.2,
+    8.6,
+    10.9,
+    13.6,
+    16.7,
+    19.2,
+    21.4,
+    21.7,
+    19.8,
+    14.9,
+    10.1,
+    7.3
+   ],
+   "tempLowC": [
+    2.3,
+    2.8,
+    3.9,
+    5.4,
+    7.9,
+    10.3,
+    11.8,
+    12,
+    10.4,
+    7.2,
+    4.4,
+    2.3
+   ],
+   "precipMm": [
+    88,
+    64,
+    56,
+    42,
+    36,
+    28,
+    18,
+    22,
+    32,
+    68,
+    106,
+    108
+   ],
+   "humidity": [
+    82,
+    78,
+    75,
+    72,
+    72,
+    74,
+    75,
+    76,
+    78,
+    82,
+    84,
+    83
+   ],
+   "sunshinePct": [
+    42,
+    48,
+    55,
+    62,
+    68,
+    72,
+    78,
+    76,
+    68,
+    52,
+    40,
+    38
+   ],
+   "annualPrecipMm": 668,
+   "frostFreeDays": 250,
+   "hardinessZone": "8b"
+  },
+  "soil": {
+   "texture": "Glacial till over outwash gravel",
+   "drainage": "good",
+   "phRange": [
+    5.6,
+    6.6
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 70,
+   "hardinessZone": "8b",
+   "growsWell": [
+    "Lavender",
+    "Cool-climate wine grapes (marginal)",
+    "Berries",
+    "Herbs"
+   ],
+   "tricky": [
+    "Long-season heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 54,
+   "microclimateUniqueness": 80,
+   "comfort": 80,
+   "resilience": 74,
+   "growability": 70,
+   "tradeoff": 28
+  },
+  "liveSignals": {
+   "costPressure": 56,
+   "accessFriction": 36,
+   "note": "Victorian downtown has tightened the housing market; Kingston / Edmonds ferries plus the 101 drive to Sea-Tac shape day-to-day logistics.",
+   "sources": [
+    {
+     "label": "Niche — Port Townsend WA",
+     "url": "https://www.niche.com/places-to-live/port-townsend-jefferson-wa/"
+    },
+    {
+     "label": "NOAA — Port Townsend climate normals",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "creative remote workers",
+   "retirees"
+  ],
+  "travelFit": [
+   "Victorian architecture",
+   "wooden boat culture"
+  ],
+  "whoWouldLove": "Anyone who wants Pacific Northwest life with fewer gray days.",
+  "whoMightNot": "Housing-price-sensitive — Jefferson-County medians track the Olympic Peninsula migration boom.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Port Townsend feels like Sequim's Victorian cousin — rain-shadow mildness at 48° north with Strait-gap sun, half Seattle's rainfall, and solstice days long enough to make gardeners optimistic.",
+  "seasons": {
+   "winter": "Maritime mild — highs near 7°C, nights near 2°C, and rain that arrives in Pacific fronts rather than all-day drizzle; snow is rare at sea level.",
+   "spring": "Lengthening light — highs climb through the low teens, rhododendrons and madrones bloom, and the first ferry-season weekends fill the waterfront.",
+   "summer": "The payoff season — highs near 21°C, 16-hour solstice days, lavender and cool-climate grapes on south slopes, and marine layer that usually burns off by noon.",
+   "autumn": "Return of the rains — October doubles summer precipitation, wooden boats go on the hard, and the Victorian downtown glows under low-angle light."
+  },
+  "travelerFit": "Visitors come for wooden-boat culture, Victorian architecture, and Olympic Peninsula access without Forks-level gloom.",
+  "residentFit": "It rewards creative remote workers and retirees who want Pacific Northwest life with more sun — if they can navigate Jefferson County housing pressure.",
+  "texture": "It is an easy place to settle into: no single hazard dominates, though drought stress and smoke seasons are creeping into the Strait corridor."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Port Townsend coop 1991–2020",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Slightly drier, warmer summers; growing season lengthening.",
+   "outlook2100": "Continued maritime moderation with summer heat events.",
+   "keyShifts": [
+    {
+     "variable": "Summer dry spells",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Exceptional climate resilience; tight water supply is the constraint."
+  }
+ },
+ "history": {
+  "why": "Olympic rain shadow and a Strait gap share the same hinge. Storms dump on the west Olympics, then the air descending toward Discovery Bay and Admiralty Inlet arrives drier and often sunnier than Seattle, only sixty kilometres south. The Strait of Juan de Fuca also channels wind and marine cloud, so mildness comes with exposure rather than stillness. Port Townsend's Victorian streets sit in that double geography: less rain than the west-end rainforest, more wind than a sheltered Puget cove, and long June evenings at forty-eight degrees north.",
+  "immersive": "Port Townsend sits in the same Olympic rain shadow as Sequim but with an exposed hinge-point character: the Strait of Juan de Fuca channels both sun and wind in from the west. The result is a mild, partly-sunny maritime climate with roughly half the rainfall of Seattle only 60 km south. Fort Worden's bluff takes that strait wind full in the face; the Victorian streets a kilometre inland feel kinder. Garry oak and madrone mark the drier ground. June evenings run long at 48°N, a light people move here for. The preserved downtown is a byproduct of the place's late-19th-century boomtown misfire; the climate is the daily reason people stay, wind and ferry weather included.",
+  "seasons": {
+   "winter": "Grey but gentle — afternoons near 8°C, nights near 2°C, and storms that arrive already wrung out by the Olympics, so the town gets roughly half of Seattle's winter rain. The real weather is wind: southeasterly gales funnel up Admiralty Inlet and cancel ferries to Whidbey Island when the chop builds. Snow comes most winters but rarely lasts.",
+   "summer": "Bright, breezy, and seldom hot — afternoons near 22°C, nights near 11°C, and long northern evenings that stay light until almost ten. A westerly off the Strait of Juan de Fuca fills the sails in the bay and cools the bluff at Fort Worden; fog sometimes slides in at dawn and burns away by mid-morning."
+  },
+  "contrasts": [
+   {
+    "label": "Seattle (≈60 km SE)",
+    "note": "Outside the rain shadow, Seattle gets about twice Port Townsend's yearly rain and cloudier winters, but warmer summer afternoons."
+   },
+   {
+    "label": "Sequim (≈50 km W)",
+    "note": "Deeper in the Olympic lee, Sequim is slightly drier and calmer; Port Townsend trades a little extra rain for its constant Strait breeze."
+   }
+  ],
+  "history": [
+   "In the 1880s Port Townsend was certain it was about to become the San Francisco of the north. It was the official port of entry for Puget Sound, every ship coming in from the Pacific stopped there to clear customs, and the railroads, everyone agreed, would surely end at its deep harbour. Speculators threw up brick hotels, banks and mansions on the bluff, and the waterfront filled with saloons, brothels and boarding houses where sailors were sometimes drugged and shanghaied onto outbound ships. Then the railroads chose Seattle and Tacoma, the depression of 1893 arrived, and the boom died almost overnight — leaving one of the best-preserved Victorian seaports in America.",
+   "The S'Klallam village of qatáy stood on the beach long before any of that, facing the meeting of the Strait of Juan de Fuca and Admiralty Inlet. Its leader, Chetzemoka, whom settlers nicknamed the Duke of York, befriended the first Americans who arrived in 1851 and tried for years to keep the peace as their numbers grew. After the 1855 Treaty of Point No Point, officials pressed the S'Klallam to move to a distant reservation, and in 1871 an Indian agent burned the remaining houses on the beach. Many families returned to nearby shores anyway; their descendants form the Jamestown, Port Gamble and Lower Elwha Klallam tribes.",
+   "At the turn of the century the army built Fort Worden on the bluff above town, one corner of a triangle of gun batteries meant to stop enemy fleets from entering Puget Sound. The guns never fired in anger, and the fort later became a state park — and the set for the 1982 film An Officer and a Gentleman. The Victorian buildings that nobody could afford to tear down became the town's fortune, drawing artists, wooden-boat builders and writers; the Wooden Boat Festival has filled the harbour every September since 1977. The paper mill on the edge of town still runs, and the ferry to Whidbey Island remains the town's front door."
+  ],
+  "deepTitle": "City of dreams",
+  "deep": [
+   "Port Townsend's boom was built almost entirely on expectation. Businessmen raised the Hastings Building, the Hotel Waterstreet and grand homes like the Ann Starrett Mansion, and when rumours spread that a transcontinental line was coming, prices soared; the connection never arrived. By the mid-1890s many of the brick blocks stood half empty, and the town shrank from several thousand people to a fraction of that. Its nickname, the City of Dreams, was meant at first without irony.",
+   "Chetzemoka was born at qatáy and visited San Francisco as a young man, returning convinced that the newcomers could not be driven away and must be lived with. He is buried in the town cemetery, and a park on the bluff carries his name. The village site is now marked by an interpretive trail with S'Klallam place names, and canoe families from across the Salish Sea land on the beach at Fort Worden during the annual Tribal Canoe Journeys.",
+   "Fort Worden, Fort Flagler on Marrowstone Island and Fort Casey on Whidbey Island were built in the 1890s and early 1900s with disappearing guns that rose over concrete walls to fire and then dropped back out of sight. Aircraft made them obsolete within a generation. After the army left, the barracks, officers' row and the balloon hangar were turned into an arts centre, conference grounds and the Port Townsend Marine Science Center.",
+   "The waterfront's rowdy reputation was earned. Sailors, loggers and fishermen crowded the bars on Water Street, while respectable families lived uptown on the bluff and, legend has it, had a separate set of stairs to avoid walking through the lower town. The rain-shadow sunshine that the town now advertises is real enough: Port Townsend gets roughly half of Seattle's yearly rain, and noticeably more of its summer sun."
+  ]
+ },
+ "hero": {
+  "file": "Adventuress Schooner Port Townsend Marina , Washington State.jpg",
+  "alt": "Port Townsend marina and wooden-boat waterfront on the Olympic rain shadow edge"
+ }
+}

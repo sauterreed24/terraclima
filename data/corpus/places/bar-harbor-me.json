@@ -1,0 +1,293 @@
+{
+ "id": "bar-harbor-me",
+ "group": "usa-4",
+ "place": {
+  "id": "bar-harbor-me",
+  "tier": "C",
+  "country": "USA",
+  "region": "Maine",
+  "municipality": "Bar Harbor",
+  "name": "Bar Harbor (Downeast)",
+  "lat": 44.3876,
+  "lon": -68.2039,
+  "elevationM": 20,
+  "reliefContext": "East-facing fjord-like coastline near Acadia National Park; cold Labrador Current influence.",
+  "biome": "Spruce–fir coastal forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "fjord-inlet",
+   "cool-summer-maritime",
+   "fog-belt-coast"
+  ],
+  "drivers": [
+   "marine-layer",
+   "polar-jet-exposure",
+   "orographic-lift"
+  ],
+  "summaryShort": "Cool, foggy summers and stormy shoulder seasons on Mount Desert Island — classic Downeast maritime under Labrador Current air.",
+  "summaryImmersive": "Bar Harbor sits on Mount Desert Island on the Maine coast, beside Acadia National Park. The Gulf of Maine is cold all year, so summer afternoons reach only about 24°C and sea fog often moves in when warm air crosses the water. Winter is cold, with afternoons near 1°C and nights near −8°C, though milder than inland Maine, and nor'easters bring heavy snow, rain or a mix of both. About 1370 mm of precipitation falls in a year, with the most from October to December. Early autumn is the clearest season, when the hardwoods turn colour against dark granite. Coastal storms are the main hazard.",
+  "whyDistinct": "Complex island-interior circulation + Acadia orography creates micro-varies within a few kilometers of coastline.",
+  "climate": {
+   "tempHighC": [
+    0,
+    1,
+    4,
+    9,
+    14,
+    18,
+    22,
+    22,
+    18,
+    12,
+    7,
+    3
+   ],
+   "tempLowC": [
+    -9,
+    -8,
+    -4,
+    1,
+    6,
+    10,
+    13,
+    13,
+    9,
+    4,
+    0,
+    -5
+   ],
+   "precipMm": [
+    120,
+    105,
+    110,
+    110,
+    100,
+    110,
+    95,
+    95,
+    110,
+    120,
+    125,
+    130
+   ],
+   "humidity": [
+    74,
+    74,
+    76,
+    76,
+    78,
+    80,
+    82,
+    82,
+    80,
+    78,
+    76,
+    74
+   ],
+   "annualPrecipMm": 1330,
+   "frostFreeDays": 150,
+   "hardinessZone": "5b",
+   "sunshinePct": [
+    45,
+    50,
+    55,
+    55,
+    55,
+    60,
+    60,
+    60,
+    55,
+    50,
+    40,
+    38
+   ]
+  },
+  "soil": {
+   "texture": "Thin stony podzol on granite",
+   "drainage": "good",
+   "phRange": [
+    4.8,
+    6
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 50,
+   "growsWell": [
+    "Blueberries",
+    "Cool greens",
+    "Hardy apples"
+   ],
+   "tricky": [
+    "Long-season tomatoes"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 74,
+   "comfort": 60,
+   "growability": 50,
+   "resilience": 54,
+   "tradeoff": 44
+  },
+  "liveSignals": {
+   "costPressure": 62,
+   "accessFriction": 44,
+   "note": "Acadia-season housing spikes in summer; year-round services cluster in Bar Harbor with limited winter flights via Bangor.",
+   "sources": [
+    {
+     "label": "NOAA — Hancock County climate normals",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    },
+    {
+     "label": "NPS — Acadia visitation context",
+     "url": "https://www.nps.gov/acad/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "hospitality workers",
+   "retirees"
+  ],
+  "travelFit": [
+   "Acadia",
+   "whale watching"
+  ],
+  "whoWouldLove": "Granite-coast hikers and blueberry fans.",
+  "whoMightNot": "Budget travelers in peak July.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Bar Harbor feels like the North Atlantic running into a mountain range. Acadia's granite domes rise straight out of the cold Gulf of Maine, so July afternoons settle around 25°C and fog can swallow the harbour while Cadillac's summit sits in sun; winters are long and raw, with nor'easters hurling snow, sleet and rain off the sea.",
+  "seasons": {
+   "winter": "Quiet and raw. Afternoons hover near 1°C, nights near −8°C, and nor'easters bring snow that often turns to sleet or rain as ocean air wraps in. Much of the town closes until spring.",
+   "spring": "Late and damp, held back by a Gulf of Maine that is still near its coldest. Afternoons reach about 11°C, and fog forms whenever mild air crosses the water.",
+   "summer": "Afternoons average 24°C and nights 13°C, with fog banks drifting in and out of Frenchman Bay. Inland Maine can be far hotter on the same day.",
+   "autumn": "The clearest air of the year arrives in September and October. Hardwoods color against the spruce, afternoons run near 15°C, and by November the coastal storms are back."
+  },
+  "travelerFit": "Acadia National Park is the reason to come: the carriage roads, Cadillac Mountain and whale-watching boats out of the harbor. The season runs from late May to mid-October.",
+  "residentFit": "It suits people who can make a living from a five-month visitor season or who bring their income with them, and who like a small island town that goes very quiet in winter.",
+  "texture": "Coastal storms are the main hazard, with surge and wave damage along the shore roads and wharves. Seasonal closures and a housing market shaped by summer rentals are the everyday costs."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Hancock County stations",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Town of Bar Harbor — municipal context",
+    "kind": "other",
+    "url": "https://www.barharbormaine.gov/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer Gulf of Maine waters; shifting lobster and fish regimes.",
+   "outlook2100": "Fog frequency uncertain.",
+   "keyShifts": [
+    {
+     "variable": "Ocean temperature",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Tourism economy tied to park and marine conditions."
+  },
+  "deepSections": [
+   {
+    "id": "bar-harbor-downeast-fog-and-island-buffer",
+    "title": "Cold water, fog and the island's cool summer",
+    "paragraphs": [
+     "Bar Harbor is on Mount Desert Island, in the cold water of the Gulf of Maine. When warm, humid summer air moves over that water it cools to its dew point and fog forms, often thick enough to hide the harbour. Summer afternoons average about 24°C, and a sea breeze keeps the shore cooler than the mainland a short drive inland.",
+     "Conditions change with height and with distance from the open sea. Cadillac Mountain, 466 m, can stand in sunshine above a fog bank, or in cloud while the village is clear. The town faces Frenchman Bay on the island's sheltered side, so it is less foggy than the outer shore near Otter Cliffs. Winter is cold, with snow, rain and nor'easters."
+    ]
+   },
+   {
+    "id": "bar-harbor-tourism-and-winter-isolation",
+    "title": "A summer town in winter",
+    "paragraphs": [
+     "Acadia National Park and cruise ships bring several million visitors a year, nearly all between May and October. Seasonal rentals and second homes take up much of the housing, and year-round rents are high compared with local wages. Mount Desert Island Hospital handles everyday care. Bangor, about an hour and a quarter away, has the specialists and the nearest sizeable airport.",
+     "From November to April many restaurants and shops close and the town is quiet. Nor'easters can cut power for a day or more. Winter storms in January 2024 damaged the Shore Path and waterfront buildings. Year-round work is limited outside health care, the research laboratories and the college. Anyone planning to stay through winter should plan for that season as well as the summer."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Bar Harbor’s climate is cold-current marine air meeting island mountains. The Labrador Current keeps summers cool and fog-prone; Acadia’s ridges wring extra rain and create pockets of different wind and cloud a few kilometres apart. Winters are milder than interior Maine because of the water, then violent when nor’easters arrive. About 1,370 mm of precipitation and a spruce-fir forest mark a Downeast regime, not a Cape Cod one. Nearby Ellsworth, inland, is warmer in summer and colder in winter. The fjord-like coast and Pemetic’s orography are why the village does not feel like a generic Dfb mill town.",
+  "immersive": "A July afternoon in Bar Harbor can arrive as a wall of fog, the spruce going gray, foghorns on the water, Cadillac erased as if the island had been unplugged. An hour later granite steams in hard sun and the harbor smells of bait and balsam. Winter is nor’easters, mixed snow and rain, streets of granite dust and slush, then a clarity that makes the barren summits look close enough to touch. Summer highs near 25°C, winter nights near −10°C, about 1,370 mm of precipitation in a year. The Labrador Current is in every breath. Interior Maine, an hour away, is a different season on the same day.",
+  "feel": "Bar Harbor feels like the meeting of the North Atlantic and the mountains. Granite peaks rise straight out of the sea on Mount Desert Island, spruce forests run down to the rocky shore, and fog drifts in and out of the harbour on cool summer days. The cold Labrador Current keeps summers mild and refreshing, but winters are long and stormy, and the town, packed with visitors in summer, shrinks to a quiet fishing village when the snow comes.",
+  "seasons": {
+   "winter": "Cold, stormy and quiet — afternoons near 1°C, nights near −8°C, and nor'easters that bring snow, sleet and wind-driven rain off the ocean. The Park Loop Road closes to cars, the shops shut for the season, and cross-country skiers glide along the snow-covered carriage roads. On clear mornings, sea smoke rises from the cold water of Frenchman Bay.",
+   "spring": "Late, foggy and slow — afternoons warming from about 4°C in March to 16°C by late May, with fog and drizzle common and snow possible into April. The ocean stays cold, keeping the shore chilly, but by late May the forests are green and the first lupines bloom.",
+   "summer": "Cool, bright and foggy by turns — afternoons near 24°C, nights around 13°C, and fog that rolls in off the cold sea and can blanket the harbour while the mountaintops sit in sunshine. Lobster boats work the bay, cruise ships anchor offshore, and Acadia's trails and carriage roads fill with hikers and cyclists.",
+   "autumn": "Crisp and colourful — September afternoons near 20°C, nights cooling fast, and a blaze of red maples and golden birches against the dark spruce by mid-October. Storms grow stronger as the season goes on, and the crowds thin after the leaves fall."
+  },
+  "travelerFit": "Visitors come for Acadia National Park — sunrise on Cadillac Mountain, the carriage roads, the Park Loop Road and Thunder Hole — along with whale watching, lobster on the pier and the granite-and-spruce coast of Mount Desert Island.",
+  "residentFit": "It suits hikers, hospitality workers and retirees who love the rugged coast and cool summers, and who can handle the long, quiet winter after the visitors leave and the scramble for housing in summer.",
+  "contrasts": [
+   {
+    "label": "Bangor (≈60 km NW, inland)",
+    "note": "Away from the cold ocean, summer afternoons in Bangor run a few degrees warmer and winter nights colder."
+   },
+   {
+    "label": "Cadillac Mountain summit (≈5 km SW, ≈460 m higher)",
+    "note": "The highest point on the US Atlantic coast is windier and cooler than town, and from October to March it often catches the first sunrise in the United States."
+   }
+  ],
+  "history": [
+   "In October 1947, after the driest summer and autumn anyone in Maine could remember, a fire started in a dump a few kilometres from Bar Harbor. On 23 October, a howling northwest wind drove it across the island toward the town. The flames swept through the forests and the summer estates of some of America's richest families, burning dozens of grand summer cottages along the shore. Residents fled to the town pier, where fishing boats evacuated hundreds by sea, and a convoy of cars escaped through the burning forest after bulldozers cleared a path. The fire burned some 70 square kilometres of the island and ended the golden age of Bar Harbor's millionaires; the forests that grew back are full of birch and aspen, which give Acadia its brilliant autumn colours today.",
+   "The Wabanaki — Penobscot, Passamaquoddy and other peoples — had come to Mount Desert Island for thousands of years to fish, hunt seals and gather clams, calling it Pemetic. In 1604 the French explorer Samuel de Champlain sailed past and named it the island of the barren mountains, for its bald granite summits. French Jesuits founded a mission on the island in 1613, which an English raiding party from Virginia promptly destroyed. For two centuries the island was a frontier between English and French claims, and fishermen and shipbuilders settled its harbours.",
+   "In the mid-1800s painters of the Hudson River School, including Thomas Cole and Frederic Church, painted the island's dramatic coast, and their pictures drew tourists, called rusticators, who boarded with local families. By the 1880s the town, then called Eden, had become one of the most fashionable summer resorts in America, where Rockefellers, Vanderbilts and Astors built enormous summer homes they modestly called cottages. Some of those wealthy families helped protect the island's mountains as a national monument in 1916; it became a national park in 1919, the first east of the Mississippi, and was renamed Acadia in 1929. In 1918 the town took the name of Bar Harbor, after the gravel bar that appears at low tide."
+  ],
+  "deepTitle": "Cottages and fire",
+  "deep": [
+   "George Dorr, a wealthy Bostonian, spent most of his fortune and his life buying land on Mount Desert Island and lobbying Washington to protect it. With the Harvard president Charles Eliot and others, he donated the land for Sieur de Monts National Monument in 1916, which became Lafayette National Park in 1919 and Acadia National Park in 1929. Dorr became its first superintendent and died nearly penniless in 1944.",
+   "John D. Rockefeller Jr., who summered on the island, built some 72 km of carriage roads through the park between 1913 and 1940, with granite bridges and stone guardrails nicknamed Rockefeller's teeth. He wanted a way for people to travel by horse and carriage without cars. The roads are now used by walkers, cyclists and cross-country skiers, and they are considered among the finest broken-stone roads in America.",
+   "The Wabanaki never stopped coming to Bar Harbor. In the late nineteenth century, families camped on the shore each summer and sold baskets woven from sweetgrass and brown ash to tourists. The Abbe Museum, founded in 1928, tells the story of the Wabanaki peoples, and the annual Native American Festival continues the tradition of basket markets.",
+   "The Jackson Laboratory, founded in Bar Harbor in 1929 by the geneticist Clarence Cook Little with support from summer residents, became one of the world's leading centres of mouse genetics. The 1947 fire destroyed the lab and most of its mice, and scientists around the world sent back mice that had been bred from Jackson's strains to help it rebuild. Today the lab breeds millions of research mice a year and is the largest employer on the island."
+  ]
+ },
+ "hero": {
+  "file": "Cadillac Mountain August 2016.jpg",
+  "alt": "Cadillac Mountain granite and Atlantic light above Bar Harbor"
+ }
+}

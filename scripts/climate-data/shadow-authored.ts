@@ -1,37 +1,11 @@
 /**
- * Load authored Place climate *before* Climate V2 overlay for shadow diffs.
+ * Authored Place climate *before* the Climate V2 overlay, for shadow diffs.
  */
 
 import type { Place } from "../../src/types";
-import { PLACES_USA } from "../../src/data/places.usa";
-import { PLACES_CANADA } from "../../src/data/places.canada";
-import { PLACES_MEXICO } from "../../src/data/places.mexico";
-import { TIER_C_POLISH } from "../../src/data/places.tier-c-polish";
+import atlasUsa from "../../src/data/generated/corpus/atlas-usa.json";
+import atlasCanada from "../../src/data/generated/corpus/atlas-canada.json";
+import atlasMexico from "../../src/data/generated/corpus/atlas-mexico.json";
 
-const POLISH = { ...TIER_C_POLISH };
-
-function applyPolishOnly(p: Place): Place {
-  const polish = POLISH[p.id as keyof typeof POLISH] as
-    | { climate?: { humidity?: Place["climate"]["humidity"]; sunshinePct?: Place["climate"]["sunshinePct"] } }
-    | undefined;
-  if (!polish?.climate) return p;
-  return {
-    ...p,
-    climate: {
-      ...p.climate,
-      ...(polish.climate.humidity != null && p.climate.humidity == null
-        ? { humidity: polish.climate.humidity }
-        : {}),
-      ...(polish.climate.sunshinePct != null && p.climate.sunshinePct == null
-        ? { sunshinePct: polish.climate.sunshinePct }
-        : {}),
-    },
-  };
-}
-
-/** Authored + polish humidity/sunshine, without Daymet V2 overlay. */
-export const AUTHORED_PLACES: Place[] = [
-  ...PLACES_USA,
-  ...PLACES_CANADA,
-  ...PLACES_MEXICO,
-].map(applyPolishOnly);
+/** Authored climate fields as the corpus files hold them, without the Daymet V2 overlay. */
+export const AUTHORED_PLACES: Place[] = [...atlasUsa, ...atlasCanada, ...atlasMexico] as unknown as Place[];

@@ -1,0 +1,311 @@
+{
+ "id": "medicine-hat-ab",
+ "group": "canada-2",
+ "place": {
+  "id": "medicine-hat-ab",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Alberta",
+  "municipality": "Medicine Hat",
+  "name": "Medicine Hat",
+  "lat": 50.0366,
+  "lon": -110.6767,
+  "elevationM": 717,
+  "reliefContext": "South Saskatchewan River valley on the semiarid short-grass prairie of southeastern Alberta; lee of the Rockies.",
+  "biome": "Mixed short-grass prairie",
+  "koppen": "BSk",
+  "archetypes": [
+   "chinook-corridor",
+   "badland-steppe",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "chinook-foehn",
+   "rain-shadow",
+   "continentality"
+  ],
+  "summaryShort": "Canada's 'sunniest city' — averaging 330 sunny days per year in a warm chinook-modulated prairie climate that defies expectations of Canadian winters.",
+  "summaryImmersive": "Medicine Hat sits in the South Saskatchewan River valley on Alberta's dry plains, and the Rockies' rain shadow combined with frequent chinook breakthroughs produce a climate unlike anywhere else in Canada. It averages around 2,500 hours of bright sunshine a year, among the most of any Canadian city. Winters remain cold but are punctuated by chinook events that can lift January temperatures to +15°C for days at a time. Summer brings hot, dry days with abundant sun; July highs regularly exceed 30°C. Precipitation is scarce — about 300 mm a year — producing a climate closer to Denver than to the stereotypical 'Canadian prairie.'",
+  "whyDistinct": "Double lee effect: behind both the Rockies and the Purcell/Columbia system + dry continental air mass + chinook penetration deep onto the prairie = one of the driest, sunniest climates in Canada.",
+  "climate": {
+   "tempHighC": [
+    -3,
+    0,
+    6,
+    14,
+    19,
+    24,
+    28,
+    27,
+    22,
+    14,
+    3,
+    -3
+   ],
+   "tempLowC": [
+    -13,
+    -11,
+    -6,
+    0,
+    5,
+    10,
+    12,
+    11,
+    6,
+    1,
+    -7,
+    -12
+   ],
+   "precipMm": [
+    14,
+    12,
+    18,
+    26,
+    50,
+    60,
+    50,
+    38,
+    32,
+    20,
+    14,
+    14
+   ],
+   "snowCm": [
+    15,
+    12,
+    12,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    12,
+    15
+   ],
+   "humidity": [
+    75,
+    70,
+    65,
+    55,
+    55,
+    58,
+    55,
+    55,
+    60,
+    62,
+    70,
+    75
+   ],
+   "sunshinePct": [
+    48,
+    56,
+    62,
+    62,
+    60,
+    62,
+    72,
+    72,
+    64,
+    55,
+    42,
+    40
+   ],
+   "annualPrecipMm": 348,
+   "frostFreeDays": 130,
+   "hardinessZone": "3b",
+   "chillHours": 2600,
+   "diurnalSummerC": 16,
+   "diurnalWinterC": 10
+  },
+  "soil": {
+   "texture": "Brown chernozem (short-grass prairie)",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    8
+   ],
+   "organicMatterPct": [
+    2,
+    4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 54,
+   "growsWell": [
+    "Hardy wheat",
+    "Pulse crops",
+    "Drought-hardy gardens",
+    "Sour cherries"
+   ],
+   "tricky": [
+    "Moisture-loving crops without irrigation"
+   ],
+   "homeGarden": "Dry and sunny — Mediterranean herbs, hardy perennials, and drought-adapted natives thrive if irrigated in July."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "pincher-creek-ab",
+    "label": "Pincher Creek, AB",
+    "note": "Closer to the Rockies — stronger chinooks but wetter summers."
+   },
+   {
+    "placeId": "lethbridge-ab",
+    "label": "Lethbridge, AB",
+    "note": "Similar climate; Medicine Hat slightly drier and sunnier."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 62,
+   "microclimateUniqueness": 76,
+   "comfort": 68,
+   "resilience": 52,
+   "growability": 54,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "sun-seekers in Canada",
+   "retirees",
+   "drought-tolerant gardeners"
+  ],
+  "travelFit": [
+   "badlands tours",
+   "South Saskatchewan River",
+   "dark-sky observers"
+  ],
+  "whoWouldLove": "Anyone who wants a Colorado-style Canadian climate: sunny, dry, and chinook-warmed.",
+  "whoMightNot": "Those who expect reliably cold Canadian winters.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Medicine Hat",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Medicine Hat feels like a sun trap sunk into the dry prairie. In the South Saskatchewan River valley, deep in the Rockies' rain shadow, it gets only about 280 mm of precipitation a year, with June the wettest month, and July afternoons reach about 28°C under huge, clear skies; winters are cold, with January nights near −13°C, but a warm, dry chinook from the west can thaw the coulees within a day.",
+  "seasons": {
+   "winter": "Cold but bright. Afternoons average −2°C and nights −13°C, and every so often a chinook arch appears in the west and the snow is gone by evening.",
+   "spring": "Windy and dry, with afternoons averaging 13°C. Crocuses bloom on the coulee slopes, and frost is possible well into May.",
+   "summer": "Long, sunny days averaging 27°C, cool nights near 11°C, and very low humidity. June brings most of the rain.",
+   "autumn": "Clear, dry and golden through September. Afternoons average 14°C, and the first hard frosts come early on calm nights in the river valley."
+  },
+  "travelerFit": "Visitors stop for the river valley trails and the historic clay district, and make day trips to the Cypress Hills and the badlands of Dinosaur Provincial Park.",
+  "residentFit": "It draws retirees and others who want sunshine, dry air and modest living costs in a small prairie city.",
+  "texture": "Drought is the standing risk on these dry plains, and winter cold snaps are sharp between chinooks. The river has also flooded low neighborhoods, most recently in 2013."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Medicine Hat A normal 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — prairie sunshine statistics",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Hotter, drier summers; more extreme winter warm events; stronger fire weather.",
+   "outlook2100": "Aridity approaches desert classification in some projections.",
+   "keyShifts": [
+    {
+     "variable": "Summer heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Snowpack dependence",
+     "direction": "down"
+    },
+    {
+     "variable": "Chinook frequency",
+     "direction": "up"
+    },
+    {
+     "variable": "Fire weather",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Sunshine and chinooks remain; water supply becomes the key vulnerability."
+  }
+ },
+ "history": {
+  "why": "Southeastern Alberta sits in the Rockies’ rain shadow, then in a second lee behind interior ranges, so Medicine Hat is dry, sunny, and prone to chinook breakthroughs that can lift winter into thaw. Short-grass prairie and a river valley add local warmth. Summer heat is real; annual precipitation is scant. This is BSk steppe with a Canadian winter still attached, closer to a high plains station than to a stereotypical prairie blizzard town.",
+  "feel": "Medicine Hat feels like a sun-baked prairie city that has learned to love its weather. It sits in the valley of the South Saskatchewan River, below dry, grassy plains and badland coulees, and claims to be the sunniest city in Canada. Summers are hot, dry and bright; winters cold but frequently interrupted by warm chinook winds; and the big prairie sky dominates everything. The city's old brick buildings and the world's tallest teepee give it a character all its own.",
+  "seasons": {
+   "winter": "Cold, dry and sunny — afternoons a little below freezing, nights near −13°C, and arctic outbreaks that can push the thermometer below −30°C, interrupted by chinook winds that bring sudden thaws. Snow is light, and the sunshine is frequent even in the depths of winter.",
+   "spring": "Bright, windy and changeable — afternoons rising from about 5°C in March to 19°C by late May, with chinooks bringing warm spells and late snowstorms still possible into April. The prairie greens with the May rains, crocuses bloom on the coulees, and the wind barely stops.",
+   "summer": "Hot, dry and blazing — afternoons near 28°C and often above 35°C, nights cooling to about 12°C in the dry air, and very little rain except for occasional thunderstorms with hail. The river valley offers shade and swimming, and the long, sunny evenings stretch past ten o'clock in June.",
+   "autumn": "Clear and pleasant — September afternoons near 22°C cooling to about 5°C by November, calm winds and bright, crisp days. The cottonwoods along the river turn gold, and the first snow usually falls in October or November."
+  },
+  "residentFit": "It suits retirees, gardeners and families who want the sunniest, warmest summers on the Canadian prairies, affordable housing and a river valley full of trails, and who accept dry heat, wind and cold snaps in winter.",
+  "history": [
+   "In 1907 the British writer Rudyard Kipling, travelling across Canada by train, stopped in Medicine Hat, a small prairie town sitting on top of huge deposits of natural gas that the townspeople burned freely for heat and light; the streetlights were left on all day because it was cheaper than paying someone to turn them off. Kipling was delighted, writing that the place seemed to have all hell for a basement. A few years later, when some residents campaigned to change the town's unusual name to something more businesslike, Kipling wrote them a long letter urging them to keep it, arguing that the name had a history and a magic that no other could match. The townspeople voted to keep Medicine Hat.",
+   "The river valley was the winter home of the Blackfoot peoples, and several legends explain the city's name. According to one, a Blackfoot medicine man lost his eagle-feather headdress, or saamis, in the river during a battle with the Cree; another says that a spirit in a hole in the river ice gave a young man a magical headdress in exchange for the sacrifice of his wife. The Canadian Pacific Railway arrived in 1883, and while drilling for water, its crews struck natural gas. Medicine Hat became a city in 1906, and its cheap gas lured industries such as brick works, potteries and glass factories.",
+   "By the early twentieth century Medicine Hat was known as the Gas City, and its potteries, especially Medalta, produced crocks, jugs and dishes sold across Canada. The city also became the home of a large military research station at Suffield, nearby. In 1991 the city built the Saamis Teepee, originally made for the 1988 Calgary Winter Olympics and now the world's tallest teepee, on the edge of the river valley. Today Medicine Hat is a city of about 65,000 people, known for its sunshine, its historic Clay District and its industrial heritage."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Medalta Potteries, founded in 1916, became one of the largest pottery makers in Canada, shipping its stoneware crocks and dishes across the country and supplying dishes to the Canadian Pacific Railway's hotels. The company used local clay and cheap natural gas to fire its kilns. It closed in the 1950s, but its factory has been restored as the Medalta Museum in the Historic Clay District.",
+   "The Saamis Teepee is about 65 m tall, built of steel, and decorated with circular paintings telling the stories of the region's Indigenous peoples. It stands near an important archaeological site where Indigenous peoples camped and processed bison for thousands of years. It was moved to Medicine Hat after the Calgary Olympics.",
+   "Natural gas made Medicine Hat unusual among prairie towns. The city owned its own gas utility, selling gas to residents and businesses at low prices, and the revenue helped fund city services. As gas prices fell in recent decades, the city closed many of its old wells, but it still owns its gas and electric utilities.",
+   "Medicine Hat's sunny climate comes from its location in the rain shadow of the Rocky Mountains, on the dry short-grass prairie. It receives very little rain, and its summers are among the hottest in Canada. The city's slogan, the sunniest city in Canada, is disputed by other prairie cities, but its sunshine is real."
+  ]
+ },
+ "hero": {
+  "file": "Medicine Hat Fall Landmarks.jpg",
+  "alt": "Medicine Hat's skyline and autumn trees in late-day light above the South Saskatchewan valley, Alberta"
+ }
+}

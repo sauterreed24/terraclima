@@ -1,0 +1,382 @@
+{
+ "id": "osoyoos-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "osoyoos-bc",
+  "tier": "A",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Osoyoos",
+  "name": "Osoyoos & the South Okanagan",
+  "lat": 49.0314,
+  "lon": -119.4682,
+  "elevationM": 277,
+  "reliefContext": "South end of the Okanagan Valley; north-tip extension of the Great Basin Desert into Canada.",
+  "biome": "Pocket semi-desert shrub-steppe",
+  "koppen": "BSk",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "orchard-valley",
+   "desert-oasis"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "river-moderation"
+  ],
+  "summaryShort": "Canada's only pocket desert — antelope-brush and rattlesnakes at the northern tip of the Columbia Basin's dry country.",
+  "summaryImmersive": "Osoyoos sits at the northern tip of a dry valley that is, improbably, an extension of the Great Basin Desert. The Cascade Range, about 100 km west, shadows it from Pacific moisture, while the Coast Range funnels warm dry air down the valley. Annual precipitation barely breaks 330 mm. Summers are among the hottest in Canada — afternoons above 30°C and heat waves past 35°C, nights mild over the warm lake. The result is a remarkable north-tip ecosystem where antelope-brush, prickly-pear, and western rattlesnakes live alongside vineyards producing genuinely hot-climate wines — Cabernet, Syrah — at latitude 49°N. The lake itself is among the warmest in Canada for swimming.",
+  "whyDistinct": "Cascade rain shadow + continental interior + low valley elevation + shallow warm lake = a desert pocket that simply shouldn't exist at this latitude. The climate gradient from Penticton (north) to Osoyoos (south) is one of the sharpest in Canada.",
+  "climate": {
+   "tempHighC": [
+    -0.2,
+    3.1,
+    10.9,
+    17.2,
+    22.6,
+    26.9,
+    31.1,
+    30.6,
+    24.4,
+    15.3,
+    5.9,
+    0.3
+   ],
+   "tempLowC": [
+    -6.4,
+    -4.6,
+    -0.3,
+    3.6,
+    7.9,
+    11.6,
+    14.2,
+    13.8,
+    9.4,
+    3.6,
+    -1.6,
+    -5.7
+   ],
+   "precipMm": [
+    24,
+    14,
+    14,
+    18,
+    32,
+    40,
+    28,
+    26,
+    20,
+    18,
+    28,
+    28
+   ],
+   "snowCm": [
+    15,
+    6,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    18
+   ],
+   "humidity": [
+    78,
+    68,
+    54,
+    48,
+    47,
+    48,
+    42,
+    43,
+    48,
+    62,
+    74,
+    80
+   ],
+   "sunshinePct": [
+    28,
+    40,
+    52,
+    64,
+    70,
+    72,
+    80,
+    78,
+    72,
+    52,
+    30,
+    24
+   ],
+   "annualPrecipMm": 290,
+   "frostFreeDays": 185,
+   "gdd10": 1800,
+   "hardinessZone": "6b",
+   "chillHours": 1300,
+   "diurnalSummerC": 17,
+   "diurnalWinterC": 6
+  },
+  "soil": {
+   "texture": "Sandy loam over glacial outwash gravel",
+   "drainage": "excessive",
+   "phRange": [
+    6.8,
+    7.8
+   ],
+   "organicMatterPct": [
+    1,
+    3
+   ],
+   "waterHolding": "low",
+   "notes": "Post-glacial outwash with patches of silt-rich bench deposits; heavy irrigation-dependent for agriculture."
+  },
+  "growability": {
+   "score": 86,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Wine grapes (hot-climate varietals)",
+    "Peaches",
+    "Apricots",
+    "Cherries",
+    "Apples",
+    "Figs",
+    "Tomatoes (commercial-grade)"
+   ],
+   "tricky": [
+    "Humidity-loving crops",
+    "Shade perennials (summer intensity)",
+    "Non-irrigated anything"
+   ],
+   "orchard": "Canada's premier hot-climate fruit valley. Merlot, Cabernet, Syrah, and Bordeaux blends all succeed here — climate analog to the Columbia Valley and parts of Oregon.",
+   "homeGarden": "With irrigation, near unlimited growing possibility. Without, true desert landscaping only."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "2021 Nk'Mip Creek Fire nearby; 2003 Okanagan Mountain Park Fire."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "2021 heat dome set Canada's record of 49.6°C at Lytton; Osoyoos hit 45°C."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 100,
+    "summerHighDeltaC": 2,
+    "precipDeltaPct": -10,
+    "note": "vs Penticton/Kelowna north in the Okanagan — warmer, drier, closer to desert edge."
+   },
+   {
+    "radiusKm": 200,
+    "precipDeltaPct": -75,
+    "note": "vs Pacific-side Hope/Manning — soaking wet year-round."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Penticton, BC",
+    "note": "50 km north; slightly cooler, wetter, longer winter."
+   },
+   {
+    "label": "Hope, BC (west of Cascades)",
+    "note": "Annual precipitation 1900 mm vs Osoyoos 330 mm."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 56,
+   "microclimateUniqueness": 94,
+   "comfort": 72,
+   "resilience": 48,
+   "growability": 86,
+   "tradeoff": 52
+  },
+  "liveSignals": {
+   "costPressure": 70,
+   "accessFriction": 56,
+   "note": "Osoyoos is a high-amenity resort and retirement town where housing is the main lived filter: the 2024 housing-needs report tracks affordability, adequacy, accessibility, and proximity-to-services constraints. Social stress reads moderate rather than severe, but cost and seasonal tourism pressure matter. Access is workable but not metro-deep: BC Transit Route 40 links Osoyoos, Oliver, and Penticton, South Okanagan General Hospital in Oliver provides 24/7 emergency and acute care, and higher-order hospital/airport depth remains north in Penticton/Kelowna.",
+   "sources": [
+    {
+     "label": "Town of Osoyoos - Housing Needs Report (2024)",
+     "url": "https://www.osoyoos.ca/sites/osoyoos.ca/files/2025-02/Housing%20Needs%20Report%20%282024%29.pdf"
+    },
+    {
+     "label": "BC Transit - South Okanagan-Similkameen Route 40 Osoyoos/Penticton",
+     "url": "https://www.bctransit.com/south-okanagan-similkameen/schedules-and-maps/riders-guide/"
+    },
+    {
+     "label": "Interior Health - South Okanagan General Hospital",
+     "url": "https://www.interiorhealth.ca/locations/south-okanagan-general-hospital"
+    },
+    {
+     "label": "PHSA - Osoyoos Community Health Profile",
+     "url": "https://communityhealth.phsa.ca/HealthProfiles/HealthReportForPDF/Osoyoos"
+    }
+   ]
+  },
+  "relocationFit": [
+   "retirees wanting warm sunny summers",
+   "viticulturalists",
+   "snowbirds within Canada"
+  ],
+  "travelFit": [
+   "wine country",
+   "lake beach",
+   "dark-sky preserve"
+  ],
+  "whoWouldLove": "Canadians seeking a genuinely hot-summer, dry, sunny retreat without leaving the country.",
+  "whoMightNot": "People troubled by wildfire smoke; heat-sensitive; those who love forest.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Osoyoos feels like a slice of the Great Basin's dry country carried north into Canada. The Cascades shadow the valley from Pacific moisture, the lake banks heat, and antelope-brush, prickly-pear, and rattlesnakes share the benches with Cabernet vines — the hottest pocket in the country and among its driest.",
+  "seasons": {
+   "winter": "Short and cold by valley standards — afternoons hovering near freezing, nights near −6°C, a little snow that comes and goes. The desert sleeps under low, often-gray skies.",
+   "spring": "The valley wakes fast: orchards and vineyards blossom, afternoons climb through the teens into the 20s, and the sun returns in force while the benches stay dry.",
+   "summer": "Among the hottest summers in Canada outside the deep interior — afternoons near 31°C under blazing sun, the air tinder-dry, with the warm lake softening mild evenings. Beach-and-vineyard weather at 49° north.",
+   "autumn": "Harvest light: warm, golden days easing through the 20s into the teens, cool nights firming up the wine grapes, and dry skies holding well into October."
+  },
+  "travelerFit": "Visitors come for hot-climate wineries, the warmest swimming lake in Canada, and desert ecology found nowhere else in the country.",
+  "residentFit": "It rewards sun-seekers, vintners, and retirees who want a genuine hot-dry summer and a short, manageable winter without leaving Canada.",
+  "texture": "Easy-living summers with a catch: the main things to weigh are intense heat and a long-run drought trend, wildfire in the surrounding hills, and irrigation-dependent water in a desert valley."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Environment & Climate Change Canada — Osoyoos West 1991–2020 normals",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "Wine Growers British Columbia — South Okanagan regional context",
+    "kind": "other",
+    "url": "https://winebc.com/discover-bc-wine-country/okanagan-valley/"
+   },
+   {
+    "label": "Climate Atlas of Canada — Osoyoos profile",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   },
+   {
+    "label": "BC Wildfire Service historical fire perimeters",
+    "kind": "oss-data",
+    "url": "https://wildfiresituation.nrs.gov.bc.ca/map"
+   },
+   {
+    "label": "AAFC Canadian Soil Information Service — Soil Landscapes of Canada",
+    "kind": "other",
+    "url": "https://sis.agr.gc.ca/cansis/nsdb/slc/"
+   }
+  ],
+  "confidenceNotes": "ECCC station data at Osoyoos West and Oliver are extensive; Okanagan valley is among BC's best-studied microclimate gradients.",
+  "climateChange": {
+   "outlook2050": "Hotter summers, longer growing season, increased fire, greater heat-related mortality. Snowpack declines further reduce Okanagan water supply.",
+   "outlook2100": "Canadian wine country expands northward; Osoyoos becomes more like inland California. Water stress is the defining variable.",
+   "keyShifts": [
+    {
+     "variable": "Summer extreme heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Okanagan snowpack",
+     "direction": "down"
+    },
+    {
+     "variable": "Wildfire in surrounding ranges",
+     "direction": "up"
+    },
+    {
+     "variable": "Irrigation demand",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Climate is warming rapidly; irrigation and fire smoke are the structural vulnerabilities."
+  },
+  "deepSections": [
+   {
+    "id": "osoyoos-desert-edge",
+    "title": "Why the desert reaches Canada here",
+    "paragraphs": [
+     "Osoyoos is not dry by accident. Pacific storms lose moisture crossing the Coast Mountains and Cascades, then the Okanagan valley keeps descending toward the Columbia Basin. By the time air reaches the South Okanagan, summer humidity is low, cloud cover is limited, and evapotranspiration outruns rainfall for much of the growing season.",
+     "That mechanism is why the ecology feels abruptly un-Canadian: antelope-brush, bunchgrass, sage, and open talus share space with orchards and vineyards. This is the northern tip of the dry shrub-steppe that runs up from the Columbia Basin."
+    ]
+   },
+   {
+    "id": "osoyoos-lake-irrigation",
+    "title": "Warm lake, irrigation and the dry benches",
+    "paragraphs": [
+     "Osoyoos Lake stores heat through summer and softens immediate shoreline nights, but the broader agricultural system depends on managed water. The visible lushness is a human-hydrology layer sitting on top of a semi-desert baseline.",
+     "The distinction matters when choosing land. A lot with irrigation rights and a slope that drains cold air is a different proposition from dry benchland outside the irrigation district."
+    ]
+   },
+   {
+    "id": "osoyoos-wine-bench",
+    "title": "Benchlands, grapes, and heat-unit sorting",
+    "paragraphs": [
+     "The South Okanagan sorts fruit by bench and exposure. Low slopes accumulate heat for red wine grapes and stone fruit, while slightly cooler benches retain enough nighttime relief for acidity and color. Small elevation steps can matter more than the regional map implies.",
+     "This is the Canadian end of a larger Columbia-Basin wine logic: high summer light, low humidity, cold-season chill, and a sharp dependency on irrigation reliability."
+    ]
+   },
+   {
+    "id": "osoyoos-risk-water-smoke",
+    "title": "The two binding constraints: water and smoke",
+    "paragraphs": [
+     "The warmth has a cost. Hotter summers increase irrigation demand while regional fire seasons add smoke exposure that can affect health, tourism, and wine quality.",
+     "The lake does not solve any of this. July afternoons average 32°C, only about 330 mm of precipitation falls in a year, and smoke is a regular part of late summer."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Pacific storms lose their water on the Coast Mountains and Cascades, then the air sinks and warms as it drops into the Okanagan trench. By Osoyoos the valley floor is low, the benches are open, and summer humidity stays thin. Osoyoos Lake is shallow enough to store heat, so shoreline nights stay milder than sage slopes a kilometre inland. Penticton, fifty kilometres north, is already cooler and a little wetter; Hope, west of the Cascades, takes several times the rain. The gradient is the point: a north-tip desert pocket of antelope-brush and rattlesnakes at 49°N, sitting on irrigation rather than rainfall.",
+  "history": [
+   "On the highway west of Osoyoos lies one of the strangest sights in Canada: a lake that, as it dries out each summer, breaks up into hundreds of small, round pools, each a different shade of blue, green or yellow, separated by walkways of hardened mineral salts. The Syilx people call it Kłlilxw and have long regarded it as a sacred place of healing. During the First World War, settlers mined its salts, which are rich in magnesium sulphate, for making ammunition. In the 1990s the rancher who owned it planned to turn it into a commercial spa, and the Okanagan Nation campaigned for years to stop him. In 2001 they bought the lake back. Visitors can look at Spotted Lake from the roadside, but only the Syilx may walk among its pools.",
+   "The southern Okanagan valley, a hot, dry trench of sagebrush and antelope-brush that is the northern tip of the Great Basin desert, has been home to the Syilx, or Okanagan people, for thousands of years. They fished for sockeye salmon in the river, gathered bitterroot and saskatoon berries, and crossed the narrows of Osoyoos Lake at a shallow ford. In the early nineteenth century, fur brigades of the Hudson's Bay Company used the valley as a route between the Columbia River and the interior of British Columbia. After the gold rush of 1858, cattle ranchers claimed the grasslands, and reserves were set aside for the Syilx bands.",
+   "The desert bloomed only after water arrived. After the First World War, the British Columbia government built a long irrigation canal down the valley to create farms for returning soldiers, and orchards of apples, peaches, cherries and apricots spread across the benches. Since the 1980s many orchards have given way to vineyards, and the South Okanagan has become one of Canada's best wine regions. The Osoyoos Indian Band, under its long-time chief Clarence Louie, built a remarkable business empire on its reserve land, including Nk'Mip Cellars, which opened in 2002 as the first Indigenous-owned winery in North America."
+  ],
+  "deepTitle": "Pocket desert",
+  "deep": [
+   "The antelope-brush grasslands of the South Okanagan are among the most endangered ecosystems in Canada, home to species found nowhere else in the country, including the Great Basin spadefoot toad, the pallid bat, the burrowing owl and the western rattlesnake. Less than half of the original habitat remains, the rest lost to orchards, vineyards and towns. The Nk'Mip Desert Cultural Centre and several protected areas preserve some of what is left.",
+   "Osoyoos Lake is said to be the warmest freshwater lake in Canada, reaching more than 24°C in summer. It straddles the border with Washington State, and the town's beaches and resorts fill with visitors in July and August. The lake's narrows, where the Syilx once forded it, are now crossed by a highway bridge.",
+   "Clarence Louie, chief of the Osoyoos Indian Band since the mid-1980s, became famous across Canada for his blunt insistence that his community should create its own jobs and wealth rather than depend on government. Under his leadership, the band developed a winery, a golf course, a resort, a cultural centre and other businesses, and became one of the most prosperous First Nations in the country.",
+   "Wildfire is the great danger of the valley's hot, dry summers. In 2003 the Okanagan Mountain Park fire burned hundreds of homes in Kelowna, to the north, and in 2021 the Nk'Mip Creek fire burned across the hills near Osoyoos during a record heat wave. Smoke now regularly fills the valley in late summer."
+  ]
+ },
+ "hero": {
+  "file": "Osoyoos BC 2008.jpg",
+  "alt": "Osoyoos Lake in the dry South Okanagan pocket-desert valley"
+ }
+}

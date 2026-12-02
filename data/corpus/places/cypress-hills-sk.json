@@ -1,0 +1,261 @@
+{
+ "id": "cypress-hills-sk",
+ "group": "canada-1",
+ "place": {
+  "id": "cypress-hills-sk",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Saskatchewan",
+  "municipality": "Maple Creek / Cypress Hills",
+  "name": "Cypress Hills",
+  "lat": 49.6506,
+  "lon": -109.484,
+  "elevationM": 1460,
+  "reliefContext": "Island-mountain plateau rising some 600 m above the surrounding prairie — the highest point between the Rockies and Labrador.",
+  "biome": "Montane forest / fescue grassland",
+  "koppen": "Dfb (island)",
+  "archetypes": [
+   "sky-island-refuge",
+   "badland-steppe",
+   "frost-hollow"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "continentality",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "The prairie's surprise — a forested plateau some 600 m above the surrounding plains, a sky-island oasis in the Canadian steppe.",
+  "summaryImmersive": "Cypress Hills rises abruptly from the Saskatchewan prairie, reaching 1460 m — higher than Banff. The elevation produces a cool island of lodgepole pine and aspen in a sea of short-grass prairie. Summer afternoons top out around 22°C on the plateau while the plain below bakes at 32°C. Winters can be cold but are sheltered from the worst prairie winds. Ecologically, it's a textbook island refuge: species present here and nowhere else for hundreds of kilometers.",
+  "whyDistinct": "Isolated island-mountain plateau rising above surrounding prairie produces a distinctive climatic and ecological refugium.",
+  "climate": {
+   "tempHighC": [
+    -5.1,
+    -2.8,
+    2.4,
+    9.4,
+    15.8,
+    19.9,
+    23.4,
+    22.8,
+    17.2,
+    10.2,
+    1.6,
+    -4.4
+   ],
+   "tempLowC": [
+    -14.6,
+    -12.4,
+    -7.9,
+    -2.8,
+    2.6,
+    7.1,
+    9.8,
+    9.1,
+    4.2,
+    -1.8,
+    -8.4,
+    -13.4
+   ],
+   "precipMm": [
+    18,
+    16,
+    24,
+    32,
+    64,
+    82,
+    66,
+    48,
+    34,
+    20,
+    16,
+    18
+   ],
+   "snowCm": [
+    20,
+    16,
+    24,
+    18,
+    3,
+    0,
+    0,
+    0,
+    0,
+    6,
+    20,
+    22
+   ],
+   "annualPrecipMm": 438,
+   "frostFreeDays": 90,
+   "hardinessZone": "3a"
+  },
+  "soil": {
+   "texture": "Dark brown chernozem with wooded pockets",
+   "drainage": "good",
+   "phRange": [
+    6.4,
+    7.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 48,
+   "hardinessZone": "3a",
+   "growsWell": [
+    "Cold-hardy perennials",
+    "Short-season crops"
+   ],
+   "tricky": [
+    "Warm-season crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 40,
+    "summerHighDeltaC": -8,
+    "winterLowDeltaC": 4,
+    "note": "vs. surrounding Saskatchewan prairie"
+   }
+  ],
+  "scores": {
+   "hiddenGem": 88,
+   "microclimateUniqueness": 82,
+   "comfort": 56,
+   "resilience": 62,
+   "growability": 48,
+   "tradeoff": 42
+  },
+  "relocationFit": [
+   "prairie ranchers"
+  ],
+  "travelFit": [
+   "dark-sky preserve",
+   "boreal surprise"
+  ],
+  "whoWouldLove": "Those who love an ecological anomaly.",
+  "whoMightNot": "Service-dependent.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 56,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Maple Creek / Cypress Hills",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "The Cypress Hills feel like a mountain forest marooned on the prairie. The plateau rises several hundred metres above the southwest Saskatchewan grasslands to about 1,460 m, high enough to be cooler and wetter than the plains, so lodgepole pine and aspen grow where only shortgrass should; July afternoons sit near 24°C, and long, cold winters are eased by the odd chinook.",
+  "seasons": {
+   "winter": "Afternoons near −4°C and nights near −14°C, with snow that lasts under the pines after chinooks have bared the plains below.",
+   "spring": "Late and unsettled. Snow can fall into May, afternoons average 8°C, and the real rains wait for June, when the fescue on the plateau finally greens.",
+   "summer": "A relief from the plains below: mild days near 22°C and cool nights near 9°C. The sky is dark and clear enough that the park is a designated dark-sky preserve.",
+   "autumn": "Aspen turn gold against the lodgepole pine in September. Afternoons average 10°C, frost is nightly by October, and the first snow is not far behind."
+  },
+  "travelerFit": "People come to camp, hike and stargaze in the interprovincial park, and to stand in a pine forest with open prairie in view from the plateau rim.",
+  "residentFit": "Ranching families and park staff make up most of the year-round population. Maple Creek, on the plain to the north, is the service town.",
+  "texture": "Winters are long and cold, and the hills are a long way from any city. The forest is an island, which also leaves it exposed to fire and drought."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Cypress Hills 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Parks Canada Cypress Hills ecosystem",
+    "kind": "other"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; forest stress possible.",
+   "outlook2100": "Island-refuge character potentially eroding.",
+   "keyShifts": [
+    {
+     "variable": "Forest ecosystem",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Elevation provides climatic buffer."
+  }
+ },
+ "history": {
+  "why": "The Cypress Hills are a forested plateau rising hundreds of metres above the surrounding mixed-grass prairie, high enough to be cooler, a little wetter, and ecologically unlike the shortgrass sea around Maple Creek. Lodgepole pine and aspen occupy an island that would not exist without that extra elevation. Winters can still be severe, but the hills block some prairie wind. Summers on the plateau run cooler than the baking plain. It is a sky-island climate in a province famous for not having mountains.",
+  "immersive": "Cypress Hills rises abruptly from the Saskatchewan prairie, reaching 1460 m — higher than Banff. The elevation produces a cool island of lodgepole pine and aspen in a sea of short-grass prairie. Summer afternoons top out around 22°C on the plateau while the plain below bakes at 32°C; the drive from Maple Creek's dry streets into the Centre Block is a biome change without leaving the province. Winters can be cold but are sheltered from the worst prairie winds. Lodgepole at this longitude is a Pleistocene leftover maintained by height and fire. Species drop out a few hundred metres downslope. It is a textbook island refuge: plants and animals present here and nowhere else for hundreds of kilometers, on a ranching plateau that is not a mountain range.",
+  "feel": "The Cypress Hills feel like an island of forest floating on a sea of grass. Rising some 600 m above the surrounding prairie, the hills are the highest ground between the Rocky Mountains and Labrador, and their cool, moist slopes support forests of lodgepole pine, aspen and spruce that look as if they belong in the mountains far to the west. The air is cooler and wetter than on the plains below, winters are long and cold, and the night skies, far from any city, are some of the darkest in Canada.",
+  "seasons": {
+   "winter": "Long, cold and snowy — afternoons below freezing, nights near −14°C, and arctic air that can push the thermometer below −35°C. The hills catch more snow than the prairie below, and cross-country skiers glide through the pine forests. Chinook winds occasionally bring a thaw.",
+   "spring": "Late and changeable — afternoons warming from about 0°C in March to 15°C by late May, with snow possible well into May. The grasslands and forests green up, and the hills echo with the calls of birds returning from the south.",
+   "summer": "Cool and green — afternoons near 22°C, nights around 9°C, and thunderstorms that build over the hills in the afternoon. The hills are noticeably cooler and greener than the hot prairie below, and campers and cabin-dwellers come for the lakes, the forests and the stars.",
+   "autumn": "Crisp and golden — September afternoons near 16°C, aspens turning gold among the dark pines, and elk bugling in the meadows. The first snow often falls in October."
+  },
+  "travelerFit": "Visitors come for a forested plateau rising out of the prairie, the dark-sky preserve and its star parties, Fort Walsh and the history of the North-West Mounted Police, and lodgepole pine and wildlife far from the mountains.",
+  "residentFit": "It suits ranching families and park workers who love open country and big skies, and who are content with a remote, quiet life and cold prairie winters softened by the occasional chinook.",
+  "history": [
+   "On 1 June 1873, a group of American wolf hunters, who poisoned wolves for their pelts, rode into the Cypress Hills looking for horses they believed had been stolen. They came upon a camp of Nakoda, or Assiniboine, people near two whisky trading posts, and after a dispute fuelled by alcohol, the wolfers opened fire. At least twenty Nakoda men, women and children were killed. When news of the Cypress Hills Massacre reached Ottawa, it helped spur the government to create the North-West Mounted Police, and in 1875 the Mounties built Fort Walsh in the hills to keep order. The fort has been reconstructed as a national historic site.",
+   "The Cypress Hills have been used by people for at least 7,000 years. In the nineteenth century they were a wintering ground for the Nakoda, Cree, Blackfoot and Métis, a wooded refuge with water, firewood and game when the plains were frozen and windswept. The Métis called them the Montagne de Cyprès, mistaking the lodgepole pines for jack pines, which they called cyprès. After the Battle of the Little Bighorn in 1876, the Lakota leader Sitting Bull and thousands of his followers fled north into Canada, and the Mounties at Fort Walsh and nearby posts dealt with them until they returned to the United States in 1881.",
+   "After the bison disappeared, ranchers moved into the hills, and the town of Maple Creek grew up below them as a cattle town, known as the old cow town. In 1931 Saskatchewan created a provincial park in the hills, and Alberta followed with its own park in 1951. In 1989 the two provinces joined their parks to create Canada's first interprovincial park, and in 2004 the area was designated a dark sky preserve, where visitors can see the Milky Way stretching across the sky."
+  ],
+  "deepTitle": "Island in the plains",
+  "deep": [
+   "The highest parts of the hills were never covered by the last ice sheet, which flowed around them, leaving the plateau as an island of ancient land. This is one reason the hills support plants and animals unusual on the prairie, including lodgepole pine, a remarkable variety of orchids, and plants and animals more typical of the mountains far to the west.",
+   "Fort Walsh was named after James Morrow Walsh, the Mountie superintendent who became famous for his dealings with Sitting Bull. Walsh rode into Sitting Bull's camp with only a few men to explain Canadian law, and the two men developed a mutual respect. The Canadian government, wanting the Lakota to leave, eventually transferred Walsh away, and Sitting Bull surrendered in the United States in 1881.",
+   "The massacre of 1873 is now remembered as a turning point in the history of the Canadian West. The wolfers were tried in Canada and the United States, but none were convicted. The Nakoda victims are commemorated at the massacre site near Fort Walsh, and the event is recognised as a national historic event.",
+   "The dark skies of the Cypress Hills are among the best in Canada, thanks to their distance from cities and their high, dry air. The park hosts star parties and astronomy events, and on clear nights visitors can see thousands of stars, the Milky Way and sometimes the northern lights."
+  ]
+ },
+ "hero": {
+  "file": "CypressHills1.JPG",
+  "alt": "Cypress Hills upland rising above the surrounding Saskatchewan prairie"
+ }
+}

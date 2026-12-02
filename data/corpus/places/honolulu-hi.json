@@ -1,0 +1,247 @@
+{
+ "id": "honolulu-hi",
+ "group": "usa-6",
+ "place": {
+  "id": "honolulu-hi",
+  "tier": "C",
+  "country": "USA",
+  "region": "Hawaii",
+  "municipality": "Honolulu",
+  "name": "Honolulu (Leeward Oʻahu)",
+  "lat": 21.3069,
+  "lon": -157.8583,
+  "elevationM": 5,
+  "reliefContext": "South shore of Oʻahu — lee of the Koʻolau Range with trade-wind showers on windward coasts nearby.",
+  "biome": "Tropical dry–wet coastal",
+  "koppen": "As / Aw",
+  "archetypes": [
+   "tropical-isothermal",
+   "urban-heat-contrast",
+   "rain-shadow-sanctuary"
+  ],
+  "drivers": [
+   "trade-wind",
+   "orographic-lift",
+   "sea-breeze",
+   "rain-shadow"
+  ],
+  "summaryShort": "Trade-wind lee city — drier than windward Kaneʻohe, warmer nights downtown, hurricane rarity but tsunami vigilance.",
+  "summaryImmersive": "Honolulu lies on the south shore of Oʻahu, in the lee of the Koʻolau Range. Trade winds from the northeast drop their rain on the windward side of the mountains, and the city gets only about 510 mm a year while the valleys behind it get several times as much. Temperature barely changes: afternoons run from about 27°C in winter to 30°C in late summer, and nights from 19°C to 23°C. The trades keep the humidity bearable on most days. Most rain comes between November and March, when storms from the south interrupt the trades. Flash floods, high surf and rising seas along a low shore are the main risks.",
+  "whyDistinct": "Island chain windward/leeward asymmetry at trade latitude with strong UHI.",
+  "climate": {
+   "tempHighC": [
+    26,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    31,
+    31,
+    30,
+    28,
+    27
+   ],
+   "tempLowC": [
+    18,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    23,
+    23,
+    22,
+    21,
+    19
+   ],
+   "precipMm": [
+    60,
+    50,
+    55,
+    20,
+    25,
+    12,
+    15,
+    18,
+    20,
+    55,
+    65,
+    85
+   ],
+   "annualPrecipMm": 500,
+   "frostFreeDays": 365,
+   "hardinessZone": "12b"
+  },
+  "soil": {
+   "texture": "Andisols and reef limestone near shore",
+   "drainage": "moderate",
+   "phRange": [
+    6,
+    7.5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 82,
+   "hardinessZone": "12b",
+   "growsWell": [
+    "Tropical fruit",
+    "Palms",
+    "Vegetables year-round"
+   ],
+   "tricky": [
+    "Temperate bulbs"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 20,
+   "microclimateUniqueness": 58,
+   "comfort": 72,
+   "resilience": 48,
+   "growability": 82,
+   "tradeoff": 50
+  },
+  "relocationFit": [
+   "military families",
+   "tourism workers"
+  ],
+  "travelFit": [
+   "surf",
+   "Pearl Harbor"
+  ],
+  "whoWouldLove": "Urban tropical with American infrastructure.",
+  "whoMightNot": "Affordable-housing seekers; tsunami-anxious.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Honolulu",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Honolulu feels like a city on the dry, sunny side of a rain machine. Trade winds pile cloud against the green Koʻolau Range behind town and wring out their rain on the windward side and the crest, leaving the south shore only about 510 mm a year, most of it from October to March; afternoons barely shift from about 27°C in January to 30°C in August, and winter nights still average near 19°C.",
+  "seasons": {
+   "winter": "The rainier half of the year, which here means passing showers and the occasional kona storm from the south. Afternoons run near 27°C and nights near 19°C, and big surf arrives on the North Shore.",
+   "spring": "Trade winds settle back in and the showers thin. Afternoons hold near 28°C, and the difference from winter is mostly longer days.",
+   "summer": "Warm, dry and steady at about 30°C by day and 23°C at night. Comfort depends on the trades: when they drop, the humidity is suddenly noticeable.",
+   "autumn": "The ocean is at its warmest, and the air can feel stickier than in midsummer. Afternoons stay near 29°C, and the central Pacific hurricane season runs through November."
+  },
+  "travelerFit": "Travelers come for Waikīkī and its surf, Pearl Harbor, Diamond Head and the short drive to rain-forest valleys and windward beaches.",
+  "residentFit": "The climate asks almost nothing of residents. The cost of living asks a great deal, with housing and groceries among the most expensive in the United States.",
+  "texture": "Rising seas and high-tide flooding threaten Waikīkī and the low coastal neighborhoods, and heavy kona rains flood the valleys. Hurricanes rarely strike Oʻahu directly, but a near miss is taken seriously."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Honolulu Intl",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Coastal inundation and reef stress.",
+   "outlook2100": "Trade-wind changes uncertain.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Freshwater lenses are finite."
+  }
+ },
+ "history": {
+  "why": "Honolulu occupies Oʻahu’s south shore in the lee of the Koʻolau Range. Trades lift rain on the windward side and leave the city drier, while the Waiʻanae Range shadows the west even more. Urban heat raises nighttime minima downtown relative to valleys. The annual range is small; the spatial range across the island is large. Hurricanes are rarer than on Gulf coasts, tsunamis and surge are not theoretical. Trade-wind lee plus UHI is the mechanism, not a generic tropical beach.",
+  "immersive": "Trade clouds stack on the Koʻolau palis while Waikīkī stays brighter. Afternoons near 30 °C, nights near 19 °C, a range so tight that season is more about rain pulses than temperature. You smell plumeria, reef at low tide, and, in town, exhaust in the inversion. Showers can cross from the valleys in ten minutes. Winter surf on the north shore is another climate; the south shore is the lee calendar. Humidity is constant. The body stops expecting autumn. What it learns instead is windward versus leeward, valley versus asphalt, and the sound of an emergency siren test.",
+  "feel": "Honolulu feels like a big city that never forgets it is on a tropical island. Skyscrapers and hotels crowd the shore between Waikiki and the harbour, but the green, rain-streaked ridges of the Koʻolau Range rise directly behind them, and the steady trade winds carry the smell of the sea and plumeria through the streets. The weather barely changes all year: warm, breezy and bright, with brief showers drifting down from the mountains and rainbows over the valleys.",
+  "seasons": {
+   "winter": "The slightly cooler, wetter season — afternoons near 27°C, nights around 19°C, and occasional winter storms that bring heavy rain and, on the north shore, giant surf. The trade winds sometimes falter, letting cooler, damp air settle in for a few days. Humpback whales migrate into Hawaiian waters from December to April.",
+   "spring": "Warm and gentle — afternoons near 28°C, nights around 20°C, and steady trade winds with passing showers over the mountains. The flowers of the plumeria and shower trees bloom, and the waters off Waikiki are calm.",
+   "summer": "Warm, breezy and dry — afternoons near 30°C, nights around 23°C, and reliable trade winds that keep the heat comfortable. Rain is scarce on the south shore, surf builds on the south-facing beaches, and the city's festivals and outdoor concerts fill the long evenings.",
+   "autumn": "Warm and gradually wetter — afternoons near 30°C in September easing to about 28°C by November, nights around 22°C, and trade winds that occasionally falter, leaving the air muggy. Showers become more frequent by November, the first big winter swells reach the north shore, and the central Pacific hurricane season, though rarely felt, runs to the end of November."
+  },
+  "travelerFit": "Visitors come for Waikiki Beach and surfing, the USS Arizona Memorial at Pearl Harbor, hiking Diamond Head, Hawaiian culture and food, and the giant winter waves of the North Shore.",
+  "contrasts": [
+   {
+    "label": "Mānoa Valley (≈5 km NE)",
+    "note": "Tucked into the Koʻolau Range just behind the city, Mānoa gets several times as much rain as Waikiki, which keeps it lush, misty and rich in rainbows."
+   },
+   {
+    "label": "Kapolei & the leeward coast (≈30 km W)",
+    "note": "Further into the rain shadow, the leeward side of Oʻahu is hotter and drier, with brown hills and only a fraction of the rain."
+   }
+  ],
+  "history": [
+   "On 17 January 1893, a group of American and European businessmen, backed by sailors and marines from the US warship Boston who had come ashore in Honolulu, overthrew Queen Liliʻuokalani, the last monarch of the Kingdom of Hawaiʻi. The queen, hoping to avoid bloodshed, yielded her authority, as she wrote, to the superior force of the United States, believing Washington would restore her to the throne once it learned the facts. It did not. In 1895, after a failed uprising by her supporters, she was imprisoned in her own palace, and in 1898 the United States annexed Hawaiʻi. A century later, in 1993, Congress passed a resolution formally apologising for the overthrow.",
+   "The harbour at Honolulu, whose name means sheltered bay, was little used until the 1790s, when Western ships began calling. In 1795 Kamehameha the Great conquered Oʻahu at the Battle of Nuʻuanu, driving the island's defenders over the cliffs of the Nuʻuanu Pali, and went on to unite all the Hawaiian Islands. Honolulu became a port for whalers and traders, and in 1845 King Kamehameha III moved the capital here from Lahaina. American missionaries and planters followed, and sugar plantations brought workers from China, Japan, Portugal and the Philippines, creating the mixed population that defines Hawaiʻi today. In 1882 King Kalākaua completed ʻIolani Palace, which had electric lights before the White House.",
+   "After annexation, Honolulu became the headquarters of American power in the Pacific. On 7 December 1941, Japanese aircraft attacked the US fleet at Pearl Harbor, just west of the city, killing more than 2,400 Americans and drawing the United States into the Second World War. Hawaiʻi became the fiftieth state in 1959, and jet travel turned Waikiki into one of the world's most famous beach resorts. Barack Obama was born in Honolulu in 1961. The city now faces some of the highest housing costs in the nation, and a renewed movement for Native Hawaiian culture and rights."
+  ],
+  "deepTitle": "Palace and harbour",
+  "deep": [
+   "Queen Liliʻuokalani was a gifted musician and composer who wrote more than 150 songs, including Aloha ʻOe, perhaps the most famous Hawaiian song of all. During her imprisonment in ʻIolani Palace, she composed music and worked on a translation of the Kumulipo, the Hawaiian creation chant. She spent the rest of her life campaigning for the rights of her people and died in 1917.",
+   "Waikiki was once a marshland of taro patches and fishponds, a retreat for Hawaiian royalty. In the 1920s the Ala Wai Canal was dug to drain it, and hotels rose along the beach. Duke Kahanamoku, a Native Hawaiian swimmer who won Olympic gold medals in 1912 and 1920, popularised surfing around the world, and the beachboys of Waikiki taught generations of tourists to ride the waves.",
+   "The USS Arizona Memorial at Pearl Harbor spans the sunken hull of the battleship, where more than 1,100 sailors and marines died. Oil still seeps from the wreck, rising to the surface in small drops that visitors call the tears of the Arizona. The memorial is one of the most visited sites in Hawaiʻi.",
+   "Honolulu's climate is shaped by the trade winds, which blow from the northeast across the islands for most of the year. As the moist air rises over the Koʻolau Range, it drops heavy rain on the windward side and on the mountain crests, then descends, warmer and drier, over Honolulu, which lies in the mountains' rain shadow. That is why it can rain in Mānoa Valley while the sun shines on Waikiki a few kilometres away."
+  ]
+ },
+ "hero": {
+  "file": "View towards Diamond Head from Waikiki (5216373638).jpg",
+  "alt": "Diamond Head from Waikiki on Oʻahu's leeward shore"
+ }
+}

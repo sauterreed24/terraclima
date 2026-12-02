@@ -1,0 +1,273 @@
+{
+ "id": "lewes-de",
+ "group": "usa-5",
+ "place": {
+  "id": "lewes-de",
+  "tier": "C",
+  "country": "USA",
+  "region": "Delaware",
+  "municipality": "Lewes",
+  "name": "Lewes (Delaware Bay)",
+  "lat": 38.7746,
+  "lon": -75.1393,
+  "elevationM": 3,
+  "reliefContext": "Historic baymouth settlement where Delaware Bay narrows toward the Atlantic; strong sea-breeze and nor’easter exposure.",
+  "biome": "Maritime forest and salt marsh edge",
+  "koppen": "Cfa",
+  "archetypes": [
+   "cool-summer-maritime",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "sea-breeze",
+   "hurricane-track",
+   "marine-layer"
+  ],
+  "summaryShort": "Delaware’s gentlest summers — bay and ocean breezes cap heat while humidity stays classically Mid-Atlantic.",
+  "summaryImmersive": "Lewes stands where Delaware Bay opens to the Atlantic, behind the dunes of Cape Henlopen. Water on two sides evens out the seasons. Summer afternoons average about 29°C, with a sea breeze on most warm days and humid nights near 19°C. Winter is mild, with afternoons near 9°C, nights around freezing and about 40 cm of snow. About 1180 mm of precipitation falls evenly through the year. Spring warms slowly because the bay is cold, and autumn stays mild for the same reason. The town is only a few metres above sea level, and flooding from nor'easters and hurricanes is the main risk, growing as the sea rises.",
+  "whyDistinct": "Shallow-mixed Delaware Bay + Atlantic fetch produces a hybrid maritime regime rare inland on the Delmarva Peninsula.",
+  "climate": {
+   "tempHighC": [
+    6,
+    7,
+    11,
+    16,
+    21,
+    26,
+    29,
+    28,
+    25,
+    19,
+    14,
+    9
+   ],
+   "tempLowC": [
+    -2,
+    -1,
+    2,
+    7,
+    13,
+    18,
+    21,
+    20,
+    17,
+    10,
+    5,
+    1
+   ],
+   "precipMm": [
+    85,
+    75,
+    100,
+    90,
+    95,
+    100,
+    115,
+    110,
+    100,
+    95,
+    85,
+    95
+   ],
+   "snowCm": [
+    12,
+    10,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    8
+   ],
+   "humidity": [
+    74,
+    74,
+    76,
+    76,
+    78,
+    80,
+    82,
+    82,
+    80,
+    78,
+    76,
+    74
+   ],
+   "annualPrecipMm": 1145,
+   "frostFreeDays": 220,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Sandy coastal plain and marsh organics",
+   "drainage": "excessive",
+   "phRange": [
+    4.8,
+    6.5
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 62,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Beach plum",
+    "Salt-tolerant shrubs",
+    "Irrigated perennials"
+   ],
+   "tricky": [
+    "Dry-farmed Mediterranean herbs"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 44,
+   "microclimateUniqueness": 58,
+   "comfort": 68,
+   "resilience": 48,
+   "growability": 62,
+   "tradeoff": 52
+  },
+  "relocationFit": [
+   "coastal retirees",
+   "remote workers"
+  ],
+  "travelFit": [
+   "Cape Henlopen",
+   "ferry to Cape May"
+  ],
+  "whoWouldLove": "Bay-and-beach people who prefer small-town scale.",
+  "whoMightNot": "Mountain-air seekers; flood-risk skeptics.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Lewes",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Lewes feels like a small old port where Delaware Bay meets the Atlantic: water on two sides tempers the extremes, and on summer afternoons a sea breeze knocks a few degrees off the inland heat. Winters are raw but rarely severe.",
+  "seasons": {
+   "winter": "Raw and quiet, with afternoons near 9°C and nights near −1°C. Snow is occasional and brief, about 30 cm in a season.",
+   "spring": "Slow beside the water, with afternoons averaging 18°C. In May horseshoe crabs come ashore along the bay to spawn.",
+   "summer": "Afternoons reach about 29°C before the sea breeze comes in, and nights settle near 19°C. Cape Henlopen's ocean beaches are a short bike ride away.",
+   "autumn": "Warm water keeps September and October soft; afternoons average 21°C. Nor'easters become more likely as the season goes on."
+  },
+  "travelerFit": "People come for Cape Henlopen State Park, the small historic downtown, and the ferry across the bay to Cape May.",
+  "residentFit": "Retirees have made this one of the faster-growing corners of Delaware. It fits people who want a walkable coastal town and do not need a city.",
+  "texture": "Low elevation is the vulnerability: nor'easters and hurricanes push bay water into the streets and marsh edges, and the risk grows as sea level rises."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Lewes (Sussex County)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Higher surge reach; more compound flood–rain events.",
+   "outlook2100": "Salt intrusion into shallow aquifers.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation is the long-term constraint."
+  }
+ },
+ "history": {
+  "why": "Lewes sits at the mouth of a huge tidal bay, so the day’s wind is an estuary project: onshore when the land heats, offshore at night, and then the occasional nor’easter that treats Cape Henlopen’s dunes as movable scenery. It is flatter than any Piedmont town and more marine than inland Delmarva. Heat is capped compared with Dover; humidity is not. Surge and king-tide flooding are the price of that moderation, written into streets that were laid out for pilots, not for a higher ocean.",
+  "immersive": "Salt marsh edges Lewes the way a yard edges a house. On warm afternoons the bay breeze arrives smelling like mudflat and channel, knocking a few degrees off the brick streets while inland Sussex still shimmers. Nights can go slack and wet. In winter a nor’easter rearranges the Henlopen dunes and leaves the ferry basin pacing. Spring comes earlier than in the Pennsylvania hills, with holly and loblolly holding the maritime forest against the wind. The town is walkable and low. Tide shows in storm drains before it shows as a pretty line at the beach.",
+  "seasons": {
+   "winter": "Raw, damp and changeable — afternoons near 9°C, nights just below freezing, and nor'easters that drive wind, rain and high tides across the beaches and marshes. Snow comes a few times a winter but rarely lasts. The town is quiet, the ferry runs on a winter schedule, and seabirds gather in huge flocks at the mouth of the bay.",
+   "spring": "Cool, breezy and slowly warming — afternoons rising from about 13°C in March to 23°C by late May, with chilly sea breezes off the bay that keep the beach colder than inland towns. Horseshoe crabs crowd the bay beaches to spawn in May, drawing migrating shorebirds by the thousands to feast on their eggs.",
+   "summer": "Warm and breezy — afternoons near 29°C, nights around 19°C, and sea breezes off the bay and the ocean that keep the beaches cooler than inland Delaware. Humidity is high, and afternoon thunderstorms occasionally roll through. The beaches at Cape Henlopen fill with swimmers, and the historic streets are busy with visitors.",
+   "autumn": "Mild and golden — September afternoons near 26°C with the ocean still warm, easing to about 15°C by November. The crowds leave after Labor Day, migrating monarchs and hawks pass along the coast, and the occasional hurricane or nor'easter churns the bay."
+  },
+  "travelerFit": "Visitors come for Cape Henlopen State Park and its dunes and bunkers, quiet bay beaches, the ferry across the bay to Cape May, historic streets settled by the Dutch in 1631, and horseshoe crabs and shorebirds in May.",
+  "residentFit": "It suits retirees, remote workers and families who want a walkable historic beach town with mild winters, and who can accept summer crowds, rising prices and the risk of coastal storms and flooding.",
+  "contrasts": [
+   {
+    "label": "Dover (≈60 km NW, inland)",
+    "note": "Away from the sea breezes, Delaware's capital has hotter summer afternoons and colder winter nights."
+   },
+   {
+    "label": "Cape May, NJ (≈27 km across the bay)",
+    "note": "On the other side of the bay mouth, Cape May has a similar maritime climate, a little cooler in summer thanks to the ocean on two sides."
+   }
+  ],
+  "history": [
+   "In 1631 a group of Dutch investors sent 32 men to build a whaling station on Delaware Bay, at a place they named Zwaanendael, valley of swans. The colonists put up a post bearing a piece of tin painted with the arms of the Dutch Republic, as a sign of their claim. According to the account of the Dutch explorer David de Vries, a Lenape man took the shiny tin to make a tobacco pipe. When the Dutch complained, his own people killed him to satisfy them. His friends took revenge, and when de Vries arrived the following year, he found the settlement burned and all its men dead, their bones scattered among the remains of their cattle. A Dutch-style museum built in 1931 for the anniversary now stands near the spot.",
+   "The Lenape had fished and hunted along the bay for centuries. In 1663 a Mennonite community led by Pieter Plockhoy settled at the same place, but it was destroyed a year later when the English seized New Netherland. In 1682 William Penn took control of the area and named the town Lewes, after a town in Sussex, England. Lewes became a home for the pilots who guided ships through the treacherous shoals of Delaware Bay to Philadelphia, and its residents proudly call it the First Town in the First State, since Delaware was the first state to ratify the Constitution.",
+   "In the War of 1812, a British squadron blockading Delaware Bay demanded food and water from Lewes. When the town refused, the ships bombarded it for about twenty-two hours on 6 and 7 April 1813. Hundreds of cannonballs were fired, but the only casualties were said to be a chicken killed and a pig wounded, and a cannonball still sticks out of the wall of one house. In 1964 a ferry began running from Lewes to Cape May across the mouth of the bay, and during the Second World War, Fort Miles on Cape Henlopen guarded the entrance with huge guns. Today Lewes is a charming historic town and a favourite of retirees."
+  ],
+  "deepTitle": "Pilots and cannon",
+  "deep": [
+   "The bombardment of Lewes inspired local verse. One rhyme mocking the British commander ran that he and all his men had shot a dog and killed a hen. The town's defenders, including militia and local volunteers, had reportedly collected the British cannonballs and fired them back. The Cannonball House, with a ball still lodged in its foundation, is now a maritime museum.",
+   "The Delaware Breakwater, built between 1828 and 1869 to shelter ships waiting for pilots or riding out storms at the mouth of the bay, was one of the first structures of its kind in the Western Hemisphere. Lewes's pilots, who had to know every shoal and current, were an elite and close-knit group, and their families shaped the town's history.",
+   "In 1798 the British warship DeBraak sank in a sudden squall off Cape Henlopen, and legends of Spanish gold in its hold drew treasure hunters for two centuries. When the hull was finally raised in 1986, it held no great treasure, but thousands of artefacts that have taught historians much about life aboard an eighteenth-century warship.",
+   "During the Second World War, Fort Miles was built on Cape Henlopen to defend the entrance to Delaware Bay from German attack. Concrete observation towers were built along the coast, and several still stand on the beaches. In 1945 a German U-boat surrendered to the fort's forces at sea. Cape Henlopen State Park now preserves the fort, the dunes and the beaches."
+  ]
+ },
+ "hero": {
+  "file": "Lewes Delaware.jpg",
+  "alt": "Brick storefronts along Second Street in downtown Lewes, Delaware"
+ }
+}

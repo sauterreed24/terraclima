@@ -1,0 +1,339 @@
+{
+ "id": "baie-saint-paul-qc",
+ "group": "canada-2",
+ "place": {
+  "id": "baie-saint-paul-qc",
+  "tier": "B",
+  "country": "Canada",
+  "region": "Quebec",
+  "municipality": "Baie-Saint-Paul",
+  "name": "Baie-Saint-Paul & Charlevoix",
+  "lat": 47.4412,
+  "lon": -70.5047,
+  "elevationM": 15,
+  "reliefContext": "Town at the mouth of the Gouffre River where the Charlevoix hills drop to the St. Lawrence estuary.",
+  "biome": "Laurentian mixed forest and estuary meadow",
+  "koppen": "Dfb",
+  "archetypes": [
+   "fjord-inlet",
+   "orchard-valley",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "marine-layer",
+   "orographic-lift",
+   "river-moderation",
+   "aspect-slope"
+  ],
+  "summaryShort": "A cold-estuary art town where St. Lawrence air, river flats, and Charlevoix relief create one of Quebec's most legible microclimates.",
+  "summaryImmersive": "Baie-Saint-Paul sits where the Gouffre River meets the St. Lawrence estuary, with the Charlevoix hills rising directly behind the town. Cold estuary water keeps summer gentler than inland Quebec, with afternoons near 23°C and cool nights. Winter is long and snowy: afternoons average about −4°C, nights about −13°C, and around 280 cm of snow falls as storms are lifted into the Laurentians. Precipitation is spread through the year and totals about 1020 mm. The valley floor holds river meadows and a few orchards, the slopes are forested, and the town has drawn painters for more than a century. Winter cold and storms are the costs.",
+  "whyDistinct": "A cold estuary, short river valley, and steep Laurentian relief meet in one town-scale basin, creating a sheltered agricultural and arts pocket inside a harsher regional climate.",
+  "climate": {
+   "tempHighC": [
+    -7,
+    -5,
+    1,
+    8,
+    16,
+    21,
+    24,
+    23,
+    18,
+    10,
+    3,
+    -4
+   ],
+   "tempLowC": [
+    -17,
+    -16,
+    -10,
+    -2,
+    4,
+    9,
+    12,
+    11,
+    6,
+    0,
+    -5,
+    -13
+   ],
+   "precipMm": [
+    75,
+    60,
+    70,
+    75,
+    90,
+    95,
+    105,
+    95,
+    95,
+    100,
+    90,
+    85
+   ],
+   "snowCm": [
+    65,
+    55,
+    45,
+    15,
+    2,
+    0,
+    0,
+    0,
+    0,
+    5,
+    30,
+    60
+   ],
+   "humidity": [
+    76,
+    74,
+    74,
+    72,
+    74,
+    78,
+    80,
+    80,
+    78,
+    76,
+    76,
+    76
+   ],
+   "sunshinePct": [
+    42,
+    46,
+    50,
+    54,
+    58,
+    62,
+    64,
+    62,
+    56,
+    48,
+    40,
+    36
+   ],
+   "annualPrecipMm": 1035,
+   "frostFreeDays": 135,
+   "hardinessZone": "4b",
+   "chillHours": 2600
+  },
+  "soil": {
+   "texture": "Alluvial loam on river flats with stony podzols upslope",
+   "drainage": "moderate",
+   "phRange": [
+    5.4,
+    6.7
+   ],
+   "organicMatterPct": [
+    3,
+    7
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 62,
+   "hardinessZone": "4b",
+   "growsWell": [
+    "Hardy apples",
+    "Berries",
+    "Cool-season vegetables",
+    "Hay",
+    "Maple woodland crops"
+   ],
+   "tricky": [
+    "Tender fruit",
+    "Long-season warm crops"
+   ],
+   "orchard": "Small orchard and cider potential is strongest on protected slopes and river benches.",
+   "homeGarden": "Use wind shelter, south exposure, and season extension; the estuary helps summer comfort more than winter hardiness."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Quebec City",
+    "note": "More urban heat and less immediate estuary-valley shelter."
+   },
+   {
+    "label": "La Malbaie",
+    "note": "More open to St. Lawrence exposure and winter storm wind."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 78,
+   "microclimateUniqueness": 74,
+   "comfort": 60,
+   "resilience": 58,
+   "growability": 62,
+   "tradeoff": 42
+  },
+  "liveSignals": {
+   "costPressure": 46,
+   "accessFriction": 42,
+   "note": "Baie-Saint-Paul's arts-and-food tourism anchors a walkable estuary town, but Charlevoix slope hazards, Quebec City specialty backup, and estuary storm exposure are the lived-friction story.",
+   "sources": [
+    {
+     "label": "Ville de Baie-Saint-Paul — municipal services",
+     "url": "https://www.ville.baie-saint-paul.qc.ca/"
+    },
+    {
+     "label": "Climate Atlas of Canada — Charlevoix projections",
+     "url": "https://climateatlas.ca/"
+    },
+    {
+     "label": "ECCC Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  },
+  "relocationFit": [
+   "artists",
+   "cold-coast small town seekers",
+   "orchard hobbyists"
+  ],
+  "travelFit": [
+   "fall color",
+   "food tourism",
+   "St. Lawrence viewpoints"
+  ],
+  "whoWouldLove": "People who want Quebec culture, estuary light, snowy winters, and a real small-town arts scene.",
+  "whoMightNot": "Anyone expecting mild winters or hot-summer agriculture.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Baie-Saint-Paul feels like a cold-estuary art town where St. Lawrence air trims summer heat, Charlevoix hills rise behind, and river meadows, apple pockets, and a compact cultural scene create one of Quebec's most legible microclimates.",
+  "seasons": {
+   "winter": "Snowy and cold — afternoons near −7°C, nights near −17°C, estuary storms lifting into the Laurentians, and a real small-town arts scene that does not hibernate.",
+   "spring": "Late and luminous — maple sap running, the Gouffre River swelling, and afternoons climbing through the low teens as shoulder-season light returns.",
+   "summer": "Gentler than inland Quebec — highs near 24°C, estuary air trimming heat, long evenings on the river flats, and the food-tourism season in full swing.",
+   "autumn": "Brilliant and brief — hardwood color on the Charlevoix hills, apple harvest, fall-color tourism, and a crisp return to single-digit afternoons by November."
+  },
+  "travelerFit": "Visitors come for fall color, food tourism, St. Lawrence viewpoints, and a real Quebec arts town with estuary light.",
+  "residentFit": "It rewards artists, cold-coast small-town seekers, and orchard hobbyists who accept snowy winters and Quebec City as specialty-care backup.",
+  "texture": "A sheltered estuary arts pocket inside harsher regional climate — the main things to weigh are estuary storm exposure, Charlevoix slope hazards, and cold winters that estuary air does not erase."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC Canadian Climate Normals — Charlevoix and Quebec station context",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "Climate Atlas of Canada — Charlevoix regional projections",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   },
+   {
+    "label": "AAFC Canadian Soil Information Service — Soil Landscapes of Canada",
+    "kind": "other",
+    "url": "https://sis.agr.gc.ca/cansis/nsdb/slc/"
+   }
+  ],
+  "confidenceNotes": "Station coverage is regional rather than perfectly town-specific; estuary and slope effects are interpreted from ECCC normals plus terrain and Climate Atlas context.",
+  "climateChange": {
+   "outlook2050": "Longer growing season and heavier rain events; winter snow becomes more variable.",
+   "outlook2100": "Estuary and slope hazards become more important as freeze-thaw and intense precipitation increase.",
+   "keyShifts": [
+    {
+     "variable": "Freeze-thaw",
+     "direction": "up"
+    },
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    },
+    {
+     "variable": "Heavy rain",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Cool-water influence buffers heat, but slope and river-flood diligence matter."
+  },
+  "deepSections": [
+   {
+    "id": "baie-estuary-relief",
+    "title": "Estuary air against Charlevoix relief",
+    "paragraphs": [
+     "The St. Lawrence estuary behaves like a cold-water climate boundary. On summer afternoons it mutes heat; in winter it feeds moisture and wind into storms approaching the Charlevoix hills.",
+     "Because the town sits at a river mouth, small shifts from flats to slopes change frost, fog, snow drifting, and garden performance."
+    ]
+   },
+   {
+    "id": "baie-orchard-smallholding",
+    "title": "Small orchards in a cold-country pocket",
+    "paragraphs": [
+     "Baie-Saint-Paul is not Niagara or the Okanagan. Its growability comes from protected benches, hardy cultivars, and careful use of aspect rather than raw heat.",
+     "The exact site decides whether a garden here is merely cold or productive, and a sheltered south-facing bench does far better than an open flat beside the estuary."
+    ]
+   },
+   {
+    "id": "baie-hazard-diligence",
+    "title": "Steep terrain and a river that floods",
+    "paragraphs": [
+     "The same terrain brings hazards: river flooding, slope drainage, freeze-thaw on roads and storms off the estuary. The Rivière du Gouffre flooded part of the town in May 2023.",
+     "The best sites are not necessarily closest to the water. They are the ones with enough elevation, wind shelter, and soil depth to use the microclimate without inheriting the wettest hazard layer."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Baie-Saint-Paul sits in the Charlevoix hills’ lee at the Gouffre’s mouth on a cold St. Lawrence estuary, where marine air trims summer heat and Laurentian lift wrings snow and rain. A meteorite structure some 54 km across, identified in 1965, shapes the basin’s relief. Aspect and river flats create orchard pockets inside a harsh regional winter. Québec City, upriver, is more urban and less hill-sheltered. This is a sheltered north-shore town, not a mild coast and not the capital’s climate.",
+  "seasons": {
+   "summer": "Warm, bright and fresh — afternoons near 23°C, nights around 12°C, and a cool breeze off the broad St. Lawrence estuary, which here is already salty and tidal. Fog sometimes drifts in from the river in the morning. The galleries and terraces fill with visitors, farms sell cheese, berries and cider, and whales feed in the estuary further downstream."
+  },
+  "history": [
+   "In 1984 a group of street performers from Baie-Saint-Paul — stilt walkers, jugglers and fire-breathers who called themselves Les Échassiers de Baie-Saint-Paul — took their show to Quebec City as part of celebrations for the 450th anniversary of Jacques Cartier's arrival. One of them, Gilles Ste-Croix, had earlier walked about 90 km on stilts from Baie-Saint-Paul to Quebec City to persuade the government to fund their project. With Guy Laliberté, a fire-eater and accordionist, they formed a new circus without animals, built around acrobats, music and theatre. They called it the Cirque du Soleil. It grew into one of the largest entertainment companies in the world, with shows in Las Vegas and on every continent, all born in a small town on the St. Lawrence.",
+   "The north shore of the St. Lawrence estuary, where the Gouffre River meets the great river, was a seasonal hunting and fishing ground for the Innu and other Indigenous peoples long before the French arrived. Samuel de Champlain named the bay in the early 1600s, and French farmers settled the valley in the late seventeenth century. Charlevoix's dramatic landscape of hills and valleys, sloping down to the river, gave it a reputation for beauty, and in the nineteenth and twentieth centuries painters such as Clarence Gagnon and A.Y. Jackson of the Group of Seven came to paint its farms, churches and snowy hills.",
+   "Baie-Saint-Paul became known as an artists' town, with more galleries per person than almost anywhere in Canada. In 1988 Charlevoix was designated a UNESCO biosphere reserve, recognising its unusual landscape, which is partly the result of a giant meteorite that struck the area about 450 million years ago, leaving a crater some 54 km wide. Today Baie-Saint-Paul is a town of about 7,000 people, a centre for art, local food and tourism, and the gateway to the whale-watching and resorts of the Charlevoix coast."
+  ],
+  "deepTitle": "Crater and circus",
+  "deep": [
+   "The Charlevoix crater is one of the largest impact craters on earth. The meteorite, about 2 km across, struck with enormous force and created a ring-shaped depression, with a central peak at Mont des Éboulements. Baie-Saint-Paul lies within the crater, whose outline can still be traced in the shape of the hills and valleys around it.",
+   "The Charlevoix region is one of the most seismically active areas in eastern Canada. The ancient crater weakened the earth's crust, and earthquakes occur regularly. In 1663 a powerful earthquake, perhaps magnitude 7, shook the region, triggering landslides along the St. Lawrence; another in 1925 damaged buildings in Baie-Saint-Paul and Quebec City.",
+   "Clarence Gagnon, a Montreal painter, spent many years in Baie-Saint-Paul in the early twentieth century, painting the villages, farms and snowy hills in bright colours. His illustrations for the novel Maria Chapdelaine became famous. The Musée d'art contemporain de Baie-Saint-Paul and the many galleries in town continue the tradition.",
+   "The Cirque du Soleil's founders grew up in a Quebec culture of street performance and festivals, and their early shows toured Quebec villages before travelling across Canada and to Los Angeles in 1987, where they became a sensation. The company's headquarters is now in Montreal, but Baie-Saint-Paul remembers its role as the circus's birthplace."
+  ]
+ },
+ "hero": {
+  "file": "Baie St-Paul (Charlevoix-QC)-Vue de la baie à partir du belvédaire Est-2014-07-21.jpg",
+  "alt": "Charlevoix bay, tidal flats, and hills from the eastern lookout at Baie-Saint-Paul"
+ }
+}

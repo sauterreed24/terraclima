@@ -1,0 +1,274 @@
+{
+ "id": "iqaluit-nu",
+ "group": "canada-2",
+ "place": {
+  "id": "iqaluit-nu",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Nunavut",
+  "municipality": "Iqaluit",
+  "name": "Iqaluit",
+  "lat": 63.7467,
+  "lon": -68.517,
+  "elevationM": 36,
+  "reliefContext": "Head of Frobisher Bay on southern Baffin Island; tundra-covered shield bedrock with minimal topographic variation.",
+  "biome": "Low-Arctic tundra",
+  "koppen": "ET",
+  "archetypes": [
+   "subarctic-continental",
+   "alpine-tundra",
+   "fjord-inlet"
+  ],
+  "drivers": [
+   "continentality",
+   "polar-jet-exposure",
+   "katabatic-flow"
+  ],
+  "summaryShort": "The capital of Nunavut sits at 63°N and averages −27°C in January — but summer days stretch to 21 hours and July highs climb above 12°C, producing a short, brilliant Arctic summer.",
+  "summaryImmersive": "Iqaluit, at the head of Frobisher Bay, experiences one of North America's purest Arctic climates. The sea freezes from November through June, eliminating most maritime moderation during the coldest half of the year. Winter lows below −40°C occur in most years; windchills near −60°C are normal. Summer is short but remarkable — nearly four months of very long days, peak July highs in the mid-teens, persistent daylight that allows berries and tundra flowers to complete their cycle in weeks. The community is entirely supplied by sealift, cargo flights, and annual sealift barges; the climate shapes everything.",
+  "whyDistinct": "Arctic latitude + continental position on Baffin Island + cold Labrador current offshore + an extreme daylight swing just south of the Arctic Circle (about four hours of sun in December, twenty-one in June). Iqaluit is the largest city in Nunavut and one of the few places where most residents experience 21 hours of summer daylight.",
+  "climate": {
+   "tempHighC": [
+    -22,
+    -22,
+    -19,
+    -10,
+    -1,
+    8,
+    13,
+    11,
+    6,
+    -1,
+    -9,
+    -17
+   ],
+   "tempLowC": [
+    -31,
+    -32,
+    -28,
+    -19,
+    -8,
+    1,
+    4,
+    4,
+    0,
+    -6,
+    -15,
+    -25
+   ],
+   "precipMm": [
+    22,
+    15,
+    22,
+    28,
+    30,
+    38,
+    58,
+    62,
+    62,
+    44,
+    30,
+    22
+   ],
+   "snowCm": [
+    22,
+    15,
+    22,
+    25,
+    15,
+    3,
+    0,
+    0,
+    5,
+    35,
+    30,
+    22
+   ],
+   "annualPrecipMm": 433,
+   "frostFreeDays": 55,
+   "hardinessZone": "0a",
+   "diurnalSummerC": 8
+  },
+  "soil": {
+   "texture": "Glacial till, thin; permafrost continuous",
+   "drainage": "imperfect",
+   "phRange": [
+    5.5,
+    6.5
+   ],
+   "waterHolding": "moderate",
+   "notes": "Permafrost everywhere; active layer thaws to 30–80 cm in summer."
+  },
+  "growability": {
+   "score": 8,
+   "growsWell": [
+    "Arctic berries (crowberry, blueberry)",
+    "Hydroponic greens indoors"
+   ],
+   "tricky": [
+    "Virtually all outdoor agriculture"
+   ],
+   "homeGarden": "No traditional outdoor gardening. Community-scale greenhouse projects (Iqaluit Greenhouse Society) extend fresh-food options."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Thaw-induced instability increasing."
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 38,
+   "microclimateUniqueness": 92,
+   "comfort": 24,
+   "resilience": 36,
+   "growability": 8,
+   "tradeoff": 86
+  },
+  "relocationFit": [
+   "Nunavut government workers",
+   "Arctic researchers"
+  ],
+  "travelFit": [
+   "Inuit cultural tourism",
+   "Arctic wildlife",
+   "long winter nights / near-midnight sun"
+  ],
+  "whoWouldLove": "People deeply drawn to the Arctic; Inuit residents with cultural/land ties.",
+  "whoMightNot": "Essentially anyone not prepared for extreme remoteness and cost of living.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 50,
+   "accessFriction": 78,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Iqaluit",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Iqaluit feels like a capital city at the edge of the map. It sits on treeless tundra at the head of Frobisher Bay on southern Baffin Island, where sea ice holds the cold for most of the year and January afternoons average about −21°C. Summer is brief and bright: July reaches about 12°C under nearly 21 hours of daylight.",
+  "seasons": {
+   "winter": "Wind and blowing snow matter as much as the thermometer. Afternoons average −19°C and nights −27°C, blizzards can close the town for a day, and the low sun gives only a few hours of light.",
+   "spring": "Still frozen, but bright. Afternoons average −8°C, the bay ice is solid, and this is the season for travel by snowmobile and dog team.",
+   "summer": "The bay ice breaks up in July and the tundra blooms. Afternoons average 10°C, nights 3°C, and the sealift ships arrive with a year's supplies.",
+   "autumn": "Snow returns in September or October, and afternoons hover around freezing. The bay begins to ice over again in November."
+  },
+  "travelerFit": "Travelers arrive by air to see Inuit art and culture, the tundra and the bay, and Sylvia Grinnell park at the edge of town. No road connects it to anywhere else.",
+  "residentFit": "Much of the work is in territorial government. Residents live with very high food and housing costs, a shortage of homes, and supplies that come by plane or by summer ship.",
+  "texture": "Cold and blizzards are the daily hazard for most of the year. The town's water supply has also proved fragile, and Frobisher Bay's very large tides complicate everything on the shore."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Iqaluit A normal 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — Arctic profiles",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Among the fastest-warming places on Earth; winter temperatures up 3–5°C; sea-ice season shortening dramatically.",
+   "outlook2100": "Potentially snow-free summers; major implications for food security, hunting, travel on sea ice.",
+   "keyShifts": [
+    {
+     "variable": "Sea-ice duration",
+     "direction": "down"
+    },
+    {
+     "variable": "Winter extreme cold",
+     "direction": "up"
+    },
+    {
+     "variable": "Coastal erosion",
+     "direction": "up"
+    },
+    {
+     "variable": "Precipitation",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Climate change is reshaping Arctic life profoundly and rapidly. Adaptation is not optional."
+  }
+ },
+ "history": {
+  "why": "Frobisher Bay freezes from late autumn into early summer, so Iqaluit loses most maritime moderation in the cold half-year and sits in a true Arctic regime on southern Baffin Island. The Labrador Current keeps nearby water cold even when open. Just south of the Arctic Circle, the sun still sets in June and rises in December, but only briefly: about twenty-one hours of daylight at one solstice and four at the other set the solar calendar. Tundra, permafrost, and katabatic flow off the highlands do the rest. This is ET climate with a capital’s logistics, not a slightly colder Yellowknife.",
+  "feel": "Iqaluit feels like a frontier capital on the edge of the Arctic. It sits on rocky tundra at the head of Frobisher Bay on Baffin Island, surrounded by low hills and bare rock, with no roads connecting it to the rest of Canada. Winters are long, dark and bitterly cold, with blizzards sweeping across the frozen bay, while summers are short, cool and bright, with the sun barely setting. Inuktitut is spoken on the streets, and snowmobiles outnumber cars in winter.",
+  "seasons": {
+   "winter": "Long, dark and brutal — afternoons near −17°C, nights near −25°C, and blizzards that can shut down the city for days, with windchills below −50°C. Days shrink to about four hours of light at the solstice. The bay freezes solid, and hunters travel across the sea ice by snowmobile and dog team.",
+   "spring": "Bright but frozen — afternoons climbing from about −16°C in March to 0°C by late May, with the sun returning in force and long, brilliant days on the snow. It is the season for travelling on the ice, ice fishing and the Toonik Tyme festival in April, which celebrates Inuit traditions.",
+   "summer": "Short, cool and luminous — afternoons near 10°C, nights just above freezing, and nearly twenty-one hours of daylight around the solstice. The tundra blooms with tiny wildflowers, the sea ice breaks up, and the annual sealift ships arrive with a year's supply of goods. Fog and drizzle are common.",
+   "autumn": "Brief and blustery — September afternoons near 6°C, the tundra turning red and gold, and the first snow arriving by late September. Storms sweep in off the bay, and by November the sea is freezing again."
+  },
+  "residentFit": "It suits Inuit families, government workers, teachers, nurses and researchers who are drawn to life in the Arctic and to Inuit culture, and who can manage long, dark winters, high prices and flights as the only link to the south.",
+  "contrasts": [
+   {
+    "label": "Pangnirtung (≈300 km N, on Cumberland Sound)",
+    "note": "Nestled among towering fjord walls near the Arctic Circle, Pangnirtung is windier and gets more dramatic mountain weather."
+   },
+   {
+    "label": "Kuujjuaq, Quebec (≈650 km S)",
+    "note": "Across Hudson Strait in northern Quebec, Kuujjuaq's summers are a little warmer, with scattered trees at the edge of the forest."
+   }
+  ],
+  "history": [
+   "In 1576 the English explorer Martin Frobisher sailed into the long bay that now bears his name, hoping it was the start of a Northwest Passage to China. He found no passage, but one of his men picked up a black rock that an assayer in London declared contained gold. Excited investors, including Queen Elizabeth I, funded two more voyages in 1577 and 1578, and Frobisher's ships carried back more than a thousand tonnes of the black rock. It turned out to be worthless; the ore was eventually used to repair roads and walls in England. Frobisher also kidnapped several Inuit and took them to England, where they soon died. Inuit oral history still remembers the strangers who came to Frobisher Bay.",
+   "The place called Iqaluit, place of many fish, was a fishing camp at the mouth of the Sylvia Grinnell River for centuries, used by the Inuit and their Thule ancestors. In 1942 the United States built an air base nearby as a stopover for planes flying to Europe, and an Inuk guide named Nakasuk helped choose the site. The base, and later a radar station of the Distant Early Warning Line, drew Inuit families into a settlement named Frobisher Bay. On 1 January 1987 the town reclaimed its Inuktitut name, Iqaluit.",
+   "On 1 April 1999 Canada created the new territory of Nunavut, our land in Inuktitut, carved out of the Northwest Territories after decades of Inuit negotiation, and Iqaluit became its capital. It is the only Canadian capital not connected to the rest of the country by road, and nearly everything it needs arrives by air or on the annual summer sealift. In 2021 fuel contamination in the city's water supply forced residents to drink bottled and river water for weeks. Today Iqaluit is a young, growing city where most residents are Inuit and where Inuktitut is an official language of government."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Frobisher's three voyages were among the earliest English attempts to explore the Arctic. On the third voyage, a fleet of fifteen ships carried miners to Baffin Island to dig ore, and they even planned a colony there. The ruins of their mines and a small stone house they built can still be seen on Kodlunarn Island in Frobisher Bay, which the Inuit call Qallunaat Island, the island of the white people.",
+   "St. Jude's Anglican Cathedral in Iqaluit was built in the shape of an igloo, with a white dome. It was destroyed by an arson fire in 2005 and rebuilt in the same shape, reopening in 2012. Its interior features Inuit art, including an altar shaped like a sled and a cross made from narwhal tusks.",
+   "The creation of Nunavut was the result of the largest Indigenous land-claim agreement in Canadian history, signed in 1993. It gave the Inuit ownership of about 350,000 square kilometres of land and a share of resource revenues, and it created a territory whose government reflects Inuit values and language. Nunavut covers about a fifth of Canada's land area but has fewer than 40,000 people.",
+   "The annual sealift, when ships arrive in summer after the ice breaks up, is a major event in Iqaluit. The ships bring everything that is too heavy or bulky to fly in, from cars and building materials to a year's supply of canned food. Because the bay has huge tides, rising and falling more than 11 m, ships unload onto barges that are beached at high tide."
+  ]
+ },
+ "hero": {
+  "file": "Panoramic view of Apex Iqaluit looking into Frobisher Bay.jpg",
+  "alt": "Apex and Frobisher Bay from the hills above Iqaluit"
+ }
+}

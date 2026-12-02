@@ -1,0 +1,279 @@
+{
+ "id": "kelowna-bc",
+ "group": "canada-2",
+ "place": {
+  "id": "kelowna-bc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Kelowna",
+  "name": "Kelowna (Central Okanagan)",
+  "lat": 49.888,
+  "lon": -119.496,
+  "elevationM": 344,
+  "reliefContext": "East shore of Okanagan Lake; lee of the Coast Mountains with strong summer dryness north of Osoyoos.",
+  "biome": "Ponderosa pine–bunchgrass and irrigated orchard",
+  "koppen": "BSk",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "orchard-valley",
+   "lake-moderated"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "lake-effect",
+   "river-moderation"
+  ],
+  "summaryShort": "Canada's fastest-growing wine and fruit city — hot, dry summers moderated by deep lake water and cold-air drainage off east-bench slopes.",
+  "summaryImmersive": "Kelowna lies on the east shore of Okanagan Lake, in the dry interior valley behind the Coast and Cascade ranges. About 350 mm of precipitation falls in a year. Summer is warm and sunny, with afternoons near 28°C, and the lake takes a little heat out of the shore. Vineyards and orchards cover the benches above the water. Winter is mild for the interior, with afternoons near 3°C and nights near −3°C, but low cloud often fills the valley for days. Spring frost is the growers' main worry. Wildfire is the main risk for everyone else: fires in 2003 and 2023 burned into neighbourhoods on both sides of the lake.",
+  "whyDistinct": "Large lake + rain-shadow dryness + north–south valley alignment = sharp gradient from lakeshore to bench-top within a few kilometers.",
+  "climate": {
+   "tempHighC": [
+    -1,
+    3,
+    10,
+    16,
+    22,
+    26,
+    30,
+    29,
+    23,
+    14,
+    5,
+    0
+   ],
+   "tempLowC": [
+    -8,
+    -6,
+    -1,
+    3,
+    8,
+    11,
+    13,
+    12,
+    7,
+    2,
+    -2,
+    -6
+   ],
+   "precipMm": [
+    28,
+    20,
+    22,
+    28,
+    38,
+    42,
+    35,
+    30,
+    28,
+    25,
+    35,
+    40
+   ],
+   "humidity": [
+    80,
+    72,
+    62,
+    52,
+    50,
+    50,
+    46,
+    48,
+    54,
+    66,
+    78,
+    82
+   ],
+   "sunshinePct": [
+    26,
+    40,
+    52,
+    60,
+    66,
+    68,
+    78,
+    76,
+    66,
+    46,
+    28,
+    22
+   ],
+   "annualPrecipMm": 351,
+   "frostFreeDays": 165,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Glacial lacustrine and sandy loam benches",
+   "drainage": "good",
+   "phRange": [
+    6.5,
+    7.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 82,
+   "growsWell": [
+    "Wine grapes",
+    "Cherries",
+    "Apples",
+    "Soft fruit"
+   ],
+   "tricky": [
+    "Dryland without irrigation"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 34,
+   "microclimateUniqueness": 72,
+   "comfort": 72,
+   "growability": 82,
+   "resilience": 48,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "viticulture workers",
+   "remote tech"
+  ],
+  "travelFit": [
+   "wine routes",
+   "skiing Big White"
+  ],
+  "whoWouldLove": "Sun-seekers who want Canadian healthcare and mountain-lake scenery.",
+  "whoMightNot": "Rainforest lovers; smoke-sensitive lungs.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 18,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Kelowna",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Kelowna feels like a sun-trap in July and a cloud bowl in December. In the rain shadow of the Coast and Cascade ranges, the Okanagan Valley gets only about 350 mm a year, so summer afternoons run dry and near 30°C over orchards, vineyards and the deep lake; in winter a grey inversion lid settles in while the ski hills above bask in sun.",
+  "seasons": {
+   "winter": "Low cloud fills the valley for days at a time. Afternoons sit near 3°C and nights near −3°C, mild for the Canadian interior, and Okanagan Lake rarely freezes over.",
+   "spring": "Orchards bloom up the benches in April and early May, and the valley cloud finally breaks. Afternoons average 16°C.",
+   "summer": "Beach and vineyard weather: dry afternoons near 28°C, nights near 14°C, and a lake warm enough to swim in. August is frequently hazy with smoke.",
+   "autumn": "Grape and apple harvest under clear skies in September and October, with afternoons averaging 14°C. The inversion cloud returns in November."
+  },
+  "travelerFit": "Summer brings visitors to the lake and the wineries; winter sends them up to Big White for dry snow above the valley cloud.",
+  "residentFit": "Popular with retirees, remote workers and people in wine, tech and health care. Growth has pushed housing costs high.",
+  "texture": "Fire defines the risk. The 2003 Okanagan Mountain Park fire and the 2023 McDougall Creek fire both burned homes at the city's edges, and smoky Augusts are now ordinary."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Kelowna UBC Okanagan / airport",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Longer frost-free season; higher wildfire smoke exposure.",
+   "outlook2100": "Water supply is the binding constraint.",
+   "keyShifts": [
+    {
+     "variable": "Fire season",
+     "direction": "up"
+    },
+    {
+     "variable": "Growing degree days",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Okanagan water governance is evolving under climate stress."
+  }
+ },
+ "history": {
+  "why": "The Coast Mountains cast a rain shadow over the Okanagan, so Kelowna is dry enough for bunchgrass and ponderosa while Okanagan Lake stores heat and knocks the edge off summer nights. Cold air drains off the east benches into the valley; inversions trap winter smog. A few kilometres of elevation and aspect separate lakeshore frost from vineyard belt. This is an interior desert-lake climate, not a mild West Coast city.",
+  "immersive": "Ponderosa bark and irrigated orchard rows share the east-shore benches, and on a July afternoon the lake looks like a second sky. Heat builds in the valley until a lake breeze or a night drainage flow resets it. Winter can sit under a dirty inversion while the highlands are bright. Wildfire smoke has become a recurring summer ceiling. Cherries, apples, and wine grapes are the agricultural proof of the rain shadow; the 2003 Okanagan Mountain Park fire is the proof that dryness has a cost. This is a fast-growing city in a narrow, sun-filled trench.",
+  "feel": "Kelowna feels like a lakeside resort that grew into a city. It sits on the eastern shore of long, deep Okanagan Lake, with vineyards and orchards climbing the benches above town and dry, pine-covered hills beyond. Summers are hot, sunny and dry, made for boating, beaches and wine tasting, while winters are cold, grey and quiet, with valley cloud trapped beneath the inversion. Its big weakness is fire: the dry forests around it burn in hot summers, and smoke can fill the valley.",
+  "seasons": {
+   "winter": "Grey, cold and damp — afternoons near 3°C, nights a few degrees below freezing, and long spells of low cloud trapped in the valley while the ski hills above enjoy sunshine. Snow falls lightly in town, much more heavily at Big White, and the lake stays open, steaming on cold mornings.",
+   "spring": "Blossom and green — afternoons warming from about 11°C in March to 22°C by late May, apple and cherry orchards in full bloom in April, and hills briefly green and dotted with yellow balsamroot. Late frosts are the orchardists' worry.",
+   "summer": "Hot, dry and sunny — afternoons near 30°C and often above 35°C, nights cooling to about 14°C, and almost no rain. The lake fills with boats and swimmers, the beaches with sunbathers, and the vineyards with visitors. Wildfire smoke can turn the sky orange in bad years.",
+   "autumn": "Harvest and colour — September afternoons near 23°C cooling to about 6°C by November, the grape and apple harvests in full swing, and the cottonwoods and larches turning gold. Valley cloud returns by November."
+  },
+  "travelerFit": "Visitors come for Okanagan Lake beaches and boating, more than forty wineries, skiing at Big White in winter, golf, and cycling the Kettle Valley Rail Trail across the trestles of Myra Canyon.",
+  "residentFit": "It suits retirees, tech and remote workers and wine-industry people who want hot, dry summers and mild valley winters by a lake, and who can afford high housing prices and live with wildfire smoke in some summers.",
+  "contrasts": [
+   {
+    "label": "Big White (≈55 km SE, ≈1,400 m higher)",
+    "note": "Up at the ski resort, winters bring deep, dry snow, and the summit often basks in sunshine above the valley's grey inversion."
+   },
+   {
+    "label": "Vernon (≈45 km N)",
+    "note": "At the north end of the lake, Vernon is slightly cooler and snowier in winter, and a little wetter."
+   }
+  ],
+  "history": [
+   "In 1924 a British music-hall song called The Ogo-Pogo, about a mythical creature whose mother was an earwig and whose father was a whale, became a hit, and a few years later the people of the Okanagan Valley borrowed its name for the monster said to live in their lake. Sightings of a long, dark, serpent-like creature had been reported for decades, and Syilx stories told of N'ha-a-itk, a spirit of the lake that demanded offerings from those who crossed. Kelowna embraced the legend, putting up a statue of a friendly green Ogopogo on its waterfront, and sightings are still reported every few years, usually on calm summer days.",
+   "The Syilx, or Okanagan, people lived along the lake for thousands of years, fishing, hunting and gathering roots and berries, and burning the hillsides to keep the grasslands open. In 1859 a French Catholic priest named Charles Pandosy founded a mission near what is now Kelowna, and planted the first apple trees in the valley. Settlers followed, and the town grew up on the lakeshore; its name comes from a Syilx word for grizzly bear, said to be the nickname given to a hairy early settler. Ranchers, then orchardists, spread across the benches, and steamboats carried fruit down the lake.",
+   "In the twentieth century Kelowna became the largest city in the Okanagan, growing on fruit, forestry and, later, tourism and retirement. A local hardware merchant, W.A.C. Bennett, became premier of British Columbia from 1952 to 1972. Vineyards replaced many orchards from the 1980s, and Kelowna is now the centre of Canada's second-largest wine region. In August 2003 the Okanagan Mountain Park fire swept into the city's southern neighbourhoods, destroying more than two hundred homes and forcing tens of thousands to flee; wildfires threatened the city again in 2023."
+  ],
+  "deepTitle": "Ogopogo's lake",
+  "deep": [
+   "Father Pandosy's mission, the first permanent European settlement in the Okanagan, included a church, a school and farm buildings, some of which still stand at the Father Pandosy Mission Heritage Site. Pandosy and his fellow missionaries grew apples, grapes and vegetables, starting the agricultural tradition that would define the valley.",
+   "Okanagan Lake is about 135 km long and more than 230 m deep, and its huge volume of water moderates the climate of the surrounding valley, keeping winters milder and allowing fruit to grow. The William R. Bennett Bridge, opened in 2008 to cross the lake at Kelowna, is a floating bridge, resting on pontoons, because the lake is too deep for conventional supports.",
+   "The 2003 Okanagan Mountain Park fire began with a lightning strike in the park south of Kelowna and was driven by high winds into the city's suburbs. About 27,000 people were evacuated, and the fire burned some 25,000 hectares, including many of the historic trestles of the Kettle Valley Railway in nearby Myra Canyon. It changed how British Columbia prepares for wildfires in communities.",
+   "Kelowna has become one of Canada's fastest-growing cities, attracting retirees, families and remote workers drawn by its sunny climate, lake and outdoor lifestyle. The University of British Columbia's Okanagan campus opened in 2005, and the city's airport is one of the busiest in Canada for its size. Growth has brought traffic, high housing costs and debates over how to protect the farmland and lake."
+  ]
+ },
+ "hero": {
+  "file": "Kelowna Skyline.jpg",
+  "alt": "Kelowna's skyline across Okanagan Lake, seen from Westbank, British Columbia"
+ }
+}

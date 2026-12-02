@@ -1,0 +1,307 @@
+{
+ "id": "valle-guadalupe-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "valle-guadalupe-mx",
+  "tier": "B",
+  "country": "Mexico",
+  "region": "Baja California",
+  "municipality": "Ensenada",
+  "name": "Valle de Guadalupe",
+  "lat": 32.1,
+  "lon": -116.6,
+  "elevationM": 400,
+  "reliefContext": "Inland valley ~25 km east of the Pacific upwelling coast; marine air flows inland through gaps.",
+  "biome": "Mediterranean chaparral",
+  "koppen": "Csa",
+  "archetypes": [
+   "mediterranean-pocket",
+   "rain-shadow-sanctuary"
+  ],
+  "drivers": [
+   "marine-layer",
+   "rain-shadow",
+   "aspect-slope"
+  ],
+  "summaryShort": "Mexico's finest wine valley — a Mediterranean pocket cooled by marine intrusion off the Ensenada coast.",
+  "summaryImmersive": "Valle de Guadalupe lies at about 400 m in the hills of northern Baja California, about 25 km inland from the Pacific. Most of Mexico's wine is made here. Summer days are sunny and hot, near 30°C, but cool sea air and fog move up the valley in the evening and nights fall to about 12°C. Winter is mild, with afternoons near 20°C and nights near 3°C, and brings nearly all of the year's rain, only about 240 mm. Summer is rainless. The vineyards depend on wells, and the aquifer is the valley's limiting resource; water, more than weather, will decide how much more it can grow. Wildfire is the other risk.",
+  "whyDistinct": "Marine cooling intrudes on morning and evening through coastal passes; inland latitude provides long sunny afternoons; granitic soils drain fast.",
+  "climate": {
+   "tempHighC": [
+    18.3,
+    19.1,
+    20.6,
+    23.1,
+    25.4,
+    27.9,
+    30.8,
+    31.2,
+    29.7,
+    26.2,
+    22.3,
+    18.7
+   ],
+   "tempLowC": [
+    4.2,
+    4.9,
+    6.4,
+    8.2,
+    10.9,
+    13.4,
+    15.8,
+    16.1,
+    14.3,
+    10.7,
+    6.9,
+    4.6
+   ],
+   "precipMm": [
+    56,
+    42,
+    28,
+    12,
+    4,
+    1,
+    0,
+    1,
+    3,
+    12,
+    32,
+    58
+   ],
+   "sunshinePct": [
+    72,
+    74,
+    76,
+    80,
+    82,
+    86,
+    90,
+    88,
+    84,
+    80,
+    74,
+    70
+   ],
+   "humidity": [
+    55,
+    50,
+    45,
+    40,
+    42,
+    48,
+    52,
+    55,
+    50,
+    45,
+    50,
+    55
+   ],
+   "annualPrecipMm": 249,
+   "frostFreeDays": 260,
+   "gdd10": 2200,
+   "hardinessZone": "9b equiv.",
+   "chillHours": 700,
+   "diurnalSummerC": 15,
+   "diurnalWinterC": 14
+  },
+  "soil": {
+   "texture": "Sandy loam on granitic DG",
+   "drainage": "excessive",
+   "phRange": [
+    6.4,
+    7.4
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 78,
+   "growsWell": [
+    "Wine grapes",
+    "Olives",
+    "Stone fruit",
+    "Citrus (limited)"
+   ],
+   "tricky": [
+    "Without irrigation anything delicate"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Ensenada (coast)",
+    "note": "Cooler, foggier, full upwelling influence."
+   },
+   {
+    "label": "Mexicali (interior)",
+    "note": "One of the hottest places in North America."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 38,
+   "microclimateUniqueness": 72,
+   "comfort": 76,
+   "resilience": 50,
+   "growability": 78,
+   "tradeoff": 48
+  },
+  "liveSignals": {
+   "costPressure": 52,
+   "accessFriction": 44,
+   "note": "Valle de Guadalupe's wine tourism keeps housing pressure rising, but groundwater limits, Ensenada specialty backup, and drought-driven irrigation conflict are the live-here filter behind the Mediterranean comfort.",
+   "sources": [
+    {
+     "label": "SMN/CONAGUA — Baja California climate normals",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    },
+    {
+     "label": "CONAGUA — Baja California water context",
+     "url": "https://www.gob.mx/conagua"
+    },
+    {
+     "label": "INEGI — Ensenada municipal context",
+     "url": "https://www.inegi.org.mx/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "winemakers"
+  ],
+  "travelFit": [
+   "wine country"
+  ],
+  "whoWouldLove": "Mediterranean-climate wine people.",
+  "whoMightNot": "Water-conscious relocators (local stress is real).",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Valle de Guadalupe feels like a Mexican Tuscany cooled by the Pacific. Twenty-five kilometres inland from Ensenada's cold coast, marine air slips up the valley most mornings and evenings, so warm sunny afternoons give way to cool nights — exactly the rhythm that built Mexico's finest wine country.",
+  "seasons": {
+   "winter": "Mild and green — afternoons near 18°C, cool nights, and the year's modest rain arriving in soft Pacific pulses to wake the chaparral.",
+   "spring": "Bright and warming — afternoons climbing through the 20s, the vines budding, and the dry season settling in with long sunny days.",
+   "summer": "Warm, dry, and sun-soaked — afternoons near 31°C tempered by cool marine nights and morning fog creeping up the valley, the diurnal swing that ripens the grapes.",
+   "autumn": "Harvest and gold — warm days easing into cool nights, the crush underway, and the first rains still weeks off."
+  },
+  "travelerFit": "Visitors come for the wineries and farm-to-table cuisine, the Baja wine-country scene, and easy Ensenada and Pacific access.",
+  "residentFit": "It rewards vintners, food-and-wine people, and Mediterranean-climate seekers who want a rural Baja base near the coast.",
+  "texture": "An easy Mediterranean climate with desert realities: the main things to weigh are scarce water in a dry valley, wildfire risk, and a rural service base."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Ensenada and Valle de Guadalupe regional stations",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+   },
+   {
+    "label": "WorldClim",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   },
+   {
+    "label": "INEGI digital map — Baja California terrain and land context",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/app/mapas/"
+   }
+  ],
+  "confidenceNotes": "This moderate-confidence profile is reliable at microclimate-zone scale because SMN/CONAGUA normals, INEGI relief context, and atlas elevation reasoning agree; neighborhood water, slope, and storm exposure still need local checks.",
+  "climateChange": {
+   "outlook2050": "Hotter, drier, water stress.",
+   "outlook2100": "Viticulture under pressure from heat.",
+   "keyShifts": [
+    {
+     "variable": "Heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Water",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Wine economy climate-constrained."
+  },
+  "deepSections": [
+   {
+    "id": "valle-guadalupe-marine-intrusion",
+    "title": "Marine air without full coastal fog",
+    "paragraphs": [
+     "Valle de Guadalupe is inland enough to warm strongly by afternoon but close enough to the Pacific to receive marine cooling through passes and nighttime drainage. That compromise is the wine climate.",
+     "Compared with Ensenada, it is warmer and drier; compared with Mexicali, it is radically cooled by ocean influence."
+    ]
+   },
+   {
+    "id": "valle-guadalupe-water-limit",
+    "title": "Water sets the ceiling",
+    "paragraphs": [
+     "The valley's appeal can hide the hard constraint: summer rain is negligible and groundwater is finite. Vineyard expansion, tourism, and residential demand all compete with a dry Mediterranean baseline.",
+     "Before buying land, check the well and the water rights. Annual rain is only about 240 mm, and nearly all of it falls from November to March."
+    ]
+   },
+   {
+    "id": "valle-guadalupe-soil-wine",
+    "title": "Granitic soils and diurnal swing",
+    "paragraphs": [
+     "Fast-draining granitic and alluvial soils help vines avoid wet feet, while warm afternoons build ripeness and cool nights protect acidity. The climate favors Mediterranean grapes and drought-adapted orchard crops more than humid-climate fruit.",
+     "Weather stations in the valley are few, and conditions differ from one vineyard to the next, so treat the figures here as approximate."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Twenty-five kilometres inland from Ensenada, the valley still catches Pacific marine air through coastal gaps without living inside full upwelling fog. Granitic and alluvial soils drain fast. Summer afternoons run warm enough to ripen wine grapes; nights cool as the marine layer creeps up-valley. Annual rain is thin, on the order of a couple of hundred millimetres, so groundwater and drought—not temperature—set the ceiling. Mexicali’s interior heat and Ensenada’s fog belt both fail a few tens of kilometres away.",
+  "immersive": "Morning air often arrives already cooled, a faint salt edge moving up the Guadalupe corridor while granite shoulders stay dry and bright. By afternoon the same benches can feel inland-hot, vines and olive rows radiating heat until the marine layer returns and outdoor tables become possible again. Winter storms are brief and precious; most of the year the light is hard, the ground pale, and dust lifts on the access roads. Fog rarely owns the day the way it does on the Ensenada waterfront, yet the valley is not desert-interior either. Water trucks, well talk, and fire season are part of ordinary weather, not background. Vintage nights can drop sharply. The climate works for grapes and olives because drainage and diurnal swing cooperate—and because someone is pumping an aquifer that does not refill on a Napa schedule.",
+  "history": [
+   "In 1905 about a hundred families of Russian religious dissenters called Molokans, who rejected the Orthodox Church and refused to serve in the tsar's army, arrived in this dry valley in Baja California after a long journey through Los Angeles. They had fled Russia to escape persecution and conscription, and the Mexican government sold them land in the Valle de Guadalupe. They built adobe houses and planted wheat, and some of them grew grapes. For decades the valley was known for its bearded Russian farmers, its samovars and its borscht, and their descendants still live there; a small museum in the village of Francisco Zarco tells their story. They were among the first to plant the vineyards that would one day make the valley Mexico's most famous wine country.",
+   "The Kumiai, or Kumeyaay, people lived in this granite valley for thousands of years, gathering acorns, agave and seeds and moving between the coast and the mountains with the seasons; their descendants still live in the community of San Antonio Necua. In 1834 Dominican friars founded the mission of Nuestra Señora de Guadalupe del Norte in the valley, the last mission founded in the Californias, and planted olives, fruit and grapevines with Kumiai labour. In 1840 a Kumiai leader named Jatñil, who had once worked with the friars, turned against them and led a revolt that forced the mission's abandonment.",
+   "Commercial winemaking in Baja California began at Santo Tomás, south of Ensenada, in 1888, and in the twentieth century Italian immigrant families, such as the Cettos, built large wineries producing brandy and table wine. In 1987 a group of winemakers founded Monte Xanic, which began producing high-quality bottled wines, and the valley's reputation grew. Today it has more than a hundred wineries, many of them small and family-run, and its restaurants, boutique hotels and annual harvest festival draw visitors from across Mexico and the United States. The valley's biggest challenge is water: its aquifers are overdrawn, and rain is scarce."
+  ],
+  "deepTitle": "Molokans and vines",
+  "deep": [
+   "The Molokans got their name, which means milk-drinkers, because they drank milk during the Orthodox fasts, when it was forbidden. They lived simply, worshipped in plain meeting houses and refused to bear arms. In Mexico they kept their language and traditions for several generations, but many of their descendants later moved to the United States or married into Mexican families, and today only a few families still speak Russian.",
+   "The Valle de Guadalupe's climate is similar to that of the Mediterranean or California's wine country: hot, dry summers and mild, rainy winters. Cool breezes and fog from the Pacific, about 25 km away, flow into the valley through gaps in the hills, moderating the summer heat and allowing the grapes to keep their acidity. The valley grows a wide range of grapes, including Nebbiolo, Tempranillo and Cabernet Sauvignon.",
+   "The Kumiai of San Antonio Necua and other communities have kept alive their language and traditions, including basket weaving, pottery and songs. They have worked with researchers to record their language, which has very few remaining speakers, and to protect their rock art sites in the region. Kumiai territory once stretched from what is now San Diego to the mountains of northern Baja California.",
+   "The Fiestas de la Vendimia, or harvest festival, held each August since 1990, celebrates the grape harvest with wine tastings, concerts and dinners in the vineyards. The festival has helped turn the valley into one of the most popular food and wine destinations in Mexico, and the restaurants of chefs who pioneered Baja California's cuisine attract food lovers from around the world."
+  ]
+ },
+ "hero": {
+  "file": "Carignan vineyard.jpg",
+  "alt": "Rows of Carignan vines in the Valle de Guadalupe wine country, Baja California"
+ }
+}

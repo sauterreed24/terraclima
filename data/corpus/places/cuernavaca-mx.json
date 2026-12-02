@@ -1,0 +1,310 @@
+{
+ "id": "cuernavaca-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "cuernavaca-mx",
+  "tier": "B",
+  "country": "Mexico",
+  "region": "Morelos",
+  "municipality": "Cuernavaca",
+  "name": "Cuernavaca",
+  "lat": 18.9186,
+  "lon": -99.2345,
+  "elevationM": 1510,
+  "reliefContext": "South-facing slope of the Trans-Mexican Volcanic Belt, below the ice-capped Popocatépetl and Iztaccíhuatl.",
+  "biome": "Subtropical thornscrub transitioning upslope to pine-oak",
+  "koppen": "Cwa",
+  "archetypes": [
+   "eternal-spring-highland",
+   "mild-winter-foothills",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "aspect-slope"
+  ],
+  "summaryShort": "The archetype of Mexican eternal-spring towns — the 'City of Eternal Spring', a name traditionally credited to Humboldt.",
+  "summaryImmersive": "Cuernavaca sits at about 1500 m on the south-facing slope of Mexico's volcanic belt, below the high country around Mexico City. Aztec rulers and Spanish viceroys came here for the climate. Afternoons are warm in every month, from about 27°C in winter to 31°C in May, and nights range from about 11°C to 16°C. Winter and spring are dry and bright. The rains begin in June and run through September, usually as storms that build in the afternoon and clear by night, and they bring most of the year's 970 mm or so. Bougainvillea and jacaranda grow in every garden. Weekend traffic from the capital is the usual complaint.",
+  "whyDistinct": "South-facing volcanic slope at 1500 m provides warmer daytime temperatures than higher basins like Mexico City, while altitude still moderates extremes.",
+  "climate": {
+   "tempHighC": [
+    25.8,
+    27.3,
+    29.1,
+    30.1,
+    29.8,
+    27.1,
+    25.8,
+    26.1,
+    25.4,
+    25.8,
+    25.9,
+    25.6
+   ],
+   "tempLowC": [
+    12.1,
+    13.4,
+    14.9,
+    16.2,
+    16.7,
+    16.8,
+    15.6,
+    15.8,
+    15.8,
+    14.7,
+    13.2,
+    12.3
+   ],
+   "precipMm": [
+    8,
+    3,
+    4,
+    14,
+    56,
+    184,
+    218,
+    226,
+    206,
+    78,
+    14,
+    6
+   ],
+   "sunshinePct": [
+    68,
+    70,
+    72,
+    74,
+    68,
+    58,
+    62,
+    64,
+    60,
+    66,
+    68,
+    66
+   ],
+   "humidity": [
+    52,
+    48,
+    45,
+    50,
+    62,
+    78,
+    82,
+    82,
+    80,
+    68,
+    55,
+    50
+   ],
+   "annualPrecipMm": 1017,
+   "frostFreeDays": 365,
+   "gdd10": 4600,
+   "hardinessZone": "12a equiv.",
+   "chillHours": 30,
+   "diurnalSummerC": 10,
+   "diurnalWinterC": 13
+  },
+  "soil": {
+   "texture": "Andisol on volcanic ash; deep fertile soils",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7.2
+   ],
+   "organicMatterPct": [
+    3,
+    6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 86,
+   "growsWell": [
+    "Citrus",
+    "Mango",
+    "Avocado",
+    "Coffee (slopes)",
+    "Sugarcane (lower)",
+    "Subtropical ornamentals"
+   ],
+   "tricky": [
+    "Cool-climate apples (no chill)",
+    "Cold-season brassicas"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Mexico City (2250 m)",
+    "note": "Cooler, cloudier, grittier air quality."
+   },
+   {
+    "label": "Taxco (1800 m, west)",
+    "note": "Similar character but steeper-terrain."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 20,
+   "microclimateUniqueness": 72,
+   "comfort": 86,
+   "resilience": 60,
+   "growability": 86,
+   "tradeoff": 42
+  },
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 22,
+   "note": "Mexico-City weekend hub keeps housing tighter than other Mexico highland towns; Morelos has ranked higher on Mexican-government safety advisories than Oaxaca or Querétaro.",
+   "sources": [
+    {
+     "label": "INEGI — Cuernavaca city profile",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "INECC — Morelos climate vulnerability assessment",
+     "url": "https://www.gob.mx/inecc"
+    }
+   ]
+  },
+  "relocationFit": [
+   "retirees",
+   "families"
+  ],
+  "travelFit": [
+   "year-round"
+  ],
+  "whoWouldLove": "Those wanting year-round bougainvillea.",
+  "whoMightNot": "Cool-climate seekers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Cuernavaca feels like eternal spring made official — bougainvillea spilling off every wall at 1500 m, afternoons in the mid-to-high 20s year-round, and the volcanic belt's south-facing bench catching warmth that Mexico City, higher and grayer, never quite matches.",
+  "seasons": {
+   "winter": "Dry, bright, and warm — afternoons near 26°C, nights near 12°C, and the jacarandas starting to purple while the rest of North America shivers.",
+   "spring": "The hottest stretch before the rains — afternoons pushing toward 30°C, dust in the air, and water anxiety building until June convection arrives.",
+   "summer": "Monsoon season — afternoon storms rolling off Popocatépetl and Iztaccíhuatl, rain washing the air clean by evening, and humidity climbing into the 80% range without ever feeling tropical.",
+   "autumn": "The sweet return to dry clarity — rains tapering in October, bougainvillea and citrus back in full sun, and evenings cool enough for open-air dining every night."
+  },
+  "travelerFit": "Visitors come for year-round outdoor life, colonial architecture, volcano views, and a climate that drew Aztec emperors and Spanish viceroys for centuries.",
+  "residentFit": "It rewards retirees and families who want lush subtropical gardens, mild nights, and Mexico-City weekend proximity — if they accept urban water stress and regional security context.",
+  "texture": "The archetype of Mexican eternal-spring living — the main things to weigh are water supply tightening with growth, hillside development risk, and Morelos security advisories relative to other highland towns."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Cuernavaca station",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+   },
+   {
+    "label": "WorldClim",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   },
+   {
+    "label": "INEGI digital map — Morelos topography and land context",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/app/mapas/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is grounded in SMN/CONAGUA, INEGI lake-basin context, and strong lived settlement anchors; lake health, drainage, and neighborhood water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer, drier, increased fire risk on surrounding slopes.",
+   "outlook2100": "Heat stress rises; water supply increasingly tight.",
+   "keyShifts": [
+    {
+     "variable": "Urban heat island",
+     "direction": "up"
+    },
+    {
+     "variable": "Water stress",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation helps; urban growth stresses water."
+  },
+  "deepSections": [
+   {
+    "id": "cuernavaca-slope-bench",
+    "title": "The south-facing volcanic bench",
+    "paragraphs": [
+     "Cuernavaca is warmer than higher central-Mexican basins because it sits lower and leans south toward tropical lowlands. Elevation still trims heat enough to keep nights comfortable, but the daytime character is lush and subtropical rather than cool highland.",
+     "That slope position is why the city can host bougainvillea, citrus, palms, and year-round outdoor life while Mexico City, above it, keeps a cooler and more inversion-prone profile."
+    ]
+   },
+   {
+    "id": "cuernavaca-rain-season",
+    "title": "Rain-season cleaning and dry-season stress",
+    "paragraphs": [
+     "The wet season arrives as afternoon storms built over volcanic slopes. Rain often cleans smoke and dust from the air by evening, then the dry season returns with strong sun and increasing water stress.",
+     "For residents, the comfort pattern depends on that alternation: bright dry winters, fragrant wet-season evenings, and late-dry-season heat before the rains settle in."
+    ]
+   },
+   {
+    "id": "cuernavaca-urban-water",
+    "title": "Urban growth is the climate constraint",
+    "paragraphs": [
+     "Cuernavaca's mild weather has drawn people for centuries, from Aztec rulers and Hernán Cortés to weekenders from Mexico City. The growth that followed strains the water supply, has built over ravines and hillsides, and makes the center hotter.",
+     "The city still earns its name as the city of eternal spring. For a particular house, check the shade, the airflow, the water supply and the slope it stands on."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "South-facing volcanic benches at about 1510 m sit below Popocatépetl and Iztaccíhuatl yet above the true tierra caliente of Morelos. That elevation trims Mexico City’s chill while the slope aspect adds winter sun the higher basin does not get. Afternoons run warmer than the capital; nights still drop into the teens °C. Summer convection off the volcanoes rinses the air most evenings. The eternal-spring reputation is a slope-and-lapse-rate fact later turned into a slogan.",
+  "history": [
+   "On the Day of the Dead in 1938, a former British consul named Geoffrey Firmin drinks himself to destruction in a Mexican town called Quauhnahuac, under the shadow of two volcanoes. He is the hero of Malcolm Lowry's novel Under the Volcano, published in 1947 and now considered one of the great novels of the twentieth century. Quauhnahuac was Cuernavaca, where Lowry himself had lived, drinking heavily, in the late 1930s. Lowry was only one of many foreigners drawn to the city's mild climate, flowers and gardens; Cuernavaca, just south of Mexico City but some 700 m lower, has been a retreat for the powerful and the restless for five hundred years.",
+   "The Tlahuica people built a town here called Cuauhnáhuac, near the trees, in the fertile valleys on the southern slopes of the volcanoes, and the Aztecs later conquered it and collected tribute of cotton and other goods. After the Spanish conquest, Hernán Cortés claimed the region as his own estate and built a fortified palace in Cuernavaca in the 1520s, on top of a Tlahuica temple; he planted sugar cane, and the valley became a land of sugar plantations worked by enslaved Africans and Indigenous labourers. In the eighteenth century a silver magnate, José de la Borda, built lavish gardens in the town, and in 1803 the German scientist Alexander von Humboldt called it the city of eternal spring.",
+   "In the 1860s Emperor Maximilian, installed on the throne of Mexico by France, made Cuernavaca his favourite retreat, staying in the Borda gardens and building a country house. Fifty years later, in 1911, the peasant leader Emiliano Zapata issued his Plan de Ayala in the state of Morelos, demanding that the land of the haciendas be returned to the villages, and his armies fought for years in the mountains around Cuernavaca. In the twentieth century, wealthy residents of Mexico City and foreigners built weekend homes in the city, and it became famous for its language schools, gardens and swimming pools."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The Palace of Cortés is one of the oldest surviving colonial buildings in the Americas. It now houses a museum of the history of Morelos, and its balcony is decorated with murals painted by Diego Rivera in 1929 and 1930, depicting the conquest, the sugar plantations and Zapata's revolution. The murals were commissioned by Dwight Morrow, the American ambassador to Mexico, as a gift to the people of Cuernavaca.",
+   "Emiliano Zapata, born in the village of Anenecuilco in Morelos in 1879, became one of the most famous leaders of the Mexican Revolution. His slogan, land and liberty, inspired peasants across Mexico. He was ambushed and killed in 1919 at the hacienda of Chinameca, but his ideas shaped Mexico's land reform, which broke up many of the great estates into communal farms called ejidos.",
+   "The Jardín Borda, built by the silver magnate José de la Borda and his son in the late eighteenth century, was a Baroque garden of fountains, terraces and an artificial lake. Maximilian and his wife Carlota stayed there often, and legend says Maximilian met a local woman, called La India Bonita, in the gardens. The garden is now a public park and cultural centre.",
+   "Cuernavaca's mild climate, with warm days and cool nights all year, comes from its position at about 1,500 m on the southern slopes of the Trans-Mexican Volcanic Belt, sheltered from cold northern air but high enough to avoid the heat of the lowlands. Its gardens grow bougainvillea, jacaranda and tropical fruit trees, and its many swimming pools and weekend houses make it a favourite escape for residents of Mexico City."
+  ]
+ },
+ "hero": {
+  "file": "Jardín borda arcos azules.jpg",
+  "alt": "Blue arches and garden courtyard at the Jardín Borda in Cuernavaca"
+ }
+}

@@ -790,7 +790,12 @@ function DetailBody({
     };
   }, [placeRaw.id, siteHistory]);
   const place = useMemo(
-    () => withSiteHistoryDeepSections(placeWithExtras, siteHistory ?? undefined),
+    // Experience copy arrives with the profile fields. If that download failed,
+    // an empty block still lets the overview use the site-history text.
+    () => withSiteHistoryDeepSections(
+      placeWithExtras.experience === undefined ? { ...placeWithExtras, experience: {} } : placeWithExtras,
+      siteHistory ?? undefined,
+    ),
     [placeWithExtras, siteHistory],
   );
   const { temp, dist } = useUnits();

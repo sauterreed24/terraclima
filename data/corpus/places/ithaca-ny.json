@@ -1,0 +1,345 @@
+{
+ "id": "ithaca-ny",
+ "group": "usa-1",
+ "place": {
+  "id": "ithaca-ny",
+  "tier": "B",
+  "country": "USA",
+  "region": "New York",
+  "municipality": "Ithaca",
+  "name": "Ithaca & the Finger Lakes",
+  "lat": 42.444,
+  "lon": -76.5019,
+  "elevationM": 125,
+  "reliefContext": "South end of Cayuga Lake; deep glacial lakes amid unusual northeastern relief.",
+  "biome": "Appalachian plateau mixed hardwood",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-moderated",
+   "orchard-valley",
+   "driftless-relief"
+  ],
+  "drivers": [
+   "lake-effect",
+   "river-moderation",
+   "aspect-slope"
+  ],
+  "summaryShort": "Eleven long glacial lakes fingering the rolling plateau — each one a fruit-belt climate unto itself.",
+  "summaryImmersive": "The Finger Lakes were carved by ice into deep narrow troughs oriented roughly north-south. The largest, Cayuga and Seneca, run some 60 km and plunge well over 100 m — enough thermal mass to keep its shores frost-free weeks longer than the surrounding uplands. West-facing slopes on the lakes' east shores catch the afternoon sun; the lakes hold that heat. It's the reason one of North America's premier cool-climate wine regions persists at a latitude that should be too cold. Ithaca itself sits at the south end of Cayuga Lake, with waterfalls, deep gorges, and a climate that swings dramatically between lake-moderated lowland and colder plateau just a few miles up.",
+  "whyDistinct": "Deep glacial lakes provide year-round thermal buffering; slopes oriented to the winter sun add warmth; the Appalachian plateau above stays colder and snowier.",
+  "climate": {
+   "tempHighC": [
+    -2,
+    -0.8,
+    4.8,
+    12.2,
+    19.1,
+    23.7,
+    26.3,
+    25.4,
+    21.4,
+    14.7,
+    7.6,
+    1.3
+   ],
+   "tempLowC": [
+    -10.6,
+    -10.2,
+    -5.1,
+    1.2,
+    6.7,
+    11.7,
+    14.4,
+    13.7,
+    9.8,
+    4.1,
+    -1.3,
+    -7.2
+   ],
+   "precipMm": [
+    63,
+    52,
+    68,
+    80,
+    90,
+    100,
+    95,
+    90,
+    88,
+    82,
+    70,
+    68
+   ],
+   "snowCm": [
+    50,
+    36,
+    23,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    17,
+    43
+   ],
+   "humidity": [
+    74,
+    72,
+    70,
+    66,
+    68,
+    72,
+    74,
+    78,
+    80,
+    76,
+    76,
+    76
+   ],
+   "sunshinePct": [
+    38,
+    44,
+    48,
+    52,
+    56,
+    60,
+    62,
+    60,
+    54,
+    46,
+    32,
+    30
+   ],
+   "annualPrecipMm": 946,
+   "frostFreeDays": 160,
+   "gdd10": 1450,
+   "hardinessZone": "6a",
+   "chillHours": 2300,
+   "diurnalSummerC": 12,
+   "diurnalWinterC": 8
+  },
+  "soil": {
+   "texture": "Silt loam on glacial till; shale-derived on slopes",
+   "drainage": "moderate",
+   "phRange": [
+    6,
+    7.2
+   ],
+   "organicMatterPct": [
+    3,
+    5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 76,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Cool-climate grapes (Riesling signature)",
+    "Apples",
+    "Hops",
+    "Berries",
+    "Dairy pasture"
+   ],
+   "tricky": [
+    "Heat crops",
+    "Long-season melons",
+    "Citrus"
+   ],
+   "orchard": "Finger Lakes viticulture is among the finest for aromatic whites globally."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Gorge landslides on shale bedrock."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 25,
+    "winterLowDeltaC": 4,
+    "note": "Lake shore vs plateau above — lake shore is measurably milder in winter."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Syracuse (lake-effect snowbelt)",
+    "note": "Farther north; vastly more snow."
+   },
+   {
+    "label": "Pennsylvania plateau above Ithaca",
+    "note": "Colder and snowier just 150 m higher."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 70,
+   "comfort": 66,
+   "resilience": 68,
+   "growability": 76,
+   "tradeoff": 34
+  },
+  "liveSignals": {
+   "costPressure": 66,
+   "accessFriction": 22,
+   "note": "Ithaca has a rare small-city service base for its size - university employers, airport, medical system, transit, and culture - but the 2026 reality is housing-cost pressure and student-market competition, not service scarcity.",
+   "sources": [
+    {
+     "label": "Tompkins County - housing data and strategy",
+     "url": "https://www.tompkinscountyny.gov/All-Departments/Planning-and-Sustainability/Housing"
+    },
+    {
+     "label": "Ithaca Tompkins International Airport - regional gateway",
+     "url": "https://www.flyithaca.com/about/"
+    },
+    {
+     "label": "Tompkins County - Ithaca Tompkins International Airport",
+     "url": "https://www.tompkinscountyny.gov/Resident-Services/Ithaca-Tompkins-International-Airport"
+    }
+   ]
+  },
+  "relocationFit": [
+   "academics",
+   "winemakers",
+   "cool-climate gardeners"
+  ],
+  "travelFit": [
+   "wine trails",
+   "waterfalls",
+   "fall color"
+  ],
+  "whoWouldLove": "People who want cultural depth, elegant cold-climate wine country, and four real seasons.",
+  "whoMightNot": "Anyone sensitive to gray winters or gorge-country cloud cover.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Ithaca feels like eleven glacial fingers holding warmth — deep Finger Lakes that keep shores frost-free weeks longer than the plateau above, south-facing slopes catching afternoon sun, and a university town where waterfalls, gorges, and cool-climate Riesling coexist at a latitude that should be too cold for wine.",
+  "seasons": {
+   "winter": "Gray but lake-moderated — afternoons near freezing, nights near −11°C, and gorge-country cloud cover that makes the plateau above feel like a different season entirely.",
+   "spring": "Late bloom and waterfall season — Cayuga warming slowly, gorges running full, and the first wine-trail weekends when afternoons climb into the low teens.",
+   "summer": "Warm lake days — highs near 26°C, cool evenings, long afternoons on the water, and the Finger Lakes viticulture scene at its most accessible.",
+   "autumn": "The wine-country payoff — Riesling harvest on sun-warmed slopes, hardwood color above the lakes, and a crisp return to single-digit afternoons by November."
+  },
+  "travelerFit": "Visitors come for waterfall gorges, Finger Lakes wine trails, Cornell culture, and fall color above deep glacial lakes.",
+  "residentFit": "It rewards academics, winemakers, and cool-climate gardeners who want cultural depth and four real seasons — if they accept gray winters and housing pressure.",
+  "texture": "Elegant cold-climate wine country with university services — the main things to weigh are gorge-country cloud cover, student-market housing competition, and lake ice decline shifting bloom timing."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Cornell NRCC — Ithaca Cornell",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Cornell Extension viticulture",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Longer growing season; increased heavy rainfall; lake-effect snow evolves.",
+   "outlook2100": "Grape varieties shift; Riesling may yield to warmer analogs.",
+   "keyShifts": [
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    },
+    {
+     "variable": "Heavy rain",
+     "direction": "up"
+    },
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Climate warming is a mixed bag for the wine economy."
+  },
+  "deepSections": [
+   {
+    "id": "ithaca-finger-lakes-fetch",
+    "title": "Deep glacial lakes as north–south thermal batteries",
+    "paragraphs": [
+     "Cayuga and neighboring lakes store summer heat into autumn and blunt midwinter cold near shore — lengthening frost-free periods relative to the upland plateau only kilometres away. Fetch length along the lake axis organizes local wind fields and cloud streets during unstable outbreaks."
+    ]
+   },
+   {
+    "id": "ithaca-slope-viticulture",
+    "title": "Slope aspect, drainage air, and Finger Lakes Riesling",
+    "paragraphs": [
+     "West- and southwest-facing slopes above the eastern lakeshores capture afternoon sun while cold air drains toward the lake — a combination that preserves acidity in aromatic whites. Seneca and Cayuga AVAs exploit these mesoscale geometries explicitly."
+    ]
+   },
+   {
+    "id": "ithaca-gorge-cloud",
+    "title": "Gorge microclimate and campus–upland gradients",
+    "paragraphs": [
+     "Ithaca’s incised gorges create shaded microclimates with shorter effective growing seasons in cove bottoms versus ridgetops. Hikers notice temperature and humidity shifts within hundreds of steps — the same relief that challenges winter road maintenance also diversifies wildflower phenology."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Cayuga Lake is a long heat reservoir in a steep glacial trough: autumn stays open, spring comes late, and gorges cut into the plateau dump cold air and waterfalls into town. The largest Finger Lakes are some 60 km long and more than 100 m deep — enough thermal mass to keep shores frost-free weeks longer than the plateau above. Cornell's hill is a different climate from the inlet. Slopes oriented to winter sun add warmth the uplands do not get. The lakes are doing the work, not the latitude alone.",
+  "seasons": {
+   "summer": "Warm, green, and thundery — afternoons near 27°C, nights near 15°C, and humid air that makes the gorges the best place in town. Waterfalls thin to lace by August, swimming opens at the state-park pools below the falls, and storms build over the hills most weeks. Cayuga Lake keeps the shore a degree or two cooler than the plateau, and the farmers' market on the inlet runs at full tilt."
+  },
+  "history": [
+   "In September 1779, an American army under General John Sullivan marched through the Finger Lakes on George Washington's orders to destroy the towns of the Haudenosaunee nations allied with Britain. At the south end of Cayuga Lake the soldiers burned Coreorgonel, a village where Cayuga families had taken in refugee Tutelo and Saponi people from the south, along with its orchards and cornfields. The campaign broke the Cayuga hold on their homeland. After the war New York surveyed the region into lots for veterans, and a clerk in the surveyor general's office, Robert Harpur, is credited with sprinkling it with classical names — Ovid, Ulysses, Homer, Hector — while the surveyor general himself, Simeon De Witt, named Ithaca, so the frontier still reads like a Greek atlas.",
+   "Ithaca grew as a lake port at the foot of steep hills, shipping salt, gypsum and timber north by boat toward the Erie Canal. In 1865 Ezra Cornell, who had made his fortune building telegraph lines that became Western Union, joined with the scholar Andrew Dickson White to found a university on the hill above town, with the declared aim of offering instruction to any person in any study. Cornell admitted women from its early years and taught engineering and agriculture alongside the classics. In the 1910s the town briefly became a film capital: the Wharton brothers shot silent serials such as The Exploits of Elaine on location in Ithaca's gorges, parks and lake shore.",
+   "The twentieth century gave Ithaca its reputation as an outpost of independent thought. Vladimir Nabokov wrote much of Lolita while teaching at Cornell, Carl Sagan made the university his home, and the Moosewood Restaurant, founded as a collective in 1973, turned vegetarian cooking into a national bestseller. In 1991 the town even printed its own local currency, Ithaca Hours. The bumper-sticker slogan Ithaca Is Gorges points at the landscape that underlies all of it: more than a hundred waterfalls within a short drive, carved by streams falling off the plateau into a lake that glaciers dug so deep its floor lies below sea level."
+  ],
+  "deepTitle": "Gorges and gown",
+  "deep": [
+   "The Sullivan campaign destroyed some forty Haudenosaunee towns and thousands of acres of crops in a single season, and the Seneca and Cayuga called Washington Town Destroyer for generations afterward. The Cayuga Nation lost almost all of its land in later dealings with New York State, and its people scattered to Seneca and Six Nations communities. A small Cayuga land base has since been bought back near the north end of the lake, and the nation's claims are still being argued.",
+   "Ezra Cornell was a self-taught carpenter and mechanic who got into the telegraph business by designing a trenching plough for buried wire — it failed, so he strung wire on poles instead and made a fortune. His campus on East Hill sits above deep gorges cut by Fall Creek and Cascadilla Creek, and students have been crossing them on footbridges, and occasionally falling into them, ever since. The university's chimes have rung across the valley since 1868, from McGraw Tower since 1891.",
+   "The Wharton studio operated from 1914 to about 1919 in what is now Stewart Park on the lake shore, and the gorges gave its cliffhanger serials their cliffs. Stars rode horses along the lake, staged rescues in the creeks and tumbled over waterfalls; the industry eventually left for the reliable sun of southern California, taking with it the cloudy Finger Lakes' brief claim to be Hollywood.",
+   "Taughannock Falls, just north of town, drops about 65 m in a single plunge — taller than Niagara — and Cayuga Lake itself is more than 130 m deep, its bottom below sea level. That deep water stores summer heat and releases it in autumn, which is why vineyards and orchards line the lake slopes and why the shore can stay frost-free weeks longer than the plateau above. The Cayuga Lake Wine Trail, founded in 1983, is often described as the oldest in the United States."
+  ]
+ },
+ "hero": {
+  "file": "Fall Reflection in Beebe Lake (Ithaca, New York) (4015202262).jpg",
+  "alt": "Autumn trees reflected in Beebe Lake on the Cornell campus in Ithaca, New York"
+ }
+}

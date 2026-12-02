@@ -1,0 +1,286 @@
+{
+ "id": "marquette-mi",
+ "group": "usa-3",
+ "place": {
+  "id": "marquette-mi",
+  "tier": "C",
+  "country": "USA",
+  "region": "Michigan",
+  "municipality": "Marquette",
+  "name": "Marquette (UP)",
+  "lat": 46.5436,
+  "lon": -87.3954,
+  "elevationM": 190,
+  "reliefContext": "Lake Superior's south shore on a rocky peninsula.",
+  "biome": "Boreal-northern hardwood transition",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-moderated",
+   "lake-effect-snowbelt",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "lake-effect"
+  ],
+  "summaryShort": "The Upper Peninsula's Lake Superior hub — cool summers in the low 20s, heavy snow, dramatic maritime feel.",
+  "summaryImmersive": "Marquette sits on a granite peninsula on Lake Superior's south shore. The lake moderates summer (July highs around 23°C) and delivers heavy lake-effect snow — close to 4 m a year in the city and around 5 m on the higher ground inland. Winter is deep and long; summer is brief, beautiful, and deeply maritime-feeling despite being 1000 km from the ocean. The town's character is shaped by its identity as a Great Lakes port at a latitude where most of North America is already truly northern.",
+  "whyDistinct": "Lake Superior behaves like a small inland sea at this latitude — strong seasonal lag, moderate summer highs, heavy lake-effect winter precipitation.",
+  "climate": {
+   "tempHighC": [
+    -4.8,
+    -3.6,
+    1.8,
+    8.6,
+    15.9,
+    20.6,
+    23.8,
+    22.4,
+    17.6,
+    11.1,
+    3.6,
+    -2.6
+   ],
+   "tempLowC": [
+    -13.6,
+    -14.1,
+    -8.8,
+    -2.2,
+    3.6,
+    8.4,
+    12.1,
+    11.6,
+    7.6,
+    2.2,
+    -3.8,
+    -10.6
+   ],
+   "precipMm": [
+    42,
+    38,
+    56,
+    62,
+    76,
+    90,
+    94,
+    92,
+    110,
+    98,
+    80,
+    60
+   ],
+   "snowCm": [
+    100,
+    78,
+    64,
+    26,
+    4,
+    0,
+    0,
+    0,
+    0,
+    10,
+    58,
+    102
+   ],
+   "humidity": [
+    78,
+    76,
+    74,
+    70,
+    70,
+    72,
+    74,
+    78,
+    80,
+    78,
+    82,
+    82
+   ],
+   "sunshinePct": [
+    34,
+    42,
+    48,
+    52,
+    56,
+    58,
+    62,
+    58,
+    48,
+    40,
+    26,
+    28
+   ],
+   "annualPrecipMm": 898,
+   "frostFreeDays": 130,
+   "hardinessZone": "4b"
+  },
+  "soil": {
+   "texture": "Sandy loam over glacial till",
+   "drainage": "good",
+   "phRange": [
+    5.2,
+    6.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 40,
+   "hardinessZone": "4b",
+   "growsWell": [
+    "Hardy perennials",
+    "Blueberries",
+    "Cool veg"
+   ],
+   "tricky": [
+    "Heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 68,
+   "microclimateUniqueness": 76,
+   "comfort": 50,
+   "resilience": 66,
+   "growability": 40,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "Great Lakes lovers"
+  ],
+  "travelFit": [
+   "Pictured Rocks",
+   "Superior"
+  ],
+  "whoWouldLove": "Those who find Great Lakes winters majestic.",
+  "whoMightNot": "Sun-seekers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Marquette",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Marquette feels like a harbour town on a freshwater sea. Lake Superior is so deep and cold that it sets the calendar: spring lingers in fog and drifting ice, July afternoons settle near 24°C with a breeze off the water, and once arctic air crosses the open lake in late autumn, lake-effect snow buries the granite hills, with January nights averaging about −10°C.",
+  "seasons": {
+   "winter": "Snow is measured in the hundreds here: about 280 cm from December to February alone. The lake keeps the cold moderate, with afternoons near −2°C and nights near −9°C, but the sky is gray for weeks.",
+   "spring": "Slow and cold, with afternoons averaging 8°C and snow still falling in April. Ice can linger in the harbor into May.",
+   "summer": "Pleasant and short: afternoons near 23°C and nights near 14°C. The beaches run chillier when the wind is off Superior, and the water keeps swims brief.",
+   "autumn": "Hardwood color peaks in late September and early October. Afternoons average 13°C, and by November the gales and the first lake-effect snows arrive together."
+  },
+  "travelerFit": "Visitors come for the Superior shoreline, Presque Isle Park, mountain biking and skiing, and Pictured Rocks less than an hour east.",
+  "residentFit": "A university town with a hospital and a strong outdoor culture. It fits people who ski, bike and paddle and who count deep snow as an asset.",
+  "texture": "Winter is long and the snow is relentless, and the nearest large city is hours away. Storms off Superior can damage the lakeshore road and the harbor."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Marquette 1991–2020",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer winters with less lake ice; snow shift.",
+   "outlook2100": "Superior becomes a greater year-round climate force.",
+   "keyShifts": [
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Superior is a massive climate buffer."
+  }
+ },
+ "history": {
+  "why": "Marquette occupies a granite peninsula on Lake Superior’s south shore, where a cold inland sea sets the seasonal clock. Summer highs stay modest because the lake is a heat sink; autumn warmth lingers, then winter lake-effect snow bands train in off open water. The harbor’s rocky point and the Huron Mountains inland create local wind and cloud differences, but the dominant mechanism is Superior’s thermal mass at 46.5° north. Delayed springs, heavy snow, and a short, brilliant summer are the peninsula bargain, not a generic Upper Midwest continental pattern.",
+  "immersive": "Marquette sits on a granite peninsula on Lake Superior's south shore. The lake moderates summer — July highs around 23°C — and delivers heavy lake-effect snow, close to 4 m a year in the city and around 5 m on the higher ground inland, when cold air trains in off open water. Winter is deep and long; summer is brief, beautiful, and maritime-feeling despite being 1000 km from the ocean. Spring arrives late, with ice and fog still in the harbor when inland counties have already greened. The town's character is shaped by its identity as a Great Lakes port at a latitude where most of North America is already truly northern. A short drive inland, summers warm and the snow machine weakens. The peninsula is the whole bargain.",
+  "feel": "Marquette feels like a seaport on an ocean of fresh water. Lake Superior is so big and so cold that it sets the town's clock: it keeps summer afternoons cool and breezy, holds autumn warm into October, and then turns into a snow machine once the arctic air arrives. The red sandstone downtown, the granite headlands and the old ore dock looming over the harbour all feel built to withstand a lake that can throw waves taller than a house.",
+  "seasons": {
+   "winter": "Long, deep and white — afternoons below freezing, nights near −11°C, and lake-effect snow that keeps coming from November into April, piling banks higher than cars. Superior's open water steams in the arctic air, and the harbour's breakwater wears a coat of ice. Cross-country skiers glide through town, and the snow is part of the local pride.",
+   "spring": "Slow and cold — Superior's ice-cold water holds the shore back, so afternoons climb only from about 3°C in March to near 17°C by late May, with fog rolling in off the lake and snow possible into May. Ice can linger in the harbour into April, and the leaves come out weeks after they do downstate.",
+   "summer": "Cool, bright and lake-breezy — afternoons near 24°C, nights around 13°C, and a lake that stays too cold for most swimmers except on the hottest days. A shift in the wind from land to lake can drop the temperature ten degrees in an hour. Long evenings light up the sky past ten o'clock in late June, and the beaches, trails and Pictured Rocks fill with visitors.",
+   "autumn": "Colourful and stormy — September afternoons near 20°C cooling to about 5°C by November, maples and birches turning red and gold, and the famous gales of November rolling across Superior with waves that crash over the breakwater. The first lake-effect snow usually arrives by mid-November."
+  },
+  "travelerFit": "Visitors come for the sandstone cliffs of Pictured Rocks, the wild shore of Lake Superior, the ore dock and lighthouse, mountain biking in summer, and cross-country skiing and the UP 200 sled-dog race in winter.",
+  "residentFit": "It suits outdoor people who treat a long, snowy winter as the main event, value a lively university town with real wilderness at the door, and do not mind being a long drive from a big city.",
+  "contrasts": [
+   {
+    "label": "Ishpeming & Negaunee (≈20 km W, ≈250 m higher)",
+    "note": "Up on the iron range away from the lake's moderating hand, summers run warmer by day, winter nights colder, and the snow often deeper."
+   },
+   {
+    "label": "Green Bay, WI (≈250 km S)",
+    "note": "Out of the Superior snow belt, Green Bay gets well under half of Marquette's snow, with hotter, more humid summers."
+   }
+  ],
+  "history": [
+   "On the night of 31 July 1952, an army lieutenant named Coleman Peterson walked into the Lumberjack Tavern in the village of Big Bay, north of Marquette, and shot the owner dead, claiming the man had raped his wife. Peterson's lawyer was a local attorney and former county prosecutor named John Voelker, who won an acquittal by persuading the jury that his client had been driven by an irresistible impulse. Voelker turned the trial into a novel, Anatomy of a Murder, published under the pen name Robert Traver; it became a bestseller, and in 1959 Otto Preminger filmed it in and around Marquette, with James Stewart as the lawyer and a score by Duke Ellington. Locals crowded around to watch, many appeared as extras, and the courthouse where the real trial took place stars in the movie.",
+   "The shore had been Anishinaabe country for centuries, the home of Ojibwe bands who fished Superior and travelled its rivers by canoe. In 1844 a surveyor named William Burt was running lines near Teal Lake when his compass needle began swinging wildly. He looked around and found the cause: outcrops of iron ore. An Ojibwe leader named Marji-Gesick guided prospectors to the deposits a year later. In 1849 the Marquette Iron Company founded a town on the harbour, naming it the following year after the French Jesuit explorer Jacques Marquette, and after the locks at Sault Ste. Marie opened in 1855, ore boats could carry the red rock from Marquette to the furnaces of Ohio and Pennsylvania.",
+   "Marquette grew into the capital of the Upper Peninsula's iron range, a town of sandstone banks and churches built with mining money, and its great ore docks loaded thousands of freighters. Peter White, who arrived as an eighteen-year-old in 1849, became the town's banker, booster and benefactor. The teachers' college founded in 1899 grew into Northern Michigan University, and when the mines declined, the university, the hospital and tourism took up the slack. The town's waterfront now mixes ore docks, bike trails and beaches on one of the most beautiful stretches of the Great Lakes."
+  ],
+  "deepTitle": "Ore docks and ice",
+  "deep": [
+   "Burt's discovery happened because he was using an instrument he had invented himself: a solar compass that found true north by the sun, so he could keep surveying even when the magnetic needle went haywire. The iron range he found, together with the Mesabi in Minnesota, would feed American steelmaking for a century. The first ore was hauled to the harbour by mule and wagon, then by plank road and railway, and finally dropped into ships from towering wooden docks.",
+   "Marji-Gesick was promised a share in the Jackson Mining Company for showing the company where the iron lay. He never received it, and after his death his daughter Charlotte Kawbawgam spent years in the courts pursuing the claim; the Michigan Supreme Court ruled on the case in 1889, and her persistence is now a celebrated chapter in Ojibwe history. She and her husband, Charles Kawbawgam, lived on Presque Isle, where their grave still lies in the park.",
+   "Lake Superior's November storms have sunk hundreds of ships, and Marquette's harbour of refuge, behind its long breakwater, saved many more. The lake's coastal shipwreck lore inspired generations of sailors' songs and Gordon Lightfoot's ballad of the Edmund Fitzgerald, which sank in 1975 in the lake's eastern basin. Marquette's lighthouse, standing on its red rock point since the 1860s, is a reminder of how much weather the town has watched.",
+   "Northern Michigan University built the Superior Dome in 1991, one of the largest wooden domes in the world, and its Olympic training centre has trained athletes in winter sports for decades. Marquette also gained a reputation as one of the best small cities in America for outdoor life — mountain biking on trails once used by miners, kayaking in the harbour and cross-country skiing in deep lake-effect snow. The old Lower Harbor ore dock, no longer used, stands as a monument to the iron that built it all."
+  ]
+ },
+ "hero": {
+  "file": "Lake Superior from Marquette (8741871552).jpg",
+  "alt": "Lake Superior from Marquette on the Upper Peninsula shore"
+ }
+}

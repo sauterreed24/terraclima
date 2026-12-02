@@ -1,0 +1,328 @@
+{
+ "id": "charlottetown-pei",
+ "group": "canada-2",
+ "place": {
+  "id": "charlottetown-pei",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Prince Edward Island",
+  "municipality": "Charlottetown",
+  "name": "Charlottetown",
+  "lat": 46.2382,
+  "lon": -63.1311,
+  "elevationM": 20,
+  "reliefContext": "Island capital on Gulf of St. Lawrence; surrounded by warming water in summer, ice in winter.",
+  "biome": "Mixed farmland and coastal forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "cool-summer-maritime",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "marine-layer",
+   "hurricane-track",
+   "sea-breeze"
+  ],
+  "summaryShort": "Canada's smallest province — red soil, potatoes, and breezy summers that rarely exceed 27°C.",
+  "summaryImmersive": "Charlottetown is the capital of Prince Edward Island, a low island of red soil in the Gulf of St. Lawrence. The Gulf sets the seasons. It freezes in winter, so spring is late and foggy while the ice melts, and it warms slowly, so summer is mild, with afternoons near 23°C and steady breezes. Autumn stays mild longer than on the mainland. Winter is snowy and windy, with afternoons just below freezing and nights near −8°C. About 1170 mm of precipitation falls in a year, with the most in October and November. Autumn storms, including the remains of hurricanes, are the main hazard on a low shoreline.",
+  "whyDistinct": "Island geography with Gulf ice and melt strongly modulates seasonal lag versus mainland New Brunswick.",
+  "climate": {
+   "tempHighC": [
+    -3,
+    -3,
+    1,
+    7,
+    14,
+    19,
+    24,
+    24,
+    19,
+    13,
+    7,
+    1
+   ],
+   "tempLowC": [
+    -12,
+    -11,
+    -6,
+    0,
+    6,
+    11,
+    15,
+    15,
+    10,
+    4,
+    0,
+    -6
+   ],
+   "precipMm": [
+    110,
+    90,
+    100,
+    95,
+    95,
+    95,
+    100,
+    95,
+    105,
+    120,
+    130,
+    130
+   ],
+   "humidity": [
+    74,
+    74,
+    76,
+    76,
+    78,
+    80,
+    82,
+    82,
+    80,
+    78,
+    76,
+    74
+   ],
+   "annualPrecipMm": 1265,
+   "frostFreeDays": 150,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Iron-rich red sandstone-derived loam",
+   "drainage": "moderate",
+   "phRange": [
+    5.5,
+    6.5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 62,
+   "growsWell": [
+    "Potatoes",
+    "Grains",
+    "Brassicas"
+   ],
+   "tricky": [
+    "Long-season corn"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 66,
+   "comfort": 66,
+   "growability": 62,
+   "resilience": 54,
+   "tradeoff": 38
+  },
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 36,
+   "note": "Charlottetown has PEI's strongest service base, but island logistics, seasonal housing pressure, and coastal storm diligence still matter.",
+   "sources": [
+    {
+     "label": "City of Charlottetown - municipal services",
+     "url": "https://www.charlottetown.ca/"
+    },
+    {
+     "label": "Government of PEI - erosion and flooding",
+     "url": "https://www.princeedwardisland.ca/en/information/land-and-environment/erosion-and-flooding"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Charlottetown",
+    "role": "hub",
+    "population": "~40,000 city",
+    "note": "Island capital, university, hospital, port, airport, and province-scale service center."
+   },
+   {
+    "name": "Stratford",
+    "role": "town",
+    "note": "Harbour-adjacent residential contrast with bridge access and slightly different exposure."
+   },
+   {
+    "name": "Cornwall",
+    "role": "town",
+    "note": "West-side service and commuting contrast with a more suburban island feel."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Victoria Park waterfront",
+    "kind": "urban",
+    "season": "summer",
+    "note": "Reads sea breeze, harbour humidity, and walkable service access in one loop."
+   },
+   {
+    "label": "North shore beach day",
+    "kind": "water",
+    "season": "summer",
+    "note": "Shows how Gulf water softens heat while keeping wind and erosion in the decision."
+   },
+   {
+    "label": "Fall harvest route",
+    "kind": "food-drink",
+    "season": "autumn",
+    "note": "Red soil, potatoes, orchards, and farm roads make the island growing climate visible."
+   },
+   {
+    "label": "Winter bridge-and-storm check",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "A practical read on wind, drifting snow, ferry/bridge backups, and wet-cold tolerance."
+   }
+  ],
+  "relocationFit": [
+   "small-town families",
+   "farmers"
+  ],
+  "travelFit": [
+   "Green Gables",
+   "beaches",
+   "lobster"
+  ],
+  "whoWouldLove": "Quiet island life with maritime seasons.",
+  "whoMightNot": "Urban nightlife seekers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Charlottetown feels like a small island capital that runs on the Gulf of St. Lawrence's schedule. The shallow Gulf warms through summer, keeping July afternoons breezy and near 24°C and stretching autumn out over the red potato fields; then it ices over, and winter turns long, snowy and wind-driven, with nights near −10°C and drifts across open country.",
+  "seasons": {
+   "winter": "Snowy and windy, with afternoons just under freezing and nights near −8°C. Once ice forms in the strait the sea stops softening the cold, and drifting snow closes rural roads.",
+   "spring": "Slow, because the Gulf of St. Lawrence is full of melting ice. Afternoons average only 8°C, and the red fields are not usually worked until May.",
+   "summer": "Afternoons near 23°C, nights near 13°C, and a sea breeze from one shore or the other. The shallow water off the north-shore beaches is warm enough for easy swimming by late July.",
+   "autumn": "Long and mild for the latitude as the Gulf releases its heat. Afternoons average 14°C, the potato harvest runs through October, and post-tropical storms occasionally track through."
+  },
+  "travelerFit": "Visitors come for the red-sand beaches, the Green Gables sites at Cavendish, lobster suppers and the small harborfront capital. July and August are the season.",
+  "residentFit": "It suits families and retirees who want a small, slow island city with farm country at the door, and who take long winters and a seasonal economy as part of the deal.",
+  "texture": "Post-tropical storms are the main hazard: Fiona in 2022 brought down trees and power lines across the island and cut back the dunes. The soft sandstone shore erodes in every big storm."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC - Charlottetown climate data",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "City of Charlottetown - municipal services",
+    "kind": "other",
+    "url": "https://www.charlottetown.ca/"
+   },
+   {
+    "label": "Government of PEI - erosion and flooding",
+    "kind": "other",
+    "url": "https://www.princeedwardisland.ca/en/information/land-and-environment/erosion-and-flooding"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Coastal erosion on north shore; warmer Gulf waters.",
+   "outlook2100": "Sea-level rise threatens low-lying farms.",
+   "keyShifts": [
+    {
+     "variable": "Ice duration",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Island infrastructure is exposed to storms."
+  },
+  "deepSections": [
+   {
+    "id": "charlottetown-island-service-anchor",
+    "title": "The island's capital and service town",
+    "paragraphs": [
+     "Charlottetown has about 40,000 people and is the capital of Prince Edward Island. The island's main hospital, its university, the provincial government and the airport are all here, and the centre is small enough to walk.",
+     "That matters most in winter. January and February afternoons average −2°C and nights −10°C, snow drifts across the open farmland, and country roads can be blocked for a day or two after a storm. In town, shops and medical care stay within reach. The Confederation Bridge to New Brunswick restricts high-sided vehicles in strong wind."
+    ]
+   },
+   {
+    "id": "charlottetown-seasonal-lag-and-coast",
+    "title": "A late spring, a long autumn and a soft coastline",
+    "paragraphs": [
+     "The southern Gulf of St. Lawrence freezes over in winter, and ice lingers offshore into April. Spring is late and cool as a result: April afternoons average 8°C. The water then warms through summer and holds its heat, so September afternoons still average 20°C and the first frosts come late.",
+     "The island is made of soft red sandstone, and its shores erode readily. Post-tropical storm Fiona in September 2022 cut metres off dunes and cliffs and brought down trees across the province. For any property near the water, check the elevation, the distance from the bank and the erosion history."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Prince Edward Island is a sandbar in the Gulf of St. Lawrence: water warms the summer and, when the Gulf ices, winter turns windy and continental again. Seasonal lag versus mainland New Brunswick is the island effect. Red sandstone soils drain and erode. Tropical remnants and nor’easters both find the shore. Charlottetown’s harbour is a slightly sheltered version of that Gulf climate, not a different one. Summers stay mild and windy rather than hot; winters bring drift and a wind that makes the Confederation Bridge a weather report. The capital’s services do not cancel Gulf ice.",
+  "immersive": "Red soil on a wet tire, a southwest breeze off the harbour, and potato blossom in July — Charlottetown’s summer is mild and windy rather than hot. North-shore beaches can feel cooler than a mainland heat wave because the Gulf is right there. Winter reverses it: drift, freeze, and a wind that makes the Confederation Bridge a weather report. Spring fog is common. This is a small capital on an island that still farms, with a climate you feel in the soil colour and the salt, not only on a thermometer.",
+  "feel": "Charlottetown feels like a small, gracious capital set in a garden by the sea. Prince Edward Island's rolling fields of red soil, potatoes and grain run right up to the edge of town, and the harbour opens into the warm, shallow waters of the Gulf of St. Lawrence. Summers are mild, breezy and green, with some of the warmest ocean water north of the Carolinas, while winters are long, cold and snowy, with the gulf freezing over and storms sweeping across the island.",
+  "seasons": {
+   "winter": "Cold, snowy and windswept — afternoons just below freezing, nights near −8°C, and storms that bring heavy snow and drifting across the open fields. The Gulf of St. Lawrence freezes over, and ice piles up along the shores. The Confederation Bridge sometimes closes in high winds.",
+   "spring": "Late and cool — afternoons warming from about 1°C in March to 15°C by late May, with the sea ice breaking up in April and fog common along the coast. Farmers begin planting potatoes in May, turning the fields red.",
+   "summer": "Warm and breezy — afternoons near 23°C, nights around 14°C, and sea breezes that keep the island comfortable. The beaches on the north shore, with water warmer than most of Atlantic Canada, fill with swimmers, and the theatres stage the musical Anne of Green Gables.",
+   "autumn": "Mild and mellow — the warm gulf keeps September afternoons near 19°C, the potato harvest fills the fields, and the trees turn colour in October. Storms grow stronger, and the remnants of hurricanes sometimes sweep across the island."
+  },
+  "travelerFit": "Visitors come for the red-sand beaches of Prince Edward Island, Green Gables and the world of Anne of Green Gables, lobster suppers and mussels, golf, and the Confederation Trail across the island.",
+  "residentFit": "It suits families, retirees and newcomers who want a small, friendly capital surrounded by farms and beaches, and who accept snowy winters, the occasional post-tropical storm and a slower pace of life.",
+  "contrasts": [
+   {
+    "label": "Moncton, New Brunswick (≈110 km SW, on the mainland)",
+    "note": "Away from the moderating sea, Moncton's summers run a little warmer and its winters colder."
+   },
+   {
+    "label": "The north shore beaches (≈30 km N)",
+    "note": "Along the Gulf of St. Lawrence, the sand dunes and beaches are breezier, with warm water in summer and pack ice in winter."
+   }
+  ],
+  "history": [
+   "In September 1864, delegates from the British colonies of Nova Scotia, New Brunswick and Prince Edward Island gathered in Charlottetown to discuss uniting the three Maritime colonies. Politicians from the Province of Canada, including John A. Macdonald, asked to join, and arrived on the steamer Queen Victoria, reportedly with a large supply of champagne. They found the town so full of visitors for a travelling circus that there were few rooms to be had. Over a week of meetings, dinners and balls, the Canadians persuaded the Maritimers to consider a much bigger union, which became the Dominion of Canada in 1867. Charlottetown is now proudly called the birthplace of Confederation. Prince Edward Island itself, however, refused to join at first, and entered Canada only in 1873, when it was nearly bankrupt from building a railway.",
+   "The Mi'kmaq call the island Epekwitk, cradled on the waves, and in their stories the spirit Glooscap shaped it from red clay. The French named it Île Saint-Jean and settled Acadian farmers there; in 1758 the British deported most of them. In 1767 the British government divided the entire island into 67 lots and gave them away by lottery to absentee landlords in Britain, who charged tenant farmers rent for more than a century. The Land Question, the farmers' long struggle to own their land, dominated the island's politics until the 1870s, when the government bought out the landlords.",
+   "Charlottetown grew as a small port and the capital of the island, a city of churches, wooden houses and tree-lined streets. In 1908 Lucy Maud Montgomery, who grew up in Cavendish on the north shore, published Anne of Green Gables, which became one of the best-loved books in the world and made the island famous. In 1997 the Confederation Bridge, almost 13 km long, connected the island to the mainland, ending its dependence on ferries. Today Charlottetown is a small capital of about 40,000 people, with a lively waterfront, a university and a busy summer of festivals."
+  ],
+  "deepTitle": "Confederation cradle",
+  "deep": [
+   "The Charlottetown Conference was held in Province House, the island's legislature, which was completed in 1847 and is a national historic site. Its Confederation Chamber, where the delegates met, has been preserved as it was in 1864. A building beside it, the Confederation Centre of the Arts, opened in 1964 for the conference's hundredth anniversary.",
+   "Anne of Green Gables tells the story of an orphaned girl with red hair and a vivid imagination who is adopted by an elderly brother and sister on a farm in Avonlea, a fictional village based on Cavendish. The book has been translated into dozens of languages, and it is especially popular in Japan. Thousands of visitors each year visit Green Gables, the farmhouse that inspired the story, now part of a national park.",
+   "Prince Edward Island's red soil gets its colour from iron oxide, rust, in the sandstone that forms the island. The soil is ideal for growing potatoes, and the island produces about a quarter of Canada's potatoes. The red cliffs and beaches, eroding into the sea, give the island its distinctive look, and the island is slowly shrinking as the waves wear away its shores.",
+   "The Confederation Bridge, which opened in 1997, crosses the Northumberland Strait between Prince Edward Island and New Brunswick. It is one of the longest bridges in the world over ice-covered water, built to withstand the moving ice that fills the strait in winter. Before it opened, islanders depended on ferries, and the decision to build the bridge was hotly debated in a plebiscite."
+  ]
+ },
+ "hero": {
+  "file": "Charlottetown Harbour, Prince Edward Island.jpg",
+  "alt": "Boats moored along the waterfront of Charlottetown Harbour, Prince Edward Island"
+ }
+}

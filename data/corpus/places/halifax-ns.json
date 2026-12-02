@@ -1,0 +1,321 @@
+{
+ "id": "halifax-ns",
+ "group": "canada-2",
+ "place": {
+  "id": "halifax-ns",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Nova Scotia",
+  "municipality": "Halifax",
+  "name": "Halifax",
+  "lat": 44.6488,
+  "lon": -63.5752,
+  "elevationM": 30,
+  "reliefContext": "Atlantic coast on Chebucto Bay; complex shoreline with multiple harbours.",
+  "biome": "Acadian mixed forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "cool-summer-maritime",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "marine-layer",
+   "hurricane-track",
+   "polar-jet-exposure"
+  ],
+  "summaryShort": "Cool, humid maritime city where winter storms are nor'easters and late summer watches tropical systems.",
+  "summaryImmersive": "Halifax sits on a deep harbour on the Atlantic coast of Nova Scotia. The ocean keeps summer mild, with afternoons near 22°C, and it is warmest in August, later than inland. Winter swings between cold continental air and milder air off the sea, with afternoons near 2°C and nights near −7°C, and storms often change from snow to rain and back. Spring is slow and foggy. Autumn is the most settled season. About 1450 mm of precipitation falls in a year, with the most in November and December. The remains of hurricanes reach this coast in some autumns, and Hurricane Juan did serious damage to the city in 2003.",
+  "whyDistinct": "Southward-facing Atlantic coast at mid-latitude with frequent hybrid storms.",
+  "climate": {
+   "tempHighC": [
+    0,
+    0,
+    4,
+    9,
+    14,
+    19,
+    23,
+    23,
+    19,
+    14,
+    9,
+    4
+   ],
+   "tempLowC": [
+    -8,
+    -7,
+    -3,
+    2,
+    7,
+    12,
+    15,
+    15,
+    11,
+    6,
+    1,
+    -3
+   ],
+   "precipMm": [
+    150,
+    120,
+    130,
+    120,
+    120,
+    110,
+    105,
+    115,
+    120,
+    140,
+    150,
+    160
+   ],
+   "humidity": [
+    74,
+    74,
+    76,
+    76,
+    78,
+    80,
+    82,
+    82,
+    80,
+    78,
+    76,
+    74
+   ],
+   "annualPrecipMm": 1520,
+   "frostFreeDays": 165,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Glacial till and podzol",
+   "drainage": "moderate",
+   "phRange": [
+    5,
+    6.5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 54,
+   "growsWell": [
+    "Hardy apples",
+    "Berries",
+    "Cool greens"
+   ],
+   "tricky": [
+    "Heat-loving crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 36,
+   "microclimateUniqueness": 62,
+   "comfort": 64,
+   "growability": 54,
+   "resilience": 56,
+   "tradeoff": 40
+  },
+  "liveSignals": {
+   "costPressure": 55,
+   "accessFriction": 22,
+   "note": "Halifax has the easiest service base in Atlantic Canada, but housing pressure, harbour weather, fog, and coastal storm exposure keep the lived score grounded.",
+   "sources": [
+    {
+     "label": "Halifax Regional Municipality - planning and services",
+     "url": "https://www.halifax.ca/"
+    },
+    {
+     "label": "ECCC - Canadian climate data",
+     "url": "https://climate.weather.gc.ca/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Halifax",
+    "role": "hub",
+    "population": "~440,000 metro",
+    "note": "Hospitals, universities, port jobs, airport access, and a walkable core make the maritime climate unusually service-rich."
+   },
+   {
+    "name": "Dartmouth",
+    "role": "town",
+    "note": "Across the harbour, useful for comparing fog, bridge commutes, lake pockets, and daily errands."
+   },
+   {
+    "name": "Bedford",
+    "role": "town",
+    "note": "A sheltered basin edge where suburban convenience, inland warmth, and harbour influence mix."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Harbour waterfront walk",
+    "kind": "urban",
+    "season": "summer",
+    "note": "Sea breeze, fog, humidity, and urban services meet in one easy read."
+   },
+   {
+    "label": "Point Pleasant Park loop",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Spruce shade, salt air, and storm-damaged forest show the maritime ecology up close."
+   },
+   {
+    "label": "Peggy's Cove contrast",
+    "kind": "vista",
+    "season": "shoulder seasons",
+    "note": "The exposed coast explains why Halifax feels mild but never fully detached from Atlantic risk."
+   },
+   {
+    "label": "Winter storm harbour check",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "A reality test for wind, slush, drainage, and the household tolerance for wet cold."
+   }
+  ],
+  "relocationFit": [
+   "students",
+   "maritime professionals"
+  ],
+  "travelFit": [
+   "Peggy's Cove",
+   "tidal bore"
+  ],
+  "whoWouldLove": "Atlantic Canada urban life without Montreal cold.",
+  "whoMightNot": "Drought-climate seekers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Halifax feels like a working harbour city that can never get away from the Atlantic. Sea fog drifts over the hilly peninsula through early summer and holds July and August afternoons near 23°C, winter storms flip between snow, freezing rain and rain, sometimes in a single day, and September brings some of the year's best weather along with the odd hurricane remnant.",
+  "seasons": {
+   "winter": "Messy more than deeply cold. Afternoons average 2°C and nights −7°C, and a single storm can deliver snow, ice pellets and rain in turn.",
+   "spring": "Slow, damp and foggy, with afternoons averaging only 9°C. Cold water offshore keeps the coast behind the calendar until June.",
+   "summer": "Comfortable: afternoons near 22°C, nights near 13°C. Fog along the outer coast often burns back by midday, and real heat is uncommon.",
+   "autumn": "Often the finest weather of the year in September, with the ocean at its warmest. Afternoons average 15°C, and tropical systems occasionally arrive as strong post-tropical storms."
+  },
+  "travelerFit": "Visitors come for the waterfront and the Citadel, Peggy's Cove an hour away, and as the starting point for the South Shore and Cape Breton.",
+  "residentFit": "The city fits students, naval and port workers and people who want Atlantic Canada's largest job market, and who can accept gray springs and rising housing costs.",
+  "texture": "Hurricanes and their remnants are the main hazard: Juan in 2003 and Fiona in 2022 both did heavy damage in the province. Wildfire reached the suburbs in 2023."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Halifax Stanfield Intl",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Sea-level and surge risk for waterfront; more intense precipitation.",
+   "outlook2100": "Hurricane decay tracks may shift.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Coastal infrastructure is the front line."
+  },
+  "deepSections": [
+   {
+    "id": "halifax-urban-maritime-ease",
+    "title": "A maritime climate with a city's services",
+    "paragraphs": [
+     "Halifax is the largest city in Atlantic Canada, built around a deep harbour that stays free of ice through winter. It has the region's main hospitals, several universities, an international airport and a working port.",
+     "The weather is less extreme than at St. John's, which is windier, foggier and cooler in summer. Summer afternoons here average 23 to 24°C and winter nights about −8°C. Fog is most common in late spring and early summer, when warm air moves over the cold water offshore."
+    ]
+   },
+   {
+    "id": "halifax-storm-and-housing-friction",
+    "title": "Storms from several directions, and rising rents",
+    "paragraphs": [
+     "Summer heat is moderate, autumn is clear and crisp, and winter is milder than inland Canada. About 1450 mm of precipitation falls in a year, spread across every month. Winter storms often change from snow to rain and back, and leave slush and ice. Late summer and autumn bring the remains of hurricanes: Juan in 2003, Dorian in 2019 and Fiona in 2022 all brought down trees and cut power.",
+     "Housing costs have risen steeply since about 2020, and few rentals are vacant. Many older wooden houses need steady work against damp. The two harbour bridges between Halifax and Dartmouth are congested at rush hour, so check the commute as well as the house."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Chebucto Bay faces the Atlantic at a latitude where leftover tropical storms and nor’easters both arrive. Marine air keeps winters milder and summers cooler than inland Nova Scotia; Truro and Windsor freeze harder and heat more. Fog and humidity are frequent because cool water meets milder air. The harbour’s complex shoreline creates small differences between Halifax, Dartmouth, and Bedford, but none of them escape the ocean. Annual precipitation is high. Gardens do hardy apples, berries, and greens. This is a humid maritime city on a hurricane-and-gale track, not a foggy Montreal and not a dry capital.",
+  "immersive": "Salt in the fog at Point Pleasant, a drumlin under spruce, and the harbour working under it — that is a Halifax morning in June. Summer heat is real inland and often trimmed at the waterfront by onshore flow. Autumn can bring a former hurricane’s rain. Winter is slush, freeze, and the occasional blizzard that arrives as a nor’easter rather than as prairie still-cold. Citadel Hill’s wind is a reminder that this was sited as a fortress on an ice-free harbour. The climate is wet, maritime, and busy, not dramatic in the Newfoundland sense and not continental in the Québec sense.",
+  "feel": "Halifax feels like a seafaring city with its face to the Atlantic. Built on a hilly peninsula beside one of the largest natural harbours in the world, it is a city of naval ships, ferries, old stone forts and wooden houses painted in bold colours. The ocean keeps summers mild and often foggy, and winters raw and stormy, with a mix of snow, freezing rain and rain. Its history of shipwrecks, explosions and wartime convoys gives it a weight beyond its size.",
+  "seasons": {
+   "winter": "Raw, stormy and changeable — afternoons near 2°C, nights near −7°C, and storms that alternate between heavy snow, freezing rain and rain, sometimes all in the same day. Nor'easters can bring gale-force winds and high seas, and the harbour steams with sea smoke on the coldest mornings.",
+   "spring": "Late and foggy — afternoons warming from about 4°C in March to 15°C by late May, with fog rolling in off the cold sea and snow possible into April. The lilacs and apple blossoms bloom in late May, and the city's parks and gardens come alive.",
+   "summer": "Mild and pleasant — afternoons near 23°C, nights around 13°C, and frequent fog, especially in early summer. The waterfront boardwalk fills with visitors, tall ships and cruise ships call, and the beaches outside the city draw swimmers on warm days.",
+   "autumn": "Warm, then stormy — September and early October bring some of the best weather of the year, with afternoons near 20°C, but also the risk of hurricanes and tropical storms, which have struck the city several times. The trees turn colour in October, and the first snow usually falls in November."
+  },
+  "residentFit": "It suits students, military families and workers in health care, government and the ocean industries who want a lively, historic port city on the Atlantic, and who accept damp, changeable weather and snowy winters.",
+  "contrasts": [
+   {
+    "label": "Peggy's Cove (≈40 km SW, on the open coast)",
+    "note": "On the exposed granite coast, Peggy's Cove is foggier and windier, with waves that can sweep the rocks even on calm days."
+   },
+   {
+    "label": "Truro (≈100 km N, inland)",
+    "note": "Away from the open Atlantic, Truro's summers run a few degrees warmer and its winters colder, with more snow."
+   }
+  ],
+  "history": [
+   "At about 8:45 on the morning of 6 December 1917, the French cargo ship Mont-Blanc, loaded with nearly 3,000 tonnes of explosives for the war in Europe, collided with the Norwegian ship Imo in the narrow strait leading into Halifax harbour and caught fire. Crowds gathered on the shore to watch. About twenty minutes later, at 9:04, the Mont-Blanc exploded in the largest human-made blast before the atomic bomb, flattening the north end of Halifax, shattering windows kilometres away and sending a tsunami over the shore. About two thousand people were killed and some nine thousand injured. A train dispatcher named Vince Coleman stayed at his post to send a warning that stopped an incoming passenger train, and died at his telegraph key. The city of Boston sent doctors, nurses and supplies, and since 1971 Nova Scotia has sent Boston a giant Christmas tree every year in thanks.",
+   "The Mi'kmaq call the harbour Kjipuktuk, the great harbour, and had used its shores for thousands of years. In 1749 the British founded Halifax as a naval base to counter the French fortress of Louisbourg, under Governor Edward Cornwallis, who issued a bounty on the scalps of Mi'kmaq people; his statue was removed from a Halifax park in 2018. The city became a key base of the Royal Navy, guarded by the star-shaped Citadel on the hill above the harbour. In 1912 ships from Halifax recovered the bodies of victims of the Titanic, and about 150 of them are buried in the city's cemeteries.",
+   "In both world wars, Halifax was the main port for convoys carrying troops and supplies across the Atlantic. From 1928 to 1971, Pier 21 was the gateway for about a million immigrants to Canada, and it is now the Canadian Museum of Immigration. In the 1960s the city demolished Africville, a Black community on the shore of Bedford Basin founded in the 1840s, relocating its residents in city dump trucks; the city apologised in 2010. Today Halifax is the largest city in Atlantic Canada, home to universities, the navy and a lively waterfront."
+  ],
+  "deepTitle": "The great harbour",
+  "deep": [
+   "The Halifax Explosion devastated the neighbourhood of Richmond and the Mi'kmaq community of Turtle Grove across the harbour, which was never rebuilt. The next day a blizzard struck the city, hampering rescue efforts and adding to the suffering of the homeless. The disaster led to advances in the treatment of eye injuries, as hundreds of people were blinded by flying glass.",
+   "The Halifax Citadel, a star-shaped fort on the hill above the city, was completed in 1856 and never fired a shot in battle. A noon gun has been fired from the Citadel every day for more than 150 years, and soldiers in nineteenth-century uniforms reenact the life of the garrison for visitors.",
+   "Africville was a close-knit community of Black Nova Scotians, many of them descendants of people who had escaped slavery in the United States. The city denied it basic services such as running water and sewers, and placed a dump and other unwanted facilities nearby. In the 1960s, in the name of urban renewal, the city bought or expropriated the land and bulldozed the homes and church. A replica of the church now stands on the site, and former residents and their descendants gather each summer for a reunion.",
+   "Peggy's Cove, a fishing village on the granite coast southwest of Halifax, with its red-and-white lighthouse perched on bare rock, is one of the most photographed places in Canada. In 1998 Swissair Flight 111 crashed into the sea nearby, killing all 229 people on board, and the people of Peggy's Cove and neighbouring villages joined the recovery effort."
+  ]
+ },
+ "hero": {
+  "file": "Halifax Harbour Sunset Skyline, Nova Scotia (24237034620).jpg",
+  "alt": "Halifax harbour skyline at sunset"
+ }
+}

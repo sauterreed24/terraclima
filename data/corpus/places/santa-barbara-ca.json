@@ -1,0 +1,372 @@
+{
+ "id": "santa-barbara-ca",
+ "group": "usa-1",
+ "place": {
+  "id": "santa-barbara-ca",
+  "tier": "B",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Santa Barbara",
+  "name": "Santa Barbara",
+  "lat": 34.4208,
+  "lon": -119.6982,
+  "elevationM": 15,
+  "reliefContext": "South-facing coast sheltered by the Santa Ynez Mountains; a rare south-facing aspect on the California coast.",
+  "biome": "Coastal sage scrub / oak savanna",
+  "koppen": "Csb",
+  "archetypes": [
+   "mediterranean-pocket",
+   "mild-winter-foothills",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "marine-layer",
+   "aspect-slope",
+   "rain-shadow"
+  ],
+  "summaryShort": "One of North America's truest Mediterranean pockets — south-facing coast with mountain shelter behind.",
+  "summaryImmersive": "Santa Barbara's orientation is a geographic accident of rare value. The coastline turns east-west for a stretch here, leaving the city facing due south, backed by the Santa Ynez Mountains rising to 1200 m within 10 km. The range sheds cold winter storms; the sea moderates summer heat. The result is genuine Mediterranean climate — mild dry summers, soft wet winters, and some of the most generous light in North America. Citrus and avocados thrive within the city; vineyards thrive in the nearby valleys. When 'June gloom' clamps the rest of coastal California, Santa Barbara often sits in sun.",
+  "whyDistinct": "South-facing coast + 1200 m range behind + moderate ocean produce a climate unlike anywhere nearby. Marine layer presence is shorter-lived than farther north; winter freezes are essentially absent.",
+  "climate": {
+   "tempHighC": [
+    18,
+    18.2,
+    18.8,
+    20.2,
+    21.1,
+    22.2,
+    23.7,
+    24.4,
+    24.3,
+    23.4,
+    20.7,
+    18.2
+   ],
+   "tempLowC": [
+    6.8,
+    7.7,
+    9.1,
+    10.4,
+    12.2,
+    13.9,
+    15.3,
+    15.6,
+    14.9,
+    12.6,
+    8.9,
+    6.7
+   ],
+   "precipMm": [
+    94,
+    107,
+    73,
+    22,
+    7,
+    2,
+    0,
+    2,
+    7,
+    19,
+    40,
+    74
+   ],
+   "humidity": [
+    78,
+    78,
+    78,
+    77,
+    79,
+    82,
+    84,
+    85,
+    82,
+    78,
+    75,
+    76
+   ],
+   "sunshinePct": [
+    70,
+    72,
+    74,
+    78,
+    82,
+    86,
+    88,
+    86,
+    82,
+    78,
+    72,
+    68
+   ],
+   "annualPrecipMm": 447,
+   "frostFreeDays": 360,
+   "gdd10": 2000,
+   "hardinessZone": "10b",
+   "chillHours": 300,
+   "diurnalSummerC": 8,
+   "diurnalWinterC": 11
+  },
+  "soil": {
+   "texture": "Sandy loam to clay loam on marine terraces",
+   "drainage": "good",
+   "phRange": [
+    6.2,
+    7.4
+   ],
+   "organicMatterPct": [
+    2,
+    5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 82,
+   "hardinessZone": "10b",
+   "growsWell": [
+    "Citrus",
+    "Avocado",
+    "Olives",
+    "Figs",
+    "Wine grapes",
+    "Nearly all Mediterranean herbs",
+    "Subtropicals"
+   ],
+   "tricky": [
+    "Chill-hour-demanding apples",
+    "Humidity-loving crops"
+   ],
+   "orchard": "Citrus and avocado heartland."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Thomas, Jesusita, Painted Cave, Tea fires all in recent memory."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Post-fire debris flow risk (cf. Montecito 2018)."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 100,
+    "summerHighDeltaC": -8,
+    "note": "vs Bakersfield / Central Valley."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Santa Ynez Valley (upslope)",
+    "note": "Warmer, drier; vineyard country."
+   },
+   {
+    "label": "Oxnard / Ventura",
+    "note": "Flatter, more fog-exposed."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 28,
+   "microclimateUniqueness": 80,
+   "comfort": 92,
+   "resilience": 60,
+   "growability": 82,
+   "tradeoff": 55
+  },
+  "liveSignals": {
+   "costPressure": 88,
+   "accessFriction": 18,
+   "note": "The climate is spectacularly easy, but housing cost, debris-flow history, fire insurance, drought rules, and coastal access pressure dominate the live-here filter.",
+   "sources": [
+    {
+     "label": "City of Santa Barbara - local services",
+     "url": "https://santabarbaraca.gov/"
+    },
+    {
+     "label": "Santa Barbara County - emergency management context",
+     "url": "https://www.countyofsb.org/520/Office-of-Emergency-Management"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Santa Barbara",
+    "role": "hub",
+    "population": "~88,000",
+    "note": "The service, waterfront, hospital, and south-coast climate anchor."
+   },
+   {
+    "name": "Montecito",
+    "role": "town",
+    "note": "Foothill luxury and debris-flow reference point at the mountain-front edge."
+   },
+   {
+    "name": "Goleta",
+    "role": "town",
+    "note": "Flatter west-side contrast with airport, university, marine layer, and mesa exposure."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Mesa-to-waterfront transect",
+    "kind": "urban",
+    "season": "summer",
+    "note": "Shows marine-layer breakup, breeze, fog exposure, and coastal access pressure."
+   },
+   {
+    "label": "Botanic Garden canyon walk",
+    "kind": "nature",
+    "season": "spring",
+    "note": "A compact read on chaparral, shade, water stress, and foothill fire context."
+   },
+   {
+    "label": "Montecito debris-flow route",
+    "kind": "historic",
+    "season": "wet season",
+    "note": "Makes the fire-to-rain hazard chain visible instead of abstract."
+   },
+   {
+    "label": "Goleta morning fog check",
+    "kind": "seasonal",
+    "season": "May to July",
+    "note": "Tests how much cooler and grayer the west side can feel than the south-facing core."
+   }
+  ],
+  "relocationFit": [
+   "retirees",
+   "climate refugees",
+   "heat-averse"
+  ],
+  "travelFit": [
+   "winter escape",
+   "wineries",
+   "gardens"
+  ],
+  "whoWouldLove": "Mediterranean-climate obsessives; garden people; cold-avoiders.",
+  "whoMightNot": "Those priced out; fire-sensitive; snow-season lovers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Santa Barbara feels like the Mediterranean filed a change-of-address to California. The coast bends due south here and the Santa Ynez Mountains rise close behind, so the city banks generous light, soft wet winters, and dry summers that rarely overheat — citrus and avocados ripen inside the city limits.",
+  "seasons": {
+   "winter": "Soft and green — afternoons near 18°C, nights around 7°C, and the year's rain arriving in mild Pacific pulses between long sunny spells. Frost is essentially unheard of.",
+   "spring": "The hills green and bloom before the summer dry-down: afternoons in the low 20s, brightening skies, and the marine 'May gray' lighter here than up the coast.",
+   "summer": "Warm, dry, and bright rather than hot — afternoons near 24°C tempered by the sea, the sky reliably clear once any morning marine layer burns off.",
+   "autumn": "Often the warmest, clearest stretch — calm, golden afternoons in the mid-20s, the ocean at its friendliest, and the sundowner fire-weather season to keep an eye on."
+  },
+  "travelerFit": "Visitors come for the beaches and the Riviera light, wine country in the Santa Ynez Valley, and Mission-era Spanish architecture.",
+  "residentFit": "It rewards those who want true Mediterranean ease — gardeners, retirees, and remote workers — provided the price of admission fits.",
+  "texture": "Climate-wise about as easy as North America gets; the real things to weigh are some of the country's steepest housing costs, sundowner-driven wildfire, and a long-run drought trend."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Santa Barbara Muni AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "CAL FIRE historical fires",
+    "kind": "oss-data"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Hotter summers, more extreme fire behavior on Santa Ynez flanks, episodic heat domes.",
+   "outlook2100": "Mediterranean character persists but stresses intensify.",
+   "keyShifts": [
+    {
+     "variable": "Fire intensity",
+     "direction": "up"
+    },
+    {
+     "variable": "Heat domes",
+     "direction": "up"
+    },
+    {
+     "variable": "Precipitation variability",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Climate is mild but wildfire on the backing mountains is the key vulnerability."
+  },
+  "deepSections": [
+   {
+    "id": "santa-barbara-south-coast",
+    "title": "South-facing coast geometry and the shortest June-gloom season on the central coast",
+    "paragraphs": [
+     "Where the coastline bends east–west, solar geometry favors the urban strip with more direct insolation than north-facing Central Coast neighbors. The Santa Ynez Mountains block interior continental air and wring winter storms, leaving a regime of mild wet winters and dry warm summers.",
+     "Marine layer still intrudes — but retreats faster here than in Santa Monica or San Francisco on many June days, a subtle but decisive tourism and viticulture advantage."
+    ]
+   },
+   {
+    "id": "santa-barbara-montecito-debris",
+    "title": "Santa Ynez fire, chaparral, and post-fire debris-flow hazard",
+    "paragraphs": [
+     "Steep chaparral slopes behind the city burned repeatedly in the modern record; intense rain on hydrophobic post-fire soils generates debris flows that reach the urban interface — the Montecito 2018 tragedy is the reference event for coupling wildfire to alluvial-fan hazard.",
+     "Planning and insurance markets here treat burn–rain sequences as predictable, not exceptional."
+    ]
+   },
+   {
+    "id": "santa-barbara-channel-upwelling",
+    "title": "Santa Barbara Channel eddies and coastal stratus variability",
+    "paragraphs": [
+     "The Channel’s island archipelago and cyclonic eddies modulate sea-surface temperature and low cloud — enough to shift fog frequency block by block along the mesa versus beach. Avocado and citrus plantings track these micro-scale warm pockets."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "A south-facing coastal bench under the Santa Ynez Mountains keeps Santa Barbara in a narrow marine band: cool summers by California-interior standards, brief winters, and a sundowner wind when desert air spills over the ridge. The coastline turns east–west here, so the city faces due south with a 1,200 m wall within about 10 km. The Channel is a moat. The mountains are a wall and a fire chimney. Marine-layer presence is shorter-lived than farther north; winter freezes are essentially absent. The thermometer is gentle. The hills are not.",
+  "history": [
+   "On 23 February 1942, as President Roosevelt delivered a fireside chat, a Japanese submarine surfaced off the Ellwood oil field just west of Santa Barbara and fired some sixteen shells at the storage tanks. The damage was trivial, but it was the first enemy attack on the American mainland in the Second World War, and it set off a coast-wide panic. The oil it targeted was nothing new: natural tar seeps had been bubbling onto these beaches for millennia, and the Chumash used that tar to seal the planked canoes — tomols — they paddled across the channel to trade with island villages.",
+   "The Chumash town of Syuxtun stood on this shore when Spanish ships arrived. Sebastián Vizcaíno named the channel for Saint Barbara in December 1602, and in the 1780s Spain built a presidio and the mission later known as the Queen of the Missions. In 1824 Chumash neophytes at Santa Barbara, Santa Inés and La Purísima rose in revolt against mission abuses, holding La Purísima for a month before soldiers retook it. Under Mexico the town became a sleepy hide-trading port, described by Richard Henry Dana in Two Years Before the Mast, and under the United States a health resort and, from 1912 to 1921, the home of the Flying A film studio, one of the biggest silent-movie studios in the world.",
+   "On 29 June 1925 an earthquake flattened much of downtown. Civic leaders led by Pearl Chase seized the chance to rebuild the whole centre in a single Spanish Colonial Revival style — white walls, red tile — and the result, crowned by the 1929 county courthouse, is the look the city now sells. In January 1969 a blowout on Union Oil's Platform A spilled millions of litres of crude into the channel and coated beaches in black, galvanising the environmental movement that led to the first Earth Day. Fire has written the most recent chapters: the Thomas Fire of December 2017 burned the mountains above town, and a month later a downpour on the burn scar sent debris flows through Montecito that killed 23 people."
+  ],
+  "deepTitle": "Tar, tile, and fire",
+  "deep": [
+   "Chumash tomols were among the most sophisticated watercraft in pre-contact North America — planks of driftwood redwood sewn together with plant fibre and caulked with a mix of tar and pine pitch. Crews paddled them across 30 km of open water to Santa Cruz Island, carrying shell bead money, acorns and fish. The craft nearly vanished after the mission era; in 1976 Chumash descendants built a new tomol, and since 2001 an annual crossing to Santa Cruz Island has revived the voyage.",
+   "The Chumash Revolt of 1824 started at Santa Inés after a soldier flogged a young man, spread to La Purísima, where rebels held the mission until March, and reached Santa Barbara, whose residents fled into the hills and across the mountains to the San Joaquin Valley. Some never returned to the missions. The revolt is often skipped in mission-tourism brochures; it was the largest organised resistance to the California mission system.",
+   "The Ellwood shelling was carried out by the submarine I-17 under Commander Kozo Nishino, who reportedly had visited the oil field before the war as a tanker captain. Its military effect was nil — a damaged pump and a pier — but the following night, jittery anti-aircraft gunners in Los Angeles fired some 1,400 shells at nothing in the so-called Battle of Los Angeles.",
+   "Santa Barbara's mild climate comes with a sharp edge. On a few evenings each year, downslope sundowner winds rush off the Santa Ynez Mountains and push fires toward the sea, as they did in the Painted Cave Fire of 1990 and the Jesusita Fire of 2009. After a big burn, the steep, bare slopes can turn a heavy winter storm into a river of mud and boulders. The 2018 Montecito debris flows changed building rules, evacuation planning and insurance across the south coast."
+  ]
+ },
+ "hero": {
+  "file": "Mission Santa Barbara - Flickr - brewbooks (cropped).jpg",
+  "alt": "Mission Santa Barbara and its gardens below the Santa Ynez Mountains, California"
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "id": "ely-mn",
+ "group": "usa-3",
+ "place": {
+  "id": "ely-mn",
+  "tier": "C",
+  "country": "USA",
+  "region": "Minnesota",
+  "municipality": "Ely",
+  "name": "Ely (Boundary Waters)",
+  "lat": 47.9038,
+  "lon": -91.8668,
+  "elevationM": 443,
+  "reliefContext": "Edge of the Boundary Waters Canoe Area Wilderness; Canadian Shield bedrock with innumerable lakes.",
+  "biome": "Mixed boreal–northern hardwood forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-moderated",
+   "subarctic-continental"
+  ],
+  "drivers": [
+   "continentality",
+   "lake-effect",
+   "polar-jet-exposure"
+  ],
+  "summaryShort": "Arguably the coldest town in the Lower 48 most winters — regularly registering the US's lowest temperature outside the mountain West.",
+  "summaryImmersive": "Ely sits where the Canadian Shield reaches into Minnesota: thin soils over granite, thousands of glacier-carved lakes, and a boreal forest climate unlike anywhere else in the contiguous US. On radiative winter nights — still, clear, fresh snow cover — temperatures routinely bottom out near −40°C. Ely and the nearby Embarrass weather station frequently tie for the coldest temperature in the Lower 48. Summers are short but intense, with long daylight, active thunderstorms, and the long twilight characteristic of 48°N. This is the gateway to the Boundary Waters — a million-acre wilderness of lakes and boreal forest where paddling is the only practical travel.",
+  "whyDistinct": "Deep continental interior + boreal forest snow-covered surface + lack of significant terrain to mix the lower atmosphere + proximity to the polar jet's winter position = extreme winter cold. The innumerable lakes moderate summer somewhat but freeze solid from December to April.",
+  "climate": {
+   "tempHighC": [
+    -7,
+    -4,
+    2,
+    10,
+    17,
+    22,
+    25,
+    23,
+    18,
+    10,
+    1,
+    -5
+   ],
+   "tempLowC": [
+    -21,
+    -19,
+    -12,
+    -3,
+    4,
+    10,
+    13,
+    12,
+    7,
+    1,
+    -7,
+    -16
+   ],
+   "precipMm": [
+    25,
+    22,
+    40,
+    55,
+    78,
+    105,
+    105,
+    95,
+    80,
+    65,
+    38,
+    25
+   ],
+   "snowCm": [
+    35,
+    30,
+    35,
+    18,
+    2,
+    0,
+    0,
+    0,
+    2,
+    12,
+    40,
+    42
+   ],
+   "annualPrecipMm": 733,
+   "frostFreeDays": 110,
+   "hardinessZone": "3b",
+   "chillHours": 3200,
+   "diurnalSummerC": 13,
+   "diurnalWinterC": 11
+  },
+  "soil": {
+   "texture": "Sandy loam on glacial till; thin organics over granite",
+   "drainage": "moderate",
+   "phRange": [
+    5,
+    6.2
+   ],
+   "organicMatterPct": [
+    3,
+    8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 38,
+   "growsWell": [
+    "Hardy apples (Honeycrisp heritage)",
+    "Potatoes",
+    "Berries",
+    "Cool-season greens"
+   ],
+   "tricky": [
+    "Warm-season crops",
+    "Peppers"
+   ],
+   "homeGarden": "Season too short and cold for most commercial crops; home gardens thrive with season extension."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Pagami Creek 2011, Greenwood 2021."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Embarrass, MN (37 km SW)",
+    "note": "Frequently records slightly colder lows due to being in a more enclosed basin."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 70,
+   "microclimateUniqueness": 80,
+   "comfort": 44,
+   "resilience": 60,
+   "growability": 38,
+   "tradeoff": 70
+  },
+  "relocationFit": [
+   "wilderness-oriented",
+   "winter-sport enthusiasts",
+   "off-grid"
+  ],
+  "travelFit": [
+   "Boundary Waters canoe trips",
+   "winter sled-dog training",
+   "aurora",
+   "wolf howls"
+  ],
+  "whoWouldLove": "Paddlers, hardy winter-sport people, those who feel at home in silent boreal forest.",
+  "whoMightNot": "Anyone unwilling to heat for 7 months; gardeners; humidity-lovers in summer.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Ely",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Ely feels like the frozen front porch of canoe country. On Canadian Shield granite at the edge of the Boundary Waters, still, clear winter nights over snow and lake ice average near −20°C in January and can plunge far lower, making it one of the Lower 48's coldest towns; summer is a short, bright run of afternoons near 25°C and long evenings on the water.",
+  "seasons": {
+   "winter": "Deep cold: afternoons average −7°C and nights −18°C, and still, clear nights go far lower. Snow stays from November to April, and the lakes carry dog teams and ski trails.",
+   "spring": "Late. Lake ice usually goes out around the start of May, afternoons average about 10°C, and nights keep freezing well into the season.",
+   "summer": "Canoe season: afternoons near 24°C, cool nights near 11°C, long light, and mosquitoes and blackflies in June.",
+   "autumn": "Short and bright. Aspen and birch turn in late September, afternoons average 11°C, and snow can arrive before October is out."
+  },
+  "travelerFit": "Most visitors are bound for the Boundary Waters by canoe, and outfitters line the main street. Winter brings dogsledding, skiing and a good chance of aurora.",
+  "residentFit": "It fits people who organize their lives around wilderness and winter, and who can accept a small, remote town with limited work and a long drive to Duluth.",
+  "texture": "The cold is serious and lasts five months. Forest fire is the summer hazard in the surrounding boreal woods, and smoke and closures can cancel a canoe trip."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Ely 25 S",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Minnesota DNR climatology",
+    "kind": "academic"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warming ~+2°C; longer growing season; less reliable winter ice; more winter rain mixing with snow.",
+   "outlook2100": "Boreal-to-mixed-forest transition accelerating; extreme cold events less frequent but still possible.",
+   "keyShifts": [
+    {
+     "variable": "Winter minimum temp",
+     "direction": "up"
+    },
+    {
+     "variable": "Lake ice duration",
+     "direction": "down"
+    },
+    {
+     "variable": "Fire frequency",
+     "direction": "up"
+    },
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Wilderness character remains; cold identity will fade over decades."
+  }
+ },
+ "history": {
+  "why": "Ely sits on the Canadian Shield: thin soils over granite, a maze of glacial lakes, and boreal forest that holds snow cover through long radiative nights. There is little terrain to mix the boundary layer, so still, clear winters routinely reach extreme cold. Lakes moderate summer only while they are open; from December to April they are ice, which is to say they stop helping. Continentality, polar-jet access, and a white forest floor combine to make this among the coldest towns in the Lower 48. The Boundary Waters are that climate made into a paddling map.",
+  "feel": "Ely feels like the last town before the wilderness. A former iron-mining town of brick storefronts and canoe outfitters, it sits on the edge of the Boundary Waters, a vast roadless country of lakes, rocky islands and dark spruce and pine forest stretching to the Canadian border, where travel is by canoe in summer and by dogsled in winter. The climate is fiercely continental: winters are long, deep-frozen and among the coldest in the lower forty-eight, while summers are short, warm and buzzing with insects, with long golden evenings on the water.",
+  "seasons": {
+   "winter": "Deep cold and dry snow — afternoons near −7°C, nights near −18°C, and arctic outbreaks that can push the thermometer below −40°C, making Ely one of the coldest towns in the lower forty-eight. The lakes freeze thick enough to drive on, the snow squeaks underfoot, and dog-sled teams run trails through the forest. The northern lights flicker on clear nights.",
+   "spring": "Late and muddy — afternoons climbing from about 0°C in March to near 18°C by late May, with snow lingering in the woods into April and the lakes not clearing of ice until early May. When the ice goes out, the walleye season opens and canoe outfitters start their season.",
+   "summer": "Warm days and cool nights — afternoons near 24°C, nights around 12°C, and the long northern evenings that make paddling the Boundary Waters a pleasure. Thunderstorms are common, and so are mosquitoes and black flies in June. The lakes warm enough for a quick swim by July, and blueberries ripen in the burned-over forests by August.",
+   "autumn": "Brilliant and brief — September brings crisp days near 18°C, birch and aspen turning gold against the dark spruce, and the first frosts. By late October the first snow falls, the canoes are put away and the lakes start to freeze in November."
+  },
+  "residentFit": "It suits paddlers, canoe outfitters, dogsled mushers and off-grid wilderness people who love the deep cold and the silence, and who are willing to live far from cities, hospitals and shopping malls.",
+  "history": [
+   "In 1930 a young woman named Dorothy Molter came from Chicago on a fishing trip to a resort on Knife Lake, deep in the canoe country north of Ely, and never really left. She took over the resort, cared for its owner until he died, and stayed on alone after the government banned motorboats, roads and new buildings in what became the Boundary Waters Canoe Area Wilderness. To earn a living she began brewing root beer from lake water and selling it to passing paddlers, thousands of bottles a summer, and became famous as the Root Beer Lady. The government tried to make her leave, but public support was so strong that she was allowed to stay until she died in 1986. Volunteers then hauled her cabins out by sled, and they now stand in Ely as a museum.",
+   "The lakes around Ely are the homeland of the Ojibwe, who travelled them by birchbark canoe, harvested wild rice and fished their waters; French fur traders followed the same routes in the 1700s. A short-lived gold rush to Lake Vermilion in 1865 found little gold but did find iron. Underground iron mines opened in the 1880s, the railroad arrived in 1888, and Ely grew into a busy mining town of Slovenian, Finnish, Italian and Scandinavian immigrants. Logging crews cut the great white pine forests around the town, and by the turn of the century, outfitters were already advertising the lakes to fishermen and canoeists.",
+   "The underground mines could not compete with the cheaper open-pit iron of the Mesabi Range, and the last one closed in 1967. By then a long fight had begun over the wilderness on Ely's doorstep. Starting in the 1920s, conservationists including Ely's own writer Sigurd Olson fought to keep roads, dams and resorts out of the canoe country, and in 1978 Congress created the Boundary Waters Canoe Area Wilderness, banning most motorboats and logging. Many locals were furious, but the wilderness gave Ely a new economy of outfitters, guides and nature centres. Today proposals for copper and nickel mines just outside the wilderness have reopened the old argument between mining and wilderness."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Sigurd Olson moved to Ely in the 1920s to teach biology and spent his life guiding canoe trips and writing about the canoe country. Books such as The Singing Wilderness made him one of the most beloved nature writers in America, and his campaigns to protect the lakes made him one of the most hated men in Ely; in the 1970s angry residents hanged him in effigy. He died in 1982 after a heart attack while snowshoeing near his home, and his cabin, Listening Point, is preserved on a lake outside town.",
+   "In 1949 President Truman signed an order banning planes from flying low over the roadless area, cutting off the fly-in fishing resorts that had sprung up on remote lakes. The government bought out the resort owners, and the buildings were removed. That airspace ban, the first of its kind in the United States, was a key step in making the canoe country a true wilderness.",
+   "Ely has become a centre for the study and appreciation of wolves and bears. The International Wolf Center, founded in 1985 and opened in Ely in 1993, keeps a small pack of wolves in a large enclosure for visitors to watch, and the North American Bear Center has resident black bears. The forests around Ely have one of the densest wolf populations in the lower forty-eight.",
+   "Ely's cold has produced its own heroes. In 1986 the Ely explorer Will Steger led a dogsled expedition that reached the North Pole without resupply, and in 1990 he led a team that crossed Antarctica by dogsled. The town now hosts winter festivals with snow sculptures, and dog-sled teams train on its frozen lakes, celebrating the cold that once made mining life so hard."
+  ]
+ },
+ "hero": {
+  "file": "The Boundary Waters, Minnesota.jpg",
+  "alt": "Boundary Waters lakes and boreal forest near Ely, Minnesota"
+ }
+}
