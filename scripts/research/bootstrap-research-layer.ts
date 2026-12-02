@@ -301,10 +301,10 @@ function buildClaims(place: (typeof PLACES)[number], sources: CorpusSource[]): C
       id: `${place.id}-claim-scores`,
       fieldPaths: ["scores.hiddenGem", "scores.comfort", "scores.resilience", "scores.growability", "scores.tradeoff"],
       sourceIds: [daymetId, hazardId],
-      method: "calculated",
-      verification: "derived",
+      method: "editorial-synthesis",
+      verification: "unresolved",
       checkedOn: TODAY,
-      calculationOrReasoning: "Derived scores from verified climate, risk, and growability inputs per scoring.ts formulas.",
+      calculationOrReasoning: "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula.",
     },
   ];
 
