@@ -64,7 +64,7 @@ function main() {
   console.log("## Coverage");
   console.log(`- Places: ${PLACES.length}`);
   console.log(`- Research receipts: ${receipts.length} (verified ${verifiedReceipts})`);
-  console.log(`- Authored experience complete: ${experienceComplete}/226`);
+  console.log(`- Authored experience complete: ${experienceComplete}/${PLACES.length}`);
   console.log(`- Published socialStress residues: ${withSocial}`);
   console.log("");
   console.log("## Climate V2 validation");

@@ -1021,7 +1021,7 @@ async function sectionAccuracy(browser: Browser) {
   //    checked against a station, and the profile must say how its figures were checked.
   const status = new Map((RECORDS as Array<{ placeId: string; validation: { status: string }; climateDataConfidence?: string }>).map(r => [r.placeId, r]));
   const overclaim = PLACES.filter(p => assessLiveFit(p).badges.includes("High confidence") && status.get(p.id)?.climateDataConfidence !== "high").map(p => p.id);
-  record("S8a", "places badged 'High confidence' whose climate data is not high (all 226)", overclaim.length, "0", overclaim.length === 0, overclaim.slice(0, 20));
+  record("S8a", "places badged 'High confidence' whose climate data is not high (all places)", overclaim.length, "0", overclaim.length === 0, overclaim.slice(0, 20));
   const basisErrs = async (seed: number) => {
     const out: string[] = [];
     const c5 = await newCtx(browser);

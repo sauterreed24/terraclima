@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { PLACES } from "../data/places";
 import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import App from "../App";
@@ -29,7 +30,7 @@ function renderApp(url: string) {
 
 const QUICK_SEARCH = "Quick search by place name, region or climate type";
 
-/** The visible "N of 226 places match" line (hidden from screen readers; they get the status twin). */
+/** The visible "N of <all> places match" line (hidden from screen readers; they get the status twin). */
 function visibleCount(): string {
   const node = [...document.querySelectorAll("div.text-stone-readable[aria-hidden='true']")]
     .find(el => /places/.test(el.textContent ?? ""));
@@ -46,11 +47,11 @@ describe("Explorer result count", () => {
   it("shows the right count straight after the search is cleared, with another filter on", async () => {
     renderApp("/?c=Mexico");
     const before = visibleCount();
-    expect(before).toMatch(/^\d+ of 226 places match/);
+    expect(before).toMatch(new RegExp(`^\\d+ of ${PLACES.length} places match`));
 
     await typeSearch("oaxaca");
     expect(visibleCount()).not.toBe(before);
-    expect(visibleCount()).toMatch(/^\d+ of 226 places match/);
+    expect(visibleCount()).toMatch(new RegExp(`^\\d+ of ${PLACES.length} places match`));
 
     await act(async () => {
       fireEvent.click(screen.getByRole("button", { name: "Clear quick search" }));

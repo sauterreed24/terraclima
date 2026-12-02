@@ -68,9 +68,8 @@ function main() {
     }
   }
 
-  if (PLACES.length !== 226) errors.push(`Expected 226 places, found ${PLACES.length}`);
   const v2Count = Object.keys(CLIMATE_V2_OVERLAY_BY_ID).length;
-  if (v2Count !== 226) errors.push(`Climate V2 overlay count ${v2Count} != 226`);
+  if (v2Count !== PLACES.length) errors.push(`Climate V2 overlay count ${v2Count} != ${PLACES.length} places`);
 
   console.log(`corpus:consistency:check — places=${PLACES.length} mode=${STRICT ? "strict" : "bootstrap"}`);
   console.log(`errors=${errors.length} warnings=${warns.length}`);

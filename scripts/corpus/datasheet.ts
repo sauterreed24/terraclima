@@ -9,7 +9,6 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 const bundle = JSON.parse(readFileSync(`${ROOT}src/data/generated/climate-v2/records.json`, "utf8"));
-/* eslint-disable @typescript-eslint/no-explicit-any */
 const records: any[] = Array.isArray(bundle) ? bundle : bundle.records ?? Object.values(bundle)[0];
 const r1 = (n: number) => Math.round(n * 10) / 10;
 const mean = (a: number[]) => r1(a.reduce((s, v) => s + v, 0) / a.length);

@@ -35,7 +35,7 @@ describe("SearchSuggestions", () => {
   it("shows nothing for an exact match or a blank query", () => {
     const { rerender } = render(<SearchSuggestions query="Flagstaff" pool={PLACES} resultCount={1} onPick={() => undefined} />);
     expect(screen.queryByRole("group")).not.toBeInTheDocument();
-    rerender(<SearchSuggestions query="  " pool={PLACES} resultCount={226} onPick={() => undefined} />);
+    rerender(<SearchSuggestions query="  " pool={PLACES} resultCount={PLACES.length} onPick={() => undefined} />);
     expect(screen.queryByRole("group")).not.toBeInTheDocument();
   });
 });

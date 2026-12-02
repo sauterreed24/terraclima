@@ -19,7 +19,6 @@ const isSpecificUrl = (u: unknown) => {
 const RISKS = ["wildfire", "flood", "drought", "extremeHeat", "extremeCold", "smoke", "storm", "landslide", "coastal"];
 const NOTEWORTHY = new Set(["moderate", "elevated", "high", "very-high"]);
 
-/* eslint-disable @typescript-eslint/no-explicit-any */
 export function gateFailures(entry: any): string[] {
   const f: string[] = [];
   const p = entry.place ?? {}, x = entry.experience ?? {}, pr = entry.profile ?? {}, h = entry.history ?? {};

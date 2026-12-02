@@ -3,6 +3,7 @@
  * End-to-end discovery-first playtest: cold start → unique ranking → Surprise →
  * dossier archetype guide → scout tools stay deferred until asked.
  */
+import { PLACES } from "../data/places";
 import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import App from "../App";
@@ -57,7 +58,7 @@ describe("Discovery-first playtest", () => {
     expect(DEFAULT_RANKING).toBe("most-unique");
     renderApp();
 
-    expect(screen.getByRole("heading", { name: "226 places with unusual local climates" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: `${PLACES.length} places with unusual local climates` })).toBeInTheDocument();
     expect(document.querySelector(".tc-map-stage__caption strong")).toHaveTextContent("Most unique · top 5");
     expect(screen.getByRole("button", { name: "Open a random place from the current list (R)" })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "More actions" })).toBeInTheDocument();
