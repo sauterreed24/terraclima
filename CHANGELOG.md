@@ -4,6 +4,13 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The map shows the real terrain
+
+- **Real shaded relief:** the land on the map is now drawn from measured elevation, not a decorative texture and hand-placed shadows. Ranges, plateaus, valleys and basins sit where they are: the Rockies, Sierra, Cascades, Appalachians and Sierra Madre, and gentler country such as the Ozarks, the Black Hills and the Cumberland Plateau. Colour shows height only (dark teal lowlands, olive and ochre uplands, pale summits), light falls from the upper left, and the sea is tinted by depth.
+- **Sharper as you zoom:** the continental view loads one small picture (about 130 KB with the sea floor) after the borders; zooming in fetches finer pieces for the area on screen only, down to about 500 m per pixel. A coarser picture stays underneath while finer ones arrive, so the map never shows a hole. Pieces you have seen stay available offline.
+- **Phones, low-power devices and data saver:** touch and low-power devices stop at about 2 km per pixel; with data saver on, only the continental picture loads. If the terrain cannot load, the map keeps its plain land colour and everything else works as before.
+- **Limits, stated plainly:** each pixel is the average height of its square, so sharp summits read low (Denali 5,856 m of 6,190 at the finest level; Mount Rainier 4,317 of 4,392), while lakes, basins and city centres are within about 20 m. The coastline is still the simplified outline, so bays such as Puget Sound are drawn coarsely. Terrain: Mapzen / AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1 and others), credited in the map key.
+
 ### 2050 layer: no double counting
 
 - **2050 temperatures start from the right baseline:** the 2050 warming is measured from 1991–2020, but it was added to the 1996–2025 averages, which already include the warming since then. 2050 temperatures now start from each place's 1991–2020 normals (same Daymet source): most places' 2050 summers and winters come out about 0.2°C (0.4°F) cooler than before, up to about 1.4°C where a place warmed faster. Rain keeps the regional percentage change from today's averages, because its 1991–2020 to 1996–2025 change is mostly year-to-year noise and would have turned some deserts' projected drying into wetting. The buttons and the Learn page say how the estimate is built.

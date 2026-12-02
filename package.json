@@ -49,7 +49,9 @@
     "corpus:voice:check": "tsx scripts/research/voice-check.ts",
     "corpus:consistency:check": "tsx scripts/research/consistency-check.ts",
     "corpus:links:check": "tsx scripts/research/links-check.ts",
-    "corpus:research:report": "tsx scripts/research/research-report.ts"
+    "corpus:research:report": "tsx scripts/research/research-report.ts",
+    "terrain:build": "tsx scripts/terrain/build-relief.ts",
+    "terrain:check": "tsx scripts/terrain/check-accuracy.ts"
   },
   "dependencies": {
     "@tanstack/react-virtual": "^3.13.24",
@@ -83,6 +85,7 @@
     "jsdom": "^29.1.1",
     "playwright-core": "^1.61.1",
     "postcss": "^8.5.14",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.0",
     "tsx": "^4.21.0",
     "typescript": "^6.0.3",

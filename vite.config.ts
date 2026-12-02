@@ -10,6 +10,7 @@ const COLD_HTML_PRELOAD_CHUNK_STEMS = [
   "LearnMode",
   "atlas-data",
   "atlas-hydro",
+  "atlas-relief",
   "site-history",
   "profile-fields",
 ];
@@ -166,6 +167,8 @@ export default defineConfig({
           if (id.includes("/data/place-hero-photos") || id.includes("/data/generated/corpus/hero.json")) return "hero-photos";
           // Natural Earth rivers + lakes for the atlas map — decorative, lazy.
           if (id.includes("/data/geo/")) return "atlas-hydro";
+          // Shaded-relief layer: component, image URL table and manifest — lazy, after the borders.
+          if (id.includes("/data/terrain/") || id.includes("AtlasReliefLayer") || id.includes("atlas-map-relief")) return "atlas-relief";
           // Compact climate overlay rides with place assembly; full provenance
           // records stay in a separate lazy chunk for evidence surfaces.
           if (id.includes("/data/generated/climate-v2/records")) return "climate-v2-records";
