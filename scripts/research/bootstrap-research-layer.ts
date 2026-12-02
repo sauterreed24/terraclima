@@ -4,7 +4,7 @@
  *
  * Usage: npx tsx scripts/research/bootstrap-research-layer.ts
  */
-import { writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 // Every place with its profile-only fields (sources, outlook, chapters).
@@ -418,8 +418,14 @@ function main() {
     if (pct != null) housingIndexById.set(p.id, pct);
   }
 
-  const receipts: PlaceResearchReceipt[] = sorted.map(buildReceipt);
-  const entries: ResearchLedgerEntry[] = sorted.map(p => {
+  // `--add=id,id`: write receipts and ledger entries for those places only and
+  // leave every existing receipt, ledger entry and housing percentile untouched.
+  const addIds = process.argv.find(a => a.startsWith("--add="))?.slice(6).split(",").filter(Boolean) ?? null;
+  const targets = addIds ? sorted.filter(p => addIds.includes(p.id)) : sorted;
+  if (addIds && targets.length !== addIds.length) throw new Error(`--add: unknown place id among ${addIds.join(", ")}`);
+
+  const receipts: PlaceResearchReceipt[] = targets.map(buildReceipt);
+  const entries: ResearchLedgerEntry[] = targets.map(p => {
     const overlay = CLIMATE_V2_OVERLAY_BY_ID[p.id];
     const receipt = receipts.find(r => r.placeId === p.id)!;
     const hasExperience = Boolean(
@@ -476,6 +482,17 @@ function main() {
   const receiptsPath = join(ROOT, "src/data/generated/research/receipts.json");
   const ledgerPath = join(ROOT, "data/research/ledger.json");
   const housingPath = join(ROOT, "src/data/generated/research/housing-pressure-by-id.json");
+  if (addIds) {
+    const bundle = JSON.parse(readFileSync(receiptsPath, "utf8")) as { version: 1; generatedOn: string; receipts: PlaceResearchReceipt[] };
+    const existingLedger = JSON.parse(readFileSync(ledgerPath, "utf8")) as ResearchLedger;
+    bundle.receipts = [...bundle.receipts.filter(r => !addIds.includes(r.placeId)), ...receipts].sort((a, b) => a.placeId.localeCompare(b.placeId));
+    existingLedger.entries = [...existingLedger.entries.filter(e => !addIds.includes(e.placeId)), ...entries].sort((a, b) => a.placeId.localeCompare(b.placeId));
+    existingLedger.updatedOn = TODAY;
+    writeFileSync(receiptsPath, JSON.stringify(bundle, null, 2) + "\n");
+    writeFileSync(ledgerPath, JSON.stringify(existingLedger, null, 2) + "\n");
+    console.log(`Added ${receipts.length} receipts and ledger entries: ${addIds.join(", ")}`);
+    return;
+  }
   mkdirSync(dirname(receiptsPath), { recursive: true });
   mkdirSync(dirname(ledgerPath), { recursive: true });
   writeFileSync(receiptsPath, JSON.stringify({ version: 1, generatedOn: TODAY, receipts }, null, 2) + "\n");
