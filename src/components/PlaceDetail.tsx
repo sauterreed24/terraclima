@@ -1147,12 +1147,26 @@ function DetailBody({
         <Section phoneCollapse anchorId={PD.livedSignals} title="Cost and access" icon={<Scale className="w-4 h-4" style={{ color: "#dcc4ff" }} />}>
           <div className="panel-thin p-4">
             <div className="text-[11px] text-stone-readable leading-snug mb-3 max-w-2xl">
-              Housing cost and travel times, which climate figures do not show. Each is scored from 0 (easy) to 100 (severe) from public sources. These are not appraisals or insurance assessments.
+              Housing cost and remoteness, which climate figures do not show, each from 0 (easy) to 100 (severe). Where a figure is an editor’s estimate and not a measurement, it says so. These are not appraisals or insurance assessments.
             </div>
             <ul className="tc-livability-signal-grid">
               {([
-                { key: "housing", label: "Housing pressure", desc: "Housing cost against income, ranked within the country. Higher is harder.", value: effectiveHousingPressure(place.liveSignals) },
-                { key: "access", label: "Remoteness", desc: "Travel time to a hospital, an airport and a service town. Higher is farther.", value: effectiveAccessRemoteness(place.liveSignals) },
+                {
+                  key: "housing",
+                  label: "Housing pressure",
+                  desc: place.liveSignals.housingBasis === "census-acs"
+                    ? `Median home value against median household income in ${place.liveSignals.housingGeography}, ranked among the atlas’s US places. Census Bureau survey, ${place.liveSignals.housingPeriod}. Higher is harder.`
+                    : "Editor’s estimate of housing cost against local income. Not measured. Higher is harder.",
+                  value: effectiveHousingPressure(place.liveSignals),
+                },
+                {
+                  key: "access",
+                  label: "Remoteness",
+                  desc: place.liveSignals.hospitalRouteMinutes != null || place.liveSignals.airportRouteMinutes != null
+                    ? "From travel time to a hospital and an airport. Higher is farther."
+                    : "Editor’s estimate of distance from a hospital, an airport and a service town. Not measured travel times. Higher is farther.",
+                  value: effectiveAccessRemoteness(place.liveSignals),
+                },
               ] as const).map(axis => {
                 const value = axis.value;
                 if (value == null) return null;
@@ -1177,9 +1191,17 @@ function DetailBody({
               if (ls.airportRouteMinutes != null) {
                 factualRows.push({ label: "Airport route", value: `${Math.round(ls.airportRouteMinutes)} min` });
               }
+              if (ls.medianHomeValueUsd != null) {
+                factualRows.push({ label: "Median home value", value: `$${ls.medianHomeValueUsd.toLocaleString("en-US")}` });
+              }
+              if (ls.homeValueToIncomeRatio != null) {
+                factualRows.push({ label: "Home value ÷ household income", value: `${ls.homeValueToIncomeRatio.toFixed(1)}×` });
+              }
+              if (ls.medianGrossRentUsd != null) {
+                factualRows.push({ label: "Median rent (month)", value: `$${ls.medianGrossRentUsd.toLocaleString("en-US")}` });
+              }
               if (ls.housingCostBurdenPct != null) {
-                const year = ls.housingCostBurdenYear ? ` (${ls.housingCostBurdenYear})` : "";
-                factualRows.push({ label: "Housing cost burden", value: `${Math.round(ls.housingCostBurdenPct)}%${year}` });
+                factualRows.push({ label: "Renters paying 30%+ of income", value: `${Math.round(ls.housingCostBurdenPct)}%` });
               }
               if (ls.serviceHubClass) {
                 const hubLabel = { local: "Local hub", regional: "Regional hub", remote: "Remote", isolated: "Isolated" }[ls.serviceHubClass];

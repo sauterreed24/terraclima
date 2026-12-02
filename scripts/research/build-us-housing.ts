@@ -128,6 +128,18 @@ function main(): void {
     note: "Medians for the named town or county, not for the climate zone. Small places carry wide margins of error.",
     byId: out,
   }, null, 1)}\n`);
+  // Compact projection the app loads: ratio, its rank among US atlas places, and the facts shown on a profile.
+  const rows = Object.entries(out as Record<string, { homeValueToIncome: number | null; rentersPaying30PctOrMore: number | null; medianHomeValueUsd: number | null; medianGrossRentUsd: number | null; geography: string }>);
+  const ranked = rows.filter(([, r]) => r.homeValueToIncome !== null).sort((a, b) => a[1].homeValueToIncome! - b[1].homeValueToIncome!);
+  const rankOf = new Map(ranked.map(([id], i) => [id, Math.round((i / (ranked.length - 1)) * 100)]));
+  writeFileSync(`${ROOT}src/data/generated/research/us-housing-by-id.json`, `${JSON.stringify({
+    period: `${YEAR - 4}–${YEAR}`,
+    year: YEAR,
+    byId: Object.fromEntries(rows.filter(([id]) => rankOf.has(id)).map(([id, r]) => [id, {
+      index: rankOf.get(id), ratio: r.homeValueToIncome, rentBurdenPct: r.rentersPaying30PctOrMore,
+      homeValueUsd: r.medianHomeValueUsd, rentUsd: r.medianGrossRentUsd, geography: r.geography,
+    }])),
+  })}\n`);
   console.log(`us-housing: ${matched.size} of ${places.length} US places matched → data/research/us-housing.json`);
   if (unmatched.length) console.log(`unmatched (${unmatched.length}):\n  ${unmatched.join("\n  ")}`);
 }
