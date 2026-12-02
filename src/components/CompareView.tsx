@@ -1211,8 +1211,8 @@ function buildCompareEvidenceReadiness(places: readonly Place[]): CompareEvidenc
       ...(httpsCitations < 2 ? ["Fewer than two web sources"] : []),
       ...(hasThinChapterDepth(place) ? ["Little in-depth text"] : []),
       ...(!hasLiveSignals ? ["No cost or access data"] : []),
-      ...(!hasHumidity ? ["No measured humidity"] : []),
-      ...(!hasSunshine ? ["No measured sunshine"] : []),
+      ...(!hasHumidity ? ["No humidity figures"] : []),
+      ...(!hasSunshine ? ["No sunshine figure"] : []),
     ].slice(0, 4);
     const label = score >= 78 && gaps.length <= 1
       ? "Well sourced"

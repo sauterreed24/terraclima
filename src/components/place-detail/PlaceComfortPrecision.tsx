@@ -29,7 +29,7 @@ function monthList(months: ComfortPrecisionMonth[]): string {
 }
 
 function humiditySourceLabel(month: ComfortPrecisionMonth): string {
-  if (month.humiditySource === "measured") return "measured humidity";
+  if (month.humiditySource === "measured") return "humidity figures";
   if (month.humiditySource === "analog") return "humidity estimated from a similar climate";
   if (month.humiditySource === "archetype") return "humidity estimated from the climate type";
   return "no humidity data";
