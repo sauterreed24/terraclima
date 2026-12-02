@@ -11,7 +11,7 @@
   "lat": 39.21,
   "lon": -86.2444,
   "elevationM": 203,
-  "reliefContext": "Maturely dissected, unglaciated plateau of the Norman Upland, cut into Mississippian siltstone, sandstone and shale. Nashville sits at about 190 m in the North Fork Salt Creek valley; Weed Patch Hill, the county high point, reaches 322 m.",
+  "reliefContext": "Maturely dissected, largely unglaciated plateau of the Norman Upland, cut into Mississippian siltstone, sandstone and shale. Nashville sits at about 190 m in the North Fork Salt Creek valley; Weed Patch Hill, the county high point, reaches 322 m.",
   "biome": "Temperate deciduous forest: oak and hickory with maple, beech, black walnut and American yellowwood",
   "koppen": "Cfa / Dfa margin",
   "archetypes": [
@@ -23,9 +23,9 @@
    "inversion",
    "aspect-slope"
   ],
-  "summaryShort": "Steep, forested hills that the ice sheets never flattened, where narrow hollows collect cold night air and the ridges above them stay milder until morning.",
-  "summaryImmersive": "Most of Indiana is level farmland. Brown County is the exception: a maze of narrow ridges and V-shaped hollows cut into siltstone and sandstone, nearly 90% of it under trees. Nashville, the county seat and only incorporated town, sits at about 190 m beside the North Fork of Salt Creek, and the ridges climb to 322 m at Weed Patch Hill. The climate is the humid, four-season one of the lower Midwest, with July afternoons near 30°C, January nights near −6°C and about 1,270 mm of rain and snow spread across the year. What the terrain adds is variety over short distances. On still, clear nights the hollows fill with colder air while the ridge crests stay warmer, and south-facing slopes dry out sooner than north-facing ones. Painters arrived for the hills in 1907; about 1.2 million people a year now visit the state park.",
-  "whyDistinct": "The hills here were never planed off by the ice sheets that levelled central and northern Indiana, so streams have had time to carve a tight pattern of ridges and hollows with roughly 130 m between valley floor and crest. In terrain like this, air cooled at the ground on calm, clear nights becomes dense and slides downslope, pooling in the hollows beneath a layer of warmer air. Valley-floor sites such as Nashville should therefore see later spring frosts and earlier autumn ones than the ridge tops a few kilometres away. That contrast is inferred from the terrain and general meteorology: no long-record station in the county measures it, and the climate figures on this page are a 1 km grid estimate.",
+  "summaryShort": "Steep, forested hills that largely escaped the ice sheets, where narrow hollows collect cold night air and the ridges above them stay milder until morning.",
+  "summaryImmersive": "Much of Indiana is low and gently rolling. Brown County is rugged instead: a maze of narrow ridges and steep hollows cut into siltstone and sandstone, nearly 90% of it under trees. Nashville, the county seat and only incorporated town, sits at about 190 m beside the North Fork of Salt Creek, and the ridges climb to 322 m at Weed Patch Hill. The climate is the humid, four-season one of the lower Midwest, with July afternoons near 30°C, January nights near −6°C and about 1,270 mm of rain and snow spread across the year. What the terrain adds is variety over short distances. On still, clear nights the hollows fill with colder air while the ridge crests stay warmer, and south-facing slopes dry out sooner than north-facing ones. Painters arrived for the hills in 1907; about 1.2 million people a year now visit the state park.",
+  "whyDistinct": "Most of the county lies in the part of south-central Indiana that the ice sheets did not cover, so streams have had time to carve a tight pattern of ridges and hollows with roughly 130 m between valley floor and crest. In terrain like this, air cooled at the ground on calm, clear nights becomes dense and slides downslope, pooling in the hollows beneath a layer of warmer air. Valley-floor sites such as Nashville should therefore see later spring frosts and earlier autumn ones than the ridge tops a few kilometres away. That contrast is inferred from the terrain and general meteorology: no long-record station in the county measures it, and the climate figures on this page are a 1 km grid estimate.",
   "climate": {
    "tempHighC": [
     3.2,
@@ -81,7 +81,7 @@
    "drainage": "good",
    "phRange": [
     4.5,
-    6.0
+    6
    ],
    "waterHolding": "moderate",
    "notes": "Wellston silt loams, more than 1 m deep to bedrock, occupy ridgetops and gentler slopes; Trevlac and Berks-type (Brownstown) soils on the steep backslopes are only moderately deep over interbedded siltstone, sandstone and shale. Nineteenth-century clearing of the hillsides washed much topsoil away, so garden soil usually has to be rebuilt."
@@ -252,7 +252,7 @@
   "liveSignals": {
    "costPressure": 52,
    "accessFriction": 46,
-   "note": "Home prices are high for rural Indiana (an ACS-based median value of about $242,500 in 2023, with recent sale prices higher) because the hills attract second homes and visitors, and no interstate crosses the county, so most services mean a drive to Columbus or Bloomington.",
+   "note": "Home values (an ACS-based median of about $242,500 in 2023, with recent sale prices higher) reflect demand for wooded hill property; no interstate crosses the county, and the nearest cities are Bloomington and Columbus.",
    "sources": [
     {
      "label": "Data USA — Brown County, IN profile (ACS median property value)",
@@ -272,7 +272,7 @@
    "forest living",
    "artists and craftspeople",
    "retirees",
-   "Bloomington or Columbus commuters"
+   "small-town arts community"
   ],
   "travelFit": [
    "autumn colour",
@@ -282,19 +282,19 @@
    "bluegrass"
   ],
   "whoWouldLove": "People who want wooded hills, four distinct seasons and a small arts town, and who are content to drive to a larger city for most services.",
-  "whoMightNot": "Anyone who needs level ground, open sun for a large garden, a hospital close by, or quiet roads during the October leaf season.",
+  "whoMightNot": "Anyone who needs level ground, open sun for a large garden, a city's services close by, or quiet roads during the October leaf season.",
   "confidence": "moderate"
  },
  "experience": {
   "feel": "Humid and green for half the year, bare and open for the other half. Brown County is steep, wooded hill country where summer afternoons reach about 30°C under a closed canopy, winter nights drop to around −6°C, and the cold settles first in the hollows.",
   "seasons": {
-   "winter": "Afternoons near 5°C and nights around −4°C, colder on the valley floors where still air collects. With the leaves down the ridge lines show, and snow comes and goes instead of lying all season.",
+   "winter": "Afternoons near 5°C and nights around −4°C, colder on the valley floors where still air collects. With the leaves down the ridge lines show, and the grid estimate puts snow on the ground on about 50 days.",
    "spring": "The wettest season, with about 135 mm of rain in both April and May. Redbud, dogwood and serviceberry flower under the bare canopy, and late frosts linger longest in the hollows.",
-   "summer": "Afternoons near 29°C and nights near 17°C, with humid air held under continuous forest shade. Thunderstorms bring most of the rain, and creeks can rise fast after a heavy one.",
-   "autumn": "The driest stretch of the year and the busiest. Oak, hickory and maple colour the ridges in October, mornings turn foggy in the valleys, and the first frosts arrive on the low ground."
+   "summer": "Afternoons near 29°C and nights near 17°C, with humid air held under continuous forest shade. June is among the wettest months at about 140 mm, and creeks can rise quickly after heavy rain.",
+   "autumn": "The busiest season. Oak, hickory and maple colour the ridges in October, afternoons ease from about 26°C in September to 12°C in November, and the first frosts arrive on the low ground."
   },
-  "travelerFit": "Visitors come for the October hardwood colour, the state park vistas and trails, mountain biking, and the galleries and craft shops of Nashville.",
-  "residentFit": "It suits people who want a house in the woods near a small arts town and accept steep roads, thin soils and a drive to Bloomington or Columbus for work and services.",
+  "travelerFit": "Visitors come for the October hardwood colour, the state park vistas and trails, mountain biking, and the galleries of the Nashville art colony.",
+  "residentFit": "It suits people who want a house in the woods near a small arts town and accept steep roads, thin soils and a drive to Bloomington or Columbus for a city's services.",
   "texture": "The hills that make the county attractive also made it poor farmland: slopes are steep, soils thin, the main creek floods Nashville's low ground, and autumn weekends bring heavy visitor traffic to a town of about 1,250 people."
  },
  "profile": {
@@ -386,8 +386,8 @@
      "note": "Fewer are expected as the climate warms."
     },
     {
-     "variable": "Summer soil moisture",
-     "direction": "down",
+     "variable": "Summer drought severity",
+     "direction": "up",
      "note": "Wetter springs but more severe summer droughts are expected."
     }
    ],
@@ -421,11 +421,11 @@
   ]
  },
  "history": {
-  "why": "Brown County lies in the part of south-central Indiana the ice sheets did not cover, so its siltstone and sandstone have been cut into narrow ridges and deep hollows instead of being buried under level glacial deposits. That relief, about 130 m between Nashville and Weed Patch Hill, shapes the local weather more than latitude does. On calm, clear nights cold air drains into the hollows while the ridges stay milder, and slope direction decides how much sun and moisture a patch of ground receives. The contrast is inferred from the terrain; the climate numbers shown are a gridded estimate, not a station record.",
+  "why": "Most of Brown County lies in the part of south-central Indiana the ice sheets did not cover, so its siltstone and sandstone have been cut into narrow ridges and deep hollows instead of being buried under glacial deposits. That relief, about 130 m between Nashville and Weed Patch Hill, shapes the local weather more than latitude does. On calm, clear nights cold air drains into the hollows while the ridges stay milder, and slope direction decides how much sun and moisture a patch of ground receives. The contrast is inferred from the terrain; the climate numbers shown are a gridded estimate, not a station record.",
   "history": [
-   "The land was home to the Myaamia (Miami) and Lenape (Delaware), with Potawatomi and other nations party to the treaties that took it. The United States acquired the south-western part of the future county in the 1809 Treaty of Fort Wayne and the rest in the 1818 treaties of St. Mary's, under which the Lenape ceded all their land in Indiana. The boundary between the two cessions, the Ten O'Clock Line, crosses the county at the village of Story.",
+   "Before American settlement the land belonged to Native nations, among them the Myaamia (Miami) and Lenape (Delaware); the Potawatomi and others were also party to the treaties that took it. The United States acquired the south-western part of the future county in the 1809 Treaty of Fort Wayne and the rest in the 1818 treaties of St. Mary's, under which the Lenape ceded all their land in Indiana. The boundary between the two cessions, the Ten O'Clock Line, crosses the county at the village of Story.",
    "Settlers from Kentucky, Tennessee, Virginia and the Carolinas arrived after the government survey of 1820; the county was created in 1836 and its population reached 2,364 by 1840. Farms occupied the ridge tops and creek bottoms, but cash came from the forest. Logging and hillside cropping stripped the soil, and the population fell from 10,308 in 1890 to 5,168 in 1930.",
-   "The hills that failed as farmland drew painters. T. C. Steele built a studio near Belmont in 1907 and Adolph Shulz settled in Nashville, the start of the Brown County Art Colony. A state park followed in 1929, and tourism replaced timber as the county's main trade. Not until 1980 did the population pass its 1890 figure; the 2020 census counted 15,475 residents."
+   "The hills that failed as farmland drew painters. T. C. Steele built a studio near Belmont in 1907 and Adolph Shulz settled in Nashville, the start of the Brown County Art Colony. A state park followed in 1929, promoted locally as a way to restore the county's economy through tourism. Not until 1980 did the population pass its 1890 figure; the 2020 census counted 15,475 residents."
   ],
   "deepTitle": "Painters and a park",
   "deep": [
@@ -764,6 +764,16 @@
    "field": "hero.file",
    "claim": "File page exists on Wikimedia Commons; Diego Delso, CC BY-SA; described as Brown County State Park, Indiana, USA; 5,278 × 3,137 px",
    "url": "https://commons.wikimedia.org/wiki/File:Parque_Estatal_Brown_County,_Indiana,_Estados_Unidos,_2012-10-14,_DD_01.jpg"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Wisconsin glacial boundary crosses Indiana in midsection, roughly Terre Haute to Brookville; older outer boundary still being worked out (search result read, page not opened)",
+   "url": "https://legacy.igws.indiana.edu/Surficial/IndBoundaries"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "Lee Bright believed a state park would restore the economic health of the region through tourism",
+   "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
   }
  ]
 }

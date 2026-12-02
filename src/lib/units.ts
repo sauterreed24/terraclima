@@ -952,7 +952,7 @@ function localizeDistanceProse(text: string): string {
       const before = full.substring(Math.max(0, offset - 80), offset).toLowerCase();
       const after = full.substring(offset + match.length, offset + match.length + 64).toLowerCase();
       const elevationy =
-        /\b(at|to|above|over|between|elevation|altitude|homes?|stratus|layer|depth|rise|rising|drop|peak|peaks|crest|ridge|summit|plateau|capping|band|basins?|relief|dunes?|bluffs?|horizontal)\b/.test(before) ||
+        /\b(at|to|above|over|between|elevation|altitude|homes?|stratus|layer|depth|rise|rising|drop|peak|peaks|crest|ridge|summit|plateau|capping|band|basins?|relief|dunes?|bluffs?|horizontal|tides?|tidal|surge|reach(?:es|ing)?)\b/.test(before) ||
         /\b(stratus|layer|peaks?|crest|ridge|summit|plateau|depth|rise|rising|drop|higher|lower|snow|snowfall|annually|elevation|altitude|band|belt|relief|dunes?|bluffs?|horizontal)\b/.test(after) ||
         /^\s*(?:above|a\.?s\.?l\.?|up|down|below|deep|high|tall|long|wide|thick)\b/.test(after);
       if (!elevationy) return match;

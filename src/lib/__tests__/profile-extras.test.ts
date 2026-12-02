@@ -44,7 +44,10 @@ describe("experience copy (feel, seasons, fit, texture) is profile-only", () => 
       const ids = [...searchPlaces(PLACES, query).rankByPlace.keys()].map(p => p.id);
       expect(ids, query).toContain(id);
     }
-    expect([...searchPlaces(PLACES, "big sur").rankByPlace.keys()].map(p => p.id)).toEqual(["monterey-ca"]);
+    // The literal phrase (Monterey's chapter text) outranks places whose words merely start
+    // with the same letters ("Bight … surge").
+    const bigSur = [...searchPlaces(PLACES, "big sur").rankByPlace.entries()].sort((a, b) => a[1] - b[1]).map(([p]) => p.id);
+    expect(bigSur[0]).toBe("monterey-ca");
   });
 });
 
