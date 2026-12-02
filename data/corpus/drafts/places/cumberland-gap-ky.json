@@ -1,0 +1,198 @@
+{
+ "id": "cumberland-gap-ky",
+ "group": "usa-8",
+ "draft": {
+  "mechanism": "Basin beneath Cumberland Mountain: valley fog and inversions, wet windward ridges",
+  "wikipedia": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky",
+  "climateBasis": "Daymet grid checked against GHCN-Daily USR0000KYEL (YELLOW CREEK KENTUCKY, 2.5 km, 23 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation not compared (no gauge record). No correction needed; grid values shown.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "cumberland-gap-ky",
+  "tier": "A",
+  "country": "USA",
+  "region": "Kentucky",
+  "municipality": "TODO",
+  "name": "Cumberland Gap (Middlesboro)",
+  "lat": 36.6103,
+  "lon": -83.7233,
+  "elevationM": 350,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    7.4,
+    10.4,
+    15.6,
+    20.9,
+    25.2,
+    28.9,
+    30.2,
+    29.8,
+    26.9,
+    21.1,
+    14.7,
+    9.6
+   ],
+   "tempLowC": [
+    -3.3,
+    -1.5,
+    1.8,
+    6.3,
+    11.7,
+    16.2,
+    18.5,
+    17.8,
+    14.2,
+    7.4,
+    1.5,
+    -1.2
+   ],
+   "precipMm": [
+    119.6,
+    133.4,
+    130,
+    126.5,
+    124.2,
+    125.4,
+    150.9,
+    102,
+    96.5,
+    78.4,
+    101.3,
+    123.9
+   ],
+   "annualPrecipMm": 1412.1,
+   "frostFreeDays": 195,
+   "gdd10": 2203,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 12.1,
+   "diurnalWinterC": 11.1
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

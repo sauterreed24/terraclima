@@ -1,0 +1,198 @@
+{
+ "id": "shawnee-hills-il",
+ "group": "usa-9",
+ "draft": {
+  "mechanism": "Unglaciated escarpment: orchard slopes above frost-prone bottoms",
+  "wikipedia": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+  "climateBasis": "Daymet grid checked against GHCN-Daily USC00110187 (ANNA 4 N, 11.8 km, 22 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 3 %. No correction needed; grid values shown.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "shawnee-hills-il",
+  "tier": "A",
+  "country": "USA",
+  "region": "Illinois",
+  "municipality": "TODO",
+  "name": "Shawnee Hills (Makanda)",
+  "lat": 37.6283,
+  "lon": -89.2431,
+  "elevationM": 190,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    5.6,
+    8.4,
+    14.3,
+    20.3,
+    25.1,
+    29.8,
+    31.2,
+    30.8,
+    27.7,
+    21.2,
+    13.7,
+    7.8
+   ],
+   "tempLowC": [
+    -4.3,
+    -2.5,
+    2.3,
+    7.5,
+    13.1,
+    17.9,
+    19.8,
+    18.7,
+    14.3,
+    7.9,
+    2.1,
+    -1.9
+   ],
+   "precipMm": [
+    95.5,
+    95.1,
+    132.5,
+    156.7,
+    151.1,
+    120.5,
+    122,
+    87,
+    87.8,
+    104.6,
+    100.5,
+    105.3
+   ],
+   "annualPrecipMm": 1358.6,
+   "frostFreeDays": 199,
+   "gdd10": 2354,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 11.8,
+   "diurnalWinterC": 10.2
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

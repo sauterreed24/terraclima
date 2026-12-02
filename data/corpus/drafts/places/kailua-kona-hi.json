@@ -1,0 +1,198 @@
+{
+ "id": "kailua-kona-hi",
+ "group": "usa-8",
+ "draft": {
+  "mechanism": "Leeward coast with a rare summer-afternoon rain regime; the Kona coffee belt above",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+  "climateBasis": "Daymet temperature and precipitation corrected to GHCN-Daily USW00021510 (KAILUA KONA KE-AHOLE AP, 11.3 km, 28 overlapping years): Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "kailua-kona-hi",
+  "tier": "A",
+  "country": "USA",
+  "region": "Hawaii",
+  "municipality": "TODO",
+  "name": "Kailua-Kona",
+  "lat": 19.65,
+  "lon": -155.9942,
+  "elevationM": 63,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    27.6,
+    27.6,
+    28,
+    28.6,
+    29,
+    29.6,
+    30.2,
+    30.5,
+    30.5,
+    30.2,
+    29.2,
+    28
+   ],
+   "tempLowC": [
+    20.3,
+    20.3,
+    21,
+    21.8,
+    22.5,
+    23.2,
+    23.7,
+    24,
+    23.8,
+    23.4,
+    22.3,
+    21
+   ],
+   "precipMm": [
+    20.7,
+    15.5,
+    20.7,
+    20.6,
+    25,
+    25.9,
+    21,
+    27,
+    25.3,
+    22,
+    17.9,
+    22.7
+   ],
+   "annualPrecipMm": 264.3,
+   "frostFreeDays": 365,
+   "gdd10": 5725,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 6.5,
+   "diurnalWinterC": 7.2
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

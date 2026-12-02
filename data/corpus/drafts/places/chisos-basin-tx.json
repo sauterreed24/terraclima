@@ -1,0 +1,198 @@
+{
+ "id": "chisos-basin-tx",
+ "group": "usa-8",
+ "draft": {
+  "mechanism": "Chihuahuan Desert sky island with a summer monsoon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chisos_Mountains",
+  "climateBasis": "Daymet temperature corrected to GHCN-Daily USR0000TCHI (CHISOS BASIN TEXAS, 0 km, 25 overlapping years): Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "chisos-basin-tx",
+  "tier": "A",
+  "country": "USA",
+  "region": "Texas",
+  "municipality": "TODO",
+  "name": "Chisos Basin (Big Bend)",
+  "lat": 29.2667,
+  "lon": -103.3,
+  "elevationM": 1706,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    15,
+    17.7,
+    21,
+    25.1,
+    29,
+    30.9,
+    29.8,
+    29.2,
+    26.7,
+    23.8,
+    18.9,
+    15.8
+   ],
+   "tempLowC": [
+    3.9,
+    5.9,
+    8.5,
+    12.5,
+    16.2,
+    18.7,
+    18.7,
+    18.5,
+    16,
+    12.7,
+    7.9,
+    4.8
+   ],
+   "precipMm": [
+    13.6,
+    11.3,
+    12.6,
+    11.5,
+    33.7,
+    46.6,
+    57.4,
+    57.4,
+    42.7,
+    30.8,
+    18.1,
+    10.6
+   ],
+   "annualPrecipMm": 346.3,
+   "frostFreeDays": 257,
+   "gdd10": 3043,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 11.3,
+   "diurnalWinterC": 11.3
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

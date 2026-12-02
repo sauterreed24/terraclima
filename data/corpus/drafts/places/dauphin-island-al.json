@@ -1,0 +1,198 @@
+{
+ "id": "dauphin-island-al",
+ "group": "usa-9",
+ "draft": {
+  "mechanism": "Gulf barrier island: sea-breeze-capped heat, hurricane exposure",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+  "climateBasis": "Daymet temperature corrected to GHCN-Daily USC00012172 (DAUPHIN IS #2, 3.1 km, 33 overlapping years): Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "dauphin-island-al",
+  "tier": "A",
+  "country": "USA",
+  "region": "Alabama",
+  "municipality": "TODO",
+  "name": "Dauphin Island",
+  "lat": 30.253,
+  "lon": -88.11,
+  "elevationM": 8,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    15.5,
+    16.9,
+    20.3,
+    23.7,
+    27.8,
+    30.8,
+    31.8,
+    31.9,
+    30.2,
+    26,
+    20.8,
+    17.1
+   ],
+   "tempLowC": [
+    7.9,
+    9.9,
+    13.7,
+    17.5,
+    22.1,
+    25,
+    25.8,
+    25.9,
+    24.3,
+    19.4,
+    13.8,
+    9.9
+   ],
+   "precipMm": [
+    105.2,
+    112.8,
+    132.8,
+    136.4,
+    124.8,
+    167.9,
+    191,
+    182.4,
+    165.1,
+    102.4,
+    101,
+    122.1
+   ],
+   "annualPrecipMm": 1643.9,
+   "frostFreeDays": 344,
+   "gdd10": 4175,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 5.9,
+   "diurnalWinterC": 7.3
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

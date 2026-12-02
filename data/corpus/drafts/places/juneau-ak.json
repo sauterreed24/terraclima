@@ -1,0 +1,198 @@
+{
+ "id": "juneau-ak",
+ "group": "usa-8",
+ "draft": {
+  "mechanism": "Fjord rainforest under the Juneau Icefield; steep rain gradient across town",
+  "wikipedia": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+  "climateBasis": "Daymet precipitation corrected to GHCN-Daily USW00025309 (JUNEAU AP, 10.1 km, 35 overlapping years): Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "juneau-ak",
+  "tier": "A",
+  "country": "USA",
+  "region": "Alaska",
+  "municipality": "TODO",
+  "name": "Juneau",
+  "lat": 58.3,
+  "lon": -134.4161,
+  "elevationM": 8,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    0.3,
+    1.8,
+    4.1,
+    9.1,
+    14.1,
+    17,
+    17.6,
+    17.1,
+    13.3,
+    8.4,
+    3.2,
+    0.8
+   ],
+   "tempLowC": [
+    -4.2,
+    -3.8,
+    -2.6,
+    0.8,
+    4.9,
+    8.5,
+    10.2,
+    9.8,
+    7.2,
+    3.4,
+    -1.1,
+    -3.5
+   ],
+   "precipMm": [
+    171.3,
+    116.2,
+    102.2,
+    94.8,
+    93.9,
+    91.6,
+    128.9,
+    172.5,
+    246.8,
+    240.2,
+    171.9,
+    170.3
+   ],
+   "annualPrecipMm": 1800.6,
+   "frostFreeDays": 178,
+   "gdd10": 366,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 7.7,
+   "diurnalWinterC": 4.8
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

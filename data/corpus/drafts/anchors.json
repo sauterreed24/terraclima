@@ -1,0 +1,788 @@
+{
+ "anchors": [
+  {
+   "id": "big-sur-ca",
+   "name": "Big Sur",
+   "country": "USA",
+   "tier": "A",
+   "lat": 36.2703,
+   "lon": -121.8075,
+   "elevationM": 43,
+   "region": "California",
+   "climateAnchor": {
+    "lat": 36.2703,
+    "lon": -121.8075,
+    "elevationM": 43,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "mendocino-ca",
+   "name": "Mendocino",
+   "country": "USA",
+   "tier": "A",
+   "lat": 39.3078,
+   "lon": -123.7994,
+   "elevationM": 46,
+   "region": "California",
+   "climateAnchor": {
+    "lat": 39.3078,
+    "lon": -123.7994,
+    "elevationM": 46,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "idyllwild-ca",
+   "name": "Idyllwild",
+   "country": "USA",
+   "tier": "A",
+   "lat": 33.7444,
+   "lon": -116.7258,
+   "elevationM": 1654,
+   "region": "California",
+   "climateAnchor": {
+    "lat": 33.7444,
+    "lon": -116.7258,
+    "elevationM": 1654,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "yosemite-valley-ca",
+   "name": "Yosemite Valley",
+   "country": "USA",
+   "tier": "A",
+   "lat": 37.7433,
+   "lon": -119.5758,
+   "elevationM": 1214,
+   "region": "California",
+   "climateAnchor": {
+    "lat": 37.7433,
+    "lon": -119.5758,
+    "elevationM": 1214,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "paso-robles-ca",
+   "name": "Paso Robles",
+   "country": "USA",
+   "tier": "A",
+   "lat": 35.6285,
+   "lon": -120.6504,
+   "elevationM": 284,
+   "region": "California",
+   "climateAnchor": {
+    "lat": 35.6285,
+    "lon": -120.6504,
+    "elevationM": 284,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "mount-shasta-ca",
+   "name": "Mount Shasta",
+   "country": "USA",
+   "tier": "A",
+   "lat": 41.3144,
+   "lon": -122.3114,
+   "elevationM": 1093,
+   "region": "California",
+   "climateAnchor": {
+    "lat": 41.3144,
+    "lon": -122.3114,
+    "elevationM": 1093,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "avalon-ca",
+   "name": "Avalon (Santa Catalina Island)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 33.3408,
+   "lon": -118.3278,
+   "elevationM": 9,
+   "region": "California",
+   "climateAnchor": {
+    "lat": 33.3408,
+    "lon": -118.3278,
+    "elevationM": 9,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "bend-or",
+   "name": "Bend",
+   "country": "USA",
+   "tier": "A",
+   "lat": 44.0567,
+   "lon": -121.308,
+   "elevationM": 1109,
+   "region": "Oregon",
+   "climateAnchor": {
+    "lat": 44.0567,
+    "lon": -121.308,
+    "elevationM": 1109,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "paradise-wa",
+   "name": "Paradise (Mount Rainier)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 46.7858,
+   "lon": -121.7376,
+   "elevationM": 1654,
+   "region": "Washington",
+   "climateAnchor": {
+    "lat": 46.7858,
+    "lon": -121.7376,
+    "elevationM": 1654,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "chelan-wa",
+   "name": "Chelan",
+   "country": "USA",
+   "tier": "A",
+   "lat": 47.8344,
+   "lon": -120.0214,
+   "elevationM": 354,
+   "region": "Washington",
+   "climateAnchor": {
+    "lat": 47.8344,
+    "lon": -120.0214,
+    "elevationM": 354,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "palisade-co",
+   "name": "Palisade",
+   "country": "USA",
+   "tier": "A",
+   "lat": 39.1083,
+   "lon": -108.3572,
+   "elevationM": 1438,
+   "region": "Colorado",
+   "climateAnchor": {
+    "lat": 39.1083,
+    "lon": -108.3572,
+    "elevationM": 1438,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "alamosa-co",
+   "name": "Alamosa (San Luis Valley)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 37.4761,
+   "lon": -105.8778,
+   "elevationM": 2300,
+   "region": "Colorado",
+   "climateAnchor": {
+    "lat": 37.4761,
+    "lon": -105.8778,
+    "elevationM": 2300,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "st-george-ut",
+   "name": "St. George",
+   "country": "USA",
+   "tier": "A",
+   "lat": 37.1025,
+   "lon": -113.5771,
+   "elevationM": 817,
+   "region": "Utah",
+   "climateAnchor": {
+    "lat": 37.1025,
+    "lon": -113.5771,
+    "elevationM": 817,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "alta-ut",
+   "name": "Alta",
+   "country": "USA",
+   "tier": "A",
+   "lat": 40.5808,
+   "lon": -111.6372,
+   "elevationM": 2840,
+   "region": "Utah",
+   "climateAnchor": {
+    "lat": 40.5808,
+    "lon": -111.6372,
+    "elevationM": 2840,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "baker-nv",
+   "name": "Baker (Great Basin)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 39.0144,
+   "lon": -114.1264,
+   "elevationM": 1625,
+   "region": "Nevada",
+   "climateAnchor": {
+    "lat": 39.0144,
+    "lon": -114.1264,
+    "elevationM": 1625,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "lewiston-id",
+   "name": "Lewiston",
+   "country": "USA",
+   "tier": "A",
+   "lat": 46.41,
+   "lon": -117.02,
+   "elevationM": 266,
+   "region": "Idaho",
+   "climateAnchor": {
+    "lat": 46.41,
+    "lon": -117.02,
+    "elevationM": 266,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "west-glacier-mt",
+   "name": "West Glacier",
+   "country": "USA",
+   "tier": "A",
+   "lat": 48.4931,
+   "lon": -113.9786,
+   "elevationM": 1020,
+   "region": "Montana",
+   "climateAnchor": {
+    "lat": 48.4931,
+    "lon": -113.9786,
+    "elevationM": 1020,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "chisos-basin-tx",
+   "name": "Chisos Basin (Big Bend)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 29.2667,
+   "lon": -103.3,
+   "elevationM": 1706,
+   "region": "Texas",
+   "climateAnchor": {
+    "lat": 29.2667,
+    "lon": -103.3,
+    "elevationM": 1706,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "phantom-ranch-az",
+   "name": "Phantom Ranch (Grand Canyon)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 36.1061,
+   "lon": -112.0947,
+   "elevationM": 775,
+   "region": "Arizona",
+   "climateAnchor": {
+    "lat": 36.1061,
+    "lon": -112.0947,
+    "elevationM": 775,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "kailua-kona-hi",
+   "name": "Kailua-Kona",
+   "country": "USA",
+   "tier": "A",
+   "lat": 19.65,
+   "lon": -155.9942,
+   "elevationM": 63,
+   "region": "Hawaii",
+   "climateAnchor": {
+    "lat": 19.65,
+    "lon": -155.9942,
+    "elevationM": 63,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "hanalei-hi",
+   "name": "Hanalei",
+   "country": "USA",
+   "tier": "A",
+   "lat": 22.2,
+   "lon": -159.5,
+   "elevationM": 13,
+   "region": "Hawaii",
+   "climateAnchor": {
+    "lat": 22.2,
+    "lon": -159.5,
+    "elevationM": 13,
+    "note": "Moved about 1 km from the Wikipedia article coordinates onto the nearest Daymet land pixel; elevation is that pixel's"
+   }
+  },
+  {
+   "id": "kula-hi",
+   "name": "Kula (Upcountry Maui)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 20.7922,
+   "lon": -156.3269,
+   "elevationM": 696,
+   "region": "Hawaii",
+   "climateAnchor": {
+    "lat": 20.7922,
+    "lon": -156.3269,
+    "elevationM": 696,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "homer-ak",
+   "name": "Homer",
+   "country": "USA",
+   "tier": "A",
+   "lat": 59.6431,
+   "lon": -151.5258,
+   "elevationM": 13,
+   "region": "Alaska",
+   "climateAnchor": {
+    "lat": 59.6431,
+    "lon": -151.5258,
+    "elevationM": 13,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "juneau-ak",
+   "name": "Juneau",
+   "country": "USA",
+   "tier": "A",
+   "lat": 58.3,
+   "lon": -134.4161,
+   "elevationM": 8,
+   "region": "Alaska",
+   "climateAnchor": {
+    "lat": 58.3,
+    "lon": -134.4161,
+    "elevationM": 8,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "brown-county-in",
+   "name": "Brown County (Nashville)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 39.21,
+   "lon": -86.2444,
+   "elevationM": 203,
+   "region": "Indiana",
+   "climateAnchor": {
+    "lat": 39.21,
+    "lon": -86.2444,
+    "elevationM": 203,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "south-bend-in",
+   "name": "South Bend",
+   "country": "USA",
+   "tier": "A",
+   "lat": 41.6764,
+   "lon": -86.2694,
+   "elevationM": 219,
+   "region": "Indiana",
+   "climateAnchor": {
+    "lat": 41.6764,
+    "lon": -86.2694,
+    "elevationM": 219,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "madison-in",
+   "name": "Madison (Ohio River)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 38.7583,
+   "lon": -85.3972,
+   "elevationM": 264,
+   "region": "Indiana",
+   "climateAnchor": {
+    "lat": 38.7583,
+    "lon": -85.3972,
+    "elevationM": 264,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "red-river-gorge-ky",
+   "name": "Red River Gorge",
+   "country": "USA",
+   "tier": "A",
+   "lat": 37.795,
+   "lon": -83.7042,
+   "elevationM": 220,
+   "region": "Kentucky",
+   "climateAnchor": {
+    "lat": 37.795,
+    "lon": -83.7042,
+    "elevationM": 220,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "mammoth-cave-ky",
+   "name": "Mammoth Cave (karst plain)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 37.1372,
+   "lon": -85.9569,
+   "elevationM": 194,
+   "region": "Kentucky",
+   "climateAnchor": {
+    "lat": 37.1372,
+    "lon": -85.9569,
+    "elevationM": 194,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "cumberland-gap-ky",
+   "name": "Cumberland Gap (Middlesboro)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 36.6103,
+   "lon": -83.7233,
+   "elevationM": 350,
+   "region": "Kentucky",
+   "climateAnchor": {
+    "lat": 36.6103,
+    "lon": -83.7233,
+    "elevationM": 350,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "door-county-wi",
+   "name": "Door County (Fish Creek)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 45.1278,
+   "lon": -87.2469,
+   "elevationM": 183,
+   "region": "Wisconsin",
+   "climateAnchor": {
+    "lat": 45.1278,
+    "lon": -87.2469,
+    "elevationM": 183,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "put-in-bay-oh",
+   "name": "Put-in-Bay (South Bass Island)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 41.6531,
+   "lon": -82.8172,
+   "elevationM": 178,
+   "region": "Ohio",
+   "climateAnchor": {
+    "lat": 41.6531,
+    "lon": -82.8172,
+    "elevationM": 178,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "mackinac-island-mi",
+   "name": "Mackinac Island",
+   "country": "USA",
+   "tier": "A",
+   "lat": 45.8806,
+   "lon": -84.6231,
+   "elevationM": 177,
+   "region": "Michigan",
+   "climateAnchor": {
+    "lat": 45.8806,
+    "lon": -84.6231,
+    "elevationM": 177,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "medora-nd",
+   "name": "Medora (Badlands)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 46.9113,
+   "lon": -103.5265,
+   "elevationM": 690,
+   "region": "North Dakota",
+   "climateAnchor": {
+    "lat": 46.9113,
+    "lon": -103.5265,
+    "elevationM": 690,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "hermann-mo",
+   "name": "Hermann",
+   "country": "USA",
+   "tier": "A",
+   "lat": 38.6992,
+   "lon": -91.4392,
+   "elevationM": 167,
+   "region": "Missouri",
+   "climateAnchor": {
+    "lat": 38.6992,
+    "lon": -91.4392,
+    "elevationM": 167,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "shawnee-hills-il",
+   "name": "Shawnee Hills (Makanda)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 37.6283,
+   "lon": -89.2431,
+   "elevationM": 190,
+   "region": "Illinois",
+   "climateAnchor": {
+    "lat": 37.6283,
+    "lon": -89.2431,
+    "elevationM": 190,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "wichita-mountains-ok",
+   "name": "Wichita Mountains (Medicine Park)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 34.7242,
+   "lon": -98.4531,
+   "elevationM": 388,
+   "region": "Oklahoma",
+   "climateAnchor": {
+    "lat": 34.7242,
+    "lon": -98.4531,
+    "elevationM": 388,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "mount-magazine-ar",
+   "name": "Mount Magazine",
+   "country": "USA",
+   "tier": "A",
+   "lat": 35.167,
+   "lon": -93.6447,
+   "elevationM": 837,
+   "region": "Arkansas",
+   "climateAnchor": {
+    "lat": 35.167,
+    "lon": -93.6447,
+    "elevationM": 837,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "tryon-nc",
+   "name": "Tryon",
+   "country": "USA",
+   "tier": "A",
+   "lat": 35.2086,
+   "lon": -82.2508,
+   "elevationM": 392,
+   "region": "North Carolina",
+   "climateAnchor": {
+    "lat": 35.2086,
+    "lon": -82.2508,
+    "elevationM": 392,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "big-meadows-va",
+   "name": "Big Meadows (Shenandoah)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 38.5222,
+   "lon": -78.4369,
+   "elevationM": 1076,
+   "region": "Virginia",
+   "climateAnchor": {
+    "lat": 38.5222,
+    "lon": -78.4369,
+    "elevationM": 1076,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "homestead-fl",
+   "name": "Homestead (Everglades edge)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 25.4659,
+   "lon": -80.446,
+   "elevationM": 2,
+   "region": "Florida",
+   "climateAnchor": {
+    "lat": 25.4659,
+    "lon": -80.446,
+    "elevationM": 2,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "cumberland-island-ga",
+   "name": "Cumberland Island (St. Marys)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 30.7206,
+   "lon": -81.5486,
+   "elevationM": 2,
+   "region": "Georgia",
+   "climateAnchor": {
+    "lat": 30.7206,
+    "lon": -81.5486,
+    "elevationM": 2,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "dauphin-island-al",
+   "name": "Dauphin Island",
+   "country": "USA",
+   "tier": "A",
+   "lat": 30.253,
+   "lon": -88.11,
+   "elevationM": 8,
+   "region": "Alabama",
+   "climateAnchor": {
+    "lat": 30.253,
+    "lon": -88.11,
+    "elevationM": 8,
+    "note": "Moved about 1 km from the Wikipedia article coordinates onto the nearest Daymet land pixel; elevation is that pixel's"
+   }
+  },
+  {
+   "id": "nantucket-ma",
+   "name": "Nantucket",
+   "country": "USA",
+   "tier": "A",
+   "lat": 41.2828,
+   "lon": -70.0994,
+   "elevationM": 9,
+   "region": "Massachusetts",
+   "climateAnchor": {
+    "lat": 41.2828,
+    "lon": -70.0994,
+    "elevationM": 9,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "lake-placid-ny",
+   "name": "Lake Placid (Adirondacks)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 44.2856,
+   "lon": -73.9853,
+   "elevationM": 582,
+   "region": "New York",
+   "climateAnchor": {
+    "lat": 44.2856,
+    "lon": -73.9853,
+    "elevationM": 582,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "eastport-me",
+   "name": "Eastport",
+   "country": "USA",
+   "tier": "A",
+   "lat": 44.9033,
+   "lon": -67.0033,
+   "elevationM": 3,
+   "region": "Maine",
+   "climateAnchor": {
+    "lat": 44.9033,
+    "lon": -67.0033,
+    "elevationM": 3,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "stowe-vt",
+   "name": "Stowe (Mount Mansfield)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 44.5006,
+   "lon": -72.7183,
+   "elevationM": 388,
+   "region": "Vermont",
+   "climateAnchor": {
+    "lat": 44.5006,
+    "lon": -72.7183,
+    "elevationM": 388,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "pine-barrens-nj",
+   "name": "Pine Barrens (Chatsworth)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 39.8175,
+   "lon": -74.535,
+   "elevationM": 29,
+   "region": "New Jersey",
+   "climateAnchor": {
+    "lat": 39.8175,
+    "lon": -74.535,
+    "elevationM": 29,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  },
+  {
+   "id": "st-michaels-md",
+   "name": "St. Michaels (Chesapeake)",
+   "country": "USA",
+   "tier": "A",
+   "lat": 38.7836,
+   "lon": -76.2222,
+   "elevationM": 3,
+   "region": "Maryland",
+   "climateAnchor": {
+    "lat": 38.7836,
+    "lon": -76.2222,
+    "elevationM": 3,
+    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+   }
+  }
+ ]
+}

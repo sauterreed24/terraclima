@@ -4,12 +4,15 @@
  *
  *   npx tsx scripts/corpus/datasheet.ts sequim-wa [more ids] > sheet.json
  */
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 const bundle = JSON.parse(readFileSync(`${ROOT}src/data/generated/climate-v2/records.json`, "utf8"));
-const records: any[] = Array.isArray(bundle) ? bundle : bundle.records ?? Object.values(bundle)[0];
+const atlasRecords: any[] = Array.isArray(bundle) ? bundle : bundle.records ?? Object.values(bundle)[0];
+// Places still being written (data/corpus/drafts) have their records beside them.
+const draftPath = `${ROOT}data/corpus/drafts/climate-records.json`;
+const records: any[] = [...atlasRecords, ...(existsSync(draftPath) ? JSON.parse(readFileSync(draftPath, "utf8")) : [])];
 const r1 = (n: number) => Math.round(n * 10) / 10;
 const mean = (a: number[]) => r1(a.reduce((s, v) => s + v, 0) / a.length);
 const pick = (a: number[], idx: number[]) => idx.map(i => a[i]!);
@@ -33,7 +36,8 @@ export function dataSheet(id: string) {
       precipMm: c.annualPrecipMm, warmestMonthHighC: Math.max(...c.tempHighC), coldestMonthLowC: Math.min(...c.tempLowC),
       frostFreeDays: c.frostFreeDays, frostDays: c.frostDays, daysAbove35C: c.heatDays35C, nightsAbove20C: c.warmNights20C,
       growingDegreeDaysBase10C: c.gdd10, summerDayNightSwingC: c.diurnalSummerC, winterDayNightSwingC: c.diurnalWinterC,
-      snowpackDays: c.snowpackDays, wettest5DayMm: c.rx5dayMm, longestDrySpellDays: c.maxDrySpellDays,
+      snowpackDays: c.snowpackDays,
+      coldestNightOfAnAverageYearC: rec.periods["wmo-1991-2020"]?.extremeMinC, wettest5DayMm: c.rx5dayMm, longestDrySpellDays: c.maxDrySpellDays,
     },
     changeSince1991to2020: rec.recentShift,
     notes: [

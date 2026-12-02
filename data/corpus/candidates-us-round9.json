@@ -347,16 +347,17 @@
    "region": "Hawaii",
    "wiki": "Hanalei, Hawaii",
    "mechanism": "Trade-wind orographic rain beneath Waiʻaleʻale",
-   "lat": 22.2067,
-   "lon": -159.5008,
+   "lat": 22.2,
+   "lon": -159.5,
    "wikiTitle": "Hanalei, Hawaii",
-   "demElevationM": 1,
+   "demElevationM": 13,
    "nearestExisting": {
     "id": "honolulu-hi",
     "km": 196.9,
     "elevationDiffM": -4
    },
-   "status": "ok"
+   "status": "ok",
+   "anchorNote": "moved ~1 km onto a Daymet land pixel"
   },
   {
    "id": "kula-hi",
@@ -721,16 +722,17 @@
    "region": "Alabama",
    "wiki": "Dauphin Island, Alabama",
    "mechanism": "Gulf barrier island: sea-breeze-capped heat, hurricane exposure",
-   "lat": 30.2564,
-   "lon": -88.2114,
+   "lat": 30.253,
+   "lon": -88.11,
    "wikiTitle": "Dauphin Island, Alabama",
-   "demElevationM": -2,
+   "demElevationM": 8,
    "nearestExisting": {
     "id": "mobile-al",
     "km": 51.5,
     "elevationDiffM": -5
    },
-   "status": "ok"
+   "status": "ok",
+   "anchorNote": "moved ~1 km onto a Daymet land pixel"
   },
   {
    "id": "nantucket-ma",

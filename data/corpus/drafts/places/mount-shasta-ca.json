@@ -1,0 +1,198 @@
+{
+ "id": "mount-shasta-ca",
+ "group": "usa-7",
+ "draft": {
+  "mechanism": "Isolated volcano wringing Pacific storms; heavy snow at modest elevation",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+  "climateBasis": "Daymet grid checked against GHCN-Daily USW00024215 (MT SHASTA, 0.5 km, 29 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 18 %. No correction needed; grid values shown.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "mount-shasta-ca",
+  "tier": "A",
+  "country": "USA",
+  "region": "California",
+  "municipality": "TODO",
+  "name": "Mount Shasta",
+  "lat": 41.3144,
+  "lon": -122.3114,
+  "elevationM": 1093,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    8.2,
+    9.8,
+    12.5,
+    16.4,
+    21.8,
+    27,
+    32.2,
+    31.4,
+    27.5,
+    19.9,
+    11.7,
+    7.4
+   ],
+   "tempLowC": [
+    -2,
+    -1.8,
+    -0.4,
+    1.5,
+    5.1,
+    8.7,
+    12,
+    11.1,
+    7.9,
+    3.5,
+    0,
+    -2.2
+   ],
+   "precipMm": [
+    190.7,
+    202.8,
+    154.6,
+    84.5,
+    58.9,
+    25.5,
+    7,
+    7.4,
+    19.6,
+    68.6,
+    140.8,
+    218.6
+   ],
+   "annualPrecipMm": 1179,
+   "frostFreeDays": 162,
+   "gdd10": 1444,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 19.6,
+   "diurnalWinterC": 10.5
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

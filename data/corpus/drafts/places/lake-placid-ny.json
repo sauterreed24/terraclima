@@ -1,0 +1,198 @@
+{
+ "id": "lake-placid-ny",
+ "group": "usa-9",
+ "draft": {
+  "mechanism": "High Peaks basin cold-air pool; long snow season",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+  "climateBasis": "Daymet grid checked against GHCN-Daily USC00304555 (LAKE PLACID 2 S, 2.1 km, 28 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 5 %. No correction needed; grid values shown.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "lake-placid-ny",
+  "tier": "A",
+  "country": "USA",
+  "region": "New York",
+  "municipality": "TODO",
+  "name": "Lake Placid (Adirondacks)",
+  "lat": 44.2856,
+  "lon": -73.9853,
+  "elevationM": 582,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    -3.7,
+    -1.6,
+    3.3,
+    10.6,
+    18.2,
+    22.5,
+    24.9,
+    23.9,
+    20.4,
+    12.8,
+    5.3,
+    -0.6
+   ],
+   "tempLowC": [
+    -14.6,
+    -13.9,
+    -9.2,
+    -2.1,
+    4.4,
+    9.7,
+    12.2,
+    11.2,
+    7.4,
+    1.7,
+    -4.2,
+    -9.9
+   ],
+   "precipMm": [
+    77.7,
+    67,
+    80.6,
+    98.1,
+    108.3,
+    140.1,
+    124.3,
+    113.3,
+    98.8,
+    117.1,
+    92.5,
+    98.4
+   ],
+   "annualPrecipMm": 1216.2,
+   "frostFreeDays": 123,
+   "gdd10": 924,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 12.7,
+   "diurnalWinterC": 10.8
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

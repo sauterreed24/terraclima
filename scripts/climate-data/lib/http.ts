@@ -77,6 +77,22 @@ export async function fetchWithRetry(
   return { ok: false, status: lastStatus, body: lastBody };
 }
 
+/** One binary GET (no retries): status and body. Uses curl when TERRACLIMA_HTTP=curl. */
+export async function fetchBytes(url: string, timeoutMs = 120_000): Promise<{ status: number; bytes: Buffer }> {
+  const userAgent = "terraclima-climate-data-v2/1.0";
+  if (!USE_CURL) {
+    const res = await fetch(url, { headers: { "User-Agent": userAgent }, signal: AbortSignal.timeout(timeoutMs) });
+    return { status: res.status, bytes: Buffer.from(await res.arrayBuffer()) };
+  }
+  return new Promise((resolve, reject) => {
+    const args = ["-sS", "-L", "-m", String(Math.ceil(timeoutMs / 1000)), "-A", userAgent, "-o", "-", "-w", "%{stderr}%{http_code}", url];
+    execFile("curl", args, { maxBuffer: 512 * 1024 * 1024, encoding: "buffer" }, (err, stdout, stderr) => {
+      if (err) return reject(new Error(stderr.toString("utf8").trim() || err.message));
+      resolve({ status: Number(stderr.toString("utf8").trim().slice(-3)), bytes: stdout });
+    });
+  });
+}
+
 export function sleep(ms: number): Promise<void> {
   return new Promise(resolve => setTimeout(resolve, ms));
 }

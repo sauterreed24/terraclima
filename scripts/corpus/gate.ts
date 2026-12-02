@@ -70,12 +70,15 @@ export function gateFailures(entry: any): string[] {
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
-  const only = process.argv.slice(2);
-  const files = readdirSync(DIR).filter(n => n.endsWith(".json") && (only.length === 0 || only.includes(n.replace(/\.json$/, ""))));
+  // `--drafts` checks places still being written (data/corpus/drafts/places).
+  const drafts = process.argv.includes("--drafts");
+  const dir = drafts ? fileURLToPath(new URL("../../data/corpus/drafts/places/", import.meta.url)) : DIR;
+  const only = process.argv.slice(2).filter(a => a !== "--drafts");
+  const files = readdirSync(dir).filter(n => n.endsWith(".json") && (only.length === 0 || only.includes(n.replace(/\.json$/, ""))));
   let failing = 0;
   const tally = new Map<string, number>();
   for (const file of files) {
-    const fails = gateFailures(JSON.parse(readFileSync(DIR + file, "utf8")));
+    const fails = gateFailures(JSON.parse(readFileSync(dir + file, "utf8")));
     if (fails.length) failing++;
     for (const m of fails) { const k = m.replace(/:.*$/, "").replace(/\[\d+\]/, "[]"); tally.set(k, (tally.get(k) ?? 0) + 1); }
     if (only.length) console.log(`${file.replace(/\.json$/, "")}: ${fails.length ? `\n  - ${fails.join("\n  - ")}` : "passes"}`);
