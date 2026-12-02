@@ -25,8 +25,8 @@
    "aspect-slope"
   ],
   "summaryShort": "Lower-elevation desert city with dramatic monsoon storms and winter snow visible on the Catalina crest above town.",
-  "summaryImmersive": "Tucson lies at about 730 m in a desert basin ringed by mountain ranges. Summer is very hot, with afternoons near 39°C from June to August. June is the hottest and driest month. In July the monsoon arrives, and afternoon thunderstorms bring about half of the year's 270 mm of rain by the end of September, along with humidity, dust storms and flash floods in the washes. Winter is sunny and mild, with afternoons near 20°C and nights near 4°C. The road up Mount Lemmon climbs from saguaro desert to fir forest in about an hour, into air about 15°C cooler. Extreme heat and a water supply that depends on the Colorado River are the main risks.",
-  "whyDistinct": "Basin geometry + monsoon + 900 m+ mountains within minutes’ drive equals extreme vertical climate diversity.",
+  "summaryImmersive": "Tucson lies at about 730 m in a desert basin ringed by mountain ranges. Summer is very hot, with afternoons near 39°C from June to August. June is the hottest month and almost rainless. In July the monsoon arrives, and afternoon thunderstorms bring about half of the year's 270 mm of rain by the end of September, along with humidity, dust storms and flash floods in the washes. Winter is sunny and mild, with afternoons near 20°C and nights near 4°C. The road up Mount Lemmon climbs from saguaro desert to fir forest in about an hour, into air about 15°C cooler. Extreme heat and a water supply that depends on the Colorado River are the main risks.",
+  "whyDistinct": "Tucson sits at about 730 m on an alluvial plain ringed by five mountain ranges, the highest of which, the Santa Catalinas, rise roughly 2,000 m above the city. Height does two jobs. It keeps the basin slightly cooler and wetter than lower-lying Phoenix, and it gives summer moisture something to climb: from early July, humid air arriving from the Gulf of California is lifted over the ranges into afternoon thunderstorms that spread across the city. The same relief stacks saguaro desert, oak and juniper woodland, pine forest and fir along a single 43 km road, so a summit that can be 11–17°C cooler is always in view.",
   "climate": {
    "tempHighC": [
     18,
@@ -81,7 +81,8 @@
     7.5,
     8.5
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "Basin soils are alkaline desert alluvium, commonly with caliche, a layer cemented by calcium carbonate, at shallow depth. Caliche blocks drainage and roots, so planting holes must break through it or be built up above it."
   },
   "growability": {
    "score": 62,
@@ -93,24 +94,30 @@
    ],
    "tricky": [
     "Cool-climate berries"
-   ]
+   ],
+   "orchard": "Citrus needs frost cover on the roughly 14 freezing nights a year, and alkaline, caliche-bound soil causes iron deficiency unless planting holes drain freely.",
+   "homeGarden": "Everything depends on irrigation and afternoon shade; the cool months suit most vegetables, while May and June, hot and almost rainless, are hardest on anything not native."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The lightning-caused Bighorn Fire of 2020 burned about 48,600 ha of the Santa Catalinas and forced evacuations in the foothills."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Monsoon downpours fill normally dry washes quickly, and much of the city lacks storm sewers, so main roads flood for a few hours."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Supply rests on Colorado River water carried 541 km by the Central Arizona Project canal, blended with local groundwater."
    },
    "extremeHeat": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 124 days a year pass 35°C, and June afternoons average 39°C before monsoon humidity arrives."
    },
    "extremeCold": {
     "level": "low",
@@ -118,15 +125,18 @@
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke comes mainly from fires in the surrounding ranges, as during the weeks-long Catalina fires of 2003 and 2020."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Monsoon thunderstorms bring lightning, strong winds, dust and flash floods, mostly from early July into September."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 31 July 2006 extreme rain set off more than 250 slope failures and debris flows in the Santa Catalinas; the hazard is confined to canyons and their mouths."
    },
    "coastal": {
     "level": "very-low",
@@ -149,8 +159,8 @@
    "Saguaro NP",
    "Kitt Peak"
   ],
-  "whoWouldLove": "Desert–mountain contrast lovers.",
-  "whoMightNot": "Humidity-seekers; water-abundance expecters.",
+  "whoWouldLove": "People who want strong sun, dry air and mild winters, with saguaro desert at the edge of town and cool pine forest a mountain road away.",
+  "whoMightNot": "Anyone who cannot tolerate four months of afternoons above 35°C, or who is uneasy depending on air-conditioning and on water imported from the Colorado River.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 76,
@@ -165,7 +175,110 @@
      "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
     }
    ]
-  }
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Tucson",
+    "role": "hub",
+    "population": "542,629 (2020)",
+    "note": "University city on the Santa Cruz River plain, about 100 km north of the Mexican border; its O'odham name, Cuk Ṣon, refers to the dark base of the hill beside downtown."
+   },
+   {
+    "name": "Catalina Foothills",
+    "role": "town",
+    "population": "52,401 (2020)",
+    "note": "Unincorporated community on the lower slopes of the Santa Catalinas; the first area evacuated during the 2020 Bighorn Fire."
+   },
+   {
+    "name": "Marana",
+    "role": "town",
+    "population": "51,908 (2020)",
+    "note": "Growing town that lies mostly in Pima County, with a small part in Pinal County."
+   },
+   {
+    "name": "Oro Valley",
+    "role": "town",
+    "population": "47,070 (2020)",
+    "note": "Suburban town about 10 km north of Tucson, incorporated in 1974; it had 29,700 residents in 2000."
+   },
+   {
+    "name": "Sahuarita",
+    "role": "town",
+    "population": "34,134 (2020)",
+    "note": "Pima County town where almost a quarter of residents were 65 or older at the 2020 census."
+   },
+   {
+    "name": "South Tucson",
+    "role": "town",
+    "population": "4,613 (2020)",
+    "note": "Small independent city entirely surrounded by Tucson, known for its Mexican restaurants and shops."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Saguaro National Park",
+    "kind": "nature",
+    "season": "October to April; early morning in summer",
+    "note": "Two districts about 16 km west and east of the city protect more than 2 million saguaros; the eastern district climbs into the much higher, wetter Rincon Mountains."
+   },
+   {
+    "label": "Catalina Highway to Mount Lemmon",
+    "kind": "vista",
+    "season": "year-round; a summer refuge",
+    "note": "The only paved road up the Santa Catalinas climbs 43 km from saguaros and cholla through oak, juniper and pine to fir forest near the 2,795 m summit."
+   },
+   {
+    "label": "Sabino Canyon",
+    "kind": "trail",
+    "season": "autumn to spring",
+    "note": "Canyon in the Coronado National Forest on the city's northern edge, with pools and falls along Sabino Creek; private cars are not allowed, so visitors walk, cycle or take the shuttle."
+   },
+   {
+    "label": "Arizona-Sonora Desert Museum",
+    "kind": "wildlife",
+    "season": "cooler months, or early morning",
+    "note": "A 40 ha zoo, botanical garden and natural history museum west of the city, largely outdoors, with 3.2 km of paths through desert habitat."
+   },
+   {
+    "label": "Mission San Xavier del Bac",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Mission founded by Eusebio Kino in 1692; the present church, built 1783–1797, stands on the Tohono O'odham Nation's San Xavier reservation about 16 km south of downtown."
+   },
+   {
+    "label": "Tumamoc Hill",
+    "kind": "trail",
+    "season": "year-round; dawn or dusk in summer",
+    "note": "Butte just west of downtown, called Cemamagĭ Doʼag in O'odham, protected as an ecological research reserve since 1903 and used by residents as a place to walk."
+   },
+   {
+    "label": "Kitt Peak National Observatory",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "More than twenty optical telescopes in the Quinlan Mountains on the Tohono O'odham Nation, 88 km west-southwest of Tucson."
+   },
+   {
+    "label": "Mount Lemmon Ski Valley",
+    "kind": "winter-sport",
+    "season": "winter, when snow allows",
+    "note": "A small ski area topping out at 2,791 m, described as the southernmost ski destination in the continental United States; it opens only in winters with enough snow."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Mount Lemmon and Summerhaven (Santa Catalina crest)",
+    "note": "About 2,000 m above the city, the summit can be 11–17°C cooler than the basin, with pine and fir forest and winter snow in place of saguaros."
+   },
+   {
+    "label": "Phoenix (lower Salt River Valley, northwest)",
+    "note": "Phoenix lies farther north but lower; Tucson is slightly cooler and wetter because of its elevation and the lift supplied by the surrounding ranges."
+   },
+   {
+    "placeId": "huachuca-az",
+    "label": "Huachuca sky-island foothills (about 1,400 m)",
+    "note": "Nearly 700 m higher, the Huachuca foothills average summer afternoons near 33°C against Tucson's 39°C, receive about 215 mm of summer rain against 125 mm, and see frost on roughly 47 nights instead of 14."
+   }
+  ]
  },
  "experience": {
   "feel": "Tucson feels like the Sonoran Desert in two seasons: long, dry, brutally hot early summers, then the July–August monsoon, when afternoon thunderstorms boil up over the sky-island ranges around the basin and the air smells of creosote and rain. Winters are mild, sunny and bright.",
@@ -190,20 +303,119 @@
     "label": "PRISM Climate Group — gridded 1991–2020 normals",
     "kind": "prism",
     "url": "https://prism.oregonstate.edu/"
+   },
+   {
+    "label": "National Park Service — Saguaro National Park: the saguaro cactus",
+    "kind": "other",
+    "url": "https://www.nps.gov/sagu/learn/nature/saguaro.htm",
+    "note": "Range limits, growth and lifespan."
+   },
+   {
+    "label": "U.S. Geological Survey — Debris flows and record floods over the Santa Catalina Mountains (OFR 2007-1108)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/debris-flows-and-record-floods-extreme-mesoscale-convective-thunderstorms-over-santa"
+   },
+   {
+    "label": "Wikipedia — Tucson, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "note": "Geography, monsoon timing, water supply, 2020 census."
+   },
+   {
+    "label": "Wikipedia — North American monsoon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_American_monsoon",
+    "note": "Moisture sources and circulation."
+   },
+   {
+    "label": "Wikipedia — Central Arizona Project",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Central_Arizona_Project"
+   },
+   {
+    "label": "Wikipedia — Santa Cruz River (Arizona)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Cruz_River_(Arizona)"
+   },
+   {
+    "label": "Wikipedia — Mount Lemmon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Lemmon",
+    "note": "Summit elevation and temperature contrast."
+   },
+   {
+    "label": "Wikipedia — Bighorn Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bighorn_Fire"
+   },
+   {
+    "label": "Wikipedia — Climate change in Arizona (EPA 2016 summary)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Measured: populations are 2020 census counts, fire sizes and the 2006 debris-flow figures come from published incident and U.S. Geological Survey records, and saguaro biology is from the National Park Service. Estimated: temperatures, rainfall, humidity and day counts are 1996–2025 means for a 1 km Daymet grid cell at the city coordinates, not yet checked against the airport station, and they do not capture differences between washes, foothills and the urban core. Editorial: risk levels, scores, garden advice, the monsoon outlook and the fit notes are judgments.",
   "climateChange": {
    "outlook2050": "Hotter; uncertain monsoon moisture totals.",
    "outlook2100": "Heat stress dominates urban design.",
    "keyShifts": [
     {
      "variable": "Heat extremes",
-     "direction": "up"
+     "direction": "up",
+     "note": "Arizona has warmed about 1°C in the last century and heat waves are becoming more common across the Southwest."
+    },
+    {
+     "variable": "Colorado River supply",
+     "direction": "down",
+     "note": "EPA expects warming to reduce the river's flow while evaporation raises demand."
+    },
+    {
+     "variable": "Wildfire frequency and intensity",
+     "direction": "up",
+     "note": "Drier forests in the surrounding ranges burn more readily; smoke and post-fire flooding follow."
+    },
+    {
+     "variable": "Monsoon rainfall",
+     "direction": "mixed",
+     "note": "No clear direction for seasonal totals; treat as uncertain rather than as relief from drought."
     }
    ],
    "resilienceNote": "Water banking is existential."
-  }
+  },
+  "deepSections": [
+   {
+    "id": "dry-foresummer-then-monsoon",
+    "title": "Dry foresummer, then the monsoon",
+    "paragraphs": [
+     "Tucson's summer comes in two parts. Late spring and June sit under dry continental air, before the subtropical ridge has shifted north. May averages about 3 mm of rain and June about 9 mm, relative humidity falls below 20%, and June afternoons average 39°C with nights near 21°C. The dry spell is long: in a typical year the longest run without measurable rain lasts about eleven weeks. Shade and evaporation still work in this air, which is why June, the hottest month, is not the most oppressive one.",
+     "The monsoon changes the air rather than the temperature. The season is defined as starting on 15 June, but the first storms reach Tucson around 3 July on average. As high pressure builds over the Four Corners, winds aloft turn easterly and low-level moisture surges north from the Gulf of California. Clouds build from the south in early afternoon and break as thunderstorms with lightning, wind and brief, intense rain. July and August bring about 115 mm, and the three months to the end of September deliver just over half of the year's 270 mm. Humidity roughly doubles and July nights average 24°C."
+    ]
+   },
+   {
+    "id": "saguaros-to-fir-in-43-km",
+    "title": "From saguaros to fir in 43 km",
+    "paragraphs": [
+     "The Santa Catalinas are one of the Madrean sky islands, isolated ranges whose upper slopes carry woodland and forest above a sea of desert. The Catalina Highway climbs 43 km from the basin floor to near the 2,795 m summit of Mount Lemmon, passing saguaro and cholla, then oak, juniper and pinyon, then pine, and finally stands of fir. The summit can be 11–17°C cooler than the city, cool enough for a small ski area in winters with sufficient snow and for the cabin community of Summerhaven.",
+     "Cold, not drought, draws the saguaro's upper limit. The National Park Service notes that freezing temperatures are what restrict the cactus, which generally grows from sea level to about 1,370 m and a little higher on south-facing slopes where frosts are shorter. Seedlings start in the shade of a nurse tree such as a palo verde or mesquite and grow only a few centimetres in their first ten years. In Saguaro National Park the first arms usually appear at 60 to 75 years, flowers open from late April to early June, and a typical lifespan is 150 to 175 years."
+    ]
+   },
+   {
+    "id": "water-in-a-dry-basin",
+    "title": "Water in a dry basin",
+    "paragraphs": [
+     "The Santa Cruz River once flowed year-round along several stretches near Tucson, its banks lined with cottonwood and mesquite woodland. From the late nineteenth century a combination of human mistakes and natural disasters sent the river into decline, and groundwater pumping dried both it and the neighbouring Rillito, which now carries water only during floods or snowmelt and has banks armoured with soil cement. Most of the year the rivers on the map are broad beds of sand.",
+     "The city now lives on two sources: groundwater, and Colorado River water delivered by the Central Arizona Project, a canal 541 km long. Tucson Water blends the two and sinks part of its canal allocation into the ground to recharge the aquifer. Since 2019 treated wastewater released near downtown has brought a short stretch of the Santa Cruz back to perennial flow. The arrangement is workable but exposed: the Environmental Protection Agency expects a warming climate to reduce the Colorado's flow while raising demand, and the city offers incentives for harvesting rainwater."
+    ]
+   },
+   {
+    "id": "heat-fire-and-flood-calendar",
+    "title": "Heat, fire and flood through the year",
+    "paragraphs": [
+     "Heat is the hazard with the longest season. About 124 days a year exceed 35°C, and around 100 nights stay above 20°C, most of them during the monsoon when humidity also rises. Fire season peaks in the dry weeks before the rains. The Aspen Fire of June 2003 burned about 34,300 ha on Mount Lemmon and destroyed 340 homes and businesses in Summerhaven; the Bighorn Fire, started by lightning on 5 June 2020, burned about 48,600 ha of the same range and was not out until late July.",
+     "Then the water comes. Large parts of Tucson have no storm sewers, so monsoon rain runs down the main streets for a few hours at a time, and some underpasses carry painted depth scales to discourage drivers from fording them. In the mountains the stakes are higher. On 31 July 2006, after a week of heavy rain, storms over the Santa Catalinas triggered more than 250 slope failures and debris flows; at least 18 of them struck Sabino Canyon, destroying sections of road and closing the canyon to the public for months."
+    ]
+   }
+  ]
  },
  "history": {
   "why": "Tucson occupies a Sonoran basin at about 730 m, ringed by sky-island ranges that can hold snow while the floor stays frost-light. Summer is a two-act play: foresummer heat, then North American Monsoon storms when Gulf of California moisture hits orographic and urban triggers. Winters are cool and brilliant. Elevation-lapse and aspect turn a twenty-minute drive into a different hardiness zone. It is not Phoenix’s lower oven, and it is not a mountain town. It is the basin in between.",
@@ -241,5 +453,242 @@
  "hero": {
   "file": "Saguaro National Park East, Arizona, USA 2024 3.jpg",
   "alt": "Saguaro cactus forest and desert hills east of Tucson"
- }
+ },
+ "draftSources": [
+  {
+   "field": "place.whyDistinct",
+   "claim": "Tucson on an alluvial plain surrounded by five ranges; slightly cooler and wetter than Phoenix due to elevation and orographic lift; first monsoon storms around July 3 on average",
+   "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Mount Lemmon 9,171 ft (2,795 m), highest of the Santa Catalinas; summit can be 20–30°F (11–17°C) cooler than the base",
+   "url": "https://en.wikipedia.org/wiki/Mount_Lemmon"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Catalina Highway 27 mi (43 km); saguaro, mesquite, cholla, then oak, juniper, pinyon, pine and fir",
+   "url": "https://en.wikipedia.org/wiki/Catalina_Highway"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Monsoon low-level moisture from the Gulf of California",
+   "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+  },
+  {
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "Tucson population 542,629 (2020); 60 mi (about 100 km) north of the Mexico border; Cuk Ṣon 'the base [of the hill] is black'",
+   "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona"
+  },
+  {
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Catalina Foothills CDP population 52,401 (2020)",
+   "url": "https://en.wikipedia.org/wiki/Catalina_Foothills,_Arizona"
+  },
+  {
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "First Bighorn Fire evacuations occurred in the Catalina Foothills",
+   "url": "https://en.wikipedia.org/wiki/Bighorn_Fire"
+  },
+  {
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Marana population 51,908 (2020); mostly in Pima County with a small portion in Pinal County",
+   "url": "https://en.wikipedia.org/wiki/Marana,_Arizona"
+  },
+  {
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Oro Valley population 47,070 (2020), 29,700 in 2000; 6 mi (10 km) north of Tucson; incorporated 1974",
+   "url": "https://en.wikipedia.org/wiki/Oro_Valley,_Arizona"
+  },
+  {
+   "field": "place.settlementsWithinZone[4]",
+   "claim": "Sahuarita population 34,134 (2020); 24.1% of residents 65 or older",
+   "url": "https://en.wikipedia.org/wiki/Sahuarita,_Arizona"
+  },
+  {
+   "field": "place.settlementsWithinZone[5]",
+   "claim": "South Tucson population 4,613 (2020); enclave of Tucson; Mexican restaurants and shops",
+   "url": "https://en.wikipedia.org/wiki/South_Tucson,_Arizona"
+  },
+  {
+   "field": "place.thingsToDo[0]",
+   "claim": "Two districts about 10 mi (16 km) west and east of Tucson; Rincons significantly higher and wetter",
+   "url": "https://en.wikipedia.org/wiki/Saguaro_National_Park"
+  },
+  {
+   "field": "place.thingsToDo[0]",
+   "claim": "Saguaro National Park is home to over 2 million saguaros",
+   "url": "https://www.nps.gov/sagu/learn/nature/saguaro.htm"
+  },
+  {
+   "field": "place.thingsToDo[1]",
+   "claim": "Catalina Highway is the only paved road to Summerhaven and the summit area; 27 miles",
+   "url": "https://en.wikipedia.org/wiki/Catalina_Highway"
+  },
+  {
+   "field": "place.thingsToDo[2]",
+   "claim": "Sabino Canyon in the Santa Catalinas and Coronado National Forest north of Tucson; waterfalls along Sabino Creek; cars restricted since 1978, access by foot, bicycle or shuttle",
+   "url": "https://en.wikipedia.org/wiki/Sabino_Canyon"
+  },
+  {
+   "field": "place.thingsToDo[3]",
+   "claim": "Desert Museum: 98 acres (40 ha), zoo, botanical garden, natural history museum just west of Tucson; 2 mi (3.2 km) of paths",
+   "url": "https://en.wikipedia.org/wiki/Arizona-Sonora_Desert_Museum"
+  },
+  {
+   "field": "place.thingsToDo[4]",
+   "claim": "Mission founded 1692 by Eusebio Kino; current structure 1783–1797; about 10 mi (16 km) south of downtown on the San Xavier reservation of the Tohono O'odham Nation",
+   "url": "https://en.wikipedia.org/wiki/Mission_San_Xavier_del_Bac"
+  },
+  {
+   "field": "place.thingsToDo[5]",
+   "claim": "Tumamoc Hill (Cemamagĭ Doʼag), butte immediately west of downtown; ecological reserve established 1903; recreational option for residents",
+   "url": "https://en.wikipedia.org/wiki/Tumamoc_Hill"
+  },
+  {
+   "field": "place.thingsToDo[6]",
+   "claim": "Kitt Peak: more than twenty optical telescopes, Quinlan Mountains, Tohono O'odham Nation, 88 km west-southwest of Tucson",
+   "url": "https://en.wikipedia.org/wiki/Kitt_Peak_National_Observatory"
+  },
+  {
+   "field": "place.thingsToDo[7]",
+   "claim": "Ski Valley top elevation 9,157 ft (2,791 m)",
+   "url": "https://en.wikipedia.org/wiki/Mount_Lemmon_Ski_Valley"
+  },
+  {
+   "field": "place.thingsToDo[7]",
+   "claim": "Southernmost ski destination in the continental United States",
+   "url": "https://en.wikipedia.org/wiki/Mount_Lemmon"
+  },
+  {
+   "field": "place.nearbyContrasts[1]",
+   "claim": "Despite being at a more southerly latitude than Phoenix, Tucson is slightly cooler and wetter due to elevation and orographic lift",
+   "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona"
+  },
+  {
+   "field": "place.nearbyContrasts[2]",
+   "claim": "Huachuca figures from the atlas data sheet for huachuca-az (Daymet 1996–2025): summer highs 33.2°C, summer rain 215 mm, 47 frost days, 1,400 m",
+   "url": "https://daymet.ornl.gov/"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Most Arizona soils are alkaline, pH 7–8.5 (search result read, page not opened)",
+   "url": "https://www.extension.arizona.edu/sites/default/files/2024-10/SoilAlkalinity.pdf"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Caliche: soil particles cemented by calcium carbonate; penetrate it or add soil for rooting depth (search result read, page not opened)",
+   "url": "https://www.extension.arizona.edu/publication/managing-caliche-home-yard"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Impermeable caliche prevents drainage; alkaline soil with calcium carbonate causes iron deficiency",
+   "url": "https://en.wikipedia.org/wiki/Caliche"
+  },
+  {
+   "field": "place.risks.wildfire.note",
+   "claim": "Bighorn Fire burned 119,987 acres (about 48,600 ha); caused by lightning on June 5, 2020; out July 23, 2020; evacuations",
+   "url": "https://en.wikipedia.org/wiki/Bighorn_Fire"
+  },
+  {
+   "field": "place.risks.flood.note",
+   "claim": "Large areas of the city lack storm sewers; monsoon rains flood main thoroughfares, usually for no longer than a few hours; underpasses with 'feet of water' scales",
+   "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona"
+  },
+  {
+   "field": "place.risks.drought.note",
+   "claim": "Central Arizona Project is a 336 mi (541 km) canal",
+   "url": "https://en.wikipedia.org/wiki/Central_Arizona_Project"
+  },
+  {
+   "field": "place.risks.drought.note",
+   "claim": "Tucson draws water from CAP and groundwater; city water is CAP water mixed with groundwater; recharge of CAP water",
+   "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona"
+  },
+  {
+   "field": "place.risks.smoke.note",
+   "claim": "Aspen Fire burned from June 17, 2003 for about a month",
+   "url": "https://en.wikipedia.org/wiki/Aspen_Fire"
+  },
+  {
+   "field": "place.risks.landslide.note",
+   "claim": "July 31, 2006: over 250 hillslope failures and debris flows; at least 18 debris flows in Sabino Canyon, roadway destroyed, closed for months",
+   "url": "https://www.usgs.gov/publications/debris-flows-and-record-floods-extreme-mesoscale-convective-thunderstorms-over-santa"
+  },
+  {
+   "field": "profile.deepSections[0].paragraphs[0]",
+   "claim": "Late spring very hot and dry before the subtropical ridge shifts north; very low dew points",
+   "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+  },
+  {
+   "field": "profile.deepSections[0].paragraphs[1]",
+   "claim": "Monsoon season officially begins June 15; first storms around July 3 on average; clouds build from the south in early afternoon",
+   "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona"
+  },
+  {
+   "field": "profile.deepSections[0].paragraphs[1]",
+   "claim": "Monsoon ridge over the Four Corners with flow aloft from the east or southeast; low-level moisture from the Gulf of California",
+   "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+  },
+  {
+   "field": "profile.deepSections[1].paragraphs[0]",
+   "claim": "Madrean Sky Islands: enclaves of pine–oak woodland on isolated ranges surrounded by desert",
+   "url": "https://en.wikipedia.org/wiki/Madrean_Sky_Islands"
+  },
+  {
+   "field": "profile.deepSections[1].paragraphs[0]",
+   "claim": "Summerhaven near the top of Mount Lemmon; ski area operates with enough snow",
+   "url": "https://en.wikipedia.org/wiki/Mount_Lemmon"
+  },
+  {
+   "field": "profile.deepSections[1].paragraphs[1]",
+   "claim": "Saguaros limited by freezing; sea level to about 4,500 ft, up to 5,000 ft on south-facing slopes; nurse trees; a few inches in first ten years; arms at 60–75 years; flowers late April through early June; lifespan 150–175 years",
+   "url": "https://www.nps.gov/sagu/learn/nature/saguaro.htm"
+  },
+  {
+   "field": "profile.deepSections[2].paragraphs[0]",
+   "claim": "Santa Cruz once perennial along nine stretches near Tucson with cottonwood and mesquite bosques; declined from late nineteenth century",
+   "url": "https://en.wikipedia.org/wiki/Santa_Cruz_River_(Arizona)"
+  },
+  {
+   "field": "profile.deepSections[2].paragraphs[0]",
+   "claim": "Rillito dried by groundwater pumping; ephemeral, flowing only during floods or snowmelt; banks stabilized with soil cement",
+   "url": "https://en.wikipedia.org/wiki/Rillito_River"
+  },
+  {
+   "field": "profile.deepSections[2].paragraphs[1]",
+   "claim": "June 2019 treated wastewater releases restored perennial flow on about a mile near downtown",
+   "url": "https://en.wikipedia.org/wiki/Santa_Cruz_River_(Arizona)"
+  },
+  {
+   "field": "profile.deepSections[2].paragraphs[1]",
+   "claim": "EPA: climate change likely to decrease Colorado River flow; need for water up, supply down",
+   "url": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona"
+  },
+  {
+   "field": "profile.deepSections[2].paragraphs[1]",
+   "claim": "Tucson provides financial incentives for residents to harvest rainwater",
+   "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona"
+  },
+  {
+   "field": "profile.deepSections[3].paragraphs[0]",
+   "claim": "Aspen Fire: 84,750 acres (about 34,300 ha), destroyed 340 homes and businesses in Summerhaven",
+   "url": "https://en.wikipedia.org/wiki/Aspen_Fire"
+  },
+  {
+   "field": "profile.deepSections[3].paragraphs[1]",
+   "claim": "Week of heavy rain before July 31, 2006; record floods and unprecedented number of debris flows",
+   "url": "https://www.usgs.gov/publications/debris-flows-and-record-floods-extreme-mesoscale-convective-thunderstorms-over-santa"
+  },
+  {
+   "field": "profile.climateChange.keyShifts[0]",
+   "claim": "EPA: Arizona has warmed about two degrees F in the last century; heat waves becoming more common; wildfires more frequent and intense",
+   "url": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Corrected 'June is the hottest and driest month': the data sheet shows May (2.7 mm) drier than June (8.8 mm)",
+   "url": "https://daymet.ornl.gov/"
+  }
+ ]
 }

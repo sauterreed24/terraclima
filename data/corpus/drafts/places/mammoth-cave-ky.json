@@ -1,30 +1,31 @@
 {
  "id": "mammoth-cave-ky",
  "group": "usa-8",
- "draft": {
-  "mechanism": "Sinkhole plain: cold-air pooling in karst depressions",
-  "wikipedia": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky",
-  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 1 m above the site elevation.",
-  "todo": "Writer fills every TODO; delete this draft block when done."
- },
  "place": {
   "id": "mammoth-cave-ky",
   "tier": "A",
   "country": "USA",
   "region": "Kentucky",
-  "municipality": "TODO",
+  "municipality": "Cave City",
   "name": "Mammoth Cave (karst plain)",
   "lat": 37.1372,
   "lon": -85.9569,
   "elevationM": 194,
-  "reliefContext": "TODO",
-  "biome": "TODO",
-  "koppen": "TODO (computed class is checked by npm run sanity)",
-  "archetypes": [],
-  "drivers": [],
-  "summaryShort": "TODO",
-  "summaryImmersive": "TODO",
-  "whyDistinct": "TODO",
+  "reliefContext": "Rolling limestone sinkhole plain of the Pennyroyal (Mississippian) Plateau, commonly 183–198 m, with Cave City at about 193 m. The sandstone-capped Chester Escarpment rises roughly 60–90 m to the northwest toward the ridges that hold Mammoth Cave.",
+  "biome": "Humid-temperate karst plain: historic \"barrens\" grassland, now largely pasture and cropland, beside the forested sandstone-capped ridges of the national park",
+  "koppen": "Cfa",
+  "archetypes": [
+   "limestone-karst",
+   "cold-air-pool"
+  ],
+  "drivers": [
+   "karst-infiltration",
+   "cold-air-drainage",
+   "inversion"
+  ],
+  "summaryShort": "A limestone plain pocked with thousands of sinkholes beside the world's longest known cave: humid, green, mild-wintered, and drained almost entirely underground instead of by streams.",
+  "summaryImmersive": "Rain that falls on Cave City rarely reaches a creek. It runs to the nearest sinkhole and disappears into Mississippian limestone, and the plain around the town, a little over 190 m above sea level, is a rolling surface of closed bowls and pasture where surface streams are rare. To the northwest the Chester Escarpment climbs to sandstone-capped ridges, and under those ridges lies Mammoth Cave, with more than 686 km of surveyed passage. Above ground the climate is humid and generous: July afternoons near 31°C, January nights near −3°C, about 1,450 mm of rain spread through every month, and roughly 200 frost-free days. The bowls matter on still, clear nights, when chilled air settles toward their floors and frost can form there first. Interstate 65 runs through the middle of it all, so the plain is easy to reach, and the park recorded about 747,000 visits in 2024.",
+  "whyDistinct": "Most of central Kentucky sheds water through creeks and valleys, and those valleys also carry cold night air away downhill. The sinkhole plain has few of either. Its limestone surface is broken into thousands of closed depressions with no outlet, so on calm, clear nights the air chilled at the ground drains to the bottom of each bowl and stays there, the same pooling process documented in dolines and sinkholes elsewhere. The expected result is a fine-grained patchwork: frost on sinkhole floors, milder air on the rims and on the sandstone ridges of the Chester Upland 60–90 m higher. No local temperature survey was found to put numbers on it, and the 1 km climate grid used here cannot resolve single sinkholes, so the size of the effect on any one lot is unmeasured.",
   "climate": {
    "tempHighC": [
     7.4,
@@ -71,128 +72,702 @@
    "annualPrecipMm": 1445.3,
    "frostFreeDays": 201,
    "gdd10": 2397,
-   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "hardinessZone": "7a",
    "diurnalSummerC": 12.5,
    "diurnalWinterC": 11
   },
   "soil": {
-   "texture": "TODO",
-   "drainage": "TODO",
+   "texture": "Silt loam over clayey limestone residuum (Crider, Pembroke and Baxter series)",
+   "drainage": "good",
    "phRange": [
-    0,
-    0
+    5.1,
+    7.3
    ],
-   "waterHolding": "TODO",
-   "notes": "TODO"
+   "waterHolding": "moderate",
+   "notes": "Crider, the Kentucky state soil, is a very deep, well drained silt loam formed in loess over limestone residuum and is rated highly productive farmland. Baxter soils on cherty limestone are gravelly and clayey beneath. Series descriptions are regional; a lot-level check on Web Soil Survey is needed, and water leaves through sinkholes, not ditches."
   },
   "growability": {
-   "score": 0,
-   "hardinessZone": "TODO",
-   "growsWell": [],
-   "tricky": [],
-   "orchard": "TODO",
-   "homeGarden": "TODO"
+   "score": 70,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Pasture grasses and hay",
+    "Corn",
+    "Soybeans",
+    "Winter wheat",
+    "Burley tobacco"
+   ],
+   "tricky": [
+    "Peaches (bloom-time frost)",
+    "Nectarines and apricots (peach leaf curl)",
+    "Blackberries (winter injury in hard winters)",
+    "Grapes (winter injury)"
+   ],
+   "orchard": "University of Kentucky guidance treats site selection as the main factor for peaches because frost often arrives at bloom; on this plain that means planting on rims and slopes, never on a sinkhole floor.",
+   "homeGarden": "About 200 frost-free days, rain in every month and deep silt loam favour vegetable gardens; expect humid-climate disease pressure, and keep tender plantings out of low bowls where cold air settles."
   },
   "risks": {
    "wildfire": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "stable",
+    "note": "Humid climate with rain in every month, about 1,450 mm a year; no documented large wildfire history was found for the plain."
    },
    "flood": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Closed sinkholes are the only drains, so cloudbursts pond in low ground; the National Park Service notes flooding in low-lying areas, and EPA reports heavy-rainstorm totals in the Southeast up 27 percent since 1958."
    },
    "drought": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Surface water is scarce on the karst plain, and EPA expects longer dry periods and more severe droughts in Kentucky despite higher annual rainfall."
    },
    "extremeHeat": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "About five days a year above 35°C and roughly thirty nights above 20°C on the grid; EPA expects more very hot days across Kentucky."
    },
    "extremeCold": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is near −16°C on the grid; sinkhole floors are likely colder than that on calm nights."
    },
    "smoke": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "stable",
+    "note": "No local smoke record was reviewed; this is an editorial estimate for a humid eastern setting far from large wildfire regions."
    },
    "storm": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "The NWS Louisville tornado list for Barren County runs from the January 1870 Park City to Cave City tornado to an F3 near Glasgow in April 1998; the January 2009 ice storm left 609,000 Kentucky homes and businesses without power."
    },
    "landslide": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The ground hazard here is sinkhole collapse, not landslides: the Kentucky Geological Survey receives an average of 24 cover-collapse reports a year statewide, and they damage buildings, roads and farm ponds."
    },
    "coastal": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland Kentucky, far from any coast."
    }
   },
-  "nearbyContrasts": [],
+  "nearbyContrasts": [
+   {
+    "label": "Mammoth Cave ridges (16 km west)",
+    "note": "Sandstone-capped Chester Upland above the escarpment; the park visitor center stands at 220 m among forested ridges and dry karst valleys, and the cave beneath holds a constant 12°C."
+   },
+   {
+    "label": "Eminence, MO",
+    "placeId": "eminence-mo",
+    "note": "Ozark karst of river valleys and sheltered hollows; here the karst is an open plain and the water stays underground."
+   },
+   {
+    "label": "Paducah, KY",
+    "placeId": "paducah-ky",
+    "note": "Western Kentucky river city shaped by the broad Ohio valley, without the closed-depression relief that sorts frost on the sinkhole plain."
+   }
+  ],
   "scores": {
-   "hiddenGem": 0,
-   "microclimateUniqueness": 0,
-   "comfort": 0,
-   "resilience": 0,
-   "growability": 0,
-   "tradeoff": 0
+   "hiddenGem": 40,
+   "microclimateUniqueness": 70,
+   "comfort": 58,
+   "resilience": 54,
+   "growability": 70,
+   "tradeoff": 46
   },
-  "settlementsWithinZone": [],
-  "thingsToDo": [],
+  "settlementsWithinZone": [
+   {
+    "name": "Cave City",
+    "role": "town",
+    "population": "2,356 (2020)",
+    "note": "Laid out in 1853 as a resort town for Mammoth Cave visitors; reached from Interstate 65 at Exit 53."
+   },
+   {
+    "name": "Glasgow",
+    "role": "hub",
+    "population": "15,014 (2020)",
+    "note": "Barren County seat, 16 km southeast of Cave City; by far the largest town nearby."
+   },
+   {
+    "name": "Horse Cave",
+    "role": "town",
+    "population": "2,212 (2020)",
+    "note": "Hart County town built around the mouth of Hidden River Cave, which opens beside Main Street."
+   },
+   {
+    "name": "Munfordville",
+    "role": "town",
+    "population": "1,686 (2020)",
+    "note": "Hart County seat, 13 km north of Horse Cave on U.S. 31W."
+   },
+   {
+    "name": "Park City",
+    "role": "village",
+    "population": "614 (2020)",
+    "note": "Former Glasgow Junction; Interstate 65 Exit 48 leads directly into the national park."
+   },
+   {
+    "name": "Brownsville",
+    "role": "village",
+    "population": "875 (2020)",
+    "note": "Edmonson County seat on the far side of the park, a certified Kentucky Trail Town."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ranger-led tours of Mammoth Cave",
+    "kind": "nature",
+    "season": "year-round; schedules vary by season",
+    "note": "Tickets are required and can sell out weeks ahead. The cave stays near 12°C, so bring a light jacket."
+   },
+   {
+    "label": "Cedar Sink Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Short walk into a very large sinkhole where a stream surfaces and sinks again; the clearest look at karst drainage above ground."
+   },
+   {
+    "label": "Mammoth Cave Railroad Bike and Hike Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A 14.4 km gravel path from Park City to the visitor center along the line that carried cave tourists from 1886 to 1931."
+   },
+   {
+    "label": "Hidden River Cave and the American Cave Museum, Horse Cave",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A cave entrance in the middle of a downtown, with a museum on caves and karst."
+   },
+   {
+    "label": "Paddle the Green and Nolin rivers through the park",
+    "kind": "water",
+    "season": "warmer months",
+    "note": "The Green River here is a designated Kentucky Wild River; check river levels with the park before launching."
+   },
+   {
+    "label": "Stargazing at Mammoth Cave, an International Dark Sky Park",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "Certified in 2021. Rangers suggest the open fields and parking areas near the visitor center."
+   },
+   {
+    "label": "Wigwam Village No. 2 and the Cave City motel strip",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A 1937 roadside motel of concrete tipis on the National Register, one of three Wigwam Villages still standing."
+   }
+  ],
   "liveSignals": {
-   "costPressure": 0,
-   "accessFriction": 0,
-   "note": "TODO",
-   "sources": []
+   "costPressure": 36,
+   "accessFriction": 30,
+   "note": "Cave City sits on Interstate 65, 50 km from Bowling Green and 137 km from Louisville, so access is easy, but no dated housing-cost figures were verified for this entry and the cost rating is an editorial estimate for a small rural Kentucky town.",
+   "sources": [
+    {
+     "label": "City of Cave City — municipal site",
+     "url": "https://cavecity.ky.gov/"
+    },
+    {
+     "label": "U.S. Census Bureau QuickFacts — Barren County, Kentucky",
+     "url": "https://www.census.gov/quickfacts/fact/table/barrencountykentucky/PST045224"
+    },
+    {
+     "label": "Cave City, Kentucky — highways and distances",
+     "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky"
+    }
+   ]
   },
-  "relocationFit": [],
-  "travelFit": [],
-  "whoWouldLove": "TODO",
-  "whoMightNot": "TODO",
+  "relocationFit": [
+   "long growing season",
+   "small-town interstate access",
+   "national park next door",
+   "karst due diligence"
+  ],
+  "travelFit": [
+   "cave tours",
+   "karst hiking",
+   "river paddling",
+   "dark-sky nights",
+   "roadside Americana"
+  ],
+  "whoWouldLove": "Gardeners and small farmers who want long humid growing seasons, cave and karst enthusiasts, paddlers, and anyone who values a national park and certified dark skies 16 km from an interstate town.",
+  "whoMightNot": "People who dislike sticky summer nights, tornado and ice-storm watches, tourist-strip traffic, or owning land where rain can pond in a sinkhole or the ground can open.",
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "TODO",
+  "feel": "Soft, humid and green for most of the year: rain in every month, heavy summer air that cools by 12 or 13°C overnight, and short winters when frost gathers first in the sinkhole bottoms while a steady 12°C waits underground.",
   "seasons": {
-   "winter": "TODO",
-   "spring": "TODO",
-   "summer": "TODO",
-   "autumn": "TODO"
+   "winter": "Afternoons average about 9°C and nights about −2°C, with roughly 80 frosty nights across the year. It is a wet season, near 365 mm over three months, and freezing rain is the hazard that matters more than deep cold.",
+   "spring": "The wettest season, about 420 mm, peaking in May near 150 mm. Afternoons climb from 16°C in March to 26°C in May, storms can turn severe, and frost on still nights threatens fruit bloom in low ground.",
+   "summer": "Highs sit near 31°C, with about five days a year above 35°C and roughly thirty nights that stay above 20°C. The air is heavy with moisture, and the cave, at a constant 12°C, is the obvious refuge.",
+   "autumn": "The driest stretch, with October near 90 mm and highs sliding from 28°C in September to 15°C in November. Clear, calm nights return, and with them the first frosts, probably earliest on sinkhole floors."
   },
-  "travelerFit": "TODO",
-  "residentFit": "TODO",
-  "texture": "TODO"
+  "travelerFit": "Suits visitors who want guided cave tours booked ahead, short karst walks such as Cedar Sink, river paddling, ranger stargazing and old roadside motels, all reached from Interstate 65 exits 48, 53 and 58.",
+  "residentFit": "Suits people who want small-town Kentucky farm country with a national park next door and interstate links to Bowling Green, Louisville and Nashville, and who accept humid summers, severe-weather seasons and karst ground.",
+  "texture": "The trade-off is water and ground. Rain is plentiful but vanishes underground, sinkholes can pond after a cloudburst or collapse without warning, and summers are sticky. In return the soil is deep, the growing season runs about 200 days, and winters are short."
  },
  "profile": {
-  "citations": [],
-  "confidenceNotes": "TODO",
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (ORNL DAAC)",
+    "kind": "daymet",
+    "note": "Source of every climate figure; grid-only, not checked against a station.",
+    "url": "https://daymet.ornl.gov/"
+   },
+   {
+    "label": "NPS — Mammoth Cave: Weather (USCRN station, cave temperature, hazards)",
+    "kind": "other",
+    "url": "https://www.nps.gov/maca/planyourvisit/weather.htm"
+   },
+   {
+    "label": "NPS — Mammoth Cave: Native Americans",
+    "kind": "other",
+    "url": "https://www.nps.gov/maca/learn/historyculture/native-americans.htm"
+   },
+   {
+    "label": "NPS Geodiversity Atlas — Mammoth Cave National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-mammoth-cave-national-park-kentucky.htm"
+   },
+   {
+    "label": "NPS — Mammoth Cave Railroad Bike and Hike Trail",
+    "kind": "other",
+    "url": "https://www.nps.gov/thingstodo/mammoth-cave-railroad-bike-and-hike-trail.htm"
+   },
+   {
+    "label": "NWS Louisville — Tornado climatology of Barren County",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lmk/tornado_climatology_barren"
+   },
+   {
+    "label": "NWS Louisville — January 2009 ice and snow storm",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lmk/jan_2009_ice_and_snow"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Kentucky (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf"
+   },
+   {
+    "label": "USDA NRCS — Crider official series description",
+    "kind": "usda",
+    "note": "Read through search results; the host was not reachable directly.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CRIDER.html"
+   },
+   {
+    "label": "Kentucky Geological Survey — Karst and sinkholes",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.uky.edu/KGS/karst/karst_sinkhole.php"
+   },
+   {
+    "label": "Wikipedia — Mammoth Cave National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+   },
+   {
+    "label": "Wikipedia — Cave City, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky"
+   },
+   {
+    "label": "PlantMaps — Cave City hardiness zone (quoting the USDA 2023 map)",
+    "kind": "other",
+    "note": "Secondary source; the official USDA lookup was not confirmed.",
+    "url": "https://www.plantmaps.com/en/clim/c/us/kentucky/cave-city/climate-data"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, a grid estimate not checked against a station; the grid cell is 1 m above the site elevation. The grid cannot resolve individual sinkholes, so cold-air pooling is a physical inference, not a local measurement. The hardiness zone comes from a secondary site quoting the USDA 2023 map. Soil details are regional series descriptions, not a site survey. Risk levels, scores and cost and access ratings are editorial judgements.",
   "climateChange": {
-   "outlook2050": "TODO",
-   "outlook2100": "TODO",
-   "keyShifts": [],
-   "resilienceNote": "TODO"
+   "outlook2050": "EPA expects Kentucky to keep warming after a century of little change, with heavier downpours, more very hot days and a longer frost-free season. Spring rainfall is likely to rise while yearly runoff and groundwater recharge fall 2.5 to 5 percent. These are statewide expectations; no local projection was run for this entry.",
+   "outlook2100": "Later in the century the same statewide assessment points to more days above 35°C, longer dry spells between heavier storms, and falling yields for corn in hot years. How a karst plain with no surface streams responds to that mix is not established.",
+   "keyShifts": [
+    {
+     "variable": "Heavy-rain intensity",
+     "direction": "up",
+     "note": "Heavy-rainstorm precipitation in the Southeast has risen 27 percent since 1958 (EPA)."
+    },
+    {
+     "variable": "Very hot days",
+     "direction": "up",
+     "note": "EPA expects more frequent very hot days across Kentucky."
+    },
+    {
+     "variable": "Frost-free season length",
+     "direction": "up",
+     "note": "Longer growing seasons, with frost timing in low ground still uncertain."
+    },
+    {
+     "variable": "Runoff and groundwater recharge",
+     "direction": "down",
+     "note": "Likely to decline 2.5 to 5 percent as evaporation outpaces added rain (EPA)."
+    }
+   ],
+   "resilienceNote": "Ample rainfall and deep soils give the plain room to absorb moderate warming, but its drainage is its weak point: more intense storms mean more sinkhole ponding, and longer dry spells fall on land with almost no surface water."
   },
-  "deepSections": []
+  "deepSections": [
+   {
+    "id": "plain-without-streams",
+    "title": "A plain without streams",
+    "paragraphs": [
+     "The Pennyroyal, also called the Mississippian Plateau, is floored by St. Louis and Ste. Genevieve limestones, among the most cave-prone rocks known. Around Cave City and Park City the sandstone that once covered them has eroded away, and the bare limestone has dissolved into a rolling surface the Kentucky Geological Survey describes as sinkholes, sinking creeks, springs and caverns, where surface drainage is rare. Elevations on the plain commonly run 183 to 198 m.",
+     "Northwest of the towns the Chester Escarpment marks where the caprock survives. The Big Clifty Sandstone on top is hard for water to penetrate, which is why the old upper passages of Mammoth Cave are dry and stable. Water that sinks on the plain travels beneath those ridges toward the Green River. Geological survey mapping counts 6,373 sinkholes in Barren County alone.",
+     "The towns grew around the few places where that hidden water showed itself. Cave City took its name from a cave inside the town limits whose stream, Sink Hole Spring, was the first water supply for both the settlement and the railroad. Horse Cave stands at the mouth of Hidden River Cave, whose underground stream once drove a dynamo for the town."
+    ]
+   },
+   {
+    "id": "cold-air-in-the-bowls",
+    "title": "Cold air in the bowls: known and unknown",
+    "paragraphs": [
+     "A cold-air pool forms when ground cooled by night-time radiation chills the air touching it; that denser air slides downslope and collects in any depression until wind or morning sun mixes it out. Closed sinkholes are efficient traps because nothing drains from them. High mountain sinkholes such as Peter Sinks in Utah and the Grünloch in Austria hold national cold records for this reason.",
+     "Kentucky sinkholes are shallow, low and humid by comparison, and nothing so dramatic should be expected. The honest position is that the direction of the effect is well understood and its local size is not. No published temperature survey of sinkhole floors on this plain was found, and the long-term climate reference station in the park, installed in 2004, records a single site.",
+     "For a gardener or orchardist the practical rule does not need a measurement. University of Kentucky guidance calls site selection probably the most important single factor in growing peaches, because frost often arrives at bloom. On a sinkhole plain that means reading the lot before planting: tender crops on rims and gentle slopes, hardy ones in the bowls, and a thermometer in both for the first winter."
+    ]
+   },
+   {
+    "id": "twelve-degrees-underground",
+    "title": "Twelve degrees underground",
+    "paragraphs": [
+     "Deep in Mammoth Cave the air stays at a constant 12°C, according to the National Park Service. On the surface the same ground swings from January nights near −3°C to July afternoons near 31°C. A cave tour in August is therefore a walk into what feels like mid-spring, and in January the cave is the warmest place in the park, which is why rangers recommend a light jacket in every season.",
+     "That steadiness has drawn people for a long time. Indigenous miners worked the dry upper passages for gypsum and other minerals by 1200 BCE. In 1842 and 1843 the physician John Croghan housed tuberculosis patients underground, believing the cave air would cure them; it did not, and the disease killed him in 1849. The cave also sheltered bats in enormous numbers, estimated at 9 to 12 million in the Historic Section, where no more than a few thousand remain."
+    ]
+   },
+   {
+    "id": "living-on-karst",
+    "title": "Living on karst: what to check before buying",
+    "paragraphs": [
+     "Three hazards deserve attention from anyone thinking of settling here. The first is the ground itself. Cover-collapse sinkholes, where soil over a limestone void drops suddenly, are reported to the Kentucky Geological Survey about 24 times a year statewide, and the survey estimates the annual cost at 20 to 84 million dollars. Most are small, but they damage buildings, roads and ponds.",
+     "The second is water with nowhere to go. A sinkhole is a drain that can clog or be overwhelmed, and the wettest five-day spell of an average year already delivers about 140 mm. A lidar study of neighbouring Hart County identified 2,633 new cover collapses between 2014 and 2023, and collapses were reported across farmland there after flooding in 2021.",
+     "The third is severe weather common to this part of Kentucky. The National Weather Service list of Barren County tornadoes begins with the January 1870 storm that damaged or destroyed fifty homes between Park City and Cave City, and the January 2009 ice storm caused the largest power outage in state records. A sound roof, a storm plan and a lot survey that maps every depression are ordinary precautions here."
+    ]
+   }
+  ]
  },
  "history": {
-  "history": [],
-  "deepTitle": "TODO",
-  "deep": []
+  "why": "The plain around Cave City is limestone with its sandstone cover stripped off, and rain has dissolved it into thousands of closed bowls instead of valleys. Water leaves by sinking, so there are few streams, and night air has no channel to drain along either. On calm, clear nights the coldest air should settle on sinkhole floors while rims and the sandstone ridges to the northwest stay milder. The regional climate is humid and warm, with rain in every month and about 200 frost-free days; the karst adds a fine pattern of frost pockets on top of it. That pattern is inferred from physics and has not been measured here.",
+  "history": [
+   "People have lived around Mammoth Cave for about 12,000 years, and explored the cave itself between 5,000 and 4,000 years ago. By 1200 BCE Indigenous miners were scraping gypsum, mirabilite and epsomite from its walls by the light of river-cane torches, an activity that faded after 200 BCE. The National Park Service consults seven traditionally affiliated nations: the Eastern Band of Cherokee Indians, Cherokee Nation, United Keetoowah Band of Cherokee Indians, Shawnee Tribe, Eastern Shawnee Tribe of Oklahoma, Absentee Shawnee Tribe and the Chickasaw Nation. Barren County was formed in 1798 and named for the \"barrens\", the open grasslands settlers found here.",
+   "The cave shaped the land use from the start. Its saltpeter was mined for gunpowder around the War of 1812, and when that market collapsed the cave became a tourist attraction. Cave City was laid out in 1853 by the Knob City Land Company of Louisville as a resort town; the first Louisville and Nashville train arrived in 1859, and the town was incorporated in 1866. Park City began as a stagecoach stop called Three Forks and was later known as Glasgow Junction. From 1886 to 1931 the Mammoth Cave Railroad carried visitors from there to the cave. Away from the tourist trade the plain is farm country, and University of Kentucky extension describes Barren County as the largest beef-producing county in the state, with grain replacing much of the old burley tobacco.",
+   "Two groups of people stand out in the record. The first are the enslaved guides. Stephen Bishop, brought to the cave in 1838, crossed the Bottomless Pit, made some of the first extensive maps and named many of the features visitors still see. The second are the families who lived on the ridges. Unlike the western parks, Mammoth Cave was assembled from more than 600 occupied parcels, many taken by eminent domain, and thousands of residents were made to leave before the park was established on July 1, 1941."
+  ],
+  "deepTitle": "Cave wars and a park",
+  "deep": [
+   "In the early twentieth century farming the poor soil of the cave country paid poorly and show caves paid well, and the result was the Kentucky Cave Wars. Rival owners posted misleading signs on the roads to Mammoth Cave, and agents known as cappers jumped onto the running boards of tourist cars to announce that the famous cave was closed or quarantined and to steer the passengers elsewhere.",
+   "Maps were weapons in the same fight. In 1908 Max Kämper, a young German mining engineer, spent months surveying the cave with the guide Ed Bishop and produced a map of remarkable accuracy, which the owning Croghan family suppressed. In the 1920s George Morrison blasted new entrances on land outside the estate and showed that parts of the cave on exhibit lay under property the Croghans did not own.",
+   "In 1925 Floyd Collins, who had spent ten years exploring the Flint Ridge caves, was trapped in Sand Cave and died before rescuers could free him. The newspaper coverage made the cave country nationally known and fed the campaign for a national park. By May 1936 some 11,089 ha had been acquired, and the park was declared in 1941 once 18,340 ha had been assembled.",
+   "Exploration then moved from showmen to surveyors. A 1954 expedition into Crystal Cave led to the Cave Research Foundation, incorporated in 1957. On September 9, 1972 one of its teams followed an underground river from the Flint Ridge system into Mammoth Cave, joining the two. Later connections have brought the surveyed length past 686 km. The park became a World Heritage Site in 1981, a Biosphere Reserve in 1990 and an International Dark Sky Park in 2021."
+  ]
  },
  "hero": {
-  "file": "TODO",
-  "alt": "TODO"
- }
+  "file": "Doyel Valley Overlook in Winter (2c65fe35-433b-4f46-a6a0-cbebe651fbf3).jpg",
+  "alt": "Snow and frost on the forested slopes of Doyel Valley, a karst valley in Mammoth Cave National Park, Kentucky"
+ },
+ "draftSources": [
+  {
+   "field": "place.municipality",
+   "claim": "Cave City, Barren County, at 37.13722, −85.95694",
+   "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Cave City elevation 633 ft (193 m)",
+   "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Elevations on the limestone plain commonly 600 to 650 ft (183–198 m); escarpment edge about 200 ft (61 m) higher",
+   "url": "https://www.uky.edu/KGS/water/library/gwatlas/Edmonson/Topography.htm"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Chester Escarpment rises some 300 ft (about 90 m) above the sinkhole plain (NPS brochure, via search result)",
+   "url": "https://npgallery.nps.gov/GetAsset/29455be8-5e88-433b-8567-226c304fa100/original"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Chester Escarpment marks the boundary between the Chester Upland and the Pennyroyal Plateau",
+   "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-mammoth-cave-national-park-kentucky.htm"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Barren County named for the barrens, meadowlands or prairies of the region",
+   "url": "https://en.wikipedia.org/wiki/Barren_County,_Kentucky"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Pennyroyal is largely farmland on limestone bedrock",
+   "url": "https://en.wikipedia.org/wiki/Pennyroyal_Plateau"
+  },
+  {
+   "field": "place.koppen",
+   "claim": "Cfa: coldest-month mean about 2°C and warmest-month mean about 25°C from the datasheet; Wikipedia also gives Cfa for the park",
+   "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "More than 426 miles (686 km) of passage surveyed as of 2025; longest known cave system",
+   "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Karst plain with sinkholes, sinking creeks, springs and caverns; surface drainage is rare",
+   "url": "https://www.uky.edu/KGS/water/library/gwatlas/Barren/Topography.htm"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Interstate 65 passes west of downtown Cave City, Exit 53",
+   "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Cold air produced by radiative cooling sinks and settles in depressions on clear, calm nights; dolines and sinkholes collect it",
+   "url": "https://en.wikipedia.org/wiki/Cold-air_pool"
+  },
+  {
+   "field": "place.climate.hardinessZone",
+   "claim": "Cave City is in USDA zone 7a on the 2023 map (6b on the 2012 map)",
+   "url": "https://www.plantmaps.com/en/clim/c/us/kentucky/cave-city/climate-data"
+  },
+  {
+   "field": "place.soil",
+   "claim": "Crider: very deep, well drained, moderately permeable, formed in loess over limestone residuum; Kentucky state soil; highly productive; most extensive in the Pennyroyal",
+   "url": "https://en.wikipedia.org/wiki/Crider_(soil)"
+  },
+  {
+   "field": "place.soil.phRange",
+   "claim": "Crider reaction neutral to strongly acid to a depth of 40 inches",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CRIDER.html"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Baxter: very deep, well drained, formed in fine-textured residuum of cherty limestone; typical pedon gravelly silt loam",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//B/BAXTER.html"
+  },
+  {
+   "field": "place.soil.texture",
+   "claim": "Pembroke: very deep, well drained, thin loess over older alluvium or limestone residuum",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PEMBROKE.html"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Forages, grain (corn, wheat, soybeans) and tobacco on Barren County farms; burley declining",
+   "url": "https://kers.ca.uky.edu/core/reports/Story/s/13232/2023"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Late spring frost often occurs about bloom time; site selection is probably the most important single factor in peach production",
+   "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/peaches.pdf"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Winter injury to blackberries, peaches and some grapes; peaches, apricots and nectarines susceptible to peach leaf curl",
+   "url": "https://fruit.mgcafe.uky.edu/2026-winter-damage-update"
+  },
+  {
+   "field": "place.risks.flood.note",
+   "claim": "Storms can include tornadoes and flooding in low-lying areas",
+   "url": "https://www.nps.gov/maca/planyourvisit/weather.htm"
+  },
+  {
+   "field": "place.risks.flood.note",
+   "claim": "Since 1958 precipitation in heavy rainstorms has increased 27 percent in the Southeast",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf"
+  },
+  {
+   "field": "place.risks.drought.note",
+   "claim": "Droughts are likely to be more severe; periods without rain longer",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf"
+  },
+  {
+   "field": "place.risks.storm.note",
+   "claim": "January 17, 1870 tornado from near Park City to Cave City, fifty homes damaged or destroyed; April 16, 1998 F3 near Glasgow",
+   "url": "https://www.weather.gov/lmk/tornado_climatology_barren"
+  },
+  {
+   "field": "place.risks.storm.note",
+   "claim": "January 2009 ice storm: Kentucky's largest power outage on record, 609,000 homes and businesses",
+   "url": "https://www.weather.gov/lmk/jan_2009_ice_and_snow"
+  },
+  {
+   "field": "place.risks.landslide.note",
+   "claim": "KGS receives an average of 24 cover-collapse reports a year; collapses damage buildings, roads and farm ponds; annual cost 20 to 84 million dollars",
+   "url": "https://www.uky.edu/KGS/karst/karst_damage.php"
+  },
+  {
+   "field": "place.nearbyContrasts[0]",
+   "claim": "Park center 16 km west of Cave City via KY 70; visitor center at 722 ft (220 m)",
+   "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+  },
+  {
+   "field": "place.nearbyContrasts[0]",
+   "claim": "Temperature deep in the cave is a constant 54°F (12°C)",
+   "url": "https://www.nps.gov/maca/planyourvisit/weather.htm"
+  },
+  {
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "Cave City population 2,356 (2020); site acquired 1853 by Knob City Land Company as a resort town",
+   "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky"
+  },
+  {
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Glasgow population 15,014 (2020); county seat; 16 km southeast of Cave City",
+   "url": "https://en.wikipedia.org/wiki/Glasgow,_Kentucky"
+  },
+  {
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Horse Cave population 2,212 (2020); cave on the south side of Main Street; Hidden River Cave",
+   "url": "https://en.wikipedia.org/wiki/Horse_Cave,_Kentucky"
+  },
+  {
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Munfordville population 1,686 (2020); Hart County seat; 8 miles (13 km) north of Horse Cave on U.S. 31W",
+   "url": "https://en.wikipedia.org/wiki/Munfordville,_Kentucky"
+  },
+  {
+   "field": "place.settlementsWithinZone[4]",
+   "claim": "Park City population 614 (2020); formerly Glasgow Junction; I-65 Exit 48 direct access to the park",
+   "url": "https://en.wikipedia.org/wiki/Park_City,_Kentucky"
+  },
+  {
+   "field": "place.settlementsWithinZone[5]",
+   "claim": "Brownsville population 875 (2020); Edmonson County seat; certified Kentucky Trail Town",
+   "url": "https://en.wikipedia.org/wiki/Brownsville,_Kentucky"
+  },
+  {
+   "field": "place.thingsToDo[0]",
+   "claim": "Cave tours require tickets, can sell out weeks in advance; cave about 54°F; bring a light jacket",
+   "url": "https://www.nps.gov/maca/planyourvisit/cave-tours.htm"
+  },
+  {
+   "field": "place.thingsToDo[1]",
+   "claim": "Cedar Sink Trail listed among south-side trails; Cedar Sink is a massive sinkhole with a small river entering and disappearing",
+   "url": "https://www.nps.gov/maca/planyourvisit/visitor-center-area-and-south-side-trails.htm"
+  },
+  {
+   "field": "place.thingsToDo[2]",
+   "claim": "Railroad opened 1886, final run August 1, 1931; trail 9 miles (14.4 km), gravel, from Park City to the visitor center area",
+   "url": "https://www.nps.gov/thingstodo/mammoth-cave-railroad-bike-and-hike-trail.htm"
+  },
+  {
+   "field": "place.thingsToDo[3]",
+   "claim": "Hidden River Cave / American Cave Museum in Horse Cave",
+   "url": "https://en.wikipedia.org/wiki/Horse_Cave,_Kentucky"
+  },
+  {
+   "field": "place.thingsToDo[4]",
+   "claim": "Paddling the Green and Nolin rivers through the park",
+   "url": "https://www.nationalparkstraveler.org/park/subpage/paddling-fishing-bicycling-and-horseback-riding-mammoth-cave-national-park"
+  },
+  {
+   "field": "place.thingsToDo[4]",
+   "claim": "Green River in the park designated a Kentucky Wild River",
+   "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+  },
+  {
+   "field": "place.thingsToDo[5]",
+   "claim": "International Dark Sky Park, October 28, 2021; fields and parking lots near the visitor center suggested",
+   "url": "https://www.nps.gov/maca/planyourvisit/stargazing.htm"
+  },
+  {
+   "field": "place.thingsToDo[6]",
+   "claim": "Wigwam Village Motel built 1937, National Register, second of seven, one of three remaining",
+   "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Bowling Green 31 miles (50 km) southwest; Louisville 85 miles (137 km) north via I-65",
+   "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "Kentucky warming in last 20 years; spring rainfall likely to increase; runoff and recharge likely to decline 2.5 to 5 percent; more hot days; longer frost-free seasons; corn yields reduced by heat",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf"
+  },
+  {
+   "field": "profile.deepSections[0]",
+   "claim": "St. Louis and Ste. Genevieve limestone; sandstone cap in the Mammoth Cave area; Big Clifty Sandstone hard for water to penetrate, upper passages dry",
+   "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+  },
+  {
+   "field": "profile.deepSections[0]",
+   "claim": "6,373 topographic and lidar-identified sinkholes in Barren County",
+   "url": "https://hazards.bradd.org/?p=94"
+  },
+  {
+   "field": "profile.deepSections[0]",
+   "claim": "Cave City named for a cave in town limits; Sink Hole Spring used by the railroad and the only water supply for the town",
+   "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky"
+  },
+  {
+   "field": "profile.deepSections[0]",
+   "claim": "Hidden River Cave stream was used to power a dynamo",
+   "url": "https://en.wikipedia.org/wiki/Horse_Cave,_Kentucky"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Park visitation 747,042 in 2024",
+   "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Peter Sinks and Grünloch sinkholes hold cold records through trapped inversions",
+   "url": "https://en.wikipedia.org/wiki/Cold-air_pool"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "USCRN station KY Bowling Green 21 NNE installed in the park in 2004",
+   "url": "https://www.nps.gov/maca/planyourvisit/weather.htm"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Croghan tuberculosis hospital 1842–43, died 1849; bats estimated 9–12 million in the Historic Section, now a few thousand at best",
+   "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+  },
+  {
+   "field": "profile.deepSections[3]",
+   "claim": "Hart County lidar study: 2,633 cover-collapse sinkholes 2014–2023; sinkholes across farmland after 2021 flooding",
+   "url": "https://www.preventionweb.net/quick/102851"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Human history from 12,000 years ago; cave exploration 5,000–4,000 years ago; mineral mining by 1200 BCE, declining after 200 BCE; seven affiliated nations named",
+   "url": "https://www.nps.gov/maca/learn/historyculture/native-americans.htm"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Barren County founded December 20, 1798",
+   "url": "https://en.wikipedia.org/wiki/Barren_County,_Kentucky"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Saltpeter mining around the War of 1812; Knob City Land Company 1853; first train 1859; incorporated 1866",
+   "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Three Forks stagecoach station by 1827; Glasgow Junction",
+   "url": "https://en.wikipedia.org/wiki/Park_City,_Kentucky"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Barren County is the largest beef producing county in Kentucky",
+   "url": "https://kers.ca.uky.edu/core/reports/Story/s/13232/2023"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "Stephen Bishop introduced to the cave in 1838, first to cross the Bottomless Pit, early maps; thousands forced to move; over 600 parcels; park established July 1, 1941",
+   "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+  },
+  {
+   "field": "history.deep",
+   "claim": "Kentucky Cave Wars and cappers; Kämper 1908 map with Ed Bishop; Morrison entrances 1920s; Floyd Collins 1925; 27,402 acres (11,089 ha) by May 22, 1936 and 45,310 acres (18,340 ha) in 1941; C-3 expedition 1954; CRF 1957; connection September 9, 1972; WHS 1981, Biosphere Reserve 1990, Dark Sky Park 2021",
+   "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+  },
+  {
+   "field": "hero.file",
+   "claim": "NPS photograph, public domain, 4,032 × 3,024 px: Doyel Valley Overlook in Winter, Mammoth Cave National Park",
+   "url": "https://commons.wikimedia.org/wiki/File:Doyel_Valley_Overlook_in_Winter_(2c65fe35-433b-4f46-a6a0-cbebe651fbf3).jpg"
+  }
+ ]
 }

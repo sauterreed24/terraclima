@@ -23,9 +23,9 @@
    "sea-breeze",
    "hurricane-track"
   ],
-  "summaryShort": "Classic New England shore — delayed spring, milder peaks than Hartford, nor’easter surf in winter.",
+  "summaryShort": "A drawbridge village on a tidal river behind Fishers Island Sound: late, foggy springs, sea-breeze summers, long mild autumns, and nor'easter surf in winter.",
   "summaryImmersive": "Mystic sits on a tidal river that opens onto Fishers Island Sound, on the eastern Connecticut coast. The water sets the pace of the seasons. Spring is cool and often foggy, summer afternoons average about 26°C with a sea breeze, and autumn stays mild into October. Winter is milder than inland Connecticut, with afternoons near 5°C and nights near −4°C, and storms often bring rain or a wet mix where the hills get snow. About 1200 mm of precipitation falls evenly through the year. The village is close to sea level, and storm surge from hurricanes and nor'easters is the main risk; the 1938 hurricane is still the benchmark.",
-  "whyDistinct": "Dual-sound exposure tightens maritime influence vs inland Connecticut.",
+  "whyDistinct": "Mystic lies on a 5.5 km tidal estuary that opens onto Fishers Island Sound, at the eastern end of Long Island Sound, with Fishers Island about 3 km off the Connecticut shore. The salt water at its door warms and cools far more slowly than the land. In spring the cold Sound chills onshore air, so warmth arrives late and often with fog; in summer an afternoon sea breeze caps the heat that builds inland; in autumn the stored warmth delays the first frosts. The same open water gives hurricanes and nor'easters an unobstructed path to push surge up the river.",
   "climate": {
    "tempHighC": [
     3,
@@ -94,7 +94,8 @@
     5,
     6.5
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "Glaciers left this shore with stony, acid loams formed in glacial till, pockets of sandy, fast-draining outwash, and tidal-marsh peat at the water's edge. Expect rocks when digging, and salt spray on exposed lots."
   },
   "growability": {
    "score": 58,
@@ -106,7 +107,9 @@
    ],
    "tricky": [
     "Dry lavender"
-   ]
+   ],
+   "orchard": "Apples and pears fit the roughly 200-day frost-free season; the slow maritime spring holds back bloom, while fog and summer humidity raise disease pressure.",
+   "homeGarden": "Soil warms slowly beside the cold Sound, so tomatoes and other heat-lovers go in late; on windy, salty lots tough shrubs such as Rosa rugosa are the safer choice."
   },
   "risks": {
    "wildfire": {
@@ -115,7 +118,8 @@
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Low streets beside the tidal river flood during coastal storms, and heavy downpours have become markedly more frequent across the Northeast."
    },
    "drought": {
     "level": "low",
@@ -127,7 +131,8 @@
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "January nights average −5°C and frost comes on about 100 nights a year, though the Sound blunts the deepest inland cold."
    },
    "smoke": {
     "level": "low",
@@ -135,7 +140,8 @@
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Nor'easters arrive most winters; hurricanes are rare but severe, notably 1938 and Carol in 1954, which came ashore near Groton."
    },
    "landslide": {
     "level": "low",
@@ -143,7 +149,8 @@
    },
    "coastal": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The 1938 hurricane's storm tide at New London, 3.2 m above mean lower low water, still stands as the record there."
    }
   },
   "scores": {
@@ -177,9 +184,97 @@
    "seaport museum",
    "sailing"
   ],
-  "whoWouldLove": "Coastal New England without big-city scale.",
-  "whoMightNot": "Budget retirees; sun-belt seekers.",
-  "confidence": "high"
+  "whoWouldLove": "Sailors, paddlers and walkers who want four distinct seasons softened by salt water, in a small village with a rail stop on the Northeast Corridor.",
+  "whoMightNot": "People wanting hot, dry summers or dependable snow, anyone worn down by summer visitor traffic, and buyers unwilling to weigh flood risk on low streets.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Mystic",
+    "role": "village",
+    "population": "4,348 (2020)",
+    "note": "A village without its own government, split by the Mystic River between the towns of Groton and Stonington; the median age at the 2020 census was 58."
+   },
+   {
+    "name": "Stonington Borough",
+    "role": "village",
+    "population": "976 (2020)",
+    "note": "Compact harbour settlement and centre of the town of Stonington, home to Connecticut's last commercial fishing fleet."
+   },
+   {
+    "name": "Noank",
+    "role": "village",
+    "population": "1,654 (2020)",
+    "note": "Dense historic village on a small, steep peninsula at the mouth of the Mystic River, with a long tradition of lobstering, boatbuilding and oyster farming."
+   },
+   {
+    "name": "Groton",
+    "role": "hub",
+    "population": "38,411 (2020)",
+    "note": "Town on the Thames River that takes in the western half of Mystic; home of the Electric Boat submarine yard and the Naval Submarine Base."
+   },
+   {
+    "name": "Stonington",
+    "role": "town",
+    "population": "18,335 (2020)",
+    "note": "The town east of the river, covering eastern Mystic, the borough and the village of Pawcatuck."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Mystic Seaport Museum",
+    "kind": "historic",
+    "season": "year-round; fullest programme in summer",
+    "note": "A 7.7 ha riverside museum with more than 60 historic buildings arranged as a nineteenth-century seaport, a working shipyard and the 1841 whaleship Charles W. Morgan."
+   },
+   {
+    "label": "Mystic Aquarium",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Opened in 1973; keeps the only beluga whales in New England, along with Steller sea lions and African penguins."
+   },
+   {
+    "label": "Mystic River Bascule Bridge",
+    "kind": "urban",
+    "season": "May to October for openings",
+    "note": "The 1922 drawbridge at the centre of the village opens at 40 minutes past each daylight hour from 1 May to 31 October, and on demand."
+   },
+   {
+    "label": "Bluff Point State Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A 326 ha undeveloped peninsula in Groton with a barrier beach, bluffs, forest and tidal wetlands; nearly every cottage that once stood here was destroyed in the 1938 hurricane."
+   },
+   {
+    "label": "Barn Island Wildlife Management Area",
+    "kind": "wildlife",
+    "season": "spring and autumn for birds",
+    "note": "About 410 ha of salt marsh and coastal forest in Stonington, described by Audubon Connecticut as the state's largest coastal wildlife management area."
+   },
+   {
+    "label": "Stonington Harbor Light",
+    "kind": "historic",
+    "season": "check museum opening season",
+    "note": "A granite lighthouse built in 1840 on Stonington Point; it has housed the Stonington Historical Society's museum since 1925."
+   },
+   {
+    "label": "Haley Farm State Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Former farm in Groton crossed by old stone walls; a bike trail laid out in 1975 between Mystic and Noank runs through it."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "block-island-ri",
+    "label": "Block Island (offshore, open Atlantic)",
+    "note": "Surrounded by ocean, the island runs a little cooler in summer (afternoons near 25°C against 26°C) and milder in winter, with frost on about 90 nights a year instead of roughly 100."
+   },
+   {
+    "placeId": "norfolk-ct",
+    "label": "Norfolk (northwest Connecticut hills, about 430 m)",
+    "note": "Away from the water and far higher, Norfolk's winter afternoons average about 1°C and nights −9°C, frost comes on about 155 nights, and yearly precipitation is near 1,470 mm against Mystic's 1,200 mm."
+   }
+  ]
  },
  "experience": {
   "feel": "Mystic feels like New England with the sea's hand on the thermostat. On a tidal river opening onto Fishers Island Sound, it gets a slow, foggy spring, sea-breeze summers that stay near 27°C while inland Connecticut swelters, and raw, gray winters when nor'easters drive surf into the coves — with rain spread evenly through every month of the year.",
@@ -204,20 +299,105 @@
     "label": "PRISM Climate Group — gridded 1991–2020 normals",
     "kind": "prism",
     "url": "https://prism.oregonstate.edu/"
+   },
+   {
+    "label": "NWS New York — The Great New England Hurricane of 1938",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/okx/1938HurricaneHome",
+    "note": "Landfall, forward speed and the New London record storm tide."
+   },
+   {
+    "label": "NWS Boston — The Great New England Hurricane of 1938",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/box/1938hurricane",
+    "note": "Fires in New London and Mystic."
+   },
+   {
+    "label": "Wikipedia — Mystic, Connecticut",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mystic,_Connecticut",
+    "note": "Village status, 2020 census, rail service."
+   },
+   {
+    "label": "Wikipedia — Mystic River (Connecticut)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mystic_River_(Connecticut)"
+   },
+   {
+    "label": "Wikipedia — Bluff Point State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bluff_Point_State_Park"
+   },
+   {
+    "label": "Wikipedia — Hurricane Carol",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Carol"
+   },
+   {
+    "label": "Wikipedia — Climate change in Connecticut (EPA 2016 summary)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Connecticut"
+   },
+   {
+    "label": "Wikipedia — Fishers Island, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fishers_Island,_New_York"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Measured: storm-tide and sea-level figures come from the NOAA tide gauge at New London as reported by the National Weather Service and NOAA, and populations are 2020 census counts. Estimated: temperatures, precipitation, frost counts and snow-cover days are 1996–2025 means for a 1 km Daymet grid cell whose elevation is 17 m above the waterfront, not yet checked against the Groton–New London station; water temperatures are not measured here. Editorial: risk levels, scores, garden advice and the fit notes are judgments.",
   "climateChange": {
    "outlook2050": "Higher surge reach; warmer late summer water.",
    "outlook2100": "Marsh migration inland.",
    "keyShifts": [
     {
      "variable": "Sea level",
-     "direction": "up"
+     "direction": "up",
+     "note": "About 2.9 mm a year at New London since 1938; every coastal storm starts from a higher base."
+    },
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "EPA reports precipitation from extremely heavy storms in the Northeast up 70 percent since 1958."
+    },
+    {
+     "variable": "Winter cold and frost season",
+     "direction": "down",
+     "note": "Connecticut has warmed 1–2°C in the last century and spring is arriving earlier."
+    },
+    {
+     "variable": "Tidal wetland extent",
+     "direction": "down",
+     "note": "Marshes are squeezed between rising water and developed shoreline that blocks inland migration."
     }
    ],
    "resilienceNote": "Historic port infrastructure is exposed."
-  }
+  },
+  "deepSections": [
+   {
+    "id": "the-sound-as-thermostat",
+    "title": "The Sound as thermostat",
+    "paragraphs": [
+     "Fishers Island lies about 3 km off this shore, and between it and the mainland the Sound stays cold well into spring. Onshore air is chilled from below, so March afternoons average only 9°C and April's 14°C, and fog forms when milder air crosses the cold water. By summer the relationship reverses in the village's favour: afternoons average 26°C, peaking near 27°C in July, the gridded record shows almost no days above 35°C, and only about 18 nights a year stay above 20°C.",
+     "Autumn is when the stored heat is paid back. September afternoons still average 23°C and October's 18°C, and the frost-free season runs to about 200 days. Winter is cold but not severe by New England standards: afternoons near 5°C, nights near −4°C, frost on roughly 100 nights, and snow on the ground for about six weeks in the gridded record, less dependably than inland. Precipitation totals about 1,200 mm and is spread evenly, with every month receiving between roughly 85 and 115 mm."
+    ]
+   },
+   {
+    "id": "surge-1938-1954-and-a-rising-baseline",
+    "title": "Surge: 1938, 1954 and a rising baseline",
+    "paragraphs": [
+     "The hurricane of 21 September 1938 crossed Long Island and struck southern Connecticut as a Category 3 storm moving at about 76 km/h. The storm tide at New London reached 3.2 m above mean lower low water, a record that still stands, and fires started by downed power lines burned parts of New London and Mystic. At Bluff Point in Groton nearly every summer cottage was destroyed. Hurricane Carol followed on 31 August 1954, making landfall near Groton and wrecking nine in ten homes at Groton Long Point.",
+     "Those storms arrived on a lower sea. NOAA's New London tide gauge shows relative sea level rising at about 2.9 mm a year since 1938, roughly 25 cm in all, so the same surge today would reach further. The Environmental Protection Agency notes that tidal wetlands, which blunt coastal flooding, are especially exposed because shoreline development stops them from moving inland, and that about a third of New England's coastal wetlands have been lost since the early 1800s. For a buyer, the practical question is the elevation of the individual street."
+    ]
+   },
+   {
+    "id": "ledge-marsh-and-working-water",
+    "title": "Ledge, salt marsh and working water",
+    "paragraphs": [
+     "The ice sheets that shaped New England left this coast with glacial till over hard bedrock rather than deep sand, so the shoreline is a sequence of rocky points, small coves and salt marsh. Bluff Point, protected as a coastal reserve since 1975, was described by the state as the last significant stretch of undeveloped shoreline in Connecticut, with a barrier beach, tidal wetlands and wooded bluffs. To the east, Barn Island holds a large tract of salt marsh and coastal forest. More than 200 bird species have been recorded at Bluff Point alone, and tidal wetlands of this kind are the habitat of ospreys and herons.",
+     "The water is still worked as well as watched. Stonington Borough keeps the state's last commercial fishing fleet, and Noank has lobster shacks and oyster aquaculture beside its boatyards. In Mystic the 1922 bascule bridge lifts for river traffic every hour through the boating season, briefly stopping Main Street, and Amtrak's Northeast Regional trains call at the village station. Across the town line, the submarine shipyard and naval base at Groton work year-round, a counterweight to the seasonal visitor trade."
+    ]
+   }
+  ]
  },
  "history": {
   "why": "Mystic sits on a tidal river between Long Island Sound and Block Island Sound, so marine air is the default, not a sea-breeze special. Spring lags inland Connecticut; summer peaks stay milder than Hartford’s. Fog, drizzle, and nor’easter surf set the winter texture. Tropical cyclones are infrequent but the 1938 hurricane is still the local memory of what a surge can do to an estuary village. Dual-sound exposure tightens the maritime influence. The Dfb label hides how much the water paces the year.",
@@ -256,5 +436,187 @@
  "hero": {
   "file": "Mystic, Connecticut aerial view.jpg",
   "alt": "Aerial view of Mystic on Fishers Island Sound in Connecticut"
- }
+ },
+ "draftSources": [
+  {
+   "field": "place.whyDistinct",
+   "claim": "Mystic River is a 3.4 mi (5.5 km) estuary emptying into Fishers Island Sound",
+   "url": "https://en.wikipedia.org/wiki/Mystic_River_(Connecticut)"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Fishers Island lies at the eastern end of Long Island Sound, 2 mi (about 3 km) off the southeastern coast of Connecticut",
+   "url": "https://en.wikipedia.org/wiki/Fishers_Island,_New_York"
+  },
+  {
+   "field": "place.whoWouldLove",
+   "claim": "Amtrak Northeast Regional stops at Mystic station",
+   "url": "https://en.wikipedia.org/wiki/Mystic,_Connecticut"
+  },
+  {
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "Mystic CDP population 4,348 (2020); median age 58.0; village in Groton and Stonington",
+   "url": "https://en.wikipedia.org/wiki/Mystic,_Connecticut"
+  },
+  {
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Stonington borough population 976 (2020); town centre; last commercial fishing fleet in Connecticut",
+   "url": "https://en.wikipedia.org/wiki/Stonington_(borough),_Connecticut"
+  },
+  {
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Noank population 1,654 (2020); small, steep peninsula at the mouth of the Mystic River; fishing, lobstering, boatbuilding, oyster aquaculture",
+   "url": "https://en.wikipedia.org/wiki/Noank,_Connecticut"
+  },
+  {
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Groton town population 38,411 (2020); on the Thames River; General Dynamics Electric Boat; Naval Submarine Base New London",
+   "url": "https://en.wikipedia.org/wiki/Groton,_Connecticut"
+  },
+  {
+   "field": "place.settlementsWithinZone[4]",
+   "claim": "Stonington town population 18,335 (2020); includes the borough, Pawcatuck and the eastern half of Mystic",
+   "url": "https://en.wikipedia.org/wiki/Stonington,_Connecticut"
+  },
+  {
+   "field": "place.thingsToDo[0]",
+   "claim": "Mystic Seaport: 19-acre (7.7 ha) site, more than 60 historic buildings, re-created 19th-century seaport village; Charles W. Morgan",
+   "url": "https://en.wikipedia.org/wiki/Mystic_Seaport"
+  },
+  {
+   "field": "place.thingsToDo[1]",
+   "claim": "Mystic Aquarium opened October 6, 1973; only beluga whales in New England; Steller sea lions; African penguins",
+   "url": "https://en.wikipedia.org/wiki/Mystic_Aquarium"
+  },
+  {
+   "field": "place.thingsToDo[2]",
+   "claim": "Bridge built 1922; from May 1 to October 31 opens hourly during daylight at 40 minutes past the hour and on demand",
+   "url": "https://en.wikipedia.org/wiki/Mystic_River_Bascule_Bridge"
+  },
+  {
+   "field": "place.thingsToDo[3]",
+   "claim": "Bluff Point: 806 acres (326 ha), undeveloped peninsula, barrier beach, steep cliffs, forest, tidal wetlands; 1938 hurricane destroyed nearly every building; Coastal Reserve 1975",
+   "url": "https://en.wikipedia.org/wiki/Bluff_Point_State_Park"
+  },
+  {
+   "field": "place.thingsToDo[4]",
+   "claim": "Barn Island WMA: about 1,013 acres (410 ha); largest coastal wildlife management area in Connecticut; salt marsh and deciduous forest (search result read, page not opened)",
+   "url": "https://ct.audubon.org/node/4686"
+  },
+  {
+   "field": "place.thingsToDo[5]",
+   "claim": "Stonington Harbor Light built 1840 of granite on Stonington Point; museum of the Stonington Historical Society since 1925",
+   "url": "https://en.wikipedia.org/wiki/Stonington_Harbor_Light"
+  },
+  {
+   "field": "place.thingsToDo[6]",
+   "claim": "Haley Farm: stone walls built by Caleb Haley; 1975 bike trail from Mystic to Noank passes through the park",
+   "url": "https://en.wikipedia.org/wiki/Haley_Farm_State_Park"
+  },
+  {
+   "field": "place.nearbyContrasts[0]",
+   "claim": "Block Island figures from the atlas data sheet for block-island-ri (Daymet 1996–2025): summer highs 25.1°C, winter lows −2.6°C, 90 frost days",
+   "url": "https://daymet.ornl.gov/"
+  },
+  {
+   "field": "place.nearbyContrasts[1]",
+   "claim": "Norfolk figures from the atlas data sheet for norfolk-ct (Daymet 1996–2025): winter 0.7/−8.6°C, 155 frost days, 1,472 mm, 427 m",
+   "url": "https://daymet.ornl.gov/"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Glacial activity left glacial till across New England; eastern Connecticut lacks the soft river-valley sediments",
+   "url": "https://en.wikipedia.org/wiki/Geology_of_Connecticut"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Canton and Charlton very stony soils mapped in Stonington; Canton formed in loamy mantle over sandy till (search result read, page not opened)",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CANTON.html"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "Groton series: excessively drained sandy and gravelly soils in stratified glacial drift (search result read, page not opened)",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GROTON.html"
+  },
+  {
+   "field": "place.risks.flood.note",
+   "claim": "EPA: precipitation from extremely heavy storms has increased 70 percent since 1958 in the Northeast",
+   "url": "https://en.wikipedia.org/wiki/Climate_change_in_Connecticut"
+  },
+  {
+   "field": "place.risks.storm.note",
+   "claim": "Hurricane Carol made landfall near Groton on August 31, 1954; ninety percent of homes in Groton Long Point destroyed",
+   "url": "https://en.wikipedia.org/wiki/Hurricane_Carol"
+  },
+  {
+   "field": "place.risks.coastal.note",
+   "claim": "Storm tide at New London was 10.58 ft MLLW (3.2 m), a record that still remains",
+   "url": "https://www.weather.gov/okx/1938HurricaneHome"
+  },
+  {
+   "field": "profile.deepSections[1].paragraphs[0]",
+   "claim": "September 21, 1938; hit Long Island and southern Connecticut; forward speed 47 mph (76 km/h); Category 3",
+   "url": "https://www.weather.gov/okx/1938HurricaneHome"
+  },
+  {
+   "field": "profile.deepSections[1].paragraphs[0]",
+   "claim": "Downed power lines caused catastrophic fires in sections of New London and Mystic",
+   "url": "https://www.weather.gov/box/1938hurricane"
+  },
+  {
+   "field": "profile.deepSections[1].paragraphs[0]",
+   "claim": "Bluff Point cottages destroyed on September 21, 1938",
+   "url": "https://en.wikipedia.org/wiki/Bluff_Point_State_Park"
+  },
+  {
+   "field": "profile.deepSections[1].paragraphs[1]",
+   "claim": "New London relative sea level trend 2.93 mm/yr, 1938–2024 (NOAA table; search result read, PDF not opened)",
+   "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+  },
+  {
+   "field": "profile.deepSections[1].paragraphs[1]",
+   "claim": "EPA: tidal wetlands vulnerable; shoreline development prevents inland migration; about one third of New England's coastal wetlands destroyed since the early 1800s; wetlands habitat for osprey and heron",
+   "url": "https://en.wikipedia.org/wiki/Climate_change_in_Connecticut"
+  },
+  {
+   "field": "profile.deepSections[2].paragraphs[0]",
+   "claim": "Glacial till across New England",
+   "url": "https://en.wikipedia.org/wiki/Geology_of_Connecticut"
+  },
+  {
+   "field": "profile.deepSections[2].paragraphs[0]",
+   "claim": "State sought Bluff Point as the 'last remaining significant portion of undeveloped shoreline in Connecticut'; Coastal Reserve established 1975",
+   "url": "https://en.wikipedia.org/wiki/Bluff_Point_State_Park"
+  },
+  {
+   "field": "profile.deepSections[2].paragraphs[0]",
+   "claim": "More than 200 species of birds observed at Bluff Point",
+   "url": "https://en.wikipedia.org/wiki/Bluff_Point_State_Park"
+  },
+  {
+   "field": "profile.deepSections[2].paragraphs[1]",
+   "claim": "Stonington has the last commercial fishing fleet in Connecticut",
+   "url": "https://en.wikipedia.org/wiki/Stonington_(borough),_Connecticut"
+  },
+  {
+   "field": "profile.deepSections[2].paragraphs[1]",
+   "claim": "Noank: seaside lobster shacks and oyster aquaculture operations",
+   "url": "https://en.wikipedia.org/wiki/Noank,_Connecticut"
+  },
+  {
+   "field": "profile.deepSections[2].paragraphs[1]",
+   "claim": "Bridge built 1922, opens hourly May 1–October 31",
+   "url": "https://en.wikipedia.org/wiki/Mystic_River_Bascule_Bridge"
+  },
+  {
+   "field": "profile.deepSections[2].paragraphs[1]",
+   "claim": "Electric Boat and Naval Submarine Base New London are in Groton",
+   "url": "https://en.wikipedia.org/wiki/Groton,_Connecticut"
+  },
+  {
+   "field": "profile.climateChange.keyShifts[2]",
+   "claim": "EPA: Connecticut has warmed two to three degrees F in the last century; spring arriving earlier",
+   "url": "https://en.wikipedia.org/wiki/Climate_change_in_Connecticut"
+  }
+ ]
 }
