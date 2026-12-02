@@ -21,11 +21,13 @@
  * match exactly between two runs.
  */
 import { spawn, execSync, type ChildProcess } from "node:child_process";
-import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
+import { mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs";
 import { gzipSync } from "node:zlib";
 import { join } from "node:path";
 import { chromium, type Browser, type BrowserContext, type Page } from "playwright-core";
 import { PLACES } from "../src/data/places";
+import { rankPlaces } from "../src/lib/scoring";
+import { gateFailures } from "../scripts/corpus/gate";
 import { runScenarioRanking } from "../src/lib/climate-processor";
 import RECORDS from "../src/data/generated/climate-v2/records.json" with { type: "json" };
 import { assessLiveFit } from "../src/lib/live-fit";
@@ -1300,13 +1302,35 @@ async function section2050(browser: Browser) {
   for (const e of errs.slice(0, 8)) console.log(`        ${e}`);
 }
 
+// ---------------------------------------------------------------- S9 place quality (Node, fast)
+function sectionQuality() {
+  console.log("\nS9 place quality (flagship gate; hand-entered values not presented as measured)");
+  const dir = "data/corpus/places/";
+  const entries = readdirSync(dir).filter(f => f.endsWith(".json")).map(f => JSON.parse(readFileSync(dir + f, "utf8")));
+  const passing = entries.filter(e => gateFailures(e).length === 0).map(e => e.id as string);
+  // Ratchet: the number of flagship places may only grow (floor kept in data/corpus/expected-count.json).
+  const floor = (JSON.parse(readFileSync("data/corpus/expected-count.json", "utf8")) as { flagship?: number }).flagship ?? 0;
+  record("S9a", "places at flagship depth with an independent claim check on file (floor = last recorded count)", `${passing.length} of ${entries.length}`, `>= ${floor}`, passing.length >= floor, { passing });
+  const mislabelled: string[] = [];
+  const receipts = JSON.parse(readFileSync("src/data/generated/research/receipts.json", "utf8")) as { receipts: Array<{ placeId: string; claims: Array<{ id: string; method: string }> }> };
+  for (const r of receipts.receipts) for (const c of r.claims) if (c.id.endsWith("-claim-scores") && c.method === "calculated") mislabelled.push(`${r.placeId}: receipt calls hand-entered ratings calculated`);
+  for (const row of rankPlaces("sunniest-winters", PLACES)) if (/station record|measured/i.test(row.note ?? "")) mislabelled.push(`${row.place.id}: winter sunshine note says "${row.note}"`);
+  for (const p of PLACES) {
+    const ls = p.liveSignals;
+    if (ls?.housingBasis === "census-acs" && (ls.homeValueToIncomeRatio == null || !ls.housingGeography)) mislabelled.push(`${p.id}: census basis without a ratio or geography`);
+    if (p.country !== "USA" && ls?.housingBasis) mislabelled.push(`${p.id}: non-US place claims a census basis`);
+  }
+  record("S9d", "hand-entered values presented as measured or calculated (ratings in receipts, sunshine notes, housing basis)", mislabelled.length, "0", mislabelled.length === 0, mislabelled.slice(0, 20));
+}
+
 // ---------------------------------------------------------------- main
 async function main() {
   const started = Date.now();
   if (want("search")) sectionSearch();
   if (want("notes") || want("accuracy")) sectionNotes();
+  if (want("notes") || want("data") || want("quality")) sectionQuality();
   let browser: Browser | null = null;
-  const nodeOnly = ONLY != null && ONLY.every(x => x === "search" || x === "notes");
+  const nodeOnly = ONLY != null && ONLY.every(x => x === "search" || x === "notes" || x === "quality");
   if (!nodeOnly) try {
     await startServer();
     browser = await chromium.launch({ executablePath: chromePath() });
