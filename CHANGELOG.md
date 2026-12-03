@@ -4,6 +4,23 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Figures that say what they are
+
+- **Housing cost from the Census, for every US place:** profiles now show the median home value, home value against household income, median rent and the share of renters paying 30% or more of income, from the Census Bureau’s 2020–2024 survey for the named town or county. The housing-pressure bar for US places is that ratio ranked among the atlas’s US places. Before, the bar was a hand-entered number described as coming from public sources.
+- **Estimates are labelled as estimates:** housing pressure for Canada and Mexico, and remoteness everywhere, are editor’s estimates and now say so. No hospital or airport travel times are claimed where none were measured.
+- **Sunshine is no longer called “measured”:** the sunshine percentages some places carry have no sunshine recorder behind them, so rankings, profiles, Compare and exports call them an editor’s figure (export column `sunshine_basis`: `editor` instead of `station`). Humidity, which comes from the climate grid, is no longer described as measured either.
+- **Ratings are opinions:** the sources panel no longer says the comfort, resilience, growability and similar ratings were calculated. They are editor’s ratings.
+
+### Deeper, checked profiles
+
+- **Six places rewritten to full depth and checked line by line:** Prescott, Leavenworth, Ellensburg, Savannah, Tucson and Mystic now have nearby towns, things to do, nearby contrasts, a note on every notable risk, soil and garden notes and at least three In depth chapters. A second, independent pass then checked 757 statements against the climate records and opened sources: 263 were corrected and 73 removed, many of them in text that was already there (wrong distances, dates and a few invented-looking historical details).
+- **Search:** typing several words no longer surfaces a place just because its text has longer words starting with the same letters (“big sur” matching “Bight … surge”).
+- **Feet and inches:** tide and storm-surge heights now convert in US units.
+
+### Lighter first load
+
+- **About a sixth less to download before the first card:** the “what it feels like” text for every place now loads with a profile (and joins search a moment after start-up) instead of with the first screen. First-load JavaScript fell from about 651 KB to about 550 KB compressed. If you press Enter on a search before that text has arrived, the app waits up to four seconds so the right place opens.
+
 ### The map shows the real terrain
 
 - **Real shaded relief:** the land on the map is now drawn from measured elevation, not a decorative texture and hand-placed shadows. Ranges, plateaus, valleys and basins sit where they are: the Rockies, Sierra, Cascades, Appalachians and Sierra Madre, and gentler country such as the Ozarks, the Black Hills and the Cumberland Plateau. Colour shows height only (dark teal lowlands, olive and ochre uplands, pale summits), light falls from the upper left, and the sea is tinted by depth.
