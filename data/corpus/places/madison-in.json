@@ -1,0 +1,1389 @@
+{
+ "id": "madison-in",
+ "group": "usa-8",
+ "place": {
+  "id": "madison-in",
+  "tier": "A",
+  "country": "USA",
+  "region": "Indiana",
+  "municipality": "Madison",
+  "name": "Madison (Ohio River)",
+  "lat": 38.7583,
+  "lon": -85.3972,
+  "elevationM": 264,
+  "reliefContext": "Ohio River valley floor at about 150 m, under bluffs and a rolling upland that rise roughly 120 m above it; Clifty Creek canyon cuts from a rim near 240 m down to the river. The listed elevation of 264 m, and the climate record, belong to the hilltop.",
+  "biome": "Deciduous hardwood forest on the river bluffs and canyon slopes, tulip poplar among the native timber; farmsteads and town on the upland",
+  "koppen": "Cfa / Dfa margin",
+  "archetypes": [
+   "river-valley-moderation",
+   "canyon-sheltered"
+  ],
+  "drivers": [
+   "river-moderation",
+   "aspect-slope",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "An antebellum river port on the Ohio’s north bank, with a newer town about 120 m above it and a canyon alongside that sees the sun only around midday.",
+  "summaryImmersive": "Madison is built on two levels. The old port lies on the Ohio River’s valley floor, 133 blocks of nineteenth-century buildings between the water and the bluff. The newer town spreads across the upland about 120 m higher; North Madison, a separate town until it was annexed in 1952, is part of it. The climate record here describes that hilltop: July afternoons near 30°C with nights near 18°C, January days near 4°C with nights near −5°C, and about 1,400 mm of precipitation spread through the year, heaviest in April and May. No long weather record was found for the valley floor, so its differences from the hilltop are expected from the terrain, not measured. West of town, Clifty Creek has cut a canyon where the sun reaches the floor only around midday. The river that made the town also floods its lowest streets.",
+  "whyDistinct": "Relief is what separates Madison from the towns on the plain to its north. The Ohio has cut its valley about 120 m into the upland, so one city holds a river-level terrace, a steep wooded bluff and a hilltop. A wide river would be expected to store heat and keep valley air humid, and on calm clear nights cooler air to drain off the upland through hollows such as Clifty canyon; the canyon floor is reported to see the sun only around midday. Apart from that last observation, these are mechanisms the terrain implies, not effects measured here. The measured part is thinner: the gridded record describes the hilltop, and no long station record was found for the valley floor.",
+  "climate": {
+   "tempHighC": [
+    4.3,
+    7.2,
+    13,
+    19.2,
+    24,
+    28.2,
+    29.7,
+    29.4,
+    26.5,
+    19.9,
+    12.6,
+    6.8
+   ],
+   "tempLowC": [
+    -5.1,
+    -3.6,
+    0.8,
+    6.1,
+    11.8,
+    16.3,
+    18.3,
+    17.3,
+    13.3,
+    7.1,
+    1.3,
+    -2.4
+   ],
+   "precipMm": [
+    100.7,
+    94.8,
+    126,
+    144.5,
+    147.8,
+    134.6,
+    135.2,
+    99.2,
+    101.4,
+    100,
+    100.2,
+    110.7
+   ],
+   "annualPrecipMm": 1395.1,
+   "frostFreeDays": 186,
+   "gdd10": 2064,
+   "hardinessZone": "6b",
+   "diurnalSummerC": 11.8,
+   "diurnalWinterC": 9.8
+  },
+  "soil": {
+   "texture": "Silt loam on the upland, by the Cincinnati series type (regional series, not a site survey)",
+   "drainage": "good",
+   "phRange": [
+    5,
+    6.5
+   ],
+   "waterHolding": "moderate",
+   "notes": "Series-level description from USDA official series descriptions seen as search results, not a parcel survey, and no source read confirms which series lie under any given lot in Madison. The Cincinnati series of the Ohio–Indiana–Kentucky till plains is very deep and well drained, with a silt loam surface and a fragipan at moderate depth, on Illinoian till plains. The Eden series, described for hillsides over interbedded calcareous shale, siltstone and limestone, is moderately deep and slowly permeable. The pH range and the water-holding class are an editor's estimate, not published figures; test before planting."
+  },
+  "growability": {
+   "score": 70,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Sweet corn",
+    "Apples",
+    "Pears",
+    "Tulip poplar"
+   ],
+   "tricky": [
+    "Peaches (bloom-time freezes)",
+    "Plums (same spring-freeze exposure)",
+    "Sweet corn sown into soil colder than about 16°C"
+   ],
+   "orchard": "Apples and pears are the safer tree fruit. Purdue’s fruit newsletter has reported freezes after which fruit set on peaches and plums was almost non-existent while apples and pears seemed fine.",
+   "homeGarden": "About 186 frost-free days on the hilltop grid and rain in every month suit warm-season vegetables. Purdue advises waiting to sow sweet corn until the soil reaches about 16°C. Where the upland soil has a fragipan, expect it to slow roots and drainage; that is a property of the regional soil series, not a finding for any one garden."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Humid hardwood country with rain in every month; no large wildfire was found in the sources consulted."
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Applies to the riverfront, not the hilltop. A historical marker records that the Ohio crested at Madison on 27 January 1937 and stayed above flood stage for 18 days; in April 2025 floodwater covered parts of the city near downtown. NWS flood statements list the public landing as flooding first, with Vaughn Drive and the city campground at higher stages. EPA expects flood frequency in Indiana to rise."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Rain falls in every month, but EPA expects more severe summer droughts in Indiana even as springs get wetter."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The grid shows about one day a year above 35°C and roughly 22 nights above 20°C. EPA expects 5 to 15 more days above 35°C a year across much of Indiana within seventy years."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is near −19°C on the grid; Madison recorded −28°C in December 1989."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No nearby wildfire source was identified; EPA notes that warming makes ground-level ozone harder to control in Indiana."
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable",
+    "note": "The F4 tornado of 3 April 1974 destroyed about 300 homes on Madison’s northern edge and killed seven people in that area; the EF4 of 2 March 2012 killed three near Chelsea in the same county. NWS lists further F2 and F3 tornadoes in Jefferson County since 1965."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The bluff roads slide: INDOT has closed State Road 7 at Hanging Rock Hill and State Road 56 east of town for slide repairs, and the south entrance of Clifty Falls State Park has also been closed for slide repair."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland river city."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Downtown Madison (valley floor)",
+    "note": "The historic district sits beside the Ohio at about 150 m, roughly 120 m below the hilltop that the climate record describes. By inference from the terrain it is likely somewhat warmer, more humid and foggier; no long record was found that measures the difference."
+   },
+   {
+    "label": "Clifty Creek canyon",
+    "note": "Inside Clifty Falls State Park the creek runs in a canyon where the sun reaches the floor only around midday, between a rim near 240 m and the river at about 150 m."
+   },
+   {
+    "placeId": "paducah-ky",
+    "label": "Paducah (Ohio–Tennessee Confluence)",
+    "note": "Farther down the Ohio, where the Tennessee joins it: classed humid subtropical (Cfa) in this atlas, while Madison’s hilltop record sits on the Cfa/Dfa line."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 58,
+   "comfort": 58,
+   "resilience": 56,
+   "growability": 70,
+   "tradeoff": 44
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Madison",
+    "role": "hub",
+    "population": "12,357 (2020)",
+    "note": "Seat of Jefferson County, split between the riverfront historic district and the newer upland town; North Madison was annexed in 1952."
+   },
+   {
+    "name": "Hanover",
+    "role": "town",
+    "population": "3,743 (2020)",
+    "note": "Bluff-top college town downstream of Madison, home of Hanover College, founded in 1827."
+   },
+   {
+    "name": "Milton, Kentucky",
+    "role": "village",
+    "note": "Small city on the south bank in Trimble County, joined to Madison by the Milton–Madison Bridge."
+   },
+   {
+    "name": "Lancaster",
+    "role": "hamlet",
+    "note": "Upland crossroads in Jefferson County where anti-slavery Baptists founded Eleutherian Institute in 1848."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Hike to the four waterfalls of Clifty Falls State Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Ten trails from easy to very rugged; the four named falls are listed at 18 to 25 m high. Trail 2 is the only one rated very rugged."
+   },
+   {
+    "label": "Walk the Madison Historic District",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A National Historic Landmark district of 133 blocks, Federal to Italianate, between the bluff and the river."
+   },
+   {
+    "label": "Tour the Lanier Mansion",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Greek Revival house of 1844 designed by Francis Costigan, with its portico facing the Ohio."
+   },
+   {
+    "label": "Watch the Madison Regatta",
+    "kind": "seasonal",
+    "season": "early July",
+    "note": "Unlimited hydroplane racing on the Ohio, held here since 1954; expect very large crowds on the riverfront."
+   },
+   {
+    "label": "Browse the Madison Chautauqua Festival of Art",
+    "kind": "culture",
+    "season": "last full weekend of September",
+    "note": "Juried fine art and craft show near the riverfront."
+   },
+   {
+    "label": "Cross the Milton–Madison Bridge on foot",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The current bridge, just under a kilometre long, opened in 2014 and carries a separate pedestrian path over the river to Kentucky."
+   },
+   {
+    "label": "Look for birds at Big Oaks National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "limited public access; check refuge days",
+    "note": "More than 200 bird species on a former Army proving ground; every visitor must view a safety video and sign an acknowledgement first."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 38,
+   "accessFriction": 50,
+   "note": "Census estimates for 2019–2023 put the median owner-occupied home in Madison at $186,600. The city is reached by US 421 and state roads, and its bridge is the only road crossing of the Ohio for about 42 km upstream and 51 km downstream.",
+   "sources": [
+    {
+     "label": "U.S. Census Bureau QuickFacts — Madison city, Indiana",
+     "url": "https://www.census.gov/quickfacts/fact/table/madisoncityindiana/INC110223"
+    },
+    {
+     "label": "Wikipedia — Milton–Madison Bridge (river crossings)",
+     "url": "https://en.wikipedia.org/wiki/Milton%E2%80%93Madison_Bridge"
+    }
+   ]
+  },
+  "relocationFit": [
+   "historic-house restorers",
+   "small-town retirees",
+   "river-town remote workers",
+   "gardeners"
+  ],
+  "travelFit": [
+   "antebellum architecture",
+   "waterfall hiking",
+   "river festivals",
+   "autumn canyon walks"
+  ],
+  "whoWouldLove": "People who want a walkable nineteenth-century river town with a state park at its edge, four full seasons, and a median home value under $200,000 in recent census estimates.",
+  "whoMightNot": "Anyone who needs a large city close by (Louisville is 77 km away by highway, Cincinnati 109 km), dislikes humid summers, or would lose sleep over tornado warnings and a river that floods.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Humid and green through a long warm season, then damp through a winter that sits on the freezing line, so rain and snow trade places. Precipitation arrives in every month, about 1,400 mm in all.",
+  "seasons": {
+   "winter": "Afternoons average about 6°C and nights about −4°C, so frost comes on most nights but rarely holds through the day. Precipitation stays near 100 mm a month, and the grid shows snow on the ground on about 42 days a year.",
+   "spring": "The wettest season: April and May each bring about 145 mm on the gridded record. Afternoons climb from 13°C in March to 24°C in May. All three violent (F4 or EF4) tornadoes on the NWS list for the county struck in this season, two on 3 April 1974 and one on 2 March 2012.",
+   "summer": "Highs near 29–30°C with nights around 17–18°C and humid air throughout. About 22 nights a year stay above 20°C on the hilltop grid; the river valley below may hold its warmth longer, though that is inferred, not measured.",
+   "autumn": "The driest stretch, though still about 100 mm a month. Afternoons fall from 27°C in September to 13°C in November as the hardwoods on the bluff and in Clifty canyon turn; the frost-free season on the grid averages about 186 days."
+  },
+  "travelerFit": "Visitors come for a 133-block National Historic Landmark district of nineteenth-century buildings, the waterfalls and canyon of Clifty Falls State Park, and river events such as the July regatta and the September art festival.",
+  "residentFit": "It suits people who value a real downtown, old houses and a state park in a city of about 12,000, and who accept that Louisville is 77 km away by highway and Cincinnati 109 km.",
+  "texture": "The charm and the risk share an address. The streets that make Madison worth visiting are the ones closest to the river; the hilltop is out of the river’s reach but its northern edge took the 1974 tornado. Summers are humid, and the nearest large cities are 77 and 109 km away by road."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Grid estimate for the hilltop cell; not checked against a station."
+   },
+   {
+    "label": "USDA 2023 Plant Hardiness Zone Map — Indiana state map",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/IN300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Indiana (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf"
+   },
+   {
+    "label": "NWS Louisville — Tornado Climatology of Jefferson County, Indiana",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lmk/tornado_climatology_jeffersonin"
+   },
+   {
+    "label": "NWS Louisville — The Great Flood of 1937",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lmk/flood_37"
+   },
+   {
+    "label": "USDA NRCS — Cincinnati series official description (seen as search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CINCINNATI.html"
+   },
+   {
+    "label": "USDA NRCS — Eden series official description (seen as search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//E/EDEN.html"
+   },
+   {
+    "label": "Wikipedia — Madison, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Madison,_Indiana"
+   },
+   {
+    "label": "Wikipedia — Clifty Falls State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clifty_Falls_State_Park"
+   },
+   {
+    "label": "Wikipedia — Madison Historic District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Madison_Historic_District_(Madison,_Indiana)"
+   },
+   {
+    "label": "Wikipedia — Treaty of Grouseland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Grouseland"
+   },
+   {
+    "label": "Wikipedia — Jefferson Proving Ground",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jefferson_Proving_Ground"
+   },
+   {
+    "label": "Wikipedia — Lanier Mansion",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lanier_Mansion"
+   },
+   {
+    "label": "Wikipedia — Milton–Madison Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Milton%E2%80%93Madison_Bridge"
+   },
+   {
+    "label": "Wikipedia — Big Oaks National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_Oaks_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — George DeBaptiste",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/George_DeBaptiste"
+   },
+   {
+    "label": "Wikipedia — Eleutherian College",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eleutherian_College"
+   },
+   {
+    "label": "Wikipedia — Hanover, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hanover,_Indiana"
+   },
+   {
+    "label": "Wikipedia — Hanover College",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hanover_College"
+   },
+   {
+    "label": "Wikipedia — Jefferson County, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jefferson_County,_Indiana"
+   },
+   {
+    "label": "Wikipedia — Milton, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Milton,_Kentucky"
+   },
+   {
+    "label": "Wikimedia Commons — hero photograph file page",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:View_of_the_Ohio_River_from_Clifty_Inn,_Madison,_Indiana.JPG"
+   },
+   {
+    "label": "Historical Marker Database — Flood of 1937, Madison (seen as search result)",
+    "kind": "other",
+    "url": "https://www.hmdb.org/m.asp?m=181338"
+   },
+   {
+    "label": "WDRB — Flooding inundates parts of Madison, Indiana (April 2025; seen as search result)",
+    "kind": "other",
+    "url": "https://www.wdrb.com/news/flooding-inundates-parts-of-madison-indiana-cleanup-could-take-months/article_e458088f-971b-4f89-8676-d3752df1c084.html"
+   },
+   {
+    "label": "NWS Louisville flood statement, 20 February 2025, via Iowa Environmental Mesonet (seen as search result)",
+    "kind": "noaa",
+    "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202502201052-KLMK-WGUS83-FLSLMK"
+   },
+   {
+    "label": "Ohio River at Clifty Creek gauge impacts (seen as search result)",
+    "kind": "other",
+    "url": "https://www.weatherforyou.com/rivers-lakes/kent-in/clfi3"
+   },
+   {
+    "label": "INDOT — Slide correction to close State Road 7 at Hanging Rock Hill (seen as search result)",
+    "kind": "other",
+    "url": "https://content.govdelivery.com/accounts/INDOT/bulletins/351faa9"
+   },
+   {
+    "label": "WIKI 95.3 — State Road 56 temporarily closed east of Madison (seen as search result)",
+    "kind": "other",
+    "url": "https://www.953wiki.com/news/local-news/state-road-56-temporarily-closed-east-of-madison/"
+   },
+   {
+    "label": "WIKI 95.3 — Clifty Falls south entrance to close for slide repair (seen as search result)",
+    "kind": "other",
+    "url": "https://www.953wiki.com/news/local-news/clifty-falls-south-entrance-to-close-for-slide-repair"
+   },
+   {
+    "label": "U.S. Census Bureau QuickFacts — Madison city, Indiana (seen as search result)",
+    "kind": "other",
+    "url": "https://www.census.gov/quickfacts/fact/table/madisoncityindiana/INC110223"
+   },
+   {
+    "label": "Indiana Geological and Water Survey — Clifty Falls State Park guide (seen as search result)",
+    "kind": "other",
+    "url": "https://legacy.igws.indiana.edu/ReferenceDocs/StateParkGuide_CliftyFalls.pdf"
+   },
+   {
+    "label": "Indiana Historical Bureau — Madison Hill Incline and Cut marker (seen as search result)",
+    "kind": "other",
+    "url": "https://www.in.gov/history/state-historical-markers/find-a-marker/madison-hill-incline-and-cut"
+   },
+   {
+    "label": "Visit Madison — Madison Chautauqua Festival of Art (seen as search result)",
+    "kind": "other",
+    "url": "https://visitmadison.org/event/madison-chautauqua/"
+   },
+   {
+    "label": "Purdue — Facts for Fancy Fruit, issue 26-03 (seen as search result)",
+    "kind": "other",
+    "url": "https://fff.hort.purdue.edu/issue/26-03/"
+   },
+   {
+    "label": "Purdue — Indiana Vegetable Planting Calendar (seen as search result)",
+    "kind": "other",
+    "url": "https://www.purdue.edu/hla/sites/yardandgarden/extpub/indiana-vegetable-planting-calendar/"
+   }
+  ],
+  "confidenceNotes": "Measured: very little on site. The climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station, because no long-record station lies within 15 km and 100 m of elevation; the grid cell is 3 m below the listed 264 m, which is the hilltop, not the riverfront. Inferred, not measured: valley-floor conditions and every microclimate mechanism named here. Estimated: soil pH, water holding and the series-level soil description, which no source ties to a Madison parcel. Editorial: all risk levels, scores and fit tags. The hardiness zone was read from the USDA 2023 state map image, where Madison plots in 6b with warmer 7a patches downriver; the grid’s coldest night of an average year, about −19°C, falls in the same zone. Several facts (1937 marker text, flood-statement stages, slide closures, home value, incline marker text, soil series text) rest on search results because the pages could not be opened.",
+  "climateChange": {
+   "outlook2050": "EPA’s state summary expects Indiana to keep warming, with wetter springs, heavier downpours and more frequent floods, while summer droughts become more severe. It notes that southern Indiana has so far warmed less than the north. No downscaled projection for Madison was consulted.",
+   "outlook2100": "By about seventy years after 2016, EPA expects 5 to 15 more days a year above 35°C across much of Indiana, and greater Ohio River flows that could increase flood threats to riverfront communities. Treat these as regional expectations, not a forecast for this bluff.",
+   "keyShifts": [
+    {
+     "variable": "Heavy rainfall and river flooding",
+     "direction": "up",
+     "note": "Rain on the four wettest days of the year has risen about 35% in the Midwest over the last half century."
+    },
+    {
+     "variable": "Days above 35°C",
+     "direction": "up",
+     "note": "EPA: 5 to 15 more per year across much of Indiana."
+    },
+    {
+     "variable": "Summer drought severity",
+     "direction": "up",
+     "note": "Higher evaporation and lower summer rainfall are likely to reduce river flows."
+    },
+    {
+     "variable": "Frost-free season length",
+     "direction": "up",
+     "note": "EPA expects longer frost-free growing seasons in Indiana."
+    }
+   ],
+   "resilienceNote": "The two-level town cuts both ways. The hilltop is out of reach of the Ohio, but its northern edge is where the 1974 tornado did its damage; the historic district’s lowest ground already floods, and that is the exposure EPA expects to grow."
+  },
+  "deepSections": [
+   {
+    "id": "madison-two-levels",
+    "title": "One city on two levels",
+    "paragraphs": [
+     "Madison’s listed elevation, 264 m, is the upland. Its famous streets are not there. The historic district lies beside the Ohio at about 150 m, and the high ground rises roughly 120 m above the valley. North Madison was a separate town until it was annexed in 1952, and the 1974 tornado, which the National Weather Service narrative has hitting North Madison, destroyed about 300 homes along the city’s northern edge.",
+     "The climate record in this entry is a 1 km grid estimate centred on the hilltop. It should not be read as a measurement of the riverfront. As a general expectation, not a local measurement, a deep valley beside a large river runs a little warmer by day, holds more moisture and fog, and collects cool air draining off the upland on still nights; no long station record at river level was found to put numbers on that. Anyone choosing between a house downtown and one on the hill should assume the two differ somewhat in climate and clearly in hazard."
+    ]
+   },
+   {
+    "id": "madison-clifty-canyon",
+    "title": "Clifty canyon: shade, shale and falling water",
+    "paragraphs": [
+     "West of town, Clifty Creek runs in a canyon the full north–south length of Clifty Falls State Park, joined by two side canyons. The creek leaves the upland near 230 m, drops over a fall of about 18 m, and runs down to the Ohio at about 150 m. Four named waterfalls stand between 18 and 25 m high. Direct sun is said to reach the canyon floor only around midday.",
+     "The park’s rocks are Ordovician and Silurian strata, shale and limestone among them, and the Indiana Geological Survey’s park guide says the Saluda Formation, mostly fine dolomite, forms the lip and overhang of the four named falls. Soils of the Eden type, described for hillsides over calcareous shale, are slowly permeable, which may help explain a local nuisance, though no source read makes that link: roads cut into the bluff keep sliding. State Road 7 at Hanging Rock Hill, State Road 56 east of town and the park’s own south entrance have all been closed for slide repair."
+    ]
+   },
+   {
+    "id": "madison-river-floods",
+    "title": "Living beside the Ohio",
+    "paragraphs": [
+     "The National Weather Service calls the Ohio River flood of January 1937 the deepest on record at many locations, and counts about 380 mm of rain at Louisville in twelve days. A historical marker in Madison records the crest there on 27 January and eighteen days above flood stage. The historic riverfront predates that flood and remains where it was.",
+     "High water is not only history. In April 2025 the river covered parts of the city near downtown, including a playground, and the county’s emergency management director put it about a foot below the 1997 flood. National Weather Service flood statements for the Ohio River at Clifty Creek gauge list the public landing as flooding first, with Vaughn Drive and the city campground at higher stages. EPA expects flood frequency in Indiana to increase, so flood maps and elevation certificates deserve attention before any purchase near the water."
+    ]
+   },
+   {
+    "id": "madison-tornado-record",
+    "title": "The tornado record on the hilltop",
+    "paragraphs": [
+     "On 3 April 1974, during the Super Outbreak, an F4 tornado crossed Jefferson County from the southwest. It tore through Hanover College, intensified as it passed north of Madison, destroyed about 300 homes along the city’s northern edge and killed seven people in that area. The National Weather Service gives eleven deaths for the whole track. A second F4 touched down in the county about twenty minutes later.",
+     "The record did not stop there. An F3 in September 1976 ended about three kilometres northeast of Madison, and the EF4 of 2 March 2012 killed three people near Chelsea, in the south of the county, before crossing the Ohio into Kentucky. The practical point for residents on either level is a shelter plan and a weather radio."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Ohio River has cut a valley about 120 m deep into the upland of south-east Indiana, and Madison occupies both the floor and the rim. A broad river would be expected to moderate the air beside it and keep it humid, and the upland behind to shed cool air down side canyons on calm nights; Clifty canyon is reported to see the sun only around midday. Those effects are inferred from the terrain, not measured here. The numbers in this entry describe the hilltop, where a 1 km grid puts January near 4°C by day and −5°C by night and July near 30°C and 18°C.",
+  "history": [
+   "The Miami held the principal claim to this land, though other peoples lived on it, until the Treaty of Grouseland of August 1805, to which Miami, Wea, Potawatomi, Shawnee and Lenape were parties. Through it William Henry Harrison bought for the United States the land north of the Ohio, east of the Wabash and south of a treaty line across southern Indiana. Settlements followed quickly. Madison was platted in 1810 and John Paul sold the first lots in 1811, the year Jefferson County was formed, and the town became an entry point for people heading inland along the Michigan Road.",
+   "River trade made Madison the third-largest city in Indiana by 1850, with about 8,000 people. Then river traffic declined and new railroads between Louisville, Indianapolis and Cincinnati drew off the trade. The population reached 10,709 in 1870 and fell to 6,530 by 1930. The Federal, Greek Revival and Italianate streets outlasted the decline, and in 2006 a district of 133 blocks was designated a National Historic Landmark. The census count, 7,506 in 1950, stood at 10,488 in 1960, after North Madison was annexed in 1952.",
+   "The river was also a border. Kentucky, on the far bank, was a slave state, and Madison became a crossing on the Underground Railroad. George DeBaptiste, a free Black barber born in Virginia, sheltered and ferried fugitives from about 1836 until repeated attacks forced him out; he moved to Detroit in 1846. His shop has been called the nerve centre of the local network. Inland at Lancaster, anti-slavery Baptists opened Eleutherian Institute in 1848 to students of any race or sex."
+  ],
+  "deepTitle": "River, rail, bluff",
+  "deep": [
+   "The bluff also shaped the economy. Indiana’s first railroad, the Madison and Indianapolis, had to climb from the river to the upland, and between 1836 and 1841 a cut was made through the hill under the state’s Internal Improvement Act, by Irish labourers. The resulting incline is still described as the steepest standard-gauge main track in the United States worked by ordinary adhesion locomotives.",
+   "The banker James F. D. Lanier invested in that railroad and in 1844 moved into a Greek Revival house designed by Francis Costigan, its portico facing the river, built of local brick, limestone and tulip poplar. Lanier later lent money to Governor Oliver P. Morton to keep the state government running during the Civil War. The house became a state memorial in 1926 and a National Historic Landmark in 1994.",
+   "In December 1940 the Army chose about 230 km² of land in Jefferson, Ripley and Jennings counties, for the Jefferson Proving Ground, near Madison. Residents were given 30 to 120 days to leave. Munitions were tested there until the base closed in 1995; about 200 km² is now Big Oaks National Wildlife Refuge, where part of the old firing range remains closed because cleanup is too costly.",
+   "Madison’s other inheritance from the river is speed. Powerboats have raced here since at least 1911, the city has held an annual race since 1929, and the unlimited hydroplane Miss Madison, racing in that class since 1961, is owned by the community itself. The 1974 tornado did its own damage nearby: all but one of Hanover College’s 33 buildings were damaged, a loss put at $10 million for the campus alone."
+  ]
+ },
+ "hero": {
+  "file": "View of the Ohio River from Clifty Inn, Madison, Indiana.JPG",
+  "alt": "View overlooking the Ohio River from near Clifty Falls State Park, Madison, Indiana"
+ },
+ "verification": {
+  "checkedOn": "2026-12-03",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons near 30°C, nights near 18°C; January days near 4°C, nights near −5°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jul 29.7, lowC Jul 18.3; highC Jan 4.3, lowC Jan −5.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "about 1,400 mm of precipitation, heaviest in April and May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1395.1; Apr 144.5, May 147.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa / Dfa margin",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan highC 4.3, lowC −5.1 (mean −0.4°C, between the 0°C and −3°C thresholds); Jul mean 24°C; no dry month",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "about 186 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Data sheet annual: frostFreeDays 186",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "about one day a year above 35°C and roughly 22 nights above 20°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 1.3; nightsAbove20C 21.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "coldest night of an average year near −19°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Data sheet annual: coldestNightOfAnAverageYearC −18.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "afternoons about 6°C, nights about −4°C, near 100 mm a month, snow on the ground about 42 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 6.1, meanLowC −3.7, precipMm 306.2; snowpackDays 41.8; frostDays 99.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April and May about 145 mm each; afternoons 13°C in March to 24°C in May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Apr 144.5, May 147.8; highC Mar 13, May 24",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "highs 29–30°C, nights 17–18°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 29.1, meanLowC 17.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "driest season, about 100 mm a month; 27°C in September to 13°C in November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "autumn precipMm 301.6 (lowest season); highC Sep 26.5, Nov 12.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "grid-only record; grid cell 3 m below listed 264 m",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "status grid-only; authoredM 264, gridCellM 261",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "6b is consistent with the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC −18.9 (about −2°F, inside 6b: −5 to 0°F)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA 2023 map plots Madison in zone 6b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/IN300_HS.png",
+    "quote": "State map image: the Madison dot sits in the same colour band as Bloomington and Bedford (6b), with lighter 7a patches in Clark County.",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Madison, county seat of Jefferson County, on the Ohio; 2020 population 12,357",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison,_Indiana",
+    "quote": "Madison is a city in and the county seat of Jefferson County, Indiana, United States, along the Ohio River. As of the 2020 census, Madison had a population of 12,357.",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "published elevation 866 ft (264 m); coordinates 38°45′30″N 85°23′50″W",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison,_Indiana",
+    "quote": "Elevation 866 ft (264 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "high ground about 120 m above the valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison,_Indiana",
+    "quote": "high ground rising 400 feet (120 m) above the Ohio River valley",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "canyon rim 240 m, Ohio valley 150 m, creek at 230 m above the falls",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clifty_Falls_State_Park",
+    "quote": "The upper rim of the canyon ... is 800 feet (240 m) above sea level, descending to the valley of the Ohio River which is 500 feet (150 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "sun reaches the canyon floor only around midday",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clifty_Falls_State_Park",
+    "quote": "a canyon in which the sun only shines during midday",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "ten trails; falls 18–25 m; Trail 2 only very rugged trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clifty_Falls_State_Park",
+    "quote": "Clifty Falls State Park has ten trails that vary from easy, moderate, rugged and very rugged. Trail two is the only very rugged trail",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "four named falls: 60, 60, 78 and 83 ft; canyon runs the length of the park with two side canyons",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clifty_Falls_State_Park",
+    "quote": "Hoffman Falls - 78 feet (24 m) Tunnel Falls - 83 feet (25 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "North Madison annexed 1952",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison,_Indiana",
+    "quote": "In 1952 the town of North Madison was annexed, becoming a neighborhood of the city",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "historic district of 133 blocks, NHL 2006, Greek Revival, Federal, Italianate",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison_Historic_District_(Madison,_Indiana)",
+    "quote": "In total, it comprises 133 blocks of Madison, Indiana, overlooking the Ohio River",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "designated National Historic Landmark district 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison_Historic_District_(Madison,_Indiana)",
+    "quote": "Designated NHLD March 20, 2006",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Treaty of Grouseland, August 1805; Miami principal claim; land north of Ohio, east of Wabash; Madison among settlements that followed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Grouseland",
+    "quote": "All land north of the Ohio River, east of the Wabash River, and south of that line, was purchased for the United States.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "platted 1810, first lots 1811 by John Paul; Old Michigan Road entry point",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison,_Indiana",
+    "quote": "Madison was laid out and platted in 1810, and the first lots were sold in 1811 by John Paul.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Jefferson County formed 1811",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jefferson_County,_Indiana",
+    "quote": "Jefferson County was formed on February 1, 1811, from Dearborn and Clark Counties.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "third-largest city in Indiana by 1850; census 1850 8,012; 1870 10,709; 1930 6,530; 1950 7,506; 1960 10,488; railroads took trade",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison,_Indiana",
+    "quote": "By 1850, Madison was the third-largest city in Indiana (after New Albany and Indianapolis)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "DeBaptiste born free in Virginia; harboured fugitives from about 1836; shop the nerve centre; attacked and forced out; Detroit 1846; ferried runaways",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/George_DeBaptiste",
+    "quote": "Repeatedly attacked in Madison for his anti-slavery work, as southern Indiana had slavery supporters, DeBaptist was forced to leave town.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Eleutherian Institute, 1848, anti-slavery Baptists, Lancaster, open regardless of ethnicity or gender",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eleutherian_College",
+    "quote": "founded as Eleutherian Institute in 1848, was a school founded by local anti-slavery Baptists at Lancaster in Jefferson County",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Indiana’s first railroad, the Madison & Indianapolis; Irish labourers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison_Historic_District_(Madison,_Indiana)",
+    "quote": "The railroad was constructed by Irish laborers.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "cut built 1836–1841 under the 1836 Internal Improvement Act; steepest standard-gauge main track worked by adhesion locomotives",
+    "verdict": "supported",
+    "sourceUrl": "https://www.in.gov/history/state-historical-markers/find-a-marker/madison-hill-incline-and-cut",
+    "quote": "Built 1836-1841 as part of Indiana’s 1836 Internal Improvement Act. Still considered to be the steepest standard gauge main track ascended by wheel-adhesion locomotives in the U.S.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Lanier Mansion 1844, Francis Costigan, Greek Revival, river-front portico, brick, limestone, tulip poplar; State Memorial 1926; NHL 1994; railroad investor",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lanier_Mansion",
+    "quote": "Built by wealthy banker James F. D. Lanier in 1844, the house was declared a State Memorial in 1926. It was designated a National Historic Landmark in 1994",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Lanier lent money to Governor Morton during the Civil War",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison_Historic_District_(Madison,_Indiana)",
+    "quote": "James Lanier, who lent money to governor Oliver P. Morton to run the Indiana state government ... between 1862 and 1865",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "December 1940, 56,000 acres (230 km²) in Ripley, Jefferson and Jennings counties; 30 to 120 days to vacate; closed 1995; about 200 km² leased as refuge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jefferson_Proving_Ground",
+    "quote": "In December 1940, the site acquisition committee decided on a 56,000-acre (230 km2) tract of land in Ripley, Jefferson, and Jennings counties",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "firing zone remains closed because of cleanup cost; over 200 bird species; safety video required",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Oaks_National_Wildlife_Refuge",
+    "quote": "A zone used for firing tests remains off limit to the public due to the prohibitive cost of cleanup.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "powerboat racing since at least 1911; annual race from 1929; unlimited hydroplane race since 1954 in early July; Miss Madison community-owned, unlimited class from 1961",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison,_Indiana",
+    "quote": "Since 1954, the Madison Regatta has held a high points Unlimited hydroplane race annually in early July.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "all but one of Hanover College’s 33 buildings damaged; $10 million",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison,_Indiana",
+    "quote": "all but one of the college’s 33 buildings were damaged ... Damage to the campus alone was estimated at $10 million.",
+    "via": "page"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Louisville 77 km by highway, Cincinnati 109 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madison,_Indiana",
+    "quote": "Louisville is 48 miles (77 km) southwest of Madison by highway, and Cincinnati is 68 miles (109 km) to the northeast.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "US 421 through town; only vehicular Ohio crossing for 42 km upstream and 51 km downstream; bridge 970 m, current bridge 2014 with pedestrian path",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Milton%E2%80%93Madison_Bridge",
+    "quote": "This bridge is the only vehicular crossing of the Ohio River for 26 miles (42 km) going upstream ... and 32 miles (51 km) downstream",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Hanover population 3,743 (2020), home of Hanover College",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanover,_Indiana",
+    "quote": "the town had a population of 3,743 at the 2020 census. Hanover is the home of Hanover College",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Hanover College founded 1827",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanover_College",
+    "quote": "Established January 1, 1827",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Milton, city on the south bank in Trimble County, Kentucky",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Milton,_Kentucky",
+    "quote": "Milton is a home rule-class city along the south bank of the Ohio River in Trimble County, Kentucky",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "record low −18°F (−28°C) at Madison, December 1989",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jefferson_County,_Indiana",
+    "quote": "a record low of −18 °F (−28 °C) was recorded in December 1989",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "3 April 1974 F4: 11 deaths on track, seven killed north of Madison, about 300 homes destroyed along northern edge; hit Hanover and North Madison; second F4 at 2:40pm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lmk/tornado_climatology_jeffersonin",
+    "quote": "the tornado intensified as it passed north of Madison, and killed seven people in that area. About 300 homes were destroyed",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "EF4 of 2 March 2012: three deaths about 2 miles south of Chelsea; crossed the Ohio into Trimble County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lmk/tornado_climatology_jeffersonin",
+    "quote": "did its most significant damage ... about 2 miles south of the town of Chelsea ... within which there were 3 fatalities",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "F3 of September 1976 ended two miles northeast of Madison; further F2/F3 entries 1965–1990s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lmk/tornado_climatology_jeffersonin",
+    "quote": "Moved east-southeast from west of Deputy to two miles northeast of Madison.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "hardwood trees and forests in the county",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lmk/tornado_climatology_jeffersonin",
+    "quote": "Numerous large hardwood trees were snapped or uprooted ... extensively damaging forests in southern Jefferson County",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "1937 flood deepest on record at many locations; fifteen inches of rain at Louisville in 12 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lmk/flood_37",
+    "quote": "Louisville received fifteen inches of rain in only 12 days, from the 13th to the 24th of January.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Ohio crested at Madison 27 January 1937; above flood stage 18 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.hmdb.org/m.asp?m=181338",
+    "quote": "Marker \"Flood of 1937\", West Vaughn Drive, Madison: river crested January 27, 1937; over flood stage for 18 days.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "April 2025 flood covered parts of city near downtown including a playground; about a foot lower than 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wdrb.com/news/flooding-inundates-parts-of-madison-indiana-cleanup-could-take-months/article_e458088f-971b-4f89-8676-d3752df1c084.html",
+    "quote": "Rising water has swallowed parts of the city near downtown, including a public playground ... \"This is about a foot lower than what we saw in 1997\"",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "public landing floods first",
+    "verdict": "supported",
+    "sourceUrl": "https://mesonet.agron.iastate.edu/api/1/nwstext/202502201052-KLMK-WGUS83-FLSLMK",
+    "quote": "At 446.0 feet, bottomland begins to flood. Public landing at Madison floods.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Vaughn Drive and city campground flood at 453 ft; flood stage 451 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weatherforyou.com/rivers-lakes/kent-in/clfi3",
+    "quote": "Water floods Vaughn Drive in Madison in southwest. Water floods city campground in southeast.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "SR 7 at Hanging Rock Hill closed for slide correction",
+    "verdict": "supported",
+    "sourceUrl": "https://content.govdelivery.com/accounts/INDOT/bulletins/351faa9",
+    "quote": "Slide correction to close State Road 7 in Madison at Hanging Rock Hill",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "SR 56 closed about 4.6 miles east of Madison for slide repairs",
+    "verdict": "supported",
+    "sourceUrl": "https://www.953wiki.com/news/local-news/state-road-56-temporarily-closed-east-of-madison/",
+    "quote": "INDOT temporarily closed State Road 56 approximately 4.6 miles east of Madison for slide repairs in Jefferson County.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Clifty Falls south entrance closed for slide repair",
+    "verdict": "supported",
+    "sourceUrl": "https://www.953wiki.com/news/local-news/clifty-falls-south-entrance-to-close-for-slide-repair",
+    "quote": "the closure of the south entrance to Clifty Falls State Park next week for a slide repair project",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "EPA expects more frequent floods in Indiana",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf",
+    "quote": "Changing the climate is likely to increase the frequency of floods in Indiana.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "wetter springs, more severe summer droughts; reduced river flows",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf",
+    "quote": "Although springtime in Indiana is likely to be wetter, summer droughts are likely to be more severe.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "5 to 15 more days above 35°C (95°F) in seventy years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf",
+    "quote": "Seventy years from now, much of Indiana is likely to have 5 to 15 more days per year with temperatures above 95°F than it has today.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "ozone harder to control",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf",
+    "quote": "As the climate changes, continued progress toward clean air will become more difficult.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "claim": "rain on four wettest days up about 35%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf",
+    "quote": "rainfall during the four wettest days of the year has increased about 35 percent",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "northern Indiana has warmed more than southern",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf",
+    "quote": "Northern Indiana has warmed more than southern Indiana.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "greater Ohio River flows could threaten riverfront communities",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf",
+    "quote": "Flooding occasionally threatens both navigation and riverfront communities, and greater river flows could increase these threats.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "claim": "longer frost-free growing seasons",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf",
+    "quote": "Longer frost-free growing seasons and higher concentrations of atmospheric carbon dioxide would increase yields for some crops",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Cincinnati series: very deep, well drained, fragipan, Illinoian till plains, silt loam typical pedon",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CINCINNATI.html",
+    "quote": "very deep, well drained soils that are moderately deep to a fragipan ... on till plains of Illinoian age",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Eden series: moderately deep, slowly permeable, over calcareous shale, siltstone and limestone, on hillsides",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs//E/EDEN.html",
+    "quote": "moderately deep, well drained, slowly permeable soils that formed in residuum from interbedded calcareous shale, siltstone, and limestone",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Saluda Formation forms lip and overhang of the four falls; mostly dolomite; park strata upper Ordovician and Silurian",
+    "verdict": "supported",
+    "sourceUrl": "https://legacy.igws.indiana.edu/ReferenceDocs/StateParkGuide_CliftyFalls.pdf",
+    "quote": "Saluda forms the lip and prominent overhang of Clifty Falls, Little Clifty Falls, Tunnel Falls, and Hoffman Falls.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "median value of owner-occupied homes $186,600 (2019–2023)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.census.gov/quickfacts/fact/table/madisoncityindiana/INC110223",
+    "quote": "Median value of owner-occupied housing units, 2019-2023: $186,600",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Chautauqua Festival of Art: juried, last full weekend of September, along the Ohio",
+    "verdict": "supported",
+    "sourceUrl": "https://visitmadison.org/event/madison-chautauqua/",
+    "quote": "juried fine arts and crafts show ... held over the last full weekend of September",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "freezes: peach and plum fruit set almost non-existent, apples and pears fine",
+    "verdict": "supported",
+    "sourceUrl": "https://fff.hort.purdue.edu/issue/26-03/",
+    "quote": "fruit set almost non-existent on plums and peaches after freezes, while apples and pears seemed fine",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "sweet corn should wait for soil of at least 60°F",
+    "verdict": "supported",
+    "sourceUrl": "https://www.purdue.edu/hla/sites/yardandgarden/extpub/indiana-vegetable-planting-calendar/",
+    "quote": "sweet corn should wait until the soil reaches at least 60°F for good germination",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "tulip poplar plentiful in the area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lanier_Mansion",
+    "quote": "timber, largely tulip poplar, that was plentiful in the area",
+    "via": "page"
+   },
+   {
+    "field": "hero.file",
+    "claim": "file exists, CC BY-SA 4.0, description names Madison, Indiana and the Ohio River",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Ohio_River_from_Clifty_Inn,_Madison,_Indiana.JPG",
+    "quote": "Near Clifty Falls State Park (Madison, Indiana), a view overlooking the Ohio River ... Creative Commons Attribution-Share Alike 4.0 International",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.biome",
+    "was": "Temperate deciduous hardwood forest on river bluffs and canyon slopes; farmland on the upland",
+    "now": "Deciduous hardwood forest on the river bluffs and canyon slopes, tulip poplar among the native timber; farmsteads and town on the upland",
+    "why": "Reworded to what NWS survey notes (hardwood trees, forests, farm buildings) and the Lanier Mansion page (tulip poplar) support."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "a shaded limestone canyon beside it",
+    "now": "An antebellum river port on the Ohio’s north bank, with a newer town about 120 m above it and a canyon alongside that sees the sun only around midday.",
+    "why": "The falls are held up by the Saluda Formation, which the Indiana Geological Survey describes as mostly dolomite; \"limestone canyon\" was not supported."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "133 blocks of nineteenth-century brick between the water and the bluff",
+    "now": "133 blocks of nineteenth-century buildings between the water and the bluff",
+    "why": "No source says the district is brick throughout."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The newer town spreads across the upland about 120 m higher, on ground annexed as North Madison in 1952.",
+    "now": "The newer town spreads across the upland about 120 m higher; North Madison, a separate town until it was annexed in 1952, is part of it.",
+    "why": "Source states the annexation, not the extent of the annexed ground."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The valley floor has no long weather record of its own, so its differences",
+    "now": "No long weather record was found for the valley floor, so its differences",
+    "why": "Absence of a station was not demonstrated; only that none was found."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Clifty Creek has cut a canyon so narrow that sunlight reaches its floor only around midday",
+    "now": "Clifty Creek has cut a canyon where the sun reaches the floor only around midday",
+    "why": "Source gives the midday sun, not narrowness as the cause."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "and no long station record exists for the valley floor.",
+    "now": "and no long station record was found for the valley floor.",
+    "why": "Absence not demonstrated."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "A wide river stores heat and keeps valley air humid; on calm clear nights cooler air drains off the upland through hollows such as Clifty canyon; and the canyon walls keep the creek bed in shade for most of the day. Those are the mechanisms the terrain implies.",
+    "now": "A wide river would be expected to store heat and keep valley air humid, and on calm clear nights cooler air to drain off the upland through hollows such as Clifty canyon; the canyon floor is reported to see the sun only around midday. Apart from that last observation, these are mechanisms the terrain implies, not effects measured here.",
+    "why": "Mechanisms were stated as fact before the caveat; now stated as inference."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Silt loam (loess over glacial till) on the hilltop; silty clay loam on the bluff slopes",
+    "now": "Silt loam on the upland, by the Cincinnati series type (regional series, not a site survey)",
+    "why": "The Cincinnati typical pedon is a silt loam; the bluff \"silty clay loam\" texture and the loess wording were not confirmed in any source read."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Series-level description, not a parcel survey. The upland soils of this region are typified by the Cincinnati series: very deep, well drained silt loam formed in loess over Illinoian till, with a dense fragipan at roughly 55–90 cm that slows roots and water. Bluff slopes carry Eden-type soils, moderately deep and slowly permeable over calcareous shale and limestone. River terraces carry well drained loams of the Wheeling type. The pH range is an editorial estimate; test before planting.",
+    "now": "rewritten",
+    "why": "Fragipan depth of 55–90 cm, loess parent material and the Wheeling terrace series were not confirmed; the soil-series host could not be opened, so only what search results quoted is kept. No source read maps these series at Madison itself."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "[\"Tomatoes\", \"Sweet corn\", \"Snap beans\", \"Apples\", \"Pawpaw\", \"American persimmon\", \"Tulip poplar\"]",
+    "now": "[\"Sweet corn\",\"Apples\",\"Pears\",\"Tulip poplar\"]",
+    "why": "Kept only entries a source read by the checker supports; tomatoes, snap beans, pawpaw and persimmon had no confirmed source."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Apples and pears are the dependable tree fruit. Purdue reports that spring freezes can wipe out peach and plum fruit set while apples and pears come through. Pawpaw and persimmon have their own Purdue growing guides.",
+    "now": "rewritten",
+    "why": "Pawpaw and persimmon guide numbers were not confirmed; freeze report kept as the Purdue newsletter snippet states it."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "About 186 frost-free days and generous rain suit warm-season vegetables. Purdue’s calendar puts tomatoes, beans and sweet corn after the last spring frost, which older Purdue guidance places in late April to early May for southern Indiana. Upland silt loam over a fragipan can stay wet in spring.",
+    "now": "rewritten",
+    "why": "Last-frost dates of late April to early May and the tomato/bean calendar entries were not confirmed; the spring-wetness claim was an inference."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "NWS statements list the public landing, Vaughn Drive and the city campground among the first places affected.",
+    "now": "NWS flood statements list the public landing as flooding first, with Vaughn Drive and the city campground at higher stages.",
+    "why": "Search results put the landing below flood stage (446 ft) and Vaughn Drive and the campground at 453 ft, above the 451 ft flood stage."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "the south entrance of Clifty Falls State Park has needed the same soil-nail work",
+    "now": "the south entrance of Clifty Falls State Park has also been closed for slide repair",
+    "why": "Closure for slide repair is reported; soil-nail method there was not confirmed."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "The historic district sits beside the Ohio at about 150 m, roughly 120 m below the hilltop that the climate record describes. Expect a somewhat warmer, more humid and foggier setting; no long record measures the difference.",
+    "now": "rewritten",
+    "why": "Valley-floor difference now stated plainly as inference."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "Seat of Jefferson County, split between the riverfront historic district and the hilltop annexed as North Madison in 1952.",
+    "now": "rewritten",
+    "why": "Source gives the 1952 annexation of the town of North Madison, not that the whole hilltop was annexed then."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "The 970 m bridge, rebuilt in 2014, carries a separate pedestrian path over the river to Kentucky.",
+    "now": "rewritten",
+    "why": "Length rephrased so the unit converter cannot misread a bare metre figure; \"rebuilt in 2014\" kept as the opening year of the current bridge."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "every visitor must complete a safety briefing first",
+    "now": "every visitor must view a safety video and sign an acknowledgement first",
+    "why": "Matched to the source wording."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "Anyone who needs an interstate, a commercial airport or a large city close by, dislikes humid summers, or would lose sleep over tornado warnings and a river that floods.",
+    "now": "rewritten",
+    "why": "Interstate and airport distances were not sourced; kept to the sourced road distances."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "both of the county’s violent tornadoes on record struck in early spring",
+    "now": "all three violent (F4 or EF4) tornadoes on the NWS county list struck on 3 April 1974 or 2 March 2012",
+    "why": "NWS lists two F4 tornadoes on 3 April 1974 and one EF4 on 2 March 2012: three, not two."
+   },
+   {
+    "field": "experience.texture",
+    "was": "the hilltop is drier underfoot but took the 1974 tornado",
+    "now": "the hilltop is out of the river’s reach but its northern edge took the 1974 tornado",
+    "why": "\"Drier underfoot\" unsupported; NWS places the damage along the northern edge of Madison."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "The two-level town cuts both ways. The hilltop is out of reach of the Ohio but exposed to wind; the historic district is sheltered under the bluff but its lowest streets already flood, and that is the exposure EPA expects to grow.",
+    "now": "rewritten",
+    "why": "\"Exposed to wind\" and \"sheltered under the bluff\" had no source."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "about 300 of its homes were destroyed by the 1974 tornado",
+    "now": "the 1974 tornado, which the NWS narrative has hitting North Madison, destroyed about 300 homes along the city’s northern edge",
+    "why": "NWS counts the 300 homes along the northern edge of Madison, not within North Madison specifically."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The rock is layered limestone and shale laid down in Ordovician and Silurian seas, and the Indiana Geological Survey attributes the lips of the falls to the resistant Saluda Formation.",
+    "now": "The park’s rocks are Ordovician and Silurian strata, shale and limestone among them, and the Indiana Geological Survey’s park guide says the Saluda Formation, mostly fine dolomite, forms the lip and overhang of the four named falls.",
+    "why": "IGS describes the Saluda as dominantly dolomite; \"resistant\" and \"seas\" were not in the source text read."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "name the public landing, Vaughn Drive and the city campground as the first places to go under",
+    "now": "list the public landing as flooding first, with Vaughn Drive and the city campground at higher stages",
+    "why": "See flood note: stages differ."
+   },
+   {
+    "field": "history.why",
+    "was": "A broad river moderates the air beside it and keeps it humid; the upland behind sheds cool air down side canyons on calm nights and Clifty canyon is narrow enough to stay in shade for most of the day. Those effects are inferred from the terrain.",
+    "now": "rewritten with \"would be expected to\"",
+    "why": "Mechanism was stated as fact before the caveat."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "The land was Miami country, shared with Lenape, Shawnee, Potawatomi and Wea people",
+    "now": "The Miami held the principal claim to this land, though other peoples lived on it; Miami, Wea, Potawatomi, Shawnee and Lenape were parties to the treaty",
+    "why": "Matched to the treaty page: Miami principal claim, the others listed as parties."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Because little was rebuilt, the Federal, Greek Revival and Italianate streets survived",
+    "now": "The Federal, Greek Revival and Italianate streets outlasted the decline",
+    "why": "Causal claim had no source."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "moved into a Greek Revival house on the riverbank",
+    "now": "moved into a Greek Revival house whose portico faces the river",
+    "why": "Source gives the river-facing portico, not a riverbank site."
+   },
+   {
+    "field": "hero.alt",
+    "was": "View over the Ohio River valley from the bluff near Clifty Inn at Clifty Falls State Park, Madison, Indiana",
+    "now": "View overlooking the Ohio River from near Clifty Falls State Park, Madison, Indiana",
+    "why": "File description says only \"Near Clifty Falls State Park (Madison, Indiana), a view overlooking the Ohio River\"."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "River terraces carry well drained loams of the Wheeling type.",
+    "why": "No source found that describes Wheeling soils at Madison."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "a dense fragipan at roughly 55–90 cm",
+    "why": "Depth range not confirmed; the series description was only seen as a search snippet (\"moderately deep to a fragipan\")."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Tomatoes",
+    "why": "No source confirmed in checking (Purdue pages not reachable; search results did not state it)."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Snap beans",
+    "why": "No source confirmed in checking (Purdue pages not reachable; search results did not state it)."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Pawpaw",
+    "why": "No source confirmed in checking (Purdue pages not reachable; search results did not state it)."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "American persimmon",
+    "why": "No source confirmed in checking (Purdue pages not reachable; search results did not state it)."
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Tender transplants set out before the last frost",
+    "why": "No source confirmed in checking."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "older Purdue guidance places [the last spring frost] in late April to early May for southern Indiana",
+    "why": "Not confirmed in any source read."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "median gross rent at $827",
+    "why": "Not confirmed: census.gov unreachable and search results did not show the rent figure."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "the city has its own hospital",
+    "why": "Not confirmed in any source read."
+   },
+   {
+    "field": "experience.feel",
+    "claim": "which keeps the bluff forest dense",
+    "why": "Causal claim with no source."
+   },
+   {
+    "field": "experience.texture",
+    "claim": "winters are grey",
+    "why": "Cloudiness is not on the data sheet and no source was read."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "The valley floor has no special protection in the survey record",
+    "why": "Claim about tornado tracks and the valley not stated by any source read."
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "graded at 5.89 per cent",
+    "why": "Figure seen only as the title of a cited article in a search summary; no page stating it could be opened."
+   }
+  ]
+ }
+}

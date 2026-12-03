@@ -239,7 +239,9 @@ function fuzzyFieldDistance(field: string, token: string, budget: number): numbe
     // land on unrelated names ("houston" → Houghton), so they stay out.
     const dropped = d > budget && token.length === 7 && word.length === 9 && isSubsequence(token, word);
     if (!dropped && d > budget) continue;
-    const dist = dropped ? 2 : d;
+    // People rarely miss a word's first letter: with the same number of slips,
+    // "ashvile" means Asheville before it means Nashville.
+    const dist = (dropped ? 2 : d) + (word[0] === token[0] ? 0 : 0.5);
     if (best == null || dist < best) best = dist;
   }
   return best;

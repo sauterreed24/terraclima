@@ -4,6 +4,13 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Six new places: Indiana and Kentucky
+
+- **Brown County, South Bend and Madison (Indiana); Mammoth Cave, Red River Gorge and Cumberland Gap (Kentucky).** Each has a full profile: nearby towns, things to do, risks with notes, soil and garden notes, In depth chapters and a short history. Climate figures come from the same 1996–2025 records as the rest of the atlas; South Bend and Middlesboro are confirmed by a nearby weather station, the other four are grid estimates and say so.
+- **Checked statement by statement:** after writing, a second independent pass verified each place against the climate record and opened sources (602 statements examined across the six; 186 corrected, 40 removed). Where a place’s defining effect is inferred from terrain and has not been measured locally (cold hollows in Brown County, sinkhole cold pools near Mammoth Cave), the profile says so.
+- **Find them under Collections → New in the Atlas**, or search by name, town or landscape (“red river gorge”, “cave city”, “middlesboro”).
+- **Housing figures** for the six come from the same Census survey as the other US places.
+
 ### Figures that say what they are
 
 - **Housing cost from the Census, for every US place:** profiles now show the median home value, home value against household income, median rent and the share of renters paying 30% or more of income, from the Census Bureau’s 2020–2024 survey for the named town or county. The housing-pressure bar for US places is that ratio ranked among the atlas’s US places. Before, the bar was a hand-entered number described as coming from public sources.

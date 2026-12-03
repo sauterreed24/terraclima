@@ -22327,6 +22327,723 @@
       "unresolved": []
     },
     {
+      "placeId": "cumberland-gap-ky",
+      "reviewedOn": "2026-12-03",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "cumberland-gap-ky-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=36.6103 lon=-83.7233 placeId=cumberland-gap-ky",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "cumberland-gap-ky-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for cumberland-gap-ky",
+          "geography": "point"
+        },
+        {
+          "id": "cumberland-gap-ky-src-gnis-or-census",
+          "title": "U.S. place identity — Middlesboro, Kentucky",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Cumberland Gap (Middlesboro) · Kentucky · 36.6103,-83.7233",
+          "geography": "municipality"
+        },
+        {
+          "id": "cumberland-gap-ky-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "locator": "SSURGO context near 36.6103,-83.7233",
+          "geography": "point"
+        },
+        {
+          "id": "cumberland-gap-ky-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "locator": "Kentucky National Risk Index context for cumberland-gap-ky",
+          "geography": "county"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USR0000KYEL (Yellow Creek, Kentucky)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Source of every climate figure on this page.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-1",
+          "title": "National Park Service — Cumberland Gap NHP: Weather",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuga/planyourvisit/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Fog and low cloud common year-round; ridges 5–10 °F cooler than valleys.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-2",
+          "title": "National Park Service — Cumberland Gap NHP: Nature",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuga/learn/nature/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Park size, forest history, caves.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-3",
+          "title": "National Park Service — Cumberland Gap NHP: Hiking",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuga/planyourvisit/hiking.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Trail lengths, ratings and surfaces.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-4",
+          "title": "National Park Service — Cumberland Gap NHP: Frequently Asked Questions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuga/faqs.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Tour seasons and reservations.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-5",
+          "title": "National Park Service — Cumberland Gap NHP: Caves",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuga/planyourvisit/caves.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Winter closure for bat hibernation.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-6",
+          "title": "National Park Service — Hensley Settlement",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuga/learn/historyculture/hensley-settlement.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-7",
+          "title": "NWS Jackson, KY — Frost and freeze climatology of eastern Kentucky",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/jkl/frostfreezeclimo",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Regional description of valley inversions, cold-air pooling, valley fog and the ridge thermal belt; frost dates 1991–2020. Not specific to Middlesboro.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-8",
+          "title": "NWS Jackson, KY — Flooding of 9–11 February 2018",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/jkl/20180211_flood",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Landslide on KY 74 near Middlesboro.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-9",
+          "title": "NWS Jackson, KY — November 2016 drought and wildfires",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/jkl/november_2016_drought_wildfires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Regional drought, fire and smoke impacts.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-10",
+          "title": "EPA — What Climate Change Means for Kentucky (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Statewide expectations for rainfall, flooding, drought and heat.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-11",
+          "title": "USDA NRCS — Shelocta official series description",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SHELOCTA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results only; drainage, parent material and reaction.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-12",
+          "title": "U.S. Army — Flood protection restored at Middlesboro levee (2023)",
+          "publisher": "OTHER",
+          "url": "https://www.army.mil/article/272970/flood_protection_for_kentuckians_restored_at_middlesboro_levee",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results only; Corps of Engineers channel clearing on Yellow Creek.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-13",
+          "title": "University of Kentucky — Effects of forest fires reverberate into economy (2016)",
+          "publisher": "ACADEMIC",
+          "url": "https://news.mgcafe.uky.edu/article/effects-forest-fires-reverberate-economy",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results only; Division of Forestry acreage for autumn 2016.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-14",
+          "title": "University of Kentucky Extension — HO-104 Growing Tree Fruits",
+          "publisher": "ACADEMIC",
+          "url": "https://publications.ca.uky.edu/files/ho104.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results only.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-15",
+          "title": "University of Kentucky Extension — HO-57 Growing Peaches in Kentucky",
+          "publisher": "ACADEMIC",
+          "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ho57.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results only.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-16",
+          "title": "Lawn Love — Eastern Kentucky planting zones (quoting the 2023 USDA map)",
+          "publisher": "OTHER",
+          "url": "https://lawnlove.com/blog/eastern-kentucky-planting-zones/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Secondary page, read through search results only; zone 7a for Middlesboro. The official USDA lookup was not queried.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-17",
+          "title": "U.S. Census Bureau QuickFacts — Bell County, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://www.census.gov/quickfacts/bellcountykentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results only.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-18",
+          "title": "Data USA — Bell County, KY",
+          "publisher": "OTHER",
+          "url": "https://datausa.io/profile/geo/05000US21013",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results only; median household income.",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-19",
+          "title": "Wikipedia — Middlesboro, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-20",
+          "title": "Wikipedia — Middlesboro crater",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Middlesboro_crater",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-21",
+          "title": "Wikipedia — Cumberland Gap",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cumberland_Gap",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-22",
+          "title": "Wikipedia — Cumberland Gap National Historical Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cumberland_Gap_National_Historical_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-23",
+          "title": "Wikipedia — Cumberland Gap Tunnel",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cumberland_Gap_Tunnel",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-24",
+          "title": "Wikipedia — Cumberland Gap, Tennessee",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cumberland_Gap,_Tennessee",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-25",
+          "title": "Wikipedia — Pineville, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pineville,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-26",
+          "title": "Wikipedia — Harrogate, Tennessee",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Harrogate,_Tennessee",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-27",
+          "title": "Wikipedia — Pine Mountain State Resort Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pine_Mountain_State_Resort_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-28",
+          "title": "Wikipedia — Bell County, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bell_County,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-29",
+          "title": "Wikipedia — Wilderness Road",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wilderness_Road",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-gap-ky-src-cite-30",
+          "title": "Wikimedia Commons — File:Pinnacle overlook.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Pinnacle_overlook.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Hero photograph, CC BY-SA 3.0.",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cumberland-gap-ky-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "cumberland-gap-ky-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "cumberland-gap-ky-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-daymet-v4r1",
+            "cumberland-gap-ky-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-gap-ky-claim-deep-cumberland-gap-basin-fog",
+          "fieldPaths": [
+            "deepSections.cumberland-gap-basin-fog"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "cumberland-gap-ky-claim-deep-cumberland-gap-yellow-creek-floods",
+          "fieldPaths": [
+            "deepSections.cumberland-gap-yellow-creek-floods"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "cumberland-gap-ky-claim-deep-cumberland-gap-crater-and-pass",
+          "fieldPaths": [
+            "deepSections.cumberland-gap-crater-and-pass"
+          ],
+          "sourceIds": [
+            "cumberland-gap-ky-src-gnis-or-census",
+            "cumberland-gap-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "cypress-hills-sk",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -51394,6 +52111,754 @@
       "unresolved": []
     },
     {
+      "placeId": "madison-in",
+      "reviewedOn": "2026-12-03",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "madison-in-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=38.7583 lon=-85.3972 placeId=madison-in",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "madison-in-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for madison-in",
+          "geography": "point"
+        },
+        {
+          "id": "madison-in-src-gnis-or-census",
+          "title": "U.S. place identity — Madison, Indiana",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Madison (Ohio River) · Indiana · 38.7583,-85.3972",
+          "geography": "municipality"
+        },
+        {
+          "id": "madison-in-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "locator": "SSURGO context near 38.7583,-85.3972",
+          "geography": "point"
+        },
+        {
+          "id": "madison-in-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "locator": "Indiana National Risk Index context for madison-in",
+          "geography": "county"
+        },
+        {
+          "id": "madison-in-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Grid estimate for the hilltop cell; not checked against a station.",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-1",
+          "title": "USDA 2023 Plant Hardiness Zone Map — Indiana state map",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/IN300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-2",
+          "title": "EPA — What Climate Change Means for Indiana (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-3",
+          "title": "NWS Louisville — Tornado Climatology of Jefferson County, Indiana",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/lmk/tornado_climatology_jeffersonin",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-4",
+          "title": "NWS Louisville — The Great Flood of 1937",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/lmk/flood_37",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-5",
+          "title": "USDA NRCS — Cincinnati series official description (seen as search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CINCINNATI.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-6",
+          "title": "USDA NRCS — Eden series official description (seen as search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//E/EDEN.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-7",
+          "title": "Wikipedia — Madison, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Madison,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-8",
+          "title": "Wikipedia — Clifty Falls State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Clifty_Falls_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-9",
+          "title": "Wikipedia — Madison Historic District",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Madison_Historic_District_(Madison,_Indiana)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-10",
+          "title": "Wikipedia — Treaty of Grouseland",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Grouseland",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-11",
+          "title": "Wikipedia — Jefferson Proving Ground",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Jefferson_Proving_Ground",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-12",
+          "title": "Wikipedia — Lanier Mansion",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lanier_Mansion",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-13",
+          "title": "Wikipedia — Milton–Madison Bridge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Milton%E2%80%93Madison_Bridge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-14",
+          "title": "Wikipedia — Big Oaks National Wildlife Refuge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Big_Oaks_National_Wildlife_Refuge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-15",
+          "title": "Wikipedia — George DeBaptiste",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/George_DeBaptiste",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-16",
+          "title": "Wikipedia — Eleutherian College",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Eleutherian_College",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-17",
+          "title": "Wikipedia — Hanover, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hanover,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-18",
+          "title": "Wikipedia — Hanover College",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hanover_College",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-19",
+          "title": "Wikipedia — Jefferson County, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Jefferson_County,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-20",
+          "title": "Wikipedia — Milton, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Milton,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-21",
+          "title": "Wikimedia Commons — hero photograph file page",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:View_of_the_Ohio_River_from_Clifty_Inn,_Madison,_Indiana.JPG",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-22",
+          "title": "Historical Marker Database — Flood of 1937, Madison (seen as search result)",
+          "publisher": "OTHER",
+          "url": "https://www.hmdb.org/m.asp?m=181338",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-23",
+          "title": "WDRB — Flooding inundates parts of Madison, Indiana (April 2025; seen as search result)",
+          "publisher": "OTHER",
+          "url": "https://www.wdrb.com/news/flooding-inundates-parts-of-madison-indiana-cleanup-could-take-months/article_e458088f-971b-4f89-8676-d3752df1c084.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-24",
+          "title": "NWS Louisville flood statement, 20 February 2025, via Iowa Environmental Mesonet (seen as search result)",
+          "publisher": "NOAA",
+          "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202502201052-KLMK-WGUS83-FLSLMK",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-25",
+          "title": "Ohio River at Clifty Creek gauge impacts (seen as search result)",
+          "publisher": "OTHER",
+          "url": "https://www.weatherforyou.com/rivers-lakes/kent-in/clfi3",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-26",
+          "title": "INDOT — Slide correction to close State Road 7 at Hanging Rock Hill (seen as search result)",
+          "publisher": "OTHER",
+          "url": "https://content.govdelivery.com/accounts/INDOT/bulletins/351faa9",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-27",
+          "title": "WIKI 95.3 — State Road 56 temporarily closed east of Madison (seen as search result)",
+          "publisher": "OTHER",
+          "url": "https://www.953wiki.com/news/local-news/state-road-56-temporarily-closed-east-of-madison/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-28",
+          "title": "WIKI 95.3 — Clifty Falls south entrance to close for slide repair (seen as search result)",
+          "publisher": "OTHER",
+          "url": "https://www.953wiki.com/news/local-news/clifty-falls-south-entrance-to-close-for-slide-repair",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-29",
+          "title": "U.S. Census Bureau QuickFacts — Madison city, Indiana (seen as search result)",
+          "publisher": "OTHER",
+          "url": "https://www.census.gov/quickfacts/fact/table/madisoncityindiana/INC110223",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-30",
+          "title": "Indiana Geological and Water Survey — Clifty Falls State Park guide (seen as search result)",
+          "publisher": "OTHER",
+          "url": "https://legacy.igws.indiana.edu/ReferenceDocs/StateParkGuide_CliftyFalls.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-31",
+          "title": "Indiana Historical Bureau — Madison Hill Incline and Cut marker (seen as search result)",
+          "publisher": "OTHER",
+          "url": "https://www.in.gov/history/state-historical-markers/find-a-marker/madison-hill-incline-and-cut",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-32",
+          "title": "Visit Madison — Madison Chautauqua Festival of Art (seen as search result)",
+          "publisher": "OTHER",
+          "url": "https://visitmadison.org/event/madison-chautauqua/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-33",
+          "title": "Purdue — Facts for Fancy Fruit, issue 26-03 (seen as search result)",
+          "publisher": "OTHER",
+          "url": "https://fff.hort.purdue.edu/issue/26-03/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "madison-in-src-cite-34",
+          "title": "Purdue — Indiana Vegetable Planting Calendar (seen as search result)",
+          "publisher": "OTHER",
+          "url": "https://www.purdue.edu/hla/sites/yardandgarden/extpub/indiana-vegetable-planting-calendar/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "madison-in-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "madison-in-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "madison-in-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "madison-in-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "madison-in-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "madison-in-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "madison-in-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "madison-in-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "madison-in-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "madison-in-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "madison-in-src-daymet-v4r1",
+            "madison-in-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "madison-in-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "madison-in-claim-deep-madison-two-levels",
+          "fieldPaths": [
+            "deepSections.madison-two-levels"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "madison-in-claim-deep-madison-clifty-canyon",
+          "fieldPaths": [
+            "deepSections.madison-clifty-canyon"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "madison-in-claim-deep-madison-river-floods",
+          "fieldPaths": [
+            "deepSections.madison-river-floods"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "madison-in-claim-deep-madison-tornado-record",
+          "fieldPaths": [
+            "deepSections.madison-tornado-record"
+          ],
+          "sourceIds": [
+            "madison-in-src-gnis-or-census",
+            "madison-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "mammoth-cave-ky",
       "reviewedOn": "2026-12-03",
       "status": "needs-review",
@@ -77627,6 +79092,813 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "red-river-gorge-ky",
+      "reviewedOn": "2026-12-03",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "red-river-gorge-ky-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=37.7950 lon=-83.7042 placeId=red-river-gorge-ky",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "red-river-gorge-ky-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for red-river-gorge-ky",
+          "geography": "point"
+        },
+        {
+          "id": "red-river-gorge-ky-src-gnis-or-census",
+          "title": "U.S. place identity — Slade (unincorporated), Powell County, Kentucky",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Red River Gorge · Kentucky · 37.7950,-83.7042",
+          "geography": "municipality"
+        },
+        {
+          "id": "red-river-gorge-ky-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "locator": "SSURGO context near 37.7950,-83.7042",
+          "geography": "point"
+        },
+        {
+          "id": "red-river-gorge-ky-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "locator": "Kentucky National Risk Index context for red-river-gorge-ky",
+          "geography": "county"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-1",
+          "title": "Wikipedia — Red River Gorge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Red_River_Gorge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-2",
+          "title": "Wikipedia — Pottsville Escarpment",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pottsville_Escarpment",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-3",
+          "title": "Wikipedia — Slade, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Slade,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-4",
+          "title": "Kentucky Geological Survey — Powell County topography (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uky.edu/KGS/water/library/gwatlas/Powell/Topography.htm",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-5",
+          "title": "USDA Forest Service — Chimney Top Overlook",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/r08/danielboone/recreation/chimney-top-overlook",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-6",
+          "title": "USDA Forest Service — Rock Bridge Trail wildflower viewing area",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/wildflowers/regions/southern/RockBridgeTrail/index.shtml",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-7",
+          "title": "USDA Forest Service — Tight Hollow Research Natural Area (search excerpt)",
+          "publisher": "USDA",
+          "url": "https://research.fs.usda.gov/srs/rnas/locations/tight-hollow",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-8",
+          "title": "National Wild and Scenic Rivers System — Red River, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://www.fws.gov/rivers/river/red",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-9",
+          "title": "Kentucky Geological Survey — Natural Bridge and Red River Gorge field guide (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uky.edu/KGS/geoky/fieldtrip/2010%20Guidebook%20natural%20bridge%20guidebook.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-10",
+          "title": "Kentucky Geological Survey — Wolfe County topography (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uky.edu/KGS/water/library/gwatlas/Wolfe/Topography.htm",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-11",
+          "title": "Wikipedia — Stanton, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Stanton,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-12",
+          "title": "Wikipedia — Clay City, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Clay_City,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-13",
+          "title": "Wikipedia — Campton, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Campton,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-14",
+          "title": "USDA NRCS official soil series description — Gilpin (search excerpt)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GILPIN.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-15",
+          "title": "USDA NRCS official soil series description — Shelocta (search excerpt)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//S/SHELOCTA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-16",
+          "title": "University of Kentucky — Sweet Cherries crop profile (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/sweetcherry.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-17",
+          "title": "University of Kentucky Horticulture — home fruit growing (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://horticulture.ca.uky.edu/growers/home/fruits",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-18",
+          "title": "University of Kentucky HO-57 — peaches (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ho57.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-19",
+          "title": "University of Kentucky HO-60 — Growing Highbush Blueberries (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://publications.ca.uky.edu/files/ho60.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-20",
+          "title": "Forest Service update on the 2010 Auxier Ridge fire, as republished (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://hikinginthesmokys.blogspot.com/2010/11/update-on-red-river-gorge-wildfire.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-21",
+          "title": "Forest Service notice reopening Auxier Ridge, March 2011, as republished (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://hikinginthesmokys.blogspot.com/2011/03/auxier-ridge-in-red-river-gorge-reopens.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-22",
+          "title": "Lexington Herald-Leader via Yahoo News — Natural Bridge fire contained, April 2023 (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://news.yahoo.com/more-100-acre-fire-kentuckys-182217674.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-23",
+          "title": "Lexington Herald-Leader via Yahoo News — Natural Bridge fire arson finding (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://news.yahoo.com/wildfire-kentucky-natural-bridge-started-205325995.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-24",
+          "title": "NWS Jackson, KY — flooding of 26 February to 1 March 2021",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/jkl/022821_Flood",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-25",
+          "title": "LEX 18 — KY 77 near Red River Gorge closed for embankment repair (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.lex18.com/news/covering-kentucky/route-77-near-red-river-gorge-to-be-closed-more-than-a-month",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-26",
+          "title": "NWS Jackson, KY — severe weather of 16 May 2023",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/jkl/2023-05-16-eastern_kentucky-severe_weather",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-27",
+          "title": "USDA Forest Service — Red River Gorge, Daniel Boone National Forest",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/r08/danielboone/recreation/red-river-gorge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-28",
+          "title": "Wikipedia — Natural Bridge State Resort Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Natural_Bridge_State_Resort_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-29",
+          "title": "Wikipedia — Nada Tunnel",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Nada_Tunnel",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-30",
+          "title": "U.S. Census Bureau QuickFacts — Powell County, Kentucky (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://census.gov/quickfacts/fact/table/powellcountykentucky/PST045223",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-31",
+          "title": "Wikipedia — Mountain Parkway",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mountain_Parkway",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-32",
+          "title": "EPA — What Climate Change Means for Kentucky (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-33",
+          "title": "USDA Forest Service — Suppression of Hemlock Woolly Adelgid on the Daniel Boone National Forest",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/r08/danielboone/projects/archive/26551",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-34",
+          "title": "USDA Forest Service — Kentucky Forest Health Highlights 2008 (search excerpt)",
+          "publisher": "USDA",
+          "url": "https://fs.usda.gov/foresthealth/docs/fhh/KY_FHH_2008.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-35",
+          "title": "Kentucky Encyclopedia entry on Powell County, archived congressional page (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://webarchive.library.unt.edu/eot2008/20090812235200/http://chandler.house.gov/district/powell.shtml",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-36",
+          "title": "Wikipedia — Daniel Boone National Forest",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Daniel_Boone_National_Forest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-37",
+          "title": "Western Kentucky University — Living Archaeology Weekend: Gorge rockshelters (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://people.wku.edu/darlene.applegate/Living_Arch_Weekend/educational_materials/LAW_Gorge_Rockshelters.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-38",
+          "title": "Wikipedia — Powell County, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Powell_County,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-39",
+          "title": "Wikipedia — Wolfe County, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wolfe_County,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-40",
+          "title": "Wikipedia — Clifty Wilderness",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Clifty_Wilderness",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-41",
+          "title": "Wikipedia — Sheltowee Trace Trail",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sheltowee_Trace_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-42",
+          "title": "Wikimedia Commons — hero photograph file page",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Red_River_Gorge_Scenic_Byway_-_Cliffs_of_the_Red_River_Gorge_-_NARA_-_7721198.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "red-river-gorge-ky-src-cite-43",
+          "title": "USDA Plant Hardiness Zone Map (2023)",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Zone 6b not confirmed: the ZIP lookup could not be opened. Check before choosing plants.",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "red-river-gorge-ky-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "red-river-gorge-ky-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "red-river-gorge-ky-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-daymet-v4r1",
+            "red-river-gorge-ky-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "red-river-gorge-ky-claim-deep-coves-and-ridges",
+          "fieldPaths": [
+            "deepSections.coves-and-ridges"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "red-river-gorge-ky-claim-deep-a-river-that-was-nearly-dammed",
+          "fieldPaths": [
+            "deepSections.a-river-that-was-nearly-dammed"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "red-river-gorge-ky-claim-deep-hemlocks-and-fire",
+          "fieldPaths": [
+            "deepSections.hemlocks-and-fire"
+          ],
+          "sourceIds": [
+            "red-river-gorge-ky-src-gnis-or-census",
+            "red-river-gorge-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
         }
       ],
       "unresolved": []

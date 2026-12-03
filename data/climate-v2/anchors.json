@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 229,
+  "count": 232,
   "anchors": [
     {
       "id": "sequim-wa",
@@ -3665,6 +3665,54 @@
         "lat": 41.6764,
         "lon": -86.2694,
         "elevationM": 219,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "red-river-gorge-ky",
+      "name": "Red River Gorge",
+      "country": "USA",
+      "tier": "A",
+      "lat": 37.795,
+      "lon": -83.7042,
+      "elevationM": 220,
+      "region": "Kentucky",
+      "climateAnchor": {
+        "lat": 37.795,
+        "lon": -83.7042,
+        "elevationM": 220,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "madison-in",
+      "name": "Madison (Ohio River)",
+      "country": "USA",
+      "tier": "A",
+      "lat": 38.7583,
+      "lon": -85.3972,
+      "elevationM": 264,
+      "region": "Indiana",
+      "climateAnchor": {
+        "lat": 38.7583,
+        "lon": -85.3972,
+        "elevationM": 264,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "cumberland-gap-ky",
+      "name": "Cumberland Gap (Middlesboro)",
+      "country": "USA",
+      "tier": "A",
+      "lat": 36.6103,
+      "lon": -83.7233,
+      "elevationM": 350,
+      "region": "Kentucky",
+      "climateAnchor": {
+        "lat": 36.6103,
+        "lon": -83.7233,
+        "elevationM": 350,
         "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
       }
     }

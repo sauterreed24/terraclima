@@ -168,7 +168,7 @@ Structured editorial research backed by public climate and geospatial references
 
 Every place carries citations plus split `editorialConfidence` / `climateDataConfidence`. Derived scores stay conservative; interpretive content is labeled as such. The profile's Evidence disclosure separates measured normals, editorial context, deterministic calculations, projections, and screening scores, including a compact vs-1991–2020 receipt.
 
-The corpus covers **226** North American places, including **8 Tier A flagships** and **54 Tier B** deeper relocation/travel candidates. Tier A/B entries require confidence notes, at least two URL-backed citations, and deep-section coverage. Every profile now carries a researched **Overview history** (settlement, land use, people) plus a longer **People and land** chapter under **In depth**, so the first screen is a place you can actually get to know rather than a climate table with a caption.
+The corpus covers **232** North American places (one file each under `data/corpus/places/`), including **20 Tier A flagships** and **54 Tier B** deeper relocation/travel candidates. Tier A/B entries require confidence notes, at least two URL-backed citations, and deep-section coverage. Every profile now carries a researched **Overview history** (settlement, land use, people) plus a longer **People and land** chapter under **In depth**, so the first screen is a place you can actually get to know rather than a climate table with a caption.
 
 ## Stack
 

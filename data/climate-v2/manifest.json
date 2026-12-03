@@ -11,7 +11,7 @@
     "version": "4.0 R1",
     "pinnedSoftwareMajor": "4.0"
   },
-  "placeCount": 229,
+  "placeCount": 232,
   "placeHashes": {
     "sequim-wa": "b25b6d21c425f9f37f32782c60c900d498bdc15000035e0721a205149ca52665",
     "portal-az": "bd1caea062a767b2cb3cb16026378a8773371267fce91840e0b11750c16c2ead",
@@ -241,7 +241,10 @@
     "orizaba-mx": "43491715d174e4c146d362d3d2519c67ee16c8a29bb4b3cdeda5ff2d258b5719",
     "brown-county-in": "d9cbeb53530796ee29e6de05f245a6e906e212a7a406e13249c96d06d2e2ca78",
     "mammoth-cave-ky": "d2bed8b72e93d673d19a1a5bcaa6feded64d28dddd8eb4d8eca39151ddfb3107",
-    "south-bend-in": "a3bc6efb8e7ccddd71963de3f5299d052cc90de6785c97b705c4c569902e5500"
+    "south-bend-in": "a3bc6efb8e7ccddd71963de3f5299d052cc90de6785c97b705c4c569902e5500",
+    "red-river-gorge-ky": "450a085d0183324444fb63c4d865e27b5011e3496f3e3ec9bd630aecf12ec767",
+    "madison-in": "c313b6bc830bb11e7f656af149c1756f023a959f314e1e825bde86b224f0218e",
+    "cumberland-gap-ky": "57d0556c303a94a1ed21e16658c30de95b3ca9396bd5f350dc30d049809f3e13"
   },
   "placeSourceHashes": {
     "sequim-wa": "8806660b9a654c86ae5058072f990db37ef20e113cea4d79b3a853411662efbc",
@@ -472,7 +475,10 @@
     "orizaba-mx": "5d46844cea120bcf68d5448a1d0b87e65e80b5db0f18e474a2a4542d15fe86e2",
     "brown-county-in": "2de66d32c4ee14523e70a5d0a9978c53c0f1f02a30f24ddcea9876b5e75fe8bd",
     "mammoth-cave-ky": "e7819fe060d9f06472aa6ea65e8483186836e1e73a10ade37e5b815dbe07819b",
-    "south-bend-in": "d2dcda175fee30a78d6071f4a902ee8cb46e1bbd6d3ced823bc8f78b6b925378"
+    "south-bend-in": "d2dcda175fee30a78d6071f4a902ee8cb46e1bbd6d3ced823bc8f78b6b925378",
+    "red-river-gorge-ky": "3dbf48778abed19a83ec94d2888d42e5efd1da8c97f0de02b6ab8f909d3b344e",
+    "madison-in": "9ec256edad1f3ad0e593598358317006a820de45db98e5de1ba94c48e6007f93",
+    "cumberland-gap-ky": "f44b6f76daaee4d0c71cd53b164601bd075dbc2191c08d1b710962f9d81068a3"
   },
   "elevOutliers": [
     {
@@ -494,5 +500,5 @@
     "Daymet SWE is exposed as snowpack/SWE metrics only — never as snowfall cm.",
     "Humidity is estimated from vapor pressure."
   ],
-  "manifestHash": "83cb846a1e8401b022ccb8aa0dba31431f6a6433c0b6c447dd3b804e55f7bb2f"
+  "manifestHash": "82e0fc0d1197a5cc582aacf54e097ba8cca92dae5e1452ab41ecb6a47d5eba72"
 }

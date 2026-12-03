@@ -98,6 +98,11 @@ function sectionSearch() {
   record("S1a", "search top-1, tuning set", `${tune.hits}/${tune.total}`, ">= 95%", tune.hits / tune.total >= 0.95, tune.misses);
   const held = searchSet("search-holdout.json");
   record("S1b", "search top-1, HELD-OUT set", `${held.hits}/${held.total}`, ">= 90%", held.hits / held.total >= 0.9);
+  const newTune = searchSet("search-new-tune.json");
+  record("S1c", "search top-1, places added this round, tuning half", `${newTune.hits}/${newTune.total}`, ">= 95%", newTune.hits / newTune.total >= 0.95, newTune.misses);
+  const newHeld = searchSet("search-new-holdout.json");
+  record("S1d", "search top-1, places added this round, HELD-OUT half", `${newHeld.hits}/${newHeld.total}`, ">= 90%", newHeld.hits / newHeld.total >= 0.9);
+  for (const m of newTune.misses) console.log(`        miss "${m.q}" → ${m.got.join(", ") || "(nothing)"}`);
   // Held-out misses are not printed, so they cannot steer the next change.
   for (const m of tune.misses) console.log(`        miss "${m.q}" → ${m.got.join(", ") || "(nothing)"}`);
 }

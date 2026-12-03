@@ -583,27 +583,6 @@
    },
    "notes": "Daymet grid checked against GHCN-Daily USC00518165 (PRINCEVILLE RCH 1117, 2.7 km, 15 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown."
   },
-  "cumberland-gap-ky": {
-   "status": "validated",
-   "stations": [
-    {
-     "network": "GHCNd",
-     "stationId": "USR0000KYEL",
-     "name": "YELLOW CREEK KENTUCKY",
-     "lat": 36.6036,
-     "lon": -83.6961,
-     "elevationM": 332.2,
-     "distanceKm": 2.5,
-     "elevationDeltaM": -18,
-     "usableYears": 23,
-     "monthCompletenessMin": 0.8
-    }
-   ],
-   "bias": {
-    "annualTempMaeC": 0.3
-   },
-   "notes": "Daymet grid checked against GHCN-Daily USR0000KYEL (YELLOW CREEK KENTUCKY, 2.5 km, 23 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation not compared (no gauge record). No correction needed; grid values shown."
-  },
   "door-county-wi": {
    "status": "validated",
    "stations": [
@@ -840,16 +819,6 @@
    "status": "grid-only",
    "stations": [],
    "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 9 m below the site elevation."
-  },
-  "madison-in": {
-   "status": "grid-only",
-   "stations": [],
-   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 3 m below the site elevation."
-  },
-  "red-river-gorge-ky": {
-   "status": "grid-only",
-   "stations": [],
-   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 42 m above the site elevation."
   },
   "put-in-bay-oh": {
    "status": "grid-only",

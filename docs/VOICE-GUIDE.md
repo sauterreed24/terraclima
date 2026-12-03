@@ -18,7 +18,7 @@ generic templates, invented lived experience, or hidden uncertainty.
 6. Use accurate diacritics, Indigenous names, and cultural context.
 7. Separate measured fact, derived inference, and editorial interpretation.
 
-## Required authored blocks (all 226)
+## Required authored blocks (every place)
 
 | Block | Length / intent |
 |-------|-----------------|

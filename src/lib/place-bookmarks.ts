@@ -14,7 +14,7 @@
 const STORAGE_KEY = "terraclima.bookmarks.v1";
 
 /**
- * Hard cap, well above the number of places in the atlas (226), so every place
+ * Hard cap, well above the number of places in the atlas (a few hundred), so every place
  * can be saved. Reaching it refuses a new save; it never drops an old one.
  */
 export const BOOKMARK_LIMIT = 500;

@@ -27,6 +27,9 @@ describe("search: partial typing of a place's own name still finds it (independe
     ["was dist", "washington-dc"],
     ["savanna geor", "savannah-ga"],
     ["big sur", "monterey-ca"],
+    // A new place whose name contains "Nashville" must not capture a typo for Asheville.
+    ["ashvile", "asheville-nc"],
+    ["nashvile", "brown-county-in"],
   ])("%s → %s", (query, id) => {
     expect(top(query)).toBe(id);
   });

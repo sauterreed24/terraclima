@@ -18,6 +18,14 @@ export interface Collection {
 
 export const COLLECTIONS: Collection[] = [
   {
+    id: "new-in-the-atlas",
+    title: "New in the Atlas",
+    subtitle: "Places added most recently, each checked line by line",
+    description: "The newest places in the atlas, starting with Indiana and Kentucky: Brown County’s wooded hollows, South Bend in the Lake Michigan snowbelt, Madison on the Ohio River, the sinkhole plain beside Mammoth Cave, the sandstone Red River Gorge and the basin town of Middlesboro under Cumberland Gap. Each was written from its climate record and then checked statement by statement against its sources by a second pass.",
+    tone: "glacier",
+    placeIds: ["brown-county-in", "south-bend-in", "madison-in", "mammoth-cave-ky", "red-river-gorge-ky", "cumberland-gap-ky"],
+  },
+  {
     id: "rain-shadows",
     title: "Rain-Shadow Sanctuaries",
     subtitle: "The dry, sunny side of a wet mountain range",
