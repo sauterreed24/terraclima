@@ -1136,7 +1136,9 @@ function sectionNotes() {
   // S7f: the card line "Against the full atlas: wetter than 88% of places · …" — each
   //      percentage = share of the OTHER places this one beats, counted here from the records.
   {
-    const total = (id: string) => recFull.get(id)!.precipMm.reduce((a2, b2) => a2 + b2, 0);
+    // Rounded to the records' own 0.1 mm: summing twelve one-decimal figures in binary floats can
+    // split a true tie (Fort Davis and Summerland both total 367.5 mm).
+    const total = (id: string) => Math.round(recFull.get(id)!.precipMm.reduce((a2, b2) => a2 + b2, 0) * 10) / 10;
     const sh = (id: string) => mean(recFull.get(id)!.tempHighC, [5, 6, 7]);
     const el = (id: string) => PLACES.find(p => p.id === id)!.elevationM;
     const phrases: Array<[RegExp, (id: string) => number, 1 | -1]> = [
