@@ -1,30 +1,32 @@
 {
  "id": "cumberland-gap-ky",
  "group": "usa-8",
- "draft": {
-  "mechanism": "Basin beneath Cumberland Mountain: valley fog and inversions, wet windward ridges",
-  "wikipedia": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky",
-  "climateBasis": "Daymet grid checked against GHCN-Daily USR0000KYEL (YELLOW CREEK KENTUCKY, 2.5 km, 23 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation not compared (no gauge record). No correction needed; grid values shown.",
-  "todo": "Writer fills every TODO; delete this draft block when done."
- },
  "place": {
   "id": "cumberland-gap-ky",
   "tier": "A",
   "country": "USA",
   "region": "Kentucky",
-  "municipality": "TODO",
+  "municipality": "Middlesboro",
   "name": "Cumberland Gap (Middlesboro)",
   "lat": 36.6103,
   "lon": -83.7233,
   "elevationM": 350,
-  "reliefContext": "TODO",
-  "biome": "TODO",
-  "koppen": "TODO (computed class is checked by npm run sanity)",
-  "archetypes": [],
-  "drivers": [],
-  "summaryShort": "TODO",
-  "summaryImmersive": "TODO",
-  "whyDistinct": "TODO",
+  "reliefContext": "Enclosed basin about 6 km across, a confirmed impact structure, with Middlesboro on its floor near 348 m. Cumberland Mountain walls the south-east side: the gap notches it at 497 m and the park's Ridge Trail climbs to 1,071 m. Pine Mountain closes the north.",
+  "biome": "Appalachian mixed hardwood and conifer forest, second- and third-growth, on the ridges; settled valley floor along Yellow Creek",
+  "koppen": "Cfa",
+  "archetypes": [
+   "basin-inversion",
+   "cold-air-pool"
+  ],
+  "drivers": [
+   "inversion",
+   "cold-air-drainage",
+   "elevation-lapse-rate",
+   "orographic-lift"
+  ],
+  "summaryShort": "A crater-floor town under Cumberland Mountain, where morning fog fills the basin, the ridges run several degrees cooler, and rain arrives in every month.",
+  "summaryImmersive": "Middlesboro sits on the floor of a 6 km impact basin, with Cumberland Mountain on one side and Pine Mountain on the other. The main breaks in the rim are the Yellow Creek valley and the notch of Cumberland Gap, 497 m up on the ridge. That enclosure shapes the weather at street level. The National Park Service describes fog and low cloud as common in every season, mostly in the morning and after rain, and the ridges and overlooks as roughly 3–6 °C cooler and windier than the valley. The gridded record gives July afternoons near 30 °C with nights near 18 °C, January afternoons near 7 °C with nights near −3 °C, and about 1,410 mm of precipitation spread across the year. October is the driest month. The same bowl that holds the fog also holds water: Yellow Creek has flooded the town repeatedly, and a federal levee and channel now carry it through.",
+  "whyDistinct": "The basin is nearly closed. A meteorite impact left a bowl about 6 km wide, and Cumberland Mountain and Pine Mountain stand around it, so air that cools on clear, calm nights has few ways out and moisture from frequent rain stays near the floor. The Park Service reports morning fog and low cloud here year-round and ridges about 3–6 °C cooler than the valley. Towns on open valley floors south of the mountain, such as Harrogate, lack that enclosure. The cold-pool explanation is physical inference; no valley-to-ridge temperature pair has been measured for this page.",
   "climate": {
    "tempHighC": [
     7.4,
@@ -71,128 +73,713 @@
    "annualPrecipMm": 1412.1,
    "frostFreeDays": 195,
    "gdd10": 2203,
-   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "hardinessZone": "7a",
    "diurnalSummerC": 12.1,
    "diurnalWinterC": 11.1
   },
   "soil": {
-   "texture": "TODO",
-   "drainage": "TODO",
+   "texture": "Silt loam over loamy colluvium (Shelocta series) on foot slopes and benches; mixed alluvium on the Yellow Creek floor",
+   "drainage": "good",
    "phRange": [
-    0,
-    0
+    4.5,
+    5.5
    ],
-   "waterHolding": "TODO",
-   "notes": "TODO"
+   "waterHolding": "moderate",
+   "notes": "USDA describes Shelocta soils as deep, well drained and moderately permeable, formed in colluvium from shale, siltstone and sandstone, and strongly to extremely acid where unlimed. The pH range and water-holding class given here are editorial readings of that description, not a site test; valley-floor plots near Yellow Creek drain more slowly and should be tested before planting."
   },
   "growability": {
-   "score": 0,
-   "hardinessZone": "TODO",
-   "growsWell": [],
-   "tricky": [],
-   "orchard": "TODO",
-   "homeGarden": "TODO"
+   "score": 66,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Apples on dwarf rootstock",
+    "Pears",
+    "Warm-season vegetables set out after mid-May",
+    "Cool-season vegetables in spring and autumn",
+    "Mountain laurel (native on the ridges)"
+   ],
+   "tricky": [
+    "Peaches (bloom-time frost)",
+    "Sweet cherries",
+    "Plums and other early-blooming stone fruit",
+    "Frost-tender transplants before mid-May"
+   ],
+   "orchard": "University of Kentucky guidance favours dwarf apple trees for home orchards and warns that spring frost often arrives at bloom time and kills fruit buds; sweet cherries generally do poorly in the state. A fog-prone basin floor is a likely frost pocket, so slopes above the floor are the safer orchard sites.",
+   "homeGarden": "About 195 frost-free days and rain in every month support a long vegetable season. Extension advice for eastern Kentucky treats 15 May as the safe date for frost-tender plants. Acid native soils usually need a soil test and lime for most vegetables, and low ground near Yellow Creek can flood."
   },
   "risks": {
    "wildfire": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "In autumn 2016, drought-driven fires burned more than 18,000 ha of woodland across south-eastern Kentucky by state counts; NWS Jackson records a firefighter's death after a brushfire near Beverly in Bell County."
    },
    "flood": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "A June 2011 flash flood followed about 215 mm of rain in 48 hours, killed two residents and submerged downtown; the Corps of Engineers maintains a levee and channel on Yellow Creek, cleared of sediment in 2023."
    },
    "drought": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "mixed",
+    "note": "Rain normally falls in every month, but autumn 2016 brought severe to extreme drought to eastern Kentucky (NWS Jackson)."
    },
    "extremeHeat": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The gridded record shows about one day a year above 35 °C and about 16 nights above 20 °C; EPA expects more hot days statewide."
    },
    "extremeCold": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "stable",
+    "note": "January nights average near −3 °C; the coldest night of an average year is near −15 °C in the grid."
    },
    "smoke": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "mixed",
+    "note": "Regional episodes occur: dense wildfire smoke closed schools and roads elsewhere in eastern Kentucky in November 2016."
    },
    "storm": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The Park Service lists frequent summer afternoon thunderstorms and occasional winter snow and ice; EPA reports heavy-rain totals in the Southeast up 27 percent since 1958."
    },
    "landslide": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Saturated ground in February 2018 caused landslides in eastern Kentucky, including one on Kentucky Highway 74 near Middlesboro (NWS Jackson)."
    },
    "coastal": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland basin at about 350 m."
    }
   },
-  "nearbyContrasts": [],
+  "nearbyContrasts": [
+   {
+    "label": "Cumberland Mountain ridgeline (Pinnacle Overlook, Ridge Trail)",
+    "note": "Directly above town. The Park Service puts ridges and overlooks roughly 3–6 °C cooler and windier than the valley, with more winter snow and ice."
+   },
+   {
+    "placeId": "burkes-garden-va",
+    "label": "Burke's Garden, VA",
+    "note": "Another enclosed Appalachian bowl, classed as a frost hollow with a cooler Dfb climate in its own entry; Middlesboro's low floor is milder."
+   },
+   {
+    "placeId": "gatlinburg-tn",
+    "label": "Gatlinburg, TN",
+    "note": "A Great Smoky Mountains gateway classed as oceanic (Cfb) in its own entry, against the humid subtropical (Cfa) basin floor here."
+   }
+  ],
   "scores": {
-   "hiddenGem": 0,
-   "microclimateUniqueness": 0,
-   "comfort": 0,
-   "resilience": 0,
-   "growability": 0,
-   "tradeoff": 0
+   "hiddenGem": 62,
+   "microclimateUniqueness": 66,
+   "comfort": 58,
+   "resilience": 48,
+   "growability": 66,
+   "tradeoff": 46
   },
-  "settlementsWithinZone": [],
-  "thingsToDo": [],
+  "settlementsWithinZone": [
+   {
+    "name": "Middlesboro",
+    "role": "hub",
+    "population": "9,405 (2020)",
+    "note": "Largest city in Bell County, built inside the impact basin; national park visitor center on its south-east edge."
+   },
+   {
+    "name": "Pineville",
+    "role": "town",
+    "population": "1,678 (2020)",
+    "note": "Bell County seat on the Cumberland River below Pine Mountain; protected by a floodwall upgraded in 1988."
+   },
+   {
+    "name": "Harrogate, TN",
+    "role": "town",
+    "population": "4,400 (2020)",
+    "note": "College town south of the mountain, outside the basin; home of Lincoln Memorial University."
+   },
+   {
+    "name": "Cumberland Gap, TN",
+    "role": "village",
+    "population": "313 (2020)",
+    "note": "Small historic town below the gap on the Tennessee side, inside the park boundary and outside the basin."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Drive or walk to the Pinnacle Overlook",
+    "kind": "vista",
+    "season": "year-round; clearest in autumn",
+    "note": "A short paved path leads to a view over Kentucky, Tennessee and Virginia and down onto the gap."
+   },
+   {
+    "label": "Walk the Wilderness Road Trail through the gap",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The restored trail crosses the historic pass; the highway that once ran here moved into a tunnel in 1996."
+   },
+   {
+    "label": "Hike to Tri-State Peak",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A steep climb to the marker where Kentucky, Tennessee and Virginia meet, with a view over Middlesboro."
+   },
+   {
+    "label": "Take a ranger-led Gap Cave tour",
+    "kind": "nature",
+    "season": "seasonal, spring to late summer; reserve ahead",
+    "note": "The cave closes in autumn for hibernating bats. Park pages differ on exact dates, so confirm with the visitor center."
+   },
+   {
+    "label": "Join the Hensley Settlement tour",
+    "kind": "historic",
+    "season": "May to October",
+    "note": "A shuttle-and-walk tour of a mountaintop farming community lived in from 1903 to 1951."
+   },
+   {
+    "label": "Backpack the Ridge Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "About 34 km along the crest of Cumberland Mountain; backcountry camping needs a permit and reservation."
+   },
+   {
+    "label": "Visit Pine Mountain State Resort Park",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Opened in 1924 as Kentucky's first state park, in Bell County; host of the Kentucky Mountain Laurel Festival since 1933."
+   }
+  ],
   "liveSignals": {
-   "costPressure": 0,
-   "accessFriction": 0,
-   "note": "TODO",
-   "sources": []
+   "costPressure": 22,
+   "accessFriction": 52,
+   "homeValueToIncomeRatio": 2.6,
+   "homeValueToIncomeYear": 2023,
+   "note": "Bell County housing is inexpensive (median owner-occupied value about $83,000 against a median household income of about $32,400 in 2019–2023 census estimates), but incomes are low, the county lost 16 percent of its population between 2010 and 2020, and the nearest interstates are about 72 km away on US 25E.",
+   "sources": [
+    {
+     "label": "U.S. Census Bureau QuickFacts — Bell County, Kentucky",
+     "url": "https://www.census.gov/quickfacts/bellcountykentucky"
+    },
+    {
+     "label": "Appalachian Regional Healthcare — Middlesboro ARH Hospital",
+     "url": "https://providers.arh.org/location/middlesboro-arh-hospital/loc0000132827"
+    },
+    {
+     "label": "Wikipedia — Middlesboro, Kentucky (US 25E connections)",
+     "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky"
+    }
+   ]
   },
-  "relocationFit": [],
-  "travelFit": [],
-  "whoWouldLove": "TODO",
-  "whoMightNot": "TODO",
+  "relocationFit": [
+   "low housing costs",
+   "national park at the edge of town",
+   "four-season gardeners",
+   "small-city pace"
+  ],
+  "travelFit": [
+   "ridge overlooks",
+   "frontier and Civil War history",
+   "cave tours",
+   "autumn foliage",
+   "backcountry hiking"
+  ],
+  "whoWouldLove": "People who want a four-season Appalachian town with very low housing costs, a national park at the edge of town, and who do not mind foggy mornings.",
+  "whoMightNot": "Anyone who needs a large job market, a major airport or an interstate nearby, dislikes humid summers and grey mornings, or wants a home well clear of flood-prone ground.",
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "TODO",
+  "feel": "Mornings often begin inside cloud. Fog lies on the basin floor beneath Cumberland Mountain, then lifts into a humid, green day in a place where rain falls in every month.",
   "seasons": {
-   "winter": "TODO",
-   "spring": "TODO",
-   "summer": "TODO",
-   "autumn": "TODO"
+   "winter": "Afternoons near 9 °C and nights near −2 °C, with rain more often than snow in town. Ice and snow favour the ridges, which run several degrees colder, and bare trees open the views.",
+   "spring": "Changeable and wet, with about 380 mm of rain over the season and afternoons climbing to around 21 °C. The slopes green quickly and wildflowers line the lower trails.",
+   "summer": "Hot, humid and often hazy: afternoons near 30 °C, nights near 18 °C, and frequent afternoon thunderstorms. July is the wettest month, at about 150 mm, and shaded trails stay cooler.",
+   "autumn": "The driest stretch of the year, with October near 80 mm, crisp air and the clearest views from the overlooks. Foliage usually peaks in October, and frost returns as the season closes."
   },
-  "travelerFit": "TODO",
-  "residentFit": "TODO",
-  "texture": "TODO"
+  "travelerFit": "Visitors come for the Pinnacle Overlook, the walk through the historic gap, seasonal cave and Hensley Settlement tours, and long ridge hikes with few crowds.",
+  "residentFit": "It suits people who value low costs, a small-city routine and daily access to forest trails, and who accept humid summers, frequent rain and limited local employment.",
+  "texture": "The trade-off is the bowl itself. The enclosure that gives the town its fog, its shelter and its ring of ridges also gathers floodwater, and the mountains that frame it keep interstates, airports and bigger hospitals at a distance."
  },
  "profile": {
-  "citations": [],
-  "confidenceNotes": "TODO",
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USR0000KYEL (Yellow Creek, Kentucky)",
+    "kind": "daymet",
+    "note": "Source of every climate figure on this page."
+   },
+   {
+    "label": "National Park Service — Cumberland Gap NHP: Weather",
+    "kind": "other",
+    "url": "https://www.nps.gov/cuga/planyourvisit/weather.htm",
+    "note": "Fog and low cloud common year-round; ridges 5–10 °F cooler than valleys."
+   },
+   {
+    "label": "National Park Service — Cumberland Gap NHP: Nature",
+    "kind": "other",
+    "url": "https://www.nps.gov/cuga/learn/nature/index.htm",
+    "note": "Park size, forest history, caves, species."
+   },
+   {
+    "label": "NWS Jackson, KY — Flooding of 9–11 February 2018",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/jkl/20180211_flood",
+    "note": "Emergency declaration in Bell County; landslide on KY 74 near Middlesboro."
+   },
+   {
+    "label": "NWS Jackson, KY — November 2016 drought and wildfires",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/jkl/november_2016_drought_wildfires",
+    "note": "Regional drought, fire and smoke impacts."
+   },
+   {
+    "label": "EPA — What Climate Change Means for Kentucky (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf",
+    "note": "Statewide expectations for rainfall, flooding, drought and heat."
+   },
+   {
+    "label": "USDA NRCS — Shelocta official series description",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SHELOCTA.html",
+    "note": "Read through search results; drainage, parent material and reaction."
+   },
+   {
+    "label": "USDA Plant Hardiness Zone Map (2023)",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/",
+    "note": "Zone 7a for Middlesboro as quoted by a secondary page citing the 2023 map."
+   },
+   {
+    "label": "U.S. Army — Flood protection restored at Middlesboro levee (2023)",
+    "kind": "other",
+    "url": "https://www.army.mil/article/272970/flood_protection_for_kentuckians_restored_at_middlesboro_levee",
+    "note": "Corps of Engineers channel clearing on Yellow Creek."
+   },
+   {
+    "label": "Wikipedia — Middlesboro, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky"
+   },
+   {
+    "label": "Wikipedia — Cumberland Gap",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cumberland_Gap"
+   },
+   {
+    "label": "Wikipedia — Middlesboro crater",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Middlesboro_crater"
+   }
+  ],
+  "confidenceNotes": "Measured: temperatures come from the Daymet 1 km grid (1996–2025), checked against the GHCN-Daily station Yellow Creek, Kentucky, 2.5 km away, over 23 overlapping years; monthly temperatures agree within 0.3 °C on average and no correction was applied. Estimated: precipitation is grid-only, with no gauge comparison, and an older 1981–2010 station normal for Middlesboro quoted on Wikipedia is lower, about 1,090 mm a year, so the 1,410 mm figure carries real uncertainty. Soil pH and water holding are read from a series description, not a site survey, and the hardiness zone comes from a secondary page quoting the 2023 USDA map. Editorial: risk levels, scores, cost and access estimates, and the cold-air-pool explanation for the documented fog.",
   "climateChange": {
-   "outlook2050": "TODO",
-   "outlook2100": "TODO",
-   "keyShifts": [],
-   "resilienceNote": "TODO"
+   "outlook2050": "EPA's Kentucky assessment expects continued warming, more rain falling in heavy events and somewhat wetter springs, alongside longer dry spells between storms. For a basin town on a leveed creek, heavier downpours are the main concern. The local grid shows almost no change yet between 1991–2020 and 1996–2025.",
+   "outlook2100": "Late-century expectations are regional and uncertain: more hot days and warmer nights, a longer frost-free season, and forests that persist but shift in composition under more drought, insect and disease pressure. No downscaled projection was run for this location.",
+   "keyShifts": [
+    {
+     "variable": "Heavy-rain events",
+     "direction": "up",
+     "note": "EPA: rain falling in heavy storms in the Southeast rose 27 percent since 1958 and the trend is likely to continue."
+    },
+    {
+     "variable": "Hot days and warm nights",
+     "direction": "up",
+     "note": "EPA expects more very hot days across Kentucky."
+    },
+    {
+     "variable": "Frost-free season length",
+     "direction": "up",
+     "note": "EPA: longer frost-free growing seasons statewide."
+    },
+    {
+     "variable": "Summer and autumn water balance",
+     "direction": "mixed",
+     "note": "More spring rain but more evaporation; droughts likely to be more severe when they come."
+    }
+   ],
+   "resilienceNote": "Ample year-round rain and a forested watershed buffer drought and heat, but the enclosed basin concentrates runoff. Resilience here depends heavily on the Yellow Creek levee and channel staying maintained."
   },
-  "deepSections": []
+  "deepSections": [
+   {
+    "id": "cumberland-gap-basin-fog",
+    "title": "Why the basin fills with fog",
+    "paragraphs": [
+     "The Park Service states plainly that fog and low cloud are common around Cumberland Gap in every season, mostly in the morning and after rain, and warns that visibility at overlooks and on mountain roads can be reduced. The setting explains it. Middlesboro lies in a bowl about 6 km across with high ground on nearly every side.",
+     "On clear, calm nights the slopes cool first and the chilled air slides downhill, as it does in any enclosed valley, and collects on the floor. With about 1,410 mm of precipitation a year in the gridded record, the ground and the air near it are seldom dry, so the pooled air reaches saturation easily. This is inference from terrain; no fog-day count exists for the town.",
+     "The practical result is a place of two climates stacked vertically. The Park Service gives ridges and overlooks as roughly 3–6 °C cooler and noticeably windier than the valley by day, and more prone to winter ice. A gardener on the floor and a hiker on the Ridge Trail at about 1,000 m are living in different seasons for part of the year."
+    ]
+   },
+   {
+    "id": "cumberland-gap-yellow-creek-floods",
+    "title": "Yellow Creek and the price of a bowl",
+    "paragraphs": [
+     "Water behaves like the cold air: it runs to the middle. Yellow Creek was channelled through the town in a canal soon after Middlesboro was founded, and the Corps of Engineers has said that the basin's topography has given the city a long flooding history. In June 2011, about 215 mm of rain in 48 hours overwhelmed the waterways, two residents died, and downtown streets held enough water to submerge vehicles.",
+     "The federal Middlesboro flood protection project, a levee and channel on Yellow Creek, was cleared of more than a decade of built-up sediment in work completed in December 2023 at a cost of 7.9 million dollars. Pineville, on the Cumberland River beyond Pine Mountain, saw its 1952 floodwall overtopped in April 1977, with 200 houses destroyed or damaged, and has a floodwall upgraded in 1988.",
+     "For anyone considering a home here, flood exposure is the first thing to check, lot by lot. Federal flood maps, the position of a property relative to the levee and canal, and the cost of flood insurance matter more in this basin than the regional averages suggest. Steep slopes carry their own hazard: saturated ground in February 2018 caused a landslide on Kentucky Highway 74 near town."
+    ]
+   },
+   {
+    "id": "cumberland-gap-crater-and-pass",
+    "title": "A crater, a fault and a doorway west",
+    "paragraphs": [
+     "Three geological accidents line up here. Geologists K. J. Englund and J. B. Roen of the U.S. Geological Survey identified the Middlesboro basin as an impact structure in 1962, and Robert Dietz confirmed it in 1966 by finding shatter cones in the local sandstone. The crater is about 6 km in diameter and less than 300 million years old.",
+     "The gap itself is credited to the Rocky Face Fault, which cut across the otherwise continuous ridge of Cumberland Mountain and let erosion open a notch at 497 m. Together with the Yellow Creek valley and the water gap in Pine Mountain at Pineville, the crater completed a passable corridor through ridges that otherwise run unbroken for long distances.",
+     "The same rocks hold water in unexpected places. The park protects more than 30 known entries to limestone caves, Gap Cave the best known, and crews boring the pilot for the highway tunnel in 1985–86 met caves, underground streams and a lake inside the mountain, with inflows of about 1,700 litres a minute."
+    ]
+   }
+  ]
  },
  "history": {
-  "history": [],
-  "deepTitle": "TODO",
-  "deep": []
+  "why": "The climate of this town is a function of its container. An impact about 6 km wide left a bowl; Cumberland Mountain and Pine Mountain rise around it; and the main outlets are a creek valley and a high notch. Air that cools at night drains to the floor, and frequent rain keeps that air moist, so mornings often start in fog while the ridges, several degrees cooler by day, stand above it. Rain is plentiful in every month, about 1,410 mm a year in the gridded record, and the bowl collects that too, which is why the town's history includes floods and a federal levee.",
+  "history": [
+   "Long before a road crossed it, the gap carried a trail the Shawnee knew as Athiamiowee, used by Shawnee and Cherokee travellers and later called the Warriors' Path by settlers. Virginia physician Thomas Walker recorded the pass in 1750. In 1775 Daniel Boone, hired by the Transylvania Company, led axmen to widen the path, although the Shawnee still claimed and used the country beyond. An estimated 200,000 to 300,000 settlers passed through before 1810.",
+   "John Turner of Virginia started the settlement of Yellow Creek in 1810, but the basin stayed thinly settled until Alexander Arthur, a Scottish-born engineer, raised English capital in the 1880s for an iron-and-coal city. Middlesborough was platted by 1888 and incorporated in 1890; a dam created Fern Lake that year for its water supply. Poor ore, an 1890 fire and the Panic of 1893 ended the venture. Around it, about 175 years of timbering and farming left the second- and third-growth forest seen today.",
+   "Coal shaped the twentieth century here, with roughly 15,000 residents in the 1950s and a revival in the 1970s. The 2020 census counted 9,405 people in Middlesboro and 24,097 in Bell County, 16 percent fewer than in 2010. On the mountain above, the Hensley Settlement, begun in 1903, grew to about 100 people who farmed without roads or electricity until the last resident left in 1951."
+  ],
+  "deepTitle": "Bowl and gateway",
+  "deep": [
+   "The Civil War made the pass a military prize. Union General George W. Morgan took it in June 1862; Confederate forces under Edmund Kirby Smith held it that September during the invasion of Kentucky; and in September 1863 Ambrose Burnside forced the surrender of 2,300 Confederate defenders without a battle. The town below the gap on the Tennessee side changed hands four times.",
+   "The idea of a park came from Middlesboro itself. Business leaders proposed a Lincoln National Park centred on Fern Lake in 1922. Cumberland Gap National Historical Park was authorized on 11 June 1940, the three states deeded the land in 1955, and it opened officially in 1959. The Park Service now describes it as about 24,000 acres, roughly 9,700 ha, stretching some 42 km along Cumberland Mountain.",
+   "For most of the twentieth century US 25E climbed over the gap on a road of sharp curves and frequent crashes. Twin tunnels, each about 1,400 m long, opened in 1996 and took the highway under the mountain, after which the historic trail through the gap was restored. The bypass was costly for the town of Cumberland Gap, Tennessee, where payrolls fell 40 percent between 1994 and 2004.",
+   "Mining continues to mark the basin in an unusual way: sources describe Middlesboro as the only place where coal is mined inside an impact crater, in strata so disturbed that special techniques are needed. In 2003 the Kentucky Society of Professional Geologists named the structure a Distinguished Geologic Site."
+  ]
  },
  "hero": {
-  "file": "TODO",
-  "alt": "TODO"
- }
+  "file": "Pinnacle overlook.jpg",
+  "alt": "View south-west from the Pinnacle Overlook in Cumberland Gap National Historical Park: forested ridges of Cumberland Mountain with Fern Lake in the valley below"
+ },
+ "draftSources": [
+  {
+   "field": "place.municipality",
+   "claim": "Middlesboro is a city in Bell County, Kentucky, 1.6 km west of Cumberland Gap",
+   "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Middlesboro elevation 1,142 ft (348 m); city lies in the Middlesboro Basin between Pine Mountain and the Cumberland Mountains",
+   "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Crater diameter 6 km; confirmed impact structure",
+   "url": "https://en.wikipedia.org/wiki/Middlesboro_crater"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Cumberland Gap elevation 1,631 ft (497 m)",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Ridge Trail reaches 3,513 ft (1,071 m)",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap_National_Historical_Park"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Majority of park forest is second- and third-growth Eastern hardwood and conifer mix after 175 years of timbering and farming",
+   "url": "https://www.nps.gov/cuga/learn/nature/index.htm"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Fog and low clouds common year-round, especially in the morning and after rain; ridges and overlooks 5–10 °F cooler and often windier than valleys",
+   "url": "https://www.nps.gov/cuga/planyourvisit/weather.htm"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Harrogate, Tennessee lies south of the mountain (nearest cities to the gap are Middlesboro and Harrogate)",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap"
+  },
+  {
+   "field": "place.climate.hardinessZone",
+   "claim": "Middlesboro, Bell County, falls in USDA zone 7a (2023 map); parts of Bell County are 7b",
+   "url": "https://lawnlove.com/blog/eastern-kentucky-planting-zones/"
+  },
+  {
+   "field": "place.growability.hardinessZone",
+   "claim": "USDA 2023 Plant Hardiness Zone Map (official lookup site)",
+   "url": "https://planthardiness.ars.usda.gov/"
+  },
+  {
+   "field": "place.soil",
+   "claim": "Shelocta: deep and very deep, well drained, moderately permeable, formed in colluvium from shale, siltstone and sandstone on side slopes, foot slopes and benches; typical pedon silt loam; unlimed reaction strongly to extremely acid",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SHELOCTA.html"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Dwarf trees best for home orchards; late frost often occurs at bloom time and can kill fruit buds; sweet cherries generally do not survive or produce well in Kentucky; apples, pears, cherries, plums, peaches pruned in that order to avoid freeze injury",
+   "url": "https://publications.ca.uky.edu/files/ho104.pdf"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "Eastern Kentucky frost safe date is 15 May",
+   "url": "https://nursery-crop-extension.ca.uky.edu/sites/nursery-crop-extension.ca.uky.edu/files/general/ky_nursery_crops_newsletter_bulletin_-_april_2016.pdf"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "UK ID-128 Home Vegetable Gardening in Kentucky gives planting dates for eastern Kentucky; warm-season vegetables planted in May after frost risk",
+   "url": "https://publications.mgcafe.uky.edu/id-128"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Warm-season vegetables planted after Derby Day or Mother's Day to avoid killing frost",
+   "url": "https://kyagr.com/ky-agnews/2024/Whether-you-are-a-home-gardener-or-want-to-be-May-is-the-time-to-plant-those-warm-season-veggies.html"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Kentucky Mountain Laurel Festival held at Pine Mountain State Resort Park since 1933",
+   "url": "https://en.wikipedia.org/wiki/Pine_Mountain_State_Resort_Park"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "Firefighter died after late-October 2016 brushfire near Beverly in Bell County; severe to extreme drought; fires across south-eastern Kentucky",
+   "url": "https://www.weather.gov/jkl/november_2016_drought_wildfires"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "June 2011 flash flood after 8.5 in (22 cm) of rain in 48 hours; two residents died; downtown vehicles submerged",
+   "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "Corps of Engineers cleared levee channel of Middlesboro Flood Protection Project; $7.9 million; ribbon-cutting 14 Dec 2023; more than a decade of sediment in Yellow Creek; long history of flooding due to basin topography",
+   "url": "https://www.army.mil/article/272970/flood_protection_for_kentuckians_restored_at_middlesboro_levee"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "Afternoon thunderstorms common in summer; occasional snow and ice in winter",
+   "url": "https://www.nps.gov/cuga/planyourvisit/weather.htm"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "Precipitation in heavy rainstorms up 27 percent in the Southeast since 1958; more hot days expected",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf"
+  },
+  {
+   "field": "place.risks.landslide",
+   "claim": "Landslides and mudslides in February 2018 including one along Kentucky Highway 74 near Middlesboro; emergency declaration for Bell County",
+   "url": "https://www.weather.gov/jkl/20180211_flood"
+  },
+  {
+   "field": "place.risks.smoke",
+   "claim": "Dense smoke closed three Pike County schools and Mountain Parkway in November 2016",
+   "url": "https://www.weather.gov/jkl/november_2016_drought_wildfires"
+  },
+  {
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "Middlesboro population 9,405 (2020); largest city in south-eastern Kentucky",
+   "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky"
+  },
+  {
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "Park visitor center on US 25E just south-east of Middlesboro",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap_National_Historical_Park"
+  },
+  {
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Pineville population 1,678 (2020); county seat; 1952 floodwall overwhelmed 4 April 1977, 200 houses destroyed or damaged; floodwall upgraded 1988",
+   "url": "https://en.wikipedia.org/wiki/Pineville,_Kentucky"
+  },
+  {
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Harrogate population 4,400 (2020); Lincoln Memorial University campus",
+   "url": "https://en.wikipedia.org/wiki/Harrogate,_Tennessee"
+  },
+  {
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Cumberland Gap, Tennessee population 313 (2020); below the gap, inside park boundaries",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap,_Tennessee"
+  },
+  {
+   "field": "place.thingsToDo[0]",
+   "claim": "Pinnacle Overlook: short walk, paved 200 yards, view of three states",
+   "url": "https://www.nps.gov/cuga/planyourvisit/hiking.htm"
+  },
+  {
+   "field": "place.thingsToDo[1]",
+   "claim": "Wilderness Road trail passes through the historic gap; tunnel opened 1996 and original trail restored",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap"
+  },
+  {
+   "field": "place.thingsToDo[2]",
+   "claim": "Tri-State Peak: stand in TN, KY and VA with view of Middlesboro",
+   "url": "https://www.nps.gov/cuga/planyourvisit/hiking.htm"
+  },
+  {
+   "field": "place.thingsToDo[3]",
+   "claim": "Gap Cave tours seasonal, April to September per FAQ (another park page says 1 May–31 August); reservations by phone",
+   "url": "https://www.nps.gov/cuga/faqs.htm"
+  },
+  {
+   "field": "place.thingsToDo[4]",
+   "claim": "Hensley Settlement walking tours May to October with shuttle; settled 1903, last resident left 1951",
+   "url": "https://www.nps.gov/cuga/learn/historyculture/hensley-settlement.htm"
+  },
+  {
+   "field": "place.thingsToDo[5]",
+   "claim": "Ridge Trail 21 miles (34 km); camping needs permit and reservation",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap_National_Historical_Park"
+  },
+  {
+   "field": "place.thingsToDo[6]",
+   "claim": "Pine Mountain State Resort Park opened 1924 as Kentucky's first state park; Mountain Laurel Festival since 1933",
+   "url": "https://en.wikipedia.org/wiki/Pine_Mountain_State_Resort_Park"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Bell County median household income $32,403 and median owner-occupied value $83,000 (2019–2023 ACS, read via search result)",
+   "url": "https://www.census.gov/quickfacts/bellcountykentucky"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Bell County population 24,097 in 2020, −16.0% from 2010",
+   "url": "https://en.wikipedia.org/wiki/Bell_County,_Kentucky"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "US 25E four-lane connection to I-75 at Corbin 45 miles (72 km) north-west and to I-81 at Morristown 45 miles (72 km) south",
+   "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky"
+  },
+  {
+   "field": "place.liveSignals.sources[1]",
+   "claim": "Middlesboro ARH Hospital, licensed for 96 beds, Level IV trauma center (search result)",
+   "url": "https://providers.arh.org/location/middlesboro-arh-hospital/loc0000132827"
+  },
+  {
+   "field": "experience.seasons.spring",
+   "claim": "Spring: frequent rain, wildflowers bloom, forests green rapidly",
+   "url": "https://www.nps.gov/cuga/planyourvisit/weather.htm"
+  },
+  {
+   "field": "experience.seasons.summer",
+   "claim": "Summer: hot, humid, often hazy; afternoon thunderstorms common; dense foliage shades trails",
+   "url": "https://www.nps.gov/cuga/planyourvisit/weather.htm"
+  },
+  {
+   "field": "experience.seasons.autumn",
+   "claim": "Autumn: crisp air, excellent visibility, peak foliage typically October",
+   "url": "https://www.nps.gov/cuga/planyourvisit/weather.htm"
+  },
+  {
+   "field": "experience.seasons.winter",
+   "claim": "Winter: mild but changeable, occasional snow and ice especially at higher elevations, leaf-off views",
+   "url": "https://www.nps.gov/cuga/planyourvisit/weather.htm"
+  },
+  {
+   "field": "profile.confidenceNotes",
+   "claim": "Middlesboro Fire Department 1981–2010 normals: average annual precipitation 42.8 in (1,090 mm)",
+   "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "Kentucky warming in last 20 years; rainfall increasing and concentrating in heavy events; spring rainfall likely to increase; droughts likely more severe; longer frost-free seasons; forest cover persists but composition may change",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Man-made canal channels Yellow Creek through the city, built soon after founding",
+   "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Englund and Roen (USGS) identified the impact basin in 1962; Dietz found shatter cones in 1966; age under 300 million years",
+   "url": "https://en.wikipedia.org/wiki/Middlesboro_crater"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Rocky Face Fault cut through Cumberland Mountain; gap in Pine Mountain near Pineville",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Park protects more than 30 known entries to limestone caves, best known Gap Cave",
+   "url": "https://www.nps.gov/cuga/learn/nature/index.htm"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Pilot tunnel December 1985–December 1986 met caves, underground streams and a lake; leakage 450 US gal (1,700 L) per minute",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap_Tunnel"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Trail known to the Shawnee as Athiamiowee, used by Cherokee and Shawnee, called the Warriors' Path",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap,_Tennessee"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Walker 1750; Boone 1775 for the Transylvania Company; 200,000–300,000 settlers before 1810",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Shawnee still claimed and lived in the region after the Transylvania purchase",
+   "url": "https://en.wikipedia.org/wiki/Wilderness_Road"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "John Turner settled Yellow Creek 1810; Alexander Arthur; platted 1888; incorporated 1890; fire 1890; Panic of 1893; poor ore",
+   "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Fern Lake created by an earthen dam in 1890, supplies water to Middlesboro",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap_National_Historical_Park"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "About 15,000 residents in the 1950s; coal revival in the 1970s",
+   "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "Hensley Settlement: community of about 100, no roads or electricity, Sherman Hensley last to leave in 1951",
+   "url": "https://www.nps.gov/cuga/learn/historyculture/hensley-settlement.htm"
+  },
+  {
+   "field": "history.deep[0]",
+   "claim": "Morgan June 1862; Kirby Smith September 1862; Burnside September 1863, 2,300 Confederates surrendered",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap"
+  },
+  {
+   "field": "history.deep[0]",
+   "claim": "Town of Cumberland Gap changed hands four times in the Civil War",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap,_Tennessee"
+  },
+  {
+   "field": "history.deep[1]",
+   "claim": "Lincoln National Park proposed 1922; park established 11 June 1940; land deeded 1955; opened 1959",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap_National_Historical_Park"
+  },
+  {
+   "field": "history.deep[1]",
+   "claim": "Park contains 24,000 acres stretching 26 miles along Cumberland Mountain",
+   "url": "https://www.nps.gov/cuga/learn/nature/index.htm"
+  },
+  {
+   "field": "history.deep[2]",
+   "claim": "Tunnel tubes each 4,600 ft (1,400 m); opened 1996; old road had high accident rate",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap_Tunnel"
+  },
+  {
+   "field": "history.deep[2]",
+   "claim": "Cumberland Gap, Tennessee payrolls dropped 40% from 1994 to 2004",
+   "url": "https://en.wikipedia.org/wiki/Cumberland_Gap,_Tennessee"
+  },
+  {
+   "field": "history.deep[3]",
+   "claim": "Only place where coal is mined inside an impact crater; Distinguished Geologic Site 2003",
+   "url": "https://en.wikipedia.org/wiki/Middlesboro_crater"
+  },
+  {
+   "field": "hero.file",
+   "claim": "File:Pinnacle overlook.jpg exists on Commons, 2752×2064, CC BY-SA 3.0, view from Pinnacle Overlook (2009); Wikipedia caption: toward the south-west overlooking Fern Lake",
+   "url": "https://commons.wikimedia.org/wiki/File:Pinnacle_overlook.jpg"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "More than 46,000 acres of woodland burned in south-eastern Kentucky since 27 October 2016 (read in search result)",
+   "url": "https://kyfb.com/federation/newsroom/across-kentucky-december-5-2016"
+  },
+  {
+   "field": "place.nearbyContrasts",
+   "claim": "Burke's Garden entry: Dfb, frost-hollow; Gatlinburg entry: Cfb (existing atlas records data/corpus/places/burkes-garden-va.json and gatlinburg-tn.json)",
+   "url": "https://en.wikipedia.org/wiki/Burke%27s_Garden,_Virginia"
+  }
+ ]
 }
