@@ -76,6 +76,10 @@ write(`${DRAFTS}anchors.json`, draftAnchors, 1);
 writeFileSync(`${DRAFTS}climate-records.json`, `${JSON.stringify(draftRecords.filter(r => !ids.includes(r.placeId)))}\n`);
 write(`${DRAFTS}station-entries.json`, draftStations, 1);
 for (const [name, , indent] of stationFiles) write(`${ROOT}data/climate-v2/stations/${name}.json`, stations[name], indent);
-write(`${ROOT}data/corpus/expected-count.json`, { places: anchors.count }, 0);
+// Keep the other fields (the flagship floor that eval S9a ratchets on) and raise that floor
+// by the places promoted here: each one passed the flagship gate above.
+const expectedPath = `${ROOT}data/corpus/expected-count.json`;
+const expected = read(expectedPath) as { places: number; flagship?: number };
+write(expectedPath, { ...expected, places: anchors.count, flagship: (expected.flagship ?? 0) + ids.length }, 0);
 
 console.log(`promoted ${ids.length}: ${ids.join(", ")} — atlas now ${anchors.count} places. Next: climate generate, build-us-housing, corpus:build.`);
