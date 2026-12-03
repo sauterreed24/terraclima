@@ -1,0 +1,345 @@
+{
+ "id": "st-johns-nl",
+ "group": "canada-2",
+ "place": {
+  "id": "st-johns-nl",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Newfoundland and Labrador",
+  "municipality": "St. John's",
+  "name": "St. John's",
+  "lat": 47.5615,
+  "lon": -52.7126,
+  "elevationM": 60,
+  "reliefContext": "Avalon Peninsula, easternmost city in North America; squarely in the Labrador Current and frequent fog regime.",
+  "biome": "Boreal-Atlantic coastal heath",
+  "koppen": "Cfb / Dfb margin",
+  "archetypes": [
+   "hyper-maritime",
+   "cool-summer-maritime",
+   "fjord-inlet"
+  ],
+  "drivers": [
+   "marine-layer",
+   "polar-jet-exposure"
+  ],
+  "summaryShort": "Canada's foggiest and windiest major city — where the Labrador Current meets the Atlantic and every storm arrives first.",
+  "summaryImmersive": "St. John's sits on a small rock-walled harbour on the Avalon Peninsula of Newfoundland, the easternmost city in North America. The cold Labrador Current runs just offshore and the North Atlantic storm track passes overhead. The result is a city that ranks among Canada's foggiest, windiest and cloudiest. Summer is cool, with afternoons near 19°C. Winter is mild for Canada, with afternoons near 1°C and nights near −5°C, but stormy, and about 355 cm of snow falls. A single blizzard in January 2020 left about 75 cm. About 1380 mm of precipitation falls in a year. Icebergs drift past in spring.",
+  "whyDistinct": "Avalon's position in the Labrador Current produces intense fog and cool summers; exposure to Atlantic storm track makes the city the first/last stop for transatlantic weather.",
+  "climate": {
+   "tempHighC": [
+    -1.1,
+    -1.4,
+    1.9,
+    6.8,
+    12.6,
+    17.4,
+    20.8,
+    20.6,
+    16.4,
+    11.1,
+    6.1,
+    1.4
+   ],
+   "tempLowC": [
+    -8.3,
+    -8.9,
+    -5.6,
+    -1.4,
+    2.6,
+    6.9,
+    10.9,
+    11.2,
+    7.6,
+    3.6,
+    0.4,
+    -4.8
+   ],
+   "precipMm": [
+    132,
+    108,
+    112,
+    96,
+    100,
+    92,
+    82,
+    96,
+    102,
+    124,
+    134,
+    136
+   ],
+   "snowCm": [
+    82,
+    76,
+    60,
+    32,
+    4,
+    0,
+    0,
+    0,
+    0,
+    2,
+    20,
+    80
+   ],
+   "humidity": [
+    80,
+    80,
+    80,
+    78,
+    78,
+    80,
+    82,
+    84,
+    84,
+    82,
+    82,
+    82
+   ],
+   "sunshinePct": [
+    32,
+    35,
+    42,
+    48,
+    52,
+    55,
+    58,
+    55,
+    48,
+    38,
+    32,
+    28
+   ],
+   "annualPrecipMm": 1314,
+   "frostFreeDays": 150,
+   "hardinessZone": "6a"
+  },
+  "soil": {
+   "texture": "Rocky thin till",
+   "drainage": "good",
+   "phRange": [
+    4.6,
+    5.6
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 34,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Berries",
+    "Rhubarb",
+    "Cool-season crops"
+   ],
+   "tricky": [
+    "Heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 82,
+   "comfort": 44,
+   "resilience": 60,
+   "growability": 34,
+   "tradeoff": 56
+  },
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 38,
+   "note": "A full regional capital makes the extreme maritime weather more livable, but fog, wind, slope, snow clearing, and storm surge shape daily routines.",
+   "sources": [
+    {
+     "label": "City of St. John's - municipal services",
+     "url": "https://www.stjohns.ca/"
+    },
+    {
+     "label": "ECCC - Canadian climate data",
+     "url": "https://climate.weather.gc.ca/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "St. John's",
+    "role": "hub",
+    "population": "~110,000 city",
+    "note": "The service anchor: hospitals, university, harbour jobs, airport access, and steep foggy neighborhoods all in one compact urban basin."
+   },
+   {
+    "name": "Mount Pearl",
+    "role": "town",
+    "population": "~23,000",
+    "note": "More suburban and practical, useful for checking snow clearing, commutes, and less-touristic daily life."
+   },
+   {
+    "name": "Quidi Vidi",
+    "role": "village",
+    "note": "A small harbour pocket that makes the fog, wind, slope, and Atlantic exposure legible at walking scale."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Signal Hill wind check",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The fastest way to feel the Atlantic exposure that defines the score."
+   },
+   {
+    "label": "East Coast Trail segment",
+    "kind": "trail",
+    "season": "summer",
+    "note": "Coastal heath, fog, cliffs, and cool air show why summer warmth is not the point here."
+   },
+   {
+    "label": "Harbour storm watch",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "Winter livability depends on whether the storm theatre feels energizing or exhausting."
+   },
+   {
+    "label": "Iceberg-season lookout",
+    "kind": "seasonal",
+    "season": "spring",
+    "note": "A cold-current signal that explains both the beauty and the fog tax."
+   }
+  ],
+  "relocationFit": [
+   "Atlantic romantics"
+  ],
+  "travelFit": [
+   "iceberg watching",
+   "Jellybean Row"
+  ],
+  "whoWouldLove": "Storm-loving maritime people.",
+  "whoMightNot": "Sun-dependent.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "St. John's feels like the Atlantic's first stop — Canada's foggiest, windiest, wettest major city where the Labrador Current meets the storm track, summers barely reach 21°C, and every transatlantic weather system arrives here before anywhere else on the continent.",
+  "seasons": {
+   "winter": "Stormy and mild for Canada — highs near −1°C, nights near −8°C, snow measured in metres, and gales that can rake the Avalon for days.",
+   "spring": "Slow thaw — ice retreats from the harbour, highs climb through the single digits, and fog can sit for a week without breaking.",
+   "summer": "Cool and precious — highs near 21°C, the driest months still carry fog mornings, and locals treat a sunny July week like a festival.",
+   "autumn": "Hurricane remnants and gales — September storms can exceed 100 mm, colours flare on the barrens, and winter arrives early on a northwest flow."
+  },
+  "travelerFit": "Visitors come for iceberg alley, Signal Hill drama, and the romance of a storm-lashed Atlantic capital.",
+  "residentFit": "It rewards maritime-loving residents who accept fog, wind, and slope as daily variables in a full regional capital.",
+  "texture": "It asks for a few compromises: storm exposure and coastal risk rank high — sun-seekers need a different atlas pin."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — St. John's AP",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer winters; storm pattern uncertain.",
+   "outlook2100": "Labrador Current changes could reshape climate.",
+   "keyShifts": [
+    {
+     "variable": "Storm track",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Oceanic moderation provides some buffer."
+  },
+  "deepSections": [
+   {
+    "id": "st-johns-fog-wind-lifestyle",
+    "title": "Fog, wind and wet snow",
+    "paragraphs": [
+     "St. John's faces the open Atlantic near the place where the cold Labrador Current meets warmer water from the south. Fog forms over that boundary and comes ashore most often in spring and early summer. The city is among the windiest and foggiest in Canada. July afternoons average 21°C.",
+     "Winter is not severely cold for Canada, with afternoons near 0°C and nights near −6°C, but about 350 cm of snow falls, much of it wet and heavy. In January 2020 a single storm dropped about 76 cm in a day and shut the city for a week."
+    ]
+   },
+   {
+    "id": "st-johns-service-depth",
+    "title": "A capital city on the edge of the island",
+    "paragraphs": [
+     "St. John's is the provincial capital and has the province's main hospitals, Memorial University, an international airport and a large share of its jobs. A storm that would cut off a small outport for days is an interruption here.",
+     "Within the city, conditions vary over a few blocks. Streets on the hills above the harbour take more wind and are steep in ice. Low ground collects meltwater in basements. Look at the slope, the exposure to wind, where the snow can be piled and whether the basement has been wet."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Avalon sits where the Labrador Current’s cold water meets the North Atlantic storm track, so St. John’s is foggy, windy, wet, and snowy in the same year. Summers stay cool because the sea does. Winters are milder than the Canadian interior at this latitude, but gales and wet snow make the mildness expensive. The Narrows and Signal Hill concentrate wind. This is a hyper-maritime city, not a foggy version of Halifax.",
+  "seasons": {
+   "winter": "Raw, stormy and changeable — afternoons just above freezing, nights near −5°C, and a constant parade of storms off the Atlantic bringing snow, freezing rain, rain and gales, sometimes all in one day. Snowfall is heavy, more than two metres over the season, and the city's steep streets become treacherous. In January 2020 a single blizzard dumped more than 75 cm and shut the city down for a week.",
+   "summer": "Cool, foggy and fickle — afternoons near 19°C, nights around 10°C, and fog that rolls in from the cold Labrador Current and can hang over the harbour for days. When the sun breaks through, the colourful houses glow and everyone heads outdoors. Icebergs drift past the coast in early summer, and humpback whales feed off Cape Spear."
+  },
+  "contrasts": [
+   {
+    "label": "Cape Spear (≈11 km SE)",
+    "note": "The easternmost point of North America is even foggier and windier than the city, fully exposed to the open Atlantic."
+   },
+   {
+    "label": "Gander (≈330 km NW, inland)",
+    "note": "In central Newfoundland, away from the sea, summers run a few degrees warmer and winters noticeably colder."
+   }
+  ],
+  "history": [
+   "On 12 December 1901, in a stone building on Signal Hill above St. John's harbour, the Italian inventor Guglielmo Marconi sat with a telephone receiver pressed to his ear, listening. Outside, his assistants struggled to keep a kite aloft in the gale, trailing a long wire antenna into the sky. Just after noon, Marconi heard three faint clicks, the letter S in Morse code, sent from a transmitter in Cornwall, England, more than 3,000 km across the Atlantic. It was the first wireless signal ever received across an ocean, and it launched the age of radio. Eighteen years later, in June 1919, two British airmen, John Alcock and Arthur Whitten Brown, took off from a field in St. John's and made the first non-stop flight across the Atlantic, landing in an Irish bog.",
+   "St. John's harbour, a narrow inlet protected by steep cliffs, was one of the first places in North America used by Europeans. Fishermen from England, France, Portugal and Spain came to the Grand Banks for cod from the early 1500s, and in 1583 Sir Humphrey Gilbert claimed Newfoundland for England here. The Beothuk people, who lived on the island's coasts and in its interior, were gradually driven from their lands and died out in the early nineteenth century; the last known Beothuk, a woman named Shanawdithit, died in St. John's in 1829. The city grew slowly as a fishing station, and fires repeatedly destroyed it, the worst in 1892, when most of the town burned.",
+   "Newfoundland was a separate British dominion until 1949, when, after two referendums, it voted narrowly to join Canada. St. John's became a provincial capital, and its economy remained tied to the cod fishery until 1992, when the government banned cod fishing after the stocks collapsed, throwing some 30,000 Newfoundlanders out of work. Offshore oil, discovered on the Grand Banks, later brought new money. Today St. John's is famous for its brightly painted row houses, its lively pubs on George Street and the welcoming custom of the screech-in, which makes visitors honorary Newfoundlanders."
+  ],
+  "deepTitle": "Signal Hill",
+  "deep": [
+   "Cabot Tower, on Signal Hill, was built in 1900 to commemorate the four-hundredth anniversary of John Cabot's voyage of 1497, when he became the first European since the Vikings to reach North America, and Queen Victoria's Diamond Jubilee. The hill was also the site of the last battle of the Seven Years' War in North America, in 1762, when British troops retook St. John's from the French.",
+   "Shanawdithit was captured with her mother and sister in 1823 and lived as a servant in a settler household. In the last months of her life, she drew maps and pictures of Beothuk life for a man named William Cormack, who was trying to record what was known about her people. Her drawings are among the few records of Beothuk culture. She died of tuberculosis in 1829, and the Beothuk are remembered as one of the great tragedies of North American history.",
+   "The cod moratorium of 1992 ended a fishery that had sustained Newfoundland for nearly five hundred years. Overfishing by large trawlers had reduced the northern cod stock to a tiny fraction of its former size. The fishery has been slow to recover, and many outport communities lost their young people to jobs elsewhere in Canada. St. John's, with its university, hospitals and oil industry, fared better than the rural coves.",
+   "St. John's is one of the windiest, foggiest and snowiest cities in Canada. Its weather is shaped by the meeting of the cold Labrador Current and the warm Gulf Stream offshore, which produces dense fog, and by its position in the path of Atlantic storms. Locals take it in stride, and the city's colourful houses were partly painted, legend says, so that sailors could find their way home in the fog."
+  ]
+ },
+ "hero": {
+  "file": "St. John's Harbour - St. John's, Newfoundland 2019-08-08.jpg",
+  "alt": "St. John's harbour and steep streets on the Avalon Peninsula"
+ }
+}

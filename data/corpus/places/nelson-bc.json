@@ -1,0 +1,354 @@
+{
+ "id": "nelson-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "nelson-bc",
+  "tier": "B",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Nelson",
+  "name": "Nelson (West Kootenay)",
+  "lat": 49.4928,
+  "lon": -117.2948,
+  "elevationM": 535,
+  "reliefContext": "On Kootenay Lake at the foot of the Selkirks; deep mountain-lake fjord geometry.",
+  "biome": "Interior cedar-hemlock forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-moderated",
+   "canyon-sheltered",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "river-moderation",
+   "aspect-slope"
+  ],
+  "summaryShort": "A Selkirk mountain-town on a deep cold-water lake — mild for its latitude, with a reputation as Canada's most climate-moderate mountain town.",
+  "summaryImmersive": "Nelson climbs a steep hillside above the West Arm of Kootenay Lake, in the Selkirk Mountains of southeastern British Columbia. The long, deep lake rarely freezes and takes the edge off both seasons. Winter afternoons average about 2°C and nights about −4°C, mild for the interior, and about 250 cm of snow falls in town, with far more on the mountains above. Summer afternoons reach about 27°C and nights cool to about 11°C. About 830 mm of precipitation falls in a year, most of it from November to January, and the forest is cedar and hemlock. Winter skies are often grey. Wildfire smoke is the main summer risk.",
+  "whyDistinct": "Deep mountain lake plus valley shelter produces notably moderated climate for interior BC; glacier-dominated surrounding terrain contributes cool summer air.",
+  "climate": {
+   "tempHighC": [
+    -0.8,
+    2.6,
+    8.4,
+    14.1,
+    19.1,
+    22.8,
+    26.4,
+    26.2,
+    20.4,
+    12.1,
+    4.2,
+    -1.1
+   ],
+   "tempLowC": [
+    -6.1,
+    -4.4,
+    -1.1,
+    2.3,
+    6.4,
+    9.8,
+    12.1,
+    11.6,
+    7.6,
+    2.8,
+    -1.9,
+    -5.4
+   ],
+   "precipMm": [
+    68,
+    46,
+    46,
+    42,
+    58,
+    62,
+    48,
+    48,
+    50,
+    58,
+    80,
+    86
+   ],
+   "snowCm": [
+    80,
+    45,
+    18,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    32,
+    74
+   ],
+   "sunshinePct": [
+    32,
+    38,
+    45,
+    52,
+    58,
+    65,
+    72,
+    70,
+    58,
+    45,
+    32,
+    28
+   ],
+   "humidity": [
+    78,
+    72,
+    62,
+    52,
+    48,
+    48,
+    42,
+    42,
+    48,
+    62,
+    78,
+    82
+   ],
+   "annualPrecipMm": 692,
+   "frostFreeDays": 160,
+   "hardinessZone": "6a"
+  },
+  "soil": {
+   "texture": "Silt loam over till",
+   "drainage": "moderate",
+   "phRange": [
+    5.4,
+    6.6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 68,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Apples",
+    "Stone fruit",
+    "Cool-season veg"
+   ],
+   "tricky": [
+    "Mediterranean herbs"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 68,
+   "microclimateUniqueness": 64,
+   "comfort": 68,
+   "resilience": 56,
+   "growability": 68,
+   "tradeoff": 40
+  },
+  "liveSignals": {
+   "costPressure": 58,
+   "accessFriction": 48,
+   "note": "Nelson's arts-town housing runs above interior BC norms; Castlegar/West Kootenay Regional Airport covers most air links while regional wildfire smoke and steep winter lots are part of the lived filter.",
+   "sources": [
+    {
+     "label": "City of Nelson — municipal services",
+     "url": "https://www.nelson.ca/"
+    },
+    {
+     "label": "CMHC — West Kootenay housing market context",
+     "url": "https://www.cmhc-schl.gc.ca/"
+    },
+    {
+     "label": "West Kootenay Regional Airport — Castlegar services",
+     "url": "https://www.westkootenayairport.com/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "mountain-arts community"
+  ],
+  "travelFit": [
+   "heritage town",
+   "ski"
+  ],
+  "whoWouldLove": "Creative mountain-town lovers.",
+  "whoMightNot": "Services-demanding.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Nelson",
+    "role": "town",
+    "population": "~11,000",
+    "note": "The arts-and-services anchor on the steep lake shore."
+   },
+   {
+    "name": "Balfour",
+    "role": "village",
+    "note": "A quieter lake-edge pocket with more ferry and slope exposure."
+   },
+   {
+    "name": "Kaslo",
+    "role": "village",
+    "population": "~1,000",
+    "note": "North-lake settlement with even stronger mountain-lake identity."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Kootenay Lake shore",
+    "kind": "water",
+    "season": "summer",
+    "note": "The lake is the climate moderator and the town's daily horizon."
+   },
+   {
+    "label": "Whitewater Ski Resort",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A quick climb into the snowier Selkirk climate above town."
+   },
+   {
+    "label": "Rail trail and lakefront walks",
+    "kind": "trail",
+    "season": "shoulder seasons",
+    "note": "Easy ways to read slope, shade, and lake breezes."
+   },
+   {
+    "label": "Historic Baker Street",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A real town center with services, not just mountain scenery."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Nelson feels like a mountain town that forgot to be harsh — Kootenay Lake's 100-km length and deep cold water soften winters and cool summers enough that artists and counter-culture types could build a year-round life at 49° north.",
+  "seasons": {
+   "winter": "Mild for the latitude — afternoons near freezing, nights near −6°C, and enough snow on the Selkirks above for serious skiing without the bitter cold of Rocky Mountain interior towns.",
+   "spring": "Slow thaw along the lake — cherry blossoms on Baker Street, snow retreating up the slopes, and the first patio days when afternoons climb into the low teens.",
+   "summer": "Warm but lake-cooled — highs near 26°C, cool evenings, and long days on the water with glacier-fed air drifting down from the peaks above.",
+   "autumn": "Golden and smoky — larch turning on the surrounding ridges, the first regional wildfire smoke settling into the valley, and a crisp return to single-digit afternoons by November."
+  },
+  "travelerFit": "Visitors come for heritage Baker Street, Kootenay Lake paddling, nearby ski terrain, and one of Canada's most walkable mountain-town cores.",
+  "residentFit": "It rewards creative mountain-town lovers who want lake views, cool summer nights, and a real community — if they accept small-town services and regional smoke seasons.",
+  "texture": "Canada's most climate-moderate interior mountain town — the main things to weigh are regional wildfire smoke, steep-lot winter maintenance, and housing above interior BC norms."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC Canadian Climate Normals — Nelson Rixen Creek context",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "Climate Atlas of Canada — West Kootenay projections",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   },
+   {
+    "label": "BC Parks — Kokanee Glacier regional context",
+    "kind": "other",
+    "url": "https://bcparks.ca/kokanee-glacier-park/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is grounded in ECCC normals and Kootenay Lake terrain context; smoke exposure, slope shade, and lake-adjacent winter conditions need neighborhood checks.",
+  "climateChange": {
+   "outlook2050": "Warmer; more summer fire smoke.",
+   "outlook2100": "Glacier loss affecting summer river flow.",
+   "keyShifts": [
+    {
+     "variable": "Glacier melt",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Good natural climate buffering."
+  },
+  "deepSections": [
+   {
+    "id": "nelson-lake-selkirk-moderation",
+    "title": "A deep lake at the foot of the Selkirks",
+    "paragraphs": [
+     "Nelson is on the West Arm of Kootenay Lake, in a narrow valley of the Selkirk Mountains. The main lake is deep and does not freeze, and the water takes the edge off winter nights near the shore. January lows average about −4°C, mild for the interior of British Columbia.",
+     "The effect is local. The town is built on a steep slope that faces north across the water, and in midwinter parts of it get little direct sun. A shaded street high on the hill holds ice long after the lakeshore has cleared, and gardens there start later."
+    ]
+   },
+   {
+    "id": "nelson-smoke-snow-tradeoff",
+    "title": "Smoke, snow and a small-town service base",
+    "paragraphs": [
+     "The town has a compact centre of brick and stone buildings from the 1890s mining boom and the Whitewater ski area about 20 km away. July and August afternoons are 28 to 29°C, and nights cool to 12°C.",
+     "Wildfire smoke is the main summer drawback. In bad fire years it settles in the valley for days or weeks in July and August. The town gets about 250 cm of snow in a winter, and steep driveways and stairs need clearing. The hospital is small. Specialist care and most flights mean a trip to Trail, Castlegar or Kelowna, and the Castlegar airport is often closed by low cloud in winter."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Kootenay Lake is long and deep, a fjord-like trench at the foot of the Selkirks. Its thermal mass takes the edge off winter and caps summer heat in a town that would otherwise behave like a cold Interior mountain valley. Nelson's steep streets face north toward the lake and lose the low winter sun early; the North Shore across the West Arm gets more of it. Kaslo, farther up the lake, is quieter and more fully lake-bound. Castlegar, at the river confluence, is windier and less moderated. The mildness is relative to the Rockies, not to the coast.",
+  "immersive": "Nelson stacks itself up a slope so that Baker Street is a shelf above the lake, brick and tin, with the Selkirks across the water holding snow into June. Winter is real but shorter-tempered than Fernie's: damp cold, lake cloud, then a bright day that feels almost coastal. Summer nights cool off. The town's counterculture reputation is a climate fact as well as a social one: you can live here year-round without the fortress-winter of a high Rockies town, if you accept smoke weeks and a small-city service list.",
+  "seasons": {
+   "summer": "Warm, bright and lake-cooled — afternoons near 27°C, nights around 12°C, and long sunny days when the West Arm of Kootenay Lake fills with boats and swimmers. Thunderstorms sometimes build over the Selkirks in the afternoon. In bad fire years, smoke from wildfires across the interior settles into the valley for days at a time."
+  },
+  "contrasts": [
+   {
+    "label": "Whitewater ski area (≈20 km S, ≈1,100 m higher)",
+    "note": "High in the Selkirks above town, the ski hill gets around 11 m of snow a year, famous for its light, dry powder."
+   },
+   {
+    "label": "Castlegar (≈40 km SW, on the Columbia)",
+    "note": "In the broader Columbia valley, Castlegar's summers run a little hotter and drier, with somewhat less snow in winter."
+   }
+  ],
+  "history": [
+   "In the summer of 1986, a Hollywood film crew arrived in Nelson, a small mountain city on Kootenay Lake, to shoot a romantic comedy. Steve Martin starred as a witty fire chief with an enormous nose, in a modern retelling of Cyrano de Bergerac. Roxanne was a hit when it came out the following year, and it made Nelson's steep streets, Victorian brick buildings and lakeside views famous across North America. Nelson's fire hall, where Martin's character worked, still stands. The film helped seal Nelson's reputation as one of the most charming small towns in Canada, a place of heritage buildings, artists, cafés and mountain views.",
+   "The country around Kootenay Lake is where the territories of the Sinixt, or Arrow Lakes people, the Ktunaxa and the Syilx meet. The Sinixt fished salmon in the rivers until dams on the Columbia blocked the runs. In 1956 the Canadian government declared the Sinixt extinct in Canada, because most of them lived across the border in Washington State; in 2021 the Supreme Court of Canada ruled that the Sinixt still hold Aboriginal rights in their Canadian homeland. In 1886 two prospecting brothers found silver and copper on Toad Mountain above the lake, and a mining camp grew up that was named Nelson, after the province's lieutenant governor.",
+   "Railways and sternwheelers on the lake made Nelson the commercial centre of the Kootenays, and its prosperous citizens built grand brick and stone buildings on Baker Street. When mining declined, the buildings survived, and in the 1980s the city restored them. Nelson's history includes the Doukhobors, Russian religious dissenters who settled nearby; Japanese Canadians interned in camps in the nearby Slocan Valley in the Second World War; and the American draft resisters and back-to-the-landers who arrived in the 1960s and 1970s and gave the town its creative, independent spirit."
+  ],
+  "deepTitle": "Kootenay queen",
+  "deep": [
+   "Nelson has more than 350 heritage buildings, many of them built during the mining boom of the 1890s and early 1900s, and it is often described as the best-preserved heritage town in British Columbia. The city runs its own hydroelectric plant on the Kootenay River, one of the oldest municipal power systems in Canada, and a restored streetcar runs along the lakeshore.",
+   "The Sinixt people's legal battle centred on Richard Desautel, a member of the Lakes Tribe of the Colville Confederated Tribes in Washington, who shot an elk in British Columbia in 2010 to test whether his people still had hunting rights in their traditional territory. The Supreme Court ruled in his favour, a landmark decision that recognised that Indigenous peoples whose ancestors lived in Canada can hold rights there even if they now live in the United States.",
+   "During the Second World War, thousands of Japanese Canadians removed from the coast were held in internment camps in the Kootenays, at towns such as New Denver, Slocan City and Kaslo. The Nikkei Internment Memorial Centre in New Denver preserves some of the shacks where families lived. Many stayed in the region after the war.",
+   "Kootenay Lake, more than 100 km long and over 150 m deep, moderates Nelson's climate, keeping winters milder and summers cooler than other towns in the interior. Its waters hold enormous rainbow trout, called Gerrard trout, which can weigh more than 10 kg, as well as kokanee salmon that turn bright red when they spawn in the autumn."
+  ]
+ },
+ "hero": {
+  "file": "Kootenay Lake at Nelson, BC, Canada (54881215708).jpg",
+  "alt": "Kootenay Lake below Nelson in the West Kootenays"
+ }
+}

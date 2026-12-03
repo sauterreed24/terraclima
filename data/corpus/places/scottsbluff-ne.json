@@ -1,0 +1,274 @@
+{
+ "id": "scottsbluff-ne",
+ "group": "usa-6",
+ "place": {
+  "id": "scottsbluff-ne",
+  "tier": "C",
+  "country": "USA",
+  "region": "Nebraska",
+  "municipality": "Scottsbluff",
+  "name": "Scottsbluff (High Plains Escarpment)",
+  "lat": 41.8666,
+  "lon": -103.6672,
+  "elevationM": 1189,
+  "reliefContext": "North Platte River at the Wildcat Hills — Plains edge with Pine Ridge scarp to the north.",
+  "biome": "Shortgrass prairie and ponderosa islands",
+  "koppen": "BSk",
+  "archetypes": [
+   "high-desert-escape",
+   "river-valley-moderation",
+   "chinook-corridor"
+  ],
+  "drivers": [
+   "continentality",
+   "chinook-foehn",
+   "river-moderation"
+  ],
+  "summaryShort": "High Plains river town — windy, sunny, and prone to rapid winter warm-ups when downslope flow replaces Arctic air.",
+  "summaryImmersive": "Scottsbluff lies at about 1190 m in the North Platte valley of western Nebraska, below the sandstone bluff that guided travellers on the Oregon Trail. This is the dry High Plains. Only about 380 mm of precipitation falls in a year, most of it from April to July, and crops such as sugar beets and beans depend on irrigation from the river. Summer afternoons average about 31°C, but the dry air lets nights cool to about 14°C. Winter swings between Arctic cold and mild, windy spells when air comes down off the Rockies; afternoons average about 6°C and nights about −9°C. Hail and drought are the main risks.",
+  "whyDistinct": "Elevation and escarpment proximity add mesoscale wind and temperature volatility rare on the flat Plains.",
+  "climate": {
+   "tempHighC": [
+    2,
+    5,
+    11,
+    17,
+    22,
+    28,
+    32,
+    31,
+    25,
+    17,
+    9,
+    3
+   ],
+   "tempLowC": [
+    -10,
+    -8,
+    -4,
+    2,
+    7,
+    11,
+    14,
+    13,
+    7,
+    0,
+    -5,
+    -9
+   ],
+   "precipMm": [
+    12,
+    18,
+    28,
+    45,
+    65,
+    75,
+    70,
+    55,
+    40,
+    30,
+    18,
+    15
+   ],
+   "humidity": [
+    56,
+    58,
+    54,
+    52,
+    58,
+    58,
+    56,
+    56,
+    54,
+    50,
+    54,
+    56
+   ],
+   "sunshinePct": [
+    62,
+    64,
+    66,
+    66,
+    66,
+    70,
+    72,
+    72,
+    70,
+    68,
+    62,
+    60
+   ],
+   "annualPrecipMm": 471,
+   "frostFreeDays": 155,
+   "hardinessZone": "5a"
+  },
+  "soil": {
+   "texture": "Silt loam on alluvium",
+   "drainage": "good",
+   "phRange": [
+    6.5,
+    8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 64,
+   "hardinessZone": "5a",
+   "growsWell": [
+    "Sugar beets",
+    "Dryland wheat",
+    "Windbreak trees"
+   ],
+   "tricky": [
+    "Long-season corn"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 48,
+   "microclimateUniqueness": 62,
+   "comfort": 52,
+   "resilience": 58,
+   "growability": 64,
+   "tradeoff": 46
+  },
+  "relocationFit": [
+   "ag workers",
+   "remote workers"
+  ],
+  "travelFit": [
+   "Scotts Bluff NM",
+   "Oregon Trail history"
+  ],
+  "whoWouldLove": "Wide-open Plains people.",
+  "whoMightNot": "Tree-seekers; humidity lovers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Scottsbluff",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Scottsbluff feels like the first breath of the West after the prairie. At nearly 1,200 m in the North Platte valley, beneath the sandstone bluff that guided pioneers on the Oregon Trail, the thin, dry air swings hard between day and night: July afternoons near 33°C cool quickly after dark, January nights drop near −9°C, and only about 380 mm of rain and snow falls, so irrigation canals keep the valley green.",
+  "seasons": {
+   "winter": "Bright and blustery. Afternoons average 6°C and nights −9°C, with mild downslope days alternating with arctic outbreaks.",
+   "spring": "Changeable, with afternoons averaging 17°C. May is the wettest month, and late snow and early thunderstorms can share a week.",
+   "summer": "Afternoon heat near 31°C drops to about 14°C at night. Evening thunderstorms bring hail that can flatten bean and sugar-beet fields.",
+   "autumn": "Clear and dry. Sugar-beet harvest runs through October, afternoons average 19°C, and nights fall close to freezing."
+  },
+  "travelerFit": "Visitors come for Scotts Bluff National Monument and Chimney Rock, the landmarks of the Oregon Trail, and the drive along the North Platte.",
+  "residentFit": "The trade center for the Nebraska Panhandle, built on irrigated farming. It suits people who like sun, space and a small city far from big ones.",
+  "texture": "Hail is the most frequent damaging hazard, and drought years cut the irrigation supply. Winter cold snaps and wind are routine."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Scottsbluff",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; more crop hail days.",
+   "outlook2100": "Aquifer stress tightens.",
+   "keyShifts": [
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Irrigation from Platte storage is contested."
+  }
+ },
+ "history": {
+  "why": "The North Platte Valley is a watered trench in shortgrass steppe. Irrigation from Wyoming reservoirs and local canals makes beets and beans possible where 380 mm of precipitation would not. Escarpments—Wildcat Hills, Pine Ridge, the bluff itself—add mesoscale wind and rapid chinook replacements of Arctic air that flatter counties to the east feel less often. Elevation near 1,200 m stretches the diurnal range. The town’s climate is river plus scarp, not generic High Plains.",
+  "immersive": "Scotts Bluff stands like a dry mesa at the valley’s edge, a landmark you can read from miles of prairie. Wind is the default weather. Summer afternoons near 33 °C build dryline towers; winter can be −20 °C and then a chinook that smells like dust and thaw. Irrigation laterals cut green rectangles through shortgrass. The light is hard and long. You hear grain trucks and, on still nights, coyotes off the Wildcat Hills. Snow is usually thin except when an upslope event loads the scarp. The body learns sun and wind before it learns trees. This is a river oasis with a famous rock, not a forest town.",
+  "feel": "Scottsbluff feels like the threshold of the West. Out of the rolling plains of western Nebraska, the great sandstone bluff that gave the town its name rises some 250 m above the North Platte River, a landmark that told thousands of pioneers they were leaving the prairie for the mountains. The air is dry, the sky enormous and the wind persistent; summers are hot and sunny, winters cold but often broken by warm chinook days, and storms sweep across the plains in spring and summer.",
+  "seasons": {
+   "winter": "Cold, dry and windy — afternoons near 6°C, nights near −9°C, and arctic outbreaks that can push the thermometer below −25°C, followed by chinook winds that can raise it by 20°C in a few hours. Snow is usually light but blows and drifts in the wind, and the bluffs stand out sharply against the pale winter sky.",
+   "spring": "Windy and unpredictable — afternoons climbing from about 11°C in March to 22°C by late May, with late snowstorms possible into May and strong winds that can whip up dust. Thunderstorms and hail arrive in May, and the river valley turns green.",
+   "summer": "Hot, dry and bright — afternoons near 31°C, often well above 35°C, but nights cool to around 14°C in the dry air. Afternoon thunderstorms sometimes bring hail and violent wind. Irrigated fields of sugar beets, corn and beans fill the valley, green against the brown hills.",
+   "autumn": "Clear and crisp — September afternoons near 26°C easing to about 11°C by November, cool nights and calm, sunny days. The sugar-beet harvest fills the trucks and factories, and the first snow can fall in October."
+  },
+  "residentFit": "It suits farm and ranch families, healthcare and remote workers who want a small, affordable town on the high plains with dry, sunny weather, and who can take wind, hail and cold winters.",
+  "contrasts": [
+   {
+    "label": "Cheyenne, WY (≈130 km SW, ≈650 m higher)",
+    "note": "Up on the high plains near the Rockies, Cheyenne is windier and cooler, with more snow."
+   },
+   {
+    "label": "North Platte (≈250 km E, ≈350 m lower)",
+    "note": "Further down the river, North Platte's summers are a little more humid and its year brings more rain."
+   }
+  ],
+  "history": [
+   "In 1828 a fur trader named Hiram Scott fell gravely ill on the way back from the annual trappers' rendezvous in the Rocky Mountains. His companions, according to the story later told by fur traders, were supposed to wait for him but abandoned him and pushed on east, reporting that he had died. The following year, trappers passing the great bluff on the North Platte River found a skeleton nearby — Scott's bones, they believed, lying some 100 km from where he had been left. He had crawled all that way, alone, before dying. Washington Irving retold the story, and the bluff has carried Scott's name ever since.",
+   "Between the 1840s and the 1860s, some 350,000 people travelled the Oregon, California and Mormon trails along the North Platte, and for many of them Scotts Bluff and Chimney Rock, a tall spire about 30 km to the east, were the most memorable sights of the journey; Chimney Rock is the landmark most often mentioned in pioneer diaries. The wagon trains squeezed through Mitchell Pass beside the bluff, and the ruts they wore can still be seen. The Lakota, Cheyenne and Arapaho, whose hunting grounds the trails crossed, increasingly clashed with the emigrants and the army that followed them.",
+   "In the early twentieth century, federal irrigation projects brought water from dams in Wyoming to the North Platte valley, and farmers planted sugar beets. In 1910 the Great Western Sugar Company opened a factory in Scottsbluff, and German-Russian, Japanese and Mexican workers came to tend the fields. In 1919 the bluff became a national monument. Today Scottsbluff is the main town of the Nebraska Panhandle, and the monument's museum displays paintings by William Henry Jackson, the pioneer photographer, who passed the bluff as a young bullwhacker on a wagon train in 1866."
+  ],
+  "deepTitle": "Trail landmark",
+  "deep": [
+   "William Henry Jackson later became one of the most famous photographers of the American West, and his photographs of Yellowstone helped persuade Congress to create the first national park in 1872. In his old age, he painted scenes of the Oregon Trail based on his memories, and the largest collection of his paintings and sketches is displayed at Scotts Bluff National Monument.",
+   "Chimney Rock, a slender spire of clay and sandstone rising some 90 m above the plain, was a landmark visible for days to pioneers walking along the trail. Many travellers stopped to carve their names in its base, and some tried to climb it. Erosion has shortened it over the years, but it still stands, now a national historic site.",
+   "North of Scottsbluff lies Agate Fossil Beds National Monument, where hills of rock are packed with the bones of animals that lived about 20 million years ago, including small rhinoceroses and giant pigs. It also preserves strange spiral fossils called devil's corkscrews, the burrows of an ancient beaver. The rancher who owned the land, James Cook, was a friend of the Lakota chief Red Cloud, and gifts from Red Cloud's people are displayed at the site.",
+   "The sugar-beet industry brought many different peoples to the valley. German-speaking families from Russia, who had farmed beets on the steppes, arrived in large numbers, followed by Japanese and then Mexican workers. The beet harvest is still a major event each autumn, though most of the old factories have closed."
+  ]
+ },
+ "hero": {
+  "file": "Scotts Bluff National Monument - Nebraska (14439451582).jpg",
+  "alt": "Scotts Bluff escarpment above the North Platte plains of western Nebraska"
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "id": "revelstoke-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "revelstoke-bc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Revelstoke",
+  "name": "Revelstoke (Snow Capital)",
+  "lat": 50.9989,
+  "lon": -118.1958,
+  "elevationM": 453,
+  "reliefContext": "Columbia River valley deep within the Selkirks; maximal orographic snowfall zone.",
+  "biome": "Interior cedar-hemlock",
+  "koppen": "Dfb (humid)",
+  "archetypes": [
+   "lake-effect-snowbelt",
+   "hyper-maritime",
+   "canyon-sheltered"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "river-moderation"
+  ],
+  "summaryShort": "Canada's snow capital — over 10 m of annual snowfall on the surrounding peaks, with the town itself deeply snowbound every winter.",
+  "summaryImmersive": "Revelstoke lies on the Columbia River between the Monashee and Selkirk mountains. Pacific air that has already crossed the Coast Mountains still carries plenty of moisture, and the Selkirks force it up again. The town gets about 600 cm of snow in an average winter and the mountains above it get far more. Winter is not especially cold, with afternoons around freezing and nights near −6°C, but the sky is grey for weeks. Summer is green and mild, with afternoons near 25°C and cool nights. About 870 mm of precipitation falls in a year. Avalanches close the highway through Rogers Pass in most winters, and heavy snow on the roof is a routine chore.",
+  "whyDistinct": "Convergence of Pacific moisture onto Selkirk range after initial Coast-Mountain passage produces exceptional snowfall.",
+  "climate": {
+   "tempHighC": [
+    -2.1,
+    1.4,
+    6.8,
+    12.8,
+    18.4,
+    22.1,
+    25.4,
+    25.1,
+    19.1,
+    11.1,
+    3.2,
+    -2.4
+   ],
+   "tempLowC": [
+    -8.6,
+    -6.1,
+    -2.4,
+    1.4,
+    5.6,
+    9.4,
+    11.8,
+    11.1,
+    7.1,
+    2.1,
+    -3.2,
+    -7.6
+   ],
+   "precipMm": [
+    94,
+    66,
+    64,
+    60,
+    70,
+    76,
+    62,
+    62,
+    64,
+    108,
+    128,
+    118
+   ],
+   "snowCm": [
+    160,
+    94,
+    64,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    14,
+    90,
+    170
+   ],
+   "annualPrecipMm": 972,
+   "frostFreeDays": 140,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Silt loam / sandy loam",
+   "drainage": "moderate",
+   "phRange": [
+    5.2,
+    6.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 48,
+   "hardinessZone": "5b",
+   "growsWell": [
+    "Short-season crops",
+    "Berries"
+   ],
+   "tricky": [
+    "Heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "stable",
+    "note": "Avalanche hazard is massive."
+   },
+   "landslide": {
+    "level": "high",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 46,
+   "microclimateUniqueness": 82,
+   "comfort": 54,
+   "resilience": 52,
+   "growability": 48,
+   "tradeoff": 54
+  },
+  "relocationFit": [
+   "serious skiers",
+   "snow-loving families"
+  ],
+  "travelFit": [
+   "ski",
+   "powder tourism"
+  ],
+  "whoWouldLove": "Committed winter people.",
+  "whoMightNot": "Anyone expecting summer heat.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 58,
+   "accessFriction": 56,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Revelstoke",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Revelstoke feels like a snowbound river town in the heart of the Columbia Mountains. Pacific storms that cross the interior rise again over the Monashees and Selkirks and unload on the Columbia valley, so November to January are the wettest months and snowbanks wall the streets, though January nights average only about −6°C; summers turn warm and green, with July afternoons near 27°C and cedar rainforest on the slopes.",
+  "seasons": {
+   "winter": "Snow falls on a great many days, about 420 cm in town from December to February, and far more on the mountains. It is not especially cold: afternoons hover at freezing and nights near −6°C.",
+   "spring": "The valley melts out in April while the alpine stays buried into June. Afternoons average 13°C, and avalanche control still closes the highway at times.",
+   "summer": "Warm and green, about 25°C by day and 11°C at night. The wildflower meadows on Mount Revelstoke bloom in early August.",
+   "autumn": "Rain returns in October and the snow line descends week by week. Afternoons average 11°C, and by late November the snow is in town to stay."
+  },
+  "travelerFit": "Skiers come for deep powder and some of the longest lift-served descents in North America; summer brings hikers and mountain bikers to the two national parks.",
+  "residentFit": "A railway and forestry town that became a ski town. It suits people who want snow above all and accept gray winters and a highway that closes.",
+  "texture": "The Trans-Canada through Rogers Pass closes for avalanche control and accidents, cutting the town off for hours. Heavy snow loads, and smoke in some summers, are the other costs."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Revelstoke 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Snow-line rising; rainier winters.",
+   "outlook2100": "Potential significant snow loss.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Snow-economy at risk."
+  }
+ },
+ "history": {
+  "why": "Revelstoke occupies the Columbia valley where the Selkirks and Monashees force remaining Pacific moisture out as snow. Valley-level snowfall is already heavy; Mount Mackenzie and the Rogers Pass ranks take several metres more. This is not prairie powder and not a coastal rainforest. It is an interior wet-belt snow climate in a river trench. Summers are green and mild. Winter is the town's occupation. Glacier National Park next door is the same wet-belt machine written at pass scale rather than town scale.",
+  "immersive": "A January street in Revelstoke is a canyon of plowed snow, roofs shedding, the Columbia a dark winter river between white benches. The Selkirks do not look distant. They look like weather about to slide. Summer is a different town: long twilight on the river, meadow flowers up the Meadows in the Sky Parkway, a damp heat that never quite becomes Okanagan. People who come for North America's advertised vertical discover that living here is snow management, avalanche bulletins, and a highway that closes when the pass decides.",
+  "feel": "Revelstoke feels like a town built at the bottom of a snow globe. Deep in the Columbia Mountains, where Pacific storms slam into the Selkirks and Monashees, it lives under some of the heaviest snowfall of any town in Canada, and its surrounding peaks receive even more. Winters are long, snowy and grey, with avalanche danger a constant fact of life, while summers are warm and green, with dense inland rainforests of giant cedars and alpine meadows bursting with wildflowers.",
+  "seasons": {
+   "winter": "Buried in snow — afternoons around freezing, nights near −6°C, and storm after storm that drops more than 4 m of snow in town over the winter and far more in the mountains. Roofs groan under the weight, the Trans-Canada Highway through Rogers Pass closes regularly for avalanche control, and the ski resort boasts the longest vertical drop in North America.",
+   "spring": "Slow and slushy — afternoons warming from about 6°C in March to 20°C by late May, the snow melting from the valley floor in April while the mountains stay white well into June. Avalanches thunder down the slopes, and the Columbia River swells with meltwater.",
+   "summer": "Warm, green and lush — afternoons near 26°C, nights around 11°C, and thunderstorms that build over the peaks in the afternoon. The road to the summit of Mount Revelstoke opens to wildflower meadows in late July, mountain bikers and hikers fill the trails, and the cedar rainforests are cool and shady.",
+   "autumn": "Brief and colourful — September afternoons near 20°C cooling quickly, larches and cottonwoods turning gold, and the first snow dusting the peaks by late September. By November the valley is usually white again."
+  },
+  "contrasts": [
+   {
+    "label": "Rogers Pass (≈70 km E, ≈880 m higher)",
+    "note": "Up in the Selkirks on the Trans-Canada Highway, a winter can bring around 10 m of snow, among the highest of any road pass in the world."
+   },
+   {
+    "label": "Kamloops (≈210 km SW)",
+    "note": "In the dry interior beyond the mountains, Kamloops gets a fraction of Revelstoke's snow and far more sunshine."
+   }
+  ],
+  "history": [
+   "On the night of 4 March 1910, a crew of about sixty railway workers was clearing snow from an earlier avalanche that had buried the Canadian Pacific Railway tracks near the summit of Rogers Pass, east of Revelstoke. Shortly before midnight, a second avalanche came down from the opposite side of the valley and swept over them. Fifty-eight men were killed, many of them Japanese labourers; only one man, a fireman who was thrown clear, survived on the line. It was the deadliest avalanche in Canadian history. The railway gave up on the pass and spent the next six years digging the Connaught Tunnel, more than 8 km long, under Mount Macdonald.",
+   "The Columbia valley around Revelstoke was used for thousands of years by the Secwépemc, Sinixt and Ktunaxa, who travelled and fished along the river. In 1881 a railway surveyor named Major A.B. Rogers found the pass through the Selkirks that now bears his name, earning a bonus of five thousand dollars; he famously framed the cheque rather than cash it until the railway's manager persuaded him to. The Canadian Pacific Railway built its line through the pass in 1885, and on 7 November 1885 the last spike of Canada's first transcontinental railway was driven at Craigellachie, west of Revelstoke. The town grew up as a railway division point.",
+   "Revelstoke became famous for ski jumping in the early twentieth century, when Norwegian immigrants built a jump on Mount Revelstoke; in 1925 Nels Nelsen set a world record there. Mount Revelstoke National Park was created in 1914. The Trans-Canada Highway through Rogers Pass opened in 1962, and the Revelstoke Dam on the Columbia was completed in 1984. In 2007 Revelstoke Mountain Resort opened with the longest vertical drop of any ski area in North America, and the town is now a magnet for powder skiers."
+  ],
+  "deepTitle": "Avalanche country",
+  "deep": [
+   "Rogers Pass is one of the most avalanche-prone stretches of road in the world. Since 1962, Parks Canada and the Canadian Armed Forces have run an avalanche control programme along the highway, in which soldiers fire artillery shells at the slopes above the road to trigger avalanches under controlled conditions. It is the largest mobile avalanche control programme in the world.",
+   "Nels Nelsen, a Norwegian immigrant, set a world ski-jumping record on Mount Revelstoke in 1925 with a jump about 73 m long. Revelstoke's jump hosted international competitions for decades, and the town produced many champion jumpers. The ski jump was closed in the 1970s, but its history is honoured in the town's museum.",
+   "The inland rainforest around Revelstoke is one of the few temperate rainforests in the world located far from the ocean. Western red cedars and hemlocks, some more than five hundred years old, grow in the valleys, nourished by the heavy rain and snow. The Giant Cedars Boardwalk in Mount Revelstoke National Park leads visitors through a grove of these ancient trees.",
+   "Revelstoke is a centre of avalanche science and forecasting in Canada. Avalanche Canada, the national avalanche warning service, has its headquarters in the town, and researchers, guides and rescue teams train in the surrounding mountains. The town's culture is built around the snow, from heli-skiing operations to backcountry huts."
+  ]
+ },
+ "hero": {
+  "file": "View of Lake Revelstoke from Mount Revelstoke National Park 20240825 1.jpg",
+  "alt": "Lake Revelstoke from the Columbia Mountains snow belt"
+ }
+}

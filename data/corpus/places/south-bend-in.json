@@ -1,0 +1,1276 @@
+{
+ "id": "south-bend-in",
+ "group": "usa-8",
+ "place": {
+  "id": "south-bend-in",
+  "tier": "A",
+  "country": "USA",
+  "region": "Indiana",
+  "municipality": "South Bend",
+  "name": "South Bend",
+  "lat": 41.6764,
+  "lon": -86.2694,
+  "elevationM": 219,
+  "reliefContext": "Mostly level to gently rolling terrain with some former marshland, at about 219 m where the St. Joseph River makes its southernmost bend. The nearest Lake Michigan shore lies about 32 km to the northwest, and the area drains both to the St. Joseph and to the Kankakee.",
+  "biome": "Deciduous forest country (the St. Joseph watershed's original cover was maple, ash, oak, elm, walnut and beech, with prairie openings); marshes drained, now largely urban and agricultural",
+  "koppen": "Dfa",
+  "archetypes": [
+   "lake-effect-snowbelt",
+   "lake-moderated"
+  ],
+  "drivers": [
+   "lake-effect",
+   "continentality"
+  ],
+  "summaryShort": "A river city about 32 km downwind of Lake Michigan, where northwest winds turn open lake water into long grey winters and sudden, deep lake-effect snow.",
+  "summaryImmersive": "In January the sky over South Bend is usually a low grey lid, and snow arrives less as a storm than as a habit: frequent light falls, then now and then a band that parks over the city and buries it. The cause sits about 32 km to the northwest. Cold air crossing the open water of Lake Michigan picks up heat and moisture and drops it here as snow, about 164 cm in an average year by the National Weather Service count. The same lake blunts the extremes. Days of 38 °C are rare, cold waves are less severe than at many places on this latitude, and July afternoons average 28 °C with nights near 17 °C. Rain is spread through the year, about 1,050 mm in all, heaviest in the growing season. The St. Joseph River bends north through downtown, where mill races once powered the factories that built the city.",
+  "whyDistinct": "South Bend sits about 32 km southeast of the nearest Lake Michigan shore, directly downwind when cold air arrives on a northwest wind. The air warms and moistens over the open water, then releases that moisture as narrow snow bands over the land. Where a band stalls, totals climb quickly: the airport measured 93 cm in two days in January 2011, while Mishawaka, next door, measured 72 cm. A National Weather Service study attributes South Bend's yearly snowfall, more than double that of Fort Wayne or Indianapolis, mainly to this lake effect. The lake also tempers both summer heat and winter cold waves, so the city is far snowier than Fort Wayne or Indianapolis, and its temperature extremes are milder than at many places on the same latitude.",
+  "climate": {
+   "tempHighC": [
+    0.2,
+    2.4,
+    8.7,
+    15.5,
+    21.6,
+    26.7,
+    28.4,
+    27.4,
+    24.4,
+    17.3,
+    9.5,
+    3.1
+   ],
+   "tempLowC": [
+    -7.8,
+    -6.7,
+    -2,
+    3.3,
+    9.4,
+    14.9,
+    16.8,
+    15.9,
+    12.1,
+    6.1,
+    0.4,
+    -4.5
+   ],
+   "precipMm": [
+    69.2,
+    63.9,
+    72.6,
+    93.5,
+    112.1,
+    112,
+    108,
+    103,
+    84.5,
+    98.4,
+    68,
+    67
+   ],
+   "annualPrecipMm": 1052.2,
+   "frostFreeDays": 175,
+   "gdd10": 1673,
+   "hardinessZone": "6a",
+   "diurnalSummerC": 11.6,
+   "diurnalWinterC": 8.2
+  },
+  "soil": {
+   "texture": "Mixed: loamy sand on sandy outwash (Tyner series) and loam on till (Riddles and Crosier series); which soil underlies a given lot was not confirmed",
+   "drainage": "good",
+   "phRange": [
+    5.5,
+    7.3
+   ],
+   "waterHolding": "moderate",
+   "notes": "USDA series descriptions, read as search excerpts, put excessively drained Tyner loamy sand on sandy outwash plains and terraces in north-central and northwestern Indiana, well drained Riddles on loamy till, and somewhat poorly drained Crosier, a series established in St. Joseph County, on till plains. No county soil map was read, so the drainage and water-holding ratings are an editor's estimate for a mixed area and vary by lot. The Tyner description gives its reaction as strongly acid to neutral; the pH range shown is an editor's estimate, not a published figure. Test before planting."
+  },
+  "growability": {
+   "score": 62,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Apples",
+    "Sweet corn",
+    "Tomatoes (set out after the last frost)",
+    "Cool-season greens and peas",
+    "Raspberries"
+   ],
+   "tricky": [
+    "Peaches (flower buds at risk in cold winters)",
+    "Sweet cherries",
+    "Figs without winter protection",
+    "European wine grapes",
+    "Warm-season crops planted before the end of April"
+   ],
+   "orchard": "The National Weather Service notes that the lake's moderating effect favours orchard and vegetable growing here; the average last 0 °C freeze at South Bend is 29 April, so late-blooming fruit is the safer choice.",
+   "homeGarden": "About 175 frost-free days on the climate grid; the National Weather Service puts the average last freeze on 29 April and the first on 17 October, with rain in every month. Where the soil is sandy outwash it drains fast and benefits from organic matter; test your own lot."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Humid, urban and farmed country with rain in every month; no documented wildfire history was found for the city."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The St. Joseph River crested at a record 3.87 m (12.70 ft on the gauge) at South Bend in February 2018 after 100–150 mm of rain fell on melting snow; the previous record was 3.32 m. Property near the river and low former marshland deserves a flood-map check."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Precipitation is spread fairly evenly through the year and peaks in the growing season; the longest dry spell in an average year is about 16 days."
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Fewer than one day a year reaches 35 °C in the current record, and the National Weather Service credits the lake with moderating temperature; Indiana's climate assessment projects more extreme-heat days statewide."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is near −21 °C; the lake makes cold waves less severe than at many places on this latitude, and very cold days are projected to become fewer."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No local wildfire source; occasional smoke from distant fires is possible but was not documented in the sources read."
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable",
+    "note": "Lake-effect bands can be extreme: 93 cm fell at the airport in two days in January 2011, 41 cm of it in six hours. About 42 thunderstorm days a year; the record gust is 148 km/h (August 1996). Tornadoes are uncommon and mostly weak."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Mostly level to gently rolling terrain, in the National Weather Service's description."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland; the Lake Michigan shore is about 32 km away."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "beverly-shores-in",
+    "label": "Beverly Shores, IN",
+    "note": "On the Lake Michigan shore itself, where South Bend sits about 32 km inland of its nearest shore."
+   },
+   {
+    "label": "Fort Wayne, IN",
+    "note": "Averages less than half of South Bend's yearly snow in a National Weather Service study, a gap it attributes mainly to lake effect."
+   },
+   {
+    "label": "Indianapolis, IN",
+    "note": "Central Indiana, with less than half of South Bend's yearly snowfall according to a National Weather Service study."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 36,
+   "microclimateUniqueness": 62,
+   "comfort": 56,
+   "resilience": 62,
+   "growability": 62,
+   "tradeoff": 42
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "South Bend",
+    "role": "hub",
+    "population": "103,453 (2020)",
+    "note": "County seat of St. Joseph County on the bend of the St. Joseph River; airport, South Shore Line terminus and museums."
+   },
+   {
+    "name": "Mishawaka",
+    "role": "town",
+    "population": "51,063 (2020)",
+    "note": "Adjacent city on the river to the east; measured 72 cm in the January 2011 lake-effect event."
+   },
+   {
+    "name": "Granger",
+    "role": "town",
+    "population": "30,337 (2020)",
+    "note": "Census-designated community in Clay and Harris townships, part of the South Bend–Mishawaka metropolitan area."
+   },
+   {
+    "name": "Notre Dame",
+    "role": "village",
+    "population": "7,234 (2020)",
+    "note": "Unincorporated campus community directly north of the city: the University of Notre Dame, Saint Mary's College and Holy Cross College."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the University of Notre Dame campus and the Raclin Murphy Museum of Art",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The university, founded in 1842, sits directly north of the city; the museum holds more than 30,000 items."
+   },
+   {
+    "label": "Studebaker National Museum",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Wagons and automobiles from the Studebaker Corporation, including presidential carriages."
+   },
+   {
+    "label": "The History Museum and the Oliver Mansion (Copshaholm)",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A 38-room house built in 1895 for the plow-making Oliver family; shares a campus with the Studebaker museum."
+   },
+   {
+    "label": "Rum Village Park trails and nature center",
+    "kind": "trail",
+    "season": "spring – autumn",
+    "note": "City park with hiking and mountain-bike trails and a disc golf course."
+   },
+   {
+    "label": "Potawatomi Zoo and the Potawatomi Conservatories",
+    "kind": "wildlife",
+    "season": "year-round; conservatories are a winter refuge",
+    "note": "The zoo keeps more than 400 animals; the greenhouses date from the 1920s."
+   },
+   {
+    "label": "South Bend Cubs baseball at Four Winds Field",
+    "kind": "urban",
+    "season": "summer",
+    "note": "Minor-league baseball downtown; a 1901 synagogue on the grounds serves as the team store."
+   },
+   {
+    "label": "Dyngus Day",
+    "kind": "seasonal",
+    "season": "the Monday after Easter",
+    "note": "A Polish-American tradition widely celebrated in the city."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 30,
+   "accessFriction": 20,
+   "note": "Access is easy for a city this size, with an airport, the South Shore Line to Chicago and the Indiana Toll Road; the housing-cost estimate is editorial because no current price or rent figures were read.",
+   "sources": [
+    {
+     "label": "Wikipedia — South Bend, Indiana (transportation)",
+     "url": "https://en.wikipedia.org/wiki/South_Bend,_Indiana"
+    },
+    {
+     "label": "NWS Northern Indiana — South Bend climate",
+     "url": "https://www.weather.gov/iwx/climatology_southbend_climate"
+    }
+   ]
+  },
+  "relocationFit": [
+   "snow-tolerant households",
+   "university and health-care workers",
+   "people wanting rail access to Chicago",
+   "four-season gardeners"
+  ],
+  "travelFit": [
+   "college-town weekends",
+   "industrial history",
+   "river walks",
+   "winter snow"
+  ],
+  "whoWouldLove": "People who like real winters with frequent snow, a mid-sized river city with a university next door, and summers that are warm without being severe.",
+  "whoMightNot": "Anyone who needs winter sun, dislikes shovelling and driving in sudden heavy snow bands, or wants a dry climate; the cold season is long, cloudy and damp.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Grey, damp and snowy for a long winter, then green and mild: Lake Michigan, about 32 km upwind, feeds cloud and snow in the cold months and takes the edge off summer heat and winter cold waves.",
+  "seasons": {
+   "winter": "Afternoons near 0 °C and nights near −8 °C in January under frequent cloud, with snow on many days and occasional heavy bands, because cold northwest winds pick up moisture crossing the unfrozen lake.",
+   "spring": "A slow, wet thaw: highs climb from about 9 °C in March to 22 °C in May, dense fog is most common as warm air rides over melting snow, and the average last freeze falls on 29 April.",
+   "summer": "Warm and humid without much severe heat: July afternoons average 28 °C and nights 17 °C, days of 35 °C are rare (the Weather Service credits the lake's moderating effect), thunderstorms are most frequent from May to August, and the season brings roughly 325 mm of rain.",
+   "autumn": "September stays warm at about 24 °C by day, the first freeze comes around 17 October on average, and the first snow typically arrives around the start of November."
+  },
+  "travelerFit": "Visitors come mainly for Notre Dame, the Studebaker and history museums and the riverfront; late spring to early autumn is easiest, and winter trips need flexibility for sudden snow.",
+  "residentFit": "It suits people who accept a long, cloudy, snowy winter in exchange for moderate summers, reliable rain, a university economy and rail and air links.",
+  "texture": "The lake that keeps summers moderate also delivers the cloud and about 164 cm of snow in an average winter. Snow bands are narrow, so totals can differ sharply across the metropolitan area, and the river that shaped the city set a record flood in 2018."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NWS Northern Indiana — South Bend climate description",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/iwx/climatology_southbend_climate"
+   },
+   {
+    "label": "NWS Northern Indiana — January 7–9, 2011 lake effect snow event",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/iwx/20110108_les"
+   },
+   {
+    "label": "NWS Northern Indiana — Heavy rain and flooding, February 19–21, 2018",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/iwx/Flooding_February2018"
+   },
+   {
+    "label": "NWS Northern Indiana — spring frost climatology",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/iwx/springfrostinfo"
+   },
+   {
+    "label": "NWS Northern Indiana — fall frost climatology",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/iwx/fallfrostinfo"
+   },
+   {
+    "label": "NWS Technical Service Publication 16 — A winter weather climatology for northern and central Indiana",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/crh/publications/TSP/TSP-16.pdf"
+   },
+   {
+    "label": "Wikipedia — South Bend, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Bend,_Indiana"
+   },
+   {
+    "label": "Wikipedia — St. Joseph River (Lake Michigan)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._Joseph_River_(Lake_Michigan)"
+   },
+   {
+    "label": "Wikipedia — Pokagon Band of Potawatomi Indians",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pokagon_Band_of_Potawatomi_Indians"
+   },
+   {
+    "label": "Wikipedia — Mishawaka, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mishawaka,_Indiana"
+   },
+   {
+    "label": "Wikipedia — Granger, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Granger,_Indiana"
+   },
+   {
+    "label": "Wikipedia — Notre Dame, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Notre_Dame,_Indiana"
+   },
+   {
+    "label": "Wikimedia Commons — File:Downtown South Bend.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Downtown_South_Bend.jpg"
+   },
+   {
+    "label": "USDA NRCS official soil series description — Tyner (read as a search excerpt)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TYNER.html"
+   },
+   {
+    "label": "USDA NRCS official soil series description — Crosier (read as a search excerpt)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CROSIER.html"
+   },
+   {
+    "label": "USDA NRCS official soil series description — Riddles (read as a search excerpt)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RIDDLES.html"
+   },
+   {
+    "label": "Plantmaps — South Bend hardiness zone listing (search excerpt; secondary to the 2023 USDA map)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/indiana/south-bend/climate-data"
+   },
+   {
+    "label": "LawnStarter — Planting zones of northern Indiana (search excerpt)",
+    "kind": "other",
+    "url": "https://www.lawnstarter.com/blog/indiana/planting-zones-northern-indiana/"
+   },
+   {
+    "label": "Purdue University — Indiana's Past & Future Climate, Indiana Climate Change Impacts Assessment (search excerpt)",
+    "kind": "academic",
+    "url": "https://ag.purdue.edu/indianaclimate/?p=1711"
+   },
+   {
+    "label": "Purdue University — The Future of Indiana's Water Resources (search excerpt)",
+    "kind": "academic",
+    "url": "https://ag.purdue.edu/indianaclimate/?p=1826"
+   },
+   {
+    "label": "Purdue University — Hoosiers' Health in a Changing Climate (search excerpt)",
+    "kind": "academic",
+    "url": "https://ag.purdue.edu/indianaclimate/hoosier-health-report/"
+   },
+   {
+    "label": "Hamlet et al., Climatic Change — Impacts of climate change on the state of Indiana (abstract, search excerpt)",
+    "kind": "academic",
+    "url": "https://link.springer.com/doi/10.1007/s10584-018-2309-9"
+   },
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USW00014848",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   }
+  ],
+  "confidenceNotes": "Measured: monthly temperature and precipitation come from the Daymet 1 km grid for 1996–2025, checked against the South Bend airport station (GHCN-Daily USW00014848, 5.2 km away, 35 overlapping years); temperatures agree within 0.2 °C on average and precipitation within 5 %, so no correction was applied. Snowfall, frost dates, flood crests and wind records are quoted from National Weather Service pages, not from the grid; the lake-effect mechanism is the Weather Service's own account. Estimated: the soil pH range, drainage and water-holding ratings, and the plant lists. Editorial: risk levels and trends, scores, cost and access ratings. Soil series, the hardiness zone (6a in two secondary listings of the 2023 USDA map; the USDA lookup itself could not be queried) and the state climate assessment were read through search results rather than the original pages.",
+  "climateChange": {
+   "outlook2050": "The Purdue-led Indiana Climate Change Impacts Assessment expects a warmer and wetter state by mid-century. For the northern third of Indiana it projects about six days a year below −15 °C, down from 13 in the past. Its water report expects more winter precipitation to fall as rain and snow cover to decline. None of this is a forecast for lake-effect snow at South Bend, which the pages read do not address.",
+   "outlook2100": "By the 2080s, under a high-emissions scenario, the study behind the assessment projects substantially reduced snowfall outside southern Indiana, where snow becomes uncommon, and the assessment's health report projects many more extreme-heat days statewide. These are statewide model results, not a forecast for the city.",
+   "keyShifts": [
+    {
+     "variable": "Very cold days",
+     "direction": "down",
+     "note": "About six a year below −15 °C by mid-century in northern Indiana, from 13 historically."
+    },
+    {
+     "variable": "Snowfall",
+     "direction": "down",
+     "note": "Projected to be substantially reduced across Indiana by the 2080s under high emissions; no northern figure was confirmed."
+    },
+    {
+     "variable": "Hot days",
+     "direction": "up",
+     "note": "The state assessment projects many more extreme-heat days statewide by late century."
+    },
+    {
+     "variable": "Heavy rain and river flooding",
+     "direction": "up",
+     "note": "A wetter state overall in the assessment; the February 2018 record crest shows the exposure. The assessment's river-flood projections were not read."
+    }
+   ],
+   "resilienceNote": "Ample rain, a large river and the lake's tempering of heat are assets as the region warms. The exposures are river flooding on low ground and whatever becomes of lake-effect snow, which the statewide projections read here do not address."
+  },
+  "deepSections": [
+   {
+    "id": "lake-effect-bands",
+    "title": "How a snow band buries one side of town",
+    "paragraphs": [
+     "Lake-effect snow needs cold air, open water and a wind that carries one over the other. When air well below freezing crosses Lake Michigan on a northwest wind, the water warms and moistens its lowest layer. The air rises, forms cloud and organises into bands that come ashore and keep snowing as long as the wind holds its direction. South Bend, about 32 km from the nearest shore, lies in the path.",
+     "The event of 7–9 January 2011 shows the scale. The National Weather Service measured 93 cm at the South Bend airport in two days, and 41 cm of that fell between 1 and 7 am on 8 January, at rates above 10 cm an hour for a time. The snow was unusually light and fluffy, about twice the usual ratio of snow to water. Mishawaka, next door, measured 72 cm.",
+     "Events like that are exceptions. The ordinary pattern, in the Weather Service's description, is considerable winter cloud, rather high humidity and frequent periods of snow from November to March, with lighter amounts in October and April. Snow depth rarely exceeds 25 cm at any one time, and when it does it is usually after a lake-effect event. The yearly snowfall average on the Weather Service's climate page is 164 cm; its older 1971–2000 normal was higher, at 194 cm."
+    ]
+   },
+   {
+    "id": "st-joseph-river-floods",
+    "title": "The river and the flood of February 2018",
+    "paragraphs": [
+     "The St. Joseph River drains about 12,130 km² of southern Michigan and northern Indiana and reaches South Bend after passing Elkhart and Mishawaka. The Weather Service notes that flooding occurs several times a year on area rivers, though dangerous floods are not yearly events. For decades the highest stage at South Bend was 3.32 m (10.9 ft on the gauge), reached in March 1982 and again in January 1993.",
+     "That record fell in the flood that followed the rain of 19–21 February 2018. A snowpack holding 25 to more than 50 mm of water melted during a spell of rain that dropped roughly 100 to more than 150 mm across the region. The river crested at 3.87 m (12.70 ft) at South Bend, and downstream at Niles, Michigan, it broke a record that had stood since 1950. Some residents of the wider region were unable to return to their homes because of flood damage.",
+     "The lesson for anyone looking at property is that winter and early spring, not summer, set the flood record here: heavy rain on a melting snowpack. Summer flash floods happen too; the 24-hour rainfall record at South Bend is 124 mm, set on 2–3 August 1995. Low ground near the river and on former marshland warrants a look at the federal flood maps before buying."
+    ]
+   },
+   {
+    "id": "lake-moderation-and-gardens",
+    "title": "What the lake does for the growing season",
+    "paragraphs": [
+     "The lake that makes winter snowy also narrows the temperature range. The Weather Service describes temperatures of 38 °C or higher as rare at South Bend and cold waves as less severe than at many places on the same latitude, and it links this to favourable conditions for orchards and vegetables. In the current record fewer than one day a year reaches 35 °C, and only about twelve nights a year stay above 20 °C.",
+     "The average last 0 °C freeze at South Bend is 29 April and the average first is 17 October, 171 days apart, close to the grid's figure of about 175 frost-free days. The average last −2 °C freeze is 15 April. Freezes have been recorded as late as the end of May, so tender plants set out in early May still carry some risk. Rain is dependable: every month averages more than 60 mm, and May to August each bring over 100 mm."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "South Bend sits about 32 km southeast of Lake Michigan, downwind whenever cold air arrives from the northwest. Crossing the open lake, that air gains heat and moisture and sheds it over the land as cloud and narrow bands of snow. The result is a winter of frequent snowfall, about 164 cm in an average year, and now and then a band that stalls and drops most of a metre in two days. The National Weather Service credits the lake for most of the gap between South Bend's snowfall and that of Fort Wayne or Indianapolis. The same water moderates temperature in every season, trimming summer heat and softening cold waves.",
+  "history": [
+   "The St. Joseph valley was Miami country and later Potawatomi country; the Miami called the river saakiiweesiipiiwi. A short portage near the bend linked the St. Joseph to the Kankakee, and so the Great Lakes to the Mississippi. The French explorer La Salle used it in December 1679. Fur traders followed: Pierre Navarre arrived in 1820 for the American Fur Company, and Alexis Coquillard, another agent of the company, established a trading post. The settlement took the name South Bend in 1830, became the county seat in 1831 and was incorporated as a city in 1865.",
+   "Water power came first. A dam and two mill races were built on the river in 1843, and factories lined them. The railroad arrived in 1851. Henry Studebaker opened a wagon shop the next year; it grew into a major wagon builder and later an automobile maker, alongside the Oliver Chilled Plow Company and Singer. The Kankakee River was dredged in 1884 to turn marsh into farmland. By 1950 more than half of local employment was in manufacturing.",
+   "Factory work drew Polish, Hungarian, Irish, German, Italian and Swedish immigrants, many of them Catholic, and Father Edward Sorin had founded the University of Notre Dame just north of town in 1842. Olivet African Methodist Episcopal Church, the city's first African American church, dates from 1870. Most Potawatomi were forcibly removed in the 1840s. Studebaker closed its South Bend plants in December 1963, manufacturing fell to 16 % of the local economy by 2000, and the city lost nearly 30,000 residents; health care and education are now among the largest industries."
+  ],
+  "deepTitle": "Portage and plows",
+  "deep": [
+   "The portage explains why the town stands where it does. Wikipedia's account places South Bend on the divide between water bound for the Great Lakes and water bound for the Mississippi; the National Weather Service likewise notes that the area drains through both the St. Joseph and the Kankakee. Travellers coming up the St. Joseph from Lake Michigan could carry their canoes a short distance to the Kankakee and float on to the Illinois River. La Salle, who built Fort Miami at the river mouth in November 1679, named the stream the River of the Miamis.",
+   "The mill races had a second life. The East Race passed to an electric company in the late 1940s and was filled in from about 1954. Local people proposed reopening it in 1973, and in June 1984 it returned as the East Race Waterway, an artificial whitewater course. It was temporarily closed in 2021 while the city built a hydroelectric dam on the waterway; check its current status before planning a visit. The West Race survives as a canal beside the Century Center.",
+   "The Pokagon Band of Potawatomi, Pokégnek Bodéwadmik, descend from villages along the St. Joseph, Paw Paw and Kalamazoo rivers. Under Leopold Pokagon the band negotiated to remain in the region when other Potawatomi bands were moved west after the 1833 Treaty of Chicago. Federal recognition was affirmed by legislation in 1994. The band's government is at Dowagiac, Michigan, and in 2018 it opened the Four Winds casino in South Bend.",
+   "After Studebaker, the city turned its old industrial ground to other uses. The former plant has been redeveloped as Ignition Park, aimed at technology firms. The company's collection of wagons and cars, given to the city in 1966, became the Studebaker National Museum. Bendix workers staged a sit-in strike here in 1936, and the South Shore Line, opened to Chicago in 1925 as an interurban railway, still runs daily."
+  ]
+ },
+ "hero": {
+  "file": "Downtown South Bend.jpg",
+  "alt": "A view overlooking the St. Joseph River in downtown South Bend, Indiana, in September 2022"
+ },
+ "verification": {
+  "checkedOn": "2026-12-03",
+  "claims": [
+   {
+    "field": "place.reliefContext",
+    "claim": "Mostly level to gently rolling terrain with some former marshland; drainage through the St. Joseph and Kankakee rivers",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "situated on mostly level to gently rolling terrain and some former marshland. Drainage for the area is through the Saint Joseph River and Kankakee River.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Nearest Lake Michigan shore about 32 km (20 miles) to the northwest; the lake moderates temperature",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "under the climatic influence of Lake Michigan with its nearest shore 20 miles to the northwest. The lake has a moderating effect on the temperature.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Days of 38 °C (100 °F) are rare and cold waves less severe than at many places on the same latitude",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "Temperatures of 100 degrees or higher are rare and cold waves are less severe than at many locations at the same latitude.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "The lake's moderating effect favours orchard and vegetable growing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "This results in favorable conditions for orchard and vegetable growth.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snowfall averages about 164 cm (64.5 in) a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "Snowfall averages 64.5\" per year. The most likely month for heavy snow is January.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Cloudy, humid winters with frequent snow; heavy snowfalls come from a cold northwest wind crossing Lake Michigan",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "Winter is marked by considerable cloudiness and rather high humidity along with frequent periods of snow. Heavy snowfalls, resulting from a cold northwest wind passing over Lake Michigan are not",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Precipitation fairly evenly distributed, greatest in the growing season; snow season November to March with lighter amounts in October and April",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "Precipitation is fairly evenly distributed throughout the year with the greatest amounts during the growing season. The predominant snow season is from November through March",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 42 thunderstorm days a year, most from May to August",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "There in an average of 42 thunderstorm days per year at South Bend with most occurring from May to August.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Record gust 148 km/h (92 mph), August 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "The highest wind gust on record is 92 mph August 22 1996.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Tornadoes are uncommon and mostly weak",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "Tornadoes are not common but funnel clouds are sighted more regularly. Most tornadoes produce F0 to F1 damage with more devastating types rare.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Dense fog is most common in spring when warm air rides over melting snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "Dense fog is most common in the spring when warm air masses ride over melting snowpack.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "First snow typically around the start of November",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "Typically the last snow of the season is in mid-April with the first snow of the autumn around the first of November.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "Snow depth rarely exceeds 25 cm (10 in), usually after a lake-effect event when it does",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "Snow depth on the ground at any one time rarely exceeds 10\" but when it does, it is usually after a lake effect snow event.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Floods occur several times a year on area rivers; highest stage before 2018 was 10.9 ft (3.32 m) in March 1982 and January 1993",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "The highest stage of the Saint Joseph River at South Bend was 10.9 feet March 15 1982 and January 6 1993",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "24-hour rainfall record 124 mm (4.88 in), 2–3 August 1995; flash floods in late spring and summer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/climatology_southbend_climate",
+    "quote": "Flash floods are not uncommon in late spring and summer. Serious flash floods are more rare. The all-time 24-hour rainfall record is 4.88\" August 2-3, 1995.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "93 cm (36.7 in) at South Bend Airport and 72 cm (28.5 in) at Mishawaka in two days, January 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/20110108_les",
+    "quote": "2 Day Snowfall Totals as of Sunday, January 9, 2011 ... South Bend Airport 36.7 Mishawaka 28.5",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "41 cm (16.2 in) fell at the airport between 1 and 7 am on 8 January 2011, at rates above 10 cm (4 in) an hour",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/20110108_les",
+    "quote": "Over 16.2\" inches of snow was received at the South Bend Airport between 1 and 7 am on Saturday, January 8 with snowfall rates in excess of 4 in/hr for",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Snow-to-water ratio about twice the usual",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/20110108_les",
+    "quote": "2-day average snow to liquid ratios of 35 to 40 to 1 one were noted, approximately two times the climatological snow to liquid ratios.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Cold air over the relatively warm lake generates lake-effect snow bands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/20110108_les",
+    "quote": "Cold air flowing over the relatively warm waters of Lake Michigan generated several rounds of heavy lake effect snow bands",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Record crest of 12.70 ft (3.87 m) at South Bend in February 2018, breaking 10.90 ft (3.32 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/Flooding_February2018",
+    "quote": "at South Bend, the river crest reached 12.70 feet, which breaks the previous record of 10.90 feet on January 6, 1993.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "100 to over 150 mm (4 to over 6 in) of rain on a melting snowpack holding 25 to over 50 mm of water",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/Flooding_February2018",
+    "quote": "A melting snowpack, which contained anywhere from an inch to well over two inches of water, combined with an extended period of rainfall that dropped 4 to over 6 inches",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Niles, Michigan, broke a record that had stood since 1950; some residents could not return home",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/Flooding_February2018",
+    "quote": "At Niles (NILM4-Fig. 13), the St. Joseph River crested at 17.33 feet, which breaks the previous record of 15.10 set on April 5, 1950!",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Average last 0 °C freeze 29 April; average last −2 °C freeze 15 April; latest on record 29 May 1897",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/springfrostinfo",
+    "quote": "South Bend St. Joseph Co., IN April 29 April 7 (1984) May 29 (1897) 1893-present",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average first autumn freeze 17 October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/iwx/fallfrostinfo",
+    "quote": "South Bend October 17 September 21, 1897 November 11, 1985 1893-present",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Fort Wayne and Indianapolis receive less than half of South Bend's yearly snowfall, mainly because of lake-effect snow; 1971–2000 normal 76.5 in (194 cm)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/crh/publications/TSP/TSP-16.pdf",
+    "quote": "Fort Wayne and Indianapolis receive less than half of South Bend's yearly total. The substantially greater total at South Bend is due mainly to lake-effect snow",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfa: coldest-month mean about −3.8 °C, warmest-month mean about 22.6 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January high 0.2 low −7.8; July high 28.4 low 16.8; every month above 60 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons average 28 °C with nights near 17 °C; about 1,050 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 28.4; July lowC 16.8; annual precipMm 1052.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "January afternoons near 0 °C and nights near −8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 0.2, lowC −7.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Highs climb from about 9 °C in March to 22 °C in May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "March highC 8.7; May highC 21.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer brings roughly 325 mm of rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet (Daymet 1996–2025 means): seasonal summer precipMm 323",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September afternoons about 24 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet (Daymet 1996–2025 means): September highC 24.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell in an average year about 16 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet (Daymet 1996–2025 means): longestDrySpellDays 15.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Fewer than one day a year reaches 35 °C; about twelve nights a year stay above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet (Daymet 1996–2025 means): daysAbove35C 0.6; nightsAbove20C 11.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year near −21 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet (Daymet 1996–2025 means): coldestNightOfAnAverageYearC −21.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 175 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet (Daymet 1996–2025 means): annual frostFreeDays 175",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Every month averages more than 60 mm and May to August each bring over 100 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm 69.2, 63.9, 72.6, 93.5, 112.1, 112, 108, 103, 84.5, 98.4, 68, 67",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Grid checked against South Bend airport station 5.2 km away over 35 years; no correction needed",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "S BEND AP, 5.2 km, 35 overlapping years: monthly temperatures agree within 0.2 °C on average, precipitation within 5 %",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "South Bend is a city and the county seat of St. Joseph County, near the river's southernmost bend; population 103,453 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "It lies along the St. Joseph River near its southernmost bend, from which it derives its name. It is the fourth-most populous city in Indiana with a population of 103,453",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Published elevation 219 m (719 ft); coordinates 41.676, −86.269",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "Elevation 719 ft (219 m) ... Coordinates: 41°40′35″N 86°16′10″W",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Humid continental, Köppen Dfa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "South Bend has a humid continental climate, with a Köppen climate classification of Dfa.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Miami then Potawatomi country; most Potawatomi forcibly removed in the 1840s; portage to the Kankakee used by La Salle in December 1679",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "used this portage between the St. Joseph River and the Kankakee River in December 1679.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Pierre Navarre arrived in 1820 for the American Fur Company; Alexis Coquillard, another agent, established a trading post",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "In 1820, Pierre Frieschutz Navarre arrived, representing the American Fur Company (AFC) of John Jacob Astor.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Named South Bend in 1830, county seat in 1831, incorporated as a city in 1865",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "South Bend was incorporated as a city on May 22, 1865, and its first elections were held on June 5, 1865",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Railroad 1851; Studebaker wagon shop 1852; Singer and Oliver Chilled Plow; Kankakee dredged 1884",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "On October 4, 1851, the first steam locomotive entered South Bend. ... In 1852, Henry Studebaker set up Studebaker wagon shop",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "More than half of employment in manufacturing by 1950; Studebaker closed December 1963; 16 % by 2000; nearly 30,000 residents lost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "By 1950, more than half of all employment was in the manufacturing sector. Due to economic difficulties, Studebaker closed its automotive manufacturing plants in South Bend in December 1963.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Polish, Hungarian, Irish, German, Italian and Swedish immigrants came for factory work; most were Catholic",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "a great immigration of Europeans, such as Polish, Hungarian, Irish, German, Italian, and Swedish people to South Bend because of available employment in area factories.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Father Edward Sorin founded Notre Dame just north of town in 1842; Olivet AME, the first African American church, founded 1870",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "in 1842, when Father Edward Sorin founded the University of Notre Dame just north of the town.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Health care and education are among the largest industries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "Today, the largest industries in South Bend are health care, education, small business, and tourism.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Ignition Park on the former Studebaker plant; collection given to the city in 1966; Bendix sit-in strike 1936; South Shore interurban 1925, still runs daily",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "in 1925, the South Shore interurban service was established from downtown South Bend to downtown Chicago. The South Shore Line still runs daily to and from Chicago",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "South Bend lies on the north–south continental divide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "South Bend is located on the north–south continental divide, and the river flows northwest into Lake Michigan.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Raclin Murphy Museum (more than 30,000 items); Oliver Mansion, 38 rooms, 1895; Studebaker museum with presidential carriages, sharing a campus with The History Museum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "The 38-room mansion was built in 1895 and is currently listed in the National Register of Historic Places.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Rum Village Park trails, disc golf and nature center; Potawatomi Zoo, more than 400 animals; greenhouses from the 1920s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "Rum Village Park, which has a disc golf course, mountain bike trails, hiking trails, and a nature center",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "South Bend Cubs at Four Winds Field; 1901 synagogue is the team store; Dyngus Day on the Monday after Easter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "The Ballpark Synagogue is a 1901 synagogue building on the grounds of the ballpark, which serves as the team's fan store.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport, South Shore Line to Chicago and the Indiana Toll Road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "The city is served by the South Bend International Airport and by the South Shore Line commuter railway, connecting South Bend to downtown Chicago",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Watershed originally deciduous forest of maple, ash, oak, elm, walnut and beech with prairies; wetlands drained; land now mainly agricultural",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Joseph_River_(Lake_Michigan)",
+    "quote": "the watershed was dominated by deciduous forests consisting of maple, ash, oak, elm, walnut, and beech species",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "St. Joseph River basin covers about 12,130 km²; flows through Elkhart and Mishawaka to South Bend",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Joseph_River_(Lake_Michigan)",
+    "quote": "The Saint Joseph River drainage basin covers 4,685 square miles (12,130 km2), and is the third largest watershed draining to Lake Michigan.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Miami name saakiiweesiipiiwi; a short portage at South Bend to the Kankakee gave access to the Illinois and the Mississippi",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Joseph_River_(Lake_Michigan)",
+    "quote": "a short portage to the nearby Kankakee River allowed access to the Illinois River and subsequently to the Mississippi.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "La Salle built Fort Miami at the river mouth in November 1679 and named the river the River of the Miamis",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Joseph_River_(Lake_Michigan)",
+    "quote": "On November 1, 1679 René Robert Cavelier, Sieur de La Salle sailed southeast across Lake Michigan and built Fort Miami at the mouth of the river.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Dam and East and West Races built in 1843",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Joseph_River_(Lake_Michigan)",
+    "quote": "a dam and the East and West Races were not constructed until 1843.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "East Race bought by an electric company in the late 1940s, filled from about 1954, reopening proposed 1973, reopened June 1984, temporarily closed 2021 for a hydroelectric dam; West Race survives beside Century Center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Joseph_River_(Lake_Michigan)",
+    "quote": "Locals first proposed in 1973 that the 19th-century waterway be reopened; construction began in August 1982 and the East Race reopened on June 29, 1984.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Pokégnek Bodéwadmik descend from villages on the St. Joseph, Paw Paw and Kalamazoo rivers; government at Dowagiac; recognition affirmed 1994",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pokagon_Band_of_Potawatomi_Indians",
+    "quote": "The tribe has been federally recognized since 1994 legislation affirmed its status; it has established self-government.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Leopold Pokagon negotiated to stay after the 1833 Treaty of Chicago; Four Winds South Bend opened in 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pokagon_Band_of_Potawatomi_Indians",
+    "quote": "many Potawatomi bands were moved west, but Chief Leopold Pokagon negotiated to keep his Potawatomi band of 280 people in southwestern Michigan.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Mishawaka, population 51,063 (2020), on the St. Joseph River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mishawaka,_Indiana",
+    "quote": "Mishawaka is a city on the St. Joseph River, in St. Joseph County, Indiana, United States. The population was 51,063 as of the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Mishawaka adjoins South Bend's east side",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+    "quote": "Mishawaka, Indiana, is adjacent to South Bend's east side.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Granger, a census-designated place in Clay and Harris townships, population 30,337 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Granger,_Indiana",
+    "quote": "Granger is a census-designated place (CDP) in Clay and Harris townships, St. Joseph County ... As of the 2020 census, Granger had a population of 30,337.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Notre Dame, unincorporated community north of South Bend with three Catholic colleges; population 7,234 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Notre_Dame,_Indiana",
+    "quote": "It includes the campuses of three Catholic colleges: the University of Notre Dame, Saint Mary's College, and Holy Cross College.",
+    "via": "page"
+   },
+   {
+    "field": "hero.file",
+    "claim": "Commons file exists, CC BY-SA 4.0, by Scott Palmer, description names downtown South Bend",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_South_Bend.jpg",
+    "quote": "A view overlooking the St Joseph River in downtown South Bend, IN in September 2022",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA zone 6a (−10 to −5 °F); consistent with the sheet's coldest night of an average year, −21.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/indiana/south-bend/climate-data",
+    "quote": "South Bend in zone 6a, with a range of -10°F to -5°F",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "South Bend falls within USDA zone 6a (second listing)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.lawnstarter.com/blog/indiana/planting-zones-northern-indiana/",
+    "quote": "South Bend, located way up north in the Michiana region, falls within USDA hardiness zone 6a.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Tyner: very deep, excessively drained, sandy outwash on outwash plains and terraces; typical pedon loamy sand; reaction strongly acid to neutral",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TYNER.html",
+    "quote": "The Tyner series consists of very deep, excessively drained soils formed in sandy outwash or beach deposits on outwash plains and outwash terraces",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Crosier: somewhat poorly drained, on till plains and moraines; established in St. Joseph County, Indiana",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CROSIER.html",
+    "quote": "very deep, somewhat poorly drained soils formed in till on till plains and moraines ... established in St. Joseph County, Indiana, 1974",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Riddles: very deep, well drained, loamy and sandy till",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RIDDLES.html",
+    "quote": "very deep, well drained soils formed in loamy and sandy till on till plains and moraines",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Northern third of Indiana: about six days a year below −15 °C (5 °F) by mid-century, down from 13",
+    "verdict": "supported",
+    "sourceUrl": "https://ag.purdue.edu/indianaclimate/?p=1711",
+    "quote": "By mid-century, the northern third of Indiana will experience on average only six days per year below 5°F, down from 13 days in the past.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "More winter precipitation as rain; snowfall and snow cover decline",
+    "verdict": "supported",
+    "sourceUrl": "https://ag.purdue.edu/indianaclimate/?p=1826",
+    "quote": "Snowfall and snow cover across the state will decline as winter temperatures rise. More precipitation in the winter will come as rain",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Snowfall substantially reduced outside southern Indiana by the 2080s under RCP8.5",
+    "verdict": "supported",
+    "sourceUrl": "https://link.springer.com/doi/10.1007/s10584-018-2309-9",
+    "quote": "Snow is projected to become uncommon in southern IN by the 2080s for the RCP8.5 scenario, and snowfall is substantially reduced in other areas of the state.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Many more extreme-heat days statewide by late century",
+    "verdict": "supported",
+    "sourceUrl": "https://ag.purdue.edu/indianaclimate/hoosier-health-report/",
+    "quote": "By late century, the number of extreme heat days is projected to rise to dangerously high levels",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.biome",
+    "was": "Eastern deciduous forest country (maple, oak, beech, ash, walnut) with former prairie openings and drained marshland; now largely urban and agricultural",
+    "now": "Deciduous forest country (the St. Joseph watershed's original cover was maple, ash, oak, elm, walnut and beech, with prairie openings); marshes drained, now largely urban and agricultural",
+    "why": "The species list is published for the whole St. Joseph watershed, not for the city; wording now says so and follows the source's list."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "so the city is cloudier and snowier, but less extreme, than inland Indiana.",
+    "now": "so the city is far snowier than Fort Wayne or Indianapolis, and its temperature extremes are milder than at many places on the same latitude.",
+    "why": "No source read compares cloud cover or temperature extremes with inland Indiana; the snowfall comparison and the latitude comparison are what the Weather Service states."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The National Weather Service attributes South Bend's much larger yearly snowfall than Fort Wayne or Indianapolis mainly to this lake effect.",
+    "now": "A National Weather Service study attributes South Bend's yearly snowfall, more than double that of Fort Wayne or Indianapolis, mainly to this lake effect.",
+    "why": "Made precise from the study text: both cities receive less than half of South Bend's total."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Loamy sand and sandy loam on glacial outwash (Tyner and related series), with loam on glacial till (Riddles, Crosier) on the moraines",
+    "now": "Mixed: loamy sand on sandy outwash (Tyner series) and loam on till (Riddles and Crosier series); which soil underlies a given lot was not confirmed",
+    "why": "The series descriptions were confirmed only through search excerpts, and no source read maps Tyner or Riddles at South Bend itself; the moraine placement was unsupported."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "USDA series descriptions put excessively drained Tyner loamy sand on sandy outwash plains and terraces, well drained Riddles on loamy till, and somewhat poorly drained Crosier, whose type location is in St. Joseph County, on till plains. Former marshland towards the Kankakee is wetter. The pH range is an editorial estimate; test before planting.",
+    "now": "USDA series descriptions, read as search excerpts, put excessively drained Tyner loamy sand on sandy outwash plains and terraces in north-central and northwestern Indiana, well drained Riddles on loamy till, and somewhat poorly drained Crosier, a series established in St. Joseph County, on till plains. No county soil map was read, so the drainage and water-holding ratings are an editor's estimate for a mixed area and vary by lot. The Tyner description gives its reaction as strongly acid to neutral; the pH range shown is an editor's estimate, not a published figure. Test before planting.",
+    "why": "Says plainly that pH, drainage and water holding are editor's estimates; removed the unsourced sentence about wetter former marshland towards the Kankakee; Crosier wording matched to the excerpt ('established in St. Joseph County')."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "About 175 frost-free days, from an average last freeze on 29 April to a first on 17 October, with rain in every month. Sandy outwash soils drain fast and need organic matter; till soils hold water longer.",
+    "now": "About 175 frost-free days on the climate grid; the National Weather Service puts the average last freeze on 29 April and the first on 17 October, with rain in every month. Where the soil is sandy outwash it drains fast and benefits from organic matter; test your own lot.",
+    "why": "29 April to 17 October is 171 days, not 175, so the two figures are now given separately; the till water-holding claim had no source."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "and the lake moderates heat; state assessments expect more hot days later this century.",
+    "now": "and the National Weather Service credits the lake with moderating temperature; Indiana's climate assessment projects more extreme-heat days statewide.",
+    "why": "Attributed the mechanism to its source and matched the projection to what the assessment excerpt states (statewide, extreme-heat days)."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "The National Weather Service reports substantially less yearly snow there than at South Bend, a gap it attributes mainly to lake effect.",
+    "now": "Averages less than half of South Bend's yearly snow in a National Weather Service study, a gap it attributes mainly to lake effect.",
+    "why": "Made precise from the study text."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "and by November cold air over the still-warm lake brings the first snow.",
+    "now": "and the first snow typically arrives around the start of November.",
+    "why": "The Weather Service gives the timing of the first snow but does not attribute it to lake effect."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "days of 35 °C are rare because of the lake,",
+    "now": "days of 35 °C are rare (the Weather Service credits the lake's moderating effect),",
+    "why": "Causal claim attributed to its source instead of stated as measured fact."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The yearly average is 164 cm.",
+    "now": "The yearly snowfall average on the Weather Service's climate page is 164 cm; its older 1971–2000 normal was higher, at 194 cm.",
+    "why": "Two Weather Service figures exist (64.5 in on the climate page, 76.5 in for 1971–2000 in Technical Service Publication 16); both are now shown."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "That record fell on 19–21 February 2018.",
+    "now": "That record fell in the flood that followed the rain of 19–21 February 2018.",
+    "why": "19–21 February is the date of the rain event; the page does not give the crest date in the text read."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Some residents of the wider region could not return home for days.",
+    "now": "Some residents of the wider region were unable to return to their homes because of flood damage.",
+    "why": "The source says residents could not return because of damage; it does not say 'for days'."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "set the flood record here: rain on snow over frozen or saturated ground.",
+    "now": "set the flood record here: heavy rain on a melting snowpack.",
+    "why": "The event summary describes rain on a melting snowpack; frozen or saturated ground is not mentioned."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "which matches the grid's figure of about 175 frost-free days.",
+    "now": "171 days apart, close to the grid's figure of about 175 frost-free days.",
+    "why": "29 April to 17 October is 171 days."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The Purdue-led Indiana Climate Change Impacts Assessment expects a warmer and wetter state by mid-century. For the northern third of Indiana it projects about six days a year below −15 °C, down from 13 in its 1971–2000 baseline. More winter precipitation would then fall as rain, while lake-effect snow in cold outbreaks should remain part of winter.",
+    "now": "The Purdue-led Indiana Climate Change Impacts Assessment expects a warmer and wetter state by mid-century. For the northern third of Indiana it projects about six days a year below −15 °C, down from 13 in the past. Its water report expects more winter precipitation to fall as rain and snow cover to decline. None of this is a forecast for lake-effect snow at South Bend, which the pages read do not address.",
+    "why": "Removed the unsupported statement that lake-effect snow 'should remain part of winter' and the unconfirmed 1971–2000 baseline label; the rest matches the report excerpts."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "By the 2080s the same assessment projects snowfall roughly halved in northern Indiana and many more very hot days than the historical handful. These are regional model averages, not a forecast for the city, and the lake's moderating effect on local heat is not resolved in them.",
+    "now": "By the 2080s, under a high-emissions scenario, the study behind the assessment projects substantially reduced snowfall outside southern Indiana, where snow becomes uncommon, and the assessment's health report projects many more extreme-heat days statewide. These are statewide model results, not a forecast for the city.",
+    "why": "'Snowfall roughly halved in northern Indiana' could not be confirmed; the published wording is 'substantially reduced'. The claim that models do not resolve the lake's effect on heat had no source."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "Projected to be roughly halved in northern Indiana by the 2080s.",
+    "now": "Projected to be substantially reduced across Indiana by the 2080s under high emissions; no northern figure was confirmed.",
+    "why": "The 'roughly halved' figure could not be confirmed in any source read."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "Regional projections show a large rise late in the century.",
+    "now": "The state assessment projects many more extreme-heat days statewide by late century.",
+    "why": "Matched to the assessment excerpt (statewide, not regional)."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "A wetter state overall; the February 2018 record crest shows the exposure.",
+    "now": "A wetter state overall in the assessment; the February 2018 record crest shows the exposure. The assessment's river-flood projections were not read.",
+    "why": "Says plainly that the direction is inferred from 'wetter', not from a flood projection that was read."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Ample rain, a large river and the lake's tempering of heat are assets as the region warms. The exposures are river flooding on low ground and whatever becomes of lake-effect snow, which depends on lake ice and winter air temperatures in ways regional projections do not settle.",
+    "now": "Ample rain, a large river and the lake's tempering of heat are assets as the region warms. The exposures are river flooding on low ground and whatever becomes of lake-effect snow, which the statewide projections read here do not address.",
+    "why": "The statement that lake-effect snow 'depends on lake ice and winter air temperatures in ways regional projections do not settle' had no source."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Measured: monthly temperature and precipitation come from the Daymet 1 km grid for 1996–2025, checked against the South Bend airport station (GHCN-Daily USW00014848, 5.2 km away, 35 overlapping years); temperatures agree within 0.2 °C on average and precipitation within 5 %, so no correction was applied. Snowfall, frost dates, flood crests and wind records are quoted from National Weather Service pages, not from the grid. Estimated: the soil pH range and plant lists. Editorial: risk levels, scores, cost and access ratings. Soil series, the hardiness zone and the state climate assessment were read through search results rather than the original pages.",
+    "now": "Measured: monthly temperature and precipitation come from the Daymet 1 km grid for 1996–2025, checked against the South Bend airport station (GHCN-Daily USW00014848, 5.2 km away, 35 overlapping years); temperatures agree within 0.2 °C on average and precipitation within 5 %, so no correction was applied. Snowfall, frost dates, flood crests and wind records are quoted from National Weather Service pages, not from the grid; the lake-effect mechanism is the Weather Service's own account. Estimated: the soil pH range, drainage and water-holding ratings, and the plant lists. Editorial: risk levels and trends, scores, cost and access ratings. Soil series, the hardiness zone (6a in two secondary listings of the 2023 USDA map; the USDA lookup itself could not be queried) and the state climate assessment were read through search results rather than the original pages.",
+    "why": "Updated to state which items are estimates and which were confirmed only through search results."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "It was closed in 2021 while the city built a hydroelectric installation on the waterway;",
+    "now": "It was temporarily closed in 2021 while the city built a hydroelectric dam on the waterway;",
+    "why": "Matched to the source wording."
+   },
+   {
+    "field": "hero.alt",
+    "was": "The St. Joseph River and downtown South Bend, Indiana, seen from above in September 2022",
+    "now": "A view overlooking the St. Joseph River in downtown South Bend, Indiana, in September 2022",
+    "why": "The file description says 'a view overlooking the St Joseph River in downtown South Bend'; 'seen from above' is not stated."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.reliefContext",
+    "claim": "The terrain is glacial",
+    "why": "No page read describes the terrain as glacial; the National Weather Service wording is 'mostly level to gently rolling terrain and some former marshland'."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "The terrain is glacial",
+    "why": "No page read describes the terrain as glacial; the National Weather Service wording is 'mostly level to gently rolling terrain and some former marshland'."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Beverly Shores has direct lake breezes and shoreline exposure that South Bend does not",
+    "why": "No source read describes lake breezes at Beverly Shores; kept only the sourced distance contrast."
+   },
+   {
+    "field": "place.liveSignals.sources",
+    "claim": "U.S. Census Bureau QuickFacts listed as a source",
+    "why": "The page is not reachable and nothing in the text relies on it; the note itself says no price or rent figures were read."
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Loam on glacial till (Riddles, Crosier) lies on the moraines around South Bend",
+    "why": "No source read maps these series or moraines at South Bend."
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Snowfall roughly halved in northern Indiana by the 2080s; lake-effect snow should remain part of winter; the lake's moderating effect is not resolved in the models",
+    "why": "None of the three statements appears in any page or search result read."
+   }
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "id": "cuauhtemoc-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "cuauhtemoc-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Chihuahua",
+  "municipality": "Cuauhtémoc",
+  "name": "Cuauhtémoc (Mennonite Apple Country)",
+  "lat": 28.405,
+  "lon": -106.8667,
+  "elevationM": 2060,
+  "reliefContext": "Central Chihuahua high-desert plateau; the Mennonite agricultural heartland.",
+  "biome": "Chihuahuan high desert / irrigated orchard",
+  "koppen": "BSk",
+  "archetypes": [
+   "high-desert-escape",
+   "orchard-valley"
+  ],
+  "drivers": [
+   "continentality",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "The unexpected apple capital of Mexico — Mennonite-run orchards at 2060 m on the dry Chihuahuan plateau.",
+  "summaryImmersive": "Cuauhtémoc sits at 2060 m on the high plateau of central Chihuahua. Mennonite farmers who came from Canada in the 1920s settled the country around it, and it is now Mexico's main apple-growing district. The climate suits the trees. Winter is cold enough for them to rest, with nights around freezing and occasional snow, and summer is sunny, with afternoons near 30°C and cool nights. About 500 mm of rain falls in a year, more than half of it in July and August, and spring is very dry. Orchards rely on wells, and a falling water table and drought are the main long-term risks.",
+  "whyDistinct": "Unusually cold (by Mexican standards) and dry high-plateau climate supports temperate-fruit agriculture unavailable elsewhere in the country.",
+  "climate": {
+   "tempHighC": [
+    15.4,
+    18.1,
+    22.4,
+    25.8,
+    29.4,
+    30.6,
+    28.1,
+    27.4,
+    25.8,
+    23.2,
+    19.1,
+    15.6
+   ],
+   "tempLowC": [
+    -3.4,
+    -1.6,
+    1.6,
+    5.4,
+    9.6,
+    13.1,
+    13.6,
+    13.2,
+    11.2,
+    6.1,
+    0.6,
+    -3.1
+   ],
+   "precipMm": [
+    10,
+    6,
+    6,
+    8,
+    18,
+    48,
+    132,
+    128,
+    88,
+    26,
+    8,
+    14
+   ],
+   "annualPrecipMm": 492,
+   "frostFreeDays": 180,
+   "hardinessZone": "8a equiv.",
+   "chillHours": 900
+  },
+  "soil": {
+   "texture": "Silty loam over caliche",
+   "drainage": "good",
+   "phRange": [
+    7,
+    7.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 82,
+   "hardinessZone": "8a equiv.",
+   "growsWell": [
+    "Apples",
+    "Pears",
+    "Dairy pasture",
+    "Wheat"
+   ],
+   "tricky": [
+    "Tropical crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 84,
+   "microclimateUniqueness": 66,
+   "comfort": 68,
+   "resilience": 54,
+   "growability": 82,
+   "tradeoff": 32
+  },
+  "liveSignals": {
+   "costPressure": 30,
+   "accessFriction": 36,
+   "note": "Cuauhtemoc is a genuine northwest-Chihuahua service and agro-industrial hub rather than just a scenic orchard pocket; the live-here checks are water stress, winter road weather, and northern-Chihuahua security context.",
+   "sources": [
+    {
+     "label": "Gobierno del Estado de Chihuahua - Cuauhtemoc municipal profile",
+     "url": "https://www.chihuahua.gob.mx/info/cuauhtemoc"
+    },
+    {
+     "label": "INEGI - Cuauhtemoc municipal census context",
+     "url": "https://www.inegi.org.mx/app/cpv/2020/resultadosrapidos/default.html"
+    },
+    {
+     "label": "Hospital Angeles Cuauhtemoc - regional hospital services",
+     "url": "https://angelescuauhtemoc.com/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "orchard farmers"
+  ],
+  "travelFit": [
+   "Mennonite cheese tourism"
+  ],
+  "whoWouldLove": "Dryland-fruit-country romantics.",
+  "whoMightNot": "Anyone wanting a Mexican coast.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Cuauhtémoc feels like an orchard town borrowed from a colder country. At about 2,060 m on the Chihuahua plateau, the dry air sheds heat fast: winter days are sunny near 19°C but nights hover around freezing, giving the apples their chill, spring is windy and dusty, and the July–September monsoon brings most of the year's 500 mm in storms whose hail threatens the netted orchards.",
+  "seasons": {
+   "winter": "Sunny afternoons near 20°C drop to about 1°C by dawn, and cold fronts occasionally bring snow to the plateau. The orchards need exactly this chill.",
+   "spring": "Dry and windy, with afternoons near 27°C. Apple blossom arrives in April, and one late frost can take much of the crop.",
+   "summer": "Storms build on most afternoons from July, delivering about 320 mm over the season. Days reach about 30°C, nights 15°C, and hail nets go up over the orchards.",
+   "autumn": "Harvest runs from August into October. The rains end, the air dries out again, and afternoons average 26°C with nights near 9°C."
+  },
+  "travelerFit": "Visitors come for the Mennonite colonies north of town, their cheese and their museum, and as a stop on the way to the Copper Canyon country.",
+  "residentFit": "The town works for people in farming, fruit packing and the trades that serve them. It is a working agricultural city, not a resort.",
+  "texture": "Water is the long-term problem: the orchards depend on an aquifer that is being drawn down faster than it refills. Hail and late frost are the yearly gambles."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Cuauhtémoc station",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "INIFAP orchard data",
+    "kind": "inecc",
+    "url": "https://www.gob.mx/inecc"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Chill hours declining; heat stress rising.",
+   "outlook2100": "Apple viability pressure.",
+   "keyShifts": [
+    {
+     "variable": "Chill hours",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Water-supply is long-term pressure."
+  }
+ },
+ "history": {
+  "why": "Central Chihuahua’s plateau at about 2060 m is high, dry, and continental: strong sun, cold winters that can snow, and summers hot by day but cool at night. Chill hours and dry air suit apples once irrigation exists. Rain is modest, near 500 mm, so orchards are a groundwater and well story. The Sierra Tarahumara to the west is a different, more dissected climate. This is temperate-fruit weather in a Mexican latitude because elevation and winter cold say so.",
+  "immersive": "Winter mornings on the plateau can steam at the mouth; frost lies on fence wire and the Sierra Tarahumara is a white-toothed wall to the west. Summer afternoons reach the 30s °C, then the dry air dumps the heat after dark so orchard rows go quiet and cold. Wind is a constant companion on the flats. When rain comes it is often a monsoon burst, not a long drizzle, and the fields answer in a week of green. Apple harvest smells like a northern crop in a Chihuahuan light. Dust, well talk, and a hard freeze risk are the texture. This is not a colonial patio climate. It is a high desert that learned to farm like a cold country.",
+  "feel": "Cuauhtémoc feels like the Canadian prairie dropped onto a Mexican plateau. At about 2,060 m on the high plains of central Chihuahua, under an enormous sky, the city is surrounded by flat, rectangular fields of oats and maize, neat rows of apple trees, grain silos and farmhouses with tidy gardens, where farmers in denim overalls and straw hats speak Low German. The air is dry and the sun fierce, but the altitude brings cold: winter nights freeze hard, and even in summer, when afternoon thunderstorms roll across the plains, the evenings are cool.",
+  "seasons": {
+   "winter": "Sunny, dry and cold at night — afternoons near 19°C, but nights falling to around freezing and well below it during cold snaps, with frost white on the fields and an occasional snowfall. The apple orchards are bare, the trees banking the winter chill they need to fruit.",
+   "spring": "Warm, bone-dry and windy — afternoons climbing from about 24°C in March to 30°C by May, almost no rain at all, and dust blowing across the fields. Late frosts threaten the apple blossom, and farmers watch the skies anxiously.",
+   "summer": "The monsoon season — afternoons near 30°C, nights cooling to about 15°C, and thunderstorms rolling in most afternoons from July, bringing nearly two-thirds of the year's rain. Hail is the great enemy of the orchards, which are covered with black netting, and the plains turn green.",
+   "autumn": "Harvest time — afternoons near 26°C, nights cooling fast, the rains fading in September, and the apple harvest in full swing, with trucks loaded with fruit heading south. By November the first frosts return."
+  },
+  "travelerFit": "Visitors come for the Mennonite colonies — their cheese, bakeries and museum — the apple orchards, and the road west into the Sierra Tarahumara and the Copper Canyon on the Chepe railway.",
+  "contrasts": [
+   {
+    "label": "Chihuahua City (≈85 km E, ≈600 m lower)",
+    "note": "Down in the state capital, summers are noticeably hotter and the land is true desert, too dry for the orchards that thrive on the plateau."
+   },
+   {
+    "label": "Creel (≈105 km SW, ≈300 m higher)",
+    "note": "Up in the pine forests of the Sierra Tarahumara, Creel is colder and wetter, with regular winter snow and the canyons of the Barranca del Cobre beyond."
+   }
+  ],
+  "history": [
+   "In March 1922 the first of a series of chartered trains pulled into a lonely station on the high plains of Chihuahua called San Antonio de los Arenales. Out climbed hundreds of Mennonite farmers from the Canadian prairies, the men in dark clothes and beards, the women in long dresses and headscarves, followed by their horses, cows, ploughs and wagons. They belonged to the Old Colony church, descendants of Dutch and German Anabaptists who had wandered from the Netherlands to Prussia, Russia and Canada in search of a place where they could live by their own rules. When Manitoba and Saskatchewan made English public schooling compulsory, they sent delegates south, and President Álvaro Obregón, eager to settle farmers on the land, promised them their own schools, freedom from military service and the right to run their own communities. Several thousand made the journey that decade.",
+   "The land they bought had belonged to the Zuloaga family's vast Hacienda Bustillos, in a basin where mestizo ranchers and tenant farmers had worked for generations, and the Rarámuri people of the Sierra Tarahumara to the west had long passed through. The first years were brutal: crops planted by a Canadian calendar failed in the dry spring, and the newcomers had to learn to sow with the summer rains. They built villages called campos, each with a number, laid out along a single street like the villages of their ancestors in Russia, and in 1927 the growing town beside them became the municipality of Cuauhtémoc, named after the last Aztec emperor.",
+   "The Mennonites prospered, becoming famous for their cheese and growing oats, beans and maize, and in the second half of the twentieth century, with deep wells and irrigation, they and their mestizo neighbours planted the orchards that made Chihuahua Mexico's leading apple-growing state. Cuauhtémoc grew into a busy commercial city, with a strip of Mennonite shops, dealerships and factories along the road to the colonies. Today the community is divided between the traditional, who still drive horse-drawn buggies and refuse rubber tyres, and the modern, who drive pickups. The wells have drained the aquifer, and conflicts over water with neighbouring farmers have flared into protests."
+  ],
+  "deepTitle": "Mennonite orchards",
+  "deep": [
+   "The Mennonites take their name from Menno Simons, a sixteenth-century Dutch priest who joined the Anabaptists, Protestants who believed in adult baptism and refused to bear arms. Persecuted across Europe, they moved again and again, and the Old Colony Mennonites of Chihuahua still speak Plautdietsch, a Low German dialect from the Vistula delta, read the Bible in High German and learn Spanish as a third language.",
+   "Queso menonita, a mild, creamy cheese first made by the Mennonite dairies around Cuauhtémoc, is now sold across Mexico, and is so popular that the name has come to mean a style of cheese. The colonies' cheese factories, bakeries and farm shops are a draw for visitors, and the Mennonite Museum on the road to the campos shows how the first settlers lived.",
+   "Hail is such a threat to the apple orchards of the Chihuahua plateau that growers cover them with black anti-hail netting, and some have used hail cannons, machines that fire booming blasts of air into the clouds in the hope of breaking up the hailstones. Neighbouring farmers have accused the cannons of driving away the rain, and some towns have tried to ban them, though scientists find no evidence that they work either way.",
+   "Cuauhtémoc lies on the Chihuahua al Pacífico railway, the Chepe, one of the most spectacular train journeys in the world, which climbs from the plateau into the Sierra Tarahumara and winds through the Copper Canyon on its way to the Pacific coast. The canyons, deeper in places than the Grand Canyon, are home to the Rarámuri, famous for their long-distance running."
+  ]
+ },
+ "hero": {
+  "file": "Cuauhtémoc landscape 3.jpg",
+  "alt": "Cuauhtémoc on the Chihuahua highland with mesa country on the horizon"
+ }
+}

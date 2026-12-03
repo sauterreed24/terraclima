@@ -1,0 +1,283 @@
+{
+ "id": "durango-co",
+ "group": "usa-2",
+ "place": {
+  "id": "durango-co",
+  "tier": "C",
+  "country": "USA",
+  "region": "Colorado",
+  "municipality": "Durango",
+  "name": "Durango",
+  "lat": 37.2753,
+  "lon": -107.8801,
+  "elevationM": 1988,
+  "reliefContext": "Animas River valley in the San Juan Mountains; transition between southern Rockies and Colorado Plateau.",
+  "biome": "Ponderosa pine / pinyon-juniper",
+  "koppen": "BSk / Dfb",
+  "archetypes": [
+   "mild-winter-foothills",
+   "monsoon-edge",
+   "canyon-sheltered"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "monsoon-lift",
+   "river-moderation"
+  ],
+  "summaryShort": "Mild mountain-town climate with reliable monsoon — rare sweet spot of Rocky Mountain weather.",
+  "summaryImmersive": "Durango sits at 1988 m in the Animas River valley, with the San Juan Mountains to the north and the mesa country of the Colorado Plateau to the south. Winters are sunny and mild for the Rockies, with afternoons near 6°C, nights near −9°C and about 140 cm of snow. Summer afternoons reach about 30°C and nights cool to about 11°C. The monsoon arrives in July, and August and September are the wettest months of a year that totals about 470 mm; storms build over the peaks most afternoons. May and June are dry, and that is when wildfire danger is highest. Smoke and drought are the main risks.",
+  "whyDistinct": "River-valley moderation plus southern-Rockies latitude produces warmer winters than altitude implies; reliable monsoon moisture.",
+  "climate": {
+   "tempHighC": [
+    5.4,
+    8.4,
+    12.6,
+    17.2,
+    22.6,
+    28.6,
+    30.4,
+    28.6,
+    25.1,
+    19.4,
+    11.8,
+    5.6
+   ],
+   "tempLowC": [
+    -9.8,
+    -7.2,
+    -3.4,
+    0.2,
+    5.2,
+    9.8,
+    12.9,
+    12.1,
+    7.8,
+    1.4,
+    -4.4,
+    -8.9
+   ],
+   "precipMm": [
+    28,
+    26,
+    34,
+    26,
+    26,
+    22,
+    54,
+    62,
+    42,
+    40,
+    26,
+    32
+   ],
+   "snowCm": [
+    30,
+    25,
+    24,
+    8,
+    2,
+    0,
+    0,
+    0,
+    0,
+    4,
+    18,
+    28
+   ],
+   "humidity": [
+    56,
+    52,
+    46,
+    40,
+    40,
+    42,
+    58,
+    62,
+    56,
+    50,
+    52,
+    56
+   ],
+   "sunshinePct": [
+    68,
+    70,
+    74,
+    78,
+    78,
+    80,
+    68,
+    68,
+    76,
+    76,
+    70,
+    66
+   ],
+   "annualPrecipMm": 418,
+   "frostFreeDays": 150,
+   "hardinessZone": "6a"
+  },
+  "soil": {
+   "texture": "Sandy loam / alluvium",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    7.6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 60,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Apples",
+    "Hardy stone fruit",
+    "Cool veg"
+   ],
+   "tricky": [
+    "Heat lovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 38,
+   "microclimateUniqueness": 56,
+   "comfort": 74,
+   "resilience": 54,
+   "growability": 60,
+   "tradeoff": 40
+  },
+  "liveSignals": {
+   "costPressure": 62,
+   "accessFriction": 46,
+   "note": "Durango's mild San Juan climate attracts Front Range spillover, tightening housing along the Animas corridor; 416 Fire (2018) and ongoing smoke seasons keep wildfire-insurance salient. Mercy Hospital covers daily care and DRO offers regional air access.",
+   "sources": [
+    {
+     "label": "City of Durango — housing",
+     "url": "https://www.durangogov.org/166/Housing"
+    },
+    {
+     "label": "Mercy Hospital — Durango",
+     "url": "https://www.mercy.net/locations/colorado/mercy-hospital/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "active retirees",
+   "outdoor families"
+  ],
+  "travelFit": [
+   "ski and mountain access"
+  ],
+  "whoWouldLove": "Those who want mountain town without Front Range prices.",
+  "whoMightNot": "Fire-smoke-sensitive.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Durango feels like a Rocky Mountain sweet spot — 1988 m in the Animas Valley where river orientation moderates extremes, winters stay mild by mountain standards, summer afternoons reach about 30°C, and monsoon thunderstorms build against the San Juan peaks every afternoon in July.",
+  "seasons": {
+   "winter": "Mild for the Rockies — afternoons near 5°C, nights near −10°C, enough snow for Mesa Verde and Purgatory access, and less bite than higher San Juan towns.",
+   "spring": "Runoff and green-up — the Animas swelling with snowmelt, afternoons climbing through the teens, and the first mountain-biking days on dry trails.",
+   "summer": "Monsoon perfection — highs near 30°C, dramatic afternoon storms against the peaks, cool evenings, and the 416 Fire memory keeping wildfire diligence active.",
+   "autumn": "Golden and crisp — cottonwoods along the Animas turning, the first snow on the San Juans in October, and a functional downtown that sets the town rhythm year-round."
+  },
+  "travelerFit": "Visitors come for Mesa Verde, San Juan skiing, the Animas River, and a mild mountain town without Front Range prices or crowds.",
+  "residentFit": "It rewards active retirees and outdoor families who want mountain-town life with DRO airport access — if they accept 416 Fire-era smoke seasons and Front Range spillover housing pressure.",
+  "texture": "A rare Rocky Mountain mild-climate pocket — the main things to weigh are wildfire smoke, water constraints, and housing tightening along the Animas corridor."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Durango La Plata County AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; fire pressure continues.",
+   "outlook2100": "Water-constrained.",
+   "keyShifts": [
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Moderate elevation buffer."
+  }
+ },
+ "history": {
+  "why": "Durango occupies a north–south Animas River valley at 1988 m, tucked between San Juan peaks and the Colorado Plateau. The valley orientation and river corridor take the edge off Rocky Mountain winter compared with higher parks. Southern latitude helps. Summer monsoon still builds on the San Juans and throws thunderstorms down the valley. It is a foothill-mountain hybrid: cold enough for snow, mild enough that January afternoons can feel surprisingly open. Smoke from regional fires is the newer summer modifier.",
+  "immersive": "Narrow-gauge steam hangs in the Animas corridor on a cool morning while the San Juans still hold last night's snow on the high peaks. Downtown brick warms faster than the canyon mouths; by afternoon a monsoon tower may be blooming over Engineer Mountain. Winter is real but shorter-feeling than in Gunnison or Leadville because the valley opens south toward Mesa Verde country. That is river-valley moderation at the mountain front. Fire season now paints the same pretty light a dirty orange, a reminder that the forested walls are fuel as well as scenery.",
+  "seasons": {
+   "summer": "Hot, dry June afternoons near 30°C, then the monsoon: from early July, thunderheads build over the San Juans by lunchtime and roll down the Animas valley with lightning, gusts and a short, hard downpour that leaves the streets steaming. Nights fall to about 11°C, the river runs cold and green for tubers, and the steam train's whistle echoes up the canyon every morning — though in bad fire years the forest closes and smoke settles in."
+  },
+  "contrasts": [
+   {
+    "label": "Silverton (≈60 km N, ≈850 m higher)",
+    "note": "At the end of the railway in a high mountain bowl, Silverton runs about 8°C cooler in summer, gets several times Durango's snow, and stays white well into spring."
+   },
+   {
+    "label": "Farmington, NM (≈75 km S, ≈350 m lower)",
+    "note": "Down on the high desert of the San Juan Basin, summers run hotter and the year brings roughly half of Durango's precipitation."
+   }
+  ],
+  "history": [
+   "In 1880 the Denver and Rio Grande Railway was pushing its narrow-gauge tracks toward the silver mines of Silverton and needed a town in the Animas valley. There already was one — Animas City, a few kilometres up the river — but its citizens, sensing a payday, held out for a better deal. The railroad's answer was to found a rival town of its own just downstream, lay out lots, and run the tracks straight past Animas City without stopping. Durango was booming within months. Animas City withered, and in 1948 the town that had tried to drive a hard bargain was quietly annexed by the one that replaced it.",
+   "The valley's history runs much deeper. Ancestral Puebloan farmers built pit houses along the Animas and, a short ride west, the cliff dwellings of Mesa Verde. Spanish explorers in the eighteenth century gave the river its haunting full name, El Río de las Ánimas Perdidas en Purgatorio — the River of Lost Souls in Purgatory. The Utes hunted and wintered here until treaties and the mining rush of the 1870s pushed them onto the narrow reservations that the Southern Ute and Ute Mountain Ute tribes still hold to the south. Durango itself was named by a former territorial governor who admired the city of Durango in Mexico.",
+   "The Silverton branch opened in July 1882, threading the Animas canyon on ledges blasted into the cliffs, and for decades it carried ore down to Durango's smelter. When mining faded, the line survived on its scenery, playing a supporting role in westerns from How the West Was Won to Butch Cassidy and the Sundance Kid. In 1956 Fort Lewis College moved onto the mesa above town, bringing a Native student tradition with roots in an old army post and boarding school. And on 5 August 2015, a federal cleanup crew accidentally breached the Gold King Mine above Silverton, sending a plume of mustard-yellow water down the Animas and through the middle of Durango."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The Durango and Silverton Narrow Gauge Railroad is one of the longest-running steam operations in America, still pulling coal-fired locomotives built in the 1920s up 72 km of track from 1882. It has also turned into a sporting rival. In 1972 a cyclist named Tom Mayer challenged his brother Jim, a brakeman on the train, to a race to Silverton over two high passes. Tom won, and the Iron Horse Bicycle Classic has been run every Memorial Day weekend since, with thousands of riders trying to beat the steam engine up the mountain.",
+   "During the Second World War, the old smelter site on the edge of town was reworked into a mill that extracted vanadium and uranium from Colorado Plateau ore, some of it destined for the Manhattan Project. The radioactive tailings sat in piles beside the river for decades before they were hauled away in the 1980s and 1990s. Durango's later reputation as a clean, outdoorsy mountain town was built partly on that cleanup.",
+   "Fort Lewis began in 1878 as a cavalry post meant to watch the Utes, became a federal boarding school for Native children in 1891, and was handed to the state on the condition that Native students would always be educated there free of charge. The college that grew from it honours that promise today, and a large share of its students come from dozens of tribal nations — an unusual legacy for an institution born as a fort.",
+   "The Gold King spill released about 11 million litres of acidic, metal-laden water from an abandoned mine, turning the river an eerie orange-yellow for days and forcing the Navajo Nation, far downstream, to stop drawing water for its farms. It led to the Bonita Peak Mining District Superfund site, which wraps dozens of old leaking mines into one cleanup. Three years later the 416 Fire, blamed on cinders from the steam train, burned for weeks in the forest north of town and shut down the railroad for much of a summer."
+  ]
+ },
+ "hero": {
+  "file": "Animas River just north of downtown Durango, CO.jpg",
+  "alt": "Animas River valley just north of Durango"
+ }
+}

@@ -1,0 +1,264 @@
+{
+ "id": "tofino-ucluelet-corridor",
+ "group": "canada-1",
+ "place": {
+  "id": "tofino-ucluelet-corridor",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Ucluelet",
+  "name": "Ucluelet",
+  "lat": 48.9426,
+  "lon": -125.5463,
+  "elevationM": 6,
+  "reliefContext": "Outer west coast of Vancouver Island, facing the open North Pacific.",
+  "biome": "Sitka spruce coastal rainforest",
+  "koppen": "Cfb",
+  "archetypes": [
+   "hyper-maritime",
+   "cool-summer-maritime",
+   "fjord-inlet"
+  ],
+  "drivers": [
+   "marine-layer",
+   "orographic-lift"
+  ],
+  "summaryShort": "Tofino's quieter, equally hyper-maritime twin — storm-watching headquarters on Vancouver Island's exposed outer coast.",
+  "summaryImmersive": "Ucluelet lies on a rocky peninsula on the outer coast of Vancouver Island, 40 km south of Tofino, and shares its climate. About 3060 mm of rain falls in a year, most of it from October to March, when one Pacific storm follows another. Winter afternoons average about 8°C and nights about 3°C; frost is uncommon. Summer afternoons reach only about 18°C, and fog often sits on the coast in August. The warmest and coldest months are only about 10°C apart. The Wild Pacific Trail follows the shore past the Amphitrite Point lighthouse. Storms, and tsunami exposure on a low open coast, are the hazards.",
+  "whyDistinct": "Direct North Pacific exposure with no significant upwind land produces extreme maritime moderation.",
+  "climate": {
+   "tempHighC": [
+    7.6,
+    8.4,
+    9.3,
+    11.1,
+    13.8,
+    16.1,
+    18.1,
+    18.6,
+    17.6,
+    13.9,
+    9.8,
+    7.6
+   ],
+   "tempLowC": [
+    2.8,
+    2.8,
+    3.4,
+    4.7,
+    7.4,
+    9.8,
+    11.4,
+    11.6,
+    10.4,
+    7.9,
+    5.1,
+    3.1
+   ],
+   "precipMm": [
+    466,
+    386,
+    366,
+    244,
+    158,
+    114,
+    70,
+    84,
+    148,
+    404,
+    540,
+    552
+   ],
+   "humidity": [
+    82,
+    80,
+    78,
+    77,
+    78,
+    80,
+    82,
+    83,
+    84,
+    85,
+    83,
+    82
+   ],
+   "annualPrecipMm": 3532,
+   "frostFreeDays": 320,
+   "hardinessZone": "8b"
+  },
+  "soil": {
+   "texture": "Organic over glacial till",
+   "drainage": "moderate",
+   "phRange": [
+    4.8,
+    5.8
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 44,
+   "hardinessZone": "8b",
+   "growsWell": [
+    "Salal",
+    "Ferns",
+    "Moss-tolerant greens"
+   ],
+   "tricky": [
+    "Tomatoes",
+    "Stone fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 42,
+   "microclimateUniqueness": 88,
+   "comfort": 54,
+   "resilience": 78,
+   "growability": 44,
+   "tradeoff": 56
+  },
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 70,
+   "note": "Outer-coast Pacific Rim corridor with limited Highway-4 access and tourism-inflated housing; daily services depend on Port Alberni and Nanaimo.",
+   "sources": [
+    {
+     "label": "Pacific Rim regional housing notes",
+     "url": "https://www.acrd.bc.ca/"
+    },
+    {
+     "label": "ECCC — Tofino climate normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  },
+  "relocationFit": [
+   "storm-coast romantics"
+  ],
+  "travelFit": [
+   "surfing",
+   "storm watching"
+  ],
+  "whoWouldLove": "Those who want Tofino's climate at half the tourism intensity.",
+  "whoMightNot": "Sun-seekers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Ucluelet feels like the open Pacific's front porch: storms sweep in off the North Pacific for much of the year, the ocean keeps winter mild and summer cool, and between them the Wild Pacific Trail looks out on surf, rock and fog.",
+  "seasons": {
+   "winter": "Storm season. About 1,150 mm of rain falls from December to February, afternoons hold near 8°C, and swells break over the black rocks along the Wild Pacific Trail.",
+   "spring": "Still wet, slowly brightening, with afternoons near 12°C. Gray whales pass close to shore on their way north in March and April.",
+   "summer": "Cool and often foggy, about 18°C by day and 11°C at night. July and August are the driest months, though hardly dry.",
+   "autumn": "The rain returns in force in October. Afternoons average 14°C, and the first big swells of the season arrive."
+  },
+  "travelerFit": "Visitors come to watch winter storms, surf, kayak the Broken Group Islands and walk the Wild Pacific Trail, with Pacific Rim National Park next door.",
+  "residentFit": "A fishing town turned visitor town at the end of a winding highway. It suits people who love rain, surf and forest and do not need heat.",
+  "texture": "Winter storms cut power and occasionally the one road out. This is a tsunami-exposed coast with posted evacuation routes, and rain on this scale is not for everyone."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Tofino AP",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Sea-level rise; storm intensity uncertain.",
+   "outlook2100": "Continued moderation with rising sea.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    },
+    {
+     "variable": "Storm intensity",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Temperature regime extraordinarily resilient."
+  }
+ },
+ "history": {
+  "why": "Ucluelet faces the open North Pacific on the Ucluth Peninsula, with no upwind land to blunt storms. The year spans only about 10°C; rain exceeds 3000 mm. Fog and gales are the working sky. Tofino, a short drive north, shares the climate at higher tourism intensity. Barkley Sound's inlets give Ucluelet slightly more harbour shelter, not a different climate class. The hyper-maritime pattern is the reason storm-watching exists as an economy.",
+  "immersive": "The Wild Pacific Trail is cedar root, salt wind, and a horizon that is nothing but swell. In winter the air is loud; in summer it is cool enough that tourists buy fleece in July. Ucluelet's harbour turns its back on the outer coast just enough to hold fishing boats. The rainforest still drips on the town side. Compared with Tofino, the streets are quieter and the storms are the same storms. You come for the outer coast. You stay only if rain on the roof for weeks feels like a condition, not a complaint.",
+  "feel": "Ucluelet feels like the working, wind-blasted end of the wild west coast. Perched on a peninsula facing the open Pacific, with nothing but ocean between it and Japan, it takes the full force of the winter storms that roll in off the sea, sending waves crashing over the rocks along the Wild Pacific Trail. Summers are cool and often foggy, winters mild, wet and stormy, and the dense rainforest grows right down to the water's edge.",
+  "seasons": {
+   "winter": "Wet, wild and windy — afternoons near 8°C, nights around 3°C, and storm after storm rolling in off the Pacific with driving rain, gales and huge surf. Over a metre of rain falls between December and February alone. Snow and frost are rare. Visitors come to watch the storms from the cliffs, wrapped in rain gear.",
+   "spring": "Cool and showery — afternoons warming from about 10°C in March to 15°C by late May, rain easing but still frequent, and thousands of grey whales passing close to shore on their migration north from Mexico to Alaska in March and April.",
+   "summer": "Cool, misty and calm — afternoons near 18°C, nights around 11°C, and fog that often rolls in off the cold sea in the mornings. Sunny afternoons bring hikers to the trails and surfers to the beaches. Rain eases off, and salmon fishing boats head out from the harbour.",
+   "autumn": "Increasingly stormy — afternoons near 14°C, with the rains returning in earnest by October and the first big storms of the season arriving. The salmon return to the rivers, and black bears forage along the shores."
+  },
+  "travelerFit": "Visitors come for surfing the long beaches of Pacific Rim National Park, winter storm watching from cosy lodges, the Wild Pacific Trail, whale and bear tours and the old-growth rainforest of Clayoquot Sound.",
+  "contrasts": [
+   {
+    "label": "Port Alberni (≈80 km E, inland)",
+    "note": "At the head of a long inlet, Port Alberni's summers run about 8°C warmer and much less foggy."
+   },
+   {
+    "label": "Victoria (≈170 km SE)",
+    "note": "In the rain shadow at the southern tip of Vancouver Island, Victoria gets only about a quarter of Ucluelet's rain."
+   }
+  ],
+  "history": [
+   "In the stormy darkness of 26 December 1905, the steel sailing ship Pass of Melfort was driven onto the rocks at Amphitrite Point, at the tip of the Ucluelet peninsula, in a violent storm. All of her crew, more than thirty men, were drowned, and wreckage and bodies washed up along the shore. The disaster added to the west coast's grim reputation as the Graveyard of the Pacific, and the next year a lighthouse was built on the point. Today a walking path called the Wild Pacific Trail winds along the cliffs past the lighthouse, and visitors stand where the wreck happened, watching the waves explode against the rocks.",
+   "Ucluelet, which means people with a safe landing place in the Nuu-chah-nulth language, is the home of the Yuułuʔiłʔatḥ First Nation, who lived on the shores of Ucluelet Inlet and Barkley Sound for thousands of years, hunting whales and seals, fishing for salmon and halibut, and harvesting cedar. European sea-otter traders arrived in the late eighteenth century, followed by fishermen, loggers and missionaries. Japanese Canadian fishermen were a large part of the fleet in the early twentieth century until, in 1942, they were removed from the coast and their boats seized.",
+   "For most of the twentieth century, Ucluelet was a fishing and logging village, connected to the rest of Vancouver Island only by sea until a road arrived in 1959. The creation of Pacific Rim National Park Reserve in 1970 brought tourists to the nearby beaches, and in recent decades Ucluelet has grown as a destination for hikers, surfers and storm-watchers. In 2011 the Maa-nulth Treaty, signed by the Yuułuʔiłʔatḥ and four other nations, took effect — the first modern treaty on Vancouver Island, giving them self-government over their lands."
+  ],
+  "deepTitle": "Storms and whales",
+  "deep": [
+   "The Wild Pacific Trail was the dream of a local man known as Oyster Jim Martin, who began clearing a path along the rugged coastline in 1999. Over the years it has grown into a trail of about 10 km, with lookouts over the ocean, the lighthouse and the rainforest. It is one of the most spectacular coastal walks in Canada, especially during winter storms.",
+   "Grey whales migrate past Ucluelet every spring on a round trip of some 16,000 km between the lagoons of Baja California, where they give birth, and the feeding grounds of the Bering Sea. Some stay all summer in the bays near Ucluelet and Tofino, feeding on tiny crustaceans in the sand. The Pacific Rim Whale Festival celebrates their passing each March.",
+   "The Maa-nulth Treaty, which took effect in 2011, gave the five participating nations ownership of their treaty lands, self-government and a share of resources such as fish. For the Yuułuʔiłʔatḥ, it meant the end of more than a century of control by the Indian Act. The nation's village of Hitacu stands across the harbour from the town of Ucluelet.",
+   "Whaling was once an industry on this coast. In the early twentieth century, a whaling station operated in Barkley Sound, and the ships hunted humpbacks, fin whales and others until the populations collapsed. Today humpback whales have returned in large numbers to the waters off Ucluelet, and whale watching has replaced whaling."
+  ]
+ },
+ "hero": {
+  "file": "Islands on the wild pacific trail.jpg",
+  "alt": "Rocky islets off the Wild Pacific Trail at Ucluelet"
+ }
+}

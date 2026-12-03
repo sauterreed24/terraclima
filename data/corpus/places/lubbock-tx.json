@@ -1,0 +1,246 @@
+{
+ "id": "lubbock-tx",
+ "group": "usa-4",
+ "place": {
+  "id": "lubbock-tx",
+  "tier": "C",
+  "country": "USA",
+  "region": "Texas",
+  "municipality": "Lubbock",
+  "name": "Lubbock (Llano Estacado)",
+  "lat": 33.5779,
+  "lon": -101.8552,
+  "elevationM": 980,
+  "reliefContext": "High Plains caprock escarpment east of the New Mexico border; wide open to dryline storms.",
+  "biome": "Shortgrass prairie and cotton fields",
+  "koppen": "BSk",
+  "archetypes": [
+   "badland-steppe",
+   "high-desert-escape",
+   "monsoon-edge"
+  ],
+  "drivers": [
+   "continentality",
+   "monsoon-lift",
+   "gap-winds"
+  ],
+  "summaryShort": "Wind, cotton, and supercells — a classic High Plains dryline climate with huge diurnal swings.",
+  "summaryImmersive": "Lubbock sits at about 980 m on the Llano Estacado, the flat high plain of west Texas. Summer afternoons average about 34°C, but the air is dry and nights cool to about 19°C. Winter is sunny and mild, with afternoons near 14°C, until a cold front arrives and drops the temperature 15°C or more in a few hours. About 490 mm of rain falls in a year, most of it from May to September in thunderstorms. Spring is the rough season, with strong wind, blowing dust, large hail and tornadoes. The cotton fields around the city are irrigated from the Ogallala Aquifer, which is being drawn down. Drought is a constant concern.",
+  "whyDistinct": "Flat fetch and elevation combine for extreme solar heating and frequent severe convective days.",
+  "climate": {
+   "tempHighC": [
+    11,
+    14,
+    19,
+    24,
+    29,
+    33,
+    35,
+    34,
+    29,
+    24,
+    17,
+    12
+   ],
+   "tempLowC": [
+    -3,
+    -1,
+    4,
+    9,
+    14,
+    19,
+    21,
+    20,
+    15,
+    8,
+    1,
+    -3
+   ],
+   "precipMm": [
+    15,
+    20,
+    25,
+    35,
+    60,
+    75,
+    50,
+    55,
+    60,
+    40,
+    25,
+    20
+   ],
+   "annualPrecipMm": 470,
+   "frostFreeDays": 200,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Fine sandy loam over caliche",
+   "drainage": "good",
+   "phRange": [
+    7.5,
+    8.5
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 55,
+   "growsWell": [
+    "Cotton",
+    "Sorghum",
+    "Pecans with irrigation"
+   ],
+   "tricky": [
+    "Dryland trees"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 46,
+   "microclimateUniqueness": 68,
+   "comfort": 42,
+   "growability": 55,
+   "resilience": 40,
+   "tradeoff": 62
+  },
+  "relocationFit": [
+   "ag researchers",
+   "storm chasers"
+  ],
+  "travelFit": [
+   "Palo Duro",
+   "wine country nearby"
+  ],
+  "whoWouldLove": "Big-sky storm watchers.",
+  "whoMightNot": "Humidity lovers; tree-huggers seeking forests.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Lubbock",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Lubbock feels like living on an enormous tabletop under an even bigger sky. The Llano Estacado runs dead flat to every horizon at nearly 1,000 m, so nothing slows the wind: spring brings blowing dust and dryline supercells, summer afternoons bake near 34°C in thin, dry air, and a winter blue norther can turn a mild afternoon bitter within hours.",
+  "seasons": {
+   "winter": "Dry and sunny, with afternoons near 14°C and nights near −2°C. Fronts arrive suddenly, and the occasional snow blows sideways across the plain.",
+   "spring": "The rough season. Afternoons average 25°C, wind lifts red dust off the cotton fields, and the dryline sets off thunderstorms with large hail.",
+   "summer": "Hot days near 34°C, but dry air and cool nights near 19°C, thanks to the altitude. Thunderstorms bring most of the year's rain.",
+   "autumn": "Calm and clear. Cotton harvest runs through October and November, afternoons average 24°C, and the first freeze comes around the start of November."
+  },
+  "travelerFit": "Visitors come for Texas Tech, the Buddy Holly sites and High Plains wineries, and to reach the canyons that cut the Caprock to the north and east.",
+  "residentFit": "A university and farming hub with low housing costs. It suits people who do not mind wind, dust and distance from other cities.",
+  "texture": "Severe storms are the headline risk; a tornado struck downtown in 1970, and large hail is common. The Ogallala Aquifer that sustains the region's farming is declining."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Lubbock Intl",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "More days near 38°C; aquifer stress.",
+   "outlook2100": "Aridity intensifies.",
+   "keyShifts": [
+    {
+     "variable": "Drought",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Ogallala aquifer decline is regional constraint."
+  }
+ },
+ "history": {
+  "why": "Lubbock’s climate is High Plains elevation plus unlimited fetch. At about 980 m on the Llano Estacado, summer sun drives afternoons near 34°C while humidity crashes, then nights cool hard. The dryline uses that flat approach to fire supercells. Blue northers use it to drop winter temperatures in hours. Annual precipitation near 490 mm arrives mostly as convective bursts, not gentle rain. Nearby Palo Duro adds canyon relief; the city itself has none. Cotton exists because of the Ogallala, not because the sky is generous. That combination of wind, dryline, and irrigated steppe is why Lubbock does not feel like the rest of Texas.",
+  "immersive": "A Lubbock spring day can start in shirtsleeves and end in a dust-dark noon, the dryline a visible wall, sirens, then hail hammering cotton country that was planted because the Ogallala sits under the caprock. Summer is a dry oven, 34°C with a wind that never clocks out, skies so hard they look swept. Winter is bright and bearable until a blue norther arrives and the temperature falls off the table. About 490 mm of rain in a year, much of it in those convective minutes. Grit hangs in the air on still evenings. Lightning shows at a distance that would be another county anywhere with hills. The plains are the weather.",
+  "feel": "Lubbock feels like the top of the world on a flat table. The Llano Estacado, the Staked Plains, stretches to the horizon in every direction, a high, treeless tableland where the sky dominates everything and the wind almost never stops. Days swing from hot to cool within hours, dry air makes the sunshine intense, and in spring and early summer the dryline sets off towering supercell thunderstorms that light up the plains with lightning. Cotton fields, grain elevators and the big sky define the place.",
+  "seasons": {
+   "winter": "Dry, sunny and changeable — afternoons near 14°C, nights below freezing, and blue northers that can drop the temperature by 20°C in a few hours as arctic air sweeps down the plains. Snow is occasional and usually melts within a day or two, and fierce winds can whip up dust from bare fields.",
+   "spring": "Windy, dusty and stormy — afternoons climbing from about 20°C in March to 30°C by late May, with relentless winds that blow dust across the plains and set the stage for severe thunderstorms. The dryline, where moist Gulf air meets dry desert air, triggers supercells with hail and tornadoes in May and June.",
+   "summer": "Hot and dry with stormy evenings — afternoons near 34°C, nights cooling to about 20°C in the dry air, and evening thunderstorms that roll across the plains bringing much of the year's rain. Irrigated cotton grows green against the brown plains, and the evenings are pleasant once the sun goes down.",
+   "autumn": "The best season — September afternoons near 30°C easing to about 18°C by November, calm winds, clear skies and cool nights. Cotton harvest fills the fields and gins, Texas Tech football fills the stadium, and the first cold fronts arrive in October."
+  },
+  "travelerFit": "Visitors come for Palo Duro Canyon to the north, the Buddy Holly Center, a growing High Plains wine country, Texas Tech football and spectacular spring thunderstorms rolling across the Llano Estacado.",
+  "residentFit": "It suits agricultural researchers, Texas Tech staff, storm chasers and families who want affordable living under huge skies, and who can take wind, dust storms, hail and hot summers.",
+  "contrasts": [
+   {
+    "label": "Amarillo (≈190 km N, ≈120 m higher)",
+    "note": "Further up the Panhandle, Amarillo's winters are colder and snowier, with even more relentless wind."
+   },
+   {
+    "label": "Fort Worth (≈450 km E)",
+    "note": "Down off the Caprock in North Texas, the air is far more humid, the year brings nearly twice Lubbock's rain, and winter nights are milder."
+   }
+  ],
+  "history": [
+   "Just after midnight on 3 February 1959, a 22-year-old rock-and-roll star from Lubbock named Buddy Holly chartered a small plane to fly between concerts on a freezing winter tour of the Midwest. It crashed in a snowy Iowa cornfield soon after take-off, killing Holly, Ritchie Valens, J.P. Richardson — the Big Bopper — and the pilot. Holly had grown up in Lubbock, playing country music on the local radio before he heard Elvis Presley and switched to rock and roll. In just two years he and his band, the Crickets, recorded That'll Be the Day, Peggy Sue and Not Fade Away, songs that shaped the Beatles and the Rolling Stones. Don McLean later called it the day the music died.",
+   "People have lived in this part of the Llano Estacado for at least twelve thousand years; at Lubbock Lake, an ancient spring site in Yellow House Canyon, archaeologists have found evidence of hunters of mammoths and ancient bison. In the nineteenth century the plains were Comanche country, the hunting grounds of the Quahadi band, who rode the buffalo herds across this vast tableland. In 1874 the army defeated the Comanche at Palo Duro Canyon, and buffalo hunters slaughtered the herds within a few years. Ranchers moved onto the open range, and in 1890 two rival towns merged to form Lubbock, rolling their hotel across the canyon on logs to the new town square.",
+   "The railroad arrived in 1909, and farmers discovered that the plains could grow cotton, especially once they began pumping water from the vast Ogallala Aquifer. Texas Technological College opened in 1925, and Lubbock became the Hub City of the South Plains. On 11 May 1970 an F5 tornado tore through downtown, killing 26 people and wrecking much of the city; the 20-storey Great Plains Life Building survived a direct hit and still stands, slightly twisted. Today the Lubbock region is one of the largest cotton-growing areas in the world, and the city has produced a remarkable string of musicians, from Waylon Jennings to Joe Ely and Natalie Maines."
+  ],
+  "deepTitle": "Cotton and Crickets",
+  "deep": [
+   "In August 1951, several Texas Tech professors sitting in a backyard saw a V-shaped formation of lights sweep silently across the night sky. Over the following weeks, hundreds of people reported seeing them, and a teenager named Carl Hart Jr. photographed them. The Lubbock Lights became one of the most famous UFO cases of the era, investigated by the US Air Force; the official explanation blamed migrating birds reflecting the city's new streetlights, though not everyone was convinced.",
+   "The Lubbock Lake Landmark is one of the most complete records of human life on the Great Plains. Layers of soil in the canyon preserve the remains of extinct mammoths, horses and giant bison, along with the tools of the hunters who killed them, and then of later Native peoples up to the Comanche and the buffalo hunters. Excavations have continued since the 1930s.",
+   "The Ogallala Aquifer turned the South Plains into one of the most productive farming regions in America, but farmers have been pumping its water far faster than rain can replace it. Water tables have fallen sharply, and some wells have gone dry. Many farmers are switching to dryland cotton or more efficient irrigation, and the future of agriculture around Lubbock depends on how long the water lasts.",
+   "The 1970 tornado led to a new science of wind engineering. Texas Tech researchers studied the damage and became pioneers in designing buildings and storm shelters that could survive tornadoes, and the university's National Wind Institute is now a world leader in the field. The city's annual Buddy Holly celebrations and the Buddy Holly Center keep its most famous son's memory alive."
+  ]
+ },
+ "hero": {
+  "file": "Windmills at the American Wind Power Center.jpg",
+  "alt": "Historic windmills and a modern wind turbine under a big High Plains sky at the American Wind Power Center, Lubbock, Texas"
+ }
+}

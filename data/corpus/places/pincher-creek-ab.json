@@ -1,0 +1,257 @@
+{
+ "id": "pincher-creek-ab",
+ "group": "canada-1",
+ "place": {
+  "id": "pincher-creek-ab",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Alberta",
+  "municipality": "Pincher Creek",
+  "name": "Pincher Creek (Chinook Zone)",
+  "lat": 49.4834,
+  "lon": -113.9521,
+  "elevationM": 1190,
+  "reliefContext": "Foothills immediately east of the Rockies at the Crowsnest Pass outflow.",
+  "biome": "Fescue prairie / foothills parkland",
+  "koppen": "Dfb",
+  "archetypes": [
+   "chinook-corridor",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "chinook-foehn"
+  ],
+  "summaryShort": "Ground zero for Alberta chinooks — winters punctuated by 25°C warm-ups in hours, and some of Canada's strongest sustained winds.",
+  "summaryImmersive": "Pincher Creek sits at 1190 m in the Alberta foothills, directly east of Crowsnest Pass. Westerly winds funnel through the pass and come down onto the prairie as chinooks. In winter a chinook can lift the temperature to 15°C for a day or two between spells of deep cold, and gusts above 120 km/h are recorded in most years. Winter afternoons average around freezing and nights about −10°C, with about 200 cm of snow that seldom stays long. Summer is cool, with afternoons near 24°C. About 480 mm of precipitation falls in a year, with the most in June. Wind farms line the ridges. The wind itself is what residents must make peace with.",
+  "whyDistinct": "Crowsnest gap funnels westerly flow into strong, frequent chinook events; the geographic setup is Canada's most pronounced chinook signature.",
+  "climate": {
+   "tempHighC": [
+    -0.9,
+    1.3,
+    5.8,
+    11.4,
+    16.8,
+    21.3,
+    24.6,
+    24.3,
+    19.1,
+    12.6,
+    3.8,
+    -1.2
+   ],
+   "tempLowC": [
+    -11.4,
+    -10.3,
+    -6.4,
+    -1.8,
+    2.6,
+    6.6,
+    9.3,
+    8.8,
+    4.4,
+    -0.8,
+    -6.3,
+    -10.6
+   ],
+   "precipMm": [
+    26,
+    20,
+    28,
+    42,
+    66,
+    84,
+    58,
+    52,
+    44,
+    28,
+    24,
+    28
+   ],
+   "snowCm": [
+    30,
+    25,
+    32,
+    24,
+    6,
+    0,
+    0,
+    0,
+    2,
+    12,
+    30,
+    36
+   ],
+   "annualPrecipMm": 500,
+   "frostFreeDays": 105,
+   "hardinessZone": "3b"
+  },
+  "soil": {
+   "texture": "Dark brown chernozem",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    7.6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 52,
+   "hardinessZone": "3b",
+   "growsWell": [
+    "Cold-hardy crops",
+    "Hay",
+    "Wind-tolerant perennials"
+   ],
+   "tricky": [
+    "Wind-sensitive crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable",
+    "note": "Among Canada's windiest."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 62,
+   "microclimateUniqueness": 74,
+   "comfort": 54,
+   "resilience": 56,
+   "growability": 52,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "ranchers",
+   "wind-tolerant"
+  ],
+  "travelFit": [
+   "Waterton gateway"
+  ],
+  "whoWouldLove": "Chinook romantics.",
+  "whoMightNot": "Wind-averse.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Pincher Creek",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Pincher Creek feels like the wind's front door: Pacific air pours through the Crowsnest Pass and down the Rockies' east face, and on a chinook day the foothills can swing from deep cold to thaw in hours. The wind turbines on the ridges are there for a reason.",
+  "seasons": {
+   "winter": "Wind is the story. Afternoons average right at freezing and nights −10°C, but a chinook can lift the temperature dramatically within an hour and take the snow with it.",
+   "spring": "Snowy and unsettled. Heavy, wet spring snowstorms are common, afternoons average 11°C, and the rain builds toward its June peak.",
+   "summer": "Pleasant and breezy, about 24°C by day and 8°C at night. The fescue grasslands stay green into July, and the mountains stand sharp to the west.",
+   "autumn": "Clear and windy, with afternoons averaging 12°C. The first snow often comes in September and then melts."
+  },
+  "travelerFit": "Most visitors pass through on the way to Waterton Lakes National Park, Castle Provincial Park or the Crowsnest Pass.",
+  "residentFit": "Ranching and wind-energy country. Residents need to like wind, which regularly gusts hard enough to tip trailers on the highway.",
+  "texture": "The wind is the cost: strong on a great many days of the year and occasionally damaging. Grass fires spread quickly in it, as the 2017 Kenow fire showed at Waterton."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Pincher Creek 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; drier summers possible.",
+   "outlook2100": "Continued warming.",
+   "keyShifts": [
+    {
+     "variable": "Extreme cold",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Chinook regime is geographically anchored."
+  }
+ },
+ "history": {
+  "why": "Crowsnest Pass funnels westerlies onto the foothills at Pincher Creek, producing some of Canada's strongest sustained winds and its most frequent chinooks. Winter is a sequence of arctic plunges and sudden thaws, not a steady freeze. Fescue prairie and cottonwood creeks are adapted to that oscillation. Lethbridge, downwind and lower, is still chinook country but less ferocious. Waterton, in the mountains, is wetter and snowier. Wind here is infrastructure, hazard, and, since 1993, electricity.",
+  "immersive": "A chinook arch over the Rockies from Pincher Creek is a hard bright line, the foothills suddenly smelling of dust and chinook, snow vanishing off south slopes while the creek stays iced in the shadows. On other days the same street is a lean-into-it wind that hums in power lines and strips any thought of a calm garden. Summer is dry and moving. Waterton's peaks look close enough to walk to. Ranch trucks and wind turbines share the ridges. The sky is the occupation.",
+  "feel": "Pincher Creek feels like a town where the wind is part of the scenery. It sits in the rolling foothills just east of the Rocky Mountains, where the Crowsnest Pass funnels Pacific air down onto the prairie, and the wind blows hard and often; rows of giant turbines turn on the ridges. Chinook winds can transform a frigid winter day into a mild one in a matter of hours, and summers are warm, sunny and dry, with the mountains always on the western horizon.",
+  "seasons": {
+   "winter": "Cold, windy and changeable — afternoons around freezing, nights near −10°C, and arctic air that can plunge the thermometer below −30°C, until a chinook arrives and sends it soaring by 20°C or more in a few hours, melting the snow and leaving the fields bare. The wind can be ferocious, gusting well over 100 km/h. A distinctive arch of clear sky over the mountains signals an approaching chinook.",
+   "spring": "Windy and wild — afternoons warming from about 4°C in March to 16°C by late May, but late snowstorms are common, sometimes dumping heavy snow in May. The foothills green up, calving season fills the ranches, and the wind rarely stops.",
+   "summer": "Warm, sunny and pleasant — afternoons near 24°C, nights cooling to about 9°C, and occasional thunderstorms with hail rolling off the mountains. The foothills are green, and visitors head for Waterton Lakes National Park, a short drive to the south.",
+   "autumn": "Crisp and golden — September afternoons near 19°C, aspens turning gold in the foothills, and calm, clear days interrupted by the first snowfalls and strong winds by October."
+  },
+  "travelerFit": "Visitors come for Waterton Lakes National Park, where the prairie meets the Rockies, the wind farms on the ridges, fishing and skiing at Castle Mountain, and the Frank Slide on the road into the Crowsnest Pass.",
+  "contrasts": [
+   {
+    "label": "Waterton Lakes (≈45 km S, in the mountains)",
+    "note": "Where the Rockies rise straight from the prairie, Waterton gets much more precipitation and even fiercer winds."
+   },
+   {
+    "label": "Lethbridge (≈100 km E, on the plains)",
+    "note": "Further out on the prairie, Lethbridge is drier and slightly warmer in summer, but shares the chinooks."
+   }
+  ],
+  "history": [
+   "In 1868 a party of prospectors heading north into what is now Alberta camped beside a creek in the foothills and lost a pair of farrier's pincers, the tool used to trim horses' hooves. Ten years later, North-West Mounted Police officers setting up a horse farm nearby found the rusty pincers lying in the creek, and named it Pincher Creek. The town that grew up around the police farm kept the name. Among the colourful characters who passed through the area was John George Kootenai Brown, an Irish-born adventurer who had served in the British Army in India, ridden for the Pony Express, hunted wolves and traded whisky, before settling on the shores of the Waterton Lakes. He campaigned to protect them and in 1910 became the first warden of what became Waterton Lakes National Park.",
+   "The foothills around Pincher Creek are the traditional territory of the Piikani, part of the Blackfoot Confederacy, who wintered in the sheltered valleys and hunted bison across the plains. After the bison disappeared in the late 1870s, the Piikani signed Treaty 7 in 1877 and settled on a reserve east of the town, where they still live. Large cattle ranches spread across the grasslands, and Pincher Creek became a ranching town, its foothills dotted with cattle and horses. The town incorporated in 1906.",
+   "Pincher Creek's steady winds, among the strongest in Canada, have given it a new industry. In 1993 the first commercial wind farm in Canada was built at Cowley Ridge, northwest of town, and since then hundreds of turbines have been erected across the region, making it one of the centres of wind power in the country. Today Pincher Creek is a ranching, energy and tourism town, gateway to Waterton Lakes and the Crowsnest Pass."
+  ],
+  "deepTitle": "Wind and pincers",
+  "deep": [
+   "Waterton Lakes National Park, created in 1895, joined with Glacier National Park in Montana in 1932 to form the Waterton-Glacier International Peace Park, the first of its kind in the world, celebrating the friendship between Canada and the United States. Kootenai Brown is buried beside the lakes he loved.",
+   "On 29 April 1903, a huge mass of limestone broke off Turtle Mountain, in the Crowsnest Pass about 50 km west of Pincher Creek, and buried part of the coal-mining town of Frank. About 80 million tonnes of rock swept across the valley in less than two minutes, killing around seventy people. The Frank Slide is one of the deadliest landslides in Canadian history, and the rubble still covers the valley floor.",
+   "The chinook arch is a band of clear sky over the Rockies, with a layer of clouds above it, that often appears before a chinook. It forms as the warm, dry air descends the eastern slopes of the mountains, and people in southern Alberta watch for it as a sign that warmer weather is coming. The chinooks can raise temperatures so quickly that snow vanishes overnight.",
+   "The Piikani Nation, whose reserve lies east of Pincher Creek, has invested in wind power, building its own wind farm on reserve land. The nation has also fought to protect the Oldman River, which flows through its territory, opposing a dam built on it in the 1990s."
+  ]
+ },
+ "hero": {
+  "file": "The Rockies from the East, S of Pincher Creek (15438109914).jpg",
+  "alt": "Rocky Mountain front from the east near Pincher Creek"
+ }
+}

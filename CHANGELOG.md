@@ -4,6 +4,37 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Six new places: Indiana and Kentucky
+
+- **Brown County, South Bend and Madison (Indiana); Mammoth Cave, Red River Gorge and Cumberland Gap (Kentucky).** Each has a full profile: nearby towns, things to do, risks with notes, soil and garden notes, In depth chapters and a short history. Climate figures come from the same 1996–2025 records as the rest of the atlas; South Bend and Middlesboro are confirmed by a nearby weather station, the other four are grid estimates and say so.
+- **Checked statement by statement:** after writing, a second independent pass verified each place against the climate record and opened sources (602 statements examined across the six; 186 corrected, 40 removed). Where a place’s defining effect is inferred from terrain and has not been measured locally (cold hollows in Brown County, sinkhole cold pools near Mammoth Cave), the profile says so.
+- **Find them under Collections → New in the Atlas**, or search by name, town or landscape (“red river gorge”, “cave city”, “middlesboro”).
+- **Housing figures** for the six come from the same Census survey as the other US places.
+
+### Figures that say what they are
+
+- **Housing cost from the Census, for every US place:** profiles now show the median home value, home value against household income, median rent and the share of renters paying 30% or more of income, from the Census Bureau’s 2020–2024 survey for the named town or county. The housing-pressure bar for US places is that ratio ranked among the atlas’s US places. Before, the bar was a hand-entered number described as coming from public sources.
+- **Estimates are labelled as estimates:** housing pressure for Canada and Mexico, and remoteness everywhere, are editor’s estimates and now say so. No hospital or airport travel times are claimed where none were measured.
+- **Sunshine is no longer called “measured”:** the sunshine percentages some places carry have no sunshine recorder behind them, so rankings, profiles, Compare and exports call them an editor’s figure (export column `sunshine_basis`: `editor` instead of `station`). Humidity, which comes from the climate grid, is no longer described as measured either.
+- **Ratings are opinions:** the sources panel no longer says the comfort, resilience, growability and similar ratings were calculated. They are editor’s ratings.
+
+### Deeper, checked profiles
+
+- **Six places rewritten to full depth and checked line by line:** Prescott, Leavenworth, Ellensburg, Savannah, Tucson and Mystic now have nearby towns, things to do, nearby contrasts, a note on every notable risk, soil and garden notes and at least three In depth chapters. A second, independent pass then checked 757 statements against the climate records and opened sources: 263 were corrected and 73 removed, many of them in text that was already there (wrong distances, dates and a few invented-looking historical details).
+- **Search:** typing several words no longer surfaces a place just because its text has longer words starting with the same letters (“big sur” matching “Bight … surge”).
+- **Feet and inches:** tide and storm-surge heights now convert in US units.
+
+### Lighter first load
+
+- **About a sixth less to download before the first card:** the “what it feels like” text for every place now loads with a profile (and joins search a moment after start-up) instead of with the first screen. First-load JavaScript fell from about 651 KB to about 550 KB compressed. If you press Enter on a search before that text has arrived, the app waits up to four seconds so the right place opens.
+
+### The map shows the real terrain
+
+- **Real shaded relief:** the land on the map is now drawn from measured elevation, not a decorative texture and hand-placed shadows. Ranges, plateaus, valleys and basins sit where they are: the Rockies, Sierra, Cascades, Appalachians and Sierra Madre, and gentler country such as the Ozarks, the Black Hills and the Cumberland Plateau. Colour shows height only (dark teal lowlands, olive and ochre uplands, pale summits), light falls from the upper left, and the sea is tinted by depth.
+- **Sharper as you zoom:** the continental view loads one small picture (about 130 KB with the sea floor) after the borders; zooming in fetches finer pieces for the area on screen only, down to about 500 m per pixel. A coarser picture stays underneath while finer ones arrive, so the map never shows a hole. Pieces you have seen stay available offline.
+- **Phones, low-power devices and data saver:** touch and low-power devices stop at about 2 km per pixel; with data saver on, only the continental picture loads. If the terrain cannot load, the map keeps its plain land colour and everything else works as before.
+- **Limits, stated plainly:** each pixel is the average height of its square, so sharp summits read low (Denali 5,856 m of 6,190 at the finest level; Mount Rainier 4,317 of 4,392), while lakes, basins and city centres are within about 20 m. The coastline is still the simplified outline, so bays such as Puget Sound are drawn coarsely. Terrain: Mapzen / AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1 and others), credited in the map key.
+
 ### 2050 layer: no double counting
 
 - **2050 temperatures start from the right baseline:** the 2050 warming is measured from 1991–2020, but it was added to the 1996–2025 averages, which already include the warming since then. 2050 temperatures now start from each place's 1991–2020 normals (same Daymet source): most places' 2050 summers and winters come out about 0.2°C (0.4°F) cooler than before, up to about 1.4°C where a place warmed faster. Rain keeps the regional percentage change from today's averages, because its 1991–2020 to 1996–2025 change is mostly year-to-year noise and would have turned some deserts' projected drying into wetting. The buttons and the Learn page say how the estimate is built.

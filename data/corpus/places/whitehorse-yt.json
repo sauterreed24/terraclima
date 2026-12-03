@@ -1,0 +1,320 @@
+{
+ "id": "whitehorse-yt",
+ "group": "canada-2",
+ "place": {
+  "id": "whitehorse-yt",
+  "tier": "B",
+  "country": "Canada",
+  "region": "Yukon",
+  "municipality": "Whitehorse",
+  "name": "Whitehorse",
+  "lat": 60.7212,
+  "lon": -135.0568,
+  "elevationM": 706,
+  "reliefContext": "Yukon Plateau in the rain shadow of the Coast Mountains; Yukon River valley.",
+  "biome": "Boreal forest (subarctic)",
+  "koppen": "Dfc (subarctic)",
+  "archetypes": [
+   "subarctic-continental",
+   "rain-shadow-sanctuary",
+   "basin-inversion"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "continentality",
+   "inversion"
+  ],
+  "summaryShort": "The driest subarctic capital in North America — a rain-shadow Yukon valley with sun-drenched winter cold and near-midnight-sun summers.",
+  "summaryImmersive": "Whitehorse sits at 60.7° latitude but in the deep rain shadow of the Coast Mountains, making it one of the driest subarctic climates on the continent — well under 400 mm of precipitation a year. Winters are long and cold (January lows near −19°C) but also sunny and strikingly dry. Summer daylight approaches 20 hours; afternoon highs reach the low 20s. The dryness produces clearer winter skies than most Canadian north, contributing to exceptional aurora conditions.",
+  "whyDistinct": "Rain shadow transforms typical subarctic wetness into aridity, producing a unique cold-dry-sunny regime unusual for the latitude.",
+  "climate": {
+   "tempHighC": [
+    -11.4,
+    -7.1,
+    -1.1,
+    6.8,
+    14.2,
+    19.3,
+    20.9,
+    19.1,
+    12.8,
+    3.4,
+    -6.1,
+    -10.4
+   ],
+   "tempLowC": [
+    -24,
+    -20.8,
+    -14.6,
+    -5.9,
+    0.6,
+    5.8,
+    8.1,
+    6.6,
+    2.1,
+    -4.4,
+    -14.8,
+    -21.6
+   ],
+   "precipMm": [
+    14,
+    11,
+    10,
+    9,
+    18,
+    31,
+    36,
+    35,
+    31,
+    23,
+    20,
+    22
+   ],
+   "snowCm": [
+    20,
+    14,
+    10,
+    4,
+    2,
+    0,
+    0,
+    0,
+    2,
+    14,
+    26,
+    28
+   ],
+   "sunshinePct": [
+    22,
+    32,
+    48,
+    58,
+    62,
+    68,
+    70,
+    62,
+    48,
+    32,
+    20,
+    14
+   ],
+   "humidity": [
+    78,
+    72,
+    62,
+    52,
+    48,
+    45,
+    48,
+    52,
+    55,
+    62,
+    72,
+    80
+   ],
+   "annualPrecipMm": 260,
+   "frostFreeDays": 70,
+   "hardinessZone": "2b"
+  },
+  "soil": {
+   "texture": "Sandy loam over permafrost / gravel",
+   "drainage": "good",
+   "phRange": [
+    6.2,
+    7.2
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 30,
+   "hardinessZone": "2b",
+   "growsWell": [
+    "Short-season crops",
+    "Potatoes",
+    "Cold-hardy greens"
+   ],
+   "tricky": [
+    "Most fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 72,
+   "microclimateUniqueness": 88,
+   "comfort": 44,
+   "resilience": 40,
+   "growability": 30,
+   "tradeoff": 58
+  },
+  "liveSignals": {
+   "costPressure": 54,
+   "accessFriction": 58,
+   "note": "Yukon's capital has a regional hospital and Erik Nielsen Whitehorse International Airport, but northern supply chains, permafrost infrastructure, and a thin private rental market shape the live-here screen.",
+   "sources": [
+    {
+     "label": "City of Whitehorse — municipal services",
+     "url": "https://www.whitehorse.ca/"
+    },
+    {
+     "label": "Yukon Bureau of Statistics — housing indicators",
+     "url": "https://yukon.ca/en/housing"
+    },
+    {
+     "label": "Government of Yukon — health and social services",
+     "url": "https://yukon.ca/en/health-and-wellness"
+    }
+   ]
+  },
+  "relocationFit": [
+   "aurora-chasers",
+   "far-north idealists"
+  ],
+  "travelFit": [
+   "aurora",
+   "Klondike history"
+  ],
+  "whoWouldLove": "Those who see six-month winter as a feature not a bug.",
+  "whoMightNot": "Daylight-sensitive.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Whitehorse feels like the sunny, dry exception to the subarctic. In the Coast Mountains' rain shadow it gets well under 400 mm a year, so its winters are cold but bright and crisp rather than dreary — and the dry, clear skies make it one of the continent's great aurora towns.",
+  "seasons": {
+   "winter": "Long, cold, and strikingly sunny — afternoons well below freezing, lows near −19°C, but dry, clear skies and short brilliant days, with the aurora a regular companion.",
+   "spring": "A slow northern thaw — daylight surging back, the Yukon River breaking up, and afternoons climbing out of the cold into the first real warmth.",
+   "summer": "Mild and almost endless — afternoons in the low 20s under nearly 20 hours of daylight, dry and pleasant, the boreal forest and rivers at their best.",
+   "autumn": "Brief and golden — the taiga turning, frosts arriving early, and the dark returning fast to reopen the aurora season."
+  },
+  "travelerFit": "Visitors come for the aurora, the Yukon River and Klondike history, and a wilderness-capital basecamp under the midnight sun.",
+  "residentFit": "It rewards independent northerners who want a dry, sunny subarctic with real services and wilderness at the doorstep.",
+  "texture": "A bright but demanding north: the main things to weigh are long, cold winters and short growing seasons, plus the isolation of a small northern capital."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Whitehorse AP 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "Climate Atlas Canada",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   },
+   {
+    "label": "Government of Yukon — Climate change in Yukon",
+    "kind": "other",
+    "url": "https://yukon.ca/en/climate-change-yukon"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because ECCC normals, federal terrain/soil context, and atlas relief reasoning agree; site exposure, wildfire smoke, and winter maintenance still need local checks.",
+  "climateChange": {
+   "outlook2050": "Winters warming fast; permafrost degrading.",
+   "outlook2100": "Significant ecosystem transformation.",
+   "keyShifts": [
+    {
+     "variable": "Winter cold",
+     "direction": "down"
+    },
+    {
+     "variable": "Permafrost",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Subarctic climate among fastest-warming on Earth."
+  },
+  "deepSections": [
+   {
+    "id": "whitehorse-rain-shadow-north",
+    "title": "A dry subarctic rain shadow",
+    "paragraphs": [
+     "Whitehorse is far north, but its dryness comes from the Coast Mountains. Moist Pacific air loses much of its water before reaching the Yukon River valley, leaving a cold, bright, low-precipitation subarctic climate.",
+     "That is why winter can feel sharper and clearer than wetter northern coasts, with aurora viewing favored by the same dry air that limits agriculture."
+    ]
+   },
+   {
+    "id": "whitehorse-daylight-season",
+    "title": "Daylight rewrites the growing season",
+    "paragraphs": [
+     "The frost-free season is short, but summer days are long enough to push hardy crops quickly. Gardens succeed by compressing the calendar: raised beds, row cover, cold-hardy greens, potatoes, and fast cultivars.",
+     "The lived season is therefore less about average warmth than about long light, spring timing, and how abruptly autumn shuts the window."
+    ]
+   },
+   {
+    "id": "whitehorse-permafrost-fire",
+    "title": "Permafrost, smoke, and infrastructure",
+    "paragraphs": [
+     "Warming in Yukon is not abstract. Permafrost degradation affects roads, foundations, drainage, and slope stability, while longer fire seasons increase smoke risk in a dry boreal setting.",
+     "Whitehorse has real climate-buffer value against heat, but the operational risks sit in ground ice, fire weather, and northern supply chains."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Coast Mountains wring Pacific moisture before it reaches the Yukon Plateau, so Whitehorse sits in a rain shadow unusual for 60° north. Winters are cold but dry and often sunny; inversions pool in the river valley. Summer daylight stretches toward twenty hours and pushes a short, intense growing window. Continentality remains. The dryness is why aurora and ice fog can share the same winter, and why this capital does not feel like a coastal subarctic town.",
+  "immersive": "Whitehorse sits at 60.7° latitude but in the deep rain shadow of the Coast Mountains, making it one of the driest subarctic climates on the continent — well under 400 mm of precipitation a year. Winters are long and cold, with January lows near −19°C, but also sunny and strikingly dry; inversions still pool ice fog and wood smoke in the Yukon River valley on still mornings. Summer daylight approaches 20 hours; afternoon highs reach the low 20s, and gardens sprint under that light rather than under mildness. The dryness produces clearer winter skies than most of the Canadian north, which is why aurora is generous here. Potatoes and greens stop hard at frost. Dryness is not warmth. It is why the cold feels bright.",
+  "contrasts": [
+   {
+    "label": "Dawson City (≈530 km N, in the Klondike)",
+    "note": "Further north and deeper in the interior, Dawson's winters are much colder and its short summers hotter."
+   },
+   {
+    "label": "Skagway, Alaska (≈170 km S, over the White Pass)",
+    "note": "On the other side of the Coast Mountains, at sea level, Skagway's climate is mild and maritime, with far more rain and much warmer winters."
+   }
+  ],
+  "history": [
+   "In 1904 a young bank clerk named Robert Service was transferred by the Canadian Bank of Commerce to its branch in Whitehorse. In the long winter evenings, he listened to the tall tales of old prospectors and began to write ballads about the gold rush, a few years earlier, and the harsh northern wilderness. One night, at a party, he heard a story about a man who had cremated his friend's body; inspired, he wrote The Cremation of Sam McGee, which begins with the lines There are strange things done in the midnight sun, by the men who moil for gold. His poems, published in 1907 as Songs of a Sourdough, became international bestsellers, and Service became known as the Bard of the Yukon. His cabin, though, is in Dawson City, where the bank later sent him.",
+   "Whitehorse sits on the Yukon River in the traditional territories of the Kwanlin Dün First Nation and the Ta'an Kwäch'än Council, Southern Tutchone people who have fished for salmon at Miles Canyon for thousands of years. In 1898 tens of thousands of gold seekers heading for the Klondike floated down the Yukon River in homemade boats, and had to run the dangerous rapids of Miles Canyon and the White Horse Rapids, whose foaming waters were said to look like the manes of white horses. Many boats were wrecked, until the North-West Mounted Police required qualified pilots to steer them through. In 1900 the White Pass and Yukon Route railway arrived from Skagway, and Whitehorse grew as the place where passengers and freight transferred to riverboats bound for Dawson City.",
+   "During the Second World War, the US Army built the Alaska Highway through Whitehorse in just eight months in 1942, and the town boomed with thousands of soldiers and construction workers. In 1953 the territorial capital moved from Dawson City to Whitehorse, which had become the Yukon's transport hub. A hydroelectric dam built in 1958 tamed the White Horse Rapids. Today about seven out of ten Yukoners live in Whitehorse, a small city of rivers, mountains and northern lights, where the Yukon Quest sled-dog race and the Sourdough Rendezvous festival celebrate the winter."
+  ],
+  "deepTitle": "Bard of the Yukon",
+  "deep": [
+   "The SS Klondike, a sternwheeler built in 1937, carried freight and passengers between Whitehorse and Dawson City until the 1950s, when the new highway made riverboats obsolete. It is now beached on the riverbank in Whitehorse as a national historic site, one of the last survivors of the hundreds of sternwheelers that once plied the Yukon River.",
+   "The Alaska Highway, about 2,200 km long, was built by some ten thousand American soldiers, including several regiments of Black soldiers who faced discrimination but performed some of the hardest work in the swamps and permafrost. The road linked Alaska to the rest of the United States through Canada, at a time when Japan had invaded the Aleutian Islands and threatened the coast.",
+   "The Kwanlin Dün and Ta'an Kwäch'än signed modern land-claim and self-government agreements in the 2000s, giving them control over their lands and their own governments. The Kwanlin Dün Cultural Centre on the Whitehorse waterfront celebrates their history and culture, and has helped revive traditional practices such as canoe-making.",
+   "Whitehorse lies in the rain shadow of the Coast Mountains and is one of the driest cities in Canada. Its winters are cold but sunny, with dry snow, and its summers have nearly twenty hours of daylight in June. The aurora borealis appears frequently from late August to April, drawing visitors from around the world."
+  ]
+ },
+ "hero": {
+  "file": "Cañón Miles, Yukón, Canadá, 2017-08-26, DD 130-132 PAN.jpg",
+  "alt": "Miles Canyon on the Yukon River at Whitehorse"
+ }
+}

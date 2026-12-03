@@ -1,0 +1,245 @@
+{
+ "id": "washington-dc",
+ "group": "usa-6",
+ "place": {
+  "id": "washington-dc",
+  "tier": "C",
+  "country": "USA",
+  "region": "District of Columbia",
+  "municipality": "Washington",
+  "name": "Washington, D.C.",
+  "lat": 38.9072,
+  "lon": -77.0369,
+  "elevationM": 15,
+  "reliefContext": "Potomac River fall-line city on the Atlantic coastal plain — heat island + Chesapeake moisture.",
+  "biome": "Humid subtropical urban forest",
+  "koppen": "Cfa",
+  "archetypes": [
+   "urban-heat-contrast",
+   "river-valley-moderation",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "continentality",
+   "river-moderation",
+   "hurricane-track"
+  ],
+  "summaryShort": "Mid-Atlantic humid subtropical capital — sultry summers, irregular Arctic outbreaks, and remnant tropical moisture.",
+  "summaryImmersive": "Washington lies on the Potomac River where the Piedmont meets the coastal plain. Summer is hot and humid, with afternoons near 30°C and nights near 19°C, and the built-up centre stays several degrees warmer after dark than the suburbs. Humidity often makes it feel hotter than the thermometer reads. Winter is cool and changeable, with afternoons near 8°C and nights just below freezing, and snow varies greatly from year to year. About 1190 mm of precipitation falls evenly through the year. Spring and autumn are the comfortable seasons, and the cherry trees bloom around the end of March. Summer heat, severe thunderstorms and flooding along the rivers are the main risks.",
+  "whyDistinct": "Urban core on a humidity-rich latitude with Chesapeake–Atlantic moisture pathways.",
+  "climate": {
+   "tempHighC": [
+    6,
+    8,
+    13,
+    19,
+    24,
+    29,
+    32,
+    31,
+    27,
+    21,
+    14,
+    9
+   ],
+   "tempLowC": [
+    -2,
+    -1,
+    3,
+    8,
+    14,
+    19,
+    22,
+    21,
+    17,
+    10,
+    5,
+    1
+   ],
+   "precipMm": [
+    75,
+    70,
+    100,
+    85,
+    100,
+    110,
+    115,
+    105,
+    100,
+    85,
+    80,
+    90
+   ],
+   "annualPrecipMm": 1115,
+   "frostFreeDays": 220,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Silty coastal plain and urban fill",
+   "drainage": "imperfect",
+   "phRange": [
+    5.5,
+    7.5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 68,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Cherry trees",
+    "Dogwood",
+    "Warm-season turf"
+   ],
+   "tricky": [
+    "Cool-climate small fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 12,
+   "microclimateUniqueness": 42,
+   "comfort": 58,
+   "resilience": 52,
+   "growability": 68,
+   "tradeoff": 44
+  },
+  "relocationFit": [
+   "policy workers",
+   "students"
+  ],
+  "travelFit": [
+   "monuments",
+   "museums"
+  ],
+  "whoWouldLove": "East Coast urbanism with real seasons.",
+  "whoMightNot": "Dry-climate or cool-summer devotees.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 18,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Washington",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Washington feels like a marble-and-brick heat sink on the banks of the Potomac. Where the river drops off the Piedmont onto the coastal plain, humid southerly air settles in for summer and the pavement holds the heat, so July afternoons near 31°C give way to sticky nights and thunderstorms; winters swing between raw rain and the occasional snowstorm, with January nights near −3°C, and about 1,190 mm of precipitation falls a year.",
+  "seasons": {
+   "winter": "Changeable. Afternoons average 8°C and nights −2°C, most storms bring rain or a wintry mix, and a major snowfall every few years shuts the city down.",
+   "spring": "Cherry blossoms peak around the end of March or early April. Afternoons average 19°C, and pollen and sudden warm spells are part of the season.",
+   "summer": "Sticky heat, about 30°C by day and 19°C at night, and the paved city core holds the heat after dark. Late-day thunderstorms are common.",
+   "autumn": "The most comfortable season. Humidity breaks in September, afternoons average 20°C, and color peaks in late October and early November."
+  },
+  "travelerFit": "Visitors come for the monuments, the Smithsonian museums and the cherry blossoms. Spring and autumn are far kinder than July.",
+  "residentFit": "A capital city of government, law and policy work, with good transit and high housing costs. It suits people whose careers are here.",
+  "texture": "The yearly cost is summer heat and humidity, heavier in the paved core. Flooding is the hazard, from the Potomac and from intense downpours that overwhelm low streets."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Reagan National AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "More dangerous heat indices; wetter extremes.",
+   "outlook2100": "Potomac flooding risk rises.",
+   "keyShifts": [
+    {
+     "variable": "Humid heat",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Tree canopy is equity and health policy."
+  }
+ },
+ "history": {
+  "why": "Washington sits at the Atlantic fall line on the Potomac, where Piedmont rock meets coastal-plain tidewater. Chesapeake moisture and continental air masses take turns; summers are sultry, winters irregularly cold. The urban heat island lifts night minima above the surrounding suburbs. Remnant tropical systems and nor’easters both find the rivers. It is a humid-subtropical capital with a mid-Atlantic storm track, not a New England city and not the Deep South, though summer can feel like a vote for the latter.",
+  "immersive": "July in the District is a damp wool suit: 31 °C afternoons, nights that barely drop, and a sweet-rot smell of the Tidal Basin when the air stalls. Magnolias and brick hold heat after dark. January can be a gray thaw or a brief Arctic event that ices the Mall. You hear helicopters, sirens, and, after a summer storm, the roar of Rock Creek. Cherry bloom is a climate festival with a frost risk. Flooding on the Potomac and in basement apartments is the unglamorous hydrology under the monuments. The city feels important and swampy in the same hour.",
+  "feel": "Washington feels like a grand stage built on a humid river plain. Its broad avenues, white marble monuments and green open spaces sit where the Potomac drops off the Piedmont onto the coastal plain, and its climate is properly Southern in summer — hot, sticky and thundery — while winters bring raw cold and the occasional heavy snow. Spring, when the cherry blossoms bloom around the Tidal Basin, and autumn are the city's finest seasons.",
+  "seasons": {
+   "winter": "Cold, grey and changeable — afternoons near 8°C, nights just below freezing, and storms that can bring rain, sleet or snow. Most winters bring only a few modest snowfalls, but occasional big storms bury the city and shut down the federal government. Arctic blasts are short-lived.",
+   "spring": "The cherry blossom season — afternoons warming from about 14°C in March to 25°C by late May, the famous Japanese cherry trees around the Tidal Basin bursting into bloom in late March or early April, followed by dogwoods and azaleas. Frequent showers and the occasional late frost keep things changeable.",
+   "summer": "Hot and steamy — afternoons near 31°C and often above 35°C, nights around 21°C, and humidity that hangs heavy over the city. Afternoon thunderstorms are common. Many residents escape to the beaches or mountains, and the monuments are best visited early in the morning or at night.",
+   "autumn": "Mild and pleasant — September stays warm, but by October afternoons ease to about 21°C, the humidity drops, and the trees in Rock Creek Park and along the Potomac turn colour by late October. It is many residents' favourite season."
+  },
+  "contrasts": [
+   {
+    "label": "Baltimore (≈60 km NE)",
+    "note": "Up the coast on the Chesapeake, Baltimore has a similar climate, slightly cooler in summer and a little snowier in winter."
+   },
+   {
+    "label": "Shenandoah & the Blue Ridge (≈100 km W, ≈900 m higher)",
+    "note": "Up on Skyline Drive, summer afternoons run about 6°C cooler, and winter brings far more snow and ice."
+   }
+  ],
+  "history": [
+   "On the evening of 24 August 1814, British troops marched into Washington after routing the American army at Bladensburg. Hours earlier, the First Lady, Dolley Madison, had refused to flee the President's House until a large portrait of George Washington was cut from its frame and carried to safety. The British officers ate the dinner left on the table, then set the house on fire, along with the Capitol and other public buildings. The next day a violent storm, possibly with a tornado, swept through the city, putting out some of the fires and killing British soldiers. The British withdrew. The burned shell was rebuilt and freshly painted white, and the nickname it had already begun to carry, the White House, stuck for good.",
+   "The Nacotchtank people farmed and fished along the Anacostia River, and the Piscataway and other Algonquian peoples lived along the Potomac when the English explorer John Smith sailed up the river in 1608. By the eighteenth century, tobacco planters and the port of Georgetown had taken over the region. In 1790 Congress chose a site on the Potomac for the new national capital, and George Washington hired a French engineer, Pierre L'Enfant, to plan it; Benjamin Banneker, a free Black astronomer, helped survey its boundaries. L'Enfant designed a city of grand avenues radiating from the Capitol and the President's House, and the government moved here in 1800.",
+   "Much of the early city was built by enslaved labourers, and Washington was a major slave market until 1850. In April 1862, eight months before the Emancipation Proclamation, Congress freed the enslaved people of the District. During the Civil War, Washington became an armed camp ringed by forts. The city grew into a world capital in the twentieth century, with the National Mall becoming the nation's stage for protest and celebration: Marian Anderson sang at the Lincoln Memorial in 1939, and Martin Luther King Jr. delivered his I Have a Dream speech there in 1963. In 1912 the mayor of Tokyo gave the city more than three thousand cherry trees, which now bloom each spring."
+  ],
+  "deepTitle": "Capital on the river",
+  "deep": [
+   "The Washington Monument was begun in 1848, but construction stopped in 1854 for lack of money and then for the Civil War. When work resumed in the late 1870s, the builders could not get marble from the same quarry, and a visible change in the colour of the stone still marks the height, about a quarter of the way up, where the work had paused. When it was completed in 1884, it was the tallest structure in the world.",
+   "Washington is often said to have been built on a swamp, but historians point out that most of the city stood on dry ground above the rivers; only some low-lying areas near the Potomac and the tidal flats were marshy. The real problem was the heat and humidity of the summers, which drove Congress and many residents out of the city until air conditioning arrived in the twentieth century.",
+   "In January 1922 a huge snowstorm, later called the Knickerbocker Storm, dropped some 70 cm of snow on Washington. The weight of the snow on the flat roof of the Knickerbocker Theatre caused it to collapse during a film showing, killing 98 people. It remains one of the worst disasters in the city's history.",
+   "Marian Anderson, one of the greatest singers of her time, was refused permission to sing at Constitution Hall in 1939 because she was Black. Eleanor Roosevelt resigned from the organisation that owned the hall, and the government arranged for Anderson to sing on the steps of the Lincoln Memorial on Easter Sunday. About 75,000 people came to hear her, and the concert became a landmark of the civil rights movement."
+  ]
+ },
+ "hero": {
+  "file": "Lincoln Memorial Reflecting Pool 20240601.jpg",
+  "alt": "Lincoln Memorial and the Reflecting Pool on the National Mall"
+ }
+}

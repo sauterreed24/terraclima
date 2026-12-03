@@ -1,0 +1,268 @@
+{
+ "id": "coatepec-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "coatepec-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Veracruz",
+  "municipality": "Coatepec",
+  "name": "Coatepec (Coffee Cloud Belt)",
+  "lat": 19.453,
+  "lon": -96.9614,
+  "elevationM": 1250,
+  "reliefContext": "Windward Gulf slope of the Sierra Madre Oriental; perpetually cloud-fed.",
+  "biome": "Montane cloud forest / coffee landscape",
+  "koppen": "Cfb",
+  "archetypes": [
+   "cloud-forest",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "orographic-lift"
+  ],
+  "summaryShort": "One of Mexico's great coffee belts — mist-fed montane cloud forest between lowland Veracruz and the volcanic highlands.",
+  "summaryImmersive": "Coatepec sits at about 1250 m on the slope of the Sierra Madre Oriental that faces the Gulf of Mexico, in the coffee country below Xalapa. Moist air from the Gulf rises against the mountains and condenses here, so mist and drizzle are common in every season. About 1470 mm of rain falls in a year, most of it from June to September. Temperatures are mild throughout: afternoons run from about 24°C in winter to 29°C in May, and nights from about 11°C to 16°C. Coffee has been grown under shade trees here since the early 1800s. Heavy rain brings floods and landslides on the steep slopes.",
+  "whyDistinct": "Gulf moisture + windward slope + elevation produces reliable fog/drizzle and cool temperatures — genuine montane cloud-forest character.",
+  "climate": {
+   "tempHighC": [
+    20.1,
+    21.6,
+    23.4,
+    24.9,
+    25.4,
+    24.6,
+    23.8,
+    24.1,
+    23.2,
+    22.3,
+    21.1,
+    20
+   ],
+   "tempLowC": [
+    10.9,
+    11.6,
+    13.4,
+    14.9,
+    15.8,
+    15.9,
+    15.6,
+    15.7,
+    15.4,
+    14.2,
+    12.4,
+    10.8
+   ],
+   "precipMm": [
+    56,
+    38,
+    40,
+    68,
+    132,
+    284,
+    278,
+    262,
+    306,
+    212,
+    96,
+    62
+   ],
+   "humidity": [
+    76,
+    74,
+    72,
+    74,
+    78,
+    84,
+    86,
+    86,
+    86,
+    82,
+    78,
+    76
+   ],
+   "sunshinePct": [
+    48,
+    52,
+    55,
+    52,
+    45,
+    32,
+    30,
+    32,
+    28,
+    38,
+    45,
+    48
+   ],
+   "annualPrecipMm": 1834,
+   "frostFreeDays": 365,
+   "hardinessZone": "11b equiv."
+  },
+  "soil": {
+   "texture": "Andisol",
+   "drainage": "moderate",
+   "phRange": [
+    5,
+    6
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 80,
+   "growsWell": [
+    "Coffee",
+    "Avocado",
+    "Citrus",
+    "Mango",
+    "Sugarcane"
+   ],
+   "tricky": [
+    "Dry-climate crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 78,
+   "microclimateUniqueness": 76,
+   "comfort": 74,
+   "resilience": 62,
+   "growability": 80,
+   "tradeoff": 38
+  },
+  "liveSignals": {
+   "costPressure": 24,
+   "accessFriction": 32,
+   "note": "Coffee-cloud-belt town with strong cost-of-living advantage; Xalapa and Veracruz are short drives away for full services.",
+   "sources": [
+    {
+     "label": "INEGI — Coatepec urban profile",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  },
+  "relocationFit": [
+   "coffee people",
+   "cloud-forest lovers"
+  ],
+  "travelFit": [
+   "coffee tourism"
+  ],
+  "whoWouldLove": "Misty-mountain romantics.",
+  "whoMightNot": "Those wanting sun.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Coatepec feels like mist made town — a Gulf-slope cloud belt at 1250 m where Atlantic moisture condenses on every hillside, coffee has grown since the early 1800s, and cool humid days average in the low 20s while Xalapa's literary fog sits one valley over.",
+  "seasons": {
+   "winter": "Cool and misty — highs near 20°C, nights near 11°C, drizzle possible any day, and coffee farms green on the slopes above town.",
+   "spring": "Building warmth — highs climbing through the low 20s, wildflowers in the cloud forest, and the first harvest prep before the summer rains.",
+   "summer": "Rainy season peak — highs near 25°C, afternoon thunderstorms exceeding 280 mm monthly, and saturated slopes that define landslide risk.",
+   "autumn": "Mist returns — October rains taper, highs retreating into the low 20s, and the cloud-forest band at its most dramatic on hike days."
+  },
+  "travelerFit": "Visitors come for coffee tourism, cloud-forest hikes, and the misty-mountain romance of Veracruz's highlands.",
+  "residentFit": "It rewards coffee people and cloud-forest lovers who accept perpetual mist and Xalapa as the nearest full-service anchor.",
+  "texture": "It asks for a few compromises: landslide risk on saturated slopes is elevated — dry-climate and sun-seeking people need a different pin."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Coatepec station",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warming threatens optimum coffee elevation.",
+   "outlook2100": "Coffee belts retreat upslope.",
+   "keyShifts": [
+    {
+     "variable": "Cloud base",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Coffee culture must adapt upward."
+  }
+ },
+ "history": {
+  "why": "The windward Gulf slope of the Sierra Madre Oriental lifts moist air until it condenses as cloud and drizzle at about 1250 m. That is montane cloud forest weather: mild afternoons, soft nights, and rain totals far above the dry Mexican highlands. Coffee prefers exactly this band—cool enough for quality, wet enough to grow. Xalapa shares the mist; the Veracruz coastal plain below does not. When the cloud deck thins, the town feels ordinary subtropical. When it sits, the forest drips.",
+  "immersive": "Cloud arrives as a temperature drop you feel on the skin before you see it, a grey lid sliding down from the Cofre de Perote massif and snagging on coffee shade. Streets glisten; tile roofs darken; the smell is wet leaf and roast, not dust. Summer afternoons can still reach the upper 20s °C, but the air is thick rather than searing, and thunder often spends itself on the slope before night. Winter mornings are cool enough for a sweater in the parque, rarely a freeze in town. Annual rain is heavy by highland Mexican standards, so mold, mosquitoes, and slick cobbles are ordinary. Sunbreaks feel earned. The coffee belt is a cloud machine with a town inside it.",
+  "seasons": {
+   "winter": "Mild, damp and grey — afternoons near 24°C on bright days but often cooler under low cloud, nights around 11°C, and the chipi-chipi, a fine misty drizzle that blows in with cold northern winds called nortes. The coffee harvest is in full swing, and the smell of roasting coffee fills the streets.",
+   "summer": "Warm, humid and very wet — afternoons near 28°C, nights around 16°C, and heavy rain almost every afternoon during the rainy season, sometimes with tropical storms from the Gulf. The forests are lush and green, the rivers run high, and orchids bloom in the gardens."
+  },
+  "contrasts": [
+   {
+    "label": "Xalapa (≈10 km N, ≈150 m higher)",
+    "note": "The state capital, up the slope, is a little cooler and even mistier, known as the City of Flowers for its gardens."
+   },
+   {
+    "label": "Veracruz port (≈90 km E, at sea level)",
+    "note": "Down on the Gulf coast, the port city is hot and steamy all year, without the cool mountain air."
+   }
+  ],
+  "history": [
+   "In 1984 the Hollywood film Romancing the Stone, starring Michael Douglas and Kathleen Turner, shot several of its jungle scenes near Coatepec, including a spectacular sequence at the Texolo waterfall in the nearby town of Xico, standing in for the jungles of Colombia. The film introduced the waterfalls, cloud forests and coffee plantations of this region to audiences around the world. But the region's real fame had come long before, from the coffee that grows on the misty slopes of the mountains between the Gulf of Mexico and the high volcanoes.",
+   "The name Coatepec means hill of the serpents in Nahuatl, and the area was home to the Totonac people before the Aztecs conquered it. After the Spanish conquest, the town was refounded as San Jerónimo Coatepec, and colonial estates grew sugar cane, tobacco and citrus on the fertile slopes. Around 1808 coffee plants brought from Cuba were planted in the area, and they flourished in the cool, misty climate of the cloud forest. By the late nineteenth century, large haciendas such as La Orduña were producing coffee for export, and Coatepec became known as one of Mexico's finest coffee towns.",
+   "Coatepec grew rich on coffee, building handsome houses with red-tiled roofs, balconies and courtyards. In the twentieth century, falling coffee prices and plant diseases hurt the industry, and many plantations were turned into pastures or orange groves. In 2012 and 2013 a coffee rust epidemic devastated the plantations. Today Coatepec remains a coffee town, with small farms producing shade-grown coffee beneath the trees of the cloud forest, and it was named a Pueblo Mágico in 2006. Its coffee shops, orchid gardens and colonial streets attract visitors from nearby Xalapa and beyond."
+  ],
+  "deepTitle": "Coffee in the clouds",
+  "deep": [
+   "Shade-grown coffee, planted beneath the canopy of native trees, is one of the most environmentally friendly ways of growing coffee, preserving habitat for birds, orchids and other wildlife. The coffee farms around Coatepec form part of a band of cloud forest that is one of the most biologically diverse ecosystems in Mexico, home to hundreds of species of birds, many of them migrants from North America.",
+   "The jalapeño pepper takes its name from Xalapa, the capital of Veracruz, just north of Coatepec, where it was traded in the market. The peppers are grown in the warm lowlands of Veracruz, and they are often smoked and dried to make chipotles. Xalapa is also known for its university, its anthropology museum, which holds giant Olmec stone heads, and its gardens.",
+   "The Texolo waterfall, near the town of Xico, plunges into a deep, forested gorge, and a bridge across the gorge gives a spectacular view. Xico is also famous for its mole, a rich sauce made with chillies, chocolate and spices, and for its festival in July, when bulls run through the streets.",
+   "Coatepec's climate is shaped by its position on the slopes facing the Gulf. Moist air rises up the mountains, forming clouds and fog that keep the forests damp and the temperature mild all year. In winter, cold northern winds called nortes bring drizzle and chilly days, while in summer the rainy season brings heavy afternoon showers."
+  ]
+ },
+ "hero": {
+  "file": "Arcoiris completo en Coatepec, Veracruz, México.png",
+  "alt": "Full rainbow over Coatepec in Veracruz coffee-cloud country"
+ }
+}

@@ -23,7 +23,7 @@ export function computeProfileStats(
 import { SITE_HISTORY_GROUP_BY_ID } from "../data/site-history/group-index";
 
 /** A place's finished profile-only fields, keys present only when the place has them. */
-export type ProfileFields = Pick<Place, "citations" | "confidenceNotes" | "climateChange" | "deepSections">;
+export type ProfileFields = Pick<Place, "citations" | "confidenceNotes" | "climateChange" | "deepSections" | "experience">;
 
 export function profileFieldsOf(place: Place): ProfileFields {
   const out: ProfileFields = {};
@@ -31,6 +31,7 @@ export function profileFieldsOf(place: Place): ProfileFields {
   if (place.confidenceNotes !== undefined) out.confidenceNotes = place.confidenceNotes;
   if (place.climateChange !== undefined) out.climateChange = place.climateChange;
   if (place.deepSections !== undefined) out.deepSections = place.deepSections;
+  if (place.experience !== undefined) out.experience = place.experience;
   return out;
 }
 

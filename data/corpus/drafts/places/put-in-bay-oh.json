@@ -1,0 +1,198 @@
+{
+ "id": "put-in-bay-oh",
+ "group": "usa-8",
+ "draft": {
+  "mechanism": "Lake Erie island: Ohio's longest frost-free season",
+  "wikipedia": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 1 m above the site elevation.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "put-in-bay-oh",
+  "tier": "A",
+  "country": "USA",
+  "region": "Ohio",
+  "municipality": "TODO",
+  "name": "Put-in-Bay (South Bass Island)",
+  "lat": 41.6531,
+  "lon": -82.8172,
+  "elevationM": 178,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    0.6,
+    2.4,
+    7.6,
+    14.3,
+    20.5,
+    25.9,
+    28.1,
+    27,
+    23.8,
+    17,
+    9.7,
+    3.6
+   ],
+   "tempLowC": [
+    -6.5,
+    -5.7,
+    -1.5,
+    3.9,
+    10.3,
+    16.1,
+    18.2,
+    17.4,
+    13.8,
+    7.6,
+    1.8,
+    -2.9
+   ],
+   "precipMm": [
+    58.8,
+    51.9,
+    61,
+    85.9,
+    91,
+    97.7,
+    94.6,
+    88.6,
+    81.8,
+    68.9,
+    63.6,
+    62
+   ],
+   "annualPrecipMm": 905.8,
+   "frostFreeDays": 202,
+   "gdd10": 1715,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 9.8,
+   "diurnalWinterC": 7.2
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "id": "corpus-christi-tx",
+ "group": "usa-5",
+ "place": {
+  "id": "corpus-christi-tx",
+  "tier": "C",
+  "country": "USA",
+  "region": "Texas",
+  "municipality": "Corpus Christi",
+  "name": "Corpus Christi (Laguna Madre)",
+  "lat": 27.8006,
+  "lon": -97.3964,
+  "elevationM": 2,
+  "reliefContext": "Gulf of Mexico embayment; barrier islands; hypersaline Laguna Madre to the south, behind Padre Island.",
+  "biome": "Coastal prairie and salt marsh",
+  "koppen": "Cfa / Aw border",
+  "archetypes": [
+   "hurricane-coast",
+   "humidity-refuge"
+  ],
+  "drivers": [
+   "hurricane-track",
+   "sea-breeze",
+   "tropical-convection"
+  ],
+  "summaryShort": "Humid subtropical Gulf city — sea breezes cap summer heat until offshore flow fails ahead of hurricanes.",
+  "summaryImmersive": "Corpus Christi sits where continental heat meets Gulf moisture. Summer heat indices routinely reach dangerous levels; afternoon sea breezes bring short relief. Tropical storms and hurricanes are the dominant extreme hazard — storm surge into Corpus Christi Bay and Aransas Pass is a recurring engineering problem. Winters are mild; freezes are rare but damaging to citrus when they occur. The Laguna Madre — one of North America’s few hypersaline lagoons — creates unique wind and humidity patterns west of the city.",
+  "whyDistinct": "Shallow lagoon + barrier island + Gulf fetch produces stronger diurnal sea-breeze modulation than open flat coasts, and hurricane surge risk is amplified by bay geometry.",
+  "climate": {
+   "tempHighC": [
+    17,
+    19,
+    22,
+    25,
+    29,
+    32,
+    33,
+    34,
+    32,
+    28,
+    23,
+    19
+   ],
+   "tempLowC": [
+    8,
+    10,
+    14,
+    18,
+    22,
+    24,
+    25,
+    25,
+    23,
+    19,
+    13,
+    9
+   ],
+   "precipMm": [
+    35,
+    40,
+    55,
+    50,
+    85,
+    90,
+    95,
+    75,
+    120,
+    95,
+    55,
+    45
+   ],
+   "annualPrecipMm": 820,
+   "frostFreeDays": 300,
+   "hardinessZone": "9b"
+  },
+  "soil": {
+   "texture": "Sandy coastal plain and saline clays",
+   "drainage": "moderate",
+   "phRange": [
+    7,
+    8.4
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 70,
+   "growsWell": [
+    "Citrus (protected)",
+    "Palms",
+    "Subtropical ornamentals"
+   ],
+   "tricky": [
+    "Cool-climate fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 62,
+   "comfort": 52,
+   "resilience": 42,
+   "growability": 70,
+   "tradeoff": 58
+  },
+  "relocationFit": [
+   "port workers",
+   "wind energy"
+  ],
+  "travelFit": [
+   "Padre Island",
+   "birding"
+  ],
+  "whoWouldLove": "Gulf coast life with strong Hispanic cultural ties.",
+  "whoMightNot": "Dry-climate seekers; hurricane-averse.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Corpus Christi",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Corpus Christi feels like a bayfront city living in a steady Gulf wind. Behind the shelter of Mustang and Padre islands, the bay feeds a near-constant southeasterly breeze that makes humid August afternoons near 34°C bearable and fills the sails on the water; winters are short and mild, with January nights near 9°C until a norther blows through, and September, at the height of hurricane season, is the wettest month at about 150 mm.",
+  "seasons": {
+   "winter": "Mild and breezy, afternoons near 20°C and nights near 10°C. Northers bring a day or two of gray chill, and the bays fill with wintering waterfowl.",
+   "spring": "The wind reaches its strongest of the year, and migrating songbirds make landfall on the barrier islands after crossing the Gulf. Afternoons average 27°C.",
+   "summer": "Hot and humid but rarely extreme at the bayfront: afternoons near 34°C, nights near 25°C, and a southeast wind on most days. A short drive inland, the same day is far harsher.",
+   "autumn": "September is the wettest month and the one when Gulf hurricanes are most likely. After the first fronts in October, afternoons ease toward 29°C and the humidity drops."
+  },
+  "travelerFit": "Visitors come for Padre Island National Seashore, bay fishing, windsurfing and kiteboarding, and birding along one of the continent's major flyways.",
+  "residentFit": "The city suits people working in the port, the refineries and the military bases, plus sailors and anglers, who accept wind as a daily fact and hurricane preparation as a yearly one.",
+  "texture": "Hurricane surge is the major risk: the bay funnels water toward the city, and Harvey's 2017 landfall just up the coast at Rockport was a near miss. Heat, humidity and salt corrosion are the constant costs."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Corpus Christi Intl",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Higher baseline sea level and wetter hurricanes.",
+   "outlook2100": "Surge reach expands in bay networks.",
+   "keyShifts": [
+    {
+     "variable": "Hurricane rainfall",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Windstorm building codes have tightened post-Harvey era."
+  },
+  "deepSections": [
+   {
+    "id": "corpus-surge-bay",
+    "title": "Surge, bays, and why geometry matters more than category",
+    "paragraphs": [
+     "Hurricane hazard here is not only wind — it is water pushed into a concave coastline. Corpus Christi Bay narrows toward the city; Aransas Pass and the Laguna Madre exchange water on wind shifts. A modest storm on paper can still stack surge against a high tide. If you are evaluating a lot, elevation above the base flood elevation and the vintage of the drainage system matter more than distance to the beach in miles.",
+     "Flood insurance maps are revised after major storms, so look up the current map for the address before relying on an older one."
+    ]
+   },
+   {
+    "id": "corpus-sea-breeze-heat",
+    "title": "Sea breeze vs offshore flow — summer comfort in practice",
+    "paragraphs": [
+     "On many July days the Gulf supplies a late-afternoon onshore push that trims heat index peaks for an hour or two. When large-scale flow turns offshore ahead of a tropical wave, that relief disappears and heat indices spike — the same week can contain both 'manageable' and 'dangerous' afternoons.",
+     "Workers and athletes learn to schedule hard outdoor blocks before noon; newcomers should plan shade, hydration, and a cool indoor anchor the way northern cities plan for wind chill in January."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Corpus Christi is not an open Gulf beach town. Barrier islands and a shallow bay sit between the city and deep water, so afternoon sea breezes arrive as a local wind machine rather than a generic coastal draft. South of town, behind Padre Island, hypersaline Laguna Madre adds another fetch and humidity gradient that inland prairie never sees. When offshore flow kills that breeze ahead of a tropical cyclone, heat and surge stack in the same hours. Bay geometry, not storm category alone, decides how high water climbs through Aransas Pass and into neighborhoods built on fill.",
+  "immersive": "Summer here is a negotiation with Gulf moisture. Heat indices climb into the danger band by late morning, then a bay breeze often knocks the edge off the waterfront while inland streets stay still and sticky. Live oaks and palms hold salt on their leaves. Winters stay mild until a rare freeze blackens citrus and ornamental tropicals overnight. The honest calendar is hurricane season: when a storm is still hundreds of kilometres away, the air can go glassy and the tide already looks wrong. After dark, refinery lights and shrimp-boat work keep the port awake while the lagoon to the south stays dark and windy.",
+  "feel": "Corpus Christi feels like a breezy bayfront city where the sea wind never quite stops. Warm Gulf water wraps around it, palm trees line the seawall, and a steady southeasterly breeze keeps the long, humid summers bearable and makes the bay one of the best windsurfing spots in the country. Winters are short and mild, broken by the occasional cold blast from the north, and from August to October the city keeps a wary eye on the Gulf.",
+  "seasons": {
+   "winter": "Mild and changeable — afternoons near 20°C, nights around 10°C, and warm, humid spells broken by northers that sweep down from the plains and drop the temperature by 15°C in a few hours, with grey skies and gusty winds. Frost is rare, birdwatchers flock to the coast to see whooping cranes wintering nearby, and the bay is calm on the cool days.",
+   "spring": "Warm, windy and humid — afternoons rising from about 24°C in March to 31°C by late May, strong southerly winds that make the bay a playground for windsurfers and kiteboarders, and occasional thunderstorms. Spring break brings students to Padre Island, and the humidity steadily climbs.",
+   "summer": "Hot, humid and breezy — afternoons near 34°C, nights barely falling below 25°C, and a sea breeze that keeps the bayfront cooler than inland towns. Rain is sparse except for the odd thunderstorm or tropical system. The beaches on Padre and Mustang islands fill with swimmers and fishermen, and the hurricane season looms.",
+   "autumn": "Hot and storm-watched, then pleasant — September is the wettest month and the heart of the hurricane season, with afternoons near 32°C and heavy tropical downpours. By October the first northers bring relief, and by November afternoons ease to about 24°C, with dry, breezy days and migrating birds filling the coastal marshes."
+  },
+  "travelerFit": "Visitors come for Padre Island National Seashore, sea-turtle hatchling releases, windsurfing and kiteboarding on the bay, the USS Lexington aircraft carrier museum and world-class birding along the coast.",
+  "contrasts": [
+   {
+    "label": "Kingsville & the King Ranch (≈60 km SW, inland)",
+    "note": "Away from the bay breeze, summer afternoons run a couple of degrees hotter and the ranchland is drier and dustier."
+   },
+   {
+    "label": "Port Aransas & Mustang Island (≈30 km E)",
+    "note": "Out on the barrier island, ocean breezes trim summer afternoons, but the island takes the full force of Gulf storms."
+   }
+  ],
+  "history": [
+   "In the winter of 1845–46, nearly four thousand American soldiers camped on the beach at Corpus Christi, waiting to march into territory claimed by Mexico; it was the largest gathering of the US Army since the War of 1812. To pass the time, the officers built a theatre and staged plays. One young lieutenant, small and slender, was cast as Desdemona in Shakespeare's Othello. His name was Ulysses S. Grant. Unfortunately his Othello, Lieutenant Theodoric Porter, complained that he could not summon any passion opposite a Desdemona who looked so little like a woman, and an actress was hired from New Orleans instead. The army marched south in March 1846, and the Mexican-American War began weeks later.",
+   "The Karankawa people had lived along the bay for centuries, fishing and gathering shellfish; their shell middens still mark the shoreline. The Spanish explorer Alonso Álvarez de Pineda charted the coast in 1519, and the bay later took the name of the Catholic feast of Corpus Christi. In 1839 a trader named Henry Kinney set up a trading post on the bay to deal with Mexican ranchers and smugglers, and the town grew around it. To the southwest, a steamboat captain named Richard King founded a ranch in 1853 that grew into the King Ranch, larger than the state of Rhode Island.",
+   "On 14 September 1919, a powerful hurricane drove a storm surge across North Beach and downtown, killing hundreds of people. The city used the disaster to win federal money for a deep-water port, which opened on the storm's seventh anniversary in 1926, and for a great stepped seawall along the bayfront, designed by Gutzon Borglum, the sculptor of Mount Rushmore. Oil, petrochemicals and a naval air station, where a young George H.W. Bush earned his pilot's wings, fuelled the city's growth. In 1995 Corpus Christi lost its most famous daughter, the Tejano singer Selena Quintanilla, who was murdered at the age of 23; a statue of her looks out over the bay."
+  ],
+  "deepTitle": "Seawall and Selena",
+  "deep": [
+   "The 1919 hurricane struck with almost no warning. Storm surges pushed debris and wreckage across North Beach, where many families had gathered for the end of the summer season, and bodies were found for weeks along the bay shore and in the marshes. The death toll has been estimated at anywhere from about three hundred to well over six hundred. The seawall, completed in 1941, was designed to stop the next surge, and it has protected downtown through many storms since, including Hurricane Celia in 1970.",
+   "Selena Quintanilla grew up singing in her family's restaurant and band, and by the early 1990s she had become the most famous star of Tejano music, a blend of Mexican and Texan styles, winning a Grammy in 1994. She was shot by the former president of her fan club in a Corpus Christi motel in March 1995. Her death caused an outpouring of grief across Texas and Mexico, and the Mirador de la Flor, a memorial on the seawall, draws fans from around the world.",
+   "The King Ranch, south of the city, is one of the largest ranches in the world. Richard King and his partner Mifflin Kenedy built their fortunes on steamboats on the Rio Grande, and King bought the first of his land in 1853. The ranch developed the Santa Gertrudis cattle breed, the first breed developed in the United States, and its running W brand became famous. Many of its cowboys, known as Kineños, were Mexican families who moved north with King's herds.",
+   "The aircraft carrier USS Lexington, which fought in the Pacific in the Second World War and later trained naval pilots, has been moored in Corpus Christi Bay as a museum since 1992. The port is now one of the busiest in the United States for oil exports, and the city's skyline of refineries and bridges stands next to beaches, birding trails and the long, empty sands of Padre Island National Seashore."
+  ]
+ },
+ "hero": {
+  "file": "Corpus Christi skyline.jpg",
+  "alt": "Corpus Christi skyline against the Laguna Madre and Gulf"
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "id": "puerto-escondido-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "puerto-escondido-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Oaxaca",
+  "municipality": "Puerto Escondido",
+  "name": "Puerto Escondido",
+  "lat": 15.8718,
+  "lon": -97.0768,
+  "elevationM": 10,
+  "reliefContext": "Pacific coast of Oaxaca at the eastern edge of the tropical-dry zone.",
+  "biome": "Tropical dry forest / coastal",
+  "koppen": "Aw",
+  "archetypes": [
+   "tropical-dry",
+   "tropical-isothermal",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "sea-breeze",
+   "hurricane-track",
+   "tropical-convection"
+  ],
+  "summaryShort": "Oaxaca's surf coast — a tropical-dry climate with massive Pacific swell, warm water year-round, and an intense summer rainy season.",
+  "summaryImmersive": "Puerto Escondido lies on the Pacific coast of Oaxaca, backed by the Sierra Madre del Sur. Temperature hardly changes through the year: afternoons stay at 33–35°C and nights range from about 18°C in January to 22°C in summer. Rain is what changes. From November to April almost none falls, and the hills turn brown and leafless. From May to October about 970 mm falls, the forest turns green, and the air is very humid. Hurricanes form offshore in those months, and Hurricane Agatha came ashore just down the coast in 2022. The surf at Zicatela beach is powerful and has dangerous currents.",
+  "whyDistinct": "Southern Mexican Pacific coastal position produces a mirror-image dry/wet seasonal cycle; hurricane-track exposure is real.",
+  "climate": {
+   "tempHighC": [
+    30.4,
+    30.8,
+    31.4,
+    32.1,
+    32.6,
+    31.4,
+    31.1,
+    31.2,
+    30.6,
+    31.1,
+    31.1,
+    30.6
+   ],
+   "tempLowC": [
+    19.1,
+    19.4,
+    20.4,
+    21.8,
+    23.4,
+    23.6,
+    23.1,
+    23.1,
+    23,
+    22.1,
+    20.6,
+    19.3
+   ],
+   "precipMm": [
+    2,
+    1,
+    1,
+    6,
+    42,
+    276,
+    156,
+    198,
+    280,
+    126,
+    20,
+    4
+   ],
+   "annualPrecipMm": 1112,
+   "frostFreeDays": 365,
+   "hardinessZone": "12 equiv."
+  },
+  "soil": {
+   "texture": "Sandy loam / coastal alluvium",
+   "drainage": "good",
+   "phRange": [
+    6.2,
+    7.2
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 62,
+   "hardinessZone": "12 equiv.",
+   "growsWell": [
+    "Mango",
+    "Papaya",
+    "Coconut",
+    "Banana"
+   ],
+   "tricky": [
+    "Temperate crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 36,
+   "microclimateUniqueness": 64,
+   "comfort": 66,
+   "resilience": 42,
+   "growability": 62,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "surfers",
+   "tropical-coast people"
+  ],
+  "travelFit": [
+   "surfing",
+   "sea-turtle viewing"
+  ],
+  "whoWouldLove": "Pacific-coast surf pilgrims.",
+  "whoMightNot": "Humidity-averse.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Puerto Escondido municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Puerto Escondido feels like hot Pacific surf at the edge of the tropical-dry zone: afternoons stay in the low 30s °C all year, a dry season runs from November to April, and the summer rains arrive with thunderstorms and the occasional hurricane.",
+  "seasons": {
+   "winter": "Rainless, sunny and hot by day, about 33°C, with nights easing to 18°C. The sea is calm in the sheltered bays.",
+   "spring": "Hotter and more humid, with afternoons near 35°C. The first big southern swells reach Zicatela, and rain begins in late May.",
+   "summer": "The rainy season and the surf season together. Storms come mostly in the evening and at night, about 550 mm over three months, and the hills turn green.",
+   "autumn": "Tropical storms are most likely in September, the wettest month. The rain ends in November and the dry season returns."
+  },
+  "travelerFit": "Surfers come for the heavy beach break at Zicatela; others for the calmer coves, sea-turtle releases, and the lagoons at Manialtepec and Chacahua.",
+  "residentFit": "A growing surf and beach town with a young, international crowd. Heat is constant, and services have struggled to keep up with growth.",
+  "texture": "Hurricanes are the major hazard on this coast; Agatha came ashore nearby in May 2022. Rip currents at Zicatela are dangerous, and the town's water and sewage systems are strained."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Puerto Escondido",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; stronger hurricanes; less predictable rainy season.",
+   "outlook2100": "Coastal stress.",
+   "keyShifts": [
+    {
+     "variable": "Hurricane intensity",
+     "direction": "up"
+    },
+    {
+     "variable": "Heat",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Isothermal regime is stable; storm exposure is rising."
+  }
+ },
+ "history": {
+  "why": "Oaxaca’s Pacific coast at 15–16°N is tropical wet–dry: sea-breeze afternoons in the low 30s °C, nights that barely cool, and a hard split between a bone-dry winter half and a convective, hurricane-tinged summer half. Warm water is year-round. Zicatela’s surf is bathymetry plus persistent swell and wind, not a climate classification. Inland Mixtec highlands are cooler; this strand is isothermal coast. Humidity, not a cold month, is the constraint. Puerto Vallarta, farther north on a tighter bay, is a different Pacific geometry.",
+  "immersive": "Dry-season mornings start brown and sharp, the lagoon down, the hills the color of dust, the Pacific a relief you walk toward. By afternoon a sea breeze takes the edge off 32 °C without ever feeling highland. From May the same hills blacken with cloud and then explode green; streets steam, mosquitoes return, and a distant cyclone can rearrange the week. Water stays bath-warm. Nights in the dry months are the only time the air feels generous. Wet-season nights stay close. Fishermen still read the sky the way surfers read the buoys. The year has two textures, not four seasons, and both smell of salt.",
+  "feel": "Puerto Escondido feels like a sleepy fishing village that has been taken over by surfers and never quite decided what it wants to be. On the hot Pacific coast of Oaxaca, a small bay of fishing boats and palm-thatched restaurants sits at one end of town, and at the other stretches Zicatela, a long, golden beach where enormous waves explode onto the sand with a roar that can be heard across town. It is hot every month of the year, with afternoons near 34°C. Winters are sunny and bone-dry, and from May the summer rains turn the brown hills behind the town a riotous green.",
+  "seasons": {
+   "winter": "Hot, dry and glorious — afternoons near 33°C, nights around 18°C, the coolest of the year, and almost no rain from November to April. The sea is warm, the sky cloudless and the evenings perfect for dinner on the sand, and the town is at its busiest with visitors from North America and Europe.",
+   "spring": "The hottest season — afternoons near 35°C, nights around 20°C, the hills brown and the air hazy with smoke from burning fields. Big swells from the Southern Hemisphere begin to arrive, and by late May the first thunderstorms crackle over the sierra.",
+   "summer": "The rainy season — afternoons near 34°C, nights around 22°C, and heavy downpours most afternoons and evenings, especially in June and September. The jungle bursts into green, the humidity is thick, Zicatela's waves are at their biggest and most dangerous, and hurricanes are a real threat.",
+   "autumn": "Wet then clearing — September and October bring some of the heaviest rains of the year and the peak of the hurricane season, before the skies clear in November and the dry season returns, with lush hills and warm water."
+  },
+  "travelerFit": "Visitors come for the giant waves of Zicatela, quieter swimming beaches, sea-turtle releases, the bioluminescent lagoon of Manialtepec and the cheap, laid-back surf town life.",
+  "contrasts": [
+   {
+    "label": "Oaxaca City (≈135 km N, ≈1,550 m higher)",
+    "note": "Up in the central valleys beyond the Sierra Madre del Sur, Oaxaca enjoys a mild, spring-like highland climate with cool nights all year."
+   },
+   {
+    "label": "Huatulco (≈100 km E, on the same coast)",
+    "note": "Further along the coast, the planned resort of Huatulco has a similar hot climate but calmer, sheltered bays and drier scrub forest."
+   }
+  ],
+  "history": [
+   "Sometime in the late 1960s, a few wandering American surfers bumped down a new highway along the Pacific coast of Oaxaca to a tiny fishing village and coffee port, where they found something extraordinary. At Zicatela beach, a long underwater sandbar caused the swells rolling in from the open Pacific to rise up and break in thick, hollow barrels that could tower several times the height of a man. They called it the Mexican Pipeline, after the famous wave in Hawaii. Word spread among surfers around the world, and the village began to fill with board-carrying travellers, palm-thatched cabañas and cheap restaurants. Today Zicatela is one of the most famous and feared beach breaks on earth, where the world's best surfers come to ride waves of 6 m high or more, and visitors can watch them from the sand.",
+   "The coast was part of the domain of the Mixtec kingdom of Tututepec, a powerful state inland that resisted the Aztecs, until the Spanish conquistador Pedro de Alvarado conquered it in 1522. The coast itself remained thinly settled for centuries, with fishing villages and small farming communities in the hills. The name, the hidden port, comes from a legend about a young woman named La Escondida, kidnapped by pirates, who escaped and hid in the forest behind the bay.",
+   "By the early twentieth century the bay had become a small port for shipping coffee grown on the plantations of the Sierra Madre del Sur, which was carried down to the coast by mule and loaded onto ships from canoes. When roads reached the coast in the 1960s, the port's trade died, and the surfers arrived. In 1970 the federal government expropriated hundreds of hectares for a planned resort that never became another Cancún, and today Puerto Escondido has grown into a busy, rambling town of fishermen, surfers, hotels and backpackers."
+  ],
+  "deepTitle": "The Mexican Pipeline",
+  "deep": [
+   "Zicatela's waves are created by a deep underwater canyon offshore that funnels the energy of the Pacific swells onto the beach, where a shallow sandbar makes them rise and break with extraordinary force. The biggest swells arrive between May and October, from storms in the Southern Hemisphere and hurricanes to the south, and big-wave competitions are held here.",
+   "The Laguna de Manialtepec, west of Puerto Escondido, is a mangrove lagoon famous for its birds and its bioluminescence. On dark nights, plankton in the water glow blue-green when disturbed, so that swimmers and boats leave trails of light. Further west, the Lagunas de Chacahua National Park protects lagoons, mangroves and beaches where sea turtles nest.",
+   "The beach of La Escobilla, east of Puerto Escondido, is one of the most important nesting grounds in the world for the olive ridley sea turtle. During mass nesting events, called arribadas, hundreds of thousands of turtles come ashore over a few nights to lay their eggs in the sand. Nearby San Agustinillo was once the site of a slaughterhouse for turtles, until Mexico banned their capture in 1990.",
+   "In May 2022 Hurricane Agatha came ashore near Puerto Ángel, east of Puerto Escondido, as the strongest hurricane on record to make landfall on Mexico's Pacific coast in May. Its torrential rains caused floods and landslides in the mountains behind the coast, a reminder that the region's beauty comes with the risk of powerful storms."
+  ]
+ },
+ "hero": {
+  "file": "Surf at Sunset - Zicatela Beach - Puerto Escondido - Oaxaca - Mexico (6533419239).jpg",
+  "alt": "Pacific sunset surf rolling onto Zicatela Beach at Puerto Escondido"
+ }
+}

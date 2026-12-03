@@ -222,7 +222,7 @@ export function listMissingStructuredFields(place: Place): MissingEvidenceField[
     missing.push({
       id: "humidity",
       label: "Monthly humidity",
-      note: "No measured humidity for this place. Comfort figures use a cautious estimate from similar climates.",
+      note: "No humidity figures for this place. Comfort figures use a cautious estimate from similar climates.",
     });
   }
   if (!climate.solarEnergyMjM2Day && !climate.sunshinePct) {

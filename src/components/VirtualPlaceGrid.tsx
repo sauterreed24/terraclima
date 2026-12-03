@@ -24,7 +24,7 @@ export const PLACE_GRID_ROW_ESTIMATE_PX = {
 } as const;
 const OVERSCAN_ROWS = 3;
 /**
- * The list reveals places in batches. Reserving virtual height for all 226
+ * The list reveals places in batches. Reserving virtual height for every place
  * cards made the document ~96,000px tall (~208,000px on phones), so one pixel
  * of scrollbar-thumb drag jumped 120–270px. Batches keep the page short enough
  * that the scrollbar is controllable; "Show more" / "Show all" extend it.

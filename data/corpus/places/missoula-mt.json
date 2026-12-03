@@ -1,0 +1,289 @@
+{
+ "id": "missoula-mt",
+ "group": "usa-2",
+ "place": {
+  "id": "missoula-mt",
+  "tier": "C",
+  "country": "USA",
+  "region": "Montana",
+  "municipality": "Missoula",
+  "name": "Missoula (Valley Inversion)",
+  "lat": 46.8721,
+  "lon": -113.994,
+  "elevationM": 975,
+  "reliefContext": "Five-river confluence in a broad valley of northern Rockies — a textbook mountain-valley inversion setting.",
+  "biome": "Ponderosa pine-sage transition",
+  "koppen": "Dfb / BSk margin",
+  "archetypes": [
+   "basin-inversion",
+   "cold-air-pool",
+   "river-valley-moderation"
+  ],
+  "drivers": [
+   "inversion",
+   "cold-air-drainage",
+   "river-moderation"
+  ],
+  "summaryShort": "A river-valley city defined by its winter inversions — fog-trapped cold below, sunny warmth on the ridges above.",
+  "summaryImmersive": "Missoula lies at 975 m where the Clark Fork, Bitterroot and Blackfoot valleys come together, ringed by mountains. In winter, cold air settles on the valley floor under a lid of warmer air, and fog and wood smoke can stay for a week or more while the ridges above are sunny. Winter afternoons average about 2°C and nights about −7°C. Summer is warm, dry and sunny, with afternoons near 28°C and cool nights near 10°C. About 420 mm of precipitation falls in a year, with the most in May and June. Wildfire smoke collects in the same bowl in August and September, and it is the main risk.",
+  "whyDistinct": "Ideal inversion geometry — multi-river valley between significant ranges — produces strong cold-air pooling and persistent air-quality events.",
+  "climate": {
+   "tempHighC": [
+    0.4,
+    3.6,
+    9.6,
+    14.6,
+    19.8,
+    24.4,
+    29.4,
+    28.9,
+    22.8,
+    14.2,
+    5.6,
+    0.1
+   ],
+   "tempLowC": [
+    -8.9,
+    -6.8,
+    -2.4,
+    1.1,
+    5.4,
+    9.1,
+    11.6,
+    10.4,
+    5.6,
+    0.4,
+    -4.8,
+    -8.4
+   ],
+   "precipMm": [
+    24,
+    20,
+    28,
+    32,
+    52,
+    52,
+    34,
+    32,
+    32,
+    28,
+    28,
+    26
+   ],
+   "snowCm": [
+    26,
+    18,
+    12,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    16,
+    28
+   ],
+   "humidity": [
+    78,
+    74,
+    68,
+    62,
+    64,
+    62,
+    58,
+    58,
+    62,
+    68,
+    76,
+    80
+   ],
+   "sunshinePct": [
+    38,
+    48,
+    58,
+    62,
+    65,
+    68,
+    78,
+    76,
+    68,
+    55,
+    40,
+    32
+   ],
+   "annualPrecipMm": 388,
+   "frostFreeDays": 125,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Silt loam",
+   "drainage": "good",
+   "phRange": [
+    6.4,
+    7.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 54,
+   "hardinessZone": "5b",
+   "growsWell": [
+    "Stone fruit",
+    "Hardy apples",
+    "Cool veg"
+   ],
+   "tricky": [
+    "Long-season heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "very-high",
+    "trend": "worsening",
+    "note": "Among the worst smoke climates in the inland West."
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 28,
+   "microclimateUniqueness": 62,
+   "comfort": 60,
+   "resilience": 42,
+   "growability": 54,
+   "tradeoff": 50
+  },
+  "liveSignals": {
+   "costPressure": 52,
+   "accessFriction": 42,
+   "note": "University of Montana anchors a modest service base, but winter inversions and very-high wildfire smoke days define daily quality-of-life math. Providence St. Patrick Hospital covers acute care; Spokane and Salt Lake City remain the practical specialty-care anchors.",
+   "sources": [
+    {
+     "label": "Providence — St. Patrick Hospital",
+     "url": "https://www.providence.org/locations/mt/st-patrick"
+    },
+    {
+     "label": "Missoula City-County Air Quality",
+     "url": "https://www.ci.missoula.mt.us/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "outdoor culture seekers",
+   "mountain town romantics"
+  ],
+  "travelFit": [
+   "river access"
+  ],
+  "whoWouldLove": "Rocky-valley outdoor people.",
+  "whoMightNot": "Smoke-sensitive.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Missoula feels like a valley that holds its breath — five rivers converge in a broad basin ringed by mountains where winter inversions trap cold air and smoke for weeks, ridgetops bask 15°C warmer in sun, and the Clark Fork carries the memory of every fire season downstream.",
+  "seasons": {
+   "winter": "Inversion season — highs near 0°C in the valley while ridges see sun, fog and 'red air' days that keep people indoors, and chinook thaws that can swing the mercury 20°C in hours.",
+   "spring": "Breakup and runoff — the rivers swell with snowmelt, afternoons climb through the teens, and the first warm ridge days feel like escape.",
+   "summer": "Warm, smoky, river-bright — highs near 29°C, afternoon thunderstorms, and wildfire smoke that can pool in the basin for days when high pressure locks the valleys.",
+   "autumn": "Color and first inversions — maples and cottonwoods flare along the rivers, the first cold-air pooling returns at night, and the community prepares for another winter of smoke and snow."
+  },
+  "travelerFit": "Visitors come for river access, mountain biking, and the classic Rocky Mountain valley town with real seasons.",
+  "residentFit": "It rewards outdoor culture seekers who accept very-high smoke days and the valley's air-quality math as the price of the surrounding peaks.",
+  "texture": "A real-tradeoff place: wildfire smoke ranks among the worst in the inland West; the inversion geometry that makes the place distinctive also concentrates the region's air-quality burden."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Missoula AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Hotter summers with more smoke; milder winters.",
+   "outlook2100": "Continued aridification of summers.",
+   "keyShifts": [
+    {
+     "variable": "Smoke days",
+     "direction": "up"
+    },
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Valley geography makes air-quality increasingly central to livability."
+  }
+ },
+ "history": {
+  "why": "Five valleys meet at Missoula, a broad basin ringed by ranges, so winter high pressure can lid cold air hundreds of metres deep while ridgetops stay sunlit and warmer. The Clark Fork, Bitterroot, Blackfoot, and related waters supply the moisture and the fog. Summer reverses the script into heat and, increasingly, wildfire smoke that uses the same bowl. River-valley moderation is real compared with the high Divide; inversion geometry is why the city can feel trapped. It is a textbook mountain-valley climate, not a generic northern Rockies average.",
+  "immersive": "January fog sits on Higgins Avenue while the Rattlesnake ridgetops shine in sun a person can see but not feel. Woodsmoke and exhaust hang until a front finally scours the bowl. August can invert the discomfort: heat in the afternoon, then a smoke pall from a canyon fire that uses the same closed geometry. Between those seasons the rivers glitter and the larch on the benches turn gold. That is confluence topography. The university on the hill sits just high enough to remind the flats that altitude is a local escape from the pool.",
+  "seasons": {
+   "winter": "Grey, still, and bottled up — afternoons barely above freezing, nights near −7°C, and long spells when a lid of cold air settles over the valley and holds fog, frost and wood smoke against the town for days while the surrounding ridges bask in sunshine. Arctic air sometimes pours in through the Hellgate canyon on a howling east wind. Snow comes in modest helpings, and the ski hill above the inversion is often the sunniest place in the county.",
+   "summer": "Hot, dry and long-evening — afternoons near 30°C in July and August, nights cooling to about 10°C, and very little rain once June is out. People float the Clark Fork in inner tubes and fish the Blackfoot and Bitterroot, but August is also fire season, and in bad years smoke from fires in the surrounding forests pools in the same valley that traps winter fog."
+  },
+  "contrasts": [
+   {
+    "label": "Ridgetops above town (≈600 m higher)",
+    "note": "On winter inversion days Mount Sentinel and the Snowbowl ridges sit in bright sun above the fog, often warmer than the frosty valley floor below."
+   },
+   {
+    "label": "Hamilton (≈75 km S, Bitterroot Valley)",
+    "note": "Sheltered by the Bitterroot Range, Hamilton is a little drier and sunnier, with less of the lingering winter fog that clogs Missoula's basin."
+   }
+  ],
+  "history": [
+   "On the afternoon of 5 August 1949, fifteen smokejumpers from the Forest Service base at Missoula parachuted onto a grass fire in Mann Gulch, a steep side canyon of the Missouri north of Helena. As they walked down the slope, the fire jumped the gulch below them and came roaring uphill. Their foreman, Wag Dodge, did something none of them had seen before: he lit a fire in the grass ahead of him, lay down in its ashes, and shouted at the others to join him. They ran instead. Two outran the blaze, Dodge survived in his escape fire, and twelve smokejumpers and a fire guard died. Missoula's Norman Maclean, the writer of A River Runs Through It, spent his last years investigating the tragedy; Young Men and Fire was published after his death.",
+   "Missoula sits where five valleys meet, a crossroads the Salish, Pend d'Oreille and Kootenai peoples had travelled for thousands of years to reach the bison plains, the camas meadows and the fishing grounds of the Clark Fork. The narrow canyon east of town became known as Hell Gate, after the Blackfeet war parties that waylaid travellers there. In July 1855 the territorial governor Isaac Stevens summoned the tribes to Council Grove, west of today's city, and pressed them into a treaty that ceded the valley and created the Flathead Reservation to the north. The Bitterroot Salish under Chief Charlo refused to leave their home valley for decades, until they were finally moved in 1891.",
+   "A trading post at Hell Gate became a town after 1864, when two merchants built a sawmill and a flour mill on Rattlesnake Creek, and the Mullan Road brought wagon traffic between Fort Benton and the Columbia. The Northern Pacific arrived in 1883, the University of Montana was founded in 1893, and lumber and the railroad built the town. In 1916 Jeannette Rankin, who grew up on a ranch outside Missoula, became the first woman elected to Congress — four years before women could vote nationwide. She voted against entering both world wars, and in December 1941 was the only member of Congress to vote no."
+  ],
+  "deepTitle": "Five valleys",
+  "deep": [
+   "In the summer of 1877 the Nez Perce were fleeing the army across the Bitterroot Mountains toward the buffalo country, and soldiers from the brand-new Fort Missoula threw up a log barricade across the Lolo trail to stop them. The Nez Perce climbed a ridge, walked around it and continued south, and the barricade was mockingly known ever after as Fort Fizzle. A few weeks later the army caught up with them at the Big Hole, and the long retreat continued toward its end in the Bears Paw Mountains.",
+   "Missoula's smokejumpers trace their history to 1940, when two men from the base, Rufus Robinson and Earl Cooley, made the first parachute jump onto a wildfire, in the Nez Perce National Forest of Idaho. The town became the national centre of fire science, with laboratories studying how fire behaves and a training base that still sends jumpers across the West. The Mann Gulch tragedy shaped that science: Dodge's escape fire, then unknown, became a technique taught to firefighters.",
+   "In the Second World War Fort Missoula became an internment camp for more than a thousand Italian men, mostly merchant seamen and World's Fair workers stranded in America when war broke out, and about a thousand Japanese immigrant men taken from their communities. The Italians, nicknamed the Bella Vista boys for the view, mostly remembered the place fondly; some married local women and stayed.",
+   "The Clark Fork carried more than water to Missoula. In 1908 a flood washed tonnes of mining waste from Butte and Anaconda downstream, where it settled behind the new Milltown Dam above town and slowly leaked arsenic into the groundwater. The dam was finally removed in 2008 as part of a giant Superfund cleanup, and the river now runs free again at the confluence. The valley that once collected mine waste still collects its own air, which is why Missoula has spent decades trying to tame woodstove smoke in its winter inversions."
+  ]
+ },
+ "hero": {
+  "file": "University Mountain from Higgins Avenue, Missoula, MT.jpg",
+  "alt": "The M on Mount Sentinel above Missoula's dry-grass Clark Fork valley"
+ }
+}

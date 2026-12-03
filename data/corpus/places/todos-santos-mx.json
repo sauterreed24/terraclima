@@ -1,0 +1,335 @@
+{
+ "id": "todos-santos-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "todos-santos-mx",
+  "tier": "B",
+  "country": "Mexico",
+  "region": "Baja California Sur",
+  "municipality": "Todos Santos",
+  "name": "Todos Santos",
+  "lat": 23.4486,
+  "lon": -110.2233,
+  "elevationM": 40,
+  "reliefContext": "Pacific-facing Baja peninsula coast; cooled by California Current remnants.",
+  "biome": "Sonoran Desert meeting Pacific ocean",
+  "koppen": "BWh",
+  "archetypes": [
+   "desert-oasis",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "upwelling"
+  ],
+  "summaryShort": "Pacific-side Baja oasis where cool-current air keeps winters mild and summers surprisingly tolerable beside the desert.",
+  "summaryImmersive": "Todos Santos lies on the Pacific side of the Baja California peninsula, almost exactly on the Tropic of Cancer. A spring at the foot of the Sierra de la Laguna feeds palm groves, mango orchards and vegetable fields in the middle of the desert. The Pacific keeps it a few degrees cooler than La Paz on the Gulf side, with summer afternoons near 34°C. Winter is sunny and dry, with afternoons near 27°C and nights near 11°C. Only about 200 mm of rain falls in a year, and half of it comes in September, usually from a tropical storm. Hurricanes and a limited water supply are the main risks.",
+  "whyDistinct": "Pacific coolness + freshwater spring oasis + desert surroundings.",
+  "climate": {
+   "tempHighC": [
+    24.3,
+    24.5,
+    25.2,
+    26.4,
+    27.6,
+    29.8,
+    31.2,
+    31.4,
+    31,
+    29.6,
+    27.2,
+    24.9
+   ],
+   "tempLowC": [
+    11.8,
+    11.6,
+    12.6,
+    14.2,
+    16.6,
+    19.4,
+    21.2,
+    21.8,
+    21,
+    18.4,
+    14.8,
+    12.3
+   ],
+   "precipMm": [
+    14,
+    6,
+    2,
+    0,
+    1,
+    4,
+    22,
+    56,
+    74,
+    22,
+    8,
+    16
+   ],
+   "sunshinePct": [
+    78,
+    80,
+    82,
+    86,
+    88,
+    90,
+    88,
+    86,
+    84,
+    82,
+    78,
+    76
+   ],
+   "humidity": [
+    62,
+    60,
+    58,
+    55,
+    58,
+    65,
+    72,
+    75,
+    78,
+    72,
+    65,
+    62
+   ],
+   "annualPrecipMm": 225,
+   "frostFreeDays": 365,
+   "hardinessZone": "11b equiv."
+  },
+  "soil": {
+   "texture": "Sandy alluvium around the oasis; rocky elsewhere",
+   "drainage": "good",
+   "phRange": [
+    7,
+    8
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 62,
+   "growsWell": [
+    "Citrus",
+    "Mango",
+    "Papaya",
+    "Palms"
+   ],
+   "tricky": [
+    "Chill-hour crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 66,
+   "comfort": 76,
+   "resilience": 46,
+   "growability": 62,
+   "tradeoff": 45
+  },
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 46,
+   "note": "Todos Santos art-and-surf tourism keeps the town lively, but oasis water rights, tropical-storm drainage, and La Paz specialty backup are the lived-friction story behind the Pacific-side comfort.",
+   "sources": [
+    {
+     "label": "SMN/CONAGUA — Baja California Sur climate data",
+     "url": "https://www.gob.mx/smn/acciones-y-programas/banco-nacional-de-datos-climatologicos-del-smn"
+    },
+    {
+     "label": "CONAGUA — Baja California Sur water context",
+     "url": "https://www.gob.mx/conagua"
+    },
+    {
+     "label": "INEGI — Todos Santos municipal context",
+     "url": "https://www.inegi.org.mx/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "surfers",
+   "retirees"
+  ],
+  "travelFit": [
+   "art scene",
+   "surfing"
+  ],
+  "whoWouldLove": "Pacific-Baja lovers.",
+  "whoMightNot": "Hurricane-averse.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Todos Santos",
+    "role": "town",
+    "population": "~7,000",
+    "note": "The oasis town anchor with art, services, and Pacific exposure."
+   },
+   {
+    "name": "Pescadero",
+    "role": "village",
+    "note": "A nearby farming/surfing pocket where marine influence and irrigation are central."
+   },
+   {
+    "name": "Cerritos beach area",
+    "role": "resort",
+    "note": "More surf-facing and exposed than the historic town center."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Pacific surf beaches",
+    "kind": "water",
+    "season": "winter and spring",
+    "note": "Cool-current influence is easier to feel here than on the Sea of Cortez side."
+   },
+   {
+    "label": "Historic town center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The lived anchor behind the art-town reputation."
+   },
+   {
+    "label": "Oasis farms and orchards",
+    "kind": "food-drink",
+    "season": "winter",
+    "note": "Water, not temperature, explains the productive pocket."
+   },
+   {
+    "label": "Sierra de la Laguna day trips",
+    "kind": "trail",
+    "season": "cool season",
+    "note": "A fast climb into the mountain source area behind the oasis."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Todos Santos feels like the desert and the cool Pacific made a truce. A freshwater oasis on Baja's Pacific side, it stays several degrees cooler than the Cortez coast, so winters are near-perfect and even summers stay tolerable under a steady marine influence.",
+  "seasons": {
+   "winter": "Just about ideal — warm, sunny afternoons near 26°C, cool nights, almost no rain, and the Pacific keeping the air fresh. This is the season the town fills up for.",
+   "spring": "Warm, dry, and breezy — afternoons climbing through the 20s, the surf consistent, and the desert in bloom after any winter rain.",
+   "summer": "Warm and humid rather than scorching — afternoons near 31°C tempered by the cool current, with the year's rain arriving as late-summer chubasco storms off the south.",
+   "autumn": "The wettest, most storm-aware stretch through September — warm, humid days, occasional tropical moisture, then a return to dry, golden weather by November."
+  },
+  "travelerFit": "Visitors come for the surf and Pacific beaches, the arts-town galleries and food, and a mellow alternative to Cabo an hour south.",
+  "residentFit": "It rewards surfers, artists, and snowbirds who want a laid-back Pacific-Baja base with mild winters and an oasis-town pace.",
+  "texture": "An easy coastal climate with desert realities: the main things to weigh are scarce fresh water, late-summer storm and flash-flood risk, and a remote-peninsula service base."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN/CONAGUA climate data bank — Baja California Sur stations",
+    "kind": "smn",
+    "url": "https://www.gob.mx/smn/acciones-y-programas/banco-nacional-de-datos-climatologicos-del-smn"
+   },
+   {
+    "label": "INEGI digital map — Baja California Sur relief and hydrography",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/app/mapas/"
+   },
+   {
+    "label": "CONAGUA water context",
+    "kind": "other",
+    "url": "https://www.gob.mx/conagua"
+   }
+  ],
+  "confidenceNotes": "This moderate-confidence profile is grounded in SMN/CONAGUA and INEGI Baja Sur context; oasis water, hurricane drainage, and Pacific exposure are block-level checks.",
+  "climateChange": {
+   "outlook2050": "Water stress; stronger hurricanes.",
+   "outlook2100": "Oasis pressure.",
+   "keyShifts": [
+    {
+     "variable": "Hurricanes",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Water is everything here."
+  },
+  "deepSections": [
+   {
+    "id": "todos-santos-pacific-oasis",
+    "title": "Pacific coolness around a desert oasis",
+    "paragraphs": [
+     "Todos Santos is on the Pacific side of Baja California Sur, almost on the Tropic of Cancer. The cool California Current runs along this coast, and the sea breeze keeps afternoons a little cooler than at La Paz, on the Gulf side about 80 km away. Summer afternoons here still average 33 to 35°C.",
+     "The town exists because of water. Springs fed from the Sierra de la Laguna surface here and irrigate palms, mangoes and vegetable plots in a desert that gets about 200 mm of rain a year. The aquifer is small, and new building draws on the same supply. Ask where a property's water comes from."
+    ]
+   },
+   {
+    "id": "todos-santos-seasonal-reality",
+    "title": "Dry winters, humid late summer, and hurricanes",
+    "paragraphs": [
+     "From November to May the weather is dry and bright. Afternoons reach 27 to 31°C and nights fall to 11 to 15°C. Almost no rain falls from March to June.",
+     "August to October is hot and humid, with nights of 19 to 23°C. Half the year's rain falls in September, from tropical storms and hurricanes moving up the coast. Hurricane Odile in 2014 damaged much of the southern peninsula. Arroyos run hard in these storms and cut the dirt roads."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "A freshwater oasis on Baja’s Pacific side sits in Sonoran Desert latitudes but next to a cool current. Upwelling and onshore flow trim summer peaks relative to the Sea of Cortez shore a short drive east. Winters are dry, bright, and mild. Rain is scarce; hurricanes and tropical storms are the wild cards, especially in late summer. Springs from the Sierra de la Laguna, not rainfall on site, explain the orchards. Drought is the baseline; the oasis is the exception.",
+  "immersive": "Pacific air reaches the arroyo as a cooler, salt-tinged breeze while the Sierra de la Laguna holds a darker green line inland. Midday in town can still feel desert-sharp, glare off plaster, but the thermometer stays below the Cortez-side punishment, and nights drop into a sleepable range. Winter is the generous season: dry light, warm water for swimming if you accept Pacific chill, orchards working because someone is still irrigating. Late summer humidity and the hurricane calendar are the honest counterweight. When a storm comes, the oasis shows as arroyo, not postcard. Most days the story is simpler: desert light, a spring, and a wind that remembers the California Current.",
+  "contrasts": [
+   {
+    "label": "La Paz (≈75 km N, on the Sea of Cortez)",
+    "note": "On the sheltered gulf side of the peninsula, La Paz has hotter, more humid summers without the Pacific's cooling breeze."
+   },
+   {
+    "label": "Cabo San Lucas (≈75 km S, at the tip of the peninsula)",
+    "note": "Where the Pacific meets the Sea of Cortez, Cabo is a touch warmer in winter and more exposed to hurricanes."
+   }
+  ],
+  "history": [
+   "For decades a small hotel on the main street of Todos Santos, the Hotel California, did a roaring trade with tourists convinced it was the inspiration for the Eagles' 1976 song of the same name. Visitors bought T-shirts and souvenirs and sang the chorus in the bar. The hotel, founded in 1947 by a Chinese immigrant and named Hotel California in 1950, had nothing to do with the song, which the band said was about the excesses of Los Angeles. In 2017 the Eagles sued the hotel's owners for trademark infringement, claiming they were misleading customers into thinking the band had endorsed it; the case was settled the following year. The rumour has never quite died, and the hotel remains one of the town's best-known landmarks.",
+   "Todos Santos grew up around a freshwater spring on the Pacific coast of the Baja California peninsula, one of the few reliable sources of water in the desert. The Guaycura and Pericú peoples gathered here, fishing and harvesting the fruit of the desert. In 1724 Jesuit missionaries established a farm at the spring to supply their mission at La Paz, and in 1733 founded the mission of Santa Rosa de las Palmas. A year later the Pericú rose in revolt against the missions, killing two Jesuit priests, and epidemics devastated the Indigenous population over the following decades.",
+   "In the nineteenth century the spring irrigated sugar-cane fields, and Todos Santos became a prosperous town with several sugar mills. When the spring weakened and sugar prices fell in the mid-twentieth century, the mills closed and the town declined. In the 1980s the paving of the highway from La Paz to Cabo San Lucas brought artists and surfers, who restored the old adobe houses and mill buildings and opened galleries and cafés. Todos Santos was named a Pueblo Mágico in 2006, and today it is a town of artists, surfers and organic farmers, with long empty beaches where sea turtles nest."
+  ],
+  "deepTitle": "Oasis on the Tropic",
+  "deep": [
+   "The Tropic of Cancer crosses the Baja California peninsula just south of Todos Santos, and the town sits at the edge of the tropics, though its climate is cooled by the cold California Current offshore. The current keeps the Pacific coast's summers milder than the Sea of Cortez side, and the town is noticeably cooler than La Paz in summer.",
+   "The sugar mills of Todos Santos, called trapiches, crushed cane to make piloncillo, a dark brown sugar shaped into cones, which was shipped to the mainland. Some of the old mill buildings and chimneys still stand, and the town's historic centre preserves the brick and adobe houses built during the sugar boom.",
+   "The beaches around Todos Santos, including Playa Los Cerritos and San Pedrito, are popular with surfers, especially in winter, when big swells roll in from the North Pacific. Strong currents and powerful waves make many of the beaches dangerous for swimming. Volunteers protect the nests of leatherback and olive ridley sea turtles and release hatchlings into the sea.",
+   "The Pericú revolt of 1734 was one of the largest Indigenous uprisings in Baja California. The Pericú, angered by the missionaries' efforts to end their traditional customs, killed two Jesuit priests and attacked several missions, and the Spanish needed soldiers from the mainland to suppress the rebellion. Within a few decades, disease had nearly wiped out the Pericú and Guaycura peoples."
+  ]
+ },
+ "hero": {
+  "file": "Punta lobos beach (26899689908).jpg",
+  "alt": "The Pacific beach at Punta Lobos below desert headlands near Todos Santos, Baja California Sur"
+ }
+}

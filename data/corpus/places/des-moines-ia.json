@@ -1,0 +1,248 @@
+{
+ "id": "des-moines-ia",
+ "group": "usa-6",
+ "place": {
+  "id": "des-moines-ia",
+  "tier": "C",
+  "country": "USA",
+  "region": "Iowa",
+  "municipality": "Des Moines",
+  "name": "Des Moines (Corn Belt)",
+  "lat": 41.5868,
+  "lon": -93.625,
+  "elevationM": 291,
+  "reliefContext": "Raccoon and Des Moines rivers confluence on rolling till plain — classic Midwest convective regime.",
+  "biome": "Tallgrass prairie (converted)",
+  "koppen": "Dfa",
+  "archetypes": [
+   "river-valley-moderation",
+   "urban-heat-contrast",
+   "piedmont-transition"
+  ],
+  "drivers": [
+   "river-moderation",
+   "polar-jet-exposure",
+   "continentality"
+  ],
+  "summaryShort": "Continental humid climate with warm muggy summers, cold winters, and mesoscale convective systems along moisture tongues.",
+  "summaryImmersive": "Des Moines sits where the Raccoon River joins the Des Moines River, on rolling farmland in the middle of the corn belt. No mountain or large lake moderates it, so the seasons are far apart. Summer is hot and humid, with afternoons near 29°C and nights near 17°C, and Gulf moisture feeds strong thunderstorms from May to July, the wettest part of a year that totals about 920 mm. Winter is cold, with afternoons just above freezing and nights near −9°C, and Arctic air and the odd ice storm arrive several times a season. River flooding and severe storms, including tornadoes and straight-line winds, are the main risks.",
+  "whyDistinct": "Central US latitude without Great Lakes moderation — sharp seasonality.",
+  "climate": {
+   "tempHighC": [
+    -1,
+    2,
+    8,
+    16,
+    22,
+    27,
+    29,
+    28,
+    24,
+    17,
+    9,
+    2
+   ],
+   "tempLowC": [
+    -11,
+    -8,
+    -2,
+    4,
+    11,
+    16,
+    18,
+    17,
+    12,
+    5,
+    -2,
+    -8
+   ],
+   "precipMm": [
+    28,
+    38,
+    58,
+    98,
+    115,
+    130,
+    110,
+    110,
+    90,
+    78,
+    58,
+    42
+   ],
+   "annualPrecipMm": 955,
+   "frostFreeDays": 175,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Mollisols on glacial till",
+   "drainage": "moderate",
+   "phRange": [
+    6,
+    7.5
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 80,
+   "hardinessZone": "5b",
+   "growsWell": [
+    "Corn",
+    "Soybeans",
+    "Tomatoes",
+    "Apples"
+   ],
+   "tricky": [
+    "Dry Mediterranean herbs"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 18,
+   "microclimateUniqueness": 40,
+   "comfort": 56,
+   "resilience": 58,
+   "growability": 80,
+   "tradeoff": 42
+  },
+  "relocationFit": [
+   "insurance",
+   "ag business"
+  ],
+  "travelFit": [
+   "state fair",
+   "cycling trails"
+  ],
+  "whoWouldLove": "Heartland four-season living.",
+  "whoMightNot": "Mountain or ocean proximity seekers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 18,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Des Moines",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Des Moines feels like the Corn Belt's four seasons played at full volume. Far from any ocean or Great Lake, it swings from January nights near −11°C, with arctic wind sweeping the open till plain, to humid July afternoons near 30°C, when moisture off the cornfields feeds towering night-time thunderstorms; spring brings hail and tornado warnings, and floods come when heavy rain meets snowmelt.",
+  "seasons": {
+   "winter": "Cold and windy on open ground, with afternoons near 1°C and nights near −9°C. Snow cover comes and goes between arctic outbreaks.",
+   "spring": "Spring comes fast and stormy, with afternoons averaging 16°C. Rain increases every month, and April through June is the season for hail, tornado watches and rising rivers.",
+   "summer": "Humid heat near 29°C by day and 17°C at night, with the corn itself adding moisture to the air. Storm complexes often arrive after dark.",
+   "autumn": "The most settled weather of the year. Dry, sunny days near 18°C carry through the harvest, then a quick slide to frost and bare trees by November."
+  },
+  "travelerFit": "Visitors come for the Iowa State Fair in August, a long network of rail-trails, and a compact downtown along the river.",
+  "residentFit": "Good for people who want a mid-sized city with steady work in insurance, finance and agribusiness and modest housing costs, and who take hard winters and sticky summers in stride.",
+  "texture": "River flooding is the recurring hazard where the Des Moines and Raccoon meet; 1993 and 2008 are the benchmark years. Severe thunderstorms, including the 2020 derecho, are the other."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Des Moines Intl",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Wetter springs; more hail days.",
+   "outlook2100": "Growing season lengthens.",
+   "keyShifts": [
+    {
+     "variable": "Extreme rain",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Agricultural adaptation is cultivar-driven."
+  }
+ },
+ "history": {
+  "why": "Des Moines sits on rolling till at the Raccoon–Des Moines confluence, far from Great Lakes moderation. Summer dew points and CAPE build ahead of fronts; mesoscale convective systems ride moisture tongues across the Corn Belt. Winter brings Arctic outbreaks and ice storms. The rivers flood when snowmelt and heavy rain coincide, as in 1993. Continentality is the mechanism. A Dfa city here has sharper seasons than the same letters on a Great Lakes shore.",
+  "immersive": "August is corn-thick air, cicadas, and a sky that can go from white-hot to green-black in an hour. Afternoons near 30 °C, nights that stay muggy, and a siren culture that takes warnings seriously. January is a different planet: nights near −11 °C, wind across the till plain, and a low sun. Spring is mud and the first severe-weather watches. You smell turned earth, river water, and, in flood years, the sour basement smell of a city that knows the Raccoon. The State Fair is a climate festival as much as a livestock show. Four seasons are not a metaphor. They arrive on schedule and then overdo it.",
+  "feel": "Des Moines feels like the steady heart of the Corn Belt. The city sits where two rivers meet on gently rolling prairie, now almost all farmland, and its climate swings hard between the seasons: winters are cold, windy and grey, summers hot, humid and full of towering thunderstorms that sweep across the plains at night. Spring and autumn are short but lovely, and in August the whole state seems to gather at the fair.",
+  "seasons": {
+   "winter": "Cold, windy and grey — afternoons around freezing, nights near −9°C, and arctic blasts that can push the thermometer below −25°C, with windchills colder still. Snow comes in moderate storms and blows across the open fields. The rivers freeze along their edges.",
+   "spring": "Lively and stormy — afternoons climbing from about 10°C in March to 23°C by late May, rapid greening of the fields as farmers plant corn and soybeans, and powerful thunderstorms with hail and tornado warnings, especially in May and June. Late frosts are possible into April.",
+   "summer": "Hot, humid and thundery — afternoons near 29°C and often above 32°C, nights around 17°C, and humidity rising off the endless cornfields. Thunderstorm complexes roll across the plains at night with spectacular lightning. The Iowa State Fair fills the city in August.",
+   "autumn": "Crisp and golden — September afternoons near 25°C cooling to about 10°C by November, harvest time on the farms, and trees turning colour along the rivers by mid-October. The first snow usually falls in November."
+  },
+  "travelerFit": "Visitors come for the Iowa State Fair and its butter cow, the sculpture park and art museum, the Saturday farmers' market, and hundreds of kilometres of bike trails, including the famous High Trestle Trail.",
+  "residentFit": "It suits young families and insurance, finance and agriculture professionals who want an affordable, friendly city with a short commute, and who accept cold winters, humid summers and the odd tornado warning.",
+  "contrasts": [
+   {
+    "label": "Minneapolis (≈380 km N)",
+    "note": "Further north, Minneapolis has colder, longer winters and slightly cooler summers."
+   },
+   {
+    "label": "Kansas City (≈280 km SW)",
+    "note": "To the south, Kansas City's winters are a little milder, and its summers a little hotter and more humid."
+   }
+  ],
+  "history": [
+   "In the 1930s a young sports announcer at radio station WHO in Des Moines named Ronald Reagan described Chicago Cubs baseball games that he could not see. He sat in a studio, reading brief telegraph reports of each pitch and play, and turned them into vivid live commentary. One day, the story goes, the telegraph line went dead in the middle of a game, with a batter at the plate. Rather than admit the problem, Reagan had the batter hit foul ball after foul ball for several minutes, describing a boy in the stands catching one, until the line came back. In 1937, while covering the Cubs' spring training in California, he took a screen test with Warner Bros., and his career as an actor — and later as president — began.",
+   "The Sauk and Meskwaki had been forced west into central Iowa when the army built Fort Des Moines at the meeting of the Des Moines and Raccoon rivers in 1843 to keep watch over them. When the tribes were pushed out of Iowa altogether in 1845 and 1846, the fort closed and settlers took over the site. Some Meskwaki refused to stay away and, in 1857, bought land along the Iowa River at Tama, becoming the first Native nation to purchase its own land back in this way. That same year Des Moines became the state capital. The railroad arrived in 1866, and the city grew as a centre of coal mining, publishing and insurance.",
+   "In 1886 Iowa completed its State Capitol, with a dome covered in gold leaf that glows over the city. During the First World War, Fort Des Moines ran the Army's first officer training camp for Black men, and in 1942 it became the first training centre for the Women's Army Auxiliary Corps. Des Moines grew into one of the insurance capitals of America, and every four years it becomes the focus of national politics during the Iowa caucuses. In 1993 floods on the rivers knocked out the city's water works, leaving some 250,000 people without running water for nearly two weeks."
+  ],
+  "deepTitle": "Butter cow country",
+  "deep": [
+   "The Iowa State Fair, held in Des Moines since 1879 and on its present grounds since 1886, draws more than a million visitors each August. Its most famous attraction is the butter cow, a life-size cow sculpted from about 270 kg of butter, first displayed in 1911. The fair also features giant pumpkins, prize livestock and foods on sticks, and it is a traditional stop for presidential candidates eating corn dogs before the caucuses.",
+   "In October 1979 Pope John Paul II visited Iowa after an Iowa farmer wrote him a letter inviting him to see the heartland. He celebrated Mass before some 350,000 people at Living History Farms, a farm museum on the edge of Des Moines, and spoke about the care of the land. The visit was the first by a pope to rural America.",
+   "The Fort Des Moines Provisional Army Officer Training School of 1917 trained more than six hundred Black men as officers, who went on to lead Black troops in France during the First World War, at a time when the army was strictly segregated. During the Second World War, the fort trained tens of thousands of women in the Women's Army Auxiliary Corps. A museum on the site tells their stories.",
+   "The 1993 flood was part of the Great Flood of 1993 that swept the Midwest. The Raccoon River overflowed into the city's water treatment plant, cutting off drinking water for nearly two weeks. Residents lined up for bottled water, and National Guard troops brought in supplies. The flood led to stronger levees and a new water system."
+  ]
+ },
+ "hero": {
+  "file": "Des Moines skyline.jpg",
+  "alt": "Downtown Des Moines, Iowa, seen from the south bank of the Raccoon River"
+ }
+}

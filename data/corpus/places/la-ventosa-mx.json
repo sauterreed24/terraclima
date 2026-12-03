@@ -1,0 +1,280 @@
+{
+ "id": "la-ventosa-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "la-ventosa-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Oaxaca",
+  "municipality": "La Ventosa / Tehuantepec",
+  "name": "La Ventosa (Tehuantepec Gap)",
+  "lat": 16.5631,
+  "lon": -94.9633,
+  "elevationM": 40,
+  "reliefContext": "The low-elevation gap at the Isthmus of Tehuantepec — the narrowest and lowest crossing between the Sierra Madre de Chiapas and the Sierra Madre de Oaxaca.",
+  "biome": "Tropical dry thorn forest",
+  "koppen": "Aw",
+  "archetypes": [
+   "gap-wind-corridor",
+   "tropical-dry",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "gap-winds",
+   "trade-wind",
+   "continentality",
+   "hurricane-track"
+  ],
+  "summaryShort": "The windiest place in the Americas — a narrow mountain gap where Gulf of Mexico high pressure forces air through to the Pacific at sustained 40–70 km/h for months at a time.",
+  "summaryImmersive": "La Ventosa sits in the Isthmus of Tehuantepec, the one spot where the continental mountain chain flattens to a pass only 250 m high. Whenever the Caribbean's pressure rises above the Pacific's — which is most of the time from October through February — air accelerates through this gap in a fierce northerly wind called the Tehuano. Sustained winds regularly reach 60 km/h with gusts over 100 km/h; at peak events truck traffic is shut down. The wind is so reliable that this region hosts the densest concentration of wind farms in Latin America (over 2,000 MW installed). The gap-wind corridor also strips moisture and sun from the land; La Ventosa is tropical-dry where the rest of Oaxaca is tropical-wet.",
+  "whyDistinct": "Tehuano gap wind is one of only four major gap-wind regimes on Earth (the others being the Papagayo Gulf, the Panama Gulf, and the Columbia Gorge). Cross-isthmus pressure differences combined with the constrictive gap geometry create some of the most intense sustained winds on the continent.",
+  "climate": {
+   "tempHighC": [
+    30.4,
+    31.2,
+    33.4,
+    34.8,
+    34.5,
+    33.1,
+    32.2,
+    32.1,
+    31.6,
+    31.6,
+    31.2,
+    30.6
+   ],
+   "tempLowC": [
+    20.1,
+    20.4,
+    22.1,
+    23.8,
+    24.8,
+    24.2,
+    23.4,
+    23.2,
+    23.1,
+    22.6,
+    21.4,
+    20.4
+   ],
+   "precipMm": [
+    4,
+    2,
+    4,
+    8,
+    38,
+    158,
+    142,
+    148,
+    190,
+    98,
+    18,
+    6
+   ],
+   "humidity": [
+    60,
+    58,
+    56,
+    60,
+    70,
+    78,
+    78,
+    78,
+    80,
+    75,
+    65,
+    60
+   ],
+   "annualPrecipMm": 816,
+   "frostFreeDays": 365,
+   "hardinessZone": "11b equiv."
+  },
+  "soil": {
+   "texture": "Sandy loam over alluvium",
+   "drainage": "good",
+   "phRange": [
+    6.5,
+    7.8
+   ],
+   "waterHolding": "moderate",
+   "notes": "Wind-eroded in many places; irrigation-dependent in dry season."
+  },
+  "growability": {
+   "score": 48,
+   "growsWell": [
+    "Mango",
+    "Tropical crops adapted to wind",
+    "Sorghum"
+   ],
+   "tricky": [
+    "Tall or tender crops vulnerable to wind"
+   ],
+   "homeGarden": "Anything taller than a person needs a windbreak."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Both hurricane tracks and gap-wind storms."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 60,
+    "summerHighDeltaC": 1,
+    "winterLowDeltaC": -2,
+    "note": "Gap-wind acceleration changes the felt climate more than the monthly mean: Tehuano events can feel sharply cooler than surrounding lowlands even though seasonal averages stay similar."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "oaxaca-mx",
+    "label": "Oaxaca City",
+    "note": "About 200 km north-west across the sierra — cool, calm, spring-like compared to windswept-tropical La Ventosa."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 78,
+   "microclimateUniqueness": 94,
+   "comfort": 40,
+   "resilience": 48,
+   "growability": 48,
+   "tradeoff": 74
+  },
+  "relocationFit": [
+   "wind energy workers",
+   "meteorology enthusiasts"
+  ],
+  "travelFit": [
+   "wind farms",
+   "kite/windsurfing",
+   "Zapotec cultural tours"
+  ],
+  "whoWouldLove": "Meteorologists, kite sportspeople, anyone who likes feeling the planet's weather machinery at work.",
+  "whoMightNot": "Anyone whose hat would fly off.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — La Ventosa / Tehuantepec municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "La Ventosa feels like a town living in a wind tunnel. The mountains of southern Mexico sink to a low gap across the Isthmus of Tehuantepec, and from November to March northerly gales from the Gulf of Mexico pour through it as the Tehuano, bending trees and spinning ranks of wind turbines; those months are almost rainless, May afternoons reach about 35°C, and the summer rains bring nearly all of the year's roughly 990 mm.",
+  "seasons": {
+   "winter": "Wind is the season. Northerly gales pour through the gap for days on end, strong enough to overturn trucks on the highway, under cloudless skies and afternoons near 31°C.",
+   "spring": "The gales ease and the heat peaks. Afternoons average 34°C, the thorn forest is leafless, and the first storms arrive in late May.",
+   "summer": "Rain comes in bursts, about 560 mm over three months, and the land turns green. Days stay near 34°C and nights near 23°C, with a drier pause in midsummer.",
+   "autumn": "September is as wet as June. Then the first northers arrive in October, the rain shuts off, and the wind returns for the winter."
+  },
+  "travelerFit": "Few travelers stop except to see the wind farms or pass through to Juchitán and the coast. Wind and kite sports use the lagoons nearby.",
+  "residentFit": "This is a Zapotec farming and wind-industry community on a major highway. Daily life is arranged around the wind for half the year.",
+  "texture": "The wind is a hazard as well as a resource, closing the highway to high-sided vehicles. The isthmus is also earthquake country: the September 2017 quake did heavy damage in nearby Juchitán."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — La Ventosa / Salina Cruz stations",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "Academic: Chelton et al. on Tehuantepec wind jets",
+    "kind": "academic"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Stronger and more persistent gap-wind events as thermal gradients intensify.",
+   "outlook2100": "The wind regime is likely to strengthen; temperature rise continues.",
+   "keyShifts": [
+    {
+     "variable": "Gap-wind intensity",
+     "direction": "up"
+    },
+    {
+     "variable": "Heat stress",
+     "direction": "up"
+    },
+    {
+     "variable": "Dry-season drought",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "The wind is the resource and the hazard — wind energy expansion continues, structural/transport disruption will worsen."
+  }
+ },
+ "history": {
+  "why": "Across the Isthmus of Tehuantepec the continental ranges flatten to a low pass, and High pressure over the Gulf of Mexico against a relatively lower Pacific forces air through that gap. From roughly October through February the Tehuano can hold at 40–70 km/h for days, with gusts that stop trucks. That geometry is one of a handful of major gap-wind regimes on Earth, kin to Papagayo and Panama. It also strips moisture, which is why this lowland is tropical-dry while much of upland Oaxaca stays wetter. Elevation near 40 m offers no lapse-rate rescue. The wind is the climate.",
+  "feel": "La Ventosa feels like living inside a wind tunnel. The name means simply the windy one, and it is no exaggeration: this small town in the Isthmus of Tehuantepec, where the mountains of Mexico dip to their lowest point, sits in the path of a northerly gale, the Tehuano, that pours through the gap from the Gulf of Mexico to the Pacific for days at a time. Trees grow bent and stunted, dust and plastic bags fly past, trucks are sometimes blown off the highway, and around the town stand hundreds of tall white wind turbines, their blades turning almost constantly. It is hot all year, dry and windy in winter, and wet in summer.",
+  "seasons": {
+   "winter": "Hot, dry and blasting — afternoons near 31°C, nights around 19°C, and the Tehuano blowing hard for days at a stretch, with gusts strong enough to topple trucks. Skies are clear, the air is dusty, and almost no rain falls. The wind turbines spin at full speed.",
+   "spring": "The hottest season — afternoons climbing to about 35°C by May, nights warm, and the wind gradually easing as the season turns. The land is parched and brown, and the first thunderstorms arrive in late May.",
+   "summer": "Hot, humid and stormy — afternoons near 34°C, nights around 23°C, and heavy afternoon thunderstorms, especially in June and September. The wind drops, the humidity rises, and the countryside turns green.",
+   "autumn": "Wet then windy — September and October bring heavy rains and the risk of tropical storms, before the first northerly gales roar back through the gap in late October, drying the land and blowing away the humidity."
+  },
+  "residentFit": "It suits wind-farm technicians and the Zapotec farming families who have lived in the Isthmus for generations, and few others: the near-constant wind, heat and dust make it a hard place to settle for comfort.",
+  "history": [
+   "On 23 January 1907, President Porfirio Díaz rode a train across the Isthmus of Tehuantepec to open a railway that, he hoped, would make Mexico the crossroads of world trade. Here, between the Gulf of Mexico and the Pacific, the continent narrows to about 200 km, and the mountains drop to a pass only about 250 m high. For centuries dreamers had imagined a canal or a railway across it; in the 1880s the American engineer James Eads even proposed carrying ocean-going ships across on a railway. Díaz's railway, built by a British firm, was briefly one of the busiest in the world, carrying sugar from Hawaii and goods between the oceans. Then, in 1914, the Panama Canal opened, and the trade vanished almost overnight.",
+   "The Isthmus has been home for centuries to the Zapotec people, who call themselves the Binnizá, and to the Ikoots, or Huave, who fish in the lagoons along the Pacific coast. The Zapotec towns of Juchitán and Tehuantepec are famous for their markets, run by women in brightly embroidered blouses and long skirts, the costume that the painter Frida Kahlo made famous around the world. After the Revolution, agrarian reform gave much of the land to communal farms called ejidos, and the people of the Isthmus have long been known for their fierce independence.",
+   "The wind that had always plagued the Isthmus became its newest resource. In 1994 the national electricity commission built a small pilot wind farm at La Venta, and after studies in the early 2000s confirmed that the gap had some of the best wind in the world, companies raced to lease land. Since 2009 dozens of wind farms have been built around La Ventosa, making the region one of the largest concentrations of wind power in Latin America. Some landowners welcomed the rent; others protested that the contracts were unfair and that turbines had been planted near their homes without proper consultation, and the conflicts continue. In 2017 a powerful earthquake devastated the Zapotec city of Juchitán nearby."
+  ],
+  "deepTitle": "The Tehuano wind",
+  "deep": [
+   "The Tehuano blows when cold, high-pressure air spreads south across the Gulf of Mexico behind cold fronts from North America and finds the gap in the mountains at Tehuantepec. Squeezed through the pass, the wind accelerates and roars out over the Pacific, where it can churn up the sea for hundreds of kilometres offshore, a hazard for ships and small boats.",
+   "The women of the Isthmus, the Tehuanas, wear a costume of a short blouse, called a huipil, and a long, flowing skirt, both richly embroidered with flowers, with gold coin jewellery for festivals. Frida Kahlo adopted the dress as a symbol of Mexican identity and wore it in many of her self-portraits. The Zapotec towns hold lavish festivals, called velas, with dances, parades and feasts.",
+   "Juchitán is also famous for its muxes, people who are born male but live as women or as a third gender, accepted for generations by Zapotec society. They play important roles in the family, in crafts and in festivals, and their annual Vela of the Intrepid Seekers of Danger draws thousands of visitors.",
+   "Since 2023 a new Interoceanic Railway has again linked the Pacific port of Salina Cruz with Coatzacoalcos on the Gulf, part of a government plan to turn the Isthmus into a trade corridor to rival the Panama Canal, more than a century after Díaz's railway faded."
+  ]
+ },
+ "hero": {
+  "file": "WindTurbinesLaVentosa.jpg",
+  "alt": "Wind turbines across the Isthmus of Tehuantepec gap-wind corridor at La Ventosa"
+ }
+}

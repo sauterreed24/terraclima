@@ -15,25 +15,13 @@
 
 import type { SiteHistoryEntry } from "./types";
 import { SITE_HISTORY_GROUP_BY_ID } from "./group-index";
+import { SITE_HISTORY_LOADERS, type PlaceGroup } from "../generated/corpus/groups";
 
-export type SiteHistoryGroup =
-  | "usa-1" | "usa-2" | "usa-3" | "usa-4" | "usa-5" | "usa-6"
-  | "canada-1" | "canada-2" | "mexico-1" | "mexico-2";
+export type SiteHistoryGroup = PlaceGroup;
 
 type GroupRecord = Record<string, SiteHistoryEntry>;
 
-const GROUP_LOADERS: Record<SiteHistoryGroup, () => Promise<GroupRecord>> = {
-  "usa-1": () => import("./usa-1").then(m => m.SITE_HISTORY_USA_1),
-  "usa-2": () => import("./usa-2").then(m => m.SITE_HISTORY_USA_2),
-  "usa-3": () => import("./usa-3").then(m => m.SITE_HISTORY_USA_3),
-  "usa-4": () => import("./usa-4").then(m => m.SITE_HISTORY_USA_4),
-  "usa-5": () => import("./usa-5").then(m => m.SITE_HISTORY_USA_5),
-  "usa-6": () => import("./usa-6").then(m => m.SITE_HISTORY_USA_6),
-  "canada-1": () => import("./canada-1").then(m => m.SITE_HISTORY_CANADA_1),
-  "canada-2": () => import("./canada-2").then(m => m.SITE_HISTORY_CANADA_2),
-  "mexico-1": () => import("./mexico-1").then(m => m.SITE_HISTORY_MEXICO_1),
-  "mexico-2": () => import("./mexico-2").then(m => m.SITE_HISTORY_MEXICO_2),
-};
+const GROUP_LOADERS: Record<SiteHistoryGroup, () => Promise<GroupRecord>> = SITE_HISTORY_LOADERS;
 
 /** Entries that have arrived. `null`: the place has no site history (or its file failed to load). */
 const entries = new Map<string, SiteHistoryEntry | null>();

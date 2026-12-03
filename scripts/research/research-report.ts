@@ -4,7 +4,7 @@
 import { readFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { PLACES } from "../../src/data/places";
+import { PLACES_FULL as PLACES } from "../../src/data/places.full";
 import { CLIMATE_V2_OVERLAY_BY_ID } from "../../src/data/generated/climate-v2";
 import type { PlaceResearchReceipt, ResearchLedger } from "../../src/lib/research/contracts";
 
@@ -64,7 +64,7 @@ function main() {
   console.log("## Coverage");
   console.log(`- Places: ${PLACES.length}`);
   console.log(`- Research receipts: ${receipts.length} (verified ${verifiedReceipts})`);
-  console.log(`- Authored experience complete: ${experienceComplete}/226`);
+  console.log(`- Authored experience complete: ${experienceComplete}/${PLACES.length}`);
   console.log(`- Published socialStress residues: ${withSocial}`);
   console.log("");
   console.log("## Climate V2 validation");

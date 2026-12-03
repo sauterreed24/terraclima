@@ -1,0 +1,268 @@
+{
+ "id": "prince-rupert-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "prince-rupert-bc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Prince Rupert",
+  "name": "Prince Rupert",
+  "lat": 54.315,
+  "lon": -130.3208,
+  "elevationM": 35,
+  "reliefContext": "Kaien Island at the foot of the Coast Mountains' fjord country; one of the wettest places in North America.",
+  "biome": "Coastal temperate rainforest",
+  "koppen": "Cfb (hyper-oceanic)",
+  "archetypes": [
+   "hyper-maritime",
+   "fjord-inlet",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "marine-layer"
+  ],
+  "summaryShort": "Canada's rainiest city — well over 2,000 mm of annual precipitation and a fjord-harbor climate that stays between 2 and 16°C year-round.",
+  "summaryImmersive": "Prince Rupert sits on Kaien Island near the mouth of the Skeena River, where Pacific storms meet the Coast Mountains. It is one of the wettest and cloudiest cities in Canada. Well over 2000 mm of precipitation falls in a year, rain comes in every month, and October and November are the wettest. The ocean keeps the temperature in a narrow range: winter afternoons reach about 6°C and nights hover around freezing, while summer afternoons reach only about 16°C. Snow is light and soon washed away. Rainforest of cedar, hemlock and spruce comes down to the water. People who need sun find the grey months hard.",
+  "whyDistinct": "Direct Pacific exposure plus Coast Mountain orographic lift produces extreme precipitation; fjord positions buffer temperature.",
+  "climate": {
+   "tempHighC": [
+    4.6,
+    6.1,
+    7.4,
+    9.4,
+    12.3,
+    14.8,
+    16.6,
+    17.1,
+    14.9,
+    11.4,
+    7.4,
+    5.2
+   ],
+   "tempLowC": [
+    -0.4,
+    0.1,
+    1.1,
+    2.9,
+    5.4,
+    8.4,
+    10.4,
+    11,
+    9.1,
+    5.8,
+    2.4,
+    0.8
+   ],
+   "precipMm": [
+    254,
+    192,
+    204,
+    186,
+    148,
+    120,
+    116,
+    138,
+    240,
+    380,
+    294,
+    286
+   ],
+   "humidity": [
+    82,
+    80,
+    78,
+    77,
+    78,
+    80,
+    82,
+    83,
+    84,
+    85,
+    83,
+    82
+   ],
+   "sunshinePct": [
+    22,
+    28,
+    32,
+    38,
+    45,
+    48,
+    52,
+    48,
+    38,
+    28,
+    22,
+    18
+   ],
+   "annualPrecipMm": 2618,
+   "frostFreeDays": 220,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Organic over bedrock / thin till",
+   "drainage": "poor",
+   "phRange": [
+    4.4,
+    5.4
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 30,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Moss-tolerant",
+    "Cool brassicas"
+   ],
+   "tricky": [
+    "Almost everything heat-loving"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 60,
+   "microclimateUniqueness": 86,
+   "comfort": 42,
+   "resilience": 72,
+   "growability": 30,
+   "tradeoff": 64
+  },
+  "liveSignals": {
+   "costPressure": 38,
+   "accessFriction": 78,
+   "note": "Skeena-end port with notoriously dark, wet weather (>2,500 mm/yr, ~110 sun-days), small economy, and limited specialty-medical access — care often requires Terrace or Vancouver.",
+   "sources": [
+    {
+     "label": "ECCC normals — Prince Rupert",
+     "url": "https://climate.weather.gc.ca/"
+    },
+    {
+     "label": "Climate Atlas of Canada — gridded projections and normals",
+     "url": "https://climateatlas.ca/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "hyper-maritime devotees"
+  ],
+  "travelFit": [
+   "Skeena fishing",
+   "BC Ferries terminus"
+  ],
+  "whoWouldLove": "Those who want to live in a coastal cloud.",
+  "whoMightNot": "Sun-needing humans.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Prince Rupert feels like Canada's rainiest city made habitable — well over 2,000 mm of annual precipitation where Pacific storms slam the Coast Mountains, summer highs rarely exceed 18°C, fog and drizzle define the sensory character, and the Skeena-end harbor keeps temperatures between 2 and 17°C year-round.",
+  "seasons": {
+   "winter": "Mild and soaking — highs near 5°C, nights near 0°C, and rain that falls as steady drizzle rather than bursts; snow at sea level is rare.",
+   "spring": "Still wet, brightening — highs climbing through the single digits, salmon season beginning on the Skeena, and the first clear afternoons that reveal the fjord country.",
+   "summer": "Cool and overcast — highs near 17°C, the driest months still carry marine layer mornings, and locals treat a sunny August week like a festival.",
+   "autumn": "The big rains return — October can exceed 380 mm, gales rake Kaien Island, and the historic cannery character reasserts itself."
+  },
+  "travelerFit": "Visitors come for Skeena fishing, BC Ferries gateway trips, and the experience of hyper-maritime North Coast life.",
+  "residentFit": "It rewards hyper-maritime devotees who accept ~110 sun-days a year and Terrace or Vancouver for specialty care.",
+  "texture": "A real-tradeoff place: access friction and limited specialty medical access dominate — sun-needing humans need a different atlas pin."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Prince Rupert 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Slightly warmer, more erratic.",
+   "outlook2100": "Sea level pressing harbor.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Temperature regime remarkably stable."
+  }
+ },
+ "history": {
+  "why": "Prince Rupert occupies Kaien Island where Pacific storms hit the Coast Mountains at the Skeena mouth. Orographic lift wrings out some of the heaviest rain in North America; fjord walls keep temperatures between about 2 and 16°C most of the year. Sunshine hours are few. Fog and low cloud are the visual climate. Terrace, upriver, is a little more interior. The Haida Gwaii crossing is even more oceanic. This is a harbour climate built for fish and rail, not for gardens that want heat.",
+  "immersive": "Rain on Prince Rupert is not an event. It is the default, beading on yellow cedar, filling gutters, turning the harbour into a grey plane under mountains that disappear by noon. Winter rarely commits to a hard freeze; summer rarely commits to 20°C. The air smells of salt, diesel, and wet forest. When the cloud lifts, the fjord is suddenly enormous. People who stay are usually tied to the port, the fishery, or a decision that sun is negotiable. Everyone else is on the ferry or the plane before the next front.",
+  "seasons": {
+   "winter": "Mild, dark and drenched — afternoons near 5°C, nights just above freezing, and Pacific storms that bring torrential rain and gales almost continuously; more than 600 mm of rain can fall in the winter months. Snow comes occasionally but rarely lasts. Days are short, barely seven hours of light at the solstice, and the city lights reflect in wet streets.",
+   "summer": "Cool, misty and green — afternoons near 17°C, nights around 11°C, and rain that eases but never quite stops. Sunny days are precious and spectacular, revealing the snowy peaks around the harbour. Cruise ships call, salmon fishing boats crowd the harbour, and humpback whales feed in the channels."
+  },
+  "contrasts": [
+   {
+    "label": "Terrace (≈145 km E, up the Skeena)",
+    "note": "Inland behind the Coast Mountains, Terrace gets hotter summers and colder, much snowier winters, with roughly half of Prince Rupert's rain."
+   },
+   {
+    "label": "Ketchikan, Alaska (≈150 km N)",
+    "note": "Just across the border, Ketchikan is even wetter, with nearly four metres of rain a year."
+   }
+  ],
+  "history": [
+   "In April 1912 Charles Melville Hays, the president of the Grand Trunk Railway, boarded the Titanic in Southampton to return to North America. He had been in London trying to raise money to complete his great project, a transcontinental railway across northern Canada ending at a new port called Prince Rupert, which he believed would rival Vancouver and become the gateway to Asia. Hays was among those who died when the ship sank on 15 April. Without his leadership and with costs soaring, the Grand Trunk Pacific was completed in 1914 but soon went bankrupt, and Prince Rupert never became the great city he had dreamed of.",
+   "Kaien Island and the mouth of the Skeena River are the territory of the Ts'msyen, or Tsimshian, people, whose villages and trading networks extended along the coast and up the river for thousands of years. They harvested salmon, eulachon and halibut, and carved towering totem poles and canoes from cedar. In the 1860s a missionary named William Duncan established a model Christian village at Metlakatla, near the future city. In 1905 Hays chose Kaien Island as the terminus of his railway, and the name Prince Rupert, after the first governor of the Hudson's Bay Company, was chosen through a national naming contest.",
+   "Prince Rupert grew as a fishing and canning town, and during the Second World War it became a busy military port, shipping troops and supplies to Alaska and the Aleutian Islands. In the twenty-first century, its deep, ice-free harbour, the closest major port in North America to Asia, has finally begun to fulfil Hays's dream: a container terminal opened in 2007, and the port now ships grain, coal and containers across the Pacific. It is also known as Canada's rainiest city."
+  ],
+  "deepTitle": "Hays's port",
+  "deep": [
+   "The contest to name Prince Rupert in 1906 offered a prize of 250 dollars and drew thousands of entries. The winning name was submitted by Eleanor MacDonald of Winnipeg, who suggested honouring Prince Rupert of the Rhine, a nephew of King Charles I and the first governor of the Hudson's Bay Company. Other people had suggested the same name, but she won the prize.",
+   "The North Pacific Cannery at Port Edward, just south of Prince Rupert, operated from 1889 to 1981 and is the oldest surviving salmon cannery village on the west coast of North America. Its workers included Indigenous, Japanese, Chinese and European families, each living in separate housing. It is now a national historic site and museum.",
+   "The Khutzeymateen Grizzly Bear Sanctuary, north of Prince Rupert, was the first area in Canada protected specifically for grizzly bears, established in 1994. It can be reached only by boat or floatplane, and visitors watch the bears from boats as they feed on sedges and salmon along the inlet.",
+   "Prince Rupert receives well over 2,000 mm of rain in a typical year, and on some days it rains for twenty-four hours without stopping. The city has embraced its weather with the nickname City of Rainbows. Its moss-covered forests and lush gardens thrive in the wet, mild climate."
+  ]
+ },
+ "hero": {
+  "file": "Panorama over Cow Bay Marina - Prince Rupert - British Columbia - Canada.jpg",
+  "alt": "Cow Bay Marina and the coastal mountains of Prince Rupert harbour on the North Coast"
+ }
+}

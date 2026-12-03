@@ -21,11 +21,13 @@
  * match exactly between two runs.
  */
 import { spawn, execSync, type ChildProcess } from "node:child_process";
-import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
+import { mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs";
 import { gzipSync } from "node:zlib";
 import { join } from "node:path";
 import { chromium, type Browser, type BrowserContext, type Page } from "playwright-core";
 import { PLACES } from "../src/data/places";
+import { rankPlaces } from "../src/lib/scoring";
+import { gateFailures } from "../scripts/corpus/gate";
 import { runScenarioRanking } from "../src/lib/climate-processor";
 import RECORDS from "../src/data/generated/climate-v2/records.json" with { type: "json" };
 import { assessLiveFit } from "../src/lib/live-fit";
@@ -96,6 +98,11 @@ function sectionSearch() {
   record("S1a", "search top-1, tuning set", `${tune.hits}/${tune.total}`, ">= 95%", tune.hits / tune.total >= 0.95, tune.misses);
   const held = searchSet("search-holdout.json");
   record("S1b", "search top-1, HELD-OUT set", `${held.hits}/${held.total}`, ">= 90%", held.hits / held.total >= 0.9);
+  const newTune = searchSet("search-new-tune.json");
+  record("S1c", "search top-1, places added this round, tuning half", `${newTune.hits}/${newTune.total}`, ">= 95%", newTune.hits / newTune.total >= 0.95, newTune.misses);
+  const newHeld = searchSet("search-new-holdout.json");
+  record("S1d", "search top-1, places added this round, HELD-OUT half", `${newHeld.hits}/${newHeld.total}`, ">= 90%", newHeld.hits / newHeld.total >= 0.9);
+  for (const m of newTune.misses) console.log(`        miss "${m.q}" → ${m.got.join(", ") || "(nothing)"}`);
   // Held-out misses are not printed, so they cannot steer the next change.
   for (const m of tune.misses) console.log(`        miss "${m.q}" → ${m.got.join(", ") || "(nothing)"}`);
 }
@@ -1021,7 +1028,7 @@ async function sectionAccuracy(browser: Browser) {
   //    checked against a station, and the profile must say how its figures were checked.
   const status = new Map((RECORDS as Array<{ placeId: string; validation: { status: string }; climateDataConfidence?: string }>).map(r => [r.placeId, r]));
   const overclaim = PLACES.filter(p => assessLiveFit(p).badges.includes("High confidence") && status.get(p.id)?.climateDataConfidence !== "high").map(p => p.id);
-  record("S8a", "places badged 'High confidence' whose climate data is not high (all 226)", overclaim.length, "0", overclaim.length === 0, overclaim.slice(0, 20));
+  record("S8a", "places badged 'High confidence' whose climate data is not high (all places)", overclaim.length, "0", overclaim.length === 0, overclaim.slice(0, 20));
   const basisErrs = async (seed: number) => {
     const out: string[] = [];
     const c5 = await newCtx(browser);
@@ -1129,7 +1136,9 @@ function sectionNotes() {
   // S7f: the card line "Against the full atlas: wetter than 88% of places · …" — each
   //      percentage = share of the OTHER places this one beats, counted here from the records.
   {
-    const total = (id: string) => recFull.get(id)!.precipMm.reduce((a2, b2) => a2 + b2, 0);
+    // Rounded to the records' own 0.1 mm: summing twelve one-decimal figures in binary floats can
+    // split a true tie (Fort Davis and Summerland both total 367.5 mm).
+    const total = (id: string) => Math.round(recFull.get(id)!.precipMm.reduce((a2, b2) => a2 + b2, 0) * 10) / 10;
     const sh = (id: string) => mean(recFull.get(id)!.tempHighC, [5, 6, 7]);
     const el = (id: string) => PLACES.find(p => p.id === id)!.elevationM;
     const phrases: Array<[RegExp, (id: string) => number, 1 | -1]> = [
@@ -1300,13 +1309,37 @@ async function section2050(browser: Browser) {
   for (const e of errs.slice(0, 8)) console.log(`        ${e}`);
 }
 
+// ---------------------------------------------------------------- S9 place quality (Node, fast)
+function sectionQuality() {
+  console.log("\nS9 place quality (flagship gate; hand-entered values not presented as measured)");
+  const dir = "data/corpus/places/";
+  const entries = readdirSync(dir).filter(f => f.endsWith(".json")).map(f => JSON.parse(readFileSync(dir + f, "utf8")));
+  const passing = entries.filter(e => gateFailures(e).length === 0).map(e => e.id as string);
+  // Ratchet: the number of flagship places may only grow (floor kept in data/corpus/expected-count.json).
+  const floor = (JSON.parse(readFileSync("data/corpus/expected-count.json", "utf8")) as { flagship?: number }).flagship ?? 0;
+  record("S9a", "places at flagship depth with an independent claim check on file (floor = last recorded count)", `${passing.length} of ${entries.length}`, `>= ${floor}`, passing.length >= floor, { passing });
+  const mislabelled: string[] = [];
+  const receipts = JSON.parse(readFileSync("src/data/generated/research/receipts.json", "utf8")) as { receipts: Array<{ placeId: string; claims: Array<{ id: string; method: string }> }> };
+  for (const r of receipts.receipts) for (const c of r.claims) if (c.id.endsWith("-claim-scores") && c.method === "calculated") mislabelled.push(`${r.placeId}: receipt calls hand-entered ratings calculated`);
+  for (const row of rankPlaces("sunniest-winters", PLACES)) if (/station record|measured/i.test(row.note ?? "")) mislabelled.push(`${row.place.id}: winter sunshine note says "${row.note}"`);
+  for (const p of PLACES) {
+    const ls = p.liveSignals;
+    if (ls?.housingBasis === "census-acs" && (ls.homeValueToIncomeRatio == null || !ls.housingGeography)) mislabelled.push(`${p.id}: census basis without a ratio or geography`);
+    if (p.country !== "USA" && ls?.housingBasis) mislabelled.push(`${p.id}: non-US place claims a census basis`);
+    // Survey placeholders (9,999 = under $10,000 …) and tiny samples must not read as findings.
+    if (ls?.housingBasis === "census-acs" && (ls.homeValueToIncomeRatio! < 1 || ls.homeValueToIncomeRatio! > 30 || [9999, 2_000_001].includes(ls.medianHomeValueUsd ?? 0))) mislabelled.push(`${p.id}: census figure is a placeholder (value ${ls.medianHomeValueUsd}, ratio ${ls.homeValueToIncomeRatio})`);
+  }
+  record("S9d", "hand-entered values presented as measured or calculated (ratings in receipts, sunshine notes, housing basis)", mislabelled.length, "0", mislabelled.length === 0, mislabelled.slice(0, 20));
+}
+
 // ---------------------------------------------------------------- main
 async function main() {
   const started = Date.now();
   if (want("search")) sectionSearch();
   if (want("notes") || want("accuracy")) sectionNotes();
+  if (want("notes") || want("data") || want("quality")) sectionQuality();
   let browser: Browser | null = null;
-  const nodeOnly = ONLY != null && ONLY.every(x => x === "search" || x === "notes");
+  const nodeOnly = ONLY != null && ONLY.every(x => x === "search" || x === "notes" || x === "quality");
   if (!nodeOnly) try {
     await startServer();
     browser = await chromium.launch({ executablePath: chromePath() });

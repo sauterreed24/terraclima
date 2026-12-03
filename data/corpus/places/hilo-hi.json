@@ -1,0 +1,300 @@
+{
+ "id": "hilo-hi",
+ "group": "usa-4",
+ "place": {
+  "id": "hilo-hi",
+  "tier": "B",
+  "country": "USA",
+  "region": "Hawaii",
+  "municipality": "Hilo",
+  "name": "Hilo & Windward Mauna Kea",
+  "lat": 19.7241,
+  "lon": -155.0869,
+  "elevationM": 18,
+  "reliefContext": "Northeast trade-windward coast of Hawaiʻi Island; Mauna Kea and Mauna Loa rise >4,200 m within 60 km, organizing orographic rainfall and inversion layers.",
+  "biome": "Tropical moist forest and agricultural belt",
+  "koppen": "Af",
+  "archetypes": [
+   "tropical-isothermal",
+   "cloud-forest",
+   "hyper-maritime"
+  ],
+  "drivers": [
+   "trade-wind",
+   "orographic-lift",
+   "tropical-convection"
+  ],
+  "summaryShort": "One of the wettest city climates in the United States — trades hit the windward flank and unload warm rain year-round.",
+  "summaryImmersive": "Hilo is where the northeast trades meet big tropical topography. Moist easterly flow is lifted on the windward slopes of Mauna Kea and Mauna Loa, producing a remarkably steady rainfall regime: many months exceed 250 mm, and annual totals often sit near 3,200 mm. Diurnal range is modest — warm afternoons, mild nights — but humidity is persistent. Rain comes as stratiform drizzle, warm convective cells, and occasional Kona-flow reversals when southerlies wrap moisture back around the island chain. Above the trade inversion, summit observatories on Mauna Kea sit in polar cold; below, Hilo grows orchids, taro, and tropical fruit in red lateritic soils. Hurricanes are rare but not impossible; tsunami and flash flooding from steep watersheds are the acute hazards.",
+  "whyDistinct": "Trade-wind orographic rainfall on high volcanic islands produces extreme windward/leeward asymmetry: Hilo’s annual total can exceed leeward Kona by an order of magnitude within tens of kilometres, all while sharing the same latitude and maritime air mass.",
+  "climate": {
+   "tempHighC": [
+    26.5,
+    26.5,
+    26.7,
+    26.8,
+    27.2,
+    27.8,
+    28,
+    28.2,
+    28,
+    27.6,
+    27.2,
+    26.8
+   ],
+   "tempLowC": [
+    17.8,
+    17.9,
+    18.2,
+    18.6,
+    19,
+    19.2,
+    19.3,
+    19.4,
+    19.2,
+    19,
+    18.6,
+    18
+   ],
+   "precipMm": [
+    280,
+    220,
+    300,
+    310,
+    210,
+    180,
+    260,
+    265,
+    290,
+    320,
+    360,
+    340
+   ],
+   "humidity": [
+    82,
+    80,
+    81,
+    82,
+    83,
+    83,
+    83,
+    83,
+    83,
+    84,
+    84,
+    83
+   ],
+   "sunshinePct": [
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54,
+    52,
+    50,
+    48,
+    44,
+    42
+   ],
+   "annualPrecipMm": 3375,
+   "frostFreeDays": 365,
+   "gdd10": 8500,
+   "hardinessZone": "12a",
+   "diurnalSummerC": 8,
+   "diurnalWinterC": 8
+  },
+  "soil": {
+   "texture": "Andisols and humic nitisols on basalt; high organic matter in older alluvium",
+   "drainage": "moderate",
+   "phRange": [
+    5,
+    7.2
+   ],
+   "waterHolding": "high",
+   "notes": "Rapid weathering of basalt produces mineral-rich but phosphorus-limiting soils in places."
+  },
+  "growability": {
+   "score": 88,
+   "hardinessZone": "12a",
+   "growsWell": [
+    "Taro",
+    "Tropical fruit",
+    "Orchids",
+    "Coffee (mild elevations inland)",
+    "Ginger",
+    "Banana"
+   ],
+   "tricky": [
+    "Temperate bulbs",
+    "Dry-farmed Mediterranean crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Hurricane landfalls infrequent but tropical storms matter."
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 40,
+    "precipDeltaPct": -85,
+    "note": "vs Kona leeward — dramatically drier in rain shadow."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 72,
+   "microclimateUniqueness": 94,
+   "comfort": 58,
+   "resilience": 62,
+   "growability": 88,
+   "tradeoff": 44
+  },
+  "liveSignals": {
+   "costPressure": 52,
+   "accessFriction": 48,
+   "note": "Hilo Medical Center and University of Hawaiʻi at Hilo anchor services, but persistent humidity, mold pressure, flash-flood risk, and Honolulu specialty backup are the live-here filter behind the trade-wind rainfall.",
+   "sources": [
+    {
+     "label": "Hilo Medical Center — regional hospital",
+     "url": "https://www.hilomedicalcenter.org/"
+    },
+    {
+     "label": "NWS Honolulu — Hawaiʻi Island flood and climate",
+     "url": "https://www.weather.gov/hfo/"
+    },
+    {
+     "label": "County of Hawaiʻi — emergency management",
+     "url": "https://www.hawaiicounty.gov/departments/civil-defense"
+    }
+   ]
+  },
+  "relocationFit": [
+   "remote workers",
+   "tropical-ag researchers"
+  ],
+  "travelFit": [
+   "volcanoes",
+   "Mauna Kea stargazing",
+   "waterfalls"
+  ],
+  "whoWouldLove": "Rainforest people who enjoy steady warmth and don't mind humidity.",
+  "whoMightNot": "Sun-chasers seeking dry summers; mold-sensitive residents.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Hilo feels like living inside a warm green cloud. The northeast trades ride up Mauna Kea and Mauna Loa and unload almost daily, so the town is lush, mild, and among the wettest in the United States — orchids and waterfalls everywhere, the summit snows hidden far above the inversion.",
+  "seasons": {
+   "winter": "Barely cooler than summer — afternoons near 27°C, mild nights near 18°C, and the wettest stretch of a very wet year as winter fronts add to the trades.",
+   "spring": "Warm and green with frequent showers — afternoons near 27°C, the rain easing only slightly between bursts, and the windward slopes perpetually misted.",
+   "summer": "Warm, humid, and a touch drier than winter — afternoons near 28°C, balmy nights, and trade-shower rhythm broken by the occasional Kona reversal. Hurricanes are rare but watched.",
+   "autumn": "Warm and wet again as the rainfall peaks — afternoons near 27°C, heavy showers off the trades, and steep watersheds primed for flash flooding."
+  },
+  "travelerFit": "Visitors come for Hawaiʻi Volcanoes National Park, Mauna Kea's summit observatories, waterfalls, and the lush windward coast.",
+  "residentFit": "It rewards rain-loving, garden-minded people who want a genuinely tropical, unhurried life away from resort Hawaiʻi.",
+  "texture": "A warm, gentle climate with real hazards: the main things to weigh are relentless rain and gray skies, flash flooding from steep watersheds, and tsunami and volcanic exposure."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Hilo International",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "NWS Honolulu — Hawaiʻi climate summaries",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/hfo/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer nights; possible shift in trade-wind frequency; heavier extreme rain events.",
+   "outlook2100": "Coastal groundwater and reef stress; uncertain trade regime.",
+   "keyShifts": [
+    {
+     "variable": "Extreme rainfall",
+     "direction": "up"
+    },
+    {
+     "variable": "Coral bleaching stress",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation diversity on-island provides migration space for ecosystems."
+  },
+  "deepSections": [
+   {
+    "id": "hilo-trades",
+    "title": "Trade-wind regime and the trade-wind inversion",
+    "paragraphs": [
+     "The subtropical high over the central Pacific feeds persistent northeasterly trades. A climatological inversion a few thousand feet above the sea surface caps convection over the ocean but breaks on windward slopes, allowing deep clouds to form. That is why rainfall concentrates on the northeast coast while leeward areas sit in subsidence.",
+     "When the inversion weakens — during some El Niño winters or Kona lows — moisture penetrates higher and rainfall patterns flip temporarily, producing multi-day warm rains that stress flood control."
+    ]
+   },
+   {
+    "id": "hilo-island-mountain",
+    "title": "From sea level to Mauna Kea in one afternoon",
+    "paragraphs": [
+     "A road from Hilo to the Mauna Kea visitor station climbs through cloud forest, subalpine shrubland, and alpine desert in under two hours of driving — one of the planet’s steepest climate gradients. Summit mean temperatures are below freezing in winter; Hilo remains in tropical air.",
+     "This vertical stacking makes Hawaiʻi Island a natural laboratory for lapse-rate studies, inversion height, and astronomical seeing — the reason major observatories sit above the cloud deck."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Hilo’s climate is trade-wind orographic rain on a high volcanic island. Moist northeasterlies lift on Mauna Kea and Mauna Loa and can drop more than three metres of warm rain in a year, while Kona, on the same island, may receive an order of magnitude less. The trade inversion then caps the moisture, so a drive to the summits crosses into dry cold. Hilo Bay’s shape also amplifies tsunamis, a coastal hazard folded into the same topography. Nearby Puna is wet too, without the same urban bay. The windward/leeward asymmetry is the whole Hawaiian climate lesson, and Hilo is its rain-soaked textbook page.",
+  "history": [
+   "Early on the morning of 1 April 1946, people in Hilo noticed that the sea in the bay had drained away, leaving fish flopping on the exposed reef. Some walked out to look. Then the first wave came. An earthquake in the Aleutian Islands, some 3,800 km to the north, had sent a tsunami racing across the Pacific, and it struck Hilo with waves up to 8 m high, smashing the waterfront and killing 96 people in the town. Up the coast at Laupāhoehoe, the sea swept away a seaside school, killing 16 children and 5 teachers. Because it was April Fool's Day, some people who heard warnings thought they were a joke. The disaster led to the creation of the Pacific Tsunami Warning Center three years later.",
+   "Hilo Bay was the heart of a rich Hawaiian district of taro fields, fishponds and villages, nourished by the rain that falls on the windward slopes of Mauna Kea and Mauna Loa. According to tradition, the young Kamehameha came here and overturned the Naha Stone, a huge rock that legend said only the future unifier of the islands could move; he went on to conquer all the Hawaiian Islands by 1810. American missionaries arrived in the 1820s, and in the late 1830s the preacher Titus Coan led a great religious revival in Hilo, baptising more than 1,700 people on a single day in 1838. In 1880 a lava flow from Mauna Loa began creeping toward the town, and it was still advancing the next summer when Princess Ruth Keʻelikōlani made offerings to Pele, the volcano goddess, at its edge. Within days, the flow stopped.",
+   "Sugar plantations spread across the windward coast in the nineteenth century, and workers came from China, Japan, Portugal, Puerto Rico, Korea and the Philippines, giving Hilo the rich mix of cultures it still has. Hilo grew into a busy port and railway town. Then, on 23 May 1960, another tsunami, this time from a giant earthquake in Chile, struck the town and killed 61 people. Afterwards the city moved its downtown back from the shore and turned the waterfront into parks. The sugar mills closed in the 1990s, but Hilo has found a new role as the base for the observatories on Mauna Kea and as the home of the Merrie Monarch Festival, the world's most important hula competition."
+  ],
+  "deepTitle": "Rain, lava, waves",
+  "deep": [
+   "A clock on a pole near the waterfront still stands with its hands stopped at 1:04, the moment the 1960 tsunami struck Hilo. The waves wrecked the Waiākea neighbourhood near the bay, which had been rebuilt after 1946, and this time the town decided not to rebuild in the danger zone. The Pacific Tsunami Museum in downtown Hilo tells the stories of the survivors and teaches visitors how to recognise the warning signs.",
+   "Banyan Drive, a road along the Waiākea peninsula, is lined with giant banyan trees planted by famous visitors in the 1930s and later. Babe Ruth, Amelia Earhart, Franklin Roosevelt and Cecil B. DeMille were among those who planted trees, each one marked with a plaque bearing the planter's name. Earhart planted hers in 1935, shortly before her historic solo flight from Hawaii to California.",
+   "The summit of Mauna Kea, more than 4,200 m above sea level and above most of the clouds and moisture in the atmosphere, is one of the best places on earth to study the stars, and since the late 1960s more than a dozen observatories have been built there. For many Native Hawaiians, the mountain is sacred, the home of gods and ancestors, and plans for a giant new telescope in 2019 led to months of protests by people who called themselves protectors of the mountain.",
+   "The Merrie Monarch Festival, named after King David Kalākaua, who revived hula in the nineteenth century after missionaries had suppressed it, began in Hilo in 1963 to boost the town's economy after the sugar decline and the 1960 tsunami. It became a hula competition in 1971 and is now the most prestigious hula event in the world, broadcast live across Hawaii every spring. Hilo, one of the wettest cities in the United States, also boasts lush gardens, waterfalls and orchid farms nourished by its rain."
+  ]
+ },
+ "hero": {
+  "file": "Rainbow Falls, Hilo (504333) (23502996901).jpg",
+  "alt": "Rainbow Falls in the wet windward country above Hilo Bay",
+  "focusY": 28
+ }
+}

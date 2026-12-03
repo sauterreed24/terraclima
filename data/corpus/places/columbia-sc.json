@@ -1,0 +1,247 @@
+{
+ "id": "columbia-sc",
+ "group": "usa-6",
+ "place": {
+  "id": "columbia-sc",
+  "tier": "C",
+  "country": "USA",
+  "region": "South Carolina",
+  "municipality": "Columbia",
+  "name": "Columbia (Fall Line)",
+  "lat": 34.0007,
+  "lon": -81.0348,
+  "elevationM": 94,
+  "reliefContext": "Congaree River at the Sandhills–coastal plain transition; inland heat pool west of maritime moderation.",
+  "biome": "Pine savanna and bottomland hardwood",
+  "koppen": "Cfa",
+  "archetypes": [
+   "river-valley-moderation",
+   "urban-heat-contrast",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "river-moderation",
+   "hurricane-track",
+   "continentality"
+  ],
+  "summaryShort": "State capital in the humid subtropical belt — summer heat indices among the South’s more oppressive without ocean breeze.",
+  "summaryImmersive": "Columbia sits on the fall line of South Carolina, where the Piedmont drops to the sandy coastal plain and the Congaree River begins. It is too far inland for the sea breeze, so summer is hotter than on the coast: afternoons average about 33°C and nights about 21°C. Winter is mild, with afternoons near 15°C, but cold snaps are sharper than in Charleston and nights average about 2°C. About 1260 mm of rain falls in a year, most heavily in June and July. Heat and humidity from June to September are the main things to weigh, along with river flooding and the inland effects of hurricanes.",
+  "whyDistinct": "Inland position at low elevation in the Southeast heat-pool regime.",
+  "climate": {
+   "tempHighC": [
+    13,
+    15,
+    20,
+    25,
+    29,
+    33,
+    35,
+    34,
+    31,
+    25,
+    19,
+    14
+   ],
+   "tempLowC": [
+    2,
+    4,
+    8,
+    12,
+    17,
+    21,
+    23,
+    22,
+    19,
+    12,
+    6,
+    4
+   ],
+   "precipMm": [
+    95,
+    90,
+    110,
+    85,
+    90,
+    115,
+    130,
+    120,
+    100,
+    80,
+    85,
+    100
+   ],
+   "annualPrecipMm": 1200,
+   "frostFreeDays": 240,
+   "hardinessZone": "8a"
+  },
+  "soil": {
+   "texture": "Sandy loam on coastal plain",
+   "drainage": "moderate",
+   "phRange": [
+    5,
+    6.5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 72,
+   "hardinessZone": "8a",
+   "growsWell": [
+    "Azaleas",
+    "Dogwood",
+    "Warm-season turf"
+   ],
+   "tricky": [
+    "Cool-season lawns in summer"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 22,
+   "microclimateUniqueness": 46,
+   "comfort": 54,
+   "resilience": 48,
+   "growability": 72,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "government workers",
+   "families"
+  ],
+  "travelFit": [
+   "Congaree NP",
+   "college sports"
+  ],
+  "whoWouldLove": "Southern city life with real winter light.",
+  "whoMightNot": "Dry-climate or cool-summer seekers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Columbia",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Columbia feels like the place where Carolina heat has nowhere left to go. At the fall line, where the Piedmont drops to the sandhills and coastal plain, it is too far inland for the sea breeze and too low for mountain relief, so July afternoons hover near 33°C under heavy humidity and thunderstorms; winters are short and mild, with frosty nights but rare snow.",
+  "seasons": {
+   "winter": "Brief and mild, with afternoons near 15°C and frosty nights near 2°C. Snow is rare; the occasional ice storm is the true winter hazard for the pines.",
+   "spring": "Warm early. Azaleas and dogwoods bloom in March, pine pollen coats everything in April, and afternoons average 25°C before the humidity sets in.",
+   "summer": "The city's reputation is earned: about 33°C by day in thick humidity, with nights near 21°C. Afternoon thunderstorms bring a short reprieve, then the steam returns.",
+   "autumn": "September stays hot, and tropical systems occasionally reach this far inland. By late October the air dries, and autumn afternoons average about 25°C."
+  },
+  "travelerFit": "Visitors come for Congaree National Park's floodplain forest, the rivers that meet in the city, and university football weekends in autumn.",
+  "residentFit": "A practical choice for people working in state government, the university or Fort Jackson, who want modest costs and a short winter and can stay indoors through July afternoons.",
+  "texture": "Summer heat and humidity are the cost of an inland, low-lying site. Flooding is the hazard: the October 2015 rains broke dams and flooded neighborhoods across the city."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Columbia Metro AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "More dangerous heat indices.",
+   "outlook2100": "Heavier convective rain.",
+   "keyShifts": [
+    {
+     "variable": "Humid heat",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Urban tree cover is a health intervention."
+  }
+ },
+ "history": {
+  "why": "Columbia sits at the fall line, inland enough to lose Charleston’s sea breeze and low enough to keep a long, oppressive summer. The Congaree, Broad, and Saluda join here; floodplain forests stay a little milder at night while the sandhills and pavement cook. Tropical remnants still arrive as inland rain and wind. Winters are short with occasional freezes that the coast often misses. It is the South Carolina heat pool, a Cfa capital without a beach to moderate the afternoons.",
+  "immersive": "July in Columbia is a weight. Afternoons near 33 °C, dew points that make shade only a partial relief, and thunderstorms that crack over the Congaree then leave the air unreset. Live oaks and pines hold older streets; the sandhill edges feel hotter and brighter. Winter light is the gift: camellias, a rare ice storm, nights near 1 °C. You smell river mud, hot pine, and, after a summer rain, steam off asphalt. Congaree National Park’s old-growth bottoms, about 30 km southeast, are a different climate—more mosquito, more shade, the same humidity. The city is inland on purpose. The weather agrees.",
+  "feel": "Columbia feels like a Southern capital with no escape from the heat. It sits at the fall line, where the rolling Piedmont drops to the coastal plain, far enough from the ocean to miss its cooling breezes, and its summers are long, steamy and famously hot — the city's slogan is Famously Hot. Springs are lush and colourful, autumns warm and long, and winters short and mild, with only the occasional dusting of snow.",
+  "seasons": {
+   "winter": "Short and mild — afternoons near 15°C, nights around 2°C, and a mix of grey, rainy days and bright, cool ones. Frost is common on clear nights, and snow or ice comes perhaps once a winter, causing chaos. Camellias bloom in the gardens.",
+   "spring": "Warm and blooming — afternoons rising from about 20°C in March to 30°C by late May, azaleas and dogwoods in full colour by early April, and pollen coating cars in yellow dust. Strong thunderstorms and occasional tornadoes roll through.",
+   "summer": "Long, hot and humid — afternoons near 33°C and often above 37°C, nights around 21°C, and humidity that makes the heat index soar. Afternoon thunderstorms bring brief relief, and people head for the lakes and rivers or stay in the air conditioning.",
+   "autumn": "Warm and slow to cool — September is still hot, but by November afternoons ease to about 20°C, the humidity drops, and the leaves turn colour late in the season. Football Saturdays at the university fill the city."
+  },
+  "travelerFit": "Visitors come for Congaree National Park, with its giant old-growth trees and synchronous fireflies, University of South Carolina football, the State House, and kayaking and tubing on the city's three rivers.",
+  "residentFit": "It suits government and university workers, military families from Fort Jackson and young families who want an affordable Southern city, and who can handle long, sweltering summers.",
+  "contrasts": [
+   {
+    "label": "Charleston (≈170 km SE, on the coast)",
+    "note": "Down on the coast, sea breezes keep summer afternoons a couple of degrees cooler and winter nights milder."
+   },
+   {
+    "label": "Greenville (≈150 km NW, ≈220 m higher)",
+    "note": "Up in the Piedmont near the mountains, Greenville is a little cooler in summer and gets more winter snow."
+   }
+  ],
+  "history": [
+   "On the night of 17 February 1865, the day General Sherman's army entered Columbia, fire swept through the city. By morning about a third of it lay in ashes, including much of the business district. Who started the fire has been argued ever since. Confederate defenders had piled cotton bales in the streets and some had been set alight before they left; Union soldiers, many of them drunk on liquor found in the city, set other fires; and a strong wind spread the flames. Sherman blamed the retreating Confederates, and Southerners blamed Sherman. Columbia had been a symbol of secession: in December 1860 the convention that voted to take South Carolina out of the Union had first met here, before an outbreak of smallpox moved it to Charleston.",
+   "The Congaree people lived along the river that bears their name before disease and colonial wars scattered them in the early 1700s. In 1786 the state legislature decided to move the capital inland from Charleston to a central location, closer to the growing upcountry, and laid out a new city on a hill above the Congaree River, one of the first planned capitals in the United States. George Washington visited in 1791. The University of South Carolina, founded in 1801, grew up beside the state house, and the city became the centre of the state's government and education.",
+   "After the war, Columbia rebuilt and became a textile mill town as well as a capital. Woodrow Wilson spent part of his boyhood here, and the city later became a centre of the civil rights movement in South Carolina. Fort Jackson, established in 1917, became the largest training base for new soldiers in the US Army. In October 2015 record rainfall caused catastrophic flooding across the city, breaking dams and washing out roads. Today Columbia is a government, university and military city, gateway to the old-growth forests of Congaree National Park."
+  ],
+  "deepTitle": "Famously hot",
+  "deep": [
+   "Congaree National Park, southeast of the city, protects the largest remaining old-growth bottomland hardwood forest in the southeastern United States. Its giant loblolly pines, bald cypresses and oaks are among the tallest trees in eastern North America, and the forest floods regularly from the Congaree River. In late spring, synchronous fireflies flash in unison in the swampy woods.",
+   "The State House, begun before the Civil War, was still under construction when Sherman's troops shelled it from across the river in 1865; bronze stars on its western wall mark where the cannonballs struck. It was finally completed in 1907. The Confederate flag, which flew on the State House dome and later on its grounds for decades, was removed in 2015 after the Charleston church shooting.",
+   "Fort Jackson, on the edge of the city, trains about half of all soldiers entering the US Army and more than half of all women. It was founded during the First World War and named after Andrew Jackson, who was born in the Carolinas. The base is one of the largest employers in the region.",
+   "Columbia's heat is partly a matter of geography: it is far enough inland to miss the sea breeze, and low enough to escape the cooling of the mountains. The city adopted Famously Hot as a tourism slogan in the 2000s, embracing a reputation it could not escape."
+  ]
+ },
+ "hero": {
+  "file": "Congaree River, South Carolina.jpg",
+  "alt": "Congaree River and Columbia skyline beyond a lush summer treeline"
+ }
+}

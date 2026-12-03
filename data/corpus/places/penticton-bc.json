@@ -1,0 +1,301 @@
+{
+ "id": "penticton-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "penticton-bc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Penticton",
+  "name": "Penticton (South Okanagan)",
+  "lat": 49.4952,
+  "lon": -119.5935,
+  "elevationM": 344,
+  "reliefContext": "Isthmus between Skaha and Okanagan Lakes in the deep Okanagan rain-shadow valley.",
+  "biome": "Interior ponderosa-bunchgrass",
+  "koppen": "BSk / Dfb margin",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "orchard-valley",
+   "lake-moderated",
+   "mediterranean-pocket"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "lake-effect",
+   "river-moderation"
+  ],
+  "summaryShort": "Canada's only desert-adjacent fruit region — hot dry summers, two big lakes, and a full four-season climate.",
+  "summaryImmersive": "Penticton lies on a strip of land between Okanagan Lake and Skaha Lake, in one of the driest valleys in Canada. The Coast and Cascade ranges take most of the Pacific rain, and only about 340 mm of precipitation falls in a year. Summer is hot and sunny, with afternoons near 28°C and nights near 13°C. The two lakes soften winter, when afternoons average about 3°C, nights about −3°C and only about 55 cm of snow falls. That mildness is what allows peaches, apricots and wine grapes at 49° north. The hillsides are ponderosa pine and sagebrush. Wildfire and smoke are the serious summer risks.",
+  "whyDistinct": "Interior rain-shadow produces true semi-desert conditions; deep lakes moderate and extend the growing season; the combination is unique north of the US border.",
+  "climate": {
+   "tempHighC": [
+    0.2,
+    3.6,
+    9.4,
+    15.1,
+    20.6,
+    24.7,
+    28.4,
+    28.1,
+    22.6,
+    13.8,
+    5.4,
+    0.1
+   ],
+   "tempLowC": [
+    -5.4,
+    -3.8,
+    -0.9,
+    2.6,
+    6.8,
+    10.4,
+    12.8,
+    12.4,
+    8.1,
+    3.1,
+    -1.6,
+    -5.1
+   ],
+   "precipMm": [
+    24,
+    18,
+    20,
+    22,
+    34,
+    38,
+    26,
+    26,
+    22,
+    20,
+    24,
+    28
+   ],
+   "snowCm": [
+    18,
+    8,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    20
+   ],
+   "humidity": [
+    80,
+    72,
+    60,
+    50,
+    48,
+    48,
+    42,
+    44,
+    52,
+    64,
+    76,
+    82
+   ],
+   "sunshinePct": [
+    25,
+    38,
+    52,
+    62,
+    68,
+    70,
+    80,
+    78,
+    68,
+    48,
+    28,
+    22
+   ],
+   "annualPrecipMm": 302,
+   "frostFreeDays": 175,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Silt loam over glaciolacustrine sediment",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    7.6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 84,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Wine grapes",
+    "Peaches",
+    "Apples",
+    "Apricots",
+    "Cherries"
+   ],
+   "tricky": [
+    "Humidity lovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "2003, 2023 severe seasons."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 24,
+   "microclimateUniqueness": 74,
+   "comfort": 72,
+   "resilience": 48,
+   "growability": 84,
+   "tradeoff": 44
+  },
+  "relocationFit": [
+   "winemakers",
+   "orchardists",
+   "retirees"
+  ],
+  "travelFit": [
+   "wine trail",
+   "beaches"
+  ],
+  "whoWouldLove": "Sun-desiring Canadians.",
+  "whoMightNot": "Fire-averse.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 58,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Penticton",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Penticton feels like a desert town between two lakes: on the isthmus between Okanagan and Skaha lakes, deep in the valley's rain shadow, summers are hot and dry, the lakes soften the winters, and vineyards and orchards climb the benches above town.",
+  "seasons": {
+   "winter": "Gray and mild for the interior, with afternoons near 3°C and nights near −3°C. Snow in town is light; Apex Mountain above has the skiing.",
+   "spring": "Blossom moves up the benches through April, and afternoons average 16°C. The lakes are still cold, and the hills are briefly green.",
+   "summer": "Beach season on two lakes: hot, dry afternoons near 28°C, nights near 13°C, and people floating down the channel between Okanagan and Skaha lakes.",
+   "autumn": "Harvest on the Naramata Bench. Afternoons average 15°C, mornings are crisp, and the valley cloud returns in November."
+  },
+  "travelerFit": "Visitors come for the beaches, the wineries of the Naramata Bench, cycling on the Kettle Valley Rail Trail, and rock climbing at the Skaha Bluffs.",
+  "residentFit": "It attracts retirees, growers and winemakers. Winters are easy by Canadian standards; work is seasonal and housing is tight.",
+  "texture": "Fire season is the main risk. Blazes on the surrounding hills have forced evacuations in several recent summers, and smoke can sit in the valley for weeks."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Penticton 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "BCMAF terroir reports",
+    "kind": "other"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer summers; more fire smoke; wine region expanding.",
+   "outlook2100": "Heat stress on orchards.",
+   "keyShifts": [
+    {
+     "variable": "Fire smoke",
+     "direction": "up"
+    },
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Exceptional soils and water access buffer agriculture."
+  }
+ },
+ "history": {
+  "why": "Penticton occupies the isthmus between Okanagan and Skaha lakes in a deep Interior rain shadow. Two large lakes store heat and blunt winter; the valley's aridity produces ponderosa, sage, and a summer that can feel Southwestern at 49°N. Osoyoos is hotter and drier still; Kelowna is bigger and less desert-edged. The combination of lake mass and rain-shadow drought is the whole mechanism. Without the lakes this would be a cold desert steppe. Without the rain shadow it would not ripen wine grapes.",
+  "immersive": "On the channel between the lakes, summer is beach towels, irrigation hiss, and a heat that collects on the asphalt before the water knocks it back at night. Hillsides are open ponderosa and bunchgrass, not coastal forest. Winter is short, grey, and lake-moderated, with the occasional cold snap that tests the tender fruit. The town is a service grid on an isthmus, not a hidden village. Smoke in late summer can erase the hills that the climate otherwise puts on display.",
+  "feel": "Penticton feels like a beach town in the middle of the mountains. It sits on a narrow strip of land between two lakes, Okanagan to the north and Skaha to the south, with dry, sage-covered hills rising on either side and vineyards and orchards on the benches. Summers are hot, sunny and long, made for floating the channel between the lakes, while winters are cold, cloudy and quiet. The town's name comes from a Syilx word for a place to stay forever.",
+  "seasons": {
+   "winter": "Cold, grey and quiet — afternoons near 3°C, nights a few degrees below freezing, and long spells of low cloud trapped in the valley by inversions, while the ski hill at Apex Mountain above sits in brilliant sunshine. Light snow comes and goes, and the lakes stay open.",
+   "spring": "Fresh and blossoming — afternoons warming from about 11°C in March to 22°C by late May, orchards and vineyards waking up, and hillsides dotted with yellow balsamroot flowers. Showers are brief, and the beaches begin to fill by late May.",
+   "summer": "Hot, dry and sunny — afternoons near 30°C and often well above 35°C, nights cooling to about 14°C, and very little rain. Thousands of people float down the channel between the lakes on inner tubes, the beaches are packed, and peaches ripen for the August peach festival. Wildfire smoke can fill the valley.",
+   "autumn": "Harvest season — September afternoons near 23°C, warm enough for the beach, as grapes are picked on the Naramata Bench and the fall wine festival fills the valley in early October. By November afternoons cool to about 7°C, and the first valley fog and grey skies of winter settle in."
+  },
+  "travelerFit": "Visitors come for the beaches on two lakes, floating the channel between them on inner tubes, the wineries of the Naramata Bench, the Ironman-style triathlons and rock climbing at Skaha Bluffs.",
+  "contrasts": [
+   {
+    "label": "Apex Mountain (≈20 km W, ≈1,500 m higher)",
+    "note": "Up at the ski resort, winters are snowy and sunny above the valley's inversion clouds, and summers run far cooler."
+   },
+   {
+    "label": "Osoyoos (≈50 km S)",
+    "note": "At the southern end of the valley, in Canada's pocket desert, summers are hotter and drier still."
+   }
+  ],
+  "history": [
+   "In March 1955 a team of amateur hockey players from Penticton, the Vees — named after the Okanagan's peach varieties, the Valiant, Vedette and Veteran — travelled to West Germany to represent Canada at the World Ice Hockey Championship. The Soviet Union had shocked Canada by winning the previous year's tournament, and the nation was desperate for revenge. In the final game, the Vees, led by the Warwick brothers, beat the Soviets 5–0. Back home, Canadians who had listened on the radio celebrated in the streets, and the team returned to a heroes' welcome in Penticton. It remains one of the most celebrated wins in the history of Canadian hockey.",
+   "The Syilx, or Okanagan, people called this place snpintktn, a place where people lived year-round, because fish, game, roots and berries were so plentiful between the two lakes. The Penticton Indian Band still lives on its reserve just southwest of the city. In the 1860s an Irish rancher named Thomas Ellis built a cattle empire that covered much of the southern Okanagan. In 1905 his estate was sold and subdivided into irrigated orchard lots, and in the early twentieth century Penticton became the headquarters of the Kettle Valley Railway, which linked the Okanagan to the coast and the Kootenays.",
+   "Sternwheelers once carried passengers and fruit up and down Okanagan Lake, and the last of them, the SS Sicamous, built in 1914, is now beached on the shore at Penticton as a museum. After the Second World War, highways replaced the railways and the lake boats, and Penticton became a resort town, famous for its beaches, its peach festival and, from 1983 to 2012, the Ironman Canada triathlon. Today the vineyards of the Naramata Bench, just north of the city, are among the best in Canada."
+  ],
+  "deepTitle": "Peaches and Vees",
+  "deep": [
+   "The Penticton Vees' victory in 1955 is still celebrated as one of the great moments in Canadian hockey history. The team was a senior amateur club made up of local players and a few veterans, and they had won the Allan Cup, the national senior championship, to earn the right to represent Canada. The final game was played in Krefeld, West Germany, before a crowd that included many Canadian soldiers stationed in Europe.",
+   "The SS Sicamous was one of the largest sternwheelers on the inland lakes of British Columbia, with elegant cabins, a dining room and a promenade deck. It carried passengers, mail and fruit until 1936, when roads and railways made it obsolete. The city of Penticton bought it in 1949 for one dollar and has restored it as a heritage museum.",
+   "Every summer thousands of people float down the Okanagan River Channel, a straightened stretch of the river between Okanagan and Skaha lakes, on inner tubes and air mattresses. The trip takes a couple of hours, and buses carry the floaters back to the start. The channel was built in the 1950s for flood control, replacing the winding natural river.",
+   "The Naramata Bench, a strip of vineyards and orchards on the eastern shore of Okanagan Lake, has some of the most celebrated wineries in British Columbia. Its hot, dry summers, cool nights and long autumns allow grapes to ripen fully while keeping their acidity, and its lake views draw visitors from around the world."
+  ]
+ },
+ "hero": {
+  "file": "Penticton Okanagan Beach Lakeshore.jpg",
+  "alt": "Lakeshore Drive and Okanagan Beach lit up at dusk on Okanagan Lake, Penticton, British Columbia"
+ }
+}

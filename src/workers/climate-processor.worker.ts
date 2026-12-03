@@ -18,9 +18,11 @@ import { PLACES } from "../data/places";
 // The worker keeps its own copy of the atlas. In depth chapter text reaches
 // search only once the profile-field files arrive (as on the page), so fetch
 // them here too; searches before that match without it.
-const chaptersIndexed = import("../data/profile-extras/registry")
+const chaptersLoad = import("../data/profile-extras/registry")
   .then(m => m.loadProfileExtrasFor(PLACES))
   .catch(() => false);
+// Capped like the page's own wait (4 s): a stalled download must not hold a search.
+const chaptersIndexed = Promise.race([chaptersLoad, new Promise<boolean>(resolve => setTimeout(() => resolve(false), 4000))]);
 
 // `self` is typed via the DOM lib here; cast to the minimal worker surface we
 // use so we don't have to add the "webworker" lib (which would clash with DOM

@@ -270,7 +270,7 @@ describe("rankPlaces — sunniest-winters", () => {
     const ranked = rankPlaces("sunniest-winters", [gray, missing, bright]);
 
     expect(ranked.map(r => r.place.id)).toEqual(["bright-winter", "gray-winter", "missing-winter-sun"]);
-    expect(ranked[0]!.note).toBe("Winter sunshine ~82% of possible (station record)");
+    expect(ranked[0]!.note).toBe("Winter sunshine ~82% of possible (editor’s figure, no station cited)");
     expect(ranked[2]!.note).toBe("Winter sunshine unavailable");
   });
 

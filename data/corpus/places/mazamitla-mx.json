@@ -1,0 +1,334 @@
+{
+ "id": "mazamitla-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "mazamitla-mx",
+  "tier": "B",
+  "country": "Mexico",
+  "region": "Jalisco",
+  "municipality": "Mazamitla",
+  "name": "Mazamitla",
+  "lat": 19.9158,
+  "lon": -103.0244,
+  "elevationM": 2220,
+  "reliefContext": "Sierra del Tigre highland pine-oak.",
+  "biome": "Pine-oak",
+  "koppen": "Cwb",
+  "archetypes": [
+   "eternal-spring-highland",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "Jalisco's 'little Switzerland' — a pine-forest mountain refuge with cool mild weather year-round.",
+  "summaryImmersive": "Mazamitla sits at 2220 m in the pine and oak forest of the Sierra del Tigre, south of Lake Chapala. It is cool for Mexico in every season. Winter afternoons reach about 23°C, and nights fall to about 5°C and sometimes to freezing. May is the warmest month, near 29°C. Then the rains arrive, and July and August alone bring about 400 mm of the year's 900 mm, with cool, cloudy afternoons. Houses have fireplaces and people use them. The town fills at weekends with visitors from Guadalajara, about two hours away, who come for wooden cabins and cold nights.",
+  "whyDistinct": "Elevation-driven cool climate on a subtropical latitude.",
+  "climate": {
+   "tempHighC": [
+    18.4,
+    19.8,
+    22.1,
+    23.6,
+    23.8,
+    21.2,
+    20.2,
+    20.1,
+    19.8,
+    19.8,
+    19.1,
+    18.2
+   ],
+   "tempLowC": [
+    4.1,
+    5.2,
+    7.6,
+    9.6,
+    10.9,
+    12,
+    11.6,
+    11.4,
+    11.4,
+    9.1,
+    6.4,
+    4.2
+   ],
+   "precipMm": [
+    12,
+    6,
+    6,
+    14,
+    48,
+    198,
+    252,
+    236,
+    198,
+    62,
+    18,
+    10
+   ],
+   "sunshinePct": [
+    62,
+    64,
+    66,
+    68,
+    66,
+    56,
+    58,
+    60,
+    58,
+    62,
+    64,
+    62
+   ],
+   "humidity": [
+    60,
+    58,
+    55,
+    58,
+    68,
+    82,
+    85,
+    84,
+    80,
+    65,
+    58,
+    55
+   ],
+   "annualPrecipMm": 1060,
+   "frostFreeDays": 300,
+   "hardinessZone": "9b equiv."
+  },
+  "soil": {
+   "texture": "Andisol",
+   "drainage": "good",
+   "phRange": [
+    5.6,
+    6.5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 70,
+   "growsWell": [
+    "Apples",
+    "Pears",
+    "Stone fruit"
+   ],
+   "tricky": [
+    "Tropical crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 78,
+   "microclimateUniqueness": 68,
+   "comfort": 78,
+   "resilience": 62,
+   "growability": 70,
+   "tradeoff": 36
+  },
+  "liveSignals": {
+   "costPressure": 46,
+   "accessFriction": 50,
+   "note": "Cool forest comfort is strong, but it is a small tourism/cabin market with limited services, weekend traffic, road exposure, and forest-fire homework.",
+   "sources": [
+    {
+     "label": "INEGI - Mazamitla municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "Gobierno de Jalisco - municipal services context",
+     "url": "https://www.jalisco.gob.mx/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "cool mountain retreat"
+  ],
+  "travelFit": [
+   "cabin tourism"
+  ],
+  "whoWouldLove": "Pine-forest travelers.",
+  "whoMightNot": "Heat-seekers.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Mazamitla",
+    "role": "town",
+    "population": "~14,000",
+    "note": "The cabin-town anchor for the Sierra del Tigre climate."
+   },
+   {
+    "name": "La Estacada",
+    "role": "village",
+    "note": "A smaller forest-edge reference point for slope, road, and shade exposure."
+   },
+   {
+    "name": "Valle de Juarez",
+    "role": "town",
+    "note": "Nearby lower valley contrast with warmer and more agricultural conditions."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Sierra del Tigre forest roads",
+    "kind": "trail",
+    "season": "dry season",
+    "note": "The cool pine climate is easiest to feel on shaded ridges."
+   },
+   {
+    "label": "Cascada El Salto",
+    "kind": "water",
+    "season": "wet season",
+    "note": "A compact read on summer rainfall and canyon drainage."
+   },
+   {
+    "label": "Cabin belt scouting",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "The practical live-here question is which forest pocket has sun, road access, and drainage."
+   },
+   {
+    "label": "Town center weekend market",
+    "kind": "food-drink",
+    "season": "weekends",
+    "note": "Shows the resort pressure and services behind the climate appeal."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Mazamitla feels like Jalisco's little Switzerland — 2220 m in the Sierra del Tigre where pine scent, cool evenings, and mist after storms make sweater weather normal even when the lowlands swelter.",
+  "seasons": {
+   "winter": "Cool and dry — afternoons near 18°C, nights near 4°C and sometimes approaching freezing, cabin fireplaces lit, and forest quiet between weekend visitors.",
+   "spring": "Dry and bright — afternoons climbing through the low 20s, the last comfortable window before monsoon humidity arrives.",
+   "summer": "Wet and green — afternoon storms, humidity often above 80%, Cascada El Salto running full, and afternoons that rarely exceed 22°C even at peak sun.",
+   "autumn": "Crisp return to dry clarity — rains tapering in October, cabin-belt scouting season, and terrace evenings that confirm why the resort nickname stuck."
+  },
+  "travelerFit": "Visitors come for Sierra del Tigre forest roads, cabin tourism, Cascada El Salto, and cool mountain air an easy drive from hot Jalisco valleys.",
+  "residentFit": "It rewards cool mountain retreat seekers who want outdoor life without lowland heat — if they accept limited services, weekend traffic, and forest-fire homework on cabin lots.",
+  "texture": "Improbable cool comfort at a subtropical latitude — the main things to weigh are cabin drainage after rain, defensible space on forest-edge lots, and tourism-driven weekend congestion."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN/CONAGUA climate data bank — Jalisco highland stations",
+    "kind": "smn",
+    "url": "https://www.gob.mx/smn/acciones-y-programas/banco-nacional-de-datos-climatologicos-del-smn"
+   },
+   {
+    "label": "INEGI digital map — Sierra del Tigre relief",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/app/mapas/"
+   },
+   {
+    "label": "CONAFOR forest and fire context",
+    "kind": "other",
+    "url": "https://www.gob.mx/conafor"
+   }
+  ],
+  "confidenceNotes": "This moderate-confidence profile is grounded in SMN/CONAGUA and INEGI Sierra del Tigre context; shade, access, and forest-fire exposure vary sharply between cabin pockets.",
+  "climateChange": {
+   "outlook2050": "Warmer.",
+   "outlook2100": "Warmer.",
+   "keyShifts": [
+    {
+     "variable": "Temperature",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation protects."
+  },
+  "deepSections": [
+   {
+    "id": "mazamitla-sierra-tigre-cool",
+    "title": "Sierra del Tigre coolness at a subtropical latitude",
+    "paragraphs": [
+     "Mazamitla stands at about 2220 m in the Sierra del Tigre, south of Lake Chapala. The road up from the lake climbs roughly 700 m into pine and oak forest. Evenings call for a sweater in every month, and winter mornings are near 4°C.",
+     "Height keeps the afternoons mild. The warmest month, May, averages 29°C, and by July, with the rains under way, afternoons are down to 24 to 25°C. About 730 mm falls from June to September, mostly in afternoon storms, and mist hangs in the pines afterwards."
+    ]
+   },
+   {
+    "id": "mazamitla-forest-cabin-tradeoffs",
+    "title": "Cabins in the pines: damp, fire and weekend traffic",
+    "paragraphs": [
+     "The forest shade that keeps a cabin cool also keeps it damp. Lots under dense pines dry slowly in the rainy season, and mold and soft ground are common. March to May is dry, the pine litter is ready to burn, and fires in the sierra are a yearly risk.",
+     "Most visitors come from Guadalajara, about two hours away. The town is crowded on weekends and holidays and quiet midweek. Check the access after heavy rain, whether the lot gets morning sun, and how far the trees stand from the walls."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "At 2,220 m on a subtropical latitude, Mazamitla is a lapse-rate town: summer afternoons stay in the mid-20s °C while winter nights can approach freezing. The Sierra del Tigre pine-oak canopy shades ridges that would otherwise feel like southern Jalisco’s hotter valleys. Rainfall near 900 mm arrives mainly in summer, feeding waterfalls and also saturating cabin roads. Coolness here is not a Swiss import; it is elevation doing ordinary thermodynamic work above the Lake Chapala basin.",
+  "immersive": "Pine shade on the Sierra del Tigre ridges is the first climate fact in Mazamitla, not a slogan. At 2,220 m, summer afternoons rarely push past the mid-20s °C, and winter nights can near freezing under clear highland air. The Cwb pattern is a wet-summer, dry-winter highland: about 900 mm of rain, concentrated when afternoon storms build over the forest. Cabin belts sit in pockets where sun, drainage, and road access disagree within a few hundred metres. Valle de Juárez, not far below, is warmer and more agricultural, which is the contrast that makes the pine belt feel like a refuge rather than a postcard. Fire weather in the late dry season and saturated slopes in the wet months are the practical limits.",
+  "seasons": {
+   "winter": "Cool, dry and clear — afternoons near 23°C in the sun, but nights dropping to about 4°C, sometimes to freezing, so cabin fireplaces are lit every evening and the pine forest smells of woodsmoke. Skies are blue nearly every day.",
+   "spring": "Dry, bright and the warmest season — afternoons reaching about 28°C by April and May, the forest floor crunchy with pine needles and the risk of wildfires high. The nights stay cool, and visitors come up from Guadalajara to escape the lowland heat.",
+   "summer": "Wet, green and misty — afternoons near 25°C, nights around 12°C, and heavy rain most afternoons, with mist curling through the pines afterwards. The waterfall of El Salto runs full, wild mushrooms sprout in the forest, and the mountain roads turn muddy.",
+   "autumn": "Fresh and golden — afternoons near 24°C, the rains easing through October, and crisp, clear days and chilly nights by November, when the forest is still green and the weekenders return to their cabins."
+  },
+  "contrasts": [
+   {
+    "label": "Lake Chapala shore (≈30 km N, ≈700 m lower)",
+    "note": "Down by Mexico's largest lake, the climate is several degrees warmer, with mild winters and no frost."
+   },
+   {
+    "label": "Tamazula de Gordiano (≈35 km SW, ≈1,100 m lower)",
+    "note": "In the hot valley below the sierra, sugar cane grows in a tropical climate, with hot, humid summers far removed from Mazamitla's pine-scented chill."
+   }
+  ],
+  "history": [
+   "In 1522 a Spanish captain named Cristóbal de Olid, one of Hernán Cortés's most trusted lieutenants, led an expedition west from the newly conquered Aztec capital into the mountains of what is now southern Jalisco, where Nahua lords paid tribute to the town of Tzapotlán. The highland villages fell under Spanish control, and in 1537 a royal decree named this one San Cristóbal Mazamitla. Olid did not live to see it: in 1524 Cortés sent him to conquer Honduras, where Olid declared himself independent, and his former comrades captured him and cut off his head. The sierra he had marched through stayed quiet, forested and remote for the next four hundred years.",
+   "The name Mazamitla comes from Nahuatl and is usually translated as the place of deer and arrows, recalling its hunters. The Nahua people lived here from at least the twelfth century, on a frontier between their own lordships and the expanding Purépecha empire, which fought for control of the salt flats of the Sayula basin to the west. In the colonial era, the people of the sierra lived in adobe houses with steep roofs of wooden shingles, called tejamanil, cut from the forest, and lived by farming, logging and raising cattle.",
+   "For much of the twentieth century, Mazamitla was a small farming and timber town, reached by rough roads. As highways improved and Guadalajara boomed, its residents discovered the cool pine forests of the Sierra del Tigre, and the town became a weekend escape, with log cabins, restaurants and horseback rides. Its steep roofs, wooden balconies and pine-covered hills earned it the nickname the Switzerland of Mexico, and it was named a Pueblo Mágico in 2005. The growth has brought problems too: forest cleared for cabins, traffic jams on weekends and strains on the town's water."
+  ],
+  "deepTitle": "Mexico's Switzerland",
+  "deep": [
+   "The parish church of San Cristóbal, on Mazamitla's main square, is one of the most unusual in Mexico, with towers topped by curving, tiered roofs that give it the look of a Chinese pagoda. Its white walls and dark roofs match the rest of the town, where the town has worked to keep its houses in the traditional style.",
+   "The waterfall of El Salto, a short walk from town through the forest of the Arroyo Encantado, plunges into a pool surrounded by ferns and pines. It is at its most spectacular in the rainy season, when the stream swells with runoff from the summer storms, and almost disappears by the end of the dry season.",
+   "Mazamitla's cool climate comes from its height, about 2,200 m above sea level, in the Sierra del Tigre, a range that rises steeply from the hot valleys of southern Jalisco. The pine and oak forests catch the summer rains, and the dry winter brings cold nights with occasional frost.",
+   "The town is known for its fruit preserves and sweets, made with fruits from the surrounding orchards, and for ponche, a hot fruit punch sold on cold evenings. Its cheese, cured meats and pan de leña, bread baked in wood-fired ovens, are sold in the markets around the plaza."
+  ]
+ },
+ "hero": {
+  "file": "Parroquia de San Cristóbal, Mazamitla.jpg",
+  "alt": "The pagoda-roofed Parroquia de San Cristóbal above Mazamitla's tiled rooftops and pines, Jalisco"
+ }
+}

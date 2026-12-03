@@ -1,0 +1,388 @@
+{
+ "id": "black-mountain-nc",
+ "group": "usa-1",
+ "place": {
+  "id": "black-mountain-nc",
+  "tier": "A",
+  "country": "USA",
+  "region": "North Carolina",
+  "municipality": "Black Mountain",
+  "name": "Black Mountain & the Swannanoa Thermal Belt",
+  "lat": 35.6176,
+  "lon": -82.3217,
+  "elevationM": 700,
+  "reliefContext": "East-facing flank of the Blue Ridge, with the Black Mountains (including Mt. Mitchell, 2037 m) rising sharply to the north.",
+  "biome": "Southern Appalachian mixed mesophytic forest",
+  "koppen": "Cfa / Cfb transition",
+  "archetypes": [
+   "thermal-belt",
+   "mild-winter-foothills",
+   "piedmont-transition"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "aspect-slope",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "A classic Southern-Appalachian thermal belt — mid-slope homes dodge both the frost pockets below and the ridge cold above.",
+  "summaryImmersive": "Generations of orchardists and tobacco farmers settled mid-slope in the Swannanoa Valley on purpose. On clear calm autumn nights, cold air drains past the 700–900 m thermal belt into the valley floor, and the ridge above loses heat to space — but the thermal belt itself stays mild enough to save an apple crop. Summers are temperate rather than sweltering: even in late July, a 2000 m Black Mountains crest less than 20 km away sits near 18–19°C. The landscape stacks climates vertically: rhododendron-bay coves at the valley floor, oak-hickory on mid-slopes, spruce-fir on Mitchell's summit. Fog and cloud caps are common on upper ridges while the thermal belt basks in sun. Winter here is real but merciful — three to four proper snow events a year, most of which melt within days thanks to radiational warming on south-facing slopes.",
+  "whyDistinct": "The Southern Appalachians produce pronounced cold-air-drainage patterns on still nights. The Swannanoa Valley is a textbook example: mid-slope homes at 700–900 m enjoy a band that stays 3–7°C warmer than the valley floor in radiative winter mornings, with a growing season typically 2–4 weeks longer. The nearby Black Mountains add lapse-rate cooling and orographic precipitation enhancement.",
+  "climate": {
+   "tempHighC": [
+    7.6,
+    9.4,
+    13.6,
+    18.4,
+    22.6,
+    26.1,
+    27.8,
+    27.2,
+    24.6,
+    19.4,
+    13.8,
+    8.8
+   ],
+   "tempLowC": [
+    -3.2,
+    -2.1,
+    1.4,
+    5.7,
+    10.6,
+    14.8,
+    17.1,
+    16.7,
+    13.2,
+    6.8,
+    1.3,
+    -2.4
+   ],
+   "precipMm": [
+    96,
+    94,
+    110,
+    98,
+    112,
+    118,
+    132,
+    122,
+    104,
+    86,
+    94,
+    104
+   ],
+   "snowCm": [
+    10,
+    8,
+    6,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    6
+   ],
+   "humidity": [
+    72,
+    68,
+    66,
+    65,
+    72,
+    76,
+    78,
+    80,
+    80,
+    74,
+    72,
+    72
+   ],
+   "sunshinePct": [
+    52,
+    56,
+    60,
+    65,
+    64,
+    62,
+    60,
+    62,
+    64,
+    66,
+    58,
+    52
+   ],
+   "annualPrecipMm": 1270,
+   "frostFreeDays": 175,
+   "gdd10": 2100,
+   "hardinessZone": "7b",
+   "chillHours": 1600,
+   "diurnalSummerC": 11,
+   "diurnalWinterC": 11
+  },
+  "soil": {
+   "texture": "Sandy clay loam over weathered gneiss/schist; cove soils are deep and fertile",
+   "drainage": "good",
+   "phRange": [
+    5,
+    6.2
+   ],
+   "organicMatterPct": [
+    3,
+    8
+   ],
+   "waterHolding": "moderate",
+   "notes": "Appalachian cove soils are among the most fertile forest soils in eastern North America. Slopes vary in depth; ridge-top soils are thinner and more acidic."
+  },
+  "growability": {
+   "score": 80,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Apples (heritage varieties)",
+    "Pears",
+    "Grapes (hybrids)",
+    "Blueberries",
+    "Rhododendron and azalea",
+    "Paw-paw",
+    "Shiitake mushrooms on oak",
+    "Cool-season brassicas"
+   ],
+   "tricky": [
+    "Citrus (no)",
+    "Mediterranean herbs (winter wet kills rosemary)",
+    "Tender perennials from zones warmer than 8a"
+   ],
+   "orchard": "Historic apple and pear belt. Thermal-belt siting on mid-slopes extends bloom safety by weeks.",
+   "homeGarden": "The eastern US mix of summer humidity and winter variability is a real variable, but the cove-soil fertility and long shoulder seasons reward serious gardeners richly."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Rare historically but the 2016 Chimney Tops fire changed expectations."
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Remnant tropical systems and convective rainbombs are the primary flood drivers (cf. 2024 Helene)."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Tropical system tails; winter ice storms."
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Saturated slopes + intense rainfall are the classic Appalachian landslide recipe."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 25,
+    "winterLowDeltaC": 4,
+    "growingSeasonDeltaDays": 20,
+    "note": "vs valley-floor Swannanoa — mid-slope stays 3–5°C warmer on radiative nights."
+   },
+   {
+    "radiusKm": 50,
+    "summerHighDeltaC": -3,
+    "note": "vs Asheville basin — thermal-belt ridges are cooler in summer afternoons."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Asheville basin floor",
+    "note": "Asheville's lower basin is a cold pocket; thermal belt above stays milder."
+   },
+   {
+    "label": "Mt. Mitchell summit (2037 m)",
+    "note": "The highest point east of the Mississippi; July mean high ~18°C, annual precip ~2000 mm, spruce-fir forest."
+   },
+   {
+    "label": "Highlands / Cashiers (cloud-forest uplift)",
+    "note": "Wetter, foggier, cooler — a different subalpine microclimate some 100 km southwest."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 70,
+   "microclimateUniqueness": 84,
+   "comfort": 78,
+   "resilience": 74,
+   "growability": 80,
+   "tradeoff": 38
+  },
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 22,
+   "note": "Asheville-metro housing has tightened post-2020 but remains well below coastal-California medians; Mission Hospital + Asheville Regional Airport are 20 minutes away.",
+   "sources": [
+    {
+     "label": "Niche — Black Mountain NC",
+     "url": "https://www.niche.com/places-to-live/black-mountain-buncombe-nc/"
+    },
+    {
+     "label": "NOAA — Black Mountain climate normals",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "families",
+   "gardeners",
+   "retirees wanting four mild seasons",
+   "remote workers",
+   "creative rural transplants"
+  ],
+  "travelFit": [
+   "leaf-peeping",
+   "thermal-belt orchard tours",
+   "Black Mountains hikes",
+   "shoulder-season getaways"
+  ],
+  "whoWouldLove": "Those wanting genuine four-season variety without brutal winter or swampy summer. Eastern-US gardeners. Lovers of layered mountain landscapes.",
+  "whoMightNot": "Those intolerant of humidity, deep shoulder-season cloudiness, or infrequent but real ice storms.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Black Mountain feels like the Blue Ridge at its most forgiving. Settle mid-slope in the Swannanoa thermal belt and you dodge both the frost that pools on the valley floor and the cold that clings to the ridges — a band warm enough to save an apple crop, with the Black Mountains stacking spruce-fir coolness just overhead.",
+  "seasons": {
+   "winter": "Real but merciful — afternoons near 8°C, frosty nights near −3°C, and three or four proper snows a year that mostly melt within days as south-facing slopes catch the sun.",
+   "spring": "Long and luxuriant: dogwood and rhododendron climb the slopes, afternoons warm through the teens into the 20s, and the cove forests leaf out from the valley up.",
+   "summer": "Temperate rather than sweltering — afternoons near 28°C with cool, humid nights, and a 2,000 m crest 20 km north running a full 10°C cooler when the lowlands wilt. Afternoon mountain storms are common.",
+   "autumn": "The headline season: crisp, luminous, and famous for color, with warm days, cool nights, and the thermal belt holding off the first frost weeks longer than the valley floor."
+  },
+  "travelerFit": "Visitors come for Blue Ridge leaf season, Mount Mitchell and the Black Mountains, and an easy mountain-town base just east of Asheville.",
+  "residentFit": "It rewards four-season people, gardeners, and retirees who want genuine mountain living with a long growing season and a merciful winter.",
+  "texture": "A gentle, well-watered place to settle: the main things to weigh are humid, wet stretches, occasional Appalachian flooding and slope failure after big rains, and rising newcomer demand around Asheville."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA Climate Normals 1991–2020 — Asheville Regional AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "USDA Plant Hardiness Zone Map 2023",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/"
+   },
+   {
+    "label": "Cogbill, C. et al. — Southern Appalachian cold-air drainage studies",
+    "kind": "academic"
+   },
+   {
+    "label": "FEMA National Risk Index (Buncombe County)",
+    "kind": "fema",
+    "url": "https://www.fema.gov/flood-maps"
+   }
+  ],
+  "confidenceNotes": "Excellent station coverage (Asheville Regional, Mt. Mitchell, Black Mountain coop). Thermal-belt deltas are well-documented in Southern Appalachian horticultural literature.",
+  "climateChange": {
+   "outlook2050": "Warmer winters, hotter summers (with more overnight minima above 20°C), and heavier convective rainfall. Growing season lengthens but disease pressure rises.",
+   "outlook2100": "Southern Appalachians identified as a relative climate refuge within the eastern US: warming is moderate and water is not limiting. Ecosystem migration (spruce-fir decline on ridges) is a key signal.",
+   "keyShifts": [
+    {
+     "variable": "Heavy rain events",
+     "direction": "up"
+    },
+    {
+     "variable": "Cold-night frequency",
+     "direction": "down"
+    },
+    {
+     "variable": "Fungal disease pressure",
+     "direction": "up"
+    },
+    {
+     "variable": "Spruce-fir range",
+     "direction": "down",
+     "note": "Mt. Mitchell forests under stress."
+    }
+   ],
+   "resilienceNote": "Among the eastern US's better climate refuges. Elevation provides thermal flexibility; rainfall is abundant; relief buffers extreme single-event heat."
+  },
+  "deepSections": [
+   {
+    "id": "black-mountain-drainage",
+    "title": "Cold-air drainage and the mid-slope thermal belt",
+    "paragraphs": [
+     "On clear, calm nights the Swannanoa Valley behaves like a shallow lake of dense air. Katabatic flow slides off surrounding slopes and accumulates on the floor; the coldest pockets sit where topography blocks exit drainage. Mid-slope benches between roughly 650 and 900 m often sit above that pool — not because they are warmer in absolute energy terms, but because they exchange air with the broader slope circulation and avoid the deepest stagnation.",
+     "Orchardists learned this empirically: bloom dates on mid-slopes can run one to three weeks ahead of the floor, enough to dodge a late frost that would wipe out valley apples. The same geometry repeats across the Southern Appalachians, but the Black Mountains add a second control — proximity to very high relief just to the north steepens lapse-rate gradients and sharpens fog/cloud caps on ridges while leaving thermal-belt afternoons comparatively sunny."
+    ]
+   },
+   {
+    "id": "black-mountain-orographic",
+    "title": "Orographic rain and the Black Mountains wall",
+    "paragraphs": [
+     "Southwesterly flow ahead of mid-latitude systems and moisture tongues from the Gulf stream moisture up the Blue Ridge escarpment. The Black Mountains include the highest summits east of the Mississippi; windward slopes and convex terrain can receive substantially more annual precipitation than leeward valleys only kilometres away.",
+     "For a resident, the signature is experiential: it can be raining on the flank of Mitchell while Black Mountain town stays in broken sun — not magic, just geometry and wind direction interacting with a very rough surface."
+    ]
+   },
+   {
+    "id": "black-mountain-hydro",
+    "title": "Heavy rain, saturated slopes, and landslide hydrology",
+    "paragraphs": [
+     "Warm-season convection and remnant tropical moisture are both efficient at loading Appalachian soils past their shear strength. Intense bursts on already wet antecedent conditions translate into rapid stream rises and debris movement on steep colluvium — the classic Blue Ridge recipe for road closures and hillside failures.",
+     "Climate projections for the region emphasize heavier sub-daily rainfall extremes even when seasonal totals shift modestly. That matters more for hazard than for annual averages: landslide recurrence is driven by rare combinations of rain rate and soil moisture, not by mean precipitation alone."
+    ]
+   },
+   {
+    "id": "black-mountain-horticulture",
+    "title": "Cove soils, heritage orchards, and modern gardeners",
+    "paragraphs": [
+     "North-facing coves accumulate deep, organic-rich soil washed from upslope; south-facing benches warm earlier in spring. The thermal belt is not a single line on a map — it is a stack of aspect × slope × soil packages that competent growers read the way sailors read wind.",
+     "Contemporary gardeners inherit that knowledge through plant societies, county extension trials, and hardiness-zone maps — but the first-order control remains local cold pooling on radiative nights. The best sites trade a little midsummer heat for spring frost insurance — the defining trade of Appalachian fruit culture."
+    ]
+   },
+   {
+    "id": "black-mountain-asheville-metro",
+    "title": "Asheville metro, tourism pressure, and ridge–valley air quality",
+    "paragraphs": [
+     "The Swannanoa corridor sits immediately east of Asheville’s growing basin — close enough that commuter traffic and wood-smoke episodes occasionally pool under winter inversions alongside natural cold drainage. Ozone and fine-particle pollution in mountain valleys is rarely as severe as in major basins, but terrain channeling still matters for sensitive populations on still January mornings.",
+     "Tourism and second-home development push housing onto steeper, forested slopes where landslide risk rises when tropical remnants saturate soils — the same Helene-class events that define modern Appalachian hazard planning. The thermal belt’s climatic advantages come with explicit land-use trade-offs."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "On still nights the Southern Appalachians drain cold air into cove bottoms, and the Swannanoa is a textbook case. Mid-slope homes near 700–900 m often stay several degrees warmer than the valley floor on radiative winter mornings, with a growing season a few weeks longer — the thermal belt orchardists settled on purpose. The Black Mountains, including Mount Mitchell, add lapse-rate cooling and extra orographic rain just to the north. Summer is still humid Carolina, not New England. The difference is a slope that can hold bloom when the hollow frosts, and a river that can still flood the same town.",
+  "history": [
+   "In June 1857 Elisha Mitchell, a stubborn professor from the University of North Carolina, set out alone across the Black Mountains to settle an argument. He had measured the range's highest summit years earlier and declared it the tallest peak east of the Mississippi; a former student turned congressman, Thomas Clingman, claimed the honour for himself and a different peak. Mitchell slipped at a waterfall in the dark and drowned in the pool below. His body was later reburied on the summit of the mountain that now bears his name, and he lies there still, at 2,037 m, in the spruce-fir forest that gives the Black Mountains their name and their colour.",
+   "Long before the surveyors, the Swannanoa valley was a Cherokee route east, and its name is usually traced to a trail toward the country of the Suwali people. In 1776 General Griffith Rutherford's militia came through the gap to burn Cherokee towns, and treaties soon pushed the boundary west. The real change came with the railroad. Convict labourers, many of them Black men leased from the state, blasted the Swannanoa Tunnel through the Blue Ridge in 1879 at a terrible cost in lives, and once trains could climb the escarpment, Black Mountain grew up around the depot selling the one thing the lowlands lacked — cool summer air.",
+   "Churches bought that air in bulk. A Congregationalist-led assembly founded Montreat in 1897 (the Presbyterians took it over a decade later), the YMCA opened its Blue Ridge Assembly in 1906, and the Baptists built Ridgecrest soon after, turning the valley into a kind of Protestant Chautauqua. Billy Graham made his home in Montreat for more than seventy years. In 1933 something entirely different arrived: Black Mountain College, an experimental school where Josef and Anni Albers taught design, John Cage staged what is often called the first happening, and Buckminster Fuller tried to raise his first geodesic dome. It closed in 1957 but its influence on American art is enormous. In September 2024, Hurricane Helene's rains sent the Swannanoa through the valley in a flood that tore away homes and roads, a reminder that a mild mountain town still sits in a steep, wet watershed."
+  ],
+  "deepTitle": "Assembly and college",
+  "deep": [
+   "The Mitchell–Clingman feud was a very Victorian fight — about barometric readings, priority and pride. Mitchell had first climbed into the range in 1835 and used a barometer to estimate heights; Clingman, a politician with a talent for publicity, claimed a higher measurement in the 1850s. Mitchell's fatal trip was meant to prove his original route. Later surveys confirmed that the summit he had measured was indeed the highest, and Clingman got a consolation prize in the Smokies: Clingmans Dome. Mitchell Falls, where he died, is still marked on trail maps below the crest.",
+   "The Swannanoa Tunnel was the hardest piece of the Western North Carolina Railroad. Work crews of convicts dug from both ends through hard rock, sometimes by candlelight, and collapses and disease killed many of them; the exact toll was never properly recorded. When the headings met in 1879 the railway could finally reach Asheville, and Black Mountain's boarding houses, inns and later its summer conference grounds all trace back to that hole in the mountain.",
+   "Black Mountain College began in 1933 in borrowed buildings at the YMCA's Blue Ridge Assembly, then moved to its own campus at Lake Eden in 1941, where students helped build the classrooms and grow the food. The roster reads like a history of postwar American culture: Robert Rauschenberg, Ruth Asawa, Cy Twombly, Willem de Kooning for a summer, the poet Charles Olson as rector in the final years. Fuller's first dome, built from venetian-blind slats in 1948, famously sagged instead of rising — students called it the supine dome — but he was back the following summer with a version that stood.",
+   "The orchards and truck farms that once used the thermal belt — the band of mid-slope ground where frost on still nights slides past to the valley floor — have mostly given way to houses, galleries and breweries, and the town now functions as Asheville's quieter neighbour. Helene's flood in 2024 showed the other side of the valley's geography: a short, steep river that can rise metres in hours. Recovery, insurance and the price of a cottage above the flood line are now as much a part of local conversation as the autumn colour."
+  ]
+ },
+ "hero": {
+  "file": "Lookout Mountain Overlook, North Carolina.jpg",
+  "alt": "Blue Ridge ridgelines from the Lookout Mountain overlook above Black Mountain"
+ }
+}

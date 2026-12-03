@@ -1,0 +1,334 @@
+{
+ "id": "niagara-on-the-lake",
+ "group": "canada-1",
+ "place": {
+  "id": "niagara-on-the-lake",
+  "tier": "B",
+  "country": "Canada",
+  "region": "Ontario",
+  "municipality": "Niagara-on-the-Lake",
+  "name": "Niagara Peninsula Fruit Belt",
+  "lat": 43.2557,
+  "lon": -79.0739,
+  "elevationM": 80,
+  "reliefContext": "Between Lake Ontario and the Niagara Escarpment; lake moderation plus orographic shelter.",
+  "biome": "Carolinian forest / fruit belt",
+  "koppen": "Dfb / Dfa transition",
+  "archetypes": [
+   "orchard-valley",
+   "lake-moderated",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "lake-effect",
+   "aspect-slope"
+  ],
+  "summaryShort": "Canada's most productive fruit belt — lake below, escarpment behind, sun on the slope.",
+  "summaryImmersive": "Niagara-on-the-Lake sits on the narrow plain between Lake Ontario and the Niagara Escarpment. The lake keeps spring cool, which holds the fruit buds back until the frosts are over, and it stays warm through autumn, which delays the first freeze. Air moving between the lake and the escarpment keeps cold from settling on still nights. The frost-free season is about 198 days. Summer afternoons average about 26°C and winter nights about −5°C, mild for Ontario, with about 140 cm of snow. About 810 mm of precipitation falls evenly through the year. Peaches, cherries and wine grapes are grown here, and a hard freeze each winter is used to make icewine.",
+  "whyDistinct": "The gap between Lake Ontario and the escarpment is narrow (3–8 km) but creates a measurably milder climate than anywhere nearby.",
+  "climate": {
+   "tempHighC": [
+    -0.4,
+    0.5,
+    5.6,
+    12.8,
+    19.5,
+    24.5,
+    27.1,
+    26.1,
+    22.2,
+    15.1,
+    8.1,
+    2.2
+   ],
+   "tempLowC": [
+    -7.6,
+    -7.4,
+    -3.1,
+    2.7,
+    8.4,
+    13.7,
+    16.4,
+    15.6,
+    11.4,
+    5.4,
+    0.5,
+    -4.2
+   ],
+   "precipMm": [
+    66,
+    60,
+    68,
+    80,
+    85,
+    80,
+    82,
+    82,
+    88,
+    86,
+    86,
+    80
+   ],
+   "snowCm": [
+    40,
+    30,
+    20,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    36
+   ],
+   "sunshinePct": [
+    42,
+    48,
+    52,
+    58,
+    62,
+    66,
+    68,
+    66,
+    60,
+    52,
+    42,
+    38
+   ],
+   "humidity": [
+    75,
+    72,
+    68,
+    65,
+    70,
+    72,
+    74,
+    76,
+    75,
+    72,
+    75,
+    78
+   ],
+   "annualPrecipMm": 943,
+   "frostFreeDays": 175,
+   "gdd10": 1900,
+   "hardinessZone": "7a",
+   "chillHours": 2100
+  },
+  "soil": {
+   "texture": "Clay loam on glaciolacustrine deposits",
+   "drainage": "moderate",
+   "phRange": [
+    6.5,
+    7.5
+   ],
+   "organicMatterPct": [
+    3,
+    5
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 85,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Wine grapes (Riesling, Chardonnay, ice wine)",
+    "Stone fruit (peaches, cherries)",
+    "Apples",
+    "Tender fruit"
+   ],
+   "tricky": [
+    "Mediterranean drylovers (humid summers)"
+   ],
+   "orchard": "Canada's premier tender-fruit region."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "mixed"
+   }
+  },
+  "scores": {
+   "hiddenGem": 22,
+   "microclimateUniqueness": 76,
+   "comfort": 70,
+   "resilience": 62,
+   "growability": 85,
+   "tradeoff": 32
+  },
+  "liveSignals": {
+   "costPressure": 66,
+   "accessFriction": 26,
+   "note": "Niagara-on-the-Lake is not an isolated orchard village: the wider Niagara service base is close, but heritage tourism, wine-country demand, and region-wide attainable-housing pressure make cost a real live-here filter.",
+   "sources": [
+    {
+     "label": "Niagara Region - Consolidated Housing Master Plan",
+     "url": "https://www.niagararegion.ca/housing-homelessness/planning-research/housing-master-plan.aspx"
+    },
+    {
+     "label": "Niagara Region - Attainable Housing Strategy",
+     "url": "https://www.niagararegion.ca/housing-homelessness/planning-research/attainable-housing-strategy.aspx"
+    },
+    {
+     "label": "Niagara Region - Purpose-built rental housing incentive",
+     "url": "https://www.niagararegion.ca/government/incentive-programs/affordable-housing/rental-housing-incentive.aspx"
+    }
+   ]
+  },
+  "relocationFit": [
+   "winemakers",
+   "food-focused families"
+  ],
+  "travelFit": [
+   "wine country",
+   "Shaw Festival"
+  ],
+  "whoWouldLove": "Wine-country people.",
+  "whoMightNot": "Those wanting true mild winters or dry summers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Niagara-on-the-Lake feels like Canada's most productive fruit belt compressed into a narrow band — Lake Ontario below, the Niagara Escarpment behind, and a 3–8 km gap where wine grapes, peaches, and tender fruit flourish in a climate measurably milder than anywhere nearby in Ontario.",
+  "seasons": {
+   "winter": "Mild by Ontario standards — afternoons near freezing, nights near −8°C, escarpment shelter blocking cold drainage off the Canadian Shield, and ice-wine conditions when they still arrive.",
+   "spring": "Late bloom in the fruit belt — the lake delaying spring warming until frost risk passes, then the peninsula erupting in blossom and the Shaw Festival season opening.",
+   "summer": "Warm and humid — highs near 27°C, lake moderation preventing extremes, and the wine-country patio season in full swing.",
+   "autumn": "Harvest and festival — grape crush, tender-fruit picking, hardwood color on the escarpment, and heritage tourism peaking before winter returns."
+  },
+  "travelerFit": "Visitors come for the Niagara wine trail, Shaw Festival, tender-fruit orchards, and Canada's premier ice-wine country.",
+  "residentFit": "It rewards winemakers, food-focused families, and wine-country people who accept humid summers and heritage-tourism housing pressure.",
+  "texture": "Canada's premier tender-fruit and wine region — the main things to weigh are humid summer heat load, attainable-housing pressure, and traditional ice-wine climate eroding with warming."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Vineland Research Station 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "Vineland Research & Innovation Centre",
+    "kind": "academic",
+    "url": "https://www.vinelandresearch.com/"
+   },
+   {
+    "label": "Climate Atlas of Canada — Niagara regional projections",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because ECCC normals, federal terrain/soil context, and atlas relief reasoning agree; site exposure, wildfire smoke, and winter maintenance still need local checks.",
+  "climateChange": {
+   "outlook2050": "Longer growing season; hotter summers; heavier rain events.",
+   "outlook2100": "Grape varieties shift; traditional ice-wine climate erodes.",
+   "keyShifts": [
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    },
+    {
+     "variable": "Freezes for ice wine",
+     "direction": "down"
+    },
+    {
+     "variable": "Heat extremes",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Agricultural adaptation is active."
+  },
+  "deepSections": [
+   {
+    "id": "niagara-lake-escarpment",
+    "title": "Lake below, escarpment behind",
+    "paragraphs": [
+     "The Niagara fruit belt sits in the narrow space where Lake Ontario slows seasonal temperature swings and the escarpment organizes slope drainage. That geometry reduces spring frost risk compared with colder inland pockets and extends autumn ripening.",
+     "The belt between the lake and the escarpment is only a few kilometres wide, and most of Ontario's tender fruit comes from it."
+    ]
+   },
+   {
+    "id": "niagara-icewine-threshold",
+    "title": "Icewine and the cold it needs",
+    "paragraphs": [
+     "Icewine needs a hard frost, about −8°C, after a season warm enough to ripen the grapes. Warming helps some red varieties and shoulder-season tourism, but it erodes the cold windows that made the region globally recognizable.",
+     "The trend is toward more summer heat, fewer deep freezes and more work against disease and rain."
+    ]
+   },
+   {
+    "id": "niagara-humidity-disease",
+    "title": "Humid summers and vine disease",
+    "paragraphs": [
+     "Niagara is not a dry Mediterranean wine region. Humid summers and lake-influenced storms raise disease pressure in vines and tender fruit, so growers spend much of the season on canopy management and spraying.",
+     "For gardeners, the same moisture that helps lush growth also means airflow, drainage, and cultivar choice matter more than in arid orchard valleys."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Lake Ontario holds summer heat into autumn and slows the spring warmup, while the Niagara Escarpment blocks cold air draining off the Shield. Between them lies a belt only a few kilometres wide where tender fruit and vinifera grapes survive at a latitude that fails them inland. Winters are mild by Ontario standards, not by Victoria's. Summers are warm and humid. Icewine needs a reliable freeze after a warm enough season to ripen grapes; that double threshold is why the peninsula became famous, and why warming is not an unqualified gift.",
+  "immersive": "A September evening on the Niagara bench smells of grape skin and lake humidity, with the escarpment a wooded step behind the vines and the lake a pale sheet ahead. Mornings can start in fog; afternoons turn muggy. The old town's Georgian streets were laid out as a garrison capital, not a wine village, and they still hold that upright, close-packed feel. Winter is damp-cold rather than prairie-sharp, broken by lake-effect snow when the wind is right. Visitors come for Shaw plays and tasting rooms. Residents count freeze dates, spray schedules, and the weekend traffic that those same tasting rooms generate.",
+  "seasons": {
+   "summer": "Warm, humid and lake-breezy — afternoons near 27°C, nights around 17°C, and breezes off Lake Ontario that keep the old town comfortable. Thunderstorms roll over the escarpment on hot afternoons. The vineyards are lush, the orchards heavy with peaches and cherries, and the theatres of the Shaw Festival fill every night."
+  },
+  "contrasts": [
+   {
+    "label": "Above the Niagara Escarpment (≈15 km S, ≈100 m higher)",
+    "note": "On top of the escarpment, away from the lake's moderating influence, winter nights run colder and frosts come earlier and later."
+   },
+   {
+    "label": "Toronto (≈50 km N, across Lake Ontario)",
+    "note": "On the far shore of the lake, Toronto's climate is similar, with slightly cooler lakeshore summers and a little more snow."
+   }
+  ],
+  "history": [
+   "On the bitterly cold afternoon of 10 December 1813, during the War of 1812, the commander of the American troops occupying the town of Newark, as Niagara-on-the-Lake was then called, ordered it burned before his army retreated across the Niagara River. The residents, mostly women, children and the elderly, were given a few hours' warning and turned out into the snow as their houses went up in flames. Almost all of the town's buildings were destroyed. The British were outraged, and within weeks they retaliated by burning Buffalo and other American towns across the river. The following summer, British troops burned Washington, including the White House, partly in revenge for American burnings in Canada.",
+   "The Neutral people farmed the Niagara Peninsula until they were destroyed in wars with the Haudenosaunee around 1650; later the Mississauga lived in the area. After the American Revolution, Loyalists who had fought for the British, including the members of Butler's Rangers, settled at the mouth of the Niagara River. In 1792 Lieutenant Governor John Graves Simcoe made the town, then called Newark, the first capital of Upper Canada. In 1793 the legislature meeting here passed an Act Against Slavery, the first law in the British Empire to restrict slavery, which banned bringing new enslaved people into the province. The capital moved to York, now Toronto, in 1796, safely out of range of American guns.",
+   "After the War of 1812, the town was rebuilt, and many of the elegant houses of the early nineteenth century still line its streets, making it one of the best-preserved colonial towns in Canada. In 1962 a group of residents founded the Shaw Festival to perform the plays of George Bernard Shaw, and it became one of the leading theatre festivals in North America. In 1975 two winemakers, Donald Ziraldo and Karl Kaiser, received the first new winery licence in Ontario since Prohibition for their winery, Inniskillin, and in 1991 their icewine won a top prize in France, putting Niagara on the world wine map."
+  ],
+  "deepTitle": "Capital and icewine",
+  "deep": [
+   "The Act Against Slavery of 1793 was prompted by the case of Chloe Cooley, an enslaved woman who was violently bound and forced into a boat by her owner to be sold across the river in New York. Her screams were witnessed by others, and the incident moved Simcoe to push for a law to end slavery. The act did not free people already enslaved, but it ensured that slavery would gradually die out in Upper Canada, which later became a refuge for people escaping slavery in the United States.",
+   "Fort George, built by the British in the 1790s to guard the mouth of the Niagara River, was captured by the Americans in 1813 and later retaken. It has been reconstructed and is now a national historic site, where costumed interpreters fire muskets and cannons. Across the river stands Fort Niagara, on the American side, a reminder of how close the two countries were to each other, and to war.",
+   "Icewine is made from grapes left on the vine until the first hard freeze of winter, usually in December or January, when temperatures fall below about −8°C. The frozen grapes are picked by hand, often at night, and pressed while still frozen, producing a tiny amount of intensely sweet juice. Niagara's reliably cold winters and warm summers make it one of the world's leading producers.",
+   "Major General Isaac Brock, the British commander who led the defence of Upper Canada in the War of 1812, was killed at the Battle of Queenston Heights, just south of the town, in October 1812, while leading a charge up the slope. The British won the battle, and Brock became a Canadian hero. A tall column in his honour stands on the heights above the Niagara River."
+  ]
+ },
+ "hero": {
+  "file": "Grapevines in Niagara-on-the-Lake.jpg",
+  "alt": "Lake-plain vineyards at Niagara-on-the-Lake"
+ }
+}

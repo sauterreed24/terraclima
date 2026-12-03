@@ -239,7 +239,9 @@ function fuzzyFieldDistance(field: string, token: string, budget: number): numbe
     // land on unrelated names ("houston" → Houghton), so they stay out.
     const dropped = d > budget && token.length === 7 && word.length === 9 && isSubsequence(token, word);
     if (!dropped && d > budget) continue;
-    const dist = dropped ? 2 : d;
+    // People rarely miss a word's first letter: with the same number of slips,
+    // "ashvile" means Asheville before it means Nashville.
+    const dist = (dropped ? 2 : d) + (word[0] === token[0] ? 0 : 0.5);
     if (best == null || dist < best) best = dist;
   }
   return best;
@@ -323,7 +325,19 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
     if (worst === NO_MATCH && phraseTier === NO_MATCH) continue;
     const whole = wholeNameTier(fields[i]!, parsed.normalized);
     // Whole-name hits sort ahead of everything; otherwise worst token tier, then the tier total.
-    const tokenRank = worst === NO_MATCH ? Infinity : whole !== NO_MATCH ? whole * 100 : worst * 100 + Math.min(sum, 99);
+    let tokenRank = worst === NO_MATCH ? Infinity : whole !== NO_MATCH ? whole * 100 : worst * 100 + Math.min(sum, 99);
+    // Several words that each match only as the start of a longer word in
+    // descriptive text ("big sur" in "Bight … surge") are a coincidence, not
+    // the place meant: rank such a hit behind every literal one. Words that
+    // reach a name, town, region or classification are left alone, so partial
+    // typing ("crest but", "mt char") still finds its place.
+    if (tokenRank !== Infinity && whole === NO_MATCH && parsed.tokens.length >= 2 && worst >= SEARCH_TIER.headline) {
+      const f = fields[i]!;
+      const text = `${f.name}${f.locality}${f.classification}${f.headline}${f.summary}${f.prose}`;
+      if (parsed.tokens.every(t => !t.phrase && !text.includes(` ${t.text} `))) {
+        tokenRank = Math.max(tokenRank, SEARCH_TIER.crossReference * 100 + 50 + Math.min(sum, 49));
+      }
+    }
     // A phrase hit counts as every word matching at the phrase's tier.
     const phraseRank = phraseTier === NO_MATCH ? Infinity : phraseTier * 100;
     rankByPlace.set(places[i]!, Math.min(tokenRank, phraseRank));

@@ -1,0 +1,198 @@
+{
+ "id": "west-glacier-mt",
+ "group": "usa-7",
+ "draft": {
+  "mechanism": "Pacific maritime air west of the Continental Divide: inland cedar-hemlock forest",
+  "wikipedia": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+  "climateBasis": "Daymet grid checked against GHCN-Daily USR0000MWEG (WEST GLACIER MONTANA, 2.3 km, 24 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation not compared (no gauge record). No correction needed; grid values shown.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "west-glacier-mt",
+  "tier": "A",
+  "country": "USA",
+  "region": "Montana",
+  "municipality": "TODO",
+  "name": "West Glacier",
+  "lat": 48.4931,
+  "lon": -113.9786,
+  "elevationM": 1020,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    -0.3,
+    1.4,
+    6.3,
+    11.2,
+    16.9,
+    20.9,
+    27.2,
+    26.3,
+    20.1,
+    11.4,
+    3.6,
+    -0.7
+   ],
+   "tempLowC": [
+    -8.2,
+    -8.6,
+    -4.9,
+    -1.6,
+    2.8,
+    6.4,
+    9.1,
+    8.3,
+    4.5,
+    -0.3,
+    -4,
+    -7.6
+   ],
+   "precipMm": [
+    95.3,
+    72.9,
+    84.5,
+    64.2,
+    76.3,
+    105.3,
+    30.3,
+    35.4,
+    54.6,
+    81.3,
+    102.1,
+    104.7
+   ],
+   "annualPrecipMm": 906.9,
+   "frostFreeDays": 124,
+   "gdd10": 734,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 16.9,
+   "diurnalWinterC": 8.3
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

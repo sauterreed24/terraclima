@@ -1,0 +1,251 @@
+{
+ "id": "ojai-ca",
+ "group": "usa-4",
+ "place": {
+  "id": "ojai-ca",
+  "tier": "C",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Ojai",
+  "name": "Ojai",
+  "lat": 34.448,
+  "lon": -119.2429,
+  "elevationM": 227,
+  "reliefContext": "East-west-oriented Ojai Valley tucked behind the Topatopa Mountains.",
+  "biome": "Mediterranean chaparral / oak savanna",
+  "koppen": "Csa",
+  "archetypes": [
+   "mediterranean-pocket",
+   "thermal-belt",
+   "canyon-sheltered",
+   "santa-ana-corridor"
+  ],
+  "drivers": [
+   "aspect-slope",
+   "rain-shadow",
+   "santa-ana"
+  ],
+  "summaryShort": "A perfectly east-west valley that glows pink at sunset — the famed 'pink moment.'",
+  "summaryImmersive": "Ojai lies in a small valley that runs east to west behind the coastal mountains of Ventura County, with the Topatopa bluffs at its eastern end. At sunset the bluffs turn pink for a few minutes, which locals call the pink moment. Summer days are hot and dry, with afternoons near 30°C and often higher, and evenings cool to about 14°C as sea air works up the valley. Winter is mild, with afternoons near 19°C and occasional frost on the valley floor. About 510 mm of rain falls in a year, nearly all from December to March. Citrus and olives grow here. Wildfire is the serious risk: the Thomas Fire burned around the valley in 2017.",
+  "whyDistinct": "East-west valley catches sunset light; enclosing ranges shelter from most Pacific systems and Santa Ana winds.",
+  "climate": {
+   "tempHighC": [
+    18.3,
+    18.9,
+    20.4,
+    22.8,
+    25,
+    28.4,
+    31.6,
+    31.8,
+    29.6,
+    25.6,
+    21.1,
+    18.1
+   ],
+   "tempLowC": [
+    3.4,
+    4.8,
+    6.3,
+    8.1,
+    10.9,
+    12.9,
+    14.6,
+    14.8,
+    13.2,
+    9.8,
+    5.7,
+    3.4
+   ],
+   "precipMm": [
+    130,
+    145,
+    110,
+    35,
+    12,
+    3,
+    1,
+    1,
+    9,
+    22,
+    45,
+    100
+   ],
+   "annualPrecipMm": 613,
+   "frostFreeDays": 300,
+   "hardinessZone": "9b"
+  },
+  "soil": {
+   "texture": "Sandy loam to clay loam on alluvium",
+   "drainage": "good",
+   "phRange": [
+    6.4,
+    7.6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 82,
+   "growsWell": [
+    "Citrus (Ojai Pixie tangerine)",
+    "Olives",
+    "Avocado",
+    "Lavender",
+    "Stone fruit"
+   ],
+   "tricky": [
+    "Humidity-lovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Thomas Fire 2017."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 38,
+   "microclimateUniqueness": 72,
+   "comfort": 82,
+   "resilience": 54,
+   "growability": 82,
+   "tradeoff": 50
+  },
+  "relocationFit": [
+   "wellness retreat life"
+  ],
+  "travelFit": [
+   "citrus farms",
+   "sunset chasers"
+  ],
+  "whoWouldLove": "Mediterranean-light obsessives.",
+  "whoMightNot": "Fire-averse; seekers of seasonal drama.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Ojai",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Ojai feels like a sun-warmed bowl tucked just out of reach of the coastal fog. The east–west valley sits behind hills that block most of the marine layer, so summer afternoons reach about 31°C among the orange groves and oaks while winter nights drop near 4°C; most of its roughly 510 mm of rain falls from November to March, the Topatopa Bluffs glow pink at sunset, and wildfire is the dry season's shadow.",
+  "seasons": {
+   "winter": "The green season. Nearly all the rain falls now, in a few strong storms, and between them afternoons reach about 19°C under clear skies. Nights drop to about 5°C.",
+   "spring": "Orange blossom scents the valley in March and April. Afternoons average 23°C, and the hills are green for a few weeks before they dry to gold.",
+   "summer": "Dry and hot, about 30°C on average and higher in heat waves, with nights cooling to about 14°C. No rain falls.",
+   "autumn": "The warmth lasts into October, with afternoons averaging 26°C. This is also when Santa Ana winds blow and fire danger is highest."
+  },
+  "travelerFit": "Visitors come for a small, arcade-fronted town, citrus and olive farms, hot springs, and trails into Los Padres National Forest.",
+  "residentFit": "It attracts artists, retirees and people seeking a quiet valley within reach of Los Angeles. Housing is expensive and scarce.",
+  "texture": "The Thomas Fire burned around the entire valley in December 2017. Wildfire, drought and the debris flows that follow fire are the real risks here."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Ojai coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Hotter, drier, increasing fire exposure.",
+   "outlook2100": "Sustained aridification.",
+   "keyShifts": [
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    },
+    {
+     "variable": "Heat extremes",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Mediterranean character persists but narrows."
+  }
+ },
+ "history": {
+  "why": "Ojai’s distinctness is an east–west valley tucked behind the Topatopa Mountains, a rare orientation in Southern California that traps late sun on the north wall and shelters the floor from many Pacific storms. The result is a Mediterranean pocket: wet winters, dry summers, citrus-friendly nights, and evening sea-breeze tongues that take the edge off inland heat. Santa Ana winds are complicated by the enclosing ranges but not abolished. Nearby Ventura is marine and cooler; the Ojai floor is hotter, brighter, and more flammable. The pink moment is the visible geometry of that bowl. Fire is the seasonal tax on the same geometry.",
+  "immersive": "Late sun in Ojai hits the Topatopa face and the whole north wall goes salmon for a few minutes, a geometry so consistent that locals treat it as a clock. Afternoons on the valley floor can reach 31°C, oak shadows black on dry grass, citrus oil in the heat. Then a cooler tongue of sea air often slides up from the west and supper happens outside. Winter is green, the only season the hills look soft, with about 510 mm of rain falling almost entirely then. Summer is dust, irrigation, and fire weather. Nights in winter stay near 4°C. The bowl holds light. It also holds smoke when the chaparral runs.",
+  "feel": "Ojai feels like a hidden valley that time forgot. Tucked behind the coastal hills, away from the fog of the coast, it basks in warm sunshine, its orange groves and oak-dotted meadows ringed by mountains. The valley runs east to west, so at sunset the Topatopa Bluffs at its eastern end glow a deep pink — a nightly event the locals call the pink moment. Summers are hot and dry, winters mild with cool nights, and wildfire is the ever-present shadow.",
+  "seasons": {
+   "winter": "Mild days and chilly nights — afternoons near 19°C, nights around 4°C with frost possible in the valley bottoms, and Pacific storms that bring most of the year's rain in a few heavy downpours. The hills turn green, the citrus groves glow with ripening oranges and Pixie tangerines, and the snow occasionally dusts the high peaks above the valley.",
+   "spring": "Fragrant and green — afternoons near 22°C, cool nights, and the scent of orange blossom filling the valley. Wildflowers bloom on the hillsides, the creeks run, and the oak meadows are at their greenest before the long dry season.",
+   "summer": "Hot, dry and golden — afternoons near 31°C and often hotter, nights cooling to about 14°C, and almost no rain from May to October. Unlike the coast just 20 km away, the valley escapes the marine fog, and the hills turn golden brown. Locals retreat to swimming holes in the canyons.",
+   "autumn": "Warm and windy — afternoons near 27°C, clear skies, and the season of the Santa Ana winds, hot and dry gusts from the desert that can drive wildfires through the chaparral at frightening speed. The first rains usually come in November, bringing relief."
+  },
+  "contrasts": [
+   {
+    "label": "Ventura (≈20 km S, on the coast)",
+    "note": "Down on the coast, the marine layer keeps summer afternoons about 8°C cooler, with grey mornings that Ojai rarely sees."
+   },
+   {
+    "label": "Upper Ojai (≈10 km E, ≈250 m higher)",
+    "note": "Up the valley, the air is a little cooler, winter nights frostier, and the chaparral wilder."
+   }
+  ],
+  "history": [
+   "In 1916 a wealthy glassmaker from Toledo, Ohio, named Edward Libbey looked at the dusty little town of Nordhoff, where he spent his winters, and decided it needed a makeover. He hired architects to build a Spanish-style arcade along the main street, a pergola, and a tall post office tower modelled on a Spanish colonial church, and he paid for much of it himself; when shopkeepers could not afford their share, Libbey quietly covered it. In 1917 the town changed its name to Ojai, from the Chumash word for moon. Many locals believe the valley later served as the model for Shangri-La, the hidden paradise in Frank Capra's 1937 film Lost Horizon — a claim no one has ever quite been able to prove or disprove.",
+   "The Chumash people had lived in the valley for thousands of years, in villages connected by trails over the mountains to the coast; one village in the upper valley was called 'Awhay. After the Spanish missions were established in the late 1700s, the Chumash were drawn or forced into the mission system, and their population collapsed. In 1874 a town was laid out in the valley and named Nordhoff, after Charles Nordhoff, a journalist whose book about California had promoted the region; his grandson later co-wrote Mutiny on the Bounty. Orange and lemon groves, health resorts and a tennis tournament, founded in 1896, made Nordhoff a winter retreat.",
+   "In 1922 the Indian philosopher Jiddu Krishnamurti came to Ojai with his brother Nitya, who was seeking a cure for tuberculosis, and had a profound spiritual experience under a pepper tree; he lived in the valley on and off for the rest of his life, and Ojai became a centre for spiritual seekers, artists and musicians. The Ojai Music Festival has been held since 1947. In December 2017 the Thomas Fire, then the largest wildfire in California's recorded history, swept around the valley, threatening the town for days."
+  ],
+  "deepTitle": "The pink moment",
+  "deep": [
+   "The pink moment happens because the Ojai Valley runs east to west, an unusual orientation for the mountains of Southern California. As the sun sets in the west, its last rays shine straight up the valley onto the face of the Topatopa Bluffs, which glow pink, orange and red for a few minutes. Locals stop what they are doing to watch it.",
+   "Edward Libbey made his fortune with the Libbey Glass Company, which produced light bulbs and pressed glass, and later helped develop a machine for mass-producing glass bottles. He also built the Ojai Valley Inn, a golf resort that still operates. His arcade and post office tower survived a fire in 1917 and still define the town's centre.",
+   "The ceramic artist Beatrice Wood moved to Ojai in 1948 and lived there until her death in 1998 at the age of 105. A friend of the French artist Marcel Duchamp in her youth, she became famous for her shimmering lustre-glazed pottery. She credited her long life to chocolate and young men, and the director James Cameron said she partly inspired the character of the elderly Rose in Titanic.",
+   "The Ojai Valley has burned many times. Chaparral, the dense shrubland that covers its hills, is adapted to fire, and Santa Ana winds can drive flames through it at astonishing speed. The Thomas Fire burned some 1,100 square kilometres in Ventura and Santa Barbara counties; afterwards, heavy rains on the burned slopes set off deadly mudflows in nearby Montecito. Ojai survived largely because firefighters made a stand at its edges and because years of brush clearing had created a buffer."
+  ]
+ },
+ "hero": {
+  "file": "VenturaRiverParkwayTrailDevilsGulchOverlook.jpg",
+  "alt": "Oak-dotted hills of the Ojai Valley seen from the Ojai Valley Trail, California"
+ }
+}

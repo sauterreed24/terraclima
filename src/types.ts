@@ -231,7 +231,7 @@ export type TransportConstraint =
   | "none";
 
 export interface LivedSignals {
-  /** Share of households spending ≥30% of income on housing (0..100). */
+  /** Share of renter households spending ≥30% of income on rent (0..100). */
   housingCostBurdenPct?: number;
   /** Data year for housingCostBurdenPct. */
   housingCostBurdenYear?: number;
@@ -257,6 +257,19 @@ export interface LivedSignals {
    * thresholds (hospital / airport), not from sentiment.
    */
   accessRemotenessIndex?: number;
+  /**
+   * What the housing figures rest on. "census-acs": Census Bureau survey
+   * medians for `housingGeography`. Absent: an editor's estimate, not measured.
+   */
+  housingBasis?: "census-acs";
+  /** The town or county the survey figures describe (not the climate zone). */
+  housingGeography?: string;
+  /** Survey period label, e.g. "2020–2024". */
+  housingPeriod?: string;
+  /** Median value of owner-occupied homes (USD), same survey. */
+  medianHomeValueUsd?: number;
+  /** Median gross rent (USD a month), same survey. */
+  medianGrossRentUsd?: number;
   /** Short clause naming the dominant dated driver. */
   note?: string;
   /** Citations for the indicators above. */

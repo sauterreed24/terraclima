@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import expectedCount from "../../../../data/corpus/expected-count.json";
 import { PLACES } from "../../../data/places";
 import {
   CLIMATE_V2_DATA_THROUGH_YEAR,
@@ -20,8 +21,9 @@ const SNAPSHOT_IDS = [
 
 describe("Climate Data V2 coverage", () => {
   it("covers every place with generated 1996–2025 overlay normals", () => {
-    expect(CLIMATE_V2_PLACE_IDS).toHaveLength(226);
-    expect(PLACES).toHaveLength(226);
+    expect(CLIMATE_V2_PLACE_IDS).toHaveLength(PLACES.length);
+    // The one deliberate literal: bump data/corpus/expected-count.json when places are added.
+    expect(PLACES).toHaveLength(expectedCount.places);
     expect(CLIMATE_V2_DATA_THROUGH_YEAR).toBe(2025);
     for (const p of PLACES) {
       const rec = CLIMATE_V2_OVERLAY_BY_ID[p.id];
@@ -65,7 +67,7 @@ describe("Climate Data V2 coverage", () => {
 
   it("lazy full records retain WMO comparison + provenance", async () => {
     const byId = await loadClimateV2Records();
-    expect(Object.keys(byId)).toHaveLength(226);
+    expect(Object.keys(byId)).toHaveLength(PLACES.length);
     const sequim = byId["sequim-wa"]!;
     expect(sequim.periods["rolling-1996-2025"].isWmoStandardNormal).toBe(false);
     expect(sequim.periods["wmo-1991-2020"].isWmoStandardNormal).toBe(true);
@@ -91,7 +93,11 @@ describe("Climate Data V2 coverage", () => {
     for (const rec of validated) {
       expect(rec.validation.stations.length, rec.placeId).toBe(1);
       expect(rec.validation.stations[0]!.distanceKm, rec.placeId).toBeLessThanOrEqual(15);
-      expect(rec.provenance.some(p => p.fallback === "station-override"), rec.placeId).toBe(true);
+      // Either the grid was corrected to the station, or the station agreed with
+      // the grid closely enough that no correction applies and the record says so.
+      const corrected = rec.provenance.some(p => p.fallback === "station-override");
+      const confirmed = /No correction needed/.test(rec.validation.notes ?? "") && (rec.validation.bias?.annualTempMaeC ?? 9) < 1.2;
+      expect(corrected || confirmed, rec.placeId).toBe(true);
       expect(rec.climateDataConfidence, rec.placeId).toBe("high");
     }
     // Cold-air pools the grid smoothed over now read like their towns' stations.

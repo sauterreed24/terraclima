@@ -1,0 +1,394 @@
+{
+ "id": "los-alamos-pajarito-plateau-nm",
+ "group": "usa-5",
+ "place": {
+  "id": "los-alamos-pajarito-plateau-nm",
+  "tier": "B",
+  "country": "USA",
+  "region": "New Mexico",
+  "municipality": "Los Alamos",
+  "name": "Los Alamos & the Pajarito Plateau",
+  "lat": 35.8881,
+  "lon": -106.3069,
+  "elevationM": 2231,
+  "reliefContext": "Mesa-and-canyon plateau on the east flank of the Jemez Mountains, above the Rio Grande valley and below volcanic high country.",
+  "biome": "Ponderosa pine, pinon-juniper, and montane volcanic mesa woodland",
+  "koppen": "Dsb / BSk highland",
+  "archetypes": [
+   "volcanic-upland",
+   "sky-island-refuge",
+   "high-desert-escape",
+   "canyon-sheltered"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "orographic-lift",
+   "aspect-slope",
+   "continentality"
+  ],
+  "summaryShort": "A mesa-town climate of clean light, cool nights, winter snow, and beautiful but serious fire exposure.",
+  "summaryImmersive": "Los Alamos feels like a climate carved into mesas. The town sits high enough for cool nights, occasional snow, and a real conifer smell, but low and dry enough that the sun remains intense and the air stays thin. Canyons slice the plateau into neighborhoods with different wind, drainage, and fire edges. The climate is a dream for people who like altitude, dry air, and science-town quiet; it is a nonstarter for anyone who wants low fire concern or lush water security.",
+  "whyDistinct": "The Pajarito Plateau combines volcanic mesa relief, Jemez orographic lift, and a high-desert continental air mass. Small elevation and canyon differences matter because the town is not on a smooth plain; it is broken terrain.",
+  "climate": {
+   "tempHighC": [
+    4.3,
+    6.6,
+    10.6,
+    15.5,
+    20.5,
+    25.7,
+    27.2,
+    25.6,
+    22.2,
+    16.1,
+    9.3,
+    4.4
+   ],
+   "tempLowC": [
+    -7.3,
+    -5.9,
+    -2.5,
+    1.4,
+    5.8,
+    10.1,
+    12.4,
+    11.6,
+    7.9,
+    1.9,
+    -3.5,
+    -7
+   ],
+   "precipMm": [
+    18,
+    16,
+    20,
+    18,
+    28,
+    32,
+    68,
+    82,
+    45,
+    32,
+    20,
+    20
+   ],
+   "snowCm": [
+    20,
+    16,
+    12,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    8,
+    18
+   ],
+   "humidity": [
+    48,
+    42,
+    35,
+    30,
+    30,
+    35,
+    48,
+    52,
+    48,
+    40,
+    42,
+    48
+   ],
+   "sunshinePct": [
+    68,
+    72,
+    74,
+    78,
+    80,
+    84,
+    86,
+    84,
+    80,
+    74,
+    66,
+    64
+   ],
+   "annualPrecipMm": 399,
+   "frostFreeDays": 155,
+   "hardinessZone": "6b / 7a",
+   "diurnalSummerC": 15,
+   "diurnalWinterC": 12
+  },
+  "soil": {
+   "texture": "Volcanic tuff, sandy loam, and shallow mesa soils",
+   "drainage": "good",
+   "phRange": [
+    6.2,
+    7.5
+   ],
+   "organicMatterPct": [
+    1,
+    4
+   ],
+   "waterHolding": "low",
+   "notes": "Mesa edges, canyon rims, and fill soils vary sharply; defensible space and drainage matter."
+  },
+  "growability": {
+   "score": 54,
+   "hardinessZone": "6b / 7a",
+   "growsWell": [
+    "Pinon",
+    "Native xeriscape",
+    "Apricots in sheltered spots",
+    "Cool-season vegetables",
+    "Lavender"
+   ],
+   "tricky": [
+    "Water-hungry lawns",
+    "Tender fruit",
+    "Unsheltered windy beds"
+   ],
+   "homeGarden": "High sun and cool nights help, but water, wind, and late frost shape every edible garden."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 35,
+    "summerHighDeltaC": -6,
+    "winterLowDeltaC": -4,
+    "note": "vs Espanola/Rio Grande valley floor; the mesa is cooler and more exposed to forest-edge weather."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Santa Fe, NM",
+    "note": "Similar highland light but broader basin city fabric and less mesa-canyon fragmentation."
+   },
+   {
+    "label": "Bandelier canyon country",
+    "note": "Warmer canyon bottoms and sharper post-fire flood exposure."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 62,
+   "microclimateUniqueness": 86,
+   "comfort": 72,
+   "resilience": 56,
+   "growability": 54,
+   "tradeoff": 60
+  },
+  "liveSignals": {
+   "costPressure": 52,
+   "accessFriction": 46,
+   "note": "High incomes cushion the housing market, but limited mesa supply, one-county hospital access, and wildfire/evacuation due diligence keep this from being a frictionless climate win.",
+   "sources": [
+    {
+     "label": "U.S. Census QuickFacts - Los Alamos County",
+     "url": "https://www.census.gov/quickfacts/fact/table/losalamoscountynewmexico/HSG495223"
+    },
+    {
+     "label": "Los Alamos County Affordable Housing Plan",
+     "url": "https://www.losalamosnm.gov/files/sharedassets/public/v/3/departments/community-development/documents/lachp-final-approval-2024-09-10.pdf"
+    },
+    {
+     "label": "Los Alamos Medical Center",
+     "url": "https://www.losalamosmedicalcenter.com/"
+    },
+    {
+     "label": "Los Alamos County Local Hazard Mitigation Plan",
+     "url": "https://www.losalamosnm.us/files/sharedassets/public/v/1/departments/emergency-management/documents/los-alamos-lhmp-2024-apa-3-compressed.pdf"
+    }
+   ]
+  },
+  "relocationFit": [
+   "science workers",
+   "dry-air seekers",
+   "altitude-adapted families",
+   "trail-first residents"
+  ],
+  "travelFit": [
+   "Bandelier",
+   "Valles Caldera",
+   "mesa trails",
+   "Pajarito Mountain"
+  ],
+  "whoWouldLove": "People who want a cerebral mountain-mesa town with dry air, cool nights, and trails five minutes from the door.",
+  "whoMightNot": "Fire-averse buyers, water-intensive gardeners, or anyone who wants low-altitude oxygen and soft winters.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Los Alamos",
+    "role": "hub",
+    "population": "~13,000",
+    "note": "The main mesa-town service anchor, with canyon edges woven into the urban fabric."
+   },
+   {
+    "name": "White Rock",
+    "role": "town",
+    "population": "~6,000",
+    "note": "Lower, drier, and warmer on the plateau edge above the Rio Grande canyon."
+   },
+   {
+    "name": "Pajarito Acres",
+    "role": "hamlet",
+    "note": "A horse-property fringe where wind, defensible space, and canyon proximity become obvious."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Bandelier National Monument",
+    "kind": "historic",
+    "season": "spring and fall",
+    "note": "Canyon archaeology and post-fire landscape recovery make the terrain story tangible."
+   },
+   {
+    "label": "Valles Caldera",
+    "kind": "vista",
+    "season": "summer",
+    "note": "A high volcanic grassland contrast to the mesa neighborhoods."
+   },
+   {
+    "label": "Pajarito Mountain",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Local snow and forest exposure in one quick drive."
+   },
+   {
+    "label": "Los Alamos mesa trail network",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Everyday access to mesa rims, canyons, and dry highland air."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Los Alamos feels like altitude carved into mesas — 2231 m of clean high-desert light, cool nights, ponderosa scent, and canyon-sliced neighborhoods where wind, drainage, and fire exposure change block by block.",
+  "seasons": {
+   "winter": "Cold and sunny — afternoons near 4°C, nights near −7°C, occasional snow on the mesas, and ice fog in canyon bottoms on the coldest mornings.",
+   "spring": "Dry and windy until monsoon — afternoons climbing through the teens, late frost risk on exposed beds, and the Jemez peaks still holding snow above town.",
+   "summer": "Warm but never swampy — highs near 27°C, afternoon monsoon cells off the Jemez, nights cooling into the low teens, and intense UV at altitude.",
+   "autumn": "Golden and fire-aware — cottonwoods in the canyons, the first hard frosts in October, and post-fire flood risk on canyon rims after summer storms."
+  },
+  "travelerFit": "Visitors come for Bandelier, Valles Caldera, mesa trails, and a cerebral mountain-mesa town with dry air and cool nights five minutes from the door.",
+  "residentFit": "It rewards science workers and altitude-adapted families who want dry highland air and trail access — if they accept high wildfire concern and water limits on the mesa.",
+  "texture": "A climate dream for altitude lovers with serious fire exposure — the main things to weigh are canyon-edge evacuation routes, post-fire flooding, and limited mesa housing supply."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA NCEI U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   },
+   {
+    "label": "NPS Bandelier National Monument",
+    "kind": "other",
+    "url": "https://www.nps.gov/band/index.htm"
+   },
+   {
+    "label": "USGS National Map Pajarito Plateau terrain context",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/programs/national-geospatial-program/national-map"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is based on NOAA normals and official Jemez/Bandelier terrain context; canyon-edge fire, drainage, and evacuation exposure are parcel-specific.",
+  "climateChange": {
+   "outlook2050": "Hotter dry seasons, longer fire weather, and more stress on ponderosa and pinon belts.",
+   "outlook2100": "Forest composition shifts and post-fire flood risk become central siting concerns.",
+   "keyShifts": [
+    {
+     "variable": "Fire weather",
+     "direction": "up"
+    },
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    },
+    {
+     "variable": "Post-fire flooding",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation protects from lowland heat but not from forest and watershed risk."
+  },
+  "deepSections": [
+   {
+    "id": "los-alamos-mesa-canyon",
+    "title": "Mesa neighborhoods are not one smooth climate",
+    "paragraphs": [
+     "Los Alamos is built on the Pajarito Plateau, a set of narrow mesas divided by deep canyons on the east flank of the Jemez Mountains. Cold air drains into the canyons at night, smoke and runoff follow them, and the wind blows hardest across the mesa tops.",
+     "Each mesa is a peninsula with few roads out, and that matters in a fire. The town was evacuated for the Cerro Grande fire in 2000, which destroyed more than 200 homes, and again for the Las Conchas fire in 2011. For any street, check the evacuation route, the drainage and how much clearing the lot needs."
+    ]
+   },
+   {
+    "id": "los-alamos-altitude-fire",
+    "title": "Altitude buys comfort, not immunity",
+    "paragraphs": [
+     "At more than 2,200 m, the town is far cooler than the Rio Grande valley below it. July afternoons average about 28°C and nights about 14°C, and the air is dry. Winter afternoons average 4 to 7°C in strong sun, and the season's snow comes to about 80 cm.",
+     "The forest above the town is the hazard. After both fires, summer thunderstorms on the burned slopes sent floods and debris down the canyons. July and August are the wettest months, with about 65 mm each, and that is when the flood risk below a burn is highest."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Pajarito Plateau is not a smooth highland. Volcanic tuff mesas, canyon slots, and the Jemez wall break the town into neighborhoods with different wind, frost, and fire edges. Elevation buys cool nights and occasional snow; it does not buy monsoon immunity or hydrant pressure on a rim. White Rock sits lower, warmer, and drier above the Rio Grande gorge. Santa Fe, close on a map, is a basin city, not a mesa-canyon fragment. Aspect and canyon drainage are the local climate, measured in streets rather than counties.",
+  "immersive": "Morning light on the mesas is thin and exact. Ponderosa duff smells sharp after a cold night; by afternoon the same street can feel like high desert, sun-hard and windy at the rim. Canyons drop away so suddenly that a school run and a firebreak can share a cul-de-sac. Winter snow is real but not reliable, and it leaves fast on south rock. Monsoon cells build over the Jemez and then decide, sometimes in minutes, whether a canyon will run. The town is quiet in the way of badge gates and early bedtimes, with a sky that still looks like the caldera’s leftover.",
+  "seasons": {
+   "summer": "Warm, bright and thunderous — afternoons near 28°C in June, nights cooling to about 12°C in the thin mountain air, and from July the monsoon builds towering storms over the Jemez Mountains nearly every afternoon, with lightning, hail and brief, drenching rain. June, before the rains, is the most dangerous fire season. The ponderosa forests smell of warm pine, and the canyons offer shade and cool."
+  },
+  "history": [
+   "In November 1942, a physicist named J. Robert Oppenheimer drove up a winding dirt road onto the Pajarito Plateau with an army general to inspect a remote boys' boarding school, the Los Alamos Ranch School. Oppenheimer had spent summers riding horses in the New Mexico mountains as a young man and knew the area. The army needed a secret place to build an atomic bomb, and this mesa, isolated, defensible and beautiful, was it. The school was closed, its students sent home, and within months thousands of scientists and their families moved into a town that officially did not exist; their mailing address was simply P.O. Box 1663, Santa Fe, and babies born there had that address on their birth certificates. On 16 July 1945, the bomb they built was tested in the desert to the south.",
+   "Long before that, Ancestral Pueblo people farmed the mesas and carved rooms into the soft volcanic rock of the canyon walls, as at Bandelier and Tsankawi; their descendants live today in the Tewa pueblos of San Ildefonso and Santa Clara in the valley below. In the late nineteenth century, Hispanic families from the Rio Grande valley built summer homesteads on the plateau to graze livestock and grow beans and corn. In 1917 a Detroit businessman named Ashley Pond founded the Los Alamos Ranch School, which taught wealthy boys from the East to ride, camp and study in the outdoors; among its students were the writers William S. Burroughs and Gore Vidal.",
+   "When the army took over in 1942, it bought out the Hispanic homesteaders at low prices, often with little notice; decades later, in 2004, their descendants won a settlement from the government. After the war, Los Alamos remained a closed city behind gates until 1957 and grew into one of the world's leading scientific laboratories. Fire has shaped its recent history: in 2000 a controlled burn in Bandelier National Monument escaped and swept into the town, destroying more than two hundred homes, and in 2011 the Las Conchas Fire burned much of the surrounding forest. Today Los Alamos has one of the highest concentrations of PhDs of any county in America, perched on a mesa that still feels remote."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The Manhattan Project's laboratory at Los Alamos, known as Project Y, gathered many of the greatest scientists of the age, including Enrico Fermi, Niels Bohr, Hans Bethe and Richard Feynman, who amused himself by cracking the safes holding atomic secrets. Living conditions were primitive, water was always short, and the army watched everyone closely. The scientists' wives ran the schools, the hospital and the social life of the secret town.",
+   "Bandelier National Monument, south of Los Alamos, protects the ruins of a large pueblo in Frijoles Canyon and the cliff dwellings carved into the canyon walls, as well as thousands of other sites across the plateau. It is named after Adolph Bandelier, a Swiss-born scholar who was guided there by a Cochiti man in 1880 and wrote a novel set among its ruins. The ancient villages were abandoned by the mid-1500s, as the people moved down to the Rio Grande.",
+   "The Pajarito Plateau itself was formed by enormous volcanic eruptions about 1.6 and 1.2 million years ago, which blew out the Valles Caldera in the Jemez Mountains and buried the land under thick layers of volcanic ash that hardened into soft tuff. Streams carved the tuff into the finger-like mesas and deep canyons that give the plateau its shape. The caldera, a vast grassy bowl ringed by forested peaks, is now the Valles Caldera National Preserve.",
+   "The Cerro Grande Fire of May 2000 began as a prescribed burn intended to reduce fire risk. High winds drove it out of control, and it burned into Los Alamos, forcing the evacuation of the entire town and threatening the laboratory. The federal government paid compensation to the victims, and the disaster changed how prescribed fires are planned across the country."
+  ]
+ },
+ "hero": {
+  "file": "Panorama of Valles Caldera, New Mexico (7271433464).jpg",
+  "alt": "Valles Caldera grassland bowl above the Pajarito Plateau"
+ }
+}

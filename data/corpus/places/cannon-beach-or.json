@@ -1,0 +1,361 @@
+{
+ "id": "cannon-beach-or",
+ "group": "usa-3",
+ "place": {
+  "id": "cannon-beach-or",
+  "tier": "C",
+  "country": "USA",
+  "region": "Oregon",
+  "municipality": "Cannon Beach",
+  "name": "Cannon Beach",
+  "lat": 45.8917,
+  "lon": -123.9615,
+  "elevationM": 10,
+  "reliefContext": "Pacific coast immediately west of the Coast Range; Haystack Rock emblematic of the exposed shoreline.",
+  "biome": "Temperate coastal Sitka spruce rainforest",
+  "koppen": "Csb",
+  "archetypes": [
+   "hyper-maritime",
+   "fog-belt-coast",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "marine-layer",
+   "upwelling",
+   "orographic-lift"
+  ],
+  "summaryShort": "An outer-coast Oregon beach town where summer highs rarely exceed 21°C and winter lows rarely drop below 3°C — one of the most temperature-stable climates in the Lower 48.",
+  "summaryImmersive": "Cannon Beach demonstrates what happens when the Pacific dictates climate from both directions. Summer afternoons rarely break 21°C; morning fog from ocean upwelling spills over the low Coast Range and then burns off by midday (sometimes). Winters are mild, damp, and never freeze more than a handful of times. The annual temperature range is only about 10°C, remarkably narrow for 46°N. Rain falls on about 150 days per year, concentrated heavily in November through March; July and August are the dry, bright months, though marine fog often hangs on through the morning while the inland Willamette Valley bakes.",
+  "whyDistinct": "North Pacific summer upwelling off the Oregon coast delivers 9–11°C surface water directly adjacent to the beach — as cold as Alaska's Inside Passage. Sea breeze keeps afternoons cool; the Coast Range blocks continental warming from the Willamette Valley.",
+  "climate": {
+   "tempHighC": [
+    9,
+    11,
+    12,
+    14,
+    16,
+    18,
+    20,
+    21,
+    20,
+    16,
+    12,
+    10
+   ],
+   "tempLowC": [
+    3,
+    3,
+    4,
+    5,
+    8,
+    10,
+    12,
+    12,
+    10,
+    7,
+    5,
+    3
+   ],
+   "precipMm": [
+    320,
+    240,
+    240,
+    150,
+    95,
+    60,
+    30,
+    40,
+    85,
+    210,
+    330,
+    370
+   ],
+   "humidity": [
+    82,
+    80,
+    78,
+    77,
+    80,
+    82,
+    83,
+    83,
+    82,
+    82,
+    83,
+    83
+   ],
+   "sunshinePct": [
+    28,
+    36,
+    42,
+    48,
+    52,
+    52,
+    62,
+    62,
+    55,
+    44,
+    28,
+    24
+   ],
+   "annualPrecipMm": 2170,
+   "frostFreeDays": 240,
+   "hardinessZone": "9a",
+   "chillHours": 2000,
+   "diurnalSummerC": 8
+  },
+  "soil": {
+   "texture": "Sandy loam over beach and spruce duff",
+   "drainage": "good",
+   "phRange": [
+    5.2,
+    6.3
+   ],
+   "organicMatterPct": [
+    4,
+    8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 58,
+   "growsWell": [
+    "Cool-season greens",
+    "Brassicas",
+    "Berries",
+    "Hardy Mediterranean herbs",
+    "Hydrangeas (voluminous)"
+   ],
+   "tricky": [
+    "Tomatoes, peppers",
+    "Any crop needing 30°C+"
+   ],
+   "homeGarden": "Classic cool-maritime gardening: brassicas, lettuce, peas, kale grow year-round. Anything heat-demanding needs tunnel or greenhouse."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Pacific storms and 'atmospheric rivers' intense."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Beach erosion; CSZ tsunami exposure is severe."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "astoria-or",
+    "label": "Astoria, OR",
+    "note": "30 km north, cooler and cloudier at the Columbia mouth."
+   },
+   {
+    "placeId": "point-reyes-ca",
+    "label": "Point Reyes, CA",
+    "note": "Similar upwelling-cooled coastal climate, slightly milder winters."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 48,
+   "microclimateUniqueness": 76,
+   "comfort": 72,
+   "resilience": 72,
+   "growability": 58,
+   "tradeoff": 48
+  },
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 48,
+   "note": "The temperature profile is superb for heat-averse people, but housing cost, tourism seasonality, tsunami exposure, and dependence on Seaside/Astoria services shape the live-here feel.",
+   "sources": [
+    {
+     "label": "City of Cannon Beach - emergency and planning context",
+     "url": "https://www.ci.cannon-beach.or.us/"
+    },
+    {
+     "label": "Oregon Department of Geology - coastal hazards",
+     "url": "https://www.oregongeology.org/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Cannon Beach",
+    "role": "resort",
+    "population": "~1,500",
+    "note": "The iconic beach-town core, strongest for walkability, fog, visitors, and housing pressure."
+   },
+   {
+    "name": "Seaside",
+    "role": "town",
+    "population": "~7,000",
+    "note": "The practical service fallback north of the headlands for groceries, clinics, schools, and cheaper errands."
+   },
+   {
+    "name": "Arch Cape",
+    "role": "village",
+    "note": "Quieter south-coast pocket where landslide, tsunami, and storm-road checks become more explicit."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Haystack Rock tide-pool check",
+    "kind": "nature",
+    "season": "low tides",
+    "note": "Cold upwelling, fog, wind, and intertidal life are visible in one walk."
+   },
+   {
+    "label": "Ecola State Park headlands",
+    "kind": "trail",
+    "season": "dry summer windows",
+    "note": "Spruce forest, bluff exposure, and marine-layer breakup show the coast-range edge."
+   },
+   {
+    "label": "Winter storm watch",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "A practical test for wind load, power resilience, surf violence, and whether wet mildness still feels good."
+   },
+   {
+    "label": "Seaside errand loop",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "The live-here check for service access beyond the postcard core."
+   }
+  ],
+  "relocationFit": [
+   "cool-summer lovers",
+   "maritime-climate devotees",
+   "sensitive gardeners"
+  ],
+  "travelFit": [
+   "summer beach",
+   "winter storm watching",
+   "tide pools"
+  ],
+  "whoWouldLove": "Hot-weather haters, heavy sleepers (cool nights), garden nerds comfortable in fog.",
+  "whoMightNot": "Anyone who needs regular hot days or deep sun.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Cannon Beach feels like the Pacific on a leash — one of the Lower 48's narrowest annual temperature ranges where summer highs rarely break 21°C, upwelling keeps the surf frigid, Haystack Rock anchors a fog-dripping spruce coast, and July can be sunnier than Portland's Willamette fog.",
+  "seasons": {
+   "winter": "Mild and wet — highs near 9°C, nights near 3°C, and Pacific storms that can stack 300 mm in a month while the annual range barely notices.",
+   "spring": "Fog and brightening — highs climbing through the low teens, wildflowers on the headlands, and the first dry windows that draw weekenders from Portland.",
+   "summer": "The gentle season — highs near 20°C, morning marine layer burning off by midday on good days, and beach walks where the upwelling keeps toes numb even in August.",
+   "autumn": "Storm season returns — November rains can exceed 330 mm, gales rake the headlands, and tsunami and CSZ exposure sit in the background of every coastal parcel check."
+  },
+  "travelerFit": "Visitors come for Haystack Rock, storm-watching, and one of the continent's most temperature-stable beach towns.",
+  "residentFit": "It rewards heat-averse coastal lovers who accept tourism-season housing pressure and dependence on Seaside/Astoria for daily services.",
+  "texture": "A real-tradeoff place: coastal erosion, tsunami exposure, and elevated housing costs are the main filters behind the superb temperature profile."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Astoria / Seaside coop stations",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Oregon Climate Service — coastal upwelling summaries",
+    "kind": "academic"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Slightly warmer summers but marine-layer persistence protects coastal moderation; ocean acidification affecting intertidal life.",
+   "outlook2100": "Upwelling dynamics expected to intensify in some models, offsetting marine warming; very mild climate character persists.",
+   "keyShifts": [
+    {
+     "variable": "Coastal erosion",
+     "direction": "up"
+    },
+    {
+     "variable": "Ocean pH",
+     "direction": "down"
+    },
+    {
+     "variable": "Storm intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "One of the more climate-resilient microclimates in the Pacific NW in terms of temperature; coastal erosion is the real long-term risk."
+  },
+  "deepSections": [
+   {
+    "id": "cannon-beach-temperature-stability",
+    "title": "A year without much temperature change",
+    "paragraphs": [
+     "Cannon Beach faces the open Pacific, and the sea sets its temperature. In summer, northerly winds draw cold water to the surface along the coast, and the sea breeze holds August afternoons to about 21°C. In winter the same ocean keeps afternoons near 10°C and nights above freezing. Afternoons in the coldest month are only about ten degrees cooler than in the warmest.",
+     "It is a wet climate, with about 2300 mm of rain a year and more than 300 mm in each month from November to January. July and August are the dry break, with 25 to 35 mm each. Summer days often start in fog or low cloud that clears by afternoon."
+    ]
+   },
+   {
+    "id": "cannon-beach-resort-friction",
+    "title": "A small resort town on an exposed coast",
+    "paragraphs": [
+     "About 1,500 people live here year-round, and many of the houses are second homes or rentals, so prices are high and long-term rentals are few. The headlands are prone to landslides, and winter storms bring high surf and strong wind. The town lies in the tsunami zone for a Cascadia earthquake, and the evacuation routes to high ground are signposted.",
+     "Seaside, about 13 km north, has the hospital, the larger grocery stores and more year-round housing. Spend time in both towns before deciding, and visit in November as well as in August."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Cannon Beach sits on the outer Oregon coast where summer upwelling brings cold Pacific water against the sand, and a marine layer or sea breeze keeps afternoons cool. The Coast Range blocks Willamette Valley heat from the east. Winters are wet and near ice-free because the ocean is the thermostat. Orographic lift on the headlands wrings extra rain from Pacific storms. Haystack Rock is scenery; the mechanism is a cold current plus mountain wall plus latitude 46°, producing one of the most temperature-stable climates in the Lower 48.",
+  "seasons": {
+   "winter": "Stormy, wet and dramatic — afternoons near 10°C, nights around 4°C, and Pacific storms that roll in one after another with sideways rain, gales over 100 km/h and surf exploding against Haystack Rock. Frost and snow are rare. Between storms the beach is empty and luminous, and storm watchers sit by fires in the inns to watch the waves.",
+   "summer": "Cool, often foggy and gently sunny — afternoons near 20°C, nights around 11°C, and mornings that frequently start under a blanket of grey marine fog that may or may not burn off by afternoon. While the Willamette Valley bakes in heat, Cannon Beach stays mild. Puffins nest on Haystack Rock, tide pools teem with sea stars, and the beach fills with sandcastle builders and kites."
+  },
+  "history": [
+   "In January 1806, word reached the Lewis and Clark expedition at Fort Clatsop, their winter camp near the mouth of the Columbia, that a whale had washed up on the beach to the south. William Clark set out with a small party to buy some of the blubber, and Sacagawea insisted on coming. She had travelled thousands of kilometres with the expedition, she said, and had not yet seen the great waters; now there was a monstrous fish to see as well, and she thought it very hard that she should not be allowed to see either. Clark took her. They crossed Tillamook Head, looked down on a view he called the grandest and most pleasing he had ever seen, and found the whale already stripped to the bones by the Tillamook people at the creek he named Ecola, after the Chinookan word for whale. He bought about 135 kg of blubber and oil.",
+   "The Tillamook and Clatsop peoples had lived along this coast for thousands of years, gathering shellfish, fishing salmon and harvesting the occasional stranded whale. In 1846 the US Navy schooner Shark was wrecked at the mouth of the Columbia, and part of its deck, with a small cannon attached, drifted south and washed ashore. Settlers found the cannon decades later, and the beach was named for it. In 1922 the town of Ecola changed its name to Cannon Beach because postal clerks kept confusing it with Eola, a town in the Willamette Valley. Getting there was a struggle: early visitors came by stagecoach or wagon on a muddy road with dozens of hairpin curves.",
+   "In 1913 Governor Oswald West declared Oregon's ocean beaches a public highway, a clever move that kept them open to everyone, and in 1967 the Oregon Beach Bill confirmed that the whole dry sand belongs to the public. In March 1964 a tsunami from the great Alaska earthquake swept into Cannon Beach and washed away its bridge; that summer, the town held a sandcastle contest to lift its spirits, and it has run ever since. Cannon Beach became an arts colony and resort, famous for Haystack Rock, a 72-m sea stack that featured in the opening of The Goonies. Today its biggest worry is the next tsunami — from the Cascadia fault just offshore."
+  ],
+  "deepTitle": "Whale and cannon",
+  "deep": [
+   "The cannon that gave the town its name was found in 1898 near Arch Cape and is now displayed in the town's museum. In 2008 winter storms stripped the sand from the beach and exposed two more old cannons, which archaeologists confirmed came from the Shark. The ship had been surveying the Columbia when it hit the treacherous bar at the river's mouth, a hazard that has sunk hundreds of ships and earned the area the name Graveyard of the Pacific.",
+   "Out to sea off Tillamook Head stands Tillamook Rock Lighthouse, built on a tiny sea stack between 1879 and 1881 at great cost; a surveyor drowned trying to land on the rock. Keepers called it Terrible Tilly because waves crashed over the top of the lighthouse in winter storms, sometimes hurling rocks through the lantern windows. It was decommissioned in 1957 and for a time was used as a columbarium for storing ashes.",
+   "Geologists have discovered that the Cascadia subduction zone, a fault running along the coast from northern California to Vancouver Island, produces enormous earthquakes every few hundred years. The last one struck on the night of 26 January 1700, and its tsunami crossed the Pacific and flooded villages in Japan, where records allowed scientists to date it to the hour. Native stories of the coast also describe a great flood and shaking. Cannon Beach has tsunami evacuation routes on every street and has worked on building a city hall designed to survive the next one.",
+   "Haystack Rock and the other sea stacks are protected as part of the Oregon Islands National Wildlife Refuge, and volunteers patrol the tide pools at low tide to keep visitors from trampling the sea stars, anemones and chitons. Tufted puffins nest in burrows on the rock each spring and summer, and the town's strict building rules have kept the village small, low and shingled."
+  ]
+ },
+ "hero": {
+  "file": "Cannon Beach October 2019 001.jpg",
+  "alt": "Haystack Rock and the Needles rising from Cannon Beach on the Oregon coast",
+  "focusY": 22
+ }
+}

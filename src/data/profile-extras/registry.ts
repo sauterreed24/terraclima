@@ -14,7 +14,8 @@
 // ============================================================
 
 import type { Place } from "../../types";
-import { addDeferredSearchProse } from "../places";
+import { addDeferredSearchProse, experienceSearchParts } from "../places";
+import { PROFILE_FIELD_LOADERS } from "../generated/corpus/groups";
 import { SITE_HISTORY_GROUP_BY_ID } from "../site-history/group-index";
 import type { SiteHistoryGroup } from "../site-history/registry";
 import type { ProfileFields } from "../../lib/profile-stats-compute";
@@ -22,20 +23,9 @@ import type { ProfileFields } from "../../lib/profile-stats-compute";
 type Group = SiteHistoryGroup;
 type GroupData = Record<string, ProfileFields>;
 
-// One generated file per site-history group (≈23 places, 8–16 KB gzip):
-// `npm run corpus:profile-stats` writes them from the authored sources.
-const GROUP_LOADERS: Record<Group, () => Promise<GroupData>> = {
-  "usa-1": () => import("./generated/usa-1.json").then(m => m.default as GroupData),
-  "usa-2": () => import("./generated/usa-2.json").then(m => m.default as GroupData),
-  "usa-3": () => import("./generated/usa-3.json").then(m => m.default as GroupData),
-  "usa-4": () => import("./generated/usa-4.json").then(m => m.default as GroupData),
-  "usa-5": () => import("./generated/usa-5.json").then(m => m.default as GroupData),
-  "usa-6": () => import("./generated/usa-6.json").then(m => m.default as GroupData),
-  "canada-1": () => import("./generated/canada-1.json").then(m => m.default as GroupData),
-  "canada-2": () => import("./generated/canada-2.json").then(m => m.default as GroupData),
-  "mexico-1": () => import("./generated/mexico-1.json").then(m => m.default as GroupData),
-  "mexico-2": () => import("./generated/mexico-2.json").then(m => m.default as GroupData),
-};
+// One generated file per group (≈23 places): `npm run corpus:build` writes
+// them from the corpus files.
+const GROUP_LOADERS: Record<Group, () => Promise<GroupData>> = PROFILE_FIELD_LOADERS;
 const ALL_GROUPS = Object.keys(GROUP_LOADERS) as Group[];
 const groupOf = (place: Pick<Place, "id">): Group | undefined => SITE_HISTORY_GROUP_BY_ID[place.id];
 
@@ -50,10 +40,14 @@ const failed = new Set<Group>();
 
 const hasFields = (place: Place) => place.citations !== undefined;
 
-/** Hand a loaded group's In depth chapter text to search, as it was before the split. */
+/** Hand a loaded group's experience copy and In depth chapter text to search. */
 function indexChapters(data: GroupData): void {
   for (const [id, fields] of Object.entries(data)) {
-    addDeferredSearchProse(id, (fields.deepSections ?? []).map(sec => `${sec.title} ${sec.paragraphs.join(" ")}`));
+    addDeferredSearchProse(
+      id,
+      experienceSearchParts(fields.experience),
+      (fields.deepSections ?? []).map(sec => `${sec.title} ${sec.paragraphs.join(" ")}`),
+    );
   }
 }
 

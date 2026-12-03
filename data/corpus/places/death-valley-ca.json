@@ -1,0 +1,316 @@
+{
+ "id": "death-valley-ca",
+ "group": "usa-3",
+ "place": {
+  "id": "death-valley-ca",
+  "tier": "B",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Furnace Creek",
+  "name": "Death Valley (Furnace Creek)",
+  "lat": 36.46,
+  "lon": -116.8653,
+  "elevationM": -59,
+  "reliefContext": "Sub-sea-level pull-apart basin between the Panamint Range (3,300 m west) and Amargosa Range (2,000 m east); basin floor is the hottest point in the Western Hemisphere.",
+  "biome": "Hyperarid desert scrub / salt pan",
+  "koppen": "BWh",
+  "archetypes": [
+   "high-desert-escape",
+   "desert-oasis",
+   "canyon-sheltered"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "elevation-lapse-rate",
+   "continentality"
+  ],
+  "summaryShort": "The hottest reliably-measured place on Earth — 56.7°C on record — where rain-shadow geometry meets a sub-sea-level heat sink.",
+  "summaryImmersive": "Death Valley concentrates heat the way a parabolic dish concentrates light. Pacific storms lose their moisture climbing four successive ranges before reaching here, so annual precipitation averages 50 mm — less than most city parks receive in a thunderstorm. The basin floor sits 86 m below sea level, with Telescope Peak rising past 3,300 m to the west and the Amargosa Range topping 2,000 m to the east. When the sun heats dense air in that bowl, it cannot escape by lifting; it just heats more. The official world high temperature record, 56.7°C, was set at Furnace Creek on July 10, 1913. Modern summers routinely exceed 50°C for multi-day stretches. Winters, by contrast, are superb — mild days, cool nights, brilliant dark skies, and the occasional wildflower superbloom after rare rain events.",
+  "whyDistinct": "Four-range rain shadow from the Pacific + sub-sea-level basin geometry + radiative heating of dry air + subsidence under a summer thermal low. These all reinforce each other.",
+  "climate": {
+   "tempHighC": [
+    19,
+    23,
+    27,
+    31,
+    37,
+    42,
+    47,
+    46,
+    41,
+    34,
+    25,
+    19
+   ],
+   "tempLowC": [
+    4,
+    7,
+    11,
+    15,
+    21,
+    26,
+    31,
+    30,
+    25,
+    17,
+    9,
+    4
+   ],
+   "precipMm": [
+    10,
+    10,
+    8,
+    4,
+    2,
+    1,
+    3,
+    4,
+    5,
+    3,
+    5,
+    8
+   ],
+   "humidity": [
+    40,
+    35,
+    28,
+    22,
+    18,
+    15,
+    18,
+    20,
+    22,
+    28,
+    36,
+    42
+   ],
+   "sunshinePct": [
+    82,
+    85,
+    88,
+    91,
+    93,
+    94,
+    92,
+    92,
+    92,
+    89,
+    84,
+    81
+   ],
+   "annualPrecipMm": 63,
+   "frostFreeDays": 340,
+   "hardinessZone": "10a",
+   "diurnalSummerC": 16,
+   "diurnalWinterC": 15
+  },
+  "soil": {
+   "texture": "Gravelly alluvium, salt pan, blown sand",
+   "drainage": "excessive",
+   "phRange": [
+    7.8,
+    9.5
+   ],
+   "waterHolding": "low",
+   "notes": "Saline playa soils in the basin; alluvial fans provide limited agricultural potential only where spring water reaches."
+  },
+  "growability": {
+   "score": 22,
+   "growsWell": [
+    "Date palms (at irrigation oases)",
+    "Pomegranate",
+    "Fig",
+    "Extreme-heat cacti"
+   ],
+   "tricky": [
+    "Virtually any mesic crop"
+   ],
+   "homeGarden": "Only sustainable with substantial irrigation and shade structure; historic Furnace Creek date grove is the notable exception."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Virtually nothing to burn."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Rare but violent flash floods (Aug 2022, Aug 2023, Aug 2024)."
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 50,
+    "summerHighDeltaC": 8,
+    "note": "vs Panamint Mountains (Telescope Peak 3,366 m) which can be 15°C cooler."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Telescope Peak (3,366 m)",
+    "note": "The most extreme juxtaposition in the Lower 48: ocean-cold peaks visible from the hottest floor on Earth."
+   },
+   {
+    "placeId": "bishop-ca",
+    "label": "Bishop, CA",
+    "note": "Also rain-shadow, also hot — but 1,250 m higher, 10°C cooler in summer."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 28,
+   "microclimateUniqueness": 98,
+   "comfort": 18,
+   "resilience": 28,
+   "growability": 22,
+   "tradeoff": 92
+  },
+  "liveSignals": {
+   "costPressure": 42,
+   "accessFriction": 72,
+   "note": "Furnace Creek and park staff housing are scarce; summer heat closes roads, specialty care is hours away in Bishop or Las Vegas, and flash-flood closures are the lived-friction story behind the winter comfort peak.",
+   "sources": [
+    {
+     "label": "NPS Death Valley — park conditions and closures",
+     "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
+    },
+    {
+     "label": "Inyo County — emergency services",
+     "url": "https://www.inyocounty.us/services/emergency-services"
+    },
+    {
+     "label": "NWS Las Vegas — Death Valley heat safety",
+     "url": "https://www.weather.gov/vef/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "extreme-climate researchers",
+   "park staff"
+  ],
+  "travelFit": [
+   "Oct–Mar superb weather",
+   "dark-sky observers",
+   "wildflower superblooms",
+   "landscape photographers"
+  ],
+  "whoWouldLove": "Anyone drawn to superlatives — the hottest, driest, lowest, quietest, starriest reliably-accessible place in the Lower 48.",
+  "whoMightNot": "Summer travelers; heat-sensitive; anyone requiring any green.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Death Valley feels like a furnace with a view. Four mountain ranges wring out every Pacific storm, and the sub-sea-level basin traps and re-heats the dry air, making this the hottest reliably-measured place on Earth — yet its winters are some of the finest desert weather anywhere.",
+  "seasons": {
+   "winter": "Superb — mild, calm afternoons near 19°C, cool nights, brilliant dark skies, and the rare chance of a wildflower superbloom after a wet storm. This is the season the valley is built for.",
+   "spring": "Warming fast — afternoons climbing through the 20s into the 30s, wildflowers fading as the heat builds, and the last comfortable window before summer slams shut.",
+   "summer": "Apocalyptic by design — afternoons near 47°C and pushing past 50°C in heat waves, nights that barely cool, and a basin floor that turns genuinely dangerous at midday. Travel becomes a dawn-and-dusk affair.",
+   "autumn": "The furnace relents — afternoons easing back through the 30s into the 20s, nights cooling, and the dark-sky season returning as the crowds thin."
+  },
+  "travelerFit": "Visitors come for the dunes, salt flats, and badlands, the dark-sky parks, and the sheer superlative of the lowest, hottest, driest ground in North America.",
+  "residentFit": "Full-time living is for a tiny, hardy service community; the valley rewards visitors far more than residents, and summer is a genuine hazard.",
+  "texture": "An extreme-environment place: the main things to weigh are life-threatening summer heat, near-total aridity, flash flooding in rare storms, and deep remoteness."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Death Valley 1913 world heat record",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "NPS Death Valley — climate overview",
+    "kind": "academic"
+   },
+   {
+    "label": "PRISM precipitation normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Summer extremes pushing toward 50°C as a norm; any biologically-active surface water increasingly scarce.",
+   "outlook2100": "Potential for 54°C+ heat events becoming multi-year; the world-record 56.7°C may be broken.",
+   "keyShifts": [
+    {
+     "variable": "Days above 49°C",
+     "direction": "up"
+    },
+    {
+     "variable": "Cool-season rainfall",
+     "direction": "mixed"
+    },
+    {
+     "variable": "Flash-flood intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "The desert itself is resilient; human habitation depends entirely on reliable cool-season tourism and imported everything."
+  },
+  "deepSections": [
+   {
+    "id": "death-valley-heat-bowl",
+    "title": "The heat bowl mechanism",
+    "paragraphs": [
+     "Death Valley is not merely low and sunny. It is a deep, dry basin behind multiple rain-shadow barriers, so air descending into the floor is already moisture-starved and efficient at heating. Once dense hot air collects, vertical mixing is limited by the surrounding walls and the summer thermal low.",
+     "That is why the place produces extreme heat with such consistency. The record is famous, but the more important climate fact is persistence: long sequences of dangerous afternoons and warm nights define the season."
+    ]
+   },
+   {
+    "id": "death-valley-water-pulse",
+    "title": "Rare water, superblooms, and destructive floods",
+    "paragraphs": [
+     "The basin can appear static until rare rain arrives. A single atmospheric-river remnant or desert thunderstorm can erase roads, move gravel fans, and refill playas that were dust weeks earlier.",
+     "Those same pulses can produce wildflower superblooms when timing and antecedent moisture line up. In Death Valley, water is both spectacle and hazard because the landscape is built to receive it rarely and violently."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Furnace Creek sits below sea level in a pull-apart basin between the Panamint Range to the west and the Amargosa Range to the east. Pacific storms must cross several high ranges before arriving, so rain is a rarity. Dense air in the sub-sea-level trough heats and cannot easily lift away; rock and salt pan reradiate. Summer is a heat engine; winter is mild, bright, and the season humans actually use the valley floor. Four-range rain shadow plus basin geometry, not a single desert cliché, explains why this is among the hottest, driest inhabited points in North America.",
+  "history": [
+   "Around Christmas 1849, a hundred or so emigrants bound for the California gold fields came down into this valley by a shortcut that a map — and a lot of optimism — had promised would save them weeks. Instead they found a sink of salt and sand ringed by mountains they could not cross with wagons. They slaughtered their oxen, burned their wagons to dry the meat, and waited while two young men, William Lewis Manly and John Rogers, walked some 400 km to a ranch north of Los Angeles and back to lead them out. As the survivors climbed over the Panamint Range in early 1850, one of them, by tradition, looked back and said: Goodbye, Death Valley. The name stuck, though remarkably only one of their party is known to have died here.",
+   "The Timbisha Shoshone had been living in the valley for a thousand years before that, wintering at the springs on the valley floor, gathering mesquite beans, and moving up to the Panamint Range in summer to harvest pine nuts. They knew where the water was. The miners who came after the forty-niners did not. Silver and gold camps rose and fell, but the strike that lasted was borax, the white mineral crust on the salt flats. From 1883 to 1888 the Harmony Borax Works shipped it out in giant wagons pulled by twenty-mule teams, which hauled more than 30 tonnes per trip across 270 km of desert to the railroad at Mojave. The twenty-mule team became the trademark of the borax company and the symbol of the valley.",
+   "When the borax mines moved elsewhere, the company decided to sell the desert itself. It built the Furnace Creek Inn in 1927, and in 1933 President Hoover proclaimed Death Valley a national monument. On 10 July 1913, a thermometer at Furnace Creek had recorded 56.7°C, still listed as the hottest air temperature ever measured on earth, though some meteorologists doubt it; readings above 54°C in recent summers are not in dispute. In 1994 Death Valley became a national park, the largest in the lower forty-eight, and in 2000 the Timbisha Shoshone finally won back a homeland of their own inside it — the first time a reservation had been created within a national park."
+  ],
+  "deepTitle": "Borax and Scotty",
+  "deep": [
+   "The twenty-mule teams were actually eighteen mules and two horses, hitched to two enormous wagons and a water tank. The trip took about ten days each way, with summer temperatures on the valley floor that made work impossible during the hottest months. Despite the danger, the company liked to boast that no wagon was ever lost. The image of the twenty-mule team was later used to sell borax soap for nearly a century, and a radio and television show, Death Valley Days, sponsored by the company, ran for decades; one of its hosts was Ronald Reagan.",
+   "The valley's most famous resident was a con man. Walter Scott, known as Death Valley Scotty, was a former trick rider in Buffalo Bill's Wild West show who claimed to have a secret gold mine in the valley. In 1905 he hired a special train and set a speed record from Los Angeles to Chicago, spending money that came from investors in his imaginary mine. One of them, a Chicago insurance millionaire named Albert Johnson, came to see the mine, discovered the desert was good for his health, and spent the 1920s and 1930s building a Spanish-style mansion in the northern part of the valley. Scotty told everyone it was his castle. Johnson, apparently amused, let him.",
+   "The Timbisha Shoshone's road to a homeland was long. When the monument was created, the government restricted them to a small village at Furnace Creek, with no title to the land and at times under pressure to leave. They were federally recognised as a tribe only in 1983. The Timbisha Shoshone Homeland Act of 2000 placed about 3,100 hectares in trust for the tribe, including land at Furnace Creek, and recognised their right to use traditional areas within the park.",
+   "Death Valley holds the record for the lowest point in North America, Badwater Basin, 86 m below sea level, and lies only about 140 km from the highest point in the lower forty-eight, Mount Whitney. Rain is so rare that the valley averages about 50 mm a year, but when it falls, it can be catastrophic: in October 2015 a single storm sent floods through Scotty's Castle, closing it for years, and in August 2023 the remnants of Hurricane Hilary dropped more rain in a day than the valley often receives in a year. After the rarest wet winters, the valley floor bursts into superblooms of wildflowers."
+  ]
+ },
+ "hero": {
+  "file": "Morning at Zabriskie Point, Death Valley2.jpg",
+  "alt": "Morning light on the badlands of Zabriskie Point in Death Valley"
+ }
+}

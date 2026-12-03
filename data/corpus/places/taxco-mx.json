@@ -1,0 +1,247 @@
+{
+ "id": "taxco-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "taxco-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Guerrero",
+  "municipality": "Taxco de Alarcón",
+  "name": "Taxco (Sierra Madre del Sur)",
+  "lat": 18.5563,
+  "lon": -99.6047,
+  "elevationM": 1773,
+  "reliefContext": "Steep hillside mining town on the southern flank of the Mexican Plateau edge.",
+  "biome": "Oak–pine forest and scrub",
+  "koppen": "Cwb",
+  "archetypes": [
+   "eternal-spring-highland",
+   "thermal-belt",
+   "limestone-karst"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "aspect-slope",
+   "orographic-lift",
+   "karst-infiltration"
+  ],
+  "summaryShort": "Silver-city balconies perched at 1,773 m — spring-like temperatures while Acapulco swelters at sea level.",
+  "summaryImmersive": "Taxco is a silver-mining town built on a steep hillside at about 1770 m in northern Guerrero, with whitewashed houses along lanes too narrow for most cars. Altitude keeps it mild. Afternoons run from about 27°C in winter to 31°C in May, and nights from about 11°C to 15°C. From November to April almost no rain falls. From June to September, thunderstorms arrive most afternoons, often with lightning along the ridges, and bring most of the year's 980 mm. The slopes are steep enough that heavy rain causes landslides and washouts, and that is the main hazard here.",
+  "whyDistinct": "Extreme local relief within a few kilometers creates micro-wind patterns and rainfall gradients on windward slopes.",
+  "climate": {
+   "tempHighC": [
+    24,
+    25,
+    27,
+    29,
+    29,
+    26,
+    24,
+    25,
+    24,
+    25,
+    25,
+    24
+   ],
+   "tempLowC": [
+    10,
+    11,
+    12,
+    14,
+    15,
+    15,
+    14,
+    14,
+    14,
+    13,
+    12,
+    11
+   ],
+   "precipMm": [
+    18,
+    12,
+    10,
+    15,
+    55,
+    165,
+    180,
+    175,
+    160,
+    75,
+    35,
+    15
+   ],
+   "annualPrecipMm": 925,
+   "frostFreeDays": 365,
+   "hardinessZone": "10a"
+  },
+  "soil": {
+   "texture": "Thin residual soil on volcanic and limestone",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7.5
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 64,
+   "growsWell": [
+    "Temperate flowers",
+    "Avocado",
+    "Coffee nearby"
+   ],
+   "tricky": [
+    "Low-oxygen exertion for some visitors"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 68,
+   "microclimateUniqueness": 74,
+   "comfort": 72,
+   "growability": 64,
+   "resilience": 50,
+   "tradeoff": 42
+  },
+  "relocationFit": [
+   "artisans",
+   "retirees"
+  ],
+  "travelFit": [
+   "silver markets",
+   "cobblestone walks"
+  ],
+  "whoWouldLove": "Highland colonial towns with tropical latitude.",
+  "whoMightNot": "Mobility-limited — steep streets everywhere.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Taxco de Alarcón municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Taxco feels like a white town hung on a mountainside. Its red-roofed houses and the twin towers of Santa Prisca cling to a steep slope of the Sierra Madre del Sur at nearly 1,800 m, high enough that afternoons stay at 26–31°C all year while the coast at Acapulco swelters. The dry season is long and bright; the rains come hard from June to September.",
+  "seasons": {
+   "winter": "Dry, clear and warm: about 27°C by day and 11°C at night. Almost no rain falls from December to February.",
+   "spring": "Before the rains the afternoons run near 31°C under hazy skies. Holy Week processions fill the streets, and the first storms come in May.",
+   "summer": "It rains hard on most afternoons, about 610 mm over the season. Days cool to about 28°C, nights hold near 15°C, and water runs down the cobbled streets.",
+   "autumn": "October brings the last of the rain. Afternoons average 27°C, and the hills stay green into November."
+  },
+  "travelerFit": "Visitors come for silver workshops and markets, the baroque church of Santa Prisca, and the steep white streets, often as a day trip from Mexico City or Cuernavaca.",
+  "residentFit": "A town of silversmiths and shopkeepers built on a slope where every errand is a climb. It suits people who can live with stairs and narrow streets.",
+  "texture": "Steep ground and heavy summer rain mean landslides and washed-out streets. The region is also seismically active; the 2017 earthquake damaged buildings here."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Taxco region",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Shifts in monsoon onset.",
+   "outlook2100": "Water for hillside barrios stressed.",
+   "keyShifts": [
+    {
+     "variable": "Landslide risk",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Steep terrain amplifies storm impacts."
+  }
+ },
+ "history": {
+  "why": "Lapse rate is the entire trick: at 1,773 m, 18 °N yields spring-like nights while Acapulco, not far in latitude, swelters at sea level. Steep folds of the Sierra Madre del Sur create aspect-by-aspect rainfall and wind. Summer storms arrive with theatrical lightning on the ridges, dumping close to 980 mm, mostly in those months. Karst and mine drainage complicate water. Nearby Iguala is hotter and lower. The cobbles are pretty because the slope is unforgiving, and every stair is a local climate of sun, shade, and wet-season runoff.",
+  "immersive": "Balconies in Taxco hang on a grade that makes the climate local to each stair. At 1,773 m, afternoons in the upper 20s °C feel like highland spring, and nights near 10 °C want a wall. Summer thunderheads stack on the Sierra Madre del Sur and dump close to 980 mm, mostly in those months, onto streets too steep for standing water and too old for easy drainage. Bougainvillea on stone is real; so is the knee tax of every errand. Silver shops occupy a mining town that learned to live with slope. Acapulco’s heat is a few hours down the same latitude, which is the whole lesson.",
+  "feel": "Taxco feels like a silver town poured down a mountainside. Its whitewashed houses with red-tiled roofs cling to steep slopes in the Sierra Madre del Sur, linked by narrow cobbled lanes that twist up and down so sharply that the white Volkswagen Beetle taxis seem to climb walls, and at its heart rises the pink Baroque church of Santa Prisca, its twin towers glowing at sunset. Hundreds of silver shops line the streets. At about 1,800 m, the climate is mild all year, with warm, sunny, dry winters, a hot spring, and summers of afternoon thunderstorms that send rain rushing down the lanes.",
+  "seasons": {
+   "winter": "Warm, dry and sunny — afternoons near 27°C, nights around 11°C, and blue skies almost every day. It is the best time to explore the steep streets, and the silver fair in late November and the Christmas festivities fill the town.",
+   "spring": "Hot and dry — afternoons climbing to about 31°C by April and May, the warmest of the year, with hazy skies and the hills brown. Holy Week is the high point of the year, with solemn processions of penitents through the streets.",
+   "summer": "The rainy season — afternoons near 28°C, nights around 15°C, and heavy thunderstorms most afternoons, sending water cascading down the steep lanes. The hills turn green, and the air is fresh in the evenings.",
+   "autumn": "Green and mild — afternoons near 27°C, the rains easing in October, and clear, pleasant days returning by November, when the town celebrates the Day of the Dead and, soon after, the curious festival of the jumil."
+  },
+  "travelerFit": "Visitors come for the silver shops and workshops, the Baroque church of Santa Prisca, the steep cobbled lanes and white Beetle taxis, the National Silver Fair and the cable car to Monte Taxco.",
+  "residentFit": "It suits silversmiths, artisans and retirees who love a beautiful hill town with a mild climate, and who accept steep streets, crowded weekends and the security concerns that affect parts of Guerrero.",
+  "contrasts": [
+   {
+    "label": "Iguala (≈25 km S, ≈1,050 m lower)",
+    "note": "Down in the hot valleys toward the Balsas River, Iguala is several degrees hotter, with sweltering spring afternoons."
+   },
+   {
+    "label": "Cuernavaca (≈55 km NE, ≈300 m lower)",
+    "note": "The city of eternal spring has a similar mild climate, a little warmer, and the same summer rains."
+   }
+  ],
+  "history": [
+   "In 1929 an American architect named William Spratling, who had been teaching at Tulane University in New Orleans, arrived in Taxco to write a book. He found a sleepy, half-forgotten mining town, where the silver was dug out of the mountain and shipped away, and nobody made anything of it. Encouraged, the story goes, by the American ambassador, Dwight Morrow, he opened a workshop in 1931, hired local craftsmen, and began designing silver jewellery and tableware inspired by pre-Hispanic art. His designs became a sensation in the United States, and his apprentices opened workshops of their own, until Taxco had hundreds. Within a generation the town had become the silver capital of Mexico, and Spratling, who died in a car crash in 1967, is remembered as the father of Mexican silver.",
+   "The Nahua town of Tlachco, the place of the ball game, stood near here before the Spanish conquest, and its people mined metals and paid tribute to the Aztecs. Soon after the conquest, Hernán Cortés's men found tin and silver in the mountains, and in the 1530s a mining town was established. Its greatest boom came in the eighteenth century, when a French-born miner named José de la Borda struck a fabulously rich vein of silver. Borda became one of the richest men in New Spain, and between 1751 and 1758 he built the church of Santa Prisca, one of the masterpieces of Mexican Baroque, with its riot of gilded altarpieces. His motto, it was said, was God gives to Borda, and Borda gives to God.",
+   "After Borda, the mines declined, and by the early twentieth century Taxco was a quiet village. A new highway from Mexico City to Acapulco, which passed through the town in the late 1920s, brought travellers, and Spratling's silver brought the world. Taxco was protected as a historic town, and its building rules preserved its whitewashed houses and red roofs. It is named Taxco de Alarcón, after the playwright Juan Ruiz de Alarcón, said to have been born here around 1581, one of the great writers of Spain's Golden Age."
+  ],
+  "deepTitle": "Borda's silver",
+  "deep": [
+   "Santa Prisca's façade of pink stone is covered with carved saints, columns and cherubs, and its interior holds twelve gilded altarpieces in the extravagant Churrigueresque style. Borda's fortune did not last: he was later forced to sell a golden monstrance he had given the church to pay his debts, before striking it rich again in the mines of Zacatecas.",
+   "Taxco's National Silver Fair, held each year, draws silversmiths from across Mexico, who compete for prizes for the finest jewellery and designs. The town's hundreds of silver shops and workshops range from tiny family businesses to grand showrooms, and a market of silver stalls fills the streets on Saturdays.",
+   "On the first Monday after the Day of the Dead, the people of Taxco climb the hill of Huixteco to collect jumiles, small stink bugs that live in the oak forest, and eat them, sometimes alive, with salsa in tacos. The jumil is believed to carry the spirit of the ancestors, and its taste is said to be like cinnamon or mint.",
+   "A cable car carries visitors up from the edge of town to the hotel of Monte Taxco, with views over the red rooftops, and a giant statue of Christ on the hill of Atachi, above the town, offers another panorama. The white Volkswagen Beetle taxis, called vochos, are among the last of their kind, still climbing the steep, narrow streets where larger cars cannot go."
+  ]
+ },
+ "hero": {
+  "file": "2013-12-25 Panorama Taxco de Alarcón anagoria.JPG",
+  "alt": "White hillside town of Taxco in the Sierra Madre del Sur"
+ }
+}

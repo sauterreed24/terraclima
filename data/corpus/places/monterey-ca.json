@@ -1,0 +1,393 @@
+{
+ "id": "monterey-ca",
+ "group": "usa-1",
+ "place": {
+  "id": "monterey-ca",
+  "tier": "A",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Monterey",
+  "name": "Monterey & the Fog Coast",
+  "lat": 36.6002,
+  "lon": -121.8947,
+  "elevationM": 23,
+  "reliefContext": "Open Pacific coast at the head of the Monterey submarine canyon; Santa Lucia range rises sharply south, Salinas Valley opens northeast.",
+  "biome": "Coastal evergreen scrub and Monterey pine forest",
+  "koppen": "Csb",
+  "archetypes": [
+   "fog-belt-coast",
+   "cool-summer-maritime",
+   "coastal-upwelling",
+   "mediterranean-pocket"
+  ],
+  "drivers": [
+   "upwelling",
+   "marine-layer",
+   "gap-winds"
+  ],
+  "summaryShort": "One of the most extreme summer cool pockets in North America — the Pacific refuses to let July arrive.",
+  "summaryImmersive": "Monterey's climate is built on the ocean's cold shoulder. Deep water upwells offshore all summer, kept cold by northwesterlies dragging surface water south. That icy sea chills the overlying air into a persistent marine stratus deck that floods the coast every evening and retreats each mid-morning. The result is an astonishing seasonal inversion: August afternoons near 20°C while Salinas, twenty minutes inland, sits near 30°C. Winters are mild and wet, summers are paradoxically the coolest season, and coastal redwoods in nearby canyons drink from the fog itself. Light here is unmistakable — flat, silver, and slow in the mornings; brilliant on the clear afternoons when the marine layer retreats. A single drive from Monterey to Salinas to Paicines crosses a thirty-degree temperature gradient on a bright July day.",
+  "whyDistinct": "The California Current and intense summer upwelling keep sea-surface temperatures near 12°C even in August. Cold sea surface + warmer air aloft produces a durable marine inversion, capping a 300–600 m stratus layer that dominates coastal weather. Inland valleys escape the marine layer and heat normally, producing one of the continent's sharpest short-distance climate gradients.",
+  "climate": {
+   "tempHighC": [
+    16.4,
+    17.1,
+    17.6,
+    18.4,
+    18.9,
+    20,
+    20.3,
+    21.1,
+    22,
+    21.6,
+    18.8,
+    16.3
+   ],
+   "tempLowC": [
+    7.1,
+    8.2,
+    9.1,
+    9.7,
+    10.9,
+    11.8,
+    12.3,
+    12.9,
+    12.4,
+    11.3,
+    9.2,
+    7
+   ],
+   "precipMm": [
+    95,
+    85,
+    72,
+    30,
+    10,
+    3,
+    1,
+    2,
+    10,
+    28,
+    64,
+    82
+   ],
+   "snowCm": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "humidity": [
+    78,
+    78,
+    78,
+    77,
+    79,
+    82,
+    84,
+    85,
+    82,
+    78,
+    75,
+    76
+   ],
+   "sunshinePct": [
+    68,
+    70,
+    72,
+    78,
+    72,
+    62,
+    58,
+    62,
+    78,
+    82,
+    75,
+    68
+   ],
+   "annualPrecipMm": 482,
+   "frostFreeDays": 340,
+   "gdd10": 1550,
+   "hardinessZone": "10a",
+   "chillHours": 600,
+   "diurnalSummerC": 8,
+   "diurnalWinterC": 9
+  },
+  "soil": {
+   "texture": "Sandy loams on marine terraces; fertile alluvial soils in nearby valleys",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7.2
+   ],
+   "organicMatterPct": [
+    2,
+    4
+   ],
+   "waterHolding": "moderate",
+   "notes": "Coastal sands give way quickly to deep alluvial loams in the Salinas Valley. The 'Salad Bowl of the World' draws directly on these soils."
+  },
+  "growability": {
+   "score": 74,
+   "hardinessZone": "10a",
+   "growsWell": [
+    "Artichokes (Castroville)",
+    "Brassicas",
+    "Lettuces",
+    "Strawberries",
+    "Cool-climate Pinot Noir / Chardonnay",
+    "Fuchsia",
+    "Cymbidium orchids",
+    "Coastal natives"
+   ],
+   "tricky": [
+    "Tomatoes (short, cool season unless in warm pockets)",
+    "Peppers",
+    "Eggplant",
+    "Citrus (limited; fine in warm microsites)"
+   ],
+   "orchard": "Cool-climate orchard work is possible (apples, pears) but summer coolness limits stone fruit. Santa Lucia Highlands, up-canyon, produces world-class Pinot Noir on exactly this climate premise.",
+   "homeGarden": "Extremely long mild growing season with cool constant temperatures rewards leafy greens, brassicas, and cool-climate perennials. Heat lovers need a hot microsite or a greenhouse."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "City proper is low-exposure; inland canyons (Big Sur, 2016 Soberanes Fire) are high."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Atmospheric rivers cause coastal flooding; Salinas River flooding nearby."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening",
+    "note": "Among the lowest-heat coasts on the continent."
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Atmospheric river events; periodic cliff erosion."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Bluff erosion and SLR concern along Monterey Bay."
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 25,
+    "summerHighDeltaC": -8,
+    "humidityDeltaPct": 18,
+    "note": "vs Salinas; on a July afternoon Salinas may sit 25–30°C while Monterey holds at 18–20°C."
+   },
+   {
+    "radiusKm": 100,
+    "summerHighDeltaC": -15,
+    "precipDeltaPct": 20,
+    "note": "vs King City / inland Salinas Valley."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Salinas, CA (20 km inland)",
+    "note": "Summer highs often 8–12°C warmer; same latitude, different climate."
+   },
+   {
+    "label": "Big Sur / Santa Lucia crest",
+    "note": "Redwood microclimates fed by direct fog drip; dramatically wetter understory than bay shore."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 42,
+   "microclimateUniqueness": 92,
+   "comfort": 70,
+   "resilience": 76,
+   "growability": 74,
+   "tradeoff": 52
+  },
+  "liveSignals": {
+   "costPressure": 86,
+   "accessFriction": 22,
+   "note": "Median home values cluster well above $1M and the housing-burdened share is among California's highest.",
+   "sources": [
+    {
+     "label": "Salary.com — Monterey CA cost of living (May 2026 snapshot)",
+     "url": "https://www.salary.com/research/cost-of-living/monterey-ca"
+    },
+    {
+     "label": "Niche — Monterey County cost-of-living comparison",
+     "url": "https://www.niche.com/places-to-live/search/cost-of-living/c/monterey-county-ca/"
+    },
+    {
+     "label": "Home & Money — Pros & Cons of Living in Monterey CA 2026",
+     "url": "https://homeandmoney.com/blog/moving-to-monterey-ca/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "heat-averse",
+   "retirees",
+   "cool-summer obsessives",
+   "marine biologists",
+   "artists"
+  ],
+  "travelFit": [
+   "summer fog escape",
+   "marine wildlife",
+   "Highway 1 drive",
+   "Mediterranean shoulder-season"
+  ],
+  "whoWouldLove": "Anyone who has ever sweated through a humid summer and sworn never again. Fog-lovers, ocean people, climate-stable seekers.",
+  "whoMightNot": "Sun lovers through July and August; heat-crop gardeners; those who want strong four-season contrast. Cost-burdened relocators — Monterey's median home values sit well above $1M and Pacific Grove fog can persist for weeks at a time.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Monterey feels like a place where summer never quite lands. The cold upwelling sea breathes a silver marine layer over the coast each evening, so August afternoons hover in the high teens while Salinas bakes near 30°C twenty minutes inland — one of the sharpest short-distance climate gradients on the continent.",
+  "seasons": {
+   "winter": "Mild and wet is the rhythm — afternoons near 16°C, nights around 7°C, and the year's heaviest rain rolling through between spells of brilliant clarity. Frost is essentially unknown.",
+   "spring": "The skies clear and steady: afternoons in the high teens, wildflowers lighting the headlands, and the marine layer not yet settled into its summer routine.",
+   "summer": "Paradoxically the coolest, grayest season on the immediate coast — fog floods in each evening and burns back by mid-morning, holding afternoons near 20°C. Drive inland and you escape into real heat; stay put and you'll want a sweater at the beach.",
+   "autumn": "The warmest, clearest stretch arrives once the fog relents — calm, luminous afternoons in the low 20s, the sea still cold, and the best beach weather of the year deep into October."
+  },
+  "travelerFit": "Visitors come for the aquarium and Cannery Row, Big Sur and 17-Mile Drive, and a cool-summer refuge when the rest of California swelters.",
+  "residentFit": "It rewards anyone who treasures cool, stable, fog-washed air year-round — heat-averse remote workers, retirees, and gardeners of cool-climate plants.",
+  "texture": "An easy climate to live in, with real costs attached: the main things to weigh are Bay-Area-adjacent housing prices and long, sunless summer fog stretches on the immediate coast."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA Climate Normals 1991–2020 — Monterey Peninsula AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "NOAA Coastal Upwelling Index (PFEL)",
+    "kind": "noaa",
+    "url": "https://www.pfeg.noaa.gov/products/PFEL/modeled/indices/upwelling/upwelling.html"
+   },
+   {
+    "label": "NOAA Office for Coastal Management — Sea Level Rise Viewer",
+    "kind": "noaa",
+    "url": "https://coast.noaa.gov/slr/"
+   },
+   {
+    "label": "USDA Hardiness Zone Map 2023",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/"
+   }
+  ],
+  "confidenceNotes": "Dense NOAA network coverage; Monterey Peninsula Airport station provides high-quality normals.",
+  "climateChange": {
+   "outlook2050": "Upwelling may intensify temporarily in some projections, keeping coastal summer cool — but marine heatwaves and stratification threaten that stability. Wildfire smoke episodes increase.",
+   "outlook2100": "High uncertainty: some scenarios preserve cool-summer coast, others show weakening upwelling and meaningful warming. Acidification and ecosystem stress on the marine shelf are near-certain.",
+   "keyShifts": [
+    {
+     "variable": "Marine heatwaves",
+     "direction": "up"
+    },
+    {
+     "variable": "Summer fog frequency",
+     "direction": "mixed",
+     "note": "Some research suggests fog has declined over the past century."
+    },
+    {
+     "variable": "Wildfire smoke",
+     "direction": "up"
+    },
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Among the most climate-resilient lived environments in California for heat — but increasingly affected by smoke, fire on the Santa Lucia flanks, and coastal erosion."
+  },
+  "deepSections": [
+   {
+    "id": "monterey-upwelling",
+    "title": "California Current, upwelling, and cold sea-surface temperatures",
+    "paragraphs": [
+     "Equatorward surface transport in the California Current draws deep, nutrient-rich water toward the surface along the central coast — the same process that feeds kelp forests and cold-water fisheries. Near Monterey Canyon, bathymetry and wind-stress curl intensify upwelling filaments; sea-surface temperatures in summer can sit near 10–14°C only a few kilometres offshore.",
+     "That cold water is the thermodynamic anchor for the marine layer: warm air aloft over cold water yields strong inversions, capping stratus and fog until solar heating or offshore flow breaks the cap."
+    ]
+   },
+   {
+    "id": "monterey-diurnal-marine-layer",
+    "title": "Diurnal cycle of the marine layer — why August feels like spring",
+    "paragraphs": [
+     "Overnight, longwave cooling and onshore flow deepen the stratus; mornings are gray and cool. By mid-morning, solar absorption on land strengthens the thermal contrast that eventually erodes the inversion — the layer retreats offshore, revealing blue sky while Salinas and inland valleys heat rapidly. Afternoon onshore breezes can rebuild fog at the immediate shoreline while a few kilometres inland stays clear.",
+     "This oscillation inverts the seasonal expectation many newcomers carry: summer is the cool, cloudy season at the water’s edge; the warmest, sunniest afternoons for coastal residents often arrive in autumn when offshore flow weakens."
+    ]
+   },
+   {
+    "id": "monterey-fog-ecology",
+    "title": "Fog drip, redwoods, and coastal prairie",
+    "paragraphs": [
+     "Coast redwoods and closed-cone pines along canyons intercept fog droplets that supplement summer rainfall — a hidden hydrologic input not captured in rain-gauge totals alone. Prairie openings on warmer, drier aspects host rare endemic plants tuned to wind and salt spray.",
+     "The ecological edge between fog-fed forest and Salinas Valley heat is sharp enough to measure in plant community turnover across a single afternoon drive."
+    ]
+   },
+   {
+    "id": "monterey-coastal-hazards",
+    "title": "Coastal hazards — erosion, SLR, and atmospheric rivers",
+    "paragraphs": [
+     "Monterey Bay’s sandy bluffs and soft cliffs respond quickly to storm waves and El Niño winters. Atmospheric river events deliver most annual precipitation in a handful of intense storms — useful for reservoirs inland, erosive at the coast. Sea-level rise amplifies surge reach in the harbor and low marina districts.",
+     "Planning here is explicitly climate-aware: wastewater, desalination, and harbor infrastructure must anticipate both warmer offshore waters and higher baseline sea level over infrastructure lifetimes."
+    ]
+   },
+   {
+    "id": "monterey-salinas-coupling",
+    "title": "Salinas Valley heat, coastal stratus, and the agricultural fog economy",
+    "paragraphs": [
+     "Monterey’s cool shore is inseparable from the Salinas River corridor’s summer warmth twenty minutes inland. The same subsidence inversion that traps stratus at the coast allows solar heating to run freely once the marine layer tears eastward — producing the continent’s sharpest short-distance vegetable and berry economy. Growers time plantings to the stratus calendar: leaf crops and brassicas hug the fog belt; heat-demanding row crops push slightly inland where GDD accumulates.",
+     "Fog drip on coastal terraces and canyon redwoods supplements gauge-captured rainfall for perennial systems — a hidden moisture budget embedded in orchard and vineyard siting. Climate change questions here are as much about fog frequency and offshore stratification as about mean temperature."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The California Current and intense summer upwelling keep sea-surface temperatures near 12 °C even in August. Cold water under warmer air aloft builds a durable marine inversion, capping a 300–600 m stratus layer that owns the peninsula's summer. Inland valleys a short drive away escape the marine layer and heat normally, one of the continent's sharpest short-distance climate gradients. Fog and kelp are not scenery. They are the pantry and the thermostat. The open Pacific at the head of Monterey Canyon, with the Santa Lucias rising south, is the whole mechanism.",
+  "history": [
+   "Monterey began with a sales pitch. In 1602 the Spanish explorer Sebastián Vizcaíno anchored here, named the bay for the Count of Monterrey, and reported a magnificent harbour sheltered from every wind. When Gaspar de Portolá marched up the coast in 1769 to claim it, the description was so inflated that he stood on the shore, failed to recognise the place, and kept walking — stumbling instead onto San Francisco Bay. He came back the next year, and on 3 June 1770 he and Father Junípero Serra founded the presidio and mission on land where Rumsen Ohlone families had lived for thousands of years, harvesting mussels, abalone, acorns and the endless fish of a cold, upwelling sea.",
+   "For three-quarters of a century Monterey was the capital of Alta California, first Spanish and then Mexican, with a custom house where every ship trading on the coast had to pay its duties. On 7 July 1846 Commodore John Sloat raised the American flag over that custom house, and three years later delegates crowded into the new Colton Hall to write California's first constitution. Robert Louis Stevenson turned up in 1879, broke and lovesick, to chase the woman he would marry, and wrote about the town's fog and adobe. By then Chinese fishermen had built a village at Point Alones and pioneered night fishing for squid by torchlight, and Italian, Japanese and Portuguese crews were following them onto the water.",
+   "Sardines made the twentieth century. Canneries lined Ocean View Avenue, reduction plants filled the air with a smell residents called the smell of money, and Ed Ricketts collected tide-pool creatures in his lab between them while his friend John Steinbeck turned the whole scene into Cannery Row in 1945. Within a few years the sardines were gone, fished out as the ocean shifted under them. The street took Steinbeck's title in 1958, the Monterey Jazz Festival started that same year, and in June 1967 Jimi Hendrix set his guitar on fire at the Monterey Pop Festival. In 1984 the Monterey Bay Aquarium opened inside the shell of the old Hovden cannery, and the cold water that once fed the canneries became the town's main attraction."
+  ],
+  "deepTitle": "Presidio to aquarium",
+  "deep": [
+   "Mission San Carlos Borromeo did not stay in Monterey for long. Serra moved it to the Carmel River in 1771, partly to get his converts away from the soldiers at the presidio and partly because the river valley had better soil and water. The mission records that survive there read as both a religious archive and a demographic catastrophe: baptisms of Rumsen and Esselen people, marriages, and then, year after year, burials as disease and forced labour took their toll. Serra himself is buried beneath the church floor in Carmel. Rumsen descendants still live on the peninsula and in the valleys behind it.",
+   "Mexican Monterey was a small, cosmopolitan port where Yankee traders married into Californio families, hides and tallow went out by the shipload, and the wide-verandahed Monterey Colonial style was born when New England carpentry met adobe walls. Thomas Larkin's house, built in the 1830s, is the classic example. Walter Colton, the first American alcalde, co-founded the state's first newspaper here in 1846 and then built the stone hall that hosted the constitutional convention, paying for it partly with fines levied on gamblers and drunks.",
+   "The Chinese village at Point Alones burned in 1906 under circumstances that many in the community considered no accident, and its residents were pushed off land the Pacific Improvement Company wanted for development. The sardine canneries that followed employed thousands, many of them immigrant women working shifts timed to the arrival of the boats. When the catch collapsed, scientists argued for years over whether overfishing or a natural ocean cycle was to blame; the honest answer is both, and the debate helped give birth to modern fisheries science.",
+   "Today the peninsula runs on salt water and language schools. The Naval Postgraduate School occupies the grand old Hotel Del Monte, the Defense Language Institute teaches dozens of languages on the presidio hill, and the Monterey Bay National Marine Sanctuary, created in 1992, protects the deep canyon offshore that makes the upwelling possible. Fort Ord's closure in 1994 turned a vast army base into a university and a national monument. The fog that once kept tourists away now sells a cool-summer refuge, and housing on the peninsula is priced accordingly."
+  ]
+ },
+ "hero": {
+  "file": "2016-06-03 USA, CA, Point Lobos DSC 8596 DxO 1.jpg",
+  "alt": "Fogbound cypress and rocky Pacific cliffs at Point Lobos on the Monterey fog coast"
+ }
+}

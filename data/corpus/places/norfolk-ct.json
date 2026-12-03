@@ -1,0 +1,261 @@
+{
+ "id": "norfolk-ct",
+ "group": "usa-5",
+ "place": {
+  "id": "norfolk-ct",
+  "tier": "C",
+  "country": "USA",
+  "region": "Connecticut",
+  "municipality": "Norfolk",
+  "name": "Norfolk (NW Highlands)",
+  "lat": 41.9465,
+  "lon": -73.2019,
+  "elevationM": 427,
+  "reliefContext": "Highest-incorporated town in Connecticut; rolling Taconic/Berkshire foothills with frequent radiative cold.",
+  "biome": "Northern hardwoods and hemlock ravines",
+  "koppen": "Dfb",
+  "archetypes": [
+   "cold-air-pool",
+   "frost-hollow",
+   "lake-effect-snowbelt"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "lake-effect",
+   "polar-jet-exposure"
+  ],
+  "summaryShort": "Connecticut’s unofficial cold pole — deep winter snow and spring frosts that arrive later than along I-91.",
+  "summaryImmersive": "Norfolk sits at about 430 m in the hills of northwest Connecticut and calls itself the Icebox of Connecticut. It is higher than nearly every other town in the state, and on clear nights cold air settles into its hollows. Winter afternoons hover just above freezing and nights average about −9°C, with about 230 cm of snow, more than double what falls on the coast. Summer is mild, with afternoons near 25°C and cool nights, which has drawn summer residents and a chamber music festival for more than a century. About 1470 mm of precipitation falls in a year. Spring is late and the growing season is short.",
+  "whyDistinct": "High elevation + inland position + enclosed topography = systematically colder minima than coastal Connecticut or the Hartford basin — a textbook small-scale cold pool.",
+  "climate": {
+   "tempHighC": [
+    0,
+    2,
+    7,
+    13,
+    19,
+    23,
+    26,
+    25,
+    21,
+    14,
+    8,
+    3
+   ],
+   "tempLowC": [
+    -11,
+    -9,
+    -5,
+    1,
+    7,
+    12,
+    14,
+    13,
+    8,
+    3,
+    -2,
+    -7
+   ],
+   "precipMm": [
+    85,
+    75,
+    95,
+    95,
+    100,
+    110,
+    115,
+    110,
+    100,
+    105,
+    90,
+    95
+   ],
+   "snowCm": [
+    55,
+    45,
+    35,
+    12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    25,
+    50
+   ],
+   "annualPrecipMm": 1175,
+   "frostFreeDays": 135,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Stony loam on schist/gneiss glacial till",
+   "drainage": "good",
+   "phRange": [
+    5,
+    6.2
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 54,
+   "hardinessZone": "5b",
+   "growsWell": [
+    "Maple syrup",
+    "Apples",
+    "Cool-season vegetables",
+    "Hemlock-shade ornamentals"
+   ],
+   "tricky": [
+    "Long-season tomatoes"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 64,
+   "comfort": 58,
+   "resilience": 60,
+   "growability": 54,
+   "tradeoff": 44
+  },
+  "relocationFit": [
+   "second-home owners",
+   "artists"
+  ],
+  "travelFit": [
+   "fall color",
+   "cross-country skiing"
+  ],
+  "whoWouldLove": "New England maximalists who want real winter.",
+  "whoMightNot": "Mild-climate retirees.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 56,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Norfolk",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Norfolk feels like Connecticut's cold attic. At about 430 m in the Litchfield Hills of the state's northwest corner, clear, still nights let cold air drain into the hollows, so January nights average near −10°C and frost comes early and leaves late; summers stay green and mild, with July afternoons near 26°C under hemlock and maple, and about 1,470 mm of rain and snow is spread evenly through the year.",
+  "seasons": {
+   "winter": "Colder and snowier than the rest of Connecticut. Afternoons average 1°C and nights −9°C, and snow stays on the ground for weeks at a time.",
+   "spring": "Late. Afternoons average 13°C, but frost in the hollows lasts into May, and the trees leaf out after those in the valleys.",
+   "summer": "Mild and green, around 25°C by day and 14°C at night. The town's chamber music festival fills the season.",
+   "autumn": "Color comes early here, peaking in the first half of October. Afternoons average 14°C, and the first frosts arrive in September."
+  },
+  "travelerFit": "Visitors come for the summer music festival, autumn color, the stone tower on Haystack Mountain, and cross-country skiing.",
+  "residentFit": "A very small town of old houses and second homes. It suits people who want quiet and snow and do not mind driving for everything.",
+  "texture": "Winter cold, heavy snow and ice storms are the costs, along with long power outages when storms bring down trees."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Norfolk 2 SW",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Shorter snow season; wetter shoulder storms.",
+   "outlook2100": "Hardiness zone creep upward.",
+   "keyShifts": [
+    {
+     "variable": "Winter snow",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Cold infrastructure still matters for decades."
+  }
+ },
+ "history": {
+  "why": "Norfolk is Connecticut’s high, inland cold pocket. Elevation, rural exposure, and bowl-like drainage pull minima well below the Hartford basin or the Sound. Lake-effect streamers from Ontario only occasionally reach this far, but when they do they add to snow that the hills already wring from coastal lows. Summers are short and mild. The Dfb label is earned by radiative nights and a late last frost, not by being in Vermont. Gardens and mud seasons run on a Berkshire clock inside a state known for milder suburbs.",
+  "immersive": "Clear winter nights here feel scooped. Cold air slides into the hollows and stays, so a morning walk can start in crunching snow under hemlock while a south-facing stone wall is already dripping. Summers never quite commit to heat; hayfields and the village green stay a few degrees kinder than the Naugatuck valley. When a coastal storm climbs the Taconics, Norfolk’s station, long advertised as the state’s highest rail stop, still behaves like a mountain town. Spring is late. Lilacs and school calendars wait on it, and the Music Shed’s lawn is often cooler than the posters suggest.",
+  "feel": "Norfolk feels like a corner of northern New England tucked into Connecticut. High in the hills of the Litchfield Highlands, it is colder and snowier than almost anywhere else in the state; cold air settles into its hollows on clear nights, frost comes early and leaves late, and the snow can stay on the ground for months. Summers are cool, green and fragrant with hemlock and pine, and the village green with its white churches and grand old houses looks much as it did a century ago.",
+  "seasons": {
+   "winter": "Cold, snowy and quiet — afternoons around freezing, nights near −9°C and far colder on still nights in the hollows, and more snow than almost anywhere else in Connecticut, often lingering on the ground from December into March. The village sees nor'easters and clipper storms, and cross-country skiers and snowshoers head into the woods.",
+   "spring": "Late and muddy — afternoons warming from about 4°C in March to 19°C by late May, with snow possible into April and frosts into late May, weeks after the river valleys below have warmed. Maple sugaring fills March, and the woods burst into leaf and wildflowers in May.",
+   "summer": "Mild and green — afternoons near 25°C, nights cooling to about 14°C, and the occasional thunderstorm. The cool evenings and shady woods make Norfolk a summer refuge, and the music festival fills the old Music Shed with concerts on summer nights.",
+   "autumn": "Brilliant and crisp — September afternoons near 21°C, frost by late September in the hollows, and a blaze of maple, birch and oak colour by early October, often a week ahead of the rest of the state. The first snow can fall by late October."
+  },
+  "travelerFit": "Visitors come for the summer chamber music of the Norfolk Music Festival, the village green and old churches, hiking and fall colour in the Litchfield Hills, and cross-country skiing in Connecticut's snowiest corner.",
+  "contrasts": [
+   {
+    "label": "Hartford (≈45 km SE, ≈400 m lower)",
+    "note": "Down in the Connecticut River valley, summer afternoons run about 4°C hotter, and the city gets barely half of Norfolk's snow."
+   },
+   {
+    "label": "Pittsfield, MA (≈50 km N)",
+    "note": "Up in the Berkshires, Pittsfield shares Norfolk's cold winters and snow, with slightly cooler summers."
+   }
+  ],
+  "history": [
+   "In June 1914, the Finnish composer Jean Sibelius, the most famous living composer in the world, sailed to America for the first and only time. He was coming not to New York or Boston but to Norfolk, a small hill town in northwest Connecticut, where a wealthy couple named Carl and Ellen Stoeckel had commissioned a new work from him for their music festival. On 4 June, in a cedar concert hall in the woods called the Music Shed, Sibelius conducted the premiere of his tone poem The Oceanides. The audience gave him a standing ovation, and Yale gave him an honorary doctorate. He remembered his American visit fondly for the rest of his life.",
+   "When Connecticut's colonial government offered land in these northwestern hills for sale in 1738, few buyers were interested in the rocky, swampy, hemlock-covered country they called the Green Woods. Settlers arrived slowly, and the town was incorporated in 1758 and named for the English county of Norfolk. Farmers found the soil better suited to grazing cattle and sheep than to crops, and the town grew into a community of dairy farms and small mills. In the nineteenth century the railroad brought summer visitors, and wealthy families from New York built grand houses around the village green.",
+   "The Battell family, who had made a fortune in business, shaped Norfolk's cultural life. Robbins Battell sponsored concerts in the 1880s, and his daughter Ellen and her husband Carl Stoeckel built the Music Shed in 1906 and turned their festival into one of the most remarkable in America, attracting Rachmaninoff, Fritz Kreisler and other stars. When Ellen died in 1939, her will left the estate to Yale University, and since 1941 the Norfolk Chamber Music Festival and Yale's summer school of music have kept the tradition alive. Today Norfolk is a quiet village of about 1,700 people."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Carl Stoeckel spared no expense on the Norfolk festival. He paid composers handsomely for new works, hired the best orchestral players from New York, and hosted his guests at his Whitehouse estate with lavish hospitality. Besides Sibelius, the composers who wrote for Norfolk included the British composer Samuel Coleridge-Taylor, who visited several times and was known as the African Mahler.",
+   "Norfolk's cold is partly a matter of altitude — the village sits at more than 400 m — and partly of geography. On clear, calm nights, cold air drains off the surrounding hills and collects in the low ground, so that Norfolk often records some of the lowest temperatures in Connecticut. The town's nickname is the Icebox of Connecticut.",
+   "Haystack Mountain, just north of the village, has a stone observation tower on its summit from which you can see three states on a clear day. Dennis Hill State Park, once the estate of a wealthy doctor, has a stone pavilion with similarly sweeping views. Both are reminders of the summer colony of the early twentieth century, when the wealthy built pleasure grounds on the hilltops.",
+   "Norfolk's library, a stone building donated by Isabella Eldridge in 1889, and the town's churches and houses around the green are preserved as a historic district. The village has resisted modern development, partly because it is so far from the main highways and partly because its residents like it that way."
+  ]
+ },
+ "hero": {
+  "file": "Norfolk, Connecticut.jpg",
+  "alt": "Norfolk village in the northwest Connecticut highlands"
+ }
+}

@@ -9,7 +9,7 @@
 import { shareUrl } from "./share";
 
 export const SAVED_LINK_PARAM = "saved";
-/** More than the atlas holds (226); longer lists are cut. */
+/** More than the atlas holds; longer lists are cut. */
 export const SAVED_LINK_MAX = 300;
 
 /** A link to the app's start page that carries these place ids, in order. */

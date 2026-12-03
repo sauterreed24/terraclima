@@ -1,5 +1,27 @@
 /** Small fetch helper with retries and concurrency limiting. */
 
+import { execFile } from "node:child_process";
+
+/**
+ * Some sandboxes route HTTPS through a proxy that Node's built-in fetch does
+ * not use. `TERRACLIMA_HTTP=curl` sends requests through curl instead, which
+ * honours HTTPS_PROXY and the system CA bundle.
+ */
+const USE_CURL = process.env.TERRACLIMA_HTTP === "curl";
+
+function curlGet(url: string, timeoutMs: number, headers: Record<string, string>): Promise<{ status: number; body: string }> {
+  const args = ["-sS", "-L", "--compressed", "-m", String(Math.ceil(timeoutMs / 1000)), "-w", "\n%{http_code}"];
+  for (const [name, value] of Object.entries(headers)) args.push("-H", `${name}: ${value}`);
+  args.push(url);
+  return new Promise((resolve, reject) => {
+    execFile("curl", args, { maxBuffer: 256 * 1024 * 1024, encoding: "utf8" }, (err, stdout, stderr) => {
+      if (err) return reject(new Error(stderr.trim() || err.message));
+      const cut = stdout.lastIndexOf("\n");
+      resolve({ status: Number(stdout.slice(cut + 1)), body: stdout.slice(0, cut) });
+    });
+  });
+}
+
 export interface FetchRetryOptions {
   retries?: number;
   baseDelayMs?: number;
@@ -21,20 +43,25 @@ export async function fetchWithRetry(
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), timeoutMs);
     try {
-      const res = await fetch(url, {
-        signal: controller.signal,
-        headers: {
-          Accept: "text/csv,text/plain,*/*",
-          "User-Agent": "terraclima-climate-data-v2/1.0",
-          ...options.headers,
-        },
-      });
-      lastStatus = res.status;
-      lastBody = await res.text();
-      if (res.ok) return { ok: true, status: res.status, body: lastBody };
+      const headers = {
+        Accept: "text/csv,text/plain,*/*",
+        "User-Agent": "terraclima-climate-data-v2/1.0",
+        ...options.headers,
+      };
+      if (USE_CURL) {
+        const res = await curlGet(url, timeoutMs, headers);
+        lastStatus = res.status;
+        lastBody = res.body;
+      } else {
+        const res = await fetch(url, { signal: controller.signal, headers });
+        lastStatus = res.status;
+        lastBody = await res.text();
+      }
+      const ok = lastStatus >= 200 && lastStatus < 300;
+      if (ok) return { ok: true, status: lastStatus, body: lastBody };
       // Retry on 429 / 5xx
-      if (res.status !== 429 && res.status < 500) {
-        return { ok: false, status: res.status, body: lastBody };
+      if (lastStatus !== 429 && lastStatus < 500) {
+        return { ok: false, status: lastStatus, body: lastBody };
       }
     } catch (err) {
       lastBody = err instanceof Error ? err.message : String(err);
@@ -48,6 +75,22 @@ export async function fetchWithRetry(
     }
   }
   return { ok: false, status: lastStatus, body: lastBody };
+}
+
+/** One binary GET (no retries): status and body. Uses curl when TERRACLIMA_HTTP=curl. */
+export async function fetchBytes(url: string, timeoutMs = 120_000): Promise<{ status: number; bytes: Buffer }> {
+  const userAgent = "terraclima-climate-data-v2/1.0";
+  if (!USE_CURL) {
+    const res = await fetch(url, { headers: { "User-Agent": userAgent }, signal: AbortSignal.timeout(timeoutMs) });
+    return { status: res.status, bytes: Buffer.from(await res.arrayBuffer()) };
+  }
+  return new Promise((resolve, reject) => {
+    const args = ["-sS", "-L", "-m", String(Math.ceil(timeoutMs / 1000)), "-A", userAgent, "-o", "-", "-w", "%{stderr}%{http_code}", url];
+    execFile("curl", args, { maxBuffer: 512 * 1024 * 1024, encoding: "buffer" }, (err, stdout, stderr) => {
+      if (err) return reject(new Error(stderr.toString("utf8").trim() || err.message));
+      resolve({ status: Number(stderr.toString("utf8").trim().slice(-3)), bytes: stdout });
+    });
+  });
 }
 
 export function sleep(ms: number): Promise<void> {

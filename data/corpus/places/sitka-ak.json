@@ -1,0 +1,296 @@
+{
+ "id": "sitka-ak",
+ "group": "usa-3",
+ "place": {
+  "id": "sitka-ak",
+  "tier": "C",
+  "country": "USA",
+  "region": "Alaska",
+  "municipality": "Sitka",
+  "name": "Sitka",
+  "lat": 57.0531,
+  "lon": -135.33,
+  "elevationM": 8,
+  "reliefContext": "Outer-coast Pacific island archipelago on Baranof Island, with Mt Edgecumbe volcano just west.",
+  "biome": "Temperate rainforest (Sitka spruce–western hemlock)",
+  "koppen": "Cfb/Cfc",
+  "archetypes": [
+   "hyper-maritime",
+   "fjord-inlet",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "marine-layer",
+   "orographic-lift",
+   "sea-breeze"
+  ],
+  "summaryShort": "One of the mildest subarctic climates in North America — winter lows near freezing, summer highs in the mid-teens, and nearly 3,000 mm of rain in perpetual maritime drizzle.",
+  "summaryImmersive": "Sitka is tucked into the outer coast of Southeast Alaska's panhandle, and the Pacific is its thermostat. Winters barely freeze; summers barely warm; everything drips. Snow at sea level is uncommon and rarely sticks. Instead there's rain — constant, reliable rain — and the Sitka spruce / western hemlock rainforest that thrives on it. The annual temperature range is astonishingly narrow for a subarctic latitude; the warmest and coldest months average only about 12°C apart. For a human, the moderation comes at a cost in sun: Sitka averages about 200 rainy days per year.",
+  "whyDistinct": "The Alaska Current delivers warm Pacific water to this coast even in winter, keeping air temperatures moderated. Steep coastal mountains force continuous orographic lift. Latitude and lat-long combine to place Sitka at one of the highest-precipitation-per-degree-latitude spots in North America.",
+  "climate": {
+   "tempHighC": [
+    4,
+    5,
+    7,
+    10,
+    13,
+    15,
+    16,
+    17,
+    14,
+    10,
+    6,
+    5
+   ],
+   "tempLowC": [
+    -1,
+    -1,
+    0,
+    2,
+    5,
+    8,
+    10,
+    10,
+    8,
+    5,
+    2,
+    0
+   ],
+   "precipMm": [
+    200,
+    180,
+    170,
+    150,
+    140,
+    110,
+    130,
+    180,
+    340,
+    390,
+    280,
+    250
+   ],
+   "humidity": [
+    82,
+    80,
+    78,
+    75,
+    77,
+    80,
+    83,
+    85,
+    85,
+    85,
+    82,
+    82
+   ],
+   "sunshinePct": [
+    28,
+    32,
+    38,
+    45,
+    52,
+    55,
+    58,
+    55,
+    42,
+    32,
+    28,
+    25
+   ],
+   "annualPrecipMm": 2520,
+   "frostFreeDays": 180,
+   "hardinessZone": "7b",
+   "chillHours": 2600,
+   "diurnalSummerC": 6
+  },
+  "soil": {
+   "texture": "Organic-rich podzols over glacial till and outcrops",
+   "drainage": "imperfect",
+   "phRange": [
+    4.2,
+    5.5
+   ],
+   "organicMatterPct": [
+    10,
+    20
+   ],
+   "waterHolding": "high",
+   "notes": "Acid, cool, poorly drained soils typical of hyper-maritime rainforests. Raised beds recommended for most vegetables."
+  },
+  "growability": {
+   "score": 54,
+   "growsWell": [
+    "Cool-season greens",
+    "Rhubarb",
+    "Potatoes",
+    "Kale",
+    "Currants",
+    "Blueberries"
+   ],
+   "tricky": [
+    "Heat-loving crops",
+    "Tomatoes (greenhouse only)",
+    "Most stone fruit"
+   ],
+   "homeGarden": "A gardener's exercise in shade-tolerance and drainage engineering. Success with roots and brassicas; ambitious people build high tunnels."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Pacific storms frequent."
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Steep saturated slopes."
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "fairbanks-ak",
+    "label": "Fairbanks, AK",
+    "note": "Both subarctic, but Fairbanks' coldest and warmest months average about 37°C apart; Sitka's are only about 12°C apart."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 66,
+   "microclimateUniqueness": 82,
+   "comfort": 56,
+   "resilience": 64,
+   "growability": 54,
+   "tradeoff": 60
+  },
+  "liveSignals": {
+   "costPressure": 58,
+   "accessFriction": 78,
+   "note": "Island-only access via Alaska Marine Highway or daily Alaska Airlines flights; specialty medical care typically requires Seattle or Anchorage trips.",
+   "sources": [
+    {
+     "label": "Niche — Sitka AK",
+     "url": "https://www.niche.com/places-to-live/sitka-and-borough-of-sitka-ak/"
+    },
+    {
+     "label": "NOAA — Sitka climate normals",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "rainforest dwellers",
+   "commercial fishers",
+   "maritime-climate purists"
+  ],
+  "travelFit": [
+   "brown bears",
+   "whale watching",
+   "historic Russian America",
+   "rainforest hiking"
+  ],
+  "whoWouldLove": "People who find rain soothing and extremes exhausting. Anglers, naturalists, introverts.",
+  "whoMightNot": "Sun-seekers; anyone prone to seasonal affective patterns.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Sitka feels like perpetual maritime drizzle at subarctic latitude — one of the mildest climates in Alaska where the warmest and coldest months average only about 12°C apart, winter barely freezes, summer barely warms, and about 200 rainy days a year feed a Sitka spruce cathedral.",
+  "seasons": {
+   "winter": "Mild and wet — highs near 4°C, nights near −1°C, snow at sea level uncommon, and rain that falls as steady drizzle rather than bursts.",
+   "spring": "Slow brightening — highs climbing from single digits toward the low teens, rhododendrons along the trails, and the first clear afternoons that reveal Mt Edgecumbe across the sound.",
+   "summer": "The gentle season — highs near 16°C, the driest months still carry marine layer mornings, and locals treat a sunny August week like a festival.",
+   "autumn": "Return of the storms — September and October can each exceed 300 mm, gales rake the outer coast, and the rainforest character reasserts itself."
+  },
+  "travelerFit": "Visitors come for brown bears, whale watching, Russian America history, and rainforest hiking in perpetual mist.",
+  "residentFit": "It rewards rainforest dwellers and maritime-climate purists who accept island-only ferry or flight access and Seattle specialty-care trips.",
+  "texture": "A real-tradeoff place: access friction ranks very high and sun is the scarce resource — seasonal affective patterns are a real filter."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Sitka Magnetic Obs / SIT Airport",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Alaska Climate Research Center",
+    "kind": "academic"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Continued mild warming; ocean acidification affecting fisheries; winter rain replacing what little snow falls.",
+   "outlook2100": "Hyper-maritime character persists; narrow temperature range may compress further.",
+   "keyShifts": [
+    {
+     "variable": "Winter snow",
+     "direction": "down"
+    },
+    {
+     "variable": "Ocean pH",
+     "direction": "down"
+    },
+    {
+     "variable": "Storm intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Marine buffering keeps extremes modest; the community's fishing-dependent economy is more climate-exposed than its air temperatures."
+  }
+ },
+ "history": {
+  "why": "Sitka faces the open Pacific on Baranof Island, where the Alaska Current delivers relatively warm water even in winter. Steep coastal mountains force almost continuous orographic rain; the Sitka spruce–western hemlock forest is that rainfall made visible. Latitude is subarctic, but marine moderation keeps winter near freezing at sea level and summer only modestly warm. Snow that would bury an Interior town of the same latitude rarely sticks on the tide line. The mechanism is a warm current plus mountain lift plus an outer-coast exposure, producing a hyper-maritime climate rather than a continental Alaskan one.",
+  "seasons": {
+   "winter": "Mild, dark and very wet — afternoons near 4°C, nights hovering around freezing, and Pacific storms that roll in one after another with driving rain, gales and the occasional snowfall that rarely lasts more than a few days. Days are short, with barely seven hours of light at the solstice, and the cloud-capped cone of Mount Edgecumbe comes and goes across the water.",
+   "summer": "Cool, green and long-lit — afternoons near 17°C, nights around 10°C, and a soft, misty rain that falls even on summer days, though a run of clear days turns the islands and peaks brilliant. Daylight lasts nearly eighteen hours in June. Humpback whales feed in Sitka Sound, salmon fill the rivers, and cruise ships call at the harbour."
+  },
+  "history": [
+   "On the afternoon of 18 October 1867, Russian and American soldiers stood at attention on the hill above Sitka for the ceremony that transferred Alaska to the United States. As the cannons fired, a Russian sailor began lowering the double-headed eagle flag of the tsars — and it tangled around the flagpole and refused to come down. A sailor had to be hoisted up the pole to free it; he threw it down and it landed on the bayonets of the Russian soldiers below, and the wife of the Russian governor is said to have fainted. The Tlingit, who had lived here for thousands of years, watched from their canoes. Their leaders pointed out that the Russians had never owned the land they had just sold.",
+   "The Tlingit called the place Sheet'ká, and the Kiks.ádi clan had long fished its rich waters for herring and salmon. In 1799 Alexander Baranov of the Russian-American Company built a fort nearby to control the trade in sea-otter furs. In 1802 the Tlingit destroyed it; in 1804 the Russians returned with a warship and besieged the Tlingit fort at Indian River for days, until the Kiks.ádi, running out of gunpowder, slipped away by night on a long march across the island. The Russians built a new town, New Archangel, and made it the capital of Russian America — a settlement of onion-domed churches, a fur trading company and, by some accounts, more culture than any other port on the northern Pacific.",
+   "After 1867 the town remained the capital of American Alaska until 1906, when the seat of government moved to Juneau. It became a centre of Native activism: the Alaska Native Brotherhood, which fought for civil rights for Alaska Natives, was founded in Sitka in 1912. In the Second World War the navy built an air station across the harbour, and in 1959 a pulp mill opened south of town, employing hundreds until it closed in 1993. Today Sitka lives on fishing, tourism, health care and the Coast Guard, and its Tlingit, Russian and American layers sit together in a town that the rainforest still crowds against the sea."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The Battle of Sitka in 1804 is now commemorated in Sitka National Historical Park, where a trail through the rainforest leads past carved totem poles to the site of the Tlingit fort. The Kiks.ádi retreat across Baranof Island, known as the Survival March, is remembered by clan members as a strategic withdrawal rather than a defeat. The clan returned to Sitka about twenty years later, and Tlingit and Russians lived uneasily side by side for the rest of the Russian era.",
+   "St. Michael's Cathedral, built in the 1840s, was the seat of the Russian Orthodox church in the Americas. In January 1966 a fire swept through downtown Sitka and destroyed the cathedral, but townspeople ran into the burning building and rescued almost all of its icons and treasures. The cathedral was rebuilt to the same design and still stands in the middle of the main street. The Russian Bishop's House, completed in 1843, is one of the oldest buildings of the Russian colonial era in the Americas.",
+   "On 1 April 1974, residents of Sitka looked across the sound and saw black smoke pouring from the crater of Mount Edgecumbe, a dormant volcano. Some thought it was erupting. It was a prank: a local man known as Porky Bickar had spent years planning it, and finally flew dozens of old tyres into the crater by helicopter and set them on fire. He had warned the authorities in advance, and spray-painted the words APRIL FOOL in giant letters on the snow beside the crater. The prank became a legend of Alaskan humour.",
+   "Sitka's rainforest, part of the Tongass National Forest, is part of the largest temperate rainforest on earth. Its giant Sitka spruces and hemlocks grow in a climate that brings almost 3,000 mm of rain a year, much of it in autumn storms. Logging of the old-growth forest fed the pulp mill for decades, and debates over how much of the forest to protect still divide the town."
+  ]
+ },
+ "hero": {
+  "file": "Gavan Hill, Sitka, Alaska May 2013.jpg",
+  "alt": "Temperate rainforest slopes of Gavan Hill above Sitka"
+ }
+}

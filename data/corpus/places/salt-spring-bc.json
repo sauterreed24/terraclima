@@ -1,0 +1,270 @@
+{
+ "id": "salt-spring-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "salt-spring-bc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Salt Spring Island",
+  "name": "Salt Spring Island",
+  "lat": 48.8088,
+  "lon": -123.496,
+  "elevationM": 40,
+  "reliefContext": "Southern Gulf Islands in the Olympic rain shadow.",
+  "biome": "Coastal Douglas-fir / Garry oak",
+  "koppen": "Csb",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "mediterranean-pocket",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "marine-layer"
+  ],
+  "summaryShort": "Rain-shadow Gulf Island with a Mediterranean microclimate, Garry oak meadows, dry summers, and ferry-paced island culture.",
+  "summaryImmersive": "Salt Spring is the largest of the southern Gulf Islands, in the sheltered water between Vancouver Island and the mainland. The mountains of Vancouver Island and the Olympics take the worst of the Pacific storms, and the island gets about 1290 mm of rain a year, less than half of what falls on the outer coast. Nearly all of it comes from October to March. Summer is dry and mild, with afternoons near 22°C. Winter is grey and gentle, with afternoons near 6°C and little frost. Garry oak meadows and arbutus grow on the dry rocky slopes. Fresh water runs short in late summer, and everything arrives by ferry.",
+  "whyDistinct": "Olympic rain shadow + Gulf Island shelter + marine moderation.",
+  "climate": {
+   "tempHighC": [
+    6.9,
+    8.2,
+    10.8,
+    13.7,
+    17.1,
+    19.5,
+    22.3,
+    22.5,
+    19.6,
+    13.9,
+    9.3,
+    6.8
+   ],
+   "tempLowC": [
+    1.8,
+    1.9,
+    3.1,
+    4.7,
+    7.6,
+    10.2,
+    11.8,
+    12,
+    9.9,
+    6.6,
+    3.9,
+    2.1
+   ],
+   "precipMm": [
+    130,
+    92,
+    74,
+    45,
+    32,
+    28,
+    18,
+    22,
+    32,
+    70,
+    136,
+    144
+   ],
+   "humidity": [
+    78,
+    72,
+    66,
+    58,
+    56,
+    56,
+    54,
+    56,
+    62,
+    72,
+    78,
+    80
+   ],
+   "sunshinePct": [
+    35,
+    42,
+    52,
+    62,
+    72,
+    78,
+    84,
+    82,
+    68,
+    52,
+    38,
+    32
+   ],
+   "annualPrecipMm": 823,
+   "frostFreeDays": 230,
+   "hardinessZone": "8b"
+  },
+  "soil": {
+   "texture": "Sandy loam",
+   "drainage": "good",
+   "phRange": [
+    5.8,
+    6.6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 80,
+   "growsWell": [
+    "Grapes",
+    "Olives (marginal)",
+    "Figs",
+    "Apples",
+    "Mediterranean herbs"
+   ],
+   "tricky": [
+    "Summer irrigation required"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 56,
+   "microclimateUniqueness": 78,
+   "comfort": 82,
+   "resilience": 68,
+   "growability": 80,
+   "tradeoff": 38
+  },
+  "liveSignals": {
+   "costPressure": 64,
+   "accessFriction": 52,
+   "note": "Gulf-Islands ferry schedule and tourism-tightened housing shape day-to-day logistics; Saanich and Victoria are an hour-plus ferry+drive away.",
+   "sources": [
+    {
+     "label": "Capital Regional District — Salt Spring profile",
+     "url": "https://www.crd.bc.ca/"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  },
+  "relocationFit": [
+   "artist-farmers",
+   "off-grid"
+  ],
+  "travelFit": [
+   "island farm tour"
+  ],
+  "whoWouldLove": "Slow-island small-farm romantics.",
+  "whoMightNot": "Those needing services.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Salt Spring feels like Vancouver's Mediterranean cousin — a Gulf Island in the Olympic rain shadow where rain runs at a fraction of the outer coast's, Garry oak meadows meet sheltered bays, and ferry schedule shapes daily life as much as the marine layer.",
+  "seasons": {
+   "winter": "Mild and wet — highs near 7°C, nights near 2°C, and enough rain to keep the island green without the mainland's winter gloom.",
+   "spring": "Green explosion — highs climbing through the low teens, wildflowers on south-facing slopes, and the first warm afternoons that feel earned.",
+   "summer": "Dry-side island — highs near 22°C, irrigation ditches running on farms, and summer afternoons that read Mediterranean rather than Pacific Northwest.",
+   "autumn": "First rains return — October storms green the pastures again, apple harvest on south slopes, and ferry queues lengthen with weekend visitors."
+  },
+  "travelerFit": "Visitors come for island farm tours, artist studios, and the Gulf Islands' slow-island culture.",
+  "residentFit": "It rewards artist-farmers and off-grid seekers who accept ferry friction and Victoria as the specialty-care anchor.",
+  "texture": "It asks for a few compromises: ferry access and tourism-tightened housing are the main filters behind the rain-shadow comfort."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Salt Spring Island St Mary Lake",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer drier summers.",
+   "outlook2100": "Mediterranean climate deepens.",
+   "keyShifts": [
+    {
+     "variable": "Summer drought",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Relatively resilient."
+  }
+ },
+ "history": {
+  "why": "The Olympic rain shadow reaches the Southern Gulf Islands. Salt Spring's valleys and harbours sit in marine air that rarely freezes hard, with summers dry enough for Garry oak and arbutus. Precipitation is far below the outer coast's, though still well above the Okanagan's. Island shelter cuts wind relative to the open strait, but ferry fog and a winter damp remain. The Mediterranean hint is real on south rock and rain-shadow farms. It is not a licence to plant a California garden without a water plan.",
+  "immersive": "Ganges Harbour on a Saturday morning is floatplanes, market stalls, and arbutus bark peeling over tide-line rock. The island smells of fir duff and, in late summer, dry grass. Winter is a long green rain, rarely a snowpack, with ferries cancelled when the strait kicks up. Farms in the valleys hold the older agricultural promise that drew Black, Hawaiian, and later Japanese families. The pace is island-slow until a sailing is missed. Then the climate's mildness is beside the point: the constraint is water, housing, and a dock.",
+  "seasons": {
+   "winter": "Mild, grey and damp — afternoons near 6°C, nights just above freezing, and steady rain from Pacific storms, though less than on the mainland. A snowfall comes most winters and briefly turns the island's hilly roads into toboggan runs. The farms are quiet, wood smoke drifts from chimneys, and the ferries keep their winter schedule.",
+   "summer": "Warm, dry and golden — afternoons near 22°C, nights around 12°C, and long rainless weeks that turn the meadows of Garry oak and arbutus golden brown. The Saturday market in Ganges overflows with cheeses, lamb, pottery and produce, kayakers paddle the sheltered coves, and fire risk climbs by August."
+  },
+  "contrasts": [
+   {
+    "label": "Victoria (≈40 km S)",
+    "note": "Deeper in the Olympic rain shadow, Victoria gets noticeably less rain and a little more sunshine."
+   },
+   {
+    "label": "Vancouver (≈60 km E, across the Strait)",
+    "note": "On the mainland, Vancouver's winters are wetter and its summers slightly cooler and cloudier."
+   }
+  ],
+  "history": [
+   "In 1860 a young woman named Sylvia Stark arrived on Salt Spring Island with her husband, Louis, and their children. She had been born into slavery in Missouri, and her family had bought their freedom and moved to California, where new laws soon stripped Black residents of their rights. In 1858 the governor of the colony of Vancouver Island, James Douglas, whose own mother was of mixed African descent, invited Black Californians to settle in his colony, and hundreds accepted. Salt Spring was among the first places they farmed. Sylvia Stark lived on the island for the rest of her long life, working her farm and telling stories of her journey, and died in 1944, more than a hundred years old.",
+   "The island lies in the traditional territory of Coast Salish peoples, including the W̱SÁNEĆ and Quw'utsun, who harvested camas, clams and salmon around its shores. Its English name comes from the brine springs at its north end. The first settlers who arrived in 1859 were a mix of Black Americans, Europeans and Hawaiians, many of them married to Indigenous women, making the island one of the most diverse communities in the colony. Japanese Canadian families later built some of its most productive farms, until in April 1942 they were rounded up and shipped off the island; their property was sold without their consent, and few returned.",
+   "After the Second World War, Salt Spring became a haven for artists, craftspeople, back-to-the-landers and, in the 1960s, American draft resisters. The island's Saturday market in Ganges, begun in the 1970s, became famous for its handmade goods, and its farms produce prized lamb, cheese and apples. With no bridge to the mainland, it remains reachable only by ferry or floatplane, and its residents have long resisted development to keep its rural character. Today about 11,000 people live on the island, which has the largest population of the Gulf Islands."
+  ],
+  "deepTitle": "Island of newcomers",
+  "deep": [
+   "The Black settlers of Salt Spring faced hardship and danger, including conflicts with neighbouring Indigenous groups and the isolation of the early island. Some families stayed for generations, and their descendants are still part of the island's community. Their story is told in the Salt Spring Island museum and in the island's historical society, which has worked to recover this chapter of British Columbia's past.",
+   "Salt Spring Island lamb, raised on the island's grassy meadows, has been prized by chefs since the nineteenth century. Its orchards hold many heritage apple varieties planted by early settlers, and the island's apple festival each autumn displays hundreds of varieties. Its cheesemakers and farmers have made it one of the best-known food destinations in British Columbia.",
+   "The island's Garry oak meadows, with their spring carpets of camas and other wildflowers, are among the rarest ecosystems in Canada. They were once maintained by Indigenous peoples using fire to keep them open for camas harvesting. Today most have been lost to farms and houses, and conservation groups work to protect what remains.",
+   "Salt Spring's population grew rapidly from the 1960s as people seeking an alternative lifestyle arrived. The island developed a reputation for independence and eccentricity, and in 2001 it began issuing its own currency, the Salt Spring dollar, to support local businesses. Debates over growth, housing and water are constant, as the island's limited freshwater supplies come under pressure."
+  ]
+ },
+ "hero": {
+  "file": "Saltspring Island.jpg",
+  "alt": "Salt Spring Island shoreline and Gulf Islands light"
+ }
+}

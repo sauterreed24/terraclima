@@ -1,7 +1,7 @@
 {
   "version": 1,
   "baseSha": "4ac96e6654c4b9bc3f3654844c7c147538bca7c3",
-  "updatedOn": "2026-08-10",
+  "updatedOn": "2026-12-03",
   "batchSizeHint": [
     12,
     20
@@ -944,6 +944,37 @@
       "notes": "housingPressureIndex percentile=57"
     },
     {
+      "placeId": "brown-county-in",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 39,
+      "claimCount": 24,
+      "climateValidationStatus": "grid-only",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=54"
+    },
+    {
       "placeId": "buffalo-ny",
       "country": "USA",
       "tier": "C",
@@ -1839,6 +1870,37 @@
       "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=26"
+    },
+    {
+      "placeId": "cumberland-gap-ky",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 36,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=11"
     },
     {
       "placeId": "cypress-hills-sk",
@@ -4337,6 +4399,68 @@
       "notes": "housingPressureIndex percentile=50"
     },
     {
+      "placeId": "madison-in",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 40,
+      "claimCount": 25,
+      "climateValidationStatus": "grid-only",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=15"
+    },
+    {
+      "placeId": "mammoth-cave-ky",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 45,
+      "claimCount": 25,
+      "climateValidationStatus": "grid-only",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=32"
+    },
+    {
       "placeId": "mammoth-lakes-ca",
       "country": "USA",
       "tier": "C",
@@ -6560,6 +6684,37 @@
       "notes": "housingPressureIndex percentile=9"
     },
     {
+      "placeId": "red-river-gorge-ky",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 48,
+      "claimCount": 24,
+      "climateValidationStatus": "grid-only",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=22"
+    },
+    {
       "placeId": "redfield-ny",
       "country": "USA",
       "tier": "B",
@@ -7182,6 +7337,37 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=69"
+    },
+    {
+      "placeId": "south-bend-in",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 28,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=6"
     },
     {
       "placeId": "south-padre-tx",

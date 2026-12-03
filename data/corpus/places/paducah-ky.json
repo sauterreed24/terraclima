@@ -1,0 +1,245 @@
+{
+ "id": "paducah-ky",
+ "group": "usa-5",
+ "place": {
+  "id": "paducah-ky",
+  "tier": "C",
+  "country": "USA",
+  "region": "Kentucky",
+  "municipality": "Paducah",
+  "name": "Paducah (Ohio–Tennessee Confluence)",
+  "lat": 37.0834,
+  "lon": -88.6,
+  "elevationM": 113,
+  "reliefContext": "Alluvial plain at the confluence of the Tennessee and Ohio Rivers; frequent spring flooding; weak local relief.",
+  "biome": "Western mesophytic forest margin and cropland",
+  "koppen": "Cfa",
+  "archetypes": [
+   "river-valley-moderation",
+   "humidity-refuge",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "river-moderation",
+   "hurricane-track",
+   "continentality"
+  ],
+  "summaryShort": "Humid subtropical inland — river fog, summer convection, and remnant tropical moisture.",
+  "summaryImmersive": "Paducah stands where the Tennessee River joins the Ohio, on low ground behind a floodwall built after the great flood of 1937. Summer is hot and humid, with afternoons near 31°C, nights near 20°C and frequent thunderstorms. Winter is mild on average, with afternoons near 9°C, but Arctic air reaches here several times a season, and when warm Gulf air rides over it the result is freezing rain. About 1400 mm of precipitation falls in a year, with the most in April and May. River fog is common in spring and autumn. Severe storms and tornadoes, ice storms and river flooding are the main risks.",
+  "whyDistinct": "Large-river confluence zones concentrate moisture and serve as preferential corridors for nocturnal convection and flooding — hydroclimate is as important as latitude here.",
+  "climate": {
+   "tempHighC": [
+    5,
+    8,
+    14,
+    20,
+    26,
+    30,
+    32,
+    31,
+    28,
+    22,
+    14,
+    8
+   ],
+   "tempLowC": [
+    -4,
+    -2,
+    3,
+    9,
+    15,
+    19,
+    21,
+    20,
+    16,
+    9,
+    3,
+    -1
+   ],
+   "precipMm": [
+    90,
+    95,
+    120,
+    120,
+    130,
+    110,
+    115,
+    95,
+    95,
+    100,
+    110,
+    115
+   ],
+   "annualPrecipMm": 1315,
+   "frostFreeDays": 200,
+   "hardinessZone": "7a"
+  },
+  "soil": {
+   "texture": "Mississippi embayment silty loams",
+   "drainage": "moderate",
+   "phRange": [
+    5.5,
+    6.8
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 76,
+   "growsWell": [
+    "Soybeans",
+    "Corn",
+    "Tobacco heritage",
+    "Oak shade trees"
+   ],
+   "tricky": [
+    "Dry lavender"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 36,
+   "microclimateUniqueness": 58,
+   "comfort": 54,
+   "resilience": 52,
+   "growability": 76,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "logistics",
+   "healthcare"
+  ],
+  "travelFit": [
+   "quilt museum",
+   "riverfront"
+  ],
+  "whoWouldLove": "River-town Midwesterners who tolerate humidity.",
+  "whoMightNot": "Mountain-air seekers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Paducah",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Paducah feels like a river town wrapped in Gulf humidity. Where the Tennessee pours into the Ohio, mornings often start in fog over the water, summers turn steamy with afternoons near 32°C and nights that hold around 21°C, and about 1,400 mm of rain falls through the year. Winters are short, gray and changeable, prone to the occasional ice storm.",
+  "seasons": {
+   "winter": "Gray and changeable, with afternoons near 9°C and nights near −2°C. Most winter precipitation is rain, and ice storms are the hazard to respect.",
+   "spring": "Spring is both the wettest season, at about 430 mm, and the stormiest. Afternoons average 21°C, the rivers run high, and tornado watches are routine.",
+   "summer": "Mornings begin in river fog, the heat builds to about 31°C in thick humidity, and thunderstorms arrive late in the day. Nights stay near 20°C.",
+   "autumn": "The driest, most settled months. Afternoons average 22°C, and the bottomland hardwoods color in late October."
+  },
+  "travelerFit": "Visitors come for the National Quilt Museum, the floodwall murals and the restored riverfront downtown.",
+  "residentFit": "A river-trade and health-care town with low housing costs. It suits people who want a small city with an arts district and accept humid summers.",
+  "texture": "The floodwall exists because of 1937, when the Ohio covered most of the city. Tornadoes are the other hazard: the December 2021 outbreak devastated nearby Mayfield."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Barkley Regional",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Heavier spring rain; more high-CAPE nights.",
+   "outlook2100": "Mississippi basin flooding teleconnections intensify.",
+   "keyShifts": [
+    {
+     "variable": "Warm-season humidity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Floodplain management is central."
+  }
+ },
+ "history": {
+  "why": "Paducah sits where the Tennessee meets the Ohio, so river fog, nocturnal convection, and floodwater are not side notes to a latitude. The confluence concentrates Gulf moisture and channels mesoscale storms along the valleys. Winter is a contest between Arctic outbreaks and overriding Gulf air, which is why freezing rain appears as often as honest snow. Summer humidity is inland-South, not maritime. Hydroclimate, more than the Cfa label, is what a scouting trip should check: how high the wall is, how often the bottoms go under, and how sticky the nights stay after the river has cooled the afternoon only slightly.",
+  "feel": "Paducah feels like a river town through and through. It sits where the Tennessee River pours into the Ohio, a short way upstream from where the Ohio meets the Mississippi, and the rivers shape everything: the morning fog, the barges sliding past the floodwall, the humid summer heat, and the floods that have repeatedly tested the town. Spring is lush and stormy, summers hot and steamy, autumns mellow, and winters short, grey and mild with the occasional ice storm.",
+  "seasons": {
+   "winter": "Short, grey and changeable — afternoons near 9°C, nights just below freezing, and a mix of rain, occasional snow and the dreaded ice storms that can coat trees and power lines in glaze, as one did disastrously in 2009. Fog often lies thick over the rivers in the mornings.",
+   "spring": "Lush and stormy — afternoons warming from about 15°C in March to 27°C by late May, flowering dogwoods and redbuds, and the wettest season of the year, with strong thunderstorms and tornado warnings. The rivers rise with spring rains, and every few years they climb high against the floodwall.",
+   "summer": "Hot and steamy — afternoons near 32°C, nights around 21°C, and humidity that hangs over the river bottoms. Afternoon thunderstorms are common, and the long, hot evenings bring out the fireflies. Barges churn up and down the rivers, and boaters head to Kentucky Lake and Lake Barkley.",
+   "autumn": "Mellow and golden — September afternoons near 28°C easing to about 15°C by November, with long spells of settled, sunny weather, with oaks and maples turning colour by late October. Morning fog returns to the rivers as the nights cool."
+  },
+  "travelerFit": "Visitors come for the National Quilt Museum and the huge quilt show each April, the floodwall murals along the Ohio River, a lively historic downtown and the lakes of the Land Between the Lakes nearby.",
+  "contrasts": [
+   {
+    "label": "St. Louis (≈220 km NW)",
+    "note": "Further north on the Mississippi, St. Louis has colder winters with more snow, and similar steamy summers."
+   },
+   {
+    "label": "Memphis (≈260 km SW)",
+    "note": "Further down the river, Memphis runs a degree or two hotter in summer and milder in winter, with heavier Gulf humidity."
+   }
+  ],
+  "history": [
+   "On 25 March 1864, the Confederate cavalry general Nathan Bedford Forrest swept into Paducah, which had been held by Union troops since the start of the war, and drove the garrison into its fort by the river. Forrest's men looted supplies and horses but could not take the fort, and pulled out. A few days later, Union-leaning newspapers boasted that the raiders had missed 140 of the finest horses in town, hidden in a foundry. Forrest read the papers. On 14 April he sent his men back to Paducah, found the horses exactly where the newspapers said they were, and rode off with them. The story became a favourite example of why generals should not trust journalists.",
+   "The land at the meeting of the Tennessee and Ohio rivers was Chickasaw country until 1818, when the tribe ceded western Kentucky in a treaty known as the Jackson Purchase. In 1827 William Clark, of Lewis and Clark fame, laid out a town at the confluence and named it Paducah, probably after the Padouca, a name for the Comanche and other Plains peoples he had met on his western journey, though local legend credits a Chickasaw chief. Steamboats made Paducah a busy port. In September 1861 a Union brigadier general named Ulysses S. Grant seized the town without a fight, securing the mouth of the Tennessee River for the Union.",
+   "In January 1937 weeks of rain sent the Ohio River to a record height of nearly 18.5 m, flooding almost all of Paducah and forcing some 27,000 people from their homes. Afterwards the government built a massive concrete floodwall, which now displays a long series of painted murals of the town's history. In the 1950s the Atomic Energy Commission built a uranium enrichment plant west of town, which ran until 2013. Paducah also gave the nation a vice president, Alben Barkley, and became, through its National Quilt Museum, a world centre of quilting, recognised in 2013 as a UNESCO Creative City."
+  ],
+  "deepTitle": "Floods and quilts",
+  "deep": [
+   "The 1937 flood was one of the worst disasters in the Ohio Valley's history. Ice and heavy rain in January swelled the river until it broke over the town's earthen levees, and for weeks the water stood in the streets; people travelled by boat downtown, and the flood mark is painted high on the walls of buildings. Paducah's floodwall, completed in the late 1940s, has kept the river out ever since, including during the high water of 2011, when its gates were closed.",
+   "Alben Barkley, who grew up near Paducah, served as a congressman and senator for decades and as Harry Truman's vice president from 1949 to 1953. His grandchildren gave him the nickname the Veep, and the word has been used for vice presidents ever since. Paducah's other famous son, the humorist Irvin S. Cobb, wrote short stories set in a fictional version of his hometown that made him one of the best-known writers in America in the 1920s.",
+   "The Paducah Gaseous Diffusion Plant, built in the 1950s, enriched uranium for nuclear weapons and later for power plants, and for decades it employed thousands of people. It also left a legacy of contamination, and workers who were exposed to radioactive materials without proper protection later won compensation. Cleanup of the site continues.",
+   "The American Quilter's Society, founded in Paducah in 1984, holds an annual quilt show that draws tens of thousands of people to the town, and the National Quilt Museum opened in 1991 to display some of the finest quilts in the world. The LowerTown neighbourhood, once run down, was revived by an artist relocation programme that offered cheap houses to artists, making the town a regional centre for crafts."
+  ]
+ },
+ "hero": {
+  "file": "Confluence of the Ohio and Tennessee Rivers.jpg",
+  "alt": "Ohio and Tennessee rivers meeting under summer clouds at Paducah"
+ }
+}

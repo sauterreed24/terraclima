@@ -16,7 +16,7 @@ This overhaul started from `origin/main` at
   `Citation[]` compatibility into runtime place records without shipping the
   full receipt graph on cold load.
 - **Ledger** (`data/research/ledger.json`) tracks inventory → verified status
-  for all 226 place IDs.
+  for every place ID.
 - **Voice guide**: `docs/VOICE-GUIDE.md`.
 
 ## Cost and access (lived indicators)

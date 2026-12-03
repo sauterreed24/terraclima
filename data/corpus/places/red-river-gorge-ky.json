@@ -1,0 +1,1326 @@
+{
+ "id": "red-river-gorge-ky",
+ "group": "usa-8",
+ "place": {
+  "id": "red-river-gorge-ky",
+  "tier": "A",
+  "country": "USA",
+  "region": "Kentucky",
+  "municipality": "Slade (unincorporated), Powell County",
+  "name": "Red River Gorge",
+  "lat": 37.795,
+  "lon": -83.7042,
+  "elevationM": 220,
+  "reliefContext": "Canyon system cut by the Red River into the Pottsville Escarpment, the cliff-lined sandstone western edge of the Cumberland Plateau. Slade sits near 225 m; the lodge at Natural Bridge stands at about 262 m and the top of the arch at about 390 m, and Chimney Top Overlook is roughly 120 m above the river.",
+  "biome": "Mixed mesophytic Appalachian forest: hemlock, white pine and rhododendron in the sandstone coves; pitch pine, shortleaf pine and oak on the dry ridges",
+  "koppen": "Cfa",
+  "archetypes": [
+   "canyon-sheltered",
+   "cold-air-pool"
+  ],
+  "drivers": [
+   "aspect-slope",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "A sandstone canyon system in eastern Kentucky where shaded hemlock coves sit a short, steep walk below dry pine-and-oak ridgetops and more than 100 natural arches.",
+  "summaryImmersive": "The Red River has cut a maze of narrow, cliff-rimmed hollows into the sandstone edge of the Cumberland Plateau, and the walk from rim to creek passes through two different forests. Ridgetops carry pitch pine, shortleaf pine and oak over thin sandy soil, with blueberry and mountain laurel underneath. Below the cliff line the light drops, the air dampens, and hemlock, white pine, beech and rhododendron close over boulder-strewn streams. The gridded climate record describes a humid, four-season place: July afternoons near 30°C, January nights near −4°C, and about 1,390 mm of precipitation spread through the year. Roughly 120 km² is protected as the Red River Gorge Geological Area inside Daniel Boone National Forest, and Natural Bridge State Resort Park adjoins it near Slade. People live around the edges, in small Powell and Wolfe county towns, and climbers, hikers and paddlers fill the roads on fair weekends.",
+  "whyDistinct": "Resistant Corbin Sandstone caps the ridges and breaks off in cliffs, so the Red River and its tributaries run in cliff-rimmed valleys that the Kentucky Geological Survey puts at 60 to 150 m deep in Wolfe County. That relief sorts moisture and light over very short distances. Rain drains quickly through the thin sandy soil of the rims, which favours drought-tolerant pine and oak; the hollows below collect seepage, shade and, by inference from the terrain, cooler night air, and hold hemlock, rhododendron and northern plants such as Canadian yew. Stanton and Clay City, downstream on the open floodplain, share the same regional weather but have none of this vertical contrast.",
+  "climate": {
+   "tempHighC": [
+    6.1,
+    9,
+    14.5,
+    20.4,
+    24.5,
+    28.4,
+    29.9,
+    29.5,
+    26.6,
+    20.7,
+    14,
+    8.6
+   ],
+   "tempLowC": [
+    -4.1,
+    -2.4,
+    1.3,
+    6.3,
+    11.7,
+    16.1,
+    18.3,
+    17.4,
+    13.7,
+    7.3,
+    1.7,
+    -1.5
+   ],
+   "precipMm": [
+    102.7,
+    115.1,
+    115.9,
+    125.4,
+    138.3,
+    135.1,
+    161.1,
+    104.3,
+    98.6,
+    87.8,
+    94.4,
+    108.3
+   ],
+   "annualPrecipMm": 1387,
+   "frostFreeDays": 196,
+   "gdd10": 2139,
+   "hardinessZone": "6b",
+   "diurnalSummerC": 12,
+   "diurnalWinterC": 10.6
+  },
+  "soil": {
+   "texture": "Loamy, often channery (flaggy) soils on slopes and footslopes; thin, rocky, sandy soil on sandstone ridgetops",
+   "drainage": "good",
+   "phRange": [
+    3.5,
+    5.5
+   ],
+   "waterHolding": "moderate",
+   "notes": "The Forest Service describes the gorge uplands as rocky with thin sandy soils. No site soil survey was read for this entry: USDA official descriptions of two series widespread on eastern Kentucky hillsides, Gilpin and Shelocta, give them as extremely to strongly acid unless limed, and Shelocta as deep, well drained colluvium. Level, deeper ground is confined to narrow bottoms and the Red River floodplain downstream. The pH range and the water-holding class are editor's estimates from those acidity classes, not published local measurements; test the soil before planting."
+  },
+  "growability": {
+   "score": 58,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Highbush blueberries",
+    "Blackberries and raspberries",
+    "Pawpaw",
+    "American persimmon",
+    "Mountain laurel and rhododendron"
+   ],
+   "tricky": [
+    "Peaches (spring frost on the blossom)",
+    "Sweet cherries",
+    "Lime-loving vegetables on unlimed ground",
+    "Eastern hemlock without adelgid treatment",
+    "Early plantings in low frost pockets"
+   ],
+   "orchard": "Fruit trees belong on slopes with free air drainage, not on hollow floors: University of Kentucky guidance is to plant on ground higher than its surroundings because cold air collects in low-lying frost pockets, and it notes that sweet cherries generally do not survive or produce well in the state.",
+   "homeGarden": "About 196 frost-free days and ample rain suit a full vegetable season, but the native soils are strongly acid and often shallow, so a soil test, lime and raised or bottomland beds matter. Acid-loving blueberries, which grow wild on the ridges, need the least correction."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "An escaped campfire on Auxier Ridge in October 2010, lit during a fire ban, burned roughly 670 ha; a fire at Natural Bridge State Resort Park in April 2023 burned about 50 ha. Both were human-caused; investigators attributed the 2023 fire to arson."
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Heavy rain from 26 February to 1 March 2021 brought the Red River at Clay City to 7.83 m, second only to the 8.15 m record of December 1978. Stanton and Clay City sit on the floodplain; KY 77 through the gorge has been closed by flood damage."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Rain falls in every month, and the longest dry spell of an average year is about 17 days on the grid; the 2010 Auxier Ridge fire started during a declared fire ban."
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "The gridded record shows only one or two days a year above 35°C and about 18 nights a year that stay above 20°C."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The coldest night of an average year is near −17°C on the grid, and sheltered hollows are likely colder."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Local wildfires and prescribed burns on the national forest produce occasional, short-lived smoke."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Severe thunderstorms bring hail and damaging wind: on 16 May 2023 a supercell dropped severe hail near the Powell–Estill county line, and residents reported a funnel cloud there, though a survey found no tornado damage."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The 2021 rains caused mud and rock slides across eastern Kentucky, and KY 77 through the gorge was closed for an embankment slip after flooding. Cliff edges are a separate, standing fall hazard."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland, far from any coast."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Stanton and Clay City, KY",
+    "note": "Downstream where the Red River leaves the escarpment for an open floodplain; Clay City sits at about 190 m and Stanton at about 205 m. Same regional weather, but an open valley floor in place of cliffs and coves, and direct exposure to river flooding."
+   },
+   {
+    "label": "Campton, KY",
+    "note": "Wolfe County seat at an elevation of 293 m, roughly 70 m higher than Slade and south-east of the gorge: a small courthouse town on higher ground, not a canyon-floor setting."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 50,
+   "microclimateUniqueness": 70,
+   "comfort": 60,
+   "resilience": 54,
+   "growability": 58,
+   "tradeoff": 42
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Slade",
+    "role": "hamlet",
+    "population": "107 (2020)",
+    "note": "Unincorporated gateway at Mountain Parkway exit 33; home of Natural Bridge State Resort Park and the lodging and campgrounds climbers use."
+   },
+   {
+    "name": "Stanton",
+    "role": "hub",
+    "population": "3,251 (2020)",
+    "note": "Powell County seat on the Red River floodplain, with the county public library; a logging centre around 1900."
+   },
+   {
+    "name": "Clay City",
+    "role": "town",
+    "population": "1,193 (2020)",
+    "note": "Low-lying river town downstream; site of an iron forge founded after 1786 and of the gauge where Red River floods are measured."
+   },
+   {
+    "name": "Campton",
+    "role": "town",
+    "population": "316 (2020)",
+    "note": "Wolfe County seat on the plateau south-east of the gorge."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Original Trail to Natural Bridge",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A 0.8 km path dating from the 1890s climbs to a sandstone arch 24 m across and 20 m high in the state resort park."
+   },
+   {
+    "label": "Chimney Top Overlook",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "Forest Service overlook at the end of Chimney Top Road, roughly 120 m above the Red River, with Princess Arch nearby."
+   },
+   {
+    "label": "Rock Bridge Trail wildflower loop",
+    "kind": "nature",
+    "season": "spring peak; flowers late March to mid-October",
+    "note": "A 2.3 km loop that drops from dry pine-oak upland to a hemlock streamside, a compact demonstration of the ridge-to-cove contrast."
+   },
+   {
+    "label": "Gray's Arch loop from Tunnel Ridge Road",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A loop of about 6.4 km to one of the most visited arches in the gorge; climbing onto the arch itself is dangerous."
+   },
+   {
+    "label": "Paddle the Wild and Scenic Red River",
+    "kind": "water",
+    "season": "when water levels allow",
+    "note": "Forest Service launches at Big Branch (upper wild section) and Copperas Creek (lower section); the upper river runs through boulders in a narrow hemlock gorge."
+   },
+   {
+    "label": "Drive through Nada Tunnel",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A single-lane, unlit former logging-railway tunnel on KY 77, about 270 m long, cut through a sandstone ridge in 1910–1911."
+   },
+   {
+    "label": "Gladie Visitor Center",
+    "kind": "culture",
+    "season": "check Forest Service hours",
+    "note": "Exhibits on the geology, natural history and long human history of the gorge, with maps and information on trails and camping."
+   },
+   {
+    "label": "Sport climbing on the sandstone",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Sandstone cliffs, most of them less than 61 m high and most climbs a single pitch, on national forest land and in private preserves such as Pendergrass-Murray and Muir Valley."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 46,
+   "note": "Census QuickFacts puts the median value of owner-occupied homes in Powell County at $142,400 (2019–2023), and a four-lane parkway reaches Slade, but much of the surrounding land is national forest, one approach road passes a single-lane tunnel, and gorge roads are busy on weekends and holidays.",
+   "sources": [
+    {
+     "label": "U.S. Census Bureau QuickFacts — Powell County, Kentucky",
+     "url": "https://census.gov/quickfacts/fact/table/powellcountykentucky/PST045223"
+    },
+    {
+     "label": "USDA Forest Service — Red River Gorge recreation and access",
+     "url": "https://www.fs.usda.gov/r08/danielboone/recreation/red-river-gorge"
+    },
+    {
+     "label": "Mountain Parkway (route and status)",
+     "url": "https://en.wikipedia.org/wiki/Mountain_Parkway"
+    }
+   ]
+  },
+  "relocationFit": [
+   "climbers and hikers",
+   "forest-edge rural living",
+   "four-season humid climate",
+   "small-town services only"
+  ],
+  "travelFit": [
+   "sandstone arches",
+   "sport climbing",
+   "spring wildflowers",
+   "autumn colour",
+   "canoe and kayak"
+  ],
+  "whoWouldLove": "Walkers, climbers and naturalists who want deep shade, running water and cliff-top views within a few kilometres of each other, and who are content with very small towns.",
+  "whoMightNot": "Anyone who needs a hospital, varied shopping or flat, deep garden soil close at hand, who dislikes humid summers, or who is uneasy around cliff edges and weekend crowds.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Humid and green for most of the year, with a sharp change in the air between sunlit pine ridgetops and the cool, damp shade under the cliff line. Rain comes in every month; winters are short but genuinely frosty.",
+  "seasons": {
+   "winter": "Afternoons near 6 to 9°C and nights a few degrees below freezing, with about 90 frost days a year. The grid shows snow on the ground on about 36 days a year; no snowfall total is measured here.",
+   "spring": "Highs climb from about 15°C in March to 25°C in May while rain increases. Forest Service notes put the main wildflower show in spring, with flowers continuing until autumn frost.",
+   "summer": "Afternoons near 30°C with nights of 16 to 18°C and the wettest month of the year in July, around 160 mm. The hemlock hollows are the shaded, moist end of the terrain; the pine ridges take the full sun.",
+   "autumn": "The driest stretch, with October near 90 mm, highs sliding from 27°C in September to 14°C in November, and the growing season closing with frost around mid-October, going by the Forest Service account of the wildflower year."
+  },
+  "travelerFit": "Visitors come for arches, cliff-top overlooks, climbing and paddling. Spring and autumn are the comfortable seasons; summer is hot and humid on the ridges, and popular trailheads fill on weekends and holidays.",
+  "residentFit": "Suits people who want national forest at the door and accept thin acid soils, very small towns, and a drive west on the Mountain Parkway, which meets I-64 near Winchester, for larger services.",
+  "texture": "The same relief that makes the scenery limits daily life: little level land, thin acid soil, a river that floods the towns downstream, a single-lane tunnel on one approach road, and cliff edges where a fall can be fatal. Popular trailheads are crowded on weekends and holidays."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (climate figures)",
+    "kind": "daymet",
+    "note": "Grid estimate; cell is 42 m above the site and was not checked against a station."
+   },
+   {
+    "label": "Wikipedia — Red River Gorge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Red_River_Gorge"
+   },
+   {
+    "label": "Wikipedia — Pottsville Escarpment",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pottsville_Escarpment"
+   },
+   {
+    "label": "Wikipedia — Slade, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Slade,_Kentucky"
+   },
+   {
+    "label": "Kentucky Geological Survey — Powell County topography (search excerpt)",
+    "kind": "academic",
+    "url": "https://www.uky.edu/KGS/water/library/gwatlas/Powell/Topography.htm"
+   },
+   {
+    "label": "USDA Forest Service — Chimney Top Overlook",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/r08/danielboone/recreation/chimney-top-overlook"
+   },
+   {
+    "label": "USDA Forest Service — Rock Bridge Trail wildflower viewing area",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/wildflowers/regions/southern/RockBridgeTrail/index.shtml"
+   },
+   {
+    "label": "USDA Forest Service — Tight Hollow Research Natural Area (search excerpt)",
+    "kind": "usda",
+    "url": "https://research.fs.usda.gov/srs/rnas/locations/tight-hollow"
+   },
+   {
+    "label": "National Wild and Scenic Rivers System — Red River, Kentucky",
+    "kind": "other",
+    "url": "https://www.fws.gov/rivers/river/red"
+   },
+   {
+    "label": "Kentucky Geological Survey — Natural Bridge and Red River Gorge field guide (search excerpt)",
+    "kind": "academic",
+    "url": "https://www.uky.edu/KGS/geoky/fieldtrip/2010%20Guidebook%20natural%20bridge%20guidebook.pdf"
+   },
+   {
+    "label": "Kentucky Geological Survey — Wolfe County topography (search excerpt)",
+    "kind": "academic",
+    "url": "https://www.uky.edu/KGS/water/library/gwatlas/Wolfe/Topography.htm"
+   },
+   {
+    "label": "Wikipedia — Stanton, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stanton,_Kentucky"
+   },
+   {
+    "label": "Wikipedia — Clay City, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clay_City,_Kentucky"
+   },
+   {
+    "label": "Wikipedia — Campton, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Campton,_Kentucky"
+   },
+   {
+    "label": "USDA NRCS official soil series description — Gilpin (search excerpt)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GILPIN.html"
+   },
+   {
+    "label": "USDA NRCS official soil series description — Shelocta (search excerpt)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//S/SHELOCTA.html"
+   },
+   {
+    "label": "University of Kentucky — Sweet Cherries crop profile (search excerpt)",
+    "kind": "academic",
+    "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/sweetcherry.pdf"
+   },
+   {
+    "label": "University of Kentucky Horticulture — home fruit growing (search excerpt)",
+    "kind": "academic",
+    "url": "https://horticulture.ca.uky.edu/growers/home/fruits"
+   },
+   {
+    "label": "University of Kentucky HO-57 — peaches (search excerpt)",
+    "kind": "academic",
+    "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ho57.pdf"
+   },
+   {
+    "label": "University of Kentucky HO-60 — Growing Highbush Blueberries (search excerpt)",
+    "kind": "academic",
+    "url": "https://publications.ca.uky.edu/files/ho60.pdf"
+   },
+   {
+    "label": "Forest Service update on the 2010 Auxier Ridge fire, as republished (search excerpt)",
+    "kind": "other",
+    "url": "https://hikinginthesmokys.blogspot.com/2010/11/update-on-red-river-gorge-wildfire.html"
+   },
+   {
+    "label": "Forest Service notice reopening Auxier Ridge, March 2011, as republished (search excerpt)",
+    "kind": "other",
+    "url": "https://hikinginthesmokys.blogspot.com/2011/03/auxier-ridge-in-red-river-gorge-reopens.html"
+   },
+   {
+    "label": "Lexington Herald-Leader via Yahoo News — Natural Bridge fire contained, April 2023 (search excerpt)",
+    "kind": "other",
+    "url": "https://news.yahoo.com/more-100-acre-fire-kentuckys-182217674.html"
+   },
+   {
+    "label": "Lexington Herald-Leader via Yahoo News — Natural Bridge fire arson finding (search excerpt)",
+    "kind": "other",
+    "url": "https://news.yahoo.com/wildfire-kentucky-natural-bridge-started-205325995.html"
+   },
+   {
+    "label": "NWS Jackson, KY — flooding of 26 February to 1 March 2021",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/jkl/022821_Flood"
+   },
+   {
+    "label": "LEX 18 — KY 77 near Red River Gorge closed for embankment repair (search excerpt)",
+    "kind": "other",
+    "url": "https://www.lex18.com/news/covering-kentucky/route-77-near-red-river-gorge-to-be-closed-more-than-a-month"
+   },
+   {
+    "label": "NWS Jackson, KY — severe weather of 16 May 2023",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/jkl/2023-05-16-eastern_kentucky-severe_weather"
+   },
+   {
+    "label": "USDA Forest Service — Red River Gorge, Daniel Boone National Forest",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/r08/danielboone/recreation/red-river-gorge"
+   },
+   {
+    "label": "Wikipedia — Natural Bridge State Resort Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Natural_Bridge_State_Resort_Park"
+   },
+   {
+    "label": "Wikipedia — Nada Tunnel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nada_Tunnel"
+   },
+   {
+    "label": "U.S. Census Bureau QuickFacts — Powell County, Kentucky (search excerpt)",
+    "kind": "other",
+    "url": "https://census.gov/quickfacts/fact/table/powellcountykentucky/PST045223"
+   },
+   {
+    "label": "Wikipedia — Mountain Parkway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mountain_Parkway"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Kentucky (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf"
+   },
+   {
+    "label": "USDA Forest Service — Suppression of Hemlock Woolly Adelgid on the Daniel Boone National Forest",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/r08/danielboone/projects/archive/26551"
+   },
+   {
+    "label": "USDA Forest Service — Kentucky Forest Health Highlights 2008 (search excerpt)",
+    "kind": "usda",
+    "url": "https://fs.usda.gov/foresthealth/docs/fhh/KY_FHH_2008.pdf"
+   },
+   {
+    "label": "Kentucky Encyclopedia entry on Powell County, archived congressional page (search excerpt)",
+    "kind": "other",
+    "url": "https://webarchive.library.unt.edu/eot2008/20090812235200/http://chandler.house.gov/district/powell.shtml"
+   },
+   {
+    "label": "Wikipedia — Daniel Boone National Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Daniel_Boone_National_Forest"
+   },
+   {
+    "label": "Western Kentucky University — Living Archaeology Weekend: Gorge rockshelters (search excerpt)",
+    "kind": "academic",
+    "url": "https://people.wku.edu/darlene.applegate/Living_Arch_Weekend/educational_materials/LAW_Gorge_Rockshelters.pdf"
+   },
+   {
+    "label": "Wikipedia — Powell County, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Powell_County,_Kentucky"
+   },
+   {
+    "label": "Wikipedia — Wolfe County, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wolfe_County,_Kentucky"
+   },
+   {
+    "label": "Wikipedia — Clifty Wilderness",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clifty_Wilderness"
+   },
+   {
+    "label": "Wikipedia — Sheltowee Trace Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sheltowee_Trace_Trail"
+   },
+   {
+    "label": "Wikimedia Commons — hero photograph file page",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Red_River_Gorge_Scenic_Byway_-_Cliffs_of_the_Red_River_Gorge_-_NARA_-_7721198.jpg"
+   },
+   {
+    "label": "USDA Plant Hardiness Zone Map (2023)",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/",
+    "note": "Zone 6b not confirmed: the ZIP lookup could not be opened. Check before choosing plants."
+   }
+  ],
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation, and the grid cell is 42 m above the site. A 1 km grid cannot resolve the difference between a cove floor and the ridge above it, so the cove-versus-ridge contrast described here rests on Forest Service vegetation descriptions and on physical inference, not on paired temperature measurements. Elevations, flood crests and populations are from the cited agency and census-derived pages; fire sizes, the KY 77 closure, the Powell County home value, the Kentucky Geological Survey elevations and valley depths, and the soil series descriptions were read only as search-result excerpts because those sites could not be opened. The hardiness zone (6b) could not be confirmed on the USDA 2023 map, whose ZIP lookup could not be opened; the gridded coldest night of an average year, about −17°C, would by itself fall in zone 7a, so treat the zone as provisional and check the USDA map before choosing plants. Soil chemistry is from regional series descriptions, not a site survey, and the pH range and water-holding class are editor's estimates. Risk levels and scores are editorial judgements.",
+  "climateChange": {
+   "outlook2050": "EPA's state summary expects Kentucky to keep warming, with spring rainfall likely to increase and a growing share of rain falling in the heaviest events; EPA also expects floods to become more frequent and droughts longer. In steep sandstone terrain that would plausibly mean more flash flooding and road slips, though that local reading is an inference. No downscaled projection specific to the gorge is used here.",
+   "outlook2100": "Later-century change depends on emissions. The same EPA summary anticipates more very hot days and more severe droughts statewide, and expects forest cover to persist while its composition shifts. For this gorge the cool, moist hollows may buffer some heat, but that is an expectation rather than a measured result.",
+   "keyShifts": [
+    {
+     "variable": "Heavy-rain events",
+     "direction": "up",
+     "note": "EPA reports rainfall in heavy storms across the Southeast up 27 percent since 1958."
+    },
+    {
+     "variable": "Very hot days",
+     "direction": "up",
+     "note": "Expected to become more frequent statewide; currently rare on the grid here."
+    },
+    {
+     "variable": "Dry-spell length and drought severity",
+     "direction": "up",
+     "note": "EPA expects longer periods without rain statewide; on the dry ridges that would tend to raise fire risk, an inference and not a local projection."
+    },
+    {
+     "variable": "Hemlock cover in the coves",
+     "direction": "down",
+     "note": "Driven mainly by hemlock woolly adelgid, an introduced insect; a biological threat that compounds any climatic stress."
+    }
+   ],
+   "resilienceNote": "Deep shade, seepage and shelter from wind give the hollows some natural buffering, and most of the land is protected forest. The weak points are the hemlocks themselves, the single narrow roads, and the floodplain towns downstream."
+  },
+  "deepSections": [
+   {
+    "id": "coves-and-ridges",
+    "title": "Two forests, one cliff line apart",
+    "paragraphs": [
+     "The Forest Service describes its Rock Bridge Trail as running from xeric uplands to a mesic streamside in a loop of little more than two kilometres. On top, pitch pine, shortleaf pine and several oaks stand over blueberry, huckleberry and mountain laurel on rocky ground with thin sandy soil. Below the sandstone and conglomerate cliffs the list changes to yellow-poplar, eastern hemlock, white pine, sugar maple, beech and black birch, with spicebush and pawpaw underneath.",
+     "The cause is mostly water and light. Sandstone rims shed and drain rain fast and take full sun and wind; the hollows receive seepage along the base of the cliffs, sit in shade for much of the day, and are sheltered from drying air. Cold air draining downslope on still nights probably adds to the difference, though no paired thermometers were consulted for this entry, and the 1 km climate grid averages rim and floor together.",
+     "The sheltered canyons also hold plants more typical of places far to the north, among them Canadian yew, Canada lily and purple fringed orchid, which botanists interpret as holdovers from colder glacial-age climates. One plant, white-haired goldenrod, is found only in the Red River Gorge."
+    ]
+   },
+   {
+    "id": "a-river-that-was-nearly-dammed",
+    "title": "A river that was nearly dammed",
+    "paragraphs": [
+     "Downstream towns have always paid for the gorge's steepness. After a severe flood at Clay City in 1962, Congress funded an Army Corps of Engineers dam that would have filled part of the canyon. Opposition organised by the Sierra Club drew Supreme Court Justice William O. Douglas to a protest hike on 18 November 1967, and Wendell Berry's book The Unforeseen Wilderness followed in 1971.",
+     "The argument ran for decades and ended in December 1993, when 31.2 km of the Red River entered the National Wild and Scenic Rivers System, which rules out a dam. The flood hazard therefore remains: the river at Clay City reached 8.15 m in December 1978 and 7.83 m after three rounds of heavy rain at the end of February 2021. Anyone weighing property in Stanton or Clay City should check the flood maps first."
+    ]
+   },
+   {
+    "id": "hemlocks-and-fire",
+    "title": "Hemlocks, adelgid and campfires",
+    "paragraphs": [
+     "The cool coves depend on eastern hemlock for their shade, and the tree is under attack from hemlock woolly adelgid, an introduced sap-feeding insect. A 2008 Kentucky forest health report recorded it in the gorge near Gray's Arch, far from the nearest known infestation, and suspected a hiker had carried it in. The Forest Service approved a suppression project in 2011 to treat key hemlock stands with soil-injected insecticide, releases of predator beetles, or both.",
+     "Fire is the hazard on the dry rims. In October 2010 a campfire lit on Auxier Ridge during a fire ban escaped and burned roughly 670 ha, closing the ridge until the following March. Camping is barred in rock shelters and within about 30 m of cliff bases, and backcountry campers must carry an overnight permit."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "A cap of hard Corbin Sandstone lets the Red River and its side streams cut valleys 60 to 150 m deep with near-vertical upper walls, so ridge and hollow sit almost on top of one another. Thin sandy soil on the rims drains and dries quickly and grows pitch pine, shortleaf pine and oak. The hollows below gather seepage and shade, and hemlock, rhododendron and a few far-northern plants persist there. The regional climate is ordinary for eastern Kentucky, humid with rain in every month; the distinction lies in how sharply the terrain divides it between dry rim and damp floor.",
+  "history": [
+   "People have used the gorge for more than 11,000 years. Its dry sandstone rock shelters preserved hearths, storage pits, woven mats and plant remains, including some of the earliest evidence in eastern North America for the cultivation of native crops such as goosefoot, marsh elder, maygrass, sunflower and squash. Before white settlement, according to the Kentucky Encyclopedia, both the Shawnee and the Cherokee hunted in what became Powell County. In 1775 a land company negotiated with the Cherokee Nation for a large tract between the Kentucky and Cumberland rivers to the south-west, and settlement of the wider region followed.",
+   "Industry came early. Brothers named Collins settled near present-day Clay City in 1786 and built an iron forge, the forerunner of the Red River Iron Works, and saltpeter, an ingredient of gunpowder, was mined in at least one of the gorge's rock shelters. Powell County was formed in 1852 and Wolfe County in 1860. Around 1900 the forests were logged heavily; the Dana Lumber Company blasted Nada Tunnel through a sandstone ridge in 1910–1911 so that narrow-gauge trains could haul timber to a sawmill in Clay City.",
+   "Tourism is nearly as old. A railroad opened Natural Bridge as an excursion attraction in 1895, and in 1926 it became one of Kentucky's four original state parks. The cut-over land around it went into the Cumberland National Forest, established in 1937 and later renamed for Daniel Boone. The Mountain Parkway opened in 1963, Clifty Wilderness was designated in 1985, and rock climbers have since made Slade their base."
+  ],
+  "deepTitle": "Shelters and saws",
+  "deep": [
+   "The archaeology is the reason for one of the gorge's federal designations. The Red River Gorge, Clifty Wilderness and Indian Creek area were listed on the National Register of Historic Places as an archaeological district in 2003, covering about 150 km² and 664 known sites. Rock shelters matter because rain never reaches their floors, so materials that rot elsewhere survive in the dry, nitrate-rich sediment. Surveys also report that many sites have been damaged by looting and by camping, and camping in rock shelters is prohibited.",
+   "The name Sheltowee, carried by the long-distance trail that crosses the gorge and Natural Bridge, is the name Daniel Boone was given when Chief Blackfish of the Shawnee adopted him; it is usually translated as Big Turtle. The trail was created in 1979.",
+   "The logging boom was brief. Once the timber was gone the companies withdrew, the rails came out of Nada Tunnel, and a dirt road for horses and walkers replaced them; the tunnel now carries one lane of KY 77. Many parts of the national forest still bear evidence of that industrial logging.",
+   "Climbing reshaped land ownership as well as the economy. Several important cliffs lie on private ground, and climbers have bought some of it outright: the Red River Gorge Climbers' Coalition owns the Pendergrass-Murray Recreational Preserve, about 300 ha, and Muir Valley, about 160 ha, is run by a friends group after its owners donated it."
+  ]
+ },
+ "hero": {
+  "file": "Red River Gorge Scenic Byway - Cliffs of the Red River Gorge - NARA - 7721198.jpg",
+  "alt": "Cliffs of the Red River Gorge Geological Area, Kentucky, standing out above the trees of Daniel Boone National Forest as they begin to turn for autumn"
+ },
+ "verification": {
+  "checkedOn": "2026-12-03",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons near 30°C, January nights near −4°C, about 1,390 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC July 29.9; lowC January -4.1; annual precipMm 1387",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Köppen Cfa: coldest-month mean about 1°C, warmest-month mean about 24°C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC 6.1 and lowC -4.1 in January; highC 29.9 and lowC 18.3 in July; driest month 87.8 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 196 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "datasheet annual block: frostFreeDays 196 on the grid",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell of an average year about 17 days; rain in every month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 17.5; lowest monthly precipMm 87.8 in October",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "One or two days a year above 35°C; about 18 nights above 20°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 1.4; nightsAbove20C 18.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year near −17°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "datasheet annual block: coldestNightOfAnAverageYearC -17.1 on the grid",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons 6 to 9°C, nights a few degrees below freezing, about 90 frost days, snow on the ground about 36 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter highC 8.6, 6.1, 9; lowC -1.5, -4.1, -2.4; frostDays 91.8; snowpackDays 36.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Highs from about 15°C in March to 25°C in May while rain increases",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC March 14.5, May 24.5; precipMm March 115.9, April 125.4, May 138.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 30°C, nights 16 to 18°C, July wettest at around 160 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC July 29.9; lowC 16.1, 18.3, 17.4; precipMm July 161.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "October near 90 mm, the driest month; highs 27°C in September to 14°C in November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm October 87.8; highC September 26.6, November 14",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Canyon system on the Red River, part of the Pottsville Escarpment",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_River_Gorge",
+    "quote": "The Red River Gorge is a canyon system on the Red River in east-central Kentucky. Geologically it is part of the Pottsville Escarpment.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Pottsville Escarpment is a cliff-lined sandstone belt forming the western edge of the Cumberland Plateau",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pottsville_Escarpment",
+    "quote": "resistant sandstone belt of cliffs and steep sided, narrow crested valleys in eastern Kentucky",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Slade is an unincorporated community in Powell County at 225 m, population 107 in 2020, at 37.795 N 83.704 W",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Slade,_Kentucky",
+    "quote": "Unincorporated community in Kentucky ... Elevation 738 ft (225 m) Population (2020) Total 107",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Climbers use Slade as a base",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Slade,_Kentucky",
+    "quote": "Slade is a popular location for accommodations for climbers of the Red River Gorge.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Lodge at Natural Bridge at about 262 m and top of the arch at about 390 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uky.edu/KGS/water/library/gwatlas/Powell/Topography.htm",
+    "quote": "the lodge at Natural Bridge State Park, 860 feet; top of Natural Bridge, 1,280 feet",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Chimney Top Overlook is about 120 m above the Red River, at the end of Chimney Top Road, with Princess Arch nearby; exit 33 at Slade",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r08/danielboone/recreation/chimney-top-overlook",
+    "quote": "The overlook towers 400 feet above the Red River and provides sweeping views of the Red River Gorge.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Pitch pine, shortleaf pine and oak with blueberry and mountain laurel on thin sandy upland soil; hemlock, white pine, beech and others in mesic forest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/southern/RockBridgeTrail/index.shtml",
+    "quote": "Upland sites have forests of pitch and shortleaf pine and various oaks ... Upland sites are usually rocky with thin sandy soils.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Rock Bridge Trail is a 2.3 km loop from xeric uplands to mesic streamside; mesic species list; cliffs of sandstone and conglomerate",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/southern/RockBridgeTrail/index.shtml",
+    "quote": "Rock Bridge Trail is a 1.4-mile loop trail that traverses a variety of habitats from xeric uplands to mesic streamside.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Wildflower season runs late March to frost in mid-October, best in spring",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/southern/RockBridgeTrail/index.shtml",
+    "quote": "any time during the growing season (late March/early April to frost in mid-October), the most spectacular show is in spring",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "More moisture along the base of the cliffs",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/southern/RockBridgeTrail/index.shtml",
+    "quote": "Where moisture is more abundant in places along the base of the cliffs, sweet white violet is often present.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Mixed mesophytic forest with hemlock in the sandstone gorges",
+    "verdict": "supported",
+    "sourceUrl": "https://research.fs.usda.gov/srs/rnas/locations/tight-hollow",
+    "quote": "a tract of predominantly old growth hemlock-mixed mesophytic forest ... several adjacent mesic sandstone gorges",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Mountain laurel, rhododendron and hemlock around the cliffs, arches and rock shelters",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/rivers/river/red",
+    "quote": "unique geological features nestled among the mountain laurel, rhododendron, and hemlocks",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "More than 100 natural sandstone arches",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_River_Gorge",
+    "quote": "There are more than 100 natural sandstone arches in the Red River Gorge Geological Area.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Geological Area of about 120 km² in Daniel Boone National Forest; Natural Bridge State Resort Park adjoins it",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_River_Gorge",
+    "quote": "designated the Red River Gorge Geological Area, an area of around 29,000 acres (12,000 ha; 120 km2; 45 sq mi)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Corbin Sandstone forms the cliffs on the ridgetops",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uky.edu/KGS/geoky/fieldtrip/2010%20Guidebook%20natural%20bridge%20guidebook.pdf",
+    "quote": "the cliff-forming strata on the tops of the ridges in the gorge are the Corbin",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Red River valley 60 to 150 m deep in Wolfe County with nearly vertical cliffs on the upper wall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uky.edu/KGS/water/library/gwatlas/Wolfe/Topography.htm",
+    "quote": "the valley runs 200 to 500 feet deep and the upper valley wall has nearly vertical cliffs along its rim",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Canadian yew, Canada lily and purple fringed orchid grow in sheltered canyons, interpreted as glacial-age arrivals; white-haired goldenrod found only here",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_River_Gorge",
+    "quote": "These plants grow in the gorge's sheltered canyons and include diverse species such as purple fringed orchid, Canadian lily, and Canadian yew",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Stanton: Powell County seat on the Red River floodplain, 205 m, population 3,251 (2020), public library, logging centre around 1900",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanton,_Kentucky",
+    "quote": "Stanton lies in the floodplain of the Red River ... Elevation 673 ft (205 m) Population (2020) Total 3,251",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Clay City: low-lying, floods often, 190 m, population 1,193 (2020); Collins brothers settled in 1786 and built an iron forge, forerunner of the Red River Iron Works",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clay_City,_Kentucky",
+    "quote": "The city is located in a low-lying area in the Red River Valley ... it floods quite frequently",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Campton: Wolfe County seat, 293 m, population 316 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Campton,_Kentucky",
+    "quote": "Campton is a home rule-class city in and the county seat of Wolfe County ... Elevation 961 ft (293 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Gilpin series is channery and extremely to strongly acid unless limed",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GILPIN.html",
+    "quote": "Extremely acid through strongly acid throughout, except where limed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.drainage",
+    "claim": "Shelocta series is deep, well drained colluvium, strongly to extremely acid when unlimed",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs//S/SHELOCTA.html",
+    "quote": "deep and very deep, well drained, moderately permeable soils formed in mixed colluvium from shale, siltstone, and sandstone",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Plant fruit on ground higher than its surroundings; cold air collects in frost pockets",
+    "verdict": "supported",
+    "sourceUrl": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/sweetcherry.pdf",
+    "quote": "Select a site that is considerably higher than surrounding areas, with good slopes and lower areas for air drainage.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Sweet cherries generally do poorly in Kentucky",
+    "verdict": "supported",
+    "sourceUrl": "https://horticulture.ca.uky.edu/growers/home/fruits",
+    "quote": "Sweet cherries generally do not survive or produce well in Kentucky.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Peaches lose blossom to spring frost",
+    "verdict": "supported",
+    "sourceUrl": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ho57.pdf",
+    "quote": "Late frost often occurs in the spring about bloom time, which can kill fruit buds.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Highbush blueberries need acid soil and rarely lose a crop to frost in Kentucky",
+    "verdict": "supported",
+    "sourceUrl": "https://publications.ca.uky.edu/files/ho60.pdf",
+    "quote": "adjust the pH to the optimum 4.5-5.2 ... winter injury and spring frost damage are relatively rare on highbush blueberries",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "October 2010 Auxier Ridge fire: escaped campfire lit during a fire ban, roughly 670 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://hikinginthesmokys.blogspot.com/2010/11/update-on-red-river-gorge-wildfire.html",
+    "quote": "An illegal campfire, set during a declared fire ban, is confirmed as the cause ... burned roughly 1,650 acres in the Auxier Ridge area",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Auxier Ridge stayed closed until March 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://hikinginthesmokys.blogspot.com/2011/03/auxier-ridge-in-red-river-gorge-reopens.html",
+    "quote": "Effective today, the Auxier Ridge area of the Red River Gorge is reopened to the public, including Tunnel Ridge Road and all trails.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "April 2023 fire at Natural Bridge State Resort Park burned about 50 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://news.yahoo.com/more-100-acre-fire-kentuckys-182217674.html",
+    "quote": "A total of 125 acres were burned, according to the Kentucky Division of Forestry",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The 2023 fire was attributed to arson",
+    "verdict": "supported",
+    "sourceUrl": "https://news.yahoo.com/wildfire-kentucky-natural-bridge-started-205325995.html",
+    "quote": "investigators visiting the scene determined the blaze was started by arson",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Rain 26 February to 1 March 2021; Clay City crest 7.83 m, second to the 8.15 m record of December 1978",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/jkl/022821_Flood",
+    "quote": "Clay City, on the Red River, crested at 25.69 feet. This crest fell just short of the all time record crest of 26.75 feet, set on December 9th, 1978.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "The 2021 rains caused mud and rock slides",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/jkl/022821_Flood",
+    "quote": "The periods of heavy rain and flooding, led to numerous water rescues and mud/rock slides.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "KY 77 through the gorge closed after flooding for an embankment repair",
+    "verdict": "supported",
+    "sourceUrl": "https://www.lex18.com/news/covering-kentucky/route-77-near-red-river-gorge-to-be-closed-more-than-a-month",
+    "quote": "closed for more than two weeks after flooding caused part of the roadway to break off ... need to drill steel to strengthen the embankment",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "16 May 2023: severe hail near the Powell–Estill county line; funnel cloud reported, no tornado damage found",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/jkl/2023-05-16-eastern_kentucky-severe_weather",
+    "quote": "Severe hail was also observed near Hazard and near the Powell/Estill County border.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Prescribed burns are carried out on the Daniel Boone National Forest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r08/danielboone/recreation/red-river-gorge",
+    "quote": "Portion of Redbird Crest Trail System, Redbird WMA closed for prescribed burn",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Original Trail 0.8 km, from the 1890s; arch 24 m across and 20 m high; opened by a railroad in 1895; one of four original state parks in 1926; Sheltowee Trace runs through",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Natural_Bridge_State_Resort_Park",
+    "quote": "The natural sandstone arch spans 78 feet (24 m) and is 65 feet (20 m) high.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Gray's Arch loop about 6.4 km; scrambling on the arch is dangerous",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_River_Gorge",
+    "quote": "accessible via the Gray's Arch Loop hiking trail (4 mi (6.4 km)) ... considered extremely dangerous and can lead to injury or death",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Big Branch launch reaches the upper wild section, Copperas the lower; boulders in a narrow hemlock gorge; busy weekends and holidays on Tunnel Ridge Road",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r08/danielboone/recreation/red-river-gorge",
+    "quote": "The Red River tumbles through huge boulders in a narrow, twisting and largely inaccessible hemlock gorge.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Nada Tunnel: 270 m, single lane, unlit, KY 77, built 1910–1911 for the Dana Lumber Company; narrow-gauge trains to a Clay City sawmill; rails replaced by a dirt road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nada_Tunnel",
+    "quote": "Nada Tunnel is an historic 900-foot (270 m) long tunnel along Kentucky Route 77 ... Built for the Dana Lumber Company between 1910 and 1911",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Gladie Visitor Center exhibits on geology, natural and cultural history; maps and trail information",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_River_Gorge",
+    "quote": "The center features interpretive exhibits about the area's geology, natural history and cultural history. Visitors can get maps",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Most climbs single pitch, most cliffs under 61 m; Pendergrass-Murray (about 300 ha) owned by the Climbers' Coalition; Muir Valley (about 160 ha) run by a friends group after donation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_River_Gorge",
+    "quote": "Most climbs are a single pitch and most cliffs are less than 200 ft (61 m) tall.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Median value of owner-occupied homes in Powell County $142,400 (2019–2023)",
+    "verdict": "supported",
+    "sourceUrl": "https://census.gov/quickfacts/fact/table/powellcountykentucky/PST045223",
+    "quote": "median value of owner-occupied housing units for 2019–2023 as $142,400",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Mountain Parkway is four-lane, opened January 1963, runs from I-64 near Winchester, exit 33 at Slade",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mountain_Parkway",
+    "quote": "As of August 2026, the entire stretch of highway is a four-lane ... opened in January 1963",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "EPA: spring rainfall likely to increase, more rain on the wettest days, floods more frequent, droughts longer and more severe, very hot days more frequent; heavy-storm rain up 27 percent in the Southeast since 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf",
+    "quote": "Since 1958, the amount of precipitation during heavy rainstorms has increased by 27 percent in the Southeast",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Forest cover expected to persist while composition changes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf",
+    "quote": "Higher temperatures and changes in rainfall are unlikely to substantially reduce forest cover in Kentucky, but the composition of those forests may change.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Forest Service suppression project (decision March 2011) treats key hemlock stands with soil-injected insecticide and/or predator beetles",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r08/danielboone/projects/archive/26551",
+    "quote": "Identify and treat key stands of hemlock using soil injection of insecticide and/or release of predator beetle",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "2008 report: adelgid found near Gray's Arch, far from the nearest infestation, probably carried by a hiker",
+    "verdict": "supported",
+    "sourceUrl": "https://fs.usda.gov/foresthealth/docs/fhh/KY_FHH_2008.pdf",
+    "quote": "It is believed that HWA was accidently introduced by a hiker since it is nearly 100 miles from the nearest infestation.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "No camping in rock shelters or within about 30 m of cliff bases; overnight permit for backcountry camping",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_River_Gorge",
+    "quote": "No camping in rock shelters or within 100 ft (30 m) of the base of any cliff.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "1962 Clay City flood; Congress funded an Army Corps dam; Sierra Club opposition; Justice Douglas protest hike 18 November 1967; Wendell Berry book 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_River_Gorge",
+    "quote": "The Dam Protest Hike took place on November 18, 1967",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Red River joined the National Wild and Scenic Rivers System in December 1993 (31.2 km per the Forest Service 19.4-mile figure)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/rivers/river/red",
+    "quote": "December 2, 1993. From the Highway 746 Bridge to the confluence with the School House Branch.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "19.4-mile (31.2 km) segment designated in 1993",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r08/danielboone/recreation/red-river-gorge",
+    "quote": "The 19.4-mile segment from KY 746 to the ford below Schoolhouse Branch was designated a National Wild and Scenic River in 1993.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Sites more than 11,000 years old; hearths, storage pits, woven mats; early plant domestication with goosefoot, marsh elder, maygrass, sunflower and squash",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_River_Gorge",
+    "quote": "It contains 664 known prehistoric and historic sites that date from more than 11,000 years ago to the 20th century",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Shawnee and Cherokee hunted in what became Powell County before white settlement",
+    "verdict": "supported",
+    "sourceUrl": "https://webarchive.library.unt.edu/eot2008/20090812235200/http://chandler.house.gov/district/powell.shtml",
+    "quote": "Before white settlement, Powell County was a prime hunting ground for both the Shawnee and Cherokee because of its abundance of wildlife.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "1775 agreement with the Cherokee Nation for land between the Kentucky and Cumberland rivers; Cumberland National Forest established 1937, renamed 1966; industrial logging before protection",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Daniel_Boone_National_Forest",
+    "quote": "reached an agreement ... with a grand counsel of the Cherokee Nation to purchase all land from the Kentucky River to the Cumberland River",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Saltpeter was mined in a gorge rock shelter",
+    "verdict": "supported",
+    "sourceUrl": "https://people.wku.edu/darlene.applegate/Living_Arch_Weekend/educational_materials/LAW_Gorge_Rockshelters.pdf",
+    "quote": "In the Gorge, Europeans mined saltpeter at D. Boone Shelter. The vats and crushed rock are still there.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Powell County formed in 1852",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Powell_County,_Kentucky",
+    "quote": "Country United States State Kentucky Founded 1852 Named for Lazarus W. Powell Seat Stanton",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Wolfe County formed in 1860",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wolfe_County,_Kentucky",
+    "quote": "Country United States State Kentucky Founded 1860 ... Seat Campton",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Clifty Wilderness designated in 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clifty_Wilderness",
+    "quote": "Area 13,344 acres (54 km2) Established 1985 Governing body U.S. Forest Service",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Archaeological district listed 2003, about 150 km², 664 sites; dry nitrate-rich shelter deposits preserve organic remains; looting and recreational damage",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_River_Gorge",
+    "quote": "The National Register district covers 37,217 acres (15,061 ha) of land",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Sheltowee Trace created 1979; Sheltowee, Big Turtle, was the name given to Daniel Boone on adoption by Chief Blackfish",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sheltowee_Trace_Trail",
+    "quote": "given the name Sheltowee (meaning \"Big Turtle\") when he was adopted as the son of the great warrior Chief Blackfish of the Shawnee tribe",
+    "via": "page"
+   },
+   {
+    "field": "hero.file",
+    "claim": "Commons file exists, public domain (U.S. DOT via National Archives), caption names the Red River Gorge Geological Area, Kentucky",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_River_Gorge_Scenic_Byway_-_Cliffs_of_the_Red_River_Gorge_-_NARA_-_7721198.jpg",
+    "quote": "Original Caption: The golden cliffs of the Red River Gorge Geological Area stand out against the Daniel Boone National Forest",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.soil.texture",
+    "was": "Channery silt loam and loam on slopes and footslopes (Gilpin, Shelocta and Rigley series); thin, rocky, sandy soil on sandstone ridgetops",
+    "now": "Loamy, often channery (flaggy) soils on slopes and footslopes; thin, rocky, sandy soil on sandstone ridgetops",
+    "why": "No page was found that maps the Gilpin, Shelocta and Rigley series to the gorge itself; the series are named only as regional examples in soil.notes."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Official series descriptions give Gilpin and Shelocta as extremely to strongly acid unless limed; Shelocta is deep, well drained colluvium on hillsides and footslopes, while ridgetop soils over sandstone are thin and droughty. Level, deeper ground is confined to narrow bottoms and the Red River floodplain downstream. The pH range is the standard span of those acidity classes, not a local measurement.",
+    "now": "The Forest Service describes the gorge uplands as rocky with thin sandy soils. No site soil survey was read for this entry: USDA official descriptions of two series widespread on eastern Kentucky hillsides, Gilpin and Shelocta, give them as extremely to strongly acid unless limed, and Shelocta as deep, well drained colluvium. Level, deeper ground is confined to narrow bottoms and the Red River floodplain downstream. The pH range and the water-holding class are editor's estimates from those acidity classes, not published local measurements; test the soil before planting.",
+    "why": "States plainly that pH range and water holding are editor's estimates and that the named series are regional, not a verified local mapping; 'droughty' ridgetop claim reduced to the Forest Service wording."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Fruit trees belong on slopes with free air drainage rather than hollow floors; University of Kentucky fruit specialists note that low areas and frost pockets carry much greater freeze risk, and that sweet cherries generally do poorly in the state.",
+    "now": "Fruit trees belong on slopes with free air drainage, not on hollow floors: University of Kentucky guidance is to plant on ground higher than its surroundings because cold air collects in low-lying frost pockets, and it notes that sweet cherries generally do not survive or produce well in the state.",
+    "why": "Reworded to what the University of Kentucky publications actually say; the blog page the writer cited could not be opened."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Most ignitions here are human.",
+    "now": "Both were human-caused; investigators attributed the 2023 fire to arson.",
+    "why": "No source gives ignition statistics for the gorge; replaced with what the reports on these two fires state."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "gorge roads and low crossings close in high water.",
+    "now": "KY 77 through the gorge has been closed by flood damage.",
+    "why": "No source for routine closures of low crossings; the KY 77 closure after flooding is reported."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "burned under drought conditions and a fire ban",
+    "now": "started during a declared fire ban",
+    "why": "Fire ban is confirmed by the Forest Service statement; 'drought conditions' was not found in any source reached."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": ", with humid nights.",
+    "now": " and about 18 nights a year that stay above 20°C.",
+    "why": "'Humid nights' is not a datasheet figure; replaced by the sheet's count of nights above 20°C (18.1)."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "and funnel clouds were reported there.",
+    "now": "and residents reported a funnel cloud there, though a survey found no tornado damage.",
+    "why": "NWS says a funnel cloud was reported and that its survey found no tornado damage."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "for an open floodplain near 190 to 205 m.",
+    "now": "for an open floodplain; Clay City sits at about 190 m and Stanton at about 205 m.",
+    "why": "Metre range rewritten as two plain elevations so unit conversion works; figures unchanged."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "A single-lane, unlit 270 m former logging-railway tunnel on KY 77, cut",
+    "now": "A single-lane, unlit former logging-railway tunnel on KY 77, about 270 m long, cut",
+    "why": "Bare metre figure given a length cue for unit conversion; figure unchanged."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "with maps and permit information.",
+    "now": "with maps and information on trails and camping.",
+    "why": "Source lists maps and trail and camping information, not permits."
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "was": "Overhanging, pocketed cliffs, mostly under 61 m, on national forest land and in climber-owned preserves such as Pendergrass-Murray and Muir Valley.",
+    "now": "Sandstone cliffs, most of them less than 61 m high and most climbs a single pitch, on national forest land and in private preserves such as Pendergrass-Murray and Muir Valley.",
+    "why": "'Overhanging, pocketed' not in any source read; Muir Valley is owned by a friends group, so 'climber-owned' softened to 'private'."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "The grid shows snow lying on about 36 days, though no snowfall total is measured here.",
+    "now": "The grid shows snow on the ground on about 36 days a year; no snowfall total is measured here.",
+    "why": "Uses the required 'snow on the ground' wording for the sheet's snowpackDays."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "a drive along the Mountain Parkway toward Winchester for larger services.",
+    "now": "a drive west on the Mountain Parkway, which meets I-64 near Winchester, for larger services.",
+    "why": "The source gives the parkway's route to I-64 near Winchester; it does not say which town people use for services."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "in steep sandstone terrain that points to more flash flooding and road slips, alongside longer dry spells between rains.",
+    "now": "EPA also expects floods to become more frequent and droughts longer. In steep sandstone terrain that would plausibly mean more flash flooding and road slips, though that local reading is an inference.",
+    "why": "Separated what EPA states for Kentucky from the local inference, and labelled the inference."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "Longer periods without rain raise autumn fire risk on the ridges.",
+    "now": "EPA expects longer periods without rain statewide; on the dry ridges that would tend to raise fire risk, an inference and not a local projection.",
+    "why": "Fire-risk link is an inference and is now labelled as one."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "ended on 3 December 1993",
+    "now": "ended in December 1993",
+    "why": "The National Wild and Scenic Rivers System page gives 2 December 1993 and Wikipedia gives 3 December; the day is dropped."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "The Forest Service has since run two suppression projects that treat selected stands with soil-injected insecticide and release predator beetles.",
+    "now": "The Forest Service approved a suppression project in 2011 to treat key hemlock stands with soil-injected insecticide, releases of predator beetles, or both.",
+    "why": "The Forest Service project page records one project with a decision signed in March 2011; a second project was not found."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "By the eighteenth century the Shawnee and the Cherokee are recorded as hunting in what became Powell County.",
+    "now": "Before white settlement, according to the Kentucky Encyclopedia, both the Shawnee and the Cherokee hunted in what became Powell County.",
+    "why": "The source says 'before white settlement' and gives no century."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "and saltpeter for gunpowder was dug from rock shelters.",
+    "now": "and saltpeter, an ingredient of gunpowder, was mined in at least one of the gorge's rock shelters.",
+    "why": "The source found names one shelter (D. Boone Shelter); the plural claim was not supported."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Much of the forest that visitors see is regrowth from that period.",
+    "now": "Many parts of the national forest still bear evidence of that industrial logging.",
+    "why": "Reworded to what the source states."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Forested sandstone cliffs of the Red River Gorge, Kentucky, along the Red River Gorge Scenic Byway",
+    "now": "Cliffs of the Red River Gorge Geological Area, Kentucky, standing out above the trees of Daniel Boone National Forest as they begin to turn for autumn",
+    "why": "Alt text now follows the original caption on the Commons file page; 'sandstone' and 'along the byway' were not in the description."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Elevations, flood crests, fire sizes and populations are from the cited agency and census-derived pages. / hardiness zone provisional",
+    "now": "States which facts rest on search excerpts only and that the grid's coldest night would imply zone 7a.",
+    "why": "Honest labelling of evidence strength for relocation-relevant facts."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "claim": "with the county schools and library;",
+    "why": "County schools not stated on the source page; the Powell County Public Library is."
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Logging left less of a mark than might be expected.",
+    "why": "Unsupported, and contradicted by the Daniel Boone National Forest page, which says many areas still bear evidence of industrial logging."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA 2023 zone 6b confirmed",
+    "why": "Not removed from the data (checker may not change climate fields) but NOT verified: the USDA ZIP lookup could not be opened and no page states the 2023 zone for Slade; only a third-party listing of 6b for Stanton of unknown map edition."
+   }
+  ]
+ }
+}

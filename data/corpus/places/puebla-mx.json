@@ -1,0 +1,246 @@
+{
+ "id": "puebla-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "puebla-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Puebla",
+  "municipality": "Puebla",
+  "name": "Puebla (Trans-Mexican Volcanic Belt)",
+  "lat": 19.0414,
+  "lon": -98.2063,
+  "elevationM": 2150,
+  "reliefContext": "High basin east of Popocatépetl and Iztaccíhuatl; urban heat over volcanic soils.",
+  "biome": "Highland oak–pine and montane agriculture",
+  "koppen": "Cwb",
+  "archetypes": [
+   "volcanic-upland",
+   "basin-inversion",
+   "urban-heat-contrast"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "inversion",
+   "aspect-slope"
+  ],
+  "summaryShort": "Colonial megacity at 2,150 m — mild year-round with cool nights and Popocatépetl snow on the horizon.",
+  "summaryImmersive": "Puebla lies at 2150 m in a high valley east of the volcanoes Popocatépetl and Iztaccíhuatl. Altitude keeps it mild. Afternoons run from about 24°C in winter to 29°C in May, and winter nights fall to about 6°C. Rain comes from June to September, mostly in afternoon storms, and brings most of the year's 810 mm. The dry season is sunny, with deep blue skies. In winter, still air can trap haze over the city in the morning. Popocatépetl is active and dusts the valley with ash from time to time, which closes the airport and calls for face masks. The same ash has made the soils fertile.",
+  "whyDistinct": "Twin stratovolcanoes dominate the western horizon; ash fall is episodic but real.",
+  "climate": {
+   "tempHighC": [
+    22,
+    24,
+    26,
+    27,
+    27,
+    25,
+    23,
+    24,
+    23,
+    23,
+    23,
+    22
+   ],
+   "tempLowC": [
+    6,
+    7,
+    9,
+    11,
+    12,
+    12,
+    11,
+    11,
+    11,
+    9,
+    8,
+    6
+   ],
+   "precipMm": [
+    12,
+    10,
+    14,
+    35,
+    80,
+    155,
+    160,
+    155,
+    140,
+    70,
+    25,
+    10
+   ],
+   "annualPrecipMm": 876,
+   "frostFreeDays": 365,
+   "hardinessZone": "10a"
+  },
+  "soil": {
+   "texture": "Andisol on volcanic ash",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7.2
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 72,
+   "growsWell": [
+    "Maize",
+    "Flowers",
+    "Avocado"
+   ],
+   "tricky": [
+    "Chill apples"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 36,
+   "microclimateUniqueness": 68,
+   "comfort": 66,
+   "growability": 72,
+   "resilience": 44,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "students",
+   "manufacturing"
+  ],
+  "travelFit": [
+   "Talavera",
+   "volcano viewpoints"
+  ],
+  "whoWouldLove": "Highland Mexican urban culture with volcano views.",
+  "whoMightNot": "Altitude-sensitive; smog-sensitive winter visitors.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Puebla municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Puebla feels like spring held in place by altitude. At 2,150 m in a high basin beneath smoking Popocatépetl and Iztaccíhuatl, winter brings dry, brilliant days near 23°C and cold nights around 6°C, May is the warm peak near 28°C, and the summer rains arrive as afternoon thunderstorms that leave the evenings cool and damp.",
+  "seasons": {
+   "winter": "Dry and brilliantly clear, with afternoons near 24°C and nights near 6°C. The volcanoes are sharpest on winter mornings.",
+   "spring": "The warmest months, averaging 28°C by day, with haze building until the first storms of May.",
+   "summer": "It rains on most afternoons, about 450 mm over the season, and the evenings are cool. Days reach about 26°C and nights fall to 13°C.",
+   "autumn": "The rain tapers through October and the countryside is green. Afternoons average 25°C and the mornings turn crisp again."
+  },
+  "travelerFit": "Visitors come for the tiled colonial center, Talavera pottery, mole poblano, the great pyramid at nearby Cholula, and views of Popocatépetl.",
+  "residentFit": "A large university and manufacturing city, about two hours from Mexico City. It suits people who want big-city services in a mild highland climate.",
+  "texture": "Popocatépetl is active and periodically dusts the city with ash, closing the airport. Summer storms flood streets, and the region is seismically active: the 2017 earthquake damaged many historic buildings."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Puebla",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Air quality and heat stress in basin.",
+   "outlook2100": "Glacier loss on volcanoes symbolic of change.",
+   "keyShifts": [
+    {
+     "variable": "Ozone",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Inversion trapping worsens particulates."
+  }
+ },
+ "history": {
+  "why": "A basin at 2,150 m east of Popocatépetl and Iztaccíhuatl sits in the Trans-Mexican Volcanic Belt’s rain shadow and rain catch at once. Summer monsoon waters the oak–pine farms; winter inversions trap urban air under cobalt dry-season skies. Ash is an episodic neighbor, not a metaphor. Mild highs near 28 °C and winter nights near 5 °C are the highland default. The volcanoes are the western wall of the climate.",
+  "immersive": "Popocatépetl’s plume, when it is working, is Puebla’s western clock. The city at 2,150 m takes the edge off 19 °N: summer afternoons near 25–28 °C, winter nights that can near 5 °C, and about 814 mm of rain packed into the monsoon. Dry-season mornings can be inversion-grey even when the volcano is white. Talavera tiles flash in a light that is highland-sharp. Volcanic soils still grow maize and flowers in the hinterland while the centro breathes traffic. Students and factories share a springlike mean that winter smog and ashfall can cancel for a week at a time.",
+  "feel": "Puebla feels like a city glazed in tile. Its colonial heart, one of the grandest in Mexico, is a grid of churches, convents and mansions decorated with bright Talavera tiles in blue, yellow and white, set among red brick and white stucco, and above it rise the twin towers of a massive cathedral. Beyond the city, three great volcanoes line the horizon, among them the smoking Popocatépetl. At about 2,150 m, the air is clear and cool; winters are dry, sunny and frosty at night, spring warm, and summer brings afternoon thunderstorms and cool, damp evenings.",
+  "seasons": {
+   "winter": "Dry, sunny and crisp — afternoons near 23°C, nights dropping to about 5°C, and clear skies that show off the snowy volcanoes on the horizon. Frost touches the outskirts on the coldest mornings, and the city is busy with Christmas and Epiphany celebrations.",
+   "spring": "Warm and dry — afternoons near 28°C, the warmest of the year, with hazy skies and the jacarandas blooming purple. Thunderstorms begin to break in May, and on 5 May the city celebrates its most famous victory with a parade.",
+   "summer": "The rainy season — afternoons near 25°C, nights around 11°C, and thunderstorms most afternoons, often with hail. The countryside is green, and the evenings cool and fresh. In August the first chiles en nogada appear in the restaurants.",
+   "autumn": "Mild and drying — afternoons near 24°C, the rains easing in October, and clear, cool days returning by November, when the city's markets fill with marigolds and sugar skulls for the Day of the Dead."
+  },
+  "travelerFit": "Visitors come for the Talavera-tiled churches and mansions, the gilded Rosary Chapel, mole poblano and chiles en nogada, the Great Pyramid of Cholula next door and views of the smoking Popocatépetl.",
+  "residentFit": "It suits students, professionals, factory workers and families who want a big, historic, affordable city with a cool highland climate, and who accept smog, traffic and the occasional fall of volcanic ash.",
+  "contrasts": [
+   {
+    "label": "Mexico City (≈105 km NW, ≈90 m higher)",
+    "note": "Over the volcanoes in the Valley of Mexico, the capital has a very similar highland climate, with more smog and a larger urban heat island."
+   },
+   {
+    "label": "Atlixco (≈30 km SW, ≈300 m lower)",
+    "note": "In a warmer valley at the foot of Popocatépetl, Atlixco has a milder climate, famous for its nurseries and flower gardens."
+   }
+  ],
+  "history": [
+   "On the morning of 5 May 1862, a French army of some 6,000 men, among the best soldiers in the world, marched up to the hills outside Puebla, confident of an easy victory. The French had invaded Mexico to collect its debts and, the emperor Napoleon III hoped, to install a friendly monarchy. Defending the city was a smaller, poorly equipped Mexican army under General Ignacio Zaragoza, entrenched in the forts of Loreto and Guadalupe. Three times the French stormed the hills, and three times they were thrown back. That evening they retreated. Among the Mexican officers was a young general named Porfirio Díaz, who would later rule Mexico for three decades. The victory did not win the war, for the French returned the following year and took the city, but the Fifth of May, Cinco de Mayo, became a symbol of Mexican resistance, celebrated today more widely in the United States than in Mexico.",
+   "Puebla was founded on 16 April 1531 on an empty plain between the Indigenous cities of Tlaxcala and Cholula, as a town for Spanish settlers. Legend says that its site was revealed to Bishop Julián Garcés in a dream, in which angels laid out the streets with ropes, and it was named Puebla de los Ángeles, the town of the angels. It grew into the second city of New Spain, rich from farming, textiles and trade along the road between Veracruz and Mexico City. Its craftsmen, taught by potters from Talavera de la Reina in Spain, developed the colourful glazed pottery called Talavera, and its convents created some of Mexico's most famous dishes.",
+   "In November 1910 a Puebla shoemaker named Aquiles Serdán and his family, who had been plotting against the dictator Porfirio Díaz, fought a gun battle with the police at their house, two days before the revolution was due to begin. Serdán was killed, but the revolution followed. In the twentieth century Puebla became an industrial city, and in 1967 Volkswagen opened a huge factory there, which built the last of the original Beetles in 2003. The historic centre was declared a UNESCO World Heritage Site in 1987, and today Puebla is Mexico's fourth-largest city."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Mole poblano, the rich, dark sauce made with chillies, chocolate, spices and nuts, is said to have been invented by the nuns of the convent of Santa Rosa in Puebla, who created it in a hurry to honour a visiting viceroy or archbishop. Another Puebla dish, chiles en nogada, green chillies stuffed with meat and fruit, covered with a white walnut sauce and sprinkled with red pomegranate seeds in the colours of the Mexican flag, is said to have been created for the independence hero Agustín de Iturbide in 1821.",
+   "The Rosary Chapel, in the church of Santo Domingo, completed in 1690, is one of the most dazzling interiors in the Americas, every surface covered with gilded plaster, carvings and sculptures. In its day it was called the eighth wonder of the world.",
+   "The Great Pyramid of Cholula, just west of Puebla, is the largest pyramid in the world by volume, bigger than the Great Pyramid of Giza, though it now looks like a grassy hill, crowned by a colonial church built by the Spanish on its summit. Tunnels dug by archaeologists run through its interior.",
+   "Popocatépetl, the smoking mountain, rises about 45 km west of Puebla to more than 5,400 m, and it is one of the most active volcanoes in Mexico. Since it reawakened in 1994, it has regularly puffed out clouds of ash, which sometimes dust the streets of Puebla and close its airport."
+  ]
+ },
+ "hero": {
+  "file": "Teatro Principal, Puebla, México, 2013-10-11, DD 02.JPG",
+  "alt": "The illuminated fountain before the colonial Teatro Principal at night, Puebla, Mexico"
+ }
+}

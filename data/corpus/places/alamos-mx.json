@@ -1,0 +1,327 @@
+{
+ "id": "alamos-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "alamos-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Sonora",
+  "municipality": "Álamos",
+  "name": "Álamos (Monsoon-Edge Colonial)",
+  "lat": 27.0281,
+  "lon": -108.9356,
+  "elevationM": 406,
+  "reliefContext": "Foothills of the Sierra Madre Occidental; monsoon moisture arrives reliably each summer.",
+  "biome": "Tropical deciduous forest",
+  "koppen": "BSh",
+  "archetypes": [
+   "monsoon-edge",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "monsoon-lift"
+  ],
+  "summaryShort": "A silver-mining colonial town on the monsoon edge — dry winters, thunderous summers.",
+  "summaryImmersive": "Álamos sits in the foothills of the Sierra Madre Occidental at about 400 m, a colonial silver town surrounded by tropical dry forest. For most of the year the hills are grey and leafless. The monsoon reaches them in July, and within weeks the forest is green; July to September brings about three-quarters of the year's 400 mm of rain. Winters are dry and bright, with afternoons near 27°C and nights near 9°C, which is when most visitors come. May and June are the hard months: afternoons of 36–38°C and no rain. Drought and summer heat are the things to plan around.",
+  "whyDistinct": "Reliable monsoon arrival at lower elevation than most NAM stations; dramatic dry-wet seasonality.",
+  "climate": {
+   "tempHighC": [
+    26.9,
+    28.7,
+    32,
+    34.8,
+    37.4,
+    38.1,
+    33.4,
+    32.1,
+    32.6,
+    33.1,
+    29.9,
+    26.6
+   ],
+   "tempLowC": [
+    8.4,
+    9.6,
+    12.1,
+    15.3,
+    19.1,
+    22.3,
+    22.8,
+    22.6,
+    22,
+    18.1,
+    12.9,
+    9.1
+   ],
+   "precipMm": [
+    28,
+    18,
+    8,
+    6,
+    4,
+    22,
+    208,
+    196,
+    110,
+    36,
+    22,
+    40
+   ],
+   "humidity": [
+    46,
+    41,
+    36,
+    30,
+    29,
+    45,
+    71,
+    80,
+    76,
+    57,
+    48,
+    49
+   ],
+   "sunshinePct": [
+    87,
+    87,
+    89,
+    89,
+    90,
+    84,
+    74,
+    72,
+    76,
+    85,
+    87,
+    86
+   ],
+   "annualPrecipMm": 698,
+   "frostFreeDays": 365,
+   "hardinessZone": "10b equiv."
+  },
+  "soil": {
+   "texture": "Sandy loam",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    7.6
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 64,
+   "growsWell": [
+    "Citrus",
+    "Mango",
+    "Sugarcane",
+    "Drought-tolerant natives"
+   ],
+   "tricky": [
+    "Cool-climate fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 80,
+   "microclimateUniqueness": 68,
+   "comfort": 54,
+   "resilience": 46,
+   "growability": 64,
+   "tradeoff": 52
+  },
+  "liveSignals": {
+   "costPressure": 34,
+   "accessFriction": 54,
+   "note": "Alamos is a high-character small-town scout, not a full-service metro substitute: Data Mexico puts the municipality under 25,000 residents, while the cultural calendar and Pueblo Magico identity create real visitor infrastructure. The lived tradeoff is regional backup for airports, specialty care, and heavy-rain drainage during the monsoon season.",
+   "sources": [
+    {
+     "label": "Data Mexico - Alamos municipal profile",
+     "url": "https://www.economia.gob.mx/datamexico/en/profile/geo/alamos"
+    },
+    {
+     "label": "Visit Mexico - Alamos",
+     "url": "https://visitmexico.com/en/destino/2102/alamos-sonora"
+    },
+    {
+     "label": "Instituto Sonorense de Cultura - Festival Alfonso Ortiz Tirado",
+     "url": "https://isc.sonora.gob.mx/eventos/faot"
+    },
+    {
+     "label": "Municipio de Alamos - Proteccion Civil y Bomberos",
+     "url": "https://alamos.transparenciasonora.org/category/proteccion-civil-y-bomberos/"
+    },
+    {
+     "label": "ThinkHazard - Alamos urban flood screen",
+     "url": "https://www.thinkhazard.org/es/report/20898-mexico-sonora-alamos/UF"
+    }
+   ]
+  },
+  "relocationFit": [
+   "snowbird winter escape"
+  ],
+  "travelFit": [
+   "birding",
+   "colonial architecture"
+  ],
+  "whoWouldLove": "Monsoon-edge Sonora romantics.",
+  "whoMightNot": "Heat-averse.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Álamos feels like a colonial silver town with a two-act year. Winters are sunny and dry, with afternoons in the high 20s, and spring bakes the Sierra Madre foothills toward 38°C; then the monsoon breaks in July, thunderstorms stack over the hills, and the leafless tropical dry forest turns green almost overnight.",
+  "seasons": {
+   "winter": "Dry, bright days near 27°C, and nights that fall to about 9°C once the sun leaves the cobbled streets. This is the season the town fills with people escaping harder winters.",
+   "spring": "The driest stretch of the year. Almost no rain falls from March to May, afternoons climb past 33°C, and the hillside forest stands bare and grey, waiting.",
+   "summer": "June is the hardest month, near 38°C with no rain yet. Then the monsoon arrives in July, storms build over the Sierra Madre foothills most afternoons, and nights stay close to 22°C.",
+   "autumn": "Rain tapers off through September and the hills hold their green for a few weeks more. Afternoons still run near 33°C, with nights averaging about 17°C."
+  },
+  "travelerFit": "Visitors come for the arcaded colonial streets and for birding in the tropical dry forest, best between November and March when the days are warm and dry.",
+  "residentFit": "It suits winter residents who want a quiet Sonoran town with real architecture, and who either leave before June or accept a long, hot wait for the rains.",
+  "texture": "Drought and summer heat are the things to weigh. Nearly all the rain comes in a ten-week monsoon, and May and June afternoons sit at 36–38°C with nothing to break them."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "CLICOM/SMN station climate database",
+    "kind": "smn",
+    "url": "https://cucapa-clicom.cicese.mx/"
+   },
+   {
+    "label": "Climate-Data.org - Alamos humidity and sun hours",
+    "kind": "other",
+    "url": "https://en.climate-data.org/north-america/mexico/sonora/alamos-32531/",
+    "note": "Monthly sunshinePct is approximated from reported daily sun hours divided by local mid-month daylight."
+   },
+   {
+    "label": "Weather Spark - Alamos average weather",
+    "kind": "other",
+    "url": "https://weatherspark.com/y/3077/Average-Weather-in-Alamos-Mexico-Year-Round"
+   },
+   {
+    "label": "Visit Mexico - Alamos Pueblo Magico",
+    "kind": "other",
+    "url": "https://visitmexico.com/en/destino/2102/alamos-sonora"
+   },
+   {
+    "label": "Data Mexico - Alamos municipal profile",
+    "kind": "inegi",
+    "url": "https://www.economia.gob.mx/datamexico/en/profile/geo/alamos"
+   },
+   {
+    "label": "Instituto Sonorense de Cultura - Festival Alfonso Ortiz Tirado",
+    "kind": "other",
+    "url": "https://isc.sonora.gob.mx/eventos/faot"
+   },
+   {
+    "label": "Municipio de Alamos - Proteccion Civil y Bomberos",
+    "kind": "atlas-riesgos",
+    "url": "https://alamos.transparenciasonora.org/category/proteccion-civil-y-bomberos/"
+   }
+  ],
+  "confidenceNotes": "This promoted Tier C profile is grounded in SMN/CONAGUA context, Climate-Data and Weather Spark cross-checks, and published municipal/tourism signals; parcel-level drainage and summer heat exposure still need verification.",
+  "climateChange": {
+   "outlook2050": "Hotter summers, more erratic monsoon.",
+   "outlook2100": "Pre-monsoon heat extremes intensify.",
+   "keyShifts": [
+    {
+     "variable": "Pre-monsoon heat",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Heat-sensitive."
+  },
+  "deepSections": [
+   {
+    "id": "alamos-dry-winter-green-monsoon",
+    "title": "Dry winter, green monsoon",
+    "paragraphs": [
+     "From November to April Álamos is dry and sunny, with afternoons of 27 to 33°C and nights of 8 to 13°C. The town lies in the foothills of the Sierra Madre Occidental at about 400 m, some 50 km inland from Navojoa, and the winter sky is clear day after day.",
+     "May and June are the hottest months, with afternoons of 36 to 38°C and the hills bare and grey. The rains arrive in July, and about 310 mm of the year's 400 mm falls by the end of September. The tropical deciduous forest comes into leaf within days. Nights stay near 22°C, the air is humid, and storms fill the arroyos that cross the town."
+    ]
+   },
+   {
+    "id": "alamos-small-town-service-reality",
+    "title": "A small colonial town an hour from the nearest city",
+    "paragraphs": [
+     "Álamos was a silver-mining town, and its arcades and courtyard houses are well preserved. The Festival Alfonso Ortiz Tirado brings musicians and crowds each January. For its size the town has a good supply of hotels and restaurants.",
+     "Navojoa, about 50 km away, has the nearest hospitals and large shops, and the nearest airport with regular flights is at Ciudad Obregón, under two hours' drive. Anyone planning to stay through the summer should check the cost of air conditioning, the internet service, and whether the street floods in August."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Foothills of the Sierra Madre Occidental sit at 406 m, low enough for hot pre-monsoon afternoons, yet they catch a reliable North American Monsoon pulse from July into September. Winters stay dry, bright, and mild by northern Mexican standards. Tropical deciduous forest greens almost overnight when the storms arrive, then browns again. That dry–wet flip, not a gentle spring, is the climate. Heat and drought are the constraints; the colonial stone is the shade strategy.",
+  "immersive": "May and June can feel like a furnace in the arroyos, cicadas loud, the Sierra de Álamos a bare brown wall. Then monsoon cells stack over the foothills and the tropical deciduous forest leafs out in days: palo santo, amapa, and understory going from dust to shade. Afternoons in the wet months still run hot, but nights ease and the town’s portales hold cooler air. Winter days are the easy season—sun, dry streets, nights near 10 °C rather than frost. Birders work the green months; snowbirds work the dry ones. Dust, well depth, and a 37 °C afternoon are ordinary, not exceptions. The climate is a two-act year, and the architecture is a thermal mass response to the first act.",
+  "feel": "Álamos feels like a sleepy colonial jewel tucked into the hills of southern Sonora. Its cobblestone streets, arcaded plaza and whitewashed mansions, built with silver from the surrounding mountains in the eighteenth century, sit at the edge of a tropical dry forest that turns lush green with the summer rains and grey and bare in the dry season. Winters are warm, sunny and dry — the reason many Americans and Canadians spend the season here — while late spring is scorching and summer brings thunderstorms.",
+  "seasons": {
+   "winter": "The sweet season — afternoons near 27°C, nights cooling to about 9°C, and sunshine almost every day. The dry forest around the town is leafless and silvery, but the gardens bloom with bougainvillea. Winter visitors fill the town, and the Alfonso Ortiz Tirado music festival in late January draws crowds to the plaza.",
+   "spring": "Hot and dry — afternoons climbing from about 30°C in March to over 36°C by late May, with almost no rain and the hills turning brown and dusty. The jumping beans that the region is famous for begin to stir in their seed pods, and residents retreat into shade during the hottest hours.",
+   "summer": "Hot, humid and thundery — afternoons near 37°C, nights around 22°C, and the monsoon arriving in late June or early July, bringing towering thunderstorms over the Sierra Madre and torrential afternoon downpours. Within days the dry forest bursts into green, and the streams run again.",
+   "autumn": "Green and gradually cooling — the last monsoon storms fade in September, and by November afternoons ease to about 30°C, with clear skies and pleasant evenings. The forest stays green until the dry season sets in, and the winter visitors begin to return."
+  },
+  "travelerFit": "Visitors come for the colonial mansions and arcaded plaza, birding in the tropical dry forest, the Alfonso Ortiz Tirado music festival in January and a warm, dry winter far from the crowds of the beach resorts.",
+  "contrasts": [
+   {
+    "label": "Navojoa (≈50 km W, on the coastal plain)",
+    "note": "Down on the flat, irrigated plain, Navojoa is hotter and drier, without the hills and forest that shelter Álamos."
+   },
+   {
+    "label": "Hermosillo (≈350 km NW, in the Sonoran Desert)",
+    "note": "Further north in the desert, Hermosillo's summers are even hotter, among the hottest in Mexico, with much less rain."
+   }
+  ],
+  "history": [
+   "On 8 April 1914, a girl named María de los Ángeles Félix Güereña was born on a ranch near Álamos, in the hills of Sonora. She grew up in the town, then moved to Guadalajara and Mexico City, where a film director spotted her on the street. As María Félix, she became the greatest star of the golden age of Mexican cinema in the 1940s and 1950s, famous for her beauty, her strong-willed characters and her independence, and was known simply as La Doña. She was painted by Diego Rivera, loved by the composer Agustín Lara and admired across the Spanish-speaking world. Álamos still celebrates its most famous daughter, and her childhood home is a museum.",
+   "The Mayo people lived along the river that bears their name, farming in the valleys and gathering in the dry forest, and the Yaqui lived to the north. In 1683 Spanish prospectors found rich silver veins in the hills, and a mining town grew up around them. Álamos became one of the richest towns in northwestern New Spain, and its mine owners built grand houses with thick adobe walls, high ceilings, courtyards and arched porches around the plaza. Mayo, Yaqui and other Indigenous workers, along with Spaniards and people of African descent, worked in the mines.",
+   "In the nineteenth century the silver began to run out, and wars and revolutions drove many families away; by the early twentieth century Álamos was a half-abandoned town of crumbling mansions. In the late 1940s Americans began buying and restoring the old houses, and the town became a winter haven for retirees from the United States and Canada. Álamos was named a Pueblo Mágico in 2005. Since 1984 it has hosted an annual music festival honouring Alfonso Ortiz Tirado, a doctor and celebrated tenor who was born in the town."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Álamos claims to be the jumping bean capital of the world. The beans are not beans at all, but seed capsules from a shrub that grows in the hills around the town, inhabited by the larva of a small moth. When the capsule is warmed, the larva inside twists and jerks, making the bean jump. Local people collect them in early summer and sell them around the world.",
+   "Alfonso Ortiz Tirado, born in Álamos in 1893, was a doctor who became one of the most famous tenors of his time, singing romantic songs on radio and in concerts across Latin America in the 1930s and 1940s. He used his earnings to fund medical work, including treating the painter Frida Kahlo. The music festival named after him brings orchestras, opera singers and folk musicians to the town each January.",
+   "The Mayo people, or Yoreme, still live in villages along the Mayo River near Álamos, keeping their language, ceremonies and dances, including the deer dance, in which a dancer wearing a deer's head mimics the movements of the animal. Their Easter celebrations, mixing Catholic and Indigenous traditions, draw visitors to the region.",
+   "The tropical dry forest around Álamos is the northernmost of its kind in the Americas, home to hundreds of species of plants and animals, including jaguars, which still roam the Sierra de Álamos. The forest is green for only a few months a year, during and after the summer rains, and spends the rest of the year leafless, waiting for the monsoon."
+  ]
+ },
+ "hero": {
+  "file": "Alamos tarde lluviosa.JPG",
+  "alt": "Rain-dark monsoon sky over colonial streets and the church tower in Álamos, Sonora"
+ }
+}

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { PLACES, PLACES_BY_ID } from "../../data/places";
+// Experience copy is profile-only: read the places as an open profile sees them.
+import { PLACES_FULL as PLACES, PLACES_FULL_BY_ID as PLACES_BY_ID } from "../../data/places.full";
 import { composePlaceExperience } from "../place-overview";
 // The app loads site history per profile; prime every entry, as an open profile would.
 import "../../data/places.site-history";

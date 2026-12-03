@@ -112,6 +112,8 @@ export function aggregateDaymetPeriod(
   const yearlyRx5: number[] = [];
   const yearlyMaxDry: number[] = [];
   const yearlyMeanDry: number[] = [];
+  // Coldest night of each year: its mean is the figure plant-hardiness zones are drawn from.
+  const yearlyExtremeMin: number[] = [];
   let yearCount = 0;
 
   for (const y of years) {
@@ -131,6 +133,7 @@ export function aggregateDaymetPeriod(
     let dryRunEvents = 0;
     let maxDry = 0;
     let max5 = 0;
+    let coldest = Infinity;
     const ring: number[] = [];
 
     for (const row of yrows) {
@@ -151,6 +154,7 @@ export function aggregateDaymetPeriod(
       // GDD10: max(0, tmean - 10)
       gdd10Sum += Math.max(0, tmean - 10);
       if (row.tmin < 0) frostDaysSum += 1;
+      if (row.tmin < coldest) coldest = row.tmin;
       if (row.tmin <= 0) {
         if (row.yday <= MIDSUMMER_YDAY) lastSpringFreeze = Math.max(lastSpringFreeze, row.yday);
         else firstAutumnFreeze = Math.min(firstAutumnFreeze, row.yday);
@@ -187,6 +191,7 @@ export function aggregateDaymetPeriod(
     }
     yearlyFrostFreeSeason.push(Math.max(0, firstAutumnFreeze - lastSpringFreeze - 1));
     yearlyRx5.push(max5);
+    yearlyExtremeMin.push(coldest);
     yearlyMaxDry.push(maxDry);
     yearlyMeanDry.push(dryRunEvents > 0 ? dryRunSum / dryRunEvents : 0);
 
@@ -253,6 +258,7 @@ export function aggregateDaymetPeriod(
     snowpackDays: round1(snowpackDaysSum / yearCount),
     meanSweMm: round1(sweSum / (yearCount * 365)),
     maxSweMm: round1(maxSwe),
+    extremeMinC: round1(mean(yearlyExtremeMin)),
     chillHours: null,
   };
 

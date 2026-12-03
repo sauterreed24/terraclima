@@ -1,0 +1,260 @@
+{
+ "id": "mentone-al",
+ "group": "usa-5",
+ "place": {
+  "id": "mentone-al",
+  "tier": "C",
+  "country": "USA",
+  "region": "Alabama",
+  "municipality": "Mentone",
+  "name": "Mentone (Lookout Mountain)",
+  "lat": 34.5786,
+  "lon": -85.5891,
+  "elevationM": 548,
+  "reliefContext": "Village on the Cumberland Plateau / Lookout Mountain scarp — roughly 280 m above Wills Valley to the west.",
+  "biome": "Oak–hickory and mesic cove forest",
+  "koppen": "Cfa",
+  "archetypes": [
+   "thermal-belt",
+   "mild-winter-foothills",
+   "piedmont-transition"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "aspect-slope",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "Some of Alabama’s coolest summer afternoons — a plateau town where elevation buys genuine relief from Gulf humidity below.",
+  "summaryImmersive": "Mentone sits at about 550 m on the edge of Lookout Mountain in northeast Alabama, about 280 m above the valley to the west. The height takes a few degrees off the Alabama summer: afternoons average about 29°C and nights about 18°C. Winter is mild, with afternoons near 10°C, nights around freezing and a little snow. The plateau edge catches rain from passing storms, and about 1640 mm falls in a year, with the most from December to March. Summer camps have operated here for a century, and DeSoto Falls and Little River Canyon are nearby. Severe thunderstorms, tornadoes and flash floods are the main risks.",
+  "whyDistinct": "Plateau elevation (~550 m) in the subtropical Gulf air mass produces lapse-rate cooling and orographic cloud caps on moist flow — a discrete mountain microclimate inside a state better known for torrid lowlands.",
+  "climate": {
+   "tempHighC": [
+    9,
+    11,
+    16,
+    21,
+    25,
+    28,
+    29,
+    29,
+    26,
+    21,
+    15,
+    11
+   ],
+   "tempLowC": [
+    -1,
+    0,
+    4,
+    8,
+    13,
+    17,
+    18,
+    17,
+    14,
+    8,
+    3,
+    0
+   ],
+   "precipMm": [
+    120,
+    115,
+    140,
+    110,
+    120,
+    110,
+    130,
+    105,
+    100,
+    90,
+    110,
+    125
+   ],
+   "snowCm": [
+    8,
+    6,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4
+   ],
+   "annualPrecipMm": 1375,
+   "frostFreeDays": 190,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Shaley silt loam on sandstone and limestone",
+   "drainage": "moderate",
+   "phRange": [
+    5.4,
+    6.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 72,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Apples",
+    "Blueberries",
+    "Native azaleas",
+    "Cool greens"
+   ],
+   "tricky": [
+    "Heat-loving melons without season extension"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 68,
+   "comfort": 70,
+   "resilience": 58,
+   "growability": 72,
+   "tradeoff": 40
+  },
+  "relocationFit": [
+   "retirees",
+   "remote workers"
+  ],
+  "travelFit": [
+   "DeSoto State Park",
+   "hang gliding ridge"
+  ],
+  "whoWouldLove": "Southerners who want mountain air without leaving the state.",
+  "whoMightNot": "Those needing urban amenities or dry winters.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Mentone",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Mentone feels like a cool mountain porch above the Deep South. Perched on the brow of Lookout Mountain about 550 m up, it catches breezes and fog the valleys below miss, so July afternoons top out near 30°C, winter brings real frosts and the odd dusting of snow, and generous year-round rain keeps DeSoto Falls and the Little River running hard.",
+  "seasons": {
+   "winter": "Wet and cool, with about 460 mm of rain over three months, afternoons near 10°C and nights just under freezing. Fog sits on the brow, and a light snow falls in most years.",
+   "spring": "Mountain laurel and rhododendron bloom along the Little River, and the falls run hard. Afternoons average 20°C.",
+   "summer": "By day it reaches about 29°C, by night about 18°C, with an evening breeze along the brow. Summer camps have operated on the mountain for generations for that reason.",
+   "autumn": "Color peaks in late October and early November, in the driest weeks of the year, with afternoons near 21°C."
+  },
+  "travelerFit": "Visitors come for DeSoto Falls and DeSoto State Park, Little River Canyon, and a quiet village of cabins and craft shops.",
+  "residentFit": "Retirees, artists and remote workers suit this small mountain community. Groceries and medical care are down the mountain in Fort Payne.",
+  "texture": "Severe storms are the main hazard on this exposed plateau, including tornadoes in spring and late autumn. Heavy rain can flood the hollows and close roads."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Valley Head 2 NE (proxy)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Longer pollen season; heavier convective rain.",
+   "outlook2100": "Southern Appalachian species migration upslope.",
+   "keyShifts": [
+    {
+     "variable": "Humid heat nights",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation buffers some heat relative to the valley."
+  }
+ },
+ "history": {
+  "why": "Mentone’s difference is a scarp. Lookout Mountain here sits some 280 m above Wills Valley, so lapse-rate cooling and orographic cloud on moist flow produce afternoons that Alabama’s lowlands do not get. Coves and the plateau cap hold frost in different pockets a short walk apart, which is why orchardists still map by aspect. Gulf humidity still arrives; it just arrives cooler. The village is a discrete mountain climate inside a state stereotyped as torrid, not a different region on the map.",
+  "feel": "Mentone feels like a mountain hideaway the Deep South forgot. The little village sits on the brow of Lookout Mountain in northeastern Alabama, at about 550 m, among forests of oak, hickory and pine beside the clear, rocky Little River, which carves one of the deepest canyons in the eastern United States nearby. It is noticeably cooler than the valleys below: summers are warm but breezy, winters mild with occasional frost and snow, and fog often wraps the mountain. Summer camps, log cabins and antique shops line its quiet roads.",
+  "seasons": {
+   "winter": "Mild with a mountain edge — afternoons near 10°C, nights just below freezing, and more frost and the odd dusting of snow than the valley below. Rain comes often, and fog can wrap the brow of the mountain for days. The waterfalls run full, and on clear days the views from the bluffs stretch for kilometres across bare forests.",
+   "spring": "Fresh and flowering — afternoons warming from about 15°C in March to 26°C by late May, rhododendron and mountain laurel blooming along the river, and frequent showers and occasional strong storms. Little River and DeSoto Falls roar with spring rains.",
+   "summer": "Warm but noticeably cooler than the valleys — afternoons near 29°C, nights around 18°C, and afternoon thunderstorms. The breeze along the brow of the mountain and the shade of the forests make it a refuge from the steamy lowlands of Alabama and Georgia, and summer camps fill with children.",
+   "autumn": "Bright and colourful — September afternoons near 26°C cooling to about 15°C by November, crisp nights, and a blaze of red and gold foliage across the plateau by late October, one of the best displays in the Deep South."
+  },
+  "travelerFit": "Visitors come for DeSoto State Park and its waterfalls, Little River Canyon, hang-gliding off the brow of Lookout Mountain, antique shops and cabins, and cooler summer air than the valleys below.",
+  "contrasts": [
+   {
+    "label": "Fort Payne (≈15 km SW, ≈300 m lower)",
+    "note": "Down in Wills Valley, summer afternoons run a few degrees hotter and nights stay muggier."
+   },
+   {
+    "label": "Birmingham (≈130 km SW)",
+    "note": "In the heart of Alabama, summers are longer, hotter and more humid, and winter frosts are less frequent."
+   }
+  ],
+  "history": [
+   "In 1884 a woman named Alice Mason looked at the springs bubbling out of the sandstone on top of Lookout Mountain and gave the new resort town her family was building a name: Mentone, after the town of Menton on the French Riviera. That same year the Mentone Springs Hotel opened, a rambling wooden building where families from the steamy cities of the South came to drink the mineral water and breathe the cool mountain air. It stayed open, on and off, for 130 years until it burned down in 2014. By then the village had become something else entirely — a cluster of summer camps, cabins, churches and craft shops on the brow of the mountain.",
+   "The Cherokee lived in the valleys around Lookout Mountain until the 1830s. At Willstown, in the valley below, a silversmith named Sequoyah is believed to have worked out his system for writing the Cherokee language in the early 1820s, one of the very few times in history that one person created a writing system. In 1838 the Cherokee were rounded up at Fort Payne and other forts and forced west on the Trail of Tears. Local tradition holds that the Spanish explorer Hernando de Soto passed this way in 1540, and the waterfall just outside Mentone is named DeSoto Falls.",
+   "In the twentieth century Mentone became a place for summer camps; Camp Juliette Low, named for the founder of the Girl Scouts, opened in the 1920s, and several other camps followed. Cloudmont, a resort on the mountain, even opened Alabama's only ski slope, which relied on snowmaking. Below the mountain, the town of Fort Payne became known in the 1990s as the sock capital of the world, and was the hometown of the country band Alabama. Today Mentone's population is only a few hundred, but the plateau draws hikers, paddlers and leaf-peepers to DeSoto State Park and Little River Canyon."
+  ],
+  "deepTitle": "Springs and Sequoyah",
+  "deep": [
+   "Sequoyah's syllabary had 85 characters, each representing a syllable in the Cherokee language. It was so easy to learn that within a few years thousands of Cherokee could read and write, and in 1828 the nation began publishing its own newspaper, the Cherokee Phoenix. Sequoyah moved west to Arkansas and later Oklahoma, and died in 1843 on a journey into Mexico. His invention is still used today.",
+   "Little River, which flows along the top of Lookout Mountain near Mentone, is unusual: it runs for most of its length on the mountaintop, then plunges into one of the deepest canyons in the eastern United States. The Little River Canyon National Preserve, established in 1992, protects the gorge, with its waterfalls, rare plants and swimming holes.",
+   "The Mentone Springs Hotel was one of the oldest resort hotels in Alabama. Over the years it served as a hotel, a boarding school and a bed-and-breakfast, and its wide porches and creaky floors were beloved by generations of visitors. Its loss in a fire in 2014 was mourned across the region.",
+   "The band Alabama, formed by cousins from Fort Payne in the 1970s, became one of the most successful country groups of all time, with dozens of number-one hits in the 1980s. They first played in local clubs and at tourist venues before hitting the big time. Their fan club and a museum in Fort Payne drew visitors for years."
+  ]
+ },
+ "hero": {
+  "file": "Desoto Falls, AL 8-27-13 (54).jpg",
+  "alt": "DeSoto Falls plunging into a rock amphitheater on Lookout Mountain near Mentone"
+ }
+}

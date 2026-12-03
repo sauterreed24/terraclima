@@ -1,0 +1,253 @@
+{
+ "id": "medford-or",
+ "group": "usa-4",
+ "place": {
+  "id": "medford-or",
+  "tier": "C",
+  "country": "USA",
+  "region": "Oregon",
+  "municipality": "Medford",
+  "name": "Medford (Rogue Valley)",
+  "lat": 42.3265,
+  "lon": -122.8756,
+  "elevationM": 430,
+  "reliefContext": "Floor of the Rogue Valley, between the Klamath-Siskiyou ranges to the west and south and the Cascades to the east; rain-shadowed from Pacific onshore flow.",
+  "biome": "Oak savanna and irrigated orchard mosaic",
+  "koppen": "Csa",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "orchard-valley",
+   "thermal-belt"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "river-moderation",
+   "aspect-slope"
+  ],
+  "summaryShort": "Oregon's inland fruit bowl — hot, dry summers and chilly valley fog nights where pears and wine grapes finish with real sugar.",
+  "summaryImmersive": "Medford lies on the floor of the Rogue Valley, with the Siskiyou and Klamath mountains to the west and south and the Cascades to the east. The mountains take much of the rain, and summers here are hot, dry and sunny, more like California's Central Valley than Portland. July afternoons reach about 34°C, though nights cool to about 14°C. Winter is mild and damp, with afternoons near 10°C, and fog can sit in the valley for days under an inversion. About 550 mm of rain falls in a year, almost all from October to May. Pear orchards made the valley's name. Wildfire and smoke are the serious risks from July to September.",
+  "whyDistinct": "Pronounced summer dryness combined with reliable irrigation from the Rogue River system creates an orchard microclimate rare for Oregon latitude.",
+  "climate": {
+   "tempHighC": [
+    9,
+    12,
+    15,
+    18,
+    23,
+    28,
+    33,
+    33,
+    29,
+    22,
+    14,
+    9
+   ],
+   "tempLowC": [
+    1,
+    2,
+    4,
+    6,
+    9,
+    12,
+    14,
+    14,
+    10,
+    5,
+    2,
+    0
+   ],
+   "precipMm": [
+    60,
+    50,
+    45,
+    35,
+    25,
+    15,
+    8,
+    6,
+    15,
+    35,
+    65,
+    70
+   ],
+   "annualPrecipMm": 428,
+   "frostFreeDays": 195,
+   "hardinessZone": "8b",
+   "gdd10": 2800
+  },
+  "soil": {
+   "texture": "Volcanic-alluvial loam over stream terraces",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7.2
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 84,
+   "growsWell": [
+    "Pears",
+    "Wine grapes",
+    "Hemp (historically)",
+    "Tomatoes"
+   ],
+   "tricky": [
+    "Cool-cloud crops without tunnels"
+   ],
+   "orchard": "Major Pacific Northwest pear and wine region."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 44,
+   "microclimateUniqueness": 72,
+   "comfort": 70,
+   "growability": 84,
+   "resilience": 52,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "orchardists",
+   "remote workers"
+  ],
+  "travelFit": [
+   "Crater Lake",
+   "Rogue River rafting",
+   "pear harvest"
+  ],
+  "whoWouldLove": "Sun-seekers who still want Oregon scenery.",
+  "whoMightNot": "Fog-haters in winter; smoke-sensitive lungs.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Medford",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Medford feels like a hot, dry bowl set in the middle of green western Oregon. The Klamath and Siskiyou mountains wring out Pacific storms, so the Rogue Valley floor gets nearly rainless summers with July afternoons near 34°C — perfect for pears and wine grapes, grim when wildfire smoke settles in — and winters when cold fog pools on the valley floor for days.",
+  "seasons": {
+   "winter": "Fog and low cloud pool in the valley under inversions while the hills above sit in sun. Afternoons average 10°C and nights hover just above freezing.",
+   "spring": "Pear orchards bloom white in April. Afternoons average 19°C, rain tapers off, and frost on clear nights is the growers' concern.",
+   "summer": "Dry heat near 32°C by day with almost no rain, and nights that cool to about 14°C. The open question each year is how much smoke arrives.",
+   "autumn": "Pear and grape harvest in warm, dry September weather. Afternoons average 21°C for the season, and the rain returns in earnest in November."
+  },
+  "travelerFit": "Travelers use it as the hub for Crater Lake, the Rogue River, and the Shakespeare festival in Ashland just up the valley.",
+  "residentFit": "The regional center for southern Oregon, with hospitals and an airport. It suits people who want dry summers and a long growing season and can tolerate smoke and winter fog.",
+  "texture": "Wildfire is the dominant risk: the 2020 Almeda fire burned through Talent and Phoenix a short way up the valley. Smoke now marks many summers."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Medford AP normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Longer fire season; earlier snowmelt on Crater Lake rim.",
+   "outlook2100": "Irrigation demand rises; smoke exposure worsens.",
+   "keyShifts": [
+    {
+     "variable": "Summer water demand",
+     "direction": "up"
+    },
+    {
+     "variable": "Wildfire smoke",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Water rights and smoke are the twin constraints."
+  }
+ },
+ "history": {
+  "why": "Medford’s distinctness is summer drought at 42°N plus a reliable irrigation network. The Coast Range and Klamaths intercept Pacific moisture, leaving the Rogue floor with sunny, arid summers that feel closer to the Sacramento Valley than to Portland. Bear Creek and Rogue diversions turn that dryness into orchard climate: high light, large diurnal swings, and enough winter chill for pears and grapes. Winter inversions then trap fog and smoke in the same bowl that ripens fruit in August. Nearby Jacksonville is cooler and hillier; the coast is another planet of fog and rain. The rain-shadow sanctuary is the mechanism. Irrigation is what made it a city.",
+  "immersive": "July in Medford smells like hot oak leaves and irrigation water. Afternoons routinely climb through the low thirties, the sky hard and clear because the Klamaths have already wrung the Pacific dry. Nights drop hard enough that valley fog can pool by morning, a gray lid over Bear Creek until the sun burns it off. Winter is the inversion season: cold, sometimes smoky, with pears dormant under a still ceiling. Spring arrives as a white corridor of blossom along the laterals. About 550 mm of rain falls in a typical year, almost none of it in summer. The climate that fills fruit with sugar is the same climate that makes unirrigated lawns a short experiment.",
+  "feel": "Medford feels like a slice of inland California tucked into southern Oregon. The Klamath and Siskiyou mountains block the Pacific's clouds, so summers in the Rogue Valley are long, hot and bone-dry — perfect for pears and wine grapes, less perfect when wildfire smoke settles in the bowl. Winters flip the script: the valley fills with cold, damp fog for days at a time while the surrounding hills sit in sunshine. Spring blossom and autumn harvest are the glorious in-between.",
+  "seasons": {
+   "winter": "Cool and foggy — afternoons near 10°C, nights near freezing, and stretches when a lid of cold air traps fog over the valley floor for days at a time, while the hilltops and Mount Ashland bask in the sun above. Rain comes with Pacific storms, snow is uncommon on the valley floor but frequent in the mountains, and the orchards stand bare and quiet.",
+   "spring": "Blossom time — afternoons warming from about 15°C in March to 24°C by late May, the pear orchards bursting into white bloom in April, and a pleasant mix of sun and showers. Frost on clear nights is the orchardists' great worry, and wind machines whir in the orchards to keep the cold air moving.",
+   "summer": "Hot, dry and bright — afternoons near 33°C and often climbing past 38°C, nights cooling to around 13°C in the dry air, and almost no rain from June to September. Wildfire smoke from the surrounding mountains can fill the valley for days or weeks in bad fire years. The Rogue River offers rafting and fishing, and the Oregon Shakespeare Festival in nearby Ashland draws crowds.",
+   "autumn": "Harvest season — afternoons near 28°C in September cooling to about 13°C by November, pears and wine grapes coming in from the orchards and vineyards, and the first rains of October washing the summer's smoke from the air. Oaks and vineyards turn gold, and the mountains get their first snow."
+  },
+  "travelerFit": "Visitors come for Crater Lake and the Rogue River, rafting and steelhead fishing, the pear orchards and wineries of the Rogue Valley, and the Shakespeare festival a short drive away in Ashland.",
+  "contrasts": [
+   {
+    "label": "Ashland (≈20 km SE, ≈150 m higher)",
+    "note": "Up the valley at the foot of the Siskiyous, Ashland runs a little cooler in summer and wetter in winter, with a touch more snow."
+   },
+   {
+    "label": "Crater Lake rim (≈90 km NE, ≈1,700 m higher)",
+    "note": "Up in the Cascades, the rim of Crater Lake averages more than 10 m of snow a year and stays snowbound well into July."
+   }
+  ],
+  "history": [
+   "On 11 October 1923, three brothers named DeAutremont jumped aboard a Southern Pacific train as it slowed at the Siskiyou Pass south of Medford, forced the engineer to stop at the mouth of Tunnel 13, and set off a dynamite charge to blow open the mail car, believing it held a fortune in gold. They used so much dynamite that the explosion killed the mail clerk and set the car on fire, destroying anything they might have stolen. In a panic, they shot the engineer, the fireman and a brakeman and fled into the forest with nothing. One of the largest manhunts in American history followed, with wanted posters printed in several languages and sent around the world. The brothers were finally caught in 1927, one of them serving in the army in the Philippines under a false name.",
+   "The Rogue Valley was home to the Takelma, Shasta and other peoples, who fished salmon in the river and gathered acorns in the oak savannas. In 1851 gold was found in a creek near what became Jacksonville, and miners flooded in. Clashes between miners and Native people grew into the Rogue River Wars of 1853 to 1856; after a massacre of a Takelma village by volunteers in 1855, the fighting turned savage, and by 1856 the survivors had been marched or shipped north to reservations. When the railroad arrived in 1883, it bypassed Jacksonville, and a new town called Medford was laid out on Bear Creek, named after Medford, Massachusetts.",
+   "Pears made Medford famous. Orchardists discovered that the valley's hot summers and cool nights produced fruit of extraordinary sweetness, and by the 1910s the Rogue Valley's pear orchards were selling around the world. During the Second World War, the army built Camp White just north of town to train some 40,000 soldiers. The orchards later gave way to suburbs and vineyards, and Medford became southern Oregon's commercial and medical centre. In September 2020 the Almeda Fire swept through the towns of Talent and Phoenix just south of Medford, destroying some 2,600 homes in a single afternoon."
+  ],
+  "deepTitle": "Pears and robbers",
+  "deep": [
+   "The DeAutremont brothers — twins Ray and Roy, and their younger brother Hugh — had planned the robbery for months. They left behind a pair of overalls, which a pioneering crime scientist in Berkeley, Edward Heinrich, studied with a microscope; from fir pitch, a scrap of paper and the wear on the pockets, he deduced that the wearer was a left-handed lumberjack of a certain height and age. The description helped identify the brothers. All three were sentenced to life in prison. They were eventually released one by one, decades later; Hugh died of cancer within a year of his parole in 1958.",
+   "In 1934, in the depths of the Depression, two brothers who ran a pear orchard in Medford, Harry and David Rosenberg, could not sell their large, delicate Comice pears. They travelled to New York and San Francisco and personally presented boxes of their fruit to business executives, suggesting they send the pears to clients as Christmas gifts. It worked. The company they built, Harry & David, became one of the biggest mail-order fruit businesses in America, and its Fruit-of-the-Month Club began in 1938.",
+   "Jacksonville, the old gold-rush county seat a few kilometres west of Medford, lost its importance when the railroad passed it by. Because it was too poor to modernise, its brick and wooden buildings survived almost unchanged, and in 1966 the entire town became a National Historic Landmark. Each summer the Britt Festival holds concerts on a hillside in the old town.",
+   "In 1935 a teacher named Angus Bowmer staged two Shakespeare plays in a crumbling roofless theatre in Ashland, with boxing matches held in the afternoons to cover the costs. The Oregon Shakespeare Festival grew into one of the oldest and largest professional theatres in the United States, drawing hundreds of thousands of visitors to the valley each year."
+  ]
+ },
+ "hero": {
+  "file": "Upper Table Rock 1.jpg",
+  "alt": "Upper Table Rock mesa above the Rogue Valley near Medford, Oregon"
+ }
+}

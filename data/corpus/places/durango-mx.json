@@ -1,0 +1,253 @@
+{
+ "id": "durango-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "durango-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Durango",
+  "municipality": "Victoria de Durango",
+  "name": "Durango",
+  "lat": 24.0277,
+  "lon": -104.6532,
+  "elevationM": 1880,
+  "reliefContext": "High interior basin east of the Sierra Madre Occidental, with dry plateau air and summer monsoon influence.",
+  "biome": "Highland semiarid grassland and pine-oak transition",
+  "koppen": "BSk/Cwb transition",
+  "archetypes": [
+   "monsoon-edge",
+   "high-desert-escape",
+   "basin-inversion"
+  ],
+  "drivers": [
+   "monsoon-lift",
+   "elevation-lapse-rate",
+   "continentality",
+   "inversion"
+  ],
+  "summaryShort": "A dry highland capital where Sierra Madre monsoon storms interrupt bright, cool-night plateau weather.",
+  "summaryImmersive": "Durango lies at 1880 m in a broad valley east of the Sierra Madre Occidental. This is the dry northern highland, not tropical Mexico. Winter days are sunny and warm, near 22°C, but nights fall to about 3°C and light frost is common. Spring is dry and dusty, and May is the hottest month, with afternoons near 31°C. The rains come in July and August, when storms build over the sierra and drift across the valley in the afternoon; they bring about half of the year's 440 mm. Nights are more than 15°C cooler than the afternoons in most months. Drought is the main risk.",
+  "whyDistinct": "Interior elevation and monsoon-edge exposure create a highland dry climate with stronger summer thunderstorm seasonality than the Bajío.",
+  "climate": {
+   "tempHighC": [
+    20,
+    22,
+    25,
+    28,
+    31,
+    31,
+    29,
+    28,
+    27,
+    26,
+    23,
+    20
+   ],
+   "tempLowC": [
+    1,
+    3,
+    6,
+    9,
+    12,
+    15,
+    14,
+    14,
+    12,
+    8,
+    4,
+    2
+   ],
+   "precipMm": [
+    10,
+    8,
+    6,
+    8,
+    18,
+    75,
+    140,
+    135,
+    90,
+    30,
+    10,
+    8
+   ],
+   "annualPrecipMm": 538,
+   "frostFreeDays": 285,
+   "hardinessZone": "9b equiv."
+  },
+  "soil": {
+   "texture": "Alluvial clay loam and volcanic-influenced upland soils",
+   "drainage": "moderate",
+   "phRange": [
+    6.8,
+    8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 66,
+   "growsWell": [
+    "Beans",
+    "Maize",
+    "Apples in nearby highlands",
+    "Agave",
+    "Drought-tolerant gardens"
+   ],
+   "tricky": [
+    "Tropical fruit",
+    "Humid-climate crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 64,
+   "microclimateUniqueness": 66,
+   "comfort": 68,
+   "growability": 66,
+   "resilience": 54,
+   "tradeoff": 44
+  },
+  "relocationFit": [
+   "dry-climate seekers",
+   "regional professionals"
+  ],
+  "travelFit": [
+   "Sierra Madre road trips",
+   "historic center"
+  ],
+  "whoWouldLove": "People who like highland sun, cool nights, and monsoon-season drama without lowland humidity.",
+  "whoMightNot": "People who want lush wet greenery year-round.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Victoria de Durango municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Durango feels like a high, sunlit plateau that spends half the year waiting for the Sierra Madre's storms. At about 1,880 m, winter days are clear and near 21°C with frosty dawns, May and June are the hottest and dustiest months, around 31°C, and then the monsoon arrives in July, with afternoon thunderstorms turning the grasslands green.",
+  "seasons": {
+   "winter": "Clear and dry, with warm afternoons near 22°C and frost-edged dawns near 3°C. The gap between day and night is the thing to dress for.",
+   "spring": "The dry season at its driest, with almost no rain from March to May. Afternoons average 29°C, the grassland is brown, and dust hangs in the wind.",
+   "summer": "The monsoon comes off the Sierra Madre in late June or July and delivers about 270 mm in three months. Cloud holds afternoons near 29°C and nights near 14°C.",
+   "autumn": "The storms thin out through September and stop in October. What follows is green hills, clear air and afternoons near 26°C."
+  },
+  "travelerFit": "Visitors come for the historic center and cathedral, the old western film sets nearby, and the mountain highway to Mazatlán across the Sierra Madre.",
+  "residentFit": "A regional capital with universities, hospitals and a dry highland climate. It fits professionals and families more than seasonal visitors.",
+  "texture": "Drought is the main risk, since the city depends on a short monsoon and a stressed aquifer. Winter nights are colder than newcomers to Mexico expect."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Durango normals",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+   },
+   {
+    "label": "WorldClim 2.1 — Durango highland gridded climate",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — city station context is useful, but Sierra-side gradients around Durango are stronger than one urban normal can show.",
+  "climateChange": {
+   "outlook2050": "Higher dry-season heat and more variable monsoon timing.",
+   "outlook2100": "Water storage and forest-fire pressure become central.",
+   "keyShifts": [
+    {
+     "variable": "Dry-season heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Monsoon timing",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Elevation is a buffer, but water volatility is material."
+  }
+ },
+ "history": {
+  "why": "Interior elevation near 1,880 m east of the Sierra Madre Occidental keeps nights crisp and winters capable of near-freezing mornings, while summer storms build off the sierra in a true monsoon-edge pattern. Rainfall near 435 mm is less than the Bajío’s wetter pockets and far less than the Gulf slope. Basin inversions stain winter dawns. Mazatlán, a few hours west and down, is humid Pacific; this is highland dry Mexico, not a tropical capital that happens to be inland.",
+  "immersive": "Durango’s plateau light is hard and clean, the kind that makes distant sierra look closer than it is. At 1,880 m, summer afternoons can reach the low 30s °C before a monsoon cell dumps on one barrio and misses the next. Winter nights near 2 °C are ordinary; frost is not a surprise. About 435 mm of rain falls in a few stormy months, leaving a long bright dust season. The Guadiana valley ponds cold air on still mornings. Pine-oak starts west toward the Tepehuán highlands; the city itself is grassland-and-scrub elevation. Drought is the slow hazard. Thunder is the summer one.",
+  "feel": "Durango feels like the set of a Hollywood western, which is exactly what it has often been. The capital of the state of the same name sits on a high, dry plateau on the eastern side of the Sierra Madre Occidental, surrounded by plains of grass, mesquite and cactus under a vast blue sky, and its stately colonial centre, built on silver and iron, is anchored by a great Baroque cathedral. At about 1,880 m, the air is thin and dry; winters bring sunny days and frosty nights, spring is windy and dusty, and summer is the season of thunderstorms.",
+  "seasons": {
+   "winter": "Sunny, dry and cold at night — afternoons near 22°C, but nights dropping to about 3°C and often below freezing, with frost on the fields. Snow falls occasionally, especially in the Sierra Madre to the west, which can whiten the peaks.",
+   "spring": "Warm, dry and windy — afternoons climbing to about 31°C by May and June, the warmest time of year, with dust storms blowing across the plains and almost no rain. The countryside is parched and brown.",
+   "summer": "The monsoon season — afternoons near 29°C, nights around 14°C, and thunderstorms building over the sierra most afternoons from July, bringing most of the year's rain. The plains turn green, and the air is fresh after the storms.",
+   "autumn": "Mild and clear — afternoons near 26°C, the rains ending in September and October, and crisp, cool nights returning by November, when the first frosts arrive."
+  },
+  "travelerFit": "Visitors come for the Hollywood western sets on the plains, the cathedral and colonial centre, the pine forests of the Sierra Madre and the spectacular highway and Baluarte Bridge to Mazatlán.",
+  "contrasts": [
+   {
+    "label": "Mazatlán (≈180 km SW, ≈1,880 m lower)",
+    "note": "Over the Sierra Madre on the Pacific coast, Mazatlán is hot and humid, with tropical warmth all year."
+   },
+   {
+    "label": "El Salto (≈80 km W, ≈700 m higher)",
+    "note": "Up in the pine forests of the Sierra Madre, the logging town of El Salto is much colder, with hard frosts and occasional heavy snow."
+   }
+  ],
+  "history": [
+   "In 1954 a Hollywood film crew arrived in Durango to shoot a western called White Feather, drawn by the landscapes of the region: vast plains, rocky canyons, pine-covered mountains and crumbling haciendas, under a sky almost always clear. Others followed, and over the next few decades more than a hundred films were made around the city. John Wayne came to make several of his late westerns, including The Sons of Katie Elder and Chisum, and liked it so much that he bought land here. Hollywood built entire western towns on the plains, some of which still stand, and visitors can watch staged gunfights on their dusty streets. Durango still calls itself the land of cinema.",
+   "The Tepehuán and other peoples lived in the valleys and mountains before the Spanish arrived. In 1552 a Spanish captain named Ginés Vázquez de Mercado led an expedition north in search of a legendary mountain of silver. He found a mountain, but it was made of iron, and he died soon after of wounds received in a fight with Indigenous warriors. On 8 July 1563 a young Basque captain, Francisco de Ibarra, founded a town near the mountain and named it Durango, after his home town in the Basque Country, and it became the capital of the vast province of Nueva Vizcaya, which stretched across much of northern Mexico. In 1616 the Tepehuán rose in one of the largest Indigenous revolts in the colonial north, burning missions and killing settlers.",
+   "Silver mines in the surrounding mountains made Durango rich in the colonial era, and its cathedral, palaces and churches were built with their wealth. In 1878 a boy named Doroteo Arango was born on a hacienda in the state of Durango; as Pancho Villa, he became the most famous general of the Mexican Revolution. In the twentieth century, Durango lived on mining, logging and cattle, and since 2013 a spectacular highway across the Sierra Madre has linked it to Mazatlán and the Pacific coast in a few hours."
+  ],
+  "deepTitle": "The land of cinema",
+  "deep": [
+   "Durango is famous across Mexico for its scorpions, called alacranes, which thrive in its dry climate. Some species are highly venomous, and the city's football team, souvenir shops and even its nickname, the city of scorpions, celebrate them. Visitors can buy key rings and paperweights with real scorpions set in resin.",
+   "The Cerro de Mercado, the mountain that Ginés Vázquez de Mercado mistook for silver, is a huge deposit of iron ore, and it was mined for centuries. It rises on the northern edge of the city, and its iron fed Mexico's first steel mills in the twentieth century.",
+   "The Baluarte Bridge, on the highway between Durango and Mazatlán, was the world's highest cable-stayed bridge when it opened in 2012, its deck more than 400 m above the river at the bottom of the gorge. The road crosses the Sierra Madre through dozens of tunnels and bridges, replacing an old, winding road known as the Devil's Backbone.",
+   "Pancho Villa, born Doroteo Arango, became an outlaw as a young man, according to legend after he shot a landowner who had assaulted his sister. As a general in the Mexican Revolution, he commanded the Division of the North, the most powerful army of the revolution. He was assassinated in Parral, Chihuahua, in 1923."
+  ]
+ },
+ "hero": {
+  "file": "Catedral basílica de Durango.jpg",
+  "alt": "The cathedral of Victoria de Durango in the historic centre"
+ }
+}

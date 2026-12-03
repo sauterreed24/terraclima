@@ -1,0 +1,261 @@
+{
+ "id": "buffalo-ny",
+ "group": "usa-6",
+ "place": {
+  "id": "buffalo-ny",
+  "tier": "C",
+  "country": "USA",
+  "region": "New York",
+  "municipality": "Buffalo",
+  "name": "Buffalo (Erie Eastern Shore)",
+  "lat": 42.8864,
+  "lon": -78.8784,
+  "elevationM": 183,
+  "reliefContext": "Eastern end of Lake Erie — long fetch for lake-effect snowbands; urban heat modest relative to storm energy.",
+  "biome": "Great Lakes mixed forest",
+  "koppen": "Dfa",
+  "archetypes": [
+   "lake-effect-snowbelt",
+   "lake-moderated",
+   "urban-heat-contrast"
+  ],
+  "drivers": [
+   "lake-effect",
+   "polar-jet-exposure",
+   "continentality"
+  ],
+  "summaryShort": "Lake-effect capital of the eastern lakes — summer lake breezes, winter streamers measured in feet.",
+  "summaryImmersive": "Buffalo sits at the eastern end of Lake Erie, at the downwind end of the lake's long axis. In late autumn and early winter, cold west winds cross the open water and pile snow onto the city and the towns just south of it in narrow, intense bands. About 270 cm falls in an average year, and one storm can bring a metre. The snow eases once the shallow lake freezes. Winter afternoons average about 2°C and nights about −6°C. The same lake cools summer, with afternoons near 26°C, and delays the first frost in autumn. About 1080 mm of precipitation falls through the year.",
+  "whyDistinct": "Erie’s east-basin geometry maximizes banding events on westerly flow.",
+  "climate": {
+   "tempHighC": [
+    0,
+    1,
+    5,
+    12,
+    19,
+    24,
+    27,
+    26,
+    22,
+    15,
+    9,
+    3
+   ],
+   "tempLowC": [
+    -8,
+    -7,
+    -3,
+    3,
+    9,
+    14,
+    17,
+    16,
+    12,
+    6,
+    1,
+    -4
+   ],
+   "precipMm": [
+    85,
+    75,
+    85,
+    90,
+    95,
+    95,
+    95,
+    95,
+    110,
+    100,
+    100,
+    100
+   ],
+   "snowCm": [
+    70,
+    55,
+    40,
+    12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    25,
+    65
+   ],
+   "annualPrecipMm": 1125,
+   "frostFreeDays": 180,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Clay loam on lake plain",
+   "drainage": "imperfect",
+   "phRange": [
+    6,
+    7.5
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 62,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Concord grapes",
+    "Apples",
+    "Cool greens"
+   ],
+   "tricky": [
+    "Peaches without site selection"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 36,
+   "microclimateUniqueness": 74,
+   "comfort": 54,
+   "resilience": 56,
+   "growability": 62,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "urban families",
+   "lake-house seekers"
+  ],
+  "travelFit": [
+   "Niagara",
+   "wing trails"
+  ],
+  "whoWouldLove": "Great Lakes city people who own a good shovel.",
+  "whoMightNot": "Sun-belt retirees.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 18,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Buffalo",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Buffalo feels like a city that lives downwind of Lake Erie. In early winter, arctic air streaming the length of the open lake can lock a narrow band of snow over one set of suburbs for a day or more while downtown sees flurries; in summer the same water turns breezy and cool, keeping July afternoons near 27°C and autumns long and golden.",
+  "seasons": {
+   "winter": "About 190 cm of snow falls from December to February, much of it in narrow lake-effect bands off Lake Erie. Afternoons average 2°C; once the lake freezes over, the snow machine slows.",
+   "spring": "Slow. The ice-cold lake holds afternoons to about 13°C on average and keeps the waterfront chillier still on a west wind.",
+   "summer": "Among the most comfortable summers in the Northeast: afternoons near 26°C, nights near 16°C, and a steady breeze off the lake. Extreme heat is rare.",
+   "autumn": "Warm lake water stretches autumn out, with afternoons averaging 16°C. By November cold air crossing that same water starts the lake-effect season, sometimes with enormous totals from a single storm."
+  },
+  "travelerFit": "Niagara Falls is half an hour away, and the city adds grain elevators, Frank Lloyd Wright houses and its own food. Summer and early autumn are the easy seasons.",
+  "residentFit": "The city rewards people who value mild summers and reasonable housing costs on a Great Lake, and who are equipped in practical terms for heavy snow: good tires, a plow arrangement, flexible mornings.",
+  "texture": "Lake-effect snow is the defining hazard, capable of closing highways and stranding drivers, as in the storms of 2014 and 2022. Lakeshore flooding from wind-driven water is the lesser-known one."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Buffalo Niagara Intl",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Less ice, shifting band locations.",
+   "outlook2100": "More lake-effect rain vs snow mix.",
+   "keyShifts": [
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Shoreline bluff erosion accelerates."
+  }
+ },
+ "history": {
+  "why": "Lake Erie’s long west-to-east fetch aims snowbands at Buffalo whenever cold air crosses still-open water. Shoreline convergence and urban roughness help lock streamers in place, so totals are measured in feet on the right synoptic day. Summer reverses the ledger: lake breezes cool the waterfront while convection fires inland along the breeze front. Ice cover, when it forms, shuts the snow machine down. That on-off switch is the climate. A Dfa label without the lake would miss the entire winter identity.",
+  "immersive": "A lake-effect day is a narrow world: gray stratus, stinging snow, and a radar image that looks like a hose aimed at the eastern shore. Streets a few miles apart can differ by a foot of snow. When the lake freezes or the wind turns, the sky can empty. Summer is the other Buffalo—humid, green, and cooled at the waterfront when the breeze is on. You smell the lake and, in older industrial weather, a metallic edge from the river. Wings and grain elevators are the postcard; the body remembers shoveling and the sudden thaw. Niagara’s mist is a day trip. The city’s own climate is Erie’s fetch written onto streets.",
+  "feel": "Buffalo feels like a city that takes its weather personally. At the eastern end of Lake Erie, it is famous for winter snowstorms that roll in off the lake, sometimes burying one part of the region under metres of snow while another stays almost clear. But the same lake makes its summers among the most pleasant of any big American city — breezy, sunny and rarely too hot — and its autumns long and golden. Grand architecture, chicken wings and a fierce civic pride complete the picture.",
+  "seasons": {
+   "winter": "Cold, grey and snowy — afternoons just above freezing, nights near −6°C, and lake-effect snow bands that can drop a metre or more in a day on narrow strips of the region, especially the southern suburbs. Once Lake Erie freezes, usually by late January, the heaviest snows ease. Blizzards like those of 1977 and 2022 are part of local legend, and the city's snow-removal crews are legendary too.",
+   "spring": "Late and cool — afternoons warming from about 4°C in March to 20°C by late May, with snow possible into April and the lake's cold water keeping the shoreline chilly. Ice jams pile up at the mouth of the Niagara River, and the city's tulips and magnolias bloom in May.",
+   "summer": "Warm, breezy and comfortable — afternoons near 26°C, nights around 16°C, and lake breezes that keep the city cooler than most of the Northeast. Sunny days are common, and the waterfront, parks and festivals are full. Buffalo is one of the few big American cities that has never recorded 38°C.",
+   "autumn": "Long and lovely — the warm lake keeps September afternoons near 23°C, with crisp, clear days and brilliant colour by mid-October. In November the cold winds return, and the first lake-effect snow can arrive in a sudden burst."
+  },
+  "travelerFit": "Visitors come for Niagara Falls half an hour away, Frank Lloyd Wright's Darwin Martin House, the Olmsted parks, chicken wings at their birthplace, Bills football and the revived waterfront at Canalside.",
+  "residentFit": "It suits families and city people who want an affordable, friendly city with great architecture and a strong community spirit, and who embrace lake-effect snowstorms, grey winters and a short, glorious summer.",
+  "contrasts": [
+   {
+    "label": "The Southtowns (≈20 km SE)",
+    "note": "The suburbs south of the city, like Orchard Park, often catch the heaviest lake-effect bands; in November 2014 some got nearly 2 m of snow in three days while downtown got little."
+   },
+   {
+    "label": "Toronto (≈90 km NW, across Lake Ontario)",
+    "note": "On the north shore of Lake Ontario, Toronto gets far less lake-effect snow, though its winters are similarly cold."
+   }
+  ],
+  "history": [
+   "In 1901 Buffalo hosted the Pan-American Exposition, a world's fair whose buildings were lit at night by tens of thousands of electric bulbs powered by the new hydroelectric plant at Niagara Falls. Buffalo called itself the City of Light. On 6 September, President William McKinley stood in a receiving line at the fair's Temple of Music shaking hands with visitors. A young anarchist named Leon Czolgosz stepped forward with a revolver hidden under a handkerchief and shot him twice. McKinley died eight days later, and Theodore Roosevelt, who had rushed to Buffalo, was sworn in as president in a friend's house on Delaware Avenue. The house is now a museum.",
+   "The Seneca, part of the Haudenosaunee Confederacy, lived along Buffalo Creek until they were pushed onto reservations in the nineteenth century. Buffalo was a small village until 1825, when the Erie Canal opened, connecting the Great Lakes to the Hudson River and New York City. Buffalo became the place where grain and goods from the West were transferred from lake ships to canal boats, and it boomed. In 1842 a merchant named Joseph Dart built the world's first steam-powered grain elevator, and Buffalo became the greatest grain port in the world. It was also the last stop on the Underground Railroad for many people escaping slavery, who crossed the Niagara River to freedom in Canada.",
+   "By 1900 Buffalo was one of the largest and richest cities in America, a centre of steel, flour milling and manufacturing, with grand buildings by Louis Sullivan and Frank Lloyd Wright and a park system designed by Frederick Law Olmsted. Two of its citizens, Millard Fillmore and Grover Cleveland, became president. After the Second World War, the St. Lawrence Seaway let ships bypass the city, and the steel mills and factories closed, and Buffalo lost half its population. In recent years it has revived its waterfront and its historic neighbourhoods. In 1964, at the Anchor Bar, a cook named Teressa Bellissimo fried some chicken wings, tossed them in hot sauce and served them with celery and blue cheese, and the Buffalo wing was born."
+  ],
+  "deepTitle": "City of Light",
+  "deep": [
+   "The grain elevators of Buffalo, huge concrete silos lining the Buffalo River, were admired by European architects such as Le Corbusier and Walter Gropius as models of modern design. Many still stand, some now used for climbing walls, concerts and art installations. Joseph Dart's invention, a steam-powered conveyor of buckets that lifted grain from ships, made it possible to unload a ship in hours rather than days.",
+   "Buffalo's architecture is among the finest in the country. Louis Sullivan's Guaranty Building of 1896 was one of the first skyscrapers, and Frank Lloyd Wright designed the Darwin Martin House, a masterpiece of his Prairie style, for a Buffalo businessman. Olmsted's system of parks connected by tree-lined parkways, begun in 1868, was the first of its kind in the country.",
+   "The Blizzard of 1977 struck on 28 January, when hurricane-force winds whipped the snow already lying on the frozen lake into the city, burying cars and houses in drifts several metres high and killing more than twenty people in the region. In December 2022 another blizzard killed more than forty people in Erie County, many of them trapped in their cars. Buffalonians are used to snow, but these storms are remembered as among the worst in the city's history.",
+   "Grover Cleveland was a Buffalo lawyer and sheriff who personally hanged two convicted murderers; he became mayor of Buffalo in 1882, governor of New York in 1883 and president in 1885. Millard Fillmore, an earlier Buffalo lawyer, became president in 1850 after Zachary Taylor's death, helped found the University at Buffalo, and is buried in the city's Forest Lawn Cemetery."
+  ]
+ },
+ "hero": {
+  "file": "Buffalo, NY skyline.jpg",
+  "alt": "Downtown Buffalo, New York, seen from above with Lake Erie beyond"
+ }
+}

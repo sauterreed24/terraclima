@@ -1,0 +1,244 @@
+{
+ "id": "rapid-city-sd",
+ "group": "usa-6",
+ "place": {
+  "id": "rapid-city-sd",
+  "tier": "C",
+  "country": "USA",
+  "region": "South Dakota",
+  "municipality": "Rapid City",
+  "name": "Rapid City (Eastern Black Hills)",
+  "lat": 44.0805,
+  "lon": -103.231,
+  "elevationM": 966,
+  "reliefContext": "Prairie edge at the Black Hills front — rapid weather changes when Pacific systems meet continental air.",
+  "biome": "Ponderosa pine savanna margin",
+  "koppen": "Dwb",
+  "archetypes": [
+   "chinook-corridor",
+   "piedmont-transition",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "chinook-foehn",
+   "polar-jet-exposure",
+   "continentality"
+  ],
+  "summaryShort": "Gateway city where chinook warmings and summer thunderstorms both make headlines — quick transitions at the Hills’ edge.",
+  "summaryImmersive": "Rapid City lies at about 970 m where the Great Plains meet the eastern edge of the Black Hills. Weather changes quickly here. In winter, air coming down off the hills can lift the temperature from deep cold to well above freezing in an hour or two, and the area is known locally as the banana belt of South Dakota. Winter afternoons average about 4°C and nights about −9°C. Summer afternoons average about 28°C, with cool nights. About 490 mm of precipitation falls in a year, with the most in May and June, often in thunderstorms with hail. A flash flood on Rapid Creek killed 238 people in 1972, and the floodplain is now parkland.",
+  "whyDistinct": "Black Hills frontal position amplifies mesoscale wind and temperature volatility.",
+  "climate": {
+   "tempHighC": [
+    2,
+    4,
+    9,
+    15,
+    21,
+    27,
+    31,
+    30,
+    25,
+    16,
+    8,
+    3
+   ],
+   "tempLowC": [
+    -10,
+    -8,
+    -4,
+    1,
+    7,
+    12,
+    15,
+    14,
+    8,
+    1,
+    -5,
+    -9
+   ],
+   "precipMm": [
+    12,
+    18,
+    35,
+    55,
+    85,
+    90,
+    75,
+    65,
+    50,
+    40,
+    22,
+    15
+   ],
+   "annualPrecipMm": 565,
+   "frostFreeDays": 150,
+   "hardinessZone": "5a"
+  },
+  "soil": {
+   "texture": "Clay loam on Pierre shale margin",
+   "drainage": "moderate",
+   "phRange": [
+    6,
+    7.5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 58,
+   "hardinessZone": "5a",
+   "growsWell": [
+    "Cool-season vegetables",
+    "Hardy fruit"
+   ],
+   "tricky": [
+    "Long-season crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 36,
+   "microclimateUniqueness": 64,
+   "comfort": 56,
+   "resilience": 54,
+   "growability": 58,
+   "tradeoff": 46
+  },
+  "relocationFit": [
+   "tourism",
+   "healthcare"
+  ],
+  "travelFit": [
+   "Mount Rushmore",
+   "Badlands"
+  ],
+  "whoWouldLove": "Black Hills access with city services.",
+  "whoMightNot": "Mild-winter seekers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Rapid City",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Rapid City feels like the hinge between the Black Hills and the plains: a winter chinook can lift a frozen morning into a mild afternoon, summer storms build over the Hills and roll out onto the prairie, and the weather turns faster here than almost anywhere in the region.",
+  "seasons": {
+   "winter": "Variable. Afternoons average 4°C and nights −9°C, but a chinook can bring a mild day in January, and an arctic front can undo it within hours.",
+   "spring": "About 180 mm falls in spring, the wettest season, some of it as heavy, wet snow in April. Afternoons average 14°C.",
+   "summer": "Thunderstorms with hail build over the Hills on hot, dry afternoons near 28°C, and nights cool to about 14°C. The Sturgis rally fills the region in August.",
+   "autumn": "Aspen and birch turn gold in Spearfish Canyon under dry, sunny skies. Afternoons average 17°C, and an early blizzard is possible in October."
+  },
+  "travelerFit": "Visitors come for Mount Rushmore, Badlands National Park, the bison of Custer State Park, and the caves and granite spires of the Black Hills.",
+  "residentFit": "The service center for western South Dakota, with a hospital, an air force base and tourism. It suits people who want the Hills at their doorstep.",
+  "texture": "The 1972 flood on Rapid Creek killed 238 people and is why the creek is now lined with parkland. Wildfire in the pine forest and large hail are the yearly hazards."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Rapid City Regional",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; more high-CAPE hail days.",
+   "outlook2100": "Fire–prairie interface shifts.",
+   "keyShifts": [
+    {
+     "variable": "Severe storm",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Flash flooding in 1972 remains in civic memory."
+  }
+ },
+ "history": {
+  "why": "Rapid City sits where the Great Plains meet the Black Hills front. Pacific systems, continental Arctic air, and downslope chinooks can follow one another in hours. Orographic lift on the Hills wrings more moisture than the open prairie gets; the prairie edge still takes dryline storms. Elevation near 1,000 m sharpens the diurnal swing. The gateway-city climate is a frontal position, not a mountain-valley climate like the interior Hills, and not a flat-Plains catalog either.",
+  "immersive": "A January afternoon can feel like April when a chinook arrives, then revert to ice by night. Summer builds thunderheads over the Hills that drift onto the prairie edge. Rapid Creek is a green thread through town—and, in memory, a floodway. You smell ponderosa on the west wind and dust on the east. Nights near −9 °C in winter, afternoons near 30 °C in July. The sky is Plains-wide; the horizon to the west is a dark pine wall. Weather here changes its mind. People who stay learn to check the afternoon again, not the morning forecast alone.",
+  "feel": "Rapid City feels like a gateway town at the edge of two worlds. To the west rise the dark, pine-covered Black Hills, home of Mount Rushmore and sacred to the Lakota; to the east the prairie rolls away toward the Missouri. The weather swings fast between them: arctic cold can be chased away by a warm chinook wind in a matter of hours, summer storms build over the Hills with hail and flash floods, and the dry air makes the sunshine intense.",
+  "seasons": {
+   "winter": "Cold and changeable — afternoons near 4°C, nights near −9°C, and arctic outbreaks that can drop the thermometer below −25°C, followed by chinook winds that can raise it by 20°C in a few hours and melt the snow. Snow is usually light in town but heavier in the Hills, and the wind can whip up ground blizzards on the plains.",
+   "spring": "Changeable and increasingly wet — afternoons rising from about 9°C in March to 19°C by late May, with spring blizzards possible into April, followed by the wettest stretch of the year as May thunderstorms bring rain and sometimes hail. The Black Hills turn green, and the tourist season begins at Mount Rushmore by late May.",
+   "summer": "Warm and stormy — afternoons near 30°C, nights cooling to about 15°C in the dry air, and afternoon thunderstorms that build over the Black Hills and drift east, sometimes with large hail and flash floods. Tourists stream through on their way to Mount Rushmore, and in early August, motorcycles roar through for the rally at nearby Sturgis.",
+   "autumn": "Clear and crisp — September afternoons near 25°C cooling to about 9°C by November, aspens and birches turning gold in the Hills, and calm, sunny days. The first snow often falls in October, and the buffalo roundup in Custer State Park draws crowds in late September."
+  },
+  "contrasts": [
+   {
+    "label": "Spearfish (≈75 km NW)",
+    "note": "At the northern edge of the Black Hills, Spearfish also gets dramatic chinook warm-ups, with more snow and slightly cooler summers."
+   },
+   {
+    "label": "Pierre (≈270 km E, on the Missouri)",
+    "note": "Out on the plains away from the Hills, the state capital has colder winters with fewer chinook breaks and hotter summers."
+   }
+  ],
+  "history": [
+   "On the evening of 9 June 1972, a stalled thunderstorm dumped more than 350 mm of rain on the eastern Black Hills in about six hours. Rapid Creek, which runs through the middle of Rapid City, swelled into a torrent, and the Canyon Lake Dam on the west side of town collapsed, sending a wall of water through the neighbourhoods along the creek in the dark. By morning, 238 people were dead and more than 1,300 homes destroyed. Rather than rebuild in the floodplain, the city turned the land along the creek into a long greenway of parks, bike paths and golf courses, which now runs through the heart of the city.",
+   "The Black Hills, Ȟe Sápa, are sacred to the Lakota, and the 1868 Treaty of Fort Laramie recognised them as part of the Great Sioux Reservation. But after George Armstrong Custer's expedition reported gold in 1874, miners poured in, and in 1876 a group of disappointed prospectors laid out a supply town on Rapid Creek at the edge of the plains, which they named Rapid City. The government seized the Black Hills from the Lakota in 1877. The town grew as a supply centre for the mines and ranches, and the railroad arrived in 1886.",
+   "In 1927 the sculptor Gutzon Borglum began carving the faces of four presidents into Mount Rushmore, about 30 km southwest of the city, and the monument, completed in 1941, made Rapid City the gateway to one of America's most famous landmarks. In 1948 another sculptor, Korczak Ziolkowski, began carving a giant monument to the Lakota leader Crazy Horse nearby, at the invitation of Lakota elders; it is still unfinished. Ellsworth Air Force Base, east of the city, has long been a major employer. Since 2000 the city has placed life-size bronze statues of the American presidents on its downtown street corners."
+  ],
+  "deepTitle": "Faces in the granite",
+  "deep": [
+   "Mount Rushmore was carved mostly with dynamite, which removed about 400,000 tonnes of rock, followed by drills and hand tools for the fine details. Some four hundred workers took part, and remarkably, no one was killed during the fourteen years of work. Borglum died in 1941, and his son Lincoln finished the project. The monument remains controversial for the Lakota, who regard the carving of presidents into their sacred mountains as a symbol of the theft of their land.",
+   "The Crazy Horse Memorial, when finished, will be the largest sculpture in the world, showing the Lakota warrior on horseback, pointing to the land where his people are buried. Ziolkowski refused government funding, and the work has been carried on by his family with private donations since his death in 1982. Crazy Horse's face, nearly 27 m tall, was completed in 1998.",
+   "Dinosaur Park, built on a hill above Rapid City in 1936 by the Works Progress Administration, features five life-size concrete dinosaurs painted bright green, which can be seen from much of the city. The Black Hills region is rich in real fossils, and the nearby Badlands have yielded the bones of ancient mammals.",
+   "The Rapid City Indian Boarding School, which operated from 1898 to 1933, took Native children from their families to assimilate them into white American culture. In recent years, researchers and Lakota descendants have worked to identify the graves of children who died there, and the city has been confronting this painful chapter of its history."
+  ]
+ },
+ "hero": {
+  "file": "Dean Franklin - 06.04.03 Mount Rushmore Monument (by-sa).jpg",
+  "alt": "Mount Rushmore in the eastern Black Hills above Rapid City country"
+ }
+}

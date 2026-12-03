@@ -1,0 +1,245 @@
+{
+ "id": "palenque-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "palenque-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Chiapas",
+  "municipality": "Palenque",
+  "name": "Palenque (Lacandon Jungle Edge)",
+  "lat": 17.4833,
+  "lon": -92.05,
+  "elevationM": 150,
+  "reliefContext": "Northern Chiapas foothills; transition from lowland jungle to cooler uplands toward San Cristóbal.",
+  "biome": "Tropical moist forest",
+  "koppen": "Af",
+  "archetypes": [
+   "cloud-forest",
+   "monsoon-edge",
+   "eternal-spring-highland"
+  ],
+  "drivers": [
+   "tropical-convection",
+   "orographic-lift",
+   "monsoon-lift"
+  ],
+  "summaryShort": "Hot, humid gateway to Maya ruins where afternoon convection builds explosively over rainforest.",
+  "summaryImmersive": "Palenque lies at about 150 m at the foot of the Chiapas highlands, where the Gulf coastal plain meets rainforest-covered hills and the ruins of the Maya city. It is hot and humid all year. Afternoons average about 29°C in winter and reach about 35°C in May, and nights stay at 18–22°C. About 1800 mm of rain falls in a year. No month is dry, but March and April bring the least and September, with about 330 mm, the most. Mornings are often misty and afternoons end in thunder. The cooler, drier months from December to February are the easiest for visitors. Heat and humidity are the things to weigh.",
+  "whyDistinct": "Archaeological site + reserve microclimate attracts swallows and parrots; canopy buffers radiation below treeline.",
+  "climate": {
+   "tempHighC": [
+    26,
+    28,
+    30,
+    32,
+    33,
+    31,
+    30,
+    31,
+    30,
+    29,
+    28,
+    26
+   ],
+   "tempLowC": [
+    16,
+    17,
+    18,
+    20,
+    21,
+    21,
+    20,
+    20,
+    20,
+    19,
+    18,
+    17
+   ],
+   "precipMm": [
+    80,
+    65,
+    55,
+    65,
+    120,
+    280,
+    220,
+    260,
+    280,
+    220,
+    120,
+    95
+   ],
+   "annualPrecipMm": 1860,
+   "frostFreeDays": 365,
+   "hardinessZone": "12"
+  },
+  "soil": {
+   "texture": "Deep tropical alfisol",
+   "drainage": "moderate",
+   "phRange": [
+    5.5,
+    6.8
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 76,
+   "growsWell": [
+    "Cacao",
+    "Banana",
+    "Tropical spices"
+   ],
+   "tricky": [
+    "Temperate fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 62,
+   "microclimateUniqueness": 72,
+   "comfort": 48,
+   "growability": 76,
+   "resilience": 48,
+   "tradeoff": 44
+  },
+  "relocationFit": [
+   "archaeology guides",
+   "ecotourism"
+  ],
+  "travelFit": [
+   "ruins",
+   "jungle trails"
+  ],
+  "whoWouldLove": "Jungle climate with Maya history.",
+  "whoMightNot": "Anyone who cannot tolerate humidity.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Palenque municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Palenque feels like a steam room with howler monkeys. Where the first green ridges of the Chiapas mountains rise from the Tabasco plains, warm Gulf air piles up and boils into thunderstorms over the rainforest — about 1,800 mm a year — so afternoons sit in the low-to-mid 30s, nights stay near 18–22°C, and even the drier spring months only trade rain for sticky heat.",
+  "seasons": {
+   "winter": "The least hot season, though hardly cool: afternoons near 29°C and nights near 18°C. Nortes bring gray, drizzly days, and the forest stays wet.",
+   "spring": "The hottest and least rainy months. Afternoons average 34°C, the air is thick, and smoke from field burning hangs over the lowlands.",
+   "summer": "Rain returns with force in June, about 690 mm over the season. Mornings are clear and steamy, and storms build over the hills by mid-afternoon.",
+   "autumn": "The wettest months of the year, with more than 700 mm falling from September to November. Waterfalls in the hills run brown and loud, and afternoons hold near 31°C."
+  },
+  "travelerFit": "Visitors come for the Maya city in the forest, with howler monkeys overhead, and for the waterfalls of Misol-Ha and Agua Azul.",
+  "residentFit": "A small service town for the ruins and the surrounding ranches. Living here means constant heat and humidity and limited services.",
+  "texture": "Heat and humidity are unrelenting, and autumn rains flood low roads and rivers. The ruins are best visited at opening time, before the heat builds."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Palenque",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "INECC — Chiapas biodiversity notes",
+    "kind": "inecc",
+    "url": "https://www.gob.mx/inecc"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Shifts in cloud timing affect ecotourism.",
+   "outlook2100": "Species migration upslope.",
+   "keyShifts": [
+    {
+     "variable": "Heavy rain",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Jaguar reserve connectivity matters ecologically."
+  }
+ },
+ "history": {
+  "why": "Lowland rainforest at 150 m under northern Chiapas foothills puts Palenque in persistent heat and in one of Mexico’s wetter pins, near 1,800 mm. Afternoon convection explodes over the canopy; mornings can sit in mist. A drier winter window is relative, not dry. Orographic lift toward San Cristóbal is the upslope exit, not a local breeze. The ruins’ shade is a forest microclimate on top of an Af baseline, and the town’s ordinary afternoon is still a humid low 30s °C under that canopy.",
+  "immersive": "Steam is the afternoon medium in Palenque. Mornings may hang in mist under the canopy; by midday the air at 150 m is a humid low 30s °C, and thunder is a reasonable bet in the wet months. Nearly 1,800 mm of rain supports tropical moist forest that swallowed Lakamha and still crowds the town. Winter is the tourist compromise: less rain, not coolness. Nights near 18 °C never become highland. Howler monkeys and parrots are ecology, not decoration. The walk from town to the ruins is a humidity transect before it is an archaeological one.",
+  "feel": "Palenque feels like a lost city still half-swallowed by the jungle. On the first green ridges of the Chiapas mountains, where they rise from the flat plains of Tabasco, the temples and palaces of an ancient Maya city stand in clearings of emerald lawn, surrounded by towering rainforest that rings with the roar of howler monkeys at dawn. It is hot and humid every month of the year, and it rains a great deal: the air is heavy, the paths slippery, and mist hangs in the trees after storms. The modern town below is a hot, scrappy, friendly place of hostels and hammocks.",
+  "seasons": {
+   "winter": "Warm, humid and showery — afternoons near 29°C, nights around 18°C, and regular rain from cold fronts, the nortes, which stall against the mountains and bring days of grey drizzle. Between fronts, mornings are misty and the ruins are at their most atmospheric.",
+   "spring": "The hottest and driest season — afternoons climbing to about 35°C by May, with sticky heat, clearer skies and fewer storms. The rivers run low and turquoise, and the jungle steams in the midday sun.",
+   "summer": "Hot, sticky and very wet — afternoons near 33°C, nights around 22°C, and thunderstorms nearly every afternoon, sometimes torrential. The rainforest is at its loudest and lushest, and the waterfalls nearby roar.",
+   "autumn": "The wettest time of year — September and October bring relentless rains, flooding rivers and the occasional tropical storm, before the nortes take over in November with cooler, drizzly days."
+  },
+  "travelerFit": "Visitors come for the Maya ruins, among the most beautiful in Mexico, walks in the rainforest of the national park, howler monkeys at dawn, and the waterfalls of Misol-Ha and Agua Azul.",
+  "contrasts": [
+   {
+    "label": "San Cristóbal de las Casas (≈100 km S, ≈2,050 m higher)",
+    "note": "Up in the Chiapas highlands, a few hours' drive away, the air is cool, nights are chilly and the jungle gives way to pine forest."
+   },
+   {
+    "label": "Villahermosa (≈110 km NW, on the Tabasco plain)",
+    "note": "Down on the flat, swampy lowland, the capital of Tabasco is even hotter and more humid, without the forested hills."
+   }
+  ],
+  "history": [
+   "In 1949 the Mexican archaeologist Alberto Ruz Lhuillier noticed that one of the stone slabs in the floor of the Temple of the Inscriptions, the tallest pyramid at Palenque, had holes in it, plugged with stone stoppers. When he lifted it, he found a staircase leading down into the pyramid, deliberately packed with rubble. It took his team four seasons of digging to clear it. On 15 June 1952, they reached a sealed chamber deep inside the pyramid, and inside it found a huge stone sarcophagus with a carved lid. Within lay the skeleton of a king, covered in jade jewellery, his face hidden by a mask made of jade mosaic. He was K'inich Janaab Pakal, who had ruled Palenque for almost seventy years in the seventh century. It was the first royal tomb ever found inside a Maya pyramid.",
+   "The Maya called the city Lakamha, big water, for the springs and streams that flow from the hills, and it was one of the great cities of the Classic Maya, rising to its height under Pakal, who came to the throne at the age of twelve in 615 and ruled until 683, and his sons. Its builders created some of the most elegant architecture and sculpture of the ancient Americas, and a stone aqueduct that channels a stream beneath the main plaza. But around 800 CE, like many Maya cities, it was abandoned, and the jungle grew over it. In 1567 a Dominican friar named Pedro Lorenzo de la Nada founded a village nearby for the Ch'ol Maya, which he named Palenque, meaning a fortified place.",
+   "Spanish officials heard rumours of the ruins in the eighteenth century, and in 1787 King Charles III sent an expedition to explore them. In the 1830s an eccentric artist calling himself Count Waldeck lived for more than a year in one of the temples, and in 1840 the American writer John Lloyd Stephens and the artist Frederick Catherwood made drawings that revealed Palenque to the world. Today it is a UNESCO World Heritage Site, protected within a national park of rainforest, and one of the most visited ruins in Mexico."
+  ],
+  "deepTitle": "Pakal's tomb",
+  "deep": [
+   "The lid of Pakal's sarcophagus is carved with an image of the king falling into the jaws of the underworld, beneath a cross-shaped world tree. In his 1968 bestseller, Chariots of the Gods?, the Swiss writer Erich von Däniken claimed that it showed an ancient astronaut at the controls of a spaceship, a theory archaeologists dismiss but which still draws curious visitors.",
+   "In 1994 archaeologists opened another tomb, in the temple next to Pakal's, and found the remains of a noblewoman covered in bright red cinnabar, wearing a mask of malachite. Known as the Red Queen, she is thought to have been Pakal's wife, Tz'akbu Ajaw.",
+   "John Lloyd Stephens was so taken with Palenque that he considered buying the site, but found that only a foreigner married to a Mexican could own land. He wrote that he briefly considered finding a wife among the local women, but decided against it, and moved on to other ruins.",
+   "The jungle around Palenque is full of waterfalls, such as Misol-Ha, which plunges over a cliff into a deep pool, and the cascades of Agua Azul, where turquoise water tumbles over limestone terraces. Howler monkeys, toucans and scarlet macaws live in the forest of the national park."
+  ]
+ },
+ "hero": {
+  "file": "Templo de las Inscripciones, Zona arqueologica Palenque 01 ID ZA33 DBannasch.jpg",
+  "alt": "The Temple of the Inscriptions at Palenque against the Chiapas rainforest"
+ }
+}

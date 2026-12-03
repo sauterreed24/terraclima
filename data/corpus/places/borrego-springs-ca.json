@@ -1,0 +1,295 @@
+{
+ "id": "borrego-springs-ca",
+ "group": "usa-2",
+ "place": {
+  "id": "borrego-springs-ca",
+  "tier": "C",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Borrego Springs",
+  "name": "Borrego Springs (Anza-Borrego)",
+  "lat": 33.2559,
+  "lon": -116.3748,
+  "elevationM": 180,
+  "reliefContext": "Sunken desert valley within California's largest state park; walled by the Santa Rosa and Vallecito ranges.",
+  "biome": "Sonoran Desert (Colorado subdivision)",
+  "koppen": "BWh",
+  "archetypes": [
+   "desert-oasis",
+   "humidity-refuge"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "continentality"
+  ],
+  "summaryShort": "California's first International Dark-Sky Community — a deep desert valley with brutal summers and perfect winters.",
+  "summaryImmersive": "Borrego Springs lies in a desert valley about 180 m above sea level, walled in by the Santa Rosa and Vallecito mountains inside Anza-Borrego Desert State Park. The mountains block Pacific storms, and only about 150 mm of rain falls in a year, most of it in winter. Winter is the season to be here, with afternoons near 21°C, nights near 7°C and one clear day after another. Summer afternoons average about 39°C and July reaches about 41°C, so daily life moves to the early morning and after dark. The town keeps its lights low and is a certified dark-sky community. Water comes from a declining aquifer.",
+  "whyDistinct": "Deep basin rain shadow produces extreme aridity; isolation from urban areas preserves exceptional night-sky quality.",
+  "climate": {
+   "tempHighC": [
+    20.1,
+    22.4,
+    25.8,
+    29.6,
+    34.2,
+    39.1,
+    41.8,
+    41.1,
+    38.2,
+    32.1,
+    25.3,
+    20.4
+   ],
+   "tempLowC": [
+    5.6,
+    7.2,
+    9.8,
+    12.8,
+    17.1,
+    21.6,
+    25.3,
+    24.8,
+    22,
+    15.6,
+    9.8,
+    5.4
+   ],
+   "precipMm": [
+    18,
+    22,
+    16,
+    6,
+    2,
+    1,
+    4,
+    8,
+    10,
+    8,
+    12,
+    18
+   ],
+   "annualPrecipMm": 125,
+   "frostFreeDays": 330,
+   "hardinessZone": "9b",
+   "humidity": [
+    40,
+    36,
+    32,
+    26,
+    22,
+    18,
+    22,
+    26,
+    28,
+    32,
+    36,
+    40
+   ],
+   "sunshinePct": [
+    82,
+    86,
+    90,
+    92,
+    94,
+    96,
+    92,
+    90,
+    92,
+    90,
+    86,
+    82
+   ]
+  },
+  "soil": {
+   "texture": "Desert sandy loam over alluvium",
+   "drainage": "excessive",
+   "phRange": [
+    7.2,
+    8.4
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 40,
+   "hardinessZone": "9b",
+   "growsWell": [
+    "Date palms",
+    "Citrus (with water)",
+    "Desert-adapted natives"
+   ],
+   "tricky": [
+    "Anything not desert-adapted"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Flash flooding in arroyos."
+   },
+   "drought": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 62,
+   "microclimateUniqueness": 72,
+   "comfort": 50,
+   "resilience": 34,
+   "growability": 40,
+   "tradeoff": 64
+  },
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 76,
+   "note": "International Dark-Sky status and winter perfection come with summer heat stress, groundwater limits, and a long drive to El Centro or San Diego for specialty care. Borrego Valley's unincorporated service base keeps daily errands simple but narrow.",
+   "sources": [
+    {
+     "label": "International Dark-Sky Association — Borrego Springs",
+     "url": "https://darksky.org/places/borrego-springs-dark-sky-community/"
+    },
+    {
+     "label": "San Diego County — Borrego Springs community plan",
+     "url": "https://www.sandiegocounty.gov/content/sdc/pds/borrego-springs.html"
+    }
+   ]
+  },
+  "relocationFit": [
+   "winter-only retirees",
+   "astronomers"
+  ],
+  "travelFit": [
+   "wildflower blooms",
+   "night sky"
+  ],
+  "whoWouldLove": "People who want dry winter perfection and can escape summer.",
+  "whoMightNot": "Year-round heat-sensitive.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Borrego Springs feels like a sunken desert bowl under perfect stars — ringed by 2000 m peaks that cast a deep rain shadow, with glorious 22°C winter afternoons and apocalyptic 42°C summers where the only reasonable activity is waiting for dark.",
+  "seasons": {
+   "winter": "The payoff season — afternoons near 20°C, nights near 6°C, clear sky after clear sky, and the International Dark-Sky Community designation earning its name every night.",
+   "spring": "Wildflower explosion — the Anza-Borrego superbloom when winter rains cooperate, afternoons climbing through the mid-20s, and heat building toward summer.",
+   "summer": "Survival mode — highs near 42°C, dew points often below 10%, and any outdoor activity confined to dawn and dusk until the stars return.",
+   "autumn": "Relief arriving — highs easing back through the 30s, the first comfortable evenings in October, and dark-sky season ramping back up."
+  },
+  "travelerFit": "Visitors come for wildflower superblooms, night-sky astronomy, and California's first International Dark-Sky Community in a deep desert valley.",
+  "residentFit": "It rewards winter-only retirees and astronomers who can escape summer heat — not year-round residents who cannot tolerate brutal July and August.",
+  "texture": "Remarkable winter climate with increasingly marginal summers — the main things to weigh are groundwater limits, summer heat stress, and long drives to El Centro or San Diego for care."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Borrego Desert Park",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "IDA Dark-Sky designation",
+    "kind": "other"
+   },
+   {
+    "label": "Anza-Borrego Desert State Park — California State Parks",
+    "kind": "other",
+    "url": "https://www.parks.ca.gov/?page_id=638"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Intensifying extreme heat; deeper drought pressure.",
+   "outlook2100": "Habitability constraint in summer.",
+   "keyShifts": [
+    {
+     "variable": "Summer heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Aquifer",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Remarkable winter climate, increasingly marginal summers."
+  },
+  "deepSections": [
+   {
+    "id": "borrego-springs-anza-borrego-basin-and-sonoran-heat",
+    "title": "A closed desert valley and its summer heat",
+    "paragraphs": [
+     "Borrego Springs lies on the floor of a desert valley with mountains on three sides. The ranges block Pacific storms and sea air, and the low valley floor heats quickly. Summer afternoons average about 39°C and July about 41°C, and heat waves go well beyond that. Nights in July and August stay near 24°C.",
+     "Height is the way out of the heat. The road up Montezuma Grade climbs about 1000 m to Ranchita, where afternoons are several degrees cooler and nights fall into the mid-teens. In winter the pattern reverses: the valley floor is sunny and mild while the mountains above it can have snow."
+    ]
+   },
+   {
+    "id": "borrego-springs-tourism-water-and-summer-isolation",
+    "title": "Water, summer and distance",
+    "paragraphs": [
+     "The town lives on winter and spring visitors, and many businesses close or cut their hours from July to September. A local clinic handles basic care. The nearest hospitals and large shops are more than an hour's drive away over mountain roads.",
+     "Water is the long-term limit. The valley's only supply is an aquifer that has been pumped faster than it refills for decades, and a court-approved settlement now requires large cuts in pumping over the coming years. Summer heat is the other constraint: air conditioning is a necessity and electricity bills are high. Ask about the water provider and the summer cooling costs for any property."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Borrego sits in a down-dropped desert bowl walled by the Santa Rosa and Vallecito mountains, so Pacific storms are wrung out before they arrive. The Colorado Desert subdivision of the Sonoran is already dry; basin geometry makes it drier and, in summer, a heat sink. Winters are clear because subsiding air and distance from the coast suppress cloud. Isolation from urban light is why the night sky is a civic asset. The same walls that create the rain shadow also trap summer heat and make the valley a seasonal town in practice.",
+  "immersive": "Noon in July turns the valley floor into a vibrating sheet; the only reasonable motion is toward shade, then toward darkness when the Santa Rosas go indigo. Winter afternoons reverse the script: sharp shadows on ocotillo, a wind you can walk in, and a horizon that holds every star later. That seasonal split is basin rain shadow plus low elevation, not a spa slogan. Surrounding peaks near two kilometres high wring storms dry, then radiate heat back onto the playa. People who stay through summer are negotiating with a furnace; people who come in February are using the same geometry as a gift.",
+  "seasons": {
+   "summer": "A furnace — afternoons near 40°C and higher, nights that only fall to about 23°C, and a dry heat that drives most winter residents away until October. Life shifts to dawn and after dark, when the Milky Way blazes over an almost lightless valley. Once in a while a monsoon surge pushes in humid air, distant lightning, and a flash flood down the washes."
+  },
+  "contrasts": [
+   {
+    "label": "Julian (≈30 km W, in the mountains)",
+    "note": "Up in the oaks and pines at about 1,300 m, Julian gets several times Borrego's rain, occasional winter snow, and summer afternoons about 10°C cooler."
+   },
+   {
+    "label": "Palm Springs (≈90 km N)",
+    "note": "Another low-desert furnace in the lee of the San Jacinto range, but with a city's worth of lights — Borrego keeps the dark sky."
+   }
+  ],
+  "history": [
+   "On Christmas Eve 1775, in a cold canyon at the northern end of Borrego Valley, a woman named María Gertrudis Rivas, wife of the soldier Ignacio Linares, gave birth to a son. She was one of about 240 colonists Juan Bautista de Anza was leading from Sonora to found the Spanish settlement at San Francisco, and the baby, Salvador Ignacio Linares, is often counted among the first children of European descent born in Alta California. Anza had scouted the route through Coyote Canyon the year before. The canyon's springs had long been known to the Cahuilla and Kumeyaay peoples, who moved between desert palm oases in winter and mountain oak groves in summer.",
+   "After the Spanish passed through, the valley stayed remote. The Butterfield Overland Mail ran stagecoaches across the desert to the south in the late 1850s, and a trapper and horse thief named Thomas Peg Leg Smith told a story about finding black-crusted gold nuggets on a desert butte — a lost mine that prospectors have been hunting ever since. Homesteaders and cattlemen trickled into Borrego Valley in the early twentieth century, and in 1933 California created a desert state park around them; merged with a neighbouring park in 1957, Anza-Borrego became the largest state park in California, with the town as a private island in the middle.",
+   "After the Second World War, Borrego Springs grew into a winter resort of golf courses, citrus groves and retirees, all drinking from an aquifer with almost no natural recharge. In 2009 it became California's first International Dark Sky Community, and its unlit streets now draw astronomers. Since 2008 an artist named Ricardo Breceda has filled the surrounding desert with giant rusted-steel sculptures of mammoths, sloths and a sea serpent that seems to swim through the sand. The town's future hangs on water: state law now requires pumping from the overdrawn aquifer to fall by around three-quarters, which will retire most of the farms."
+  ],
+  "deepTitle": "Desert inholding",
+  "deep": [
+   "Anza's 1775–76 expedition was one of the great overland migrations of the Spanish empire: families, soldiers, priests and around a thousand head of livestock walking more than 1,600 km from Sonora to the Pacific. Coyote Canyon, with its running water and willows, was a welcome stop after the dry crossing of the Colorado Desert, and the expedition spent several days there in a winter storm. The route is now a state historic trail, and the canyon is one of the few places in the desert where water flows above ground all year.",
+   "Peg Leg Smith's lost gold has inspired a peculiar local tradition. Since 1975 Borrego Springs has hosted the Peg Leg Smith Liars Contest, in which contestants compete to tell the most outrageous tall tale about the lost mine, preferably around a campfire and within a strict time limit. A stone pile at the edge of the park marks the spot where hopeful prospectors are invited to add a rock for luck.",
+   "The park's badlands record millions of years of climate change. Fossil beds in the Borrego Badlands and Vallecito Creek have yielded mammoths, camels, horses, giant ground sloths and sabre-toothed cats from a time when the region was wetter and grassy — which is partly why Breceda's sculptures depict those animals. After wet winters the desert floor erupts in wildflower superblooms that draw hundreds of thousands of visitors.",
+   "The groundwater reckoning is the most important story in town. For decades farms, golf courses and homes pumped far more water than seeped back in, and the water table dropped many metres. Under California's Sustainable Groundwater Management Act, the valley must bring its pumping into balance, and most of the citrus groves that once lined the road into town are being fallowed. Residents now debate what kind of town a dark-sky desert village can be without its farms."
+  ]
+ },
+ "hero": {
+  "file": "Ansicht der Carrizo Badlands.jpg",
+  "alt": "Carrizo Badlands in Anza-Borrego near Borrego Springs"
+ }
+}

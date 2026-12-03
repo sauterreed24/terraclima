@@ -158,7 +158,7 @@ function main() {
   writeFileSync(ledgerPath, JSON.stringify(ledger, null, 2) + "\n");
 
   const verifiedTotal = ledger.entries.filter(e => e.status === "verified").length;
-  console.log(`advance-ledger: newlyVerified=${newlyVerified} blocked=${blocked} verifiedTotal=${verifiedTotal}/226`);
+  console.log(`advance-ledger: newlyVerified=${newlyVerified} blocked=${blocked} verifiedTotal=${verifiedTotal}/${ledger.entries.length}`);
   for (const [reason, n] of [...blockReasons.entries()].sort((a, b) => b[1] - a[1])) {
     console.log(`  blocked: ${n} × ${reason}`);
   }

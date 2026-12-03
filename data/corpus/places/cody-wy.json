@@ -1,0 +1,284 @@
+{
+ "id": "cody-wy",
+ "group": "usa-2",
+ "place": {
+  "id": "cody-wy",
+  "tier": "C",
+  "country": "USA",
+  "region": "Wyoming",
+  "municipality": "Cody",
+  "name": "Cody (Chinook Foothills)",
+  "lat": 44.5263,
+  "lon": -109.0565,
+  "elevationM": 1555,
+  "reliefContext": "Bighorn Basin east of the Absarokas; a classic chinook-swept foothill city.",
+  "biome": "Sage steppe / cottonwood riparian",
+  "koppen": "BSk",
+  "archetypes": [
+   "chinook-corridor",
+   "high-desert-escape",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "chinook-foehn",
+   "rain-shadow"
+  ],
+  "summaryShort": "The northern Rockies' driest chinook city — Yellowstone's east gate where winter gets interrupted 30+ times a year.",
+  "summaryImmersive": "Cody lies at 1555 m at the western edge of the Bighorn Basin, in the rain shadow of the Absaroka Range. Only about 270 mm of precipitation falls in a year, most of it in May and June, and the country around town is sagebrush. Winter is sunny and windy. Chinook winds coming down off the Absarokas can raise the temperature 25°C in a day and clear the snow overnight, and winter afternoons average about 3°C. Summer is warm and dry, with afternoons near 28°C and nights near 11°C. Yellowstone's east entrance is about 85 km up the Shoshone River. Drought and wildfire smoke are the main risks.",
+  "whyDistinct": "Deep rain-shadow position plus persistent chinook regime produces warm, dry, sun-drenched winter.",
+  "climate": {
+   "tempHighC": [
+    2.1,
+    4.8,
+    11.1,
+    15.8,
+    21.2,
+    26.6,
+    30.2,
+    29.1,
+    23.6,
+    15.8,
+    7.4,
+    2.3
+   ],
+   "tempLowC": [
+    -10.3,
+    -8.2,
+    -3.8,
+    0.4,
+    4.8,
+    9.2,
+    12.6,
+    11.8,
+    6.4,
+    0.4,
+    -5.6,
+    -9.8
+   ],
+   "precipMm": [
+    12,
+    14,
+    22,
+    36,
+    54,
+    46,
+    28,
+    22,
+    22,
+    24,
+    16,
+    12
+   ],
+   "snowCm": [
+    18,
+    18,
+    16,
+    10,
+    2,
+    0,
+    0,
+    0,
+    0,
+    4,
+    14,
+    20
+   ],
+   "humidity": [
+    54,
+    52,
+    48,
+    46,
+    50,
+    48,
+    42,
+    42,
+    44,
+    46,
+    52,
+    54
+   ],
+   "sunshinePct": [
+    60,
+    64,
+    66,
+    66,
+    66,
+    70,
+    74,
+    74,
+    70,
+    66,
+    58,
+    56
+   ],
+   "annualPrecipMm": 308,
+   "frostFreeDays": 120,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Sandy loam over clay",
+   "drainage": "good",
+   "phRange": [
+    7.2,
+    8.2
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 52,
+   "hardinessZone": "5b",
+   "growsWell": [
+    "Hardy fruit",
+    "Cold-tolerant cultivars"
+   ],
+   "tricky": [
+    "Humidity crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 44,
+   "microclimateUniqueness": 64,
+   "comfort": 62,
+   "resilience": 56,
+   "growability": 52,
+   "tradeoff": 38
+  },
+  "relocationFit": [
+   "Yellowstone-adjacent lifestyle"
+  ],
+  "travelFit": [
+   "Yellowstone gate"
+  ],
+  "whoWouldLove": "Dry sun lovers.",
+  "whoMightNot": "Those put off by wind.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Cody",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Cody feels like the dry gateway to Yellowstone: a high basin in the Absaroka rain shadow with big sun, little rain and strong winds, where a winter chinook can melt the snow in an afternoon and summer days run hot and clear.",
+  "seasons": {
+   "winter": "Sunny, dry and windy. Afternoons average 3°C and nights −9°C, but the averages hide the pattern: cold snaps broken again and again by chinook winds off the Absarokas that strip the snow from the sagebrush.",
+   "spring": "Wind season. Afternoons average about 14°C, snow squalls alternate with warm days into May, and May brings the most moisture of the year, such as it is.",
+   "summer": "Hot, dry afternoons near 28°C and cool nights near 11°C at this elevation. Thunderstorms are brief, and smoke from regional fires can dull the Absaroka skyline in August.",
+   "autumn": "Clear, calm weeks in September, with cottonwoods yellowing along the Shoshone River. Afternoons average 15°C, and the road into Yellowstone closes for the winter in early November."
+  },
+  "travelerFit": "Most visitors are on their way to Yellowstone's east entrance, about an hour up the North Fork, and stop for the Buffalo Bill Center of the West and the summer rodeo.",
+  "residentFit": "Life here suits people who like sun, wind and open country, and who can make peace with a small town whose economy runs on a short summer.",
+  "texture": "Water and wind are the constraints. Annual precipitation is about 265 mm, so everything green is irrigated, and wildfire smoke is now a regular part of late summer."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Cody WY",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; drought pressure.",
+   "outlook2100": "Grazing-land stress.",
+   "keyShifts": [
+    {
+     "variable": "Drought",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Dry climate buffer; water access is key."
+  }
+ },
+ "history": {
+  "why": "Cody sits on the east foot of the Absaroka Range, in the Bighorn Basin's rain shadow, so annual moisture is scant and sun is abundant. Chinook winds descending the Absarokas can erase snow in hours, which is why winter here is interrupted rather than continuous. Elevation near 1555 m cools the nights; the basin still warms in summer. The Shoshone River is the irrigated exception in a sage sea. Dry, windy, and bright is the mechanism — foehn plus shadow — not a Yellowstone climate copied downhill.",
+  "immersive": "A January chinook arrives as a wall of warm dust off the Absarokas and the packed snow on Sheridan Avenue turns to running water by supper. Sage on the benches looks silver in that wind; cottonwoods along the Shoshone roar. Summer is a different dryness: bright, irrigated lawns against basin tawny, with Yellowstone's mountains a blue rumor to the west. That interruption of winter is foehn physics, air forced down the range and heated by compression. People who hate wind will hate the gift. People who want sun in January will understand why Buffalo Bill sited a town here.",
+  "feel": "Cody feels like the Old West with a mountain wind at its back. Buffalo Bill's town sits on a high, dry sagebrush plain where the Shoshone River bursts out of a canyon in the Absaroka Range, about 80 km from the east gate of Yellowstone, under a sky that is huge and usually blue. At about 1,550 m, the air is thin and dry; summers are warm and bright with cool nights, and winters are cold but strangely interrupted, as chinook winds roar down from the mountains and melt the snow in a day.",
+  "seasons": {
+   "winter": "Cold, dry, and constantly interrupted — afternoons near 3°C, nights near −9°C, and light snow that rarely lasts, because a chinook roaring down off the Absarokas can lift the temperature 15°C in a few hours and turn the streets to slush by supper. Wind is the real winter weather, scouring the benches and stacking drifts against fences; between blows the sky over the basin is clear and very blue.",
+   "spring": "The wettest and most unsettled season — afternoons climbing from about 8°C in March to about 20°C by late May, with upslope storms that can still drop wet snow into May and soak the foothills green. The east gate to Yellowstone opens in early May, and on the warm days between storms the cottonwoods along the Shoshone leaf out almost overnight.",
+   "summer": "Dry heat and long light — afternoons near 28°C, nights cooling to about 11°C, low humidity, and short thunderstorms that blow in off the mountains with more wind and lightning than rain. The rodeo runs every night, the road to Yellowstone fills with traffic, and smoke from distant fires sometimes turns the evening sun copper.",
+   "autumn": "Golden and quickly cooling — September afternoons near 23°C fading to about 8°C by November, nights dropping below freezing by October, cottonwoods turning gold along the Shoshone River, and the first real snows in late October. Elk bugle in the high country, and hunting season fills the motels."
+  },
+  "travelerFit": "Visitors come for the east gate of Yellowstone, the nightly summer rodeo, the five museums of the Buffalo Bill Center of the West, and the wild drive up the Wapiti Valley through red-rock hoodoos.",
+  "contrasts": [
+   {
+    "label": "Yellowstone Lake (≈80 km W, ≈800 m higher)",
+    "note": "Up on the park plateau, winter is far snowier and colder, the lake stays frozen into late spring, and summer nights can drop to near freezing."
+   },
+   {
+    "label": "Powell (≈35 km NE, basin floor)",
+    "note": "Out on the irrigated floor of the Bighorn Basin, the year brings only about two-thirds of Cody's precipitation, with fewer of the chinook gales that rake the foothills."
+   }
+  ],
+  "history": [
+   "On 28 January 1912, a baby named Paul Jackson Pollock was born in a house in Cody. His family moved away before he was a year old, and he grew up to drip paint across canvases on the floor of a barn on Long Island and become the most famous American painter of his century. Cody did not exactly claim him at first — this was a town built on the paintings of cowboys and horses, not abstract splatter — but the Buffalo Bill Center of the West now owns one of his works, a western homecoming for a man who left as an infant.",
+   "The town owed its existence to an even more famous showman. In 1896 William F. Cody — Buffalo Bill, then touring the world with his Wild West show — joined a group of investors to buy water rights on the Shoshone River and lay out a town in the sagebrush at the foot of the Absaroka Range. The river was then called the Stinking Water, for the sulphur springs that boiled up along its banks, the same steaming ground that the trapper John Colter had stumbled through in 1807 and that skeptical easterners mocked as Colter's Hell. The Crow, whose name for themselves gave the Absarokas their name, had hunted here for generations. Cody had the river renamed, brought in the railroad in 1901, built the Irma Hotel for his daughter, and promoted the road up the valley to Yellowstone's east entrance as the most scenic route in America.",
+   "His canal company could not raise enough money to water the basin, so in 1904 he turned the rights over to the new federal Reclamation Service, which built the Shoshone Dam in the canyon west of town; when it was finished in 1910, it was among the tallest dams in the world. Cody died broke in Denver in 1917, and to Wyoming's lasting irritation he was buried on Lookout Mountain in Colorado rather than above his town. During the Second World War, some 14,000 Japanese Americans passed through the Heart Mountain camp on the irrigated land northeast of town — among them a boy named Norman Mineta, who met a Cody boy named Alan Simpson at a Scout jamboree there. Both grew up to serve in Congress, and remained friends for life."
+  ],
+  "deepTitle": "Buffalo Bill's town",
+  "deep": [
+   "Buffalo Bill Cody was one of the most recognised people on earth at the turn of the twentieth century, a former scout and buffalo hunter who staged reenactments of the frontier for audiences that included Queen Victoria. His Wild West show, with Lakota performers, sharpshooters like Annie Oakley and mock stagecoach attacks, toured Europe for years. He poured much of the money into Wyoming ventures — the town, a hunting lodge called Pahaska Tepee near the park, ranches and mines — and lost most of it.",
+   "Shoshone Dam, renamed Buffalo Bill Dam in 1946, was built between 1905 and 1910 by crews working in a narrow granite canyon through brutal winters; the first contractor gave up partway through. At about 99 m high it was briefly the tallest concrete dam on earth, and its water turned the basin floor around Powell into farms of beans, barley and sugar beets. In the 1990s it was raised 7.6 m higher.",
+   "Heart Mountain held its incarcerated families in tarpaper barracks on a windswept bench, where winter temperatures fell far below freezing. In 1944 sixty-three young men from the camp refused to be drafted until their families' rights as citizens were restored; they were convicted in the largest mass trial in Wyoming history, and pardoned by President Truman in 1947. The camp's interpretive centre tells their story, and Mineta and Simpson helped build it.",
+   "Cody still calls itself the Rodeo Capital of the World and has held a rodeo every summer night since 1938, along with the big Cody Stampede around the Fourth of July since 1919. The Buffalo Bill Center of the West, grown from a memorial association founded in 1917 and a log-cabin museum of 1927, now holds five museums under one roof, including one devoted to the Plains Indians. On summer evenings a staged gunfight still breaks out in front of the Irma, and Buffalo Bill would surely approve of the ticket sales."
+  ]
+ },
+ "hero": {
+  "file": "Cody.jpg",
+  "alt": "Cody, Wyoming, beside the Shoshone River canyon with snow-dusted mountains beyond"
+ }
+}

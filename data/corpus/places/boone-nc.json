@@ -1,0 +1,332 @@
+{
+ "id": "boone-nc",
+ "group": "usa-3",
+ "place": {
+  "id": "boone-nc",
+  "tier": "C",
+  "country": "USA",
+  "region": "North Carolina",
+  "municipality": "Boone",
+  "name": "Boone (High Country)",
+  "lat": 36.2168,
+  "lon": -81.6746,
+  "elevationM": 995,
+  "reliefContext": "High Blue Ridge Escarpment at 1000 m — a climate transect into near-New England character at Southern latitude.",
+  "biome": "Northern hardwoods in a Southern setting",
+  "koppen": "Cfb / Dfb transition",
+  "archetypes": [
+   "mild-winter-foothills",
+   "thermal-belt",
+   "cloud-forest"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "orographic-lift"
+  ],
+  "summaryShort": "A 1000-meter ridge town where summer afternoons average 25–26°C and winter brings real snow — New England climate at 36° latitude.",
+  "summaryImmersive": "Boone sits at about 1000 m on the Blue Ridge of North Carolina, high enough that its weather resembles New England more than the Piedmont below. Summer afternoons average about 25°C and nights about 15°C. Winter brings real cold and about 140 cm of snow, with afternoons near 7°C and nights near −4°C. The ridge catches moisture from both the Gulf and the Atlantic, so about 1530 mm of precipitation falls in a year, and cloudy, windy days are common. Northern hardwoods and spruce grow on the higher slopes. Heavy-rain floods and landslides on steep ground are the main hazards, as Hurricane Helene showed in 2024.",
+  "whyDistinct": "Extreme elevation for the latitude produces a northern-feeling climate within the Southeast.",
+  "climate": {
+   "tempHighC": [
+    4.1,
+    5.6,
+    10.1,
+    14.8,
+    19.4,
+    22.6,
+    24.6,
+    23.9,
+    20.4,
+    15.4,
+    9.8,
+    5.2
+   ],
+   "tempLowC": [
+    -6.1,
+    -5.2,
+    -1.8,
+    2.4,
+    7.4,
+    12.1,
+    14.4,
+    13.6,
+    10.1,
+    4.4,
+    -0.4,
+    -4.9
+   ],
+   "precipMm": [
+    108,
+    98,
+    122,
+    110,
+    128,
+    128,
+    138,
+    122,
+    108,
+    84,
+    92,
+    104
+   ],
+   "snowCm": [
+    40,
+    36,
+    25,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    26
+   ],
+   "humidity": [
+    67,
+    64,
+    67,
+    67,
+    72,
+    75,
+    78,
+    78,
+    75,
+    72,
+    70,
+    70
+   ],
+   "sunshinePct": [
+    53,
+    52,
+    55,
+    62,
+    61,
+    66,
+    64,
+    63,
+    57,
+    57,
+    60,
+    53
+   ],
+   "annualPrecipMm": 1342,
+   "frostFreeDays": 150,
+   "hardinessZone": "6a"
+  },
+  "soil": {
+   "texture": "Acidic loam over schist",
+   "drainage": "good",
+   "phRange": [
+    4.8,
+    5.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 62,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Apples",
+    "Cabbage",
+    "Short-season fruit"
+   ],
+   "tricky": [
+    "Heat-demanding crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Helene impacts."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 44,
+   "microclimateUniqueness": 70,
+   "comfort": 70,
+   "resilience": 50,
+   "growability": 62,
+   "tradeoff": 38
+  },
+  "liveSignals": {
+   "costPressure": 58,
+   "accessFriction": 42,
+   "note": "Appalachian State, second-home demand, and outdoor-tourism traffic pressure housing and roads, but Watauga Medical Center gives Boone an unusually strong service anchor for a small mountain town. Winter weather, landslide/flood exposure, and curving High Country roads are the practical friction points.",
+   "sources": [
+    {
+     "label": "U.S. Census QuickFacts - Boone town",
+     "url": "https://www.census.gov/quickfacts/fact/table/boonetownnorthcarolina/PST045225"
+    },
+    {
+     "label": "UNC Health Appalachian - Watauga Medical Center",
+     "url": "https://www.unchealthappalachian.org/locations/profile/watauga-medical-center/"
+    },
+    {
+     "label": "High Country Regional Hazard Mitigation Plan",
+     "url": "https://www.ashecountygov.com/hifi/files/departments/emergency-management/High_Country_Regional_Hazard_Mitigation_Plan_Update_20170907_PUBLIC_reduced.pdf"
+    }
+   ]
+  },
+  "relocationFit": [
+   "summer-heat refugees"
+  ],
+  "travelFit": [
+   "Appalachian Trail",
+   "ski"
+  ],
+  "whoWouldLove": "People who want New-England feel in the South.",
+  "whoMightNot": "Flood-averse.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Boone feels like a northern mountain town perched on a Southern ridge. At nearly 1,000 m on the Blue Ridge, July afternoons top out in the mid-20s while the Piedmont below swelters, cloud and fog pour over the escarpment, and winter brings real snow and ice, with rime frosting the trees on the high peaks nearby.",
+  "seasons": {
+   "winter": "A true winter by Southern measure: afternoons near 7°C, nights near −4°C, and about 100 cm of snow over the season. Northwest winds bring snow showers that the valleys below never see.",
+   "spring": "Late and cool, with afternoons near 17°C. Frost can linger into May, and the ridges are often in cloud while the rhododendrons wait to bloom.",
+   "summer": "This is the reason people come. Afternoons hold near 25°C and nights near 15°C, with frequent showers and fog along the escarpment.",
+   "autumn": "Color peaks in early to mid October, ahead of the lower mountains. Afternoons run about 17°C, and the first flurries can show up before November ends."
+  },
+  "travelerFit": "Visitors come for the Blue Ridge Parkway, Grandfather Mountain, cool summer hiking and small ski hills in winter. October weekends are the busiest of the year.",
+  "residentFit": "It suits people leaving lowland heat who want a college town with snow, and who accept steep roads, a wet climate and careful winter driving.",
+  "texture": "Heavy rain is the hazard: steep terrain turns the remnants of tropical storms into flash floods and landslides, as Helene did in 2024. Ice and fog make winter roads slow."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA - Boone coop normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Weather Spark - Boone average weather",
+    "kind": "other",
+    "url": "https://weatherspark.com/y/17975/Average-Weather-in-Boone-North-Carolina-United-States-Year-Round"
+   },
+   {
+    "label": "Climate-Data.org - Boone humidity and sunshine",
+    "kind": "other",
+    "url": "https://en.climate-data.org/north-america/united-states-of-america/north-carolina/boone-18171/",
+    "note": "Humidity is reported directly; sunshinePct is approximated from reported average daily sun hours divided by possible daylight at Boone latitude."
+   },
+   {
+    "label": "UNC Health Appalachian - Watauga Medical Center",
+    "kind": "other",
+    "url": "https://www.unchealthappalachian.org/locations/profile/watauga-medical-center/"
+   },
+   {
+    "label": "High Country Regional Hazard Mitigation Plan",
+    "kind": "other",
+    "url": "https://www.ashecountygov.com/hifi/files/departments/emergency-management/High_Country_Regional_Hazard_Mitigation_Plan_Update_20170907_PUBLIC_reduced.pdf"
+   },
+   {
+    "label": "U.S. Census QuickFacts - Boone town",
+    "kind": "other",
+    "url": "https://www.census.gov/quickfacts/fact/table/boonetownnorthcarolina/PST045225"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; ecosystem upslope migration.",
+   "outlook2100": "Unique climate-latitude combination eroding.",
+   "keyShifts": [
+    {
+     "variable": "Winter cold",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Elevation keeps summer livable."
+  },
+  "deepSections": [
+   {
+    "id": "boone-escarpment-comfort",
+    "title": "Escarpment height makes the climate",
+    "paragraphs": [
+     "Boone is at about 1000 m on the Blue Ridge, just back from the escarpment that drops to the North Carolina foothills. July afternoons average 26°C and nights 16°C, while the Piedmont cities below are several degrees hotter on the same days.",
+     "The height also brings wind, cloud and winter weather. About 140 cm of snow falls in a year, and about 1500 mm of precipitation, spread fairly evenly. Asheville, about 350 m lower in its basin, is warmer and drier."
+    ]
+   },
+   {
+    "id": "boone-living-friction",
+    "title": "A university town on mountain roads",
+    "paragraphs": [
+     "Appalachian State University, with about 20,000 students, keeps the town busy all year, and Watauga Medical Center gives it a hospital that most mountain towns of its size lack.",
+     "Housing is tight and expensive for the area, partly because of the university and second homes. Roads are steep and can be icy in winter. Streams rise quickly in heavy rain: Hurricane Helene in September 2024 flooded parts of Boone and caused landslides across Watauga County. Check the flood zone and the slope above any property."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Boone sits at 995 m on the Blue Ridge Escarpment, high enough that lapse rate alone produces summers more like New England than like the Carolina Piedmont below. Orographic lift on the escarpment wrings extra rain and snow from passing systems; cloudy, windy days are common. Northern hardwoods and a real winter follow the height. The town is not in a deep frost hollow, but ridgelines and coves still differ by aspect. Extreme elevation for 36° north is the whole mechanism: a climate transect you can drive in an hour from foothill heat to cabbage-and-apple country.",
+  "immersive": "Appalachian State’s brick and the New River’s headwater folds sit just under a thousand meters, where summer afternoons stay bearable and winter actually ices the streets. Cloud rakes the escarpment; spruce-fir hangs on higher Balds while the campus lawns grow northern hardwoods. Ski slopes at Beech and Sugar depend on that height and on a latitude that still surprises visitors from Charlotte. Helene’s 2024 floods showed how quickly steep Watauga catchments can fail. The High Country feels northern because it is high, wet, and exposed, not because the South ended at a cultural border.",
+  "feel": "Boone feels like New England dropped onto a Southern mountaintop. At nearly 1,000 m on the crest of the Blue Ridge, summer afternoons stay mild while the Piedmont below swelters, winters bring real snow and ice, and clouds often pour over the escarpment and wrap the town in fog. It is a college town where students ski in the morning and fiddlers play on the sidewalks at night, set among rolling Christmas-tree farms and ancient, rounded peaks.",
+  "seasons": {
+   "winter": "Cold, snowy and often icy — afternoons near 7°C, nights below freezing, and about a metre of snow over the season, often in quick storms followed by thaws. Wind rips across the ridges, and freezing fog coats the trees on the high peaks with rime. The ski slopes at Beech and Sugar make their own snow when nature fails to.",
+   "spring": "Late, cool and changeable — afternoons warming from about 11°C in March to 21°C by late May, with snow possible into April and plenty of rain. Wildflowers carpet the coves in April and May, trout streams run high, and the leaves don't fully arrive on the higher ridges until well into May.",
+   "summer": "The great escape from the Carolina heat — afternoons near 25°C, nights around 15°C, and frequent afternoon thunderstorms that boil up over the ridges. Fog often fills the valleys in the morning. The Blue Ridge Parkway, the outdoor drama Horn in the West and summer music festivals fill the High Country with visitors.",
+   "autumn": "Early and spectacular — leaf colour peaks around mid-October, often a week or two ahead of the lowlands, and afternoons ease from about 22°C in September to 12°C by November. The first frosts arrive early in the month, the Parkway fills with leaf-lookers, and Christmas-tree farms on the hillsides start their harvest season."
+  },
+  "travelerFit": "Visitors come for the Blue Ridge Parkway and Grandfather Mountain, the Appalachian State college-town energy, bluegrass and old-time music, fall colour, and the ski slopes at Sugar and Beech mountains in winter.",
+  "residentFit": "It suits families, students and summer-heat refugees from the Piedmont who want cool mountain summers and real winters, and who do not mind fog, ice storms and winding mountain roads.",
+  "contrasts": [
+   {
+    "label": "Grandfather Mountain (≈20 km S, ≈800 m higher)",
+    "note": "The jagged summit just south of town is among the windiest places in the East, wrapped in cloud much of the year and far colder than Boone."
+   },
+   {
+    "label": "Wilkesboro (≈50 km E, ≈700 m lower)",
+    "note": "Below the Blue Ridge escarpment, summer afternoons run about 6°C hotter, and snow is a rare event rather than a season."
+   }
+  ],
+  "history": [
+   "In the first decades of the twentieth century, Boone and the counties around it were known as the Lost Provinces — so cut off from the rest of North Carolina by the escarpment that it was easier to reach Tennessee than Raleigh. In 1919 a narrow-gauge railway, the East Tennessee and Western North Carolina, finally climbed into town. Its little steam locomotives whistled so shrilly through the hollows that locals called it Tweetsie. A flood in 1940 washed the line out for good. One of its engines was later bought by the singing cowboy Gene Autry, then returned, and since 1957 it has been running in circles at a Wild West theme park called Tweetsie Railroad, near Blowing Rock.",
+   "Long before that, the Blue Ridge was Cherokee hunting ground. Daniel Boone, the frontiersman, hunted in these mountains in the 1760s, and the town that took his name was incorporated in 1872 — though it remained a tiny, isolated county seat for decades. Scottish, Irish and German settlers farmed the steep land, raised cattle and grew cabbage and potatoes; they preserved the ballads and fiddle tunes their ancestors had brought from the British Isles, a musical heritage that would make the region famous. In 1899 two brothers, B.B. and D.D. Dougherty, opened a small academy to train teachers for mountain schools, and it grew into Appalachian State University.",
+   "Arthel Doc Watson, born in 1923 in nearby Deep Gap and blind from infancy, learned guitar on a farm and became one of the greatest flatpicking guitarists in American music, a hero of the folk revival of the 1960s. His statue sits on a bench on King Street in Boone. Ski resorts opened in the 1960s, and Christmas trees became a major crop, with the High Country growing millions of Fraser firs for the national market. In September 2024 Hurricane Helene tore through the mountains, washing out roads and cutting Boone off for days — a reminder that the steep land that gives the High Country its cool, green charm also funnels water with terrible force."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The name Watauga, the county and the river, comes from the Cherokee. In the 1770s the Watauga settlements, just over the line in what is now Tennessee, set up one of the first independent governments in America, and in 1780 the frontier militia known as the Overmountain Men gathered there and marched across these mountains to defeat a Loyalist army at the Battle of Kings Mountain. Their trail is now a national historic trail.",
+   "Appalachian State's early years were frugal. The school ran its own farm and built a small wooden dam on the New River in 1915 to generate electricity, and students worked to pay their tuition. It became part of the University of North Carolina system in 1971. In 2007 its football team shocked the sports world by beating the University of Michigan, then ranked fifth in the country, in one of the biggest upsets in college football history.",
+   "Grandfather Mountain, south of Boone, is one of the oldest and most biologically diverse mountains in the Appalachians. In 1952 its owner, Hugh Morton, built the Mile High Swinging Bridge across a chasm near the summit, and it became a classic tourist attraction. Morton was also a passionate conservationist, and the mountain is now protected as a state park and a United Nations biosphere reserve, home to rare plants and animals found nowhere else.",
+   "Doc Watson founded MerleFest in 1988 in memory of his son and musical partner, Merle, who was killed in a tractor accident; the festival, held each spring in nearby Wilkesboro, has become one of the largest roots-music gatherings in America. In Boone, the music tradition goes on in jam sessions at shops and cafés, and the outdoor drama Horn in the West has retold the story of the frontier every summer since 1952."
+  ]
+ },
+ "hero": {
+  "file": "Grandfather Mountain from Grandfather Overlook, Oct 2016.jpg",
+  "alt": "Grandfather Mountain from the High Country overlook near Boone"
+ }
+}

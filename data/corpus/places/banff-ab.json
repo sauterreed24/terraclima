@@ -1,0 +1,246 @@
+{
+ "id": "banff-ab",
+ "group": "canada-2",
+ "place": {
+  "id": "banff-ab",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Alberta",
+  "municipality": "Banff",
+  "name": "Banff (Bow Valley)",
+  "lat": 51.1784,
+  "lon": -115.5708,
+  "elevationM": 1383,
+  "reliefContext": "Bow River valley inside Banff National Park; Rocky Mountain front range.",
+  "biome": "Montane and subalpine conifer forest",
+  "koppen": "Dfc",
+  "archetypes": [
+   "chinook-corridor",
+   "alpine-tundra",
+   "canyon-sheltered"
+  ],
+  "drivers": [
+   "chinook-foehn",
+   "elevation-lapse-rate",
+   "rain-shadow"
+  ],
+  "summaryShort": "A tourist town at 1,383 m where chinooks can swing winter from −30°C to thaw in hours, framed by glacier peaks.",
+  "summaryImmersive": "Banff sits at 1383 m in the Bow Valley, inside the front ranges of the Rockies. Winters are long and cold, with afternoons near −3°C and nights near −13°C, but chinook winds break them up several times a season with a few days of thaw. Summer is short and mild: afternoons reach about 21°C and nights drop to about 6°C, with frost possible in any month. The valley is fairly dry, about 460 mm a year, and June is the wettest month. The frost-free season is only about 90 days. Wildfire smoke in late summer and deep cold snaps in winter are the main things to plan around.",
+  "whyDistinct": "High elevation + valley geometry + national-park land cover creates clean air and strong nocturnal cooling.",
+  "climate": {
+   "tempHighC": [
+    -5,
+    -1,
+    4,
+    9,
+    15,
+    19,
+    22,
+    22,
+    16,
+    10,
+    1,
+    -4
+   ],
+   "tempLowC": [
+    -15,
+    -12,
+    -8,
+    -3,
+    2,
+    6,
+    8,
+    7,
+    3,
+    -2,
+    -10,
+    -14
+   ],
+   "precipMm": [
+    20,
+    18,
+    25,
+    38,
+    55,
+    70,
+    65,
+    60,
+    45,
+    35,
+    28,
+    22
+   ],
+   "annualPrecipMm": 481,
+   "frostFreeDays": 90,
+   "hardinessZone": "3a"
+  },
+  "soil": {
+   "texture": "Thin rocky brunisol on limestone",
+   "drainage": "excessive",
+   "phRange": [
+    6.8,
+    7.8
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 28,
+   "growsWell": [
+    "Hardy native conifers"
+   ],
+   "tricky": [
+    "Vegetable season very short"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 80,
+   "comfort": 48,
+   "growability": 28,
+   "resilience": 50,
+   "tradeoff": 58
+  },
+  "relocationFit": [
+   "hospitality seasonal workers",
+   "park staff"
+  ],
+  "travelFit": [
+   "Lake Louise",
+   "skiing",
+   "hiking"
+  ],
+  "whoWouldLove": "Rocky Mountain purists.",
+  "whoMightNot": "Affordable-housing seekers; warm-winter lovers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 58,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Banff",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Banff feels like a town tucked into a fold of the Rockies. On the Bow Valley floor at nearly 1,400 m, winter nights hover around −12°C until a chinook pours over the Divide and brings a sudden thaw; summers are short and bright, with afternoons in the low 20s, chilly nights and thunderstorms building on the limestone peaks.",
+  "seasons": {
+   "winter": "Cold and dry, with afternoons near −3°C and nights near −13°C. Arctic outbreaks push far lower, and then a chinook can come over the Divide and lift the valley above freezing in a few hours.",
+   "spring": "Slow to arrive at this elevation. Valley trails clear in May while the passes hold snow into June, and afternoons average about 9°C with frost most nights.",
+   "summer": "Short, bright and cool: afternoons near 21°C, nights near 6°C, and daylight until ten. June is the wettest month, and thunderstorms form over the peaks on warm afternoons.",
+   "autumn": "Larch needles turn gold in the high basins in late September. The first valley snow usually follows in October, and autumn afternoons average about 9°C."
+  },
+  "travelerFit": "Visitors come for Lake Louise, the ski hills, the hot springs and hiking in the national park. July and August are crowded; September is calmer.",
+  "residentFit": "Living here mostly means working here. The town sits inside a national park with a residency requirement, housing is tight, and much of the workforce is seasonal hospitality and park staff.",
+  "texture": "Wildfire and smoke are the growing summer risk in the Bow Valley's dry conifer forest, and winter cold snaps can reach −30°C. Housing scarcity is the practical constraint."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Banff CS",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Earlier spring melt; glacial retreat visible from town.",
+   "outlook2100": "Alpine ecosystem stress.",
+   "keyShifts": [
+    {
+     "variable": "Wildfire",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Tourism economy is climate-exposed to wildfire smoke."
+  }
+ },
+ "history": {
+  "why": "At 1,383 m in the Bow Valley, Banff is mountain-continental: long cold winters, short mild summers, and chinooks that can erase snowpack in hours when Pacific air spills over the divide. Elevation steepens the lapse rate; valley geometry pools cold at night. The front ranges wring some moisture, then the lee dries the rest. Calgary, down-valley, is prairie-chinook; the icefields are a harsher alpine. This is a park town climate, not a prairie one and not an icefield one.",
+  "immersive": "Tunnel Mountain’s shadow slides across the Bow while Sulphur Mountain leaks steam on cold mornings, and a chinook arch can turn a −20°C dawn into a dripping afternoon. Summer is brief, bright, and busy: afternoon convection over the peaks, cold rivers, and a tourist street that never quite smells like a residential town. Winter is the real resident season — ice on the Bow, squeaking snow, and the occasional thaw that wrecks a ski base. Elk on the lawns are a park fact. This is a leased townsite inside a mountain climate, not a village that happens to be scenic.",
+  "feel": "Banff feels like a town set inside a postcard. Rugged limestone peaks rise straight up from the edge of town, the turquoise Bow River winds through the valley, and elk graze on the lawns. At nearly 1,400 m, the air is thin and clear; winters are cold and snowy but often broken by mild chinook winds, while summers are short, warm by day and cool at night, with afternoon thunderstorms over the peaks. Everything here exists because of the national park around it.",
+  "seasons": {
+   "winter": "Cold, snowy and crisp — afternoons a little below freezing, nights near −13°C, and cold snaps that can push the thermometer below −30°C, followed by chinook winds that bring sudden thaws. Snow blankets the valley and the ski hills, the Bow River steams in the cold, and the hot springs are at their most magical.",
+   "spring": "Late and changeable — afternoons warming from about 3°C in March to 15°C by late May, with snow possible into May and the high lakes frozen until June. Bears emerge from their dens, and the valley turns green while the peaks remain white.",
+   "summer": "Warm days and cold nights — afternoons near 22°C, nights falling to around 6°C, and afternoon thunderstorms that build over the peaks. The lakes thaw to their famous turquoise colours, alpine meadows bloom, and the town fills with visitors from around the world.",
+   "autumn": "Golden and crisp — September afternoons near 17°C, larches turning gold in the high valleys, and elk bugling in the meadows during the rut. The first snow dusts the peaks by September and reaches the town by late October."
+  },
+  "travelerFit": "Visitors come for the turquoise lakes of Lake Louise and Moraine Lake, skiing at Sunshine Village and Lake Louise, the hot springs, the Icefields Parkway and wildlife such as elk and bears in the national park.",
+  "residentFit": "It suits park staff, hospitality workers and mountain guides who want to live in a national park, and who meet Parks Canada's rule that residents must work in town, along with high costs and long winters.",
+  "contrasts": [
+   {
+    "label": "Lake Louise (≈55 km NW, ≈150 m higher)",
+    "note": "Further up the Bow Valley, Lake Louise is colder and snowier, with its famous lake frozen from November to June."
+   },
+   {
+    "label": "Calgary (≈125 km E, ≈300 m lower)",
+    "note": "Out on the foothills, Calgary gets more frequent chinooks and warmer summers, with the mountains on its western horizon."
+   }
+  ],
+  "history": [
+   "In November 1883, three Canadian Pacific Railway workers, Frank McCabe and the brothers William and Tom McCardell, climbed down into a cave on the slopes of Sulphur Mountain and found a pool of warm, steaming mineral water. Sensing a fortune, they tried to claim the hot springs and build a health resort. Their claim, and a tangle of rival claims, led the federal government to step in, and in 1885 it set aside a reserve around the springs to protect them for the public. Two years later the reserve was expanded into Rocky Mountains Park, the first national park in Canada and the third in the world. The railway workers had not, of course, discovered the springs: the Stoney Nakoda, Siksika, Ktunaxa and other peoples had used them as a gathering and healing place for generations.",
+   "The Canadian Pacific Railway built its line through the Bow Valley in 1883, and the town that grew up near the hot springs was named Banff, after Banffshire in Scotland, the home county of the railway's president, George Stephen. The railway's general manager, William Van Horne, saw that the mountains could pay for the railway, saying that if the company could not export the scenery, it would import the tourists. In 1888 the CPR opened the Banff Springs Hotel, a grand castle-like resort above the Bow River, and wealthy travellers came from around the world. Mountain guides from Switzerland were brought in to lead climbers up the peaks.",
+   "The park's creation also meant the exclusion of the Indigenous peoples who had hunted there, though from 1889 the Stoney Nakoda were invited to Banff Indian Days, an annual summer festival that ran for decades. During the First World War, hundreds of Ukrainian and other immigrants classified as enemy aliens were held in internment camps in the park and forced to build its roads. Today Banff is one of the most visited national parks in the world, with millions of visitors a year, and the town works to balance tourism with protecting the wildlife around it."
+  ],
+  "deepTitle": "First national park",
+  "deep": [
+   "The Cave and Basin, where the hot springs were found, is now a national historic site, preserving the cave and the pool where early visitors bathed. A tiny snail, the Banff Springs snail, lives only in these hot springs and nowhere else in the world, and it is protected as an endangered species. Parks Canada now acknowledges the long Indigenous history of the springs, and a mural by a Stoney Nakoda artist welcomes visitors.",
+   "The Trans-Canada Highway through Banff National Park was a deadly barrier for wildlife until the 1990s, when the park built a series of wildlife overpasses and underpasses, covered with trees and soil, to let animals cross safely. Bears, wolves, elk and cougars now use them regularly, and the Banff crossings have become a model for wildlife corridors around the world.",
+   "The Banff Springs Hotel was rebuilt in the 1920s in stone after a fire, in the style of a Scottish baronial castle. Legends tell of ghosts in the hotel, including a bride who fell on the stairs on her wedding day and a bellman who still helps guests decades after his death. The hotel remains one of the most famous in Canada.",
+   "Lake Louise and Moraine Lake, north of Banff, owe their brilliant turquoise colour to rock flour, fine particles ground by glaciers and suspended in the water, which reflect blue and green light. The lakes are so popular that the park now limits private cars and requires visitors to take shuttle buses in summer."
+  ]
+ },
+ "hero": {
+  "file": "1 moraine lake pano 2019.jpg",
+  "alt": "Moraine Lake's turquoise water and the Valley of the Ten Peaks",
+  "focusY": 28
+ }
+}

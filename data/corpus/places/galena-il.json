@@ -1,0 +1,261 @@
+{
+ "id": "galena-il",
+ "group": "usa-5",
+ "place": {
+  "id": "galena-il",
+  "tier": "C",
+  "country": "USA",
+  "region": "Illinois",
+  "municipality": "Galena",
+  "name": "Galena (Driftless Mississippi)",
+  "lat": 42.4157,
+  "lon": -90.429,
+  "elevationM": 193,
+  "reliefContext": "Mississippi River bluffs and dissected uplands at the Illinois edge of the Driftless Area — unglaciated terrain in a glaciated state.",
+  "biome": "Oak savanna and prairie openings",
+  "koppen": "Dfa",
+  "archetypes": [
+   "driftless-relief",
+   "river-valley-moderation",
+   "cold-air-pool"
+  ],
+  "drivers": [
+   "aspect-slope",
+   "river-moderation",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "Steep bluffs and coulees in a corner of Illinois that glaciers missed — sharp frost and microclimates on a few miles’ scale.",
+  "summaryImmersive": "Galena lies among steep hills and bluffs near the Mississippi River in the northwest corner of Illinois. This is the Driftless Area, which the glaciers that flattened the rest of the state did not cover. On clear nights cold air drains into the valleys, so frost dates and spring bloom differ between the valley floors, the slopes and the ridge tops. Summer is warm and humid, with afternoons near 28°C. Winter is cold, with afternoons around freezing, nights near −10°C and about 105 cm of snow. About 980 mm of precipitation falls in a year, with the most in June and July. The Galena River has flooded the old town many times, and floodgates now protect it.",
+  "whyDistinct": "Driftless topography inside Illinois’ glaciated plain is geographically rare; elevation + aspect produce repeatable local climate gradients documented in Midwest agronomy literature.",
+  "climate": {
+   "tempHighC": [
+    -2,
+    0,
+    6,
+    14,
+    20,
+    26,
+    28,
+    27,
+    23,
+    16,
+    8,
+    1
+   ],
+   "tempLowC": [
+    -12,
+    -10,
+    -4,
+    3,
+    10,
+    15,
+    17,
+    16,
+    11,
+    4,
+    -2,
+    -8
+   ],
+   "precipMm": [
+    28,
+    32,
+    55,
+    95,
+    110,
+    120,
+    105,
+    105,
+    90,
+    75,
+    55,
+    38
+   ],
+   "snowCm": [
+    28,
+    25,
+    18,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    22
+   ],
+   "annualPrecipMm": 886,
+   "frostFreeDays": 155,
+   "hardinessZone": "5a"
+  },
+  "soil": {
+   "texture": "Silt loam on loess and colluvium",
+   "drainage": "good",
+   "phRange": [
+    5.8,
+    7
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 68,
+   "hardinessZone": "5a",
+   "growsWell": [
+    "Apples",
+    "Grape (hybrid)",
+    "Pasture",
+    "Cool greens"
+   ],
+   "tricky": [
+    "Long-season heat lovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 56,
+   "microclimateUniqueness": 66,
+   "comfort": 60,
+   "resilience": 58,
+   "growability": 68,
+   "tradeoff": 40
+  },
+  "relocationFit": [
+   "historic-town lovers",
+   "remote workers"
+  ],
+  "travelFit": [
+   "Mississippi Palisades",
+   "architecture"
+  ],
+  "whoWouldLove": "Midwest topography fans who still want seasons.",
+  "whoMightNot": "Those avoiding cold winters or steep drives.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 56,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Galena",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Galena feels like a brick river town hidden in hills the glaciers missed. In the Driftless Area near the Mississippi, steep bluffs and ravines let cold air pool in the Galena River bottom on still nights, so frost lingers there while the slopes above stay clear and January lows average near −11°C; summers are humid and stormy, with July afternoons near 29°C, and June is the wettest month of a roughly 980 mm year.",
+  "seasons": {
+   "winter": "Afternoons hover around freezing and nights average −10°C. On calm nights the river bottom is the coldest place in town, and about 75 cm of snow falls over the three months.",
+   "spring": "Quick and wet. Afternoons average 15°C, the Galena River can rise against the town's floodgates, and frost lingers in the hollows into May.",
+   "summer": "Warm, humid days near 28°C with thunderstorms; June is the wettest month. Nights cool to about 16°C, and a little further in the valleys.",
+   "autumn": "The bluffs color in mid October. Afternoons average 16°C, mornings are foggy along the river, and the first hard frost reaches the bottomland before the ridges."
+  },
+  "travelerFit": "Visitors come for the nineteenth-century brick main street, Ulysses Grant's home, and the hill country along the Mississippi.",
+  "residentFit": "The town fits people who love old buildings and a small community, and who do not need a city nearby. Tourism sets the rhythm of the year.",
+  "texture": "The Galena River floods, and the town's levee and floodgates exist for that reason. Summer storms can be severe, and steep streets are awkward in ice."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Galena",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "More intense spring rain on bluffs.",
+   "outlook2100": "Shorter ice season on the river.",
+   "keyShifts": [
+    {
+     "variable": "Heavy rain",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Topographic diversity aids adaptation."
+  }
+ },
+ "history": {
+  "why": "Galena’s hills are unglaciated Driftless relief inside a glaciated state, so cold air drains, south slopes green early, and a few miles can change frost. The Mississippi adds winter cloud and a little thermal mass without making this a lake town. Lead-bearing limestone is the geologic coincidence that became a city. Flat Illinois corn country cannot organize wind and phenology this way. Dubuque, across the river, shares the Driftless; the prairie counties east do not. The postcard stairs are a climate machine: climbing a side street is a lesson in aspect, one garden in tulips, the next still brown.",
+  "immersive": "Galena’s streets dive into a ravine like a river that forgot to stay water. On still April nights the bottoms frost while brick storefronts halfway up the bluff stay just above. Summer thunder echoes off limestone. In winter the Galena River, once called Fever River, can steam under a Mississippi overcast that feels imported from Minnesota. Climbing a side street is a lesson in aspect: one garden in tulips, the next still brown. The town is small enough that church bells and tour trolleys share the same canyon air, and humid enough that August still belongs to the Midwest, not to a mountain fantasy.",
+  "feel": "Galena feels like a nineteenth-century boomtown preserved in amber. Its main street of red-brick and limestone storefronts curves along the Galena River beneath steep, wooded bluffs, with church spires and mansions climbing the hillsides, in a corner of Illinois that the glaciers of the Ice Age never flattened. The climate is fully continental: winters are cold and snowy, with frigid air pooling in the valley, summers warm, humid and stormy, and spring and autumn short, colourful seasons.",
+  "seasons": {
+   "winter": "Cold and quiet — afternoons around freezing, nights near −10°C, and arctic outbreaks that can push the thermometer below −25°C, with cold air pooling in the narrow valley at the foot of the bluffs. Snow comes in moderate amounts, the brick streets and steep stairways turn icy, and the Mississippi freezes along its edges. Visitors come for cosy inns and Christmas walks.",
+   "spring": "Late and showery — afternoons rising from about 8°C in March to 22°C by late May, frost lingering into April, and rain becoming frequent as thunderstorms return in May. Redbuds and wildflowers bloom on the wooded bluffs, and the farm valleys green up.",
+   "summer": "Warm, humid and green — afternoons near 28°C, nights around 16°C, and thunderstorms that roll across the bluffs, sometimes with flash floods on the Galena River. The wooded hills and farm valleys are lush, and the town's Main Street fills with visitors.",
+   "autumn": "Crisp and colourful — September afternoons near 24°C easing to about 8°C by November, cool nights, and the wooded bluffs turning red, orange and gold in mid-October, when visitors crowd the town for the colour and the harvest."
+  },
+  "travelerFit": "Visitors come for the remarkably preserved nineteenth-century main street, Ulysses S. Grant's home, the bluffs of the Mississippi Palisades, autumn colour and cosy inns in a corner of Illinois that looks nothing like the flat Midwest.",
+  "contrasts": [
+   {
+    "label": "Dubuque, IA (≈25 km NW, across the Mississippi)",
+    "note": "The river city across the water has a nearly identical climate, though its broader valley floor doesn't trap cold air quite as sharply."
+   },
+   {
+    "label": "Chicago (≈230 km E)",
+    "note": "On Lake Michigan's shore, Chicago's summer afternoons are often cooled by lake breezes, and its winters are a touch milder."
+   }
+  ],
+  "history": [
+   "In the spring of 1860, a 38-year-old army veteran with a drinking reputation and a string of failed businesses behind him moved his family to Galena to work as a clerk in his father's leather goods store. His name was Ulysses S. Grant, and the townspeople knew him mainly as the quiet man in the faded army coat who sold saddles. A year later, when the Civil War began, Grant helped drill Galena's volunteers and went off to rejoin the army. Four years later he returned as the general who had won the war. In August 1865 the grateful citizens of Galena presented him with a furnished brick house on a hill above the town. He went on to become president, and the house still stands, filled with his family's possessions.",
+   "Galena is named after the lead ore, galena, that lies close to the surface in the hills around it. The Ho-Chunk, Sauk and Meskwaki mined it for generations, using it for trade and later for bullets. In the 1820s, after the federal government began leasing mining land, thousands of miners rushed into the district, and by the 1840s it produced most of the lead in the United States. Galena became the busiest port on the upper Mississippi, with steamboats crowding its river and wealthy merchants building mansions on the bluffs. The Black Hawk War of 1832, fought nearby, drove the remaining Sauk and Meskwaki from the region.",
+   "By the late nineteenth century, the lead mines were played out, the Galena River had silted up so badly that steamboats could no longer reach the town, and the railroads had made Chicago the region's capital. Galena stopped growing. Because there was no money to tear down the old buildings and replace them with new ones, the town's nineteenth-century brick downtown survived almost untouched. Beginning in the 1960s, artists and tourists rediscovered it, and today nearly all of Galena is a historic district, its streets lined with shops, inns and restaurants."
+  ],
+  "deepTitle": "Lead and Grant",
+  "deep": [
+   "Galena's lead rush began before the gold rushes of the West. Miners dug pits and short shafts called badger holes into the hillsides, and the region's people were nicknamed badgers; Wisconsin, just to the north, is still the Badger State. By 1845 the district produced tens of thousands of tonnes of lead a year, much of it shipped down the Mississippi to New Orleans.",
+   "Galena claims that nine Civil War generals came from the town, including Grant and his chief of staff, John Rawlins, and Ely Parker, a Seneca man from New York who had worked in Galena as an engineer and became Grant's military secretary. Parker wrote out the final copy of the surrender terms at Appomattox in 1865. He later became the first Native American Commissioner of Indian Affairs.",
+   "The Galena River, which gave the town its harbour, also brought floods. As the surrounding land was cleared for farming and mining, the river silted up and flooded the town repeatedly. In 1951 the town built a levee and floodgates, which are closed when the river rises, and Main Street has stayed dry since.",
+   "Galena lies in the Driftless Area, a region of hills, bluffs and valleys that was never covered by the ice sheets of the last ice ages. Its rugged landscape is unusual in Illinois, which is mostly flat, and it gives Galena a look more like New England or the hills of southern Wisconsin than the prairie state around it."
+  ]
+ },
+ "hero": {
+  "file": "Galena, Illinois.jpg",
+  "alt": "Galena's brick townscape in the Driftless Mississippi hills"
+ }
+}

@@ -31,7 +31,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { gunzipSync } from "node:zlib";
 import { parseDaymetCsv, type DaymetDailyRow } from "./lib/daymet-parse";
-import { mapPool, sleep } from "./lib/http";
+import { fetchBytes, mapPool, sleep } from "./lib/http";
 import { saturationVaporPressurePa } from "./lib/rh-solar";
 
 const ROOT = new URL("../..", import.meta.url).pathname;
@@ -94,9 +94,9 @@ async function cachedBytes(url: string, file: string): Promise<Buffer | null> {
   }
   for (let attempt = 0; attempt < 4; attempt++) {
     try {
-      const res = await fetch(url, { headers: { "User-Agent": "terraclima-climate-data-v2/1.0" }, signal: AbortSignal.timeout(120_000) });
-      if (res.ok) {
-        const bytes = Buffer.from(await res.arrayBuffer());
+      const res = await fetchBytes(url);
+      if (res.status >= 200 && res.status < 300) {
+        const bytes = res.bytes;
         mkdirSync(join(path, ".."), { recursive: true });
         writeFileSync(path, bytes);
         return bytes;

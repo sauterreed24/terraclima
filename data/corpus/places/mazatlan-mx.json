@@ -1,0 +1,244 @@
+{
+ "id": "mazatlan-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "mazatlan-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Sinaloa",
+  "municipality": "Mazatlán",
+  "name": "Mazatlán (Pacific Humid Tropical)",
+  "lat": 23.2494,
+  "lon": -106.4111,
+  "elevationM": 5,
+  "reliefContext": "Long sandy beach on Gulf of California opening; tropical wet-dry with summer monsoon.",
+  "biome": "Tropical savanna and coastal mangrove margin",
+  "koppen": "Aw",
+  "archetypes": [
+   "tropical-dry",
+   "hurricane-coast",
+   "tropical-isothermal"
+  ],
+  "drivers": [
+   "tropical-convection",
+   "hurricane-track",
+   "sea-breeze"
+  ],
+  "summaryShort": "Classic wet-dry tropics at latitude 23°N — reliable winter sun for snowbirds, humid summer monsoon.",
+  "summaryImmersive": "Mazatlán lies on the Pacific coast of Sinaloa, just south of the Tropic of Cancer, across from the tip of Baja California. Winter is dry and warm, with afternoons near 27°C and nights near 15°C, and almost no rain falls from February to May. Summer is hot and humid: afternoons average about 34°C and nights stay near 25°C. About 80% of the year's 610 mm of rain falls from July to September, much of it in evening thunderstorms. Hurricanes approach this coast in most years, usually in September and October, and they are the main hazard. Humid summer heat is the everyday cost.",
+  "whyDistinct": "Long straight Pacific fetch with tropical cyclone history distinct from Baja's desert shores.",
+  "climate": {
+   "tempHighC": [
+    26,
+    26,
+    27,
+    28,
+    30,
+    31,
+    32,
+    32,
+    32,
+    31,
+    29,
+    27
+   ],
+   "tempLowC": [
+    12,
+    12,
+    13,
+    15,
+    18,
+    22,
+    24,
+    24,
+    24,
+    21,
+    16,
+    14
+   ],
+   "precipMm": [
+    20,
+    8,
+    5,
+    3,
+    5,
+    40,
+    150,
+    220,
+    200,
+    85,
+    25,
+    22
+   ],
+   "annualPrecipMm": 783,
+   "frostFreeDays": 365,
+   "hardinessZone": "11"
+  },
+  "soil": {
+   "texture": "Sandy beach and dune",
+   "drainage": "excessive",
+   "phRange": [
+    7,
+    8
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 68,
+   "growsWell": [
+    "Palms",
+    "Tropical fruit with irrigation"
+   ],
+   "tricky": [
+    "Cool-season vegetables in summer"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 34,
+   "microclimateUniqueness": 56,
+   "comfort": 58,
+   "growability": 68,
+   "resilience": 38,
+   "tradeoff": 50
+  },
+  "relocationFit": [
+   "retirees",
+   "fishing industry"
+  ],
+  "travelFit": [
+   "historic centro",
+   "carnival"
+  ],
+  "whoWouldLove": "Winter sunbirds on a budget relative to Cabo.",
+  "whoMightNot": "Summer humidity haters.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Mazatlán municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Mazatlán feels like two different cities sharing one long malecón. Through the dry season, sea breezes and cloudless skies give winter days near 27°C and cool, comfortable nights; then the summer monsoon arrives, afternoons climb toward 34°C, the air turns heavy and sticky, and July-to-September thunderstorms deliver most of the year's rain, with hurricane season riding along.",
+  "seasons": {
+   "winter": "Sunny and dry, with afternoons near 27°C and nights near 15°C. This is the season the city fills with visitors from the north, and Carnival falls just before Lent.",
+   "spring": "Still rainless and slowly warming, to about 29°C by day. Humidity creeps up in May ahead of the rains.",
+   "summer": "Hot and very humid, around 34°C by day and 25°C at night. Storms build over the Sierra Madre and reach the coast in the evening, often with lightning out over the sea.",
+   "autumn": "Hurricane risk peaks in September, which is also the wettest month. The rains end in October, and by late November the dry-season comfort is back."
+  },
+  "travelerFit": "People visit for the restored historic center, the long seafront, the beaches and seafood, and one of Mexico's biggest Carnival celebrations.",
+  "residentFit": "Retirees and winter residents form a large community here alongside a working port and fishing fleet. Anyone staying the summer needs air conditioning and patience.",
+  "texture": "Hurricanes are the main exposure; Willa in 2018 came ashore just to the south. Summer storms flood low streets, and the humid heat from July to September is hard going."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Mazatlán",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Wet-season intensification.",
+   "outlook2100": "Coastal squeeze from tourism and storms.",
+   "keyShifts": [
+    {
+     "variable": "Extreme rain",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Beach nourishment cycles ongoing."
+  }
+ },
+ "history": {
+  "why": "At 23 °N on a long Pacific-and-Gulf of California opening, Mazatlán is wet-dry tropics without Baja’s desert rain shadow. Winters are the bright, dry season that snowbirds buy; summers are humid and convective, with a cyclone history distinct from the peninsula’s. About 606 mm of rain is less than Puerto Vallarta’s, but the storm fetch is long and straight. Sea breeze moderates, it does not aridify. Inland sierras wring moisture that does not fall evenly on the sand. Carnival week is a dry-season civic peak. August is another city, and that seasonal flip is the climate.",
+  "immersive": "Winter light on Mazatlán’s malecón is the climate product people fly for: dry air, warm water, and nights that can dip near 13 °C. Summer inverts the deal. Afternoons near 35 °C arrive with a wet-season weight, mangrove humidity, and the knowledge that Pacific storms have used this coast before. Rain totals near 606 mm are modest for the tropics, concentrated when the monsoon is on, so the beach can look rainless for months and then run. August is another city.",
+  "feel": "Mazatlán feels like a working port that never stopped throwing a party. Its long seafront promenade runs for kilometres past beaches, hotels and rocky headlands, and at its southern end lies a historic centre of pastel nineteenth-century houses, iron balconies and plazas where brass bands play loud, brassy banda music. Fishing boats and shrimp trawlers crowd the harbour, open-air taxis buzz along the shore, and the city smells of the sea. Winters are warm, dry and sunny; spring is glorious; and summer is hot, humid and stormy, with the hurricane season running into autumn.",
+  "seasons": {
+   "winter": "Warm, dry and sunny — afternoons near 28°C, nights cooling to about 14°C, and clear skies nearly every day, with a refreshing breeze off the sea. The water is cool for swimming, and it is the season when snowbirds from the north fill the city and Carnival fills the streets.",
+   "spring": "Warm, dry and calm — afternoons climbing from about 29°C in March to 33°C by May, almost no rain, and the sea warming. It is the driest and sunniest time of year, and the beaches fill during Easter week.",
+   "summer": "Hot, humid and stormy — afternoons near 35°C, nights barely cooling below 25°C, and thunderstorms rolling in from July, bringing most of the year's rain. The sea is as warm as a bath, and the air is sticky and heavy.",
+   "autumn": "Steamy then easing — September and October are hot and humid, with the greatest risk of hurricanes, before the weather turns drier and fresher in November, with afternoons near 32°C."
+  },
+  "travelerFit": "Visitors come for the restored historic centre and the Ángela Peralta theatre, one of the world's biggest carnivals, fresh shrimp and aguachile, the cliff divers, the lighthouse climb and the long beaches of the Golden Zone.",
+  "contrasts": [
+   {
+    "label": "Durango (≈180 km NE, ≈1,890 m higher)",
+    "note": "Up over the Sierra Madre on the high plateau, Durango has a cool, dry climate with frosty winter nights, a world away from the steamy coast."
+   },
+   {
+    "label": "Culiacán (≈200 km NW, inland)",
+    "note": "The state capital, inland on the coastal plain, is noticeably hotter in summer, without Mazatlán's sea breeze."
+   }
+  ],
+  "history": [
+   "In August 1883 Ángela Peralta, the most celebrated soprano in Mexico, who had sung at La Scala in Milan and been called the Mexican nightingale, arrived by ship at Mazatlán with her opera company to perform at the city's new theatre. But a yellow fever epidemic had broken out in the port. Within days, members of her company began to fall ill, and so did Peralta. On her deathbed she married her longtime companion, and she died on 30 August, aged thirty-eight; she was buried hastily that night. The epidemic killed thousands in the city. The theatre where she was due to sing was later named the Teatro Ángela Peralta, and, restored after decades of ruin, it is the heart of Mazatlán's cultural life.",
+   "The Totorame people lived along this coast, fishing, farming and gathering salt and shells, and the Spanish who passed through in the sixteenth century named the area Mazatlán, from the Nahuatl for place of deer. For centuries it was a small fishing and military outpost, harassed by pirates, until the 1820s, when it grew into a port. Its location, on the route between Mexico and the California gold fields and close to the silver mines of the Sierra Madre, made it the most important port on Mexico's Pacific coast in the nineteenth century, and it was occupied by American forces in 1847 and by the French in 1864.",
+   "German merchant families dominated the port's trade in the late nineteenth century, and in 1900 Germans founded the Pacífico brewery, whose beer is now sold around the world. They also introduced brass instruments, which local musicians blended with Mexican traditions to create the loud, brassy banda music of Sinaloa. Mazatlán's Carnival, held since 1898, grew into one of the largest in the world. In the twentieth century tourism arrived, and the city became one of Mexico's first beach resorts, alongside its fishing fleet, which made it one of the biggest shrimp ports in the country."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The lighthouse of Mazatlán, El Faro, stands on top of the Cerro del Crestón, a rocky hill at the entrance to the harbour, at about 157 m above sea level, making it one of the highest natural lighthouses in the world. Visitors climb a steep path to the top for views over the city and the ocean.",
+   "The pulmonías, open-air taxis built on the frame of a small car or golf cart, were invented in Mazatlán in 1965 and are found nowhere else. Their name means pneumonia, from the joke that riding in one in the cool evening breeze would give you a chill.",
+   "At the cliff-diving platform on the malecón, divers plunge from a rock into a narrow channel of churning water, timing their leap to the waves, as visitors watch. The tradition dates back to the mid-twentieth century and is a smaller cousin of the famous cliff divers of Acapulco.",
+   "Mazatlán sits just south of the Tropic of Cancer, and its climate is a mix of tropical and desert influences: winters are dry and mild, like the deserts to the north, while summers bring tropical heat, humidity and rain. Cool northwesterly winds blowing down the Gulf of California keep the winters fresher than in towns further south."
+  ]
+ },
+ "hero": {
+  "file": "MazatlánPanorámica.jpg",
+  "alt": "A fishing panga on the beach along Mazatlán's malecón, with the hotel zone beyond, Sinaloa"
+ }
+}

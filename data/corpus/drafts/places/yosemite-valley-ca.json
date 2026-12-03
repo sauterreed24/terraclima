@@ -1,0 +1,198 @@
+{
+ "id": "yosemite-valley-ca",
+ "group": "usa-7",
+ "draft": {
+  "mechanism": "Glacial canyon floor: cold-air pooling, winter shade, snowmelt-fed spring",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+  "climateBasis": "Daymet grid checked against GHCN-Daily USC00049855 (YOSEMITE PARK HQ, 1.4 km, 19 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "yosemite-valley-ca",
+  "tier": "A",
+  "country": "USA",
+  "region": "California",
+  "municipality": "TODO",
+  "name": "Yosemite Valley",
+  "lat": 37.7433,
+  "lon": -119.5758,
+  "elevationM": 1214,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    9.2,
+    10.1,
+    13.1,
+    16.2,
+    21,
+    26.7,
+    30.9,
+    30.3,
+    26.8,
+    20.5,
+    13.4,
+    8.9
+   ],
+   "tempLowC": [
+    -2.1,
+    -1.9,
+    -0.2,
+    2.1,
+    6,
+    10.1,
+    13.7,
+    13,
+    10,
+    5.1,
+    0.7,
+    -1.9
+   ],
+   "precipMm": [
+    168.7,
+    157.3,
+    134.3,
+    68,
+    41.4,
+    10.5,
+    4.6,
+    3.5,
+    11.2,
+    50.4,
+    95.5,
+    157.1
+   ],
+   "annualPrecipMm": 902.5,
+   "frostFreeDays": 181,
+   "gdd10": 1542,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 17,
+   "diurnalWinterC": 11.4
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

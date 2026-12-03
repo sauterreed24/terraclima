@@ -1,0 +1,293 @@
+{
+ "id": "block-island-ri",
+ "group": "usa-5",
+ "place": {
+  "id": "block-island-ri",
+  "tier": "C",
+  "country": "USA",
+  "region": "Rhode Island",
+  "municipality": "New Shoreham",
+  "name": "Block Island",
+  "lat": 41.1717,
+  "lon": -71.5778,
+  "elevationM": 20,
+  "reliefContext": "Outer-island microclimate in Block Island Sound; persistent maritime influence and limited landmass.",
+  "biome": "Maritime heath and moors",
+  "koppen": "Cfb",
+  "archetypes": [
+   "hyper-maritime",
+   "cool-summer-maritime",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "marine-layer",
+   "sea-breeze",
+   "hurricane-track"
+  ],
+  "summaryShort": "Narrow annual temperature range for the latitude — fog, wind, and moderate summers that feel more maritime than mainland Rhode Island.",
+  "summaryImmersive": "Block Island lies about 15 km off the Rhode Island coast, and no part of it is far from the sea. The ocean holds summer afternoons to about 25°C when the mainland is several degrees hotter, and keeps winter nights near −3°C. Summer air is humid and often foggy. Winter storms arrive with strong wind. About 1230 mm of precipitation falls fairly evenly through the year. Much of the island is protected land: open moors, shrub thickets and coastal grassland shaped by wind and salt spray. Coastal storms and erosion of the bluffs are the main hazards, and everything arrives by ferry or small plane.",
+  "whyDistinct": "Complete island exposure + low relief = maximized maritime moderation within southern New England — a classic case study in coastal boundary-layer climate.",
+  "climate": {
+   "tempHighC": [
+    4,
+    4,
+    7,
+    11,
+    16,
+    21,
+    24,
+    24,
+    21,
+    15,
+    10,
+    7
+   ],
+   "tempLowC": [
+    -2,
+    -2,
+    1,
+    5,
+    10,
+    15,
+    18,
+    18,
+    14,
+    9,
+    4,
+    1
+   ],
+   "precipMm": [
+    95,
+    90,
+    110,
+    100,
+    95,
+    90,
+    85,
+    95,
+    90,
+    105,
+    110,
+    115
+   ],
+   "humidity": [
+    74,
+    74,
+    76,
+    76,
+    78,
+    80,
+    82,
+    82,
+    80,
+    78,
+    76,
+    74
+   ],
+   "annualPrecipMm": 1180,
+   "frostFreeDays": 200,
+   "hardinessZone": "7a",
+   "sunshinePct": [
+    48,
+    52,
+    56,
+    60,
+    62,
+    65,
+    68,
+    68,
+    62,
+    58,
+    48,
+    45
+   ]
+  },
+  "soil": {
+   "texture": "Thin, sandy and peaty island soils",
+   "drainage": "excessive",
+   "phRange": [
+    4.8,
+    6
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 48,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Beach plum",
+    "Salt-tolerant natives",
+    "Cool greens"
+   ],
+   "tricky": [
+    "Tree crops in wind exposure"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 76,
+   "comfort": 64,
+   "resilience": 44,
+   "growability": 48,
+   "tradeoff": 58
+  },
+  "liveSignals": {
+   "costPressure": 78,
+   "accessFriction": 74,
+   "note": "Ferry-only / small-plane access; year-round population ~1,400 with a tight, expensive housing market and limited specialty services.",
+   "sources": [
+    {
+     "label": "Niche — Block Island RI",
+     "url": "https://www.niche.com/places-to-live/new-shoreham-washington-ri/"
+    },
+    {
+     "label": "NOAA — Block Island climate normals",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "seasonal residents",
+   "fishermen"
+  ],
+  "travelFit": [
+   "bluffs",
+   "biking"
+  ],
+  "whoWouldLove": "Cool-summer island people who tolerate ferry logistics.",
+  "whoMightNot": "Heat seekers; budget shoppers; anyone unwilling to plan groceries and care around the ferry schedule.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Block Island feels like a scrap of moorland anchored in the open Atlantic, about 14 km off the Rhode Island coast. The sea wins every argument here: summer afternoons stay near 26°C with a steady breeze while the mainland swelters, winters are windy and damp rather than bitter, and fog, salt and gales shape the low moors, stone walls and clay bluffs.",
+  "seasons": {
+   "winter": "Windy, damp and nearly empty of visitors. Afternoons average about 6°C and nights −3°C, and gales cancel the ferry several times a season.",
+   "spring": "The ocean is slow to warm, so spring comes late: afternoons near 13°C, frequent fog, and shadbush blooming white across the moors in May.",
+   "summer": "Sea breeze all day, afternoons near 25°C, nights near 17°C. Fog still drifts in whenever humid air crosses the cool water offshore.",
+   "autumn": "The warmest water of the year keeps September mild, and autumn afternoons average 17°C. Migrating songbirds pile up on the island after northwest winds, and the crowds thin fast."
+  },
+  "travelerFit": "Day-trippers and summer renters come by ferry for the Mohegan Bluffs, the beaches and roads better suited to bicycles than cars. September offers the same water with far fewer people.",
+  "residentFit": "Year-round life suits a small community comfortable with ferry schedules, high costs and a quiet winter. Most houses here are seasonal.",
+  "texture": "Storm surge and erosion are the real exposure on a low island with clay bluffs, and both hurricanes and nor'easters reach it. Everything from groceries to medical care depends on the boat or a small plane."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Block Island State Airport",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Town of New Shoreham — municipal context",
+    "kind": "other",
+    "url": "https://new-shoreham.com/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Storm-surge and erosion accelerate.",
+   "outlook2100": "Habitat migration with sea-level rise.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Freshwater lens is finite."
+  },
+  "deepSections": [
+   {
+    "id": "block-island-block-island-sound-and-hurricane-read",
+    "title": "An island climate set by the sea",
+    "paragraphs": [
+     "Block Island lies about 14 km off the Rhode Island coast, surrounded by open water. The sea warms slowly in spring and cools slowly in autumn, and the island follows it. Spring is late and foggy, summer afternoons are cooler than on the mainland, and the first frost comes weeks later than inland.",
+     "Wind is the island's defining weather. The Mohegan Bluffs on the south shore face the open Atlantic and take the strongest wind and surf. The shore of Great Salt Pond, on the west side, is more sheltered. Trees are few and low, and salt spray decides what will grow in a garden."
+    ]
+   },
+   {
+    "id": "block-island-ferry-life-and-storm-exposure",
+    "title": "Ferries and storms",
+    "paragraphs": [
+     "About a thousand people live on the island year-round. Nearly everything, including groceries, fuel and building materials, arrives on the ferry from Point Judith. A medical centre handles routine and urgent care, and serious cases go to the mainland by boat or air. In winter, rough seas cancel ferries often, sometimes for several days in a row.",
+     "Storms do the damage here. The hurricanes of 1938 and 1991 and Hurricane Sandy in 2012 all damaged the harbour and cut Corn Neck Road, the low road that links the north of the island to the town. The bluffs lose ground to the sea every year. A property's elevation, its exposure to wind and its distance from an eroding edge all need checking."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Block Island is small enough that marine air wins every argument. Heat waves that roast Hartford stall in a windy Cfb. Winters are oceanic and hard rather than bitterly dry. Fog, salt, and a complete lack of inland thermal mass keep the annual range narrow for the latitude. The moor-and-heath vegetation is a salt-spray climax, not a lawn climate. It is southern New England’s clearest island boundary-layer case, and the ferry schedule is part of the meteorology of daily life.",
+  "immersive": "There is no inland on Block Island, only degrees of exposure. On the west, the Great Salt Pond smells of tidal mud and diesel; on the south, Mohegan Bluffs throw clay into a surf that never quite quiets. Summer fog can erase the harbor while the sun still burns exposed skin. Bicycles tick past stone walls and shingled hotels that look English until a tropical storm warning reminds visitors this is hurricane coast. Winter is a different island: fewer people, horizontal rain, and a grocery list planned around the boat. The moors stay low because the wind insists.",
+  "feel": "Block Island feels like a world apart, an hour's ferry ride from the mainland into the open Atlantic. Rolling green moors, stone walls, freshwater ponds and high clay bluffs make up an island that has resisted the overdevelopment of much of the New England coast. The surrounding ocean keeps the summers cool and breezy and the winters milder than the mainland, though fog and wind are constant companions, and storms can cut the island off for days.",
+  "seasons": {
+   "winter": "Mild, windy and lonely — afternoons near 6°C, nights just below freezing, and gales that whip across the island and sometimes cancel the ferries. Snow comes but rarely stays, thanks to the surrounding ocean. Only about 1,400 people live on the island year-round, and the quiet is profound.",
+   "spring": "Cool and foggy — afternoons warming from about 7°C in March to 17°C by late May, and fog banks rolling in from the cold sea. The shadbush and wildflowers bloom on the moors, migrating birds stop on the island, and the first summer visitors arrive by late May.",
+   "summer": "Mild and breezy — afternoons near 25°C, nights around 17°C, and sea breezes that keep the island several degrees cooler than the mainland. Fog can roll in on any day. The beaches, cycling roads and harbour are full of visitors, and ferries arrive packed from the mainland.",
+   "autumn": "Warm and golden — the ocean holds its heat, so September afternoons stay near 22°C, and autumn is one of the best times to visit, when the crowds are gone. Millions of migrating songbirds pass through, and the hurricane season brings an occasional storm."
+  },
+  "travelerFit": "Visitors come by ferry for the Mohegan Bluffs and Southeast Light, quiet beaches, cycling the island's narrow roads, birding in autumn and a cool, breezy summer far from the crowds of the mainland.",
+  "contrasts": [
+   {
+    "label": "Providence (≈70 km N, mainland)",
+    "note": "On the mainland, summer afternoons run a few degrees hotter and winter nights noticeably colder, with more snow."
+   },
+   {
+    "label": "Newport (≈40 km NE)",
+    "note": "On Aquidneck Island at the mouth of Narragansett Bay, Newport shares Block Island's maritime climate, with slightly warmer summers."
+   }
+  ],
+  "history": [
+   "On a December night in 1738, a ship called the Princess Augusta, carrying German emigrants from the Palatinate region to Philadelphia, ran aground on Block Island after a nightmarish voyage in which disease had killed many of the passengers and much of the crew. The islanders took in the survivors. But a legend grew up that the islanders had lured the ship onto the rocks, looted it and set it on fire with passengers still aboard, and that the burning ship, the Palatine, returned every year as a ghostly light on the horizon. The poet John Greenleaf Whittier made the story famous in 1867. Historians have found no evidence of the crime, but the Palatine Light is still reported off the island.",
+   "The Manisses people, a branch of the Narragansett, called the island Manisses, the island of the little god, and lived by fishing and farming. In 1614 the Dutch explorer Adriaen Block charted it and left his name. In 1636 the murder of a trader named John Oldham off the island led Massachusetts to send an expedition that burned the Manisses' villages, an attack that helped start the Pequot War. In 1661 a group of English settlers arrived, and the island became the town of New Shoreham. Islanders farmed, fished, and salvaged the many ships wrecked on their shores.",
+   "In the nineteenth century, steamers brought summer visitors, and grand Victorian hotels rose above the harbour. Two lighthouses, North Light and Southeast Light, guarded the dangerous waters. The 1938 hurricane devastated the island, and the resort declined in the mid-twentieth century. Since the 1970s, islanders have worked to protect their land from development, and today more than 40 per cent of the island is preserved as open space. In 2016 the first offshore wind farm in the United States began turning just off its southern coast."
+  ],
+  "deepTitle": "Palatine light",
+  "deep": [
+   "The real story of the Princess Augusta was grim enough. The ship had left Rotterdam with about 340 passengers, but contaminated water and disease killed more than 200 of them, along with the captain. The surviving crew mistreated the passengers, and when the ship struck the island the islanders helped those who came ashore, some of whom stayed and married into island families. The legend may have grown out of the bad conscience of the crew or the jealousy of mainland neighbours.",
+   "Southeast Light, a brick lighthouse built in 1875 on the edge of the Mohegan Bluffs, was in danger of falling into the sea as the cliffs eroded. In 1993 it was moved back from the edge along a track about 75 m long, a delicate operation that took several weeks. The bluffs below are named for a legend that the Manisses drove a party of invading Mohegans over the cliffs to their deaths.",
+   "Block Island's conservation movement began in the 1970s, when islanders formed land trusts to buy and protect open land. The Nature Conservancy called the island one of the Last Great Places in the Western Hemisphere, and the island's moors, ponds and bluffs now shelter rare species such as the American burying beetle, which has vanished from most of its former range.",
+   "The Block Island Wind Farm, five turbines rising from the sea about 6 km off the island's southeast coast, began producing power in 2016. Before it, the island depended on diesel generators, and electricity was among the most expensive in the country. Now the island is connected to the mainland grid by an undersea cable, and the wind farm has become a model for the larger offshore wind projects being built along the East Coast."
+  ]
+ },
+ "hero": {
+  "file": "Mohegan Bluff's at Block Island IMG 1094.JPG",
+  "alt": "Mohegan Bluffs and Atlantic water off Block Island"
+ }
+}

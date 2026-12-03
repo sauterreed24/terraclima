@@ -1,0 +1,275 @@
+{
+ "id": "south-padre-tx",
+ "group": "usa-3",
+ "place": {
+  "id": "south-padre-tx",
+  "tier": "C",
+  "country": "USA",
+  "region": "Texas",
+  "municipality": "South Padre Island",
+  "name": "South Padre Island",
+  "lat": 26.1068,
+  "lon": -97.1681,
+  "elevationM": 2,
+  "reliefContext": "Barrier island on the southern Texas Gulf coast; the climatological boundary between subtropical and tropical regimes.",
+  "biome": "Subtropical coastal dune / maritime savanna",
+  "koppen": "Cfa/BSh",
+  "archetypes": [
+   "hurricane-coast",
+   "tropical-isothermal"
+  ],
+  "drivers": [
+   "sea-breeze",
+   "hurricane-track",
+   "marine-layer"
+  ],
+  "summaryShort": "One of the mildest subtropical coasts in the continental US — July highs barely reach 32°C and January lows rarely drop below 10°C, moderated by the Gulf on both sides.",
+  "summaryImmersive": "South Padre sits at the southern tip of Texas's barrier-island chain, a narrow ribbon of sand separating the Gulf of Mexico from Laguna Madre. The ocean buffers temperature from both sides: summer highs rarely top 33°C because of reliable afternoon sea breeze, and winter lows rarely approach freezing because Gulf water stays near 18–20°C. The annual range here is remarkably narrow for Texas — about 13°C between coolest and warmest months, versus a range of about 18°C in inland San Antonio. The trade-off is hurricane exposure: Padre lies in one of the most active tropical-cyclone corridors in the US, and every few decades a major storm reshapes the entire island.",
+  "whyDistinct": "Double-water exposure (Gulf + Laguna Madre) compresses the annual temperature range; low latitude + subsidence inversion limits summer heat; Texas gulf upwelling is minimal but marine-layer moderation is still substantial.",
+  "climate": {
+   "tempHighC": [
+    21,
+    22,
+    25,
+    27,
+    30,
+    32,
+    33,
+    33,
+    32,
+    29,
+    25,
+    22
+   ],
+   "tempLowC": [
+    12,
+    14,
+    17,
+    20,
+    23,
+    25,
+    26,
+    26,
+    25,
+    21,
+    17,
+    13
+   ],
+   "precipMm": [
+    32,
+    40,
+    35,
+    45,
+    70,
+    85,
+    50,
+    80,
+    140,
+    110,
+    40,
+    35
+   ],
+   "humidity": [
+    78,
+    77,
+    77,
+    76,
+    76,
+    75,
+    74,
+    75,
+    78,
+    77,
+    78,
+    79
+   ],
+   "annualPrecipMm": 762,
+   "frostFreeDays": 360,
+   "hardinessZone": "9b/10a"
+  },
+  "soil": {
+   "texture": "Sandy marine deposits, shelly",
+   "drainage": "excessive",
+   "phRange": [
+    7.5,
+    8.5
+   ],
+   "waterHolding": "low",
+   "notes": "Salt-tolerant dune vegetation dominates; agriculture limited."
+  },
+  "growability": {
+   "score": 42,
+   "growsWell": [
+    "Salt-tolerant natives",
+    "Sea-oats",
+    "Some citrus (inland, not island)"
+   ],
+   "tricky": [
+    "Most gardens due to salt spray"
+   ],
+   "homeGarden": "A challenging environment — salt, wind, and sand demand specialty plantings."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "very-high",
+    "trend": "worsening",
+    "note": "Hurricane Beulah 1967, Dolly 2008, Hanna 2020."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-high",
+    "trend": "worsening",
+    "note": "Low barrier-island elevation; sea-level rise is existential."
+   }
+  },
+  "scores": {
+   "hiddenGem": 48,
+   "microclimateUniqueness": 64,
+   "comfort": 70,
+   "resilience": 36,
+   "growability": 42,
+   "tradeoff": 70
+  },
+  "relocationFit": [
+   "winter-residents",
+   "surfers",
+   "subtropical-coast lovers"
+  ],
+  "travelFit": [
+   "spring break",
+   "sea turtle nesting (Kemp's ridley)",
+   "birding"
+  ],
+  "whoWouldLove": "Anyone who wants Florida-like mildness without humidity maximum; anglers and surfers.",
+  "whoMightNot": "Hurricane-averse; storm-anxious; those who need seasons.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for South Padre Island",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "South Padre Island feels like a ribbon of sand with warm water on both sides. Between the Gulf of Mexico and the shallow, salty Laguna Madre, a near-constant sea breeze holds summer afternoons near 33°C while the Rio Grande Valley inland bakes, and January nights average about 12°C; of its roughly 730 mm of rain a year, the most falls in September, the peak of hurricane season.",
+  "seasons": {
+   "winter": "Mild and breezy, with afternoons near 22°C and nights near 13°C. Northers bring a few gray, windy days, and winter residents fill the RV parks.",
+   "spring": "Windy, with afternoons near 28°C. March brings spring-break crowds, and April brings migrating songbirds that drop onto the island after crossing the Gulf.",
+   "summer": "Hot, but steadied by the sea breeze: about 33°C by day and 26°C at night. Kemp's ridley sea turtles nest on these beaches in early summer.",
+   "autumn": "September is the month to watch for hurricanes, and the wettest. Afternoons average 29°C, and the water stays warm into November."
+  },
+  "travelerFit": "Visitors come for the beach, fishing and kiteboarding on the Laguna Madre, birding, and the sea turtle rescue center.",
+  "residentFit": "A resort island with a small permanent population. It suits winter residents and people in tourism who accept that everything is exposed to the Gulf.",
+  "texture": "A barrier island is the most hurricane-exposed ground on the coast, and this one has a single causeway for evacuation. Erosion and salt are constant."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Brownsville airport normals (nearby)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "NHC hurricane climatology",
+    "kind": "noaa",
+    "url": "https://www.nhc.noaa.gov/climo/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Rising seas eroding the island; stronger hurricanes; warmer Gulf increasing tropical storm intensification.",
+   "outlook2100": "Portions of the island likely submerged or requiring engineered protection; climate itself remains mild.",
+   "keyShifts": [
+    {
+     "variable": "Hurricane intensity",
+     "direction": "up"
+    },
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    },
+    {
+     "variable": "Summer night warmth",
+     "direction": "up"
+    },
+    {
+     "variable": "Fall rainfall",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Island geography is inherently vulnerable; the climate is mild, the environment is not."
+  }
+ },
+ "history": {
+  "why": "South Padre is a barrier island between the Gulf of Mexico and the hypersaline Laguna Madre, so water buffers temperature from both sides. Low latitude keeps winter nights far from freezing; afternoon sea breeze caps summer heat that inland South Texas still suffers. A subsidence inversion and marine layer do additional work on the hottest days. The annual range is narrow for Texas because the island is a sand ribbon, not a prairie. Hurricane tracks across this same corridor are the price of that double-water moderation.",
+  "feel": "South Padre Island feels like the tropics' first outpost in Texas. A thin ribbon of sand between the Gulf of Mexico and the shallow, salty Laguna Madre, it has warm water on both sides and a steady sea breeze that keeps summer bearable and winter mild — palm trees, pelicans and kites in a sky that is almost always moving. Northers can still bring a sharp chill in winter, and from August to October, everyone keeps one eye on the Gulf.",
+  "seasons": {
+   "winter": "Mild and breezy — afternoons near 22°C, nights around 13°C, and many sunny days broken by the occasional norther that sweeps down from the plains and drops the temperature 10°C in a few hours, with grey skies and gusty winds for a day or two. The winter Texans arrive from the north, birders walk the boardwalks, and the water is cool but swimmable on warm days.",
+   "spring": "Windy and warming — afternoons rising from about 25°C in March to 30°C by late May, with strong southeasterly breezes that make the Laguna Madre one of the best places for kiteboarding and windsurfing in the country. College students flood the island for spring break in March, and sea turtles begin nesting on the beaches by April.",
+   "summer": "Hot, humid and breezy — afternoons near 33°C, nights around 26°C, and a steady Gulf breeze that keeps the island several degrees cooler than the mainland. The Gulf water is as warm as a bath. Thunderstorms are occasional, and the hurricane season looms from June, with the greatest risk in August and September.",
+   "autumn": "Hurricane season's peak, then the island's finest weather — September and early October bring the wettest weeks of the year, with tropical storms and heavy downpours, but by late October afternoons ease to about 28°C, the humidity falls and the water stays warm. Migrating birds and monarch butterflies pass through on their way south."
+  },
+  "residentFit": "It suits winter Texans escaping northern cold, fishermen, birders and surfers who are happy on a narrow barrier island, plan seriously for hurricane season and do not mind spring break crowds for a few weeks each March.",
+  "contrasts": [
+   {
+    "label": "Brownsville (≈35 km W, inland)",
+    "note": "Away from the sea breeze, summer afternoons in the Rio Grande Valley run several degrees hotter and the humidity feels heavier."
+   },
+   {
+    "label": "Corpus Christi (≈200 km N)",
+    "note": "Further up the coast, winter northers bite harder and more often, and January nights run a few degrees colder."
+   }
+  ],
+  "history": [
+   "In April 1554 a fleet of four Spanish ships, bound from Veracruz to Spain with a cargo of silver, was caught by a storm and three of them were wrecked on Padre Island. About three hundred survivors struggled ashore and began walking south along the beach toward the Spanish settlements at Pánuco, hundreds of kilometres away. Without food or water, and attacked along the way, nearly all of them died. One of the few survivors, a friar named Marcos de Mena, was badly wounded and left for dead — his companions, by tradition, buried him in the sand to protect him from the sun — but he recovered and staggered on to reach safety. In the 1960s treasure hunters began raising the silver, and Texas responded by passing one of the first laws in the nation to protect shipwrecks as historic sites.",
+   "The Karankawa and other coastal peoples had camped along the island for centuries, fishing and gathering shellfish in the Laguna Madre. In the early 1800s a Spanish priest, Padre José Nicolás Ballí, received a land grant on the island and ran cattle there with his nephew; the island still bears his title. Later John Singer, brother of the inventor of the Singer sewing machine, was shipwrecked here in 1847 and settled down to ranch. When the Civil War broke out, legend says he buried his family's fortune in the dunes before fleeing; it has never been found. The last land battle of the Civil War was fought at Palmito Ranch, near the mouth of the Rio Grande just southwest of the island, in May 1865 — weeks after Lee had surrendered.",
+   "For most of its history the island was reachable only by boat. The Queen Isabella Causeway opened in 1954, linking it to the mainland at Port Isabel, and a resort town grew up on the island's southern tip. In September 2001 a barge struck the causeway and knocked down part of the bridge, and eight people died when their cars plunged into the gap. Today South Padre Island is a spring-break and winter-Texan destination, with high-rise hotels, fishing piers, and a famous sea turtle rescue centre. Just across the channel at Boca Chica, rockets from SpaceX's Starbase now rise over the beach."
+  ],
+  "deepTitle": "Silver and turtles",
+  "deep": [
+   "The 1554 shipwreck is one of the earliest documented in North America. The fleet carried silver coins and bars, along with the possessions of wealthy colonists returning to Spain. The Spanish salvaged part of the treasure soon after, but much remained under the sand. When a company began salvaging the wrecks in 1967, a legal battle over who owned the artefacts led to the Texas Antiquities Code of 1969, which declared that wrecks in state waters belonged to the people of Texas.",
+   "Padre Ballí's ranch was the first European settlement on the island. Under the Spanish grant he and his nephew Juan José Ballí raised cattle, horses and sheep, and the family's claims to the island were argued over in Texas courts for more than a century. A statue of Padre Ballí greets visitors at the entrance to the island.",
+   "Ila Loetscher, known as the Turtle Lady, founded Sea Turtle Inc. on the island in 1977 to protect the endangered Kemp's ridley sea turtle, whose population had collapsed to only a few hundred nesting females. She gave talks dressed in costume alongside her turtles and became a beloved local character. Thanks to conservation efforts on both sides of the border, the Kemp's ridley has begun to recover, and the hatchlings are released on the island's beaches each summer.",
+   "Hurricanes have repeatedly reshaped the island. A storm in 1933 swept away early resort plans, Hurricane Beulah in 1967 cut channels through the island and flooded the lower Rio Grande Valley, and Hurricane Dolly in 2008 and Hurricane Hanna in 2020 brought damaging winds and rain. The Gulf's warming waters make strong hurricanes more likely, and the island's dunes are its first and best defence."
+  ]
+ },
+ "hero": {
+  "file": "South Padre Island beach panorama.jpg",
+  "alt": "South Padre Island beach and Gulf water on the Texas coast"
+ }
+}

@@ -1,0 +1,343 @@
+{
+ "id": "flagstaff-az",
+ "group": "usa-1",
+ "place": {
+  "id": "flagstaff-az",
+  "tier": "B",
+  "country": "USA",
+  "region": "Arizona",
+  "municipality": "Flagstaff",
+  "name": "Flagstaff",
+  "lat": 35.1983,
+  "lon": -111.6513,
+  "elevationM": 2106,
+  "reliefContext": "Colorado Plateau, at the base of the San Francisco Peaks (Humphreys, 3851 m) and atop the largest ponderosa pine forest in North America.",
+  "biome": "Ponderosa pine / Colorado Plateau",
+  "koppen": "Dsb / Csb transition",
+  "archetypes": [
+   "high-desert-escape",
+   "volcanic-upland",
+   "monsoon-edge"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "monsoon-lift",
+   "orographic-lift"
+  ],
+  "summaryShort": "A mile-and-a-third high, snow in winter and thunderstorms in August — a cool island above the Sonoran Desert.",
+  "summaryImmersive": "Flagstaff is what altitude does to Arizona. Two hours north of Phoenix — usually 12–13°C cooler — the town sits at 2100 m in the largest contiguous ponderosa pine forest on Earth. Summers are dry and warm at noon but cool enough for a blanket at night; the monsoon arrives in July with dependable thunderstorms. Winters are snowy, bright, and cold — a real cold-continental feel on a latitude most people associate with saguaros. The San Francisco Peaks rise another 1700 m above town and set the local weather: orographic lift, afternoon cloud caps, and sudden snow on their summit even in early October.",
+  "whyDistinct": "Elevation lapse rate plus monsoon-edge position plus volcanic substrate. Flagstaff gets ~560 mm/year — nearly triple Phoenix's — because the San Francisco Peaks force summer monsoon and winter Pacific systems to unload.",
+  "climate": {
+   "tempHighC": [
+    7.8,
+    9.1,
+    11.6,
+    15.7,
+    21.1,
+    26.7,
+    27.9,
+    26.3,
+    23.1,
+    18.1,
+    12.2,
+    7.8
+   ],
+   "tempLowC": [
+    -8.1,
+    -7.6,
+    -4.9,
+    -2.1,
+    1.4,
+    5.8,
+    10.3,
+    9.7,
+    5.4,
+    -0.6,
+    -4.8,
+    -7.9
+   ],
+   "precipMm": [
+    47,
+    48,
+    50,
+    30,
+    18,
+    15,
+    69,
+    73,
+    48,
+    38,
+    33,
+    55
+   ],
+   "snowCm": [
+    50,
+    44,
+    37,
+    15,
+    3,
+    0,
+    0,
+    0,
+    1,
+    10,
+    25,
+    53
+   ],
+   "sunshinePct": [
+    72,
+    74,
+    76,
+    80,
+    82,
+    86,
+    84,
+    82,
+    80,
+    78,
+    72,
+    68
+   ],
+   "humidity": [
+    55,
+    52,
+    48,
+    42,
+    38,
+    35,
+    48,
+    52,
+    45,
+    42,
+    50,
+    55
+   ],
+   "annualPrecipMm": 524,
+   "frostFreeDays": 110,
+   "gdd10": 1100,
+   "hardinessZone": "6a",
+   "chillHours": 2100,
+   "diurnalSummerC": 18,
+   "diurnalWinterC": 16
+  },
+  "soil": {
+   "texture": "Volcanic cinder-derived loam",
+   "drainage": "good",
+   "phRange": [
+    6.3,
+    7.2
+   ],
+   "organicMatterPct": [
+    2,
+    5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 48,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Short-season cool-weather vegetables",
+    "Native perennials",
+    "Hops",
+    "Berries",
+    "Apples (short-season)"
+   ],
+   "tricky": [
+    "Tomatoes/peppers (short frost-free window)",
+    "Mediterranean herbs",
+    "Heat lovers"
+   ],
+   "orchard": "Too short a season for most fruit trees; hardy apples and some plums succeed."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 100,
+    "summerHighDeltaC": -18,
+    "note": "vs Phoenix — mid-summer afternoon differentials routinely exceed 15°C."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Phoenix metro",
+    "note": "July highs average about 41°C while Flagstaff sits near 29°C."
+   },
+   {
+    "label": "Grand Canyon South Rim",
+    "note": "Similar elevation but drier and more continental."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 80,
+   "comfort": 70,
+   "resilience": 58,
+   "growability": 48,
+   "tradeoff": 42
+  },
+  "liveSignals": {
+   "costPressure": 55,
+   "accessFriction": 34,
+   "note": "NAU and tourism anchor the economy, but wildfire insurance, housing pressure from Phoenix spillover, and winter I-17 closures are the live-here filter alongside the mile-high comfort.",
+   "sources": [
+    {
+     "label": "City of Flagstaff — municipal services",
+     "url": "https://www.flagstaff.az.gov/"
+    },
+    {
+     "label": "Coconino County — emergency management",
+     "url": "https://www.coconino.az.gov/187/Emergency-Management"
+    },
+    {
+     "label": "Arizona Commerce Authority — Coconino County profile",
+     "url": "https://www.azcommerce.com/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "four-season lovers",
+   "outdoor recreationists",
+   "university families",
+   "heat refugees"
+  ],
+  "travelFit": [
+   "dark-sky",
+   "summer escape from Phoenix",
+   "winter skiing at Snowbowl",
+   "monsoon photography"
+  ],
+  "whoWouldLove": "Those who want real winters, mild summers, and big sky country.",
+  "whoMightNot": "People who don't handle cold; those wanting a long growing season.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Flagstaff feels like someone airlifted a Rocky Mountain town onto Arizona. At 2,100 m in the largest ponderosa forest on Earth, it trades Phoenix's furnace for snowy winters, monsoon afternoons, and pine-scented nights cool enough for a blanket in July.",
+  "seasons": {
+   "winter": "Snowy and bright — afternoons near 8°C, nights dropping near −8°C, and real mountain snowfall stacking up while the desert two hours south stays warm. Bluebird days follow the storms.",
+   "spring": "Slow to arrive and windy: snow lingers into April on the Peaks, afternoons climb through the teens, and the dry fore-monsoon months are the fire-watch season.",
+   "summer": "Warm, dry afternoons near 28°C give way to the July monsoon — dependable afternoon thunderstorms building on the San Francisco Peaks, then cool, star-thick nights. It is the desert state's great summer refuge.",
+   "autumn": "Crisp and golden — aspens turning on the Peaks, warm days, frosty nights, and the clearest skies of the year before winter's first snows."
+  },
+  "travelerFit": "Visitors come for Grand Canyon access, San Francisco Peaks skiing and hiking, Route 66, and dark-sky observing.",
+  "residentFit": "It rewards four-season mountain people, outdoor families, and anyone who wants cool-pine living within reach of the Southwest's red-rock country.",
+  "texture": "A genuine high-country life: the main things to weigh are a long, snowy winter, fire and smoke in the surrounding forest, and thin-air altitude at 2,100 m."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA Climate Normals — Flagstaff Pulliam AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "USDA Hardiness Map 2023",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Hotter summers, reduced winter snowpack, extended wildfire season. Monsoon onset timing increasingly erratic.",
+   "outlook2100": "Major ecosystem stress in ponderosa forests; expansion of fire-dominated regime.",
+   "keyShifts": [
+    {
+     "variable": "Wildfire season",
+     "direction": "up"
+    },
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    },
+    {
+     "variable": "Warm nights",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Cool refuge from Sonoran heat but under growing fire pressure."
+  },
+  "deepSections": [
+   {
+    "id": "flagstaff-peaks-orography",
+    "title": "San Francisco Peaks orography — split between winter Pacific and summer monsoon",
+    "paragraphs": [
+     "Flagstaff’s ~560 mm of annual precipitation is the Peaks’ doing: winter mid-latitude systems arrive with southwesterly flow that ascends the southwestern flank; summer moisture returns from the Gulf of California and Four Corners region, triggering afternoon convection on the same topography.",
+     "The result is a bimodal precipitation personality — snowy cold-season storms and reliable August thunderstorms — unusual for the Southwest’s reputation as a single dry desert."
+    ]
+   },
+   {
+    "id": "flagstaff-ponderosa-fire",
+    "title": "Ponderosa fire ecology and the warming squeeze on snowpack",
+    "paragraphs": [
+     "The world’s largest contiguous ponderosa pine forest surrounds the city — an ecosystem adapted to frequent low-severity fire but now confronting extended high-severity seasons and bark-beetle stress. Fuel loads and housing encroachment into the wildland-urban interface translate climate projections into evacuation maps.",
+     "Snowpack on the Peaks is the municipal water-storage buffer; warming shifts snow to rain and advances melt — tightening late-summer streamflow for both ecology and supply."
+    ]
+   },
+   {
+    "id": "flagstaff-colorado-plateau",
+    "title": "Colorado Plateau continentality versus Phoenix Sonoran heat",
+    "paragraphs": [
+     "At 2100 m, Flagstaff sits on the southern edge of the Colorado Plateau — far enough from marine air that diurnal swings stay large, yet high enough to avoid Phoenix’s basin heat. The drive to the low desert is a lesson in lapse rate: each 300 m of descent buys summer warmth most people underestimate until they thermometer-check Sedona or Phoenix.",
+     "Winter visitors from Phoenix experience the gradient as relief; summer visitors experience it as escape — the same physics, opposite season."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "At 2,106 m on the Colorado Plateau, Flagstaff is a ponderosa island above the desert heat that defines most of Arizona. Elevation lapse, a monsoon-edge position, and the San Francisco Peaks together wring extra snow and summer storms; the town sees on the order of 560 mm of precipitation a year, nearly triple Phoenix. Summer afternoons stay warm rather than brutal, then nights drop hard under dry air and altitude. You feel the plateau, not the latitude. Drought in the pines and a fire-adapted forest are the bill for those cool summers.",
+  "history": [
+   "On the Fourth of July 1876, a party of travellers camped near a spring at the foot of the San Francisco Peaks stripped the branches off a tall ponderosa pine and ran an American flag up it to mark the country's hundredth birthday. The pole stood for years as a landmark for wagon trains, and when the Atlantic and Pacific Railroad arrived in 1882 the camp around it took the obvious name. The mountain above was already sacred ground. To the Hopi it is Nuvatukya'ovi, home of the katsinam who bring the rain; to the Diné it is Dook'o'oosłííd, the sacred mountain of the west. Eight centuries earlier, the eruption of Sunset Crater had blanketed the land with ash, and Sinagua farmers moved in to plant the fresh cinders around Wupatki.",
+   "The railroad turned the pines into money. The Riordan brothers built a lumber empire and a matching log-and-stone mansion, and in 1894 a wealthy Bostonian named Percival Lowell built an observatory on Mars Hill because the dry, thin air made the stars sharp. Lowell spent years sketching canals on Mars that did not exist, but his observatory did real science: Vesto Slipher measured the redshifts of distant galaxies there in the 1910s — early evidence that the universe is expanding — and on 18 February 1930 a young Kansas farm boy named Clyde Tombaugh found Pluto on a pair of photographic plates. To keep the skies dark, the town passed the world's first outdoor-lighting ordinance in 1958.",
+   "In the 1960s the US Geological Survey made Flagstaff its astrogeology headquarters, blasted craters into the Cinder Lake volcanic field to mimic the Moon, and trained Apollo astronauts on the lava flows nearby. Route 66 brought road-trippers, the normal school became Northern Arizona University, and in 2001 Flagstaff was named the world's first International Dark Sky City. The forest that built the town is now its greatest worry: a century of fire suppression left it crowded with fuel, and after the 2010 Schultz Fire sent floods through neighbourhoods below the Peaks, residents voted to tax themselves to thin national forest land — a first for any American city."
+  ],
+  "deepTitle": "Pines and planets",
+  "deep": [
+   "Sunset Crater blew sometime around 1085, the youngest volcano in the San Francisco volcanic field. Rather than ruin the land, the ash acted as a mulch that held moisture in the soil, and for a century or so the area around Wupatki became one of the busiest farming districts on the plateau, with multistorey pueblos, a ball court and trade goods from as far away as Mexico. By around 1250 the villages had emptied, their people moving on to join the communities the Hopi count among their ancestors.",
+   "Lowell's obsession with Mars was both his folly and the observatory's engine. He hired Andrew Ellicott Douglass to scout sites, settled on Flagstaff, and spent his fortune on telescopes and publicity. Douglass, meanwhile, began counting tree rings in the local ponderosas and founded the science of dendrochronology. Lowell's other hunt, for a Planet X beyond Neptune, ended fourteen years after his death when Tombaugh blinked two photographs and saw a faint dot move. The observatory's director at the time cabled the news around the world, and the name Pluto was suggested by an eleven-year-old schoolgirl in Oxford.",
+   "Snow in Flagstaff is a serious business — the town is among the snowiest cities in the United States — and the Arizona Snowbowl ski area on the Peaks has spent decades in court with the Hopi, Navajo and other nations over expanding on sacred ground, and later over making artificial snow from reclaimed wastewater. The ski area won; the arguments over what can be done to a holy mountain have not gone away.",
+   "Since the Schultz Fire, the town's relationship with its forest has been rewritten. Thinning crews and prescribed burns now work the slopes above the city, the Museum Fire of 2019 and the Tunnel and Pipeline fires of 2022 tested the plans, and post-fire flooding has become a recurring summer hazard during the monsoon. Elevation still buys Flagstaff its cool July nights; keeping the ponderosa forest around those nights alive has become a civic project."
+  ]
+ },
+ "hero": {
+  "file": "San Francisco Peaks Christmas Day 2010.jpg",
+  "alt": "Snowy San Francisco Peaks above Flagstaff's ponderosa country",
+  "focusY": 25
+ }
+}

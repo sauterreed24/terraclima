@@ -1,0 +1,1617 @@
+{
+ "id": "savannah-ga",
+ "group": "usa-6",
+ "place": {
+  "id": "savannah-ga",
+  "tier": "A",
+  "country": "USA",
+  "region": "Georgia",
+  "municipality": "Savannah",
+  "name": "Savannah (Atlantic Bight)",
+  "lat": 32.0809,
+  "lon": -81.0912,
+  "elevationM": 15,
+  "reliefContext": "Estuarine port on the Savannah River, about 32 km upriver from the Atlantic, on the Georgia Bight — a broad, shallow shelf with the Gulf Stream far offshore.",
+  "biome": "Live oak maritime forest",
+  "koppen": "Cfa",
+  "archetypes": [
+   "hurricane-coast",
+   "river-valley-moderation",
+   "humidity-refuge"
+  ],
+  "drivers": [
+   "sea-breeze",
+   "hurricane-track",
+   "river-moderation"
+  ],
+  "summaryShort": "A port city on a river bluff, shaded by live oaks, where long humid summers break in sea-breeze thunderstorms and tidal salt marsh begins at the edge of town.",
+  "summaryImmersive": "Savannah sits on a low bluff above the Savannah River, about 32 km upriver from the Atlantic, laid out around shaded squares under live oaks. Summer is long, hot and humid, with afternoons near 33°C, nights near 23°C and a thunderstorm on many afternoons. July and August are the wettest months of a year that totals about 1270 mm. Winter is mild, with afternoons near 18°C and frost on about 14 nights. Spring is warm, with afternoons averaging about 26°C. The marshes and tidal creeks around the city are barely above sea level. Storm surge and flooding from hurricanes are the main risks, and high tides already reach some roads.",
+  "whyDistinct": "Savannah sits about 32 km up a tidal river near the middle of the Georgia Bight, where a wide, shallow continental shelf separates the coast from the Gulf Stream. The shape of the coast influences the tide: the range on the Georgia coast reaches roughly 2–3 m, the largest in the bight, and salt marsh floods and drains twice a day. The nearby Atlantic keeps temperatures from the extremes of inland Georgia, and on summer afternoons the sea breeze pushes inland and helps set off thunderstorms. Hurricanes steered up the coast usually recurve offshore before reaching Georgia, so direct landfalls are uncommon, but the shape of the coastline raises the surge risk when a storm does come close.",
+  "climate": {
+   "tempHighC": [
+    16,
+    18,
+    21,
+    25,
+    29,
+    32,
+    33,
+    32,
+    30,
+    26,
+    21,
+    17
+   ],
+   "tempLowC": [
+    5,
+    7,
+    10,
+    14,
+    19,
+    22,
+    23,
+    23,
+    21,
+    15,
+    10,
+    7
+   ],
+   "precipMm": [
+    90,
+    85,
+    100,
+    85,
+    100,
+    150,
+    165,
+    160,
+    110,
+    85,
+    75,
+    95
+   ],
+   "annualPrecipMm": 1300,
+   "frostFreeDays": 300,
+   "hardinessZone": "9a"
+  },
+  "soil": {
+   "texture": "Marine terrace sand and organic histosols",
+   "drainage": "imperfect",
+   "phRange": [
+    4.5,
+    6.5
+   ],
+   "waterHolding": "high",
+   "notes": "Chatham County lies in Georgia's Lower Coastal Plain, the lowest part of the state's coastal plain: barrier islands, marshes and swampy lowlands with flat plains and low terraces, and wetter soils than the Upper Coastal Plain. On low lots drainage is the first thing to check."
+  },
+  "growability": {
+   "score": 78,
+   "hardinessZone": "9a",
+   "growsWell": [
+    "Azaleas",
+    "Palms",
+    "Subtropical fruit"
+   ],
+   "tricky": [
+    "Cool-climate stone fruit"
+   ],
+   "orchard": "University of Georgia Extension names satsuma as the citrus that gives the most consistent crops in southern and coastal Georgia with the least cold protection, and says figs do well in most of the state outside the mountains.",
+   "homeGarden": "About 290 frost-free days and mild winters, with January nights near 5°C, give vegetables a long season; summer afternoons near 33°C are the harder stretch for most plantings."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Abundant rainfall, ground just above sea level and the shape of the coast make the city flood-prone; it drains through five canals and several pumping stations."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "About 15 afternoons a year pass 35°C and roughly 120 nights stay above 20°C, so humid heat lingers after dark."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Direct hurricane landfalls are uncommon here, but Matthew in 2016, Irma in 2017 and Debby in 2024 each brought surge, damaging wind or flooding rain."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "The Fort Pulaski tide gauge has risen over nine inches (about 23 cm) since 1935, and Matthew set a record storm tide there in 2016."
+   }
+  },
+  "scores": {
+   "hiddenGem": 26,
+   "microclimateUniqueness": 54,
+   "comfort": 66,
+   "resilience": 44,
+   "growability": 78,
+   "tradeoff": 52
+  },
+  "relocationFit": [
+   "hospitality workers",
+   "retirees"
+  ],
+  "travelFit": [
+   "historic squares",
+   "Tybee Island"
+  ],
+  "whoWouldLove": "People who want a walkable historic city with deep shade, a long gardening season, mild winters, and salt marsh, tidal creeks and an ocean beach close at hand.",
+  "whoMightNot": "Anyone who struggles with humid heat from May through September, or who would rather not plan around flood zones, flood insurance and hurricane evacuations.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 58,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Savannah",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Savannah",
+    "role": "hub",
+    "population": "147,780 (2020)",
+    "note": "Seat of Chatham County and the oldest city in Georgia, founded in 1733; the historic district sits on the river bluff beside one of the busiest container ports in North America."
+   },
+   {
+    "name": "Tybee Island",
+    "role": "resort",
+    "population": "3,114 (2020)",
+    "note": "Barrier-island beach town near the mouth of the Savannah River and Georgia's easternmost point; the first place to feel both the sea breeze and the surge."
+   },
+   {
+    "name": "Pooler",
+    "role": "town",
+    "population": "25,711 (2020)",
+    "note": "Fast-growing suburb northwest of the city along Interstates 95 and 16, close to the airport and the Gulfstream Aerospace plant just outside the city limits."
+   },
+   {
+    "name": "Thunderbolt",
+    "role": "village",
+    "population": "2,556 (2020)",
+    "note": "Small town on the tidal Wilmington River, part of the Intracoastal Waterway, with scores of docks for shrimp trawlers."
+   },
+   {
+    "name": "Richmond Hill",
+    "role": "town",
+    "population": "16,633 (2020)",
+    "note": "Bryan County town on the Ogeechee River; its population grew by almost 80% between 2010 and 2020."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Forsyth Park and the historic squares",
+    "kind": "urban",
+    "season": "year-round; best October to April",
+    "note": "Walking paths under live oaks, a large fountain and a fragrant garden, with the shaded squares of the historic district a flat, slow walk away."
+   },
+   {
+    "label": "Fort Pulaski National Monument",
+    "kind": "historic",
+    "season": "autumn to spring",
+    "note": "Brick fort on Cockspur Island between Savannah and Tybee, where the Union Army's rifled cannon proved brick fortifications obsolete in 1862; hiking, biking and birdwatching."
+   },
+   {
+    "label": "Wormsloe State Historic Site",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A 2.4 km avenue lined with live oaks leads to the tabby ruins of Noble Jones's fortified colonial house on the Isle of Hope."
+   },
+   {
+    "label": "Skidaway Island State Park",
+    "kind": "trail",
+    "season": "autumn to spring",
+    "note": "Trails through maritime forest and beside salt marsh to a boardwalk and observation tower on the Intracoastal Waterway."
+   },
+   {
+    "label": "Savannah National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "winter for waterfowl",
+    "note": "Tidal freshwater marsh and bottomland forest along the river; the 7 km Laurel Hill Wildlife Drive is the main attraction for wildlife viewing, and the alligator is a featured species."
+   },
+   {
+    "label": "Bonaventure Cemetery",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Rural cemetery established in 1846 on a bluff above the Wilmington River, southeast of downtown."
+   },
+   {
+    "label": "Tybee Island beach and lighthouse",
+    "kind": "water",
+    "season": "late spring to early autumn",
+    "note": "Open Atlantic beach at the river mouth; the base of the lighthouse dates from 1773 and its upper section from 1867."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Tybee Island (barrier beach at the river mouth)",
+    "note": "Open to the ocean rather than set back on the river bluff, so the sea breeze arrives first and so does the surge; the tide gauge at neighbouring Fort Pulaski recorded its highest storm tide to that date during Hurricane Matthew in 2016."
+   },
+   {
+    "placeId": "charleston-sc",
+    "label": "Charleston, South Carolina (up the coast)",
+    "note": "On the harbour's edge rather than upriver, Charleston has cooler summer afternoons (about 30°C against 33°C) and warmer nights, but more hurricane landfalls: 17 in Charleston County against 6 in Chatham County between 1851 and 2018."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Savannah feels like a city built to live in the shade. On a bluff above the Savannah River, about 32 km upriver from the Atlantic, live oaks and Spanish moss shelter its squares through long, steamy summers, when July afternoons near 33°C give way to sea-breeze thunderstorms and June to August brings the wettest stretch of a roughly 1,270 mm year; winters are short and mild, with January nights near 5°C.",
+  "seasons": {
+   "winter": "The live oaks keep their leaves, so the squares stay green all winter. Afternoons run near 18°C and nights near 6°C, with frost on about 14 nights.",
+   "spring": "Spring warms quickly, from afternoons near 22°C in March to 29°C in May, 26°C on average. The St. Patrick's Day parade in mid-March is one of the largest in the country.",
+   "summer": "Hot and thick, about 33°C by day and 23°C at night. Thunderstorms are frequent but brief, often building along the sea breeze in the afternoon, and the shade of the oaks matters.",
+   "autumn": "Most tropical cyclone landfalls in the area have come in August and September. Autumn afternoons average 26°C, easing to about 21°C by November, when rainfall is at its lowest."
+  },
+  "travelerFit": "People come to walk the historic squares, see the riverfront and Bonaventure Cemetery, and spend a day on the beach at Tybee Island.",
+  "residentFit": "A port, university and tourism city. It suits people who love old architecture and shade and can accept long, humid summers.",
+  "texture": "Low marsh country floods easily. Matthew in 2016 and Irma in 2017 produced the two highest storm tides then on record at Fort Pulaski, and the city relies on five canals and several pumping stations against flash flooding."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 — 1 km daily grid, 1996–2025 means (ORNL DAAC)",
+    "kind": "other",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "All temperature, rainfall, frost and warm-night figures."
+   },
+   {
+    "label": "NWS Charleston — Hurricane Matthew, October 2016",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/chs/HurricaneMatthew-Oct2016",
+    "note": "Storm tide at Fort Pulaski."
+   },
+   {
+    "label": "NWS Charleston — Tropical Storm Irma, September 2017",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/chs/TropicalStormIrma-Sep2017",
+    "note": "Storm tide at Fort Pulaski."
+   },
+   {
+    "label": "NWS Charleston — local tropical cyclone history",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/chs/TChistory",
+    "note": "Landfall counts by county, 1851–2018, and notable storms."
+   },
+   {
+    "label": "NWS Charleston — science page (sea breeze)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/chs/science",
+    "note": "Sea-breeze boundary as a trigger for showers and storms; read as a search result."
+   },
+   {
+    "label": "National Park Service — Fort Pulaski: climate change",
+    "kind": "other",
+    "url": "https://www.nps.gov/fopu/learn/nature/climatechange.htm",
+    "note": "Sea-level rise since 1935 and its local causes."
+   },
+   {
+    "label": "National Park Service — Fort Pulaski news release, 14 November 2024",
+    "kind": "other",
+    "url": "https://www.nps.gov/fopu/learn/news/delayedopen14nov24.htm",
+    "note": "Tidal flooding on U.S. Highway 80; read as a search result."
+   },
+   {
+    "label": "National Park Service — Fort Pulaski National Monument",
+    "kind": "other",
+    "url": "https://www.nps.gov/fopu/index.htm"
+   },
+   {
+    "label": "U.S. Fish & Wildlife Service — Savannah National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/savannah"
+   },
+   {
+    "label": "Wikipedia — South Atlantic Bight (Georgia Bight)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Atlantic_Bight",
+    "note": "Tidal range, shelf and storm steering."
+   },
+   {
+    "label": "Wikipedia — Savannah, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "note": "Geography, flooding, hurricane history, 2020 census, founding."
+   },
+   {
+    "label": "Wikipedia — Climate change in Georgia (EPA 2016 summary)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)"
+   },
+   {
+    "label": "Wikipedia — Lower Coastal Plain (Georgia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lower_Coastal_Plain_(Georgia)"
+   },
+   {
+    "label": "Wikipedia — Tybee Island, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tybee_Island,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Pooler, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pooler,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Thunderbolt, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thunderbolt,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Richmond Hill, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Richmond_Hill,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Forsyth Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Forsyth_Park"
+   },
+   {
+    "label": "Wikipedia — Fort Pulaski National Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Pulaski_National_Monument"
+   },
+   {
+    "label": "Wikipedia — Wormsloe Historic Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wormsloe_Historic_Site"
+   },
+   {
+    "label": "Wikipedia — Skidaway Island State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Skidaway_Island_State_Park"
+   },
+   {
+    "label": "Wikipedia — Bonaventure Cemetery",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bonaventure_Cemetery"
+   },
+   {
+    "label": "Wikipedia — 1893 Sea Islands hurricane",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1893_Sea_Islands_hurricane"
+   },
+   {
+    "label": "Wikipedia — Sporobolus alterniflorus (smooth cordgrass)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sporobolus_alterniflorus"
+   },
+   {
+    "label": "Wikipedia — Quercus virginiana (southern live oak)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quercus_virginiana"
+   },
+   {
+    "label": "Wikipedia — Squares of Savannah, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Squares_of_Savannah,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Tomochichi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tomochichi"
+   },
+   {
+    "label": "Wikipedia — First African Baptist Church (Savannah, Georgia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/First_African_Baptist_Church_(Savannah,_Georgia)"
+   },
+   {
+    "label": "Wikipedia — Midnight in the Garden of Good and Evil",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Midnight_in_the_Garden_of_Good_and_Evil"
+   },
+   {
+    "label": "Wikipedia — Juliette Gordon Low",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Juliette_Gordon_Low"
+   },
+   {
+    "label": "Wikipedia — Historic Savannah Foundation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Historic_Savannah_Foundation"
+   },
+   {
+    "label": "Wikipedia — Sherman's March to the Sea",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sherman's_March_to_the_Sea"
+   },
+   {
+    "label": "Wikipedia — Province of Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Province_of_Georgia"
+   },
+   {
+    "label": "Wikipedia — Augusta, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Augusta,_Georgia"
+   },
+   {
+    "label": "University of Georgia Extension — Citrus Fruit for Southern and Coastal Georgia (B 804)",
+    "kind": "other",
+    "url": "https://fieldreport.caes.uga.edu/publications/B804/citrus-fruit-for-southern-and-coastal-georgia/",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "University of Georgia Extension — Home Garden Figs (C 945)",
+    "kind": "other",
+    "url": "https://fieldreport.caes.uga.edu/publications/C945/home-garden-figs/",
+    "note": "Read as a search result."
+   },
+   {
+    "label": "City of Savannah — St. Patrick's Day celebration",
+    "kind": "other",
+    "url": "https://www.savannahga.gov/stpats",
+    "note": "Read as a search result."
+   }
+  ],
+  "confidenceNotes": "Measured: tide and storm-tide figures come from the NOAA gauge at Fort Pulaski as reported by the National Weather Service and National Park Service, and populations are 2020 census counts. Estimated: temperatures, rainfall and frost counts are 1996–2025 means for a 1 km Daymet grid cell, not yet checked against the Savannah airport station, and they cannot show differences between shaded squares, pavement and marsh edge. Editorial: risk levels, scores, garden advice and the fit notes are judgments, not measurements.",
+  "climateChange": {
+   "outlook2050": "More frequent coastal flooding as the sea rises; heavier hurricane rainfall.",
+   "outlook2100": "EPA expects sea level one to four feet higher within a century; parts of Savannah are vulnerable to coastal flooding.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up",
+     "note": "Over nine inches (about 23 cm) of rise at Fort Pulaski since 1935; EPA projects a further 0.3–1.2 m on the Georgia coast over the next century."
+    },
+    {
+     "variable": "High-tide and surge flooding",
+     "direction": "up",
+     "note": "Higher seas lift every storm surge and bring tidal flooding to low roads more often."
+    },
+    {
+     "variable": "Hot days and warm nights",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and more heat-related illness across Georgia."
+    },
+    {
+     "variable": "Hurricane rainfall and wind",
+     "direction": "up",
+     "note": "Rainfall rates and wind speeds in hurricanes are likely to increase as the climate warms; whether recent intensification is a long-term trend is less certain."
+    }
+   ],
+   "resilienceNote": "The city relies on five canals and several pumping stations to limit flash flooding."
+  },
+  "deepSections": [
+   {
+    "id": "bight-tide-and-sea-breeze",
+    "title": "The bight, the tide and the sea breeze",
+    "paragraphs": [
+     "The coast between Cape Fear and Cape Canaveral bends inward in a long, smooth curve called the Georgia Bight, and the Georgia coast lies in the middle of it. The continental shelf here is broad and shallow, with the Gulf Stream far offshore. The shape of the coast influences the tide: the range is only about 0.6 m at Cape Fear and at Miami but reaches roughly 2 to 3 m on the Georgia coast, and the Sea Islands and their marshes line this central stretch of shore.",
+     "From June through September warm, humid air sits over the coast; afternoons average 32–33°C, nights about 22–23°C, and roughly 120 nights a year stay above 20°C. The sea-breeze boundary can trigger showers and storms as it lifts warm, moist air, and nearly half of the year's 1,270 mm falls in those four months. Winter belongs to passing fronts instead: afternoons near 18°C, nights near 6°C, and frost on about 14 nights."
+    ]
+   },
+   {
+    "id": "hurricanes-surge-and-rising-water",
+    "title": "Hurricanes, surge and rising water",
+    "paragraphs": [
+     "Storms moving up the Atlantic coast tend to recurve before they reach Georgia, and National Weather Service records count only six tropical cyclone landfalls in Chatham County between 1851 and 2018. The exceptions set the terms. The Sea Islands hurricane of August 1893 came ashore just south of Savannah as a Category 3 storm and killed an estimated 1,000 to 2,000 people, most of them victims of the storm surge that inundated low-lying areas. Savannah was seldom affected in the twentieth century; Hurricane David in 1979, which came ashore on Sapelo Island as a Category 1 storm, was the notable exception.",
+     "Recent storms have shown that a landfall is not required. Matthew stayed offshore in October 2016 and still drove a storm tide of 3.83 m above mean lower low water at Fort Pulaski, about 1.5 m above normal high tide and the highest recorded there to that date. Irma, weakening to a tropical storm as it moved north through Florida into Georgia in September 2017, produced 3.73 m, then the second highest on record. The baseline is rising under these peaks: the same gauge has recorded over nine inches (about 23 cm) of sea-level rise since 1935, helped by sinking land, and the National Park Service reports that scientists expect at least another 15 cm within fifty years."
+    ]
+   },
+   {
+    "id": "marsh-oaks-and-the-garden-year",
+    "title": "Marsh, live oaks and the garden year",
+    "paragraphs": [
+     "Two plants define the look of the place. Smooth cordgrass covers the low marsh, the zone the tide floods most often, and its yellowish-green flowers turn brown by winter. Southern live oak, native to the southeastern Coastal Plain, holds its leaves nearly all year and drops them just before the new ones open in spring; the large population of live oaks earned Savannah an earlier nickname, the Forest City. Along the river in both Georgia and South Carolina, the Savannah National Wildlife Refuge protects more than 12,000 ha of tidal freshwater marsh and bottomland hardwood forest, set aside in 1927 for wintering waterfowl.",
+     "The calendar that results is long and uneven. About 290 days a year are frost-free, so gardens have a long season and shade matters. The uncomfortable season runs from June through September, when nights average 21°C or warmer and give little relief, and tropical cyclones are most frequent from August through October. On the lowest ground the tide table matters too: tidal flooding along U.S. Highway 80, the road to Fort Pulaski and Tybee Island, has delayed the monument's opening."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Savannah sits on a bluff above a tidal river, with a broad, shallow shelf and the Gulf Stream far offshore. Proximity to the Atlantic keeps temperatures from the extremes of Georgia's interior, while humidity and tropical moisture still define summer. The shape of the coast also sets the tide: the range on the Georgia coast reaches roughly 2–3 m, the largest in the bight. Winters are mild. Storms moving up the coast usually recurve before reaching Georgia, but the shape of the coastline raises the surge risk when one does come close.",
+  "immersive": "Spanish moss moves when the sea breeze finally arrives, usually after a still, wet morning. Summer afternoons near 33 °C feel slower under the oaks than on open pavement. Night holds the day’s moisture. Winter can be shirt-sleeve and then frosty; about 14 nights a year reach freezing. You smell marsh mud at low tide and diesel from the port. Squares break the grid into rooms of shade. Thunderstorms and the odd tropical system are the price of that long growing season. Tybee’s beach is saltier and windier; downtown is a humid garden with ships at the end of the street.",
+  "feel": "Savannah feels like a city in a slow, romantic dream. Its historic heart is a grid of leafy squares shaded by live oaks draped in Spanish moss, lined with antebellum mansions, churches and cobblestone lanes running down to the river. The climate is warm and humid for much of the year, with long, sultry summers and short, mild winters. Hurricanes and high tides are the price of its beauty.",
+  "seasons": {
+   "winter": "Mild and often sunny — afternoons near 18°C, nights around 6°C, with the occasional cold snap. Frost comes on about 14 nights a year, and snow is a rare event. The live oaks keep their leaves, and the squares are quiet and green.",
+   "spring": "Afternoons warm from about 22°C in March to 29°C in May. St. Patrick's Day brings one of the largest parades in the country, and nights climb from about 9°C in March to 18°C by May as the warm season returns.",
+   "summer": "Hot, humid and stormy — afternoons near 33°C, nights around 23°C, and frequent but brief afternoon thunderstorms. Half of the year's rain falls from June through September. People slow down, and the shade of the oaks is precious.",
+   "autumn": "Warm, then easier — August and September have brought most of the area's tropical cyclone landfalls, but by October afternoons ease to about 26°C and nights to about 15°C. November is the driest month, and the live oaks stay green."
+  },
+  "travelerFit": "Visitors come for the leafy squares of the historic district, Spanish moss and antebellum mansions, the riverfront, ghost tours, Low Country cooking, the art school's galleries and the beaches of Tybee Island.",
+  "residentFit": "It suits artists, students, retirees and port and hospitality workers who love the history and the mild winters, and who can manage hot, humid summers, hurricanes and rising flood risk.",
+  "contrasts": [
+   {
+    "label": "Tybee Island (≈29 km E)",
+    "note": "A barrier island open to the ocean at the mouth of the Savannah River; Fort Pulaski next door recorded its highest storm tide to that date during Hurricane Matthew in 2016."
+   },
+   {
+    "label": "Augusta (upriver, on the fall line)",
+    "note": "About halfway up the Savannah River on the fall line, away from the ocean that keeps Savannah from the temperature extremes of Georgia's interior."
+   }
+  ],
+  "history": [
+   "On 22 December 1864, General William Tecumseh Sherman, at the end of his March to the Sea across Georgia, telegraphed President Lincoln: \"I beg to present you as a Christmas gift the City of Savannah, with one hundred and fifty heavy guns and plenty of ammunition and about twenty-five thousand bales of cotton.\" Confederate troops had left across the river, and the mayor, Richard Arnold, rode out to offer the city's surrender without resistance. That peaceful surrender saved Savannah from destruction.",
+   "On 12 February 1733 the British general James Oglethorpe landed at Yamacraw Bluff above the Savannah River with 113 settlers from the ship Anne to found the colony of Georgia. Tomochichi and the Yamacraw greeted them, and the trader Mary Musgrove often served as interpreter. The town was laid out in wards, each a square with eight surrounding blocks. Georgia was meant as a buffer against Spanish Florida and a haven for debtors and the worthy poor; its charter prohibited slavery, but the ban was lifted by 1751.",
+   "Savannah was a prosperous seaport through the nineteenth century, and cotton became its dominant export. In March 1912 Juliette Gordon Low, a Savannah native, formed the first two American Girl Guides patrols here, registering 18 girls; they became the Girl Scouts in 1915. In 1955 seven women founded the Historic Savannah Foundation after a funeral home planned to tear down the Isaiah Davenport House for a parking lot. John Berendt's 1994 book Midnight in the Garden of Good and Evil brought a surge of visitors. The port is now the fourth-largest in North America for container traffic."
+  ],
+  "deepTitle": "Squares and moss",
+  "deep": [
+   "Oglethorpe's plan divided the town into wards, each with a central square surrounded by four residential blocks and four civic blocks. More squares were added in the late 18th and 19th centuries, and by 1851 there were 24. Three were demolished or altered beyond recognition in the 20th century; Ellis Square was reclaimed in 2010, bringing the total to today's 22.",
+   "Tomochichi, the Yamacraw chief, travelled to England with Oglethorpe and met King George II at Kensington Palace on 1 August 1734. When he died in 1739 the colony gave him a public funeral with Oglethorpe as one of the pallbearers, and he was buried in what is now Wright Square. A large granite boulder was installed there as his monument in 1899.",
+   "First African Baptist Church grew from a congregation founded in 1773 and is one of the oldest African-American Baptist congregations in the United States. Its sanctuary, completed in 1859, was built by free African Americans and slaves. Holes in the sanctuary floor form a pattern and were air holes for escaped slaves hiding beneath it on the Underground Railroad. Participants in the early civil rights movement in Savannah held weekly meetings at the church.",
+   "Midnight in the Garden of Good and Evil follows Jim Williams, an antiques dealer who shot his employee Danny Hansford and faced four murder trials, the last ending in acquittal. The book spent 216 weeks on the New York Times best-seller list, and two years after its release Savannah was seeing a 46% increase in tourism."
+  ]
+ },
+ "hero": {
+  "file": "Savannah GA USA Forsyth Park fountain.jpg",
+  "alt": "Live oaks and the fountain in Savannah's Forsyth Park"
+ },
+ "verification": {
+  "checkedOn": "2026-12-02",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons near 33°C, nights near 23°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 33.4, lowC 23.2; summer meanHighC 32.7, meanLowC 22.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July and August are the wettest months of a year that totals about 1270 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Jul 162.1, Aug 180.6; annual precipMm 1272.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons near 18°C and frost on about 14 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 17.6; annual frostDays 13.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Spring afternoons average about 26°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet seasonal spring meanHighC 25.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 32 km upriver from the Atlantic",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "Savannah lies on the Savannah River, approximately 20 mi (32 km) upriver from the Atlantic Ocean.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "High tides already reach some roads",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/fopu/learn/news/delayedopen14nov24.htm",
+    "quote": "Due to projected tidal flooding along U.S. Highway 80, Fort Pulaski National Monument will delay opening",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Ground barely above sea level; surge and flooding are the main risks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "Savannah is prone to flooding due to abundant rainfall, an elevation just above sea level, and the shape of the coastline, which poses a greater surge risk during hurricanes.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Tidal range on the Georgia coast reaches roughly 2–3 m, the largest in the bight",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Atlantic_Bight",
+    "quote": "Tidal ranges are only 2 feet (0.61 m) at the extremes of the bight ... but reach 6 to 10 feet (1.8 to 3.0 m) along the Georgia coast",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Wide, shallow shelf separates the coast from the Gulf Stream",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Atlantic_Bight",
+    "quote": "The bight is fairly shallow with the continental shelf extending far offshore except off south Florida and North Carolina.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Hurricanes usually recurve before reaching Georgia",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Atlantic_Bight",
+    "quote": "except in Northern Florida and Georgia where seasonal steering patterns usually cause storms to recurve before encountering land in these areas",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The nearby Atlantic keeps temperatures from the extremes of inland Georgia",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "Due to its proximity to the Atlantic coast, Savannah rarely experiences temperatures as extreme as those in Georgia's interior.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Sea breeze helps set off thunderstorms",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/science",
+    "quote": "its boundary can trigger showers and storms as warm, moist air is lifted ahead of the cooler marine air",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Lower Coastal Plain: barrier islands, marshes, swampy lowlands, low terraces, wetter soils; includes Chatham County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lower_Coastal_Plain_(Georgia)",
+    "quote": "containing barrier islands, marshes, and swampy lowlands, as well as flat plains and low terraces ... lower in elevation with less relief and wetter soils",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "UGA Extension: satsuma gives the most consistent crops with least cold protection",
+    "verdict": "supported",
+    "sourceUrl": "https://fieldreport.caes.uga.edu/publications/B804/citrus-fruit-for-southern-and-coastal-georgia/",
+    "quote": "It will withstand colder temperatures, produce more consistent crops over a longer period of time and requires less cold protection than other types of sweet citrus.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Figs do well in most of Georgia outside the mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://fieldreport.caes.uga.edu/publications/C945/home-garden-figs/",
+    "quote": "figs will do well in most parts of Georgia except the mountainous areas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 290 frost-free days; January nights near 5°C; summer afternoons near 33°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays 293; Jan lowC 4.5; Jul highC 33.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Five canals and several pumping stations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "The city currently uses five canals. In addition, several pumping stations have been built to help reduce the effects of flash flooding.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 15 afternoons pass 35°C and roughly 120 nights stay above 20°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual daysAbove35C 14.6; nightsAbove20C 119.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Matthew 2016, Irma 2017 and Debby 2024 brought surge, wind or flooding rain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/TChistory",
+    "quote": "2024 Aug 4-9 Debby ... Prolonged heavy rainfall across southeast Georgia",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Irma brought surge and near-hurricane gusts to coastal southeast Georgia",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/TropicalStormIrma-Sep2017",
+    "quote": "The storm brought significant storm surge inundation and wind gusts near hurricane-force to coastal areas of southeast Georgia and southeast South Carolina",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Fort Pulaski gauge has risen over nine inches (about 23 cm) since 1935",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/fopu/learn/nature/climatechange.htm",
+    "quote": "Sea levels at Fort Pulaski have risen over nine inches since 1935",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Matthew set a record storm tide at Fort Pulaski in 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/HurricaneMatthew-Oct2016",
+    "quote": "12.56 feet Mean Lower Low Water (MLLW) / ~5.1 feet Mean Higher High Water (MHHW) ... at Fort Pulaski, GA, which was the highest level recorded to date",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Savannah: 147,780 (2020); county seat of Chatham County; oldest city in Georgia, established 1733",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "county seat of Chatham County, Georgia ... Established in 1733 on the Savannah River, it is the oldest city in the state ... population of 147,780 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "claim": "One of the busiest container ports in North America",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "The Port of Savannah grew to become North America's fourth-largest port for shipping container traffic.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Tybee Island: 3,114 (2020); barrier island; Georgia's easternmost point; near the river mouth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tybee_Island,_Georgia",
+    "quote": "As of the 2020 census, Tybee Island had 3,114 residents ... The island is Georgia's easternmost point.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Pooler: 25,711 (2020); northwest of Savannah along I-95 and I-16; Gulfstream near the airport just outside limits",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pooler,_Georgia",
+    "quote": "Pooler had a population of 25,711. Pooler is located northwest of Savannah along Interstates 95 and 16 ... Just outside Pooler's limits is Gulfstream Aerospace",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "claim": "Fast-growing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pooler,_Georgia",
+    "quote": "Pooler is one of Georgia's fastest-growing cities.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Thunderbolt: 2,556 (2020); on the tidal Wilmington River, part of the Intracoastal Waterway; shrimp-trawler docks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunderbolt,_Georgia",
+    "quote": "western shore of the Wilmington River (a tidal river that is part of the U.S. Intracoastal Waterway) ... scores of docks for shrimping trawlers",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Richmond Hill: 16,633 (2020), almost 80% up on 2010; Bryan County; Ogeechee River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Richmond_Hill,_Georgia",
+    "quote": "The population was 16,633 at the 2020 U.S. census, an increase of almost 80% from the 2010 population of 9,281.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Forsyth Park: walking paths, large fountain, fragrant garden",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forsyth_Park",
+    "quote": "It contains walking paths, a children's play area, a Fragrant Garden for the blind, a large fountain",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Fort Pulaski on Cockspur Island between Savannah and Tybee; rifled cannon made brick forts obsolete, 1862",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Pulaski_National_Monument",
+    "quote": "located on Cockspur Island between Savannah and Tybee Island ... successfully tested rifled cannons in 1862, the success of which rendered brick fortifications obsolete",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Hiking, biking and birdwatching",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/fopu/index.htm",
+    "quote": "Explore Fort Pulaski's exciting activities! Hiking, biking, birdwatching, fishing, and more!",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "Wormsloe: 2.4 km live-oak avenue; tabby ruins of Noble Jones's fortified house; Isle of Hope",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wormsloe_Historic_Site",
+    "quote": "a 1.5-mile (2.4 km) dirt road lined with southern live oaks, the ruins of a small house with fortified walls built of tabby",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Skidaway Island State Park trails, boardwalk, observation tower, Intracoastal Waterway",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Skidaway_Island_State_Park",
+    "quote": "Trails wind through maritime forest and past salt marsh, leading to a boardwalk and observation tower.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Savannah NWR: tidal freshwater marsh, bottomland forest; 7 km Laurel Hill Wildlife Drive; alligator featured",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/savannah",
+    "quote": "This 4.5 mile auto-tour is open 7 days a week ... Featured Species American Alligator",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "Bonaventure: rural cemetery est. 1846 on a bluff of the Wilmington River, southeast of downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bonaventure_Cemetery",
+    "quote": "Bonaventure Cemetery is a rural cemetery located on a scenic bluff of the Wilmington River, southeast of downtown Savannah",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "claim": "Tybee lighthouse base from 1773, upper section 1867",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tybee_Island,_Georgia",
+    "quote": "built in 1773, still stands as the bottom 60 feet (18 m) of the present lighthouse. The top 94 feet (29 m) of the current lighthouse were added in 1867.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Charleston summer afternoons about 30°C against 33°C, warmer nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "charleston-sc summer meanHighC 30.3, meanLowC 24.6; savannah-ga summer meanHighC 32.7, meanLowC 22.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "17 landfalls in Charleston County against 6 in Chatham County, 1851–2018",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/TChistory",
+    "quote": "17 TCs made landfall in Charleston County, SC, 9 in Beaufort County, SC, 6 in Chatham County, GA",
+    "via": "page"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July afternoons near 33°C; June–August wettest; ~1,270 mm; January nights near 5°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul highC 33.4; summer precipMm 489.2; annual precipMm 1272.2; Jan lowC 4.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 18°C, nights near 6°C, frost on about 14 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 17.6, meanLowC 5.7; frostDays 13.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Live oaks keep their leaves through winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quercus_virginiana",
+    "quote": "live oaks retain their leaves nearly year-round ... Live oaks drop their leaves immediately before new leaves emerge in the spring",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons from 22°C in March to 29°C in May, 26°C on average",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 21.9, May 29.3; spring meanHighC 25.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "St. Patrick's Day parade is one of the largest in the country",
+    "verdict": "supported",
+    "sourceUrl": "https://www.savannahga.gov/stpats",
+    "quote": "one of the largest in America, right behind New York City and Chicago",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "About 33°C by day and 23°C at night; frequent but brief thunderstorms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "hot and humid summers with frequent (but brief) thunderstorms that develop in the warm and tropical air masses",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Most landfalls in August and September",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/TChistory",
+    "quote": "Most landfalls occurred in August (12) and September (12)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Autumn afternoons average 26°C, about 21°C by November, the driest month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "autumn meanHighC 25.9; Nov highC 21.4; Nov precipMm 63.3 (lowest month)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Matthew and Irma produced the two highest storm tides then on record at Fort Pulaski",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/TropicalStormIrma-Sep2017",
+    "quote": "12.24 feet Mean Lower Low Water (MLLW) ... at Fort Pulaski, GA, which at the time was the second highest level on record",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Georgia Bight runs from Cape Fear to Cape Canaveral; Sea Islands along its central shore",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Atlantic_Bight",
+    "quote": "the coast from Cape Fear in North Carolina to Cape Canaveral in Florida forms a fairly smooth curve known as the Georgia Bight",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "June–September: afternoons 32–33°C, nights 22–23°C; nearly half of 1,270 mm falls in those months",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Jun 146.5 + Jul 162.1 + Aug 180.6 + Sep 123.4 = 612.6 of 1272.2; summer meanHighC 32.7, meanLowC 22.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "1893 Sea Islands hurricane: landfall just south of Savannah as a Category 3",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/TChistory",
+    "quote": "Landfall just south of Savannah, GA on August 28 as a very large Cat 3 hurricane with peak winds near 115 mph",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Killed an estimated 1,000 to 2,000, mostly by storm surge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1893_Sea_Islands_hurricane",
+    "quote": "the storm killed an estimated 1,000–2,000 people, mostly from storm surge that inundated the low-lying areas",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Seldom affected in the 20th century; David 1979 the exception, landfall on Sapelo Island as Cat 1",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/TChistory",
+    "quote": "1979 Sep 4-5 David Landfall on Sapelo Island, GA as a Cat 1 hurricane with winds ~90 mph",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Matthew stayed offshore of Georgia; 3.83 m MLLW, about 1.5 m above normal high tide",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/HurricaneMatthew-Oct2016",
+    "quote": "weakening to a Category 2 hurricane off the Georgia coast and then eventually making landfall around Cape Romain, South Carolina ... 12.56 feet ... ~5.1 feet MHHW",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Irma moved north through Florida into Georgia while weakening; 3.73 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/TropicalStormIrma-Sep2017",
+    "quote": "moved north over the Florida peninsula while weakening to a tropical storm before moving into Georgia ... 12.24 feet Mean Lower Low Water",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Subsidence contributes; at least 15 cm more expected within fifty years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/fopu/learn/nature/climatechange.htm",
+    "quote": "includes subsidence ... scientists expect coastal Georgia to experience at least six inches of sea level rise within the next 50 years",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Smooth cordgrass grows in the low marsh; flowers turn brown by winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sporobolus_alterniflorus",
+    "quote": "The flowers are a yellowish-green, turning brown by the winter ... grows in low marsh (frequently inundated by the tide)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Forest City nickname from the live oaks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "An earlier nickname was \"the Forest City\", in reference to the large population of live oak trees that flourish in the Savannah area.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Refuge: more than 12,000 ha, established 1927 for wintering waterfowl, in Georgia and South Carolina",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/savannah",
+    "quote": "established in 1927 as a sanctuary for migratory birds, most notably wintering waterfowl ... encompasses over 30,000 acres",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "About 290 frost-free days; June–September nights 21°C or warmer",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 293; lowC Jun 21.6, Jul 23.2, Aug 23, Sep 20.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Tropical cyclones most frequent August through October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/chs/TChistory",
+    "quote": "Most TCs occurred during the typically busier period in the Atlantic basin from August through October",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "claim": "EPA: a further 0.3–1.2 m over the next century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)",
+    "quote": "Sea levels are expected to rise one to four feet in the next century as the oceans and atmosphere continue to warm",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "claim": "Higher seas lift storm surge and bring more frequent flooding",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)",
+    "quote": "coastal homes and infrastructure will flood more often as sea level rises, because storm surges will become higher as well",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "claim": "Higher temperatures and more heat-related illness",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)",
+    "quote": "The temperature changes will increase the risk of heat stroke and other heat-related illnesses.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "claim": "Hurricane rainfall rates and wind speeds likely to increase",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)",
+    "quote": "hurricane wind speeds and rainfall rates are likely to increase as the climate continues to warm",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Parts of Savannah vulnerable to coastal flooding",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)",
+    "quote": "Parts of Savannah and Brunswick are vulnerable to coastal flooding, which is likely to become more severe as sea level rises.",
+    "via": "page"
+   },
+   {
+    "field": "history.seasons.winter",
+    "claim": "Mild and sunny winters; snow rare",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "Winters in Savannah are mild and sunny ... Savannah records only a few days of freezing temperatures each year, and snowfall is rare.",
+    "via": "page"
+   },
+   {
+    "field": "history.seasons.spring",
+    "claim": "Nights from about 9°C in March to 18°C in May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lowC Mar 9.4, May 17.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.seasons.summer",
+    "claim": "Half of annual rain falls June through September",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "half of Savannah's annual precipitation falls from June through September",
+    "via": "page"
+   },
+   {
+    "field": "history.seasons.autumn",
+    "claim": "October afternoons about 26°C, nights about 15°C; November driest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Oct highC 26.2, lowC 14.9; Nov precipMm 63.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.contrasts[0]",
+    "claim": "Tybee Island about 29 km east of Savannah",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tybee_Island,_Georgia",
+    "quote": "a city and a barrier island in Chatham County, Georgia, 18 miles (29 km) east of Savannah",
+    "via": "page"
+   },
+   {
+    "field": "history.contrasts[1]",
+    "claim": "Augusta is about halfway up the Savannah River on the fall line",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Augusta,_Georgia",
+    "quote": "Augusta is located about halfway up the Savannah River on the fall line",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Sherman's 22 December 1864 telegram; mayor Arnold offered surrender without resistance",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sherman's_March_to_the_Sea",
+    "quote": "I beg to present you as a Christmas gift the City of Savannah, with one hundred and fifty heavy guns and plenty of ammunition",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Peaceful surrender saved the city from destruction",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "local authorities negotiated a peaceful surrender to save Savannah from destruction",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "12 February 1733: Oglethorpe and 113 settlers at Yamacraw Bluff; Tomochichi; Mary Musgrove interpreter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "On February 12, 1733, British general James Oglethorpe and 113 settlers from the ship Anne landed at Yamacraw Bluff and were greeted by Tomochichi",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Buffer against Spanish Florida; charter prohibited slavery; ban lifted by 1751",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Province_of_Georgia",
+    "quote": "the colony's charter prohibited slavery. The ban on slavery was lifted by 1751 and the colony became a royal colony by 1752",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "March 1912: Low formed first two American Girl Guides patrols, 18 girls; Girl Scouts from 1915",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juliette_Gordon_Low",
+    "quote": "in March 1912, Low formed the first two American Girl Guides patrols, registering 18 girls",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Historic Savannah Foundation founded 1955 by seven women after the Davenport House threat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Historic_Savannah_Foundation",
+    "quote": "a funeral home was set to purchase the Isaiah Davenport House in Columbia Square and tear it down for a parking lot",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Cotton became the dominant commodity; prosperous nineteenth-century seaport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "growing cotton, which became the dominant commodity after the American Revolution",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "24 squares by 1851; 22 today after Ellis Square was reclaimed in 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Squares_of_Savannah,_Georgia",
+    "quote": "by 1851 there were 24 squares in the city ... In 2010, Ellis Square was reclaimed, bringing the total to today's 22.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Tomochichi met George II on 1 August 1734; died 1739; Oglethorpe a pallbearer; granite boulder 1899",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tomochichi",
+    "quote": "He met King George II at Kensington Palace on August 1, 1734 ... with Oglethorpe serving as one of the six pallbearers",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "First African Baptist: congregation from 1773; sanctuary completed 1859 by free and enslaved members; air holes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/First_African_Baptist_Church_(Savannah,_Georgia)",
+    "quote": "It was built in the 1850s (completed in 1859) by both free African Americans and slaves ... These were air holes for escaped slaves",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Four murder trials ending in acquittal; 216 weeks on the best-seller list; 46% tourism increase",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Midnight_in_the_Garden_of_Good_and_Evil",
+    "quote": "Hansford's death resulted in four murder trials, with the final one ending in acquittal ... a New York Times Best-Seller for 216 weeks",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "Estuarine port on the Savannah River near the Georgia Bight — broad shelf and warm Gulf Stream eddies offshore.",
+    "now": "Estuarine port on the Savannah River, about 32 km upriver from the Atlantic, on the Georgia Bight — a broad, shallow shelf with the Gulf Stream far offshore.",
+    "why": "'Warm Gulf Stream eddies offshore' has no source; the bight page says the shelf extends far offshore and the Gulf Stream forms the bight's eastern boundary."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Savannah sits on a low bluff above the Savannah River, about 30 km inland from the Atlantic, laid out around shaded squares under live oaks. Summer is long, hot and humid, with afternoons near 33°C, nights near 23°C and a thunderstorm on many afternoons. July and August are the wettest months of a year that totals about 1270 mm. Winter is mild, with afternoons near 18°C and frost on about 14 nights. Spring comes early, with azaleas in March. The marshes and tidal creeks around the city are barely above sea level. Storm surge and flooding from hurricanes are the main risks, and high tides already reach some roads.",
+    "now": "Savannah sits on a low bluff above the Savannah River, about 32 km upriver from the Atlantic, laid out around shaded squares under live oaks. Summer is long, hot and humid, with afternoons near 33°C, nights near 23°C and a thunderstorm on many afternoons. July and August are the wettest months of a year that totals about 1270 mm. Winter is mild, with afternoons near 18°C and frost on about 14 nights. Spring comes early, with azaleas in March. The marshes and tidal creeks around the city are barely above sea level. Storm surge and flooding from hurricanes are the main risks, and high tides already reach some roads.",
+    "why": "Source gives 20 mi (32 km) upriver."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Savannah sits about 30 km up a tidal river at the innermost curve of the Georgia Bight, where a wide, shallow continental shelf separates the coast from the Gulf Stream. The concave shoreline amplifies the tide, so the range on the Georgia coast reaches roughly 2–3 m, the largest in the bight, and salt marsh floods and drains twice a day. The nearby Atlantic keeps temperatures from the extremes of inland Georgia, and on summer afternoons the sea breeze pushes inland and helps set off thunderstorms. Hurricanes steered up the coast usually recurve offshore before reaching Georgia, so direct landfalls are uncommon, but the same shallow, funnel-shaped coast raises the surge when a storm does come close.",
+    "now": "Savannah sits about 32 km up a tidal river near the middle of the Georgia Bight, where a wide, shallow continental shelf separates the coast from the Gulf Stream. The concave shoreline amplifies the tide, so the range on the Georgia coast reaches roughly 2–3 m, the largest in the bight, and salt marsh floods and drains twice a day. The nearby Atlantic keeps temperatures from the extremes of inland Georgia, and on summer afternoons the sea breeze pushes inland and helps set off thunderstorms. Hurricanes steered up the coast usually recurve offshore before reaching Georgia, so direct landfalls are uncommon, but the same shallow, funnel-shaped coast raises the surge when a storm does come close.",
+    "why": "Source gives 32 km; it places the Georgia coast 'in the middle of the bight', not at an 'innermost curve'."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Savannah sits about 32 km up a tidal river near the middle of the Georgia Bight, where a wide, shallow continental shelf separates the coast from the Gulf Stream. The concave shoreline amplifies the tide, so the range on the Georgia coast reaches roughly 2–3 m, the largest in the bight, and salt marsh floods and drains twice a day. The nearby Atlantic keeps temperatures from the extremes of inland Georgia, and on summer afternoons the sea breeze pushes inland and helps set off thunderstorms. Hurricanes steered up the coast usually recurve offshore before reaching Georgia, so direct landfalls are uncommon, but the same shallow, funnel-shaped coast raises the surge when a storm does come close.",
+    "now": "Savannah sits about 32 km up a tidal river near the middle of the Georgia Bight, where a wide, shallow continental shelf separates the coast from the Gulf Stream. The shape of the coast influences the tide: the range on the Georgia coast reaches roughly 2–3 m, the largest in the bight, and salt marsh floods and drains twice a day. The nearby Atlantic keeps temperatures from the extremes of inland Georgia, and on summer afternoons the sea breeze pushes inland and helps set off thunderstorms. Hurricanes steered up the coast usually recurve offshore before reaching Georgia, so direct landfalls are uncommon, but the same shallow, funnel-shaped coast raises the surge when a storm does come close.",
+    "why": "Source says only that the shape of the coast influences tide height."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Savannah sits about 32 km up a tidal river near the middle of the Georgia Bight, where a wide, shallow continental shelf separates the coast from the Gulf Stream. The shape of the coast influences the tide: the range on the Georgia coast reaches roughly 2–3 m, the largest in the bight, and salt marsh floods and drains twice a day. The nearby Atlantic keeps temperatures from the extremes of inland Georgia, and on summer afternoons the sea breeze pushes inland and helps set off thunderstorms. Hurricanes steered up the coast usually recurve offshore before reaching Georgia, so direct landfalls are uncommon, but the same shallow, funnel-shaped coast raises the surge when a storm does come close.",
+    "now": "Savannah sits about 32 km up a tidal river near the middle of the Georgia Bight, where a wide, shallow continental shelf separates the coast from the Gulf Stream. The shape of the coast influences the tide: the range on the Georgia coast reaches roughly 2–3 m, the largest in the bight, and salt marsh floods and drains twice a day. The nearby Atlantic keeps temperatures from the extremes of inland Georgia, and on summer afternoons the sea breeze pushes inland and helps set off thunderstorms. Hurricanes steered up the coast usually recurve offshore before reaching Georgia, so direct landfalls are uncommon, but the shape of the coastline raises the surge risk when a storm does come close.",
+    "why": "Source wording is 'the shape of the coastline, which poses a greater surge risk'; 'funnel-shaped' not stated."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Chatham County lies on Georgia's Lower Coastal Plain: low marine terraces of acid sand with a seasonally high water table, grading to tidal-marsh mud along the creeks. Drainage, not fertility, is usually the limit on low lots.",
+    "now": "Chatham County lies in Georgia's Lower Coastal Plain, the lowest part of the state's coastal plain: barrier islands, marshes and swampy lowlands with flat plains and low terraces, and wetter soils than the Upper Coastal Plain. On low lots drainage is the first thing to check.",
+    "why": "'Acid sand with a seasonally high water table' rested on an unopened soil-series page; rewritten to what the Lower Coastal Plain page states."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Figs and muscadine grapes suit the Coastal Plain, and satsuma is the citrus that University of Georgia Extension finds most reliable, though it still needs cover on the coldest nights.",
+    "now": "University of Georgia Extension names satsuma as the citrus that gives the most consistent crops in southern and coastal Georgia with the least cold protection, and says figs do well in most of the state outside the mountains.",
+    "why": "Muscadine claim had no source that could be confirmed; satsuma and fig claims restated to the Extension wording."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "About 290 frost-free days allow two vegetable seasons, cool crops through winter and warm crops in spring, before midsummer heat and humidity slow most plantings.",
+    "now": "About 290 frost-free days and mild winters, with January nights near 5°C, give vegetables a long season; summer afternoons near 33°C are the harder stretch for most plantings.",
+    "why": "'Two vegetable seasons' planting advice had no source; kept only data-sheet figures."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Low ground, heavy summer downpours and high tides combine; the city drains through canals and pumping stations, and rain at high tide clears slowly.",
+    "now": "Abundant rainfall, ground just above sea level and the shape of the coast make the city flood-prone; it drains through five canals and several pumping stations.",
+    "why": "'Rain at high tide clears slowly' unsourced; rewritten to the Savannah page's flooding statement."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "The Fort Pulaski tide gauge has risen more than 23 cm since 1935, and Matthew set a record storm tide there in 2016.",
+    "now": "The Fort Pulaski tide gauge has risen over nine inches (about 23 cm) since 1935, and Matthew set a record storm tide there in 2016.",
+    "why": "NPS says 'over nine inches' (22.9 cm); 'more than 23 cm' overstated it."
+   },
+   {
+    "field": "place.settlementsWithinZone.2.note",
+    "was": "Fast-growing suburb northwest of the city where Interstates 95 and 16 cross, close to the airport and its aerospace plant.",
+    "now": "Fast-growing suburb northwest of the city along Interstates 95 and 16, close to the airport and the Gulfstream Aerospace plant just outside the city limits.",
+    "why": "Source says 'along Interstates 95 and 16', not that they cross in Pooler."
+   },
+   {
+    "field": "place.settlementsWithinZone.3.note",
+    "was": "Small town on the tidal Wilmington River, part of the Intracoastal Waterway, with docks for shrimp trawlers.",
+    "now": "Small town on the tidal Wilmington River, part of the Intracoastal Waterway, with scores of docks for shrimp trawlers.",
+    "why": "Aligned to source wording."
+   },
+   {
+    "field": "place.thingsToDo.1.note",
+    "was": "Brick fort on Cockspur Island between Savannah and Tybee, where Union rifled cannon made masonry forts obsolete in 1862; trails for walking, cycling and birdwatching.",
+    "now": "Brick fort on Cockspur Island between Savannah and Tybee, where the Union Army's rifled cannon proved brick fortifications obsolete in 1862; hiking, biking and birdwatching.",
+    "why": "Aligned to source wording (brick fortifications; NPS lists hiking, biking, birdwatching)."
+   },
+   {
+    "field": "place.thingsToDo.4.note",
+    "was": "Tidal freshwater marsh and bottomland forest along the river; the 7 km Laurel Hill Wildlife Drive is the main route for seeing alligators and wintering waterfowl.",
+    "now": "Tidal freshwater marsh and bottomland forest along the river; the 7 km Laurel Hill Wildlife Drive is the main attraction for wildlife viewing, and the alligator is a featured species.",
+    "why": "FWS page does not say waterfowl are seen from the drive; restated."
+   },
+   {
+    "field": "place.thingsToDo.5.note",
+    "was": "Nineteenth-century rural cemetery on a bluff above the Wilmington River, southeast of downtown.",
+    "now": "Rural cemetery established in 1846 on a bluff above the Wilmington River, southeast of downtown.",
+    "why": "Made specific to the source date."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Savannah feels like a city built to live in the shade. On a bluff above the Savannah River, about 30 km upriver from the Atlantic, live oaks and Spanish moss shelter its squares through long, steamy summers, when July afternoons near 33°C give way to sea-breeze thunderstorms and June to August brings the wettest stretch of a roughly 1,270 mm year; winters are short and mild, with January nights near 5°C.",
+    "now": "Savannah feels like a city built to live in the shade. On a bluff above the Savannah River, about 32 km upriver from the Atlantic, live oaks and Spanish moss shelter its squares through long, steamy summers, when July afternoons near 33°C give way to sea-breeze thunderstorms and June to August brings the wettest stretch of a roughly 1,270 mm year; winters are short and mild, with January nights near 5°C.",
+    "why": "Source gives 32 km."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "The squares stay green all winter. Afternoons run near 18°C and nights near 6°C, and freezes are brief.",
+    "now": "The live oaks keep their leaves, so the squares stay green all winter. Afternoons run near 18°C and nights near 6°C, with frost on about 14 nights.",
+    "why": "'Freezes are brief' is not supported by the data sheet (coldest night of an average year is -5°C)."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Azaleas bloom in March, in time for the St. Patrick's Day parade. Afternoons average 26°C, and pollen coats the cars.",
+    "now": "Spring warms quickly, from afternoons near 22°C in March to 29°C in May, 26°C on average. The St. Patrick's Day parade in mid-March is one of the largest in the country.",
+    "why": "March azalea timing and 'pollen coats the cars' had no confirmable source."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Hot and thick, about 33°C by day and 23°C at night. Thunderstorms arrive on the sea breeze in mid-afternoon, and the shade of the oaks matters.",
+    "now": "Hot and thick, about 33°C by day and 23°C at night. Thunderstorms are frequent but brief, often building along the sea breeze in the afternoon, and the shade of the oaks matters.",
+    "why": "Wikipedia says 'frequent (but brief) thunderstorms'; NWS Charleston says the sea-breeze boundary can trigger storms; 'mid-afternoon arrival' not stated."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Hurricane season peaks in September. By late October the air dries, afternoons average 26°C for the season, and the marsh grass turns gold.",
+    "now": "Most tropical cyclone landfalls in the area have come in August and September. Autumn afternoons average 26°C, easing to about 21°C by November, when rainfall is at its lowest.",
+    "why": "'By late October the air dries' contradicts the data sheet (October humidity 74.6% against 74.5% in August); 'marsh grass turns gold' unsourced."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Low marsh country floods easily. Matthew in 2016 and Irma in 2017 both pushed surge onto Tybee and the lowlands, and heavy rain at high tide floods streets.",
+    "now": "Low marsh country floods easily. Matthew in 2016 and Irma in 2017 produced the two highest storm tides then on record at Fort Pulaski, and the city relies on five canals and several pumping stations against flash flooding.",
+    "why": "'Surge onto Tybee and the lowlands' and 'rain at high tide floods streets' were not stated by the sources; restated to NWS and Savannah-page facts."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "Higher nuisance flooding; wetter storms.",
+    "now": "More frequent coastal flooding as the sea rises; heavier hurricane rainfall.",
+    "why": "Restated to the EPA summary ('flood more often as sea level rises'; rainfall rates likely to increase)."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0.note",
+    "was": "More than 23 cm of rise at Fort Pulaski since 1935; EPA projects a further 0.3–1.2 m on the Georgia coast over the next century.",
+    "now": "Over nine inches (about 23 cm) of rise at Fort Pulaski since 1935; EPA projects a further 0.3–1.2 m on the Georgia coast over the next century.",
+    "why": "NPS says over nine inches."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.3.note",
+    "was": "Rainfall rates and wind speeds in hurricanes are likely to increase as the ocean warms; changes in frequency are less certain.",
+    "now": "Rainfall rates and wind speeds in hurricanes are likely to increase as the climate warms; whether recent intensification is a long-term trend is less certain.",
+    "why": "Aligned to the EPA wording quoted on the page."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "The coast between Cape Fear and Cape Canaveral bends inward in a long, smooth curve called the Georgia Bight, and Savannah sits near its innermost point. The continental shelf here is broad and shallow, with the Gulf Stream far offshore. That shape concentrates the tide: the range is only about 0.6 m at Cape Fear and at Miami but reaches roughly 2 to 3 m on the Georgia coast, which is why so much of the land between the city and the ocean is salt marsh threaded by tidal creeks.",
+    "now": "The coast between Cape Fear and Cape Canaveral bends inward in a long, smooth curve called the Georgia Bight, and the Georgia coast lies in the middle of it. The continental shelf here is broad and shallow, with the Gulf Stream far offshore. That shape concentrates the tide: the range is only about 0.6 m at Cape Fear and at Miami but reaches roughly 2 to 3 m on the Georgia coast, which is why so much of the land between the city and the ocean is salt marsh threaded by tidal creeks.",
+    "why": "Source places the Georgia coast in the middle of the bight."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "The coast between Cape Fear and Cape Canaveral bends inward in a long, smooth curve called the Georgia Bight, and the Georgia coast lies in the middle of it. The continental shelf here is broad and shallow, with the Gulf Stream far offshore. That shape concentrates the tide: the range is only about 0.6 m at Cape Fear and at Miami but reaches roughly 2 to 3 m on the Georgia coast, which is why so much of the land between the city and the ocean is salt marsh threaded by tidal creeks.",
+    "now": "The coast between Cape Fear and Cape Canaveral bends inward in a long, smooth curve called the Georgia Bight, and the Georgia coast lies in the middle of it. The continental shelf here is broad and shallow, with the Gulf Stream far offshore. The shape of the coast influences the tide: the range is only about 0.6 m at Cape Fear and at Miami but reaches roughly 2 to 3 m on the Georgia coast, which is why so much of the land between the city and the ocean is salt marsh threaded by tidal creeks.",
+    "why": "Source says the shape 'influences the height of the tides'."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "The coast between Cape Fear and Cape Canaveral bends inward in a long, smooth curve called the Georgia Bight, and the Georgia coast lies in the middle of it. The continental shelf here is broad and shallow, with the Gulf Stream far offshore. The shape of the coast influences the tide: the range is only about 0.6 m at Cape Fear and at Miami but reaches roughly 2 to 3 m on the Georgia coast, which is why so much of the land between the city and the ocean is salt marsh threaded by tidal creeks.",
+    "now": "The coast between Cape Fear and Cape Canaveral bends inward in a long, smooth curve called the Georgia Bight, and the Georgia coast lies in the middle of it. The continental shelf here is broad and shallow, with the Gulf Stream far offshore. The shape of the coast influences the tide: the range is only about 0.6 m at Cape Fear and at Miami but reaches roughly 2 to 3 m on the Georgia coast, and the Sea Islands and their marshes line this central stretch of shore.",
+    "why": "Causal link between tide range and marsh extent is not in the source."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "The air follows the water. From June through September warm, humid air sits over the coast; afternoons average 32–33°C, nights about 22–23°C, and roughly 120 nights a year stay above 20°C. On many afternoons the sea breeze moves inland and thunderstorms build along it, so nearly half of the year's 1,270 mm falls in those four months. Winter belongs to passing fronts instead: afternoons near 18°C, nights near 6°C, and frost on about 14 nights, rarely for long.",
+    "now": "From June through September warm, humid air sits over the coast; afternoons average 32–33°C, nights about 22–23°C, and roughly 120 nights a year stay above 20°C. On many afternoons the sea breeze moves inland and thunderstorms build along it, so nearly half of the year's 1,270 mm falls in those four months. Winter belongs to passing fronts instead: afternoons near 18°C, nights near 6°C, and frost on about 14 nights, rarely for long.",
+    "why": "Unsupported flourish removed."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "From June through September warm, humid air sits over the coast; afternoons average 32–33°C, nights about 22–23°C, and roughly 120 nights a year stay above 20°C. On many afternoons the sea breeze moves inland and thunderstorms build along it, so nearly half of the year's 1,270 mm falls in those four months. Winter belongs to passing fronts instead: afternoons near 18°C, nights near 6°C, and frost on about 14 nights, rarely for long.",
+    "now": "From June through September warm, humid air sits over the coast; afternoons average 32–33°C, nights about 22–23°C, and roughly 120 nights a year stay above 20°C. The sea-breeze boundary can trigger showers and storms as it lifts warm, moist air, and nearly half of the year's 1,270 mm falls in those four months. Winter belongs to passing fronts instead: afternoons near 18°C, nights near 6°C, and frost on about 14 nights, rarely for long.",
+    "why": "Restated to the NWS Charleston description of the sea breeze."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "From June through September warm, humid air sits over the coast; afternoons average 32–33°C, nights about 22–23°C, and roughly 120 nights a year stay above 20°C. The sea-breeze boundary can trigger showers and storms as it lifts warm, moist air, and nearly half of the year's 1,270 mm falls in those four months. Winter belongs to passing fronts instead: afternoons near 18°C, nights near 6°C, and frost on about 14 nights, rarely for long.",
+    "now": "From June through September warm, humid air sits over the coast; afternoons average 32–33°C, nights about 22–23°C, and roughly 120 nights a year stay above 20°C. The sea-breeze boundary can trigger showers and storms as it lifts warm, moist air, and nearly half of the year's 1,270 mm falls in those four months. Winter belongs to passing fronts instead: afternoons near 18°C, nights near 6°C, and frost on about 14 nights.",
+    "why": "'Rarely for long' is not in the data sheet."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "Storms moving up the Atlantic coast tend to recurve before they reach Georgia, and National Weather Service records count only six tropical cyclone landfalls in Chatham County between 1851 and 2018. The exceptions set the terms. The Sea Islands hurricane of August 1893 came ashore just south of Savannah as a Category 3 storm and killed an estimated 1,000 to 2,000 people, most of them drowned by the surge on the low islands. The twentieth century was far quieter; Hurricane David in 1979 was the notable visitor.",
+    "now": "Storms moving up the Atlantic coast tend to recurve before they reach Georgia, and National Weather Service records count only six tropical cyclone landfalls in Chatham County between 1851 and 2018. The exceptions set the terms. The Sea Islands hurricane of August 1893 came ashore just south of Savannah as a Category 3 storm and killed an estimated 1,000 to 2,000 people, most of them victims of the storm surge that inundated low-lying areas. The twentieth century was far quieter; Hurricane David in 1979 was the notable visitor.",
+    "why": "Aligned to source wording."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "Storms moving up the Atlantic coast tend to recurve before they reach Georgia, and National Weather Service records count only six tropical cyclone landfalls in Chatham County between 1851 and 2018. The exceptions set the terms. The Sea Islands hurricane of August 1893 came ashore just south of Savannah as a Category 3 storm and killed an estimated 1,000 to 2,000 people, most of them victims of the storm surge that inundated low-lying areas. The twentieth century was far quieter; Hurricane David in 1979 was the notable visitor.",
+    "now": "Storms moving up the Atlantic coast tend to recurve before they reach Georgia, and National Weather Service records count only six tropical cyclone landfalls in Chatham County between 1851 and 2018. The exceptions set the terms. The Sea Islands hurricane of August 1893 came ashore just south of Savannah as a Category 3 storm and killed an estimated 1,000 to 2,000 people, most of them victims of the storm surge that inundated low-lying areas. Savannah was seldom affected in the twentieth century; Hurricane David in 1979, which came ashore on Sapelo Island as a Category 1 storm, was the notable exception.",
+    "why": "Aligned to source; added NWS landfall detail."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "Recent storms have shown that a landfall is not required. Matthew stayed offshore in October 2016 and still drove a storm tide of 3.83 m above mean lower low water at Fort Pulaski, about 1.5 m above normal high tide and the highest recorded there to that date. Irma, a weakening tropical storm far to the west in September 2017, produced 3.73 m. The baseline is rising under these peaks: the same gauge has recorded more than 23 cm of sea-level rise since 1935, helped by sinking land, and the National Park Service expects at least another 15 cm within fifty years.",
+    "now": "Recent storms have shown that a landfall is not required. Matthew stayed offshore in October 2016 and still drove a storm tide of 3.83 m above mean lower low water at Fort Pulaski, about 1.5 m above normal high tide and the highest recorded there to that date. Irma, weakening to a tropical storm as it moved north through Florida into Georgia in September 2017, produced 3.73 m, then the second highest on record. The baseline is rising under these peaks: the same gauge has recorded more than 23 cm of sea-level rise since 1935, helped by sinking land, and the National Park Service expects at least another 15 cm within fifty years.",
+    "why": "NWS does not say 'far to the west'; it says Irma moved north over the Florida peninsula into Georgia."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "Recent storms have shown that a landfall is not required. Matthew stayed offshore in October 2016 and still drove a storm tide of 3.83 m above mean lower low water at Fort Pulaski, about 1.5 m above normal high tide and the highest recorded there to that date. Irma, weakening to a tropical storm as it moved north through Florida into Georgia in September 2017, produced 3.73 m, then the second highest on record. The baseline is rising under these peaks: the same gauge has recorded more than 23 cm of sea-level rise since 1935, helped by sinking land, and the National Park Service expects at least another 15 cm within fifty years.",
+    "now": "Recent storms have shown that a landfall is not required. Matthew stayed offshore in October 2016 and still drove a storm tide of 3.83 m above mean lower low water at Fort Pulaski, about 1.5 m above normal high tide and the highest recorded there to that date. Irma, weakening to a tropical storm as it moved north through Florida into Georgia in September 2017, produced 3.73 m, then the second highest on record. The baseline is rising under these peaks: the same gauge has recorded over nine inches (about 23 cm) of sea-level rise since 1935, helped by sinking land, and the National Park Service reports that scientists expect at least another 15 cm within fifty years.",
+    "why": "NPS says 'over nine inches' and attributes the projection to scientists."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "Two plants define the look of the place. Smooth cordgrass covers the low marsh, the zone the tide floods most often, and turns from green to brown by winter. Southern live oak, native to the southeastern Coastal Plain, holds its leaves nearly all year and drops them just before the new ones open in spring; the trees were once plentiful enough to earn Savannah the nickname the Forest City. Just north of the city, the Savannah National Wildlife Refuge protects more than 12,000 ha of tidal freshwater marsh and bottomland hardwood forest, set aside in 1927 for wintering waterfowl.",
+    "now": "Two plants define the look of the place. Smooth cordgrass covers the low marsh, the zone the tide floods most often, and its yellowish-green flowers turn brown by winter. Southern live oak, native to the southeastern Coastal Plain, holds its leaves nearly all year and drops them just before the new ones open in spring; the trees were once plentiful enough to earn Savannah the nickname the Forest City. Just north of the city, the Savannah National Wildlife Refuge protects more than 12,000 ha of tidal freshwater marsh and bottomland hardwood forest, set aside in 1927 for wintering waterfowl.",
+    "why": "Source says the flowers, not the whole marsh, turn brown."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "Two plants define the look of the place. Smooth cordgrass covers the low marsh, the zone the tide floods most often, and its yellowish-green flowers turn brown by winter. Southern live oak, native to the southeastern Coastal Plain, holds its leaves nearly all year and drops them just before the new ones open in spring; the trees were once plentiful enough to earn Savannah the nickname the Forest City. Just north of the city, the Savannah National Wildlife Refuge protects more than 12,000 ha of tidal freshwater marsh and bottomland hardwood forest, set aside in 1927 for wintering waterfowl.",
+    "now": "Two plants define the look of the place. Smooth cordgrass covers the low marsh, the zone the tide floods most often, and its yellowish-green flowers turn brown by winter. Southern live oak, native to the southeastern Coastal Plain, holds its leaves nearly all year and drops them just before the new ones open in spring; the large population of live oaks earned Savannah an earlier nickname, the Forest City. Along the river in both Georgia and South Carolina, the Savannah National Wildlife Refuge protects more than 12,000 ha of tidal freshwater marsh and bottomland hardwood forest, set aside in 1927 for wintering waterfowl.",
+    "why": "Aligned to source; FWS places the refuge in both states, not 'just north of the city'."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "The calendar that results is long and uneven. About 290 days a year are frost-free, so gardens grow through winter and shade trees matter more than sun. The uncomfortable season runs from late May through September, when warm nights give little relief, and tropical cyclones are most frequent from August through October. Daily life adjusts in ordinary ways: errands move to the morning, air-conditioning is a necessity rather than a comfort, and on low streets near the marsh the tide table matters as much as the forecast.",
+    "now": "The calendar that results is long and uneven. About 290 days a year are frost-free, so gardens have a long season and shade matters. The uncomfortable season runs from June through September, when nights average 21°C or warmer and give little relief, and tropical cyclones are most frequent from August through October. On the lowest ground the tide table matters too: tidal flooding along U.S. Highway 80, the road to Fort Pulaski and Tybee Island, has delayed the monument's opening.",
+    "why": "Lifestyle claims (errands, air-conditioning) had no source; May nights average 17.7°C so the warm-night season starts in June; added a sourced tidal-flooding example."
+   },
+   {
+    "field": "history.why",
+    "was": "Savannah sits on a bluff above an estuary, with a broad shelf and warm Gulf Stream water offshore. Sea breezes and a live-oak canopy take the edge off inland Georgia heat, while humidity and tropical moisture still define summer. Winters are mild with occasional fronts. The Georgia Bight’s curve keeps most recurving cyclones offshore, but its shallow shelf raises the surge when one does come close; surge and river flooding share the low wards. It is a maritime Cfa, not Atlanta’s interior version of the same letters.",
+    "now": "Savannah sits on a bluff above a tidal river, with a broad, shallow shelf and the Gulf Stream far offshore. Proximity to the Atlantic keeps temperatures from the extremes of Georgia's interior, while humidity and tropical moisture still define summer. Winters are mild. Storms moving up the coast usually recurve before reaching Georgia, but the shape of the coastline raises the surge risk when one does come close.",
+    "why": "Removed unsupported phrases ('surge and river flooding share the low wards', comparison with Atlanta, live-oak canopy cooling) and restated to the sources."
+   },
+   {
+    "field": "history.immersive",
+    "was": "Spanish moss moves when the sea breeze finally arrives, usually after a still, wet morning. Summer afternoons near 33 °C feel slower under oaks than they do on the asphalt of the industrial east. Night holds the day’s moisture. Winter can be shirt-sleeve and then frosty; about 14 nights a year reach freezing. You smell marsh mud at low tide and diesel from the port. Squares break the grid into rooms of shade. Thunderstorms and the odd tropical system are the price of that long growing season. Tybee’s beach is saltier and windier; downtown is a humid garden with ships at the end of the street.",
+    "now": "Spanish moss moves when the sea breeze finally arrives, usually after a still, wet morning. Summer afternoons near 33 °C feel slower under the oaks than on open pavement. Night holds the day’s moisture. Winter can be shirt-sleeve and then frosty; about 14 nights a year reach freezing. You smell marsh mud at low tide and diesel from the port. Squares break the grid into rooms of shade. Thunderstorms and the odd tropical system are the price of that long growing season. Tybee’s beach is saltier and windier; downtown is a humid garden with ships at the end of the street.",
+    "why": "'Industrial east' unsourced."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "Mild and pleasant — afternoons near 18°C, nights around 6°C, and many sunny, crisp days with the occasional cold snap. Frost visits a few times a season, and snow is a rare event. Camellias bloom in the gardens, and the squares are quiet and green.",
+    "now": "Mild and often sunny — afternoons near 18°C, nights around 6°C, with the occasional cold snap. Frost comes on about 14 nights a year, and snow is a rare event. The live oaks keep their leaves, and the squares are quiet and green.",
+    "why": "Camellia claim unsourced; frost count set to the data sheet."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "Savannah's glory — afternoons warming from about 22°C in March to 30°C by late May, azaleas exploding into colour in March, followed by dogwoods, wisteria and magnolias. St. Patrick's Day brings one of the largest parades in the country, and the humidity gradually returns by May.",
+    "now": "Afternoons warm from about 22°C in March to 29°C in May. St. Patrick's Day brings one of the largest parades in the country, and nights climb from about 9°C in March to 18°C by May as the warm season returns.",
+    "why": "Bloom sequence (azaleas, dogwoods, wisteria, magnolias) had no confirmable source; May high is 29.3°C."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "Hot, humid and stormy — afternoons near 33°C, nights around 23°C, and almost daily afternoon thunderstorms that cool the streets briefly. The sea breeze helps near Tybee Island. People slow down, and the shade of the oaks and the river breeze are precious.",
+    "now": "Hot, humid and stormy — afternoons near 33°C, nights around 23°C, and frequent but brief afternoon thunderstorms. Half of the year's rain falls from June through September. People slow down, and the shade of the oaks is precious.",
+    "why": "'Almost daily' thunderstorms and sea-breeze relief at Tybee were not stated by a source."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "Warm then lovely — August and September are the peak of hurricane season, but by October the humidity drops, afternoons ease to about 26°C, and the city enjoys some of its most comfortable weather. The marshes turn gold, and the oak leaves stay green.",
+    "now": "Warm, then easier — August and September have brought most of the area's tropical cyclone landfalls, but by October afternoons ease to about 26°C and nights to about 15°C. November is the driest month, and the live oaks stay green.",
+    "why": "'Humidity drops by October' contradicts the data sheet; 'marshes turn gold' unsourced."
+   },
+   {
+    "field": "history.contrasts.0",
+    "was": {
+     "label": "Tybee Island (≈25 km E)",
+     "note": "Out on the beach, ocean breezes keep summer afternoons a few degrees cooler, but the island takes the full force of Atlantic storms."
+    },
+    "now": {
+     "label": "Tybee Island (≈29 km E)",
+     "note": "A barrier island open to the ocean at the mouth of the Savannah River; Fort Pulaski next door recorded its highest storm tide to that date during Hurricane Matthew in 2016."
+    },
+    "why": "Source gives 18 miles (29 km) east; 'a few degrees cooler' had no station or grid source."
+   },
+   {
+    "field": "history.contrasts.1",
+    "was": {
+     "label": "Augusta (≈200 km NW, inland)",
+     "note": "Up the Savannah River at the fall line, summer afternoons run a couple of degrees hotter, and winter nights are colder."
+    },
+    "now": {
+     "label": "Augusta (upriver, on the fall line)",
+     "note": "About halfway up the Savannah River on the fall line, away from the ocean that keeps Savannah from the temperature extremes of Georgia's interior."
+    },
+    "why": "Distance (≈200 km) and 'a couple of degrees hotter' had no source; the atlas has no climate record for Augusta."
+   },
+   {
+    "field": "history.history.0",
+    "was": "On 22 December 1864, General William Tecumseh Sherman, whose army had just completed its devastating March to the Sea across Georgia, sent a telegram to President Lincoln: I beg to present you as a Christmas gift the City of Savannah, with 150 heavy guns and plenty of ammunition, also about 25,000 bales of cotton. The city's mayor had surrendered without a fight, and Sherman, charmed by its beauty, spared it the destruction he had inflicted on Atlanta. Savannah's elegant squares and mansions survived the war almost untouched, and they are the reason it is one of the most beautiful cities in America today.",
+    "now": "On 22 December 1864, General William Tecumseh Sherman, at the end of his March to the Sea across Georgia, telegraphed President Lincoln: \"I beg to present you as a Christmas gift the City of Savannah, with one hundred and fifty heavy guns and plenty of ammunition and about twenty-five thousand bales of cotton.\" Confederate troops had left across the river, and the mayor, Richard Arnold, rode out to offer the city's surrender without resistance. That peaceful surrender saved Savannah from destruction.",
+    "why": "'Sherman, charmed by its beauty, spared it' and 'the reason it is one of the most beautiful cities in America' are unsupported; quotation set to the sourced text."
+   },
+   {
+    "field": "history.history.1",
+    "was": "In February 1733 the English general James Oglethorpe landed on a bluff above the Savannah River with about 120 colonists to found the colony of Georgia. The Yamacraw people and their leader, Tomochichi, welcomed them, and a woman of Creek and English descent, Mary Musgrove, served as interpreter. Oglethorpe laid out the town as a grid of wards, each built around a public square, a plan that is still admired by city planners. Georgia was intended as a buffer against Spanish Florida and a refuge for the poor, and at first it banned slavery, but the ban was lifted in 1751, and rice and cotton plantations spread along the coast.",
+    "now": "On 12 February 1733 the British general James Oglethorpe landed at Yamacraw Bluff above the Savannah River with 113 settlers from the ship Anne to found the colony of Georgia. Tomochichi and the Yamacraw greeted them, and the trader Mary Musgrove often served as interpreter. The town was laid out in wards, each a square with eight surrounding blocks. Georgia was meant as a buffer against Spanish Florida and a haven for debtors and the worthy poor; its charter prohibited slavery, but the ban was lifted by 1751.",
+    "why": "Source gives 113 settlers, not 'about 120'; Musgrove's descent, 'admired by city planners' and 'rice and cotton plantations spread along the coast' were not in the sources read."
+   },
+   {
+    "field": "history.history.2",
+    "was": "Savannah grew into a busy port shipping cotton and timber. In 1912 Juliette Gordon Low, a Savannah native, gathered eighteen girls in her hometown to found the Girl Scouts of America. In the 1950s, when the city was tearing down its old buildings for parking lots, seven women formed the Historic Savannah Foundation to save the Davenport House from demolition, starting one of the most successful preservation movements in the country. John Berendt's 1994 book Midnight in the Garden of Good and Evil, about a murder in one of Savannah's mansions, made the city a tourist magnet. Its port is now one of the busiest container ports in the United States.",
+    "now": "Savannah was a prosperous seaport through the nineteenth century, and cotton became its dominant export. In March 1912 Juliette Gordon Low, a Savannah native, formed the first two American Girl Guides patrols here, registering 18 girls; they became the Girl Scouts in 1915. In 1955 seven women founded the Historic Savannah Foundation after a funeral home planned to tear down the Isaiah Davenport House for a parking lot. John Berendt's 1994 book Midnight in the Garden of Good and Evil brought a surge of visitors. The port is now the fourth-largest in North America for container traffic.",
+    "why": "Low founded Girl Guides patrols (renamed Girl Scouts in 1915), not 'the Girl Scouts of America' in 1912; timber exports and 'one of the most successful preservation movements' unsourced."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "Oglethorpe's plan for Savannah divided the town into wards, each with a central square surrounded by lots for houses and public buildings. As the city grew, more wards were added, and eventually there were 24 squares, of which 22 survive. The squares, shaded by live oaks and filled with monuments and fountains, give the city its distinctive, walkable character.",
+    "now": "Oglethorpe's plan divided the town into wards, each with a central square surrounded by four residential blocks and four civic blocks. More squares were added in the late 18th and 19th centuries, and by 1851 there were 24. Three were demolished or altered beyond recognition in the 20th century; Ellis Square was reclaimed in 2010, bringing the total to today's 22.",
+    "why": "Restated to the Squares of Savannah page (24 by 1851; 22 today after Ellis Square was reclaimed, rather than '22 survive')."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "Tomochichi, the Yamacraw leader, became a close ally of Oglethorpe and travelled with him to London in 1734, where he met King George II. When he died in 1739, Oglethorpe served as a pallbearer, and he was buried in one of Savannah's squares. A granite boulder now marks his grave in Wright Square.",
+    "now": "Tomochichi, the Yamacraw chief, travelled to England with Oglethorpe and met King George II at Kensington Palace on 1 August 1734. When he died in 1739 the colony gave him a public funeral with Oglethorpe as one of the pallbearers, and he was buried in what is now Wright Square. A large granite boulder was installed there as his monument in 1899.",
+    "why": "The boulder is a monument set southeast of the original grave marker, not a marker on the grave itself."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "The First African Baptist Church, organised in the 1770s, is one of the oldest Black congregations in North America. Its building, completed in 1859 by enslaved and free Black members, has holes drilled in the floor in a pattern that may have provided air to people hiding beneath it on the Underground Railroad. The church also played a central role in the civil rights movement in Savannah.",
+    "now": "First African Baptist Church grew from a congregation founded in 1773 and is one of the oldest African-American Baptist congregations in the United States. Its sanctuary, completed in 1859, was built by free African Americans and slaves. Holes in the sanctuary floor form a pattern and were air holes for escaped slaves hiding beneath it on the Underground Railroad. Participants in the early civil rights movement in Savannah held weekly meetings at the church.",
+    "why": "'Organised in the 1770s' and 'central role in the civil rights movement' restated to the source (founded 1773, officially organised 1788; weekly meetings)."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "Midnight in the Garden of Good and Evil told the true story of Jim Williams, an antiques dealer who shot his assistant in his mansion, the Mercer House, and was tried four times before being acquitted. The book spent four years on the bestseller list and drew crowds of tourists, who now take tours of the places it describes.",
+    "now": "Midnight in the Garden of Good and Evil follows Jim Williams, an antiques dealer who shot his employee Danny Hansford and faced four murder trials, the last ending in acquittal. The book spent 216 weeks on the New York Times best-seller list, and two years after its release Savannah was seeing a 46% increase in tourism.",
+    "why": "Restated to the source figures (216 weeks; 46% rise in tourism)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Spring comes early, with azaleas in March.",
+    "why": "No openable source for March azalea bloom timing; replaced with data-sheet spring mean high (25.6°C)."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "muscadine grapes suit the Coastal Plain",
+    "why": "Search found no UGA passage stating this; removed."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Azaleas bloom in March; pollen coats the cars.",
+    "why": "No source page could be confirmed for either statement."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "By late October the air dries ... and the marsh grass turns gold.",
+    "why": "Data sheet shows no humidity drop in October; no source for the marsh colour."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Salt intrusion into low groundwater.",
+    "why": "'Salt intrusion into low groundwater' is not on the cited page."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Historic district elevation varies block by block.",
+    "why": "'Historic district elevation varies block by block' has no source."
+   },
+   {
+    "field": "history.immersive",
+    "claim": "a brief freeze that browns the palms; gardenias in April",
+    "why": "Gardenia timing and palm damage had no source."
+   },
+   {
+    "field": "history.feel",
+    "claim": "the scent of jasmine and magnolia hangs in the air in spring",
+    "why": "Unsourced botanical detail."
+   },
+   {
+    "field": "history.seasons.spring",
+    "claim": "azaleas exploding into colour in March, followed by dogwoods, wisteria and magnolias",
+    "why": "No source page confirmed the bloom calendar."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "NOAA U.S. Climate Normals (Savannah Intl) and PRISM normals as sources",
+    "why": "No figure in the text comes from either; climate figures are from the Daymet data sheet."
+   }
+  ]
+ }
+}

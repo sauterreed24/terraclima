@@ -1,0 +1,309 @@
+{
+ "id": "zacatecas-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "zacatecas-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Zacatecas",
+  "municipality": "Zacatecas",
+  "name": "Zacatecas",
+  "lat": 22.7709,
+  "lon": -102.5832,
+  "elevationM": 2440,
+  "reliefContext": "Northern Sierra Madre silver-mining highlands; higher and drier than the Bajío cities.",
+  "biome": "Semi-arid highland / mesquite-acacia steppe",
+  "koppen": "BSk",
+  "archetypes": [
+   "eternal-spring-highland",
+   "high-desert-escape",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "continentality"
+  ],
+  "summaryShort": "Mexico's 'cool' colonial city — at 2440 m, afternoons peak near 27°C before the rains and winter frosts are routine.",
+  "summaryImmersive": "Zacatecas lies at 2440 m in a ravine among dry hills, on the northern part of Mexico's central plateau. It is one of the highest and coolest cities in the country. Afternoons reach only about 19°C in winter and about 27°C in May, the warmest month. Winter nights fall to about 4°C, frost is not unusual, and the wind is cold. Only about 410 mm of rain falls in a year, most of it from June to September. The sky is clear for most of the year and the sun is strong at this height. The city was built from pink stone on the wealth of its silver mines. Drought is the main risk.",
+  "whyDistinct": "Higher interior-highland position produces colder eternal-spring than the Bajío; real frost and dry cold distinguish it.",
+  "climate": {
+   "tempHighC": [
+    18.6,
+    20.4,
+    23.1,
+    25.2,
+    26.2,
+    24.8,
+    22.4,
+    22.1,
+    21.6,
+    21.4,
+    20.6,
+    18.4
+   ],
+   "tempLowC": [
+    2.4,
+    3.8,
+    6.2,
+    9.4,
+    11.6,
+    12.4,
+    11.6,
+    11.1,
+    10.4,
+    7.6,
+    4.8,
+    3.1
+   ],
+   "precipMm": [
+    10,
+    6,
+    4,
+    8,
+    18,
+    62,
+    86,
+    78,
+    64,
+    22,
+    8,
+    10
+   ],
+   "annualPrecipMm": 376,
+   "frostFreeDays": 260,
+   "hardinessZone": "8b equiv."
+  },
+  "soil": {
+   "texture": "Stony calcareous loam",
+   "drainage": "good",
+   "phRange": [
+    7.2,
+    8
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 58,
+   "hardinessZone": "8b equiv.",
+   "growsWell": [
+    "Cold-hardy fruit",
+    "Nopal",
+    "Grapes (at lower elev.)"
+   ],
+   "tricky": [
+    "Heat-tropical crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 74,
+   "microclimateUniqueness": 68,
+   "comfort": 74,
+   "resilience": 50,
+   "growability": 58,
+   "tradeoff": 38
+  },
+  "liveSignals": {
+   "costPressure": 34,
+   "accessFriction": 34,
+   "note": "Cool, walkable, and comparatively affordable for a historic capital, but water stress, thin air-service depth, and winter cold are real daily filters.",
+   "sources": [
+    {
+     "label": "INEGI - Zacatecas municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "Gobierno de Zacatecas - state services",
+     "url": "https://www.zacatecas.gob.mx/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Zacatecas",
+    "role": "hub",
+    "population": "~140,000 city",
+    "note": "Historic core, university life, health services, and the steep daily walking profile all sit at cool highland elevation."
+   },
+   {
+    "name": "Guadalupe",
+    "role": "town",
+    "population": "~200,000",
+    "note": "The practical metro extension with flatter growth, shopping, and warmer exposed edges."
+   },
+   {
+    "name": "Vetagrande",
+    "role": "village",
+    "note": "High, dry mining-country edge useful for reading wind, frost, and road exposure."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Cerro de la Bufa ridge check",
+    "kind": "vista",
+    "season": "dry season",
+    "note": "A fast way to feel the altitude, wind, sun, and basin exposure in one stop."
+   },
+   {
+    "label": "Historic centre night walk",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Cool evenings and stone canyons are the lived comfort signature."
+   },
+   {
+    "label": "Mina El Eden",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The mining layer explains why this dry highland city exists where it does."
+   },
+   {
+    "label": "Guadalupe service loop",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "A practical relocation check for groceries, clinics, traffic, and flatter neighborhoods."
+   }
+  ],
+  "relocationFit": [
+   "historic-city expats"
+  ],
+  "travelFit": [
+   "UNESCO architecture",
+   "silver-mine tourism"
+  ],
+  "whoWouldLove": "Those who want Mexican eternal spring with a colder twist.",
+  "whoMightNot": "Tropical-seeking.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Zacatecas feels like a cool, thin-aired perch above the dry north. Wedged into a ravine beneath the Cerro de la Bufa at about 2,440 m, the city rarely gets hot — May, the warmest month, peaks near 27°C. Winter pairs hard, bright sun with nights near 3°C and occasional frost, and brief summer storms, sometimes with hail, green a semi-arid plateau of mesquite and wind.",
+  "seasons": {
+   "winter": "Hard, bright sun and cold shade. Afternoons reach about 19°C, nights fall to 4°C, and frost is common on clear mornings.",
+   "spring": "The warmest afternoons of the year, near 25°C, come with dry wind and dust off the plateau.",
+   "summer": "Brief afternoon storms, sometimes with hail, bring most of the year's rain. It stays mild: about 25°C by day and 12°C at night.",
+   "autumn": "Once the rains end in early October, the nights turn cold quickly. Afternoons average 22°C."
+  },
+  "travelerFit": "The pink-stone cathedral is the centerpiece, along with the cable car across the ravine to La Bufa, the Edén mine, and a remarkably intact colonial center.",
+  "residentFit": "A state capital of students, officials and miners. It suits people who like cool, dry air and steep streets.",
+  "texture": "Water is scarce on this semi-arid plateau, and drought is tightening it. The altitude takes a few days to get used to."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Zacatecas 1991–2020",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; drought intensifying.",
+   "outlook2100": "Water-constrained.",
+   "keyShifts": [
+    {
+     "variable": "Drought",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation buffers temperature; water is limiting."
+  },
+  "deepSections": [
+   {
+    "id": "zacatecas-cool-highland-feel",
+    "title": "The cool Mexican highland with real frost",
+    "paragraphs": [
+     "Zacatecas is built in a ravine below the Cerro de la Bufa at about 2440 m. The height keeps it cool: summer afternoons average 23 to 26°C, the air is dry, and winter mornings are near 3°C, with frost on some nights. Houses are built of stone and most have no heating, so January feels colder indoors than the numbers suggest.",
+     "The setting is open and windy. The hills around the city are dry grassland and scrub with nopal and few trees, and the wind is strongest in late winter and spring. The sun is strong all year at this height, and the dry air is hard on skin in the cool months."
+    ]
+   },
+   {
+    "id": "zacatecas-service-and-water",
+    "title": "A working city with a short water supply",
+    "paragraphs": [
+     "Zacatecas and the adjoining city of Guadalupe form one urban area with universities, hospitals, supermarkets and museums. The old silver-mining center is a UNESCO World Heritage Site, with steep lanes and a cable car across the ravine to La Bufa. Daily errands are easier than the mining-town look suggests.",
+     "Water is the constraint. The year brings about 410 mm of rain, three quarters of it from June to September, and the city draws on aquifers that are pumped faster than they refill. In some neighborhoods water arrives on a schedule. Ask how often it comes on a given street, and what storage the house has."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "At about 2440 m, this interior mining ravine sits hundreds of metres above Bajío cities and farther from tropical moisture. Summer afternoons often stall in the low 20s °C; winter nights routinely frost, with hard freezes possible. Annual precipitation stays in a semi-arid band, near 400 mm. Continentality and elevation, not a lake or a marine layer, make the cool. Guadalupe’s flatter edge runs a little warmer. The Bufa is a wind and sun instrument as much as a landmark.",
+  "immersive": "Thin air on the cañada is the first fact: stairs cost more, sun bites harder, and shade is a civic resource. Summer does not cook the stone the way Saltillo’s lower desert can; a 25 °C afternoon feels like the ceiling, not a pause before 35. Winter mornings can glaze the cathedral’s pink cantera with frost, and a norther makes the Bufa cruel. Dry-season light is mineral-sharp; the short wet season smells of dust turned to mud in the alleys. Nights are the reason blankets exist in Mexican hotels. You came for silver Baroque. You stay, if you stay, because the highland is genuinely cool.",
+  "feel": "Zacatecas feels like a silver city clinging to the side of a mountain. Its pink-stone cathedral, churches and mansions fill a narrow ravine beneath the rocky crest of the Cerro de la Bufa, at nearly 2,500 m, one of the highest cities in Mexico. The air is thin and dry, the sun intense; summers are mild and stormy, winters cool and frosty, and the surrounding countryside is a high plateau of mesquite, cactus and wind.",
+  "seasons": {
+   "winter": "Cool, dry and frosty — afternoons near 19°C, nights near 4°C and often dipping below freezing, with bright sunshine and occasional cold, windy spells. Snow falls on rare occasions. The plazas are sunny by day and chilly by night.",
+   "spring": "Warm, dry and windy — afternoons climbing to about 27°C by May, with dust storms blowing off the plateau and the countryside parched. It is the warmest time of year, before the rains.",
+   "summer": "Mild and stormy — afternoons near 25°C, nights around 12°C, and afternoon thunderstorms that sweep across the plateau, sometimes with hail. The surrounding fields of beans and maize turn green, and the city's festivals fill the streets.",
+   "autumn": "Cool and clear — afternoons near 22°C, the rains ending in October, and crisp, clear nights. The first frosts arrive in November."
+  },
+  "travelerFit": "Visitors come for the pink-stone cathedral, the cable car to the Cerro de la Bufa, the Mina El Edén silver mine, the mask museum and the history of Pancho Villa's great victory.",
+  "residentFit": "It suits students, professionals and retirees who want a historic city with cool summers and crisp, sunny winters, and who can handle thin air, cold nights and a dry climate.",
+  "contrasts": [
+   {
+    "label": "Aguascalientes (≈120 km S, ≈550 m lower)",
+    "note": "Lower on the plateau, Aguascalientes is several degrees warmer, with milder winter nights."
+   },
+   {
+    "label": "Fresnillo (≈60 km NW)",
+    "note": "Out on the high plain, the mining town of Fresnillo, home to one of the world's largest silver mines, is drier and windier."
+   }
+  ],
+  "history": [
+   "On 23 June 1914, Pancho Villa's Division of the North, the most powerful army of the Mexican Revolution, attacked the federal troops of the dictator Victoriano Huerta, who had fortified the hills around Zacatecas. Villa's artillery pounded the Cerro de la Bufa, and his cavalry and infantry stormed the city from several directions. By evening the federal army had collapsed, and thousands of soldiers were killed, many of them shot as they fled. It was the bloodiest battle of the revolution, and it broke Huerta's regime, which fell within weeks. A museum on the summit of La Bufa now commemorates the battle, and a statue of Villa on horseback looks over the city.",
+   "The Zacatecos, a Chichimec people, lived on the high plains around the mountain the Spanish called La Bufa. In September 1546 a Spanish captain named Juan de Tolosa was shown silver ore at the foot of the mountain, and a rush of prospectors followed. Zacatecas quickly became one of the richest silver cities in the Spanish empire, and its silver was carried south along the Camino Real to Mexico City and across the oceans to Europe and China. The city's wealthy miners built a cathedral with one of the most elaborate Baroque façades in Mexico, completed in 1752, and a maze of churches and mansions in the narrow ravine.",
+   "Zacatecas continued to mine silver through the colonial era and independence, and its mines still produce today. The city has been its state's capital since the 1820s and grew into a university town in the twentieth century, and its historic centre, carved into the mountainside, was declared a UNESCO World Heritage Site in 1993. Today visitors can ride a cable car from one hill to another across the city, explore the tunnels of an old mine, and visit the museums of the brothers Pedro and Rafael Coronel, two painters whose collections of masks and art are among the finest in Mexico."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The Mina El Edén, which operated from the sixteenth century until 1960, runs beneath the city, and visitors can ride a small train into its tunnels to see how silver was mined, often by Indigenous and enslaved workers in terrible conditions. Part of the mine was once turned into a nightclub, deep underground.",
+   "The cathedral of Zacatecas, built of pink stone between 1730 and 1752, is considered one of the finest examples of Mexican Baroque architecture. Its main façade is covered with intricate carvings of saints, angels, flowers and vines — a riot of stone that took more than twenty years to carve.",
+   "The Museo Rafael Coronel, housed in a former Franciscan convent, contains thousands of masks from across Mexico, used in Indigenous dances and festivals, along with puppets and pre-Hispanic pottery. Its founder, the painter Rafael Coronel, was married to Diego Rivera's daughter Ruth.",
+   "Zacatecas's cool, dry climate comes from its height, nearly 2,500 m above sea level, and its location on the high central plateau, far from the sea. It gets less rain than the cities further south, and its winters bring frosts that are rare in most of Mexico."
+  ]
+ },
+ "hero": {
+  "file": "Zacatecas Panoramic View.jpg",
+  "alt": "The cable car gliding over Zacatecas's pink-stone historic centre, Mexico"
+ }
+}

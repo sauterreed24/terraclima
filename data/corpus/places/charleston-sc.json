@@ -1,0 +1,279 @@
+{
+ "id": "charleston-sc",
+ "group": "usa-3",
+ "place": {
+  "id": "charleston-sc",
+  "tier": "C",
+  "country": "USA",
+  "region": "South Carolina",
+  "municipality": "Charleston",
+  "name": "Charleston",
+  "lat": 32.7765,
+  "lon": -79.9311,
+  "elevationM": 3,
+  "reliefContext": "Tidal estuary lowcountry at the meeting of the Ashley and Cooper rivers; Atlantic hurricane coast.",
+  "biome": "Subtropical estuarine / live oak-palmetto",
+  "koppen": "Cfa (humid subtropical)",
+  "archetypes": [
+   "hurricane-coast",
+   "river-valley-moderation",
+   "humidity-refuge"
+  ],
+  "drivers": [
+   "sea-breeze",
+   "hurricane-track",
+   "river-moderation"
+  ],
+  "summaryShort": "A subtropical estuary city where sea-breeze moderates otherwise oppressive summer humidity — and hurricanes define autumn.",
+  "summaryImmersive": "Charleston sits on a low peninsula where the Ashley and Cooper rivers meet the Atlantic. Summer is long, hot and humid, with afternoons near 30°C and nights that stay near 25°C. A sea breeze usually arrives by early afternoon and keeps the city a few degrees cooler than inland South Carolina. Winter is mild, with afternoons near 16°C and only an occasional frost. About 1280 mm of rain falls in a year, most heavily in July and August. Much of the city is barely above high tide, so some streets flood on the highest tides of the year, and hurricanes are the major risk.",
+  "whyDistinct": "Estuarine geometry with tidal exchange combines with Atlantic sea-breeze to moderate otherwise severe low-country summer heat.",
+  "climate": {
+   "tempHighC": [
+    14.4,
+    16.4,
+    20.3,
+    24.3,
+    28.3,
+    31.3,
+    32.9,
+    32.1,
+    29.4,
+    24.9,
+    19.9,
+    15.8
+   ],
+   "tempLowC": [
+    3.9,
+    5.7,
+    9.2,
+    12.9,
+    17.8,
+    21.8,
+    23.4,
+    23.1,
+    20.6,
+    14.3,
+    9.3,
+    5.6
+   ],
+   "precipMm": [
+    92,
+    82,
+    98,
+    78,
+    92,
+    152,
+    180,
+    180,
+    170,
+    94,
+    74,
+    88
+   ],
+   "humidity": [
+    72,
+    70,
+    71,
+    70,
+    74,
+    78,
+    80,
+    82,
+    80,
+    76,
+    74,
+    73
+   ],
+   "sunshinePct": [
+    60,
+    62,
+    66,
+    72,
+    68,
+    62,
+    60,
+    60,
+    58,
+    66,
+    64,
+    58
+   ],
+   "annualPrecipMm": 1380,
+   "frostFreeDays": 270,
+   "hardinessZone": "9a"
+  },
+  "soil": {
+   "texture": "Sandy loam / marsh muck",
+   "drainage": "moderate",
+   "phRange": [
+    5.2,
+    6.2
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 72,
+   "hardinessZone": "9a",
+   "growsWell": [
+    "Figs",
+    "Citrus (marginal)",
+    "Southern vegetables",
+    "Azaleas"
+   ],
+   "tricky": [
+    "Cool-climate crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 8,
+   "microclimateUniqueness": 44,
+   "comfort": 64,
+   "resilience": 32,
+   "growability": 72,
+   "tradeoff": 58
+  },
+  "relocationFit": [
+   "Southern urbanites"
+  ],
+  "travelFit": [
+   "history",
+   "food"
+  ],
+  "whoWouldLove": "Those drawn to gentle Southern coastal culture.",
+  "whoMightNot": "Hurricane- or SLR-averse.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 58,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Charleston",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Charleston feels like a city built by and for the water: on its low peninsula between the Ashley and Cooper rivers, the harbour and the afternoon sea breeze take the edge off long, humid summers, while hurricanes and king tides are the price of the setting.",
+  "seasons": {
+   "winter": "Mild and bright, with afternoons near 16°C and nights near 8°C. Camellias bloom straight through it, and a hard freeze is unusual.",
+   "spring": "The best of the year. Azaleas and wisteria flower in March and April, afternoons run near 23°C, and the heavy humidity has not yet arrived.",
+   "summer": "Hot, wet and heavy: about 30°C by day, 25°C at night, with thunderstorms on many afternoons. The sea breeze off the harbor is the difference between the peninsula and the inland suburbs.",
+   "autumn": "September is still summer, and the peak of hurricane season. October brings the first dry air, afternoons near 25°C, and the highest tides of the year in the streets."
+  },
+  "travelerFit": "People come for the old city: its houses, churches, restaurants and harbor forts, plus the barrier-island beaches. March to May and October to November are the comfortable months.",
+  "residentFit": "It suits people who love a walkable historic city with warm water nearby, and who are prepared for humidity, hurricane planning and streets that flood at high tide.",
+  "texture": "Water is the issue. Much of the peninsula is filled marsh barely above the tide, so heavy rain at high tide floods streets many times a year, and a major hurricane surge is the larger risk behind that."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Charleston Int'l AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/",
+    "note": "Cross-checks the summer-peaked Lowcountry precipitation regime."
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Sea-level rise already pressuring tidal neighborhoods; stronger hurricanes.",
+   "outlook2100": "Major coastal-adaptation challenge.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    },
+    {
+     "variable": "Hurricane intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Cultural and architectural resilience is high; physical exposure is the vulnerability."
+  }
+ },
+ "history": {
+  "why": "Charleston occupies the peninsula where the Ashley and Cooper rivers meet a tidal estuary, a few meters above the Atlantic. Afternoon sea breezes slide up that harbor and knock the edge off Lowcountry heat that inland South Carolina still feels. Tidal exchange keeps winter nights milder than the interior. The same geometry exposes the city to storm surge and to humidity that the breeze cannot erase. Estuarine fetch plus a reliable coastal wind is the mechanism; hurricane track is the risk that organizes architecture, insurance, and memory.",
+  "immersive": "Spartina, palmetto, and a harbor breeze arrive together on the Charleston peninsula: salt in the air by mid-morning, thunderheads over the Atlantic by afternoon, live oaks holding the shade. The Ashley and Cooper are tidal rivers, so the city feels the ocean twice a day even when the wind is light. Summer relief is that sea breeze, not dry air. Winters are gentle enough for camellias; the serious season is hurricane autumn, when the same estuary that moderates heat becomes a surge funnel. Gullah Geechee language and food are as native to this water as the dolphin at the harbor mouth. Elevation is almost none; culture is everything built on top of that fact.",
+  "feel": "Charleston feels like a city steeped in heat, history and salt marsh. Its pastel row houses, church steeples and wrought-iron gates crowd a low peninsula between two rivers, shaded by live oaks draped in Spanish moss, and the sulphurous smell of pluff mud drifts in with every tide. The air is soft and humid for much of the year: summers are long, hot and steamy, broken by thunderstorms, winters are short and mild, and spring and autumn are glorious, with gardens in bloom and long evenings on the piazzas.",
+  "seasons": {
+   "winter": "Mild and often damp — afternoons near 17°C, nights near 6°C, and gentle rain more often than cold, though a few frosty nights each winter can still cover the marshes in white. Camellias bloom in the gardens, the oyster roasts begin, and the low winter light turns the pastel houses of Rainbow Row golden. Snow comes perhaps once a decade, and the city stops when it does.",
+   "spring": "The city's showpiece season — afternoons rising from about 21°C in March to 28°C by late May, azaleas, wisteria and jasmine blooming in the walled gardens, and the Spoleto Festival filling the theatres and churches in late spring. The humidity creeps back by May, along with the first afternoon thunderstorms.",
+   "summer": "Hot, heavy and stormy — afternoons near 32°C, nights that barely fall below 24°C, and humidity that makes the air feel like warm soup. Afternoon thunderstorms roll in off the swamps almost daily, briefly flooding the low streets at high tide. The sea breeze is the saving grace near the harbour and on the islands, and people head for the beaches or the shade of live oaks draped in Spanish moss.",
+   "autumn": "Two seasons in one — August and September are the heart of hurricane season, hot and watchful, with storms sometimes spinning up the coast; then October brings Charleston's finest weather, with afternoons near 25°C, lower humidity, clear blue skies and cool nights. By November the marsh grass turns gold and the shrimp boats are bringing in the last of the season's catch."
+  },
+  "residentFit": "It suits people who love history, food and the Lowcountry water — boaters, chefs, preservationists and retirees — and who accept hot, humid summers, tidal flooding on downtown streets and a real hurricane plan.",
+  "contrasts": [
+   {
+    "label": "Folly Beach & the sea islands (≈15 km S)",
+    "note": "On the barrier islands the ocean breeze trims summer afternoons by a few degrees and keeps winter nights milder than on the inland marshes."
+   },
+   {
+    "label": "Columbia (≈170 km NW)",
+    "note": "Inland in the Midlands, summer afternoons run about 3°C hotter and winter nights are noticeably colder, without the sea breeze to temper either."
+   }
+  ],
+  "history": [
+   "On the night of 17 February 1864, eight Confederate sailors squeezed into an iron tube barely more than a metre high, cranked its propeller by hand, and crept out of Charleston harbour toward the Union warship Housatonic, part of the fleet blockading the city. The H.L. Hunley rammed a torpedo into the ship's side and sank it, becoming the first submarine in history to sink an enemy warship. Then it vanished. Its fate was a mystery for 131 years until divers found it in 1995 buried in sand off Sullivan's Island; it was raised in 2000, and the remains of its crew were buried in Charleston with full honours. Why the Hunley sank, no one knows for sure.",
+   "The Kiawah and other Cusabo peoples welcomed English settlers to the Ashley River in 1670, and by 1680 Charles Town had moved to the peninsula between the Ashley and Cooper rivers. It grew rich on rice, grown in tidal fields by enslaved Africans whose knowledge of rice farming made the Lowcountry one of the wealthiest places in the colonies. As many as two in five of the enslaved Africans brought into British North America may have arrived through its harbour. The Gullah Geechee culture, with its own language and traditions, grew on the sea islands, and resistance never stopped: in 1739 the Stono Rebellion broke out south of the city, and in 1822 a free Black carpenter named Denmark Vesey was hanged for planning an uprising.",
+   "In April 1861 Confederate guns in Charleston fired on Fort Sumter and started the Civil War. A year later an enslaved pilot named Robert Smalls took over the Confederate steamer Planter while its white officers slept ashore, picked up his family and sailed past the forts to the Union fleet; he later served five terms in Congress. After the war the city was poor, and on 31 August 1886 an earthquake wrecked much of it; the iron bolts used to brace damaged buildings are still visible on many houses. Charleston gave its name to the dance craze of the 1920s, and Porgy and Bess grew from a novel set in its alleys. Hurricane Hugo in 1989 and rising seas have tested it since, and in 2015 a gunman killed nine worshippers at Emanuel AME Church, the congregation Vesey had helped to build."
+  ],
+  "deepTitle": "Rice and ruin",
+  "deep": [
+   "Rice cultivation in the Lowcountry depended on a sophisticated system of dikes, canals and floodgates that let planters flood and drain their fields with the tide. Many historians believe the knowledge came from the enslaved people themselves, many of whom were taken from the rice-growing regions of West Africa. The work was brutal, the mortality high, and the wealth it produced built the mansions of the planter elite that line Charleston's streets today.",
+   "Robert Smalls's escape on the Planter in May 1862 was one of the most daring acts of the war. Dressed in the captain's straw hat and imitating his stance, Smalls gave the correct signals as he passed Fort Sumter, then raised a white sheet as he approached the Union ships. He went on to pilot the Planter for the Union navy, bought his former owner's house in Beaufort after the war, and fought for the rights of Black Carolinians in Congress.",
+   "The earthquake of 1886, estimated at around magnitude 7, was the most destructive ever recorded in the southeastern United States. It killed about sixty people and damaged nearly every building in the city. Scientists still study the source fault, which is buried deep beneath the coastal plain, and the city's buildings now follow stricter rules to withstand the next one.",
+   "In 1925 the Charleston writer DuBose Heyward published Porgy, a novel about Black life on a courtyard he called Catfish Row, based on a real alley called Cabbage Row. George Gershwin spent the summer of 1934 on Folly Beach, listening to Gullah music in the churches of nearby James Island, and the opera Porgy and Bess opened in New York the next year. Today Charleston is one of America's most visited cities, and the Gullah Geechee Cultural Heritage Corridor works to protect the culture and land of the descendants of the people who built it."
+  ]
+ },
+ "hero": {
+  "file": "Rainbow Row Charleston July 2024 1.jpg",
+  "alt": "Rainbow Row's pastel houses along Charleston's harbor streets"
+ }
+}

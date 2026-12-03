@@ -1,0 +1,430 @@
+{
+ "id": "loess-hills-ia",
+ "group": "usa-4",
+ "place": {
+  "id": "loess-hills-ia",
+  "tier": "B",
+  "country": "USA",
+  "region": "Iowa",
+  "municipality": "Missouri Valley",
+  "name": "Loess Hills",
+  "lat": 41.556,
+  "lon": -95.8977,
+  "elevationM": 380,
+  "reliefContext": "A ~320 km north–south ridge of wind-deposited loess up to 60 m thick rising ~90 m above the Missouri River floodplain — topography this steep on loess exists in only one other place on Earth (Shaanxi, China).",
+  "biome": "Tallgrass / bluestem prairie mosaic with oak-hickory on north slopes",
+  "koppen": "Dfa",
+  "archetypes": [
+   "driftless-relief",
+   "thermal-belt",
+   "frost-hollow"
+  ],
+  "drivers": [
+   "aspect-slope",
+   "cold-air-drainage",
+   "continentality"
+  ],
+  "summaryShort": "A narrow ribbon of Pleistocene wind-deposited silt forming the sharpest bluffs in the Midwest — a landscape geomorphologists call globally rare.",
+  "summaryImmersive": "The Loess Hills rise abruptly from the Missouri River's flat floodplain like a wrinkled spine running from Sioux City south to the Missouri state line. The loess — silt blown off the dry glacial-outwash plain during the late Pleistocene — piled deep enough here (up to 60 m) that even gentle streams cut astonishingly steep, angular ridges and 'peaks' called catsteps and razor-backs. The result is a topographic anomaly surrounded by flat corn country. South-facing bluff crests host dry-prairie species (yucca, prickly pear) normally found hundreds of kilometers southwest, while cool north-facing coves shelter mesic hardwood forest. The climate is squarely Upper Midwestern continental, but the hills themselves create exaggerated aspect-driven microclimates that are rare at this latitude.",
+  "whyDistinct": "Loess deposits this thick, this steeply dissected, and this linear exist in only two places globally (here and the Loess Plateau of China). The result is a string of dry-prairie refugia in the middle of the rain-soaked Corn Belt — and micro-scale climate contrasts of 4–7°C between adjacent north and south slopes in summer.",
+  "climate": {
+   "tempHighC": [
+    -1.2,
+    2.1,
+    9.8,
+    17.4,
+    23.1,
+    28.6,
+    30.8,
+    29.8,
+    25.4,
+    17.8,
+    8.1,
+    0.8
+   ],
+   "tempLowC": [
+    -11.8,
+    -8.9,
+    -2.8,
+    4.3,
+    11.2,
+    16.8,
+    18.9,
+    17.6,
+    12.1,
+    4.6,
+    -2.8,
+    -9.4
+   ],
+   "precipMm": [
+    20,
+    26,
+    52,
+    82,
+    118,
+    125,
+    108,
+    102,
+    86,
+    58,
+    36,
+    24
+   ],
+   "snowCm": [
+    18,
+    16,
+    20,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    10,
+    18
+   ],
+   "humidity": [
+    72,
+    72,
+    70,
+    68,
+    72,
+    74,
+    75,
+    76,
+    76,
+    72,
+    72,
+    74
+   ],
+   "sunshinePct": [
+    56,
+    58,
+    58,
+    60,
+    60,
+    66,
+    72,
+    70,
+    66,
+    62,
+    52,
+    50
+   ],
+   "annualPrecipMm": 837,
+   "frostFreeDays": 158,
+   "gdd10": 2050,
+   "hardinessZone": "5b",
+   "chillHours": 2200,
+   "diurnalSummerC": 12,
+   "diurnalWinterC": 10
+  },
+  "soil": {
+   "texture": "Ida / Monona loess silt (very deep aeolian silt)",
+   "drainage": "good",
+   "phRange": [
+    6.2,
+    7.8
+   ],
+   "organicMatterPct": [
+    2,
+    4
+   ],
+   "waterHolding": "high",
+   "notes": "Loess is highly erodible when disturbed — the characteristic 'catsteps' (terracettes) are a gravity-sorting response to the substrate. Crop agriculture is limited to footslopes and floodplain; uplands work best as managed prairie."
+  },
+  "growability": {
+   "score": 64,
+   "hardinessZone": "5b",
+   "growsWell": [
+    "Prairie-adapted perennials",
+    "Stone fruit on south-facing slopes",
+    "Vineyards (small)",
+    "Hardy heirloom vegetables"
+   ],
+   "tricky": [
+    "Anything on eroding slopes",
+    "Heavy-duty row crops on upper bluffs"
+   ],
+   "homeGarden": "South-facing slopes give an honest Zone-6 feel and ripen peaches and grapes unusually well for this latitude. North slopes stay cool and moist — good for ferns, hostas, and shade vegetables."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Prescribed prairie fire is welcome; wildfire exposure is low but rising with fuel load on unmanaged slopes."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Missouri River flooding on bottomlands; 2011 and 2019 were major events."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Loess slumps are a recognized hazard on over-steepened bluffs."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 10,
+    "summerHighDeltaC": 2,
+    "winterLowDeltaC": -2,
+    "precipDeltaPct": -5,
+    "note": "Ridge crests are drier and more diurnally extreme than adjacent floodplain; aspect contrasts dominate at the 100-m scale."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Omaha, NE",
+    "note": "~45 km southwest across the river — urban heat island on flat floodplain; climate similar, topography opposite."
+   },
+   {
+    "placeId": "viroqua-wi",
+    "label": "Driftless Area (Viroqua, WI)",
+    "note": "Sister landscape 500 km east — both unglaciated-relief oases in a glaciated Midwest, but glacial loess here vs. bedrock-dissected coulees there."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 82,
+   "microclimateUniqueness": 80,
+   "comfort": 58,
+   "resilience": 64,
+   "growability": 64,
+   "tradeoff": 36
+  },
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 38,
+   "note": "Loess Hills land stays relatively affordable compared with Omaha metro, but steep-road maintenance, limited specialty care beyond Council Bluffs, and erosion-sensitive parcels are the lived-friction story.",
+   "sources": [
+    {
+     "label": "Loess Hills National Scenic Byway",
+     "url": "https://www.visitloesshills.org/"
+    },
+    {
+     "label": "Iowa Geological Survey — Loess Hills",
+     "url": "https://www.iowadnr.gov/"
+    },
+    {
+     "label": "Harrison County — community services",
+     "url": "https://www.harrisoncountyia.org/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "prairie-restoration people",
+   "small-farm homesteaders",
+   "landscape photographers"
+  ],
+  "travelFit": [
+   "fall color",
+   "prairie wildflowers",
+   "scenic-drive enthusiasts",
+   "geology buffs"
+  ],
+  "whoWouldLove": "Anyone captivated by a landscape that should not be this steep, and anyone who thinks 'Iowa is flat' and wants to be wrong.",
+  "whoMightNot": "Seekers of big mountains, humid subtropical warmth, or year-round beach weather.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Sioux City",
+    "role": "hub",
+    "population": "~85,000",
+    "note": "Northern anchor of the Loess Hills; Sgt. Floyd Monument sits on a loess bluff above the Missouri."
+   },
+   {
+    "name": "Missouri Valley",
+    "role": "town",
+    "population": "~2,800",
+    "note": "Midpoint on the byway; classic stop at DeSoto National Wildlife Refuge."
+   },
+   {
+    "name": "Onawa",
+    "role": "town",
+    "population": "~2,900",
+    "note": "Claims 'widest main street in America'; gateway to Lewis and Clark State Park."
+   },
+   {
+    "name": "Glenwood",
+    "role": "town",
+    "population": "~5,100",
+    "note": "Southern Loess Hills with unusually well-preserved prairie remnants at Glenwood Lake."
+   },
+   {
+    "name": "Sidney",
+    "role": "village",
+    "population": "~1,200",
+    "note": "Home of the Iowa Championship Rodeo; south-end Loess Hills ranching culture."
+   },
+   {
+    "name": "Hamburg",
+    "role": "village",
+    "population": "~1,000",
+    "note": "On the Missouri border; dramatic loess exposures along Waubonsie State Park."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Drive the Loess Hills National Scenic Byway end-to-end (Akron to Hamburg)",
+    "kind": "vista",
+    "season": "year-round; peak color mid-October",
+    "note": "~350 km of ridgeline cruising plus signed excursion loops to bluff-top overlooks."
+   },
+   {
+    "label": "Hike the Loess Hills State Forest (Preparation Canyon, Jones Creek)",
+    "kind": "trail",
+    "season": "October – April (ticks drop after first frost)",
+    "note": "Sharp ridge walking that climbs ~150 m in each 1 km in places."
+   },
+   {
+    "label": "Stargaze atop Hitchcock Nature Center",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "Pottawattamie County's darkest designated site; raptor-migration viewing platform doubles as an astronomy platform."
+   },
+   {
+    "label": "Watch fall raptor migration at Hitchcock Hawk Watch",
+    "kind": "wildlife",
+    "season": "mid-September – early December",
+    "note": "One of the top inland migration counts in the Midwest; broad-wings peak in late September."
+   },
+   {
+    "label": "Visit DeSoto National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "November for snow geese; April for warblers",
+    "note": "Floodplain oxbow lake that hosts up to 500,000 snow geese at peak."
+   },
+   {
+    "label": "Explore Lewis and Clark State Park",
+    "kind": "historic",
+    "season": "May – October",
+    "note": "Replica keelboat on-site; summer Expedition Days reenactments."
+   },
+   {
+    "label": "Walk the prairie remnants at Broken Kettle Grasslands",
+    "kind": "nature",
+    "season": "June – September",
+    "note": "Nature Conservancy preserve; one of the largest bison herds east of the Missouri River."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "The Loess Hills feel like a geomorphological anomaly in flat corn country — a 320 km ribbon of wind-deposited silt forming razor-back ridges where south-facing crests host yucca and prickly pear while north-facing coves shelter mesic hardwood forest, all within a few meters of each other.",
+  "seasons": {
+   "winter": "Classic Upper Midwest — afternoons near freezing, nights near −12°C, and the Missouri River floodplain visible from bluff crests that stay colder on north slopes.",
+   "spring": "Late green-up on north slopes, early ephemerals on south-facing catsteps, and afternoons climbing through the teens as the bluffs wake before the surrounding flatland.",
+   "summer": "Aspect-driven microclimates at full expression — south crests running 4–7°C warmer than north coves, peaches and grapes ripening unusually well for the latitude on sun-facing benches.",
+   "autumn": "Golden bluff country — prairie grasses turning on south slopes, hardwood color in north coves, and a crisp return to single-digit afternoons by November."
+  },
+  "travelerFit": "Visitors come for the Loess Hills Scenic Byway, globally rare loess topography, and dry-prairie refugia that exist nowhere else in the Corn Belt.",
+  "residentFit": "It rewards prairie restorationists and gardeners who understand aspect — south slopes for fruit, north slopes for shade crops — and accept loess erosion risk on disturbed slopes.",
+  "texture": "A globally rare landform in the middle of Iowa — the main things to weigh are slope erosion on disturbed loess, extreme aspect microclimates, and limited services outside Missouri Valley."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Sioux City / Council Bluffs stations, 1991–2020 normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "USDA NRCS — Ida Series type description",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/"
+   },
+   {
+    "label": "Iowa Geological Survey — Loess Hills stratigraphy",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/"
+   },
+   {
+    "label": "Loess Hills National Scenic Byway",
+    "kind": "other",
+    "url": "https://www.visitloesshills.org/"
+   }
+  ],
+  "confidenceNotes": "Climate values blended from NOAA stations at Council Bluffs, Sioux City, and Missouri Valley; soil mapping follows USDA Ida and Monona series.",
+  "climateChange": {
+   "outlook2050": "Warmer summers with more extreme rainfall events; increased slope-erosion risk on disturbed loess.",
+   "outlook2100": "Growing season lengthens but heavy precipitation events threaten the landscape's physical integrity.",
+   "keyShifts": [
+    {
+     "variable": "Extreme rain events",
+     "direction": "up"
+    },
+    {
+     "variable": "Growing season",
+     "direction": "up"
+    },
+    {
+     "variable": "Soil-erosion pressure",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Loess is the landscape's strength and its fragility — keeping prairie cover intact is the single most decisive climate-resilience lever."
+  },
+  "deepSections": [
+   {
+    "id": "loess-hills-global-rarity",
+    "title": "A globally rare loess ridge",
+    "paragraphs": [
+     "Loess is wind-built silt, but in western Iowa it accumulated deeply enough to behave like a sculpted mountain material. Streams and gravity cut the deposit into narrow ridges, catsteps, and knife-edge slopes that feel out of scale with the surrounding Corn Belt.",
+     "The steep ground makes the local climate as well: slope angle and aspect produce dry prairie, oak shade and frost pockets within a short walk of each other. Around the hills the climate is ordinary for the Midwest."
+    ]
+   },
+   {
+    "id": "loess-hills-erosion-prairie",
+    "title": "Prairie cover as climate infrastructure",
+    "paragraphs": [
+     "The same fine silt that makes the bluffs dramatic also makes them fragile. Native prairie roots slow slumping and sheet erosion; bare cuts, trails, and oversteepened roads can fail quickly during heavy rain.",
+     "Climate resilience here is therefore practical land management. Keeping slopes covered does more for long-term stability than any single drainage project, especially as extreme rainfall events intensify."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Wind-laid silt this thick, this steeply dissected, and this linear exists in only two places globally. The result is a string of dry-prairie refugia in the middle of the rain-soaked Corn Belt, with micro-scale contrasts of several degrees between adjacent north and south slopes in summer. Catsteps and razor-backs rise about ninety metres above the Missouri floodplain. South crests dry enough for yucca; north coves keep oak-hickory. The climate is ordinary Upper Midwestern continental. The landform is not, and every land-use choice here is an argument with erosion after the next cloudburst.",
+  "history": [
+   "On 20 August 1804, three months into their journey up the Missouri, the men of the Lewis and Clark expedition buried one of their own on a high bluff above the river. Sergeant Charles Floyd, twenty-two, had fallen violently ill a few days earlier, probably with a burst appendix that no doctor in the world could then have treated. He was the only member of the Corps of Discovery to die on the whole two-year expedition. His grave on the bluff, now in Sioux City, is marked by a white stone obelisk 30 m tall, and in 1960 it became the very first registered National Historic Landmark in the United States. The bluff it stands on is made not of rock but of dust.",
+   "At the end of the last ice age, glaciers grinding across the northern plains ground rock into fine silt, which meltwater carried down the Missouri and dumped across its floodplain. When the floodplain dried, the prevailing winds picked the silt up and piled it along the eastern edge of the valley, layer upon layer, until it stood as much as 60 m thick. Streams then carved it into knife-edged ridges and steep, terraced slopes. Only in China's Loess Plateau does wind-blown silt form hills as tall and steep. The Ioway, Omaha and Oto farmed the valley and hunted the bluffs, and a thousand years ago people of the Glenwood culture built earth lodges in the southern hills.",
+   "The Mormon pioneers wintered across the river from Omaha in the 1840s on their way west, and some of their splinter groups stayed behind. In the 1850s a self-proclaimed prophet named Charles B. Thompson led his followers into a hollow north of the Soldier River, named their town Preparation, and persuaded them to sign over their property to him; in 1858 they revolted, and Thompson fled for his life. Further south, the town of Tabor became a station on the Underground Railroad and a base for the abolitionist John Brown. Farmers ploughed the flat floodplain but found the steep loess slopes useless for crops, so the hills stayed in prairie and pasture — which is why some of the largest remnants of native prairie in Iowa survive here today."
+  ],
+  "deepTitle": "Hills of dust",
+  "deep": [
+   "Loess is a strange material. Its fine, angular grains lock together so firmly that it can stand in vertical cliffs, yet when it gets wet and loses its plant cover it slumps and washes away with alarming speed. Farmers who tried to plough the hills in the nineteenth and twentieth centuries watched gullies swallow their fields. The ridges' distinctive catsteps, rows of little terraces on the slopes, are formed by the loess slowly slipping downhill.",
+   "Charles B. Thompson called himself Baneemy, a title he said meant the mouth of God, and promised his followers that their sacrifices would prepare them for the coming end of the world. Many of them gave him their land, livestock and money. When they realised how little they were getting back, they confronted him, and he escaped; the courts later returned much of the property. The village of Preparation faded away, and its site is now part of the Loess Hills State Forest, where hikers walk through Preparation Canyon.",
+   "Tabor, a town founded by abolitionists from Ohio, sheltered people escaping slavery from Missouri on their way north and stored weapons for John Brown during the struggle over Kansas. Brown and his men drilled there in 1857, and the townspeople's support only cooled when he arrived with freed slaves and stolen horses after a raid in 1858. The John Todd House, a Congregational minister's home where Brown stayed, still stands.",
+   "The Loess Hills prairies shelter rare plants and animals found nowhere else in Iowa, including the prairie rattlesnake and the plains pocket mouse, and they serve as a corridor for migrating hawks and eagles each autumn. Without the fires that once swept the prairie, cedar trees have been invading the slopes, and land managers now use controlled burns to keep the hills open. The Loess Hills Scenic Byway winds for more than 300 km along the ridges, and in some places, the view across the Missouri valley stretches all the way to Nebraska."
+  ]
+ },
+ "hero": {
+  "file": "Loess hills.jpg",
+  "alt": "Steep, grass-topped Loess Hills rising behind farm fields east of Mondamin, Iowa"
+ }
+}

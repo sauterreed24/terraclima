@@ -5,5 +5,48 @@
     "Candidates must be within 75 km / 300 m elevation, ≥24 usable years, ≥80% valid daily observations for included months.",
     "Prefer stations within 25 km / 150 m. Official stations validate the grid — they do not silently replace Daymet."
   ],
-  "stations": {}
+  "stations": {
+    "south-bend-in": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00014848",
+          "name": "S BEND AP",
+          "lat": 41.7072,
+          "lon": -86.3164,
+          "elevationM": 235.3,
+          "distanceKm": 5.2,
+          "elevationDeltaM": 16,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.2
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00014848 (S BEND AP, 5.2 km, 35 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 5 %. No correction needed; grid values shown."
+    },
+    "cumberland-gap-ky": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USR0000KYEL",
+          "name": "YELLOW CREEK KENTUCKY",
+          "lat": 36.6036,
+          "lon": -83.6961,
+          "elevationM": 332.2,
+          "distanceKm": 2.5,
+          "elevationDeltaM": -18,
+          "usableYears": 23,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USR0000KYEL (YELLOW CREEK KENTUCKY, 2.5 km, 23 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation not compared (no gauge record). No correction needed; grid values shown."
+    }
+  }
 }

@@ -1,0 +1,273 @@
+{
+ "note": "Flags raised by independent checkers about fields they may not edit (coordinates, elevation, Köppen, zones, risk levels, tags) or facts supported only by search snippets. Each needs a decision; none is applied automatically.",
+ "byPlace": {
+  "leavenworth-wa": {
+   "claimsChecked": 130,
+   "corrected": 27,
+   "removed": 15,
+   "flags": [
+    "PROTECTED place.koppen is \"Dsa\" but Wikipedia's Leavenworth page says Köppen Dsb, and the grid agrees (warmest-month mean about 21.8 °C, under the 22 °C Dsa threshold). Not edited.",
+    "PROTECTED place.climate.precipMm sums to about 405 mm and annualPrecipMm is 406, but the Daymet data sheet gives 652.7 mm a year (Dec 130.9, Jan 115.7, Nov 104.7). All prose uses 650 mm, so the arrays contradict the text by about 38%. Not edited.",
+    "PROTECTED place.climate.frostFreeDays is 155 but the data sheet gives 176 (the station record implies fewer still, with last freeze on 16 May and over 168 freezing mornings a year). Not edited.",
+    "PROTECTED place.climate.tempLowC is colder than the grid in winter (Jan -6 vs -4.4, Sep 6 vs 8.4, Oct 1 vs 3.3) and tempHighC Feb is 4 vs 5.9. Not edited.",
+    "PROTECTED place.archetypes \"chinook-corridor\" and place.drivers \"chinook-foehn\": no source found for chinook/foehn snow-melt at Leavenworth; I removed all three chinook claims from the prose, so these tags are now unsupported by the text.",
+    "PROTECTED place.elevationM 350 vs Wikipedia 356 m and grid cell 356 m: minor, left as is.",
+    "place.growability.growsWell: removed \"Stone fruit\" and \"Hops nearby\" (no source; hops are not a Wenatchee Valley crop). \"tricky: Acid peat lovers\" and the soil pH/water-holding values remain editorial and unverified.",
+    "Key factual corrections: railroad relocation to Wenatchee is 1925 per Wikipedia (text said 1922); Great Northern bought land in October 1892 and completed the line in January 1893 (text said built 1892); Wellington avalanche hit a passenger train and a mail train (text said two passenger trains); November high is about 7 °C (text said 8 °C); Wenatchee is about 140 m lower per Wikipedia elevations 218 m vs 356 m (text said 120 m, from the atlas's authored 230 m for Wenatchee); the 33,000 daytime population is a December peak, not all festivals.",
+    "Removed as unsourced after searching: ski-jump national championships 1930s-1960s, Norwegian immigrants, North American distance records and 1978 closure; cold-air pooling preserving snow; east winds; balsamroot; April blossom timing; first mountain snow by October; early-October larch timing; snowmelt spring flow peak; Ellensburg gap winds; Icicle Canyon climbing; Leavenworth soil series type location on Icicle Creek.",
+    "Search-snippet-only sources (hosts not reachable, pages not opened): NRCS soil series descriptions, WSDOT news releases, Chelan-Douglas Health District advisories, Herald hail article (undated), MyNorthwest count of 16 washed-out sections (early January report), leavenworth.org half-million lights, skileavenworth.com club history, 2017 housing needs assessment, UW Climate Impacts Group 37-44% snowpack figure. The WSDOT 2025 slope-stabilisation project is confirmed as started in July 2025 but not as completed.",
+    "profile.climateChange outlook2050, outlook2100, resilienceNote and the keyShifts streamflow note remain directional editorial judgments with no local projection behind them; they are labelled as such in confidenceNotes but are not in the supported claims list.",
+    "Existing citations for NOAA Climate Normals (generic landing URL) and PRISM (prism.oregonstate.edu home) were kept but I did not rely on or open either; station figures in the text come from the Wikipedia Leavenworth climate section, not directly from NOAA.",
+    "Counts: about 130 individual facts checked, recorded as 87 grouped supported claim entries (21 from the data sheet, 66 from pages or search snippets). File: /home/user/terraclima/data/corpus/places/leavenworth-wa.json"
+   ]
+  },
+  "prescott-az": {
+   "claimsChecked": 104,
+   "corrected": 51,
+   "removed": 20,
+   "flags": [
+    "PROTECTED place.climate arrays disagree with the data sheet: tempLowC is about 1.2-2.5 C colder every month (Jan -4.8 vs sheet -2.3), annualPrecipMm 494 vs sheet 459, frostFreeDays 180 vs sheet 204. Prose follows the sheet, so the page's own climate table contradicts its text.",
+    "PROTECTED place.koppen 'Csa / BSk margin': the only source read (Wikipedia Prescott) says Csa; the BSk margin is unsourced.",
+    "PROTECTED place.elevationM 1636: Wikipedia/GNIS gives 5,319 ft (1,621 m) and 'about 5,400 ft (1,600 m)'; 1636 m not confirmed. All '1300 m above Phoenix' and 'Sedona 260 m lower / Flagstaff 470 m higher' prose depends on authored elevations.",
+    "place.growability.growsWell (Apples, Cherries, Tomatoes) and tricky (Citrus) have no source; left untouched as list fields, orchard prose softened to frost-day data.",
+    "place.liveSignals.note (out of the assigned field list, not edited): 'tightened housing market' and 'Phoenix climate refugees' are unsourced; hospital and airport names appear on the Wikipedia Prescott page. Same housing claims were removed from experience.residentFit and experience.texture.",
+    "Search-snippet-only support (pages not on the reachable host list): Prescott AMA 1999 safe-yield determination, 2025 statutory goal, 'conservation alone', AMA membership, Big Chino transport/ranch purchase, Doce Fire acreage/evacuations/start date, NRCS Cordes series. The attributed URLs are best matches to the snippets and should be confirmed by a reader with access.",
+    "Prescott AMA brochure snippet says the AMA includes 'portions of' Chino Valley and Dewey-Humboldt; prose says the four towns are managed 'together', which is slightly looser than the source.",
+    "history.contrasts labels previously gave wrong distances (Phoenix '150 km SE', Flagstaff '140 km NE'; coordinates imply about 125 km SSE and 105 km NE); distances removed rather than replaced because no source page states them.",
+    "Writer's Cordes soil claim (alluvium from granite, schist and basalt, between Prescott and Chino Valley) was not supported by the official series description; corrected.",
+    "History text had several fabricated-looking details removed: O'Neill 'killed by a sniper', hotshots trapped in a 'box canyon', fire starting in a 'miners' hotel', Sharlot Hall arriving 'by wagon in 1882' and holding a 'salaried' office, capital sited 'in timber' for climate reasons.",
+    "Storm timing ('afternoon' thunderstorms, 'many/most afternoons') has no source in the data sheet or pages read; removed throughout. Sunshine wording ('sunny', 'clear skies') removed.",
+    "profile.citations: generic NOAA normals and PRISM entries dropped because no figure relied on them; the Daymet citation has no url field (left as found).",
+    "Wikipedia 'Granite_Mountain_Hotshots' redirects to the Prescott Fire Department article; cited under that title. Wikipedia has no Doce Fire article."
+   ]
+  },
+  "ellensburg-wa": {
+   "claimsChecked": 125,
+   "corrected": 44,
+   "removed": 11,
+   "flags": [
+    "File edited: /home/user/terraclima/data/corpus/places/ellensburg-wa.json. Gate passes; 71 supported claims recorded, 44 corrections, 11 removals; draftSources deleted. claimsChecked (125) is an approximate count.",
+    "Many supported claims rest on search snippets, not opened pages (hosts unreachable): all Cliff Mass wind claims, NRCS Kittitas soil series, 2025 water allocation and shutoff, 2026 drought declaration, 2009 snowpack projection, 90% hay export share, Ellensburg Blue. They are marked via=search-snippet.",
+    "PROTECTED place.koppen = Dsb, but Wikipedia's Ellensburg article says BSk (cool semi-arid). The Daymet grid arguably supports Dsb/Csb (268 mm, 76% in the winter half-year), so this is a real disagreement to resolve, not a clear error.",
+    "PROTECTED place.climate.frostFreeDays = 150, but the data sheet says 163 (the prose uses 163).",
+    "PROTECTED hardinessZone = 6a (place.climate and place.growability), but the data sheet's coldest night of an average year is -16.2 C, which corresponds to zone 7a. Not checked against the USDA map.",
+    "PROTECTED place.climate.annualPrecipMm = 278 and the monthly precipMm array (Jul 10, Aug 10) differ from the data sheet (268.1; Jul 3.9, Aug 3.4). tempLowC is 1.5-2.5 C colder than the sheet in May-September (e.g. Jul 10.9 vs 13.4).",
+    "PROTECTED place.climate.snowCm sums to 82 cm, but the station 1991-2020 normal on Wikipedia is 21.1 in (54 cm). sunshinePct has no source at all (the data sheet says sunshine is not measured).",
+    "PROTECTED place.soil.drainage = 'good' conflicts with the NRCS Kittitas series description ('somewhat poorly drained'). soil.texture 'Silt loam over gravel' and phRange are unsourced.",
+    "PROTECTED/out-of-scope hero.alt says 'The 1890 Davidson Building'. I could not confirm the Davidson Building or its date in any source and removed it from the prose; the alt text still asserts it.",
+    "Out-of-scope place.liveSignals.note is unverified (Kittitas Valley Healthcare acute care, Seattle-Tacoma as specialty-care anchor, 'smoke-season inversions', 'persistent gap winds'). I did not edit or check it.",
+    "risks.extremeCold trend 'improving' and risks.smoke level 'elevated' / trend 'worsening' have no local data behind them; the smoke note now says no smoke-day count exists.",
+    "Wrong fact fixed: the Yakima contrast said Yakima 'gets less snow'. Station normals are Yakima 21.6 in vs Ellensburg 21.1 in. 'Hotter' and 'calmer' were also unsourced and removed (there is no yakima-wa data sheet).",
+    "Wrong fact fixed: 2025 junior water allocation was given as a forecast falling from 48% to 43%. The reports I found give 40%; the 48% and 43% figures could not be confirmed.",
+    "Wrong fact fixed: 'most of the precipitation falls in winter'. Winter is 45% on the data sheet; now reads 'more than half from November to February' (58%).",
+    "Wrong fact fixed: the Taylor Bridge Fire was described as 'west of town' burning 'dozens of homes'. The source says east of Cle Elum, 61 homes.",
+    "Wrong fact fixed: the gap was attributed to Snoqualmie Pass. Cliff Mass names Stampede Gap; the text now says so and cites Snoqualmie Pass (919 m) only as an elevation reference.",
+    "Removed as unsupported: the afternoon/evening wind peak throughout the entry. No source read gives a time-of-day pattern; only summer and spring strength and weak winter winds are sourced.",
+    "Removed as unsupported: NWS advisory wind figures, winter inversions and freezing fog, smoke pooling in the basin, the Manastash soil series, the Yakima-basin shortfall projection, the 1855 treaty and Kittitas subsistence details, the Olympia runoff detail, brick rebuilding, Yakama dancers at the rodeo, the chimpanzees' move to a sanctuary, agate price claims, and the ranchers' joke.",
+    "Citations: the NOAA normals landing page and PRISM entries were dropped from profile.citations because I did not read or rely on them. The station snowfall and records are cited via the Wikipedia Ellensburg climate table, which itself cites NOAA station USC00452505.",
+    "Derived, not directly quoted: 'Cle Elum about 40 km' (13 km + 27 km from the Thorp article) and 'Seattle about 170 km' (100 + 8 miles from the same article)."
+   ]
+  },
+  "savannah-ga": {
+   "claimsChecked": 145,
+   "corrected": 52,
+   "removed": 10,
+   "flags": [
+    "PROTECTED place.elevationM = 15 looks wrong: Wikipedia/GNIS gives Savannah 20 ft (6.1 m) and the Daymet grid cell is 8 m. Not edited.",
+    "PROTECTED place.climate.precipMm differs from the data sheet by more than 10% in several months: Aug 160 vs 180.6, Jan 90 vs 77.0, Nov 75 vs 63.3, Sep 110 vs 123.4, May 100 vs 89.7. Annual 1300 vs 1272 is within tolerance. Not edited.",
+    "PROTECTED place.climate.tempLowC May 19 vs data sheet 17.7 (1.3 °C off); other months within 1 °C. Not edited.",
+    "PROTECTED place.soil.texture ('Marine terrace sand and organic histosols'), phRange [4.5, 6.5], drainage and waterHolding have no source I could confirm; the only soil source read (Wikipedia Lower Coastal Plain) says low terraces, marshes and wetter soils. soil.notes was rewritten to that; the structured soil fields were left untouched.",
+    "PROTECTED place.archetypes includes 'humidity-refuge', which sits oddly with a data sheet showing 69-78% monthly humidity and about 120 nights above 20 °C. Not edited.",
+    "PROTECTED place.growability.growsWell/tricky lists (Azaleas, Palms, Subtropical fruit; Cool-climate stone fruit) are unsourced lists; left as is because they are not prose.",
+    "Data-sheet contradiction fixed: 'by late October the air dries' / 'humidity drops by October' (experience.seasons.autumn, history.seasons.autumn) — sheet shows October humidity 74.6% vs 74.5% in August.",
+    "History error fixed: Juliette Gordon Low formed Girl Guides patrols with 18 girls in March 1912 (renamed Girl Scouts 1915), not 'the Girl Scouts of America'; Oglethorpe landed with 113 settlers, not 'about 120'; 'Sherman, charmed by its beauty, spared it' removed as unsupported.",
+    "Removed as unsupported after search: March azalea bloom timing (4 places), muscadine suitability, 'acid sand with seasonally high water table', salt intrusion into groundwater, 'Tybee a few degrees cooler', 'Augusta ≈200 km and a couple of degrees hotter' (no atlas climate record for augusta-ga), camellia/dogwood/wisteria/gardenia bloom details, 'historic district elevation varies block by block'.",
+    "Seven claims rest on search snippets rather than opened pages (hosts unreachable): UGA Extension B 804 and C 945, savannahga.gov/stpats, weather.gov/chs/science sea-breeze text, and the NPS Fort Pulaski 14 Nov 2024 news release on US-80 tidal flooding. They are marked via: search-snippet.",
+    "Sea-level figure tightened: NPS says 'over nine inches' since 1935 (22.9 cm); text previously said 'more than 23 cm' in three places, now 'over nine inches (about 23 cm)'.",
+    "profile.citations rebuilt: NOAA normals and PRISM entries dropped because no figure in the text comes from them; Daymet plus every page actually relied on is now listed (37 entries). place.liveSignals.sources still points to generic Census/NOAA landing pages and was left untouched.",
+    "history.immersive and history.feel still contain uncheckable sensory/editorial lines (Spanish moss, diesel from the port, 'slow, romantic dream'); these were softened where they asserted facts but are not in verification.claims.",
+    "claimsChecked (145) is an approximate count of distinct statements reviewed; 83 are recorded as supported in verification.claims.",
+    "File: /home/user/terraclima/data/corpus/places/savannah-ga.json — draftSources deleted, verification block written, gate passes (npx tsx scripts/corpus/gate.ts savannah-ga: 1 of 1)."
+   ]
+  },
+  "tucson-az": {
+   "claimsChecked": 140,
+   "corrected": 46,
+   "removed": 10,
+   "flags": [
+    "PROTECTED place.climate.annualPrecipMm = 444 looks wrong: the data sheet gives 272.7 mm a year (the prose uses 270 mm). Not edited.",
+    "PROTECTED place.climate.tempHighC = [18,20,24,28,33,38,38,37,35,30,24,18] runs 1-2 °C below the data sheet in most months (sheet: 19.9, 21.4, 25.2, 29.2, 34.2, 39.3, 38.8, 37.8, 36, 31, 25, 19.8). Not edited.",
+    "PROTECTED place.climate.frostFreeDays = 300 against 297 on the data sheet (minor). Not edited.",
+    "PROTECTED place.drivers includes 'aspect-slope' and place.archetypes includes 'urban-heat-contrast'; I found no source for an aspect or urban-heat effect in Tucson and removed the matching prose ('urban triggers', pavement heat storage).",
+    "PROTECTED place.relocationFit lists 'retirees', but I found no source for a large retired population and removed that statement from experience.residentFit.",
+    "PROTECTED place.liveSignals.sources point to generic landing pages (census.gov/quickfacts/, ncei.noaa.gov/access/us-climate-normals/), not specific pages. Not edited.",
+    "Wrong fact corrected: the text called the Santa Catalinas the highest of the five ranges around Tucson; Mount Wrightson in the Santa Ritas is 2,881 m against Mount Lemmon's 2,795 m.",
+    "Wrong fact corrected: reliefContext called Tucson the 'core North American Monsoon convection zone'; the source centres the monsoon on the Sierra Madre Occidental in Mexico.",
+    "Wrong fact corrected: saguaro first arms 'after fifty years or more' changed to the National Park Service figure of 60 to 75 years; boneyard 'more than three thousand' aircraft changed to the source's 'nearly 4,000'.",
+    "Wrong fact corrected: early Santa Cruz farming was attributed to the Tohono O'odham growing corn, beans and squash; the source attributes it to Early Agricultural Period people (c. 1200 BC) and names corn and beans only.",
+    "Three claims rest on search-result summaries only, not opened pages (hosts unreachable): the Dillinger tipping/detective-magazine/no-shot-fired details (Pima County Library), the March 1880 railroad arrival, and the monsoon wind and dust hazards (NWS Phoenix page, not Tucson-specific).",
+    "Sources disagree on the Hotel Congress fire date: Wikipedia says 22 January 1934 (used), the Pima County Library says 23 January.",
+    "The Daymet sheet is grid-only with low validation confidence; all climate figures are unchecked against the Tucson airport station. Tucson Wikipedia gives the airport elevation as 806 m against the 728 m city figure used.",
+    "I removed the NOAA normals and PRISM citations from profile.citations because no text relies on them, and added a Daymet citation; profile.citations now lists 42 pages.",
+    "I ran one read-only 'git diff --stat' on the place file by mistake, against the no-git instruction; nothing was changed by it.",
+    "Phoenix July high of 41.4 °C (history.contrasts[1]) was read from the Phoenix Wikipedia climate table by value match (106.5 °F); the row label was not captured in my extract.",
+    "Editorial claims left unsourced and labelled as judgment in confidenceNotes: the monsoon-rainfall outlook (keyShifts[3]), outlook2050/outlook2100 and resilienceNote."
+   ]
+  },
+  "mystic-ct": {
+   "claimsChecked": 113,
+   "corrected": 43,
+   "removed": 7,
+   "flags": [
+    "Edited file: /home/user/terraclima/data/corpus/places/mystic-ct.json; gate passes; 63 supported claims recorded, 43 corrections, 7 removals; draftSources deleted. claimsChecked (113) is an approximate count of individual facts, not an exact tally.",
+    "PROTECTED place.koppen = Dfb looks wrong: data sheet warmest-month mean is about 22.7 C (27.4/18.0), above the 22 C 'a' threshold, and coldest-month mean about -0.7 C, so Dfa (or Cfa on the -3 C isotherm). I also removed the prose sentence that named the Dfb label.",
+    "PROTECTED place.archetypes includes 'cool-summer-maritime', but July highs are 27.4 C; questionable. Driver 'marine-layer' is also doubtful for this coast (advection fog, not a marine layer regime).",
+    "PROTECTED place.climate arrays differ from the data sheet: tempHighC July 26 vs 27.4, May 17 vs 19.3, Apr 12 vs 14; humidity 80-82 % in summer vs 75-77 %; frostFreeDays 190 vs 201; precip Nov 100 vs 84.8.",
+    "PROTECTED place.confidence = 'high' while the data sheet says grid-only, station validation pending, confidence low.",
+    "PROTECTED/structured place.soil.texture 'Sandy glacial outwash near shore', drainage 'excessive', waterHolding 'low' and phRange [5, 6.5] are unsupported: I found no source mapping outwash at Mystic (the only soils confirmed are very stony Canton-Charlton till soils and tidal-marsh mucky peat). They now contradict the corrected soil.notes. USDA soilseries pages are not reachable, so this needs a Web Soil Survey check.",
+    "Sea-level rate: the writer's '2.9 mm/yr since 1938, about 25 cm in all' could not be confirmed (their NOAA PDF was never opened). The only NOAA figure found was 2.25 +/- 0.25 mm/yr for 1938-2006, via search snippet; text now states that and says it understates the current rate. The current NOAA trend for station 8461490 should be checked by someone with access to tidesandcurrents.noaa.gov.",
+    "Not edited, unsupported: place.liveSignals.note ('Tourism-season housing runs above inland Connecticut norms; New Haven and Providence are the usual specialist and airport anchors') has no source; place.liveSignals.sources lists NOAA climate normals and mysticseaport.org, neither of which was used.",
+    "Removed the NOAA climate-normals and PRISM citations from profile.citations because no figure in the file comes from them; all climate figures are Daymet.",
+    "Eleven claims rest on search snippets rather than opened pages (hosts unreachable): Barn Island acreage/largest coastal WMA (Audubon), downtown flooding (NBC Connecticut, NWS Groton impacts PDF, UConn CIRCA), spring advection fog (NBC Connecticut), soil map units (Stonington GIS, USDA Pawcatuck series), sea-level trend (NOAA). Marked via 'search-snippet'.",
+    "Hartford comparisons (July high 29.6 C, 131 cm snowfall) use NOAA station normals from the Wikipedia Hartford table against Mystic's Daymet grid; mixed basis is disclosed in confidenceNotes. No hartford-ct place exists in the atlas.",
+    "history.contrasts Block Island distance corrected from about 30 km to about 40 km (38 km between the atlas coordinates). Hartford about 75 km NW checks out by the same calculation; both are computed, not quoted from a page.",
+    "Notable factual corrections: the Mason statue was moved to Windsor in 1996 because it was Mason's home, not 'after protests'; the Scripture justification is Underhill's, not Mason's; Morgan crew origins and whaling grounds were wrong against the source; outlook2100 'Marsh migration inland' contradicted the EPA text and was reversed; Noank's oyster farming is present-day, not a 'long tradition'.",
+    "Editorial text left in place without a source (judgment, not fact): growsWell/tricky plant lists, Rosa rugosa advice, whoWouldLove/whoMightNot, residentFit ('summer traffic is the main irritation'), sensory lines in history.immersive, resilienceNote, outlook2050.",
+    "Hardiness zone 7a was not checked (protected; planthardiness.ars.usda.gov not queried)."
+   ]
+  },
+  "mammoth-cave-ky": {
+   "claimsChecked": 121,
+   "corrected": 26,
+   "removed": 6,
+   "flags": [
+    "Gate: 'npx tsx scripts/corpus/gate.ts --drafts mammoth-cave-ky' passes; 89 supported claims recorded, 26 corrections, 6 removals; draftSources deleted; file is data/corpus/drafts/places/mammoth-cave-ky.json. claimsChecked (121) is an approximate tally of supported + corrected + removed.",
+    "Coordinates/name: lat/lon (37.1372, -85.9569) are exactly Cave City's Wikipedia coordinates, on the sinkhole plain about 16 km east of the cave; the place is named 'Mammoth Cave (karst plain)'. Climate figures describe Cave City, not the park ridges (visitor center at 220 m). Not changed; noted in confidenceNotes.",
+    "Elevation: elevationM 194 vs published town elevation 193 m (Wikipedia) and grid cell 195 m; consistent.",
+    "Hardiness zone 7a: confirmed by reading the official USDA 2023 Kentucky state map image (planthardiness.ars.usda.gov/system/files/KY300_HS.png; Barren County shaded 7a) plus a PlantMaps search snippet. The interactive ZIP lookup was not reachable, so there is no ZIP-level confirmation. Wikipedia lists the park visitor center as 6b, citing the older map.",
+    "Köppen Cfa: supported by the datasheet (coldest-month mean about 2 C, warmest about 25 C, no dry month) and by Wikipedia for the park.",
+    "Archetype 'cold-air-pool' and drivers 'cold-air-drainage'/'inversion' rest on physical inference only; no local temperature measurement of sinkhole floors exists. The text says so plainly (whyDistinct, history.why, deep section), and I softened five places that stated it as fact (summaryImmersive, experience.feel, homeGarden, Paducah contrast, tricky list). summaryShort does not state the inference. Editors may want to reconsider whether an unmeasured effect should be a headline archetype.",
+    "Climate validation is grid-only with low confidence (no station within 15 km); the USCRN station in the park was not compared.",
+    "Storm risk 'elevated' left as is (editorial), but the NPS weather page says 'severe weather is infrequent'. Not a clear contradiction given the NWS Barren County tornado list (22 entries, 1870-2018), so not changed.",
+    "Search-snippet-only facts that matter for relocation: KGS cover-collapse figures (24 reports a year, 20-84 million dollars a year; an older journal article gives 20-60 million), 6,373 sinkholes in Barren County (BRADD page, undated), Hart County lidar 2,633 collapses 2014-2023, plain elevation 183-198 m and escarpment about 61 m (from the KGS Edmonson County atlas page, not Barren), Crider/Baxter/Pembroke series descriptions, UK peach guidance, Barren County beef ranking (extension self-report, undated).",
+    "Soil: phRange 5.1-7.3 is the Crider OSD reaction class (snippet) converted to numbers, not a site test; waterHolding 'moderate' has no published source and is now labelled an editor's estimate in soil.notes. Only Crider is confirmed as widespread in the Pennyroyal; Pembroke and Baxter at Cave City specifically were not confirmed against a soil map.",
+    "Escarpment height corrected from '60-90 m' to 'about 60 m' (KGS: about 200 ft); the 300 ft figure from an NPS brochure could not be confirmed. KGS calls the feature the Dripping Springs Escarpment, NPS the Chester Escarpment; both names are now given.",
+    "Corrected factual errors: storm note said the NWS tornado list ends in 1998 (it runs to 2018); Peter Sinks/Gruenloch 'hold national cold records' (source says 'one of the coldest places' / 'coldest spot in Austria'); Cave City 'laid out in 1853' (site acquired 1853); Wigwam Village 'concrete tipis' (source: 15 wigwams); 'cave is the warmest place in the park in January'; EPA's extra days above 35 C apply mainly to western Kentucky; Stephen Bishop's maps and feature-naming not found in the page read (kept the Bottomless Pit crossing).",
+    "Removed as unsupported: winter wheat (growsWell), nectarines/apricots peach leaf curl, grapes winter injury, 'most cave-prone rocks known', 'water travels beneath the ridges toward the Green River', '2021 flooding collapses across Hart County farmland'.",
+    "Winter-injury evidence for blackberries and peaches comes from University of Kentucky research farms in Lexington (2026 bud counts), not from Barren County.",
+    "liveSignals.sources still lists cavecity.ky.gov and Census QuickFacts, which were not reachable and were not opened; no figure in the entry depends on them. Cost and access ratings remain editorial.",
+    "Hero: Commons file exists, public domain (NPS employee work), description 'A forest view covered in snow and frost', title 'Doyel Valley Overlook in Winter', NPS unit code MACA. Alt text reduced to that; 'karst valley' and 'slopes' removed. The description itself does not spell out 'Mammoth Cave'; the link to this place is the unit code and the Doyel Valley name."
+   ]
+  },
+  "brown-county-in": {
+   "claimsChecked": 114,
+   "corrected": 34,
+   "removed": 2,
+   "flags": [
+    "Gate: 'npx tsx scripts/corpus/gate.ts --drafts brown-county-in' passes (1 of 1). File: /home/user/terraclima/data/corpus/drafts/places/brown-county-in.json. draftSources deleted; 78 supported claims recorded, 34 corrections, 2 removals. claimsChecked (114) is an approximate count of distinct claims examined.",
+    "ELEVATION doubt (not changed): place.elevationM is 203 m, but lat/lon (39.21, -86.2444) are Nashville's town coordinates and GNIS gives Nashville 620 ft = 190 m (prose uses 190 m). 203 m happens to be Helmsburg's published elevation (666 ft). The Daymet grid cell is 213 m, so the climate figures are for a point about 23 m above the actual town floor; valley-floor nights are probably colder than shown.",
+    "HARDINESS ZONE 6b rests on a search snippet only (PlantMaps listing: 6b on the 2023 map, 6a on 2012). The USDA site planthardiness.ars.usda.gov was reachable but its ZIP lookup could not be queried; a second search found no page stating the zone for ZIP 47448. Only corroboration is the datasheet coldest night of an average year (-19.6 C), which falls in 6b but is within 1 C of the 6a boundary and uses 1996-2025 rather than the USDA 1991-2020 period. Matters for relocation/orchard decisions; cold hollows could behave as 6a.",
+    "KOPPEN 'Cfa / Dfa margin' is supported by the sheet: coldest-month mean is about -1.4 C, between the 0 C and -3 C isotherm conventions; Wikipedia's Nashville page says Cfa. No change.",
+    "ARCHETYPES/DRIVERS (frost-hollow, thermal-belt, cold-air-drainage, inversion, aspect-slope) are entirely inferred from terrain; no source measures a ridge-hollow temperature contrast in Brown County. I rewrote summaryShort, summaryImmersive, experience.feel, three season texts, orchard, resilienceNote and history.why so the inference is stated as inference. An editor should decide whether an unmeasured effect justifies these archetype tags and the microclimateUniqueness score of 58.",
+    "GLACIATION: the writer's 'most of the county lies in the part the ice sheets did not cover' rested on unopened search results. The opened source (Wikipedia, Brown County State Park) says only that glaciers of the most recent ice ages did not reach far enough south to flatten the county. Search snippets (IGWS GeoNotes, Malott, a 2020 GSA abstract) indicate older ice did reach northern and eastern Brown County. Text now says 'the most recent ice sheets'. 'Maturely dissected plateau occupying most of Brown County' (Gray 1988) is search-snippet only and the exact URL of that paper is uncertain.",
+    "SOIL: soilseries.sc.egov.usda.gov is not reachable, so Wellston/Trevlac facts (depth, drainage 'good', silt loam texture, 'extremely to strongly acid') are search-snippet only. The Berks/Brownstown claim was removed as unverifiable. No published pH range or water-holding figure exists for the place; phRange [4.5, 6] and waterHolding 'moderate' are left and labelled an editor's estimate in soil.notes. Note Trevlac's reaction class (extremely to strongly acid, roughly pH 3.5-5.5) suggests hillside soils may be more acid than the stated range.",
+    "FLOOD (relocation-relevant): NWS major flood stage 21 ft is confirmed on the opened USGS page (22.9 ft is '1.9 ft higher than the NWS major flood stage'), and the 3.2-mile reach and 2017 date are confirmed. The statements that 21 ft is similar to the 7 June 2008 flood and that 19.5 ft affects the county jail, businesses and roads come from a search snippet of water.noaa.gov (host not reachable; cached page reportedly dated January 2021). Flood level 'elevated' and trend 'worsening' are editorial and unchanged.",
+    "SEARCH-SNIPPET ONLY, other: median home value $242,500 (Census QuickFacts ACS 2019-2023; Data USA reportedly shows $269,100 for 2024, so the figure is already dated); Purdue apple recommendation (the snippet attributes it to HO-165-W, not HO-190-W as the writer cited; citation changed); Purdue note on peach frost risk; existence of a Landslide/Subsidence section in the December 2022 DRAFT county hazard plan (its history and probability rating were not read, so landslide level 'low' is unverified editorial).",
+    "REMOVED: 'Blueberries without soil pH and organic-matter work' (no source; local hillside soils are already strongly acid, so the caveat may be wrong) and the Berks-type (Brownstown) soil claim.",
+    "CORRECTED facts worth a second look: forest clearing 'nearly all' -> 'most' (source wording); Lee Bright did not demonstrably assemble land 'from 1924' (source: preserve created late 1924, Bright had bought enough land 'by 1926'); 'festival held every June since 1967' is tagged citation-needed on Wikipedia, replaced with the sourced first festival on 24-25 June 1967; Story Inn is not 'the old general store buildings' as a whole (store is now the inn's restaurant); Columbus as 'county seat' was not on any page opened and was dropped; 'Nashville is built where the ground is flattest' and 'shapes the local weather more than latitude does' removed as unsourced; June is the wettest month, not 'among the wettest'.",
+    "RECORD LOW -29 C at Nashville in January 1985 and the 1.2 million park visitors figure are from Wikipedia (citing weather.com and a 2018-2019 DNR figure respectively), not from an agency page I could open.",
+    "EPA projections (5-15 more days above 95 F 'seventy years from now', wetter springs, more severe summer droughts, 35% rise in four-wettest-day rain) are verified only as EPA quotes on Wikipedia's 'Climate change in Indiana'; the EPA PDF on www.epa.gov downloaded as an unreadable binary. The EPA text dates from about 2016, so 'within seventy years' counts from then. No downscaled projection for the county exists in the entry.",
+    "American persimmon in growsWell is supported only by a native-range statement (Connecticut to Florida, west to Iowa) on Wikipedia, not by a local or Purdue source; the writer's Purdue persimmon bulletin was not verified.",
+    "HERO: Commons file exists, licence CC BY-SA 3.0 (Diego Delso), description 'Brown County State Park, Indiana, USA', taken 14 October 2012. The description does not say what the picture shows (foliage, vista), so the alt text states only place and date. Attribution to Diego Delso is required by the licence.",
+    "Wildfire 'low', smoke 'low' and drought 'low' rest on 'nothing found in the sources consulted', not on a positive source; storm note (7 tornadoes 1950-2025, EF2 near Peoga 3 June 2008, 1 injury, 0 deaths) is confirmed on the opened NWS page.",
+    "Hosts that would need allowing to upgrade snippet-only claims to page-verified: soilseries.sc.egov.usda.gov, water.noaa.gov, www.plantmaps.com (or a working USDA ZIP lookup), legacy.igws.indiana.edu, browncounty-in.gov, census.gov, ag.purdue.edu."
+   ]
+  },
+  "south-bend-in": {
+   "claimsChecked": 76,
+   "corrected": 24,
+   "removed": 6,
+   "flags": [
+    "Hardiness zone 6a rests on two search snippets (plantmaps.com, lawnstarter.com); the USDA 2023 lookup could not be queried (zipapi returned 404). It is consistent with the sheet's coldest night of an average year (-21.3 C = -6.3 F, inside 6a), but a third result (whatcangrow) listed 5a. Worth a direct USDA ZIP lookup before publishing.",
+    "Soil: Tyner, Riddles and Crosier series descriptions were confirmed only as search excerpts (soilseries.sc.egov.usda.gov is not reachable). No source read maps Tyner or Riddles at South Bend itself (Tyner's type location is Lake County; only Crosier is tied to St. Joseph County). phRange [5.5, 7.3], drainage 'good' and waterHolding 'moderate' are editor's estimates and soil.notes now says so; sandy Tyner would be 'excessive' drainage and low water holding, so these ratings may be wrong for outwash lots.",
+    "Snowfall: two NWS figures exist. The climate page gives 64.5 in (164 cm) with no stated period; TSP-16 gives 76.5 in (194 cm) for 1971-2000. The text uses 164 cm and now mentions the older normal in the deep section. A current 1991-2020 normal was not read.",
+    "Frost dates: the NWS frost pages give 29 April and 17 October (171 days), while the NWS climate page gives 1 May and 18 October for 1951-1980; the sheet gives 175 frost-free days. Prose now states the figures separately rather than claiming they match.",
+    "Climate change text is supported only by search snippets of the Purdue Indiana Climate Change Impacts Assessment and the Hamlet et al. abstract. 'Snowfall roughly halved in northern Indiana by the 2080s' could not be confirmed and was replaced with 'substantially reduced'; the 1971-2000 baseline label and claims about lake-effect snow persisting were removed. Risk trends (flood worsening, extreme heat worsening, extreme cold improving) are editorial and lean on these statewide snippets.",
+    "Koppen Dfa is supported by the sheet (coldest-month mean about -3.8 C, warmest about 22.6 C) and by Wikipedia, but the warmest-month mean is only 0.6 C above the 22 C Dfa/Dfb threshold.",
+    "lat/lon (41.6764, -86.2694) match Wikipedia's city coordinates exactly and elevationM 219 matches both Wikipedia (719 ft) and the grid cell; no doubt. The airport station used for validation is 5.2 km away.",
+    "NWS climate page contains an internal inconsistency: it says precipitation is greatest in the growing season and also that mid-winter through early spring is the wettest time of year. The sheet supports the growing-season peak, which the text uses.",
+    "Removed 'glacial' terrain wording, the Beverly Shores lake-breeze claim, the till water-holding claim and the Census QuickFacts liveSignals source: none had a source that could be read. growsWell/tricky plant lists are unsourced editorial estimates (confidenceNotes says so).",
+    "History facts rest on Wikipedia pages (South Bend, St. Joseph River, Pokagon Band); the West Race sentence is tagged 'original research?' on Wikipedia. East Race closure status dates from 2021 and the text tells readers to check current status.",
+    "Hero file confirmed on Commons (CC BY-SA 4.0, Scott Palmer, description names downtown South Bend); alt text reduced to the file description.",
+    "No risk levels, scores, id, group, coordinates, elevation or climate numbers were changed.",
+    "Process note: one read-only 'git diff --stat' was run by mistake (output discarded, no state changed), contrary to the no-git instruction."
+   ]
+  },
+  "red-river-gorge-ky": {
+   "claimsChecked": 97,
+   "corrected": 23,
+   "removed": 3,
+   "flags": [
+    "HARDINESS ZONE NOT VERIFIED (matters for relocation): 6b is left unchanged in place.climate and growability, but no source states the USDA 2023 zone for Slade (ZIP 40376). The USDA ZIP lookup runs on experience.arcgis.com, which is unreachable here. The only lead is a plantmaps.com listing of 6b for Stanton, map edition unknown. The datasheet's coldest night of an average year (-17.1 C) would by itself put the site in 7a. confidenceNotes and the citation note now say this plainly; someone should check the USDA map by hand.",
+    "Koppen Cfa is supported by the sheet: coldest-month mean about 1.0 C, warmest-month mean about 24.1 C, driest month 87.8 mm.",
+    "Coordinates and elevation: lat/lon (37.795, -83.7042) are exactly Wikipedia's coordinates for Slade, the gateway hamlet, not the gorge centre (Wikipedia gives 37.834, -83.608 for the Geological Area). elevationM 220 vs published Slade elevation 225 m; grid cell is 262 m, 42 m above the authored elevation. Plausible for the valley floor at Slade, but the climate figures describe a ridge-and-hollow average, not a cove floor.",
+    "Climate is grid-only (Daymet, no station within 15 km / 100 m), sheet confidence 'low'; place.confidence is 'moderate'. All climate prose is within tolerance of the sheet.",
+    "Soil: no page was found that maps Gilpin, Shelocta or Rigley to the gorge itself (soilseries.sc.egov.usda.gov and the Powell-Wolfe soil survey are unreachable). Texture was generalised, Rigley dropped, and soil.notes now says phRange 3.5-5.5 and waterHolding 'moderate' are editor's estimates. Drainage 'good' rests on a search excerpt of the Shelocta description only.",
+    "Supported by search snippet only, relevant to a relocation decision: Powell County median home value $142,400 (census.gov blocked); 2010 Auxier Ridge fire about 670 ha (republished Forest Service release on a blog; a later notice says 1,640 acres vs 1,650); 2023 Natural Bridge fire 125 acres and arson finding (Yahoo/Herald-Leader); KY 77 embankment closure after flooding (LEX 18, year not confirmed, so the prose does not tie it to 2021); KGS elevations for the Natural Bridge lodge and arch, and the 60-150 m valley depth; Corbin Sandstone as ridge-top cliff former; University of Kentucky fruit guidance; 2008 adelgid find near Gray's Arch; Shawnee/Cherokee hunting ground; saltpeter mining (one named shelter). www.uky.edu, census.gov and soilseries.sc.egov.usda.gov would need to be allowed to upgrade these to page reads.",
+    "Corrected against sources: Wild and Scenic designation date (rivers.gov and congress.gov say 2 December 1993, Wikipedia says 3 December; prose now says December 1993); 'two adelgid suppression projects' reduced to the one project with a March 2011 decision on the Forest Service page; 'most ignitions are human' replaced by the stated causes of the two fires; 'drought conditions' for the 2010 fire removed (only the fire ban is confirmed); 'humid nights' replaced with the sheet's 18 nights above 20 C; 'logging left less of a mark than expected' removed because the Daniel Boone NF page says the opposite; Stanton 'county schools' removed.",
+    "Risk levels were not changed. Flood 'elevated / worsening' applies mainly to Stanton and Clay City on the floodplain (second-highest crest on record in 2021), not to Slade itself; 'worsening' trend is editorial, backed only by EPA's statewide statement. Wildfire 'moderate' and landslide 'moderate' rest on single events.",
+    "Mechanism: cold-air pooling in the hollows (archetype cold-air-pool, driver cold-air-drainage) has no local measurement. The text says so plainly in whyDistinct ('by inference from the terrain'), deepSections ('probably ... no paired thermometers were consulted') and confidenceNotes; summaryShort does not state it as fact. The archetype and driver tags themselves remain an inference.",
+    "EPA citation URL changed from the unreachable 19january2021snapshot.epa.gov copy to the same PDF on www.epa.gov, which was opened and read. Hero file confirmed on Commons: public domain (U.S. DOT photo by A. E. Crane via National Archives), caption names the Red River Gorge Geological Area; alt text rewritten to the caption (image itself not viewed).",
+    "Mountain Parkway 'four-lane' relies on a Wikipedia sentence dated 'As of August 2026'. Gladie Visitor Center hours and Forest Service permit rules were not checked beyond Wikipedia."
+   ]
+  },
+  "madison-in": {
+   "claimsChecked": 105,
+   "corrected": 31,
+   "removed": 15,
+   "flags": [
+    "File: /home/user/terraclima/data/corpus/drafts/places/madison-in.json. Gate passes (1 of 1). 71 supported claims recorded, 31 corrections, 15 removals; draftSources deleted.",
+    "Coordinates/elevation: lat/lon match Wikipedia's city coordinates (38°45'30\"N 85°23'50\"W) and 264 m matches the published GNIS 866 ft. That point is the hilltop, about 114 m above the riverfront historic district (about 150 m) that most readers will think of as Madison. The climate record is grid-only (Daymet, low confidence, no station check) and describes the hilltop, not downtown.",
+    "Hardiness zone 6b: I read it off the USDA 2023 Indiana state map image (Madison sits in the 6b band, 7a patches in Clark County downriver) and the grid's coldest average-year night (-18.9 C) agrees. A third-party site (plantmaps.com) says 7a for Madison. The USDA ZIP lookup was not usable, so 6b is not confirmed by ZIP.",
+    "Koppen 'Cfa / Dfa margin' is supported by the sheet (January mean -0.4 C, between the 0 C and -3 C thresholds). Wikipedia classes Madison as Cfa.",
+    "Archetypes (river-valley-moderation, canyon-sheltered) and drivers (river-moderation, aspect-slope, cold-air-drainage) rest on terrain inference only; no local measurement exists. The only sourced microclimate observation is that Clifty canyon sees the sun only around midday. I left the tags and made the prose say 'inferred, not measured' in whyDistinct, history.why, nearbyContrasts, the summer text and deepSections; summaryShort now states no mechanism.",
+    "Soil: soilseries.sc.egov.usda.gov was unreachable; Cincinnati and Eden series text is from search snippets only, and no source read maps either series at Madison itself. Removed the Wheeling terrace series, the fragipan depth of 55-90 cm, the loess wording and the bluff 'silty clay loam' texture. phRange [5, 6.5] and waterHolding 'moderate' are kept as editor's estimates and labelled so in soil.notes.",
+    "Corrected a factual error: the draft said 'both' of the county's violent tornadoes struck in early spring; the NWS list shows three F4/EF4 tornadoes (two on 3 April 1974, one on 2 March 2012).",
+    "Corrected the flood wording: NWS statements put the public landing under at 446 ft (below the 451 ft flood stage) and Vaughn Drive and the city campground at 453 ft; the draft listed all three as 'first places affected'.",
+    "Corrected geology: the Indiana Geological Survey describes the Saluda Formation at the falls as mostly dolomite, so 'limestone canyon' was dropped from summaryShort and the deep section reworded.",
+    "Removed as unsupported: median gross rent $827, 'the city has its own hospital' (and its liveSignals source), incline grade 5.89 per cent (seen only as an article title), last-frost dates of late April to early May, tomatoes/snap beans/pawpaw/persimmon in growsWell, soil-nail method at the Clifty south entrance, 'winters are grey', 'valley floor has no special protection' from tornadoes, hilltop 'exposed to wind' / district 'sheltered under the bluff', and interstate/airport distance claims in whoMightNot.",
+    "Search-snippet only, and relevant to a relocation decision: 1937 crest date and 18 days above flood stage (HMDB marker), April 2025 flood (WDRB), NWS flood-statement stages, the three slide closures (SR 7, SR 56, Clifty south entrance), median home value $186,600 (census.gov unreachable), Purdue peach/plum freeze report and sweet-corn soil temperature. All are marked 'seen as search result' in profile.citations.",
+    "North Madison's position on the hilltop is not stated by any source I could open; prose now says only that it was a separate town annexed in 1952 and that the NWS narrative has the 1974 tornado hitting North Madison and the city's northern edge.",
+    "Risk levels unchanged; none was contradicted by a source. Flood 'elevated' applies to the riverfront only and landslide 'moderate' rests on road-closure reports, not a hazard map. No FEMA flood map was consulted.",
+    "Hero photo: Commons file exists, CC BY-SA 4.0, description 'Near Clifty Falls State Park (Madison, Indiana), a view overlooking the Ohio River'. Alt text trimmed to that; 'bluff' and 'valley' removed.",
+    "The count of 105 claims checked is approximate (71 recorded as supported, some batching several facts, plus 31 corrected and 15 removed, with a few overlapping)."
+   ]
+  },
+  "cumberland-gap-ky": {
+   "claimsChecked": 89,
+   "corrected": 48,
+   "removed": 8,
+   "flags": [
+    "File: /home/user/terraclima/data/corpus/drafts/places/cumberland-gap-ky.json. Gate passes (1 of 1); no TODO, no draftSources; history.why 126 words; deepTitle 16 chars. 89 supported claims recorded, 48 fields corrected, 8 removals.",
+    "PRECIPITATION DOUBT (relocation-relevant): Daymet grid gives 1,412 mm/yr with no gauge comparison. The NOAA 1981-2010 station table for Middlesboro on Wikipedia gives 49.89 in (1,267 mm), about 10 % lower. The writer had quoted 1,090 mm from an uncited Wikipedia sentence that the table itself contradicts; I corrected confidenceNotes. place.climate numbers left untouched.",
+    "MECHANISM IS INFERENCE: no local measurement of cold-air pooling, fog days, or valley-to-ridge temperature exists. Archetypes basin-inversion and cold-air-pool rest on NWS Jackson's regional description of eastern Kentucky sheltered valleys (not Middlesboro-specific) plus the NPS statement that fog and low cloud are common year-round. Text now says so plainly; summaryShort no longer says fog 'fills the basin'.",
+    "NPS says ridges 'can be 5-10 F cooler'; NWS Jackson says that on calm clear nights ridges sit in a warmer thermal belt. The draft's 'ridges cooler by day' was unsourced; I removed 'by day' and added the night-time reversal.",
+    "Driver 'orographic-lift' removed: no source read supports it. Remaining drivers: inversion, cold-air-drainage, elevation-lapse-rate.",
+    "Koppen Cfa is supported by the sheet (coldest-month mean about 2 C, warmest about 24 C, driest month 78 mm).",
+    "HARDINESS ZONE 7a: supported only by two secondary pages seen as search snippets (lawnlove.com and a plant-guide site). The official USDA lookup was not queried. It is consistent with the sheet's coldest night of an average year, -15.4 C, but that is only 0.4 C inside the 7a/7b boundary, and one secondary page says parts of Bell County are 7b.",
+    "SOIL: Shelocta series description was read only as search snippets (soilseries.sc.egov.usda.gov unreachable) and the Bell and Harlan counties soil survey was not read, so the series is not confirmed as mapped at Middlesboro. phRange [4.5, 5.5] and waterHolding 'moderate' are an editor's estimate, now stated in soil.notes (waterHolding is a required type field so it could not be removed). The published reaction class 'strongly to extremely acid' spans roughly pH 3.5-5.5, so the lower bound of 4.5 may be too high. Unsourced valley-floor alluvium claim removed.",
+    "Coordinates 36.6103, -83.7233 match Wikipedia's Middlesboro coordinates exactly (city centre, not the gap itself, which is at 497 m). elevationM 350 vs published 348 m and grid cell 358 m: plausible. The entry is named 'Cumberland Gap (Middlesboro)' but all climate numbers describe the basin floor, not the pass or ridge.",
+    "Crater diameter: Wikipedia infobox (Earth Impact Database) says 6 km, the article text says about 3 miles / 5 km. Prose keeps 'about 6 km' and the deep section now mentions both.",
+    "Search-snippet only (hosts unreachable): Corps of Engineers levee article (army.mil: $7.9 million, 14 Dec 2023, built 1938, 'surrounded by mountains ... prone to issues with runoff'); 2016 wildfire acreage (46,000 acres, UK news); UK HO-104 and HO-57 fruit guidance; Census QuickFacts median home value $83,000; Data USA median household income $32,403. The income figure was attributed by the writer to QuickFacts 2019-2023 but was only found on Data USA for 2023; attribution corrected. homeValueToIncomeRatio 2.6 depends on these two snippet-only figures.",
+    "The writer's claim that the Corps said basin topography gave the city 'a long flooding history' was not found; the only documented Middlesboro flood is June 2011 (Wikipedia, in a section without inline citations). 'Flooded the town repeatedly' was narrowed. Flood risk 'elevated / worsening' left as editorial; no source contradicts it, but no FEMA flood-map or NRI data was consulted.",
+    "Wikipedia passages relied on for the 2011 flood, the canal, the 1950s population of 15,000 and the 1970s coal revival sit in sections with weak or no inline citations.",
+    "Removed for lack of any readable source: pears and cool-season vegetables (growsWell), plums (tricky), the '15 May safe date' (replaced by NWS Jackson median last frost 27 April-17 May in sheltered valleys), 'few crowds', 'bigger hospitals at a distance', ARH hospital source link, and the 'main breaks in the rim' sentence.",
+    "Gap Cave: NPS FAQ says tours April to September; search results suggest other NPS pages give 15 April-30 September or 1 May-31 August. Text now quotes the FAQ and the winter bat-hibernation closure only.",
+    "Hero: Commons file exists, CC BY-SA 3.0 / GFDL, description 'View from Pinnacle Overlook in Cumberland Gap National Historic Park' (2009). Alt text cut back to that; 'south-west', 'Fern Lake' and ridge names came from a Wikipedia caption, not the file description. The description names the park, not Middlesboro.",
+    "Risk levels and scores unchanged. Smoke 'low' and wildfire 'moderate' rest on one regional 2016 episode; landslide 'moderate' on one 2018 event; none contradicted by a source.",
+    "Burke's Garden contrast: removed the unsourced comparison 'Middlesboro's low floor is milder'; kept only the Koppen classes recorded in the two existing atlas entries.",
+    "Hosts that would need to be allowed to upgrade snippet-only claims to page reads: soilseries.sc.egov.usda.gov, www.army.mil, publications.ca.uky.edu, news.mgcafe.uky.edu, www.census.gov (returned 403), datausa.io, lawnlove.com."
+   ]
+  }
+ }
+}

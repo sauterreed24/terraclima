@@ -1,0 +1,269 @@
+{
+ "id": "morden-mb",
+ "group": "canada-2",
+ "place": {
+  "id": "morden-mb",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Manitoba",
+  "municipality": "Morden",
+  "name": "Morden & the Pembina Escarpment",
+  "lat": 49.1919,
+  "lon": -98.1014,
+  "elevationM": 300,
+  "reliefContext": "Southern Manitoba warm pocket near the Pembina Escarpment, west of the Red River Valley.",
+  "biome": "Tallgrass prairie and parkland transition",
+  "koppen": "Dfb",
+  "archetypes": [
+   "orchard-valley",
+   "thermal-belt",
+   "humidity-refuge"
+  ],
+  "drivers": [
+   "aspect-slope",
+   "continentality"
+  ],
+  "summaryShort": "A surprisingly productive prairie garden pocket in southern Manitoba, with warm summers, severe winters, and escarpment-scale siting effects.",
+  "summaryImmersive": "Morden lies in southern Manitoba at the foot of the Pembina Escarpment, on the western edge of the Red River Valley. It is one of the warmest spots on the Canadian Prairies in summer: afternoons average about 25°C, and corn, apples and even grapes ripen here. A federal research station has bred hardy fruit trees and roses in the town since 1915. Winter is as severe as anywhere on the prairie, with afternoons near −8°C and nights near −18°C. About 540 mm of precipitation falls in a year, with the most in May and June, and the frost-free season is about 140 days. Winter cold, drought and summer hail are the risks.",
+  "whyDistinct": "Southern latitude for Manitoba, lee-side dryness, and modest escarpment relief produce one of the province's stronger garden and orchard climates.",
+  "climate": {
+   "tempHighC": [
+    -10,
+    -7,
+    0,
+    11,
+    19,
+    24,
+    26,
+    26,
+    20,
+    11,
+    0,
+    -7
+   ],
+   "tempLowC": [
+    -19,
+    -17,
+    -9,
+    -1,
+    6,
+    12,
+    14,
+    13,
+    7,
+    0,
+    -8,
+    -16
+   ],
+   "precipMm": [
+    18,
+    15,
+    25,
+    40,
+    70,
+    90,
+    80,
+    65,
+    55,
+    35,
+    25,
+    20
+   ],
+   "snowCm": [
+    24,
+    18,
+    16,
+    6,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    14,
+    22
+   ],
+   "annualPrecipMm": 538,
+   "frostFreeDays": 155,
+   "hardinessZone": "4a"
+  },
+  "soil": {
+   "texture": "Prairie loam and clay loam",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    8
+   ],
+   "organicMatterPct": [
+    3,
+    6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 72,
+   "growsWell": [
+    "Prairie grapes",
+    "Apples",
+    "Corn",
+    "Beans",
+    "Vegetable gardens"
+   ],
+   "tricky": [
+    "Tender perennials",
+    "Wet-foot crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 64,
+   "microclimateUniqueness": 58,
+   "comfort": 52,
+   "growability": 72,
+   "resilience": 58,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "gardeners",
+   "prairie families"
+  ],
+  "travelFit": [
+   "Morden research station heritage",
+   "prairie fall"
+  ],
+  "whoWouldLove": "Prairie gardeners who want the strongest Manitoba heat-unit pocket they can reasonably find.",
+  "whoMightNot": "Mild-winter seekers.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Morden",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Morden feels like a garden someone dared to plant on the open prairie. Tucked against the Pembina Escarpment, the old shoreline of glacial Lake Agassiz, in one of Manitoba's warmest corners, it gets enough summer heat — July afternoons near 26°C — to ripen orchards, corn and sunflowers, yet January nights still average near −19°C, with blizzards sweeping the flats.",
+  "seasons": {
+   "winter": "Hard prairie winter: afternoons average −8°C and nights −18°C, with wind and drifting snow on the open flats east of the escarpment.",
+   "spring": "Late but quick. Snow is gone in April, afternoons average 9°C over the season, and gardens go in after the last frost in mid to late May.",
+   "summer": "There is enough heat for apples, corn and sunflowers: days near 25°C and nights near 13°C. June is the wettest month, and thunderstorms can bring hail.",
+   "autumn": "Harvest weather through September. Afternoons average 11°C for the season, the first frost arrives around mid September, and snow can stay from November."
+  },
+  "travelerFit": "Visitors come for the fossil museum and its giant mosasaur, the late-summer corn and apple festival, and Lake Minnewasta at the foot of the escarpment.",
+  "residentFit": "A growing small city in farm country, with a gardening tradition rooted in its old research station. Winters are for the committed.",
+  "texture": "Cold is the main cost, and blizzards close highways across the Red River plain. Dry summers strain the town's small reservoir."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC Canadian Climate Normals — Morden and southern Manitoba station context",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "AAFC Canadian Soil Information Service — Soil Landscapes of Canada",
+    "kind": "other",
+    "url": "https://sis.agr.gc.ca/cansis/nsdb/slc/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — station and agricultural context support the warm-pocket read, but escarpment-scale effects need site verification.",
+  "climateChange": {
+   "outlook2050": "Longer growing season and more heat, with spring flood and drought volatility.",
+   "outlook2100": "Prairie crop envelope shifts north, but water extremes intensify.",
+   "keyShifts": [
+    {
+     "variable": "Heat units",
+     "direction": "up"
+    },
+    {
+     "variable": "Drought",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Good agricultural adaptability, but still exposed to prairie extremes."
+  }
+ },
+ "history": {
+  "why": "Southern Manitoba’s latitude plus the Pembina Escarpment’s modest relief give Morden more heat units than much of the province, with lee-side dryness relative to the Red River lowland. Summers can ripen corn and even hardy grapes; winters remain fully prairie-severe. A few tens of metres of step, and a position west of the wetter lake-bottom flats, change drainage, frost, and wind enough for a federal horticulture station to treat this as a garden belt. This is a thermal and sun pocket, not a mild one. Continentality is still the year, and the Parkland roses prove July, not January.",
+  "immersive": "Shelterbelts of caragana and the escarpment’s long grade are the first climate you see driving in from the Red River flats, and in July the research-station roses look almost impolite this far north. Heat units accumulate on the prairie step that becomes Manitoba’s garden belt. January still bites. The Pembina Hills catch a little more snow and offer a little more aspect than the lake bottom to the east. This is a working agricultural town with a federal horticulture legacy, not a secret wine country. The honesty is heat in summer and prairie winter without lake moderation.",
+  "feel": "Morden feels like a garden town on the prairie. It sits at the foot of the Pembina Escarpment, the ancient shoreline of a vast glacial lake, in one of the warmest corners of Manitoba, where orchards, flower gardens and tall shade trees thrive in spite of the bitter prairie winters. Summers are warm and sunny, with dramatic thunderstorms; winters are long, cold and windy. The surrounding fields of corn, sunflowers and canola stretch to the horizon.",
+  "seasons": {
+   "winter": "Long and bitter — afternoons near −8°C, nights near −18°C, and arctic outbreaks that can push the thermometer below −35°C, with windchills far colder. Snow blows across the open prairie, and blizzards can close the roads. Bright, sunny days are common between storms.",
+   "spring": "Late and rapid — afternoons climbing from about 0°C in March to 19°C by late May, the snow melting in a rush in April, and the orchards and gardens bursting into bloom in May. Late frosts and spring floods on the Red River are risks.",
+   "summer": "Warm, sunny and stormy — afternoons near 26°C, nights around 13°C, and thunderstorms that roll across the prairie, sometimes with hail and tornadoes. Fields of corn and sunflowers ripen, and the Corn and Apple Festival in August fills the town.",
+   "autumn": "Crisp and golden — September afternoons near 19°C cooling quickly, the harvest in full swing, and the trees along the escarpment turning colour. The first snow often falls in October."
+  },
+  "residentFit": "It suits gardeners, farm families and retirees who want one of the longest growing seasons on the Manitoba prairie, a safe, tidy small town and easy access to Winnipeg, and who accept cold winters and summer storms.",
+  "contrasts": [
+   {
+    "label": "Winnipeg (≈100 km NE)",
+    "note": "In the heart of the flat Red River Valley, Winnipeg has similar summers and slightly colder, longer winters."
+   },
+   {
+    "label": "Brandon (≈170 km NW)",
+    "note": "Further west on the prairie, Brandon is drier, with colder winter nights and a shorter growing season."
+   }
+  ],
+  "history": [
+   "In 1974 bentonite miners near Thornhill, just west of Morden, came across fossil bones in the shale of the Pembina Escarpment. They belonged to a mosasaur, a giant marine reptile with flippers and powerful jaws that lived about 80 million years ago, when a shallow sea covered the middle of North America. The mosasaur, nicknamed Bruce, turned out to be about 13 m long, and he is now displayed at the Canadian Fossil Discovery Centre in Morden as the largest mosasaur on public display in the world, recognised by Guinness World Records. The shale around Morden has yielded the bones of many other sea creatures, including plesiosaurs, turtles and fish.",
+   "The Pembina Escarpment, a steep slope rising west of the Red River Valley, marks the old shoreline of glacial Lake Agassiz, a huge lake that covered much of Manitoba at the end of the last ice age. The land around it was used for thousands of years by the Anishinaabe, Dakota, Cree and later the Red River Métis, who hunted bison and travelled by ox cart along trails at the foot of the escarpment. In 1871 Treaty 1 ceded the land to the Crown, and from 1874 settlers arrived, including Mennonites from Russia, who settled a large reserve west of the Red River, and English-speaking settlers from Ontario.",
+   "In 1915 the federal government opened an experimental farm at Morden to develop fruit trees, shrubs and flowers that could survive the harsh prairie climate. Its scientists bred hardy apples, plums, cherries and roses, and the Morden roses, able to survive bitterly cold winters, are now grown across Canada and in cold climates around the world. Morden became known as a garden town, and its Corn and Apple Festival has been held each August since 1967. Today it is a small city of about 10,000 people, the centre of a rich farming region."
+  ],
+  "deepTitle": "Sea monsters, roses",
+  "deep": [
+   "The Western Interior Seaway, which divided North America in two during the age of dinosaurs, was home to mosasaurs, plesiosaurs, giant fish and sharks. When the sea retreated, the sediments on its floor became the shale of the Pembina Escarpment, preserving the bones of the creatures that lived in it. The Canadian Fossil Discovery Centre runs digs where visitors can help excavate fossils.",
+   "The Morden Research Station developed the Parkland series of roses, hardy shrub roses with names like Morden Blush and Morden Sunrise that bloom through the summer and survive temperatures below −35°C. Its scientists also bred apples and other fruits for the prairies. The station's arboretum and gardens are open to visitors and display many of the plants developed there.",
+   "The Mennonites who settled the West Reserve, west of the Red River, came from colonies in Russia in the 1870s, seeking religious freedom and exemption from military service. They built villages in the traditional pattern, with houses and barns along a single street, and farmed the land communally at first. Their descendants still live around Morden and the nearby town of Winkler.",
+   "Glacial Lake Agassiz, which formed as the ice sheets melted about 13,000 years ago, was larger than all the Great Lakes combined. When it drained, it left the flat, fertile Red River Valley and the beaches and shorelines that form the Pembina Escarpment. Some scientists believe its sudden draining into the ocean may have triggered a period of cold climate across the Northern Hemisphere."
+  ]
+ },
+ "hero": {
+  "file": "Pembina Valley Provincial Park fall colours.jpg",
+  "alt": "Autumn forest across the Pembina Valley escarpment near Morden, Manitoba"
+ }
+}

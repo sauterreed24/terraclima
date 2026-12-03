@@ -1,0 +1,354 @@
+{
+ "id": "oaxaca-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "oaxaca-mx",
+  "tier": "A",
+  "country": "Mexico",
+  "region": "Oaxaca",
+  "municipality": "Oaxaca de Juárez",
+  "name": "Oaxaca City (Valles Centrales)",
+  "lat": 17.0732,
+  "lon": -96.7266,
+  "elevationM": 1555,
+  "reliefContext": "Central valleys of Oaxaca at ~1500 m, surrounded by the Sierra Madre del Sur and Sierra Madre de Oaxaca.",
+  "biome": "Oak–pine and tropical deciduous mosaic on volcanic-sedimentary substrate",
+  "koppen": "Cwb",
+  "archetypes": [
+   "eternal-spring-highland",
+   "monsoon-edge",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "monsoon-lift",
+   "aspect-slope"
+  ],
+  "summaryShort": "A cultural capital where elevation produces almost year-round spring — highs in the high 20s to low 30s month after month.",
+  "summaryImmersive": "At 1555 m in the central valleys of Oaxaca, the city sits at exactly the elevation where subtropical heat yields to temperate comfort. Afternoons hover near 28–32 °C for most of the year; summer nights often sit near 14–15 °C, while winter nights can dip near 3–8 °C. The dry season stretches from November through May — golden light, crisp mornings, brilliant skies. The wet season arrives in June with afternoon thunderstorms that build over the surrounding sierras and roll across the valleys, usually dissipating by evening. In ten months of the year you can reasonably plan to eat outdoors. The valleys run east-west, funneling moisture from the Isthmus of Tehuantepec, and the encircling sierras rise over 3000 m, producing pronounced orographic enhancement of summer rainfall. It's a climate shaped by altitude, monsoon geometry, and the sheltering mass of Mexico's great southern ranges.",
+  "whyDistinct": "Tropical latitude (17°N) combined with 1555 m elevation produces a climate that is effectively 'perpetual spring.' The surrounding sierras both protect the valleys from Gulf/Pacific moisture extremes and enhance convective rainfall in the wet season.",
+  "climate": {
+   "tempHighC": [
+    25.1,
+    27.3,
+    29.6,
+    30.4,
+    30.2,
+    27.4,
+    25.6,
+    25.9,
+    25.6,
+    25.5,
+    25.2,
+    24.7
+   ],
+   "tempLowC": [
+    7.8,
+    8.9,
+    11.3,
+    13.4,
+    14.7,
+    14.9,
+    14.4,
+    14.3,
+    14.3,
+    12.4,
+    9.8,
+    8.1
+   ],
+   "precipMm": [
+    6,
+    5,
+    6,
+    19,
+    64,
+    156,
+    111,
+    118,
+    126,
+    48,
+    10,
+    4
+   ],
+   "humidity": [
+    56,
+    50,
+    45,
+    50,
+    58,
+    72,
+    76,
+    76,
+    78,
+    70,
+    62,
+    60
+   ],
+   "sunshinePct": [
+    84,
+    86,
+    88,
+    82,
+    76,
+    62,
+    64,
+    66,
+    60,
+    72,
+    82,
+    84
+   ],
+   "annualPrecipMm": 673,
+   "frostFreeDays": 365,
+   "gdd10": 4200,
+   "hardinessZone": "10b equiv.",
+   "chillHours": 100,
+   "diurnalSummerC": 12,
+   "diurnalWinterC": 17
+  },
+  "soil": {
+   "texture": "Andisol / clay loam on volcanic parent material in the valleys; sandy loams on piedmont",
+   "drainage": "good",
+   "phRange": [
+    6.4,
+    7.6
+   ],
+   "organicMatterPct": [
+    2,
+    5
+   ],
+   "waterHolding": "moderate",
+   "notes": "Volcanic soils are broadly fertile; milpa (maize-bean-squash) agriculture has sustained for 6000+ years on these soils. Mezcal agave grows on hillside margins."
+  },
+  "growability": {
+   "score": 82,
+   "hardinessZone": "10b equivalent",
+   "growsWell": [
+    "Agave (mezcal)",
+    "Maize (milpa system)",
+    "Beans",
+    "Squash",
+    "Avocado",
+    "Citrus",
+    "Coffee (on sierra slopes)",
+    "Stone fruit at higher elevation"
+   ],
+   "tricky": [
+    "Chill-hour-dependent apples in the valley",
+    "Cool-climate perennials"
+   ],
+   "orchard": "Piedmont orchards of stone fruit and citrus exist; coffee thrives on the sierras' outer flanks, roughly 1,000–1,700 m up.",
+   "homeGarden": "A remarkable gardening climate — year-round production possible, with wet-season and dry-season crop plans."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Dry-season slash-and-burn plus dry forests; intensifying with drought."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Afternoon convection; occasional cyclone remnants inland."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Hillside communities vulnerable during wet-season storms."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 140,
+    "summerHighDeltaC": -5,
+    "note": "vs Pacific-coast Oaxaca (Puerto Escondido) — the valley runs about 5°C cooler on July afternoons."
+   },
+   {
+    "radiusKm": 50,
+    "precipDeltaPct": -30,
+    "note": "vs the rainier southern sierra slopes."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Puerto Escondido (Pacific coast)",
+    "note": "Hot humid coastal tropics; >32°C most afternoons."
+   },
+   {
+    "label": "Sierra Norte (2800 m)",
+    "note": "Cloud-forest cool; mist most afternoons; coffee country."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 44,
+   "microclimateUniqueness": 84,
+   "comfort": 90,
+   "resilience": 60,
+   "growability": 82,
+   "tradeoff": 34
+  },
+  "liveSignals": {
+   "costPressure": 32,
+   "accessFriction": 26,
+   "note": "Affordable for relocators on USD/CAD incomes but rapid tourism-driven gentrification has tightened the historic centre; OAX airport links Mexico City and US gateways.",
+   "sources": [
+    {
+     "label": "INEGI — Oaxaca de Juárez urban profile",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "INECC — Oaxaca climate vulnerability assessment",
+     "url": "https://www.gob.mx/inecc"
+    }
+   ]
+  },
+  "relocationFit": [
+   "creatives",
+   "writers",
+   "families wanting mild year-round",
+   "digital nomads",
+   "food-culture lovers"
+  ],
+  "travelFit": [
+   "Día de Muertos",
+   "archaeology (Monte Albán)",
+   "mezcal trails",
+   "dry-season any time"
+  ],
+  "whoWouldLove": "Those chasing year-round spring, deep culture, and strong food/craft traditions.",
+  "whoMightNot": "Those who need four distinct seasons; fire/smoke-sensitive people in late dry season.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Oaxaca feels like the calendar barely moves. At 1,555 m the city sits exactly where subtropical heat yields to temperate ease — afternoons in the high 20s °C month after month, golden dry-season light most of the year, and ten months when eating outdoors is simply the default.",
+  "seasons": {
+   "winter": "The heart of the dry season — warm, brilliant afternoons near 29°C, crisp mornings dipping toward 8°C, and skies so clear the surrounding sierras stand sharp on the horizon.",
+   "spring": "The warmest, driest stretch before the rains — afternoons climbing near 33°C through April and May, dusty and bright, the valleys waiting for the first storms to break the heat.",
+   "summer": "The wet-season rhythm sets in: warm mornings give way to afternoon thunderstorms that build over the sierras and clear by evening, holding highs near a comfortable 25°C and greening the whole valley.",
+   "autumn": "Rains taper through September and October back into golden dry-season light — warm afternoons near 29°C, freshening nights, and the valleys at their most lush before the dust returns."
+  },
+  "travelerFit": "Visitors come for the food and mezcal, Monte Albán and the craft villages, and Day of the Dead — all under a near-perfect highland sky.",
+  "residentFit": "It rewards remote workers, retirees, and culture-seekers who want perpetual spring, deep food and arts traditions, and a walkable historic core.",
+  "texture": "An exceptionally easy climate; the things to weigh are lived rather than meteorological — altitude, water reliability, and the pressures that come with a fast-growing visitor economy."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Servicio Meteorológico Nacional — Oaxaca Observatorio",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "INEGI topographic layers — Valles Centrales",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/"
+   },
+   {
+    "label": "WorldClim 2.1 — 30s resolution",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   },
+   {
+    "label": "INECC — Regional climate vulnerability assessments",
+    "kind": "inecc",
+    "url": "https://www.gob.mx/inecc"
+   }
+  ],
+  "confidenceNotes": "SMN station coverage at Oaxaca is strong; WorldClim downscaling agrees with station means.",
+  "climateChange": {
+   "outlook2050": "Warmer, with heat stress especially in the pre-monsoon May–June window. Monsoon timing increasingly variable; some projections show later onset.",
+   "outlook2100": "Significant drying in some scenarios threatens milpa-scale agriculture. Coffee on the sierras under pressure from warming.",
+   "keyShifts": [
+    {
+     "variable": "Pre-monsoon heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Monsoon timing",
+     "direction": "mixed"
+    },
+    {
+     "variable": "Dry-season dryness",
+     "direction": "up"
+    },
+    {
+     "variable": "Mountain cloud base",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation buffers extreme heat well by North American standards; water availability is the primary vulnerability."
+  },
+  "deepSections": [
+   {
+    "id": "oaxaca-dry-wet-rhythm",
+    "title": "Dry season vs wet season — how the year actually feels",
+    "paragraphs": [
+     "From November into May the valleys sit under dry, stable air most afternoons. Rain is rare; dust picks up on windier days; irrigation and municipal water planning dominate conversation. This is when outdoor markets, rooftop dining, and festival calendars concentrate — the city feels like perpetual spring because humidity is moderate and skies are reliably clear.",
+     "June opens the monsoon gate: convection builds over the sierras first, then cells drift across the valles. Rain tends to arrive mid-afternoon to evening, often intense but short; mornings can still be bright. June and September are usually the wettest months, and September the hardest emotionally as well as hydrologically — roads cut by arroyos, hillside communities watch for debris flows. If you are looking at property, find out where the stormwater goes."
+    ]
+   },
+   {
+    "id": "oaxaca-valley-wind-light",
+    "title": "Valley breezes, smoke, and air you can plan around",
+    "paragraphs": [
+     "East–west valley orientation channels easterly flow in some regimes and blocks it in others, so micro-variation block-to-block is real: a courtyard with tall walls may feel still while a rooftop two streets over catches a steady draft.",
+     "Late dry season agricultural burns and occasional forest-fire smoke can degrade air quality for days at a time — less a surprise than a calendar item for sensitive households. Treat smoke as a seasonal risk, at its worst late in the dry season."
+    ]
+   },
+   {
+    "id": "oaxaca-elevation-pocket",
+    "title": "Why this valley elevation reads cooler than the map latitude suggests",
+    "paragraphs": [
+     "Free-air lapse rates mean each ~100 m of lift knocks roughly 0.6°C off afternoon potential temperature — stack that across 1500 m above sea level and tropical latitude stops meaning tropical heat. Add valley shelter from the hottest maritime air masses and you get a climate tourists describe as 'perfect' and agronomists describe as 'carefully scheduled around the rains'.",
+     "Small elevation differences within the valles (ridge toes vs basin floor) can separate frost pockets from frost-free gardens. If you are buying land for trees or citrus, walk the parcel at dawn in January, not only at noon in April."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Seventeen degrees north would read as tropical heat if the Valles Centrales sat near sea level. At about 1555 m the lapse rate holds afternoon highs to the high 20s °C for most months (low 30s in the dry spring before the rains), while the Sierra Madre de Oaxaca and Sierra Madre del Sur blunt Gulf and Pacific moisture except when summer monsoon convection builds on the ridges. East–west valley axes still funnel Isthmus air; orographic lift then dumps short, hard afternoon storms. Dry-season light is hard and clear. Wet-season evenings usually recover after the cells collapse.",
+  "seasons": {
+   "summer": "The green, rainy season — afternoons near 29°C, nights around 14°C, and clouds that build over the mountains by midday and break into heavy afternoon thunderstorms, washing the streets and turning the dry hills of the valley green. Mornings are usually sunny and fresh. In July the city celebrates the Guelaguetza, when dancers from the state's many Indigenous communities fill the auditorium on the Cerro del Fortín."
+  },
+  "history": [
+   "In January 1932 the Mexican archaeologist Alfonso Caso and his team were excavating the ancient hilltop city of Monte Albán, overlooking Oaxaca, when they opened a tomb that had been sealed for centuries. Tomb 7, as it was called, had originally been built by the Zapotecs, but it had later been reused by the Mixtecs for the burial of a noble, and it was packed with treasures: gold jewellery and pectorals, pearls, turquoise, jade, rock crystal goblets and bones carved with delicate scenes. It was one of the richest burials ever found in the Americas, and the discovery made headlines around the world. Its treasures are now displayed in the museum in the former convent of Santo Domingo in Oaxaca.",
+   "The Zapotecs built Monte Albán about 500 BCE, levelling the top of a mountain above the three valleys of Oaxaca to create a great plaza surrounded by temples, palaces and a ball court. For more than a thousand years it was one of the great cities of ancient Mexico, until it declined around 800 CE. The Mixtecs later moved into the valleys, and in the fifteenth century the Aztecs conquered them and built a fort at a place called Huaxyacac. In 1521 Spanish conquistadors arrived, and in 1529 they laid out a new town on a grid, which became Antequera and later Oaxaca. Dominican friars built churches and monasteries, including the magnificent Santo Domingo, with its gilded interior.",
+   "Oaxaca's most famous son was Benito Juárez, a Zapotec boy from the mountain village of Guelatao who was orphaned young, worked as a shepherd and came to Oaxaca at twelve speaking only Zapotec. He became a lawyer, governor of Oaxaca and, in 1858, the first Indigenous president of Mexico, leading the country through civil war and the French invasion. The city added his name, becoming Oaxaca de Juárez, in 1872. Today Oaxaca is one of the most culturally rich cities in Mexico, famous for its food — mole, mezcal, chocolate and chapulines, or toasted grasshoppers — its crafts and its many Indigenous languages."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "Monte Albán was one of the first cities in Mesoamerica, and one of the earliest to use writing and a calendar. Among its most mysterious monuments are the Danzantes, stone slabs carved with figures in contorted poses, once thought to be dancers but now believed to depict captured and sacrificed enemies. The site was declared a UNESCO World Heritage Site, together with the historic centre of Oaxaca, in 1987.",
+   "Every year on 23 December, Oaxaca celebrates the Night of the Radishes, a festival that began in 1897, in which local farmers and artists carve giant radishes into elaborate scenes of nativities, saints, dancers and animals. The radishes, specially grown for the event, can be very large and oddly shaped. Thousands of people line up in the main square to see them before they wilt.",
+   "The Guelaguetza, held on two Mondays in July, has its roots in Indigenous traditions of giving and reciprocity, and in Catholic celebrations of the Virgin of Carmen. Today dancers from the eight regions of Oaxaca perform their traditional dances in colourful costumes, and at the end they throw gifts of fruit, bread and crafts to the audience. The festival draws visitors from across Mexico and abroad.",
+   "Oaxaca is the most ethnically diverse state in Mexico, home to sixteen officially recognised Indigenous peoples, including the Zapotecs, Mixtecs, Mazatecs and Mixes, who speak dozens of languages. Many villages around the city specialise in a particular craft: black pottery in San Bartolo Coyotepec, woven rugs in Teotitlán del Valle and brightly painted wooden figures called alebrijes in San Martín Tilcajete."
+  ]
+ },
+ "hero": {
+  "file": "Aspecto de Monte Albán, Oaxaca.jpg",
+  "alt": "Monte Albán's highland ruins above Oaxaca de Juárez"
+ }
+}

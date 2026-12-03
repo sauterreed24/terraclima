@@ -1,0 +1,198 @@
+{
+ "id": "wichita-mountains-ok",
+ "group": "usa-9",
+ "draft": {
+  "mechanism": "Granite range rising from the southern plains: wind exposure and sheltered canyons",
+  "wikipedia": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma",
+  "climateBasis": "Daymet grid checked against GHCN-Daily USC00345775 (MEDICINE PARK 3W MESONET, 10.6 km, 17 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 7 %. No correction needed; grid values shown.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "wichita-mountains-ok",
+  "tier": "A",
+  "country": "USA",
+  "region": "Oklahoma",
+  "municipality": "TODO",
+  "name": "Wichita Mountains (Medicine Park)",
+  "lat": 34.7242,
+  "lon": -98.4531,
+  "elevationM": 388,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    11.3,
+    13.1,
+    18.7,
+    23.1,
+    27.8,
+    32.5,
+    35.3,
+    35.1,
+    30.8,
+    24.3,
+    17.5,
+    12
+   ],
+   "tempLowC": [
+    -2.3,
+    -0.5,
+    4.7,
+    9.1,
+    14.9,
+    19.8,
+    21.9,
+    21.6,
+    17.2,
+    10.6,
+    4.2,
+    -0.8
+   ],
+   "precipMm": [
+    32.9,
+    36.4,
+    57.5,
+    95.1,
+    122,
+    112.7,
+    62.9,
+    77,
+    69.5,
+    89.3,
+    46.5,
+    39.1
+   ],
+   "annualPrecipMm": 840.9,
+   "frostFreeDays": 226,
+   "gdd10": 3053,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 13.2,
+   "diurnalWinterC": 13.3
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

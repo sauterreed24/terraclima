@@ -1,0 +1,1684 @@
+{
+ "id": "tucson-az",
+ "group": "usa-6",
+ "place": {
+  "id": "tucson-az",
+  "tier": "A",
+  "country": "USA",
+  "region": "Arizona",
+  "municipality": "Tucson",
+  "name": "Tucson (Sonoran Basin)",
+  "lat": 32.2226,
+  "lon": -110.9747,
+  "elevationM": 728,
+  "reliefContext": "Alluvial plain along the Santa Cruz River, ringed by five mountain ranges and reached each summer by the North American Monsoon.",
+  "biome": "Sonoran desert scrub and palo verde woodland",
+  "koppen": "BWh",
+  "archetypes": [
+   "monsoon-edge",
+   "high-desert-escape",
+   "urban-heat-contrast"
+  ],
+  "drivers": [
+   "monsoon-lift",
+   "elevation-lapse-rate",
+   "aspect-slope"
+  ],
+  "summaryShort": "Sonoran Desert basin city with a very hot, dry early summer, monsoon thunderstorms from July, and winter snow on the Santa Catalina Mountains above town.",
+  "summaryImmersive": "Tucson lies at about 730 m in a desert basin ringed by mountain ranges. Summer is very hot, with afternoons near 39°C from June to August. June is the hottest month and almost rainless. In July the monsoon arrives, and afternoon thunderstorms bring about half of the year's 270 mm of rain by the end of September, along with humidity, dust storms and flash floods in the washes. Winter is sunny and mild, with afternoons near 20°C and nights near 4°C. The road up Mount Lemmon climbs from saguaro desert to fir forest over 43 km, to a summit that can be 11–17°C cooler. Extreme heat and a water supply that depends on the Colorado River are the main risks.",
+  "whyDistinct": "Tucson sits at about 730 m on an alluvial plain ringed by five mountain ranges; Mount Lemmon in the Santa Catalinas, to the north, stands roughly 2,000 m above the city. Height does two jobs. It keeps the basin slightly cooler and wetter than lower-lying Phoenix, and it gives summer moisture something to climb: from early July, humid air arriving from the Gulf of California feeds afternoon thunderstorms that build over the high ground. The same relief stacks saguaro desert, oak and juniper woodland, pine forest and fir along a single 43 km road, to a summit that can be 11–17°C cooler than the base.",
+  "climate": {
+   "tempHighC": [
+    18,
+    20,
+    24,
+    28,
+    33,
+    38,
+    38,
+    37,
+    35,
+    30,
+    24,
+    18
+   ],
+   "tempLowC": [
+    4,
+    6,
+    8,
+    11,
+    16,
+    21,
+    24,
+    23,
+    20,
+    14,
+    8,
+    4
+   ],
+   "precipMm": [
+    22,
+    22,
+    18,
+    8,
+    5,
+    8,
+    120,
+    130,
+    45,
+    20,
+    18,
+    28
+   ],
+   "annualPrecipMm": 444,
+   "frostFreeDays": 300,
+   "hardinessZone": "9b"
+  },
+  "soil": {
+   "texture": "Desert alluvium and caliche",
+   "drainage": "excessive",
+   "phRange": [
+    7.5,
+    8.5
+   ],
+   "waterHolding": "low",
+   "notes": "Tucson stands on an alluvial plain with alkaline soil. Caliche, sediment cemented by calcium carbonate, is widespread in the Sonoran Desert; an impermeable caliche layer stops water draining and can starve roots of oxygen."
+  },
+  "growability": {
+   "score": 62,
+   "hardinessZone": "9b",
+   "growsWell": [
+    "Citrus (protected)",
+    "Desert natives",
+    "Mesquite"
+   ],
+   "tricky": [
+    "Cool-climate berries"
+   ],
+   "orchard": "Frost-tender trees such as citrus face roughly 14 freezing nights a year, and alkaline soil over caliche can drain poorly and lock up nutrients, especially iron.",
+   "homeGarden": "Everything depends on irrigation and afternoon shade; the cool months suit most vegetables, while May and June, hot and almost rainless, are hardest on anything not native."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The lightning-caused Bighorn Fire of 2020 burned about 48,600 ha of the Santa Catalinas and forced evacuations in the foothills."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Monsoon downpours fill normally dry washes quickly, and much of the city lacks storm sewers, so main roads flood for a few hours."
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Supply rests on Colorado River water carried 541 km by the Central Arizona Project canal, blended with local groundwater."
+   },
+   "extremeHeat": {
+    "level": "very-high",
+    "trend": "worsening",
+    "note": "About 124 days a year pass 35°C, and June afternoons average 39°C before monsoon humidity arrives."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Large fires in the Santa Catalinas burn for weeks close to the city: the Aspen Fire of 2003 lasted about a month and the Bighorn Fire of 2020 about seven weeks."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Monsoon thunderstorms bring lightning, strong winds, dust and flash floods, mostly from early July into September."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "On 31 July 2006 extreme rain set off more than 250 slope failures and debris flows in the Santa Catalinas; the hazard is confined to canyons and their mouths."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 24,
+   "microclimateUniqueness": 68,
+   "comfort": 52,
+   "resilience": 44,
+   "growability": 62,
+   "tradeoff": 58
+  },
+  "relocationFit": [
+   "retirees",
+   "remote workers"
+  ],
+  "travelFit": [
+   "Saguaro NP",
+   "Kitt Peak"
+  ],
+  "whoWouldLove": "People who want strong sun, dry air and mild winters, with saguaro desert about 16 km from the city on either side and cool pine forest at the top of a mountain road.",
+  "whoMightNot": "Anyone who cannot tolerate four months of afternoons above 35°C, or who is uneasy depending on air-conditioning and on water imported from the Colorado River.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 18,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Tucson",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Tucson",
+    "role": "hub",
+    "population": "542,629 (2020)",
+    "note": "University city on the Santa Cruz River plain, about 100 km north of the Mexican border; its O'odham name, Cuk Ṣon, refers to the dark base of the hill beside downtown."
+   },
+   {
+    "name": "Catalina Foothills",
+    "role": "town",
+    "population": "52,401 (2020)",
+    "note": "Unincorporated community in the southern foothills of the Santa Catalinas; the first evacuations of the 2020 Bighorn Fire were here."
+   },
+   {
+    "name": "Marana",
+    "role": "town",
+    "population": "51,908 (2020)",
+    "note": "Town northwest of Tucson that lies mostly in Pima County, with a small part in Pinal County."
+   },
+   {
+    "name": "Oro Valley",
+    "role": "town",
+    "population": "47,070 (2020)",
+    "note": "Suburban town about 10 km north of Tucson, incorporated in 1974; it had 29,700 residents in 2000."
+   },
+   {
+    "name": "Sahuarita",
+    "role": "town",
+    "population": "34,134 (2020)",
+    "note": "Pima County town where almost a quarter of residents were 65 or older at the 2020 census."
+   },
+   {
+    "name": "South Tucson",
+    "role": "town",
+    "population": "4,613 (2020)",
+    "note": "Small independent city entirely surrounded by Tucson, known for its Mexican restaurants and shops."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Saguaro National Park",
+    "kind": "nature",
+    "season": "October to April; early morning in summer",
+    "note": "Two districts about 16 km west and east of the city protect more than 2 million saguaros; the eastern district climbs into the much higher, wetter Rincon Mountains."
+   },
+   {
+    "label": "Catalina Highway to Mount Lemmon",
+    "kind": "vista",
+    "season": "year-round; a summer refuge",
+    "note": "The only paved road up the Santa Catalinas climbs 43 km from saguaros and cholla through oak, juniper and pine to fir forest near the 2,795 m summit."
+   },
+   {
+    "label": "Sabino Canyon",
+    "kind": "trail",
+    "season": "autumn to spring",
+    "note": "Canyon in the Santa Catalinas and the Coronado National Forest north of Tucson, with waterfalls along Sabino Creek; car access has been restricted since 1978, so visitors go up on foot, by bicycle or by shuttle."
+   },
+   {
+    "label": "Arizona-Sonora Desert Museum",
+    "kind": "wildlife",
+    "season": "cooler months, or early morning",
+    "note": "A 40 ha zoo, botanical garden and natural history museum just west of the city, with 3.2 km of walking paths; about 8.5 ha is open to the public."
+   },
+   {
+    "label": "Mission San Xavier del Bac",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Mission founded by Eusebio Kino in 1692; the present church, built 1783–1797, stands on the Tohono O'odham Nation's San Xavier reservation about 16 km south of downtown."
+   },
+   {
+    "label": "Tumamoc Hill",
+    "kind": "trail",
+    "season": "year-round; dawn or dusk in summer",
+    "note": "Butte immediately west of downtown, called Cemamagĭ Doʼag in O'odham; an ecological reserve was established here in 1903, and residents use the hill for recreation."
+   },
+   {
+    "label": "Kitt Peak National Observatory",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "More than twenty optical telescopes in the Quinlan Mountains on the Tohono O'odham Nation, 88 km west-southwest of Tucson."
+   },
+   {
+    "label": "Mount Lemmon Ski Valley",
+    "kind": "winter-sport",
+    "season": "winter, on natural snow",
+    "note": "A small ski area topping out at 2,791 m, described as the southernmost ski destination in the continental United States; it has no snowmaking, and the season usually falls between mid-December and April."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Mount Lemmon and Summerhaven (Santa Catalina crest)",
+    "note": "About 2,000 m above the city, the summit can be 11–17°C cooler than the base, with pine and fir forest in place of saguaros and snow that is common in winter."
+   },
+   {
+    "label": "Phoenix (lower Salt River Valley, northwest)",
+    "note": "Phoenix lies farther north but lower; Tucson is slightly cooler and wetter because of its elevation and the lift supplied by the surrounding ranges."
+   },
+   {
+    "placeId": "huachuca-az",
+    "label": "Huachuca sky-island foothills (about 1,400 m)",
+    "note": "About 670 m higher, the Huachuca foothills average summer afternoons near 33°C against Tucson's 39°C, receive about 215 mm of summer rain against 125 mm, and see frost on roughly 47 nights instead of 14."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Tucson's year has two summers: a long, dry, very hot early summer, then the monsoon from early July, when clouds build from the south in early afternoon and break as thunderstorms. Winters are mild and sunny, with snow common on the Santa Catalinas above the city.",
+  "seasons": {
+   "winter": "Sunny and mild, about 20°C by day, with cold desert nights near 4°C. Snow sits on Mount Lemmon above the saguaros.",
+   "spring": "Dry and warming fast, averaging 30°C by day, with only about 22 mm of rain in three months. Saguaros flower from late April into early June.",
+   "summer": "June is the driest heat, near 39°C. The monsoon arrives in early July with towering storms, lightning and sudden floods in the washes, and nights stay near 23°C.",
+   "autumn": "The heat lingers through September, when afternoons still average 36°C. October afternoons average 31°C and November's 25°C, and nights cool quickly."
+  },
+  "travelerFit": "Visitors come for Saguaro National Park, the Desert Museum, Sabino Canyon, the road up Mount Lemmon, and Sonoran food.",
+  "residentFit": "A university city of about 543,000. It suits people who love desert and mountains and can treat May to September as an indoor season.",
+  "texture": "Heat is the main hazard, with afternoons near 39°C for three months. Water depends on the Colorado River and a recharged aquifer, and monsoon rain floods main roads for a few hours at a time."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ORNL DAAC — Daymet single-pixel extraction (1 km daily grid)",
+    "kind": "other",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "All temperature, rainfall, humidity and day-count figures."
+   },
+   {
+    "label": "National Park Service — Saguaro National Park: the saguaro cactus",
+    "kind": "other",
+    "url": "https://www.nps.gov/sagu/learn/nature/saguaro.htm",
+    "note": "Range limits, growth and lifespan."
+   },
+   {
+    "label": "U.S. Geological Survey — Debris flows and record floods over the Santa Catalina Mountains (OFR 2007-1108)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/debris-flows-and-record-floods-extreme-mesoscale-convective-thunderstorms-over-santa"
+   },
+   {
+    "label": "Wikipedia — Tucson, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "note": "Geography, monsoon timing, water supply, 2020 census."
+   },
+   {
+    "label": "Wikipedia — North American monsoon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_American_monsoon",
+    "note": "Moisture sources and circulation."
+   },
+   {
+    "label": "Wikipedia — Central Arizona Project",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Central_Arizona_Project"
+   },
+   {
+    "label": "Wikipedia — Santa Cruz River (Arizona)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Cruz_River_(Arizona)"
+   },
+   {
+    "label": "Wikipedia — Mount Lemmon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Lemmon",
+    "note": "Summit elevation and temperature contrast."
+   },
+   {
+    "label": "Wikipedia — Bighorn Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bighorn_Fire"
+   },
+   {
+    "label": "Wikipedia — Climate change in Arizona (EPA 2016 summary)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona"
+   },
+   {
+    "label": "Wikipedia — Catalina Highway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Catalina_Highway"
+   },
+   {
+    "label": "Wikipedia — 309th Aerospace Maintenance and Regeneration Group",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/309th_Aerospace_Maintenance_and_Regeneration_Group"
+   },
+   {
+    "label": "Wikipedia — Caliche",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Caliche"
+   },
+   {
+    "label": "Wikipedia — Aspen Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Aspen_Fire"
+   },
+   {
+    "label": "National Weather Service — Monsoon safety",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/psr/monsoon-safety"
+   },
+   {
+    "label": "Wikipedia — Catalina Foothills, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Catalina_Foothills,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Marana, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marana,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Oro Valley, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oro_Valley,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Sahuarita, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sahuarita,_Arizona"
+   },
+   {
+    "label": "Wikipedia — South Tucson, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Tucson,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Saguaro National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saguaro_National_Park"
+   },
+   {
+    "label": "Wikipedia — Sabino Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sabino_Canyon"
+   },
+   {
+    "label": "Wikipedia — Arizona-Sonora Desert Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arizona-Sonora_Desert_Museum"
+   },
+   {
+    "label": "Wikipedia — Mission San Xavier del Bac",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mission_San_Xavier_del_Bac"
+   },
+   {
+    "label": "Wikipedia — Tumamoc Hill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tumamoc_Hill"
+   },
+   {
+    "label": "Wikipedia — Kitt Peak National Observatory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kitt_Peak_National_Observatory"
+   },
+   {
+    "label": "Wikipedia — Mount Lemmon Ski Valley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Lemmon_Ski_Valley"
+   },
+   {
+    "label": "Wikipedia — Madrean Sky Islands",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Madrean_Sky_Islands"
+   },
+   {
+    "label": "Wikipedia — Rillito River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rillito_River"
+   },
+   {
+    "label": "Wikipedia — Phoenix, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Phoenix,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Hotel Congress",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hotel_Congress"
+   },
+   {
+    "label": "Wikipedia — John Dillinger",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/John_Dillinger"
+   },
+   {
+    "label": "Pima County Public Library — Dillinger captured in Tucson",
+    "kind": "other",
+    "url": "https://www.library.pima.gov/content/dillinger-captured-in-tucson/"
+   },
+   {
+    "label": "Wikipedia — Sentinel Peak (Arizona)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sentinel_Peak_(Arizona)"
+   },
+   {
+    "label": "Wikipedia — Presidio San Agustín del Tucsón",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Presidio_San_Agust%C3%ADn_del_Tucs%C3%B3n"
+   },
+   {
+    "label": "Wikipedia — 1880 in rail transport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1880_in_rail_transport"
+   },
+   {
+    "label": "Wikipedia — University of Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/University_of_Arizona"
+   },
+   {
+    "label": "Wikipedia — Pima Air & Space Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pima_Air_%26_Space_Museum"
+   },
+   {
+    "label": "Wikipedia — Steward Observatory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Steward_Observatory"
+   },
+   {
+    "label": "Wikipedia — Saguaro",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saguaro"
+   },
+   {
+    "label": "Wikipedia — Tohono Oʼodham",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tohono_O%CA%BCodham"
+   },
+   {
+    "label": "Wikipedia — Tucson Gem & Mineral Show",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tucson_Gem_%26_Mineral_Show"
+   }
+  ],
+  "confidenceNotes": "Measured: populations are 2020 census counts as reported by Wikipedia, fire sizes come from the fire articles, the 2006 debris-flow figures from the U.S. Geological Survey, and saguaro biology from the National Park Service. Estimated: temperatures, rainfall, humidity and day counts are 1996–2025 means for a 1 km Daymet grid cell at the city coordinates, not yet checked against the airport station; they do not capture differences between washes, foothills and the urban core. Editorial: risk levels, scores, the monsoon outlook and the fit notes are judgments.",
+  "climateChange": {
+   "outlook2050": "Hotter; uncertain monsoon moisture totals.",
+   "outlook2100": "Heat stress dominates urban design.",
+   "keyShifts": [
+    {
+     "variable": "Heat extremes",
+     "direction": "up",
+     "note": "Arizona has warmed about 1°C in the last century and heat waves are becoming more common across the Southwest."
+    },
+    {
+     "variable": "Colorado River supply",
+     "direction": "down",
+     "note": "EPA expects a changing climate to reduce the river's flow while increasing the need for water."
+    },
+    {
+     "variable": "Wildfire frequency and intensity",
+     "direction": "up",
+     "note": "EPA expects wildfires to become more frequent and intense; drier forests burn more readily, and smoke worsens air quality."
+    },
+    {
+     "variable": "Monsoon rainfall",
+     "direction": "mixed",
+     "note": "No clear direction for seasonal totals; treat as uncertain rather than as relief from drought."
+    }
+   ],
+   "resilienceNote": "Water banking is existential."
+  },
+  "deepSections": [
+   {
+    "id": "dry-foresummer-then-monsoon",
+    "title": "Dry foresummer, then the monsoon",
+    "paragraphs": [
+     "Tucson's summer comes in two parts. Late spring and June sit under dry continental air, before the subtropical ridge has shifted north. May averages about 3 mm of rain and June about 9 mm, relative humidity falls below 20%, and June afternoons average 39°C with nights near 21°C. The dry spell is long: in a typical year the longest run without measurable rain lasts about eleven weeks. Shade and evaporation still work in this air, which is why June, the hottest month, is not the most oppressive one.",
+     "The monsoon changes the air rather than the temperature. The season is defined as starting on 15 June, but the first storms reach Tucson around 3 July on average. As high pressure builds over the Four Corners, winds aloft turn easterly and low-level moisture surges north from the Gulf of California. Clouds build from the south in early afternoon and break as thunderstorms with lightning, wind and brief, intense rain. July and August bring about 115 mm, and the three months to the end of September deliver just over half of the year's 270 mm. Humidity roughly doubles and July nights average 24°C."
+    ]
+   },
+   {
+    "id": "saguaros-to-fir-in-43-km",
+    "title": "From saguaros to fir in 43 km",
+    "paragraphs": [
+     "The Santa Catalinas are one of the Madrean Sky Islands, isolated ranges whose woodland and forest stand apart above the surrounding desert. The Catalina Highway climbs 43 km from the basin floor to near the 2,795 m summit of Mount Lemmon, passing saguaro and cholla, then oak, juniper and pinyon, then pine, and finally stands of fir and aspen. The summit can be 11–17°C cooler than the base. Near the top are the resort village of Summerhaven and a small ski area with no snowmaking.",
+     "Cold, not drought, draws the saguaro's upper limit. The National Park Service notes that freezing temperatures are what restrict the cactus, which generally grows from sea level to about 1,370 m and a little higher on south-facing slopes where frosts are shorter. Seedlings start in the shade of a nurse tree such as a palo verde or mesquite and grow only a few centimetres in their first ten years. In Saguaro National Park the first arms usually appear at 60 to 75 years, flowers open from late April to early June, and a typical lifespan is 150 to 175 years."
+    ]
+   },
+   {
+    "id": "water-in-a-dry-basin",
+    "title": "Water in a dry basin",
+    "paragraphs": [
+     "The Santa Cruz River once flowed year-round along nine stretches in the Tucson area, its banks lined with cottonwood and mesquite woodland. In the late nineteenth century a combination of human errors and natural catastrophes sent it into decline. Groundwater pumping also dried the neighbouring Rillito, which now carries water only during floods or snowmelt and has many stretches of bank stabilised with soil cement. Most of the Santa Cruz is usually a dry riverbed.",
+     "The city now lives on two sources: groundwater, and Colorado River water delivered by the Central Arizona Project, a canal 541 km long. City water is canal water mixed with groundwater, and part of the allocation is pumped into the ground to replenish the aquifer. Since June 2019 treated wastewater released near downtown has brought about 1.6 km of the Santa Cruz back to perennial flow. The arrangement is exposed: the Environmental Protection Agency expects a changing climate to reduce the Colorado's flow while increasing the need for water, and the city offers rebates for harvesting rainwater."
+    ]
+   },
+   {
+    "id": "heat-fire-and-flood-calendar",
+    "title": "Heat, fire and flood through the year",
+    "paragraphs": [
+     "Heat is the hazard with the longest season. About 124 days a year exceed 35°C, and around 100 nights stay above 20°C, most of them from June to September. The two largest recent fires in the Santa Catalinas both began in June, in the dry weeks before the rains. The Aspen Fire of June 2003 burned about 34,300 ha on Mount Lemmon and destroyed 340 homes and businesses in Summerhaven; the Bighorn Fire, started by lightning on 5 June 2020, burned about 48,600 ha of the same range and was not out until 23 July.",
+     "Then the water comes. Large parts of Tucson have no storm sewers, so monsoon rain runs down the main streets for a few hours at a time, and some underpasses carry painted depth scales to discourage drivers from fording them. In the mountains the stakes are higher. On 31 July 2006, after a week of widespread heavy rain, intense storms on saturated soil triggered more than 250 slope failures and debris flows in the Santa Catalinas; at least 18 debris flows struck Sabino Canyon, destroying sections of road and closing the canyon to the public for months."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Tucson occupies a Sonoran Desert basin at about 730 m, ringed by five mountain ranges; snow is common on the Santa Catalinas while the basin averages only about 14 frosty nights a year. Summer comes in two parts: dry early-summer heat, then North American Monsoon thunderstorms fed by moisture from the Gulf of California. Winters are mild. The city is slightly cooler and wetter than lower-lying Phoenix, and far hotter than the mountain village of Summerhaven above it.",
+  "immersive": "June is a dry glare, with afternoons averaging 39°C and humidity under 20%. In early July the humidity arrives; clouds build from the south in early afternoon and break as thunderstorms with lightning and sudden rain that can cause flash floods. Winter mornings average about 4°C in the basin, and snow is common on the Santa Catalinas. Saguaros stand on the hills on either side of the city. Hard freezes are few: the coldest night of an average year is about −4°C.",
+  "feel": "Tucson is a desert city with giant saguaro cactus on the hills to its west and east, and five mountain ranges around the valley, one of them high enough to carry snow in winter. The climate is hot and dry for most of the year, but in early July the monsoon arrives, bringing afternoon thunderstorms, lightning and much higher humidity that often last into September.",
+  "seasons": {
+   "winter": "Mild and sunny: afternoons near 20°C, nights cooling to about 4°C, and Pacific storms that bring rain to the valley, while snow is common in the Santa Catalinas above the city. Frost comes on about 14 nights a year. The gem and mineral shows fill the city in late January and February.",
+   "spring": "Dry and warming: afternoons rise from about 25°C in March to 34°C in May, with almost no rain. From late April the saguaros open their creamy white flowers, and by the end of May the heat is building toward summer.",
+   "summer": "Hot, then stormy: June brings dry heat with afternoons averaging 39°C, until the monsoon arrives in early July. Then humid air from the south builds thunderstorms in the afternoons, with lightning and downpours that can cause flash floods. Nights stay warm, around 24°C.",
+   "autumn": "September is still hot, with the last monsoon storms, but afternoons ease to about 31°C in October and 25°C in November, and the season is usually sunny and dry."
+  },
+  "contrasts": [
+   {
+    "label": "Mount Lemmon (≈30 km NE, ≈2,000 m higher)",
+    "note": "At the top of the Santa Catalinas the summit can be 11–17°C cooler than the base, pine and fir forests grow, and the southernmost ski destination in the continental United States operates on natural snow."
+   },
+   {
+    "label": "Phoenix (≈170 km NW, ≈390 m lower)",
+    "note": "Phoenix is lower and hotter: its July afternoons average about 41°C against Tucson's 39°C, and Tucson is also slightly wetter."
+   }
+  ],
+  "history": [
+   "On 22 January 1934, a fire broke out at the Hotel Congress in downtown Tucson. At the request of some guests, two firemen retrieved their heavy luggage and were tipped for their trouble. The firemen later recognised the men from a detective magazine: they were members of John Dillinger's gang of bank robbers, who had come to Tucson to hide out. On 25 January Dillinger and his gang were captured in Tucson, by local accounts without a shot being fired. Dillinger was moved to a jail in Crown Point, Indiana, and escaped again, but the hotel still stages re-enactments during its Dillinger Days each January.",
+   "People farmed the floodplain of the Santa Cruz River more than three thousand years ago, growing corn and beans with irrigation canals. The name Tucson comes from the O'odham Cuk Ṣon, 'the base of the hill is black', after Sentinel Peak beside downtown. The Jesuit missionary Eusebio Kino founded the mission of San Xavier del Bac in 1692; its present church, built between 1783 and 1797, is nicknamed the White Dove of the Desert. On 20 August 1775 Hugo O'Conor, an Irish officer serving Spain, chose the site of the Presidio San Agustín del Tucson. The town passed to Mexico in 1821 and to the United States with the Gadsden Purchase in 1854.",
+   "Tucson was the capital of Arizona Territory from 1867 to 1877. The Southern Pacific Railroad arrived in March 1880; the University of Arizona was founded in 1885 and held its first classes in 1891. Davis-Monthan Air Force Base lies on the southeast side of the city, and the university's Steward Observatory is one of the few places in the world that can cast the enormous mirrors used in large telescopes. Tucson was Arizona's largest city until Phoenix passed it in 1920, and in 2015 it became the first American city designated a City of Gastronomy by UNESCO."
+  ],
+  "deepTitle": "Saguaro and stars",
+  "deep": [
+   "Davis-Monthan Air Force Base is home to the boneyard, where nearly four thousand aircraft are stored in what is described as the largest aircraft storage and preservation facility in the world. The field was chosen for Tucson's low humidity, infrequent rain and alkaline soil, which reduce rust and corrosion, and the ground is hard enough to move aircraft without paving. The adjacent Pima Air and Space Museum displays nearly 400 aircraft.",
+   "Tucson is a centre of astronomy. Kitt Peak National Observatory, west-southwest of the city, has more than twenty optical telescopes, and the University of Arizona's mirror laboratory, under the east side of its football stadium, spin-casts lightweight honeycomb telescope mirrors in a rotating furnace. The city and county have had an outdoor lighting code since 1972 to limit light pollution for the observatories.",
+   "The saguaro cactus, which grows only in the Sonoran Desert, can exceed 12 m in height; in Saguaro National Park its first arms usually appear at 60 to 75 years, and a typical lifespan is 150 to 175 years. The park protects more than two million of them in two districts on either side of Tucson. The Tohono O'odham begin the saguaro fruit harvest in June, and the fruit is made into jams, syrup and a ceremonial wine.",
+   "The Tucson Gem and Mineral Show has been held every year since 1955 and now fills the Tucson Convention Center. Around it has grown a wider showcase of gem, mineral and fossil shows at many locations across the city in late January and February; one estimate put the average at about thirteen hundred dealers from thirty-two countries."
+  ]
+ },
+ "hero": {
+  "file": "Saguaro National Park East, Arizona, USA 2024 3.jpg",
+  "alt": "Saguaro cactus forest and desert hills east of Tucson"
+ },
+ "verification": {
+  "checkedOn": "2026-12-02",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons near 39°C from June to August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal summer meanHighC 38.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June is the hottest month and almost rainless",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC June 39.3 (highest); precipMm June 8.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Thunderstorms bring about half of the year's 270 mm by the end of September",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 272.7; Jul 63.8 + Aug 52 + Sep 29.6 = 145.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons near 20°C and nights near 4°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC 20.4, meanLowC 4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Tucson lies at about 730 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "Elevation 2,388 ft (728 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Alluvial plain ringed by five mountain ranges",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "Tucson is on an alluvial plain in the Sonoran Desert, surrounded by five minor ranges of mountains",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Slightly cooler and wetter than Phoenix because of elevation and lift",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "Tucson is slightly cooler and wetter due to a variety of factors, including elevation and orographic lift in surrounding mountains",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Mount Lemmon stands roughly 2,000 m above the city; summit can be 11–17°C cooler",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Lemmon",
+    "quote": "Mount Lemmon is a 9,171 ft (2,795 m) mountain ... the summit of the mountain can be 20–30 °F cooler than the base",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Monsoon moisture arrives from the Gulf of California",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_American_monsoon",
+    "quote": "brings moisture from the Gulf of California (and to lesser extent the eastern Pacific and Gulf of Mexico)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Saguaro, oak, juniper, pine and fir along a 43 km road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Catalina_Highway",
+    "quote": "Length 27 mi (43 km) ... saguaro cacti, mesquite trees, and cholla ... oak, juniper, and pinyon pine, enter pine forests and then finally stands of fir and aspen",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Monsoon reaches southeast Arizona each summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_American_monsoon",
+    "quote": "spreads along the western slopes of the Sierra Madre Occidental, reaching New Mexico and southeast Arizona in early July",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Snow on the Santa Catalinas in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "snow occasionally falls in lower elevations in Tucson and is common in the Santa Catalina Mountains",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Tucson soil is alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/309th_Aerospace_Maintenance_and_Regeneration_Group",
+    "quote": "chosen because of Tucson's low humidity, infrequent rainfall, alkaline soil",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Impermeable caliche stops drainage and starves roots of oxygen; iron is locked up",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Caliche",
+    "quote": "an impermeable caliche layer prevents water from draining properly, which can keep roots from getting enough oxygen ... prevent plants from getting enough nutrients, especially iron",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Roughly 14 freezing nights a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet annual frostDays 13.6 per year",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "May and June are hot and almost rainless",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm May 2.7, June 8.8; highC May 34.2, June 39.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Lightning-caused Bighorn Fire of 2020 burned about 48,600 ha; evacuations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bighorn_Fire",
+    "quote": "It burned 119,987 acres (48,557 ha) until it was finally put out on July 23, 2020. A lightning strike ... on June 5, 2020 caused the fire",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Much of the city lacks storm sewers; main roads flood for a few hours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "Large areas of the city do not have storm sewers, so monsoon rains flood the main thoroughfares, usually for no longer than a few hours",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Central Arizona Project canal is 541 km long",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_Arizona_Project",
+    "quote": "Total length 336 mi (541 km)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "City water is canal water blended with groundwater",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "Tucson's city water currently consists of CAP water mixed with groundwater",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 124 days a year pass 35°C; June afternoons average 39°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual daysAbove35C 123.5; monthly highC June 39.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Aspen Fire of 2003 lasted about a month",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Aspen_Fire",
+    "quote": "The Aspen Fire burned from June 17, 2003, for about a month on Mount Lemmon",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Monsoon storms bring lightning, strong winds, dust and flash floods",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/psr/monsoon-safety",
+    "quote": "outflow boundaries from strong storms can produce winds 50 mph or greater, and very dense blowing dust",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Mostly from early July into September",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "Tucson receives its first monsoon storms around July 3. Monsoon activity generally persists through August and often into September",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "31 July 2006: more than 250 slope failures and debris flows",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/debris-flows-and-record-floods-extreme-mesoscale-convective-thunderstorms-over-santa",
+    "quote": "This intense rain falling on saturated soil triggered over 250 hillslope failures and debris flows throughout the mountain range",
+    "via": "page"
+   },
+   {
+    "field": "place.whoMightNot",
+    "claim": "Four months of afternoons above 35°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC Jun 39.3, Jul 38.8, Aug 37.8, Sep 36",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Tucson 542,629 (2020); about 100 km north of the border; Cuk Ṣon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "60 mi (97 km) north of the United States–Mexico border ... The 2020 United States census puts the city's population at 542,629",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Catalina Foothills 52,401 (2020), unincorporated, southern foothills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Catalina_Foothills,_Arizona",
+    "quote": "Catalina Foothills is an unincorporated community and census-designated place ... Population (2020) Total 52,401",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "claim": "First Bighorn Fire evacuations were in the Catalina Foothills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bighorn_Fire",
+    "quote": "The first evacuations occurred in the Catalina Foothills neighborhood in Northern Tucson",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Marana 51,908 (2020), mostly in Pima County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marana,_Arizona",
+    "quote": "a town that mostly lies in Pima County with a small portion in Pinal County ... the population of the town was 51,908",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Oro Valley 47,070 (2020); 29,700 in 2000; about 10 km north; incorporated 1974",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oro_Valley,_Arizona",
+    "quote": "incorporated in 1974, is a suburban town located 6 miles (9.7 km) north of Tucson ... 47,070, an increase from 29,700 in 2000",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Sahuarita 34,134 (2020); almost a quarter 65 or older",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sahuarita,_Arizona",
+    "quote": "Sahuarita had a population of 34,134 ... 24.1% of residents were 65 years of age or older",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[5]",
+    "claim": "South Tucson 4,613 (2020), enclave of Tucson with Mexican restaurants and shops",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Tucson,_Arizona",
+    "quote": "an enclave of the much larger city of Tucson ... restaurants and shops which sell traditional Mexican food ... The population was 4,613 as of the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Two districts about 16 km west and east; Rincons much higher and wetter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saguaro_National_Park",
+    "quote": "the Tucson Mountain District (TMD), about 10 miles (16 km) west of Tucson, and the Rincon Mountain District (RMD), about 10 miles (16 km) east of the city",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "More than 2 million saguaros",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/sagu/learn/nature/saguaro.htm",
+    "quote": "Saguaro National Park is home to over 2 million saguaros",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Only paved road up the Santa Catalinas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Catalina_Highway",
+    "quote": "The Catalina Highway provides the only paved access to attractions on Mount Lemmon and the Santa Catalina Mountains",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "Sabino Canyon: waterfalls, car access restricted since 1978",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sabino_Canyon",
+    "quote": "The first Shuttle in Sabino Canyon began operating in October, 1978. From that point forward, access by cars was restricted",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Desert Museum: 40 ha, 3.2 km of paths, 8.5 ha public",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arizona-Sonora_Desert_Museum",
+    "quote": "Land area 98 acres (40 ha) (21 acres (8.5 ha) accessible to the public) ... features two miles (3.2 km) of walking paths",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Mission founded 1692 by Kino; church 1783–1797; about 16 km south on the San Xavier reservation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mission_San_Xavier_del_Bac",
+    "quote": "about 10 miles (16 km) south of downtown Tucson, Arizona, on the Tohono O'odham Nation San Xavier Indian Reservation. The mission was founded in 1692 by Eusebio Kino",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "Tumamoc Hill: butte west of downtown, reserve established 1903",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tumamoc_Hill",
+    "quote": "a butte located immediately west of \"A\" Mountain and downtown Tucson ... ecological reserve ... was established by the Carnegie Institution in 1903",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "claim": "Kitt Peak: more than twenty optical telescopes, 88 km west-southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kitt_Peak_National_Observatory",
+    "quote": "on the Tohono Oʼodham Nation, 88 kilometers (55 mi) west-southwest of Tucson, Arizona. With more than twenty optical and two radio telescopes",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "claim": "Ski Valley tops out at 2,791 m; southernmost in continental US; no snowmaking; mid-December to April",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Lemmon_Ski_Valley",
+    "quote": "the southernmost ski destination in the continental United States ... Top elevation 9,157 ft (2,791 m) ... Snowmaking No ... usually occurs between mid-December and April",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Huachuca foothills: 33°C summer afternoons, 215 mm summer rain, 47 frost nights, about 670 m higher",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "huachuca-az sheet: summer meanHighC 33.2, precipMm 214.8, frostDays 46.9, authoredM 1400",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Clouds build from the south in early afternoon and break as thunderstorms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "It begins with clouds building up from the south in the early afternoon, followed by intense thunderstorms and rainfall, which can cause flash floods",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Spring averages 30°C by day with about 22 mm of rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal spring meanHighC 29.5, precipMm 21.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Saguaros flower from late April into early June",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/sagu/learn/nature/saguaro.htm",
+    "quote": "In late April through early June, the tops of the saguaro’s trunk and arms sprout a profusion of large, creamy white flowers",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "June near 39°C; summer nights near 23°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC June 39.3; seasonal summer meanLowC 22.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September 36°C, October 31°C, November 25°C afternoons",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC Sep 36, Oct 31, Nov 25",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "May about 3 mm, June about 9 mm; humidity below 20%; June nights near 21°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm May 2.7, Jun 8.8; humidityPct May 17.1, Jun 18; lowC Jun 20.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Longest dry run about eleven weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet annual longestDrySpellDays 78.1 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Late spring is dry before the subtropical ridge shifts north",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_American_monsoon",
+    "quote": "the late spring period is very hot and dry, because the dry western side subtropical high pressure ridge and dry continental air have not begun to shift northwards yet",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Season defined from 15 June; first storms around 3 July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "While monsoon season officially begins on June 15 ... On average, Tucson receives its first monsoon storms around July 3",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "High pressure over the Four Corners turns winds aloft easterly",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_American_monsoon",
+    "quote": "develops in the upper atmosphere over the Four Corners region, creating wind flow aloft from the east or southeast",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "July and August bring about 115 mm; humidity roughly doubles; July nights 24°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Jul 63.8, Aug 52; humidityPct Jun 18, Jul 36.2, Aug 41.1; lowC Jul 24",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Santa Catalinas are a Madrean Sky Island range",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madrean_Sky_Islands",
+    "quote": "The major Madrean Sky Island ranges in Arizona are the Baboquivari Mountains, Chiricahua Mountains, Huachuca Mountains, Pinaleño Mountains, Santa Catalina Mountains",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Saguaros limited by freezing; sea level to about 1,370 m, higher on south-facing slopes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/sagu/learn/nature/saguaro.htm",
+    "quote": "generally found growing from sea level to approximately 4,500 feet ... up to 5,000 feet ... on south-facing slopes where freezing temperatures are less likely",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Nurse trees; a few centimetres in ten years; arms at 60–75 years; lifespan 150–175 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/sagu/learn/nature/saguaro.htm",
+    "quote": "branches normally begin to appear when a saguaro reaches 60 to 75 years of age ... The average life span of a saguaro is probably 150 - 175 years",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Santa Cruz once perennial along nine stretches; declined in the late nineteenth century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Cruz_River_(Arizona)",
+    "quote": "a combination of human errors and natural catastrophes in the late nineteenth century led to the decline ... water flowed perennially ... along nine stretches in the Tucson area",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Rillito dried by groundwater pumping; flows only in floods or snowmelt; soil-cement banks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rillito_River",
+    "quote": "the Rillito is an ephemeral river that carries water only during floods or snowmelt ... many segments of the riverbanks were stabilized with soil cement",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Since June 2019 treated wastewater restored about 1.6 km of perennial flow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Cruz_River_(Arizona)",
+    "quote": "In June 2019, the city of Tucson began releasing treated wastewater ... renewed perennial flow in an approximately 1-mile (1.6 km) stretch",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "City offers rebates for rainwater harvesting; canal water recharged to the aquifer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "The city of Tucson, Arizona provides financial incentives for residents to harvest their rainwater ... \"recharged\" water which is pumped into the ground to replenish water pumped out",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "EPA expects less Colorado River flow and more need for water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona",
+    "quote": "changing the climate is likely to decrease the flow of water in the Colorado River ... The changing climate is likely to increase the need for water",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "About 100 nights stay above 20°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual nightsAbove20C 100.1; lowC Jun 20.9, Jul 24, Aug 23.2, Sep 20.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "Aspen Fire burned about 34,300 ha and destroyed 340 homes and businesses in Summerhaven",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Aspen_Fire",
+    "quote": "It burned 84,750 acres (343.0 km2) of land, and destroyed 340 homes and businesses of the town of Summerhaven",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "Underpasses carry painted depth scales",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "A few underpasses in Tucson have \"feet of water\" scales painted on their supports to discourage fording by automobiles",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "At least 18 debris flows struck Sabino Canyon; closed for months; week of heavy rain before",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/debris-flows-and-record-floods-extreme-mesoscale-convective-thunderstorms-over-santa",
+    "quote": "at least 18 debris flows removed structures, destroyed the roadway in multiple locations, and closed public access for months",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "claim": "Arizona has warmed about 1°C in the last century; heat waves more common",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona",
+    "quote": "has warmed about two degrees (F) in the last century. Throughout the southwestern United States, heat waves are becoming more common",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "claim": "Wildfires more frequent and intense; drying forests; worse air quality",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona",
+    "quote": "Climate change makes wildfires more likely by drying forests. Wildfires have numerous negative impacts on human health by worsening air quality",
+    "via": "page"
+   },
+   {
+    "field": "history.immersive",
+    "claim": "Coldest night of an average year about −4°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet annual coldestNightOfAnAverageYearC -3.9 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.seasons.spring",
+    "claim": "Afternoons from about 25°C in March to 34°C in May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC Mar 25.2, May 34.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.seasons.winter",
+    "claim": "Pacific storms bring winter rain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "precipitation per year, concentrated during the Pacific storms of winter and the North American Monsoon of summer. Fall and spring tend to be sunny and dry",
+    "via": "page"
+   },
+   {
+    "field": "history.contrasts[0].label",
+    "claim": "Mount Lemmon about 30 km NE and about 2,000 m higher",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Lemmon",
+    "quote": "Elevation 9,171 ft (2,795 m) NAVD 88 ... Coordinates 32°26′35″N 110°47′19″W",
+    "via": "page"
+   },
+   {
+    "field": "history.contrasts[1]",
+    "claim": "Phoenix about 170 km NW, about 390 m lower, July afternoons about 41°C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phoenix,_Arizona",
+    "quote": "Elevation 1,086 ft (331 m) ... 106.5 (41.4)",
+    "via": "page"
+   },
+   {
+    "field": "history.contrasts[1].label",
+    "claim": "Tucson is 174 km southeast of Phoenix",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "The city is 108 mi (174 km) southeast of Phoenix and 60 mi (97 km) north of the United States–Mexico border",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Hotel Congress fire on 22 January 1934; firemen retrieved the gang's luggage",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hotel_Congress",
+    "quote": "On January 22, 1934, a fire started in the basement ... On the request of the gang, two firemen retrieved their luggage, identifying who they were",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Dillinger and his gang captured in Tucson on 25 January 1934; jailed at Crown Point",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/John_Dillinger",
+    "quote": "On January 25, 1934, Dillinger and his gang were captured in Tucson, Arizona ... taken to Lake County jail in Crown Point, Indiana",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Firemen were tipped, recognised the men from a detective magazine; no shot fired",
+    "verdict": "supported",
+    "sourceUrl": "https://www.library.pima.gov/content/dillinger-captured-in-tucson/",
+    "quote": "they tipped two firefighters ... later recognized the gangsters from an issue of True Detective Mysteries ... without a single shot being fired",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Floodplain farmed from about 1200 BC with corn, beans and canals",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "extensively farmed during the Early Agricultural Period, c. 1200 BC to AD 150. These people ... ate corn, beans, and other crops grown using irrigation canals",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Name from Cuk Ṣon, the base of the hill is black (Sentinel Peak)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sentinel_Peak_(Arizona)",
+    "quote": "The name \"Tucson\" is derived from the O'odham Cuk Ṣon, meaning \"the base [of the mountain] is black\"",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Presidio site chosen 20 August 1775 by Hugo O'Conor, an Irish officer serving Spain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Presidio_San_Agust%C3%ADn_del_Tucs%C3%B3n",
+    "quote": "led by Captain Hugh O'Conor, an Irish mercenary working for Spain, selected the location of the Presidio San Agustin del Tucson on August 20, 1775",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Passed to Mexico in 1821 and to the United States with the Gadsden Purchase in 1854",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "by treaty from Mexico in the Gadsden Purchase on June 8, 1854. Under this treaty and purchase, Tucsón became a part of the United States",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Territorial capital 1867–1877; Phoenix passed Tucson in 1920; UNESCO City of Gastronomy 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "Tucson served as the capital of the Arizona Territory from 1867 to 1877 ... first American city to be designated a \"City of Gastronomy\" by UNESCO in 2015",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Southern Pacific Railroad arrived in March 1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1880_in_rail_transport",
+    "quote": "first Southern Pacific train reaching Tucson on March 20, 1880",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "University of Arizona founded 1885, first classes 1891",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Arizona",
+    "quote": "Established March 12, 1885 ... classes met for the first time in 1891 with 32 students in Old Main",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Steward Observatory is one of few places that can cast enormous telescope mirrors",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "the Steward Observatory at the University of Arizona, which is one of few locations in the world that can cast the enormous mirrors used in telescopes",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Boneyard stores nearly four thousand aircraft; low humidity and alkaline soil reduce corrosion",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/309th_Aerospace_Maintenance_and_Regeneration_Group",
+    "quote": "The 309th AMARG takes care of nearly 4,000 aircraft, which makes it the largest aircraft storage and preservation facility in the world",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Pima Air and Space Museum, adjacent to the base, displays nearly 400 aircraft",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pima_Air_%26_Space_Museum",
+    "quote": "It features a display of nearly 400 aircraft spread out over 80 acres ... The museum is adjacent to Davis-Monthan Air Force Base",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Mirror lab under the east side of the stadium spin-casts honeycomb mirrors in a rotating furnace",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Steward_Observatory",
+    "quote": "located under the east side of Arizona Stadium, has pioneered new techniques of large mirror production, including spin-casting lightweight honeycomb mirrors in a rotating furnace",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Outdoor lighting code since 1972 to limit light pollution for observatories",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "control light pollution in support of the region's astronomical observatories in 1972 ... City of Tucson/Pima County Outdoor Lighting Code",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Saguaro grows only in the Sonoran Desert and can exceed 12 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saguaro",
+    "quote": "can grow to be over 12 meters (40 feet) tall. It is native to the Sonoran Desert",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Tohono O'odham harvest saguaro fruit from June for jams, syrup and ceremonial wine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tohono_O%CA%BCodham",
+    "quote": "made into various products, including jams, syrups, and ceremonial wine ... The harvest begins in June",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Show held annually since 1955 at the Convention Center; shows in late January and February; dealers from thirty-two countries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson_Gem_%26_Mineral_Show",
+    "quote": "This show has been held annually since 1955 and now occupies 181,000 square feet of the Tucson Convention Center",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "Santa Cruz River basin ringed by sky-island ranges — core North American Monsoon convection zone.",
+    "now": "Alluvial plain along the Santa Cruz River, ringed by five mountain ranges and reached each summer by the North American Monsoon.",
+    "why": "'Core North American Monsoon convection zone' is wrong: the monsoon is centred on the Sierra Madre Occidental in Mexico and reaches southeast Arizona in early July."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "Lower-elevation desert city with dramatic monsoon storms and winter snow visible on the Catalina crest above town.",
+    "now": "Sonoran Desert basin city with a very hot, dry early summer, monsoon thunderstorms from July, and winter snow on the Santa Catalina Mountains above town.",
+    "why": "'Lower-elevation' had no reference point; rewritten to sourced facts."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Tucson lies at about 730 m in a desert basin ringed by mountain ranges. Summer is very hot, with afternoons near 39°C from June to August. June is the hottest month and almost rainless. In July the monsoon arrives, and afternoon thunderstorms bring about half of the year's 270 mm of rain by the end of September, along with humidity, dust storms and flash floods in the washes. Winter is sunny and mild, with afternoons near 20°C and nights near 4°C. The road up Mount Lemmon climbs from saguaro desert to fir forest in about an hour, into air about 15°C cooler. Extreme heat and a water supply that depends on the Colorado River are the main risks.",
+    "now": "Tucson lies at about 730 m in a desert basin ringed by mountain ranges. Summer is very hot, with afternoons near 39°C from June to August. June is the hottest month and almost rainless. In July the monsoon arrives, and afternoon thunderstorms bring about half of the year's 270 mm of rain by the end of September, along with humidity, dust storms and flash floods in the washes. Winter is sunny and mild, with afternoons near 20°C and nights near 4°C. The road up Mount Lemmon climbs from saguaro desert to fir forest over 43 km, to a summit that can be 11–17°C cooler. Extreme heat and a water supply that depends on the Colorado River are the main risks.",
+    "why": "Drive time had no source; source gives the summit as 20–30°F (11–17°C) cooler, not a single 15°C figure."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Tucson sits at about 730 m on an alluvial plain ringed by five mountain ranges, the highest of which, the Santa Catalinas, rise roughly 2,000 m above the city. Height does two jobs. It keeps the basin slightly cooler and wetter than lower-lying Phoenix, and it gives summer moisture something to climb: from early July, humid air arriving from the Gulf of California is lifted over the ranges into afternoon thunderstorms that spread across the city. The same relief stacks saguaro desert, oak and juniper woodland, pine forest and fir along a single 43 km road, so a summit that can be 11–17°C cooler is always in view.",
+    "now": "Tucson sits at about 730 m on an alluvial plain ringed by five mountain ranges; Mount Lemmon in the Santa Catalinas, to the north, stands roughly 2,000 m above the city. Height does two jobs. It keeps the basin slightly cooler and wetter than lower-lying Phoenix, and it gives summer moisture something to climb: from early July, humid air arriving from the Gulf of California feeds afternoon thunderstorms that build over the high ground. The same relief stacks saguaro desert, oak and juniper woodland, pine forest and fir along a single 43 km road, to a summit that can be 11–17°C cooler than the base.",
+    "why": "The Santa Catalinas are not the highest of the five ranges: Mount Wrightson in the Santa Ritas is 2,881 m against Mount Lemmon's 2,795 m. Also trimmed unsourced 'spread across the city' and 'always in view'."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Basin soils are alkaline desert alluvium, commonly with caliche, a layer cemented by calcium carbonate, at shallow depth. Caliche blocks drainage and roots, so planting holes must break through it or be built up above it.",
+    "now": "Tucson stands on an alluvial plain with alkaline soil. Caliche, sediment cemented by calcium carbonate, is widespread in the Sonoran Desert; an impermeable caliche layer stops water draining and can starve roots of oxygen.",
+    "why": "Planting-hole advice and 'at shallow depth' came from pages the writer never opened; replaced with what the opened sources state."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Citrus needs frost cover on the roughly 14 freezing nights a year, and alkaline, caliche-bound soil causes iron deficiency unless planting holes drain freely.",
+    "now": "Frost-tender trees such as citrus face roughly 14 freezing nights a year, and alkaline soil over caliche can drain poorly and lock up nutrients, especially iron.",
+    "why": "Removed unsourced horticultural instructions; kept the sheet figure and the caliche effects the source states."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke comes mainly from fires in the surrounding ranges, as during the weeks-long Catalina fires of 2003 and 2020.",
+    "now": "Large fires in the Santa Catalinas burn for weeks close to the city: the Aspen Fire of 2003 lasted about a month and the Bighorn Fire of 2020 about seven weeks.",
+    "why": "'Smoke comes mainly from fires in the surrounding ranges' had no source; restated as the documented fire durations."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "Unincorporated community on the lower slopes of the Santa Catalinas; the first area evacuated during the 2020 Bighorn Fire.",
+    "now": "Unincorporated community in the southern foothills of the Santa Catalinas; the first evacuations of the 2020 Bighorn Fire were here.",
+    "why": "Wording aligned to source ('southern foothills')."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "Growing town that lies mostly in Pima County, with a small part in Pinal County.",
+    "now": "Town northwest of Tucson that lies mostly in Pima County, with a small part in Pinal County.",
+    "why": "'Growing' was unsourced."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "Canyon in the Coronado National Forest on the city's northern edge, with pools and falls along Sabino Creek; private cars are not allowed, so visitors walk, cycle or take the shuttle.",
+    "now": "Canyon in the Santa Catalinas and the Coronado National Forest north of Tucson, with waterfalls along Sabino Creek; car access has been restricted since 1978, so visitors go up on foot, by bicycle or by shuttle.",
+    "why": "'Pools' and 'on the city's northern edge' are not in the source; car rule restated as the source gives it."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "A 40 ha zoo, botanical garden and natural history museum west of the city, largely outdoors, with 3.2 km of paths through desert habitat.",
+    "now": "A 40 ha zoo, botanical garden and natural history museum just west of the city, with 3.2 km of walking paths; about 8.5 ha is open to the public.",
+    "why": "'Largely outdoors' and 'through desert habitat' not stated by the source; added the public-area figure it does give."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "Butte just west of downtown, called Cemamagĭ Doʼag in O'odham, protected as an ecological research reserve since 1903 and used by residents as a place to walk.",
+    "now": "Butte immediately west of downtown, called Cemamagĭ Doʼag in O'odham; an ecological reserve was established here in 1903, and residents use the hill for recreation.",
+    "why": "Aligned to source wording."
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "was": "A small ski area topping out at 2,791 m, described as the southernmost ski destination in the continental United States; it opens only in winters with enough snow.",
+    "now": "A small ski area topping out at 2,791 m, described as the southernmost ski destination in the continental United States; it has no snowmaking, and the season usually falls between mid-December and April.",
+    "why": "'Opens only in winters with enough snow' was not stated; the source gives no snowmaking and the usual season."
+   },
+   {
+    "field": "place.thingsToDo[7].season",
+    "was": "winter, when snow allows",
+    "now": "winter, on natural snow",
+    "why": "Matches the corrected note."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 2,000 m above the city, the summit can be 11–17°C cooler than the basin, with pine and fir forest and winter snow in place of saguaros.",
+    "now": "About 2,000 m above the city, the summit can be 11–17°C cooler than the base, with pine and fir forest in place of saguaros and snow that is common in winter.",
+    "why": "Aligned to source wording."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "Nearly 700 m higher, the Huachuca foothills average summer afternoons near 33°C against Tucson's 39°C, receive about 215 mm of summer rain against 125 mm, and see frost on roughly 47 nights instead of 14.",
+    "now": "About 670 m higher, the Huachuca foothills average summer afternoons near 33°C against Tucson's 39°C, receive about 215 mm of summer rain against 125 mm, and see frost on roughly 47 nights instead of 14.",
+    "why": "1,400 m minus 728 m is 672 m."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "People who want strong sun, dry air and mild winters, with saguaro desert at the edge of town and cool pine forest a mountain road away.",
+    "now": "People who want strong sun, dry air and mild winters, with saguaro desert about 16 km from the city on either side and cool pine forest at the top of a mountain road.",
+    "why": "'At the edge of town' replaced with the sourced distance to the park districts."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Tucson feels like the Sonoran Desert in two seasons: long, dry, brutally hot early summers, then the July–August monsoon, when afternoon thunderstorms boil up over the sky-island ranges around the basin and the air smells of creosote and rain. Winters are mild, sunny and bright.",
+    "now": "Tucson's year has two summers: a long, dry, very hot early summer, then the monsoon from early July, when clouds build from the south in early afternoon and break as thunderstorms. Winters are mild and sunny, with snow common on the Santa Catalinas above the city.",
+    "why": "Creosote smell and 'boil up over the sky-island ranges' had no source; monsoon is not only July–August."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Dry and warming fast, averaging 30°C by day. Palo verde trees turn yellow in April, and the saguaros flower in May.",
+    "now": "Dry and warming fast, averaging 30°C by day, with only about 22 mm of rain in three months. Saguaros flower from late April into early June.",
+    "why": "Palo verde bloom timing had no source; saguaro bloom dated per the National Park Service."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "The heat lingers through September. By late October afternoons are near 31°C and the desert is comfortable again.",
+    "now": "The heat lingers through September, when afternoons still average 36°C. October afternoons average 31°C and November's 25°C, and nights cool quickly.",
+    "why": "'By late October afternoons are near 31°C' misread the sheet: 31°C is the mean for the whole of October."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "A university city with a large retired population. It suits people who love desert and mountains and can treat May to September as an indoor season.",
+    "now": "A university city of about 543,000. It suits people who love desert and mountains and can treat May to September as an indoor season.",
+    "why": "'Large retired population' had no source."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Heat is the hazard that kills, with afternoons near 39°C for three months. Water depends on the Colorado River and a managed aquifer, and monsoon floods close roads every summer.",
+    "now": "Heat is the main hazard, with afternoons near 39°C for three months. Water depends on the Colorado River and a recharged aquifer, and monsoon rain floods main roads for a few hours at a time.",
+    "why": "'The hazard that kills' and 'close roads every summer' were unsourced."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The Santa Catalinas are one of the Madrean sky islands, isolated ranges whose upper slopes carry woodland and forest above a sea of desert. The Catalina Highway climbs 43 km from the basin floor to near the 2,795 m summit of Mount Lemmon, passing saguaro and cholla, then oak, juniper and pinyon, then pine, and finally stands of fir. The summit can be 11–17°C cooler than the city, cool enough for a small ski area in winters with sufficient snow and for the cabin community of Summerhaven.",
+    "now": "The Santa Catalinas are one of the Madrean Sky Islands, isolated ranges whose woodland and forest stand apart above the surrounding desert. The Catalina Highway climbs 43 km from the basin floor to near the 2,795 m summit of Mount Lemmon, passing saguaro and cholla, then oak, juniper and pinyon, then pine, and finally stands of fir and aspen. The summit can be 11–17°C cooler than the base. Near the top are the resort village of Summerhaven and a small ski area with no snowmaking.",
+    "why": "'Cabin community' and 'cool enough for a ski area in winters with sufficient snow' were not in the sources."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "The Santa Cruz River once flowed year-round along several stretches near Tucson, its banks lined with cottonwood and mesquite woodland. From the late nineteenth century a combination of human mistakes and natural disasters sent the river into decline, and groundwater pumping dried both it and the neighbouring Rillito, which now carries water only during floods or snowmelt and has banks armoured with soil cement. Most of the year the rivers on the map are broad beds of sand.",
+    "now": "The Santa Cruz River once flowed year-round along nine stretches in the Tucson area, its banks lined with cottonwood and mesquite woodland. In the late nineteenth century a combination of human errors and natural catastrophes sent it into decline. Groundwater pumping also dried the neighbouring Rillito, which now carries water only during floods or snowmelt and has many stretches of bank stabilised with soil cement. Most of the Santa Cruz is usually a dry riverbed.",
+    "why": "Source says 'many segments' of the Rillito banks, not all; the decline dates to the late nineteenth century; closing sentence restated to the source."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "The city now lives on two sources: groundwater, and Colorado River water delivered by the Central Arizona Project, a canal 541 km long. Tucson Water blends the two and sinks part of its canal allocation into the ground to recharge the aquifer. Since 2019 treated wastewater released near downtown has brought a short stretch of the Santa Cruz back to perennial flow. The arrangement is workable but exposed: the Environmental Protection Agency expects a warming climate to reduce the Colorado's flow while raising demand, and the city offers incentives for harvesting rainwater.",
+    "now": "The city now lives on two sources: groundwater, and Colorado River water delivered by the Central Arizona Project, a canal 541 km long. City water is canal water mixed with groundwater, and part of the allocation is pumped into the ground to replenish the aquifer. Since June 2019 treated wastewater released near downtown has brought about 1.6 km of the Santa Cruz back to perennial flow. The arrangement is exposed: the Environmental Protection Agency expects a changing climate to reduce the Colorado's flow while increasing the need for water, and the city offers rebates for harvesting rainwater.",
+    "why": "Tightened to source wording; 'workable' was an unsourced judgment."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "Heat is the hazard with the longest season. About 124 days a year exceed 35°C, and around 100 nights stay above 20°C, most of them during the monsoon when humidity also rises. Fire season peaks in the dry weeks before the rains. The Aspen Fire of June 2003 burned about 34,300 ha on Mount Lemmon and destroyed 340 homes and businesses in Summerhaven; the Bighorn Fire, started by lightning on 5 June 2020, burned about 48,600 ha of the same range and was not out until late July.",
+    "now": "Heat is the hazard with the longest season. About 124 days a year exceed 35°C, and around 100 nights stay above 20°C, most of them from June to September. The two largest recent fires in the Santa Catalinas both began in June, in the dry weeks before the rains. The Aspen Fire of June 2003 burned about 34,300 ha on Mount Lemmon and destroyed 340 homes and businesses in Summerhaven; the Bighorn Fire, started by lightning on 5 June 2020, burned about 48,600 ha of the same range and was not out until 23 July.",
+    "why": "'Fire season peaks in the dry weeks before the rains' had no source; replaced by the documented start dates."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "Then the water comes. Large parts of Tucson have no storm sewers, so monsoon rain runs down the main streets for a few hours at a time, and some underpasses carry painted depth scales to discourage drivers from fording them. In the mountains the stakes are higher. On 31 July 2006, after a week of heavy rain, storms over the Santa Catalinas triggered more than 250 slope failures and debris flows; at least 18 of them struck Sabino Canyon, destroying sections of road and closing the canyon to the public for months.",
+    "now": "Then the water comes. Large parts of Tucson have no storm sewers, so monsoon rain runs down the main streets for a few hours at a time, and some underpasses carry painted depth scales to discourage drivers from fording them. In the mountains the stakes are higher. On 31 July 2006, after a week of widespread heavy rain, intense storms on saturated soil triggered more than 250 slope failures and debris flows in the Santa Catalinas; at least 18 debris flows struck Sabino Canyon, destroying sections of road and closing the canyon to the public for months.",
+    "why": "Aligned to the USGS abstract."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "EPA expects warming to reduce the river's flow while evaporation raises demand.",
+    "now": "EPA expects a changing climate to reduce the river's flow while increasing the need for water.",
+    "why": "Aligned to the EPA wording quoted in the source."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "Drier forests in the surrounding ranges burn more readily; smoke and post-fire flooding follow.",
+    "now": "EPA expects wildfires to become more frequent and intense; drier forests burn more readily, and smoke worsens air quality.",
+    "why": "'Post-fire flooding follows' had no source here."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Measured: populations are 2020 census counts, fire sizes and the 2006 debris-flow figures come from published incident and U.S. Geological Survey records, and saguaro biology is from the National Park Service. Estimated: temperatures, rainfall, humidity and day counts are 1996–2025 means for a 1 km Daymet grid cell at the city coordinates, not yet checked against the airport station, and they do not capture differences between washes, foothills and the urban core. Editorial: risk levels, scores, garden advice, the monsoon outlook and the fit notes are judgments.",
+    "now": "Measured: populations are 2020 census counts as reported by Wikipedia, fire sizes come from the fire articles, the 2006 debris-flow figures from the U.S. Geological Survey, and saguaro biology from the National Park Service. Estimated: temperatures, rainfall, humidity and day counts are 1996–2025 means for a 1 km Daymet grid cell at the city coordinates, not yet checked against the airport station; they do not capture differences between washes, foothills and the urban core. Editorial: risk levels, scores, the monsoon outlook and the fit notes are judgments.",
+    "why": "Stated the real provenance of the figures."
+   },
+   {
+    "field": "history.why",
+    "was": "Tucson occupies a Sonoran basin at about 730 m, ringed by sky-island ranges that can hold snow while the floor stays frost-light. Summer is a two-act play: foresummer heat, then North American Monsoon storms when Gulf of California moisture hits orographic and urban triggers. Winters are cool and brilliant. Elevation-lapse and aspect turn a twenty-minute drive into a different hardiness zone. It is not Phoenix’s lower oven, and it is not a mountain town. It is the basin in between.",
+    "now": "Tucson occupies a Sonoran Desert basin at about 730 m, ringed by five mountain ranges; snow is common on the Santa Catalinas while the basin averages only about 14 frosty nights a year. Summer comes in two parts: dry early-summer heat, then North American Monsoon thunderstorms fed by moisture from the Gulf of California. Winters are mild. The city is slightly cooler and wetter than lower-lying Phoenix, and far hotter than the mountain village of Summerhaven above it.",
+    "why": "'Urban triggers' for storms and 'a twenty-minute drive into a different hardiness zone' had no source."
+   },
+   {
+    "field": "history.immersive",
+    "was": "June is a dry glare; pavement stores 39 °C afternoons and gives them back after dark. Then July humidity arrives like a rumor, and the Catalinas grow anvil clouds that collapse into dust-first microbursts. The smell of creosote after rain is the city’s signature. Winter mornings can be 4 °C in the basin, colder in washes, with snow visible on Mount Lemmon. Saguaros and palo verde set the silhouette. You hear doves at dawn and monsoon thunder that uses the whole basin as a drum. Hard freezes are uncommon on the floor and ordinary a few hundred meters up.",
+    "now": "June is a dry glare, with afternoons averaging 39°C and humidity under 20%. In early July the humidity arrives; clouds build from the south in early afternoon and break as thunderstorms with lightning and sudden rain that can cause flash floods. Winter mornings average about 4°C in the basin, and snow is common on the Santa Catalinas. Saguaros stand on the hills on either side of the city. Hard freezes are few: the coldest night of an average year is about −4°C.",
+    "why": "Removed unsourced sensory and causal detail (pavement heat storage, dust-first microbursts, creosote smell, colder washes, doves, freezes 'ordinary a few hundred meters up')."
+   },
+   {
+    "field": "history.feel",
+    "was": "Tucson feels like a desert city that has made peace with its desert. Forests of giant saguaro cactus cover the hills around it, and five mountain ranges ring the valley, one of them high enough to wear snow in winter. The climate is hot and dry for most of the year, with brilliant sunshine and enormous skies, but every July the monsoon arrives, bringing dramatic thunderstorms, the smell of rain on creosote, and a second season of green.",
+    "now": "Tucson is a desert city with giant saguaro cactus on the hills to its west and east, and five mountain ranges around the valley, one of them high enough to carry snow in winter. The climate is hot and dry for most of the year, but in early July the monsoon arrives, bringing afternoon thunderstorms, lightning and much higher humidity that often last into September.",
+    "why": "'Made peace with its desert', the smell of creosote and 'a second season of green' were unsourced."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "The desert in bloom — afternoons rising from about 25°C in March to 34°C by late May, almost no rain, and the Sonoran Desert flowering: poppies and lupines after a wet winter, then the yellow palo verdes and, by May, the white crowns of the saguaros. By late May the heat is building toward summer.",
+    "now": "Dry and warming: afternoons rise from about 25°C in March to 34°C in May, with almost no rain. From late April the saguaros open their creamy white flowers, and by the end of May the heat is building toward summer.",
+    "why": "Poppies, lupines and palo verde bloom timing had no source."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "Hot, then stormy — June brings searing, dry heat with afternoons often above 40°C, until the monsoon arrives in early July. Then humid air from the south builds towering thunderstorms over the mountains almost every afternoon, with lightning, wind, dust storms and torrential downpours that flood the washes. Nights stay warm, around 24°C, and the desert turns green.",
+    "now": "Hot, then stormy: June brings dry heat with afternoons averaging 39°C, until the monsoon arrives in early July. Then humid air from the south builds thunderstorms in the afternoons, with lightning and downpours that can cause flash floods. Nights stay warm, around 24°C.",
+    "why": "'Often above 40°C' exceeds the sheet mean of 39.3°C; 'almost every afternoon', dust storms and 'the desert turns green' had no source for Tucson."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "Warm and golden — September is still hot, with the last monsoon storms, but by November afternoons ease to about 25°C, the skies are clear and calm, and the desert is at its most comfortable. Occasional remnants of Pacific hurricanes bring heavy rain.",
+    "now": "September is still hot, with the last monsoon storms, but afternoons ease to about 31°C in October and 25°C in November, and the season is usually sunny and dry.",
+    "why": "Pacific hurricane remnants and 'clear and calm' had no source."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "Mild, sunny and lovely — afternoons near 20°C, nights cooling to about 4°C, and occasional Pacific storms that bring gentle rain to the valley and snow to the peaks of the Santa Catalinas above the city. Frosts are possible on clear nights. Visitors flock to Tucson for the gem and mineral show in February.",
+    "now": "Mild and sunny: afternoons near 20°C, nights cooling to about 4°C, and Pacific storms that bring rain to the valley, while snow is common in the Santa Catalinas above the city. Frost comes on about 14 nights a year. The gem and mineral shows fill the city in late January and February.",
+    "why": "Aligned to sources; 'gentle rain' and 'visitors flock' were unsourced."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "At the top of the Santa Catalinas, temperatures run about 15°C cooler, pine forests grow, and the southernmost ski area in the United States opens in snowy winters.",
+    "now": "At the top of the Santa Catalinas the summit can be 11–17°C cooler than the base, pine and fir forests grow, and the southernmost ski destination in the continental United States operates on natural snow.",
+    "why": "Source says 20–30°F (11–17°C) and 'continental United States'."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "Down in the lower Valley of the Sun, summer afternoons run a few degrees hotter, and nights stay warmer.",
+    "now": "Phoenix is lower and hotter: its July afternoons average about 41°C against Tucson's 39°C, and Tucson is also slightly wetter.",
+    "why": "'Nights stay warmer' was not checked against a source."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "On 22 January 1934, a fire broke out at the Hotel Congress in downtown Tucson. Firefighters helped two guests rescue their heavy luggage from a room upstairs, and were well tipped for their trouble. A few days later, one of the firemen recognised the guests in a detective magazine: they were members of John Dillinger's gang, the most wanted criminals in America, who had come to Tucson to lie low. Within days, Tucson police had arrested the whole gang, including Dillinger himself, without firing a shot. Dillinger escaped from jail in Indiana a few weeks later, but the hotel still celebrates the arrest every January with Dillinger Days.",
+    "now": "On 22 January 1934, a fire broke out at the Hotel Congress in downtown Tucson. At the request of some guests, two firemen retrieved their heavy luggage and were tipped for their trouble. The firemen later recognised the men from a detective magazine: they were members of John Dillinger's gang of bank robbers, who had come to Tucson to hide out. On 25 January Dillinger and his gang were captured in Tucson, by local accounts without a shot being fired. Dillinger was moved to a jail in Crown Point, Indiana, and escaped again, but the hotel still stages re-enactments during its Dillinger Days each January.",
+    "why": "Dated the arrests; removed 'most wanted criminals in America', 'a few days later' and 'a few weeks later', which the sources do not state."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "The Tohono O'odham and their ancestors had farmed the Santa Cruz River valley for thousands of years, growing corn, beans and squash at the foot of a black volcanic hill they called Cuk Ṣon, from which the name Tucson comes. The Jesuit missionary Eusebio Kino arrived in 1692 and founded the mission of San Xavier del Bac, whose gleaming white church, completed in 1797, is known as the White Dove of the Desert. In 1775 an Irish officer serving Spain, Hugo O'Conor, founded a walled fort, the Presidio of San Agustín del Tucson. The town passed to Mexico in 1821 and to the United States with the Gadsden Purchase in 1854.",
+    "now": "People farmed the floodplain of the Santa Cruz River more than three thousand years ago, growing corn and beans with irrigation canals. The name Tucson comes from the O'odham Cuk Ṣon, 'the base of the hill is black', after Sentinel Peak beside downtown. The Jesuit missionary Eusebio Kino founded the mission of San Xavier del Bac in 1692; its present church, built between 1783 and 1797, is nicknamed the White Dove of the Desert. On 20 August 1775 Hugo O'Conor, an Irish officer serving Spain, chose the site of the Presidio San Agustín del Tucson. The town passed to Mexico in 1821 and to the United States with the Gadsden Purchase in 1854.",
+    "why": "Sources attribute the early farming to Early Agricultural Period people, not specifically the Tohono O'odham, and mention corn and beans, not squash; 'black volcanic hill' restated to the documented meaning of the name."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Tucson was the capital of Arizona Territory from 1867 to 1877. The railroad arrived in 1880; the University of Arizona was founded in 1885 and held its first classes in 1891. After the Second World War, air-conditioning and the clear desert air drew people and industries, and Davis-Monthan Air Force Base and the astronomical observatories on the surrounding mountains became major employers. Today Tucson is a large university city that keeps a strong Mexican-American heritage, and in 2015 it became the first city in the United States named a UNESCO City of Gastronomy.",
+    "now": "Tucson was the capital of Arizona Territory from 1867 to 1877. The Southern Pacific Railroad arrived in March 1880; the University of Arizona was founded in 1885 and held its first classes in 1891. Davis-Monthan Air Force Base lies on the southeast side of the city, and the university's Steward Observatory is one of the few places in the world that can cast the enormous mirrors used in large telescopes. Tucson was Arizona's largest city until Phoenix passed it in 1920, and in 2015 it became the first American city designated a City of Gastronomy by UNESCO.",
+    "why": "Claims that air-conditioning drew people, that the base and observatories are major employers, and about Mexican-American heritage had no source."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Davis-Monthan Air Force Base is home to the boneyard, where more than three thousand retired military aircraft are stored in long rows in the desert. The dry air and alkaline soil prevent rust, so the planes can be preserved for spare parts or returned to service. The neighbouring Pima Air and Space Museum displays hundreds of aircraft.",
+    "now": "Davis-Monthan Air Force Base is home to the boneyard, where nearly four thousand aircraft are stored in what is described as the largest aircraft storage and preservation facility in the world. The field was chosen for Tucson's low humidity, infrequent rain and alkaline soil, which reduce rust and corrosion, and the ground is hard enough to move aircraft without paving. The adjacent Pima Air and Space Museum displays nearly 400 aircraft.",
+    "why": "Source says nearly 4,000 aircraft and that conditions reduce, not prevent, corrosion; 'returned to service' was not verified."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Tucson is one of the world's great centres of astronomy. Kitt Peak National Observatory, west of the city, has more than twenty telescopes, and the University of Arizona's mirror laboratory, built under the stands of its football stadium, casts some of the largest telescope mirrors in the world in a spinning furnace. The city has strict lighting rules to keep its night skies dark.",
+    "now": "Tucson is a centre of astronomy. Kitt Peak National Observatory, west-southwest of the city, has more than twenty optical telescopes, and the University of Arizona's mirror laboratory, under the east side of its football stadium, spin-casts lightweight honeycomb telescope mirrors in a rotating furnace. The city and county have had an outdoor lighting code since 1972 to limit light pollution for the observatories.",
+    "why": "'One of the world's great centres' and 'some of the largest mirrors in the world' softened to what the sources state."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The saguaro cactus, which grows only in the Sonoran Desert, can live for more than 150 years and grow over 12 m tall, sprouting its first arms only after fifty years or more. Saguaro National Park protects two forests of them on either side of Tucson. For the Tohono O'odham, the saguaro's fruit harvest in June marks the start of the new year, and its syrup is used to make a wine for the ceremony to bring the rain.",
+    "now": "The saguaro cactus, which grows only in the Sonoran Desert, can exceed 12 m in height; in Saguaro National Park its first arms usually appear at 60 to 75 years, and a typical lifespan is 150 to 175 years. The park protects more than two million of them in two districts on either side of Tucson. The Tohono O'odham begin the saguaro fruit harvest in June, and the fruit is made into jams, syrup and a ceremonial wine.",
+    "why": "'First arms after fifty years' contradicts the National Park Service (60–75 years); the new-year claim was only seen in a search summary and is dropped."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "The Tucson Gem and Mineral Show, held every February since 1955, has grown into the largest event of its kind in the world, with dealers from dozens of countries setting up in hotels, tents and parking lots across the city to sell minerals, fossils, meteorites and jewellery.",
+    "now": "The Tucson Gem and Mineral Show has been held every year since 1955 and now fills the Tucson Convention Center. Around it has grown a wider showcase of gem, mineral and fossil shows at many locations across the city in late January and February; one estimate put the average at about thirteen hundred dealers from thirty-two countries.",
+    "why": "'Largest event of its kind in the world' rests only on promotional statements; hotels, tents and parking lots not confirmed on the page."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "The road up Mount Lemmon climbs from saguaro desert to fir forest in about an hour",
+    "why": "No source for the drive time."
+   },
+   {
+    "field": "experience.feel / history.immersive / history.feel",
+    "claim": "The air smells of creosote after rain",
+    "why": "No source located on the reachable pages."
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Tucson has a large retired population",
+    "why": "No source; not on the Tucson page."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "claim": "Occasional remnants of Pacific hurricanes bring heavy rain",
+    "why": "No source located."
+   },
+   {
+    "field": "history.seasons.spring",
+    "claim": "Poppies and lupines after a wet winter, then yellow palo verdes",
+    "why": "No source located for bloom species or timing."
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "After the Second World War, air-conditioning and the clear desert air drew people and industries",
+    "why": "No source located."
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The show is the largest event of its kind in the world",
+    "why": "Only promotional statements found; no independent source."
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "The saguaro harvest marks the start of the O'odham new year",
+    "why": "Seen only in a search summary of an NPS PDF that could not be opened."
+   },
+   {
+    "field": "history.why",
+    "claim": "Elevation and aspect turn a twenty-minute drive into a different hardiness zone; storms fire on urban triggers",
+    "why": "No source."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Planting holes must break through caliche or be built up above it",
+    "why": "Source pages were never opened by the writer and are not on a reachable host."
+   }
+  ]
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "id": "sunshine-coast-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "sunshine-coast-bc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Sechelt",
+  "name": "Sunshine Coast (Sechelt)",
+  "lat": 49.4756,
+  "lon": -123.7539,
+  "elevationM": 40,
+  "reliefContext": "Strait of Georgia coast, partially rain-shadowed by Vancouver Island's central range.",
+  "biome": "Coastal Douglas-fir",
+  "koppen": "Csb",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "marine-layer"
+  ],
+  "summaryShort": "Aptly named — a rain-shadow pocket on mainland BC with ~30% more sun than Vancouver.",
+  "summaryImmersive": "The Sunshine Coast is the stretch of mainland shore northwest of Vancouver, around Gibsons and Sechelt, reached only by ferry. The mountains of Vancouver Island take some of the rain before storms cross the Strait of Georgia, and the name, coined to sell land, is fair in summer. July and August are dry and mild, with afternoons near 22°C. Winter is grey, wet and gentle, with afternoons near 7°C and nights near 3°C. About 1330 mm of rain falls in a year, most of it from October to March. The frost-free season is more than nine months. In recent dry summers the water supply has run short.",
+  "whyDistinct": "Vancouver Island's Beaufort Range casts a meaningful rain shadow on the mainland's adjacent coast.",
+  "climate": {
+   "tempHighC": [
+    6.6,
+    7.8,
+    10.3,
+    13.4,
+    17.1,
+    19.5,
+    22.4,
+    22.6,
+    19.6,
+    14,
+    9.2,
+    6.6
+   ],
+   "tempLowC": [
+    1.3,
+    1.4,
+    2.8,
+    4.7,
+    8,
+    10.9,
+    12.4,
+    12.5,
+    10.1,
+    6.7,
+    3.6,
+    1.6
+   ],
+   "precipMm": [
+    180,
+    135,
+    110,
+    75,
+    50,
+    40,
+    25,
+    30,
+    50,
+    130,
+    220,
+    200
+   ],
+   "humidity": [
+    78,
+    72,
+    66,
+    58,
+    56,
+    56,
+    54,
+    56,
+    62,
+    72,
+    78,
+    80
+   ],
+   "sunshinePct": [
+    32,
+    40,
+    48,
+    55,
+    62,
+    68,
+    72,
+    70,
+    60,
+    48,
+    35,
+    28
+   ],
+   "annualPrecipMm": 1245,
+   "frostFreeDays": 220,
+   "hardinessZone": "8a"
+  },
+  "soil": {
+   "texture": "Sandy loam",
+   "drainage": "good",
+   "phRange": [
+    5.6,
+    6.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 72,
+   "growsWell": [
+    "Apples",
+    "Pears",
+    "Grapes",
+    "Mediterranean herbs"
+   ],
+   "tricky": [
+    "Heat lovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 70,
+   "microclimateUniqueness": 74,
+   "comfort": 80,
+   "resilience": 68,
+   "growability": 72,
+   "tradeoff": 35
+  },
+  "liveSignals": {
+   "costPressure": 58,
+   "accessFriction": 48,
+   "note": "Ferry-linked Sunshine Coast housing runs below Metro Vancouver but still tight; Gibsons/Sechelt groceries and specialist care often mean a Vancouver-bound trip.",
+   "sources": [
+    {
+     "label": "BC Assessment — property assessments",
+     "url": "https://www2.gov.bc.ca/gov/content/government/property-taxes-taxes/assessment-bc"
+    },
+    {
+     "label": "BC Ferries — Sunshine Coast schedules",
+     "url": "https://www.bcferries.com/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "remote workers",
+   "retirees"
+  ],
+  "travelFit": [
+   "Pacific shoulder-season"
+  ],
+  "whoWouldLove": "BC coastal dreamers.",
+  "whoMightNot": "Those needing heat or urban services.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "The Sunshine Coast feels like BC's Mediterranean pocket — a ferry-linked mainland coast in the rain shadow of Vancouver Island where sun hours run ~30% above Vancouver, winters stay mild, summers warm enough for grapes and olives on the margin, and the ferry schedule is as real a constraint as the marine layer.",
+  "seasons": {
+   "winter": "Mild and bright for the coast — highs near 7°C, nights near 1°C, less rain than the city, and the occasional clear spell that makes the name ring true.",
+   "spring": "Green and shoulder-perfect — highs climbing through the low teens, wildflowers on the bluffs, and the first warm afternoons that draw weekenders from the mainland.",
+   "summer": "Dry-side warm — highs near 22°C, irrigation on farms and vineyards, and the rare BC coast summer where a sweater is optional in the afternoon.",
+   "autumn": "First rains and color — October storms return moisture, maples turn along the inlets, and the ferry queues lengthen again as the season shifts."
+  },
+  "travelerFit": "Visitors come for Pacific shoulder-season escapes, farm tours, and the 'almost Mediterranean' BC coast.",
+  "residentFit": "It rewards remote workers and retirees who accept ferry logistics and Vancouver as the specialty-care anchor.",
+  "texture": "It asks for a few compromises: ferry access friction and moderate wildfire smoke from the interior are the main filters behind the sunnier baseline."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Sechelt",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer, drier summers; irrigation demand up.",
+   "outlook2100": "Mediterranean drift.",
+   "keyShifts": [
+    {
+     "variable": "Summer drought",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Moderate resilience."
+  }
+ },
+ "history": {
+  "why": "Vancouver Island's Beaufort Range stands between the open Pacific and this stretch of the Strait of Georgia, so Sechelt receives more sun and less rain than Vancouver or the outer Island. It is still a Csb coast: wet winters, dry-ish summers, marine air year-round. The Sunshine Coast name is relative, not Californian. Ferries are part of the climate in practice, because the weather that closes Horseshoe Bay or Langdale rewrites the week. Mildness is real. So is the marine cloud that tourists omit from the brochure.",
+  "immersive": "Sechelt sits on a low isthmus between the Strait of Georgia and Sechelt Inlet, the water never far, arbutus peeling on south rock, Douglas-fir holding the back slopes. Winters are dark-green and wet without being Tofino-wet; summers can run weeks of high cloud and then a dry spell that browns the moss. The ferry wake at Langdale is the region's metronome. People who move here for sun discover a milder, brighter Vancouver rather than a new climate class, and they discover that groceries, specialists, and many jobs still live on the other side of a sailing.",
+  "seasons": {
+   "winter": "Mild, grey and wet — afternoons near 7°C, nights just above freezing, and Pacific storms that bring heavy rain, though a little less than the North Shore mountains across the water. Snow falls occasionally but rarely lasts at sea level. Storms can delay the ferries, the only link to Vancouver, and the forests drip with rain.",
+   "summer": "Warm, sunny and gentle — afternoons near 22°C, nights around 14°C, and long dry spells with more sunshine than Vancouver, thanks to the rain shadow of Vancouver Island. The ocean warms enough for swimming in sheltered bays, and kayakers explore the inlets while orcas and seals swim past."
+  },
+  "contrasts": [
+   {
+    "label": "North Shore mountains above Vancouver (≈35 km E)",
+    "note": "Rising straight from the sea into the path of Pacific storms, the North Shore gets well over half again as much rain, and much more snow up high."
+   },
+   {
+    "label": "Vancouver (≈30 km SE, across Howe Sound)",
+    "note": "The big city across the water has a similar mild climate, a little rainier and cloudier than the Sunshine Coast."
+   }
+  ],
+  "history": [
+   "From 1972 to 1990, the town of Gibsons on the Sunshine Coast was the setting for The Beachcombers, a Canadian television series about a log salvager named Nick Adonidas and his rival, Relic, who chased logs that had broken loose from booms in the waters of Howe Sound. The show ran for 387 episodes and was broadcast in dozens of countries, making it one of the longest-running dramatic series in Canadian television history. Its fictional café, Molly's Reach, was a real building on the Gibsons waterfront, and it still operates as a restaurant, drawing fans from around the world.",
+   "The Sunshine Coast is the traditional territory of the shíshálh, or Sechelt, Nation and the Sḵwx̱wú7mesh, or Squamish, Nation. The shíshálh lived in villages along the inlets, including Pender Harbour, and fished, hunted and gathered along a coast of deep fjords and forested mountains. In the late nineteenth century, missionaries, loggers and fishermen arrived, and settlers founded towns such as Gibsons, named after George Gibson, a retired naval officer who settled there in 1886. In the 1920s a settler named Harry Roberts painted the words Sunshine Belt on the side of his store at Roberts Creek, an early version of the region's sunny name.",
+   "It is not an island, but it might as well be: no road connects it to the rest of British Columbia, and the only ways in by car are ferries, from Horseshoe Bay near Vancouver or from Vancouver Island via Powell River and the Saltery Bay–Earls Cove crossing. That isolation has kept its towns small and its pace slow. In 1986 the shíshálh Nation became the first Indigenous nation in Canada to leave the Indian Act and govern itself, gaining ownership of its lands. Today the coast is home to retirees, artists, commuters and holiday-makers drawn by its mild climate and quiet coves."
+  ],
+  "deepTitle": "Beachcombers' coast",
+  "deep": [
+   "The Skookumchuck Narrows, at the entrance to Sechelt Inlet, have some of the fastest tidal rapids in the world. When the tide changes, water rushes through the narrow passage at up to about 30 km/h, creating whirlpools and standing waves that draw expert kayakers and surfers. Visitors walk through the forest to watch the rapids from the rocks.",
+   "The shíshálh Nation's self-government agreement of 1986 was a landmark for Indigenous rights in Canada. Under the Sechelt Indian Band Self-Government Act, the nation gained the power to make its own laws and to own its lands outright, rather than having them held in trust by the federal government. It became a model for other First Nations seeking to govern themselves.",
+   "Logging was the Sunshine Coast's main industry for much of the twentieth century. Logs were cut in the forests above the inlets, floated down to the sea and gathered into booms, which were towed by tugboats to the mills. Logs that broke free from the booms were valuable, and beachcombers collected them for a reward, as in the television series.",
+   "More sunshine falls here than in Vancouver because it lies partly in the rain shadow of the mountains of Vancouver Island, which catch some of the rain from Pacific storms. Its summers are notably dry and sunny, and it has become a popular retreat for people seeking a milder, quieter life near the city."
+  ]
+ },
+ "hero": {
+  "file": "Sechelt Inlet Sunset (2751310034).jpg",
+  "alt": "Sunset over Sechelt Inlet on British Columbia's Sunshine Coast"
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "id": "leamington-on",
+ "group": "canada-2",
+ "place": {
+  "id": "leamington-on",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Ontario",
+  "municipality": "Leamington",
+  "name": "Leamington / Pelee",
+  "lat": 42.0523,
+  "lon": -82.5975,
+  "elevationM": 183,
+  "reliefContext": "Canada's southernmost mainland, on Lake Erie's north shore.",
+  "biome": "Carolinian forest remnants",
+  "koppen": "Dfa (warmest Dfa in Canada)",
+  "archetypes": [
+   "lake-moderated",
+   "orchard-valley"
+  ],
+  "drivers": [
+   "lake-effect",
+   "river-moderation"
+  ],
+  "summaryShort": "Canada's southernmost mainland town — Lake Erie moderation produces hot summers, mild winters, and the country's warmest growing season.",
+  "summaryImmersive": "Leamington lies on the north shore of Lake Erie at 42° north, the same latitude as northern California, beside Point Pelee, the southern tip of mainland Canada. Low latitude and the warm, shallow lake give it the warmest growing season in the country. Summer afternoons average about 26°C and nights about 17°C, and the frost-free season lasts about 195 days. Winter is mild for Ontario, with afternoons just above freezing and about 125 cm of snow. About 900 mm of precipitation falls evenly through the year. Field tomatoes made the town's name, and it now has one of the largest concentrations of greenhouses in North America. Summer thunderstorms are the main weather risk.",
+  "whyDistinct": "Southernmost Canadian latitude plus Lake Erie moderation produces the country's most southerly climate regime.",
+  "climate": {
+   "tempHighC": [
+    -0.4,
+    0.6,
+    5.8,
+    13.1,
+    19.4,
+    24.6,
+    26.8,
+    26.1,
+    22.6,
+    15.6,
+    8.4,
+    2.4
+   ],
+   "tempLowC": [
+    -7.9,
+    -8.4,
+    -3.6,
+    2.8,
+    8.6,
+    14.1,
+    16.8,
+    16.4,
+    12.4,
+    6.4,
+    1.6,
+    -4.4
+   ],
+   "precipMm": [
+    62,
+    52,
+    68,
+    82,
+    82,
+    80,
+    70,
+    78,
+    92,
+    78,
+    86,
+    76
+   ],
+   "snowCm": [
+    40,
+    32,
+    18,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    28
+   ],
+   "annualPrecipMm": 906,
+   "frostFreeDays": 180,
+   "hardinessZone": "7a"
+  },
+  "soil": {
+   "texture": "Deep clay loam on lakebed sediment",
+   "drainage": "moderate",
+   "phRange": [
+    6.4,
+    7.4
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 86,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Tomatoes (greenhouse)",
+    "Peaches",
+    "Wine grapes",
+    "Peppers"
+   ],
+   "tricky": [
+    "Short-season cold-adapted"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "mixed"
+   }
+  },
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 54,
+   "comfort": 70,
+   "resilience": 62,
+   "growability": 86,
+   "tradeoff": 32
+  },
+  "relocationFit": [
+   "greenhouse farmers"
+  ],
+  "travelFit": [
+   "Point Pelee birding"
+  ],
+  "whoWouldLove": "Those drawn to Canada's warmest growing season.",
+  "whoMightNot": "Mountain-lovers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "Statistics Canada — census profile search for Leamington",
+     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+    },
+    {
+     "label": "ECCC — Canadian Climate Normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Leamington feels like Canada's southern porch, with Lake Erie at the foot of its fields. On the lake's north shore beside Point Pelee, the southernmost tip of mainland Canada, the warm, shallow lake holds summer heat into autumn and stretches the frost-free season to about 195 days, enough for tomatoes, peaches and kilometres of greenhouses; July afternoons near 27°C are humid, and January nights average a fairly mild −6°C by Canadian standards.",
+  "seasons": {
+   "winter": "Milder than the rest of Ontario, though not gentle: afternoons average 1°C and nights −5°C. The lake keeps the worst cold away until it freezes.",
+   "spring": "Songbirds crossing Lake Erie make first landfall at Point Pelee in May, sometimes in great numbers. Afternoons average 13°C, held down by the cold lake.",
+   "summer": "Humid and warm, with afternoons near 26°C and nights near 17°C. Field tomatoes ripen, and thunderstorms roll across the flat county.",
+   "autumn": "The lake's stored heat delays frost into late October. Afternoons average 16°C, and monarch butterflies gather at the tip of Point Pelee before crossing south."
+  },
+  "travelerFit": "Birders come in May for the Point Pelee migration; others come for the marsh boardwalk, the beaches and the ferry to Pelee Island.",
+  "residentFit": "Farming and greenhouse work drive the town. It suits people who want Canada's longest growing season and a small lakeside community.",
+  "texture": "Shoreline flooding and erosion are the pressing issue on this low coast when Lake Erie runs high. Summer storms can be strong."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Leamington / Harrow AP",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Longer growing seasons; more intense rain.",
+   "outlook2100": "Continued warming.",
+   "keyShifts": [
+    {
+     "variable": "Heat waves",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Agricultural advantage may strengthen."
+  }
+ },
+ "history": {
+  "why": "Lake Erie stores summer heat into autumn and delays hard freeze along this 42° north shore, at the same latitude as California's northern border. That thermal lag, plus clay-loam lakebed soils, is why frost-free weeks stretch longer here than almost anywhere else in Canada east of the Rockies. The same water that lengthens the season also feeds lake-effect snow squalls and severe-storm tracks off the warm, shallow basin. Greenhouse glass now treats the lake as both a light well and a heat-exchange bath.",
+  "immersive": "Monarchs stack in Point Pelee’s hackberry and cedar before the lake crossing, and the same narrow spit funnels warblers in May. Leamington’s fields sit on the Carolinian fringe: peach orchards, tomato rows, and kilometre after kilometre of greenhouse glass that glow at night. Lake Erie keeps nights milder than inland Essex in January and holds warmth into October, which is why outdoor crops and heated ranges share one shoreline. The honest cost is humidity, lake-effect squalls, and a storm fetch that can turn a summer afternoon into a severe-weather watch. This is Canada’s warmest growing season, not a postcard beach town.",
+  "feel": "Leamington feels like the sunniest, greenest corner of Canada. On the north shore of Lake Erie, at the southern tip of the country, it is surrounded by flat, fertile farmland and vast greenhouses that glow at night, and at its doorstep Point Pelee juts out into the lake, a long spit of marsh, forest and sand that is the southernmost point of mainland Canada. The lake and the latitude give it the warmest growing season in the country: summers are hot and humid, autumns long and mild, and winters damp and grey but milder than almost anywhere east of the Rockies.",
+  "seasons": {
+   "winter": "Mild for Canada, but grey and damp — afternoons just above freezing, nights near −5°C, and frequent cloud off Lake Erie, with occasional lake-effect snow when cold winds blow across open water. The glow of thousands of hectares of greenhouses lights up the winter night sky, where tomatoes and cucumbers grow all year.",
+   "spring": "Cool, damp and then bursting — afternoons rising from about 6°C in March to 19°C by late May, the lake keeping spring chilly and frost lingering into April. In May, warblers and other songbirds pour into Point Pelee after crossing Lake Erie, in one of the greatest bird migrations in North America.",
+   "summer": "Hot, humid and long — afternoons near 27°C, nights around 17°C, and the longest, warmest growing season in Canada. Thunderstorms roll in off the lake on muggy afternoons. Field tomatoes ripen by the truckload, and the beaches of Point Pelee fill with swimmers.",
+   "autumn": "Long and mellow — the warm lake keeps September afternoons near 23°C and holds off frost into late October. Monarch butterflies gather by the thousands at the tip of Point Pelee before crossing the lake on their way to Mexico, and the tomato harvest winds down."
+  },
+  "contrasts": [
+   {
+    "label": "Point Pelee (≈10 km S, the tip of the mainland)",
+    "note": "Jutting into Lake Erie, the point is even more strongly moderated by the water, with cooler summer afternoons and milder winter nights."
+   },
+   {
+    "label": "Toronto (≈300 km NE)",
+    "note": "Further north and east, Toronto has colder winters, more snow and a growing season about three weeks shorter."
+   }
+  ],
+  "history": [
+   "In 2014 the H.J. Heinz Company closed the ketchup factory it had run in Leamington for more than a century, putting hundreds of people out of work in a town that called itself the Tomato Capital of Canada. Two years later, a man from Ontario posted on social media that the French's company was now making its ketchup with Leamington tomatoes, processed in the old Heinz plant, and urged Canadians to switch brands. The post went viral. Canadians cleared French's ketchup off the shelves, stores struggled to keep it in stock, and the little ketchup war became a national story about loyalty to local farmers.",
+   "Leamington lies on the north shore of Lake Erie, at the southern tip of the Canadian mainland, in the traditional territory of the Caldwell First Nation, Anishinaabe people who lived at Point Pelee and along the lakeshore for generations. Settlers began farming the rich soils of the lake plain in the early nineteenth century, and the town, named after Leamington Spa in England, was incorporated in 1890. Its warm climate, the mildest in Ontario, made it ideal for growing tobacco, fruit and especially tomatoes, and early in the twentieth century Heinz opened its plant in the town.",
+   "Waves of immigrants shaped Leamington: German-speaking Mennonites, Italians, Portuguese and Lebanese families, and more recently Mexican Mennonites and seasonal workers from Mexico and the Caribbean who now keep the farms and greenhouses running. Since the 1960s Leamington and the neighbouring town of Kingsville have built the largest concentration of commercial greenhouses in North America, growing tomatoes, cucumbers and peppers all year round. Point Pelee National Park, established in 1918 on a sandy spit just south of town, protects a rare Carolinian forest and marshes, and is one of the best places in North America to watch migrating birds and butterflies."
+  ],
+  "deepTitle": "Tomato capital",
+  "deep": [
+   "Point Pelee is a long, narrow spit of sand that stretches about 10 km into Lake Erie, ending in a sharp point that is the southernmost tip of mainland Canada. It lies at the same latitude as northern California, and its Carolinian forest of hackberry, sassafras and black walnut is home to species found nowhere else in Canada. In spring, exhausted songbirds crossing the lake land here by the thousands, and birdwatchers gather to see them.",
+   "Pelee Island, a short ferry ride from Leamington, is the southernmost inhabited place in Canada, and Middle Island, a tiny island nearby, marks the southernmost point of the country. During Prohibition, Pelee Island's location made it a centre for smuggling liquor into the United States. In the 1860s the island was home to Canada's first commercial winery, and vineyards still cover much of it today.",
+   "Leamington's tomato tourist booth, a giant red tomato on the main street, welcomes visitors to the self-styled Tomato Capital of Canada. The town's processing plant still makes tomato products under new owners, and the region's greenhouses cover more than a thousand hectares, lighting the night sky with a pinkish glow that can be seen from far away.",
+   "The Caldwell First Nation spent nearly two centuries without a reserve after their land was taken in the early nineteenth century. In 2010 they reached a settlement with the federal government, and in recent years they have acquired land near Leamington and established their own community, ending a long struggle for a homeland."
+  ]
+ },
+ "hero": {
+  "file": "Point Pelee National Park beach, looking north.jpg",
+  "alt": "Lake Erie surf and wooded shoreline at Point Pelee near Leamington"
+ }
+}

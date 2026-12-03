@@ -1,0 +1,330 @@
+{
+ "id": "creel-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "creel-mx",
+  "tier": "B",
+  "country": "Mexico",
+  "region": "Chihuahua",
+  "municipality": "Creel / Copper Canyon",
+  "name": "Creel (Copper Canyon Highlands)",
+  "lat": 27.7478,
+  "lon": -107.6353,
+  "elevationM": 2338,
+  "reliefContext": "High Sierra Tarahumara plateau above the Copper Canyon gorges; pine-oak at 2,300 m, with canyon floors dropping below 500 m just kilometers away.",
+  "biome": "Temperate pine-oak on Sierra Madre Occidental",
+  "koppen": "Csb/Cwb",
+  "archetypes": [
+   "volcanic-upland",
+   "frost-hollow",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "continentality",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "One of Chihuahua's highest towns — where winter nights drop to −15°C on the plateau while the canyon bottoms 1,800 m below stay subtropical.",
+  "summaryImmersive": "Creel is one of the highest towns in Chihuahua, at 2,338 m on the Tarahumara plateau. The thin, dry air produces dramatic diurnal swings: mild, sunny January afternoons and frosty nights, with sharper freezes when Arctic air reaches the Sierra. Light snow falls most winters — a rarity for Mexico. Yet the Copper Canyon (Barrancas del Cobre) system drops more than 1,800 m directly off the plateau into subtropical microclimates where bananas and citrus grow just 25 km away horizontally. This vertical zonation is among the steepest in North America; the Tarahumara (Rarámuri) people have exploited it for centuries, moving between the plateau in summer and the canyon floor in winter.",
+  "whyDistinct": "High-elevation pine-oak plateau on a dry subtropical latitude + immediate vertical collapse into subtropical canyons = one of the most dramatic climate gradients in North America.",
+  "climate": {
+   "tempHighC": [
+    15.2,
+    16.8,
+    19.4,
+    22.6,
+    25.1,
+    25.8,
+    23.4,
+    22.9,
+    22.6,
+    21.8,
+    18.2,
+    15.6
+   ],
+   "tempLowC": [
+    -4.4,
+    -3.6,
+    -1.2,
+    2.6,
+    6.4,
+    10.2,
+    12.1,
+    11.8,
+    9.8,
+    5.2,
+    -0.1,
+    -3.6
+   ],
+   "precipMm": [
+    28,
+    18,
+    12,
+    8,
+    12,
+    82,
+    184,
+    168,
+    96,
+    32,
+    18,
+    22
+   ],
+   "snowCm": [
+    5,
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    4
+   ],
+   "humidity": [
+    45,
+    40,
+    35,
+    30,
+    30,
+    42,
+    58,
+    60,
+    55,
+    48,
+    45,
+    45
+   ],
+   "sunshinePct": [
+    72,
+    74,
+    76,
+    80,
+    82,
+    78,
+    72,
+    70,
+    76,
+    78,
+    74,
+    72
+   ],
+   "annualPrecipMm": 680,
+   "frostFreeDays": 170,
+   "hardinessZone": "7b",
+   "diurnalSummerC": 12,
+   "diurnalWinterC": 18
+  },
+  "soil": {
+   "texture": "Rocky andisol/regosol",
+   "drainage": "good",
+   "phRange": [
+    5.8,
+    6.5
+   ],
+   "waterHolding": "low",
+   "notes": "Thin soils over volcanic rock; summer monsoon supports pine-oak forest."
+  },
+  "growability": {
+   "score": 46,
+   "growsWell": [
+    "Apples",
+    "Pears",
+    "Beans",
+    "Corn (Tarahumara landraces)"
+   ],
+   "tricky": [
+    "Heat-loving crops"
+   ],
+   "homeGarden": "Short-season highland gardening; the Tarahumara grow staple varieties adapted to the altitude."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Batopilas (canyon floor, 495 m)",
+    "note": "Subtropical, palm-and-citrus climate about 80 km south and 1,800 m down; winter afternoons there are warm enough for citrus while Creel's nights hover near freezing."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 82,
+   "microclimateUniqueness": 86,
+   "comfort": 54,
+   "resilience": 58,
+   "growability": 46,
+   "tradeoff": 60
+  },
+  "liveSignals": {
+   "costPressure": 38,
+   "accessFriction": 66,
+   "note": "Creel is not an expat-cost outlier, but winter-ready housing, Indigenous-region due diligence, rural poverty, and long mountain travel make the lived read materially harder than the climate score alone.",
+   "sources": [
+    {
+     "label": "Data Mexico - Bocoyna demographic and poverty profile",
+     "url": "https://www.economia.gob.mx/datamexico/en/profile/geo/bocoyna?redirect=true"
+    },
+    {
+     "label": "SECTUR - Creel Pueblo Magico profile",
+     "url": "https://www.sectur.gob.mx/gobmx/pueblos-magicos/creel-chihuahua/"
+    },
+    {
+     "label": "Chihuahua state - Creel tourism and Raramuri context",
+     "url": "https://chihuahua.gob.mx/index.php/prensa/celebra-creel-xv-aniversario-como-pueblo-magico"
+    }
+   ]
+  },
+  "relocationFit": [
+   "highland retreat",
+   "Tarahumara-country residents"
+  ],
+  "travelFit": [
+   "Copper Canyon railway",
+   "Tarahumara cultural tourism",
+   "vertical climate gradients"
+  ],
+  "whoWouldLove": "Explorers of dramatic elevational gradients; people who want genuine cold winters in Mexico.",
+  "whoMightNot": "Warm-winter seekers; anyone expecting Mexico to be uniformly tropical.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Creel feels like Mexico's altitude surprise — a pine-oak plateau at 2338 m where winter nights frost and light snow falls, while subtropical canyon bottoms with bananas and citrus sit just 25 km away and 1800 m below.",
+  "seasons": {
+   "winter": "Cold and clear — afternoons near 15°C, nights regularly below freezing, light snow most winters, and the Copper Canyon railway running through a landscape that feels more Colorado than Chihuahua.",
+   "spring": "Dry and warming fast — afternoons climbing through the low 20s, the last frost risk in April, and the plateau greening before monsoon arrives.",
+   "summer": "Monsoon relief — afternoon highs near 26°C, dramatic July-August storms off the Sierra Madre, and the Tarahumara highland country at its most accessible.",
+   "autumn": "Crisp and golden — pine-oak slopes turning, the dry season returning in October, and canyon-edge views that compress an entire continent's climate zones into one horizon."
+  },
+  "travelerFit": "Visitors come for the Copper Canyon railway, Tarahumara cultural country, and one of North America's steepest vertical climate gradients.",
+  "residentFit": "It rewards highland retreat seekers and canyon-country explorers who want genuine cold winters in Mexico and accept rural infrastructure and Indigenous-region due diligence.",
+  "texture": "A dramatic high-plateau life at Mexico's vertical extreme — the main things to weigh are winter-ready housing, long mountain travel, and fire-season stress on surrounding pine-oak forest."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Creel station",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+   },
+   {
+    "label": "INEGI — Sierra Tarahumara elevation and land context",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/app/mapas/"
+   },
+   {
+    "label": "WorldClim 2.1 — Sierra Madre Occidental gridded climate",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "This moderate-confidence profile is reliable at microclimate-zone scale because SMN/CONAGUA normals, INEGI relief context, and atlas elevation reasoning agree; neighborhood water, slope, and storm exposure still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer; drier dry-season; fire regime shifting.",
+   "outlook2100": "Pine-oak belt migrating upslope; snow events rarer.",
+   "keyShifts": [
+    {
+     "variable": "Snow",
+     "direction": "down"
+    },
+    {
+     "variable": "Fire weather",
+     "direction": "up"
+    },
+    {
+     "variable": "Monsoon timing",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "The plateau is mountain-buffered but fire and water stress are rising."
+  },
+  "deepSections": [
+   {
+    "id": "creel-vertical-gradient",
+    "title": "The canyon drops into a different climate",
+    "paragraphs": [
+     "Creel's defining feature is not just that it is high. It sits near a canyon system where the land falls into much warmer zones over short horizontal distance, making vertical climate change obvious in a single trip.",
+     "That gradient is why plateau pine, cold nights, canyon fruit, and subtropical bottoms all belong to the same regional story."
+    ]
+   },
+   {
+    "id": "creel-dry-cold-air",
+    "title": "Dry cold and large day-night swing",
+    "paragraphs": [
+     "The Sierra Tarahumara plateau holds clear, dry winter air. Nights can fall well below freezing while afternoons recover quickly in strong sun, so human comfort depends heavily on building insulation, solar exposure, and wind shelter.",
+     "The same diurnal swing helps some fruit and staple crops, but it limits tender plants and surprises travelers expecting only warm Mexico."
+    ]
+   },
+   {
+    "id": "creel-fire-monsoon",
+    "title": "Monsoon relief, fire-season concern",
+    "paragraphs": [
+     "Summer rains support pine-oak forest and Rarámuri agriculture, but the dry season can leave fuels receptive to fire. Climate change raises concern for longer dry spells, hotter fire weather, and shifting pine health.",
+     "Forest, canyon, Rarámuri land use and fire risk all sit within a day's walk here, and no single weather station can stand for all of it."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "A pine-oak plateau at 2,338 m sits almost on top of subtropical canyon floors more than 1,800 m below. January afternoons on the rim can feel mild while nights drop well below freezing in dry, thin air; light snow is ordinary enough to surprise travelers who packed for tropical Mexico. A few tens of kilometres horizontally, Batopilas stays in citrus country. That vertical collapse, not a state-line, is the climate fact.",
+  "seasons": {
+   "winter": "Cold and brilliantly clear — afternoons near 20°C in the thin, sunny air, but nights dropping to around freezing and often well below it, with light snow most winters dusting the pines and the rooftops. A few hours' drive below, the canyon floors are warm enough for bananas.",
+   "spring": "Dry, windy and warming — afternoons climbing from about 23°C in March to 28°C by May, the forest dry and the risk of wildfire high. The last frosts linger into April, and the canyons below are already baking.",
+   "summer": "The monsoon — afternoons near 27°C, nights around 11°C, and thunderstorms building over the sierra most afternoons from July, bringing most of the year's rain. The plateau turns green, waterfalls swell, and the Rarámuri plant their maize.",
+   "autumn": "Crisp and golden — afternoons near 25°C, the rains fading in September, and clear, cold nights returning by November. The oaks turn, the air is clean and the views across the canyons are at their sharpest."
+  },
+  "history": [
+   "In 2009 an American journalist named Christopher McDougall published Born to Run, a book about the Rarámuri, or Tarahumara, people of the canyons around Creel, who could run hundreds of kilometres through the mountains in sandals made of old tyres. At its heart was a race, organised in 2006 by a reclusive American runner called Micah True, known as Caballo Blanco, the White Horse, in the canyon town of Urique, in which Rarámuri runners competed against some of the best ultramarathon runners in the United States. The book became a worldwide bestseller, and sent a wave of runners in search of the Rarámuri and their secrets. The Rarámuri themselves had been running long before anyone wrote about it, in races that last a day and a night, kicking a wooden ball across the mountains.",
+   "The Rarámuri have lived in the Sierra Tarahumara for centuries, moving with the seasons between the cold plateau, where they plant maize in summer, and the warm canyon floors, where they shelter in winter. Jesuit missionaries arrived in the seventeenth century, and the Rarámuri rebelled several times against the missions and the Spanish mines. In April 1907 the tracks of the Kansas City, Mexico and Orient Railway reached this high plateau, and a station was opened, named after Enrique Creel, the governor of Chihuahua and an investor in the railway, one of the richest and most powerful men in the state. In 1906 Creel's government passed a law that claimed to civilise the Rarámuri but opened their lands to colonists and timber companies.",
+   "The railway took decades more to finish. In 1961 the Chihuahua al Pacífico railway, the Chepe, was finally completed through the canyons to the Pacific coast, crossing 37 bridges and passing through 86 tunnels, and Creel became the gateway to the Copper Canyon. Logging and tourism became the town's main industries, and today Creel is a busy town of hotels, craft shops and tour companies, where Rarámuri women in colourful dresses sell baskets and dolls in the streets."
+  ],
+  "deepTitle": "Canyon gateway",
+  "deep": [
+   "The Copper Canyon is a system of six major canyons carved by rivers into the volcanic rock of the Sierra Madre Occidental. Several are deeper than the Grand Canyon, and the Urique canyon drops almost 1,900 m from rim to river. Because the canyons are so deep, their floors have a subtropical climate where oranges, mangoes and bananas grow, while the rims above are covered with pine forests and snow.",
+   "Arthur Stilwell, the American businessman who founded the Kansas City, Mexico and Orient Railway, dreamed of a route from Kansas City to the Pacific through the Sierra Madre. He claimed to receive his business advice from spirits, which he called brownies, who appeared to him in dreams. His railway went bankrupt long before it reached the Pacific.",
+   "Batopilas, a silver-mining town at the bottom of one of the canyons, reached by a hair-raising road from Creel, was once run by Alexander Shepherd, a former governor of Washington, DC, who moved there in 1880 to manage the silver mines and lived there until his death in 1902. He built the town's first hydroelectric plant, and the ruins of his mansion still stand by the river.",
+   "Around Creel, the Rarámuri lands are dotted with strange rock formations, such as the Valley of the Monks, tall pinnacles of eroded volcanic rock, and the Valley of the Frogs and Mushrooms. Lake Arareko, a short drive from town, is surrounded by pine forest and rocks, and the waterfall of Cusárare plunges into a canyon nearby."
+  ]
+ },
+ "hero": {
+  "file": "El Divisadero Chihuahua - panoramio.jpg",
+  "alt": "Copper Canyon rim country above Creel"
+ }
+}

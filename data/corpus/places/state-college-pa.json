@@ -1,0 +1,246 @@
+{
+ "id": "state-college-pa",
+ "group": "usa-6",
+ "place": {
+  "id": "state-college-pa",
+  "tier": "C",
+  "country": "USA",
+  "region": "Pennsylvania",
+  "municipality": "State College",
+  "name": "State College (Ridge & Valley)",
+  "lat": 40.7934,
+  "lon": -77.86,
+  "elevationM": 360,
+  "reliefContext": "Nittany Valley in the Appalachian Ridge and Valley — enclosed basins with cold-air pooling.",
+  "biome": "Mixed hardwood forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "cold-air-pool",
+   "piedmont-transition",
+   "frost-hollow"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "aspect-slope",
+   "lake-effect"
+  ],
+  "summaryShort": "Central PA university town where valley geometry sharpens frost and lake-enhanced snow reaches west of the main Allegheny crest.",
+  "summaryImmersive": "State College lies at about 360 m in the Nittany Valley of central Pennsylvania, between long parallel ridges. On clear nights cold air settles on the valley floor, so the valley runs colder than its elevation suggests and spring arrives a little late. Summer is warm and humid, with afternoons near 27°C and nights near 16°C. Winter afternoons average about 3°C and nights about −5°C. Northwest winds bring snow showers from the Great Lakes, though most of that snow falls on the higher plateau to the west. About 1100 mm of precipitation falls evenly through the year. The valley has four clear seasons and few extremes.",
+  "whyDistinct": "Ridge-and-valley terrain at latitude where lake-effect and synoptic snow overlap.",
+  "climate": {
+   "tempHighC": [
+    1,
+    3,
+    8,
+    15,
+    21,
+    25,
+    28,
+    27,
+    23,
+    16,
+    10,
+    4
+   ],
+   "tempLowC": [
+    -8,
+    -7,
+    -2,
+    3,
+    9,
+    14,
+    16,
+    15,
+    11,
+    5,
+    0,
+    -4
+   ],
+   "precipMm": [
+    75,
+    70,
+    95,
+    95,
+    100,
+    110,
+    115,
+    100,
+    95,
+    90,
+    85,
+    85
+   ],
+   "annualPrecipMm": 1110,
+   "frostFreeDays": 165,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Shaley silt loam",
+   "drainage": "moderate",
+   "phRange": [
+    5.5,
+    6.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 66,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Maple",
+    "Apples",
+    "Cool greens"
+   ],
+   "tricky": [
+    "Heat-loving melons"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 34,
+   "microclimateUniqueness": 58,
+   "comfort": 60,
+   "resilience": 56,
+   "growability": 66,
+   "tradeoff": 40
+  },
+  "relocationFit": [
+   "academics",
+   "families"
+  ],
+  "travelFit": [
+   "Penn State sports",
+   "Rothrock SF"
+  ],
+  "whoWouldLove": "Appalachian foothills with college-town amenities.",
+  "whoMightNot": "Mild-winter seekers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 56,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for State College",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "State College feels like a college town in a trough between forested ridges. The Nittany Valley lies between Bald Eagle and Tussey mountains, and on clear, still nights cold air drains onto its floor, so frost comes early and leaves late and January nights average near −6°C; summers are warm and humid, with July afternoons near 28°C and thunderstorms drifting along the ridges, and about 1,100 mm falls through the year.",
+  "seasons": {
+   "winter": "Cloudy and cold, with afternoons near 3°C and nights near −5°C. Snow comes from coastal storms and from lake-effect flurries that survive the trip over the Alleghenies.",
+   "spring": "Slow until late April. Afternoons average 15°C, and frost in the valley can damage blossom well into May.",
+   "summer": "Fog fills the valley at dawn, and thunderstorms follow the ridgelines later in the day. It is warm and humid, about 27°C by day and 16°C at night.",
+   "autumn": "The ridges color in mid October. Afternoons average 17°C, and home football Saturdays multiply the town's population."
+  },
+  "travelerFit": "Most visitors come for Penn State: football, graduations and the campus. Others come for fly-fishing on the limestone streams and for trails in Rothrock State Forest.",
+  "residentFit": "A university town through and through. It suits academics, students and families who want a small, well-served town and do not mind cloudy winters or distance from big cities.",
+  "texture": "Hazards are moderate: flash floods on small streams, summer thunderstorms and the occasional ice storm. The long, gray winter is the main cost."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — University Park",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Wetter springs; longer pollen season.",
+   "outlook2100": "Species migration on slopes.",
+   "keyShifts": [
+    {
+     "variable": "Heavy rain",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Flash flooding in steep hollows rises."
+  }
+ },
+ "history": {
+  "why": "Nittany Valley is a Ridge-and-Valley trough: long parallel mountains, a limestone floor, and cold-air drainage on still nights. State College sits in that enclosure, so radiative frosts can bite harder than a ridge a few miles away. Northwesterly flow after Great Lakes storms can drop lake-enhanced snow west of the main Allegheny crest. The university island of light and heat sits inside a farm-and-forest basin. It is central Pennsylvania with a stadium, not a Piedmont suburb.",
+  "immersive": "Autumn is the postcard: ridges in color, a Saturday crowd, and nights that fall fast into the 5 °C range. Winter pools in the valley; a clear January morning can be several degrees colder on the floor than on Tussey Mountain. Summer is humid and green, highs near 28 °C, thunderstorms drifting along the ridges. Spring is late on the flats—maple and apple wait out the last freeze. You smell silage from Centre County barns and leaf smoke in town. The gap winds and the bowl geometry are why a short drive changes the frost date. Happy Valley is a climate name as much as a marketing one.",
+  "feel": "State College feels like a university that grew a town around itself. It sits in the broad Nittany Valley in the heart of Pennsylvania, between long, forested ridges, and its life rises and falls with the academic calendar and the roar of football Saturdays. The climate is properly continental, with cold, snowy winters, warm summers and brilliant autumns, and cold air settles into the valley on still nights, making frost come early and leave late.",
+  "seasons": {
+   "winter": "Cold and snowy — afternoons near 3°C, nights near −6°C, and frequent snow from clipper storms and nor'easters, with lake-effect flurries occasionally reaching across the Alleghenies. Cold air pools in the valley on clear nights, and the ski slopes of nearby Tussey Mountain open when the cold allows.",
+   "spring": "Slow and changeable — afternoons warming from about 8°C in March to 22°C by late May, with snow possible into April and frosts into May. The campus bursts into bloom by late April, and the trout streams of the valley are among the best in the East.",
+   "summer": "Warm and green — afternoons near 27°C, nights around 15°C, and afternoon thunderstorms. The town is quieter with most students gone, and the summer arts festival fills the streets in July.",
+   "autumn": "Crisp and glorious — September afternoons near 23°C cooling to about 10°C by November, the ridges ablaze with red and orange by mid-October, and football weekends that swell the town with more than a hundred thousand fans."
+  },
+  "travelerFit": "Visitors come for Penn State football at Beaver Stadium, the Arts Festival in July, hiking and mountain biking in Rothrock State Forest, and the fishing streams and fall colour of the Nittany Valley.",
+  "contrasts": [
+   {
+    "label": "Harrisburg (≈110 km SE, in the Susquehanna valley)",
+    "note": "Lower and further from the mountains, Harrisburg has warmer summers, milder winters and less snow."
+   },
+   {
+    "label": "Pittsburgh (≈180 km W)",
+    "note": "West of the Alleghenies, Pittsburgh is cloudier and gets more frequent light snow, with a similar overall climate."
+   }
+  ],
+  "history": [
+   "In 1904 a Penn State student named Joe Mason was on a baseball trip to Princeton, whose teams were represented by a fierce Bengal tiger. Penn State had no mascot at all. Thinking fast, Mason told the Princeton crowd that Penn State was represented by the Nittany Lion, a mountain lion of nearby Mount Nittany, the fiercest beast of them all, and that it would beat the tiger. Penn State won the game, and the invented mascot stuck. A limestone statue of the lion was unveiled on campus in 1942, and it is now one of the most photographed sights in Pennsylvania.",
+   "The Nittany Valley was hunted by the Lenape, Shawnee and Susquehannock peoples, and in the late eighteenth century settlers built iron furnaces in the valleys, fuelled by charcoal from the forests and ore from the ridges. In 1855 the state founded the Farmers' High School to teach scientific agriculture, and two local ironmasters donated land for the campus near their Centre Furnace. The school became the Agricultural College of Pennsylvania and then the Pennsylvania State College, and the town that grew up around it, incorporated in 1896, took its name from the college.",
+   "In the twentieth century, Penn State grew into one of the largest universities in the United States, famous for its engineering, agriculture and football. Its football stadium, Beaver Stadium, holds more than a hundred thousand fans, making it one of the largest stadiums in the world. The long-time coach Joe Paterno became a legend, until a child abuse scandal involving one of his former assistants, revealed in 2011, shook the university. Today State College is a busy college town of students, researchers and retirees, surrounded by farmland and forested mountains."
+  ],
+  "deepTitle": "Lion and creamery",
+  "deep": [
+   "Penn State's Berkey Creamery, which began making dairy products in the 1860s, is famous for its ice cream, made from milk from the university's own cows. Its short course in ice cream making, the oldest of its kind in the country, has trained thousands of people; in 1977 Ben Cohen and Jerry Greenfield took a correspondence version of the course before founding Ben & Jerry's.",
+   "The iron industry of Centre County flourished in the early nineteenth century. Centre Furnace, built in 1792, used charcoal from the surrounding forests to smelt iron ore, and its iron was hauled to markets in Pittsburgh and Philadelphia. The furnace stack still stands on the edge of campus, and its ironmaster's mansion is now a museum.",
+   "Mount Nittany, a forested ridge east of town, is said in local legend to be the resting place of a Native maiden named Nita-nee; the story was likely invented in the nineteenth century. The mountain is protected by a conservancy, and its trail to the summit is a rite of passage for Penn State students.",
+   "The Ridge and Valley region of central Pennsylvania is made up of long, parallel ridges of hard sandstone separated by valleys of softer limestone, formed when ancient rock layers were folded during the building of the Appalachians. The limestone valleys hold rich farmland and cold, spring-fed streams such as Spring Creek, one of the most famous trout streams in the country."
+  ]
+ },
+ "hero": {
+  "file": "View from Mike Lynch Overlook on Mount Nittany in Pennsylvania.jpg",
+  "alt": "State College and the Nittany Valley from the Mount Nittany overlook"
+ }
+}

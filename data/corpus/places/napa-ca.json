@@ -1,0 +1,248 @@
+{
+ "id": "napa-ca",
+ "group": "usa-6",
+ "place": {
+  "id": "napa-ca",
+  "tier": "C",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Napa",
+  "name": "Napa Valley Floor",
+  "lat": 38.2975,
+  "lon": -122.2869,
+  "elevationM": 20,
+  "reliefContext": "North-south alluvial trough between the Mayacamas and Vaca ranges; cool marine air intrudes through Petaluma Gap.",
+  "biome": "Mediterranean vineyard and oak savanna",
+  "koppen": "Csa",
+  "archetypes": [
+   "mediterranean-pocket",
+   "orchard-valley",
+   "thermal-belt"
+  ],
+  "drivers": [
+   "gap-winds",
+   "marine-layer",
+   "aspect-slope"
+  ],
+  "summaryShort": "World-famous wine valley where gap flow and fog delay ripening — Cabernet country built on nightly cooling.",
+  "summaryImmersive": "The city of Napa lies at the southern end of the Napa Valley, between the Mayacamas Mountains and the Vaca Range. Summer days are hot and dry, with afternoons near 30°C. In the evening cool air and fog move up the valley from San Pablo Bay, nights fall to about 13°C, and the fog often lasts until mid-morning. That daily swing is what the vineyards depend on. Almost no rain falls from June to September. Winter is mild and wet, with afternoons near 15°C, and brings most of the year's 700 mm. Wildfire is the serious risk: fires in 2017 and 2020 burned into the hills on both sides of the valley.",
+  "whyDistinct": "Complex terrain channels + fog penetration + inland heat produce one of the steepest wine mesoclimates in the New World in a narrow corridor.",
+  "climate": {
+   "tempHighC": [
+    14,
+    16,
+    18,
+    21,
+    24,
+    28,
+    30,
+    30,
+    28,
+    24,
+    18,
+    14
+   ],
+   "tempLowC": [
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    12,
+    11,
+    8,
+    6,
+    4
+   ],
+   "precipMm": [
+    120,
+    110,
+    90,
+    35,
+    15,
+    5,
+    0,
+    2,
+    10,
+    35,
+    70,
+    110
+   ],
+   "annualPrecipMm": 603,
+   "frostFreeDays": 300,
+   "hardinessZone": "10a"
+  },
+  "soil": {
+   "texture": "Alluvial gravel and volcanic fans",
+   "drainage": "good",
+   "phRange": [
+    5.8,
+    6.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 88,
+   "hardinessZone": "10a",
+   "growsWell": [
+    "Wine grapes",
+    "Olives",
+    "Stone fruit",
+    "Market vegetables"
+   ],
+   "tricky": [
+    "Cool-climate brassicas in summer heat"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 22,
+   "microclimateUniqueness": 72,
+   "comfort": 78,
+   "resilience": 48,
+   "growability": 88,
+   "tradeoff": 52
+  },
+  "relocationFit": [
+   "wine industry",
+   "retirees"
+  ],
+  "travelFit": [
+   "wine tasting",
+   "hot-air balloons"
+  ],
+  "whoWouldLove": "Viticulture and Mediterranean gardening devotees.",
+  "whoMightNot": "Budget shoppers; fire-smoke sensitive.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 58,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Napa",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Napa feels like a sun trap with the bay's air conditioning switched on every evening. Between the Mayacamas and Vaca ranges the valley floor warms to near 30°C on rainless summer afternoons, then fog and cool breezes off San Pablo Bay slide north and drop nights to about 13°C — the daily swing behind Napa's wine — while winters are mild, green and wet.",
+  "seasons": {
+   "winter": "Green and wet. About 420 mm of rain falls from December to February, afternoons average 15°C, and wild mustard blooms yellow between the dormant vines.",
+   "spring": "Bud break comes in March, and growers watch for frost on clear nights. Afternoons average 22°C and the rain fades by May.",
+   "summer": "Rainless. Afternoons reach about 30°C, then evening air from San Pablo Bay cools the valley to about 13°C by dawn, often under low cloud.",
+   "autumn": "Harvest runs from late August into October, and September is as warm as July. This is also the height of fire season, when dry north winds blow."
+  },
+  "travelerFit": "Visitors come to taste wine and eat well, by car, bicycle or train, and the busiest weeks fall during harvest.",
+  "residentFit": "The wine trade employs much of the valley, and housing is very expensive. It suits people in the industry and retirees with means.",
+  "texture": "Fire is the valley's central risk: the 2017 and 2020 fires burned wineries and homes on the valley's edges and filled it with smoke at harvest. Drought years strain water for vines and towns alike."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Napa County AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Earlier budbreak; frost risk in volatile springs.",
+   "outlook2100": "Variety migration upslope.",
+   "keyShifts": [
+    {
+     "variable": "Heat extremes",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Water rights and fire smoke are sector risks."
+  }
+ },
+ "history": {
+  "why": "A narrow alluvial trough between the Mayacamas and Vaca ranges heats by day, then takes cool marine air through the Petaluma Gap and as drainage off the hills. Fog and gap flow delay ripening on the floor while benchlands a few tens of meters up change frost risk and hang time. That is why an AVA map here is a mesoclimate map, not a marketing overlay. Inland heat and coastal moisture share a corridor only a few miles wide. Cabernet country is built on nightly cooling as much as on summer sun.",
+  "immersive": "Dawn on the valley floor can still hold fog while the Mayacamas crest is already bright. By mid-morning the stratus burns back toward the gap, and the trough becomes a heat engine until evening drainage returns. Vine rows follow old alluvial fans and volcanic benches; a short walk upslope is a different frost night. Summer afternoons near 30 °C feel dry compared with the Bay, then the marine pulse drops the mercury and the grapes keep their acidity. Winter rain, not summer storms, fills the creeks. Smoke from nearby ranges is now part of harvest math. The place smells like wet bay laurel after a front and like warm oak duff by August. You feel the pocket: Mediterranean in the Köppen table, tightly local in the body.",
+  "feel": "Napa feels like a valley built for grapes. Its long, narrow floor runs north from the cool, foggy shores of San Pablo Bay into hot inland hills, so that within a half-hour's drive the climate changes from misty and mild to baking and dry — exactly the gradient that lets winemakers grow everything from delicate Chardonnay to powerful Cabernet. Summer days are hot and cloudless, nights cool as fog drifts in from the bay, and winters are green, wet and mild.",
+  "seasons": {
+   "winter": "Mild, green and rainy — afternoons near 15°C, nights around 4°C, and most of the year's rain arriving in a few big Pacific storms. Frost can coat the valley floor on clear nights. The vineyards are dormant and bare, but bright yellow mustard flowers carpet the rows between the vines from January to March.",
+   "spring": "Fresh and fragile — afternoons warming from about 19°C in March to 26°C by late May, the vines budding out and the hills still green. Frost is the great worry: on clear, still nights cold air pools on the valley floor, and growers run giant fans and sprinklers to protect the tender shoots.",
+   "summer": "Hot days, cool nights — afternoons near 30°C on the valley floor and much hotter at the northern end, nights cooling to about 13°C as fog and breezes from San Pablo Bay push up the valley. Almost no rain falls from May to October. The big daily swing in temperature is what gives Napa's grapes their balance of ripeness and acidity.",
+   "autumn": "Harvest season — September afternoons near 30°C, then cooling to about 20°C by November, with the vineyards turning gold and red after the grapes are picked. It is also the season of hot, dry offshore winds that can drive wildfires through the hills, and the first rains usually arrive in late October or November."
+  },
+  "travelerFit": "Visitors come for wine tasting along Highway 29 and the Silverado Trail, hot-air balloon flights over the vineyards at dawn, world-famous restaurants, the hot springs of Calistoga and harvest season in autumn.",
+  "residentFit": "It suits winemakers, vineyard workers, chefs and retirees who love the Mediterranean climate and the rhythm of the harvest, and who can afford high prices and live with wildfire smoke and the risk of fire.",
+  "contrasts": [
+   {
+    "label": "Calistoga (≈40 km N, at the head of the valley)",
+    "note": "Further from the bay's cooling influence, summer afternoons run several degrees hotter, and winter nights are frostier."
+   },
+   {
+    "label": "Carneros & San Pablo Bay (≈10 km S)",
+    "note": "On the bay's edge, fog and breezes keep summers much cooler — ideal for Pinot Noir and Chardonnay."
+   }
+  ],
+  "history": [
+   "On 24 May 1976, a British wine merchant named Steven Spurrier held a blind tasting in Paris in which nine of France's most respected wine experts compared top French wines with little-known bottles from California. To everyone's astonishment, including the judges', the winners in both categories came from Napa: a 1973 Cabernet Sauvignon from Stag's Leap Wine Cellars and a 1973 Chardonnay from Chateau Montelena. One French judge reportedly demanded her scorecard back. A Time magazine reporter was the only journalist present, and his story made Napa world-famous overnight. The Judgment of Paris, as it became known, changed the wine world forever, and bottles of both winning wines are now in the Smithsonian.",
+   "The Wappo people lived along the Napa River for thousands of years, gathering acorns, fishing and hunting in the oak woodlands; their population was devastated by disease and violence after Spanish and Mexican settlers arrived. In 1836 the Mexican government granted a ranch in the valley to George Yount, an American trapper, who planted the first grapevines there a few years later. After the gold rush, settlers from Europe and America founded wineries, including Charles Krug in 1861, and by the 1880s Napa was producing wines that won medals at international fairs. The writer Robert Louis Stevenson honeymooned on the slopes of Mount St. Helena in 1880 and called Napa wine bottled poetry.",
+   "Then came disaster. A root louse called phylloxera destroyed most of the vineyards in the 1890s, and Prohibition, from 1920 to 1933, closed almost all the wineries; a few survived by making sacramental wine for churches. After repeal, a handful of winemakers, including André Tchelistcheff at Beaulieu and later Robert Mondavi, who opened his winery in 1966, rebuilt Napa's reputation for quality. Today the valley has hundreds of wineries and is one of the most famous wine regions in the world. It has also been tested by an earthquake in 2014 and by devastating wildfires in 2017 and 2020."
+  ],
+  "deepTitle": "Judgment of Paris",
+  "deep": [
+   "The Paris tasting was organised partly as a publicity event by Spurrier, who ran a wine shop and school in Paris and wanted to introduce the French to California wines. He expected the French wines to win. The judges were so sure they could identify the French wines that they made confident remarks, only to discover they had praised the Californians. A rematch in 2006, using the same wines aged thirty years, also went to California.",
+   "Robert Louis Stevenson came to California to marry Fanny Osbourne, an American woman he had met in France. Poor and in poor health, the couple spent their honeymoon in 1880 in an abandoned miners' bunkhouse on Mount St. Helena, and Stevenson wrote about the experience in The Silverado Squatters. He visited local winemakers and wrote warmly of their efforts to find the best soils for each grape.",
+   "Robert Mondavi was the son of Italian immigrants who ran a winery in the valley. After a family feud, he founded his own winery in 1966, the first major new winery in Napa since Prohibition, and championed high-quality wines labelled by grape variety rather than by imitation European names. He also promoted wine tourism, food and the arts, helping to turn Napa into the destination it is today.",
+   "The wildfires of October 2017, driven by powerful offshore winds, swept through the hills around Napa and Sonoma, killing dozens of people and destroying thousands of homes. In 2020 the Glass Fire burned through the northern valley, destroying several wineries. Smoke damage to grapes, rising temperatures and drought have forced winemakers to rethink how they farm, as the climate that made Napa famous shifts."
+  ]
+ },
+ "hero": {
+  "file": "Vineyards in Napa Valley 7.jpg",
+  "alt": "Vineyard rows across the floor of the Napa Valley"
+ }
+}

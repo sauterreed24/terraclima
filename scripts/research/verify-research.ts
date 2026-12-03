@@ -1,5 +1,5 @@
 /**
- * corpus:research:verify — validate 226 receipts, claim coverage, source integrity.
+ * corpus:research:verify — validate one receipt per place, claim coverage, source integrity.
  */
 import { readFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -53,11 +53,8 @@ function main() {
   const byId = new Map(receipts.map(r => [r.placeId, r]));
   const ledger = loadLedger();
 
-  if (PLACES.length !== 226) {
-    issues.push({ severity: "error", message: `Expected 226 places, found ${PLACES.length}` });
-  }
-  if (receipts.length !== 226) {
-    issues.push({ severity: "error", message: `Expected 226 receipts, found ${receipts.length}` });
+  if (receipts.length !== PLACES.length) {
+    issues.push({ severity: "error", message: `Expected one receipt per place (${PLACES.length}), found ${receipts.length}` });
   }
 
   for (const place of PLACES) {
@@ -179,8 +176,8 @@ function main() {
   }
 
   if (ledger) {
-    if (ledger.entries.length !== 226) {
-      issues.push({ severity: "error", message: `Ledger has ${ledger.entries.length} entries, expected 226` });
+    if (ledger.entries.length !== PLACES.length) {
+      issues.push({ severity: "error", message: `Ledger has ${ledger.entries.length} entries, expected ${PLACES.length}` });
     }
     if (STRICT) {
       const unverified = ledger.entries.filter(e => e.status !== "verified");

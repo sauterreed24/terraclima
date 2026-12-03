@@ -1,0 +1,273 @@
+{
+ "id": "cuatrocienegas-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "cuatrocienegas-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Coahuila",
+  "municipality": "Cuatro Ciénegas",
+  "name": "Cuatro Ciénegas Basin",
+  "lat": 26.985,
+  "lon": -102.067,
+  "elevationM": 740,
+  "reliefContext": "Intermontane desert basin enclosed by Sierra Madre Oriental ranges; gypsum dunes and spring-fed wetlands form a rare oasis mosaic.",
+  "biome": "Chihuahuan Desert oasis / gypsum scrub",
+  "koppen": "BSh",
+  "archetypes": [
+   "desert-oasis",
+   "limestone-karst",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "karst-infiltration",
+   "rain-shadow",
+   "continentality"
+  ],
+  "summaryShort": "A desert basin where spring-fed pools sustain globally unique aquatic ecosystems amid surrounding semiarid scrub.",
+  "summaryImmersive": "Cuatro Ciénegas is one of North America's most biologically unusual basins: in a semiarid Coahuila valley with low rainfall, dozens of spring-fed pools and marshes support endemic species and microbial communities with analog value for early-Earth biology. Days are hot and bright in late spring, summers are storm-driven but still dry by humid-region standards, and nights cool rapidly under clear skies. The juxtaposition — water-rich wetlands in a desert enclosure — is precisely what makes the basin exceptional and ecologically fragile.",
+  "whyDistinct": "Closed-basin hydrogeology concentrates groundwater-fed springs inside a rain-shadow desert. Local biodiversity is controlled less by rainfall totals and more by aquifer connectivity and extraction pressure.",
+  "climate": {
+   "tempHighC": [
+    20.6,
+    23.4,
+    27.8,
+    31.6,
+    35.2,
+    36.8,
+    35.4,
+    34.6,
+    31.8,
+    28.2,
+    23.6,
+    20.4
+   ],
+   "tempLowC": [
+    5.2,
+    7.4,
+    10.8,
+    14.8,
+    19.2,
+    22.1,
+    22,
+    21.6,
+    18.8,
+    14.6,
+    9.2,
+    6
+   ],
+   "precipMm": [
+    12,
+    10,
+    9,
+    14,
+    22,
+    42,
+    58,
+    64,
+    52,
+    24,
+    12,
+    10
+   ],
+   "humidity": [
+    44,
+    40,
+    34,
+    32,
+    34,
+    42,
+    50,
+    54,
+    52,
+    46,
+    44,
+    44
+   ],
+   "annualPrecipMm": 329,
+   "frostFreeDays": 290,
+   "hardinessZone": "9a",
+   "diurnalSummerC": 13,
+   "diurnalWinterC": 15
+  },
+  "soil": {
+   "texture": "Calcareous alluvium with gypsum-rich patches",
+   "drainage": "good",
+   "phRange": [
+    7.6,
+    8.6
+   ],
+   "waterHolding": "low",
+   "notes": "Hydrology and salinity gradients create highly specialized ecological niches."
+  },
+  "growability": {
+   "score": 44,
+   "growsWell": [
+    "Date palm (irrigated)",
+    "Drought-adapted fruit",
+    "Native desert species"
+   ],
+   "tricky": [
+    "Rainfed intensive crops"
+   ],
+   "homeGarden": "Desert gardening works only with controlled irrigation and salinity management."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 84,
+   "microclimateUniqueness": 96,
+   "comfort": 42,
+   "resilience": 38,
+   "growability": 44,
+   "tradeoff": 76
+  },
+  "relocationFit": [
+   "desert ecologists",
+   "conservation-oriented residents"
+  ],
+  "travelFit": [
+   "oasis springs",
+   "gypsum dunes",
+   "desert biodiversity expeditions"
+  ],
+  "whoWouldLove": "People fascinated by rare desert-water systems and biological oddities.",
+  "whoMightNot": "Anyone seeking lush, low-maintenance living conditions.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Cuatro Ciénegas municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Cuatro Ciénegas feels like an oasis that should not exist. Inside a ring of bare limestone ranges, the basin gets only about 220 mm of rain and summer afternoons near 37°C, yet ancient groundwater wells up into hundreds of clear turquoise pools, home to fish, turtles and living stromatolites found nowhere else, beside dunes of blinding white gypsum.",
+  "seasons": {
+   "winter": "Clear, dry and mild by day, about 22°C, with cold desert nights near 5°C. This is the comfortable season for walking the gypsum dunes.",
+   "spring": "Heat builds quickly, to about 32°C on average and higher by May, with wind lifting dust off the basin floor. The pools hold the same clear water regardless.",
+   "summer": "Afternoons near 36°C under a hard sun, nights near 21°C. Scattered thunderstorms bring what little rain there is, and shade and spring water set the day's schedule.",
+   "autumn": "The heat backs off slowly, to about 29°C by day. September is nominally the wettest month, and even it brings very little."
+  },
+  "travelerFit": "Visitors come to see the spring-fed pools, the white gypsum dunes and a desert wetland whose endemic species draw biologists from around the world. Access to many pools is restricted to protect them.",
+  "residentFit": "This is a small, remote desert town. It fits people tied to conservation, research or local agriculture more than anyone seeking amenities.",
+  "texture": "The water that makes the basin remarkable is also what is at risk: pumping for irrigation has dried some pools and lowered others. Summer heat is severe, and rain is scarce in every season."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ResearchGate summary — Climate of Cuatro Ciénegas Basin",
+    "kind": "academic",
+    "url": "https://www.researchgate.net/publication/325428359_The_Climate_of_Cuatro_Cienegas_Basin_Drivers_and_Temporal_Patterns"
+   },
+   {
+    "label": "Ramsar profile — Área de Protección de Flora y Fauna Cuatrociénegas",
+    "kind": "other",
+    "url": "https://rsis.ramsar.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Hotter warm season and higher evaporative stress; groundwater pressure expected to increase.",
+   "outlook2100": "Oasis persistence depends heavily on aquifer governance under warming and extraction.",
+   "keyShifts": [
+    {
+     "variable": "Heat stress",
+     "direction": "up"
+    },
+    {
+     "variable": "Aquifer pressure",
+     "direction": "up"
+    },
+    {
+     "variable": "Wetland permanence",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "The climate signal matters, but water management is the decisive variable for ecosystem survival."
+  }
+ },
+ "history": {
+  "why": "A closed Chihuahuan Desert basin stores old, phosphorus-poor groundwater that surfaces as pools, marshes, and gypsum-edge wetlands. Rainfall is only about 224 mm a year, so the oasis is not a gift of storms. It is aquifer plumbing. Endemic fishes, turtles, snails, and living stromatolites depend on that flow remaining connected. Surrounding Coahuila scrub is ordinary BSh heat without the pools. Canals and alfalfa wells are the climate story as much as the temperature: most remaining surface water is exported, while deep wells tap the same system the stromatolites need.",
+  "immersive": "White gypsum dunes and water the color of shallow tropical lagoons sit inside a hot Coahuila box of limestone ranges. Days in late spring routinely climb into the high 30s °C; nights drop fast under desert skies, with winter lows near 4 °C. Annual rain is a thin 224 mm, often in brief storms that barely wet the gypsum. The lived shock is not the heat. It is standing at a spring-fed pool while the surrounding scrub looks lifeless. Salinity, canal draw, and well depth decide which pools still hold endemic fish. This is a desert with a hidden hydrology, not a spa.",
+  "feel": "Cuatro Ciénegas feels like a desert that hides a secret. Ringed by bare, crumpled limestone mountains in the heart of the Chihuahuan Desert, the valley looks at first like any other stretch of scrub and dust, but scattered across it are hundreds of springs and pools of startlingly clear turquoise water, fringed with reeds and full of tiny fish found nowhere else on earth, and in one corner rise dunes of pure white gypsum. The air is dry, the light blinding, and the summers ferociously hot, while winters are mild by day and cold at night.",
+  "seasons": {
+   "winter": "Mild, dry and sunny — afternoons near 22°C, nights falling to about 5°C, and frost on the coldest mornings. Cold fronts from the north occasionally bring wind and grey skies. It is the best season for hiking across the dunes and among the pools.",
+   "spring": "Hot and getting hotter — afternoons climbing from about 28°C in March to 35°C by May, almost no rain, and dust storms blowing across the valley. The desert flowers bloom briefly, and the pools are the place to be.",
+   "summer": "Scorching — afternoons near 37°C, nights around 21°C, and the occasional thunderstorm building over the mountains. The gypsum dunes glare white in the sun, and the hot season is best spent indoors at midday, venturing out in the early morning and evening.",
+   "autumn": "Warm and easing — afternoons near 30°C in September, falling to about 25°C by November, with occasional storms bringing some of the year's scarce rain and turning the desert briefly green."
+  },
+  "travelerFit": "Visitors come for the turquoise pools and springs, the white gypsum dunes, the stromatolites and endemic fish and turtles, the wineries of the town, and the birthplace of Venustiano Carranza.",
+  "residentFit": "It suits ranchers, conservationists and scientists drawn by one of the strangest ecosystems on earth, and who can live with fierce summer heat and the ongoing struggle over the valley's water.",
+  "contrasts": [
+   {
+    "label": "Monclova (≈65 km E, ≈150 m lower)",
+    "note": "Beyond the mountains, the steel city of Monclova has a similarly hot desert climate, but without the springs and pools that make Cuatro Ciénegas an oasis."
+   },
+   {
+    "label": "Saltillo (≈200 km SE, ≈850 m higher)",
+    "note": "Up on the high desert plateau, Saltillo is several degrees cooler, especially on summer afternoons."
+   }
+  ],
+  "history": [
+   "In the early hours of 21 May 1920, in a hut in the mountain village of Tlaxcalantongo, in the state of Puebla, the president of Mexico, Venustiano Carranza, was shot dead by rebel soldiers. He had been fleeing Mexico City with his government and its gold on a train that was ambushed, and had continued on horseback into the mountains, where he was betrayed. Carranza had been born in 1859 in Cuatro Ciénegas, a small ranching town in a desert valley of Coahuila, and he had risen to become governor of his state, leader of the revolutionary forces that overthrew the dictator Victoriano Huerta, and president of Mexico, under whom the constitution of 1917, still in force today, was written. His birthplace is now a museum.",
+   "The springs of Cuatro Ciénegas had drawn hunter-gatherers to the valley for thousands of years, and the Spanish named the place after its four marshes. In 1800 a Spanish governor, Antonio Cordero y Bustamante, founded a town here, and through the nineteenth century its people lived on ranching and farming. In 1898 a canal was dug to drain the valley's water to irrigate farms and ranches to the east, and in the twentieth century more canals followed, drying up some of the wetlands.",
+   "In the 1960s an American biologist named W. L. Minckley began to study the pools of Cuatro Ciénegas and discovered that they were full of fish, snails, turtles and other creatures found nowhere else in the world. Scientists compared the valley to the Galápagos Islands, and in 1994 the Mexican government declared it a protected area. In the 2000s NASA and Mexican scientists studied its stromatolites and microbes, some of which resemble the earliest life on earth. But the valley's water is still pumped out to irrigate alfalfa for cattle, and some of its pools, such as Churince, have dried up, threatening the species that live in them."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The pools of Cuatro Ciénegas are home to more than seventy species found nowhere else, including several kinds of pupfish and the Coahuilan box turtle, the only box turtle in the world that lives mostly in water. Many of the pools are connected by underground channels, and their water, rising from deep in the earth, is warm and rich in minerals.",
+   "The stromatolites of Cuatro Ciénegas are rock-like structures built up layer by layer by colonies of microbes, similar to those that dominated the earth's oceans billions of years ago. The Mexican microbiologist Valeria Souza found that many of the microbes in the pools are more closely related to marine organisms than to those of other lakes, as if they had been trapped here since the valley was covered by an ancient sea.",
+   "The Dunas de Yeso, the gypsum dunes of Cuatro Ciénegas, are among the few white gypsum dune fields in the world, formed as water evaporates from shallow lakes and leaves behind crystals of gypsum, which the wind piles into dunes. The sand stays cool underfoot even in the summer heat, because gypsum reflects sunlight.",
+   "The Poza Azul, one of the most famous pools, is a deep blue spring surrounded by reeds, and visitors can see fish and turtles swimming in its clear water from a boardwalk. Swimming is now banned in most of the pools to protect them, but a few spots, such as the clear, slow-flowing Río Mezquites, remain open for bathing."
+  ]
+ },
+ "hero": {
+  "file": "Poza Azul Cuatro Cienegas.jpg",
+  "alt": "Poza Azul turquoise pool in the Cuatro Ciénegas desert basin"
+ }
+}

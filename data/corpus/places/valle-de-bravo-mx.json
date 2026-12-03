@@ -1,0 +1,362 @@
+{
+ "id": "valle-de-bravo-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "valle-de-bravo-mx",
+  "tier": "B",
+  "country": "Mexico",
+  "region": "Estado de México",
+  "municipality": "Valle de Bravo",
+  "name": "Valle de Bravo & Lake Avandaro",
+  "lat": 19.195,
+  "lon": -100.132,
+  "elevationM": 1850,
+  "reliefContext": "High volcanic lake basin west of Mexico City, ringed by pine-oak slopes and wet-season cloud build-up.",
+  "biome": "Pine-oak highland, lake shore, and subtropical ravines",
+  "koppen": "Cwb",
+  "archetypes": [
+   "eternal-spring-highland",
+   "lake-moderated",
+   "volcanic-upland",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "lake-effect",
+   "orographic-lift"
+  ],
+  "summaryShort": "A lake-and-pine highland escape with warm dry-season light, wet-season storms, and a much more specific climate than generic Mexico City weekend weather.",
+  "summaryImmersive": "Valle de Bravo wraps a high lake with forested slopes, village streets, and a weekend culture that exists because the climate is so usable. Afternoons are warm but rarely punishing at this elevation; nights cool down enough to make stone houses and terraces comfortable. The wet season is dramatic, with storms building on the surrounding rim and feeding a green pine-oak landscape. It is beautiful, but not carefree: slope stability, holiday congestion, watershed pressure, and wildfire at the dry-season edge all belong in a live-here read.",
+  "whyDistinct": "Elevation keeps heat in check, the lake damps daily extremes close to shore, and volcanic relief organizes wet-season convection. The result is a highland lake climate that feels more sheltered and water-shaped than drier plateau towns nearby.",
+  "climate": {
+   "tempHighC": [
+    21.5,
+    23,
+    25,
+    26,
+    25.8,
+    23.8,
+    22.4,
+    22.6,
+    22,
+    22,
+    21.4,
+    21.1
+   ],
+   "tempLowC": [
+    6,
+    7,
+    9,
+    11,
+    12.4,
+    13,
+    12.2,
+    12.1,
+    11.8,
+    10,
+    8,
+    6.2
+   ],
+   "precipMm": [
+    10,
+    8,
+    10,
+    25,
+    80,
+    190,
+    220,
+    210,
+    180,
+    80,
+    20,
+    12
+   ],
+   "sunshinePct": [
+    68,
+    70,
+    72,
+    74,
+    70,
+    60,
+    64,
+    66,
+    62,
+    68,
+    70,
+    68
+   ],
+   "humidity": [
+    58,
+    55,
+    52,
+    55,
+    68,
+    82,
+    85,
+    84,
+    80,
+    68,
+    58,
+    55
+   ],
+   "annualPrecipMm": 1045,
+   "frostFreeDays": 340,
+   "hardinessZone": "10a equiv.",
+   "diurnalSummerC": 11,
+   "diurnalWinterC": 15
+  },
+  "soil": {
+   "texture": "Volcanic loam and andisol pockets on slopes and lake terraces",
+   "drainage": "good",
+   "phRange": [
+    5.8,
+    7
+   ],
+   "organicMatterPct": [
+    3,
+    7
+   ],
+   "waterHolding": "moderate",
+   "notes": "Slope, drainage, and watershed rules matter more than broad soil labels."
+  },
+  "growability": {
+   "score": 78,
+   "growsWell": [
+    "Avocado on warmer slopes",
+    "Maize",
+    "Beans",
+    "Temperate fruit in cooler pockets",
+    "Ornamentals"
+   ],
+   "tricky": [
+    "Lowland tropical crops",
+    "Water-hungry lawns on slopes"
+   ],
+   "orchard": "Lake-adjacent gardens can be extremely productive if drainage and water access are sane."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 65,
+    "summerHighDeltaC": 4,
+    "note": "vs Toluca up on the high plateau — the lake basin sits about 800 m lower, so afternoons run warmer while the wooded slopes hold summer cloud."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Toluca, Mexico",
+    "note": "Higher, cooler, more urban, and more frost-prone."
+   },
+   {
+    "label": "Temascaltepec slopes",
+    "note": "Warmer and more subtropical downslope from the lake basin."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 62,
+   "microclimateUniqueness": 74,
+   "comfort": 86,
+   "resilience": 62,
+   "growability": 78,
+   "tradeoff": 36
+  },
+  "liveSignals": {
+   "costPressure": 68,
+   "accessFriction": 38,
+   "note": "Excellent climate with weekend-home economics: housing pressure, traffic surges, slope diligence, and lake access can dominate the lived experience.",
+   "sources": [
+    {
+     "label": "INEGI - Valle de Bravo municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "Municipio de Valle de Bravo - local government",
+     "url": "https://valledebravo.gob.mx/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "lake-town remote workers",
+   "Mexico City weekenders going permanent",
+   "highland gardeners"
+  ],
+  "travelFit": [
+   "Lake Avandaro sailing",
+   "paragliding",
+   "pine-forest hikes",
+   "waterfall walks"
+  ],
+  "whoWouldLove": "People who want a Mexican highland lake town with terraces, forest, and outdoor life nearly every month.",
+  "whoMightNot": "People seeking quiet low-growth isolation, dry air all summer, or low-complexity slope and water due diligence.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Valle de Bravo",
+    "role": "town",
+    "population": "~25,000",
+    "note": "The primary lakeside anchor, with the strongest service base and weekend pressure."
+   },
+   {
+    "name": "Avandaro",
+    "role": "resort",
+    "note": "Forested/lakeside neighborhoods where slope, shade, and access vary block by block."
+   },
+   {
+    "name": "Colorines",
+    "role": "town",
+    "note": "Lower, warmer hydroelectric-settlement context on the basin edge."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Lake Avandaro",
+    "kind": "water",
+    "season": "year-round",
+    "note": "The lake makes the microclimate visible and governs much of the town's identity."
+   },
+   {
+    "label": "Velo de Novia waterfall area",
+    "kind": "trail",
+    "season": "wet season",
+    "note": "A direct read on wet-season forest and runoff."
+   },
+   {
+    "label": "Paragliding launch slopes",
+    "kind": "vista",
+    "season": "dry season",
+    "note": "Thermals and basin airflow become experiential, not abstract."
+   },
+   {
+    "label": "Historic town center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The settlement anchor keeps the profile from becoming just a scenic lake card."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Valle de Bravo feels like Mexico City's weekend climate made permanent — a pine-ringed lake at 1850 m where afternoons stay in the low-to-mid 20s, stone terraces catch warm dry-season light, and wet-season storms build against the volcanic rim before washing the air clean each evening.",
+  "seasons": {
+   "winter": "Dry and luminous — afternoons near 24°C, nights near 7°C, and the lake reflecting clear highland sun while Mexico City shivers in inversion fog above.",
+   "spring": "Warming toward the rains — afternoons climbing through the mid-20s, the lake greening, and weekend traffic building as capital-city escapees arrive for the dry-season window.",
+   "summer": "Monsoon drama — afternoon storms off the surrounding rim, humidity climbing, and the lake basin at its most lush and water-shaped.",
+   "autumn": "The sweet dry return — rains tapering in October, paragliders over the lake, and terrace evenings cool enough for fireplaces without ever needing heat during the day."
+  },
+  "travelerFit": "Visitors come for Lake Avandaro sailing, paragliding, pine-forest hikes, and a highland lake town an easy drive from Mexico City.",
+  "residentFit": "It rewards lake-town remote workers and capital-city weekenders going permanent who want terraces, forest, and outdoor life nearly every month — if they accept slope diligence and weekend congestion.",
+  "texture": "One of Mexico's most usable highland lake climates — the main things to weigh are weekend-home housing pressure, watershed stress, and wildfire at the dry-season edge."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN/CONAGUA climate data bank",
+    "kind": "smn",
+    "url": "https://www.gob.mx/smn/acciones-y-programas/banco-nacional-de-datos-climatologicos-del-smn"
+   },
+   {
+    "label": "INEGI digital map relief and hydrography",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/app/mapas/"
+   },
+   {
+    "label": "CONANP protected-area and watershed context",
+    "kind": "other",
+    "url": "https://www.gob.mx/conanp"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is grounded in SMN/CONAGUA normals and INEGI highland/lake context; neighborhood slope, water access, and holiday traffic are local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer dry seasons, more intense rain bursts, and more pressure on lake and forest management.",
+   "outlook2100": "Watershed health becomes the main determinant of climate resilience.",
+   "keyShifts": [
+    {
+     "variable": "Dry-season heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Extreme rainfall",
+     "direction": "up"
+    },
+    {
+     "variable": "Watershed stress",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation protects human comfort; land-use pressure and watershed health set the ceiling."
+  },
+  "deepSections": [
+   {
+    "id": "valle-bravo-lake-basin",
+    "title": "Lake comfort with slope complications",
+    "paragraphs": [
+     "The lake softens local extremes and makes the town feel cooler and more humid than nearby dry highland stretches, especially at night and during the shoulder seasons. That moderation is the heart of the climate appeal.",
+     "But the same basin is steep and developed. Drainage, landslide exposure, road access, and water rules can vary sharply between neighborhoods, so the choice of neighborhood matters."
+    ]
+   },
+   {
+    "id": "valle-bravo-wet-dry-rhythm",
+    "title": "Dry-season ease, wet-season drama",
+    "paragraphs": [
+     "Dry season brings the postcard version: bright afternoons, cool nights, outdoor dining, and lake light. Wet season brings the ecological engine, when storms build on the rim and keep pine-oak slopes green.",
+     "For living there, both seasons matter. The rain feeds beauty and water supply, but it also tests roads, slopes, roofs, and drainage in ways a climate chart can hide."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "At about 1850 m, pine-oak slopes already cut lowland heat. The mid-century reservoir then added a local water body that damps daily swing near shore and feeds wet-season humidity. Volcanic rim geometry organizes afternoon convection. Colorines and lower outlets run warmer; Toluca’s higher basin is frostier. Weekend traffic is not climate, but slope aspect, fog on the dam, and storm cells on the rim are. The lake is engineered; the highland comfort is not.",
+  "history": [
+   "In September 1971 an estimated 200,000 young Mexicans converged on the woods near Avándaro, outside Valle de Bravo, for what was supposed to be a motor race with a music festival on the side. The Festival Rock y Ruedas de Avándaro became the Mexican Woodstock: two days of rock bands, rain, mud, long hair and freedom, which was broadcast live on the radio until the station cut off the feed. Conservative politicians and newspapers were scandalised, and the government, fearful of youth rebellion after the student massacre of 1968, effectively banned large rock concerts for years afterwards. Avándaro became a legend, a symbol of a generation of Mexican youth.",
+   "The valley was home to the Mazahua and Matlatzinca peoples, who farmed maize and beans on the slopes and in the river valley, and the Aztecs conquered the region in the 1470s. Around 1530 Franciscan friars founded a settlement here, and it grew into a quiet colonial town of adobe houses with red-tiled roofs, cobblestone streets and white churches, surrounded by pine forests and farmland. For centuries it lived on farming and timber.",
+   "In the 1940s the federal electricity commission built dams in the valley to generate power, flooding the farmland below the town and creating a large reservoir. The lake transformed Valle de Bravo: wealthy families from Mexico City built weekend houses on its shores, and it became a centre for sailing, water sports and paragliding. Today the reservoir is also part of the Cutzamala System, which supplies much of Mexico City's drinking water, and in recent droughts it has fallen to alarmingly low levels. Valle de Bravo was named a Pueblo Mágico, a magic town, in 2005."
+  ],
+  "deepTitle": "Lake and monarchs",
+  "deep": [
+   "Each winter, millions of monarch butterflies migrate thousands of kilometres from Canada and the United States to the oyamel fir forests in the mountains of central Mexico, including the Piedra Herrada sanctuary near Valle de Bravo. They cluster in huge masses on the trees, turning the branches orange, and fly up in clouds when the sun warms them. The forests are protected, but logging and climate change threaten their habitat.",
+   "The rock outcrop called La Peña, rising above Valle de Bravo, offers a sweeping view over the town and the lake. Nearby hills, especially El Peñón, are among the best places in the world for paragliding and hang gliding, thanks to reliable thermals and winds, and the town has hosted international competitions.",
+   "The Cutzamala System pumps water from a series of reservoirs, including Valle de Bravo, up more than 1,000 m over the mountains to Mexico City. It is one of the largest water supply systems in the world. During the drought of 2023 and 2024, the reservoir at Valle de Bravo fell to less than a third of its capacity, exposing its muddy banks and raising fears for Mexico City's water supply.",
+   "Valle de Bravo's historic centre preserves its colonial character, with adobe houses, red-tiled roofs, wooden balconies and a market where Mazahua women sell crafts and food. The town's Day of the Dead and its festival of lights draw visitors, and its restaurants and galleries cater to the weekenders from Mexico City who make up much of its economy."
+  ]
+ },
+ "hero": {
+  "file": "PanVBravoSpires2.JPG",
+  "alt": "Valle de Bravo's red-roofed town climbing the hills above its lake, State of Mexico"
+ }
+}

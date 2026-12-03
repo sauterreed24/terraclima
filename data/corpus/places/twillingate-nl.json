@@ -1,0 +1,283 @@
+{
+ "id": "twillingate-nl",
+ "group": "canada-2",
+ "place": {
+  "id": "twillingate-nl",
+  "tier": "C",
+  "country": "Canada",
+  "region": "Newfoundland and Labrador",
+  "municipality": "Twillingate",
+  "name": "Twillingate (Iceberg Coast)",
+  "lat": 49.6667,
+  "lon": -54.7667,
+  "elevationM": 12,
+  "reliefContext": "Notre Dame Bay on Newfoundland's northeast coast; directly exposed to the Labrador Current.",
+  "biome": "Boreal coastal barrens",
+  "koppen": "Dfb",
+  "archetypes": [
+   "cool-summer-maritime",
+   "hyper-maritime",
+   "fog-belt-coast"
+  ],
+  "drivers": [
+   "marine-layer",
+   "polar-jet-exposure",
+   "continentality"
+  ],
+  "summaryShort": "'Iceberg Alley' — a coast so cooled by the Labrador Current that icebergs drift past in May, and summer highs average just 21°C while winters only dip to −10°C.",
+  "summaryImmersive": "Twillingate sits on the northeast coast of Newfoundland directly in the path of the Labrador Current, which carries Arctic water — and icebergs calved from Greenland — southward every spring. The current keeps coastal waters near freezing into June, making this one of the coolest-summer coasts in eastern North America. Fog is chronic in early summer as warm air meets the cold sea. Winters, paradoxically, are relatively mild for the latitude because the sea stays open most of the season, though Arctic pack ice can drift in late in winter. Iceberg viewing is so reliable in May and June that 'Iceberg Alley' is now a local brand. Whale encounters — humpbacks, minkes, fin whales — are the summer counterpart.",
+  "whyDistinct": "Labrador Current + cold-side Gulf Stream boundary position + exposed outer-coast geometry. The annual temperature range is remarkably narrow (a spread of ~25°C) given the high latitude, and fog/precipitation regimes are fundamentally maritime.",
+  "climate": {
+   "tempHighC": [
+    -3,
+    -4,
+    0,
+    5,
+    11,
+    16,
+    20,
+    19,
+    15,
+    9,
+    4,
+    -1
+   ],
+   "tempLowC": [
+    -10,
+    -10,
+    -7,
+    -2,
+    3,
+    7,
+    11,
+    12,
+    9,
+    4,
+    0,
+    -6
+   ],
+   "precipMm": [
+    110,
+    95,
+    95,
+    90,
+    80,
+    80,
+    80,
+    100,
+    110,
+    130,
+    130,
+    125
+   ],
+   "snowCm": [
+    100,
+    85,
+    70,
+    30,
+    5,
+    0,
+    0,
+    0,
+    0,
+    10,
+    55,
+    90
+   ],
+   "humidity": [
+    80,
+    80,
+    80,
+    78,
+    78,
+    80,
+    82,
+    84,
+    84,
+    82,
+    82,
+    82
+   ],
+   "annualPrecipMm": 1225,
+   "frostFreeDays": 155,
+   "hardinessZone": "5a",
+   "diurnalSummerC": 7
+  },
+  "soil": {
+   "texture": "Thin podzol over Precambrian rock; rocky",
+   "drainage": "good",
+   "phRange": [
+    4.8,
+    5.8
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 32,
+   "growsWell": [
+    "Hardy berries",
+    "Cool-season greens",
+    "Potatoes (traditional)"
+   ],
+   "tricky": [
+    "Most warm-season crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 78,
+   "microclimateUniqueness": 84,
+   "comfort": 50,
+   "resilience": 58,
+   "growability": 32,
+   "tradeoff": 60
+  },
+  "liveSignals": {
+   "costPressure": 42,
+   "accessFriction": 72,
+   "note": "Housing is modest but year-round work is thin; the causeway road to Gander and St. John's flights are the usual anchors for groceries, care, and specialists.",
+   "sources": [
+    {
+     "label": "ECCC — Gander / Twillingate climate reference",
+     "url": "https://climate.weather.gc.ca/"
+    },
+    {
+     "label": "Marine Atlantic — Newfoundland ferry schedules",
+     "url": "https://www.marineatlantic.ca/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "maritime-climate purists",
+   "iceberg obsessives"
+  ],
+  "travelFit": [
+   "iceberg viewing (May–Jun)",
+   "whale watching (Jun–Aug)",
+   "cod jigging"
+  ],
+  "whoWouldLove": "Anyone who wants to watch icebergs from their porch.",
+  "whoMightNot": "Those who need warm summers.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Twillingate feels like the North Atlantic's front step. The Labrador Current carries Greenland icebergs past the lighthouse each spring and keeps the sea near freezing into early summer, so warmth arrives late and fog rolls in readily; July and August afternoons only reach about 21°C, while winters are long, snowy and gale-driven, with afternoons just below freezing.",
+  "seasons": {
+   "winter": "Snow, wind and sea ice. Afternoons average just under freezing and nights −7°C, about 275 cm of snow falls over the three months, and pack ice can fill the harbors.",
+   "spring": "Spring in name only. Afternoons average 5°C, pack ice drifts by, and icebergs from Greenland begin to appear offshore in May.",
+   "summer": "Cool and bright between fog banks, about 19°C by day and 10°C at night. Icebergs last into July in good years, and humpbacks feed close to shore.",
+   "autumn": "Mild for a while, as the sea gives back its heat. Afternoons average 11°C, berries ripen on the barrens, and the gales return by November."
+  },
+  "travelerFit": "Visitors come in June and July for icebergs and whales, and for the lighthouse at Long Point, coastal trails, and outport music and food.",
+  "residentFit": "A fishing outport that now lives partly on a short tourist season. It suits people at home with wind, quiet winters and distance from services.",
+  "texture": "Winter storms bring heavy snow, high winds and occasional surge. The season for most work is short, and the nearest larger town is Gander, over an hour away."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Gander A / Twillingate climate reference",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Modest summer warming; Labrador Current weakening in some projections, which could substantially change this microclimate.",
+   "outlook2100": "If the current regime shifts, this coast could warm significantly; iceberg season shortening.",
+   "keyShifts": [
+    {
+     "variable": "Sea temperature",
+     "direction": "up"
+    },
+    {
+     "variable": "Iceberg frequency",
+     "direction": "mixed"
+    },
+    {
+     "variable": "Storm intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "The Labrador Current is the defining feature — its future is the climate's future."
+  }
+ },
+ "history": {
+  "why": "Notre Dame Bay sits in the Labrador Current’s path, so icebergs, fog, and near-freezing water in June are normal. Pack ice drifts in some late winters, but open water for most of the season keeps winter milder than the island interior. The annual range is narrow for the latitude. Fog in early summer is warm air over cold water. Gander and the Exploits interior freeze harder and heat more; this shore stays in a cool maritime band that gardens potatoes, berries, and greens rather than corn. This is Iceberg Alley as a current, not as a brand, and the current is why the growing season never much resembled the rest of Canada.",
+  "feel": "Twillingate feels like the edge of the North Atlantic, a fishing outport of brightly painted houses scattered across rocky islands and coves, where giant icebergs drift past the lighthouse each spring. The cold Labrador Current keeps summers cool and often foggy, and winters long, snowy and stormy. When the sun comes out on a calm summer day, with a humpback whale breaching in the bay and an iceberg glittering offshore, few places on earth feel so wild and beautiful.",
+  "seasons": {
+   "winter": "Long, snowy and stormy — afternoons just below freezing, nights near −7°C, and heavy snow, more than two and a half metres over the season, driven by gales off the Atlantic. Sea ice drifts down from the north in late winter, locking the harbours. The community hunkers down, and snowmobiles are the main way to get around.",
+   "spring": "Late, cold and iceberg-strewn — afternoons warming from about 0°C in March to 10°C by late May, with snow lingering into April and the first icebergs arriving from Greenland in April and May. The sea ice breaks up, and fog banks roll in off the cold water.",
+   "summer": "Cool and bright — afternoons near 19°C, nights around 10°C, and a mix of fog and brilliant sunshine. Icebergs still drift past into June, humpback and minke whales feed in the bays, and puffins and other seabirds nest on the cliffs. The Fish, Fun and Folk Festival fills the town in July.",
+   "autumn": "Mild then wild — September afternoons near 16°C, the barrens turning red and gold, and the first big storms arriving in October. The tourists leave, the fishing boats are hauled out, and the first snow comes in November."
+  },
+  "travelerFit": "Visitors come to see icebergs drifting down Iceberg Alley in May and June, humpback whales in summer, the Long Point Lighthouse, cod fishing trips and the music and fish and brewis of the outport kitchens.",
+  "contrasts": [
+   {
+    "label": "Gander (≈90 km S, inland)",
+    "note": "Away from the cold sea, Gander's summers run a few degrees warmer and its winters colder, with less fog."
+   },
+   {
+    "label": "St. John's (≈250 km SE)",
+    "note": "On the Avalon Peninsula, St. John's is even more exposed to Atlantic storms, with more freezing rain and slightly milder winters."
+   }
+  ],
+  "history": [
+   "In the 1880s the Twillingate doctor's daughter, Georgina Stirling, went abroad to study singing in Paris and Milan. She had a remarkable voice, and under the stage name Marie Toulinguet — the old French name for her home islands — she sang in opera houses in Europe and America, including, by local tradition, at La Scala in Milan. She became known as the Nightingale of the North. Her career was cut short when she lost her voice, and she returned to Twillingate, where she lived quietly until her death in 1935. Her story, of a girl from a remote outport who sang on the great stages of Europe, is still told with pride in the town.",
+   "People have lived on Twillingate's coves for thousands of years; archaeologists have found tools left by Maritime Archaic people from about 3,500 years ago, and later the Beothuk hunted seals and fished for salmon along this coast. French fishermen named the islands Toulinguet, after a point in Brittany, and in the eighteenth century English merchants from Poole, especially John Slade, built Twillingate into the main fishing centre of the northeast coast. In 1819 a Beothuk woman named Demasduit was captured by settlers, and her husband was killed trying to rescue her; she was brought to Twillingate and named Mary March, and she died of tuberculosis the following year, as the Beothuk people faded toward extinction.",
+   "For two centuries, Twillingate lived on the cod fishery and the seal hunt, its merchants sending schooners to the Labrador coast each summer to catch and salt cod. The Long Point Lighthouse was built on the cliffs above the sea in 1876. When the cod fishery collapsed and was closed in 1992, Twillingate lost much of its economy, and many young people left. Today the town has turned to tourism, attracting visitors who come to watch the icebergs, whales and seabirds of what is known as Iceberg Alley."
+  ],
+  "deepTitle": "Iceberg Alley",
+  "deep": [
+   "The icebergs that drift past Twillingate each spring break off glaciers in western Greenland and travel south on the Labrador Current, a journey that can take two or three years. Some are larger than a city block and contain ice that is more than ten thousand years old. Local businesses harvest small pieces of icebergs to make vodka, beer and bottled water.",
+   "Demasduit's capture was part of the tragic last chapter of the Beothuk. She was taken from her camp at Red Indian Lake, and the settlers who held her hoped to use her to make contact with her people. She was treated kindly in Twillingate and taught some English, but she died before she could be returned home. Her body was carried back to Red Indian Lake and left there. Her niece, Shanawdithit, the last known Beothuk, died in St. John's in 1829.",
+   "The merchant houses of Poole, in southern England, dominated the Newfoundland fishery in the eighteenth century, sending ships each spring with supplies and taking back salted cod to sell in Europe. John Slade, one of the most successful, made Twillingate his base, and his company's records give historians a detailed picture of life in the early outport.",
+   "The Long Point Lighthouse stands on a cliff about 100 m above the sea at the tip of the North Twillingate Island, one of the best places in Newfoundland to watch icebergs and whales. The lighthouse was built in 1876 and is still in operation, and its keepers' house is now a museum."
+  ]
+ },
+ "hero": {
+  "file": "Lonely Road - Back Harbour - Twillingate - Newfoundlad.JPG",
+  "alt": "A harbour road meeting the sea at Twillingate on Newfoundland's iceberg coast"
+ }
+}

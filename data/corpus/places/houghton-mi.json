@@ -1,0 +1,282 @@
+{
+ "id": "houghton-mi",
+ "group": "usa-3",
+ "place": {
+  "id": "houghton-mi",
+  "tier": "C",
+  "country": "USA",
+  "region": "Michigan",
+  "municipality": "Houghton",
+  "name": "Keweenaw (Houghton)",
+  "lat": 47.1214,
+  "lon": -88.5694,
+  "elevationM": 185,
+  "reliefContext": "Keweenaw Peninsula jutting into Lake Superior — some of the snowiest land east of the Rockies.",
+  "biome": "Northern hardwood-boreal",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-effect-snowbelt",
+   "hyper-maritime",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "lake-effect"
+  ],
+  "summaryShort": "The Keweenaw's winter averages over 5 m of snow — rivalling New York's Tug Hill as the snowiest land east of the Rockies.",
+  "summaryImmersive": "Houghton sits on the Keweenaw Peninsula, which reaches about 100 km out into Lake Superior. With water on three sides, winds from the west, north or east all cross the lake first, and almost any cold wind brings snow. About 550 cm falls in an average winter, and more on the high ground up the peninsula. Winter afternoons average about −3°C and nights about −11°C. Summer is mild, with afternoons near 24°C and cool nights. About 830 mm of precipitation falls in a year. Snow shapes the houses, the roads and the calendar of this old copper-mining district, which is now home to Michigan Technological University.",
+  "whyDistinct": "Peninsular geometry plus Lake Superior exposure produces multiple lake-effect wind-direction regimes on a small piece of land.",
+  "climate": {
+   "tempHighC": [
+    -5.9,
+    -4.4,
+    0.6,
+    7.1,
+    14.6,
+    19.4,
+    22.6,
+    21.4,
+    16.8,
+    10.4,
+    2.8,
+    -3.6
+   ],
+   "tempLowC": [
+    -14.1,
+    -14.8,
+    -9.6,
+    -2.8,
+    2.8,
+    7.4,
+    11.2,
+    10.9,
+    6.8,
+    1.8,
+    -4.1,
+    -11.1
+   ],
+   "precipMm": [
+    56,
+    42,
+    58,
+    66,
+    82,
+    96,
+    96,
+    94,
+    108,
+    98,
+    82,
+    66
+   ],
+   "snowCm": [
+    126,
+    92,
+    82,
+    32,
+    4,
+    0,
+    0,
+    0,
+    2,
+    14,
+    72,
+    124
+   ],
+   "humidity": [
+    78,
+    76,
+    74,
+    70,
+    70,
+    72,
+    74,
+    78,
+    80,
+    78,
+    82,
+    82
+   ],
+   "sunshinePct": [
+    32,
+    38,
+    45,
+    52,
+    58,
+    65,
+    70,
+    68,
+    58,
+    45,
+    32,
+    28
+   ],
+   "annualPrecipMm": 944,
+   "frostFreeDays": 120,
+   "hardinessZone": "4b"
+  },
+  "soil": {
+   "texture": "Sandy loam on copper-country till",
+   "drainage": "moderate",
+   "phRange": [
+    5.2,
+    6.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 38,
+   "hardinessZone": "4b",
+   "growsWell": [
+    "Hardy perennials",
+    "Berries",
+    "Cool veg"
+   ],
+   "tricky": [
+    "Heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 76,
+   "microclimateUniqueness": 88,
+   "comfort": 44,
+   "resilience": 64,
+   "growability": 38,
+   "tradeoff": 56
+  },
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 58,
+   "note": "Michigan Tech anchors a modest service base, but the Keweenaw's snowbelt isolation and UP access friction define daily life. UP Health System — Marquette is the practical specialty-care anchor; Houghton itself is a campus town, not a regional medical hub.",
+   "sources": [
+    {
+     "label": "Michigan Tech — community",
+     "url": "https://www.mtu.edu/"
+    },
+    {
+     "label": "UP Health System — Marquette",
+     "url": "https://www.mgh.org/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "winter-loving academics"
+  ],
+  "travelFit": [
+   "Isle Royale gateway",
+   "Keweenaw snow"
+  ],
+  "whoWouldLove": "Snow-obsessed northerners.",
+  "whoMightNot": "Those needing warmth.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Houghton feels like Lake Superior's snow laboratory — the Keweenaw Peninsula where annual snowfall averages 5 m and can approach 7 m on the spine, Michigan Tech anchors a winter culture, and summers flip to idyllic breezy sunshine that makes the snow feel worth it.",
+  "seasons": {
+   "winter": "Lake-effect dominance — highs near −6°C, nights near −14°C, and snow measured in meters when Superior stays open and northwesterlies align with the peninsula.",
+   "spring": "Slow thaw — ice retreats from the shore, campus paths muddy under still-cool highs in the single digits, and the first 15°C afternoon feels like a festival.",
+   "summer": "Idyllic and breezy — highs near 23°C, Superior-blue water, and a growing season just long enough for hardy berries before autumn returns.",
+   "autumn": "Color and lake-effect preview — maples flare, gales rake the shore, and early November storms can dump a meter before Thanksgiving when the lake is warm."
+  },
+  "travelerFit": "Visitors come for Keweenaw snow records, Michigan Tech campus culture, and Isle Royale gateway trips.",
+  "residentFit": "It rewards winter-loving academics and snow-obsessed northerners who accept UP access friction and Marquette as the specialty-care anchor.",
+  "texture": "A real-tradeoff place: extreme cold and storm exposure dominate the comfort score — warmth seekers need a different atlas pin."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Houghton coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Less ice, potentially more lake-effect mid-term.",
+   "outlook2100": "Warming moderate but snow likely declining.",
+   "keyShifts": [
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Superior buffers temperature extremes."
+  }
+ },
+ "history": {
+  "why": "The Keweenaw is a peninsula thrust far into Lake Superior, so lake-effect snow can arrive from almost any wind that has crossed open water. Houghton sits on the Portage Lake ship canal that splits the peninsula, a dredged waterway that adds local moisture and fog but is secondary to the big lake. Orographic lift along the spine raises totals further inland toward the Copper Country’s snow belt. Multiple fetch directions on a small landmass are the mechanism; the result is among the heaviest seasonal snows east of the Rockies, with maritime-cool summers on the same exposure.",
+  "immersive": "Portage Lake’s lift bridge and the stacked streets of Houghton-Hancock sit in a notch cut through the Keweenaw, but the weather still belongs to Superior. Snow can arrive on north, east, or west winds because water surrounds the peninsula on three sides; lake bands do not need a single favored direction. Winter is long, dark, and operational: plow budgets, Michigan Tech’s calendar, and a culture that treats meters of snow as ordinary. Summers turn mild and bright on the same water that buried the towns in January. Stamp-sand beaches and mine rock remain underfoot, a copper district that learned to live with a lake that both isolates and feeds it.",
+  "seasons": {
+   "winter": "Snow, then more snow — afternoons below freezing, nights near −11°C, and lake-effect bands off Superior that can bury the peninsula from almost any wind direction. Houghton's streets climb steeply up from the water, so plough crews work around the clock and snowbanks tower over parked cars. Michigan Tech's Winter Carnival in February fills the campus with giant snow sculptures that students build through the night.",
+   "summer": "Short, bright and lake-cooled — afternoons near 24°C, nights around 12°C, and long evenings when the light lingers past ten. The lake is warm enough for brave swimmers by August, the ferry runs to Isle Royale, and wildflowers and thimbleberries crowd the roadsides along the peninsula."
+  },
+  "contrasts": [
+   {
+    "label": "Calumet & the Keweenaw spine (≈15 km N, ≈150 m higher)",
+    "note": "Up on the ridge toward the tip of the peninsula, snowfall climbs higher still; a roadside gauge at Delaware marks the record winter of 1978–79 at about 10 m."
+   },
+   {
+    "label": "Duluth, MN (≈250 km W)",
+    "note": "At Superior's western end, out of the main lake-effect bands, Duluth gets less than half of the Keweenaw's snow, though its winters are colder."
+   }
+  ],
+  "history": [
+   "On Christmas Eve 1913, the striking copper miners of the Keweenaw held a party for their children on the second floor of Italian Hall in Calumet, a few kilometres up the peninsula from Houghton. The miners had been on strike since July for an eight-hour day and better pay. In the middle of the party someone shouted fire. There was no fire, but the crowd rushed down the narrow stairway and piled up against the doors at the bottom; seventy-three people died, fifty-nine of them children. Who shouted, and why, has never been proven, but the strikers blamed the mining companies' allies. Woody Guthrie later wrote a song about it, and the tragedy broke the strike's spirit within months.",
+   "Copper had made the Keweenaw famous long before that. Native peoples had dug pure copper out of the rock here and on Isle Royale for thousands of years, hammering it into tools and ornaments that were traded across the continent; a huge copper boulder near the Ontonagon River was so revered that it was carted off to Washington in 1843 as a curiosity. Douglass Houghton, the state geologist, reported the copper riches in 1841; four years later he drowned when his boat capsized in a Lake Superior storm, and the town on the Portage waterway was named in his honour. The Cliff Mine began paying dividends in 1849 and set off America's first great mining boom.",
+   "For decades in the nineteenth century the Copper Country produced most of America's copper, its giant mines worked by Cornish, Irish, German, Italian, Finnish and Croatian immigrants. The Quincy Mine above Hancock, nicknamed Old Reliable, ran from 1848 to 1945, and the Michigan Mining School, opened in Houghton in 1885 to train mining engineers, grew into Michigan Technological University. After the mines closed, the university became the area's lifeline, and the Keweenaw National Historical Park, established in 1992, now preserves the mines and the company towns. Visitors come for the history, the waterfalls, the snow and the Cornish pasties that miners carried underground."
+  ],
+  "deepTitle": "Copper Country",
+  "deep": [
+   "The Keweenaw's copper is unusual: much of it is native copper, almost pure metal formed when ancient lava flows were filled with copper-rich fluids more than a billion years ago. Some masses were so large that miners had to cut them apart with chisels for weeks. The Ontonagon Boulder, a single piece of copper weighing more than a tonne, now sits in the Smithsonian, and the tribes of the region have long asked for its return.",
+   "The Quincy Mine's No. 2 shaft eventually reached nearly 3 km down along the slope of the lode, and to haul men and rock up from such depths the company installed a steam hoist in 1918 that was the largest ever built. The hoist house still stands on the hill above the Portage, and visitors can ride a tram down to a lower level of the old mine and see where miners worked by candlelight.",
+   "The Keweenaw received the largest concentration of Finnish immigrants in the United States, and Finnish saunas, churches and cooperatives shaped the region's culture; Hancock's Finnish American Heritage Center keeps that history. Cornish miners brought the pasty, a meat-and-vegetable pie that could be kept warm underground. The two cultures mingled so thoroughly that local Finns made pasties their own.",
+   "Michigan Tech's Winter Carnival, held since 1922, is famous for its enormous snow statues, carved by student groups who work through the night in subzero weather to finish them before judging. The Portage Lake Lift Bridge, which opened in 1959 to link Houghton and Hancock, is one of the heaviest lift bridges in the world; its central span rises to let ships through and drops to a lower deck in winter so snowmobiles can cross."
+  ]
+ },
+ "hero": {
+  "file": "Houghton 2019 Aerial.jpg",
+  "alt": "Aerial view of Houghton on the Keweenaw waterway"
+ }
+}

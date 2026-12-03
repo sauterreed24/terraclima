@@ -1,0 +1,244 @@
+{
+ "id": "hermosillo-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "hermosillo-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Sonora",
+  "municipality": "Hermosillo",
+  "name": "Hermosillo (Sonoran Desert)",
+  "lat": 29.0729,
+  "lon": -110.9559,
+  "elevationM": 200,
+  "reliefContext": "Central Sonoran desert basin; low latitude and minimal maritime influence.",
+  "biome": "Desert scrub and irrigated agriculture",
+  "koppen": "BWh",
+  "archetypes": [
+   "tropical-dry",
+   "high-desert-escape",
+   "monsoon-edge"
+  ],
+  "drivers": [
+   "continentality",
+   "monsoon-lift",
+   "aspect-slope"
+  ],
+  "summaryShort": "One of North America's hottest state capitals — dry heat, intense sun, and a summer monsoon that arrives as isolated convective bombs.",
+  "summaryImmersive": "Hermosillo lies in the Sonoran Desert about 100 km inland from the Gulf of California. Summer is very hot: afternoons average about 39°C from June to August and nights stay near 26°C. June is the hottest and driest month. In July and August moisture arrives from the south, bringing humidity, dust storms and scattered heavy downpours; July to September supplies about three-quarters of the year's 310 mm of rain. Winter is the comfortable season, with sunny afternoons near 25°C and nights near 12°C. The city depends on reservoirs and wells in a region where drought is common. Extreme heat from May to September is the main thing to weigh.",
+  "whyDistinct": "Gulf of California proximity adds a humidity gradient westward toward coastal Bahía de Kino without fully maritime conditions in town.",
+  "climate": {
+   "tempHighC": [
+    24,
+    26,
+    30,
+    34,
+    37,
+    40,
+    41,
+    40,
+    38,
+    34,
+    29,
+    25
+   ],
+   "tempLowC": [
+    8,
+    9,
+    11,
+    14,
+    18,
+    22,
+    25,
+    25,
+    22,
+    16,
+    11,
+    8
+   ],
+   "precipMm": [
+    18,
+    18,
+    12,
+    4,
+    3,
+    15,
+    105,
+    120,
+    55,
+    22,
+    12,
+    22
+   ],
+   "annualPrecipMm": 406,
+   "frostFreeDays": 365,
+   "hardinessZone": "10b"
+  },
+  "soil": {
+   "texture": "Desert alluvium and sand",
+   "drainage": "excessive",
+   "phRange": [
+    7.5,
+    8.5
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 40,
+   "growsWell": [
+    "Date palm",
+    "Citrus with irrigation",
+    "Vegetables under drip"
+   ],
+   "tricky": [
+    "Dry farming"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 28,
+   "microclimateUniqueness": 62,
+   "comfort": 35,
+   "growability": 40,
+   "resilience": 38,
+   "tradeoff": 72
+  },
+  "relocationFit": [
+   "desert-industry workers"
+  ],
+  "travelFit": [
+   "Bahía de Kino day trips",
+   "desert ecotours"
+  ],
+  "whoWouldLove": "Dry-heat devotees.",
+  "whoMightNot": "Anyone who needs summer air conditioning to be optional.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Hermosillo municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Hermosillo feels like the Sonoran Desert at full blast. Inland on the flat desert floor, out of reach of the Gulf of California's breezes, June and July afternoons average near 40°C and nights hover around 26°C; the monsoon adds July–September thunderstorms, dust and humidity, and then winter repays everyone with bright, dry afternoons near 25°C.",
+  "seasons": {
+   "winter": "This is the reward: dry, sunny afternoons near 26°C and cool nights near 12°C, with hardly a cloud for weeks.",
+   "spring": "By April the heat is back, and afternoons average 33°C across the season with almost no rain. Palo verde and ironwood flower on the desert plain before the worst of it.",
+   "summer": "The nights are what wear people down: they stay near 26°C after afternoons that average 39°C. From July, monsoon storms bring walls of dust, brief violent rain and humidity.",
+   "autumn": "September still feels like summer. Relief comes in late October, when afternoons finally drop toward 34°C and the nights turn pleasant."
+  },
+  "travelerFit": "Few people come for the city itself. It is the base for Bahía de Kino and the Gulf of California coast to the west, and for Sonoran beef and desert country.",
+  "residentFit": "A working state capital with industry, a university and good food. Living here means air conditioning from May to October and planning the day around the sun.",
+  "texture": "Heat is the main fact: June, July and August all average 39°C or more by day. Water is the second, since the reservoirs and aquifers that supply the city run chronically short."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Hermosillo",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "More extreme heat days.",
+   "outlook2100": "Water availability for agriculture tightens.",
+   "keyShifts": [
+    {
+     "variable": "Heat extremes",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Colorado River-linked policy debates ripple culturally."
+  }
+ },
+ "history": {
+  "why": "Continental Sonoran Desert heat at 200 m and 29° north produces some of North America’s hottest state-capital afternoons, with summer maxima near 40 °C. The North American monsoon arrives as scattered convective cells, not as a soaking season; annual totals stay near 310 mm. Westward, Bahía de Kino adds Gulf of California humidity without turning the city maritime. Winter is the outdoor season outsiders underestimate: bright, dry, and mild enough for streets to fill. Shade and air conditioning are infrastructure. This is a BWh administrative basin built on captured rivers, not a coastal desert town.",
+  "immersive": "Hermosillo’s light is desert-hard from March onward, the kind that makes shade a civic right. Afternoon highs in the peak months sit near 40 °C on the official record, with nights that still cool when skies stay clear. July and August can throw dust, virga, and a local downpour that barely dents the yearly 309 mm. Winter days are the bargain: bright, dry, and mild enough for streets to fill. The city is not on the sea. Bahía de Kino is the humidity gradient, a day trip west, not a breeze in the centro. Air conditioning is infrastructure here, not a luxury opinion.",
+  "feel": "Hermosillo feels like a city built inside an oven. The capital of Sonora spreads across the flat floor of the Sonoran Desert, among saguaro cactus, mesquite and dusty hills, and for months of the year the heat is the first and last thing anyone talks about. Summer afternoons regularly approach 40°C, and the nights barely cool; the monsoon brings thunderstorms and sticky humidity in July and August. But from November to March the desert is glorious, with warm, sunny days and cool nights, and the city lives outdoors around its carne asada grills.",
+  "seasons": {
+   "winter": "Warm, sunny and glorious — afternoons near 26°C, nights cooling to about 10°C, and clear skies almost every day. The occasional winter storm from the Pacific brings a day or two of rain. It is the best time of year in the desert, and the season for the city's outdoor festivals.",
+   "spring": "Hot and bone-dry — afternoons climbing from about 30°C in March to 36°C by May, with almost no rain and the desert parched. The heat builds week by week, and by late May it is already ferocious.",
+   "summer": "Infernal — afternoons near 40°C, nights around 25°C, and June the hottest month, with late spring bone-dry until the monsoon. From July the monsoon brings towering thunderstorms, dust storms and humid heat. Life moves indoors to air-conditioned rooms, and the streets empty at midday.",
+   "autumn": "Hot then gentle — September is still blazing, with the last of the monsoon storms and the risk of tropical storms from the Pacific, but by November afternoons ease to about 30°C, and the desert breathes again."
+  },
+  "residentFit": "It suits families, engineers and factory workers drawn by jobs at the Ford plant and other industries, and people who love dry heat and winter sunshine, but the scorching summers are a real test.",
+  "contrasts": [
+   {
+    "label": "Bahía de Kino (≈105 km W, on the Gulf of California)",
+    "note": "On the coast, sea breezes take the edge off the summer heat, although the humidity is higher; it is Hermosillo's favourite beach escape."
+   },
+   {
+    "label": "Phoenix, Arizona (≈500 km N)",
+    "note": "Across the border in the same desert, Phoenix has similarly scorching summers but noticeably colder winter nights."
+   }
+  ],
+  "history": [
+   "In October 1852 a French count named Gaston de Raousset-Boulbon marched into Sonora at the head of some 250 French adventurers, most of them failed gold miners from California. He dreamed of seizing the rich silver mines of the region, and perhaps of founding a French colony. His men stormed Hermosillo and took the town after a short battle, but the count fell ill with dysentery, and his little army withdrew to the coast. Two years later he returned with a new force and attacked the port of Guaymas, where he was defeated, captured and executed by firing squad in August 1854. He was one of several foreign adventurers, known as filibusters, who tried to carve out kingdoms of their own in northern Mexico in the decade after the war with the United States.",
+   "The Pima Bajo people farmed at the meeting of the Sonora and San Miguel rivers, in a settlement called Pitic, and the Seri, or Comcaac, people roamed the desert and coast to the west. In 1741 the Spanish built a fort here, the Presidio of Pitic, to guard against the Seri, who resisted Spanish rule fiercely for decades. Canals were dug to irrigate fields and orchards along the river, and the settlement grew. In 1828 it was renamed Hermosillo after José María González Hermosillo, a hero of the war of independence, and in 1879 it became the capital of Sonora.",
+   "In the twentieth century Hermosillo grew into a modern city, with dams on its rivers and wells that turned the desert around it into farmland for wheat, grapes and cattle. In 1986 Ford built a large car plant here, and manufacturing joined farming and government as the city's main industries. Today Hermosillo is one of the largest cities in northern Mexico, but water is its constant worry: its reservoir has run dry in droughts, and the city depends on wells and an aqueduct that brings water from the Yaqui River."
+  ],
+  "deepTitle": "The desert capital",
+  "deep": [
+   "The Seri, who call themselves the Comcaac, live in two villages on the coast west of Hermosillo, at Punta Chueca and El Desemboque, facing Isla Tiburón, the largest island in Mexico, which they consider their ancestral territory. They are famous for their ironwood carvings and their baskets, and for their language, which is unrelated to any other language in the region.",
+   "Bacanora, a spirit distilled from wild agave in the mountains of Sonora, was banned by the state government in 1915, and for more than seventy years it was made in secret stills in the hills. The ban was lifted in 1992, and bacanora is now a protected regional spirit, a cousin of tequila and mezcal.",
+   "Hermosillo is famous for its food: carne asada from the cattle ranches of Sonora, flour tortillas so large and thin they are almost transparent, and the Sonoran hot dog, wrapped in bacon and piled with beans, tomatoes, onions and mayonnaise, sold from street stands after dark.",
+   "Hermosillo's heat comes from its position on the floor of the Sonoran Desert, far enough inland that the sea breeze rarely reaches it, under a sinking air mass that keeps the skies clear for much of the year. In summer the North American monsoon brings moist air from the south and thunderstorms, but they offer only brief relief from the heat."
+  ]
+ },
+ "hero": {
+  "file": "HMO (26944081661).jpg",
+  "alt": "Cerro de la Campana and Hermosillo spreading across the Sonoran Desert valley"
+ }
+}

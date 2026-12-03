@@ -1,0 +1,250 @@
+{
+ "id": "nags-head-nc",
+ "group": "usa-4",
+ "place": {
+  "id": "nags-head-nc",
+  "tier": "C",
+  "country": "USA",
+  "region": "North Carolina",
+  "municipality": "Nags Head",
+  "name": "Outer Banks (Nags Head)",
+  "lat": 35.9574,
+  "lon": -75.624,
+  "elevationM": 3,
+  "reliefContext": "Barrier island on the Atlantic hurricane track; narrow landform with constant salt-air modification.",
+  "biome": "Maritime scrub and dune grassland",
+  "koppen": "Cfa",
+  "archetypes": [
+   "hurricane-coast",
+   "tropical-isothermal",
+   "humidity-refuge"
+  ],
+  "drivers": [
+   "hurricane-track",
+   "sea-breeze",
+   "marine-layer"
+  ],
+  "summaryShort": "Humid subtropical island chain — warm Gulf Stream eddies offshore, nor'easters in winter, hurricanes in late summer.",
+  "summaryImmersive": "Nags Head lies on the Outer Banks, a narrow line of barrier islands off North Carolina with the Atlantic on one side and shallow sounds on the other. The sea breeze holds summer afternoons to about 30°C, though the air is humid and nights stay near 22°C. Winter is mild and windy, with afternoons near 12°C and nights near 4°C. About 1420 mm of rain falls in a year, with the most in July and August. Hurricanes and nor'easters are part of life here. They move the dunes, cut new inlets and wash over Highway 12, the only road. Erosion and storm surge are the main risks.",
+  "whyDistinct": "Barrier-island dynamics + Gulf Stream proximity + hurricane recurvature zone = high climate volatility on a narrow strip.",
+  "climate": {
+   "tempHighC": [
+    12,
+    13,
+    15,
+    18,
+    22,
+    26,
+    29,
+    29,
+    27,
+    22,
+    18,
+    14
+   ],
+   "tempLowC": [
+    3,
+    4,
+    7,
+    11,
+    16,
+    21,
+    23,
+    23,
+    20,
+    14,
+    9,
+    5
+   ],
+   "precipMm": [
+    110,
+    100,
+    105,
+    95,
+    105,
+    130,
+    150,
+    145,
+    130,
+    105,
+    95,
+    110
+   ],
+   "annualPrecipMm": 1390,
+   "frostFreeDays": 280,
+   "hardinessZone": "8a"
+  },
+  "soil": {
+   "texture": "Sand over peat in swales",
+   "drainage": "excessive",
+   "phRange": [
+    5.5,
+    7
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 48,
+   "growsWell": [
+    "Salt-tolerant grasses",
+    "Yucca",
+    "Irrigated ornamentals"
+   ],
+   "tricky": [
+    "Fresh-water vegetables without soil"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 44,
+   "microclimateUniqueness": 72,
+   "comfort": 62,
+   "growability": 48,
+   "resilience": 32,
+   "tradeoff": 58
+  },
+  "relocationFit": [
+   "remote coastal workers"
+  ],
+  "travelFit": [
+   "Wright Brothers",
+   "wild horses",
+   "surf"
+  ],
+  "whoWouldLove": "Beach people who accept hurricane season soberly.",
+  "whoMightNot": "Evacuation-averse; flood-insurance skeptics.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Nags Head",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Nags Head feels like a thin line of sand facing the Atlantic: on the Outer Banks the ocean moderates both seasons and the wind hardly stops, building the tall dunes of Jockey's Ridge — and hurricanes, nor'easters and shifting inlets are part of life.",
+  "seasons": {
+   "winter": "Empty beaches, afternoons near 12°C and nights near 4°C. Nor'easters cut into the dunes and sometimes wash sand and seawater across the highway.",
+   "spring": "Windy and slow to warm, with afternoons averaging 20°C. The ocean stays cold into May.",
+   "summer": "Hot, humid and breezy, about 30°C by day and 22°C at night. The surf is warm, and thunderstorms come across the sound in the evening.",
+   "autumn": "Warm water keeps afternoons near 22°C on average. September and October are the best beach months, and also the heart of hurricane season."
+  },
+  "travelerFit": "People come for the beach, the dunes of Jockey's Ridge, the Wright Brothers memorial at Kill Devil Hills and Cape Hatteras National Seashore to the south.",
+  "residentFit": "Year-round residents are a small community beside a very large rental market. Insurance, storms and a single highway are part of the arrangement.",
+  "texture": "This is a moving sandbar. Hurricanes and nor'easters overwash it, the shoreline retreats, and evacuation depends on a few bridges."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Cape Hatteras ASOS",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Higher surge risk; accelerating beach erosion.",
+   "outlook2100": "Barrier migration inland likely.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    },
+    {
+     "variable": "Hurricane intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Fixed infrastructure is the vulnerability."
+  }
+ },
+ "history": {
+  "why": "Nags Head is a low barrier island in the hurricane recurvature zone with Gulf Stream water just offshore. That combination produces high humidity, sea-breeze-capped summer heat, nor’easter overwash in winter, and a late-summer cyclone risk that inland Carolina never shares. Dune height and sound-versus-ocean exposure change the hazard in a few hundred metres. Jockey’s Ridge’s migrating sand is the geomorphology of the same wind that lifted the Wright glider. Nearby mainland Elizabeth City is hotter in summer, colder in winter, and dry-footed in storms that put Highway 12 underwater. The strip’s climate is exposure itself.",
+  "immersive": "August on the Nags Head oceanfront is a wet heat the sea breeze never quite finishes. Air sticks; the Atlantic is bathwater from the Gulf Stream; afternoon storms walk in from the sound and leave the dunes steaming. Winter is a different island: nor’easters driving sand across Highway 12, cottages groaning, the ridge of Jockey’s Ridge changing shape between visits. Summer highs near 30°C, winter nights near 2°C, and about 1,420 mm of rain in a year. Humidity is constant. Elevation is not. The whole climate shows up in the ankles when a surge tide stands in the parking lot and on the skin when the onshore wind finally turns cool in October.",
+  "feel": "Nags Head feels like a thin ribbon of sand at the mercy of the Atlantic. On the Outer Banks of North Carolina, a chain of barrier islands far out from the mainland, its weathered beach cottages stand on stilts between the ocean and a wide, shallow sound, beside the tallest living sand dune on the East Coast. The wind is almost always blowing, the light is huge, and the weather comes straight off the sea: summers are warm, humid and breezy, winters mild but wild with nor'easters, and the hurricane season looms over late summer and autumn.",
+  "seasons": {
+   "winter": "Mild, windy and wild — afternoons near 12°C, nights around 4°C, and nor'easters that drive rain, high surf and tides over the dunes and sometimes across the coastal road. Snow is rare and brief. The beaches empty, the wind sculpts the dunes at Jockey's Ridge, and the ocean takes on a steely winter grey.",
+   "spring": "Breezy and slowly warming — afternoons rising from about 15°C in March to 25°C by late May, the ocean still cold enough to chill the beaches when the wind blows onshore. Strong winds make it a favourite season for kite-flying and hang-gliding on the dunes, and the first visitors arrive by Easter.",
+   "summer": "Hot, humid and sea-breezy — afternoons near 30°C, nights around 23°C, and warm ocean water ideal for swimming and surfing. Afternoon thunderstorms are common, rip currents are a hazard, and the islands' population swells several times over with beachgoers.",
+   "autumn": "Hurricane watch, then golden — August through early October is the peak of hurricane season, but by October the humidity drops, afternoons ease to about 23°C, and the ocean stays warm. Fishing peaks as the red drum and striped bass run, and the crowds go home."
+  },
+  "travelerFit": "Visitors come for wide Atlantic beaches, the Wright Brothers National Memorial at Kill Devil Hills, hang-gliding off Jockey's Ridge, the wild horses of Corolla and surfing and fishing around Cape Hatteras.",
+  "residentFit": "It suits beach people, fishermen and remote workers who love the wind and the ocean, accept that storms will flood the road and erode the beaches, and are prepared to evacuate when a hurricane comes.",
+  "contrasts": [
+   {
+    "label": "Norfolk, VA (≈110 km N, mainland)",
+    "note": "Away from the open ocean, summer afternoons run a little hotter and winter nights colder, with occasional snow that the Outer Banks usually miss."
+   },
+   {
+    "label": "Cape Hatteras (≈90 km S)",
+    "note": "Further out at the elbow of the Outer Banks, near the warm Gulf Stream, winters are milder still — and the hurricane risk is among the highest on the East Coast."
+   }
+  ],
+  "history": [
+   "In the bitter wind of 17 December 1903, two bicycle makers from Dayton, Ohio, named Orville and Wilbur Wright laid a wooden rail on the sand at Kill Devil Hills, just north of Nags Head, and set their homemade flying machine on it. They had chosen this remote spot after writing to the weather bureau asking for a place with strong, steady winds and soft sand to land on. With Orville at the controls and a cold wind blowing, the Flyer lifted off on a hop about 37 m long, lasting 12 seconds — the first powered, controlled flight in history. By the fourth flight that day, Wilbur managed one 260 m long. A telegram to their father that afternoon reported: Success four flights Thursday morning.",
+   "The Carolina Algonquian peoples had fished the sounds behind the islands for more than a thousand years when English ships arrived in 1584. In 1587 Sir Walter Raleigh sent more than a hundred colonists to Roanoke Island, just across the sound from Nags Head, where Virginia Dare became the first English child born in the Americas. Her grandfather, the colony's governor, sailed back to England for supplies; when he finally returned three years later, the colony had vanished, leaving only the word Croatoan carved on a post. What happened to the Lost Colony remains one of the great mysteries of American history.",
+   "Nags Head became North Carolina's first beach resort in the 1830s, when planters from the mainland brought their families to escape summer fevers. Legend says the town got its name from pirates who hung lanterns around the necks of horses to lure ships onto the shoals, but the story is probably folklore. The shoals themselves were real: so many ships were wrecked off these islands that they became known as the Graveyard of the Atlantic. Today the Outer Banks are lined with beach houses and resorts, and the narrow islands are constantly reshaped by hurricanes and nor'easters."
+  ],
+  "deepTitle": "Wind, sand, wrecks",
+  "deep": [
+   "The Wright brothers spent several seasons at Kill Devil Hills, living in a wooden shed and testing gliders before they built their powered Flyer. The local people of Kitty Hawk helped them, and some witnessed the first flight. A tall granite monument now stands on Big Kill Devil Hill, where they made their glider tests, and the Wright Brothers National Memorial marks the spots where the four flights landed.",
+   "The Outer Banks shipwrecks number in the thousands, caused by shifting sandbars, sudden storms and the meeting of warm and cold ocean currents. To save sailors, the government built lifesaving stations along the coast from 1874. The Pea Island station was manned by the first all-Black crew in the service, led by Richard Etheridge, a formerly enslaved man. In 1896 they rescued the entire crew of the schooner E.S. Newman in a hurricane; a century later, in 1996, the crew were posthumously awarded the Gold Lifesaving Medal.",
+   "The Lost Colony has inspired many theories. Some historians think the colonists moved to Croatoan Island, the home of a friendly Native nation, and merged with them; others believe they went inland. Archaeologists have found English artefacts at sites in both places, but no proof. Since 1937 an outdoor drama called The Lost Colony has been performed each summer in Manteo, one of the longest-running outdoor plays in America.",
+   "The islands move. Storms push sand from the ocean side over to the sound side, and inlets open and close. In 1999 the Cape Hatteras Lighthouse, the tallest brick lighthouse in America, was moved nearly 1 km inland to save it from the encroaching sea. The road along the islands, Highway 12, is regularly washed out by storms, and rising seas make the future of the Outer Banks' communities uncertain."
+  ]
+ },
+ "hero": {
+  "file": "Jockey's Ridge State Park Nags Head 19.jpg",
+  "alt": "Wind-sculpted dunes and maritime scrub at Jockey's Ridge in Nags Head"
+ }
+}

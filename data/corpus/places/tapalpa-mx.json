@@ -1,0 +1,330 @@
+{
+ "id": "tapalpa-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "tapalpa-mx",
+  "tier": "B",
+  "country": "Mexico",
+  "region": "Jalisco",
+  "municipality": "Tapalpa",
+  "name": "Tapalpa (Sierra de Tapalpa)",
+  "lat": 19.9436,
+  "lon": -103.7597,
+  "elevationM": 2020,
+  "reliefContext": "Volcanic plateau in western Jalisco; pine forest surrounds.",
+  "biome": "Pine-oak",
+  "koppen": "Cwb",
+  "archetypes": [
+   "eternal-spring-highland",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "A cool pine-forest plateau in Jalisco — highland escape from lowland heat.",
+  "summaryImmersive": "Tapalpa sits at 2020 m on a forested plateau in the mountains of southern Jalisco, among pine and oak. It is cool for Mexico at any time of year. Winter afternoons reach about 23°C and nights fall to about 5°C, with occasional frost. May is the warmest month, near 29°C. The rains begin in June and last through September, bringing most of the year's 840 mm and cloudy, cool afternoons of about 25°C. Houses are built with fireplaces. The town is a weekend retreat for people from Guadalajara, about two hours away, and the unpaved back roads turn to mud in the wet season.",
+  "whyDistinct": "Plateau elevation + pine forest creates cool highland character unusual for Jalisco.",
+  "climate": {
+   "tempHighC": [
+    19.6,
+    21.2,
+    23.6,
+    24.8,
+    24.9,
+    22.6,
+    21.4,
+    21.3,
+    21.1,
+    21.2,
+    20.6,
+    19.6
+   ],
+   "tempLowC": [
+    3.8,
+    4.8,
+    6.9,
+    9.2,
+    10.7,
+    11.8,
+    11.2,
+    11.1,
+    11.3,
+    8.9,
+    6.1,
+    4.2
+   ],
+   "precipMm": [
+    14,
+    8,
+    6,
+    12,
+    44,
+    180,
+    220,
+    210,
+    180,
+    62,
+    16,
+    10
+   ],
+   "sunshinePct": [
+    68,
+    70,
+    72,
+    74,
+    70,
+    58,
+    62,
+    64,
+    60,
+    66,
+    68,
+    66
+   ],
+   "humidity": [
+    58,
+    55,
+    52,
+    55,
+    68,
+    82,
+    85,
+    84,
+    80,
+    65,
+    55,
+    52
+   ],
+   "annualPrecipMm": 962,
+   "frostFreeDays": 320,
+   "hardinessZone": "10a equiv."
+  },
+  "soil": {
+   "texture": "Andisol",
+   "drainage": "good",
+   "phRange": [
+    5.8,
+    6.6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 72,
+   "growsWell": [
+    "Apples",
+    "Stone fruit",
+    "Corn",
+    "Vegetables"
+   ],
+   "tricky": [
+    "Tropical crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 82,
+   "microclimateUniqueness": 70,
+   "comfort": 80,
+   "resilience": 62,
+   "growability": 72,
+   "tradeoff": 34
+  },
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 48,
+   "note": "A cool, appealing cabin-and-weekend town, but full-service life leans on Sayula/Guadalajara and forest-edge roads are part of the daily calculus.",
+   "sources": [
+    {
+     "label": "INEGI - Tapalpa municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "Gobierno de Jalisco - municipal services context",
+     "url": "https://www.jalisco.gob.mx/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "cool-climate retreat"
+  ],
+  "travelFit": [
+   "pine forest",
+   "mountain retreat"
+  ],
+  "whoWouldLove": "Pine-forest highlanders.",
+  "whoMightNot": "Heat-seekers.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Tapalpa",
+    "role": "town",
+    "population": "~20,000",
+    "note": "The highland town anchor where cabins, services, and pine forest meet."
+   },
+   {
+    "name": "Atacco",
+    "role": "village",
+    "note": "A nearby smaller settlement showing the rural plateau version of the climate."
+   },
+   {
+    "name": "Las Piedrotas area",
+    "role": "waypoint",
+    "note": "Open plateau exposure and tourist pressure are both easy to read here."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Las Piedrotas",
+    "kind": "vista",
+    "season": "dry season",
+    "note": "Open volcanic plateau exposure, wind, and sky in one stop."
+   },
+   {
+    "label": "Pine forest cabin belt",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "The main lived climate appeal: cool air under forest cover."
+   },
+   {
+    "label": "Salto del Nogal routes",
+    "kind": "trail",
+    "season": "wet season",
+    "note": "A strong signal of summer-rain hydrology and slope terrain."
+   },
+   {
+    "label": "Town center food markets",
+    "kind": "food-drink",
+    "season": "weekends",
+    "note": "A practical anchor for repeated-life scouting."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Tapalpa feels like Jalisco's cool pine plateau — 2020 m of volcanic highland where summer afternoons rarely exceed 25°C, wet-season storms keep the forest green, and nights carry a mountain chill that makes open-window sleeping possible year-round.",
+  "seasons": {
+   "winter": "Dry and cool — afternoons near 20°C, nights near 4°C, pine forest quiet, and Guadalajara's heat a world away below the rim.",
+   "spring": "Warming toward the rains — afternoons climbing through the low 20s, the dry season ending, and weekend traffic building from the lowlands.",
+   "summer": "Monsoon green — afternoon storms, humidity climbing, forest trails at their most lush, and afternoons that stay usable without lowland heat load.",
+   "autumn": "The sweet dry return — rains tapering in October, Las Piedrotas open plateau exposure, and terrace evenings cool enough for a sweater without ever needing daytime heat."
+  },
+  "travelerFit": "Visitors come for Las Piedrotas, pine-forest cabin country, Salto del Nogal trails, and a cool highland escape from lowland Jalisco heat.",
+  "residentFit": "It rewards cool-climate retreat seekers who want Mexico without lowland heat — if they accept weekend crowding, damp-season roads, and Sayula/Guadalajara for full services.",
+  "texture": "A serious live-here candidate for heat-averse Mexico seekers — the main things to weigh are weekend tourism pressure, forest-edge fire management, and cabin exposure varying block by block."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN/CONAGUA climate data bank — Jalisco highland stations",
+    "kind": "smn",
+    "url": "https://www.gob.mx/smn/acciones-y-programas/banco-nacional-de-datos-climatologicos-del-smn"
+   },
+   {
+    "label": "INEGI digital map — Sierra de Tapalpa relief",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/app/mapas/"
+   },
+   {
+    "label": "CONAFOR forest and fire context",
+    "kind": "other",
+    "url": "https://www.gob.mx/conafor"
+   }
+  ],
+  "confidenceNotes": "This moderate-confidence profile is grounded in SMN/CONAGUA and INEGI Sierra de Tapalpa context; slope exposure, forest-edge fire, and weekend-growth pressure need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer.",
+   "outlook2100": "Warmer.",
+   "keyShifts": [
+    {
+     "variable": "Temperature",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation provides buffer."
+  },
+  "deepSections": [
+   {
+    "id": "tapalpa-pine-plateau",
+    "title": "A cool pine plateau above warm Jalisco",
+    "paragraphs": [
+     "Tapalpa sits on a pine-and-oak plateau in southern Jalisco, about 2020 m up. The road from the Sayula basin climbs roughly 700 m, and the air cools on the way up. Afternoons reach 23 to 29°C through the year and nights fall to 5 to 13°C, with light frost on some winter mornings.",
+     "June to September brings about 670 mm of rain, four fifths of the annual total, and keeps the forest and the meadows green. Dirt roads turn to mud in those months. March to May is dry, and that is the season for forest fires."
+    ]
+   },
+   {
+    "id": "tapalpa-cabin-siting",
+    "title": "Cabin climate depends on exposure",
+    "paragraphs": [
+     "A sunny clearing, a lot under pines and the open edge of the plateau are three different places to live. The clearing warms quickly on a winter morning. The shaded lot stays cold and damp. The plateau edge has the views and takes the wind.",
+     "Visit once on a busy weekend and once midweek, because the town is a different size on each. Look for morning sun, ground that drains, shelter from the wind and a short drive to the shops in town."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "A volcanic plateau near 2020 m lifts western Jalisco out of the warm lakes basin. Pine-oak cover and elevation keep summer afternoons often in the low 20s °C, nights cool enough for frost on open flats. Guadalajara’s heat and Colima’s lower valleys do not reach this bench. Wet-season storms and dry-season sun are the two textures. Cabin climate still depends on aspect: a north-facing pine lot is not a cleared ridgetop. The plateau is a lapse-rate island in a generally warmer state.",
+  "immersive": "Pine shade on the Sierra de Tapalpa cuts the glare that rules the lakes country below. Afternoons in town are walkable when Sayula’s basin is not; nights ask for a blanket even in summer, and winter can film the open campos with frost. Wet months turn the plateau loud with runoff—Salto del Nogal and the gullies running hard—then the dry season returns pale grass, dust, and weekend traffic from Guadalajara. Las Piedrotas sit in full wind, a reminder that forest and exposure are different climates a few minutes apart. Wood smoke on cold mornings is ordinary. The highland trick is simple: two kilometres of elevation and a pine lid, not a different latitude.",
+  "contrasts": [
+   {
+    "label": "The Sayula basin (≈20 km E, ≈650 m lower)",
+    "note": "Down on the floor of the dry lake basin below the sierra, summers are much hotter and the land is dusty and salty."
+   },
+   {
+    "label": "Guadalajara (≈130 km N, ≈450 m lower)",
+    "note": "Mexico's second city is several degrees warmer, especially in the hot, dry spring before the rains."
+   }
+  ],
+  "history": [
+   "The writer Juan Rulfo, whose novel Pedro Páramo, published in 1955, is considered one of the masterpieces of Latin American literature, was born in 1917 in this corner of southern Jalisco, and spent part of his childhood among the haciendas and villages of the sierra around Tapalpa. His family lost much of its land and several of its men in the violence of the Mexican Revolution and the Cristero War that followed, and the young Rulfo was sent to an orphanage. Pedro Páramo, a haunting tale of a man who goes looking for his father in a village of ghosts, drew on the landscapes and memories of this region. Gabriel García Márquez said that he could recite the whole book by heart.",
+   "The Sierra de Tapalpa, a high volcanic plateau covered in pine and oak forest, was the home of Otomí-speaking peoples, who were part of a lordship centred on the salt-rich lake of Sayula below. In the late fifteenth century, the people of the region fought the Purépecha empire in a war over the salt flats, known as the Salt War. After the Spanish conquest, the sierra's villages were placed under Spanish control, and cattle haciendas spread across its meadows. The town's church and plaza date from the colonial period, and in the nineteenth century a paper mill was built in a nearby valley; its ruins still stand.",
+   "For much of the twentieth century, Tapalpa was a quiet mountain village of white adobe houses with red-tiled roofs and wooden balconies, living on farming and cattle. As Guadalajara grew, its residents discovered the cool pine forests of the sierra, and Tapalpa became a weekend retreat, with cabins, restaurants and horseback rides. It was named a Pueblo Mágico in 2002. Its most famous landmark is Las Piedrotas, a valley of huge, rounded boulders scattered across a meadow, which have inspired many legends."
+  ],
+  "deepTitle": "Pines and Piedrotas",
+  "deep": [
+   "Las Piedrotas, a few kilometres outside Tapalpa, are giant rounded rocks, some the size of houses, standing in a grassy valley. Geologists think they are the remains of volcanic rock eroded over millions of years. Local legends say they were thrown by giants or dropped by the devil, and visitors climb them and picnic in their shade.",
+   "The Salt War, fought in the 1480s and 1510s, pitted the Purépecha empire, which wanted control of the salt deposits of the Sayula basin, against the local lordships. Salt was a precious resource, used for preserving food and for trade across western Mexico. The people of the region fought off the Purépecha, keeping their independence until the Spanish arrived.",
+   "The waterfall of El Salto del Nogal, near Tapalpa, plunges more than 100 m into a forested canyon, one of the highest waterfalls in Jalisco. Hikers reach it by a steep trail, and it is at its most dramatic during the summer rainy season.",
+   "Tapalpa's cool climate comes from its altitude, about 2,000 m above sea level, which makes it much cooler than the lowlands around it. Its pine forests, mild days and cool nights draw visitors seeking relief from the heat of Guadalajara, especially in the hot, dry months of April and May, and in winter, frosts sometimes whiten the meadows."
+  ]
+ },
+ "hero": {
+  "file": "Piedrotas.jpg",
+  "alt": "Las Piedrotas boulders on the high Tapalpa plateau"
+ }
+}

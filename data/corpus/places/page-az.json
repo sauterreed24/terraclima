@@ -1,0 +1,274 @@
+{
+ "id": "page-az",
+ "group": "usa-4",
+ "place": {
+  "id": "page-az",
+  "tier": "C",
+  "country": "USA",
+  "region": "Arizona",
+  "municipality": "Page",
+  "name": "Page (Colorado Plateau)",
+  "lat": 36.9147,
+  "lon": -111.4558,
+  "elevationM": 1310,
+  "reliefContext": "Glen Canyon rim on the Colorado Plateau; slickrock and canyon country with Lake Powell at the doorstep.",
+  "biome": "Pinyon–juniper woodland and sagebrush",
+  "koppen": "BSk",
+  "archetypes": [
+   "high-desert-escape",
+   "lake-moderated",
+   "monsoon-edge"
+  ],
+  "drivers": [
+   "continentality",
+   "monsoon-lift",
+   "aspect-slope"
+  ],
+  "summaryShort": "Red-rock country where summer monsoon storms explode over sandstone and the lake adds a local humidity bump.",
+  "summaryImmersive": "Page sits at about 1310 m on a mesa above Glen Canyon Dam and Lake Powell, in bare sandstone country on the Colorado Plateau. Only about 170 mm of rain falls in a year. Summer is hot and dry, with afternoons near 35°C and nights near 20°C, and from July to September thunderstorms send sudden floods through the slot canyons. Winter is sunny and cool, with afternoons near 9°C and nights just below freezing. Spring and autumn are the comfortable seasons. The lake cools its own shoreline a little and no more. Drought has lowered Lake Powell a long way, and flash floods are the hazard for anyone in a canyon.",
+  "whyDistinct": "Monsoon pulse on bare plateau rock creates extreme runoff and flash-flood hazard with little soil storage.",
+  "climate": {
+   "tempHighC": [
+    6,
+    9,
+    15,
+    21,
+    27,
+    33,
+    36,
+    34,
+    30,
+    22,
+    13,
+    7
+   ],
+   "tempLowC": [
+    -3,
+    0,
+    4,
+    8,
+    13,
+    18,
+    21,
+    20,
+    15,
+    8,
+    1,
+    -2
+   ],
+   "precipMm": [
+    18,
+    18,
+    20,
+    12,
+    8,
+    6,
+    22,
+    28,
+    22,
+    18,
+    14,
+    16
+   ],
+   "humidity": [
+    40,
+    36,
+    32,
+    26,
+    22,
+    20,
+    30,
+    34,
+    32,
+    30,
+    34,
+    40
+   ],
+   "sunshinePct": [
+    72,
+    76,
+    82,
+    88,
+    90,
+    92,
+    80,
+    80,
+    86,
+    84,
+    76,
+    72
+   ],
+   "annualPrecipMm": 202,
+   "frostFreeDays": 200,
+   "hardinessZone": "7a"
+  },
+  "soil": {
+   "texture": "Sandy skeletal soils on Navajo sandstone",
+   "drainage": "excessive",
+   "phRange": [
+    7.8,
+    8.4
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 35,
+   "growsWell": [
+    "Native succulents",
+    "Drip-irrigated trees"
+   ],
+   "tricky": [
+    "Dry farming"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Slot-canyon flash floods."
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 76,
+   "comfort": 48,
+   "growability": 35,
+   "resilience": 36,
+   "tradeoff": 62
+  },
+  "relocationFit": [
+   "river guides",
+   "remote workers"
+  ],
+  "travelFit": [
+   "Antelope Canyon",
+   "Horseshoe Bend"
+  ],
+  "whoWouldLove": "Canyon-country obsessives.",
+  "whoMightNot": "Anyone who needs greenery without irrigation.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Page",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Page feels like a sun-blasted mesa perched over a drowned canyon. Lake Powell's deep blue fills Glen Canyon below, yet the slickrock around town gets only about 170 mm of rain a year: July afternoons near 37°C, monsoon cells that can turn dry slot canyons into torrents within minutes, and bright, still winters with frosty nights.",
+  "seasons": {
+   "winter": "Still, bright and cold at night. Afternoons average 9°C and nights −2°C, with an occasional dusting of snow on the red sandstone.",
+   "spring": "Windy, with afternoons climbing to about 22°C. The lake is still too cold for most swimmers, and the slot canyons are less crowded.",
+   "summer": "Afternoons average 35°C. From July, monsoon storms build over the plateau, and rain falling far upstream can flood a slot canyon under blue sky.",
+   "autumn": "Warm, calm and clear, with afternoons near 22°C and the lake at its warmest in September. It is the easiest season to be on the water."
+  },
+  "travelerFit": "Visitors come for Antelope Canyon, Horseshoe Bend and houseboating on Lake Powell, and as a stop between the Grand Canyon and Utah's parks.",
+  "residentFit": "A young town, founded in 1957 to build Glen Canyon Dam, beside the Navajo Nation. Work is mostly in tourism, and it is a long way to a city.",
+  "texture": "Flash floods in slot canyons have killed visitors here. Summer heat is severe, and long drought has dropped Lake Powell far below full."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Page AZ",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Earlier monsoon onset uncertainty; hotter pre-monsoon May–June.",
+   "outlook2100": "Colorado River flow stress dominates regional life.",
+   "keyShifts": [
+    {
+     "variable": "Aridity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Water policy is existential, not garden-scale."
+  }
+ },
+ "history": {
+  "why": "Page sits on a mesa above Glen Canyon where monsoon storms meet almost bare Navajo sandstone. Rain that would soak into soil elsewhere becomes instant runoff, so flash floods and ephemeral waterfalls are the hydrologic signature. Elevation near 1,310 m keeps winters milder than the high Rockies and summers slightly less brutal than Phoenix, though afternoons still near 37°C. Lake Powell moistens the immediate shoreline without breaking the BSk arid core; annual precipitation is only about 170 mm. Neighboring Lees Ferry and Kayenta share the desert but not the lake. The combination of monsoon-on-slickrock and a mid-century reservoir is why Page does not read as a generic Arizona plateau town.",
+  "immersive": "A July afternoon in Page can feel like a kiln until a monsoon cell builds over the Navajo sandstone and the light goes purple. Rain hits slickrock that stores almost nothing; waterfalls appear on cliffs that were dry an hour earlier, and every slot canyon becomes a serious place. Then the storm walks off and the air smells like wet creosote and hot stone. Winter days are the quiet season: bright, spare, lake water hard blue in the side canyons. Summer highs near 37°C, winter nights near −2°C, and only about 170 mm of precipitation in a year. The lake adds a thin humidity at the marinas. A kilometre inland, the desert takes the weather back.",
+  "feel": "Page feels like a frontier outpost perched on the rim of a drowned canyon. The town sits on a sandstone mesa above the deep blue of Lake Powell, surrounded by slickrock, slot canyons and the endless red desert of the Navajo Nation. The air is dry and the sun relentless; summer days are fierce and the monsoon brings explosive afternoon storms, while spring and autumn are glorious. Everything here — the town, the lake, the jobs — exists because a concrete dam was poured into Glen Canyon in the 1960s.",
+  "seasons": {
+   "winter": "Cold, clear and quiet — afternoons near 9°C, nights a couple of degrees below freezing, and bright sunshine on most days. A storm can dust the red rock with snow that vanishes by midday. Tourist crowds thin out, Lake Powell is still and cold, and the low winter light makes the canyons glow.",
+   "spring": "Windy and warming — afternoons rising from about 16°C in March to 30°C by late May, with strong spring winds that can whip up sand and dust. The houseboats return to the lake, slot canyon tours fill up, and occasional cold fronts can still bring a chilly day.",
+   "summer": "Hot, dry and then stormy — afternoons near 37°C, nights around 21°C, and from July the monsoon pushes moist air from the south, building towering thunderstorms over the desert by afternoon. Flash floods can rip through the slot canyons with little warning, even from storms many kilometres away, and canyon tours close when storms threaten. The lake is warm and full of boaters.",
+   "autumn": "The best season — September afternoons near 31°C easing to 14°C by November, cool and clear nights, calm air and warm lake water through early autumn. The crowds thin, the light softens, and occasional rains from late monsoon storms or Pacific systems freshen the desert."
+  },
+  "travelerFit": "Visitors come for the sculpted slot canyons of Antelope Canyon, the bend of the Colorado at Horseshoe Bend, boating on Lake Powell and rafting from Glen Canyon Dam, all within a few kilometres of town.",
+  "residentFit": "It suits river guides, tour operators, Navajo Nation families and remote workers who love canyon country and can cope with fierce summer heat, a falling Lake Powell and long drives to any large city.",
+  "contrasts": [
+   {
+    "label": "Lees Ferry (≈25 km SW, ≈350 m lower)",
+    "note": "Down on the river below the dam, at the head of the Grand Canyon, summer afternoons run a few degrees hotter and the cold, clear river water is a shock."
+   },
+   {
+    "label": "Grand Canyon North Rim (≈130 km SW, ≈1,200 m higher)",
+    "note": "Up on the Kaibab Plateau, the North Rim is buried in snow from November to May and its summer afternoons run about 12°C cooler."
+   }
+  ],
+  "history": [
+   "On the spring equinox of 1981, a small group of environmental activists from a new organisation called Earth First! walked onto the crest of Glen Canyon Dam with a long roll of black plastic. They unrolled it down the face of the dam, a sheet nearly 100 m long, so that from below it looked as if a huge crack had split the concrete. The stunt was inspired by Edward Abbey, whose novel The Monkey Wrench Gang, published in 1975, told the story of a band of eco-saboteurs whose dearest dream was to blow up the dam and set the Colorado River free. Abbey himself was there that day and gave a speech. The dam still stands, but the argument over whether it should has never quite gone away.",
+   "Glen Canyon was named by the explorer John Wesley Powell, who floated through it in 1869 and found it a place of quiet beauty, with fern-hung alcoves and sandstone walls. It had long been the country of the Navajo and Southern Paiute, who travelled, grazed sheep and held ceremonies among its canyons; Rainbow Bridge, a great natural stone arch, remains sacred to the Navajo. In 1956 Congress approved a dam to store the Colorado's water, and the government acquired a mesa top from the Navajo Nation in exchange for land in Utah to build a town for the construction workers. It was named Page, after a former commissioner of the Bureau of Reclamation.",
+   "Construction began in 1956, and by 1966 the dam was complete. Lake Powell slowly filled behind it, drowning nearly 300 km of canyon, along with hundreds of archaeological sites. The lake became one of the most popular boating destinations in America, and Page grew into a resort town. In the 1990s Antelope Canyon, a sculpted slot canyon on Navajo land just outside town, became world-famous through photographs, and today it draws visitors from around the world. A long drought in the West has dropped Lake Powell to record lows, exposing canyons that had been underwater for half a century."
+  ],
+  "deepTitle": "Damming Glen Canyon",
+  "deep": [
+   "The construction of Glen Canyon Dam was a huge engineering project. Workers drilled diversion tunnels through the canyon walls to reroute the river, then poured more than 3.7 million cubic metres of concrete. Building the bridge across the canyon, so workers and equipment could reach both sides, was itself a feat. Many Navajo men worked on the dam, and the town of Page grew from a temporary camp into a permanent town that incorporated in 1975.",
+   "For environmentalists, the loss of Glen Canyon became a symbol of what could be destroyed in the name of progress. The Sierra Club's leader, David Brower, had agreed not to oppose the dam in exchange for stopping other dams in Dinosaur National Monument, and he called it the greatest mistake of his life. Brower's regret and Abbey's novel helped inspire a generation of activists who fought to protect wild rivers across the West.",
+   "Antelope Canyon was formed by flash floods carving through the sandstone over thousands of years, creating narrow, twisting passageways with smooth, flowing walls. Sunbeams shining through openings above create the light shafts that photographers prize. The canyon's beauty hides its danger: in August 1997 a sudden flash flood swept through Lower Antelope Canyon and killed eleven tourists. Visitors must now go with Navajo guides, who watch the skies closely.",
+   "For more than forty years, the coal-fired Navajo Generating Station near Page supplied power to pump Colorado River water to Phoenix and Tucson and provided hundreds of jobs for the Navajo Nation. It closed in 2019, and its three smokestacks were demolished in 2020. Today the Navajo Nation is developing solar power, and Page's economy rests on tourism and on a lake whose future depends on snow in the Rocky Mountains."
+  ]
+ },
+ "hero": {
+  "file": "Grand Canyon Horseshoe Bend.jpg",
+  "alt": "Horseshoe Bend of the Colorado River below Page, Arizona"
+ }
+}

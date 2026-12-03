@@ -1,0 +1,274 @@
+{
+ "id": "roswell-nm",
+ "group": "usa-6",
+ "place": {
+  "id": "roswell-nm",
+  "tier": "C",
+  "country": "USA",
+  "region": "New Mexico",
+  "municipality": "Roswell",
+  "name": "Roswell (Pecos Valley)",
+  "lat": 33.3943,
+  "lon": -104.523,
+  "elevationM": 1087,
+  "reliefContext": "Broad Pecos River valley on the Llano Estacado margin — high plains dryness with summer monsoon convection.",
+  "biome": "Shortgrass steppe",
+  "koppen": "BSk",
+  "archetypes": [
+   "monsoon-edge",
+   "high-desert-escape",
+   "badland-steppe"
+  ],
+  "drivers": [
+   "monsoon-lift",
+   "continentality",
+   "river-moderation"
+  ],
+  "summaryShort": "High-plains city famous for skies — summer thunderstorms, hail, and huge diurnal swings.",
+  "summaryImmersive": "Roswell lies at 1087 m in the broad valley of the Pecos River, on the dry plains of southeastern New Mexico. Summer is hot and sunny, with afternoons near 35°C and nights near 18°C. From July to September, scattered thunderstorms bring much of the year's 310 mm of rain. Winter days are mild and bright, near 15°C, and nights fall to about −3°C. Spring is the hard season: strong west winds blow dust across the valley for days. Farms here grow alfalfa and pecans on water from an artesian aquifer that has been pumped for more than a century. Drought and the state of that aquifer are the long-term concerns.",
+  "whyDistinct": "Classic southern High Plains synoptic environment with monsoon overlay.",
+  "climate": {
+   "tempHighC": [
+    12,
+    15,
+    20,
+    25,
+    30,
+    35,
+    35,
+    34,
+    30,
+    24,
+    17,
+    12
+   ],
+   "tempLowC": [
+    -3,
+    -1,
+    3,
+    8,
+    13,
+    18,
+    20,
+    19,
+    14,
+    7,
+    0,
+    -3
+   ],
+   "precipMm": [
+    12,
+    12,
+    12,
+    15,
+    25,
+    35,
+    55,
+    55,
+    40,
+    25,
+    15,
+    15
+   ],
+   "humidity": [
+    50,
+    46,
+    40,
+    36,
+    40,
+    42,
+    54,
+    56,
+    52,
+    46,
+    46,
+    50
+   ],
+   "sunshinePct": [
+    70,
+    72,
+    76,
+    80,
+    80,
+    82,
+    74,
+    74,
+    78,
+    78,
+    74,
+    70
+   ],
+   "annualPrecipMm": 314,
+   "frostFreeDays": 200,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Fine sandy loam over caliche",
+   "drainage": "good",
+   "phRange": [
+    7.5,
+    8.5
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 54,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Pecans (irrigated)",
+    "Chile",
+    "Cotton"
+   ],
+   "tricky": [
+    "Dry-farmed corn"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 56,
+   "comfort": 50,
+   "resilience": 46,
+   "growability": 54,
+   "tradeoff": 52
+  },
+  "relocationFit": [
+   "aviation",
+   "ranching"
+  ],
+  "travelFit": [
+   "aliens museum",
+   "Bottomless Lakes"
+  ],
+  "whoWouldLove": "High-plains sky watchers.",
+  "whoMightNot": "Humidity lovers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Roswell",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Roswell feels like High Plains sky with a river running through it. In the broad Pecos Valley at about 1,100 m, dry air lets temperatures swing hard between day and night — January nights near −4°C, early-summer afternoons near 36°C — spring winds raise dust, and monsoon storms roll off the western mountains with lightning and hail over the pecan orchards.",
+  "seasons": {
+   "winter": "Sunny and dry, with mild afternoons near 15°C and cold nights near −3°C. Snow falls a few times and is usually gone the next day.",
+   "spring": "Wind and dust. Afternoons average 26°C, humidity is very low, and the pecan orchards leaf out late.",
+   "summer": "June is the hottest month, near 36°C. In July the monsoon brings afternoon storms, lightning and some hail, and nights cool to about 18°C.",
+   "autumn": "Clear, calm and warm, averaging 25°C by day. Sandhill cranes and snow geese arrive at the Bitter Lake refuge in late October and November."
+  },
+  "travelerFit": "Visitors come for the UFO museum and its festival each July, Bottomless Lakes State Park, and Bitter Lake National Wildlife Refuge.",
+  "residentFit": "A farming, dairy and oil-service town with low living costs. It is a long drive to any larger city.",
+  "texture": "Heat and drought are the standing costs, and irrigation depends on the Pecos and a managed aquifer. In October 2024 a flash flood on the Spring River put much of the city under water."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Roswell Industrial AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Hotter; more evaporation demand.",
+   "outlook2100": "Aquifer stress.",
+   "keyShifts": [
+    {
+     "variable": "Heat",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Water rights dominate planning."
+  }
+ },
+ "history": {
+  "why": "Roswell occupies a broad Pecos Valley on the Llano Estacado margin: high, dry, and convective. Summer monsoon moisture and drylines collide here, producing hail and huge diurnal swings. Spring wind and dust are notorious. Irrigation from the Pecos and, historically, artesian wells made a farm island in BSk steppe. Continentality and elevation near 1,100 m do the rest. It is southern High Plains weather with a river, not a mountain-town climate.",
+  "immersive": "The sky is the main landform. Afternoons in June can near 36 °C; nights in January drop below −4 °C with a dryness that makes the cold feel sharp rather than wet. Spring is a wind tunnel: dust, tumbleweed, and a horizontal light. Monsoon cells build over the valley and dump hail on pecan orchards. You smell irrigation, dust, and, after rain, creosote from the edges. Bottomless Lakes are sinkhole oases in gypsum country. The town feels low and wide. Sound carries. Weather arrives as a front you can watch cross the whole bowl.",
+  "feel": "Roswell feels like a quiet ranch and farm town that the rest of the world thinks of as an alien landing site. In the wide, flat Pecos River valley of southeastern New Mexico, where irrigated fields, pecan orchards and dairies meet the dry grasslands of the Llano Estacado, the town has embraced its fame since the mysterious crash of 1947, with flying-saucer street lamps and a UFO museum. The air is dry and the sun strong: summers are hot with monsoon storms, winters mild by day and cold at night, and spring brings strong, dusty winds.",
+  "seasons": {
+   "winter": "Mild days and cold nights — afternoons near 15°C, nights a few degrees below freezing, and sunshine on most days. Cold fronts sweep down the plains with gusty winds and an occasional light snow that rarely lasts. The dry air makes the stars brilliant on clear nights.",
+   "spring": "Warm, dry and windy — afternoons rising from about 22°C in March to 31°C by late May, cool nights, and strong westerly winds that raise dust storms across the plains. Rain is scarce until late May, and the pecan trees leaf out along the river.",
+   "summer": "Hot, dry and then stormy — afternoons near 35°C and often higher in June, nights cooling to about 18°C, and from July monsoon thunderstorms that build over the mountains to the west and roll across the plains with lightning, hail and short, heavy downpours. The UFO festival in early July fills the town with visitors in alien costumes.",
+   "autumn": "Warm and calm — September afternoons near 31°C easing to about 19°C by November, with clear skies, light winds and cool nights. The pecan harvest begins in the orchards along the river, and the first frost usually arrives in late October."
+  },
+  "travelerFit": "Visitors come for the International UFO Museum, the alien-themed street lamps and the UFO Festival each July, the swimming holes of Bottomless Lakes State Park and the Bitter Lake wildlife refuge.",
+  "contrasts": [
+   {
+    "label": "Ruidoso (≈110 km W, ≈1,100 m higher)",
+    "note": "Up in the pine-covered Sacramento Mountains, Ruidoso runs about 8°C cooler in summer and gets real winter snow."
+   },
+   {
+    "label": "Carlsbad (≈120 km S, ≈150 m lower)",
+    "note": "Further down the Pecos valley, Carlsbad's summers run a little hotter and its winters a touch milder."
+   }
+  ],
+  "history": [
+   "On 8 July 1947, the public information officer at Roswell Army Air Field issued a startling press release: the army had recovered a flying disc that had crashed on a ranch north of town. The story flashed around the world. The next day the army changed its story, saying the debris was nothing more than a weather balloon, and the newspapers moved on. For three decades Roswell was forgotten, until in the late 1970s UFO researchers began interviewing witnesses who claimed to have seen alien bodies and strange materials. In 1994 the US Air Force explained that the debris had come from Project Mogul, a top-secret programme of high-altitude balloons designed to detect Soviet nuclear tests. Few believers were persuaded, and Roswell has become the UFO capital of the world, with a museum, an annual festival and alien-shaped streetlights.",
+   "The Pecos River valley was the hunting ground of the Mescalero Apache and Comanche. In 1866 the cattlemen Charles Goodnight and Oliver Loving drove herds from Texas up the Pecos to sell to the army, and the rancher John Chisum built a cattle empire along the river. In 1869 two traders built a small adobe store and post office here, and one of them, Van C. Smith, named it after his father, Roswell Smith. The surrounding country saw the violence of the Lincoln County War in the late 1870s, and Pat Garrett, the sheriff who killed Billy the Kid, later settled near Roswell.",
+   "In the 1890s settlers discovered artesian water beneath the valley, which gushed out of wells without pumping, and Roswell grew into a farming town of orchards, alfalfa and cotton. The New Mexico Military Institute opened in 1891. From 1930 to 1941, the rocket pioneer Robert Goddard conducted his experiments on the plains near Roswell, launching liquid-fuelled rockets that laid the groundwork for the space age. During the Second World War, Roswell Army Air Field trained bomber crews, and in 1945 it became the home of the bomber group that dropped the atomic bombs on Japan."
+  ],
+  "deepTitle": "Rockets and aliens",
+  "deep": [
+   "Robert Goddard launched the world's first liquid-fuelled rocket in Massachusetts in 1926, but complaints from neighbours and the need for open space brought him to Roswell, with funding from the Guggenheim family, arranged with help from Charles Lindbergh. In the clear, empty skies of New Mexico, his rockets climbed more than 2 km into the sky at speeds of hundreds of kilometres an hour. The Roswell Museum displays his workshop and rockets.",
+   "Project Mogul used trains of balloons carrying sensitive microphones to listen for the sound waves of Soviet nuclear explosions. The materials the rancher found — foil, rubber, sticks and tape — matched the balloons, according to the air force. A second air force report in 1997 suggested that stories of alien bodies might have come from memories of crash-test dummies dropped from balloons in the 1950s.",
+   "Bottomless Lakes State Park, east of Roswell, is a chain of deep, steep-sided lakes formed when underground salt and gypsum dissolved and the ground above collapsed. The lakes, with their blue-green water, were New Mexico's first state park, created in 1933. They are not bottomless, but early cowboys who tried to sound them with ropes believed they were.",
+   "The New Mexico Military Institute has produced a remarkable list of graduates, including the hotelier Conrad Hilton, the football quarterback Roger Staubach and the broadcaster Sam Donaldson. Roswell is also the birthplace of the singer John Denver and the actress Demi Moore."
+  ]
+ },
+ "hero": {
+  "file": "Bottomless Lakes State Park (3902035251).jpg",
+  "alt": "Desert sinkhole lake and arid plains at Bottomless Lakes near Roswell"
+ }
+}

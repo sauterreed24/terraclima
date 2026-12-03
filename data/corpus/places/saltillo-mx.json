@@ -1,0 +1,304 @@
+{
+ "id": "saltillo-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "saltillo-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Coahuila",
+  "municipality": "Saltillo",
+  "name": "Saltillo",
+  "lat": 25.426,
+  "lon": -100.9996,
+  "elevationM": 1600,
+  "reliefContext": "High Chihuahuan Desert basin at the eastern Sierra Madre Oriental foothills.",
+  "biome": "Chihuahuan desert grassland transition",
+  "koppen": "BSh / BSk margin",
+  "archetypes": [
+   "high-desert-escape",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "continentality"
+  ],
+  "summaryShort": "Northern Mexico's dry, elevation-tempered urban alternative to the deep-desert heat of Monterrey — 8°C cooler on summer afternoons.",
+  "summaryImmersive": "Saltillo lies at 1600 m in a high desert valley behind the Sierra Madre Oriental, about 85 km west of Monterrey and more than 1000 m above it. That height makes summer afternoons about 6°C cooler than in Monterrey; they average about 30°C, with nights near 15°C. Winter is dry and clear, with afternoons near 20°C and nights near 5°C, and cold fronts from the north bring frost and, now and then, a dusting of snow. Only about 340 mm of rain falls in a year, most of it from June to September. The air is dry in every season. Water supply is the long-term concern for a fast-growing industrial city.",
+  "whyDistinct": "Significant elevation gain above Monterrey's lowland basin produces a strikingly different summer climate in a short geographic distance.",
+  "climate": {
+   "tempHighC": [
+    16.8,
+    19.4,
+    22.9,
+    25.8,
+    28.1,
+    29.1,
+    28.2,
+    28.4,
+    26.4,
+    23.4,
+    19.6,
+    17.1
+   ],
+   "tempLowC": [
+    3.4,
+    5.2,
+    8.1,
+    11.8,
+    14.9,
+    16.4,
+    16.1,
+    16,
+    14.6,
+    10.8,
+    6.4,
+    4.1
+   ],
+   "precipMm": [
+    10,
+    10,
+    14,
+    22,
+    42,
+    58,
+    46,
+    58,
+    98,
+    36,
+    12,
+    10
+   ],
+   "annualPrecipMm": 416,
+   "frostFreeDays": 280,
+   "hardinessZone": "9a equiv."
+  },
+  "soil": {
+   "texture": "Calcareous loam",
+   "drainage": "good",
+   "phRange": [
+    7.4,
+    8.2
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 60,
+   "hardinessZone": "9a equiv.",
+   "growsWell": [
+    "Drought-tolerant fruit",
+    "Nopal",
+    "Grapes"
+   ],
+   "tricky": [
+    "Humidity crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 54,
+   "microclimateUniqueness": 52,
+   "comfort": 76,
+   "resilience": 52,
+   "growability": 60,
+   "tradeoff": 32
+  },
+  "liveSignals": {
+   "costPressure": 32,
+   "accessFriction": 18,
+   "note": "A real industrial and university city with Monterrey access; dry highland comfort is easier to live with because services are broad and daily logistics are normal.",
+   "sources": [
+    {
+     "label": "INEGI - Saltillo municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "Municipio de Saltillo - local services",
+     "url": "https://www.saltillo.gob.mx/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Saltillo",
+    "role": "hub",
+    "population": "~880,000 (metro ~1 million)",
+    "note": "The core service base: hospitals, universities, manufacturing jobs, and dry highland neighborhoods."
+   },
+   {
+    "name": "Arteaga",
+    "role": "town",
+    "note": "Foothill and orchard edge with cooler pockets, weekend cabins, and stronger Sierra Madre influence."
+   },
+   {
+    "name": "Ramos Arizpe",
+    "role": "town",
+    "note": "Industrial corridor toward Monterrey where commute practicality matters more than historic atmosphere."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Arteaga foothill loop",
+    "kind": "vista",
+    "season": "spring and fall",
+    "note": "A short drive that reveals how fast elevation and slope sharpen the local climate."
+   },
+   {
+    "label": "Historic centre dry-season walk",
+    "kind": "culture",
+    "season": "dry season",
+    "note": "Clear air, mild afternoons, and cool nights are the urban comfort signature."
+   },
+   {
+    "label": "Desert garden check",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Native planting and water discipline are the practical garden story."
+   },
+   {
+    "label": "Monterrey contrast drive",
+    "kind": "urban",
+    "season": "summer",
+    "note": "The heat difference over a short distance is the simplest proof of Saltillo's elevation value."
+   }
+  ],
+  "relocationFit": [
+   "northern-Mexico expats"
+  ],
+  "travelFit": [
+   "colonial center"
+  ],
+  "whoWouldLove": "Those needing an escape from Monterrey heat.",
+  "whoMightNot": "Tropical-seekers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Saltillo feels like Monterrey's cooler, drier upstairs neighbour. At about 1,600 m in a high Chihuahuan Desert basin against the Sierra Madre Oriental, altitude trims the heat, so even June afternoons peak near 30°C and nights cool off, while clear winter nights drop near 4°C with the odd frost; only about 335 mm of rain falls, mostly in summer and early-autumn thunderstorms, on khaki hills of yucca and agave.",
+  "seasons": {
+   "winter": "Winter days are sunny and dry, about 20°C, and the nights cold, near 5°C. Nortes bring the occasional freeze and, rarely, snow.",
+   "spring": "Warm and windy, averaging 27°C in the afternoon. The desert hills are at their driest.",
+   "summer": "Days near 30°C and nights near 16°C make a real escape from Monterrey, down the mountain. Storms bring most of the year's rain.",
+   "autumn": "Early autumn is the wettest stretch; then the air dries and clears. Afternoons average 25°C."
+  },
+  "travelerFit": "The cathedral and old center, the Museo del Desierto and its dinosaurs, and the city's woven sarapes are the reasons to stop.",
+  "residentFit": "An automotive manufacturing city and state capital. It suits people who work in industry and prefer dry air and cool nights to Monterrey's heat.",
+  "texture": "Water scarcity is the long-term risk in a growing desert city that relies on aquifers. Winter cold snaps are sharper than most of Mexico sees."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Saltillo 1991–2020",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; water stress.",
+   "outlook2100": "Drying.",
+   "keyShifts": [
+    {
+     "variable": "Heat waves",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation buffer holds; water supply tight."
+  },
+  "deepSections": [
+   {
+    "id": "saltillo-monterrey-relief",
+    "title": "Cooler and drier than Monterrey, an hour away",
+    "paragraphs": [
+     "Saltillo is about 85 km west of Monterrey and roughly 1000 m higher. The highway climbs through the Sierra Madre Oriental, and the air at the top is cooler and much drier. Summer afternoons average 29 to 30°C here against about 36°C in Monterrey, and nights fall to about 16°C.",
+     "The city is bright, dry and often windy, with desert scrub on the hills around it. It is also the capital of Coahuila and a large car-manufacturing center, so it has hospitals, universities and steady work."
+    ]
+   },
+   {
+    "id": "saltillo-water-and-foothills",
+    "title": "Little rain, and a greener side toward Arteaga",
+    "paragraphs": [
+     "The year's rain comes to only about 335 mm, mostly between June and September, and the city depends on groundwater. Gardens here are desert gardens, household water tanks are normal, and a long drought reaches the tap.",
+     "The east side of the valley, toward Arteaga and the pine-covered sierra, is higher, cooler and greener. The north side, toward Ramos Arizpe and the car plants, is lower, flatter and hotter. A few times each winter a norther arrives, and nights can then fall below freezing."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "A Chihuahuan basin at about 1600 m sits only tens of kilometres from Monterrey yet several degrees cooler on summer afternoons because of that extra elevation. Dry air and continentality mean hot days still happen, but nights and winters cool hard, with frost possible. Sierra Madre Oriental foothills at Arteaga wring a little more moisture and orchard weather. The livable pocket is elevation plus a spring. The surrounding desert is the default.",
+  "feel": "Saltillo feels like Monterrey's cooler, drier older sibling. An hour's drive up the Sierra Madre Oriental from the steamy industrial capital of Nuevo León, the city sits at about 1,600 m in a high Chihuahuan Desert basin, and the climb buys it summer afternoons several degrees kinder and nights that actually cool off. The air is thin and dry, the light hard and bright, the hills around town khaki-coloured and studded with yucca and agave. Winters are sunny and crisp, with the odd frost, and the rain, what little there is, comes in late-summer thunderstorms.",
+  "seasons": {
+   "winter": "Clear, dry and crisp — afternoons near 20°C, nights dropping to about 5°C, and frost on the coldest mornings, when a blast of northern air can spill over the plains. Most days are sunny and still; a sweater in the morning, shirtsleeves by lunch. The pine-covered Sierra de Arteaga just east of town sometimes wears a dusting of snow.",
+   "spring": "Warm, dry and windy — afternoons climbing from about 25°C in March to 30°C by May, dust blowing off the desert on gusty days, and barely a drop of rain. The yuccas send up tall stalks of creamy white flowers, and the evenings stay pleasantly cool.",
+   "summer": "Warm days and cool nights — afternoons near 30°C, nights around 16°C, and thunderstorms building over the mountains in the afternoons, bringing most of the year's scant rain in short, heavy bursts. Down in Monterrey it is several degrees hotter and sticky; up here the desert air dries the sweat as fast as it forms.",
+   "autumn": "Mild and briefly green — afternoons near 25°C, nights around 11°C, and September the wettest month of the year, when the desert scrub flushes green. By November the skies have cleared and the first cold fronts arrive from the north."
+  },
+  "travelerFit": "Visitors come for the Churrigueresque cathedral and colonial centre, the Museo del Desierto and its dinosaurs, sarapes and Saltillo pan de pulque, and the orchards and pine forests of the Sierra de Arteaga nearby.",
+  "contrasts": [
+   {
+    "label": "Monterrey (≈85 km E, ≈1,050 m lower)",
+    "note": "Down on the plain beyond the mountains, Monterrey runs several degrees hotter on summer afternoons, with heavy, humid air that Saltillo's altitude escapes."
+   },
+   {
+    "label": "Sierra de Arteaga (≈30 km E, ≈1,000 m higher)",
+    "note": "Up in the pine and fir forests of the sierra, summers are cool, winters bring hard frosts and occasional snow, and the valleys are full of apple orchards."
+   }
+  ],
+  "history": [
+   "On the morning of 22 February 1847, General Antonio López de Santa Anna, president of Mexico and veteran of the Alamo, arrived in the mountain pass of La Angostura, a few kilometres south of Saltillo, with an army of some 15,000 men he had marched across the desert from San Luis Potosí. Waiting for him at the hacienda of Buena Vista was the American general Zachary Taylor with fewer than 5,000. For two days the armies fought across the gullies and plateaus of the pass. Santa Anna's troops came close to breaking the American line, a battalion of Irish deserters called the San Patricios pounded the American lines with its cannon, and a young colonel named Jefferson Davis held a crucial position with his Mississippi riflemen. Then, on the second night, Santa Anna withdrew, claiming victory. Taylor, the hero of Buena Vista, rode the fame of it to the White House the following year.",
+   "Long before the armies came, Saltillo was a lonely Spanish outpost on the edge of Chichimeca country. Around 1577 a Portuguese-born captain named Alberto del Canto founded the Villa de Santiago del Saltillo beside a spring and a small waterfall, the salto that gave it its name, in a high desert roamed by nomadic hunter-gatherers who resisted the newcomers fiercely. The village barely survived until 1591, when the viceroy sent families of Tlaxcalans, the Indigenous allies of the Spanish conquest, to found a town of their own next door, San Esteban de Nueva Tlaxcala, with special privileges, including the right to bear arms and govern themselves. For more than two centuries Saltillo and San Esteban were twin towns separated by a single street, the Spanish one smaller than its Tlaxcalan neighbour.",
+   "The Tlaxcalans brought the weaving that gave the world the Saltillo sarape, a blanket woven with bright bands and a central diamond, and Saltillo's great annual fair on the royal road north became one of the busiest markets of northern New Spain. After independence the city was the capital of the vast state of Coahuila y Tejas, which meant that for a time Texas was governed from Saltillo. In 1913 Venustiano Carranza, governor of Coahuila, launched the revolution against the dictator Victoriano Huerta from the Hacienda de Guadalupe, some 100 km to the north. In the late twentieth century General Motors, Chrysler and their suppliers built huge plants around the city, and Saltillo became one of the centres of Mexico's car industry."
+  ],
+  "deepTitle": "Sarapes and sierras",
+  "deep": [
+   "The San Patricio Battalion was made up mostly of Irish Catholic immigrants who had deserted from the American army, many of them angered by the anti-Catholic prejudice of their officers, and joined Mexico. At Buena Vista their artillery fought with distinction. Six months later, after their capture at the Battle of Churubusco, around fifty of them were hanged as deserters. In Mexico and Ireland they are still remembered as heroes.",
+   "Saltillo's cathedral of Santiago, built between 1745 and 1800, has one of the finest Churrigueresque façades in northern Mexico, its pink-grey stone carved with saints, shells and twisting columns. Its tower gives sweeping views across the city to the mountains. Nearby, the Museo del Desierto displays the dinosaur fossils, cacti and wildlife of the Chihuahuan Desert, and Coahuila is one of the richest dinosaur-hunting grounds in Mexico.",
+   "The Saltillo sarape, woven of wool in brilliant stripes, was the fashionable cloak of nineteenth-century Mexican horsemen, and its pattern became a symbol of Mexico itself. The city also gave its name to Saltillo tile, the unglazed terracotta floor tile made from local clay and dried in the desert sun, which became a staple of houses in the American Southwest.",
+   "The Sierra de Arteaga, east of the city, rises to more than 3,500 m and catches enough moisture from the Gulf of Mexico to support forests of pine and fir. Its valleys are full of apple orchards and weekend cabins for families from Saltillo and Monterrey, and in winter its peaks are among the few places in northeastern Mexico where snow falls regularly."
+  ]
+ },
+ "hero": {
+  "file": "Sierra Zapaliname desde la colonia Salomon Abredop Saltillo Coahuila - panoramio (1).jpg",
+  "alt": "The Sierra de Zapaliname rising behind Saltillo"
+ }
+}

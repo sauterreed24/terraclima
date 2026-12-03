@@ -1,0 +1,198 @@
+{
+ "id": "door-county-wi",
+ "group": "usa-8",
+ "draft": {
+  "mechanism": "Peninsula between Green Bay and Lake Michigan: delayed spring protects cherry bloom",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fish_Creek,_Wisconsin",
+  "climateBasis": "Daymet grid checked against GHCN-Daily USC00472626 (EPHRAIM 1NE-WWTP, 8.7 km, 16 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 2 %. No correction needed; grid values shown.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "door-county-wi",
+  "tier": "A",
+  "country": "USA",
+  "region": "Wisconsin",
+  "municipality": "TODO",
+  "name": "Door County (Fish Creek)",
+  "lat": 45.1278,
+  "lon": -87.2469,
+  "elevationM": 183,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    -3.2,
+    -1.6,
+    3.8,
+    10.3,
+    17.1,
+    22.8,
+    25.8,
+    24.9,
+    21,
+    13.6,
+    6.3,
+    -0.2
+   ],
+   "tempLowC": [
+    -11.1,
+    -11,
+    -5.8,
+    0.1,
+    6,
+    11.7,
+    14.8,
+    14.5,
+    10.9,
+    4.7,
+    -1.2,
+    -7.1
+   ],
+   "precipMm": [
+    43.2,
+    33.3,
+    57.8,
+    77.4,
+    88,
+    99.1,
+    84.8,
+    82.1,
+    75.3,
+    86.7,
+    54.9,
+    49.1
+   ],
+   "annualPrecipMm": 831.7,
+   "frostFreeDays": 163,
+   "gdd10": 1146,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 10.8,
+   "diurnalWinterC": 8.1
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

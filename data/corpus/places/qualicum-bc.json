@@ -1,0 +1,281 @@
+{
+ "id": "qualicum-bc",
+ "group": "canada-1",
+ "place": {
+  "id": "qualicum-bc",
+  "tier": "C",
+  "country": "Canada",
+  "region": "British Columbia",
+  "municipality": "Qualicum Beach",
+  "name": "Qualicum Beach",
+  "lat": 49.35,
+  "lon": -124.4411,
+  "elevationM": 20,
+  "reliefContext": "East-side Vancouver Island in the rain shadow of the island's central mountain spine.",
+  "biome": "Coastal Douglas-fir",
+  "koppen": "Csb (rare Canadian Mediterranean)",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "cool-summer-maritime",
+   "mediterranean-pocket"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "marine-layer"
+  ],
+  "summaryShort": "Vancouver Island's east-side rain shadow — Canada's closest climate analog to coastal California's Mediterranean pocket.",
+  "summaryImmersive": "Qualicum Beach and the mid-island east coast lie in the rain shadow of Vancouver Island's mountain spine. Annual precipitation (~960 mm) is less than half of Tofino's 3500 mm across the island. Summers are dry, sunny, and mild (highs 22°C, lows 12°C); winters are wetter but still mild. The climate supports Garry oak savanna — a Mediterranean-affiliated ecosystem rare in Canada — and the retirement-town character of the coast reflects the unusually pleasant climate.",
+  "whyDistinct": "Island-spine rain shadow plus Salish Sea moderation produces a rare Mediterranean-type climate in Canada.",
+  "climate": {
+   "tempHighC": [
+    6.8,
+    8.9,
+    11.4,
+    14.1,
+    17.6,
+    20.2,
+    22.9,
+    22.8,
+    20.1,
+    14.8,
+    9.4,
+    7
+   ],
+   "tempLowC": [
+    1.4,
+    1.8,
+    3.1,
+    4.9,
+    7.6,
+    10.1,
+    11.9,
+    12,
+    10.1,
+    6.9,
+    3.8,
+    1.6
+   ],
+   "precipMm": [
+    130,
+    96,
+    90,
+    64,
+    56,
+    44,
+    22,
+    24,
+    42,
+    104,
+    156,
+    142
+   ],
+   "humidity": [
+    78,
+    72,
+    66,
+    58,
+    56,
+    56,
+    54,
+    56,
+    62,
+    72,
+    78,
+    80
+   ],
+   "annualPrecipMm": 970,
+   "frostFreeDays": 260,
+   "hardinessZone": "8b"
+  },
+  "soil": {
+   "texture": "Glacial gravels / sandy loam",
+   "drainage": "good",
+   "phRange": [
+    5.6,
+    6.6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 78,
+   "hardinessZone": "8b",
+   "growsWell": [
+    "Grapes (cool-climate)",
+    "Apples",
+    "Berries",
+    "Garry oak natives",
+    "Figs"
+   ],
+   "tricky": [
+    "Long-season heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 64,
+   "microclimateUniqueness": 72,
+   "comfort": 86,
+   "resilience": 74,
+   "growability": 78,
+   "tradeoff": 30
+  },
+  "liveSignals": {
+   "costPressure": 56,
+   "accessFriction": 30,
+   "note": "Island-East retirement belt with Nanaimo / YYJ access via the E&N corridor; cost has tightened with retiree migration but remains below Greater Vancouver.",
+   "sources": [
+    {
+     "label": "Niche / RDN housing context",
+     "url": "https://www.rdn.bc.ca/"
+    },
+    {
+     "label": "ECCC — Qualicum climate normals",
+     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    }
+   ]
+  },
+  "relocationFit": [
+   "retirees",
+   "mild-climate seekers"
+  ],
+  "travelFit": [
+   "beaches",
+   "Pacific Rim gateway"
+  ],
+  "whoWouldLove": "Those chasing Mediterranean mild at a Canadian latitude.",
+  "whoMightNot": "Budget-constrained.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Qualicum Beach feels like the sunny side of a rainy island. Vancouver Island's mountain spine catches the Pacific storms that soak Tofino, so this Strait of Georgia shore gets warm, dry summers — afternoons near 24°C and weeks without rain over the low-tide sand flats — and winters that are wet and gray but mild, with nights hovering around freezing.",
+  "seasons": {
+   "winter": "Wet, gray and mild. About 450 mm of rain falls from December to February, afternoons average 7°C, nights sit at freezing, and snow is brief when it comes.",
+   "spring": "Rain eases and gardens start early. Afternoons average 14°C, and in March the herring spawn turns the shallows milky and draws sea lions and gulls.",
+   "summer": "Dry and warm, about 23°C by day and 10°C at night. At low tide the sand flats stretch far out and warm the incoming water.",
+   "autumn": "September is often fine. The storms return in October, afternoons average 14°C for the season, and salmon run in the Qualicum rivers."
+  },
+  "travelerFit": "Visitors come for the long tidal beach, the gardens, and the old-growth Douglas-fir of Cathedral Grove on the road to the island's west coast.",
+  "residentFit": "A retirement town above all. It suits gardeners and anyone who prefers mild to hot, and winter gray to winter cold.",
+  "texture": "No one hazard stands out. Summers are dry enough for water restrictions, winter windstorms cut power, and like all of this coast it is earthquake country."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC — Qualicum Beach AWS",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/"
+   },
+   {
+    "label": "Climate Atlas of Canada — gridded projections and normals",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer, slightly drier summers.",
+   "outlook2100": "Mediterranean character intensifying.",
+   "keyShifts": [
+    {
+     "variable": "Summer dry season",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Among Canada's most climate-resilient regions."
+  },
+  "deepSections": [
+   {
+    "id": "qualicum-rain-shadow",
+    "title": "How the island spine steals the rain",
+    "paragraphs": [
+     "Pacific moisture hits the western slopes first; by the time air subsides over the Strait of Georgia side, much of the water has already fallen. That is why Qualicum has dry summers while communities on the outer coast, across the island, record rainforest totals.",
+     "East-side winters are grey but not as endlessly sodden as the outer west coast; summers reward you with clearer skies and a real dry window for decks, tomatoes, and outdoor work."
+    ]
+   },
+   {
+    "id": "qualicum-coastal-moderation",
+    "title": "Salish Sea moderation without downtown Victoria heat",
+    "paragraphs": [
+     "Marine air caps extreme heat — heat waves that roast interior BC often arrive here as warm but tolerable afternoons. The trade-off is humidity during onshore flow and a smaller diurnal swing than the Okanagan.",
+     "If you are comparing retirement towns along the east coast of the island, walk each at the same clock time in August: subtle differences in fetch, elevation above the water table, and tree cover matter as much as the headline Köppen label."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Qualicum Beach lies on Vancouver Island's east coast in the lee of the island's own mountain spine. Tofino, a straight line west, takes three times the rain. Here summers are dry and mild, winters wet but rarely freezing, a Csb pocket that supports Garry oak and a retirement shoreline. The Salish Sea caps heat and cold. It is not Victoria's rain shadow, and not the west coast's rainforest. It is the Island's inside-coast compromise: more sun than Vancouver, less garden privilege than the Saanich Peninsula.",
+  "immersive": "Qualicum Beach and the mid-island east coast lie in the rain shadow of Vancouver Island's mountain spine. Annual precipitation, about 1,100 mm, is little more than a third of Tofino's 3,000 mm across the island. Summers are dry, sunny, and mild — highs near 22°C, lows near 12°C — while winters are wetter but still mild, with the Salish Sea holding both heat and frost. Garry oak savanna, a Mediterranean-affiliated ecosystem rare in Canada, occupies the drier ground. The retirement shoreline follows that comfort, not a Californian drought. Inside-coast rain shadow is leakier than Victoria's Olympic lee: enough sun for a garden with irrigation, not enough to skip a cistern conversation. Walk the same beach in August at two different hours and the marine layer will argue with the brochure.",
+  "feel": "Qualicum Beach feels like a quiet, sunny seaside town on the sheltered side of Vancouver Island. The mountains of the island's spine catch the Pacific rain, leaving the east coast drier and brighter than almost anywhere else in British Columbia; summers are warm, dry and gentle, and winters mild, grey and damp. Wide sandy beaches look out across the Strait of Georgia to the Coast Mountains, and in March the sea turns milky white as herring spawn along the shore.",
+  "seasons": {
+   "winter": "Mild, grey and wet — afternoons near 7°C, nights just above freezing, and steady rain from Pacific storms, with occasional snowfalls that rarely last more than a few days. The beaches are empty except for dog walkers and the flocks of sea ducks that winter offshore.",
+   "spring": "Fresh and lively — afternoons warming from about 10°C in March to 17°C by late May, and one of nature's great spectacles: the herring spawn in March, when millions of fish turn the water white and draw sea lions, eagles and gulls by the thousand, followed by thousands of migrating brant geese.",
+   "summer": "Warm, dry and sunny — afternoons near 23°C, nights around 13°C, and long rainless weeks that make this one of the sunniest corners of the coast. At low tide the beach stretches far out over warm sand flats, and the water in the shallows warms enough for swimming.",
+   "autumn": "Mellow then wet — September stays warm and dry, with afternoons near 19°C, but by late October the rains return in earnest. Salmon run up the Big and Little Qualicum rivers, drawing anglers and bears."
+  },
+  "travelerFit": "Visitors come for the long sandy beaches at low tide, the ancient Douglas firs of Cathedral Grove, Milner Gardens, the Horne Lake caves and the drive across Vancouver Island to Tofino and Pacific Rim.",
+  "residentFit": "It suits retirees and gardeners who want some of the mildest winters in Canada, a quiet seaside town and easy access to nature, and who accept grey, rainy winter months and a slower pace of life.",
+  "contrasts": [
+   {
+    "label": "Port Alberni (≈45 km W, over the mountains)",
+    "note": "On the other side of the island's spine, Port Alberni gets far more rain in winter and hotter afternoons in summer."
+   },
+   {
+    "label": "Tofino (≈120 km W, on the open Pacific)",
+    "note": "On the outer coast, Tofino gets almost three times Qualicum's rain, with cooler, foggier summers."
+   }
+  ],
+  "history": [
+   "In 1856 a Hudson's Bay Company trader named Adam Grant Horne was sent from Nanaimo to find a route across Vancouver Island to the west coast, where the company hoped to open trade with the Nuu-chah-nulth. Guided by Indigenous travellers, he followed the Qualicum River inland to a lake, crossed the mountains and descended to the head of the Alberni Inlet. The lake and the cave system near it still bear his name. On the return journey, according to his own account, his party was involved in a violent clash at the mouth of the Qualicum River, a reminder that the coast was a contested place.",
+   "The name Qualicum comes from a word in the Pentlatch language meaning where the chum salmon run, and the Pentlatch people gathered camas, dug clams and fished for salmon and herring along this shore for thousands of years. Smallpox, especially the epidemic of 1862, and raids by other nations devastated them, and the Pentlatch language fell silent in the twentieth century. In recent years the Qualicum First Nation has worked to revive it. Settlers arrived slowly, a road reached the area in the 1890s, and the Esquimalt and Nanaimo Railway arrived in 1914.",
+   "In the early twentieth century, a development company laid out the town and built the Qualicum Beach Hotel, with a golf course, to attract wealthy visitors from Britain and Victoria, and the town gained a genteel, English character. After the Second World War, Qualicum Beach became a favourite place to retire, and today it has the oldest population of any town in Canada, with a median age of over sixty. Its beaches, mild climate and quiet streets attract retirees, artists and families, and its spring herring spawn draws naturalists from around the world."
+  ],
+  "deepTitle": "Herring and brant",
+  "deep": [
+   "The Pacific herring spawn along the east coast of Vancouver Island each March is one of the largest wildlife events on the coast. Herring gather in huge schools and spawn in the shallow water, coating seaweed and rocks with eggs, while the males release milt that turns the sea a milky turquoise for kilometres. Sea lions, seals, eagles, gulls and ducks gather to feast, and fishing boats crowd the water.",
+   "Thousands of brant, small sea geese, stop along the Qualicum shoreline each spring on their migration from Mexico and California to their breeding grounds in the Arctic. They feed on eelgrass and herring eggs, and the Brant Wildlife Festival celebrates their arrival each April. The beaches and estuaries near Qualicum are protected as important habitat.",
+   "Horne Lake Caves, in the mountains west of Qualicum Beach, are a network of limestone caves carved by an underground river. Visitors can explore them on guided tours, squeezing through narrow passages and climbing past calcite formations. The caves were known to Indigenous people long before Horne's journey.",
+   "Milner Gardens and Woodland, an estate on a bluff above the sea in Qualicum Beach, features a rhododendron garden beneath ancient Douglas firs. It hosted royal visitors in the twentieth century and is now run by Vancouver Island University as a public garden."
+  ]
+ },
+ "hero": {
+  "file": "Qualicum Beach, British Columbia - panoramio.jpg",
+  "alt": "Qualicum Beach shoreline on Vancouver Island's drier east side"
+ }
+}

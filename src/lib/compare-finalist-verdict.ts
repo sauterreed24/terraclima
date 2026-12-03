@@ -250,8 +250,8 @@ function sourceGapLabels(place: Place): string[] {
     ...(httpsCitations < 2 ? ["second web source"] : []),
     ...(hasThinChapterDepth(place) ? ["in-depth text"] : []),
     ...(!hasLiveSignals ? ["cost and access data"] : []),
-    ...(!hasHumidity ? ["measured humidity"] : []),
-    ...(!hasSunshine ? ["measured sunshine"] : []),
+    ...(!hasHumidity ? ["humidity figures"] : []),
+    ...(!hasSunshine ? ["a sunshine figure"] : []),
   ];
 }
 

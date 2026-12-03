@@ -112,6 +112,8 @@ export interface ClimatePeriodNormals {
   snowpackDays?: number;
   meanSweMm?: number;
   maxSweMm?: number;
+  /** Mean of each year's coldest night (°C): the basis of plant-hardiness zones. */
+  extremeMinC?: number;
   /** Chill hours require hourly sources; absent ⇒ unavailable. */
   chillHours?: number | null;
 }

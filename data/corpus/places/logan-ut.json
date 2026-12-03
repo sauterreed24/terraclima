@@ -1,0 +1,314 @@
+{
+ "id": "logan-ut",
+ "group": "usa-2",
+ "place": {
+  "id": "logan-ut",
+  "tier": "B",
+  "country": "USA",
+  "region": "Utah",
+  "municipality": "Logan",
+  "name": "Logan (Cache Valley)",
+  "lat": 41.737,
+  "lon": -111.8338,
+  "elevationM": 1380,
+  "reliefContext": "Enclosed Cache Valley in northern Utah; legendary for winter air-quality inversions.",
+  "biome": "Sagebrush-steppe edge with agricultural valley floor",
+  "koppen": "Dfa / BSk",
+  "archetypes": [
+   "basin-inversion",
+   "cold-air-pool"
+  ],
+  "drivers": [
+   "inversion",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "Utah's most notorious inversion basin — winter 'red-air' events trap pollution and cold for weeks at a time.",
+  "summaryImmersive": "Cache Valley is a closed basin ringed by the Wasatch and Bear River ranges. In winter, the valley becomes a textbook case study in cold-air pooling: dense fog, freezing temperatures, and particulate pollution concentrate under an inversion cap sometimes lasting weeks. Surface air quality during these events ranks among the worst in the US. Summers, by contrast, are warm, sunny, and well-ventilated — the same closed geometry that traps winter air allows summer heat to build in a different way.",
+  "whyDistinct": "Closed basin geometry produces extreme winter inversions; agricultural and industrial emissions within the valley have no escape; summer patterns reverse entirely.",
+  "climate": {
+   "tempHighC": [
+    0.4,
+    3.6,
+    10.4,
+    15.6,
+    21.2,
+    27.1,
+    31.9,
+    30.6,
+    24.8,
+    16.2,
+    7.2,
+    0.8
+   ],
+   "tempLowC": [
+    -10.2,
+    -8.1,
+    -3.8,
+    -0.1,
+    4.8,
+    9.6,
+    13.4,
+    12.4,
+    7.1,
+    0.8,
+    -4.4,
+    -9.2
+   ],
+   "precipMm": [
+    32,
+    30,
+    46,
+    54,
+    62,
+    36,
+    14,
+    18,
+    30,
+    36,
+    40,
+    40
+   ],
+   "snowCm": [
+    30,
+    28,
+    22,
+    10,
+    2,
+    0,
+    0,
+    0,
+    0,
+    4,
+    20,
+    32
+   ],
+   "sunshinePct": [
+    42,
+    48,
+    55,
+    62,
+    68,
+    78,
+    84,
+    82,
+    76,
+    62,
+    48,
+    38
+   ],
+   "humidity": [
+    82,
+    78,
+    68,
+    58,
+    52,
+    38,
+    32,
+    35,
+    42,
+    58,
+    72,
+    80
+   ],
+   "annualPrecipMm": 438,
+   "frostFreeDays": 140,
+   "hardinessZone": "5b"
+  },
+  "soil": {
+   "texture": "Deep silt loam (Lake Bonneville sediments)",
+   "drainage": "moderate",
+   "phRange": [
+    7,
+    8
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 70,
+   "hardinessZone": "5b",
+   "growsWell": [
+    "Apples",
+    "Cherries",
+    "Onions",
+    "Alfalfa"
+   ],
+   "tricky": [
+    "Heat-humid crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Winter PM 2.5 among worst in US."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 38,
+   "microclimateUniqueness": 78,
+   "comfort": 52,
+   "resilience": 46,
+   "growability": 70,
+   "tradeoff": 58
+  },
+  "liveSignals": {
+   "costPressure": 42,
+   "accessFriction": 36,
+   "note": "USU and the fruit belt keep services local, but winter PM2.5 inversions can persist for weeks — the relocation screen is air quality as much as orchard charm.",
+   "sources": [
+    {
+     "label": "Utah DEQ — Cache Valley air quality",
+     "url": "https://deq.utah.gov/air-quality/"
+    },
+    {
+     "label": "City of Logan — municipal services",
+     "url": "https://www.loganutah.org/"
+    },
+    {
+     "label": "Logan Regional Hospital — Intermountain Health",
+     "url": "https://intermountainhealthcare.org/locations/logan-regional"
+    }
+   ]
+  },
+  "relocationFit": [
+   "agricultural families",
+   "university affiliated"
+  ],
+  "travelFit": [
+   "ski access",
+   "cheese trail"
+  ],
+  "whoWouldLove": "Those drawn to a real four-season valley who can tolerate winter inversions.",
+  "whoMightNot": "Air-quality-sensitive.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Logan feels like a valley split in two — a closed Cache Valley basin that traps cold air and pollution for weeks in winter under a foggy inversion cap, then opens into warm, sunny, well-ventilated summers above some of Utah's deepest orchard soils.",
+  "seasons": {
+   "winter": "The notorious season — fog, freezing temperatures, and PM2.5 among the worst in the US as the basin geometry traps emissions with no escape. Red-air days can persist for weeks.",
+   "spring": "A sharp break — inversions lifting, bloom timing on the fruit belt, and afternoons climbing from frozen to mild as the valley finally mixes.",
+   "summer": "Open and productive — highs near 32°C, sunny irrigation country, cool evenings, and the agricultural floor showing why Lake Bonneville sediments built a fruit belt here.",
+   "autumn": "Harvest and inversion return — apples and cherries coming off the trees, the first fog banks forming in October, and the valley preparing for another winter stagnation cycle."
+  },
+  "travelerFit": "Visitors come for the Utah State University campus, nearby ski access, the Cache Valley cheese trail, and a textbook inversion basin seen from the surrounding ridges.",
+  "residentFit": "It rewards agricultural families and university-affiliated residents who can tolerate winter air-quality episodes and value exceptional orchard soils.",
+  "texture": "A four-season fruit belt inside an inversion bowl — the main things to weigh are winter PM2.5 that can persist for weeks, summer wildfire smoke, and Wasatch snowpack water supply."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Logan USU 1991–2020",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "Utah DEQ air quality",
+    "kind": "epa",
+    "url": "https://www.epa.gov/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer; possibly longer/worse inversion episodes if more fog under warmer winters.",
+   "outlook2100": "Water-supply pressure from Wasatch snowpack.",
+   "keyShifts": [
+    {
+     "variable": "Extreme inversions",
+     "direction": "mixed"
+    },
+    {
+     "variable": "Summer heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Water supply",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Agricultural soils are exceptional; air-quality mitigation is the civic challenge."
+  },
+  "deepSections": [
+   {
+    "id": "logan-inversion-bowl",
+    "title": "Cache Valley as an inversion bowl",
+    "paragraphs": [
+     "Cache Valley has limited winter ventilation: cold air drains from surrounding ranges, fog forms over snow and moist valley soils, and a stable lid can keep emissions close to the surface. That is why winter comfort here cannot be separated from air quality.",
+     "The same basin walls that create a scenic four-season setting also make pollution management a local climate issue. Wood smoke, traffic, and agricultural emissions all matter more when the atmosphere stops mixing."
+    ]
+   },
+   {
+    "id": "logan-agricultural-floor",
+    "title": "Lake Bonneville soils and the summer reversal",
+    "paragraphs": [
+     "The valley floor is built from old Lake Bonneville sediments: deep, productive, and water-holding compared with the surrounding sagebrush benches. Once spring mixing returns, the basin becomes an agricultural asset rather than an air-quality trap.",
+     "Summer days are sunny and warm, irrigation is legible everywhere, and evening drainage restores cool nights. The lived climate is therefore split sharply by season: winter stagnation, summer openness."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Cache Valley is a closed basin between the Bear River Range and Wellsville Mountains, a textbook cold-air bowl. Winter high pressure lids fog, frost, and particulate matter for days or weeks; ridgelines above the inversion can be bright and milder. Lake Bonneville sediments on the floor hold farms and, in stagnation, emissions. Summer mixes; the same walls that trap January air then make a warm, irrigated, well-ventilated agricultural valley. The split personality is geometry, not a forecasting quirk.",
+  "immersive": "A December afternoon in Logan can be a gray lid you could walk on, streetlights haloed, the temple hill barely a rumor. Drive the canyon toward Beaver Mountain and at a sharp altitude the car pops into blue, with the valley's fog now a lake below. July inverts the lesson: canal water glittering, dry heat, and evening drainage winds off the Wasatch that reset the night. That seasonal opposition is the enclosed basin. People who garden the Bonneville silt in summer are using the same bowl that fails its air-quality tests in January.",
+  "seasons": {
+   "summer": "Hot, dry and green — afternoons near 32°C in July, the irrigated fields and orchards a shock of green against the brown foothills, and nights that cool to about 13°C as air drains out of Logan Canyon. Rain is scarce once June ends, with only an occasional thunderstorm, and the canyon's cold river and Bear Lake's turquoise water an hour over the mountains are where people go to cool off."
+  },
+  "contrasts": [
+   {
+    "label": "Logan Canyon summit & Bear Lake (≈50 km NE, ≈500 m higher)",
+    "note": "Up the canyon, winter inversion days are often sunny above the valley fog, snow is much deeper, and summer afternoons run about 5°C cooler."
+   },
+   {
+    "label": "Salt Lake City (≈130 km S)",
+    "note": "At a similar elevation in a bigger basin beside the Great Salt Lake, Salt Lake City's winters are slightly milder, but it fights its own winter inversions."
+   }
+  ],
+  "history": [
+   "In the winter of 1824–25, so the story goes, a group of fur trappers camped in this valley argued about where the Bear River went after it left the mountains. A twenty-year-old trapper named Jim Bridger was sent to find out. He floated a bullboat down the river until it emptied into a vast body of water, tasted it, and found it salty. He came back convinced he had reached an arm of the Pacific Ocean; he had in fact become one of the first white men to see the Great Salt Lake. The trappers held summer rendezvous here in the 1820s, and buried their furs in pits to keep them safe — caches that gave the valley its name.",
+   "For the Northwestern Shoshone, the valley was a home of willows, rivers full of fish, and good grass for the horse herds; they wintered in sheltered spots along the Bear River. Mormon settlers led by Peter Maughan began farming the valley in 1856, and within a few years the herds and fences were crowding the Shoshone off their food. On a bitterly cold morning in January 1863, Colonel Patrick Connor's California Volunteers attacked a Shoshone winter village on the Bear River just north of the valley, killing some 250 to 400 men, women and children — among the deadliest massacres of Native Americans in the history of the West, and for a century one of the least remembered.",
+   "Logan was laid out in 1859 and grew into the valley's capital. Its Mormon settlers built canals, a tabernacle and, on a bench above town, a white temple that took seven years of community labour to finish and was dedicated in 1884. In 1888 the territorial legislature founded an agricultural college on the hill opposite; Utah State University has since grown into a research university with a space laboratory that builds instruments for satellites and an ice cream shop famous across the state. The valley's dairy farms made its cheese famous, and the closed mountain basin that shelters the farms has also earned Logan an unwanted record: on still winter weeks its air has measured among the dirtiest in America."
+  ],
+  "deepTitle": "Caches and willows",
+  "deep": [
+   "The Bear River Massacre was ignored or celebrated as a battle for generations; Connor was promoted to brigadier general for it. Only in the late twentieth century, as historians and Shoshone descendants pressed for the truth, was it recognised as a massacre. The site, just across the Idaho line near Preston, is a national historic landmark, and the Northwestern Band of the Shoshone Nation has bought back land there to build an interpretive centre and restore the river bottoms where the village once stood.",
+   "Among the survivors was a leader named Sagwitch, wounded in the attack. He and many of his people later joined the Mormon church and founded a farming settlement at Washakie in northern Utah, where they worked their own land for decades. Their descendants form the core of today's Northwestern Band, which still keeps Sagwitch's story at the centre of its own history.",
+   "The Logan Temple was raised by volunteer workers from across Cache Valley, who quarried the stone from the canyon and cut timber in the mountains, and it was only the second temple the church completed in Utah. Utah State's Old Main, across the valley on its own hill, faces it, and the two buildings still define the skyline. The college's farm experiments helped create the valley's dairy and cheese industry, and Aggie Ice Cream, made from its creamery's milk since the 1920s, has been the town's favourite reward for generations.",
+   "Logan Canyon, which climbs from the edge of town toward Bear Lake, is a gallery of limestone cliffs and one of Utah's great drives. A side trail leads to the Jardine Juniper, a gnarled tree thought to be about 1,500 years old, and at the top the road drops to Bear Lake, whose milky turquoise water and raspberry shakes are a summer pilgrimage. In winter, when the inversion fills the valley with cold grey murk, drivers climbing the canyon pop out into sunshine above it — the best view in Utah of the trap they just escaped."
+  ]
+ },
+ "hero": {
+  "file": "Logan Canyon - Bear River Mountains (Utah) 7-9-2014 9-13-23.JPG",
+  "alt": "Craggy limestone walls of Logan Canyon in the Bear River Range of northern Utah"
+ }
+}

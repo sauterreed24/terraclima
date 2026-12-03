@@ -1,0 +1,276 @@
+{
+ "id": "santa-cruz-felton-ca",
+ "group": "usa-1",
+ "place": {
+  "id": "santa-cruz-felton-ca",
+  "tier": "C",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Felton",
+  "name": "Felton & the Santa Cruz Redwood Belt",
+  "lat": 37.0513,
+  "lon": -122.0727,
+  "elevationM": 120,
+  "reliefContext": "San Lorenzo Valley in the Santa Cruz Mountains; dense coastal-fog-fed redwood forest.",
+  "biome": "Coast redwood forest",
+  "koppen": "Csb",
+  "archetypes": [
+   "fog-belt-coast",
+   "mediterranean-pocket",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "marine-layer",
+   "aspect-slope"
+  ],
+  "summaryShort": "Fog drips feed coast redwoods — one of the most microclimate-dense small areas on the continent.",
+  "summaryImmersive": "Felton lies in the San Lorenzo Valley, among coast redwoods in the Santa Cruz Mountains, about 10 km inland from Monterey Bay. On summer evenings fog moves up the valley from the bay. Nights are cool, about 10°C, and the redwoods collect fog on their needles and drip it to the ground. Once the fog burns off, the sheltered valley heats up, and afternoons average about 30°C. Winter is wet: about 1060 mm of rain falls in a year, nearly all from November to March, and the river can flood. Summer is rainless. Wildfire is the serious risk. The CZU Lightning Complex fire burned through the mountains just to the north in 2020.",
+  "whyDistinct": "Redwoods require fog drip; the valley orientation feeds marine air inland; microclimates shift over tens of meters.",
+  "climate": {
+   "tempHighC": [
+    14.8,
+    16.1,
+    17.6,
+    19.2,
+    21,
+    22.9,
+    24.3,
+    24.7,
+    24.1,
+    21.8,
+    18,
+    14.9
+   ],
+   "tempLowC": [
+    4.3,
+    5.1,
+    5.9,
+    6.8,
+    8.6,
+    10.1,
+    10.8,
+    10.9,
+    10,
+    8.4,
+    6.1,
+    4
+   ],
+   "precipMm": [
+    180,
+    170,
+    140,
+    60,
+    18,
+    5,
+    2,
+    3,
+    15,
+    40,
+    120,
+    180
+   ],
+   "humidity": [
+    78,
+    78,
+    78,
+    77,
+    79,
+    82,
+    84,
+    85,
+    82,
+    78,
+    75,
+    76
+   ],
+   "sunshinePct": [
+    52,
+    58,
+    62,
+    68,
+    72,
+    68,
+    72,
+    74,
+    72,
+    65,
+    55,
+    50
+   ],
+   "annualPrecipMm": 933,
+   "frostFreeDays": 320,
+   "hardinessZone": "9b"
+  },
+  "soil": {
+   "texture": "Deep sandy loam over Santa Margarita Sandstone",
+   "drainage": "good",
+   "phRange": [
+    5.4,
+    6.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 72,
+   "growsWell": [
+    "Redwoods",
+    "Fuchsia",
+    "Coast perennials",
+    "Cool-climate salad greens",
+    "Figs"
+   ],
+   "tricky": [
+    "Heat lovers in the dense canyon"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "CZU Complex 2020."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 56,
+   "microclimateUniqueness": 84,
+   "comfort": 78,
+   "resilience": 58,
+   "growability": 72,
+   "tradeoff": 45
+  },
+  "liveSignals": {
+   "costPressure": 68,
+   "accessFriction": 48,
+   "note": "San Lorenzo Valley housing tracks Santa Cruz–Monterey spillover; the CZU Complex (2020) burned adjacent ridges and keeps wildfire-insurance salient. Dominican Hospital and SJC access are a valley drive away — not walkable daily infrastructure.",
+   "sources": [
+    {
+     "label": "Santa Cruz County — CZU Lightning Complex recovery",
+     "url": "https://www.sccounty.us/Departments/Administrative-Office-County-Executive/Recovery/CZU-Lightning-Complex"
+    },
+    {
+     "label": "Dominican Hospital — Santa Cruz",
+     "url": "https://www.dominicanhospital.org/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "redwood-forest lovers",
+   "remote workers"
+  ],
+  "travelFit": [
+   "hiking",
+   "fog photography"
+  ],
+  "whoWouldLove": "Those bewitched by cool, green, dripping Pacific forest.",
+  "whoMightNot": "Sun worshippers; fire-sensitive.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Felton feels like fog made forest — the San Lorenzo Valley where marine layer feeds coast redwoods, a sunny canyon bench can sit 5°C warmer than a fog-dripping grove a few hundred metres away, and the CZU fire scar still shapes insurance thinking.",
+  "seasons": {
+   "winter": "Cool and wet — highs near 15°C, nights near 4°C, and storms that keep the redwood duff saturated through February.",
+   "spring": "Green explosion — highs climbing through the high teens, wildflowers on sunnier ridges, and fog still pouring up-valley most evenings.",
+   "summer": "Fog-drip season — dry Mediterranean statistics on paper, but marine layer most nights; highs near 24°C on clear afternoons, redwood coves dripping when the bench is sunny.",
+   "autumn": "First rains return — October storms green the forest again, fire anxiety easing, and the valley's microclimate contrasts at their most dramatic on hike days."
+  },
+  "travelerFit": "Visitors come for redwood hikes, fog photography, and Santa Cruz Mountain trails.",
+  "residentFit": "It rewards redwood-forest lovers and remote workers who accept spillover housing costs and wildfire smoke from adjacent ridges.",
+  "texture": "It asks for a few compromises: wildfire on the 2020 CZU scar and landslide-prone canyon roads are the lived filter behind the green comfort."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Felton coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "USGS Santa Cruz Mtns climate",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer, drier summers; continued fire pressure on upland flanks.",
+   "outlook2100": "Ecosystem stress on lower-elevation redwoods.",
+   "keyShifts": [
+    {
+     "variable": "Summer fog",
+     "direction": "mixed"
+    },
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Fog-dependent ecosystems face gradual drying."
+  }
+ },
+ "history": {
+  "why": "Felton sits in a north-facing redwood canyon where marine air and summer fog drip through the canopy while the San Lorenzo River drains a steep Santa Cruz Mountain catch. Redwoods require that fog drip; valley orientation feeds marine air inland; microclimates shift over tens of metres from sunny bench to dripping floor. The floor is darker and damper than Santa Cruz beach, a few kilometres and a climate class away. Winter is a different animal: atmospheric rivers hit the range, the canyon roars, and slide-prone slopes remind you that a temperate rainforest on a faulted range is not a spa.",
+  "immersive": "The San Lorenzo Valley carves through coast-redwood forest above Santa Cruz. Summer marine layer pours up the valley each evening, feeding the tallest trees on Earth. Walk fifteen minutes from a sunny canyon bench into a fog-dripping redwood cove and the temperature drops 5°C. Winter is another animal: atmospheric rivers hit the range, the canyon roars, and slide-prone slopes remind you that a temperate rainforest on a faulted range is not a spa. The 2020 CZU fire scar still sits on the upland flanks. Living here is a bet on canopy, slope, and a river that does not care about the café.",
+  "seasons": {
+   "winter": "Wet and green — afternoons near 17°C on clear days, nights near 5°C, and atmospheric-river storms that can drop a month's rain in a weekend, swelling the San Lorenzo and loosening hillsides. Between storms the redwoods steam in low sunshine, and frost settles in the canyon bottoms on clear, still nights while the ridges stay milder.",
+   "summer": "Two climates a few hundred metres apart: fog pours up the San Lorenzo valley most evenings and drips from the redwood needles until mid-morning, while sunny benches above the grey reach 27°C by afternoon. Nights fall to around 12°C. It almost never rains between June and September, so the fire watch runs all season."
+  },
+  "contrasts": [
+   {
+    "label": "Santa Cruz waterfront (≈10 km S)",
+    "note": "Right on the bay the marine layer holds summer afternoons cooler and greyer and keeps winter nights gentler; Felton's canyon heats more by day and chills more at night."
+   },
+   {
+    "label": "San Jose & the Santa Clara Valley (≈40 km NE)",
+    "note": "Across the ridge the fog rarely arrives — summer afternoons run a few degrees hotter, and the year brings roughly a third of Felton's rain."
+   }
+  ],
+  "history": [
+   "In 1903 Theodore Roosevelt came to Felton to see the redwoods. The grove he walked through, then a private park called Big Trees, held trees that had been growing since before the Norman conquest, and the grove later became the heart of Henry Cowell Redwoods State Park. The president was lucky: by his time most of the old-growth forest in the San Lorenzo valley had already been cut, hauled out by flumes and narrow-gauge trains, or burned in kilns to make lime. The redwoods that survived owe their existence to fog, the sea mist that rolls up the valley on summer evenings and keeps the giants watered through a rainless season.",
+   "The valley's first people were Awaswas-speaking Ohlone, who lived in villages along the river and harvested acorns, salmon and steelhead. After Mission Santa Cruz was founded in 1791, missionaries and soldiers drew them down to the coast, where disease and forced labour took a terrible toll. In the 1850s the hills filled with loggers and lime burners. Limestone outcrops in the Santa Cruz Mountains fed kilns that produced much of the lime mortar used to build San Francisco, and in 1875 a narrow-gauge railroad and a long wooden flume began carrying lumber down the San Lorenzo from Boulder Creek to Felton and on to the sea.",
+   "When the timber and lime ran out, Felton turned to summer visitors and later to commuters. The Felton Covered Bridge, built in 1892 and one of the tallest of its kind in the country, still crosses the river, and since 1963 the Roaring Camp steam railroad has hauled tourists up Bear Mountain on the old logging grades. The valley has paid repeatedly for its steep, wet geography. In January 1982 a rain-soaked hillside above Ben Lomond collapsed and killed ten people; the 1989 Loma Prieta earthquake was centred in these mountains; and in August 2020 the CZU Lightning Complex fire burned nearly a thousand homes in the hills around Felton and gutted the headquarters of Big Basin, California's oldest state park."
+  ],
+  "deepTitle": "Lime and redwood",
+  "deep": [
+   "The Big Trees grove had been a tourist attraction since the 1870s, when the railroad stopped beside it and passengers climbed down to gaze at trees taller than a twenty-storey building. One hollow giant was named the Frémont Tree on the story that John C. Frémont camped inside it in 1846 — a tale historians treat with some suspicion. Henry Cowell's son Samuel Cowell donated land around the grove to the state in 1953, and the park took the family name.",
+   "Lime-making was hot, dangerous and hungry for wood. Quarrymen blasted limestone from the hillsides, burned it in stone kilns for days at a time, and fed the fires with redwood and oak cut from the surrounding slopes; one kiln could consume a small forest in a season. The ruins of the old kilns still stand in the woods of the Pogonip and the UC Santa Cruz campus, which was built on the former Cowell ranch in the 1960s.",
+   "The San Lorenzo flume was a feat of rough engineering: a wooden trough on trestles carrying water and sawn lumber down a steep canyon. The South Pacific Coast Railroad later pushed a line through tunnels to Los Gatos and the Santa Clara Valley, and Felton became a junction town with hotels and summer cabins until the automobile, and then the 1940 closure of the mountain tunnels, made the trains obsolete.",
+   "Fire is part of the redwood forest's life — the thick bark of old trees survives most burns, and many of the giants in Big Basin are resprouting from blackened trunks — but people living among those trees face a different calculation. After the CZU fire, insurers retreated, rebuilding costs soared, and residents of the San Lorenzo valley began organising their own neighbourhood evacuation and fuel-reduction groups. The atmospheric-river winters of 2017 and 2023 followed with floods and landslides on the same slopes."
+  ]
+ },
+ "hero": {
+  "file": "\"The Giant\" at Henry Cowell Redwoods State Park, CA - June 2022.jpg",
+  "alt": "The base of \"The Giant,\" a coast redwood in Henry Cowell Redwoods State Park at Felton, California"
+ }
+}

@@ -116,15 +116,15 @@ function annualSnowIn(place: Place): number | null {
 }
 
 /** Share of possible sunshine: the station series where the place has one, else the solar-resource estimate. */
-function sunshine(place: Place): { pct: number; basis: "station" | "estimated" } | null {
+function sunshine(place: Place): { pct: number; basis: "editor" | "estimated" } | null {
   const raw = sunshineRaw(place);
   return raw == null ? null : { pct: round(raw.pct), basis: raw.basis };
 }
 
-function sunshineRaw(place: Place): { pct: number; basis: "station" | "estimated" } | null {
+function sunshineRaw(place: Place): { pct: number; basis: "editor" | "estimated" } | null {
   const series = place.climate.sunshinePct;
   if (observedSunshinePct(place) != null && series) {
-    return { pct: series.reduce((sum, v) => sum + v, 0) / series.length, basis: "station" };
+    return { pct: series.reduce((sum, v) => sum + v, 0) / series.length, basis: "editor" };
   }
   const estimate = meanAnnualSunshinePct(place);
   return estimate == null ? null : { pct: estimate, basis: "estimated" };
@@ -161,7 +161,7 @@ const BASE_COLUMNS: readonly ExportColumn[] = [
   { csv: "humidity_pct", json: "humidityPct", about: "Mean annual relative humidity, %. Blank when not recorded.", value: p => orNull(meanAnnualHumidityPct(p)) },
   { csv: "frost_free_days", json: "frostFreeDays", about: "Approximate frost-free days per year.", value: p => orNull(p.climate.frostFreeDays) },
   { csv: "sunshine_pct", json: "sunshinePct", about: "Annual share of possible sunshine, %.", value: p => sunshine(p)?.pct ?? null },
-  { csv: "sunshine_basis", json: "sunshineBasis", about: "\"station\" = measured sunshine record; \"estimated\" = derived from gridded solar energy.", value: p => sunshine(p)?.basis ?? null },
+  { csv: "sunshine_basis", json: "sunshineBasis", about: "\"editor\" = an editor’s figure with no sunshine recorder cited; \"estimated\" = derived from gridded solar energy.", value: p => sunshine(p)?.basis ?? null },
   { csv: "summer_day_night_swing_f", json: "summerDayNightSwingF", about: "Typical summer difference between afternoon high and overnight low, °F.", value: p => round(deltaCToF(summerDiurnalC(p)), 1) },
   { csv: "best_months", json: "bestMonths", about: "Recommended visit window (months).", value: p => pickVisitWindow(getBestMonths(p, "F"))?.range ?? null },
   { csv: "best_months_for", json: "bestMonthsFor", about: "What the visit window is good for.", value: p => pickVisitWindow(getBestMonths(p, "F"))?.label ?? null },
@@ -692,8 +692,8 @@ function buildExportEvidenceReadiness(places: readonly Place[]): ExportEvidenceR
       ...(httpsCitations < 2 ? ["finding a second web source"] : []),
       ...(hasThinChapterDepth(place) ? ["the thin in-depth text"] : []),
       ...(!hasLiveSignals ? ["missing cost and access data"] : []),
-      ...(!hasHumidity ? ["missing measured humidity"] : []),
-      ...(!hasSunshine ? ["missing measured sunshine"] : []),
+      ...(!hasHumidity ? ["missing humidity figures"] : []),
+      ...(!hasSunshine ? ["missing sunshine figure"] : []),
     ].slice(0, 5);
     const label = score >= 78 && gaps.length <= 1
       ? "Well sourced"
@@ -713,8 +713,8 @@ function buildExportEvidenceReadiness(places: readonly Place[]): ExportEvidenceR
         `${httpsCitations} web source${httpsCitations === 1 ? "" : "s"}`,
         chapterCountLabel(chapters),
         hasLiveSignals ? "cost and access data" : "no cost or access data",
-        hasHumidity ? "measured humidity" : "no measured humidity",
-        hasSunshine ? "measured sunshine" : "no measured sunshine",
+        hasHumidity ? "humidity figures" : "no humidity figures",
+        hasSunshine ? "a sunshine figure" : "no sunshine figure",
       ],
       gaps: gaps.length ? gaps : ["no major gaps"],
       action,

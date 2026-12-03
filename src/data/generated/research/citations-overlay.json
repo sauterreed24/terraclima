@@ -1174,6 +1174,212 @@
         "url": "https://prism.oregonstate.edu/"
       }
     ],
+    "brown-county-in": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=39.2100 lon=−86.2444 placeId=brown-county-in · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Nashville, Indiana",
+        "kind": "usgs",
+        "note": "Brown County (Nashville) · Indiana · 39.2100,−86.2444",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 39.2100,−86.2444",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Indiana National Risk Index context for brown-county-in",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid estimate; not checked against a station.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "USGS — Flood-inundation maps for North Fork Salt Creek at Nashville, Indiana (SIR 2017-5127)",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/flood-inundation-maps-north-fork-salt-creek-nashville-indiana"
+      },
+      {
+        "label": "NWS Indianapolis — Brown County tornadoes, 1950–2025",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/ind/brown_torn"
+      },
+      {
+        "label": "NOAA National Water Prediction Service — North Fork Salt Creek at Nashville gauge",
+        "kind": "noaa",
+        "note": "Flood impact statements read as a search result; page not opened.",
+        "url": "https://water.noaa.gov/gauges/nfsi3"
+      },
+      {
+        "label": "USDA NRCS — Trevlac series official description",
+        "kind": "usda",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TREVLAC.html"
+      },
+      {
+        "label": "USDA NRCS — Wellston series official description",
+        "kind": "usda",
+        "note": "Read as a search result (quoted on the Trevlac page); page not opened.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WELLSTON.html"
+      },
+      {
+        "label": "Wikipedia — Brown County, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Nashville, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Nashville,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Brown County State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
+      },
+      {
+        "label": "Wikipedia — Yellowwood State Forest",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Yellowwood_State_Forest"
+      },
+      {
+        "label": "Wikipedia — Treaty of Fort Wayne (1809)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Wayne_(1809)"
+      },
+      {
+        "label": "Wikipedia — Climate change in Indiana (quoting US EPA)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Climate_change_in_Indiana"
+      },
+      {
+        "label": "Wikipedia — Weed Patch Hill",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Weed_Patch_Hill"
+      },
+      {
+        "label": "Wikipedia — Norman Upland",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Norman_Upland"
+      },
+      {
+        "label": "Wikipedia — Treaty of St. Mary's",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_St._Mary%27s"
+      },
+      {
+        "label": "Wikipedia — Miami people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Miami_people"
+      },
+      {
+        "label": "Wikipedia — Lake Monroe (Indiana)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Monroe_(Indiana)"
+      },
+      {
+        "label": "Wikipedia — Cordry Sweetwater Lakes, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cordry_Sweetwater_Lakes,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Bean Blossom, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bean_Blossom,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Bean Blossom (album): festival history",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bean_Blossom_(album)"
+      },
+      {
+        "label": "Wikipedia — Helmsburg, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Helmsburg,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Story, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Story,_Indiana"
+      },
+      {
+        "label": "Wikipedia — T. C. Steele State Historic Site",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/T._C._Steele_State_Historic_Site"
+      },
+      {
+        "label": "Wikipedia — Brown County Art Colony",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Brown_County_Art_Colony"
+      },
+      {
+        "label": "Wikipedia — Diospyros virginiana (native range)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Diospyros_virginiana"
+      },
+      {
+        "label": "Wikimedia Commons — hero photograph file page",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Parque_Estatal_Brown_County,_Indiana,_Estados_Unidos,_2012-10-14,_DD_01.jpg"
+      },
+      {
+        "label": "Indiana Academy of Science — Gray (1988) on the Norman Upland",
+        "kind": "academic",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://journals.indianapolis.iu.edu/index.php/ias/article/download/8026/8038/14203"
+      },
+      {
+        "label": "PlantMaps — Nashville, Indiana hardiness zone listing",
+        "kind": "other",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://www.plantmaps.com/en/clim/c/us/indiana/nashville/climate-data"
+      },
+      {
+        "label": "Purdue Extension — HO-165-W, apple cultivars for home fruit growers",
+        "kind": "academic",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-165-w.html"
+      },
+      {
+        "label": "Purdue Facts for Fancy Fruit — Cold injury to fruit crops",
+        "kind": "academic",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://fff.hort.purdue.edu/article/cold-injury-to-fruit-crops/"
+      },
+      {
+        "label": "US Census QuickFacts — Brown County, Indiana",
+        "kind": "other",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://census.gov/quickfacts/fact/table/browncountyindiana/AFN120222"
+      },
+      {
+        "label": "Brown County — Multi-Hazard Mitigation Plan (December 2022 draft)",
+        "kind": "other",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://browncounty-in.gov/DocumentCenter/View/544"
+      },
+      {
+        "label": "Data USA — Brown County, IN profile (ACS median property value)",
+        "kind": "other",
+        "url": "https://datausa.io/profile/geo/brown-county-in"
+      },
+      {
+        "label": "Redfin — Brown County, IN housing market",
+        "kind": "other",
+        "url": "https://www.redfin.com/county/820/IN/Brown-County/housing-market"
+      }
+    ],
     "buffalo-ny": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -2183,6 +2389,206 @@
         "label": "INECC — Morelos climate vulnerability assessment",
         "kind": "other",
         "url": "https://www.gob.mx/inecc"
+      }
+    ],
+    "cumberland-gap-ky": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=36.6103 lon=−83.7233 placeId=cumberland-gap-ky · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Middlesboro, Kentucky",
+        "kind": "usgs",
+        "note": "Cumberland Gap (Middlesboro) · Kentucky · 36.6103,−83.7233",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 36.6103,−83.7233",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Kentucky National Risk Index context for cumberland-gap-ky",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USR0000KYEL (Yellow Creek, Kentucky)",
+        "kind": "daymet",
+        "note": "Source of every climate figure on this page.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "National Park Service — Cumberland Gap NHP: Weather",
+        "kind": "other",
+        "note": "Fog and low cloud common year-round; ridges 5–10 °F cooler than valleys.",
+        "url": "https://www.nps.gov/cuga/planyourvisit/weather.htm"
+      },
+      {
+        "label": "National Park Service — Cumberland Gap NHP: Nature",
+        "kind": "other",
+        "note": "Park size, forest history, caves.",
+        "url": "https://www.nps.gov/cuga/learn/nature/index.htm"
+      },
+      {
+        "label": "National Park Service — Cumberland Gap NHP: Hiking",
+        "kind": "other",
+        "note": "Trail lengths, ratings and surfaces.",
+        "url": "https://www.nps.gov/cuga/planyourvisit/hiking.htm"
+      },
+      {
+        "label": "National Park Service — Cumberland Gap NHP: Frequently Asked Questions",
+        "kind": "other",
+        "note": "Tour seasons and reservations.",
+        "url": "https://www.nps.gov/cuga/faqs.htm"
+      },
+      {
+        "label": "National Park Service — Cumberland Gap NHP: Caves",
+        "kind": "other",
+        "note": "Winter closure for bat hibernation.",
+        "url": "https://www.nps.gov/cuga/planyourvisit/caves.htm"
+      },
+      {
+        "label": "National Park Service — Hensley Settlement",
+        "kind": "other",
+        "url": "https://www.nps.gov/cuga/learn/historyculture/hensley-settlement.htm"
+      },
+      {
+        "label": "NWS Jackson, KY — Frost and freeze climatology of eastern Kentucky",
+        "kind": "noaa",
+        "note": "Regional description of valley inversions, cold-air pooling, valley fog and the ridge thermal belt; frost dates 1991–2020. Not specific to Middlesboro.",
+        "url": "https://www.weather.gov/jkl/frostfreezeclimo"
+      },
+      {
+        "label": "NWS Jackson, KY — Flooding of 9–11 February 2018",
+        "kind": "noaa",
+        "note": "Landslide on KY 74 near Middlesboro.",
+        "url": "https://www.weather.gov/jkl/20180211_flood"
+      },
+      {
+        "label": "NWS Jackson, KY — November 2016 drought and wildfires",
+        "kind": "noaa",
+        "note": "Regional drought, fire and smoke impacts.",
+        "url": "https://www.weather.gov/jkl/november_2016_drought_wildfires"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Kentucky (2016)",
+        "kind": "epa",
+        "note": "Statewide expectations for rainfall, flooding, drought and heat.",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf"
+      },
+      {
+        "label": "USDA NRCS — Shelocta official series description",
+        "kind": "usda",
+        "note": "Read through search results only; drainage, parent material and reaction.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SHELOCTA.html"
+      },
+      {
+        "label": "U.S. Army — Flood protection restored at Middlesboro levee (2023)",
+        "kind": "other",
+        "note": "Read through search results only; Corps of Engineers channel clearing on Yellow Creek.",
+        "url": "https://www.army.mil/article/272970/flood_protection_for_kentuckians_restored_at_middlesboro_levee"
+      },
+      {
+        "label": "University of Kentucky — Effects of forest fires reverberate into economy (2016)",
+        "kind": "academic",
+        "note": "Read through search results only; Division of Forestry acreage for autumn 2016.",
+        "url": "https://news.mgcafe.uky.edu/article/effects-forest-fires-reverberate-economy"
+      },
+      {
+        "label": "University of Kentucky Extension — HO-104 Growing Tree Fruits",
+        "kind": "academic",
+        "note": "Read through search results only.",
+        "url": "https://publications.ca.uky.edu/files/ho104.pdf"
+      },
+      {
+        "label": "University of Kentucky Extension — HO-57 Growing Peaches in Kentucky",
+        "kind": "academic",
+        "note": "Read through search results only.",
+        "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ho57.pdf"
+      },
+      {
+        "label": "Lawn Love — Eastern Kentucky planting zones (quoting the 2023 USDA map)",
+        "kind": "other",
+        "note": "Secondary page, read through search results only; zone 7a for Middlesboro. The official USDA lookup was not queried.",
+        "url": "https://lawnlove.com/blog/eastern-kentucky-planting-zones/"
+      },
+      {
+        "label": "U.S. Census Bureau QuickFacts — Bell County, Kentucky",
+        "kind": "other",
+        "note": "Read through search results only.",
+        "url": "https://www.census.gov/quickfacts/bellcountykentucky"
+      },
+      {
+        "label": "Data USA — Bell County, KY",
+        "kind": "other",
+        "note": "Read through search results only; median household income.",
+        "url": "https://datausa.io/profile/geo/05000US21013"
+      },
+      {
+        "label": "Wikipedia — Middlesboro, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Middlesboro,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Middlesboro crater",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Middlesboro_crater"
+      },
+      {
+        "label": "Wikipedia — Cumberland Gap",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cumberland_Gap"
+      },
+      {
+        "label": "Wikipedia — Cumberland Gap National Historical Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cumberland_Gap_National_Historical_Park"
+      },
+      {
+        "label": "Wikipedia — Cumberland Gap Tunnel",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cumberland_Gap_Tunnel"
+      },
+      {
+        "label": "Wikipedia — Cumberland Gap, Tennessee",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cumberland_Gap,_Tennessee"
+      },
+      {
+        "label": "Wikipedia — Pineville, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pineville,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Harrogate, Tennessee",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Harrogate,_Tennessee"
+      },
+      {
+        "label": "Wikipedia — Pine Mountain State Resort Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pine_Mountain_State_Resort_Park"
+      },
+      {
+        "label": "Wikipedia — Bell County, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bell_County,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Wilderness Road",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wilderness_Road"
+      },
+      {
+        "label": "Wikimedia Commons — File:Pinnacle overlook.jpg",
+        "kind": "other",
+        "note": "Hero photograph, CC BY-SA 3.0.",
+        "url": "https://commons.wikimedia.org/wiki/File:Pinnacle_overlook.jpg"
       }
     ],
     "cypress-hills-sk": [
@@ -5075,6 +5481,442 @@
         "url": "https://prism.oregonstate.edu/"
       }
     ],
+    "madison-in": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=38.7583 lon=−85.3972 placeId=madison-in · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Madison, Indiana",
+        "kind": "usgs",
+        "note": "Madison (Ohio River) · Indiana · 38.7583,−85.3972",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 38.7583,−85.3972",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Indiana National Risk Index context for madison-in",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid estimate for the hilltop cell; not checked against a station.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "USDA 2023 Plant Hardiness Zone Map — Indiana state map",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/IN300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Indiana (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf"
+      },
+      {
+        "label": "NWS Louisville — Tornado Climatology of Jefferson County, Indiana",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/lmk/tornado_climatology_jeffersonin"
+      },
+      {
+        "label": "NWS Louisville — The Great Flood of 1937",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/lmk/flood_37"
+      },
+      {
+        "label": "USDA NRCS — Cincinnati series official description (seen as search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CINCINNATI.html"
+      },
+      {
+        "label": "USDA NRCS — Eden series official description (seen as search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//E/EDEN.html"
+      },
+      {
+        "label": "Wikipedia — Madison, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Madison,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Clifty Falls State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Clifty_Falls_State_Park"
+      },
+      {
+        "label": "Wikipedia — Madison Historic District",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Madison_Historic_District_(Madison,_Indiana)"
+      },
+      {
+        "label": "Wikipedia — Treaty of Grouseland",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Grouseland"
+      },
+      {
+        "label": "Wikipedia — Jefferson Proving Ground",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jefferson_Proving_Ground"
+      },
+      {
+        "label": "Wikipedia — Lanier Mansion",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lanier_Mansion"
+      },
+      {
+        "label": "Wikipedia — Milton–Madison Bridge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Milton%E2%80%93Madison_Bridge"
+      },
+      {
+        "label": "Wikipedia — Big Oaks National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Big_Oaks_National_Wildlife_Refuge"
+      },
+      {
+        "label": "Wikipedia — George DeBaptiste",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/George_DeBaptiste"
+      },
+      {
+        "label": "Wikipedia — Eleutherian College",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Eleutherian_College"
+      },
+      {
+        "label": "Wikipedia — Hanover, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hanover,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Hanover College",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hanover_College"
+      },
+      {
+        "label": "Wikipedia — Jefferson County, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jefferson_County,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Milton, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Milton,_Kentucky"
+      },
+      {
+        "label": "Wikimedia Commons — hero photograph file page",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:View_of_the_Ohio_River_from_Clifty_Inn,_Madison,_Indiana.JPG"
+      },
+      {
+        "label": "Historical Marker Database — Flood of 1937, Madison (seen as search result)",
+        "kind": "other",
+        "url": "https://www.hmdb.org/m.asp?m=181338"
+      },
+      {
+        "label": "WDRB — Flooding inundates parts of Madison, Indiana (April 2025; seen as search result)",
+        "kind": "other",
+        "url": "https://www.wdrb.com/news/flooding-inundates-parts-of-madison-indiana-cleanup-could-take-months/article_e458088f-971b-4f89-8676-d3752df1c084.html"
+      },
+      {
+        "label": "NWS Louisville flood statement, 20 February 2025, via Iowa Environmental Mesonet (seen as search result)",
+        "kind": "noaa",
+        "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202502201052-KLMK-WGUS83-FLSLMK"
+      },
+      {
+        "label": "Ohio River at Clifty Creek gauge impacts (seen as search result)",
+        "kind": "other",
+        "url": "https://www.weatherforyou.com/rivers-lakes/kent-in/clfi3"
+      },
+      {
+        "label": "INDOT — Slide correction to close State Road 7 at Hanging Rock Hill (seen as search result)",
+        "kind": "other",
+        "url": "https://content.govdelivery.com/accounts/INDOT/bulletins/351faa9"
+      },
+      {
+        "label": "WIKI 95.3 — State Road 56 temporarily closed east of Madison (seen as search result)",
+        "kind": "other",
+        "url": "https://www.953wiki.com/news/local-news/state-road-56-temporarily-closed-east-of-madison/"
+      },
+      {
+        "label": "WIKI 95.3 — Clifty Falls south entrance to close for slide repair (seen as search result)",
+        "kind": "other",
+        "url": "https://www.953wiki.com/news/local-news/clifty-falls-south-entrance-to-close-for-slide-repair"
+      },
+      {
+        "label": "U.S. Census Bureau QuickFacts — Madison city, Indiana (seen as search result)",
+        "kind": "other",
+        "url": "https://www.census.gov/quickfacts/fact/table/madisoncityindiana/INC110223"
+      },
+      {
+        "label": "Indiana Geological and Water Survey — Clifty Falls State Park guide (seen as search result)",
+        "kind": "other",
+        "url": "https://legacy.igws.indiana.edu/ReferenceDocs/StateParkGuide_CliftyFalls.pdf"
+      },
+      {
+        "label": "Indiana Historical Bureau — Madison Hill Incline and Cut marker (seen as search result)",
+        "kind": "other",
+        "url": "https://www.in.gov/history/state-historical-markers/find-a-marker/madison-hill-incline-and-cut"
+      },
+      {
+        "label": "Visit Madison — Madison Chautauqua Festival of Art (seen as search result)",
+        "kind": "other",
+        "url": "https://visitmadison.org/event/madison-chautauqua/"
+      },
+      {
+        "label": "Purdue — Facts for Fancy Fruit, issue 26-03 (seen as search result)",
+        "kind": "other",
+        "url": "https://fff.hort.purdue.edu/issue/26-03/"
+      },
+      {
+        "label": "Purdue — Indiana Vegetable Planting Calendar (seen as search result)",
+        "kind": "other",
+        "url": "https://www.purdue.edu/hla/sites/yardandgarden/extpub/indiana-vegetable-planting-calendar/"
+      }
+    ],
+    "mammoth-cave-ky": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=37.1372 lon=−85.9569 placeId=mammoth-cave-ky · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Cave City, Kentucky",
+        "kind": "usgs",
+        "note": "Mammoth Cave (karst plain) · Kentucky · 37.1372,−85.9569",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 37.1372,−85.9569",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Kentucky National Risk Index context for mammoth-cave-ky",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "NPS — Mammoth Cave: Weather (USCRN station, cave temperature, hazards)",
+        "kind": "other",
+        "url": "https://www.nps.gov/maca/planyourvisit/weather.htm"
+      },
+      {
+        "label": "NPS — Mammoth Cave: Native Americans",
+        "kind": "other",
+        "url": "https://www.nps.gov/maca/learn/historyculture/native-americans.htm"
+      },
+      {
+        "label": "NPS Geodiversity Atlas — Mammoth Cave National Park",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-mammoth-cave-national-park-kentucky.htm"
+      },
+      {
+        "label": "NPS — Mammoth Cave Railroad Bike and Hike Trail",
+        "kind": "other",
+        "url": "https://www.nps.gov/thingstodo/mammoth-cave-railroad-bike-and-hike-trail.htm"
+      },
+      {
+        "label": "NPS — Mammoth Cave: Cave Tours",
+        "kind": "other",
+        "url": "https://www.nps.gov/maca/planyourvisit/cave-tours.htm"
+      },
+      {
+        "label": "NPS — Mammoth Cave: Stargazing",
+        "kind": "other",
+        "url": "https://www.nps.gov/maca/planyourvisit/stargazing.htm"
+      },
+      {
+        "label": "NPS — Cedar Sink Trail",
+        "kind": "other",
+        "url": "https://www.nps.gov/thingstodo/cedar-sink-trail.htm"
+      },
+      {
+        "label": "NPS — Mammoth Cave: Waterways",
+        "kind": "other",
+        "url": "https://www.nps.gov/maca/learn/nature/waterways.htm"
+      },
+      {
+        "label": "NWS Louisville — Tornado climatology of Barren County",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/lmk/tornado_climatology_barren"
+      },
+      {
+        "label": "NWS Louisville — January 2009 ice and snow storm",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/lmk/jan_2009_ice_and_snow"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Kentucky (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Kentucky state map",
+        "kind": "usda",
+        "note": "Barren County is shaded 7a on the official state map image.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/KY300_HS.png"
+      },
+      {
+        "label": "USDA NRCS — Crider official series description",
+        "kind": "usda",
+        "note": "Read through search results; the host was not reachable directly.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CRIDER.html"
+      },
+      {
+        "label": "USDA NRCS — Baxter official series description",
+        "kind": "usda",
+        "note": "Read through search results.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//B/BAXTER.html"
+      },
+      {
+        "label": "USDA NRCS — Pembroke official series description",
+        "kind": "usda",
+        "note": "Read through search results.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PEMBROKE.html"
+      },
+      {
+        "label": "Kentucky Geological Survey — Barren County groundwater atlas: topography",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.uky.edu/KGS/water/library/gwatlas/Barren/Topography.htm"
+      },
+      {
+        "label": "Kentucky Geological Survey — Edmonson County groundwater atlas: topography",
+        "kind": "other",
+        "note": "Read through search results; source of the plain and escarpment elevations.",
+        "url": "https://www.uky.edu/KGS/water/library/gwatlas/Edmonson/Topography.htm"
+      },
+      {
+        "label": "Kentucky Geological Survey — Karst and sinkholes",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.uky.edu/KGS/karst/karst_sinkhole.php"
+      },
+      {
+        "label": "Kentucky Geological Survey — Report of Investigations 39 (cover-collapse costs)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://uknowledge.uky.edu/kgs_ri/39"
+      },
+      {
+        "label": "Barren River Area Development District — Karst and sinkhole hazard page",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://hazards.bradd.org/?p=94"
+      },
+      {
+        "label": "PreventionWeb — Multitemporal lidar study of cover-collapse sinkholes, Hart County",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.preventionweb.net/quick/102851"
+      },
+      {
+        "label": "University of Kentucky — HO-57, Growing Peaches in Kentucky",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ho57.pdf"
+      },
+      {
+        "label": "University of Kentucky Extension — Barren County program report",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://kers.ca.uky.edu/core/reports/Story/s/13232/2023"
+      },
+      {
+        "label": "University of Kentucky — 2026 winter damage update (fruit buds)",
+        "kind": "other",
+        "note": "Read through search results; samples from Lexington research farms.",
+        "url": "https://fruit.mgcafe.uky.edu/2026-winter-damage-update"
+      },
+      {
+        "label": "Wikipedia — Mammoth Cave National Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+      },
+      {
+        "label": "Wikipedia — Cave City, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Barren County, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Barren_County,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Glasgow, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Glasgow,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Horse Cave, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Horse_Cave,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Munfordville, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Munfordville,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Park City, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Park_City,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Brownsville, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Brownsville,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Pennyroyal Plateau",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pennyroyal_Plateau"
+      },
+      {
+        "label": "Wikipedia — Cold-air pool",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cold-air_pool"
+      },
+      {
+        "label": "Wikipedia — Crider (soil)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Crider_(soil)"
+      },
+      {
+        "label": "Wikipedia — Wigwam Motel",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wigwam_Motel"
+      },
+      {
+        "label": "Wikimedia Commons — Doyel Valley Overlook in Winter (NPS photo, public domain)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Doyel_Valley_Overlook_in_Winter_(2c65fe35-433b-4f46-a6a0-cbebe651fbf3).jpg"
+      },
+      {
+        "label": "City of Cave City — municipal site",
+        "kind": "other",
+        "url": "https://cavecity.ky.gov/"
+      },
+      {
+        "label": "U.S. Census Bureau QuickFacts — Barren County, Kentucky",
+        "kind": "other",
+        "url": "https://www.census.gov/quickfacts/fact/table/barrencountykentucky/PST045224"
+      }
+    ],
     "mammoth-lakes-ca": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -7549,6 +8391,248 @@
         "url": "https://www.inah.gob.mx/"
       }
     ],
+    "red-river-gorge-ky": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=37.7950 lon=−83.7042 placeId=red-river-gorge-ky · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Slade (unincorporated), Powell County, Kentucky",
+        "kind": "usgs",
+        "note": "Red River Gorge · Kentucky · 37.7950,−83.7042",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 37.7950,−83.7042",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Kentucky National Risk Index context for red-river-gorge-ky",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Wikipedia — Red River Gorge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Red_River_Gorge"
+      },
+      {
+        "label": "Wikipedia — Pottsville Escarpment",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pottsville_Escarpment"
+      },
+      {
+        "label": "Wikipedia — Slade, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Slade,_Kentucky"
+      },
+      {
+        "label": "Kentucky Geological Survey — Powell County topography (search excerpt)",
+        "kind": "academic",
+        "url": "https://www.uky.edu/KGS/water/library/gwatlas/Powell/Topography.htm"
+      },
+      {
+        "label": "USDA Forest Service — Chimney Top Overlook",
+        "kind": "usda",
+        "url": "https://www.fs.usda.gov/r08/danielboone/recreation/chimney-top-overlook"
+      },
+      {
+        "label": "USDA Forest Service — Rock Bridge Trail wildflower viewing area",
+        "kind": "usda",
+        "url": "https://www.fs.usda.gov/wildflowers/regions/southern/RockBridgeTrail/index.shtml"
+      },
+      {
+        "label": "USDA Forest Service — Tight Hollow Research Natural Area (search excerpt)",
+        "kind": "usda",
+        "url": "https://research.fs.usda.gov/srs/rnas/locations/tight-hollow"
+      },
+      {
+        "label": "National Wild and Scenic Rivers System — Red River, Kentucky",
+        "kind": "other",
+        "url": "https://www.fws.gov/rivers/river/red"
+      },
+      {
+        "label": "Kentucky Geological Survey — Natural Bridge and Red River Gorge field guide (search excerpt)",
+        "kind": "academic",
+        "url": "https://www.uky.edu/KGS/geoky/fieldtrip/2010%20Guidebook%20natural%20bridge%20guidebook.pdf"
+      },
+      {
+        "label": "Kentucky Geological Survey — Wolfe County topography (search excerpt)",
+        "kind": "academic",
+        "url": "https://www.uky.edu/KGS/water/library/gwatlas/Wolfe/Topography.htm"
+      },
+      {
+        "label": "Wikipedia — Stanton, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Stanton,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Clay City, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Clay_City,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Campton, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Campton,_Kentucky"
+      },
+      {
+        "label": "USDA NRCS official soil series description — Gilpin (search excerpt)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GILPIN.html"
+      },
+      {
+        "label": "USDA NRCS official soil series description — Shelocta (search excerpt)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//S/SHELOCTA.html"
+      },
+      {
+        "label": "University of Kentucky — Sweet Cherries crop profile (search excerpt)",
+        "kind": "academic",
+        "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/sweetcherry.pdf"
+      },
+      {
+        "label": "University of Kentucky Horticulture — home fruit growing (search excerpt)",
+        "kind": "academic",
+        "url": "https://horticulture.ca.uky.edu/growers/home/fruits"
+      },
+      {
+        "label": "University of Kentucky HO-57 — peaches (search excerpt)",
+        "kind": "academic",
+        "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ho57.pdf"
+      },
+      {
+        "label": "University of Kentucky HO-60 — Growing Highbush Blueberries (search excerpt)",
+        "kind": "academic",
+        "url": "https://publications.ca.uky.edu/files/ho60.pdf"
+      },
+      {
+        "label": "Forest Service update on the 2010 Auxier Ridge fire, as republished (search excerpt)",
+        "kind": "other",
+        "url": "https://hikinginthesmokys.blogspot.com/2010/11/update-on-red-river-gorge-wildfire.html"
+      },
+      {
+        "label": "Forest Service notice reopening Auxier Ridge, March 2011, as republished (search excerpt)",
+        "kind": "other",
+        "url": "https://hikinginthesmokys.blogspot.com/2011/03/auxier-ridge-in-red-river-gorge-reopens.html"
+      },
+      {
+        "label": "Lexington Herald-Leader via Yahoo News — Natural Bridge fire contained, April 2023 (search excerpt)",
+        "kind": "other",
+        "url": "https://news.yahoo.com/more-100-acre-fire-kentuckys-182217674.html"
+      },
+      {
+        "label": "Lexington Herald-Leader via Yahoo News — Natural Bridge fire arson finding (search excerpt)",
+        "kind": "other",
+        "url": "https://news.yahoo.com/wildfire-kentucky-natural-bridge-started-205325995.html"
+      },
+      {
+        "label": "NWS Jackson, KY — flooding of 26 February to 1 March 2021",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/jkl/022821_Flood"
+      },
+      {
+        "label": "LEX 18 — KY 77 near Red River Gorge closed for embankment repair (search excerpt)",
+        "kind": "other",
+        "url": "https://www.lex18.com/news/covering-kentucky/route-77-near-red-river-gorge-to-be-closed-more-than-a-month"
+      },
+      {
+        "label": "NWS Jackson, KY — severe weather of 16 May 2023",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/jkl/2023-05-16-eastern_kentucky-severe_weather"
+      },
+      {
+        "label": "USDA Forest Service — Red River Gorge, Daniel Boone National Forest",
+        "kind": "usda",
+        "url": "https://www.fs.usda.gov/r08/danielboone/recreation/red-river-gorge"
+      },
+      {
+        "label": "Wikipedia — Natural Bridge State Resort Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Natural_Bridge_State_Resort_Park"
+      },
+      {
+        "label": "Wikipedia — Nada Tunnel",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Nada_Tunnel"
+      },
+      {
+        "label": "U.S. Census Bureau QuickFacts — Powell County, Kentucky (search excerpt)",
+        "kind": "other",
+        "url": "https://census.gov/quickfacts/fact/table/powellcountykentucky/PST045223"
+      },
+      {
+        "label": "Wikipedia — Mountain Parkway",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mountain_Parkway"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Kentucky (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf"
+      },
+      {
+        "label": "USDA Forest Service — Suppression of Hemlock Woolly Adelgid on the Daniel Boone National Forest",
+        "kind": "usda",
+        "url": "https://www.fs.usda.gov/r08/danielboone/projects/archive/26551"
+      },
+      {
+        "label": "USDA Forest Service — Kentucky Forest Health Highlights 2008 (search excerpt)",
+        "kind": "usda",
+        "url": "https://fs.usda.gov/foresthealth/docs/fhh/KY_FHH_2008.pdf"
+      },
+      {
+        "label": "Kentucky Encyclopedia entry on Powell County, archived congressional page (search excerpt)",
+        "kind": "other",
+        "url": "https://webarchive.library.unt.edu/eot2008/20090812235200/http://chandler.house.gov/district/powell.shtml"
+      },
+      {
+        "label": "Wikipedia — Daniel Boone National Forest",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Boone_National_Forest"
+      },
+      {
+        "label": "Western Kentucky University — Living Archaeology Weekend: Gorge rockshelters (search excerpt)",
+        "kind": "academic",
+        "url": "https://people.wku.edu/darlene.applegate/Living_Arch_Weekend/educational_materials/LAW_Gorge_Rockshelters.pdf"
+      },
+      {
+        "label": "Wikipedia — Powell County, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Powell_County,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Wolfe County, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wolfe_County,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Clifty Wilderness",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Clifty_Wilderness"
+      },
+      {
+        "label": "Wikipedia — Sheltowee Trace Trail",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sheltowee_Trace_Trail"
+      },
+      {
+        "label": "Wikimedia Commons — hero photograph file page",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Red_River_Gorge_Scenic_Byway_-_Cliffs_of_the_Red_River_Gorge_-_NARA_-_7721198.jpg"
+      },
+      {
+        "label": "USDA Plant Hardiness Zone Map (2023)",
+        "kind": "usda",
+        "note": "Zone 6b not confirmed: the ZIP lookup could not be opened. Check before choosing plants.",
+        "url": "https://planthardiness.ars.usda.gov/"
+      }
+    ],
     "redfield-ny": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -8259,6 +9343,147 @@
         "label": "Niche — Sitka AK",
         "kind": "other",
         "url": "https://www.niche.com/places-to-live/sitka-and-borough-of-sitka-ak/"
+      }
+    ],
+    "south-bend-in": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=41.6764 lon=−86.2694 placeId=south-bend-in · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — South Bend, Indiana",
+        "kind": "usgs",
+        "note": "South Bend · Indiana · 41.6764,−86.2694",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 41.6764,−86.2694",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Indiana National Risk Index context for south-bend-in",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "NWS Northern Indiana — South Bend climate description",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/iwx/climatology_southbend_climate"
+      },
+      {
+        "label": "NWS Northern Indiana — January 7–9, 2011 lake effect snow event",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/iwx/20110108_les"
+      },
+      {
+        "label": "NWS Northern Indiana — Heavy rain and flooding, February 19–21, 2018",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/iwx/Flooding_February2018"
+      },
+      {
+        "label": "NWS Northern Indiana — spring frost climatology",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/iwx/springfrostinfo"
+      },
+      {
+        "label": "NWS Northern Indiana — fall frost climatology",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/iwx/fallfrostinfo"
+      },
+      {
+        "label": "NWS Technical Service Publication 16 — A winter weather climatology for northern and central Indiana",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/media/crh/publications/TSP/TSP-16.pdf"
+      },
+      {
+        "label": "Wikipedia — South Bend, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/South_Bend,_Indiana"
+      },
+      {
+        "label": "Wikipedia — St. Joseph River (Lake Michigan)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/St._Joseph_River_(Lake_Michigan)"
+      },
+      {
+        "label": "Wikipedia — Pokagon Band of Potawatomi Indians",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pokagon_Band_of_Potawatomi_Indians"
+      },
+      {
+        "label": "Wikipedia — Mishawaka, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mishawaka,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Granger, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Granger,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Notre Dame, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Notre_Dame,_Indiana"
+      },
+      {
+        "label": "Wikimedia Commons — File:Downtown South Bend.jpg",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Downtown_South_Bend.jpg"
+      },
+      {
+        "label": "USDA NRCS official soil series description — Tyner (read as a search excerpt)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TYNER.html"
+      },
+      {
+        "label": "USDA NRCS official soil series description — Crosier (read as a search excerpt)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CROSIER.html"
+      },
+      {
+        "label": "USDA NRCS official soil series description — Riddles (read as a search excerpt)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RIDDLES.html"
+      },
+      {
+        "label": "Plantmaps — South Bend hardiness zone listing (search excerpt; secondary to the 2023 USDA map)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/indiana/south-bend/climate-data"
+      },
+      {
+        "label": "LawnStarter — Planting zones of northern Indiana (search excerpt)",
+        "kind": "other",
+        "url": "https://www.lawnstarter.com/blog/indiana/planting-zones-northern-indiana/"
+      },
+      {
+        "label": "Purdue University — Indiana's Past & Future Climate, Indiana Climate Change Impacts Assessment (search excerpt)",
+        "kind": "academic",
+        "url": "https://ag.purdue.edu/indianaclimate/?p=1711"
+      },
+      {
+        "label": "Purdue University — The Future of Indiana's Water Resources (search excerpt)",
+        "kind": "academic",
+        "url": "https://ag.purdue.edu/indianaclimate/?p=1826"
+      },
+      {
+        "label": "Purdue University — Hoosiers' Health in a Changing Climate (search excerpt)",
+        "kind": "academic",
+        "url": "https://ag.purdue.edu/indianaclimate/hoosier-health-report/"
+      },
+      {
+        "label": "Hamlet et al., Climatic Change — Impacts of climate change on the state of Indiana (abstract, search excerpt)",
+        "kind": "academic",
+        "url": "https://link.springer.com/doi/10.1007/s10584-018-2309-9"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USW00014848",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       }
     ],
     "south-padre-tx": [

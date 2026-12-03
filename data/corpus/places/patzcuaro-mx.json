@@ -1,0 +1,351 @@
+{
+ "id": "patzcuaro-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "patzcuaro-mx",
+  "tier": "B",
+  "country": "Mexico",
+  "region": "Michoacán",
+  "municipality": "Pátzcuaro",
+  "name": "Pátzcuaro & the Meseta Tarasca",
+  "lat": 19.5133,
+  "lon": -101.6097,
+  "elevationM": 2140,
+  "reliefContext": "Highland lake basin at 2140 m surrounded by volcanic peaks of the Meseta Tarasca.",
+  "biome": "Pine-oak on volcanic substrate",
+  "koppen": "Cwb",
+  "archetypes": [
+   "eternal-spring-highland",
+   "lake-moderated",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "lake-effect"
+  ],
+  "summaryShort": "A sacred lake at 2140 m, surrounded by volcanoes and Purépecha villages — mild year-round highland climate.",
+  "summaryImmersive": "Pátzcuaro's climate is shaped by altitude and by the great lake at its center. Daytime highs hover in the low-to-mid 20s year-round; nights cool into the single digits in winter, low teens in summer. The wet season brings afternoon storms that build on the volcanic rim and roll across the lake. The Meseta Tarasca — the Purépecha highlands — remains one of the most culturally vibrant and climatically mild regions in Mexico.",
+  "whyDistinct": "Highland volcanic plateau + large lake moderation + orographic rainfall enhancement from surrounding peaks.",
+  "climate": {
+   "tempHighC": [
+    21.2,
+    22.7,
+    25.1,
+    26.2,
+    25.8,
+    23.7,
+    22.6,
+    22.8,
+    22.4,
+    22.1,
+    21.8,
+    21.2
+   ],
+   "tempLowC": [
+    3.7,
+    4.6,
+    6.7,
+    8.9,
+    10.4,
+    11.6,
+    11.1,
+    11,
+    11.2,
+    8.4,
+    5.6,
+    4.1
+   ],
+   "precipMm": [
+    10,
+    6,
+    6,
+    12,
+    48,
+    180,
+    220,
+    210,
+    196,
+    68,
+    16,
+    8
+   ],
+   "sunshinePct": [
+    66,
+    68,
+    70,
+    72,
+    68,
+    58,
+    62,
+    64,
+    60,
+    66,
+    68,
+    66
+   ],
+   "humidity": [
+    58,
+    55,
+    52,
+    55,
+    68,
+    82,
+    85,
+    84,
+    80,
+    68,
+    58,
+    55
+   ],
+   "annualPrecipMm": 980,
+   "frostFreeDays": 340,
+   "hardinessZone": "10a equiv."
+  },
+  "soil": {
+   "texture": "Andisol (volcanic ash)",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7
+   ],
+   "organicMatterPct": [
+    3,
+    6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 80,
+   "growsWell": [
+    "Avocado",
+    "Stone fruit",
+    "Corn",
+    "Beans",
+    "Wheat",
+    "Apples"
+   ],
+   "tricky": [
+    "Tropical-lowland crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Morelia (1920 m)",
+    "note": "Warmer in the afternoon; busier regional capital."
+   },
+   {
+    "label": "Uruapan (1630 m)",
+    "note": "Warmer, lower; avocado capital."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 74,
+   "microclimateUniqueness": 72,
+   "comfort": 84,
+   "resilience": 62,
+   "growability": 80,
+   "tradeoff": 36
+  },
+  "liveSignals": {
+   "costPressure": 30,
+   "accessFriction": 34,
+   "note": "A real regional town with groceries, clinics, schools, and Morelia backup; lake health, older housing, and tourist-season pressure are the practical checks.",
+   "sources": [
+    {
+     "label": "INEGI - Patzcuaro municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "Municipio de Patzcuaro - local services",
+     "url": "https://www.patzcuaro.gob.mx/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "cultural immersion",
+   "highland dreamers"
+  ],
+  "travelFit": [
+   "Día de Muertos",
+   "lake villages"
+  ],
+  "whoWouldLove": "Those drawn to Purépecha culture and highland water.",
+  "whoMightNot": "Heat-seekers.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Patzcuaro",
+    "role": "town",
+    "population": "~60,000",
+    "note": "The main highland-lake service anchor and cultural center."
+   },
+   {
+    "name": "Tzintzuntzan",
+    "role": "village",
+    "note": "Lake-edge Purépecha heritage settlement with a slightly warmer, lower feel."
+   },
+   {
+    "name": "Janitzio",
+    "role": "village",
+    "note": "Island settlement that makes the lake-climate relationship impossible to miss."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Lake Patzcuaro villages",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The best way to read the lived basin rather than just the town."
+   },
+   {
+    "label": "Day of the Dead lake traditions",
+    "kind": "seasonal",
+    "season": "late October and early November",
+    "note": "A cultural anchor tied to the lake landscape."
+   },
+   {
+    "label": "Volcanic highland markets",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Orchard, maize, and craft economies show the productive highland climate."
+   },
+   {
+    "label": "Estribo Grande viewpoint",
+    "kind": "vista",
+    "season": "dry season",
+    "note": "A quick view of the lake basin and surrounding volcanic rim."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Pátzcuaro feels like a cool, sacred highland that barely changes. At 2,140 m around its great lake, daytime highs sit in the low-to-mid 20s essentially all year, the Purépecha villages ringing the water, and the volcanic rim catching the afternoon storms of the wet season.",
+  "seasons": {
+   "winter": "Dry-season bright and crisp — afternoons near 21°C, mornings dropping into the single digits, and clear highland light over the lake.",
+   "spring": "The warmest, driest stretch — afternoons near 26°C, dusty and bright, the lake basin waiting for the rains to break the heat.",
+   "summer": "Mild and green under the wet season — afternoons in the low 20s, storms building on the volcanic rim and rolling across the lake, then clearing by evening.",
+   "autumn": "Rains tapering into golden light — mild afternoons near 22°C, the countryside lush, and Day of the Dead drawing the lake villages together."
+  },
+  "travelerFit": "Visitors come for the lake and Purépecha villages, the famous Day of the Dead vigils on Janitzio, and the cool highland pace.",
+  "residentFit": "It rewards culture-seekers and quiet-living highlanders who want mild, lake-tempered weather and a deeply rooted Indigenous landscape.",
+  "texture": "An easy, mild highland climate; the things to weigh are lake-watershed health, altitude, and the services of a small highland region rather than the weather."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Pátzcuaro station",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+   },
+   {
+    "label": "INECC — Mexico climate vulnerability context",
+    "kind": "inecc",
+    "url": "https://www.gob.mx/inecc"
+   },
+   {
+    "label": "INEGI digital map — Michoacán lake basin and relief",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/app/mapas/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is grounded in SMN/CONAGUA, INEGI lake-basin context, and strong lived settlement anchors; lake health, drainage, and neighborhood water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warming and some drying of the dry season.",
+   "outlook2100": "Lake level under pressure.",
+   "keyShifts": [
+    {
+     "variable": "Lake level",
+     "direction": "mixed"
+    },
+    {
+     "variable": "Summer intensity",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Lake is vulnerable; elevation protects humans."
+  },
+  "deepSections": [
+   {
+    "id": "patzcuaro-lake-basin",
+    "title": "High lake basin moderation",
+    "paragraphs": [
+     "Pátzcuaro's lake does not create a coastal climate, but it does soften local extremes and adds moisture to a high volcanic basin. Nights remain cool, afternoons stay mild, and wet-season storms often organize around the surrounding rim.",
+     "The lake also makes the climate legible to visitors: villages, reeds, fisheries, and fields all sit inside the same basin-scale moisture system."
+    ]
+   },
+   {
+    "id": "patzcuaro-volcanic-soils",
+    "title": "Volcanic soils and highland crops",
+    "paragraphs": [
+     "The Meseta Tarasca's volcanic soils support maize, beans, fruit trees, and avocado districts nearby. The climate is cool enough for temperate crops yet mild enough to avoid harsh winter shutdown.",
+     "That mix makes Pátzcuaro more agriculturally flexible than drier high-desert towns, while still avoiding the heat of lower Michoacán."
+    ]
+   },
+   {
+    "id": "patzcuaro-lake-risk",
+    "title": "Lake health is climate resilience",
+    "paragraphs": [
+     "The long-term risk is tied to water quality, lake level, and watershed management. Warming and land-use pressure can reduce the lake's buffering role even if air temperatures remain comfortable for people.",
+     "The lake has shrunk and silted up over recent decades, and the comfort of the basin depends on how its watershed is managed."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "A highland lake at about 2140 m sits inside the volcanic Meseta Tarasca, so lapse-rate coolness and water-body moderation work together. Daytime highs stay in the low-to-mid 20s °C; winter nights can fall to single digits. Afternoon wet-season storms nucleate on the rim and cross the water, then nights clear. Nearby Morelia is lower and more urban-warm; Uruapan drops further into avocado heat. The lake is the climate machine, not only the view.",
+  "immersive": "Pátzcuaro's climate is shaped by altitude and by the great lake at its center. At about 2140 m, daytime highs hover in the low-to-mid 20s °C year-round; nights cool into the single digits in winter, low teens in summer. The wet season brings afternoon storms that build on the volcanic rim and roll across the water, then nights clear enough for a sweater on the plaza. The Meseta Tarasca — the Purépecha highlands — remains one of the most culturally continuous and climatically mild regions in Mexico. The lake's falling level is the quieter climate story: less water means less moderation, and the shoreline towns feel that before any plaza does.",
+  "history": [
+   "In the 1530s a Spanish judge and lawyer named Vasco de Quiroga, who had read Thomas More's Utopia, came to the shores of Lake Pátzcuaro and tried to put More's ideal society into practice. The region had been devastated by the conquest, and Quiroga, who became the first bishop of Michoacán, gathered the scattered Purépecha people into communities called hospital-towns, where they shared work and property, cared for the sick and elderly, and learned skills. He gave each village around the lake a craft of its own: copper working in Santa Clara del Cobre, guitar making in Paracho, lacquerware in Uruapan, pottery and weaving elsewhere. Nearly five hundred years later, many of these villages still practise the crafts he assigned them, and the Purépecha still call him Tata Vasco, Father Vasco.",
+   "The lake basin was the heart of the Purépecha, or Tarascan, empire, one of the most powerful states in ancient Mexico. Its capital, Tzintzuntzan, the place of hummingbirds, stood on the eastern shore of the lake, and its rulers built great stepped platforms called yácatas. In the 1470s the Purépecha defeated an invading Aztec army, one of the worst defeats the Aztecs ever suffered, and their empire was never conquered by the Aztecs. But it fell quickly to the Spanish, and in 1530 the conquistador Nuño de Guzmán, notorious for his cruelty, had the last Purépecha king, Tangáxuan II, tortured and executed.",
+   "Pátzcuaro grew into a colonial town of whitewashed adobe houses with red-tiled roofs, built around two large plazas, and it kept much of that character. In 1817, during the war of independence, a local woman named Gertrudis Bocanegra, who had supported the rebels, was executed by firing squad in the main plaza. Today the town and the villages around the lake are famous for their crafts, their food and, above all, their Day of the Dead celebrations, when thousands of people gather on the island of Janitzio and along the shores to watch families keep candlelit vigils in the cemeteries through the night."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The Day of the Dead on Lake Pátzcuaro is one of the most famous in Mexico. On the night of 1 November, Purépecha families carry flowers, candles and food to the cemeteries and keep watch over the graves of their loved ones until dawn. The cemetery on the island of Janitzio, lit by thousands of candles, draws crowds of visitors, and the lake's fishermen paddle canoes holding their distinctive butterfly-shaped nets.",
+   "The fishermen of Lake Pátzcuaro once used large, delicate nets shaped like butterfly wings to catch the lake's famous white fish, pescado blanco. Pollution, overfishing and the introduction of other species have made the fish scarce, and the nets are now used mostly for demonstrations for tourists. The lake itself has shrunk and become polluted, and efforts are underway to restore it.",
+   "The Purépecha defeat of the Aztecs, in about 1478, came when the Aztec emperor Axayácatl invaded with a large army and was crushed near the Purépecha border. The two empires remained enemies until the Spanish conquest, and the Purépecha refused to help the Aztecs against Cortés. The Purépecha language, unrelated to any other language in Mexico, is still spoken by more than 100,000 people.",
+   "The Gertrudis Bocanegra Library in Pátzcuaro, housed in a former church, contains a huge mural painted by Juan O'Gorman in the early 1940s, depicting the history of the Purépecha and the region from ancient times to the Mexican Revolution. Bocanegra herself is a national heroine, and a statue of her stands in the plaza named after her."
+  ]
+ },
+ "hero": {
+  "file": "Sunset Pátzcuaro.jpg",
+  "alt": "Sunset over Lake Pátzcuaro and the island town of Janitzio, Michoacán"
+ }
+}

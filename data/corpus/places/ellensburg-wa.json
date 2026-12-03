@@ -1,0 +1,1494 @@
+{
+ "id": "ellensburg-wa",
+ "group": "usa-1",
+ "place": {
+  "id": "ellensburg-wa",
+  "tier": "A",
+  "country": "USA",
+  "region": "Washington",
+  "municipality": "Ellensburg",
+  "name": "Ellensburg (Kittitas Valley)",
+  "lat": 46.9965,
+  "lon": -120.5478,
+  "elevationM": 466,
+  "reliefContext": "Kittitas Valley, a broad basin just east of the Cascade Range on the Yakima River, at the edge of the Columbia Plateau.",
+  "biome": "Shrub-steppe",
+  "koppen": "Dsb",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "gap-wind-corridor",
+   "river-valley-moderation"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "gap-winds",
+   "river-moderation"
+  ],
+  "summaryShort": "A wind-swept rain-shadow valley east of the Cascades: about 270 mm of precipitation a year, hot dry summers, cold winters, and northwest gap winds strong in spring and summer.",
+  "summaryImmersive": "Ellensburg sits in the Kittitas Valley on the dry side of the Cascades, beside the Yakima River, whose headwaters are near Snoqualmie Pass. Only about 270 mm of precipitation falls in a year, more than half of it from November to February, and without irrigation the valley is shrub-steppe. The town is known for wind. When pressure is higher west of the mountains than east of them, air accelerates through a low gap in the Cascades and spreads over the valley, and on many summer days it gusts from the northwest. Wind turbines stand on the ridge tops east of town and the valley ships timothy hay abroad. Summer afternoons average about 28°C and winter nights about −4°C, with about 54 cm of snow in an average year at the town's station. Wildfire and its smoke are the main summer risks.",
+  "whyDistinct": "Rain shadow alone would make the Kittitas Valley an ordinary dry basin. What sets it apart is a low stretch of the Cascade crest to the west: Snoqualmie Pass summit is only 919 m, and the meteorologist Cliff Mass points to nearby Stampede Gap as the weakness the air uses. When pressure is much higher west of the Cascades than east of them, air accelerates through the gap and spreads out over the valley, gusting from the northwest on many summer days. Winter is different: the same commentary describes Ellensburg's winter winds as weak.",
+  "climate": {
+   "tempHighC": [
+    2.4,
+    7.1,
+    12.6,
+    17.8,
+    22.7,
+    26.9,
+    30.8,
+    30.3,
+    24.7,
+    16.2,
+    7.2,
+    2.2
+   ],
+   "tempLowC": [
+    -6.1,
+    -4.4,
+    -1.4,
+    1.6,
+    5.2,
+    8.7,
+    10.9,
+    10.1,
+    5.8,
+    1.4,
+    -2.6,
+    -5.9
+   ],
+   "precipMm": [
+    36,
+    22,
+    20,
+    18,
+    26,
+    20,
+    10,
+    10,
+    14,
+    22,
+    38,
+    42
+   ],
+   "snowCm": [
+    28,
+    12,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    28
+   ],
+   "humidity": [
+    82,
+    74,
+    62,
+    52,
+    50,
+    48,
+    38,
+    40,
+    48,
+    62,
+    78,
+    84
+   ],
+   "sunshinePct": [
+    28,
+    42,
+    58,
+    66,
+    70,
+    72,
+    84,
+    82,
+    72,
+    52,
+    30,
+    24
+   ],
+   "annualPrecipMm": 278,
+   "frostFreeDays": 150,
+   "hardinessZone": "6a"
+  },
+  "soil": {
+   "texture": "Silt loam over gravel",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    7.8
+   ],
+   "waterHolding": "moderate",
+   "notes": "NRCS describes the Kittitas series, on alluvial plains and flood plains, as deep, somewhat poorly drained silt loam formed in alluvium. The valley as a whole is deeply buried in river gravel left by the ancient Yakima River, so drainage is likely to vary from field to field more than a single rating suggests."
+  },
+  "growability": {
+   "score": 66,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Timothy hay",
+    "Cool-season crops",
+    "Hardy fruit"
+   ],
+   "tricky": [
+    "Heat-loving long-season crops"
+   ],
+   "orchard": "Timothy hay, not fruit, is the valley's signature crop. It is processed and shipped abroad; a 2011 newspaper report put the exported share at about 90%. Apples and cherries are grown in quantity further down the Yakima River, in the Yakima Valley.",
+   "homeGarden": "About 163 frost-free days, nights near 13°C even in July, under 20 mm of summer rain and frequent summer wind: gardens need irrigation and shelter, and they suit cool-season crops."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Grass and sagebrush are dry by midsummer. The 2012 Taylor Bridge Fire burned about 9500 ha and destroyed 61 homes east of Cle Elum; the 2014 Snag Canyon Fire burned six homes north of town."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Farms depend on Yakima basin irrigation. In 2025 junior water-right holders were reported to receive about 40% of their entitlements, and the Kittitas Reclamation District shut off on 13 August, about two months early."
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The grid shows about 10 days a year above 35°C, and the station record is 43°C (26 July 1928). Low humidity and nights near 13°C ease the heat."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving",
+    "note": "About 135 frost days a year on the grid; the station record low is −35°C, set on 12 December 1919."
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Late-summer wildfire smoke is a regional hazard, and large fires have burned within the county in 2012 and 2014. No local count of smoke days is given here."
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 54,
+   "microclimateUniqueness": 72,
+   "comfort": 64,
+   "resilience": 58,
+   "growability": 66,
+   "tradeoff": 44
+  },
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 54,
+   "note": "Central Washington University anchors a modest service base, but persistent gap winds and smoke-season inversions are daily quality-of-life variables. Kittitas Valley Healthcare covers acute care; Seattle-Tacoma remains the specialty-care and major-airport anchor.",
+   "sources": [
+    {
+     "label": "Kittitas Valley Healthcare",
+     "url": "https://www.kvhealthcare.org/"
+    },
+    {
+     "label": "City of Ellensburg — community profile",
+     "url": "https://www.ci.ellensburg.wa.us/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "remote workers",
+   "wind-tolerant outdoor people"
+  ],
+  "travelFit": [
+   "rodeo",
+   "central WA gateway"
+  ],
+  "whoWouldLove": "People who like big skies, dry air and distinct seasons, who do not mind wind, and who want a small university town with a working farm economy within reach of Seattle.",
+  "whoMightNot": "Anyone worn down by days of steady wind, people sensitive to late-summer wildfire smoke, and gardeners or cyclists who want sheltered, still, humid conditions.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Ellensburg",
+    "role": "hub",
+    "population": "18,666 (2020 census); about 21,000 estimated in 2024",
+    "note": "Kittitas County seat and home of Central Washington University, on the Yakima River near the junction of Interstates 90 and 82."
+   },
+   {
+    "name": "Kittitas",
+    "role": "town",
+    "population": "1,438 (2020 census)",
+    "note": "A farm town in the valley that grew up around a Milwaukee Road yard and depot; the depot was placed on the National Register of Historic Places in 1992."
+   },
+   {
+    "name": "Thorp",
+    "role": "village",
+    "population": "232 (2020 census)",
+    "note": "About 13 km northwest at the narrow west end of the valley, where Cascade forest gives way to ranches and fields of timothy hay and alfalfa."
+   },
+   {
+    "name": "Cle Elum",
+    "role": "waypoint",
+    "population": "2,157 (2020 census)",
+    "note": "About 40 km northwest by way of Thorp, at 582 m and cooler than areas to the east; listed as the next town up the valley rather than as part of the dry valley floor."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ellensburg Rodeo",
+    "kind": "seasonal",
+    "season": "Labor Day weekend",
+    "note": "Held since 1923 alongside the Kittitas County Fair, with more than 600 contestants; the town is at its busiest that weekend."
+   },
+   {
+    "label": "Yakima River Canyon",
+    "kind": "water",
+    "season": "spring to autumn",
+    "note": "State Route 821 follows the river through basalt ridges between Ellensburg and Yakima, a stretch used for drift-boat fly fishing. The water gap was designated a National Natural Landmark in 1980."
+   },
+   {
+    "label": "Wild Horse Wind Farm visitor centre",
+    "kind": "vista",
+    "season": "seasonal; check opening dates",
+    "note": "A 273 MW wind farm of 149 turbines on Whiskey Dick Mountain, about 27 km east of town, with a Renewable Energy Center that runs tours of a turbine and a solar array."
+   },
+   {
+    "label": "Historic downtown",
+    "kind": "historic",
+    "season": "year-round; farmers market Saturdays, May to October",
+    "note": "A fire on 4 July 1889 destroyed much of the downtown, including ten blocks, and the city rebuilt it rapidly in the months that followed."
+   },
+   {
+    "label": "Olmstead Place Historical State Park",
+    "kind": "historic",
+    "season": "best spring to autumn",
+    "note": "An 88 ha working pioneer farm preserved as a living farm museum, listed on the National Register of Historic Places in 1971."
+   },
+   {
+    "label": "Palouse to Cascades State Park Trail",
+    "kind": "trail",
+    "season": "spring to autumn; exposed to wind",
+    "note": "A long rail trail on the former Milwaukee Road. In this valley it passes Thorp, near the historic Thorp Mill, the Thorp tunnels and the old depot at Kittitas."
+   },
+   {
+    "label": "Ginkgo Petrified Forest State Park",
+    "kind": "nature",
+    "season": "spring and autumn; hot and exposed in summer",
+    "note": "At Vantage on the Columbia, east of the valley: more than 50 species of petrified wood, with interpretive loops of about 2.4 and 4 km through sagebrush hills."
+   },
+   {
+    "label": "University and town museums",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The Museum of Culture & Environment at Central Washington University, the Clymer Museum and Gallery, and the Kittitas County Historical Museum."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "wenatchee-wa",
+    "label": "Wenatchee (about 240 m lower, north along US 97)",
+    "note": "Similar precipitation, about 260 mm a year, but summer afternoons average about 2°C hotter and the frost-free season is about a month longer."
+   },
+   {
+    "placeId": "leavenworth-wa",
+    "label": "Leavenworth (more than twice as wet)",
+    "note": "About 650 mm of precipitation a year, well over twice Ellensburg's, and about half of it falls in winter. Summer afternoons average about the same as in Ellensburg."
+   },
+   {
+    "label": "Snoqualmie Pass (Cascade crest, about 450 m higher)",
+    "note": "At the 919 m summit, average precipitation is over 2500 mm a year and snowfall averages more than 10 m. The Yakima River, which irrigates the valley, has its headwaters at Keechelus Lake near the pass."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Ellensburg feels like wind made geography — a wide, dry basin where pressure differences across the Cascades turn rain-shadow summers into blustery ones, irrigated hay fields give way to shrub-steppe ridges, and wildfire is a late-summer worry.",
+  "seasons": {
+   "winter": "Cold — highs near 4°C, nights near −4°C, and about 40 days with snow on the ground in an average year on the grid. The strong gap winds are mostly a warm-season feature; winter winds are described as weak.",
+   "spring": "Windy brightening — average highs climb from about 12°C in March to about 21°C in May, the hay greens, and the gap winds pick up again from about March.",
+   "summer": "Hot, dry, windy — July highs near 30°C, only about 17 mm of rain all season, many days of gusty northwest wind, and a wildfire season in the surrounding grass and sagebrush.",
+   "autumn": "Cooling and frost — average highs fall from about 25°C in September to about 8°C in November, the rodeo and county fair open the season on Labor Day weekend, and rain returns."
+  },
+  "travelerFit": "Visitors come for Central Washington University events, the Labor Day rodeo, and a rain-shadow contrast to Seattle, which is about 170 km west over Snoqualmie Pass on Interstate 90.",
+  "residentFit": "It suits people who can live with gusty warm-season wind, a late-summer wildfire season and an irrigation-dependent farm economy, in a county seat with a state university.",
+  "texture": "Wind is the daily compromise, strong in spring and summer. Wildfire and its smoke in late summer, a short run of very hot days and farming that depends on irrigation water are the other things to weigh against the dry rain-shadow baseline."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 — daily 1 km grid, 1996–2025 means (atlas data sheet)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "Wikipedia — Ellensburg, Washington (geography, history, station climate record)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ellensburg,_Washington"
+   },
+   {
+    "label": "Wikipedia — Snoqualmie Pass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Snoqualmie_Pass"
+   },
+   {
+    "label": "Wikipedia — Stampede Pass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stampede_Pass"
+   },
+   {
+    "label": "Wikipedia — 2012 Washington wildfires (Taylor Bridge Fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2012_Washington_wildfires"
+   },
+   {
+    "label": "Wikipedia — 2014 Washington wildfires (Snag Canyon Fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2014_Washington_wildfires"
+   },
+   {
+    "label": "Wikipedia — Wild Horse Wind Farm",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wild_Horse_Wind_Farm"
+   },
+   {
+    "label": "Wikipedia — Umtanum Ridge Water Gap (Yakima River Canyon)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Umtanum_Ridge_Water_Gap"
+   },
+   {
+    "label": "Wikipedia — Yakima River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yakima_River"
+   },
+   {
+    "label": "Wikipedia — Yakima, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yakima,_Washington"
+   },
+   {
+    "label": "Wikipedia — Thorp, Washington (valley geology)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thorp,_Washington"
+   },
+   {
+    "label": "Wikipedia — Kittitas, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kittitas,_Washington"
+   },
+   {
+    "label": "Wikipedia — Cle Elum, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cle_Elum,_Washington"
+   },
+   {
+    "label": "Wikipedia — Kittitas County, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kittitas_County,_Washington"
+   },
+   {
+    "label": "Wikipedia — Kittitas people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kittitas_people"
+   },
+   {
+    "label": "Wikipedia — Great Ellensburg Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Ellensburg_Fire"
+   },
+   {
+    "label": "Wikipedia — Ellensburg Rodeo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ellensburg_Rodeo"
+   },
+   {
+    "label": "Wikipedia — Olmstead Place State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Olmstead_Place_State_Park"
+   },
+   {
+    "label": "Wikipedia — Palouse to Cascades State Park Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palouse_to_Cascades_State_Park_Trail"
+   },
+   {
+    "label": "Wikipedia — Ginkgo Petrified Forest State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ginkgo_Petrified_Forest_State_Park"
+   },
+   {
+    "label": "Wikipedia — Washoe (chimpanzee)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Washoe_(chimpanzee)"
+   },
+   {
+    "label": "Cliff Mass Weather Blog — Windy Ellensburg (2009; search snippet)",
+    "kind": "other",
+    "url": "https://cliffmass.blogspot.com/2009/06/windy-ellensburg.html"
+   },
+   {
+    "label": "Cliff Mass Weather Blog — Understanding Ellensburg's wind (2012; search snippet)",
+    "kind": "other",
+    "url": "https://cliffmass.blogspot.com/2012/05/understanding-ellensburgs-wind.html"
+   },
+   {
+    "label": "Cliff Mass Weather Blog — The subtleties of wind energy (2021; search snippet)",
+    "kind": "other",
+    "url": "https://cliffmass.blogspot.com/2021/05/the-subtleties-of-wind-energy-in.html"
+   },
+   {
+    "label": "Cliff Mass Weather Blog — Wind speed hot spots in eastern Washington (2023; search snippet)",
+    "kind": "other",
+    "url": "https://cliffmass.blogspot.com/2023/05/wind-speed-hot-spots-in-eastern.html"
+   },
+   {
+    "label": "NRCS — Kittitas official soil series description (search snippet)",
+    "kind": "other",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//K/KITTITAS.html"
+   },
+   {
+    "label": "Western Livestock Journal — early Yakima basin water shutoffs, 2025 (search snippet)",
+    "kind": "other",
+    "url": "https://www.wlj.net/water-shutoffs-happening-earlier-than-usual-for-some-yakima-basin-irrigators"
+   },
+   {
+    "label": "Spokesman-Review — Ecology restricts surface water, October 2025 (search snippet)",
+    "kind": "other",
+    "url": "https://www.spokesman.com/stories/2025/oct/02/this-is-unprecedented-ecology-restricts-surface-wa"
+   },
+   {
+    "label": "Washington Department of Ecology — statewide drought declared, April 2026 (search snippet)",
+    "kind": "other",
+    "url": "https://ecology.wa.gov/about-us/who-we-are/news/2026/april-8-statewide-drought-declared-due-to-dismal-snowpack"
+   },
+   {
+    "label": "Washington Department of Ecology — climate projections summary of the 2009 assessment (search snippet)",
+    "kind": "other",
+    "url": "https://apps.ecology.wa.gov/publications/publications/1201004e.pdf"
+   },
+   {
+    "label": "Spokesman-Review — Kittitas Valley hay a hit overseas, 2011 (search snippet)",
+    "kind": "other",
+    "url": "https://www.spokesman.com/stories/2011/sep/06/kittitas-valley-hay-a-hit-overseas"
+   },
+   {
+    "label": "Washington Legislature — House Bill 2757, Ellensburg Blue (search snippet)",
+    "kind": "other",
+    "url": "https://lawfilestestext.leg.wa.gov/BienniumTest/2019-20/Pdf/Bills/House%20Bills/2757.pdf"
+   },
+   {
+    "label": "Moon Travel Guides — Ellensburg Blue agates in Kittitas County (search snippet)",
+    "kind": "other",
+    "url": "https://moon.com/2014/07/rock-hunting-for-ellensburg-blue-agates-in-kittitas-county"
+   }
+  ],
+  "confidenceNotes": "Climate figures are 1996–2025 means from the Daymet 1 km grid and have not yet been validated against a station. Snowfall and record temperatures are quoted from the Ellensburg station record (1991–2020 normals) as published on Wikipedia. Wind speeds are not measured in this dataset; the wind account relies on Cliff Mass's published commentary, read as search snippets, and is descriptive, with no sourced time-of-day pattern. The 2025–2026 water-supply figures and the hay export share come from news reports read as search snippets. Populations are census figures. Soil values, risk levels and scores are editorial estimates, and the climate-change entries are directional judgments, not downscaled projections.",
+  "climateChange": {
+   "outlook2050": "Warmer summers, marginal precipitation change.",
+   "outlook2100": "Continued warming; potential shift in wind patterns.",
+   "keyShifts": [
+    {
+     "variable": "Heat waves",
+     "direction": "up"
+    },
+    {
+     "variable": "Chill hours",
+     "direction": "down"
+    },
+    {
+     "variable": "Snowpack-fed irrigation supply",
+     "direction": "down",
+     "note": "The Climate Impacts Group's 2009 Washington assessment projected April 1 snowpack statewide about 37–44% lower by the 2040s than the 1971–2000 average. No Yakima-specific projection was read for this entry."
+    },
+    {
+     "variable": "Fire weather",
+     "direction": "up",
+     "note": "Hotter, longer dry seasons act on grass and sage that already burn readily in wind (editorial inference, not a local projection)."
+    }
+   ],
+   "resilienceNote": "Yakima-basin irrigation dependency is the watch-item."
+  },
+  "deepSections": [
+   {
+    "id": "why-the-wind-blows",
+    "title": "Why the wind blows: the Cascade gaps",
+    "paragraphs": [
+     "The valley's wind has a specific cause. The meteorologist Cliff Mass traces it to a weakness in the Cascades west of the Kittitas Valley that he calls Stampede Gap, where the lowest ground is only about 900 m high. When pressure is much higher west of the mountains than east of them, air accelerates through the gap and spreads out over the valley. He describes northwest gusts of about 50–65 km/h on many summer days.",
+     "The pattern is seasonal. The same commentary describes very strong winds at Ellensburg in summer and weak winds in winter, and ties the increase around the start of March to the arrival of spring pressure patterns. Wind speed is not measured in this atlas's dataset, so the account here is descriptive, and no source read for this entry gives a reliable time of day for the strongest wind.",
+     "The wind is strong enough to build on. The Wild Horse Wind Farm, on the ridge tops of Whiskey Dick Mountain about 27 km east of town, has 149 turbines rated at 273 MW; they begin generating at about 14 km/h, reach full output at about 50 km/h and shut down at sustained winds of about 90 km/h. The site has a visitor centre that runs guided tours of a turbine and a solar array."
+    ]
+   },
+   {
+    "id": "dry-basin-borrowed-water",
+    "title": "A dry basin kept green by mountain water",
+    "paragraphs": [
+     "Ellensburg receives about 270 mm of precipitation a year, and very little of it in the growing season. July and August together average about 7 mm, the whole summer about 17 mm, and the longest dry spell in an average year lasts about 72 days. More than half the annual total falls from November to February, some of it as snow; the station's 1991–2020 normal is about 54 cm of snowfall a year.",
+     "The green fields come from the Cascades. The Yakima River's headwaters are at Keechelus Lake near Snoqualmie Pass, and after the Reclamation Act of 1902 the Bureau of Reclamation began building works to deliver water to farms; large-scale irrigation systems were introduced in Kittitas County in the 1930s. The valley is a major producer of timothy hay, which is processed and shipped abroad. A 2011 newspaper report put the exported share at about 90%.",
+     "That dependence is the valley's main climate exposure. In 2025 junior water-right holders, including the Kittitas Reclamation District, were reported to receive about 40% of their entitlements, and the district shut off water on 13 August, about two months early. In April 2026 the state declared drought again, the fourth year in a row for the Yakima basin."
+    ]
+   },
+   {
+    "id": "fire-in-grass-and-sage",
+    "title": "Fire and smoke in grass and sage",
+    "paragraphs": [
+     "By midsummer the hills around the valley are dry grass and sagebrush, and large fires have burned on both sides of town. The Taylor Bridge Fire started on 13 August 2012 east of Cle Elum, between Interstate 90 and US 97, and burned about 9500 ha and 61 homes before it was fully contained on 28 August. In 2014 the Snag Canyon Fire burned about 5100 ha and six homes north of Ellensburg.",
+     "Heat arrives in the same weeks. The grid shows about 10 days a year above 35°C, and the station's record is 43°C, set on 26 July 1928; nights are cooler, averaging about 13°C in July. No measured count of smoke days is available for this entry, so smoke is treated here as a regional late-summer hazard, not a quantified local one. That homes at the grassland edge carry more fire exposure than those among irrigated fields is an editorial judgment."
+    ]
+   },
+   {
+    "id": "basalt-ridges-and-gravel-basin",
+    "title": "Basalt ridges and a gravel-filled basin",
+    "paragraphs": [
+     "The valley is a fold in the Columbia River basalt. Manastash Ridge and Umtanum Ridge, to the south, are anticlines of the Yakima Fold Belt, and the Kittitas Valley is a syncline between Mission Ridge to the north and Manastash Ridge to the south. The basin holds nearly 1200 m of rock, sand and gravel, and the valley is deeply buried in river gravel deposited by the ancient Yakima River.",
+     "The Yakima River leaves the valley by cutting through those ridges. Its canyon between Ellensburg and Yakima, the Umtanum Ridge Water Gap, was designated a National Natural Landmark in 1980, and the old highway, State Route 821, still runs close to the river through it. Ellensburg itself sits at the edge of the Columbia Plateau, just east of the Cascade Range, near the junction of Interstates 90 and 82."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Kittitas Valley sits downwind of a low gap in the Cascades: when pressure is much higher west of the mountains than east of them, air accelerates through the gap and spreads over the valley. That flow blows across an otherwise ordinary rain-shadow basin. Summers are hot and dry, with about 17 mm of rain all season; winters are cold, with a modest station snowfall normal of about 54 cm. Rain-shadow dryness and the gap wind are the two things that define the climate, and the surrounding grass and sagebrush burn readily.",
+  "immersive": "Ellensburg sits downwind of a gap in the Cascades: pressure differences between western Washington and the dry interior send air through it and out over the Kittitas Valley, gusting from the northwest on many summer days. Summers are hot and dry and winters are cold. The wind is the signature, strong in summer and weak in winter. Grass and sagebrush on the hills burn readily; the 2012 Taylor Bridge Fire destroyed 61 homes. Irrigation greened the valley floor, and wind turbines now stand on the ridge tops to the east.",
+  "seasons": {
+   "winter": "Cold — afternoons a few degrees above freezing and nights near −5°C. Snow comes in modest helpings, about 54 cm in an average year at the station, and the gap winds that define the warm season are weak.",
+   "summer": "Hot, dry, and windy — afternoons near 28°C, nights cooling to around 12°C, and almost no rain from July to September. Northwest wind through the Cascade gap gusts on many days; the station record is 43°C."
+  },
+  "contrasts": [
+   {
+    "label": "Snoqualmie Pass (Cascade crest)",
+    "note": "At the 919 m summit, snowfall averages more than 10 m a year and precipitation is over 2500 mm, about nine times the Kittitas Valley's."
+   },
+   {
+    "label": "Yakima (south, through the Yakima River Canyon)",
+    "note": "Lower, at 368 m, and also in the Cascade rain shadow. Its station snowfall normal, about 55 cm a year, is much the same as Ellensburg's."
+   }
+  ],
+  "history": [
+   "Ellensburg began with a small trading post called Robber's Roost, the first business in the valley, which John Alden Shoudy bought from A.J. Splawn in 1871. Shoudy platted a town and named it for his wife, Mary Ellen; the final h of Ellensburgh was dropped in 1894. The valley is part of the traditional territory of the Kittitas, or Pshwánapam, a Sahaptin people closely related to the Yakama. White settlers arrived from the late 1850s, and the native inhabitants were displaced and eventually forced onto the Yakama Indian Reservation.",
+   "In 1889 Ellensburg was growing fast. The Northern Pacific Railway had arrived, and the city launched a bid to become the capital of the new state of Washington. Then, on the Fourth of July, a fire that began in a grocery store destroyed much of the downtown. The campaign stalled, and in the referendums that followed Washington voters chose Olympia. The downtown was rebuilt rapidly, and the state legislature picked Ellensburg for the State Normal School, established in 1891, which grew into Central Washington University.",
+   "Two things have defined Ellensburg since. One is the rodeo, held every Labor Day weekend since 1923 alongside the county fair. The other is wind: the valley lies downwind of a gap in the Cascades, and wind turbines now stand on the ridge tops east of town. In 2012 the Taylor Bridge Fire destroyed 61 homes east of Cle Elum. And from 1980 until her death in 2007, the university was home to Washoe, the first non-human to learn to communicate using signs adapted from American Sign Language."
+  ],
+  "deepTitle": "Wind, hay, and rodeo",
+  "deep": [
+   "The 1889 fire began at about 10:30 on the night of 4 July in a grocery store and burned until about 3:30 the next morning. Strong northeast winds kept the fire department from stopping it. It destroyed over 200 homes and buildings, including ten blocks in the heart of a city of 4,000. The Lynch block, built in 1888, survived and is still standing, and the downtown was rebuilt rapidly in the following months.",
+   "Washoe was moved to Central Washington University in 1980. She had been in the care of the researchers Roger and Deborah Fouts since her time at the University of Oklahoma, and she learned about 350 signs of American Sign Language and taught some to her adopted son, Loulis. Her death at 42 was announced on 30 October 2007 by the Chimpanzee and Human Communication Institute on the campus.",
+   "The valley's other curiosity is a stone. Ellensburg Blue is a rare blue agate reported to occur only in Kittitas County, and it is the Washington state gem. Its discovery is credited to 1905.",
+   "Irrigation turned much of the valley floor into farmland, and its timothy hay is processed and shipped abroad. The same dry summers leave the grass and sagebrush around the valley ready to burn, as the fires of 2012 and 2014 showed."
+  ]
+ },
+ "hero": {
+  "file": "2008-1019-01-Ellensburg01.jpg",
+  "alt": "The 1890 Davidson Building on a street corner in historic downtown Ellensburg, Washington"
+ },
+ "verification": {
+  "checkedOn": "2026-12-02",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "about 270 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 268.1 (data sheet)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "more than half of it from November to February",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Nov 35.9, Dec 51.4, Jan 40.9, Feb 27.6 = 155.8 of 268.1 annual",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons average about 28°C and winter nights about −4°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 28.4; winter meanLowC -4.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "about 54 cm of snow in an average year at the town's station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellensburg,_Washington",
+    "quote": "Average snowfall inches (cm) 6.9 (18) 2.6 (6.6) 0.7 (1.8) ... 3.4 (8.6) 7.5 (19) 21.1 (54)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "the valley ships timothy hay abroad",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellensburg,_Washington",
+    "quote": "The valley is a major producer of timothy hay, which is processed and shipped internationally.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "just east of the Cascade Range on the Yakima River, at the edge of the Columbia Plateau",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellensburg,_Washington",
+    "quote": "Ellensburg lies in the Kittitas Valley east of the Cascade Mountains and at the edge of the Columbia Plateau. The Yakima River runs through the area",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Snoqualmie Pass summit is only 919 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Snoqualmie_Pass",
+    "quote": "The pass summit is at an elevation of 3,015 feet (919 m), on the county line between Kittitas County and King County.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Cliff Mass points to nearby Stampede Gap as the weakness the air uses; air accelerates through the gap and spreads out over the valley, gusting from the northwest on many summer days",
+    "verdict": "supported",
+    "sourceUrl": "https://cliffmass.blogspot.com/2009/06/windy-ellensburg.html",
+    "quote": "a weakness in the Cascades (called Stampede Gap). Air accelerates through the gap and spreads out over the Kittitas Valley",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Stampede Gap is near Snoqualmie Pass",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stampede_Pass",
+    "quote": "It is approximately twelve miles (20 km) south-southeast of Snoqualmie Pass, the gap for Interstate 90",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Ellensburg's winter winds are weak",
+    "verdict": "supported",
+    "sourceUrl": "https://cliffmass.blogspot.com/2021/05/the-subtleties-of-wind-energy-in.html",
+    "quote": "very strong winds during the summer, but weak winds during the winter",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Kittitas series: deep, somewhat poorly drained silt loam formed in alluvium on alluvial plains and flood plains",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs//K/KITTITAS.html",
+    "quote": "deep soils with somewhat poor drainage that formed in alluvium. Kittitas soils are on alluvial plains or flood plains ... silt loam",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "valley deeply buried in river gravel left by the ancient Yakima River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thorp,_Washington",
+    "quote": "the Kittitas Valley which is deeply buried in river gravel deposited by the ancient Yakima River",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "a 2011 newspaper report put the exported share at about 90%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.spokesman.com/stories/2011/sep/06/kittitas-valley-hay-a-hit-overseas",
+    "quote": "90 percent of the timothy grown in the valley will never be eaten by an American horse or cow",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apples and cherries are grown in quantity in the Yakima Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yakima_River",
+    "quote": "A significant portion of Washington apples and cherries are grown in the valley",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 163 frost-free days, nights near 13°C in July, under 20 mm of summer rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 163; July lowC 13.4; summer precipMm 17.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2012 Taylor Bridge Fire burned about 9500 ha and destroyed 61 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2012_Washington_wildfires",
+    "quote": "started on August 13 east of Cle Elum ... fully contained on August 28 after burning 23,500 acres ... and destroying 61 homes",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2014 Snag Canyon Fire burned six homes north of town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2014_Washington_wildfires",
+    "quote": "Snag Canyon fire – 12,667 acres. Located north of Ellensburg in Kittitas County, the Snag Canyon fire burned six homes.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "In 2025 junior water-right holders received about 40% of their entitlements",
+    "verdict": "supported",
+    "sourceUrl": "https://www.spokesman.com/stories/2025/oct/02/this-is-unprecedented-ecology-restricts-surface-wa",
+    "quote": "Kittitas Reclamation District and the Roza Irrigation District already shut off water ... after seeing only 40% of their allotment for the water year",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Kittitas Reclamation District shut off on 13 August, about two months early",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wlj.net/water-shutoffs-happening-earlier-than-usual-for-some-yakima-basin-irrigators",
+    "quote": "The Kittitas Reclamation District shut off on Aug. 13, about two months early, because of the lack of water.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "about 10 days a year above 35°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 10.1 (data sheet annual)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "station record is 43°C (26 July 1928)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellensburg,_Washington",
+    "quote": "The hottest temperature recorded in Ellensburg was 110 °F (43.3 °C) on July 26, 1928",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "About 135 frost days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 135.1 (data sheet annual)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "record low −35°C on 12 December 1919",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellensburg,_Washington",
+    "quote": "the coldest temperature recorded was −31 °F (−35.0 °C) on December 12, 1919",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "18,666 (2020 census); about 21,000 estimated in 2024; county seat; near junction of I-90 and I-82",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellensburg,_Washington",
+    "quote": "near the junction of Interstate 90 and Interstate 82. The population was 18,666 at the 2020 census, and was estimated to be 20,996 in 2024.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Kittitas 1,438 (2020 census); Milwaukee Road depot on the National Register in 1992",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kittitas,_Washington",
+    "quote": "The population was 1,438 at the 2020 census ... placed on the National Register of Historic Places in 1992.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Thorp 232 (2020); about 13 km northwest at the narrow west end of the valley; timothy hay and alfalfa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thorp,_Washington",
+    "quote": "8 miles (13 km) northwest of Ellensburg, and 17 miles (27 km) southeast of Cle Elum. It is located at the narrow west end of the Kittitas Valley",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Cle Elum 2,157 (2020 census), at 582 m, cooler than areas to the east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cle_Elum,_Washington",
+    "quote": "The population was 2,157 at the 2020 census ... The elevation is 1,909 ft (582 m) and temperatures are cooler than areas to the east.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Rodeo held since 1923 alongside the Kittitas County Fair, more than 600 contestants",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellensburg_Rodeo",
+    "quote": "opens every Labor Day weekend along with the Kittitas County Fair ... Started in 1923 ... with over 600 contestants",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "SR 821 through the canyon between Ellensburg and Yakima; drift-boat fly fishing; National Natural Landmark 1980",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Umtanum_Ridge_Water_Gap",
+    "quote": "The Umtanum Ridge Water Gap was designated a National Natural Landmark in 1980.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "273 MW, 149 turbines on Whiskey Dick Mountain about 27 km east; Renewable Energy Center tours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wild_Horse_Wind_Farm",
+    "quote": "a 273-megawatt wind farm ... one hundred twenty seven 1.8-megawatt Vestas V80 turbines and twenty two 2.0-megawatt ... 17 miles (27 km) east of Ellensburg",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Fire on 4 July 1889 destroyed much of the downtown, including ten blocks; rebuilt rapidly",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Ellensburg_Fire",
+    "quote": "destroyed over 200 homes and buildings, including 10 blocks in the heart of the city ... The city rebuilt the downtown area rapidly",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].season",
+    "claim": "farmers market Saturdays, May to October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellensburg,_Washington",
+    "quote": "The Ellensburg Farmers Market is held every Saturday from May to October in downtown Ellensburg.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "88 ha working pioneer farm, living farm museum, National Register 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olmstead_Place_State_Park",
+    "quote": "a 217-acre (88 ha) Washington state park that preserves a working pioneer farm ... added to the National Register of Historic Places in 1971",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "Rail trail passes Thorp, the Thorp tunnels and the Milwaukee Road depot at Kittitas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palouse_to_Cascades_State_Park_Trail",
+    "quote": "In Kittitas, the trail passes The Milwaukee Road depot ... tunnels #46 and #47 are known as the Thorp Tunnels.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "claim": "Ginkgo at Vantage: more than 50 species; loops of about 2.4 and 4 km through sagebrush hills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ginkgo_Petrified_Forest_State_Park",
+    "quote": "Over 50 species are found petrified at the site ... a 1.5-mile loop through sagebrush-covered hills and a longer 2.5-mile loop",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "claim": "Museum of Culture & Environment, Clymer Museum and Gallery, Kittitas County Historical Museum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellensburg,_Washington",
+    "quote": "Kittitas County Historical Museum ... Clymer Museum and Gallery ... Museum of Culture & Environment, Central Washington University",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Wenatchee about 240 m lower; about 260 mm a year; summer afternoons about 2°C hotter; frost-free season about a month longer",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wenatchee-wa: authoredM 230, annual precipMm 262.7, summer meanHighC 30.7, frostFreeDays 196 (Ellensburg 466 m, 28.4, 163)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0].label",
+    "claim": "north along US 97",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellensburg,_Washington",
+    "quote": "U.S. Route 97 travels north–south from Yakima to the Wenatchee Valley",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Leavenworth about 650 mm a year, about half in winter; summer afternoons about the same",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "leavenworth-wa: annual precipMm 652.7; winter precipMm 320.3; summer meanHighC 28.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Snoqualmie Pass precipitation over 2500 mm a year and snowfall more than 10 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Snoqualmie_Pass",
+    "quote": "The average annual precipitation is over 100 inches; snowfall averages over 400 inches.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Yakima River headwaters at Keechelus Lake near the pass",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yakima_River",
+    "quote": "The headwaters are located in the Cascade Range ... at Keechelus Dam on Keechelus Lake near Snoqualmie Pass",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "highs near 4°C, nights near −4°C, about 40 days with snow on the ground",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 3.8, meanLowC -4.3; snowpackDays 39.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "average highs climb from about 12°C in March to about 21°C in May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC Mar 11.6, Apr 16, May 21.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "gap winds pick up again from about March",
+    "verdict": "supported",
+    "sourceUrl": "https://cliffmass.blogspot.com/2012/05/understanding-ellensburgs-wind.html",
+    "quote": "the increase around March 1 and the beginning of the spring pressure patterns",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "July highs near 30°C, about 17 mm of rain all season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 30.4; summer precipMm 17.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "average highs fall from about 25°C in September to about 8°C in November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC Sep 24.6, Oct 16.3, Nov 7.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "Seattle about 170 km west over Snoqualmie Pass on Interstate 90",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thorp,_Washington",
+    "quote": "The town of Thorp is 100 miles (160 km) east of Seattle, 8 miles (13 km) northwest of Ellensburg",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "lowest ground in the gap only about 900 m",
+    "verdict": "supported",
+    "sourceUrl": "https://cliffmass.blogspot.com/2023/05/wind-speed-hot-spots-in-eastern.html",
+    "quote": "gap's lowest elevations as around 3000 ft; the lowest route across (roughly 3000ft) north of the Columbia Gorge",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "northwest gusts of about 50–65 km/h on many summer days",
+    "verdict": "supported",
+    "sourceUrl": "https://cliffmass.blogspot.com/2009/06/windy-ellensburg.html",
+    "quote": "northwest winds on many summer days gusting to 30-40 mph",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "turbines begin generating at about 14 km/h, full output at about 50 km/h, shut down at about 90 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wild_Horse_Wind_Farm",
+    "quote": "begin producing electricity with wind speeds as low as 9 mph (14 km/h) and reach full production at 31 mph (50 km/h). They shut down at sustained wind speeds of 56 mph (90 km/h)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "July and August together about 7 mm, summer about 17 mm, longest dry spell about 72 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Jul 3.9, Aug 3.4; summer 17.3; longestDrySpellDays 71.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "after the Reclamation Act of 1902 the Bureau of Reclamation began building works to deliver water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yakima_River",
+    "quote": "With the Reclamation Act of 1902 the United States Bureau of Reclamation began building infrastructure to deliver water for Yakima Valley farmers.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "large-scale irrigation systems were introduced in Kittitas County in the 1930s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kittitas_County,_Washington",
+    "quote": "the introduction of railways into the area and the large-scale irrigation systems introduced in the 1930s",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "April 2026 drought declaration, the fourth year in a row for the Yakima basin",
+    "verdict": "supported",
+    "sourceUrl": "https://ecology.wa.gov/about-us/who-we-are/news/2026/april-8-statewide-drought-declared-due-to-dismal-snowpack",
+    "quote": "This is the fourth year in a row that part or all of Washington will be under a drought declaration",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Taylor Bridge Fire started 13 August 2012 east of Cle Elum between I-90 and US 97; contained 28 August",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2012_Washington_wildfires",
+    "quote": "started on August 13 east of Cle Elum between Interstate 90 and U.S. Route 97 in Kittitas County. The fire was fully contained on August 28",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Snag Canyon Fire burned about 5100 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2014_Washington_wildfires",
+    "quote": "Snag Canyon fire – 12,667 acres (20 sq mi; 51 km 2)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "Manastash and Umtanum ridges are anticlines of the Yakima Fold Belt in Columbia River basalt",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Umtanum_Ridge_Water_Gap",
+    "quote": "through anticlines named \"Manastash Ridge\" and \"Umtanum Ridge\". These anticlines are part of the Yakima Fold Belt",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "syncline between Mission Ridge and Manastash Ridge; basin holds nearly 1200 m of rock, sand and gravel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thorp,_Washington",
+    "quote": "This valley is a syncline ... between Mission Ridge to the north and Manastash Ridge to the south ... holds nearly 4,000 feet of rock, sand, and gravel",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "claim": "April 1 snowpack statewide about 37–44% lower by the 2040s than 1971–2000",
+    "verdict": "supported",
+    "sourceUrl": "https://apps.ecology.wa.gov/publications/publications/1201004e.pdf",
+    "quote": "April 1 snow water equivalent (SWE) is projected to decrease by ... 37-44% by the 2040s",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.seasons.summer",
+    "claim": "afternoons near 28°C, nights around 12°C, almost no rain July to September",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 28.4, meanLowC 12.1; precipMm Jul 3.9, Aug 3.4, Sep 8.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.seasons.winter",
+    "claim": "nights near −5°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly lowC Dec -4.6, Jan -4.6; winter meanLowC -4.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "claim": "Yakima at 368 m; station snowfall normal about 55 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yakima,_Washington",
+    "quote": "Elevation 1,207 ft (368 m) ... Annual average snowfall is 21.6 in (55 cm)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Robber's Roost, first business in the valley, bought by John Alden Shoudy from A.J. Splawn in 1871; town named for his wife Mary Ellen; h dropped in 1894",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellensburg,_Washington",
+    "quote": "John Alden Shoudy arrived in the Kittitas Valley in 1871 and purchased a small trading post from Andrew Jackson \"A.J.\" Splawn, called \"Robber's Roost\"",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Kittitas (Pshwánapam), a Sahaptin people closely related to the Yakama, with traditional territory in the Kittitas Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kittitas_people",
+    "quote": "The Kittitas (Sahaptin: Pshwánapam ...) are a Sahaptin tribe closely related to the Yakama ... chiefly in the Kittitas Valley",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "settlers from the late 1850s; native inhabitants displaced and eventually forced onto the Yakama Indian Reservation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kittitas_County,_Washington",
+    "quote": "White settlers began pouring into the Kittitas Valley in the late 1850s. Their arrival forced the dislocation and displacement of the native inhabitants",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1889 capital bid; 4 July fire destroyed much of downtown; voters chose Olympia; State Normal School, established 1891, now CWU",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellensburg,_Washington",
+    "quote": "On July 4 that year, however, a major fire destroyed much of the downtown area and stalled the campaign ... Washington voters chose Olympia.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Washoe at the university from 1980 until her death in 2007; first non-human to learn to communicate using signs adapted from ASL",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Washoe_(chimpanzee)",
+    "quote": "the first non-human to learn to communicate using signs adapted from American Sign Language ... Washoe was moved to Central Washington University in 1980.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Fire from about 10:30 pm to 3:30 am, began in a grocery store, strong northeast winds, over 200 homes and buildings, Lynch block survived",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Ellensburg_Fire",
+    "quote": "The fire lasted from 10:30 P.M. to 3:30 A.M. the next morning, and destroyed over 200 homes and buildings ... strong northeast winds",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Washoe learned about 350 signs and taught some to her adopted son Loulis; Roger and Deborah Fouts; death at 42 announced 30 October 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Washoe_(chimpanzee)",
+    "quote": "Washoe learned approximately 350 signs of ASL, also teaching her adopted son Loulis some signs.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Ellensburg Blue: rare blue agate reported only in Kittitas County; the state gem",
+    "verdict": "supported",
+    "sourceUrl": "https://lawfilestestext.leg.wa.gov/BienniumTest/2019-20/Pdf/Bills/House%20Bills/2757.pdf",
+    "quote": "known for its rarity and color, which ranges from a light sky-blue to an almost royal-blue",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "discovery credited to 1905",
+    "verdict": "supported",
+    "sourceUrl": "https://moon.com/2014/07/rock-hunting-for-ellensburg-blue-agates-in-kittitas-county",
+    "quote": "The discovery is credited to 1905 and the first mayor of Ellensburg, Austin Miers.",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "A wind-swept rain-shadow valley east of the Cascades: about 270 mm of precipitation a year, hot dry summers, cold winters, and northwest gap winds strongest in spring and summer.",
+    "now": "A wind-swept rain-shadow valley east of the Cascades: about 270 mm of precipitation a year, hot dry summers, cold winters, and northwest gap winds strong in spring and summer.",
+    "why": "'Strongest in spring and summer' softened to what the commentary states (strong in summer, picking up in spring, weak in winter)."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Ellensburg sits in the Kittitas Valley on the dry side of the Cascades, where the Yakima River comes down from Snoqualmie Pass. Only about 270 mm of precipitation falls in a year, most of it in winter, and the unirrigated hills are sagebrush. The town is known for wind. Cool marine air west of the mountains pushes through the pass toward the hot interior, and in spring and summer it blows from the northwest for days at a time. Wind turbines line the ridges and the valley exports timothy hay. Summer afternoons average about 28°C and winter nights about −4°C, with about 55 cm of snow in an average year at the town's station. Wildfire smoke is the main summer risk.",
+    "now": "Ellensburg sits in the Kittitas Valley on the dry side of the Cascades, beside the Yakima River, whose headwaters are near Snoqualmie Pass. Only about 270 mm of precipitation falls in a year, more than half of it from November to February, and without irrigation the valley is shrub-steppe. The town is known for wind. When pressure is higher west of the mountains than east of them, air accelerates through a low gap in the Cascades and spreads over the valley, and on many summer days it gusts from the northwest. Wind turbines stand on the ridge tops east of town and the valley ships timothy hay abroad. Summer afternoons average about 28°C and winter nights about −4°C, with about 54 cm of snow in an average year at the town's station. Wildfire and its smoke are the main summer risks.",
+    "why": "'Most of it in winter' was wrong (winter is 45% on the data sheet; Nov–Feb is 58%); 'for days at a time' and the marine-air wording had no source; snowfall normal is 21.1 in = 54 cm."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Rain shadow alone would make the Kittitas Valley an ordinary dry basin. What sets it apart is the low stretch of Cascade crest to the west, around Snoqualmie Pass at about 920 m. When cool marine air builds higher pressure over western Washington and the interior heats up, air accelerates through those gaps and fans out across the valley, most strongly on spring and summer afternoons. Winter is different: the pressure pattern relaxes, and cold air and low cloud often sit still in the basin.",
+    "now": "Rain shadow alone would make the Kittitas Valley an ordinary dry basin. What sets it apart is a low stretch of the Cascade crest to the west: Snoqualmie Pass summit is only 919 m, and the meteorologist Cliff Mass points to nearby Stampede Gap as the weakness the air uses. When pressure is much higher west of the Cascades than east of them, air accelerates through the gap and spreads out over the valley, gusting from the northwest on many summer days. Winter is different: the same commentary describes Ellensburg's winter winds as weak.",
+    "why": "Mass names Stampede Gap, not Snoqualmie Pass, as the gap; afternoon timing and the winter 'cold air and low cloud sit still' claim had no source."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "Kittitas Valley, a broad basin on the east slope of the Cascades at the Yakima River's entry from Snoqualmie Pass.",
+    "now": "Kittitas Valley, a broad basin just east of the Cascade Range on the Yakima River, at the edge of the Columbia Plateau.",
+    "why": "'Yakima River's entry from Snoqualmie Pass' was loose; reworded to what the Ellensburg article states."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "NRCS describes the Kittitas series on the valley floor as deep, somewhat poorly drained silt loam formed in alluvium, with loess-influenced soils such as the Manastash series over cemented gravel on older surfaces. The basin is filled deep with river gravel and sand, so drainage varies from field to field more than a single rating suggests.",
+    "now": "NRCS describes the Kittitas series, on alluvial plains and flood plains, as deep, somewhat poorly drained silt loam formed in alluvium. The valley as a whole is deeply buried in river gravel left by the ancient Yakima River, so drainage is likely to vary from field to field more than a single rating suggests.",
+    "why": "The Manastash series description (loess over cemented gravel) could not be confirmed; removed."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Timothy hay, not fruit, is the valley's signature crop, and most of it is exported, largely to Japan. Commercial fruit is concentrated in the warmer Yakima Valley to the south.",
+    "now": "Timothy hay, not fruit, is the valley's signature crop. It is processed and shipped abroad; a 2011 newspaper report put the exported share at about 90%. Apples and cherries are grown in quantity further down the Yakima River, in the Yakima Valley.",
+    "why": "'Largely to Japan' as a share was not stated by the source read; 'warmer Yakima Valley' had no climate source."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Farms depend on Yakima basin irrigation. In 2025 Reclamation forecast junior water-right holders less than half of their entitlements, and the Kittitas Reclamation District shut off on 13 August, about two months early.",
+    "now": "Farms depend on Yakima basin irrigation. In 2025 junior water-right holders were reported to receive about 40% of their entitlements, and the Kittitas Reclamation District shut off on 13 August, about two months early.",
+    "why": "Reports found give 40% for 2025, not a forecast sequence; wording aligned."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke from fires in the Cascades and the Columbia Basin can settle in the basin in late summer, mostly when the wind drops. No local count of smoke days is given here.",
+    "now": "Late-summer wildfire smoke is a regional hazard, and large fires have burned within the county in 2012 and 2014. No local count of smoke days is given here.",
+    "why": "No source for smoke 'settling in the basin when the wind drops'; removed the mechanism."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "About 135 frost days a year on the grid; the station record low is −35°C, from December 1919. Wind makes cold days feel sharper.",
+    "now": "About 135 frost days a year on the grid; the station record low is −35°C, set on 12 December 1919.",
+    "why": "'Wind makes cold days feel sharper' conflicts with the sourced statement that winter winds are weak; removed."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "A farm town in the open valley east of Ellensburg that grew up around a Milwaukee Road depot, now on the National Register of Historic Places.",
+    "now": "A farm town in the valley that grew up around a Milwaukee Road yard and depot; the depot was placed on the National Register of Historic Places in 1992.",
+    "why": "'East of Ellensburg' not stated on the page read; date of listing added from the page."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "About 40 km up the Yakima at 582 m, in forest and outside the dry valley floor; listed because it is the next town toward Snoqualmie Pass.",
+    "now": "About 40 km northwest by way of Thorp, at 582 m and cooler than areas to the east; listed as the next town up the valley rather than as part of the dry valley floor.",
+    "why": "'In forest' and 'toward Snoqualmie Pass' not stated by the source; distance is the sum of the two distances given on the Thorp page."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "The brick commercial blocks date from the rebuilding after the fire of 4 July 1889, including the Davidson Building.",
+    "now": "A fire on 4 July 1889 destroyed much of the downtown, including ten blocks, and the city rebuilt it rapidly in the months that followed.",
+    "why": "The Davidson Building and 'brick commercial blocks' were not confirmed by any page read."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "A long rail trail on the former Milwaukee Road, passing Thorp and the old depot at Kittitas, with a tunnel near Thorp.",
+    "now": "A long rail trail on the former Milwaukee Road. In this valley it passes Thorp, near the historic Thorp Mill, the Thorp tunnels and the old depot at Kittitas.",
+    "why": "Wording aligned with the trail article (Thorp tunnels, plural)."
+   },
+   {
+    "field": "place.nearbyContrasts[1].label",
+    "was": "Leavenworth (closer to the Cascade crest, to the north)",
+    "now": "Leavenworth (more than twice as wet)",
+    "why": "Direction and 'closer to the Cascade crest' not sourced; label now rests on the data sheets."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "About 650 mm of precipitation a year, well over twice Ellensburg's, much of it as winter snow, in a valley enclosed by mountains.",
+    "now": "About 650 mm of precipitation a year, well over twice Ellensburg's, and about half of it falls in winter. Summer afternoons average about the same as in Ellensburg.",
+    "why": "'Much of it as winter snow, in a valley enclosed by mountains' had no source; replaced with data-sheet values."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "At the 919 m summit, average precipitation is above 2500 mm a year and snowfall averages more than 10 m. The Yakima River, which irrigates the valley, has its headwaters there.",
+    "now": "At the 919 m summit, average precipitation is over 2500 mm a year and snowfall averages more than 10 m. The Yakima River, which irrigates the valley, has its headwaters at Keechelus Lake near the pass.",
+    "why": "Headwaters are at Keechelus Lake near the pass, not at the pass."
+   },
+   {
+    "field": "place.nearbyContrasts[0].label",
+    "was": "Wenatchee (about 240 m lower, to the north)",
+    "now": "Wenatchee (about 240 m lower, north along US 97)",
+    "why": "Direction tied to the sourced statement about US 97."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Ellensburg feels like wind made geography — a wide, dry basin where pressure differences across the Cascades turn rain-shadow sunshine into blustery spring and summer afternoons, irrigated hay fields run out to sagebrush hills, and late-summer smoke sometimes shares the valley.",
+    "now": "Ellensburg feels like wind made geography — a wide, dry basin where pressure differences across the Cascades turn rain-shadow summers into blustery ones, irrigated hay fields give way to shrub-steppe ridges, and wildfire is a late-summer worry.",
+    "why": "No source read states a time-of-day peak for the wind; Cliff Mass posts support summer and spring strength and weak winter winds only."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Cold and often still — highs near 4°C, nights near −4°C, modest snow, and spells when cold air and low cloud settle into the basin. The strong gap winds mostly wait for spring.",
+    "now": "Cold — highs near 4°C, nights near −4°C, and about 40 days with snow on the ground in an average year on the grid. The strong gap winds are mostly a warm-season feature; winter winds are described as weak.",
+    "why": "No source for cold air and low cloud settling in the basin."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Windy brightening — highs climbing through the teens, hay greening, and persistent afternoon breezes that define field work schedules.",
+    "now": "Windy brightening — average highs climb from about 12°C in March to about 21°C in May, the hay greens, and the gap winds pick up again from about March.",
+    "why": "No source read states a time-of-day peak for the wind; Cliff Mass posts support summer and spring strength and weak winter winds only."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Hot, dry, windy — July highs near 30°C under deep blue skies, irrigation ditches running full, and wildfire smoke that can pool when high pressure locks the valley.",
+    "now": "Hot, dry, windy — July highs near 30°C, only about 17 mm of rain all season, many days of gusty northwest wind, and a wildfire season in the surrounding grass and sagebrush.",
+    "why": "'Deep blue skies', full ditches and smoke pooling under high pressure had no source."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Harvest and first frost — highs retreating into the mid-teens, golden timothy fields, and the wind often the most reliable constant.",
+    "now": "Cooling and frost — average highs fall from about 25°C in September to about 8°C in November, the rodeo and county fair open the season on Labor Day weekend, and rain returns.",
+    "why": "'Golden timothy fields' and 'wind the most reliable constant' had no source."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "Visitors come for Central Washington University events, rodeo culture, and a rain-shadow contrast to Seattle under two hours west.",
+    "now": "Visitors come for Central Washington University events, the Labor Day rodeo, and a rain-shadow contrast to Seattle, which is about 170 km west over Snoqualmie Pass on Interstate 90.",
+    "why": "'Under two hours' drive time had no source; replaced with distance from the Thorp article (100 + 8 miles)."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Wind is the daily compromise, strongest on spring and summer afternoons. Late-summer wildfire smoke, a short run of very hot days and farming that depends on irrigation water are the other things to weigh against the dry, bright rain-shadow baseline.",
+    "now": "Wind is the daily compromise, strong in spring and summer. Wildfire and its smoke in late summer, a short run of very hot days and farming that depends on irrigation water are the other things to weigh against the dry rain-shadow baseline.",
+    "why": "No source read states a time-of-day peak for the wind; Cliff Mass posts support summer and spring strength and weak winter winds only."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs",
+    "was": "Gap terrain 'about 900–1200 m'; afternoons and evenings windiest; NWS advisories of 40–55 km/h with gusts near 70 km/h; residents plan cycling, gardening, fencing around the afternoon wind.",
+    "now": "Gap named as Stampede Gap, lowest ground about 900 m; seasonal pattern only; advisory figures and lifestyle sentence removed.",
+    "why": "Time-of-day peak, NWS advisory figures and the lifestyle claims could not be found in any source; gap height taken from the Mass post snippet (around 3000 ft)."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs",
+    "was": "Snowfall about 55 cm; 'Without irrigation the valley is shrub-steppe'; exported share 'as high as 90%, much of it going to Japan'; 2025 forecast fell from 48% in spring to 43%.",
+    "now": "Snowfall about 54 cm; 90% attributed to a 2011 report; 2025 allocation about 40%; 2026 drought declaration.",
+    "why": "Station normal is 21.1 in (54 cm); the 48% and 43% figures were not found, while two reports give 40%; Japan share not in the source read."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs",
+    "was": "'the afternoon wind can push a fire a long way in a day'; smoke 'can collect in the basin when the wind eases'.",
+    "now": "Fire facts kept; wind-spread and smoke-pooling mechanisms removed; edge-exposure sentence labelled editorial.",
+    "why": "No source read ties these fires' spread to the gap wind or describes smoke pooling in the basin."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "That geology explains the flat, farmable floor and the bare, steep ridges around it.",
+    "now": "(sentence removed; syncline between Mission Ridge and Manastash Ridge stated)",
+    "why": "Causal sentence had no source; the rest matches the Thorp and Umtanum Ridge Water Gap articles."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "Climate Impacts Group work projects April snowpack statewide about 37–44% lower by the 2040s, and an earlier assessment projected more frequent irrigation shortfalls in the Yakima basin.",
+    "now": "The Climate Impacts Group's 2009 Washington assessment projected April 1 snowpack statewide about 37–44% lower by the 2040s than the 1971–2000 average. No Yakima-specific projection was read for this entry.",
+    "why": "The Yakima-basin shortfall projection could not be confirmed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are 1996–2025 means from the Daymet 1 km grid and have not yet been validated against a station. Snowfall and record temperatures are quoted from the Ellensburg station record (1991–2020 normals) as published on Wikipedia. Wind speeds are not measured in this dataset; the wind account relies on published meteorological commentary and is descriptive. Populations are census figures. Soil values, risk levels and scores are editorial estimates, and the climate-change entries are directional judgments, not downscaled projections.",
+    "now": "Climate figures are 1996–2025 means from the Daymet 1 km grid and have not yet been validated against a station. Snowfall and record temperatures are quoted from the Ellensburg station record (1991–2020 normals) as published on Wikipedia. Wind speeds are not measured in this dataset; the wind account relies on Cliff Mass's published commentary, read as search snippets, and is descriptive, with no sourced time-of-day pattern. The 2025–2026 water-supply figures and the hay export share come from news reports read as search snippets. Populations are census figures. Soil values, risk levels and scores are editorial estimates, and the climate-change entries are directional judgments, not downscaled projections.",
+    "why": "States which claims rest on search snippets."
+   },
+   {
+    "field": "history.why",
+    "was": "The Kittitas Valley is a wind gap: pressure differences between wet western Washington and the Columbia Plateau drive air through Ellensburg until the town's personality is the blow. Cross-Cascade geometry plus a broad basin accelerate winds through an otherwise ordinary rain-shadow valley. Summers are bright and hot-dry in a way Seattle never is; winters are colder and clearer, with snow that the wind redistributes rather than politely stacks. Rain-shadow dryness and that corridor wind make a climate you hear as much as you feel. Gap winds also turn grass into a fuse.",
+    "now": "The Kittitas Valley sits downwind of a low gap in the Cascades: when pressure is much higher west of the mountains than east of them, air accelerates through the gap and spreads over the valley. That flow blows across an otherwise ordinary rain-shadow basin. Summers are hot and dry, with about 17 mm of rain all season; winters are cold, with a modest station snowfall normal of about 54 cm. Rain-shadow dryness and the gap wind are the two things that define the climate, and the surrounding grass and sagebrush burn readily.",
+    "why": "'Winters colder and clearer', 'snow the wind redistributes' and the comparison with Seattle had no source."
+   },
+   {
+    "field": "history.immersive",
+    "was": "Ellensburg sits at a classic gap: the Kittitas Valley funnels pressure differences between the wet west side and the dry Columbia Plateau into persistent, often howling wind. Summers are hot-dry-sunny and winters are cold but clearer than west of the crest. The wind is the signature — ranchers joke that the day it stops blowing everyone in town goes to see a doctor. Rain-shadow dryness and that corridor blow make a climate you hear as much as you feel. Grass and sage become a fuse when the same wind throws embers; the 2012 Taylor Bridge fire was a local lesson. Irrigation greened parts of the shrub-steppe, but the gap has not quieted. The wind dries laundry, wrecks fences, and drives fire weather.",
+    "now": "Ellensburg sits downwind of a gap in the Cascades: pressure differences between western Washington and the dry interior send air through it and out over the Kittitas Valley, gusting from the northwest on many summer days. Summers are hot and dry and winters are cold. The wind is the signature, strong in summer and weak in winter. Grass and sagebrush on the hills burn readily; the 2012 Taylor Bridge Fire destroyed 61 homes. Irrigation greened the valley floor, and wind turbines now stand on the ridge tops to the east.",
+    "why": "The ranchers' joke, 'winters clearer than west of the crest', and laundry/fence claims had no source."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "Cold and often grey — afternoons a few degrees above freezing, nights near −5°C, and valley inversions that trap low cloud and freezing fog for days while the ridges above sit in sunshine. Snow comes in modest helpings, and the wind that defines the town turns an ordinary cold day into a bitter one; on the breezy days, at least, the fog blows out.",
+    "now": "Cold — afternoons a few degrees above freezing and nights near −5°C. Snow comes in modest helpings, about 54 cm in an average year at the station, and the gap winds that define the warm season are weak.",
+    "why": "Inversions, freezing fog, sunny ridges and wind-chill claims had no source and partly contradict the sourced statement that winter winds are weak."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "Hot, dry, and breezy — afternoons near 28°C, nights cooling quickly to around 12°C, and almost no rain from late June to September. The westerly wind through the Cascade gap picks up most afternoons, drying hay and laundry in an hour and fanning any spark in the grass; heat waves can push past 38°C.",
+    "now": "Hot, dry, and windy — afternoons near 28°C, nights cooling to around 12°C, and almost no rain from July to September. Northwest wind through the Cascade gap gusts on many days; the station record is 43°C.",
+    "why": "'Westerly' corrected to northwest; 'most afternoons' and 'drying hay and laundry in an hour' had no source."
+   },
+   {
+    "field": "history.contrasts[0].label",
+    "was": "Snoqualmie Pass (Cascade crest, ≈90 km W)",
+    "now": "Snoqualmie Pass (Cascade crest)",
+    "why": "The ≈90 km distance was not sourced."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "At the crest the storms that miss Ellensburg unload many metres of snow, and the year's precipitation is several times the Kittitas Valley's.",
+    "now": "At the 919 m summit, snowfall averages more than 10 m a year and precipitation is over 2500 mm, about nine times the Kittitas Valley's.",
+    "why": "Made specific to sourced figures."
+   },
+   {
+    "field": "history.contrasts[1].label",
+    "was": "Yakima (≈60 km S)",
+    "now": "Yakima (south, through the Yakima River Canyon)",
+    "why": "The ≈60 km distance was not sourced."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "Lower and deeper in the rain shadow, Yakima runs hotter in summer, gets less snow, and sits in calmer air than the wind gap at Ellensburg.",
+    "now": "Lower, at 368 m, and also in the Cascade rain shadow. Its station snowfall normal, about 55 cm a year, is much the same as Ellensburg's.",
+    "why": "'Gets less snow' is wrong: Yakima's normal is 21.6 in against Ellensburg's 21.1 in. 'Hotter' and 'calmer' had no source read."
+   },
+   {
+    "field": "history.history",
+    "was": "Log trading post opened around 1870; Kittitas harvested roots, fished and traded; 1855 Yakama Treaty; cattle and hay shipping centre; Olympia led the vote that autumn and won the runoff in 1890; rebuilt in brick; Yakama dancers at the rodeo; 'one of the windiest towns in the Northwest'; fire 'west of town' through 'dozens of homes'.",
+    "now": "Rewritten to the Ellensburg, Kittitas people, Kittitas County, Great Ellensburg Fire, Ellensburg Rodeo, 2012 wildfires and Washoe articles.",
+    "why": "Those details were not stated by any page read; the fire was east of Cle Elum and destroyed 61 homes."
+   },
+   {
+    "field": "history.deep",
+    "was": "Fire started 'in a building on Main Street', 'a water system that could not keep up', Davidson Building; Fouts 'founded' the institute, Loulis learned from Washoe 'rather than from people', chimps 'later moved to a sanctuary'; agate 'only in the hills north of town', 'many times the price', rockhounds after spring thaws; 'Yakima Project', hay 'to feed livestock in Asia', wind 'throws embers'.",
+    "now": "Rewritten to the Great Ellensburg Fire and Washoe articles and a search result on Ellensburg Blue.",
+    "why": "The removed details were not stated by any page read."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Grass and sagebrush cure by midsummer and wind spreads fire fast. The 2012 Taylor Bridge Fire burned about 9500 ha and destroyed 61 homes between Cle Elum and Ellensburg; the 2014 Snag Canyon Fire burned six homes north of town.",
+    "now": "Grass and sagebrush are dry by midsummer. The 2012 Taylor Bridge Fire burned about 9500 ha and destroyed 61 homes east of Cle Elum; the 2014 Snag Canyon Fire burned six homes north of town.",
+    "why": "'Wind spreads fire fast' had no source; the fire's location is given by the source as east of Cle Elum."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": [
+     "Timothy hay (world-class)",
+     "Cool-season crops",
+     "Hardy fruit"
+    ],
+    "now": [
+     "Timothy hay",
+     "Cool-season crops",
+     "Hardy fruit"
+    ],
+    "why": "'World-class' is unsourced praise."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "About 163 frost-free days, nights near 13°C even in July, under 20 mm of summer rain and persistent wind: gardens need irrigation, windbreaks and staking, and they reward cool-season crops.",
+    "now": "About 163 frost-free days, nights near 13°C even in July, under 20 mm of summer rain and frequent summer wind: gardens need irrigation and shelter, and they suit cool-season crops.",
+    "why": "'Persistent wind' softened to the sourced 'many summer days'."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "It rewards hay growers and wind-tolerant residents who accept smoke-season air quality and Seattle-Tacoma as the specialty-care anchor.",
+    "now": "It suits people who can live with gusty warm-season wind, a late-summer wildfire season and an irrigation-dependent farm economy, in a county seat with a state university.",
+    "why": "Seattle-Tacoma specialty-care claim had no source read."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "National Weather Service advisories for the valley have described northwest winds of about 40–55 km/h with gusts near 70 km/h.",
+    "why": "No advisory page stating these figures could be read; the cited forecast URL is not a stable source."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "loess-influenced soils such as the Manastash series over cemented gravel on older surfaces",
+    "why": "No Manastash series description could be read."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "including the Davidson Building",
+    "why": "Not confirmed by any page read."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "claim": "an earlier assessment projected more frequent irrigation shortfalls in the Yakima basin",
+    "why": "No source found in search."
+   },
+   {
+    "field": "history.immersive",
+    "claim": "ranchers joke that the day it stops blowing everyone in town goes to see a doctor",
+    "why": "No source."
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "brings members of the Yakama Nation in to dance at the grounds",
+    "why": "Not on the Ellensburg Rodeo page; not confirmed."
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "the remaining chimpanzees were later moved to a sanctuary",
+    "why": "Not stated on the Washoe page read."
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "it sells for many times the price of ordinary agate",
+    "why": "No source."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "claim": "Yakima ... gets less snow, and sits in calmer air",
+    "why": "Contradicted (snow) or unsourced (wind)."
+   },
+   {
+    "field": "history.seasons.winter",
+    "claim": "valley inversions that trap low cloud and freezing fog for days while the ridges above sit in sunshine",
+    "why": "No source."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "the federal forecast fell from 48% in spring to 43% later in the season",
+    "why": "Figures not found; reports give 40%."
+   }
+  ]
+ }
+}

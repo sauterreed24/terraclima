@@ -1,0 +1,293 @@
+{
+ "id": "broken-bow-ok",
+ "group": "usa-5",
+ "place": {
+  "id": "broken-bow-ok",
+  "tier": "C",
+  "country": "USA",
+  "region": "Oklahoma",
+  "municipality": "Broken Bow",
+  "name": "Broken Bow (Ouachita Uplift)",
+  "lat": 34.0293,
+  "lon": -94.7372,
+  "elevationM": 130,
+  "reliefContext": "Ouachita Mountains foothills — rare forested hills and mesic pockets in a state dominated by plains.",
+  "biome": "Shortleaf pine–oak forest",
+  "koppen": "Cfa",
+  "archetypes": [
+   "piedmont-transition",
+   "river-valley-moderation",
+   "humidity-refuge"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "aspect-slope",
+   "continentality",
+   "river-moderation"
+  ],
+  "summaryShort": "Wetter, hillier, and more forested than almost anywhere else in Oklahoma — a southeastern climate island in the Plains.",
+  "summaryImmersive": "Broken Bow lies in the foothills of the Ouachita Mountains in the southeast corner of Oklahoma, in pine and oak forest that the rest of the state lacks. Moist air from the Gulf is lifted over the hills, and about 1400 mm of rain falls in a year, with the most in April and May. Summer is hot and humid, with afternoons near 33°C and nights near 21°C, though the forest shade and the cold water of the Mountain Fork River give some relief. Winter is mild, with afternoons near 13°C and nights close to freezing. Flooding, summer heat and severe thunderstorms are the main risks.",
+  "whyDistinct": "Ouachita topography in a predominantly flat state creates orographic and land-cover feedbacks that are climatologically distinct from Oklahoma City or the Panhandle.",
+  "climate": {
+   "tempHighC": [
+    12,
+    14,
+    18,
+    23,
+    27,
+    31,
+    34,
+    34,
+    30,
+    24,
+    17,
+    13
+   ],
+   "tempLowC": [
+    0,
+    2,
+    6,
+    11,
+    16,
+    20,
+    22,
+    22,
+    18,
+    11,
+    5,
+    1
+   ],
+   "precipMm": [
+    95,
+    95,
+    120,
+    125,
+    145,
+    120,
+    110,
+    95,
+    100,
+    115,
+    115,
+    110
+   ],
+   "annualPrecipMm": 1345,
+   "frostFreeDays": 230,
+   "hardinessZone": "8a",
+   "humidity": [
+    74,
+    72,
+    68,
+    65,
+    68,
+    70,
+    72,
+    72,
+    73,
+    72,
+    74,
+    76
+   ],
+   "sunshinePct": [
+    50,
+    55,
+    60,
+    62,
+    65,
+    70,
+    72,
+    70,
+    65,
+    60,
+    52,
+    48
+   ]
+  },
+  "soil": {
+   "texture": "Acidic sandy loam on sandstone and shale",
+   "drainage": "moderate",
+   "phRange": [
+    4.8,
+    6.2
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 70,
+   "hardinessZone": "8a",
+   "growsWell": [
+    "Pine timber",
+    "Warm-season vegetables",
+    "Peaches (with frost management)"
+   ],
+   "tricky": [
+    "Cool-climate small fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 74,
+   "comfort": 62,
+   "resilience": 54,
+   "growability": 70,
+   "tradeoff": 44
+  },
+  "relocationFit": [
+   "outdoor families",
+   "remote workers"
+  ],
+  "travelFit": [
+   "Beavers Bend SP",
+   "fishing"
+  ],
+  "whoWouldLove": "Oklahoma residents who want forest and water.",
+  "whoMightNot": "Dry-climate seekers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 38,
+   "accessFriction": 62,
+   "note": "Broken Bow is a small town in the Ouachita foothills where tourism and timber provide most of the work. Specialist medical care and commercial flights are in Texarkana, more than an hour away. Heavy rain and flooding along the Mountain Fork River are the practical climate risks.",
+   "sources": [
+    {
+     "label": "U.S. Census QuickFacts — Broken Bow city",
+     "url": "https://www.census.gov/quickfacts/fact/table/brokenbowcityoklahoma/PST045224"
+    },
+    {
+     "label": "City of Broken Bow — municipal context",
+     "url": "https://www.brokenbowok.org/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Broken Bow feels like a forested slice of the humid South rather than the Oklahoma of open plains. In the pine-and-oak Ouachita foothills of the state's southeast corner, Gulf moisture makes this one of Oklahoma's wettest places, about 1,400 mm a year; summers are thick and green with afternoons near 34°C, and winters are short and mild, broken by the odd ice storm.",
+  "seasons": {
+   "winter": "Mild days near 13°C and nights right at freezing. Rain is frequent, and once in a while it falls as freezing rain that brings pine limbs and power lines down.",
+   "spring": "The wettest season, with about 440 mm from March to May and thunderstorms that can turn severe. Dogwood and redbud bloom under the pines as afternoons reach about 23°C.",
+   "summer": "Hot and humid, about 33°C by day and 21°C at night. Cold water released from the bottom of Broken Bow Lake keeps the Mountain Fork chilly enough for trout, and for wading.",
+   "autumn": "The heat eases in late September. Afternoons average about 25°C, hardwoods color among the shortleaf pine in early November, and the rain returns."
+  },
+  "travelerFit": "Visitors come for Beavers Bend State Park, Broken Bow Lake and trout fishing on the Mountain Fork, mostly staying in cabins among the pines.",
+  "residentFit": "Forest, water and a small town are the offer. It works for people who can earn remotely or in tourism and timber, and who do not mind a long drive to a city.",
+  "texture": "Flash flooding on the rivers and long, humid summers are the main costs. Tornadoes and ice storms are both on the calendar here."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Broken Bow",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Heavier extreme rain; longer fire season in droughts.",
+   "outlook2100": "Forest stress under heat waves.",
+   "keyShifts": [
+    {
+     "variable": "Convective rain",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Water resources are reservoir-dependent."
+  },
+  "deepSections": [
+   {
+    "id": "broken-bow-ouachita-uplift-and-mountain-fork",
+    "title": "Ouachita foothills, forest and the Mountain Fork River",
+    "paragraphs": [
+     "Broken Bow lies at the southern foot of the Ouachita Mountains. Moist air from the Gulf rises over the hills, which makes this the wettest corner of Oklahoma, with about 1400 mm of rain a year. Pine and hardwood forest covers the ridges. Summer afternoons average about 33°C with high humidity, and thunderstorms are frequent.",
+     "Below Broken Bow Dam the Mountain Fork runs cold all summer, because the water is released from deep in the lake, and it cools the valley beside it and lays fog over it in the morning. Cold air settles in the valleys on clear nights. The ridge tops are warmer at night and catch more breeze."
+    ]
+   },
+   {
+    "id": "broken-bow-tourism-and-flood-plain-read",
+    "title": "Cabin tourism, distance and floods",
+    "paragraphs": [
+     "Beavers Bend State Park and the cabin district at Hochatown, north of town, bring a steady flow of weekend visitors, mostly from Dallas. Tourism and timber provide most of the work. A small hospital in Idabel handles basic care. For specialists and commercial flights, people drive to Texarkana, more than an hour away.",
+     "Flooding is the hazard to plan for. Storms can drop 150 mm or more in a day on these hills, and creeks and low roads flood quickly; widespread flooding closed roads across the county in 2015. Many rental cabins stand on steep, wooded lots at the end of gravel roads. Before renting or buying, look at the flood zone, the road in wet weather and the drive time to a hospital."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Broken Bow is an Ouachita foothill town in a plains state. Upslope flow wrings extra rain from Gulf lows, so shortleaf pine and oak replace the pasture geometry of central Oklahoma. Canopy shade knocks the edge off 34°C afternoons without canceling humidity. Mountain Fork and the later reservoir add local moisture. It is still hot. It is not the Panhandle. Orography and land cover, not a different latitude, make the island.",
+  "immersive": "Summer in Broken Bow is a green heat. Pine shade helps until a parking lot, where the humidity stands up without canopy. Afternoon storms build on the ridges and walk toward town, smelling of wet bark and red clay. In winter a rare ice storm glazes US-259 while the lake in the hills stays open and dark. Fall is the kind season: dry enough to see into the woods, cool enough to sleep. Cabin traffic crawls toward Hochatown on Friday nights. The old mill town, down on the highway junction, is quieter, brick-and-timber, with a whistle of trucks where log trains used to be.",
+  "feel": "Broken Bow feels like a piece of the Deep South that wandered into Oklahoma. Instead of open plains, the Ouachita foothills here are covered in pine and oak forests, cut by clear rivers and a long, winding lake, and the climate is wetter and more humid than anywhere else in the state. Summers are hot and sticky, springs stormy, winters short and mild, and autumn turns the forested hills red and gold.",
+  "seasons": {
+   "winter": "Short, mild and damp — afternoons near 13°C, nights around freezing, and a mix of grey rain and bright, cool days. An ice storm or light snow comes some winters and briefly brings the hill roads to a halt. Bald eagles winter on Broken Bow Lake, and the cabins fill with visitors looking for fireplaces and quiet.",
+   "spring": "Lush and stormy — afternoons warming from about 19°C in March to 28°C by late May, dogwoods blooming in the pine woods, and the wettest stretch of the year, with powerful thunderstorms, hail and the risk of tornadoes. The rivers run high, and the trout fishing below the dam is excellent.",
+   "summer": "Hot and humid — afternoons near 34°C, nights around 21°C, and air thick with humidity in the forest. The lake, the cold, trout-filled Mountain Fork River below the dam, and the shade of the pines are the escapes, and the cabins around Hochatown are booked solid.",
+   "autumn": "Warm then gorgeous — September afternoons near 31°C easing to about 18°C by November, the humidity dropping, and the hardwoods turning colour among the pines in late October and early November."
+  },
+  "contrasts": [
+   {
+    "label": "Oklahoma City (≈320 km NW)",
+    "note": "Out on the plains, the capital is drier, windier and far less wooded, with sharper cold snaps in winter."
+   },
+   {
+    "label": "Hot Springs, AR (≈200 km E)",
+    "note": "Deeper in the Ouachita Mountains, Hot Springs shares Broken Bow's humid, forested climate."
+   }
+  ],
+  "history": [
+   "In the winter of 1831–32, thousands of Choctaw people were forced to leave their homes in Mississippi and walk west to new lands in what is now southeastern Oklahoma, the first of the great removals ordered under the Indian Removal Act. They travelled in bitter cold and flood, without enough food, blankets or wagons, and many died of exposure, cholera and starvation. A Choctaw leader is said to have described the journey to a newspaper as a trail of tears and death, and the phrase came to stand for all the forced removals of the era. The survivors rebuilt their nation in the forested hills around Broken Bow, establishing farms, schools and towns, including Hochatown on the Mountain Fork River.",
+   "For most of the nineteenth century, this was part of the Choctaw Nation, with its own government, laws and courts. After the Civil War, railroads and timber companies pushed into the region, and in 1907 the Choctaw Nation's lands were absorbed into the new state of Oklahoma. In 1911 two lumbermen, the Dierks brothers, founded a sawmill town here and named it Broken Bow, after their former hometown in Nebraska. For decades their company cut the shortleaf pine forests of the Ouachitas, and the town lived on the mill.",
+   "In 1961 the Army Corps of Engineers began building a dam on the Mountain Fork River, and by 1970 Broken Bow Lake had flooded the old Choctaw town of Hochatown, whose residents were relocated. The lake, the river below the dam and Beavers Bend State Park, built in the 1930s by the Civilian Conservation Corps, turned the area into one of Oklahoma's most popular vacation spots, and thousands of rental cabins now fill the woods. The Choctaw Nation, one of the largest tribes in the United States, remains a major presence in the region."
+  ],
+  "deepTitle": "Choctaw hills",
+  "deep": [
+   "The Choctaw Nation rebuilt its government in the west, adopting a written constitution in 1834 and running its own schools, courts and newspapers. During the Irish Potato Famine of 1847, the Choctaw, only a few years after their own suffering on the removal, raised money to send to the starving Irish, a gesture remembered in Ireland to this day; a sculpture of eagle feathers in County Cork commemorates their gift.",
+   "The Dierks Lumber and Coal Company, founded by brothers from Nebraska, was one of the largest timber companies in the South. It owned vast tracts of forest in Oklahoma and Arkansas and built company towns for its workers. In 1969 Weyerhaeuser bought the company, and the mill in Broken Bow continued to operate. The forests, replanted with pine, still supply timber.",
+   "Hochatown, before it was flooded by the lake, had a reputation during Prohibition as a centre of moonshine production, with stills hidden in the hollows. The new Hochatown, rebuilt near the lake, is now a busy strip of restaurants, breweries and rental cabins catering to tourists from Dallas and Oklahoma City.",
+   "The Kiamichi Mountains north of Broken Bow are one of the hotspots of Bigfoot sightings in the United States, and the nearby community of Honobia holds an annual Bigfoot festival. Whether the creature exists or not, the dense forests and remote hollows of southeastern Oklahoma are wild enough to make it seem possible."
+  ]
+ },
+ "hero": {
+  "file": "Broken Bow OK.jpg",
+  "alt": "A rocky cove of Broken Bow Lake below forested Ouachita foothills, Oklahoma"
+ }
+}

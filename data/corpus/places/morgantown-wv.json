@@ -1,0 +1,244 @@
+{
+ "id": "morgantown-wv",
+ "group": "usa-5",
+ "place": {
+  "id": "morgantown-wv",
+  "tier": "C",
+  "country": "USA",
+  "region": "West Virginia",
+  "municipality": "Morgantown",
+  "name": "Morgantown (Appalachian Plateau)",
+  "lat": 39.6297,
+  "lon": -79.9559,
+  "elevationM": 273,
+  "reliefContext": "Dissected Allegheny Plateau; Monongahela River valley; frequent valley fog and upslope enhancement on SW flow.",
+  "biome": "Mixed mesophytic forest",
+  "koppen": "Cfa / Dfb transition",
+  "archetypes": [
+   "river-valley-moderation",
+   "cold-air-pool",
+   "piedmont-transition"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "cold-air-drainage",
+   "river-moderation"
+  ],
+  "summaryShort": "Humid continental–subtropical transition — wet, cloudy, and hilly with sharp microclimates between ridges and valleys.",
+  "summaryImmersive": "Morgantown lies along the Monongahela River in the deeply cut hill country of northern West Virginia. On still nights cold air and fog settle into the valleys while the ridges stay clear. Summer is warm and humid, with afternoons near 28°C and nights near 16°C. Winter afternoons average about 6°C and nights about −4°C. Snow in town is moderate, but the higher country just to the east gets far more, and a climb of 200 m can be the difference between rain and heavy snow. About 1200 mm of precipitation falls evenly through the year. Skies are often grey in winter. Flash floods in the narrow valleys are the main hazard.",
+  "whyDistinct": "Plateau dissected by tight river networks produces high spatial variability in frost, fog, and snowfall totals within a 20 km radius.",
+  "climate": {
+   "tempHighC": [
+    3,
+    5,
+    11,
+    18,
+    23,
+    27,
+    29,
+    28,
+    24,
+    18,
+    11,
+    5
+   ],
+   "tempLowC": [
+    -5,
+    -4,
+    1,
+    6,
+    11,
+    16,
+    18,
+    17,
+    13,
+    7,
+    2,
+    -2
+   ],
+   "precipMm": [
+    75,
+    70,
+    95,
+    100,
+    110,
+    115,
+    120,
+    100,
+    95,
+    85,
+    80,
+    80
+   ],
+   "annualPrecipMm": 1125,
+   "frostFreeDays": 175,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Acidic shaly silt loams",
+   "drainage": "moderate",
+   "phRange": [
+    4.8,
+    6.2
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 72,
+   "growsWell": [
+    "Maple",
+    "Apples",
+    "Brassicas",
+    "Cool-season turf"
+   ],
+   "tricky": [
+    "Drought-tolerant xeriscape without irrigation"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 42,
+   "microclimateUniqueness": 64,
+   "comfort": 58,
+   "resilience": 56,
+   "growability": 72,
+   "tradeoff": 46
+  },
+  "relocationFit": [
+   "university families",
+   "healthcare"
+  ],
+  "travelFit": [
+   "fall color",
+   "whitewater"
+  ],
+  "whoWouldLove": "Appalachian foothills without deep South heat.",
+  "whoMightNot": "Sun-belt retirees seeking dry air.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 56,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Morgantown",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Morgantown feels like a river town in the folds of the Allegheny Plateau: the Monongahela winds through steep, wooded hills, summers are warm and humid, and winters change their mind often, with snow on the ridges and rain in the valley.",
+  "seasons": {
+   "winter": "Cloudy and changeable. Afternoons average 6°C and nights −4°C, with rain in the valley and snow on the ridges often falling from the same storm.",
+   "spring": "Redbud and dogwood flower on the hillsides in April. Afternoons average 18°C, and showers come every few days.",
+   "summer": "Warm and humid, about 28°C by day and 16°C at night. Mist rises off the Monongahela at dawn, and thunderstorms arrive on many afternoons.",
+   "autumn": "The hills color in mid October, the driest and clearest part of the year. Afternoons average 19°C, and football Saturdays take over the town."
+  },
+  "travelerFit": "People come for West Virginia University games, autumn color, Coopers Rock, and whitewater on the Cheat River nearby.",
+  "residentFit": "A university and hospital town that suits academics, health workers and students. Hills and narrow roads shape daily travel.",
+  "texture": "Flash flooding in the steep hollows is the main hazard, along with landslips on wet hillsides. Winter skies are gray for long stretches."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Morgantown Municipal",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Heavier convective rain; longer pollen seasons.",
+   "outlook2100": "Species migration on slopes.",
+   "keyShifts": [
+    {
+     "variable": "Flash flood frequency",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Forested slopes buffer some erosion."
+  }
+ },
+ "history": {
+  "why": "Morgantown’s weather is a ridge-and-hollow problem more than a latitude problem. Southwesterly flow lifts against the Allegheny Plateau and wrings extra rain and cloud onto the uplands, while the Monongahela trench ponds fog and cold air on still nights. Two hundred metres of local relief can separate a rain evening from a heavy-snow evening. Summers are sticky without being Gulf-coastal. The university town sits where mid-Atlantic coastal storms and Ohio Valley convection both have a vote, which is why neighbors a few hollows apart keep different frost calendars.",
+  "feel": "Morgantown feels like a university town wedged into the folds of the Appalachians. Its steep streets climb from the Monongahela River up wooded hills crowded with brick houses, church steeples and the buildings of West Virginia University, whose students make up much of the population, and a little automated train, the PRT, shuttles them between campuses on its own concrete tracks. The climate is humid and changeable: summers warm and stormy, winters grey, damp and often snowy, with fog filling the river valley on cool mornings.",
+  "seasons": {
+   "winter": "Grey, damp and hilly-cold — afternoons near 6°C, nights a few degrees below freezing, and a mix of rain, snow and freezing drizzle as storms ride up the ridges. Snow comes often in modest amounts, and the city's steep streets turn treacherous; fog fills the Monongahela valley on still mornings while the ridgetops sit in sun.",
+   "spring": "Changeable and greening — afternoons rising from about 12°C in March to 23°C by late May, with frosty mornings into April, frequent showers, and redbud and dogwood flowering on the hillsides. Late snow is possible in March, and thunderstorms arrive by May.",
+   "summer": "Warm, humid and green — afternoons near 28°C, nights around 16°C, and frequent afternoon thunderstorms building over the hills. The forested ridges keep the city lush, and the rail-trail along the river is busy with walkers and cyclists. Valley fog returns at dawn on calm, muggy mornings.",
+   "autumn": "Mild and colourful — September afternoons near 25°C easing to about 12°C by November, morning fog in the river valley burning off to clear, crisp days, and the hills turning red and gold in October, just in time for football weekends."
+  },
+  "contrasts": [
+   {
+    "label": "Allegheny highlands (≈90 km SE, ≈700 m higher)",
+    "note": "Up around Canaan Valley and Davis, winters are far colder and several times snowier, and summer nights can flirt with frost."
+   },
+   {
+    "label": "Pittsburgh (≈95 km N)",
+    "note": "Further down the Monongahela, Pittsburgh's climate is similar but a touch cooler and cloudier, with less of Morgantown's deep valley fog."
+   }
+  ],
+  "history": [
+   "In October 1972, a few weeks before a presidential election, President Nixon's daughter Tricia came to Morgantown to ride a futuristic new transport system: driverless electric cars running on a concrete guideway, which passengers could summon like elevators to carry them between downtown and the university's scattered campuses. The federal government had rushed the project to show off American technology. The ceremony went ahead, but the system was not really ready; it broke down repeatedly and did not open to the public until 1975. Half a century later, the Morgantown Personal Rapid Transit is still running, still one of the only systems of its kind in the world, and still a source of local pride and exasperation in roughly equal measure.",
+   "The Monongahela valley was a contested hunting ground of the Delaware, Shawnee and Seneca in the 1700s, and early settlers who tried to establish themselves here were driven out. In 1759 a settlement founded the year before at the mouth of Deckers Creek was wiped out in a raid. Around 1771 a frontiersman named Zackquill Morgan claimed land at the same spot, and in 1785 the Virginia legislature established a town on his land called Morgan's Town. The Mason-Dixon line, the boundary between Pennsylvania and Virginia, runs just north of the city. Morgantown grew slowly as a river town of farmers, salt makers and boatmen.",
+   "In 1867 the new state of West Virginia founded an agricultural college in Morgantown, which became West Virginia University the next year. The railroad arrived in 1886, and coal mines, glassworks and oil wells transformed the area; glassmakers from Belgium, France and Germany built a thriving industry, and Morgantown glass was sold across the country. During the Great Depression, Eleanor Roosevelt championed a homestead community for unemployed miners at nearby Arthurdale. Today the university and its hospitals are the city's economic engine. Morgantown is also the hometown of the comic actor Don Knotts, best known as Deputy Barney Fife."
+  ],
+  "deepTitle": "Mountaineer town",
+  "deep": [
+   "The Morgantown PRT carries thousands of students a day. Its little cars run along an elevated guideway and stop at five stations; passengers choose their destination at a turnstile, and a car takes them there without stopping. It was meant to be a model for cities across America, but the cost overruns and early breakdowns ended that dream. Engineers still visit to study it.",
+   "Arthurdale, about 25 km southeast of Morgantown, was the first of the New Deal homestead communities, built in 1933 and 1934 to give unemployed coal miners and their families a fresh start as small farmers and craftsmen. Eleanor Roosevelt visited often and took a personal interest in its school and crafts. The project was criticised as costly, and many of its factories failed, but the village survives and is now a historic site.",
+   "Morgantown's glass industry was famous for its fine tableware. The Seneca Glass Company, which moved to Morgantown from Fostoria, Ohio, in 1896, and Morgantown Glass Works made hand-blown and cut glass for hotels, restaurants and the White House. Immigrant craftsmen brought skills from Europe, and the neighbourhoods around the factories became home to their communities. The last of the big glass plants closed in the 1980s.",
+   "West Virginia University's sports teams, the Mountaineers, draw tens of thousands of fans on autumn weekends, and the university and its hospital system have grown into the state's largest employer. The Monongahela River, once used to float coal barges, is now a place for kayaking and fishing, and a long rail-trail follows its banks."
+  ]
+ },
+ "hero": {
+  "file": "City of Morgantown from the west side of the Monongahela River, May 2012.jpg",
+  "alt": "Morgantown across the Monongahela on the Appalachian Plateau"
+ }
+}

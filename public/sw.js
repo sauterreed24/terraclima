@@ -11,7 +11,11 @@
  *     visit load before this worker exists; the page posts their URLs
  *     (`CACHE_URLS`) once the worker is ready, so a second open works offline. Same strategy for the
  *     manifest, icon PNGs, and og-image so a cold offline open still shows
- *     metadata + a favicon. Range requests pass through untouched.
+ *     metadata + a favicon. The map's shaded-relief images (hashed .webp
+ *     under assets/) ride the same strategy: each one is cached the first
+ *     time it is shown, so terrain already seen stays available offline,
+ *     and old ones are pruned with the rest of a replaced build.
+ *     Range requests pass through untouched.
  *   - The atlas data files are large and content-hashed; we let the browser
  *     HTTP cache + the runtime SWR cache handle them. We do NOT precache
  *     them — that would balloon the install size and isn't necessary for
@@ -177,7 +181,7 @@ self.addEventListener("fetch", event => {
   }
 
   // Same-origin static asset: SWR.
-  const isStaticAsset = /\.(?:js|mjs|css|png|svg|ico|webmanifest|json|woff2?)$/.test(url.pathname);
+  const isStaticAsset = /\.(?:js|mjs|css|png|webp|svg|ico|webmanifest|json|woff2?)$/.test(url.pathname);
   if (isStaticAsset) {
     event.respondWith(staleWhileRevalidate(request));
   }

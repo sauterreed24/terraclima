@@ -1,0 +1,315 @@
+{
+ "id": "mount-charleston-nv",
+ "group": "usa-5",
+ "place": {
+  "id": "mount-charleston-nv",
+  "tier": "B",
+  "country": "USA",
+  "region": "Nevada",
+  "municipality": "Mount Charleston",
+  "name": "Mount Charleston (Spring Mountains)",
+  "lat": 36.2958,
+  "lon": -115.5931,
+  "elevationM": 2300,
+  "reliefContext": "Sky-island crest above the Las Vegas basin — mixed conifer and bristlecone parkland with >3000 m summits nearby.",
+  "biome": "Pine–fir mixed montane forest",
+  "koppen": "Dsb",
+  "archetypes": [
+   "sky-island-refuge",
+   "high-desert-escape",
+   "basin-inversion"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "inversion",
+   "rain-shadow"
+  ],
+  "summaryShort": "A dramatic summer swing away from the Las Vegas heat island — conifer forest and snow at Mojave Desert latitudes.",
+  "summaryImmersive": "Mount Charleston is a small community at about 2300 m in the Spring Mountains, less than an hour's drive from Las Vegas. The range rises straight from the Mojave Desert to peaks above 3000 m, and its upper slopes carry pine, fir and ancient bristlecone pine. Summer afternoons average about 25°C, about 15°C cooler than the city below. Winter brings about 255 cm of snow, with afternoons near 6°C and nights near −5°C. About 520 mm of precipitation falls in a year, most of it in winter, with thunderstorms in July and August. Wildfire is the main risk, and flash floods have damaged the canyon roads.",
+  "whyDistinct": "Extreme vertical climate gradient across a short horizontal distance: Mojave desert basins to subalpine forest in tens of kilometres — one of the steepest usable lapse-rate transects in the US.",
+  "climate": {
+   "tempHighC": [
+    -1,
+    0,
+    4,
+    9,
+    15,
+    21,
+    25,
+    24,
+    19,
+    12,
+    5,
+    0
+   ],
+   "tempLowC": [
+    -12,
+    -10,
+    -6,
+    -1,
+    4,
+    9,
+    12,
+    11,
+    6,
+    0,
+    -6,
+    -11
+   ],
+   "precipMm": [
+    45,
+    50,
+    40,
+    25,
+    18,
+    12,
+    35,
+    40,
+    25,
+    22,
+    25,
+    40
+   ],
+   "snowCm": [
+    55,
+    50,
+    40,
+    25,
+    5,
+    0,
+    0,
+    0,
+    0,
+    5,
+    25,
+    50
+   ],
+   "sunshinePct": [
+    68,
+    72,
+    74,
+    78,
+    82,
+    86,
+    84,
+    82,
+    80,
+    76,
+    66,
+    64
+   ],
+   "humidity": [
+    55,
+    52,
+    48,
+    42,
+    35,
+    28,
+    32,
+    35,
+    38,
+    42,
+    50,
+    55
+   ],
+   "annualPrecipMm": 377,
+   "frostFreeDays": 90,
+   "hardinessZone": "6a",
+   "diurnalSummerC": 18,
+   "diurnalWinterC": 12
+  },
+  "soil": {
+   "texture": "Thin stony inceptisols on limestone and volcanic debris",
+   "drainage": "excessive",
+   "phRange": [
+    6,
+    7.5
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 42,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Native conifer regeneration",
+    "Cool-season greens (short season)",
+    "Haskap trials"
+   ],
+   "tricky": [
+    "Any warm-season crop"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 30,
+    "summerHighDeltaC": -12,
+    "note": "vs Las Vegas basin floor — largest single-gradient contrast in the region."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Las Vegas valley floor",
+    "note": "Subtropical desert heat island; frequent strong inversions under winter high pressure."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 72,
+   "microclimateUniqueness": 92,
+   "comfort": 58,
+   "resilience": 48,
+   "growability": 42,
+   "tradeoff": 48
+  },
+  "liveSignals": {
+   "costPressure": 62,
+   "accessFriction": 28,
+   "note": "Mount Charleston Village sits 45 minutes from Las Vegas services, but wildfire evacuation, winter road closures on NV-156/157, and second-home pricing from heat-island refugees are the live-here filter behind the sky-island comfort.",
+   "sources": [
+    {
+     "label": "USFS Spring Mountains National Recreation Area",
+     "url": "https://www.fs.usda.gov/detail/htnf/specialplaces/?cid=stelprdb5270088"
+    },
+    {
+     "label": "Clark County — emergency management",
+     "url": "https://www.clarkcountynv.gov/government/departments/fire_department/emergency_management/"
+    },
+    {
+     "label": "NWS Las Vegas — Spring Mountains forecast",
+     "url": "https://www.weather.gov/vef/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "hikers",
+   "remote workers"
+  ],
+  "travelFit": [
+   "bristlecone trails",
+   "summer heat escape"
+  ],
+  "whoWouldLove": "Desert-city residents who need forest weekends.",
+  "whoMightNot": "Those needing mild winters at elevation.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Mount Charleston feels like an impossible cool island floating above Las Vegas. Drive 45 minutes and 2,000 m up from the Mojave furnace and you reach conifer forest, bristlecones, and snow — summer afternoons near 25°C while the basin below bakes past 40°C.",
+  "seasons": {
+   "winter": "Genuinely alpine — afternoons only a few degrees above freezing, nights near −5°C, and real snowpack stacking up for skiing while the desert below stays warm and dry.",
+   "spring": "Slow to melt out — snow lingering on the high country, afternoons climbing through the teens, and the forest greening weeks behind the basin.",
+   "summer": "The whole point — afternoons near 26°C with cool nights near 12°C, a startling escape from Las Vegas heat, and occasional upslope thunderstorms building on the crest.",
+   "autumn": "Crisp and quiet — aspens turning, frosty mornings returning early, and the first snows reclaiming the summits while the valley stays warm."
+  },
+  "travelerFit": "Visitors come for a summer cool-down from Las Vegas, winter skiing and snow play, and bristlecone-pine high country.",
+  "residentFit": "It rewards a small mountain community and second-home owners who want forest and snow within reach of a major city.",
+  "texture": "A dramatic sky-island life: the main things to weigh are a short, snowy season and a tiny service base, wildfire in the forest, and the steep road down to everything else."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Mount Charleston cooperative summaries",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "USFS — Spring Mountains NRA",
+    "kind": "other"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Earlier snowmelt; longer fire season upslope.",
+   "outlook2100": "Desert encroachment on lower elevations.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    },
+    {
+     "variable": "Wildfire",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Water supply for Las Vegas is downstream; forest stress is upslope."
+  },
+  "deepSections": [
+   {
+    "id": "charleston-inversion",
+    "title": "Basin inversion and the mountain island",
+    "paragraphs": [
+     "Las Vegas Valley’s frequent clear, stable nights create strong nocturnal inversions that pool cool air near the surface — paradoxically trapping heat and pollutants in the same layer. Above the inversion cap, the Spring Mountains intercept moisture and radiate freely to space under clear skies.",
+     "That vertical separation is why a morning drive can traverse from basin smog and searing afternoon heat in the valley to pine-scented air and crisp dew points near treeline in one hour."
+    ]
+   },
+   {
+    "id": "charleston-hydrology",
+    "title": "Snowpack, springs, and desert demand",
+    "paragraphs": [
+     "Winter snowpack is the primary natural reservoir for high-elevation springs that feed lower desert ecosystems and human supply. Warming shifts the snow–rain ratio and advances melt timing — a hydrologic stressor for species adapted to late-summer streamflow.",
+     "Management tension here is not hypothetical: recreation, municipal water, and wildfire risk all scale with how snow and rain partition across the narrow elevation bands."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Spring Mountains are a sky island on the Mojave’s shoulder. A short drive from Las Vegas climbs through inversion smog and heat into ponderosa, then bristlecone, with summits above 3,000 m. Upslope storms and winter snowpack have no analog on the basin floor. The same inversion that traps the city’s winter pollution isolates the high country as a climatic refuge. Lapse rate is the whole story, stacked in tens of kilometres horizontally and a vertical climate zonation that is among the steepest people actually use in the Southwest.",
+  "history": [
+   "On the evening of 16 January 1942, the film star Carole Lombard boarded a TWA airliner in Las Vegas, heading home to Los Angeles and her husband, Clark Gable, after a tour selling war bonds. Shortly after take-off, the plane flew straight into the side of Potosi Mountain, at the southern end of the Spring Mountains, and all 22 people on board were killed. Gable flew to Las Vegas and waited at the foot of the mountain while search parties climbed through the snow to the wreckage. Thirteen years later, in November 1955, an air force transport carrying workers to a secret base in the Nevada desert, where the U-2 spy plane was being developed, crashed in a snowstorm near the summit of Mount Charleston itself. The wreckage of that flight still lies on the mountain.",
+   "The Southern Paiute call the Spring Mountains Nuvagantu, where snow sits, and consider them the place of their creation; the mountains remain sacred to them and to neighbouring peoples. The high country gave them pine nuts, game and water in summer, while the valley below was a desert. In the nineteenth century, American surveyors named the highest summit Charleston Peak, apparently after Charleston in South Carolina, and ranchers and timber cutters began using the canyons. Lumber from these forests built early Las Vegas.",
+   "As Las Vegas grew in the twentieth century, the mountain became its summer escape. In the 1930s Civilian Conservation Corps crews built campgrounds, trails and roads in Kyle Canyon; skiers soon followed to Lee Canyon, where a lift-served ski area opened in the 1960s. Today the mountain, protected as the Spring Mountains National Recreation Area since 1993, draws millions of visitors from the city, who can drive from the desert floor at more than 40°C to a cool pine forest in less than an hour. The small community of Mount Charleston lies in Kyle Canyon, surrounded by the Mount Charleston Wilderness."
+  ],
+  "deepTitle": "Island in the sky",
+  "deep": [
+   "The Spring Mountains rise from the Mojave Desert like an island, their summits reaching 3,633 m, almost 3,000 m above the Las Vegas valley. Because the climate changes so dramatically with altitude, the mountain holds a sequence of life zones, from creosote and Joshua trees at the bottom to pinyon and juniper, ponderosa pine, fir and finally bristlecone pines near the top. More than two dozen plants and animals live here and nowhere else.",
+   "Bristlecone pines are among the oldest living things on earth, and some on Mount Charleston are thought to be several thousand years old. They grow slowly in the harsh, windy conditions near the treeline, twisting into contorted shapes. The bristlecones survive on the mountain as relics of the ice ages, when cooler conditions allowed forests to grow at lower elevations across the region.",
+   "The Mount Charleston blue butterfly, a tiny insect found only in the high meadows of the Spring Mountains, is one of the rarest butterflies in North America, listed as endangered in 2013. Its survival depends largely on a single small plant, a milkvetch, that grows in open areas created by fires and avalanches; scientists now work to protect its habitat.",
+   "The Carpenter 1 Fire of 2013, started by lightning, burned more than 11,000 hectares of the mountain, forcing evacuations of the community. Ten years later, in 2023, the remnants of Hurricane Hilary dumped torrential rain on the mountain, washing out the roads into Kyle and Lee canyons and cutting the community off for weeks."
+  ]
+ },
+ "hero": {
+  "file": "Mount Charleston Las Vegas, Nevada (23128828613).jpg",
+  "alt": "Cabins among the pines below the limestone cliffs of Kyle Canyon on Mount Charleston, Nevada"
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "id": "bozeman-mt",
+ "group": "usa-2",
+ "place": {
+  "id": "bozeman-mt",
+  "tier": "C",
+  "country": "USA",
+  "region": "Montana",
+  "municipality": "Bozeman",
+  "name": "Bozeman",
+  "lat": 45.677,
+  "lon": -111.0429,
+  "elevationM": 1474,
+  "reliefContext": "Gallatin Valley between the Bridgers and the Gallatins.",
+  "biome": "Mixed-grass prairie / conifer foothills",
+  "koppen": "Dfb / BSk",
+  "archetypes": [
+   "mild-winter-foothills",
+   "chinook-corridor",
+   "river-valley-moderation"
+  ],
+  "drivers": [
+   "chinook-foehn",
+   "river-moderation"
+  ],
+  "summaryShort": "A sunny, chinook-warmed Gallatin Valley city — cool-summer high plains with mountain access.",
+  "summaryImmersive": "Bozeman sits at 1474 m in the Gallatin Valley, with the Bridger Range to the northeast and the Gallatin Range to the south. The air is dry and the sun strong. Summer afternoons average about 27°C and nights fall to about 9°C. Winter is cold, with afternoons near 2°C and nights near −9°C, and it is broken now and then by a chinook. About 480 mm of precipitation falls in a year, most of it in May and June, and about 140 cm of snow. The frost-free season is short, about four months. Wildfire smoke in late summer is the most common complaint.",
+  "whyDistinct": "Valley position receives chinook moderation and rain-shadow sunshine from surrounding ranges.",
+  "climate": {
+   "tempHighC": [
+    0.8,
+    3.4,
+    8.1,
+    13.1,
+    18.4,
+    23.6,
+    28.1,
+    27.4,
+    22.1,
+    14.6,
+    6.3,
+    0.6
+   ],
+   "tempLowC": [
+    -10.9,
+    -8.8,
+    -4.6,
+    -0.4,
+    4.1,
+    8.2,
+    10.6,
+    9.8,
+    4.8,
+    -0.4,
+    -6.2,
+    -10.3
+   ],
+   "precipMm": [
+    18,
+    20,
+    28,
+    44,
+    62,
+    68,
+    34,
+    32,
+    32,
+    30,
+    22,
+    22
+   ],
+   "snowCm": [
+    24,
+    22,
+    24,
+    16,
+    4,
+    0,
+    0,
+    0,
+    0,
+    8,
+    18,
+    24
+   ],
+   "humidity": [
+    72,
+    68,
+    58,
+    52,
+    50,
+    48,
+    42,
+    44,
+    48,
+    55,
+    65,
+    72
+   ],
+   "sunshinePct": [
+    45,
+    52,
+    58,
+    65,
+    70,
+    75,
+    82,
+    80,
+    72,
+    58,
+    45,
+    38
+   ],
+   "annualPrecipMm": 412,
+   "frostFreeDays": 105,
+   "hardinessZone": "5a"
+  },
+  "soil": {
+   "texture": "Silt loam",
+   "drainage": "good",
+   "phRange": [
+    6.4,
+    7.6
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 52,
+   "hardinessZone": "5a",
+   "growsWell": [
+    "Hardy apples",
+    "Cool veg"
+   ],
+   "tricky": [
+    "Heat crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 20,
+   "microclimateUniqueness": 48,
+   "comfort": 66,
+   "resilience": 54,
+   "growability": 52,
+   "tradeoff": 40
+  },
+  "liveSignals": {
+   "costPressure": 68,
+   "accessFriction": 38,
+   "note": "Montana State University and a growing tech-remote cohort have tightened Gallatin Valley housing; Bozeman Health covers acute care but Billings and Salt Lake City remain specialty-care anchors. Chinook thaws and smoke-season air quality are daily variables.",
+   "sources": [
+    {
+     "label": "Bozeman Health",
+     "url": "https://www.bozemanhealth.org/"
+    },
+    {
+     "label": "City of Bozeman — community profile",
+     "url": "https://www.bozeman.net/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "ski-town commuters",
+   "tech remotes"
+  ],
+  "travelFit": [
+   "Yellowstone north"
+  ],
+  "whoWouldLove": "Outdoor people wanting four real seasons.",
+  "whoMightNot": "Budget-constrained.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Bozeman feels like a Gallatin Valley chinook corridor — 1474 m of abundant sunshine and real four-season weather where winter thaws can erase a foot of snow in an afternoon, summers peak in the high 20s without Willamette humidity, and Yellowstone is about 90 minutes south.",
+  "seasons": {
+   "winter": "Cold but chinook-punctuated — highs near 1°C, nights near −11°C, and foehn events that can swing temperatures 20°C in hours and chew snowpack on the Bridgers.",
+   "spring": "Runoff and green-up — the Gallatin swelling with snowmelt, afternoons climbing through the teens, and the first mountain-biking days when trails dry on south slopes.",
+   "summer": "Warm and dry — highs near 28°C under deep blue skies, afternoon thunderstorms building over the Tobacco Roots, and smoke-season that can tint August sunsets copper.",
+   "autumn": "Harvest gold — aspen and cottonwood flaring on the slopes, highs retreating into the mid-teens, and the first snow on the Bridgers reminding everyone ski season is near."
+  },
+  "travelerFit": "Visitors come for Yellowstone gateway trips, Bridger Bowl skiing, and a classic Rocky Mountain college town.",
+  "residentFit": "It rewards ski-town commuters and tech remotes who accept elevated housing costs and regional wildfire smoke as the price of four real seasons.",
+  "texture": "It asks for a few compromises: housing pressure from Montana State spillover and elevated smoke are the main filters behind the sunny baseline."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Bozeman-Belgrade AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   },
+   {
+    "label": "City of Bozeman — housing and growth",
+    "kind": "other",
+    "url": "https://www.bozeman.net/government/community-development/housing"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer; some water pressure.",
+   "outlook2100": "Continued warming; fire & smoke.",
+   "keyShifts": [
+    {
+     "variable": "Summer heat",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation buffer."
+  },
+  "deepSections": [
+   {
+    "id": "bozeman-gallatin-valley-and-bridger-chinook",
+    "title": "The Gallatin Valley's dry air and chinook breaks",
+    "paragraphs": [
+     "Bozeman sits at 1474 m near the southeast corner of the Gallatin Valley, below the Bridger Range. The air is dry and the sun strong. Winter is cold, but warm downslope winds break it up, and an afternoon can be 10°C warmer than the day before. Summer days are warm and nights are cool, about 9°C on average.",
+     "On clear, calm nights cold air collects on the valley floor, so the low ground north and west of town records the coldest mornings. Benches and foothill slopes above the valley stay a few degrees milder at night. They also get more snow, and the Bridger Bowl ski area, 25 km to the north, gets several times what falls in town."
+    ]
+   },
+   {
+    "id": "bozeman-growth-housing-and-gallatin-fire",
+    "title": "Fast growth, housing costs and smoke",
+    "paragraphs": [
+     "Bozeman has been one of the fastest-growing small cities in the United States. The university, technology firms and remote workers have driven house prices far above what local wages support. Bozeman Health Deaconess Hospital serves the region, and the airport is the busiest in Montana.",
+     "Wildfire smoke is the usual summer problem. In August and September, smoke from fires across the northern Rockies can settle in the valley for days. Fires also burn in the foothills close to town; the Bridger Foothills Fire of 2020 destroyed about thirty homes. Foothill lots need a look at their wildfire exposure, and lots along the creeks at the floodplain."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Gallatin Valley sits between the Bridger, Gallatin, and Tobacco Root ranges, a foothill basin that catches chinooks and rain-shadow sun. Elevation near 1474 m keeps summer afternoons moderate; surrounding mountains wring moisture that the valley floor only partly shares. Winters are cold but interrupted by downslope warming. It is drier and brighter than Missoula's western-valley woods, cooler in summer than Montana's eastern plains. Yellowstone weather is next door, not overhead — the town's climate is the valley's, not the park's.",
+  "immersive": "Late light on the Bridgers turns the limestone wall salmon while the Gallatin Valley floor is still a windy gold. A chinook can strip a January sidewalk to wet concrete overnight; the next week may be a hard north cold. Summer evenings cool fast enough for a sweater on the MSU mall. That swing is basin-and-range Montana: sun, elevation, and foehn. The university's brick sits on a bench that was supposed to hold a capitol. Growth has filled the benches with roofs, but the wind still owns the gaps between the ranges.",
+  "seasons": {
+   "winter": "Cold, bright and changeable — afternoons near 2°C and nights near −9°C, with arctic outbreaks that can push the thermometer below −25°C for days, then a chinook that strips the sidewalks to wet concrete overnight. Snow arrives in light, frequent helpings in town and much deeper ones on the Bridgers, where Bridger Bowl's ridge collects the cold smoke powder the locals guard jealously.",
+   "summer": "Warm days and sweater evenings — afternoons near 28°C by late July, nights dropping to about 10°C, and the brightest sunshine of the year. June is green and stormy, with thunderstorms building over the Gallatins; by August the valley browns, the rivers run low and clear for fly-fishing, and wildfire smoke can drift in and soften the light for days."
+  },
+  "contrasts": [
+   {
+    "label": "Livingston (≈40 km E, over Bozeman Pass)",
+    "note": "Where the Yellowstone River leaves the mountains, Livingston sits in one of the windiest corridors in America — milder winter afternoons, but gusts that can top 100 km/h."
+   },
+   {
+    "label": "Big Sky (≈55 km S, ≈800 m higher)",
+    "note": "Up in the Madison Range the ski resort gets several times Bozeman's snow, runs about 6°C cooler in summer, and keeps winter well into April."
+   }
+  ],
+  "history": [
+   "In July 1806, on the long road home from the Pacific, William Clark led a party east across the Gallatin Valley with the young Shoshone woman Sacagawea, who had been captured near here as a child. Facing a wall of mountains, she pointed out a low gap that led to the Yellowstone River. Clark took her advice, and the gap — now Bozeman Pass, crossed by Interstate 90 — became the way east. Lewis and Clark had already named the valley's river the year before, after the Treasury Secretary Albert Gallatin, at the place where three rivers join to form the Missouri.",
+   "The valley was rich hunting ground for the Crow, shared and contested with the Blackfeet, Shoshone, Salish and others, and buffalo jumps in the surrounding hills show how long people had driven bison over the cliffs here. In 1863 a restless Georgian named John Bozeman blazed a shortcut from the Oregon Trail to the new gold camps at Virginia City, cutting straight through Crow, Lakota and Cheyenne lands; the trail set off Red Cloud's War, and the army abandoned it in 1868. Bozeman himself laid out a town in the valley in 1864 to sell food to the miners, and was killed on the Yellowstone in 1867 — by Blackfeet raiders, said his companion, though some historians have wondered about the companion.",
+   "In 1866 the merchant Nelson Story drove about a thousand Texas longhorns north through the Bozeman Trail's war zone, defying army orders to stop, and founded Montana's cattle industry; his fortune later helped give land for the agricultural college that opened in 1893 and became Montana State University. The Northern Pacific arrived in 1883, and Fort Ellis, east of town, launched both the 1870 expedition that helped make Yellowstone the first national park and, earlier that same year, the massacre of a peaceful Piegan Blackfeet camp on the Marias River. In the 1970s the television newsman Chet Huntley built Big Sky resort to the south, and in recent decades Bozeman has become one of the fastest-growing small cities in America — and one of its most expensive."
+  ],
+  "deepTitle": "Valley of flowers",
+  "deep": [
+   "The Gallatin Valley's nickname, the Valley of the Flowers, is often said to come from its Native names, and in early summer the hills around it still bloom with lupine, balsamroot and bitterroot. The Madison Buffalo Jump, a limestone cliff west of town, was used for some two thousand years: hunters disguised in wolf and bison skins lured herds toward the edge and stampeded them over it, then butchered the carcasses in camps below.",
+   "The Bozeman Trail was a short road with a long, violent history. In 1866 the army built forts along it to protect travellers, and the Lakota, Cheyenne and Arapaho, under Red Cloud, laid siege to them; Captain William Fetterman and his eighty men were wiped out near Fort Phil Kearny that December. The 1868 Treaty of Fort Laramie closed the trail and gave the Lakota the Powder River country — one of the few wars the United States plainly lost to Native nations, at least for a time.",
+   "Nelson Story's cattle drive became Montana legend, partly because he ran it at night past the forts to avoid the army's order to halt; it is said to be one of the drives that inspired Larry McMurtry's Lonesome Dove. Fort Ellis's officers, meanwhile, joined the 1870 Washburn expedition into the Yellowstone country, whose accounts of geysers and canyons helped persuade Congress to create the national park in 1872. Lieutenant Gustavus Doane's official report was the first government description of the wonders.",
+   "Montana State's Museum of the Rockies made Bozeman famous in another field. Its curator of paleontology, Jack Horner, discovered nesting grounds of the duck-billed dinosaur Maiasaura in the late 1970s — proof that some dinosaurs cared for their young — and later advised the filmmakers of Jurassic Park. The museum's halls of Montana dinosaurs, including Tyrannosaurus rex fossils, are among the largest anywhere. Outside, the valley's hayfields keep giving way to subdivisions, and the town argues constantly about how to grow without losing the views that brought everyone here."
+  ]
+ },
+ "hero": {
+  "file": "080510 bozeman scenery.jpg",
+  "alt": "Bridger-front scenery on the Gallatin Valley at Bozeman"
+ }
+}

@@ -1,0 +1,343 @@
+{
+ "id": "highlands-nc",
+ "group": "usa-1",
+ "place": {
+  "id": "highlands-nc",
+  "tier": "B",
+  "country": "USA",
+  "region": "North Carolina",
+  "municipality": "Highlands",
+  "name": "Highlands (Southern Appalachian Cloud Forest)",
+  "lat": 35.0526,
+  "lon": -83.1969,
+  "elevationM": 1230,
+  "reliefContext": "Southern Blue Ridge escarpment; sits at the 'Wall' where moist Gulf air first rises.",
+  "biome": "Southern Appalachian montane / temperate rainforest pocket",
+  "koppen": "Cfb",
+  "archetypes": [
+   "cloud-forest",
+   "cool-summer-maritime",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "One of the wettest places in the eastern US — a southern-Appalachian cloud-forest pocket.",
+  "summaryImmersive": "Highlands sits atop the Blue Ridge escarpment at 1230 m — the first high terrain moist Gulf air encounters as it rides north. Annual precipitation regularly tops 2000 mm, with summer afternoons marked by cool orographic showers and evenings that dip into the teens even in July. It is one of the only true temperate rainforest pockets in eastern North America, and the microclimate is dramatic: mountain laurel, rhododendron, and dense hemlock understory coexist with clouds that rest on the ridges most mornings.",
+  "whyDistinct": "The Blue Ridge escarpment creates a steep climatic gradient — Gulf moisture ascending the wall yields some of the highest rainfall totals east of the Rockies. Elevation keeps summers astonishingly cool for the southeast.",
+  "climate": {
+   "tempHighC": [
+    4.9,
+    6.4,
+    10.6,
+    15.8,
+    20,
+    23.4,
+    24.6,
+    24.1,
+    21.3,
+    16.4,
+    11.1,
+    6.4
+   ],
+   "tempLowC": [
+    -4.4,
+    -3.4,
+    0.1,
+    4.8,
+    9.3,
+    13.3,
+    15.3,
+    14.9,
+    11.4,
+    5.6,
+    1,
+    -3.1
+   ],
+   "precipMm": [
+    156,
+    144,
+    186,
+    160,
+    180,
+    180,
+    220,
+    180,
+    170,
+    156,
+    176,
+    164
+   ],
+   "humidity": [
+    78,
+    78,
+    80,
+    82,
+    84,
+    86,
+    88,
+    88,
+    86,
+    84,
+    80,
+    78
+   ],
+   "snowCm": [
+    18,
+    14,
+    10,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    11
+   ],
+   "sunshinePct": [
+    40,
+    45,
+    42,
+    48,
+    45,
+    40,
+    42,
+    45,
+    48,
+    50,
+    44,
+    38
+   ],
+   "annualPrecipMm": 2072,
+   "frostFreeDays": 165,
+   "gdd10": 1400,
+   "hardinessZone": "7a",
+   "chillHours": 2100,
+   "diurnalSummerC": 9,
+   "diurnalWinterC": 9
+  },
+  "soil": {
+   "texture": "Deep leached acidic loam over gneiss; organic layers in coves",
+   "drainage": "moderate",
+   "phRange": [
+    4.8,
+    5.8
+   ],
+   "organicMatterPct": [
+    5,
+    12
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 62,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Rhododendron/azalea",
+    "Blueberries",
+    "Apples (cool-summer types)",
+    "Hosta",
+    "Ferns",
+    "Native Appalachian flora"
+   ],
+   "tricky": [
+    "Mediterranean herbs",
+    "Heat-loving vegetables"
+   ],
+   "orchard": "Cool-summer apple suitability; limited stone fruit."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Tropical remnants (e.g., Helene) devastating."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Among the highest landslide-risk towns in the Southeast."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 50,
+    "summerHighDeltaC": -7,
+    "precipDeltaPct": 30,
+    "note": "vs Piedmont below escarpment."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Asheville basin",
+    "note": "Warmer summers, drier, lower elevation."
+   },
+   {
+    "label": "Brevard / Cashiers",
+    "note": "Similar cloud-forest character."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 70,
+   "microclimateUniqueness": 88,
+   "comfort": 72,
+   "resilience": 66,
+   "growability": 62,
+   "tradeoff": 45
+  },
+  "liveSignals": {
+   "costPressure": 58,
+   "accessFriction": 40,
+   "note": "Resort-town housing in Highlands runs above rural NC norms; Highlands has a small hospital; Asheville, about an hour and a half away, is the usual specialist-care and airport anchor.",
+   "sources": [
+    {
+     "label": "NOAA — Highlands cooperative climate normals",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    },
+    {
+     "label": "Town of Highlands — municipal services",
+     "url": "https://www.highlandsnc.org/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "cool-summer retirees",
+   "naturalists",
+   "writers"
+  ],
+  "travelFit": [
+   "waterfalls",
+   "fall color",
+   "summer escape"
+  ],
+  "whoWouldLove": "People who want a mountain-cool, deeply wooded, gentle-summer retreat in the eastern US.",
+  "whoMightNot": "Sun lovers; gardeners needing heat or sun; those intolerant of fog and rain.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Highlands feels like a southern-Appalachian cloud forest — wet, cool, and draped in rhododendron at 1230 m, where Gulf moisture hits the Blue Ridge wall and summer evenings still dip into the mid-teens even in July.",
+  "seasons": {
+   "winter": "Cool and damp — afternoons near 5°C, nights near −4°C, with occasional snow that melts quickly on south slopes. Fog rests on the ridges most mornings.",
+   "spring": "Late and lush — dogwoods and mountain laurel bloom into a green tunnel, afternoon showers build against the escarpment, and the town fills with waterfall hikers.",
+   "summer": "The Southeast's secret cool season — highs near 24°C but evenings in the mid-teens, orographic showers most afternoons, and clouds that settle on the ridges like a blanket.",
+   "autumn": "Brilliant and brief — hardwood color on the escarpment, the first hard frosts in October, and tropical-remnant rains that can turn steep slopes into debris-flow hazards."
+  },
+  "travelerFit": "Visitors come for waterfall hikes, fall color, a cool summer escape from Piedmont heat, and one of the wettest temperate-rainforest pockets in eastern North America.",
+  "residentFit": "It rewards naturalists, cool-summer retirees, and writers who want a deeply wooded mountain retreat without Rocky Mountain isolation.",
+  "texture": "A genuine cloud-forest climate in the eastern US — the main things to weigh are persistent rain and fog, limited sun for gardening, and among the highest landslide risk in the Southeast."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Highlands coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "USFS Southern Appalachian studies",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warming tempered by elevation; heavier rain events; some spruce stress on highest ridges.",
+   "outlook2100": "Southern Appalachian cloud forest identified as a regional biodiversity refugium.",
+   "keyShifts": [
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up"
+    },
+    {
+     "variable": "Fog regime",
+     "direction": "mixed"
+    },
+    {
+     "variable": "Warming",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Elevation + precipitation abundance make this a relatively resilient climate."
+  },
+  "deepSections": [
+   {
+    "id": "highlands-escarpment-lift",
+    "title": "Blue Ridge escarpment and Gulf moisture ascent",
+    "paragraphs": [
+     "Moist southerly flow rides up the abrupt escarpment west of the Piedmont, yielding some of the highest orographic rainfall totals in the eastern US. Summer convection is frequent but cool — cloud bases low, rain rates high — producing the cloud-forest feel that distinguishes Highlands from nearby Asheville."
+    ]
+   },
+   {
+    "id": "highlands-temperate-rainforest",
+    "title": "Temperate rainforest ecology on Appalachian bedrock",
+    "paragraphs": [
+     "Dense hemlock–hardwood understory, massive rhododendron thickets, and leached acidic soils mirror Pacific Northwest structure at a smaller scale. Endemic salamander diversity and bryophyte loads signal persistently high humidity — a system tuned to fog drip as much as gauge rainfall."
+    ]
+   },
+   {
+    "id": "highlands-helene-hydro",
+    "title": "Tropical remnant rainfall and landslide hydrology",
+    "paragraphs": [
+     "Remnant tropical systems can deliver multi-day rainfall on already saturated steep slopes — the recipe for debris slides that sever roads and threaten structures. Climate projections emphasize heavier sub-daily extremes; here, that translates directly into slope hazard rather than abstract averages."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Highlands sits on a southern Blue Ridge plateau high enough that orographic cloud and a nearly temperate-rainforest wetness replace Piedmont heat. The escarpment is the first high wall moist Gulf air meets riding north, so annual precipitation regularly tops 2,000 mm. Elevation near 1,230 m keeps summer afternoons human; winter can glaze. The plateau is a climate island at southern latitude, which is the whole point. Lush is not the same as safe: landslides, wet roads, and a fire risk that surprises people who think rainforest cannot burn are the fine print.",
+  "immersive": "On the Highlands plateau the air often feels washed. Clouds snag on the Blue Ridge escarpment, drip through rhododendron, and keep July from turning into Atlanta. Streets stay damp after storms that never reached the foothills. Winter is not northern-severe, but it is real: glaze, a little snow, woodsmoke in the coves. Afternoon light through wet forest can feel like a higher latitude wearing a southern address. People came here in the 1870s for exactly this, and the forest still makes that bargain audible in every dripping afternoon.",
+  "seasons": {
+   "summer": "The South's natural air-conditioning — afternoons near 25°C while the Piedmont below swelters in the 30s, and nights near 15°C that call for a light blanket. The price is rain: clouds pile against the escarpment most afternoons and close to 600 mm can fall across the summer, so the waterfalls roar, ferns and rhododendron drip, and fog often fills the hollows by evening."
+  },
+  "history": [
+   "According to local lore, Highlands was founded with a ruler. In 1875 two Kansas developers, Samuel Kelsey and Clinton Hutchinson, drew a line on a map from New York to New Orleans and another from Chicago to Savannah, noticed that they crossed on a high plateau in the North Carolina mountains, and concluded that it was bound to become a great crossroads of commerce. It never did — the railroads went elsewhere — but the plateau they bought turned out to have something rarer than trade: cool, wet, healthy air at 1,230 m in a region where lowland summers brought heat, humidity and malaria.",
+   "The land had belonged to the Cherokee, whose towns lined the Little Tennessee valley below; the great mound at Nikwasi in nearby Franklin still marks the heart of one of them. Removal in 1838 forced most Cherokee west on the Trail of Tears, though some families stayed hidden in the mountains and became the ancestors of today's Eastern Band. Kelsey's town grew instead as a summer refuge for wealthy families from Atlanta, Augusta, Charleston and New Orleans, who built shingled cottages along the ridges and hiked to waterfalls like Cullasaja and Bridal Veil. Golfer Bobby Jones helped found the Highlands Country Club in 1928.",
+   "Scientists came for the rain. The plateau sits on the Blue Ridge escarpment where moist air from the Gulf of Mexico is forced suddenly upward, and it catches well over 2,000 mm of precipitation a year — temperate rainforest in the southern United States. The Highlands Biological Station, founded in 1927, turned the dripping forests into a laboratory for salamanders, mosses and rare plants found almost nowhere else. The same geography carries risk: in 2024 Hurricane Helene's rains triggered landslides and floods across the southern mountains, and steep roads down the escarpment can close for weeks after a big storm."
+  ],
+  "deepTitle": "Town in the clouds",
+  "deep": [
+   "Kelsey and Hutchinson were promoters from the Kansas prairie who had already founded a town out west; Highlands was their bet on the mountains. They advertised widely, sold lots to New Englanders and southerners alike, and within a few years the town had a hotel, a school and summer residents from across the country. The legend of the two crossing lines may be too neat to be entirely true, but it captures their optimism — and the plateau's stubborn isolation, which kept Highlands small while the crossroads they imagined grew up somewhere else.",
+   "Bridal Veil Falls, just west of town, once had a highway running behind it: the old road passed beneath the overhang so that drivers motored through the spray. The highway was later rerouted, and the old loop behind the falls is now open only to people on foot. Farther down the Cullasaja gorge the road clings to cliffs above a series of cascades, and Whiteside Mountain's sheer granite face, where peregrine falcons nest, rises nearly 230 m above the trees.",
+   "The southern Appalachians are the world's capital of salamanders, and the wet forests around Highlands are a hotspot within that hotspot. Biologists at the station have documented species that live on single mountains and breathe entirely through their skin, needing the constant moisture that the escarpment provides. Rare plants like the Oconee bell grow in shaded coves nearby, and the old-growth hemlocks that once shaded the streams have been battling an invasive insect, the hemlock woolly adelgid.",
+   "The summer colony that Kelsey dreamed of has become a luxury retreat, with second homes worth millions on ridges where cattle once grazed. Most of the people who work in Highlands's restaurants and shops commute up from lower, cheaper towns. The population roughly swells several times over between winter and summer, and on a foggy November weekday the main street can feel almost empty."
+  ]
+ },
+ "hero": {
+  "file": "View from Whiteside Mountain Trail, Whiteside Mountain, Highlands, NC - 53044659188.jpg",
+  "alt": "Southern Appalachian ridges from the Whiteside Mountain cliffs near Highlands"
+ }
+}

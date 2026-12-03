@@ -1,0 +1,252 @@
+{
+ "id": "orizaba-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "orizaba-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Veracruz",
+  "municipality": "Orizaba",
+  "name": "Orizaba",
+  "lat": 18.8498,
+  "lon": -97.1036,
+  "elevationM": 1230,
+  "reliefContext": "Windward mountain city below Pico de Orizaba, where Gulf moisture climbs into the Sierra Madre Oriental.",
+  "biome": "Montane cloud forest and coffee-citrus transition",
+  "koppen": "Cfb/Cwb transition",
+  "archetypes": [
+   "cloud-forest",
+   "volcanic-upland",
+   "eternal-spring-highland"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "elevation-lapse-rate",
+   "tropical-convection"
+  ],
+  "summaryShort": "A humid highland Veracruz city where Gulf air, volcanic relief, and cloud-forest edges make a green eternal-spring variant.",
+  "summaryImmersive": "Orizaba lies at about 1230 m in a valley on the wet eastern side of the Mexican highlands, below Pico de Orizaba, the country's highest mountain. Moist air from the Gulf of Mexico rises against the sierra here, so cloud and drizzle are common and the hills are green all year. Temperatures are mild: afternoons run from about 25°C in winter to 30°C in May, and nights from about 10°C to 15°C. About 1410 mm of rain falls in a year, most of it from June to September. In winter, cold fronts from the north bring days of mist and light rain. Floods and landslides after heavy rain are the main hazards.",
+  "whyDistinct": "Windward slope lift below Pico de Orizaba creates a humid highland climate with cloud-forest character and strong rainfall gradients over short distances.",
+  "climate": {
+   "tempHighC": [
+    21,
+    22,
+    24,
+    25,
+    25,
+    24,
+    23,
+    23,
+    23,
+    23,
+    22,
+    21
+   ],
+   "tempLowC": [
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    15,
+    15,
+    15,
+    14,
+    12,
+    11
+   ],
+   "precipMm": [
+    45,
+    35,
+    40,
+    65,
+    115,
+    260,
+    250,
+    240,
+    270,
+    160,
+    80,
+    55
+   ],
+   "annualPrecipMm": 1615,
+   "frostFreeDays": 365,
+   "hardinessZone": "10b equiv."
+  },
+  "soil": {
+   "texture": "Volcanic and alluvial loam on humid mountain slopes",
+   "drainage": "moderate",
+   "phRange": [
+    5.5,
+    6.8
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 78,
+   "growsWell": [
+    "Coffee",
+    "Citrus",
+    "Avocado",
+    "Banana in lower pockets",
+    "Ornamentals"
+   ],
+   "tricky": [
+    "Dryland crops",
+    "High-chill fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 74,
+   "microclimateUniqueness": 78,
+   "comfort": 72,
+   "growability": 78,
+   "resilience": 56,
+   "tradeoff": 40
+  },
+  "liveSignals": {
+   "costPressure": 26,
+   "accessFriction": 30,
+   "note": "Highland Veracruz town with low cost-of-living; Veracruz international airport ~2 h away.",
+   "sources": [
+    {
+     "label": "INEGI — Orizaba urban profile",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  },
+  "relocationFit": [
+   "cloud-forest lovers",
+   "coffee people"
+  ],
+  "travelFit": [
+   "Pico de Orizaba views",
+   "green highland walks"
+  ],
+  "whoWouldLove": "People who want green mountains, mild temperatures, and Veracruz culture without lowland heat.",
+  "whoMightNot": "People seeking dry air and constant sun.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Orizaba feels like a green, dripping valley at the foot of Mexico's highest volcano. Gulf air piles against the Sierra Madre Oriental here, so summer brings torrential afternoon rain, winter nortes bring the fine drizzle locals call chipi-chipi, and at 1,230 m the air stays soft and mild — afternoons in the mid-to-high 20s, nights around 10–15°C — beneath the snowy cone of Citlaltépetl.",
+  "seasons": {
+   "winter": "The driest season, though nortes still bring days of mist and drizzle. Afternoons average 25°C, nights cool to 10°C, and the volcano is most often visible at dawn.",
+   "spring": "The warmest months, with afternoons near 29°C and hazy skies before the rains break in late May.",
+   "summer": "It rains nearly every afternoon, about 740 mm over three months. Temperatures stay moderate, about 28°C by day and 15°C at night.",
+   "autumn": "The rain peaks in September. By November the storms are spent, afternoons average 25°C and the hills are deep green."
+  },
+  "travelerFit": "Visitors come for the river walk, the cable car up Cerro del Borrego, the iron Palacio de Hierro, and views of Pico de Orizaba.",
+  "residentFit": "A mid-sized industrial and brewing city with a mild, wet climate. It suits people who prefer green hills and cloud to sun.",
+  "texture": "Heavy rain on steep slopes means flash floods and landslides, and tropical storms from the Gulf add to them. Dampness is a permanent feature."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Orizaba and Veracruz highland normals",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+   },
+   {
+    "label": "INEGI digital map — Pico de Orizaba relief context",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/app/mapas/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — windward mountain gradients are strong; use the numbers as conservative regional guidance rather than parcel-grade normals.",
+  "climateChange": {
+   "outlook2050": "Cloud-base and rainfall timing shifts affect coffee and slope stability.",
+   "outlook2100": "Cloud-forest bands move upslope while heavy-rain risk increases.",
+   "keyShifts": [
+    {
+     "variable": "Cloud base",
+     "direction": "up"
+    },
+    {
+     "variable": "Heavy rain",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Moisture buffers heat but increases landslide and infrastructure diligence."
+  }
+ },
+ "history": {
+  "why": "Windward of the Sierra Madre Oriental and below Pico de Orizaba (Citlaltépetl), Gulf air is lifted into cloud and heavy rain. At 1,230 m the city is cooler than Veracruz port and far wetter than Puebla’s basin, with about 1,410 mm a year. Coffee and citrus mark the transition band. Flooding on the Río Blanco is the cost of that orographic gift. A few tens of kilometres change the entire vegetation.",
+  "immersive": "Cloud sliding off Citlaltépetl is Orizaba’s ordinary sky. At 1,230 m on the wet side of Mexico’s highest peak, afternoons stay mild — highs near 29 °C are a hot day — and nights near 10 °C want a wall. Rain, about 1,410 mm, is not a brief thunderstorm hobby; it is a season that soaks streets and feeds the Río Blanco. Coffee on the slopes and citrus in warmer pockets are the agricultural translation of that cloud forest edge. Compared with Puebla’s dry light, this is a green, humid highland. Compared with the port of Veracruz, it is a relief. Flood marks on walls are part of the architecture.",
+  "feel": "Orizaba feels like a green, rain-washed valley at the foot of a giant. The city lies in a fertile valley on the mountain slopes between the Gulf coast and the central plateau, surrounded by steep, forested hills, and to the north, on clear days, rises the snow-capped cone of the Pico de Orizaba, the highest mountain in Mexico. Rivers and springs run through the town, the air is soft and humid, and fine drizzle or heavy downpours fall much of the year. At about 1,230 m, the climate is mild, never very hot or cold, but rarely dry.",
+  "seasons": {
+   "winter": "Mild, grey and drizzly — afternoons near 25°C on sunny days, nights around 10°C, and spells of chipi-chipi, the fine misty drizzle carried by the cold northern winds called nortes. On clear mornings the volcano gleams white over the city.",
+   "spring": "Warm and gradually wetter — afternoons climbing to about 30°C by May, the warmest of the year, with the first heavy thunderstorms arriving in late spring. The valley is lush and flowering.",
+   "summer": "Warm and very wet — afternoons near 28°C, nights around 15°C, and torrential rain most afternoons, sometimes from tropical storms sweeping in from the Gulf. The rivers rise, the forests drip, and the waterfalls on the hills roar.",
+   "autumn": "Wet then misty — September and October bring heavy rains and the risk of floods and landslides, before the nortes return in November with cooler, drizzly weather."
+  },
+  "contrasts": [
+   {
+    "label": "Córdoba (≈20 km E, ≈400 m lower)",
+    "note": "Down the slope in the coffee and sugar country, Córdoba is warmer and steamier, with hotter summer afternoons."
+   },
+   {
+    "label": "Pico de Orizaba summit (≈25 km N, ≈4,400 m higher)",
+    "note": "The highest mountain in Mexico, at more than 5,600 m, is capped with glaciers and snow, and its summit is freezing all year."
+   }
+  ],
+  "history": [
+   "In January 1907 the workers of the great textile mill at Río Blanco, just outside Orizaba, owned by French businessmen, were locked out by their employers after a wave of strikes across the country's mills. On 7 January, angry and hungry, they gathered outside the mill, and when the company store refused them credit, they looted and burned it. The government of Porfirio Díaz sent in troops, who opened fire on the crowds and hunted down strikers in the streets and hills, killing dozens, perhaps hundreds, of workers. The massacre of Río Blanco became a symbol of the injustice of the Díaz regime, and when the Revolution came three years later, the workers' demands helped shape the labour rights written into the constitution of 1917.",
+   "The Nahua town of Ahuilizapan, the place of pleasant waters, stood in this valley beneath the volcano the Aztecs called Citlaltépetl, the mountain of the star, and paid tribute to the Aztec empire. After the Spanish conquest, Orizaba became an important stop on the road between the port of Veracruz and Mexico City, where travellers paused to recover from the heat and fevers of the coast, and in the eighteenth century the Spanish crown made the region one of the few places in New Spain where tobacco could legally be grown. The tobacco factory, mule trains and sugar mills made the town prosperous.",
+   "In 1873 the new railway from Veracruz to Mexico City opened through Orizaba, and the rivers powered textile mills, making it one of the first industrial towns in Mexico. In 1896 the Moctezuma brewery was founded here, and the following year its German brewmaster created a beer called Dos Equis to celebrate the new century. In 1973 an earthquake damaged much of the region. Today Orizaba is a tidy, busy city, with a cable car that climbs to the summit of the Cerro del Borrego for views over the valley and the volcano."
+  ],
+  "deepTitle": "Star mountain",
+  "deep": [
+   "The Pico de Orizaba, or Citlaltépetl, rises to more than 5,600 m, the highest mountain in Mexico and the third highest in North America, after Denali and Mount Logan. It is a dormant volcano, its glaciers shrinking fast, and it is climbed by mountaineers from around the world. It last erupted in the mid-nineteenth century.",
+   "The Palacio de Hierro, the Iron Palace, on Orizaba's main square, is a building of iron and steel prefabricated in Belgium and shipped to Mexico in pieces in the 1890s. It is often attributed to the workshop of Gustave Eiffel, the designer of the Eiffel Tower, and it now houses museums, including one devoted to beer.",
+   "On the night of 13 to 14 June 1862, a few weeks after the Mexican victory at Puebla, French troops climbed the Cerro del Borrego, the hill overlooking Orizaba, and surprised a Mexican force camped on its summit, routing it. The battle helped the French hold Orizaba as their base until they returned to take Puebla the following year.",
+   "Orizaba's rainy climate comes from its position on the slopes facing the Gulf of Mexico. Moist air from the sea rises up the mountains, cooling and condensing into clouds and rain, which fall on the valley for much of the year, while the high plateau beyond the mountains, in the rain shadow of the Pico de Orizaba, is dry and cold."
+  ]
+ },
+ "hero": {
+  "file": "En las faldas del Pico de Orizaba.jpg",
+  "alt": "Pico de Orizaba's slopes above the highland approaches to Orizaba"
+ }
+}

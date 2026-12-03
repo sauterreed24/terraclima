@@ -1,0 +1,350 @@
+{
+ "id": "bishop-ca",
+ "group": "usa-1",
+ "place": {
+  "id": "bishop-ca",
+  "tier": "B",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Bishop",
+  "name": "Bishop & the Owens Valley",
+  "lat": 37.3614,
+  "lon": -118.395,
+  "elevationM": 1253,
+  "reliefContext": "Owens Valley floor, with the Sierra Nevada crest ~25 km west (Mt. Whitney, 4421 m, rises ~90 km south-southeast) and the White Mountains (White Mtn Peak, 4344 m) just east.",
+  "biome": "Great Basin sagebrush steppe",
+  "koppen": "BWk",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "high-desert-escape",
+   "desert-oasis"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "North America's deepest rain shadow, held between the two highest walls of the continental US.",
+  "summaryImmersive": "Bishop sits in the lee of the Sierra — the mountain wall that wrings Pacific storms dry before they reach the Owens Valley. Annual precipitation is just ~130 mm, yet Sierra snowmelt flows through the valley in irrigation ditches older than California statehood. Summers are hot but dry; winter nights bite under brilliantly clear skies. On a clear February morning you can stand in the valley and see both Whitney's summit and the bristlecone pines of the White Mountains — the oldest non-clonal trees on Earth — in a single view.",
+  "whyDistinct": "The Sierra Nevada rises over 3000 m immediately west, producing one of the most extreme rain-shadow gradients on the continent. Yearly precipitation drops from ~550 mm at Mammoth Lakes, much of it as snow, to ~130 mm at Bishop only ~50 km east.",
+  "climate": {
+   "tempHighC": [
+    8.6,
+    11.8,
+    15.7,
+    20.6,
+    25.9,
+    31.6,
+    35.2,
+    34.1,
+    29.3,
+    22.4,
+    14.3,
+    9.1
+   ],
+   "tempLowC": [
+    -5.2,
+    -2.9,
+    0.1,
+    3.1,
+    7.1,
+    11.6,
+    15.3,
+    14.1,
+    9.4,
+    2.8,
+    -2.8,
+    -5.6
+   ],
+   "precipMm": [
+    22,
+    21,
+    15,
+    8,
+    6,
+    3,
+    2,
+    3,
+    6,
+    8,
+    12,
+    25
+   ],
+   "snowCm": [
+    9,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2
+   ],
+   "sunshinePct": [
+    68,
+    72,
+    76,
+    82,
+    86,
+    90,
+    92,
+    90,
+    86,
+    80,
+    70,
+    64
+   ],
+   "humidity": [
+    48,
+    45,
+    40,
+    35,
+    30,
+    25,
+    22,
+    24,
+    28,
+    35,
+    42,
+    48
+   ],
+   "annualPrecipMm": 131,
+   "frostFreeDays": 165,
+   "gdd10": 2100,
+   "hardinessZone": "7b",
+   "chillHours": 1600,
+   "diurnalSummerC": 18,
+   "diurnalWinterC": 14
+  },
+  "soil": {
+   "texture": "Gravelly sandy loam on alluvial fans",
+   "drainage": "excessive",
+   "phRange": [
+    7.2,
+    8.4
+   ],
+   "organicMatterPct": [
+    0.5,
+    2
+   ],
+   "waterHolding": "low",
+   "notes": "Alkaline desert soils; irrigation and organic amendments are essential."
+  },
+  "growability": {
+   "score": 58,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Apples (heritage)",
+    "Pears",
+    "Figs",
+    "Peaches (with irrigation)",
+    "Grapes",
+    "Mediterranean herbs",
+    "Alfalfa"
+   ],
+   "tricky": [
+    "Blueberries (soil pH)",
+    "Most leafy greens in summer heat",
+    "Non-irrigated anything"
+   ],
+   "orchard": "Historic orchard belts along Bishop Creek. Dependent on irrigation but climate is well-matched for stone fruit and pome fruit."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 50,
+    "precipDeltaPct": -75,
+    "note": "vs Mammoth Lakes below the Sierra crest — Bishop receives less than a quarter of the precipitation."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Mammoth Lakes (2400 m, 50 km NW)",
+    "note": "Roughly four times Bishop's precipitation, much of it as deep snow; ski-town snow climate."
+   },
+   {
+    "label": "Death Valley (south, lower)",
+    "note": "Driest place in NA; Bishop's shadow is still in the rain-shadow belt but higher and cooler."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 72,
+   "microclimateUniqueness": 94,
+   "comfort": 64,
+   "resilience": 52,
+   "growability": 58,
+   "tradeoff": 50
+  },
+  "liveSignals": {
+   "costPressure": 62,
+   "accessFriction": 58,
+   "note": "Bishop is the eastern Sierra's practical hub, but the live-here friction is real: local housing-element material flags limited supply and rental pressure in Bishop/Inyo, while Inyo's community health assessment frames housing, transportation, and care access as social-determinant constraints. Northern Inyo gives the valley a local emergency-care anchor and Eastern Sierra Transit links Bishop north/south, yet specialist depth, airports, and urban services still require long US-395 travel.",
+   "sources": [
+    {
+     "label": "City of Bishop - 2021-2029 Housing Element",
+     "url": "https://cms9files1.revize.com/bishopca/Document%20Center/Department/Planning/General%20Plan/FINAL%202021-2029%20HOUSING%20ELEMENT.pdf"
+    },
+    {
+     "label": "Inyo County - Community Health Assessment Report (2024)",
+     "url": "https://www.inyocounty.us/sites/default/files/2025-05/Inyo%20County%20Community%20Health%20Assessment%20Report_5.29.2024_0.pdf"
+    },
+    {
+     "label": "Northern Inyo Healthcare District - Emergency Services",
+     "url": "https://www.nih.org/services/hospital-services/emergency/"
+    },
+    {
+     "label": "Eastern Sierra Transit Authority - Routes & Schedules",
+     "url": "https://www.estransit.com/routes-schedules"
+    }
+   ]
+  },
+  "relocationFit": [
+   "climbers",
+   "remote workers",
+   "high-desert lovers"
+  ],
+  "travelFit": [
+   "Sierra eastside climbing/skiing access",
+   "bristlecone pine forest",
+   "dark-sky"
+  ],
+  "whoWouldLove": "High-desert romantics; climbers; anyone who wants big-mountain access without mountain-town prices.",
+  "whoMightNot": "Humidity-lovers; those needing close cultural/urban amenities; anyone sensitive to summer smoke.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Bishop feels like the desert pressed up against the High Sierra. It sits in North America's deepest rain shadow — barely 130 mm of rain a year — yet Sierra snowmelt runs through town in century-old ditches, and the light off Mount Whitney and the White Mountains is almost unreal.",
+  "seasons": {
+   "winter": "Cold, clear, and sharply diurnal — afternoons near 13°C under brilliant sun, nights dropping below freezing, and just enough valley snow to dust the sage before it melts.",
+   "spring": "Windy and luminous — afternoons climbing through the teens into the 20s, the Sierra peaks still deep in snow, and the eastside coming alive for climbers and anglers.",
+   "summer": "Hot and bone-dry — afternoons near 34°C with humidity often below 10%, but the huge day-night swing drops evenings back into real comfort. Wildfire smoke off the Sierra is the summer wildcard.",
+   "autumn": "Arguably the finest season — golden cottonwoods, calm warm days, crisp nights, and the famous eastside light at its sharpest before winter."
+  },
+  "travelerFit": "Visitors come for Sierra eastside climbing and skiing, the ancient bristlecone pines, and some of the darkest skies in California.",
+  "residentFit": "It rewards climbers, anglers, and high-desert people who want big-mountain access without mountain-town prices.",
+  "texture": "A spare, spectacular place to live: the main things to weigh are intense summer heat and aridity, Sierra wildfire smoke, and water that depends entirely on the snowpack above."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA Climate Normals — Bishop AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "California Dept. of Water Resources",
+    "kind": "oss-data"
+   },
+   {
+    "label": "USGS Owens Valley studies",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Hotter summers, reduced Sierra snowpack, increasing wildfire smoke from Sierra fires.",
+   "outlook2100": "Sierra snowpack decline is the critical variable — the rain shadow stays, but the irrigation supply that makes Bishop livable is directly threatened.",
+   "keyShifts": [
+    {
+     "variable": "Sierra snowpack",
+     "direction": "down"
+    },
+    {
+     "variable": "Summer heat",
+     "direction": "up"
+    },
+    {
+     "variable": "Smoke days",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Economic and agricultural resilience is directly tied to the Sierra snowpack above."
+  },
+  "deepSections": [
+   {
+    "id": "bishop-sierra-rain-shadow",
+    "title": "Sierra lee subsidence and the steepest precipitation gradient in the West",
+    "paragraphs": [
+     "Pacific storms approach the range as saturated westerly flow; orographic lift on the windward San Joaquin side wrings out most of the column before air descends into the Owens. Subsidence warms and dries the lee slope — the thermodynamic core of Bishop’s ~130 mm annual precipitation while Mammoth Lakes, about 50 km northwest and 1,200 m higher, gets roughly four times as much.",
+     "That gradient is not a curiosity; it is the entire basis of eastern Sierra life: snowpack as distant reservoir, ditches as historical lifeline, and a summer sky so clear that radiative cooling dominates every night."
+    ]
+   },
+   {
+    "id": "bishop-los-angeles-aqueduct",
+    "title": "Owens River hydrology — snowmelt, exports, and the irrigation economy",
+    "paragraphs": [
+     "The Owens Valley’s water story is inseparable from Los Angeles’s imports — a century-long rearrangement of surface flow that still shapes how much native vegetation, ranching, and orchard irrigation can rely on local rivers versus groundwater.",
+     "For microclimate interpretation, the point is simple: apparent aridity at Bishop is moderated by engineered flow in ditches and by alluvial aquifers along Bishop Creek. Without that plumbing, the climate numbers would feel even harsher on the ground than they already do."
+    ]
+   },
+   {
+    "id": "bishop-eastside-wind",
+    "title": "Downslope winds, dust, and smoke from the Sierra–White Mountain corridor",
+    "paragraphs": [
+     "Strong pressure gradients across the Sierra crest occasionally produce fierce northeast downslope events — winds that strip snow, raise dust from dry lake beds, and fan wildfire plumes from the range. Smoke from Sierra fires is the summer air-quality signature even when Bishop itself is not burning.",
+     "Gardeners and residents learn to read wind direction as a hazard dial: clear nights for cold, windy days for particulates, and monsoon surges from the southeast as the rare moisture exception."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Sierra Nevada rises more than 3,000 m immediately west, wringing Pacific storms on the windward slope, then dumping dry, compressed air into the Owens Valley so Bishop sits in a bright rain shadow at the foot of 4,000-metre granite. Yearly precipitation drops from roughly 550 mm at Mammoth Lakes, much of it as deep snow, to about 130 mm at Bishop only some 50 km away. Nights cool hard because the valley is a high desert trench, not a coastal plain. The same topography that makes the light famous also made the river worth stealing. Elevation near 1,253 m stretches the diurnal range; it does not bring rain.",
+  "history": [
+   "On 5 November 1913, forty thousand people gathered at the foot of the San Fernando Valley to watch water from the Owens River pour down a concrete spillway. William Mulholland, the engineer who had built the Los Angeles Aqueduct, reportedly told the crowd: There it is. Take it. Some four hundred kilometres to the north, Bishop's farmers had just watched their river leave. Before the city came, the Owens Valley Paiute — the Nüümü — had already been irrigating it for generations, diverting Sierra creeks to water fields of wild seed and edible tubers, one of the few native irrigation systems recorded in the Great Basin.",
+   "Ranchers followed the snowmelt in the 1860s. A cattleman named Samuel Bishop drove his herd to a creek below the Sierra in 1861, and the creek — and later the town — took his name. Within two years the valley was at war: settlers and soldiers fought the Paiute through 1862 and 1863, and in July 1863 nearly a thousand people were marched south over the mountains to Fort Tejon. Many slipped back home in the following years, and Bishop grew into a ranching and supply town for the silver camps of the region, with orchards and alfalfa fields stretching across the valley floor.",
+   "Then Los Angeles quietly bought the land and the water rights to go with it. By the 1920s furious ranchers were dynamiting the aqueduct, and in November 1924 they seized the Alabama Gates and turned the city's water back into the river. The rebellion collapsed when the local bank failed in 1927 and its owners went to prison for embezzlement. Owens Lake dried into an alkali flat that became the largest single source of dust pollution in the United States. During the Second World War, Manzanar, an hour south, held some ten thousand Japanese Americans behind barbed wire. Bishop today is a climbing, fishing and packing town that throws the world's biggest party for mules every Memorial Day."
+  ],
+  "deepTitle": "Water war",
+  "deep": [
+   "The story of how Los Angeles got the Owens River is a tale of insiders. Fred Eaton, a former mayor, bought ranches and options in the valley while a federal reclamation engineer, Joseph Lippincott, was surveying the same water for a local irrigation project. Residents believed the government was coming to help them; instead the land ended up in the hands of the city. The aqueduct itself was an engineering triumph — gravity carries the water the entire way — and a political scar that the valley has never stopped picking at. The 1974 film Chinatown borrowed the outline of the story and invented the rest.",
+   "The so-called water wars were serious but rarely deadly. Men with dynamite blew holes in the aqueduct more than a dozen times between 1924 and 1927; armed ranchers occupied the Alabama Gates spillway for four days while their families brought picnics. The Watterson brothers, whose Inyo County Bank financed the resistance, were found to have been embezzling from it, and when their bank collapsed in 1927 so did much of the valley's ability to fight. Most of Bishop's farms were sold to the city within a few years.",
+   "Owens Lake was once a working inland sea, with steamboats hauling silver bullion from Cerro Gordo across its surface in the 1870s. By 1926 it was dry, and its windblown salts and heavy metals were drifting across the valley. Since the late 1990s Los Angeles has spent well over a billion dollars on dust control — shallow flooding, gravel blankets and managed vegetation — making the dry lake one of the most expensive pieces of land in the American West to keep still.",
+   "Bishop's identity now leans on its mountains. Climbers come for the granite boulders of the Buttermilks and the volcanic tablelands, anglers for the trout streams, and everyone eventually drives up to the White Mountains to see bristlecone pines that were already growing when the pyramids of Giza were built. Mule Days, started in 1969 to celebrate the packers who supply the backcountry, draws tens of thousands of visitors. Underneath it all, the city of Los Angeles still owns most of the valley's land, and the Paiute nations of Bishop, Big Pine and Lone Pine still press their own claims to the water."
+  ]
+ },
+ "hero": {
+  "file": "Downtown Bishop with the Sierra Nevada Mountains in the background.jpg",
+  "alt": "Bishop on the Owens Valley floor with the Sierra Nevada rising behind"
+ }
+}

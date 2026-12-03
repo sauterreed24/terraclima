@@ -1,0 +1,386 @@
+{
+ "id": "silver-city-nm",
+ "group": "usa-1",
+ "place": {
+  "id": "silver-city-nm",
+  "tier": "B",
+  "country": "USA",
+  "region": "New Mexico",
+  "municipality": "Silver City",
+  "name": "Silver City",
+  "lat": 32.7701,
+  "lon": -108.2803,
+  "elevationM": 1813,
+  "reliefContext": "Mogollon–Gila complex, the northern extension of the Madrean sky-island archipelago.",
+  "biome": "Madrean pine-oak and piñon-juniper woodland",
+  "koppen": "BSk / Csb transition",
+  "archetypes": [
+   "sky-island-refuge",
+   "monsoon-edge",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "monsoon-lift",
+   "orographic-lift"
+  ],
+  "summaryShort": "A 'Goldilocks' desert highland: sunny, mild, dry, with reliable monsoon afternoons all summer.",
+  "summaryImmersive": "Silver City is one of the most underappreciated sky-country climates in the American West. At 1800 m on the edge of the Gila Wilderness, it enjoys four genuine seasons in compressed form: cool sunny winters with occasional snow, bright dry springs, monsoonal summers with big afternoon thunderstorms, and golden autumns lasting weeks. Summer highs routinely top out in the high 20s, nights cool to the mid-teens, and the air is dry enough that 30°C feels pleasant rather than oppressive. Walk through town on an August afternoon and you can watch a thunderstorm build over the Pinos Altos Range just north of town while you stay dry in the sun.",
+  "whyDistinct": "Elevation provides ~10°C of cooling relative to the Chihuahuan basin. The Gila–Mogollon uplift intercepts both winter Pacific storms and summer monsoon, producing 440 mm/year — enough for piñon-juniper savanna and, with care, real gardens.",
+  "climate": {
+   "tempHighC": [
+    10.9,
+    12.6,
+    16,
+    20.6,
+    25.7,
+    30.3,
+    30.1,
+    28.7,
+    26.7,
+    22.1,
+    15.9,
+    11.3
+   ],
+   "tempLowC": [
+    -5.4,
+    -3.6,
+    -1,
+    2.4,
+    6.6,
+    11.4,
+    14.6,
+    13.8,
+    10.3,
+    4.2,
+    -1.3,
+    -4.8
+   ],
+   "precipMm": [
+    25,
+    19,
+    16,
+    10,
+    13,
+    22,
+    82,
+    88,
+    52,
+    34,
+    18,
+    34
+   ],
+   "snowCm": [
+    10,
+    6,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    6
+   ],
+   "sunshinePct": [
+    72,
+    74,
+    76,
+    80,
+    82,
+    86,
+    84,
+    82,
+    80,
+    78,
+    72,
+    68
+   ],
+   "humidity": [
+    48,
+    45,
+    40,
+    35,
+    32,
+    30,
+    45,
+    50,
+    42,
+    38,
+    45,
+    50
+   ],
+   "annualPrecipMm": 413,
+   "frostFreeDays": 175,
+   "gdd10": 1900,
+   "hardinessZone": "7b",
+   "chillHours": 1800,
+   "diurnalSummerC": 16,
+   "diurnalWinterC": 16
+  },
+  "soil": {
+   "texture": "Gravelly loam on mixed volcanic/sedimentary parent material",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    7.8
+   ],
+   "organicMatterPct": [
+    1,
+    3
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 64,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Apples",
+    "Peaches",
+    "Grapes",
+    "Piñon",
+    "Lavender",
+    "Native xeriscape",
+    "Chiles"
+   ],
+   "tricky": [
+    "Humidity-lovers",
+    "Non-irrigated rows"
+   ],
+   "orchard": "Small-scale orchards succeed with drip irrigation and thermal-belt siting on slopes."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 100,
+    "summerHighDeltaC": -7,
+    "note": "vs Deming / Mimbres basin (1300 m)."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Deming, NM (basin)",
+    "note": "Hotter, drier, less monsoonal reliability."
+   },
+   {
+    "label": "Gila Wilderness high country",
+    "note": "Cooler, wetter, true ponderosa forest."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 86,
+   "microclimateUniqueness": 80,
+   "comfort": 78,
+   "resilience": 62,
+   "growability": 64,
+   "tradeoff": 36
+  },
+  "liveSignals": {
+   "costPressure": 38,
+   "accessFriction": 48,
+   "note": "Silver City has real small-town services and a strong arts base, but specialist care, airport access, smoke season, and water diligence keep it from being frictionless.",
+   "sources": [
+    {
+     "label": "Town of Silver City - municipal services",
+     "url": "https://www.townofsilvercity.org/"
+    },
+    {
+     "label": "Grant County - emergency management context",
+     "url": "https://grantcountynm.gov/175/Emergency-Management"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Silver City",
+    "role": "town",
+    "population": "~9,500",
+    "note": "The arts, hospital, college, grocery, and civic-service base for the Gila edge."
+   },
+   {
+    "name": "Pinos Altos",
+    "role": "village",
+    "note": "Cooler upland and forest-edge contrast where fire, snow, and access become more visible."
+   },
+   {
+    "name": "Mimbres",
+    "role": "village",
+    "note": "Agricultural valley reference point for water, monsoon gradients, and hotter basin exposure."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Boston Hill open-space walk",
+    "kind": "trail",
+    "season": "spring and fall",
+    "note": "A quick read on town-edge sun, wind, mining legacy, and dryland vegetation."
+   },
+   {
+    "label": "Pinos Altos upland loop",
+    "kind": "vista",
+    "season": "summer",
+    "note": "Shows how quickly elevation changes temperature, forest fuel, and road exposure."
+   },
+   {
+    "label": "Gila Cliff Dwellings day trip",
+    "kind": "historic",
+    "season": "shoulder seasons",
+    "note": "The drive is the climate lesson: canyon heat, forest shade, monsoon roads, and remoteness."
+   },
+   {
+    "label": "Monsoon drainage check",
+    "kind": "seasonal",
+    "season": "July to September",
+    "note": "Afternoon storms reveal street drainage, arroyos, and neighborhood exposure better than averages."
+   }
+  ],
+  "relocationFit": [
+   "artists",
+   "retirees",
+   "remote workers",
+   "dry-climate health seekers"
+  ],
+  "travelFit": [
+   "Gila cliff dwellings",
+   "Silver City arts",
+   "hot springs"
+  ],
+  "whoWouldLove": "Dry-climate romantics, small-town arts lovers, monsoon enthusiasts.",
+  "whoMightNot": "Those needing humidity; urbanites; humid-summer-garden fans.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Silver City feels like the desert's most underrated 'just right.' At 1,800 m on the edge of the Gila, elevation files down the heat, the monsoon delivers reliable afternoon storms, and the air stays dry enough that even a 30°C afternoon feels easy.",
+  "seasons": {
+   "winter": "Cool, sunny, and four-season-real — afternoons near 11°C, frosty nights a few degrees below freezing, and occasional snow that melts fast under intense high-desert sun.",
+   "spring": "Bright, dry, and windy — afternoons climbing through the teens into the 20s, the fore-monsoon fire-watch season on, and the Gila greening along its creeks.",
+   "summer": "Warm rather than brutal — afternoons near 30°C with low humidity, then the monsoon's big afternoon thunderstorms building against the Mogollons through July and August.",
+   "autumn": "Golden and long — warm days, crisp nights, and weeks of clear, calm weather as the monsoon fades and the cottonwoods turn."
+  },
+  "travelerFit": "Visitors come for the Gila Wilderness and cliff dwellings, a walkable arts-and-mining historic downtown, and dark-sky high country.",
+  "residentFit": "It rewards artists, retirees, and high-desert people who want a mild, sunny, four-season climate well off the beaten path.",
+  "texture": "A gentle sky-country life with real edges: the main things to weigh are wildfire and smoke in the Gila, a long-run drought trend, and a small, remote service base."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA Climate Normals — Silver City",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "NM State Climate Office",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warming summers, more erratic monsoon, increased fire risk in the Gila.",
+   "outlook2100": "Major fire regime reset ongoing; monsoon character remains uncertain.",
+   "keyShifts": [
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    },
+    {
+     "variable": "Drought",
+     "direction": "up"
+    },
+    {
+     "variable": "Monsoon timing",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Elevation buffers heat but fire is the long-tail risk."
+  },
+  "deepSections": [
+   {
+    "id": "silver-city-mogollon-monsoon",
+    "title": "Mogollon uplift and the North American Monsoon at the Gila’s edge",
+    "paragraphs": [
+     "Silver City sits where the Mogollon–Gila highlands intercept moisture surging north from Mexico in July and August. Orographic lifting organizes afternoon storms that can drench one canyon while leaving the Mimbres basin sunlit — the same spatial lottery that defines Sky Island country.",
+     "Spring pre-monsoon is the stress window: hot, dry, and windy — fire weather on the piñon–juniper ecotone before convection returns."
+    ]
+   },
+   {
+    "id": "silver-city-gila-wilderness",
+    "title": "Gila Wilderness vertical climate and backcountry exposure",
+    "paragraphs": [
+     "Within a short drive, elevation climbs into ponderosa and mixed conifer where mean temperatures fall sharply and lightning-ignited fires shape the landscape. Backpackers experience a full Madrean vertical stack in a day — desert scrub at the trailhead to fir forest near the crest.",
+     "That relief is why the town’s climate summary is only a partial guide: gardeners at 1800 m face different frost calendars than campers at 2800 m only kilometres away."
+    ]
+   },
+   {
+    "id": "silver-city-mining-water",
+    "title": "Mining legacy, water rights, and community-scale hydrology",
+    "paragraphs": [
+     "Historic copper and silver mining left a scattered footprint of tailings and altered drainages; modern water management balances domestic demand against intermittent streamflow. Elevation buffers heat but does not manufacture water — summer monsoon is welcome, but total annual moisture remains semi-arid.",
+     "For growers, that means drip and timing discipline: the monsoon is a bonus, not a substitute for a deep soil-moisture bank."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Silver City sits where Madrean woodland meets Chihuahuan desert on a bench high enough that nights ease and monsoon storms stack on the Pinos Altos and Mogollon ranges. Elevation near 1,813 m supplies on the order of 10 °C of cooling relative to the basin, and the Gila–Mogollon uplift intercepts both winter Pacific storms and summer monsoon, producing enough rain for piñon-juniper and, with care, real gardens. The elevation is doing the air-conditioning; the mountains are doing the rain. Nearby mines and the Gila headwaters make that geography economic as well as scenic.",
+  "history": [
+   "Somewhere around the year 1000, potters in the Mimbres valley east of today's Silver City began painting bowls unlike anything else in the ancient Americas: black-on-white fish, cranes, bats, rabbits and people, drawn with a geometry and wit that collectors now pay fortunes for. Many were buried with the dead, upside down over the face, with a small hole punched through the bottom. The Mimbres villages faded by the 1100s, and the mountains passed to the Chihenne Apache, whose leader Mangas Coloradas fought the miners who swarmed into Pinos Altos after gold was found in 1860. He was seized under a flag of truce in 1863 and killed in custody.",
+   "Copper came first. In the early 1800s Spanish miners opened the Santa Rita del Cobre workings, reportedly after an Apache showed them the ore, and mule trains carried copper south toward the mint in Mexico City. Silver followed in 1870, and a boomtown spread across the hills. One of its residents was a skinny teenager named Henry McCarty, whose mother died of tuberculosis in town in 1874. The next year he was jailed for a petty theft and escaped up the chimney — his first jailbreak, years before the world knew him as Billy the Kid. The town also learned a harder lesson: after the hillsides were stripped of trees, floods in 1895 and the early 1900s tore Main Street into a gully more than 10 m deep, now a park known as the Big Ditch.",
+   "Grant County became one of the great copper districts of the West. The Chino open pit near Santa Rita grew so large that it eventually swallowed the town of Santa Rita itself, birthplace of Apollo 17 astronaut Harrison Schmitt. In 1950 Mexican-American zinc miners at nearby Hanover struck for equal pay and conditions, and when an injunction barred them from the picket line, their wives took their places; the story became Salt of the Earth, a 1954 film made by blacklisted Hollywood artists and itself blacklisted for years. Meanwhile, in 1924, the forester Aldo Leopold persuaded the Forest Service to set aside the Gila as the world's first designated wilderness area, and Silver City slowly became a gateway for hikers, artists and retirees as well as a mine town."
+  ],
+  "deepTitle": "Ore and wilderness",
+  "deep": [
+   "Mimbres bowls ended up shaping a twentieth-century art market and an ethical argument. Early collectors dug burials for them, and many of the finest pieces were taken from graves without any record. Today archaeologists read the designs as a window into Mimbres life — fish species from the Gulf of California, astronomical events, ceremonial dress — while descendant Pueblo communities ask that the dead and their offerings be left alone.",
+   "Billy the Kid's Silver City years were short but formative. His mother, Catherine Antrim, ran a boarding house before her death and is buried in the town cemetery. After the chimney escape the boy fled to Arizona, killed his first man in a saloon fight near Fort Grant in 1877, and drifted into the Lincoln County War. Silver City still has the site of his family's cabin, the cemetery, and a steady trade in Kid lore that he would hardly recognise.",
+   "The Empire Zinc strike lasted fifteen months and ended with real gains for the miners, but its larger fame came from the film. Director Herbert Biberman and screenwriter Michael Wilson, both blacklisted, shot Salt of the Earth with the actual strikers playing themselves; the production was harassed, its Mexican lead actress Rosaura Revueltas was deported mid-shoot, and projectionists' unions refused to screen it. Rediscovered decades later, it is now preserved in the Library of Congress National Film Registry.",
+   "Leopold's wilderness idea was radical for its time: a piece of land kept roadless so people could travel it for weeks on foot or horseback. The Gila still feels that way, and the Gila Cliff Dwellings, built in the 1280s in shallow caves above a creek, are reached by a winding mountain road that takes far longer than the map suggests. Fire is now as much a part of the Gila as the cliff dwellings; the 2012 Whitewater-Baldy fire was then the largest in New Mexico's history, and smoke seasons are part of life in town."
+  ]
+ },
+ "hero": {
+  "file": "Overlooking downtown Silver City from Boston Hill.jpg",
+  "alt": "Silver City rooftops and hills from Boston Hill in southwest New Mexico"
+ }
+}

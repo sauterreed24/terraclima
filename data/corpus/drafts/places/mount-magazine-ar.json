@@ -1,0 +1,198 @@
+{
+ "id": "mount-magazine-ar",
+ "group": "usa-9",
+ "draft": {
+  "mechanism": "Highest point between the Appalachians and Rockies: a cool island above the Arkansas valley",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mount_Magazine",
+  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 73 m below the site elevation.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "mount-magazine-ar",
+  "tier": "A",
+  "country": "USA",
+  "region": "Arkansas",
+  "municipality": "TODO",
+  "name": "Mount Magazine",
+  "lat": 35.167,
+  "lon": -93.6447,
+  "elevationM": 837,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    7,
+    9,
+    13.8,
+    18,
+    21.9,
+    26.4,
+    28.7,
+    28.7,
+    25.1,
+    19,
+    12.9,
+    8.3
+   ],
+   "tempLowC": [
+    -3.3,
+    -1.4,
+    3,
+    7.6,
+    12.8,
+    17.4,
+    19.6,
+    19.3,
+    15.6,
+    9.3,
+    3.3,
+    -1.2
+   ],
+   "precipMm": [
+    128,
+    134.1,
+    178.6,
+    196.4,
+    213.5,
+    152.9,
+    135.1,
+    138.3,
+    131.1,
+    162.7,
+    165.8,
+    153.1
+   ],
+   "annualPrecipMm": 1889.6,
+   "frostFreeDays": 209,
+   "gdd10": 2116,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 9.2,
+   "diurnalWinterC": 10.1
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

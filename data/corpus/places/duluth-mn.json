@@ -1,0 +1,275 @@
+{
+ "id": "duluth-mn",
+ "group": "usa-4",
+ "place": {
+  "id": "duluth-mn",
+  "tier": "C",
+  "country": "USA",
+  "region": "Minnesota",
+  "municipality": "Duluth",
+  "name": "Duluth (Lake Superior)",
+  "lat": 46.7867,
+  "lon": -92.1005,
+  "elevationM": 210,
+  "reliefContext": "Cliff-top city on the western tip of Lake Superior; local onshore flow and lake cooling dominate summer.",
+  "biome": "Boreal–temperate transition forest",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-moderated",
+   "cool-summer-maritime",
+   "lake-effect-snowbelt"
+  ],
+  "drivers": [
+   "lake-effect",
+   "marine-layer",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "June can be sweater weather while the interior Midwest swelters — Superior is the air conditioner.",
+  "summaryImmersive": "Duluth climbs a steep hillside at the western tip of Lake Superior. The lake is cold well into summer, and a wind off the water can drop the temperature near the shore by 10°C in minutes, so forecasts here often end with the words “cooler by the lake”. Summer afternoons average about 23°C. Winter is long and cold, with afternoons near −4°C and nights near −12°C, and the neighbourhoods on top of the hill get more snow than the harbour. Spring comes late, with ice and fog lingering on the lake, and autumn is clear and bright. About 760 mm of precipitation falls in a year, with the most in June.",
+  "whyDistinct": "Large-lake thermal inertia at 46°N creates one of the strongest summer-cooling anomalies in the interior US.",
+  "climate": {
+   "tempHighC": [
+    -8,
+    -5,
+    1,
+    8,
+    15,
+    20,
+    24,
+    23,
+    19,
+    12,
+    4,
+    -4
+   ],
+   "tempLowC": [
+    -16,
+    -14,
+    -8,
+    -1,
+    5,
+    10,
+    14,
+    13,
+    9,
+    3,
+    -4,
+    -12
+   ],
+   "precipMm": [
+    28,
+    22,
+    35,
+    55,
+    85,
+    105,
+    100,
+    95,
+    95,
+    75,
+    50,
+    35
+   ],
+   "humidity": [
+    72,
+    72,
+    73,
+    70,
+    68,
+    70,
+    72,
+    75,
+    77,
+    73,
+    76,
+    75
+   ],
+   "sunshinePct": [
+    48,
+    55,
+    56,
+    56,
+    58,
+    60,
+    64,
+    60,
+    50,
+    45,
+    38,
+    42
+   ],
+   "annualPrecipMm": 808,
+   "frostFreeDays": 140,
+   "hardinessZone": "4b"
+  },
+  "soil": {
+   "texture": "Clay loam on glacial lake plain and basalt",
+   "drainage": "moderate",
+   "phRange": [
+    6,
+    7.2
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 48,
+   "growsWell": [
+    "Cool-season vegetables",
+    "Sour cherries",
+    "Apples"
+   ],
+   "tricky": [
+    "Heat-loving melons"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Inland off the lake",
+    "note": "Away from Lake Superior summers warm sharply and winter nights run colder; the lake shaves the extremes right at the shore."
+   },
+   {
+    "label": "North Shore highlands",
+    "note": "The ridgelines above town catch heavier snow and linger cooler and foggier than the harbor."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 54,
+   "microclimateUniqueness": 78,
+   "comfort": 62,
+   "growability": 48,
+   "resilience": 58,
+   "tradeoff": 46
+  },
+  "relocationFit": [
+   "outdoor enthusiasts",
+   "remote workers"
+  ],
+  "travelFit": [
+   "tall ships",
+   "fall color",
+   "skiing"
+  ],
+  "whoWouldLove": "Cool-summer lovers who still want real winter.",
+  "whoMightNot": "Sun-belt retirees seeking warmth.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Duluth",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Duluth feels like a cliff-top city with an inland sea at its feet: Lake Superior keeps summer cool and often foggy on the shore — \"cooler by the lake\" is a local truth — while the hills above the harbour take the colder nights and the heavier snow.",
+  "seasons": {
+   "winter": "Long and properly cold, with afternoons near −4°C and nights near −12°C. Sea smoke rises off the open lake on the coldest mornings, and the hilltop gets more snow than the harbor.",
+   "spring": "Reluctant. Lake Superior is barely above freezing, so an east wind can hold the waterfront in fog while afternoons average only 8°C.",
+   "summer": "Cooler by the lake is the rule: afternoons average 23°C and nights 13°C, and a lake breeze can chill the shoreline sharply within minutes while the hilltop stays warm.",
+   "autumn": "Maples on the ridge above the city peak in late September, and hawks stream past Hawk Ridge by the thousand. Afternoons average 12°C before the November gales."
+  },
+  "travelerFit": "Visitors come for the harbor and its lift bridge, the North Shore drive, autumn color and hawk migration, and skiing in winter.",
+  "residentFit": "It rewards people who like winter sports, cool summers and a big lake at the end of the street, and who can do without heat for most of the year.",
+  "texture": "Winter is long, and November storms off Superior batter the shoreline. The 2012 flood showed what heavy rain does on steep streets over bedrock."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Duluth Intl",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/",
+    "note": "Cross-checks the Lake Superior precipitation gradient and cool-summer normals."
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Less ice cover could reduce summer cooling advantage over time.",
+   "outlook2100": "Lake level and storm regimes in flux.",
+   "keyShifts": [
+    {
+     "variable": "Ice cover",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Lake moderation is the asset; ice loss is the risk."
+  }
+ },
+ "history": {
+  "why": "Duluth’s summer cooling is one of the strongest lake-driven anomalies in the interior United States. Lake Superior’s thermal inertia at 46°N keeps July afternoons near 24°C while Minneapolis swelters, and it delays spring with fog and lingering ice. In winter the same water, while open, feeds lake-effect snow onto the South Shore; once iced, the moderating effect weakens and cold snaps harden. Inland, even a short drive off the water, summers warm and nights run colder. The cliff-top city is not a generic Dfb town. It is a continental climate with a cold sea glued to one side, and that glue is the whole local weather.",
+  "feel": "Duluth feels like a seaport stranded in the middle of a continent. The city climbs a steep, rocky hillside above the western tip of Lake Superior, the largest freshwater lake in the world by area, and its harbour is busy with ocean-going freighters loading iron ore and grain beneath a famous lift bridge. The lake shapes everything: it chills and fogs the waterfront in spring and summer and feeds heavy winter snow, so the hilltops can feel like a different climate from the harbour. Winters are long and fierce, summers short and refreshingly cool.",
+  "seasons": {
+   "winter": "Long, snowy and lake-chilled — afternoons near −4°C, nights near −13°C, and arctic outbreaks that can push the thermometer below −30°C, while the steep streets climbing the hillside become ski runs for the unprepared. Superior steams in the frigid air, ice builds along the shore, and lake-effect snow falls along the North Shore. The ships stop running from January to March.",
+   "spring": "Slow and lake-cooled — afternoons warming from about 2°C in March to 17°C by late May, but an east wind off the still-icy lake can drop the temperature on the waterfront 10°C below the hills in a matter of minutes. Fog rolls in off the lake, and the first freighters of the season arrive when the ice breaks up in late March.",
+   "summer": "Mild and refreshing — afternoons near 25°C up the hill but often cooler by the lake, nights around 13°C, and a lake breeze that makes Duluth an escape for people fleeing the heat of the Twin Cities. Freighters sail under the Aerial Lift Bridge, the Lakewalk fills with walkers, and Superior's cold water tempts only the boldest swimmers.",
+   "autumn": "Crisp, colourful and stormy — September afternoons near 21°C cooling to about 5°C by November, the maples and birches on the hills blazing red and gold by early October, and the gales of November sweeping across the lake, building huge waves that crash over the piers. The first lasting snow usually arrives by late November."
+  },
+  "travelerFit": "Visitors come for the lift bridge and the giant ore boats, the lakewalk and Canal Park, the North Shore drive to waterfalls and lighthouses, tall-ship festivals in summer and blazing fall colour along the hills.",
+  "residentFit": "It suits outdoor people, remote workers and families who want a real city with trails and lake views, cool summers free of heat waves, and who embrace long, snowy winters rather than enduring them.",
+  "history": [
+   "On 27 January 1871, a congressman from Kentucky named J. Proctor Knott stood up in the House of Representatives to speak against a bill granting land to a railroad that would run to Duluth, then a raw frontier town of a few thousand people on the western tip of Lake Superior. His speech was a masterpiece of mockery. He described how he had searched for Duluth for years without finding it on any map, praised its untold delights, and suggested that it must be the centre of the universe. The speech was reprinted across the country, and Duluth, instead of being insulted, embraced the fame; the town already called itself the Zenith City of the Unsalted Seas, a phrase a local newspaper editor had coined in 1868, and it has used the nickname ever since.",
+   "The Ojibwe called the place Onigamiising, the place of the little portage, where travellers could cross the long sand spit of Minnesota Point from the lake into the St. Louis River. The French explorer Daniel Greysolon, Sieur du Lhut, reached the area in 1679, and the city later took his name. In the 1854 Treaty of La Pointe the Ojibwe ceded the land, and the Fond du Lac Band kept a reservation upriver. Duluth boomed in the late 1860s when the financier Jay Cooke made it the terminus of his railroad, then went bust when his bank failed in the Panic of 1873. In 1871 the town dug a canal through Minnesota Point to create a harbour, by local legend racing to finish before an injunction from its jealous rival, Superior, Wisconsin, could arrive.",
+   "Iron ore saved Duluth. In the 1890s the Mesabi Range north of the city began shipping iron by rail to Duluth's giant docks, and from there by ship to the steel mills of the lower Great Lakes. Grain, lumber and coal followed, and by the early twentieth century Duluth had more millionaires per person than almost any city in America. In 1905 the city built its famous Aerial Bridge across the canal. A darker chapter came in 1920, when a mob lynched three young Black circus workers falsely accused of rape; the city unveiled a memorial to them in 2003. Bob Dylan was born in Duluth in 1941. Today the city lives on shipping, health care, universities and tourism."
+  ],
+  "deepTitle": "Zenith City",
+  "deep": [
+   "The Mesabi iron deposits were discovered by the Merritt brothers, seven sons of a Duluth pioneer family, who found ore so rich and close to the surface that it could be scooped out with steam shovels. They borrowed heavily to build a railroad to Duluth, but in the Panic of 1893 they lost control of their mines to John D. Rockefeller, who later sold them to U.S. Steel. The Mesabi would supply most of America's iron for decades.",
+   "The Aerial Bridge began as a transporter bridge, with a gondola suspended from a high steel frame that carried people and vehicles across the canal. In 1929 and 1930 it was converted into a lift bridge, its central span rising more than 40 m to let ships pass. Today it lifts thousands of times a year, and watching the thousand-foot freighters slide beneath it is one of Duluth's great spectacles.",
+   "The lynching of Elias Clayton, Elmer Jackson and Isaac McGhie on 15 June 1920 was one of the most shocking events in Minnesota history. A mob of several thousand people broke into the city jail and hanged the three men from a light pole. The tragedy led Minnesota to pass an anti-lynching law in 1921, and in 2003 the Clayton Jackson McGhie Memorial was dedicated at the corner where they died.",
+   "On 10 November 1975, the ore freighter Edmund Fitzgerald, which had left the twin port of Superior, Wisconsin, loaded with taconite pellets a day earlier, sank in a violent storm on eastern Lake Superior with all 29 crew. The tragedy became one of the most famous shipwrecks of modern times, immortalised in a ballad by Gordon Lightfoot. Duluth's maritime museum and the Split Rock Lighthouse on the North Shore tell the story of the lake's many wrecks."
+  ]
+ },
+ "hero": {
+  "file": "Lake freighter Algoma Quebecois - Duluth, Minnesota, USA - 11 July 2012 - (2).jpg",
+  "alt": "A lake freighter passing the Duluth ship canal piers and lighthouse on Lake Superior, Minnesota"
+ }
+}

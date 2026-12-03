@@ -1,0 +1,385 @@
+{
+ "id": "sequim-wa",
+ "group": "usa-1",
+ "place": {
+  "id": "sequim-wa",
+  "tier": "A",
+  "country": "USA",
+  "region": "Washington",
+  "municipality": "Sequim",
+  "name": "Sequim",
+  "lat": 48.0793,
+  "lon": -123.1081,
+  "elevationM": 55,
+  "reliefContext": "North-facing lee of the Olympic Range; the Bailey Range crest lies ~40 km SW and rises to ~2200 m.",
+  "biome": "Temperate coastal prairie-woodland mosaic",
+  "koppen": "Csb",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "mild-winter-foothills",
+   "mediterranean-pocket"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "marine-layer"
+  ],
+  "summaryShort": "The famed Olympic rain shadow keeps Sequim sunny and dry while the Hoh, 65 km southwest, receives 4000 mm of rain a year.",
+  "summaryImmersive": "Sequim sits in one of the most dramatic rain shadows in North America. Pacific systems ride up the Olympic Range, shed their moisture on the windward Quinault and Hoh valleys — among the wettest places on the continent — then descend toward the Dungeness lowland warmer, drier, and already half clear. The town registers roughly 430 mm of annual precipitation, about an eighth of what falls in the Hoh valley 65 km to the southwest. Summers are cool and breezy off the Strait of Juan de Fuca. Winter mornings glitter under high pressure, with the snowy Olympics standing to the south and Mount Baker visible northeast across the strait. The light here has a distinct quality — a clean, cold-shadow brightness more common in the inland mountain West than along the Pacific.",
+  "whyDistinct": "Prevailing southwesterlies force moist marine air up the Olympic Range, condensing rain and snow on the windward slopes. The same air compresses and dries as it descends toward the Dungeness lowland, producing a narrow band — perhaps 30 km wide — of genuinely Mediterranean character on an otherwise soaking coast. The Strait of Juan de Fuca moderates temperatures in every season.",
+  "climate": {
+   "tempHighC": [
+    7.8,
+    9.2,
+    11.1,
+    13.4,
+    16.3,
+    18.8,
+    21.6,
+    21.8,
+    19.6,
+    14.8,
+    10.3,
+    7.9
+   ],
+   "tempLowC": [
+    1.2,
+    1.6,
+    2.8,
+    4.6,
+    7.2,
+    9.8,
+    11.6,
+    11.4,
+    9.6,
+    6.7,
+    3.6,
+    1.6
+   ],
+   "precipMm": [
+    65,
+    48,
+    42,
+    28,
+    22,
+    18,
+    14,
+    18,
+    28,
+    48,
+    72,
+    72
+   ],
+   "snowCm": [
+    8,
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    6
+   ],
+   "humidity": [
+    82,
+    78,
+    75,
+    72,
+    72,
+    74,
+    75,
+    76,
+    78,
+    82,
+    84,
+    83
+   ],
+   "sunshinePct": [
+    32,
+    40,
+    48,
+    55,
+    60,
+    58,
+    68,
+    68,
+    60,
+    48,
+    32,
+    28
+   ],
+   "annualPrecipMm": 475,
+   "frostFreeDays": 220,
+   "gdd10": 1100,
+   "hardinessZone": "8b",
+   "chillHours": 1900,
+   "diurnalSummerC": 10,
+   "diurnalWinterC": 6.5
+  },
+  "soil": {
+   "texture": "Sandy loam to gravelly loam on glacial outwash",
+   "drainage": "good",
+   "phRange": [
+    5.8,
+    6.5
+   ],
+   "organicMatterPct": [
+    3,
+    5
+   ],
+   "waterHolding": "moderate",
+   "notes": "Glaciofluvial outwash from the Dungeness River provides generally workable, well-drained soils. Irrigation from the Dungeness is historically crucial — lowland farms depend on it through the dry summer."
+  },
+  "growability": {
+   "score": 78,
+   "hardinessZone": "8b",
+   "growsWell": [
+    "Lavender (commercially renowned)",
+    "Cool-climate grapes",
+    "Apples",
+    "Pears",
+    "Cherries (some cultivars)",
+    "Cool-season greens",
+    "Blueberries",
+    "Mediterranean herbs"
+   ],
+   "tricky": [
+    "Heat-loving crops like watermelon and okra",
+    "Tomatoes (possible but slow)",
+    "Peppers (choose short-season varieties)"
+   ],
+   "orchard": "Strong cool-climate orchard potential; Sequim is already famous for cherry and apple heritage varieties. Vineyard experiments succeed with Müller-Thurgau, Siegerrebe, and Pinot Noir Precoce.",
+   "homeGarden": "A gardener's puzzle in a good way: summer dryness demands irrigation, but mild winters let Mediterranean herbs and some borderline perennials overwinter reliably. Lavender production is emblematic for a reason."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Irrigated lowland itself is low-ignition, but Olympic Peninsula smoke events increase."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Irrigation-dependent; snowpack decline pressures water availability."
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "The 2021 heat dome was an outlier; marine moderation normally keeps highs below 30°C."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Sea-level rise affects some low bluffs; most of Sequim sits well above the strait."
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 50,
+    "precipDeltaPct": -88,
+    "note": "vs the windward slopes of the Olympics — roughly a tenth of the annual precipitation."
+   },
+   {
+    "radiusKm": 100,
+    "precipDeltaPct": -55,
+    "note": "vs the broader Olympic Peninsula average."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Forks, WA (95 km W)",
+    "note": "Forks averages about 2,800 mm of annual precipitation — among the wettest lowlands in the lower 48. Sequim averages ~430 mm."
+   },
+   {
+    "label": "Port Townsend, WA",
+    "note": "Also in the rain shadow but marginally cooler in summer due to stronger marine exposure."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 62,
+   "microclimateUniqueness": 96,
+   "comfort": 82,
+   "resilience": 68,
+   "growability": 78,
+   "tradeoff": 38
+  },
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 32,
+   "note": "Clallam-County housing has tightened with retirees but remains well below Bay Area / Marin levels; Port Angeles serves daily needs and Sea-Tac is a 2.5-hour drive plus ferry.",
+   "sources": [
+    {
+     "label": "Niche — Sequim WA reviews",
+     "url": "https://www.niche.com/places-to-live/sequim-clallam-wa/"
+    },
+    {
+     "label": "Clallam County — housing & demographics",
+     "url": "https://www.clallamcountywa.gov/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "retirees",
+   "remote workers",
+   "small-farm gardeners",
+   "Mediterranean-climate lovers",
+   "heat-averse"
+  ],
+  "travelFit": [
+   "lavender bloom (July)",
+   "Olympic NP gateway",
+   "dark-sky observers",
+   "low-crowd Pacific NW"
+  ],
+  "whoWouldLove": "Anyone who wants Pacific Northwest proximity without Pacific Northwest drizzle. Gardeners chasing Mediterranean-style perennials. Those allergic to both heat and humidity.",
+  "whoMightNot": "Hot-summer lovers; strict four-season enthusiasts; anyone who resents cool cloudy Junes (the Pacific NW 'June gloom' applies in reduced form).",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Sequim feels like someone cut a dry, luminous window into the Pacific Northwest's gray. The Olympics wring the storms out to the southwest, so the Dungeness lowland stays bright and breezy while the Hoh drowns 65 km away — a clean, cold-shadow light you usually only find in the inland mountain West.",
+  "seasons": {
+   "winter": "Mornings glitter under high pressure — snow on the Olympics to the south, Mount Baker across the strait — with afternoons near 8°C and frosty starts near 1°C. It is the gray season by Northwest standards, yet Sequim still steals far more sun than Seattle.",
+   "spring": "The brightest, driest stretch arrives early: afternoons climb through the teens, the lavender fields green up, and the rain shadow keeps showers brief while the rest of the coast stays sodden.",
+   "summer": "Cool, dry, and breezy off the Strait of Juan de Fuca — afternoons top out near 21°C and rarely push past it, sunshine peaks, and rain nearly vanishes. This is open-window, no-AC weather that pulls climate refugees off hotter coasts.",
+   "autumn": "The lavender light lingers into October before the storm track returns. Highs ease back through the teens, the first real rains arrive in November, and the Olympics take their first snow."
+  },
+  "travelerFit": "Visitors come for the lavender farms, the Dungeness Spit, and a sunny base camp for Olympic National Park's rainforests and alpine meadows.",
+  "residentFit": "It rewards retirees, gardeners, and weather-weary transplants from Seattle and the outer coast who want Northwest scenery without the relentless gray.",
+  "texture": "An unusually gentle place to settle — the main things to weigh are a short, low-angle winter and the fact that the dry, sunny pocket is small enough that homes inside it command a premium."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA Climate Normals 1991–2020 — Sequim 2 E",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM 30-year normals precipitation grid",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/normals/"
+   },
+   {
+    "label": "USDA Plant Hardiness Zone Map 2023",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/"
+   },
+   {
+    "label": "Washington State Climatologist — Olympic rain-shadow notes",
+    "kind": "academic",
+    "url": "https://climate.washington.edu/"
+   }
+  ],
+  "confidenceNotes": "Sequim is one of the best-studied rain-shadow microclimates in North America. Station data at WA Sequim 2 E (USC00457544) and PRISM agree well on the precipitation anomaly.",
+  "climateChange": {
+   "outlook2050": "Mild warming and modestly drier summers projected. Growing season extends into early November; frost becomes rarer. Irrigation demand rises sharply as summer precip declines.",
+   "outlook2100": "Continued warming (+2 to +3°C on summers), increased evaporative demand, and possible Olympic snowpack declines threaten summer streamflow for irrigation. The rain shadow persists; the dryness does not go away — it intensifies in summer.",
+   "keyShifts": [
+    {
+     "variable": "Summer dry-season length",
+     "direction": "up",
+     "note": "Longer, drier summers."
+    },
+    {
+     "variable": "Olympic snowpack",
+     "direction": "down",
+     "note": "Affects Dungeness River late-summer flow."
+    },
+    {
+     "variable": "Winter rain intensity",
+     "direction": "up"
+    },
+    {
+     "variable": "Wildfire smoke days",
+     "direction": "up",
+     "note": "From regional fires, not local ignitions."
+    }
+   ],
+   "resilienceNote": "Marine moderation buffers Sequim from extreme heat. Irrigation supply — not rainfall — is the primary climate-change pressure."
+  },
+  "deepSections": [
+   {
+    "id": "sequim-air-masses",
+    "title": "Air masses, fronts, and the Olympic barrier",
+    "paragraphs": [
+     "In winter and spring, mid-latitude cyclones approach the Pacific Northwest with deeply maritime air. The Olympic Mountains act as a towering wall: saturated westerly flow lifts on windward slopes, wringing out thousands of millimetres on the Quinault and Hoh. Air that reaches the northern rain-shadow has already surrendered most of its water; subsidence and downslope drying further warm and clear it. That is why Sequim can sit under high pressure with crisp visibility while Forks, about 95 km to the west, records another soaking day.",
+     "Summer brings a different rhythm: the North Pacific subtropical high strengthens, and the strait becomes a corridor for cool, stable northwesterlies. June can still feel muted — the Pacific Northwest ‘June gloom’ reaches Sequim in softened form — but July and August are genuinely dry. The combination of rain-shadow subsidence and strait ventilation keeps afternoon highs modest even when interior Washington and Oregon bake."
+    ]
+   },
+   {
+    "id": "sequim-hydrology",
+    "title": "Hydrology, irrigation, and snowpack teleconnections",
+    "paragraphs": [
+     "Annual precipitation near 475 mm is far below crop demand for most row crops; the Dungeness River and its glacial outwash aquifers are the economic backbone of the valley. Summer irrigation demand rises with temperature and evaporation just as natural recharge is minimal — a classic Mediterranean-style water stress pattern transposed onto the cool Pacific margin.",
+     "Olympic snowpack on the Bailey Range and Mount Olympus is the upstream reservoir. Mid-century warming projects earlier melt and tighter late-summer streamflow — a direct challenge for irrigated agriculture and salmon habitat in the lower Dungeness. The microclimate story is not only about rainfall totals; it is about when water arrives and when it does not."
+    ]
+   },
+   {
+    "id": "sequim-ecology",
+    "title": "Ecology, land use, and the lavender belt",
+    "paragraphs": [
+     "The rain-shadow mosaic blends temperate grassland openings, Douglas-fir and Garry oak patches, and intensive agriculture. Commercial lavender production took off partly because dry summers and mild winters mimic Mediterranean production regions without continental heat. The same dryness that delights gardeners stresses native forest regeneration — fire historically played a smaller role here than east of the Cascades, but regional wildfire smoke is now a recurring summer air-quality issue.",
+     "Bird migration along the Strait of Juan de Fuca is intense: raptors use thermals on the Olympic lee, and shorebirds stage on tidal flats. The climatic contrast between Sequim and the windward coast is mirrored in vegetation within a short drive — a living lab for orographic effects."
+    ]
+   },
+   {
+    "id": "sequim-methods",
+    "title": "How we know — stations, PRISM, and residual uncertainty",
+    "paragraphs": [
+     "Sequim 2 E (USC00457544) anchors the lowland signal; PRISM grids capture the sharp gradient toward the Hoh. Residual uncertainty lies in garden-level frost on radiative nights — local cold-air pooling in the Dungeness valley can dip below grid expectations, especially under clear, calm inversions after snow in the Olympics.",
+     "Confidence in the rain-shadow magnitude is high; confidence in any single farm’s last frost date remains moderate because micro-scale topography within the lowland still matters at the 100–500 m scale."
+    ]
+   },
+   {
+    "id": "sequim-strait-ventilation",
+    "title": "Strait ventilation, ebb-and-flood breezes, and the Olympic lee",
+    "paragraphs": [
+     "The Strait of Juan de Fuca is not merely a water body — it is a pressure-gradient corridor. When interior British Columbia builds summer high pressure and the Pacific maintains lower pressure offshore, the strait funnels cool, stable northwesterlies onto the northern Olympic lowland. Those breezes cap afternoon heating and keep relative humidity from collapsing the way it does in California’s interior valleys.",
+     "Tidal and local sea-breeze circulations add a second, finer-scale rhythm: onshore components strengthen on many summer afternoons even when synoptic flow is weak. For gardeners, that means afternoon relief and reduced heat stress on crops that would scorch in a continental rain shadow at the same latitude."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Southwesterlies lift Pacific air up the Olympic Range, wringing rain and snow onto the Hoh and Quinault before the same air descends, compresses, and dries toward the Dungeness prairie. Sequim sits in that lee, a band perhaps 30 km wide of genuinely Mediterranean summers on a coast that is otherwise rainforest. The Strait of Juan de Fuca still moderates every season: winters stay milder than the interior, summers cooler than eastern Washington. Elevation near 55 m does not make the climate. The mountain wall and the strait do. Nearby Forks, on the windward slope, is the same latitude and a different planet of rain.",
+  "history": [
+   "In 1977 a Sequim resident named Emanuel Manis was digging a pond on his property when his backhoe turned up a pair of mastodon tusks. Archaeologists who came to look found something stranger: a bone projectile point lodged in one of the animal's ribs. Dated to roughly 13,800 years ago, the Manis Mastodon is one of the oldest records of people hunting in North America, and it was found on the same dry prairie that S'Klallam families later burned each autumn to keep camas meadows open and deer browse fresh. The town's name comes from a S'Klallam word usually rendered as a place for going to shoot — a hunting ground, then as now.",
+   "George Vancouver sailed past in 1792 and, thinking the long sand spit off the river mouth looked like the shingle at Dungeness in Kent, named it New Dungeness. The 1855 Treaty of Point No Point took most of the land and reserved fishing rights; settler fences did the rest. In 1874 a S'Klallam leader known as Lord James Balch persuaded families to pool their savings and buy 210 acres on the bay outright rather than accept removal, and Jamestown still stands on that purchase. Meanwhile homesteaders discovered the catch of the rain shadow: glorious sun and almost no water. In 1895 a farmer the neighbours nicknamed Crazy Callen talked them into digging an irrigation ditch from the Dungeness River, and on 1 May 1896 water spilled onto the prairie. Sequim has thrown a party for that day ever since — the Irrigation Festival, the oldest continuously running festival in Washington.",
+   "Ditches turned the prairie into dairy country for most of the next century. John Wayne fell for Sequim Bay while anchoring his converted minesweeper, the Wild Goose, and his family later gave the land that became the John Wayne Marina. When milk prices sank in the 1990s, growers noticed that the same dry, cool summers that suit a cow pasture suit Provençal lavender even better; the first Lavender Festival in 1997 turned purple fields into the town's postcard. Retirees chasing sunshine followed, and the old farm grid filled with cul-de-sacs. The Jamestown S'Klallam Tribe, federally recognised again in 1981, is now one of the area's largest employers — and the snowpack that feeds the ditches is shrinking, which makes every summer a negotiation over the river."
+  ],
+  "deepTitle": "Ditch and lavender",
+  "deep": [
+   "The Manis site rewrote a textbook. In the 1970s the reigning story held that the first Americans were Clovis big-game hunters who arrived around 13,000 years ago; a hunted mastodon in Washington, centuries older, was hard to square with that. The bone point was argued over for decades until a 2011 re-analysis using CT scans and protein evidence confirmed it was made from mastodon bone and driven into a living animal. The prairie where the find was made is unremarkable to look at — which is part of the point. People have been reading this rain-shadow lowland as good hunting ground for a very long time.",
+   "Lord James Balch earned his English nickname from settlers; his own people knew him as a persuasive headman who could see where the land rush was going. The 1874 purchase was an act of quiet defiance: by buying title under the newcomers' own rules, the families kept a shoreline village while other S'Klallam bands were pushed toward reservations far from home. Jamestown sat outside federal recognition for more than a century, running its affairs on that private land until the tribe regained its government-to-government standing in 1981. Today it operates a health clinic, a casino resort at Blyn, and salmon-restoration work on the very river the settlers ditched.",
+   "D.R. Callen's ditch was dug largely by hand with plows, horses and stubbornness, and the first irrigation company was soon joined by a dozen more until the valley was laced with laterals carrying snowmelt from the Olympics onto the outwash gravels. The Irrigation Festival began as a picnic for the ditch-diggers in 1896 and grew a parade, a royalty court and a logging show; it has run, by local count, every spring since. The ditches mattered because the rain shadow is a genuine anomaly: the town averages well under a fifth of the rain that soaks the Hoh rainforest on the other side of the same mountains.",
+   "Lavender arrived as an experiment. A handful of farms planted it in the mid-1990s, the 1997 festival drew crowds, and within a decade Sequim was billing itself as the lavender capital of North America, with July weekends that fill every motel on the peninsula. Behind the purple there is arithmetic. The Dungeness carries less water in late summer than it once did, salmon runs are listed, and farmers, tribes and new subdivisions have spent years hammering out water-sharing agreements. The sunny pocket that sells the town is small, and everyone who lives in it is drawing on the same mountain snow."
+  ]
+ },
+ "hero": {
+  "file": "D Spit 5783.jpg",
+  "alt": "Dungeness Spit reaching into the Strait of Juan de Fuca on a clear rain-shadow day"
+ }
+}

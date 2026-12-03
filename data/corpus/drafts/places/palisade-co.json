@@ -1,0 +1,198 @@
+{
+ "id": "palisade-co",
+ "group": "usa-7",
+ "draft": {
+  "mechanism": "De Beque Canyon drainage wind that keeps frost off the peach orchards",
+  "wikipedia": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+  "climateBasis": "Daymet grid checked against GHCN-Daily USC00056266 (PALISADE, 0.8 km, 33 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 7 %. No correction needed; grid values shown.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "palisade-co",
+  "tier": "A",
+  "country": "USA",
+  "region": "Colorado",
+  "municipality": "TODO",
+  "name": "Palisade",
+  "lat": 39.1083,
+  "lon": -108.3572,
+  "elevationM": 1438,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    4.7,
+    8.6,
+    14.8,
+    19.4,
+    25.3,
+    32.1,
+    35.1,
+    33,
+    28.2,
+    20,
+    11.9,
+    4.9
+   ],
+   "tempLowC": [
+    -7,
+    -4,
+    0.4,
+    3.9,
+    9,
+    14.2,
+    17.9,
+    16.5,
+    11.9,
+    4.8,
+    -1.4,
+    -6.4
+   ],
+   "precipMm": [
+    15.8,
+    16.9,
+    22.9,
+    27.3,
+    24.6,
+    13.4,
+    20.3,
+    22.9,
+    34.7,
+    37.2,
+    21,
+    17.6
+   ],
+   "annualPrecipMm": 274.6,
+   "frostFreeDays": 188,
+   "gdd10": 2102,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 17.2,
+   "diurnalWinterC": 11.9
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

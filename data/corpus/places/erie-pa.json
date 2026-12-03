@@ -1,0 +1,271 @@
+{
+ "id": "erie-pa",
+ "group": "usa-4",
+ "place": {
+  "id": "erie-pa",
+  "tier": "C",
+  "country": "USA",
+  "region": "Pennsylvania",
+  "municipality": "Erie",
+  "name": "Erie (Lake Erie Snowbelt)",
+  "lat": 42.1292,
+  "lon": -80.0851,
+  "elevationM": 200,
+  "reliefContext": "Presque Isle bay and shoreline on Lake Erie's southern shore; prime fetch for lake-effect snow.",
+  "biome": "Temperate deciduous forest and lakeshore dunes",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-effect-snowbelt",
+   "lake-moderated",
+   "humidity-refuge"
+  ],
+  "drivers": [
+   "lake-effect",
+   "marine-layer",
+   "continentality"
+  ],
+  "summaryShort": "Streamers of snow off Erie can bury the city while Pittsburgh stays dry — classic Great Lakes lee convergence.",
+  "summaryImmersive": "Erie sits on the south shore of Lake Erie, sheltered by the sand spit of Presque Isle. In late autumn and early winter, cold winds crossing the open lake bring heavy snow to the city and even more to the higher ground just inland. A single storm can leave more than a metre. The snow eases if the lake freezes. Winter afternoons average about 2°C and nights about −5°C. The lake delays spring, cools summer afternoons to about 26°C and holds off the first autumn frost, which is why vineyards line the shore to the east. About 1150 mm of precipitation falls in a year, with the most in autumn.",
+  "whyDistinct": "Lake-effect snow + lake cooling in summer produces a dual seasonal moderation distinct from inland Pennsylvania.",
+  "climate": {
+   "tempHighC": [
+    0,
+    1,
+    6,
+    12,
+    18,
+    23,
+    26,
+    25,
+    22,
+    15,
+    9,
+    3
+   ],
+   "tempLowC": [
+    -7,
+    -7,
+    -2,
+    3,
+    9,
+    14,
+    17,
+    16,
+    12,
+    6,
+    2,
+    -3
+   ],
+   "precipMm": [
+    75,
+    65,
+    80,
+    95,
+    95,
+    110,
+    115,
+    105,
+    120,
+    105,
+    95,
+    90
+   ],
+   "humidity": [
+    76,
+    74,
+    72,
+    68,
+    70,
+    72,
+    74,
+    77,
+    78,
+    76,
+    78,
+    79
+   ],
+   "sunshinePct": [
+    32,
+    40,
+    44,
+    52,
+    58,
+    62,
+    64,
+    60,
+    52,
+    44,
+    28,
+    26
+   ],
+   "annualPrecipMm": 1150,
+   "frostFreeDays": 165,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Clay loam on lake plain",
+   "drainage": "imperfect",
+   "phRange": [
+    6.2,
+    7.4
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 58,
+   "growsWell": [
+    "Grapes (Concord belt)",
+    "Apples",
+    "Soybeans"
+   ],
+   "tricky": [
+    "Peaches (late frost risk)"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Inland off the lakeshore",
+    "note": "South of the immediate shore the lake-effect snowbelt eases and growing seasons shorten away from the moderating reach of the water."
+   },
+   {
+    "label": "Lake Erie shore",
+    "note": "Right on the water the lake delays autumn frost and feeds the grape belt, then unloads heavy squall snow once it freezes over."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 74,
+   "comfort": 58,
+   "growability": 58,
+   "resilience": 56,
+   "tradeoff": 48
+  },
+  "relocationFit": [
+   "lake-house seekers"
+  ],
+  "travelFit": [
+   "Presque Isle beaches",
+   "winter storm chasing"
+  ],
+  "whoWouldLove": "Great Lakes culture and dramatic snow.",
+  "whoMightNot": "Snow shovel haters.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Erie",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Erie feels like two different lake towns, one for July and one for December. In summer, Presque Isle's beaches fill and lake breezes keep afternoons near 27°C; from late fall, cold winds crossing the still-open lake throw narrow bands of heavy snow onto the city under weeks of grey sky, until the lake ices over and the snow machine shuts down.",
+  "seasons": {
+   "winter": "Gray and snowy until the lake freezes. Afternoons average 2°C and nights −5°C, and a single lake-effect band can drop extraordinary totals, as one did at Christmas 2017.",
+   "spring": "Cold water holds the season back, with afternoons averaging about 14°C. The delay protects grape buds on the lake plain from late frost.",
+   "summer": "Presque Isle's beaches face the sunset over open water. Afternoons run near 26°C with a lake breeze, and nights near 16°C.",
+   "autumn": "The wettest season, about 340 mm, but the warm lake keeps frost away into late October while the grape harvest comes in. Afternoons average 16°C."
+  },
+  "travelerFit": "Summer visitors come for Presque Isle's beaches and bay; autumn brings the grape harvest along the lakeshore wine country.",
+  "residentFit": "Housing is inexpensive and the summers are easy. The price is a cloudy, snowy winter that calls for a snowblower and patience.",
+  "texture": "Snow off the lake is the defining burden, along with weeks of overcast from November to February. Strong storms off the lake are the other thing to respect."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Erie Intl",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Less ice cover may shift lake-effect patterns.",
+   "outlook2100": "More lake-moderated warmth in winter.",
+   "keyShifts": [
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Shoreline erosion accelerates with storms."
+  }
+ },
+ "history": {
+  "why": "Erie’s distinctness is a two-season lake effect on Pennsylvania’s only Great Lakes shore. In summer, onshore flow and a lake-breeze front keep afternoons milder and spark storms along the boundary. In autumn the warm water delays frost and makes a grape belt possible. In early winter, cold air crossing open Lake Erie buries the city in snow squalls that inland counties never see. Once the lake freezes, the snow machine weakens and continentality returns. Pittsburgh, a few hours south, shares none of this. The Presque Isle peninsula is the local amplifier: harbor, dunes, and fetch all in one sandspit.",
+  "feel": "Erie feels like a beach town that becomes a snow globe. In summer the lake is warm enough for swimming, the sandy peninsula of Presque Isle fills with sunbathers, and a gentle lake breeze takes the edge off the heat. In winter that same lake turns into a snow machine: frigid winds blowing across the open water pick up moisture and dump it on the city in long, narrow bands, sometimes burying Erie under more than a metre of snow while towns 50 km inland stay almost bare.",
+  "seasons": {
+   "winter": "Grey, cold and snowy — afternoons just above freezing, nights near −5°C, and lake-effect snow bands that can drop several centimetres an hour when arctic air blows across the open lake. Erie can see several metres of snow in a big winter; over Christmas 2017 it received more than 1.3 m in two days. Once the lake freezes over, usually in late winter, the heaviest snow ends.",
+   "spring": "Cool and slow — afternoons warming from about 6°C in March to 20°C by late May, but the lake's chilly water keeps the shore cooler than inland towns, and fog can roll in on warm days. Ice lingers on the bay into March, and migrating birds stream through Presque Isle.",
+   "summer": "Warm and breezy — afternoons near 27°C, nights around 17°C, and a lake breeze that keeps the shore pleasant on hot days. The lake warms enough for swimming by July, Presque Isle's beaches fill, and thunderstorms roll across the lake on humid afternoons.",
+   "autumn": "Mild and long — the lake holds its summer warmth, so September afternoons stay near 23°C, grapes ripen in the vineyards along the shore, and frost comes late. By November, cold winds off the lake bring the first bands of rain, then snow."
+  },
+  "residentFit": "It suits Great Lakes people who love summer beaches and boating on Presque Isle Bay, affordable housing and a mid-sized city, and who take lake-effect snowstorms that can bury the city in stride.",
+  "history": [
+   "At sunrise on 10 September 1813, a young American naval commander named Oliver Hazard Perry sailed out to fight the British squadron on Lake Erie in a fleet built in Erie's harbour from green timber cut in the surrounding forest. His flagship, the brig Lawrence, flew a blue battle flag stitched with the dying words of Perry's friend James Lawrence: Don't give up the ship. Within a couple of hours the Lawrence had been shot to pieces and most of its crew killed or wounded. Perry lowered the flag, climbed into a rowboat and, under heavy fire, rowed to his second brig, the Niagara, took command and sailed it straight through the British line. The British surrendered. Perry's message to his commander became famous: We have met the enemy and they are ours.",
+   "The Erie people, who gave the lake its name, farmed its southern shore until they were destroyed in wars with the Iroquois in the 1650s. In 1753 the French built a fort on the bay sheltered by the long sandy peninsula they called Presque Isle, almost an island; the British took it in 1760, and in Pontiac's War of 1763 Native warriors captured and burned it. Pennsylvania had no lake shore until 1792, when it bought a small triangle of land from the federal government to gain a port. In 1796 General Anthony Wayne, the hero of the Indian wars, died at the fort; his son later dug up the body, boiled the flesh from the bones, and carried the bones home to eastern Pennsylvania, leaving Wayne with two graves, one in Erie.",
+   "After the War of 1812 Erie grew into a lake port and a railroad town, a place of shipyards, foundries and factories. General Electric built a giant locomotive works here in 1910, and Erie's factories made paper, boilers and engines. The shore east of the city became a grape belt, where the lake's mild autumns allow Concord grapes to ripen; Welch's still processes them nearby. Today Erie is a smaller city than it was in its industrial heyday, but Presque Isle State Park, with its beaches and its birds, draws millions of visitors each year."
+  ],
+  "deepTitle": "Perry's lake",
+  "deep": [
+   "Building a fleet in Erie in 1813 was a race against time. Shipwrights from New York, led by Noah Brown, worked through the winter, and Daniel Dobbins, a local sailor, gathered timber and supplies. Getting the brigs out of the bay was another challenge: a sandbar blocked the entrance, and the crews had to lift the ships over it with floating pontoons while the British fleet was briefly away. A reconstruction of the Niagara is docked in Erie today and still sails as Pennsylvania's flagship.",
+   "Anthony Wayne's double burial is one of the strangest stories in American history. Wayne died of complications from gout in 1796 and was buried at the foot of the fort's flagpole. In 1809 his son came to take the body home to the family church in Radnor, near Philadelphia, but found it surprisingly well preserved; to make it easier to carry, a doctor boiled the remains, and the flesh was reburied in Erie. Legend says some bones fell out along the road home, and that Wayne's ghost rides the route each year on his birthday looking for them.",
+   "Presque Isle is a 1,300-hectare sand spit that curves out into the lake and is slowly moving east, pushed by the waves. Its beaches, ponds and marshes are a stopover for hundreds of species of migrating birds. Perry built his ships in the sheltered bay behind it, and a monument to him stands at the place where his fleet wintered.",
+   "Erie's lake-effect snow happens when cold air crosses the lake from the west and northwest, picking up warmth and moisture from the open water. Over Christmas 2017 a band of snow stalled over the city and dropped more than 1.3 m of snow in two days, setting a Pennsylvania record. As Lake Erie freezes less often in a warming climate, the lake-effect season may stretch longer into the winter."
+  ]
+ },
+ "hero": {
+  "file": "Erie PA skyline from tower observation deck (cropped).jpg",
+  "alt": "Downtown Erie and its bayfront on Presque Isle Bay, seen from the Bicentennial Tower, Pennsylvania"
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "id": "palm-springs-ca",
+ "group": "usa-6",
+ "place": {
+  "id": "palm-springs-ca",
+  "tier": "C",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Palm Springs",
+  "name": "Palm Springs (Coachella)",
+  "lat": 33.8303,
+  "lon": -116.5453,
+  "elevationM": 146,
+  "reliefContext": "Coachella Valley wind corridor north of the Salton Sea; San Jacinto massif rises >3000 m to the west.",
+  "biome": "Colorado Desert wash and oasis",
+  "koppen": "BWh",
+  "archetypes": [
+   "high-desert-escape",
+   "gap-wind-corridor",
+   "desert-oasis"
+  ],
+  "drivers": [
+   "gap-winds",
+   "rain-shadow",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "Desert resort climate famous for winter sun — summer heat moderated slightly by elevation vs the Imperial Valley floor.",
+  "summaryImmersive": "Palm Springs sits at the foot of Mount San Jacinto, which rises nearly 3200 m above the desert floor and blocks almost all rain from the coast. About 150 mm falls in a year. Winter is the season to be here, with sunny afternoons near 22°C and nights near 9°C. Summer afternoons average about 41°C, July reaches about 43°C, and nights stay near 25°C. Wind pours through San Gorgonio Pass just to the north, where thousands of turbines stand. An aerial tramway climbs from the desert floor to cool pine forest near the top. The palm oases and the golf courses both draw on groundwater. Extreme heat and drought are the main risks.",
+  "whyDistinct": "Pass wind regime + mountain backdrop + irrigation oasis — a recreational microclimate layered on extreme desert.",
+  "climate": {
+   "tempHighC": [
+    22,
+    24,
+    28,
+    32,
+    37,
+    42,
+    44,
+    43,
+    40,
+    33,
+    27,
+    21
+   ],
+   "tempLowC": [
+    9,
+    11,
+    14,
+    17,
+    21,
+    25,
+    28,
+    27,
+    24,
+    17,
+    12,
+    8
+   ],
+   "precipMm": [
+    22,
+    20,
+    12,
+    4,
+    2,
+    0,
+    8,
+    12,
+    8,
+    6,
+    8,
+    20
+   ],
+   "annualPrecipMm": 122,
+   "frostFreeDays": 350,
+   "hardinessZone": "9b"
+  },
+  "soil": {
+   "texture": "Sandy desert wash and blown sand",
+   "drainage": "excessive",
+   "phRange": [
+    7.5,
+    8.5
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 52,
+   "hardinessZone": "9b",
+   "growsWell": [
+    "Date palms",
+    "Citrus",
+    "Desert natives"
+   ],
+   "tricky": [
+    "Cool-season vegetables in summer"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 28,
+   "microclimateUniqueness": 64,
+   "comfort": 58,
+   "resilience": 40,
+   "growability": 52,
+   "tradeoff": 62
+  },
+  "relocationFit": [
+   "retirees",
+   "hospitality"
+  ],
+  "travelFit": [
+   "modernism week",
+   "Joshua Tree day trips"
+  ],
+  "whoWouldLove": "Dry heat and winter sun seekers.",
+  "whoMightNot": "Summer heat–sensitive visitors.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 58,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Palm Springs",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Palm Springs feels like a sunlit stage set against a granite wall. Mount San Jacinto rises some 3,000 m above the palms and blocks most Pacific weather, so winter brings dry, cloudless afternoons near 21°C with snow on the summit, July afternoons near 42°C send everyone indoors or up the tramway, and wind funnels through San Gorgonio Pass to spin the turbine fields.",
+  "seasons": {
+   "winter": "High season. Cloudless afternoons near 22°C, cool nights near 9°C, and what little rain the year brings, with snow visible on San Jacinto from the pool.",
+   "spring": "Warm turning hot: afternoons average 31°C and pass 35°C by May. Wind through the pass is at its strongest, and in good years wildflowers cover the desert floor.",
+   "summer": "Daytime heat averages 41°C and nights stay near 25°C. The town empties, and the tramway to the cool forest on San Jacinto does steady business.",
+   "autumn": "Still hot through September. The season turns in late October, when afternoons finally drop to about 33°C, and the winter residents return in November."
+  },
+  "travelerFit": "Visitors come for mid-century architecture, golf and pools in winter sun, the aerial tramway, and Joshua Tree National Park an hour away.",
+  "residentFit": "Retirees and hospitality workers make up much of the year-round town. Summer is spent indoors, in the early morning, or somewhere else.",
+  "texture": "Summer heat is extreme and lasts four months, with afternoons averaging about 43°C in July. Water comes from an aquifer under strain, and Tropical Storm Hilary's flooding in 2023 cut roads for days."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Palm Springs",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "More extreme heat days.",
+   "outlook2100": "Water and energy demand dominate.",
+   "keyShifts": [
+    {
+     "variable": "Extreme heat",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Tourism timing may shift earlier in year."
+  }
+ },
+ "history": {
+  "why": "San Gorgonio Pass squeezes basin-and-coast pressure differences into a wind corridor that scours the Coachella Valley. Palm Springs sits in that venturi, in the rain shadow of the San Jacintos, with an oasis hydrology that Cahuilla people organized around a hot spring. Winter sun is reliable because subsidence and rain shadow starve clouds; summer heat is desert-grade, only slightly less fierce than the Imperial Valley floor because of elevation. The resort calendar is a climate calendar. Wind, aridity, and a mountain wall, not landscaping, are the mechanism.",
+  "immersive": "San Jacinto’s granite wall rises more than 3,000 m from the valley, so snow can sit on the ridge while the town bakes in the low desert. Afternoons in July push past 40 °C; people move into shade, pools, and night. Winter days are the product: dry light, sharp shadows, and a breeze that can howl when the pass pressure gradient steepens. Fan palms mark water. The rest is creosote, wash sand, and wind. You hear the corridor before you see a flag stand straight. Nights cool enough, most winters, to sleep without the Gulf Coast’s sticky air. The tradeoff is not subtle. Summer is an indoor season for anyone without a relationship to extreme heat.",
+  "feel": "Palm Springs feels like a desert oasis designed for a cocktail hour that never ends. Tucked at the foot of Mount San Jacinto, which rises more than 3,000 m almost straight up from the town, it basks in sunshine nearly every day of the year. Winter is glorious — warm, dry afternoons and cool nights, with snow on the peaks above the palm trees — while summer is a furnace that sends many residents fleeing. Mid-century modern houses, swimming pools and golf courses define its look.",
+  "seasons": {
+   "winter": "The high season — afternoons near 21°C, nights around 8°C, and sunshine almost every day, with snow gleaming on the summit of San Jacinto above the palms. A few Pacific storms bring the year's little rain. Snowbirds fill the resorts and golf courses, and Modernism Week fills the town in February.",
+   "spring": "Warm and windy — afternoons climbing from about 26°C in March to 35°C by late May, wildflowers blooming in the desert after wet winters, and strong winds blowing through the San Gorgonio Pass, spinning the thousands of wind turbines that line it. The music festivals at nearby Indio draw huge crowds in April.",
+   "summer": "Brutally hot — afternoons near 41°C and often well above 45°C, nights that barely fall below 25°C, and sunshine every day. Locals stay indoors or head up the aerial tramway to the cool forests on the mountain above. The occasional monsoon surge brings humidity and a dramatic thunderstorm.",
+   "autumn": "Slowly cooling — September is still very hot, but by November afternoons ease to about 26°C, and the snowbirds return. The desert air is clear, and the town comes back to life after the summer lull."
+  },
+  "travelerFit": "Visitors come for winter sun, mid-century modern architecture and Modernism Week, poolside resorts, the aerial tramway up Mount San Jacinto, the Indian Canyons and day trips to Joshua Tree National Park.",
+  "contrasts": [
+   {
+    "label": "Mount San Jacinto tramway top (≈10 km W, ≈2,450 m higher)",
+    "note": "At the top of the aerial tramway, temperatures run about 20°C cooler, and winter brings deep snow."
+   },
+   {
+    "label": "Indio (≈40 km SE, ≈150 m lower)",
+    "note": "Further down the Coachella Valley, summer afternoons run a couple of degrees hotter still."
+   }
+  ],
+  "history": [
+   "According to a famous Hollywood story, in the 1930s and 1940s the studios had a rule that their stars could not travel more than two hours from Los Angeles without permission, in case they were needed on set at short notice. Palm Springs, a sleepy desert village with a hot spring and winter sunshine, was just within reach, and the stars flocked there. In 1934 the actors Charles Farrell and Ralph Bellamy opened the Racquet Club, which became Hollywood's desert playground. Frank Sinatra built a house there in 1947 with a swimming pool shaped like a piano, Elvis Presley spent his honeymoon there, and Bob Hope, Lucille Ball and dozens of other stars made Palm Springs their winter home.",
+   "The Agua Caliente Band of Cahuilla Indians has lived around the hot spring at the heart of the town, which they call Séc-he, for thousands of years. In 1876 the federal government created their reservation as a checkerboard, alternating square-mile sections with land given to the railroad. As the town grew, the tribe found itself owning much of the land under the city. For decades they were forbidden to lease their land on long terms, but after federal laws changed in the 1950s, the tribe became one of the wealthiest landowners in the region. In the 1960s, however, the city cleared hundreds of homes of families living on tribal land in Section 14, near downtown, burning many of them.",
+   "After the Second World War, a building boom brought architects such as Albert Frey, Richard Neutra and William Krisel, who designed sleek, modern houses of glass and steel suited to the desert, and Palm Springs now has one of the largest collections of mid-century modern architecture in the world. In 1963 the Palm Springs Aerial Tramway opened, carrying passengers from the desert floor to the cool forests of Mount San Jacinto. Today Palm Springs is a resort town for retirees, LGBTQ visitors and architecture fans, and the Agua Caliente tribe has opened a museum and spa at the site of the ancient spring."
+  ],
+  "deepTitle": "Desert modern",
+  "deep": [
+   "The Palm Springs Aerial Tramway climbs some 2,600 m above sea level in about ten minutes, and since 2000 its cars have slowly rotated as they travel, giving passengers a full view of the cliffs and the desert below. It passes through several climate zones on the way, from desert to alpine forest, and at the top visitors can hike or, in winter, play in the snow.",
+   "Mid-century modern architecture in Palm Springs uses flat or angled roofs, wide windows, open plans and sliding glass doors to blend indoors and outdoors. Albert Frey's own house, built against a boulder on the mountainside, and Richard Neutra's Kaufmann House of 1946 are among the most famous examples. The Modernism Week festival each February brings tens of thousands of visitors to tour these houses.",
+   "The demolitions in Section 14 in the 1960s displaced many Black, Mexican American and Native families who rented homes on tribal land. The city, seeking to redevelop the land, ordered the houses cleared, and fire crews burned many of them. In recent years the city has formally apologised and agreed to pay compensation to survivors and their descendants.",
+   "The San Gorgonio Pass, just northwest of Palm Springs, is one of the windiest places in California, as cool air from the coast rushes through the gap toward the hot desert. Since the 1980s thousands of wind turbines have been built there, forming one of the largest wind farms in the country, and the white turbines spinning against the mountains have become a symbol of the valley."
+  ]
+ },
+ "hero": {
+  "file": "San Jacinto Mountains - Palm Springs.jpg",
+  "alt": "San Jacinto escarpment rising above Palm Springs",
+  "focusY": 60
+ }
+}

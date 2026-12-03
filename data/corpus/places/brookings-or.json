@@ -1,0 +1,280 @@
+{
+ "id": "brookings-or",
+ "group": "usa-4",
+ "place": {
+  "id": "brookings-or",
+  "tier": "C",
+  "country": "USA",
+  "region": "Oregon",
+  "municipality": "Brookings",
+  "name": "Brookings (Chetco Effect)",
+  "lat": 42.0526,
+  "lon": -124.284,
+  "elevationM": 40,
+  "reliefContext": "Southern Oregon coast at the mouth of the Chetco River; narrow gap through the Coast Range toward the interior.",
+  "biome": "Sitka spruce–western hemlock coastal rainforest margin",
+  "koppen": "Csb",
+  "archetypes": [
+   "gap-wind-corridor",
+   "cool-summer-maritime",
+   "hyper-maritime"
+  ],
+  "drivers": [
+   "gap-winds",
+   "marine-layer",
+   "chinook-foehn"
+  ],
+  "summaryShort": "Where a river gap occasionally fires downslope warming to spring-like afternoons in mid-winter — the famous 'Chetco effect' against an otherwise cool outer coast.",
+  "summaryImmersive": "Brookings lies at the mouth of the Chetco River on the southern Oregon coast. Its usual weather is that of the outer coast: cool, wet winters, foggy early summers and summer afternoons of only about 20°C. About 2130 mm of rain falls in a year, almost all of it from October to April. What sets the town apart is the Chetco effect. When high pressure sits inland, air flows down the river valley toward the sea and warms as it descends, and Brookings can be the warmest place in Oregon on a winter day. Winter nights average about 5°C, and frost is uncommon. Pacific storms are the main hazard.",
+  "whyDistinct": "Gap winds through a low Coast-Range pass create localized foehn-like warming on otherwise uniform north Pacific air; the phenomenon is rare enough to be news but frequent enough to define local lore.",
+  "climate": {
+   "tempHighC": [
+    13,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    20,
+    18,
+    15,
+    13
+   ],
+   "tempLowC": [
+    5,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    12,
+    10,
+    8,
+    7,
+    5
+   ],
+   "precipMm": [
+    240,
+    200,
+    210,
+    130,
+    80,
+    40,
+    15,
+    20,
+    55,
+    140,
+    260,
+    280
+   ],
+   "humidity": [
+    82,
+    80,
+    78,
+    77,
+    80,
+    82,
+    83,
+    83,
+    82,
+    82,
+    83,
+    83
+   ],
+   "sunshinePct": [
+    38,
+    42,
+    48,
+    55,
+    62,
+    68,
+    72,
+    70,
+    62,
+    48,
+    35,
+    32
+   ],
+   "annualPrecipMm": 1680,
+   "frostFreeDays": 300,
+   "hardinessZone": "9b",
+   "chillHours": 400
+  },
+  "soil": {
+   "texture": "Marine terrace sand and loam over sandstone",
+   "drainage": "good",
+   "phRange": [
+    5.4,
+    6.2
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 62,
+   "growsWell": [
+    "Cool brassicas",
+    "Rhododendrons",
+    "Berries"
+   ],
+   "tricky": [
+    "Heat-loving melons"
+   ],
+   "homeGarden": "Cool, wet, and acid-forward — classic coastal NW palette."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 86,
+   "comfort": 74,
+   "growability": 62,
+   "resilience": 62,
+   "tradeoff": 42
+  },
+  "liveSignals": {
+   "costPressure": 52,
+   "accessFriction": 46,
+   "note": "Coastal Curry County housing is below Bay Area norms but still tourist-season tight; Medford is the nearest regional hub over a winding Coast Range drive.",
+   "sources": [
+    {
+     "label": "NOAA — Brookings area climate normals",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    },
+    {
+     "label": "PRISM Climate Group — gridded 1991–2020 normals",
+     "url": "https://prism.oregonstate.edu/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "storm watchers",
+   "coastal gardeners"
+  ],
+  "travelFit": [
+   "winter banana-belt days",
+   "Samuel Boardman corridor"
+  ],
+  "whoWouldLove": "Anyone fascinated by micro-scale winter warm bursts on a cold ocean.",
+  "whoMightNot": "Those who need predictable dry summers inland-style.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Brookings feels like a mild Oregon coast with a secret weapon — baseline hyper-maritime coolness punctuated by the Chetco effect, when pressure patterns align and downslope winds can melt frost in minutes while Astoria shivers 450 km north.",
+  "seasons": {
+   "winter": "Mild with warm bursts — highs near 13°C most days, but foehn events can spike afternoons into the high teens or low 20s while fog sits offshore.",
+   "spring": "Foggy brightening — highs climbing through the mid-teens, rhododendrons along the Samuel Boardman corridor, and marine layer mornings that burn off by noon.",
+   "summer": "Cool and sweater-friendly — highs near 19°C, foggy Junes, and summer afternoons that rarely tax a light jacket.",
+   "autumn": "Storm season returns — October rains exceed 140 mm, gales rake the headlands, and the Chetco effect makes winter headlines when it fires."
+  },
+  "travelerFit": "Visitors come for winter banana-belt days, Samuel Boardman scenic corridor hikes, and Chetco-effect weather lore.",
+  "residentFit": "It rewards storm watchers and coastal gardeners who accept Medford as the regional hub over a winding Coast Range drive.",
+  "texture": "It asks for a few compromises: coastal storm exposure and moderate wildfire smoke are the main filters behind the mild baseline."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Brookings area COOP / Chetco effect case studies",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "NWS Medford — Chetco wind climatology notes",
+    "kind": "academic"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer winters; summer marine layer timing less reliable.",
+   "outlook2100": "Coastal erosion and king-tide flooding pressure.",
+   "keyShifts": [
+    {
+     "variable": "Winter minimums",
+     "direction": "up"
+    },
+    {
+     "variable": "Fog frequency",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Marine moderation remains the backbone; offshore warming is the wild card."
+  }
+ },
+ "history": {
+  "why": "Brookings is not merely a mild Oregon coast. It is the only town on this shoreline sitting at the seaward mouth of a deep, northeast–southwest river gap that can capture Great Basin northeasterlies and compress them into a localized foehn. Neighboring Gold Beach and Crescent City feel weaker cousins of the same pattern; Brookings gets the full channel. On ordinary marine-layer days the town is cool, wet, and fog-prone like the rest of the outer coast. When the Chetco Effect fires, frost can vanish in minutes and winter afternoons can run tens of degrees warmer than Astoria. That on-off switch, not the annual mean, is the climate that local lore and the forecast office both treat as the place’s signature.",
+  "immersive": "A Brookings winter morning can smell like wet spruce and kelp, the Chetco sliding under a low gray lid, sweaters still honest at noon. Then the gap wind arrives. Northeasterly air dumps off the Siskiyous, strips the marine layer, and the same street that was dripping at breakfast can feel like April by midafternoon, frost gone from windshields while the rest of the Oregon coast stays clenched. Baseline climate is still hyper-maritime: more than two metres of rain, foggy Junes, summer highs near 22°C that rarely ask for more than a light layer. Storms and swell remain the serious weather. The Chetco Effect is the interruption that makes the town a forecast problem, not the climate that most days actually deliver.",
+  "seasons": {
+   "winter": "Wet, wild and sometimes startlingly warm — afternoons near 13°C, nights around 6°C, and Pacific storms that dump most of the year's two metres of rain between November and March, with gales and big surf. Then, now and again, an east wind pours down the Chetco valley from the interior, warming as it sinks, and Brookings basks in a sunny 20°C-plus afternoon in January while the rest of the coast stays grey. Frost is rare and azaleas bloom early.",
+   "summer": "Mild and breezy — afternoons near 21°C, nights around 12°C, and the north wind that blows along the coast keeping the air cool and fresh. Fog visits, but less often than further north or south, and rain almost disappears from June to September. Inland, a short drive up the Chetco, the canyon heats up for swimming holes and river picnics; in bad fire years, smoke drifts down from the Siskiyous."
+  },
+  "contrasts": [
+   {
+    "label": "Crescent City, CA (≈40 km S)",
+    "note": "Just across the state line, Crescent City is foggier and cooler in summer, without the Chetco valley's occasional warm downslope winds."
+   },
+   {
+    "label": "Grants Pass (≈90 km NE, over the mountains)",
+    "note": "In the inland Rogue Valley, summer afternoons run about 10°C hotter and the year brings well under half of Brookings's rain."
+   }
+  ],
+  "history": [
+   "At dawn on 9 September 1942, a Japanese submarine surfaced off the southern Oregon coast and launched a small seaplane from a hangar on its deck. The pilot, Warrant Officer Nobuo Fujita, flew inland over Brookings and dropped two incendiary bombs on the forested slopes of Mount Emily, hoping to set the whole coast range ablaze. It was the first of the only two times an enemy aircraft has bombed the mainland United States. Fire lookouts spotted the smoke, and the rain-soaked forest refused to burn. Twenty years later, Fujita came back to Brookings as a guest of honour, and presented the town with his family's centuries-old samurai sword as a token of peace. When he died in 1997, some of his ashes were scattered at the bomb site.",
+   "The Chetco people, speakers of an Athabaskan language, had lived in villages along the lower Chetco and Winchuck rivers for thousands of years, fishing salmon and gathering shellfish at the river mouths. In 1853 settlers burned their main villages, and after the Rogue River Wars, most survivors were marched north to the Siletz Reservation in 1856. A small settlement called Chetco grew up at the mouth of the river, but the area remained one of the most isolated stretches of the Oregon coast, reachable only by boat or by rough trails.",
+   "In 1908 the lumberman John Brookings founded a company town to cut the Chetco valley's redwoods and Douglas fir, and the architect Bernard Maybeck drew up a plan for the town. A long wharf carried lumber to waiting ships, and until the coast highway arrived in the 1920s and 1930s, supply boats were the only lifeline; winter storms could delay them for days. The mill closed, the fishing fleet took over the harbour, and Brookings became a retirement and tourism town famous for its winter warmth. The 2002 Biscuit Fire burned some 2,000 square kilometres in the mountains behind it, and the 2011 Japanese tsunami wrecked its harbour."
+  ],
+  "deepTitle": "Bombs and azaleas",
+  "deep": [
+   "Fujita's flight was part of a plan to start huge forest fires in the Pacific Northwest and spread panic. A second raid later that month also failed to start a major fire. The submarine I-25 went on to sink an American tanker off the Oregon coast before returning to Japan. Fujita survived the war and ran a hardware business. On his first visit to Brookings in 1962, some residents protested, but most welcomed him, and he later invited students from Brookings to visit Japan. A trail on Mount Emily leads to the site where his bombs fell.",
+   "The Chetco River valley holds the northernmost groves of coast redwood, the tallest trees on earth, which reach just a few kilometres into Oregon here. The redwoods, Douglas fir and Port Orford cedar of the valley made Brookings a lumber town, and the old-growth forests were largely cut in the twentieth century. Some groves are now protected in Alfred A. Loeb State Park and along the Redwood Nature Trail.",
+   "The Chetco Effect, also called the Brookings Effect, happens when high pressure over the interior sends dry east winds down the Chetco valley toward the sea. The air warms as it descends, so Brookings can be the warmest spot on the West Coast on a winter day, with temperatures sometimes approaching 27°C. The same effect makes the area mild enough for flowering plants such as azaleas, which grow wild in Azalea Park, and just across the California line farmers grow most of the Easter lily bulbs in North America.",
+   "The Biscuit Fire of 2002, sparked by lightning in the Siskiyou Mountains, became one of the largest fires in Oregon's history, and in 2017 the Chetco Bar Fire again threatened the town. On the coast, the 2011 tsunami caused by the earthquake off Japan surged into Brookings's harbour and destroyed docks and boats; the damage revealed ancient village sites near the river mouth, a reminder of the Chetco people who lived here long before the lumber town."
+  ]
+ },
+ "hero": {
+  "file": "Sea Stacks at Harris Beach State Park near Brookings, Oregon.jpg",
+  "alt": "Sea stacks and Pacific surf at Harris Beach near Brookings on the southern Oregon coast"
+ }
+}

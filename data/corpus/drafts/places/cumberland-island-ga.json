@@ -1,0 +1,198 @@
+{
+ "id": "cumberland-island-ga",
+ "group": "usa-9",
+ "draft": {
+  "mechanism": "Sea-island maritime forest: Gulf Stream winters, sea-breeze summers",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+  "climateBasis": "Daymet grid checked against GHCN-Daily USC00082944 (FERNANDINA BEACH, 11 km, 22 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 1 %. No correction needed; grid values shown.",
+  "todo": "Writer fills every TODO; delete this draft block when done."
+ },
+ "place": {
+  "id": "cumberland-island-ga",
+  "tier": "A",
+  "country": "USA",
+  "region": "Georgia",
+  "municipality": "TODO",
+  "name": "Cumberland Island (St. Marys)",
+  "lat": 30.7206,
+  "lon": -81.5486,
+  "elevationM": 2,
+  "reliefContext": "TODO",
+  "biome": "TODO",
+  "koppen": "TODO (computed class is checked by npm run sanity)",
+  "archetypes": [],
+  "drivers": [],
+  "summaryShort": "TODO",
+  "summaryImmersive": "TODO",
+  "whyDistinct": "TODO",
+  "climate": {
+   "tempHighC": [
+    17.8,
+    19.8,
+    22.7,
+    25.8,
+    29.3,
+    31.7,
+    32.9,
+    32.3,
+    30.2,
+    26.8,
+    22.5,
+    19.2
+   ],
+   "tempLowC": [
+    6.3,
+    8.2,
+    10.9,
+    14.3,
+    18.6,
+    22.1,
+    23.3,
+    23.4,
+    21.8,
+    17,
+    11.5,
+    8.3
+   ],
+   "precipMm": [
+    76.7,
+    83.8,
+    87.7,
+    78.4,
+    87.2,
+    160,
+    164.2,
+    187.3,
+    175.3,
+    99.7,
+    52.8,
+    79.9
+   ],
+   "annualPrecipMm": 1333,
+   "frostFreeDays": 320,
+   "gdd10": 3988,
+   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "diurnalSummerC": 9.4,
+   "diurnalWinterC": 11.3
+  },
+  "soil": {
+   "texture": "TODO",
+   "drainage": "TODO",
+   "phRange": [
+    0,
+    0
+   ],
+   "waterHolding": "TODO",
+   "notes": "TODO"
+  },
+  "growability": {
+   "score": 0,
+   "hardinessZone": "TODO",
+   "growsWell": [],
+   "tricky": [],
+   "orchard": "TODO",
+   "homeGarden": "TODO"
+  },
+  "risks": {
+   "wildfire": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "flood": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "drought": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeHeat": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "extremeCold": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "smoke": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "storm": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "landslide": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   },
+   "coastal": {
+    "level": "TODO",
+    "trend": "TODO",
+    "note": "TODO"
+   }
+  },
+  "nearbyContrasts": [],
+  "scores": {
+   "hiddenGem": 0,
+   "microclimateUniqueness": 0,
+   "comfort": 0,
+   "resilience": 0,
+   "growability": 0,
+   "tradeoff": 0
+  },
+  "settlementsWithinZone": [],
+  "thingsToDo": [],
+  "liveSignals": {
+   "costPressure": 0,
+   "accessFriction": 0,
+   "note": "TODO",
+   "sources": []
+  },
+  "relocationFit": [],
+  "travelFit": [],
+  "whoWouldLove": "TODO",
+  "whoMightNot": "TODO",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "TODO",
+  "seasons": {
+   "winter": "TODO",
+   "spring": "TODO",
+   "summer": "TODO",
+   "autumn": "TODO"
+  },
+  "travelerFit": "TODO",
+  "residentFit": "TODO",
+  "texture": "TODO"
+ },
+ "profile": {
+  "citations": [],
+  "confidenceNotes": "TODO",
+  "climateChange": {
+   "outlook2050": "TODO",
+   "outlook2100": "TODO",
+   "keyShifts": [],
+   "resilienceNote": "TODO"
+  },
+  "deepSections": []
+ },
+ "history": {
+  "history": [],
+  "deepTitle": "TODO",
+  "deep": []
+ },
+ "hero": {
+  "file": "TODO",
+  "alt": "TODO"
+ }
+}

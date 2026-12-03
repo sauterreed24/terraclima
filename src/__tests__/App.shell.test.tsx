@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { PLACES } from "../data/places";
 import { act, cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import App from "../App";
@@ -477,7 +478,7 @@ describe("App shell", () => {
     mockViewport(1280);
     renderApp();
 
-    expect(screen.getByRole("heading", { name: "226 places with unusual local climates" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: `${PLACES.length} places with unusual local climates` })).toBeInTheDocument();
     const quickPicks = screen.getByRole("group", { name: "Quick starts" });
     expect(quickPicks).toBeInTheDocument();
     expect(quickPicks).toHaveTextContent("Most unique");

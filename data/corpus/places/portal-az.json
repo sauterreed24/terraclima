@@ -1,0 +1,472 @@
+{
+ "id": "portal-az",
+ "group": "usa-1",
+ "place": {
+  "id": "portal-az",
+  "tier": "A",
+  "country": "USA",
+  "region": "Arizona",
+  "municipality": "Portal",
+  "name": "Portal & the Chiricahua Sky Island",
+  "lat": 31.9133,
+  "lon": -109.1414,
+  "elevationM": 1460,
+  "reliefContext": "Chiricahua Mountains rise over 1600 m above the San Simon and Animas basins, creating one of the premier Madrean sky islands.",
+  "biome": "Madrean pine-oak woodland above Chihuahuan desert",
+  "koppen": "BSk (valley) / Csb-Cfb analog (summit)",
+  "archetypes": [
+   "sky-island-refuge",
+   "monsoon-edge",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "elevation-lapse-rate",
+   "monsoon-lift"
+  ],
+  "summaryShort": "A premier Madrean sky island where pine-oak forests and tanagers ride thousands of meters above creosote flats.",
+  "summaryImmersive": "Portal is the gateway into one of North America's most biologically celebrated microclimates. The Chiricahuas rise abruptly from the Chihuahuan Desert floor — from creosote and mesquite at 1200 m to Douglas-fir and aspen above 2700 m, a vertical stack of biomes compressed into a single afternoon's drive. The canyon village itself sits at the foot of Cave Creek, sheltered by rhyolitic cliffs that channel cool morning air out of the mountains and buffer afternoon sun. Summer monsoon storms build reliably against the range from July onward, often so localized that you watch rain fall on one ridge while the next stays dry. Winters are sunny and cold at night, with snow on the high peaks and only occasional light snow in the village. The Chiricahuas are also one of the northernmost homes of the elegant trogon, a marker of just how profoundly elevation rewrites climate this far south.",
+  "whyDistinct": "The Chiricahuas' 1700 m rise intercepts both winter Pacific systems and summer monsoon moisture. Lapse-rate cooling drops mean annual temperature at the summits by ~10°C relative to the surrounding basin, and orographic lift doubles annual precipitation. The village of Portal itself benefits from canyon shelter and cold-air drainage from the peaks, producing a microclimate distinct from both the basin floor and the summits.",
+  "climate": {
+   "tempHighC": [
+    14.2,
+    16.1,
+    19.4,
+    23.9,
+    28.6,
+    33.1,
+    32.8,
+    31.4,
+    29.6,
+    24.4,
+    18.2,
+    14.1
+   ],
+   "tempLowC": [
+    -2.1,
+    -0.6,
+    2.1,
+    5.3,
+    9.7,
+    14.6,
+    17.9,
+    17.2,
+    13.8,
+    7.1,
+    1.4,
+    -2.3
+   ],
+   "precipMm": [
+    24,
+    22,
+    18,
+    11,
+    10,
+    18,
+    88,
+    93,
+    52,
+    34,
+    21,
+    32
+   ],
+   "snowCm": [
+    3,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3
+   ],
+   "humidity": [
+    55,
+    48,
+    42,
+    35,
+    32,
+    34,
+    55,
+    60,
+    58,
+    52,
+    52,
+    56
+   ],
+   "sunshinePct": [
+    78,
+    80,
+    82,
+    85,
+    88,
+    82,
+    72,
+    70,
+    76,
+    82,
+    80,
+    76
+   ],
+   "annualPrecipMm": 423,
+   "frostFreeDays": 205,
+   "gdd10": 2200,
+   "hardinessZone": "8a",
+   "chillHours": 1400,
+   "diurnalSummerC": 16,
+   "diurnalWinterC": 16
+  },
+  "soil": {
+   "texture": "Gravelly loam derived from volcanic rhyolite; thin rocky soils at higher elevation",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    8.1
+   ],
+   "organicMatterPct": [
+    1,
+    3
+   ],
+   "waterHolding": "low",
+   "notes": "Volcanic parent material produces mineral-rich soils but with limited depth and water-holding capacity. Canyon-bottom alluvium is deeper and more forgiving for gardens."
+  },
+  "growability": {
+   "score": 56,
+   "hardinessZone": "8a",
+   "growsWell": [
+    "Drought-tolerant natives",
+    "Piñon / oak / pistachio analogs",
+    "Figs (in canyon)",
+    "Stone fruit (with irrigation)",
+    "Peppers",
+    "Prickly pear",
+    "Mediterranean herbs"
+   ],
+   "tricky": [
+    "Leafy greens in summer heat",
+    "High-water crops without drip irrigation",
+    "Humidity lovers"
+   ],
+   "orchard": "Dry-farmed orchards are difficult; stone fruit succeeds with drip irrigation. Pecan and pistachio analogs match the climate.",
+   "homeGarden": "A xeriscape gardener's dream. Deep root systems, thick mulch, and morning irrigation strategies pay huge dividends; heavy summer watering is a losing strategy."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "The 2011 Horseshoe Two Fire burned ~90,000 ha of the range. Fire is the defining ongoing risk."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Post-fire debris flows in Cave Creek drainages."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Mitigated by elevation; canyon village rarely exceeds 35°C."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Afternoon convective storms; flash flooding in arroyos."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 25,
+    "summerHighDeltaC": -5,
+    "precipDeltaPct": 45,
+    "note": "vs San Simon Valley floor — substantially cooler and wetter."
+   },
+   {
+    "radiusKm": 50,
+    "summerHighDeltaC": -7,
+    "precipDeltaPct": 70
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "San Simon Valley floor",
+    "note": "~1200 m; June highs near 38°C, annual precip ~230 mm."
+   },
+   {
+    "label": "Chiricahua summit ridges (~2600 m)",
+    "note": "Ponderosa-fir forest; July highs ~24°C, annual precip ~650 mm."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 88,
+   "microclimateUniqueness": 95,
+   "comfort": 66,
+   "resilience": 52,
+   "growability": 56,
+   "tradeoff": 58
+  },
+  "liveSignals": {
+   "costPressure": 42,
+   "accessFriction": 82,
+   "note": "Tiny-market housing and quiet community fabric are not the hard part; long service drives, volunteer fire/EMS dependence, wildfire planning, and specialty-care distance are the real live-here filter.",
+   "sources": [
+    {
+     "label": "Arizona OEO - ZCTA 85632 population profile",
+     "url": "https://www.azcommerce.com/media/1544608/pop-sdc-azzcta-service-area-statistics.pdf"
+    },
+    {
+     "label": "Portal Rescue - volunteer fire and EMS",
+     "url": "https://www.portalrescue.com/"
+    },
+    {
+     "label": "Cochise County - community wildfire protection plan",
+     "url": "https://www.cochise.az.gov/288/County-Emergency-Plans"
+    },
+    {
+     "label": "Northern Cochise Community Hospital - Willcox services",
+     "url": "https://www.ncch.com/en"
+    }
+   ]
+  },
+  "relocationFit": [
+   "naturalists",
+   "birders",
+   "writers/artists",
+   "off-grid minded",
+   "heat-tolerant"
+  ],
+  "travelFit": [
+   "birding (elegant trogon, 14 hummingbird species)",
+   "dark sky",
+   "monsoon storm watchers",
+   "wildflower season"
+  ],
+  "whoWouldLove": "Desert romantics who want elevation-cooled summers and vivid summer monsoons; anyone captivated by vertical ecology.",
+  "whoMightNot": "Those who need services nearby, humidity-lovers, people who fear wildfire smoke, or anyone who hates driving dirt roads.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Portal",
+    "role": "village",
+    "population": "~80",
+    "note": "Canyon-mouth hamlet of the Chiricahua range; the Portal Store is the social center."
+   },
+   {
+    "name": "Paradise",
+    "role": "ghost-town",
+    "population": "~10",
+    "note": "Former silver-mining camp up Cave Creek; scattered residents and one of the best-regarded birding lodges in the southwest."
+   },
+   {
+    "name": "Rodeo, NM",
+    "role": "waypoint",
+    "population": "~80",
+    "note": "San Simon Valley crossroads 15 km east across the state line; gas and a post office."
+   },
+   {
+    "name": "San Simon, AZ",
+    "role": "waypoint",
+    "population": "~150",
+    "note": "I-10 exit and ranch-supply stop at the valley's north end."
+   },
+   {
+    "name": "Animas, NM",
+    "role": "ranching",
+    "population": "~230",
+    "note": "Bootheel ranching community about 30 km east across the state line, in Malpai Borderlands ranch country."
+   },
+   {
+    "name": "Willcox, AZ",
+    "role": "town",
+    "population": "~3,200",
+    "note": "Playa-basin town 90 km northwest; wine country and sandhill-crane staging on the Willcox Playa."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Bird Cave Creek Canyon for the elegant trogon",
+    "kind": "wildlife",
+    "season": "May – early September",
+    "note": "One of ~5 reliable US sites for elegant trogon; the Southwestern Research Station hummingbird feeders routinely draw 14+ species."
+   },
+   {
+    "label": "Hike South Fork Cave Creek to the Silver Peak trail junction",
+    "kind": "trail",
+    "season": "year-round; best March – November",
+    "note": "~6 km round-trip through sycamore-Arizona cypress riparian into sky-island pine-oak."
+   },
+   {
+    "label": "Drive the Chiricahua National Monument loop (Heart of Rocks)",
+    "kind": "vista",
+    "season": "year-round; closed briefly in severe winter storms",
+    "note": "Balanced rhyolite pinnacles over 20+ km of scenic drive and trail; the Massai Point overlook is iconic."
+   },
+   {
+    "label": "Stargaze the Chiricahua Dark-Sky Communities area",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "Bortle 1–2 across the San Simon Valley; Arizona Sky Village, a private community near Portal, is built around backyard observatories."
+   },
+   {
+    "label": "Taste wine at the Willcox AVA",
+    "kind": "food-drink",
+    "season": "year-round; harvest September – October",
+    "note": "Arizona's largest wine AVA sits on the valley playa 90 km northwest; over 20 producers."
+   },
+   {
+    "label": "Watch sandhill cranes at Willcox Playa",
+    "kind": "wildlife",
+    "season": "late October – February",
+    "note": "Up to 30,000 cranes wintering on the playa; dawn fly-outs are spectacular."
+   },
+   {
+    "label": "Visit the Southwestern Research Station",
+    "kind": "culture",
+    "season": "open to day visitors most seasons",
+    "note": "American Museum of Natural History field station in Cave Creek Canyon; public tours and natural-history lectures."
+   },
+   {
+    "label": "Drive Paradise Road to the ghost-town ruins",
+    "kind": "historic",
+    "season": "year-round; high-clearance advised",
+    "note": "Classic southwestern boom-to-bust story with scattered foundations and 19th-century graves along the creek."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Portal feels like the desert's front porch to a forested mountain world. The Chiricahuas leap more than 1,600 m straight out of the creosote, so a single morning's drive climbs from cactus heat into Douglas-fir and aspen — and the canyon village sits in the cool seam between, fed by mountain air draining down Cave Creek at dawn.",
+  "seasons": {
+   "winter": "Bright, still, and sharply diurnal: afternoons in the low teens under relentless sun, nights dropping below freezing near −2°C. Snow whitens the high peaks and only now and then dusts the village floor.",
+   "spring": "Dry and dazzling — afternoons warm through the 20s toward 28°C, skies stay deep blue, and the legendary spring birding peaks before the heat and the rains arrive.",
+   "summer": "Hot afternoons near 32°C give way to the monsoon from July onward: towering storms build against the range so locally you can watch rain fall on one ridge while the next stays bone-dry. Nights stay mild and the desert smells of creosote and wet stone.",
+   "autumn": "The monsoon fades into golden, calm weeks — warm days, cool nights, and the canyon sycamores turning. It is arguably the finest season to be here."
+  },
+  "travelerFit": "Visitors come for world-famous birding — the elegant trogon among them — Cave Creek Canyon's rhyolite cliffs, and dark-sky nights at the wilderness edge.",
+  "residentFit": "It rewards naturalists, astronomers, and self-reliant desert-mountain people who are comfortable far from services in one of the continent's great biological crossroads.",
+  "texture": "This is a remote, self-sufficient life: the main things to weigh are summer heat on the basin floor, wildfire in the range, and a long drive to the nearest town for anything beyond the basics."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA RAWS — Portal 4 SW",
+    "kind": "noaa",
+    "url": "https://raws.dri.edu/"
+   },
+   {
+    "label": "PRISM gridded climate",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   },
+   {
+    "label": "USFS Southwestern Region sky-island vegetation surveys",
+    "kind": "academic",
+    "url": "https://www.fs.usda.gov/r3/"
+   },
+   {
+    "label": "Warshall, P. 'The Madrean Sky Island Archipelago' (1995)",
+    "kind": "academic"
+   }
+  ],
+  "confidenceNotes": "Portal/Rodeo climate values use RAWS and USHCN data; summit data extrapolated from Chiricahua NM stations.",
+  "climateChange": {
+   "outlook2050": "Warmer nights and extended fire seasons. Monsoon expected to shift later and become more erratic — fewer, heavier storms rather than steady rhythm. Drought intensification in pre-monsoon window.",
+   "outlook2100": "Significant ecosystem migration upslope; lower Madrean oaks may retreat hundreds of meters uphill. Fire regime change is the dominant threat — sky islands are uniquely fire-vulnerable because species have nowhere higher to go.",
+   "keyShifts": [
+    {
+     "variable": "Pre-monsoon drought",
+     "direction": "up"
+    },
+    {
+     "variable": "Monsoon timing",
+     "direction": "mixed",
+     "note": "Arrival shifting later; intensity uncertain."
+    },
+    {
+     "variable": "Fire frequency/severity",
+     "direction": "up"
+    },
+    {
+     "variable": "Summit snowpack",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Sky islands are both stunning and fragile. Elevation buffers summit climates, but fire and drought pressure the system from below."
+  },
+  "deepSections": [
+   {
+    "id": "portal-monsoon",
+    "title": "North American Monsoon — dynamics at the range edge",
+    "paragraphs": [
+     "From late June into September, subtropical moisture penetrates northwest Mexico and the southwestern US. The Chiricahuas intercept that flow: orographic lifting triggers afternoon convection that can be hyper-local — rain on the south face while the San Simon valley stays sun-baked. Lightning ignitions and flash floods in arroyos are the flip side of the monsoon’s generosity.",
+     "Pre-monsoon May and June are the stress window: extreme heat, low humidity, and high fire danger before the first reliable storms. Climate projections emphasize longer, drier pre-monsoon windows even when total monsoon moisture does not collapse — a recipe for ecological stress."
+    ]
+   },
+   {
+    "id": "portal-vertical-climate",
+    "title": "Vertical climate stacking and rhyolite terrain",
+    "paragraphs": [
+     "Roughly 1,500 m of relief within a few kilometres produces a full Madrean vertical sequence: desert scrub and sycamore-ash riparian in the canyon mouths, oak-pine woodlands mid-slope, mixed conifer and fir on cool north aspects near the crest. Temperatures fall roughly 6–7°C per 1,000 m of ascent — enough to move mean annual temperature from basin heat to montane coolness in one hike.",
+     "Rhyolitic hoodoos and jointed cliffs add micro-shade and radiative cooling at dawn; canyon bottoms pool cold air on clear nights, so Portal’s morning minima can diverge sharply from exposed ridges only hundreds of metres above."
+    ]
+   },
+   {
+    "id": "portal-research",
+    "title": "Field science, birding economy, and fire memory",
+    "paragraphs": [
+     "The Southwestern Research Station and a constellation of feeder networks have made Cave Creek one of the most sampled bird communities in North America. The same sky-island structure that concentrates species also concentrates fire risk — the 2011 Horseshoe Two Fire reshaped thousands of hectares of habitat and debris-flow hazard.",
+     "Ecotourism and research are now co-equal economic drivers with ranching. Understanding the microclimate is not academic; it determines trail access after storms, fire closures, and hummingbird migration timing."
+    ]
+   },
+   {
+    "id": "portal-borderlands-water",
+    "title": "Bootheel hydrology, grazing, and the San Pedro–Animas groundwater story",
+    "paragraphs": [
+     "Portal sits at the hinge between the San Simon and Animas basins — ranching country where shallow alluvium and fractured volcanic aquifers hold just enough water to support cottonwood corridors and human settlement. Summer monsoon storms recharge arroyos episodically; the rest of the year, baseflow and wells carry the landscape.",
+     "That hydrologic thin margin is why fire and drought compound so quickly: vegetation stress in the foothills propagates into sediment yield in Cave Creek after burns. The sky-island climate is glorious on paper, but its lived resilience is tied to groundwater, grazing history, and post-fire recovery in the same canyon walls that shelter the village."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Chiricahuas rise about 1,700 m above the San Simon and Animas basins, intercepting winter Pacific storms and summer monsoon moisture on a Madrean sky island. Lapse-rate cooling drops summit temperatures by roughly 10 °C relative to the surrounding desert, and orographic lift roughly doubles the rain. Portal itself sits in Cave Creek Canyon, where shelter and cold-air drainage off the peaks make a climate distinct from both the creosote floor and the fir-and-aspen crest. The village is not a generic Arizona basin town. It is the desert's front porch to a forested mountain, with a long drive for groceries as the everyday price.",
+  "history": [
+   "On the morning of 4 September 1886, Geronimo rode into Skeleton Canyon in the Peloncillo Mountains, a day's ride east of where Portal now stands, and surrendered to General Nelson Miles. It was the end of the Apache wars and of Chiricahua freedom in the range that still carries their name; within days the band was on a train to Florida. For centuries before that, the Chiricahuas had been a refuge and a pantry. Their canyons held water when the San Simon flats did not, the oak and pine slopes fed deer and acorn gathering, and the peaks served as lookouts over every approach. Earlier Mogollon farmers had used the same staircase of climates long before anyone wrote down a treaty.",
+   "The vacuum filled quickly and not always respectably. North of Cave Creek, near Turkey Creek, the silver camp of Galeyville boomed in 1880 and briefly became a hangout for Curly Bill Brocius and the rustlers known as the Cowboys, the same crowd that would end up on the wrong side of the Earps in Tombstone. Stephen Reed's family built one of the first settler cabins in the canyon in 1879, and the mining camp of Paradise sprang up after 1900 with its own saloons and dreams of copper that never quite paid. Portal, at the canyon mouth, took its name from being exactly that — the doorway into the mountains — and grew into a post office, a store and a scattering of ranches.",
+   "The scientists came in 1955, when the American Museum of Natural History bought the old Painted Canyon Ranch with help from David Rockefeller and opened the Southwestern Research Station. The attraction was the climate staircase itself: in a single drive you climb from creosote desert to Douglas-fir, crossing half a dozen life zones that elsewhere are separated by hundreds of kilometres. Birders discovered the elegant trogon, a coppery tropical bird at the northern tip of its range, and Cave Creek became a pilgrimage. In 2011 the Horseshoe Two fire burned roughly 90,000 hectares of the range; the floods and debris flows that followed now shape the canyon's year as much as the birds do."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The Chiricahua Apache were not one tribe but several bands — the Chokonen under Cochise, the Bedonkohe and Chihenne, the Nednhi of the Sierra Madre — and these mountains sat at the centre of their world. After Cochise made peace in 1872, the government promised a reservation here, then broke it up in 1876 and moved people north to San Carlos. That decision set off the decade of breakouts, raids and pursuits that ended in Skeleton Canyon. The descendants of those prisoners of war still live in Oklahoma and New Mexico; the mountains they were taken from now draw visitors from around the world.",
+   "Galeyville lasted only a couple of years. John Galey's smelter failed, the ore was thinner than promised, and the town's most enduring reputation was as a place where stolen Mexican cattle changed hands and nobody asked questions. Paradise, its successor up the canyon, had a brief copper-and-silver fling after 1901 and then dwindled to a few cabins, a famous birding lodge and a cemetery. Neither town ever made the money Tombstone or Bisbee did, which is partly why the canyon kept its sycamores and its cliffs instead of tailings piles.",
+   "The research station turned a dead-end ranch road into one of the most-cited addresses in field biology. Generations of graduate students have studied spiders, snakes, bats, moths and frogs here precisely because the mountain packs so many climates into so little horizontal space. The station's records also captured the arrival of new problems: drier winters, hotter Junes and longer fire seasons in a range where the forest on the peaks is already a relic of a cooler past.",
+   "Living in Portal means accepting distance. Groceries, hospitals and most services are an hour or more away, across the state line in New Mexico or out on the interstate. In exchange you get dark skies, a canyon that funnels cool air down from the peaks at dawn, and the odd experience of watching a monsoon storm pour onto one ridge while the house stays dry. After the 2011 burn, residents also learned to read the creek: a big July storm on the blackened slopes can send a wall of mud and boulders down a channel that was dry an hour earlier."
+  ]
+ },
+ "hero": {
+  "file": "Echo Canyon Trail, Chiricahua National Monument, Willcox, AZ.jpg",
+  "alt": "Hoodoo canyon along Echo Canyon in the Chiricahua sky island",
+  "focusY": 32
+ }
+}

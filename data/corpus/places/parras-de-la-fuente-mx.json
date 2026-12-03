@@ -1,0 +1,272 @@
+{
+ "id": "parras-de-la-fuente-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "parras-de-la-fuente-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Coahuila",
+  "municipality": "Parras de la Fuente",
+  "name": "Parras Valley",
+  "lat": 25.4418,
+  "lon": -102.1789,
+  "elevationM": 1520,
+  "reliefContext": "High desert valley in southern Coahuila ringed by sierras; irrigated viticulture pockets embedded in semiarid terrain.",
+  "biome": "Semiarid highland scrub / vineyard oasis",
+  "koppen": "BSh",
+  "archetypes": [
+   "high-desert-escape",
+   "orchard-valley",
+   "badland-steppe"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "elevation-lapse-rate",
+   "continentality"
+  ],
+  "summaryShort": "Historic high-desert wine valley at ~1,500 m, with strong day-night thermal swing that favors structured reds.",
+  "summaryImmersive": "Parras de la Fuente occupies a semiarid Coahuila basin where viticulture has persisted since the 16th century. Elevation and dry air produce pronounced diurnal temperature swings: hot afternoons during the growing season followed by cool nights that preserve acidity in grapes. Rainfall is limited and irregular, so irrigation strategy and soil-water timing determine yield quality. The valley is widely cited as home to the oldest continuously operating winery in the Americas, and modern Coahuila wine expansion still leans on this microclimate template.",
+  "whyDistinct": "Desert-basin aridity plus 1,500 m elevation creates one of Mexico's strongest warm-day/cool-night viticulture envelopes outside Baja.",
+  "climate": {
+   "tempHighC": [
+    19.8,
+    22.4,
+    26.4,
+    30,
+    33,
+    34.8,
+    34,
+    33.2,
+    30.2,
+    26.1,
+    22.4,
+    19.6
+   ],
+   "tempLowC": [
+    3.8,
+    5.4,
+    8.6,
+    11.8,
+    15.4,
+    18.8,
+    19.6,
+    19,
+    16.2,
+    11.6,
+    7,
+    4.4
+   ],
+   "precipMm": [
+    8,
+    6,
+    5,
+    8,
+    18,
+    34,
+    48,
+    52,
+    36,
+    18,
+    10,
+    8
+   ],
+   "humidity": [
+    42,
+    38,
+    34,
+    32,
+    34,
+    40,
+    48,
+    50,
+    48,
+    44,
+    42,
+    42
+   ],
+   "annualPrecipMm": 251,
+   "frostFreeDays": 270,
+   "hardinessZone": "9a/9b",
+   "diurnalSummerC": 14,
+   "diurnalWinterC": 16
+  },
+  "soil": {
+   "texture": "Calcareous sandy loam and alluvial fans",
+   "drainage": "good",
+   "phRange": [
+    7.2,
+    8.3
+   ],
+   "waterHolding": "low",
+   "notes": "Low organic matter and high drainage support concentrated grape profiles under controlled irrigation."
+  },
+  "growability": {
+   "score": 62,
+   "growsWell": [
+    "Wine grapes (Cabernet, Merlot, Tempranillo)",
+    "Olive",
+    "Pomegranate"
+   ],
+   "tricky": [
+    "Water-intensive annuals"
+   ],
+   "orchard": "High-quality vineyards rely on drought management and careful canopy control."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 72,
+   "microclimateUniqueness": 80,
+   "comfort": 58,
+   "resilience": 46,
+   "growability": 62,
+   "tradeoff": 58
+  },
+  "relocationFit": [
+   "wine-industry professionals",
+   "dry-climate growers"
+  ],
+  "travelFit": [
+   "historic wineries",
+   "high-desert valley food-and-wine routes"
+  ],
+  "whoWouldLove": "Wine-focused travelers and residents who prefer dry highland heat over humid climates.",
+  "whoMightNot": "People who need lush landscapes or low-maintenance water budgets.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 48,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — Parras de la Fuente municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Parras feels like a green surprise in a tan desert. Springs rising at the foot of the sierra water pecan groves and vineyards in a high valley of southern Coahuila, about 1,500 m up, where the dry air swings widely between day and night: summer afternoons near 32°C fall to about 17°C by dawn. Only about 250 mm of rain falls in a year.",
+  "seasons": {
+   "winter": "Sunny, dry days near 21°C and cold nights near 5°C. The vines are bare and pruned, and frost is common on clear mornings.",
+   "spring": "Dry and warming to about 29°C by day. The pecans leaf out, the vines flower, and a late frost is the vineyard's main threat.",
+   "summer": "Hot afternoons near 32°C give way to evenings that cool toward 17°C. Scattered storms bring most of the year's rain, and the grape harvest begins in August.",
+   "autumn": "September brings the last rain; then the sky clears. Afternoons average 27°C, and the pecan harvest follows the grapes."
+  },
+  "travelerFit": "Visitors come for Casa Madero, founded in 1597 and the oldest winery in the Americas, along with the hilltop Santo Madero chapel and the town's spring-fed pools.",
+  "residentFit": "A quiet agricultural town of vineyards, pecan orchards and denim mills. It suits people in wine and farming, or anyone wanting a slow highland desert town.",
+  "texture": "Everything here depends on springs and groundwater in a desert that gets very little rain, and drought is tightening that supply. The nearest cities are about two hours away."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Wikipedia — Parras (historic viticulture context)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Parras"
+   },
+   {
+    "label": "Wine-Searcher — Parras Valley regional profile",
+    "kind": "oss-data",
+    "url": "https://www.wine-searcher.com/regions-parras+valley"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Higher heat load during ripening and more variable precipitation.",
+   "outlook2100": "Heat and water stress likely push harvest timing earlier and increase irrigation demand.",
+   "keyShifts": [
+    {
+     "variable": "Heat extremes",
+     "direction": "up"
+    },
+    {
+     "variable": "Irrigation demand",
+     "direction": "up"
+    },
+    {
+     "variable": "Harvest timing",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Viticulture remains viable but increasingly management-intensive under hotter summers."
+  }
+ },
+ "history": {
+  "why": "At about 1,520 m in a Coahuila rain shadow, hot growing-season afternoons meet cool nights that keep acidity in grapes. Rainfall is irregular and near 250 mm, so springs and irrigation, not monsoon surplus, make the oasis. Surrounding sierras would be hopeless for dryland maize at this latitude; the acequias are the real climate. Valle de Guadalupe is a different Mexican wine: marine-cooled, nearer the Pacific. This warm-day, cool-night envelope is one of Mexico’s strongest desert viticulture niches outside Baja, and it is older than the country’s coastal wine boom. Water accounting is the resident skill.",
+  "immersive": "Vines in Parras sit in a high desert bowl where afternoons in the growing season push past 30 °C and nights fall hard enough to preserve grape acidity. Winter mornings can near 4 °C. Rain is a thin 246 mm, arriving without a reliable calendar, so the valley’s springs and acequias are the real climate. Dust and bright light define the dry months; irrigation timing defines the vintage. Surrounding sierras throw a rain shadow that would be hopeless for dryland maize at this latitude, yet the oasis has carried wine, brandy, and orchard patches since the late sixteenth century. Water accounting is the resident skill.",
+  "feel": "Parras feels like a green oasis that the desert forgot to swallow. In a valley of southern Coahuila ringed by bare, rocky sierras, springs bubble up from the ground and feed stone-lined pools and irrigation channels, and the town is shaded by walnut and fig trees, with vineyards stretching out beyond the last houses. At about 1,500 m, the air is dry and clear and the sun intense; the summers are hot by day but cool at night, winters are mild and sunny, and rain is scarce at any time of year.",
+  "seasons": {
+   "winter": "Mild, dry and sunny — afternoons near 21°C, nights dropping to about 5°C, with frost on the coldest mornings and sharp, clear skies. The vines are bare and pruned, and the town is quiet.",
+   "spring": "Warm, dry and windy — afternoons climbing from about 26°C in March to 32°C by May, with dust blowing off the desert and the vines bursting into leaf. Almost no rain falls, and the spring-fed pools are the coolest places in town.",
+   "summer": "Hot by day, cool by night — afternoons near 31°C, nights around 17°C, and occasional thunderstorms building over the sierras. The grapes ripen in the heat, and the harvest begins in August, celebrated with the town's grape fair.",
+   "autumn": "Warm and gradually cooling — afternoons near 27°C, September bringing a little of the year's rain, and clear, crisp nights by November, when the vineyards turn gold."
+  },
+  "travelerFit": "Visitors come for Casa Madero, the oldest winery in the Americas, the August grape fair, the spring-fed pools, the birthplace of Francisco Madero and the walnut sweets sold around the plaza.",
+  "residentFit": "It suits winemakers, growers and families who want a quiet, green oasis in the desert with mild winters and dry air, and who accept hot summers and a small-town pace.",
+  "contrasts": [
+   {
+    "label": "Saltillo (≈120 km E, ≈80 m higher)",
+    "note": "The state capital, on the high desert to the east, is cooler and a little wetter, without Parras's springs and orchards."
+   },
+   {
+    "label": "Torreón (≈120 km W, ≈400 m lower)",
+    "note": "Down in the cotton country of the Comarca Lagunera, Torreón is noticeably hotter in summer, one of the hottest cities in northern Mexico."
+   }
+  ],
+  "history": [
+   "In 1873 a boy named Francisco Madero was born on a hacienda near Parras, into one of the richest families in Mexico, owners of cotton fields, mines, banks and vineyards. He studied in France and California, became a vegetarian and a spiritist who believed he received messages from the dead, and in 1910 he did something nobody expected of a wealthy young man: he challenged the dictator Porfirio Díaz for the presidency. Thrown in prison, he escaped to Texas and called for a revolution, and in 1911 Díaz fell. Madero became president, but in February 1913 he was overthrown by his own general, Victoriano Huerta, and shot. His death plunged Mexico into years of civil war, and he is still remembered as the apostle of democracy.",
+   "The springs of Parras had drawn the Indigenous peoples of the desert, the Irritilas and other groups, long before the Spanish arrived and found wild grapevines growing beside the water; parras means grapevines. Jesuits founded a mission here in 1598, and Tlaxcalan settlers came to farm the land. On 19 August 1597 a Spanish captain named Lorenzo García was granted land in the valley to plant vines, founding the Hacienda San Lorenzo, which became the oldest winery in the Americas. Even when the Spanish crown banned the planting of new vineyards in New Spain, to protect the wine trade of Spain, Parras kept producing wine and brandy, protected by its remoteness.",
+   "In the late nineteenth century the Madero family bought the Hacienda San Lorenzo, renamed it Casa Madero, and brought in European winemakers and new vines. Parras became a prosperous town of haciendas, textile mills and orchards, famous for its wine, brandy and sweets made from walnuts and fruit. In 2004 it was named a Pueblo Mágico. Today Casa Madero, still owned by the family, produces some of Mexico's most celebrated wines, and the town's colonial churches, old haciendas and spring-fed pools draw visitors from across the north."
+  ],
+  "deepTitle": "Madero's vineyards",
+  "deep": [
+   "Casa Madero, founded in 1597, is the oldest winery in the Americas still in operation. Its cellars, stone buildings and vineyards can be visited, and its wines have won international awards. The valley's high altitude and cool nights preserve the acidity of the grapes, even in the hot desert summer.",
+   "Francisco Madero wrote a spiritist manual under a pseudonym, and he believed that the spirit of his dead brother Raúl had told him to fight for democracy. His opponents mocked him as a dreamer, but his book The Presidential Succession in 1910 and his campaign inspired millions of Mexicans to rise against Díaz.",
+   "The spring-fed pools of Parras, called estanques, are fed by underground water from the surrounding mountains and used for swimming and for irrigating the vineyards and orchards. Their water flows through a network of channels, some built in colonial times, that carry it to every garden in the town.",
+   "The church of the Santo Madero, perched on a rocky hill above the town, gives a sweeping view over Parras, its vineyards and the desert beyond. Reached by a long staircase, it was built in the nineteenth century to house a relic of the True Cross, which is where its name, the holy timber, comes from: it has nothing to do with the famous family, whatever visitors assume."
+  ]
+ },
+ "hero": {
+  "file": "Santo Madero, Parras de la Fuente, Coah.jpg",
+  "alt": "White Santo Madero chapel on the rocky hill above the Parras oasis wine valley"
+ }
+}

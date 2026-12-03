@@ -1,0 +1,854 @@
+{
+ "station-bias": {
+  "idyllwild-ca": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USC00044211",
+    "name": "IDYLLWILD FIRE DEPT",
+    "lat": 33.7572,
+    "lon": -116.7067,
+    "elevationM": 1639.8,
+    "distanceKm": 2.3,
+    "elevationDeltaM": -14,
+    "usableYears": 33
+   },
+   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "precipRatio": 1.4
+  },
+  "paso-robles-ca": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USW00093209",
+    "name": "PASO ROBLES MUNI AP",
+    "lat": 35.6694,
+    "lon": -120.6292,
+    "elevationM": 249.9,
+    "distanceKm": 4.9,
+    "elevationDeltaM": -34,
+    "usableYears": 35
+   },
+   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "tmaxDeltaC": [
+    -0.3,
+    0,
+    0.4,
+    1.2,
+    2.1,
+    2.4,
+    2.7,
+    2.7,
+    2.1,
+    1.1,
+    0.1,
+    -0.4
+   ],
+   "tminDeltaC": [
+    -0.8,
+    -0.6,
+    -0.4,
+    -0.5,
+    -0.2,
+    -0.2,
+    -0.4,
+    -0.4,
+    -0.6,
+    -1.2,
+    -1.3,
+    -1.1
+   ],
+   "precipRatio": 0.7
+  },
+  "bend-or": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USC00350694",
+    "name": "BEND",
+    "lat": 44.0569,
+    "lon": -121.285,
+    "elevationM": 1115.6,
+    "distanceKm": 1.8,
+    "elevationDeltaM": 7,
+    "usableYears": 31
+   },
+   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "precipRatio": 0.78
+  },
+  "alta-ut": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USS0011J56S",
+    "name": "Thaynes Canyon",
+    "lat": 40.62,
+    "lon": -111.53,
+    "elevationM": 2813.3,
+    "distanceKm": 10,
+    "elevationDeltaM": -27,
+    "usableYears": 22
+   },
+   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "precipRatio": 0.72
+  },
+  "chisos-basin-tx": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USR0000TCHI",
+    "name": "CHISOS BASIN TEXAS",
+    "lat": 29.2667,
+    "lon": -103.3,
+    "elevationM": 1645.9,
+    "distanceKm": 0,
+    "elevationDeltaM": -60,
+    "usableYears": 25
+   },
+   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "tmaxDeltaC": [
+    0.8,
+    0.8,
+    0.7,
+    0.7,
+    0.7,
+    0.6,
+    0.7,
+    0.6,
+    0.7,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "tminDeltaC": [
+    1.9,
+    1.9,
+    1.4,
+    1.3,
+    0.8,
+    0.8,
+    0.7,
+    0.7,
+    0.8,
+    1,
+    1.4,
+    2
+   ]
+  },
+  "phantom-ranch-az": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USC00026471",
+    "name": "PHANTOM RCH",
+    "lat": 36.1067,
+    "lon": -112.0947,
+    "elevationM": 771.1,
+    "distanceKm": 0.1,
+    "elevationDeltaM": -4,
+    "usableYears": 33
+   },
+   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "tmaxDeltaC": [
+    1.7,
+    1.8,
+    1.9,
+    2.1,
+    2,
+    2,
+    1.8,
+    1.7,
+    1.7,
+    1.7,
+    1.6,
+    1.5
+   ],
+   "tminDeltaC": [
+    2.5,
+    2.6,
+    2.6,
+    3.1,
+    3.1,
+    3,
+    2.5,
+    2.1,
+    2.4,
+    2.5,
+    2.5,
+    2.4
+   ]
+  },
+  "kailua-kona-hi": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USW00021510",
+    "name": "KAILUA KONA KE-AHOLE AP",
+    "lat": 19.7378,
+    "lon": -156.0481,
+    "elevationM": 11.3,
+    "distanceKm": 11.3,
+    "elevationDeltaM": -52,
+    "usableYears": 28
+   },
+   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "tmaxDeltaC": [
+    0.8,
+    0.8,
+    0.9,
+    1.1,
+    1.1,
+    1.3,
+    1.1,
+    1,
+    1.1,
+    1,
+    0.8,
+    0.7
+   ],
+   "tminDeltaC": [
+    2.4,
+    2.4,
+    2.4,
+    2.5,
+    2.5,
+    2.5,
+    2.4,
+    2.4,
+    2.5,
+    2.5,
+    2.3,
+    2.3
+   ],
+   "precipRatio": 0.44
+  },
+  "homer-ak": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USW00025507",
+    "name": "HOMER AP",
+    "lat": 59.6419,
+    "lon": -151.4911,
+    "elevationM": 19.2,
+    "distanceKm": 2,
+    "elevationDeltaM": 6,
+    "usableYears": 35
+   },
+   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "precipRatio": 0.72
+  },
+  "juneau-ak": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USW00025309",
+    "name": "JUNEAU AP",
+    "lat": 58.3539,
+    "lon": -134.5561,
+    "elevationM": 5.8,
+    "distanceKm": 10.1,
+    "elevationDeltaM": -2,
+    "usableYears": 35
+   },
+   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "precipRatio": 0.77
+  },
+  "mackinac-island-mi": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USC00207274",
+    "name": "ST IGNACE MACKINAC BR",
+    "lat": 45.8489,
+    "lon": -84.7228,
+    "elevationM": 181.4,
+    "distanceKm": 8.5,
+    "elevationDeltaM": 4,
+    "usableYears": 18
+   },
+   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "tmaxDeltaC": [
+    0.1,
+    -0.2,
+    -0.8,
+    -1.3,
+    -1.9,
+    -1.5,
+    -1,
+    -0.6,
+    -0.3,
+    -0.3,
+    0.1,
+    0.1
+   ],
+   "tminDeltaC": [
+    1.6,
+    1.6,
+    1.2,
+    0.8,
+    0.6,
+    1,
+    1.6,
+    2,
+    2.1,
+    1.5,
+    1.2,
+    1.4
+   ]
+  },
+  "tryon-nc": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USC00318744",
+    "name": "TRYON",
+    "lat": 35.2058,
+    "lon": -82.2517,
+    "elevationM": 402.3,
+    "distanceKm": 0.3,
+    "elevationDeltaM": 10,
+    "usableYears": 35
+   },
+   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "tmaxDeltaC": [
+    0.1,
+    0,
+    0.1,
+    0,
+    -0.2,
+    -0.3,
+    -0.2,
+    -0.2,
+    -0.2,
+    -0.1,
+    0.1,
+    0
+   ],
+   "tminDeltaC": [
+    1.4,
+    1.3,
+    1.4,
+    1.6,
+    1.2,
+    1,
+    0.9,
+    0.8,
+    1.1,
+    1.8,
+    2,
+    1.6
+   ]
+  },
+  "dauphin-island-al": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USC00012172",
+    "name": "DAUPHIN IS #2",
+    "lat": 30.2506,
+    "lon": -88.0775,
+    "elevationM": 2.4,
+    "distanceKm": 3.1,
+    "elevationDeltaM": -6,
+    "usableYears": 33
+   },
+   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "tmaxDeltaC": [
+    -0.8,
+    -1.2,
+    -1.1,
+    -0.9,
+    -0.8,
+    -0.6,
+    -0.5,
+    -0.5,
+    -0.5,
+    -0.6,
+    -0.7,
+    -0.7
+   ],
+   "tminDeltaC": [
+    1,
+    0.9,
+    1.4,
+    1.6,
+    1.8,
+    1.4,
+    1.2,
+    1.4,
+    1.7,
+    2,
+    1.8,
+    1.2
+   ]
+  }
+ },
+ "station-map": {
+  "big-sur-ca": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00040790",
+     "name": "BIG SUR STN",
+     "lat": 36.2472,
+     "lon": -121.7803,
+     "elevationM": 61,
+     "distanceKm": 3.5,
+     "elevationDeltaM": 18,
+     "usableYears": 29,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.4
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00040790 (BIG SUR STN, 3.5 km, 29 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 14 %. No correction needed; grid values shown."
+  },
+  "yosemite-valley-ca": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00049855",
+     "name": "YOSEMITE PARK HQ",
+     "lat": 37.7503,
+     "lon": -119.5897,
+     "elevationM": 1224.7,
+     "distanceKm": 1.4,
+     "elevationDeltaM": 11,
+     "usableYears": 19,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 1
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00049855 (YOSEMITE PARK HQ, 1.4 km, 19 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+  },
+  "mount-shasta-ca": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USW00024215",
+     "name": "MT SHASTA",
+     "lat": 41.315,
+     "lon": -122.3172,
+     "elevationM": 1083,
+     "distanceKm": 0.5,
+     "elevationDeltaM": -10,
+     "usableYears": 29,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.6
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USW00024215 (MT SHASTA, 0.5 km, 29 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 18 %. No correction needed; grid values shown."
+  },
+  "paradise-wa": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00456898",
+     "name": "RAINIER PARADISE RS",
+     "lat": 46.7864,
+     "lon": -121.7422,
+     "elevationM": 1650.5,
+     "distanceKm": 0.4,
+     "elevationDeltaM": -3,
+     "usableYears": 27,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.3
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00456898 (RAINIER PARADISE RS, 0.4 km, 27 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 7 %. No correction needed; grid values shown."
+  },
+  "chelan-wa": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00451350",
+     "name": "CHELAN",
+     "lat": 47.8342,
+     "lon": -120.0003,
+     "elevationM": 363.9,
+     "distanceKm": 1.6,
+     "elevationDeltaM": 10,
+     "usableYears": 33,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.8
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00451350 (CHELAN, 1.6 km, 33 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+  },
+  "palisade-co": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00056266",
+     "name": "PALISADE",
+     "lat": 39.1136,
+     "lon": -108.3506,
+     "elevationM": 1446.3,
+     "distanceKm": 0.8,
+     "elevationDeltaM": 8,
+     "usableYears": 33,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.7
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00056266 (PALISADE, 0.8 km, 33 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 7 %. No correction needed; grid values shown."
+  },
+  "alamosa-co": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00050128",
+     "name": "ALAMOSA 1E",
+     "lat": 37.4703,
+     "lon": -105.8569,
+     "elevationM": 2298.2,
+     "distanceKm": 2,
+     "elevationDeltaM": -2,
+     "usableYears": 20,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.7
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00050128 (ALAMOSA 1E, 2 km, 20 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+  },
+  "st-george-ut": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00427516",
+     "name": "ST GEORGE",
+     "lat": 37.1189,
+     "lon": -113.6067,
+     "elevationM": 870.8,
+     "distanceKm": 3.2,
+     "elevationDeltaM": 54,
+     "usableYears": 29,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.4
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00427516 (ST GEORGE, 3.2 km, 29 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+  },
+  "west-glacier-mt": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USR0000MWEG",
+     "name": "WEST GLACIER MONTANA",
+     "lat": 48.5106,
+     "lon": -113.9942,
+     "elevationM": 975.4,
+     "distanceKm": 2.3,
+     "elevationDeltaM": -45,
+     "usableYears": 24,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.5
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USR0000MWEG (WEST GLACIER MONTANA, 2.3 km, 24 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation not compared (no gauge record). No correction needed; grid values shown."
+  },
+  "hanalei-hi": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00518165",
+     "name": "PRINCEVILLE RCH 1117",
+     "lat": 22.2181,
+     "lon": -159.4828,
+     "elevationM": 66.1,
+     "distanceKm": 2.7,
+     "elevationDeltaM": 53,
+     "usableYears": 15,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 1
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00518165 (PRINCEVILLE RCH 1117, 2.7 km, 15 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+  },
+  "door-county-wi": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00472626",
+     "name": "EPHRAIM 1NE-WWTP",
+     "lat": 45.1708,
+     "lon": -87.1539,
+     "elevationM": 223.4,
+     "distanceKm": 8.7,
+     "elevationDeltaM": 40,
+     "usableYears": 16,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.2
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00472626 (EPHRAIM 1NE-WWTP, 8.7 km, 16 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+  },
+  "medora-nd": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00325813",
+     "name": "MEDORA",
+     "lat": 46.9161,
+     "lon": -103.5264,
+     "elevationM": 691.3,
+     "distanceKm": 0.5,
+     "elevationDeltaM": 1,
+     "usableYears": 24,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.6
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00325813 (MEDORA, 0.5 km, 24 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 8 %. No correction needed; grid values shown."
+  },
+  "shawnee-hills-il": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00110187",
+     "name": "ANNA 4 N",
+     "lat": 37.5222,
+     "lon": -89.2486,
+     "elevationM": 180.7,
+     "distanceKm": 11.8,
+     "elevationDeltaM": -9,
+     "usableYears": 22,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.3
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00110187 (ANNA 4 N, 11.8 km, 22 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+  },
+  "wichita-mountains-ok": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00345775",
+     "name": "MEDICINE PARK 3W MESONET",
+     "lat": 34.7292,
+     "lon": -98.5694,
+     "elevationM": 486.8,
+     "distanceKm": 10.6,
+     "elevationDeltaM": 99,
+     "usableYears": 17,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.7
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00345775 (MEDICINE PARK 3W MESONET, 10.6 km, 17 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 7 %. No correction needed; grid values shown."
+  },
+  "homestead-fl": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00084095",
+     "name": "HOMESTEAD GEN AVIATION AP",
+     "lat": 25.5011,
+     "lon": -80.55,
+     "elevationM": 2.7,
+     "distanceKm": 11.1,
+     "elevationDeltaM": 1,
+     "usableYears": 31,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.8
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00084095 (HOMESTEAD GEN AVIATION AP, 11.1 km, 31 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+  },
+  "cumberland-island-ga": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00082944",
+     "name": "FERNANDINA BEACH",
+     "lat": 30.6669,
+     "lon": -81.4525,
+     "elevationM": 14.9,
+     "distanceKm": 11,
+     "elevationDeltaM": 13,
+     "usableYears": 22,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.5
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00082944 (FERNANDINA BEACH, 11 km, 22 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+  },
+  "nantucket-ma": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USW00014756",
+     "name": "NANTUCKET MEM AP",
+     "lat": 41.2542,
+     "lon": -70.0589,
+     "elevationM": 11.3,
+     "distanceKm": 4.6,
+     "elevationDeltaM": 2,
+     "usableYears": 28,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.1
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USW00014756 (NANTUCKET MEM AP, 4.6 km, 28 overlapping years): monthly temperatures agree within 0.1 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+  },
+  "lake-placid-ny": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00304555",
+     "name": "LAKE PLACID 2 S",
+     "lat": 44.3042,
+     "lon": -73.9839,
+     "elevationM": 575.5,
+     "distanceKm": 2.1,
+     "elevationDeltaM": -6,
+     "usableYears": 28,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.4
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00304555 (LAKE PLACID 2 S, 2.1 km, 28 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 5 %. No correction needed; grid values shown."
+  },
+  "eastport-me": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00172426",
+     "name": "EASTPORT",
+     "lat": 44.9067,
+     "lon": -66.9919,
+     "elevationM": 25.9,
+     "distanceKm": 1,
+     "elevationDeltaM": 23,
+     "usableYears": 15,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.5
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00172426 (EASTPORT, 1 km, 15 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 8 %. No correction needed; grid values shown."
+  },
+  "st-michaels-md": {
+   "status": "validated",
+   "stations": [
+    {
+     "network": "GHCNd",
+     "stationId": "USC00187806",
+     "name": "ROYAL OAK 2 SSW",
+     "lat": 38.7153,
+     "lon": -76.1908,
+     "elevationM": 3,
+     "distanceKm": 8.1,
+     "elevationDeltaM": 0,
+     "usableYears": 35,
+     "monthCompletenessMin": 0.8
+    }
+   ],
+   "bias": {
+    "annualTempMaeC": 0.3
+   },
+   "notes": "Daymet grid checked against GHCN-Daily USC00187806 (ROYAL OAK 2 SSW, 8.1 km, 35 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+  }
+ },
+ "reviewed-exceptions": {
+  "mendocino-ca": {
+   "status": "grid-only",
+   "stations": [],
+   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 0 m from the site elevation."
+  },
+  "avalon-ca": {
+   "status": "grid-only",
+   "stations": [],
+   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 43 m above the site elevation."
+  },
+  "baker-nv": {
+   "status": "grid-only",
+   "stations": [],
+   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 8 m above the site elevation."
+  },
+  "lewiston-id": {
+   "status": "grid-only",
+   "stations": [],
+   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 8 m below the site elevation."
+  },
+  "kula-hi": {
+   "status": "grid-only",
+   "stations": [],
+   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 9 m below the site elevation."
+  },
+  "put-in-bay-oh": {
+   "status": "grid-only",
+   "stations": [],
+   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 1 m above the site elevation."
+  },
+  "hermann-mo": {
+   "status": "grid-only",
+   "stations": [],
+   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 7 m above the site elevation."
+  },
+  "mount-magazine-ar": {
+   "status": "grid-only",
+   "stations": [],
+   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 73 m below the site elevation."
+  },
+  "big-meadows-va": {
+   "status": "grid-only",
+   "stations": [],
+   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 7 m above the site elevation."
+  },
+  "stowe-vt": {
+   "status": "grid-only",
+   "stations": [],
+   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 7 m below the site elevation."
+  },
+  "pine-barrens-nj": {
+   "status": "grid-only",
+   "stations": [],
+   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 3 m above the site elevation."
+  }
+ }
+}

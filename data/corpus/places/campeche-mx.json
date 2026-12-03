@@ -1,0 +1,244 @@
+{
+ "id": "campeche-mx",
+ "group": "mexico-2",
+ "place": {
+  "id": "campeche-mx",
+  "tier": "C",
+  "country": "Mexico",
+  "region": "Campeche",
+  "municipality": "San Francisco de Campeche",
+  "name": "Campeche (Gulf Coast Fort)",
+  "lat": 19.8301,
+  "lon": -90.5349,
+  "elevationM": 5,
+  "reliefContext": "Walled colonial port on the Gulf of Mexico; flat coastal plain with tropical wet-dry regime.",
+  "biome": "Tropical moist forest margin and mangrove",
+  "koppen": "Aw",
+  "archetypes": [
+   "hurricane-coast",
+   "tropical-isothermal"
+  ],
+  "drivers": [
+   "hurricane-track",
+   "tropical-convection",
+   "sea-breeze"
+  ],
+  "summaryShort": "Gulf humidity, tropical cyclone exposure, and a UNESCO fort city — slower pace than Cancún with real storm history.",
+  "summaryImmersive": "Campeche is a walled colonial port on the Gulf of Mexico side of the Yucatán Peninsula, built on a low, flat coastal plain. It is hot all year. Afternoons average about 30°C in winter and reach about 36°C in May, before the rains, and winter nights average about 18°C. About 1080 mm of rain falls in a year, nearly all of it from June to October, and March and April are almost completely dry. A sea breeze eases the afternoon heat but not the humidity. The ground is so low that hurricane storm surge and flooding are the serious risks.",
+  "whyDistinct": "Western Gulf track exposure differs from Caribbean Yucatán resorts; rainfall seasonality still monsoon-like.",
+  "climate": {
+   "tempHighC": [
+    28,
+    29,
+    31,
+    32,
+    34,
+    33,
+    33,
+    33,
+    32,
+    31,
+    30,
+    28
+   ],
+   "tempLowC": [
+    18,
+    18,
+    20,
+    22,
+    23,
+    23,
+    22,
+    22,
+    22,
+    21,
+    20,
+    19
+   ],
+   "precipMm": [
+    45,
+    30,
+    25,
+    25,
+    75,
+    200,
+    180,
+    195,
+    210,
+    180,
+    80,
+    55
+   ],
+   "annualPrecipMm": 1320,
+   "frostFreeDays": 365,
+   "hardinessZone": "11"
+  },
+  "soil": {
+   "texture": "Coastal alluvium and limestone",
+   "drainage": "imperfect",
+   "phRange": [
+    7,
+    8.2
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 70,
+   "growsWell": [
+    "Coconut",
+    "Citrus",
+    "Chile"
+   ],
+   "tricky": [
+    "Cool-climate perennials"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "storm": {
+    "level": "very-high",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-high",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 60,
+   "comfort": 54,
+   "growability": 70,
+   "resilience": 34,
+   "tradeoff": 56
+  },
+  "relocationFit": [
+   "remote workers",
+   "history buffs"
+  ],
+  "travelFit": [
+   "fort walls",
+   "Gulf beaches"
+  ],
+  "whoWouldLove": "Gulf tropical life with colonial architecture.",
+  "whoMightNot": "Hurricane-risk averse.",
+  "confidence": "moderate",
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 62,
+   "sources": [
+    {
+     "label": "INEGI — San Francisco de Campeche municipal context",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Campeche feels like a walled port simmering on the edge of the Gulf of Mexico. Winters are the easy season, near 30°C and stirred by the occasional norte; by May the flat limestone coast bakes toward 36°C, and from June the rains arrive in heavy afternoon downpours that flood the streets, with hurricane season watched closely into October.",
+  "seasons": {
+   "winter": "Dry, sunny and as cool as it gets: about 30°C by day and 18°C at night. A norte now and then brings a day or two of wind and cloud off the Gulf.",
+   "spring": "The hot, dry build-up. Afternoons average 35°C and peak in May before the rains, with a late-day sea breeze along the malecón as the main relief.",
+   "summer": "Rain starts in June and falls mostly as afternoon downpours, about 550 mm over three months. Days hold near 35°C, nights near 23°C, and the air is heavy.",
+   "autumn": "Still wet through October, the part of hurricane season watched most closely on this coast. By November the rain stops and afternoons ease to about 31°C."
+  },
+  "travelerFit": "Visitors come for the walled colonial center, its bastions and pastel streets, and for Maya sites such as Edzná inland. November to March is the comfortable season.",
+  "residentFit": "Best for people drawn to a calm, historic Gulf city who can live with heat for most of the year. Air conditioning is a necessity here, not a comfort.",
+  "texture": "Hurricanes and storm surge are the serious risk on this low, shallow coast, and heavy rains flood streets in the old center. The heat of April and May is the yearly test."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — Campeche",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/"
+   },
+   {
+    "label": "WorldClim — gridded climate normals for Mexico",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Heavier hurricane rain rates.",
+   "outlook2100": "Coastal mangrove squeeze.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Historic core elevation modest; drainage is key."
+  }
+ },
+ "history": {
+  "why": "Western Gulf tracks, not Caribbean ones, set Campeche’s cyclone file, while summer waves still deliver monsoon-like deluges on a flat limestone plain. Sea breeze cuts the peak heat without cutting humidity. Surge and street flooding follow from that lack of relief. Cancún faces a different fetch; Mérida sits inland without the wall. The walled centro is a pirate-era answer to a port that could not hide; it is not a climate wall. About 1,080 mm falls mostly in the wave-and-hurricane months, onto streets with nowhere to drain but the mangrove.",
+  "immersive": "Heat in San Francisco de Campeche is Gulf heat: afternoons near 36 °C with a humidity that a sea breeze only stirs. Winter is the kind season, nights near 18 °C and less rain, which is when the ramparts are easiest to walk. About 1,080 mm falls mostly in the wave-and-hurricane months, onto a coastal plain with nowhere to drain but the streets and the mangrove. The ochre walls hold a colonial plan; they do not hold back surge. Compared with Caribbean Cancún, this is a slower, hotter, more historically armed shore, with the same tropical-cyclone arithmetic under a different compass heading.",
+  "feel": "Campeche feels like a fortress that turned into a jewel box. Behind thick stone walls and bastions built to keep out pirates, the old city is a grid of quiet streets lined with low colonial houses painted in every shade of pastel, from pink and lemon to turquoise, their windows protected by iron grilles. Beyond the walls, a long seafront promenade faces the shallow, muddy-green Gulf of Mexico, where the sunsets are spectacular. It is hot all year: winters are warm and pleasant, spring brutal, and summers humid and stormy, with the threat of hurricanes.",
+  "seasons": {
+   "winter": "Warm and pleasant — afternoons near 30°C, nights around 18°C, and mostly dry weather, interrupted by cold fronts from the north, the nortes, that bring wind, choppy seas, cloud and a refreshing drop in temperature. It is the most comfortable time to walk the walls.",
+   "spring": "The hottest season — afternoons climbing to about 36°C by May, nights warm and still, and the countryside parched. The heat is intense in the middle of the day, and the city comes to life in the evenings, when the sea breeze blows.",
+   "summer": "Hot, humid and stormy — afternoons near 35°C, nights around 23°C, and thunderstorms most afternoons, bringing torrential downpours that flood the streets. The air is heavy and the jungle inland lush.",
+   "autumn": "Wet and storm-watched — September and October bring heavy rain and the greatest risk of hurricanes from the Gulf or the Caribbean, before the first nortes arrive in November and cool the air."
+  },
+  "residentFit": "It suits families, history lovers and remote workers who want a safe, quiet, walled colonial city on the Gulf with a low cost of living, and who accept heavy heat, humidity and hurricane season.",
+  "contrasts": [
+   {
+    "label": "Mérida (≈160 km NE, inland)",
+    "note": "The capital of Yucatán, inland on the flat limestone plain, is a touch drier, with a little less of Campeche's sea breeze on summer afternoons."
+   },
+   {
+    "label": "Ciudad del Carmen (≈190 km SW, on the Gulf)",
+    "note": "Further down the coast, the oil town on its island in the Laguna de Términos is wetter and more humid, surrounded by mangroves."
+   }
+  ],
+  "history": [
+   "In July 1685 a fleet of pirates led by the Dutch buccaneer Laurens de Graaf and the Frenchman Michel de Grammont sailed into the bay of Campeche, landed hundreds of men and took the town after a short fight. They held it for nearly two months, looting houses and churches, torturing residents to reveal hidden treasure, and demanding ransom for their prisoners. When the Spanish governor refused to pay, Grammont is said to have executed several of them. Before they left, the pirates burned much of the town. It was the last straw for a city that had been sacked again and again for a century and a half, and the following year the Spanish began to build the great hexagonal wall, with eight bastions, that still surrounds the old city.",
+   "The Maya town of Can Pech stood on this shore when, in 1517, the expedition of the Spanish explorer Francisco Hernández de Córdoba landed here to take on water, one of the first Spanish landings on the mainland of Mexico. On 4 October 1540, Francisco de Montejo the Younger founded the Spanish town of San Francisco de Campeche, and it became the main port of the Yucatán Peninsula, shipping logwood, a tree used to make dye, as well as salt, timber and other goods to Spain. Its wealth made it a target for English, French and Dutch pirates, who sacked the town repeatedly in the seventeenth century.",
+   "The walls, built between 1686 and 1704, made Campeche one of the most strongly fortified ports in the Spanish Americas, and in the late eighteenth century two forts were added on the hills overlooking the town. In the nineteenth century, Campeche lost its trade to other ports and became the capital of its own state, separated from Yucatán in 1863. Parts of the walls were demolished to let the city breathe, but much survived, and in 1999 the historic fortified town was declared a UNESCO World Heritage Site. Today its restored streets, bastions and museums draw visitors, and the surrounding state is home to the great Maya ruins of Calakmul and Edzná."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The Fuerte de San Miguel, on a hill south of the old city, now houses a museum of Maya archaeology, displaying jade funerary masks found in the royal tombs of Calakmul, one of the most powerful Maya cities, hidden in the jungle in the south of the state. The masks, made of hundreds of pieces of green jade, are among the finest treasures of the ancient Maya.",
+   "Logwood, a tree that grows in the swamps of Campeche and Belize, was one of the most valuable products of the colonial Americas, because its heartwood produced a dark dye used to colour cloth black, blue and purple in Europe. English loggers settled illegally along the coast to cut it, and the trade drew pirates and smugglers to the region.",
+   "When Francisco Hernández de Córdoba's expedition sailed on from Campeche in 1517, it was attacked by the Maya at Champotón, further down the coast. More than half of his men were killed, and Hernández de Córdoba himself died of his wounds soon after returning to Cuba. The bay was later called the Bay of Bad Fight.",
+   "Campeche's malecón, a promenade several kilometres long along the Gulf, is the place to watch the sunset and to escape the heat of the old city in the evening breeze. The shallow, warm waters of the Bay of Campeche are rich in fish and shrimp, and the city's seafood, such as pan de cazón, layers of tortilla and shark meat in tomato sauce, is famous across Mexico."
+  ]
+ },
+ "hero": {
+  "file": "15-07-15-Centro histórico de San Francisco de Campeche-RalfR-WMA 0826.jpg",
+  "alt": "Pastel colonial houses on a street in Campeche's walled historic centre, Mexico"
+ }
+}

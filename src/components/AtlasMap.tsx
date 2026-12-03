@@ -1,5 +1,5 @@
-import { memo, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { geoPath, geoAlbers } from "d3-geo";
+import { memo, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type ComponentType } from "react";
+import { geoPath } from "d3-geo";
 import type { GeoProjection } from "d3-geo";
 import { feature, mesh } from "topojson-client";
 import type { FeatureCollection, Geometry } from "geojson";
@@ -20,6 +20,10 @@ import {
 import { physicalLabelOpacity, projectPhysicalLabels, type PhysicalLabelKind } from "../lib/atlas-map-physical-labels";
 import { estimateMapLabelWidth, placeMapLabels, type MapLabelObstacle, type MapLabelRequest } from "../lib/atlas-map-label-placement";
 import { motionPolicy, useRichVisualEffects } from "../lib/device-profile";
+import { atlasScreenProjection } from "../lib/atlas-map-projection";
+import type { AtlasReliefLayerProps } from "./AtlasReliefLayer";
+
+type AtlasReliefLayerComponent = ComponentType<AtlasReliefLayerProps>;
 import {
   atlasSafeAreaForChrome,
   contentBBoxFromPoints,
@@ -762,12 +766,7 @@ export const AtlasMap = memo(function AtlasMap({
   const lastTouchTapRef = useRef<{ t: number; clientX: number; clientY: number } | null>(null);
 
   const projection: GeoProjection = useMemo(() =>
-    geoAlbers()
-      .rotate([100, 0])
-      .center([0, 48])
-      .parallels([29, 55])
-      .scale(width * 0.95)
-      .translate([width / 2, height / 2])
+    atlasScreenProjection(width, height)
   , [width, height]);
 
   const pathGen = useMemo(() => geoPath(projection), [projection]);
@@ -809,6 +808,19 @@ export const AtlasMap = memo(function AtlasMap({
       .catch(() => { /* decorative layer — keep the map without water detail */ });
     return () => { cancelled = true; };
   }, [topo, hydro]);
+
+  // Shaded relief (real elevation, pre-rendered images) is decoration too: its
+  // chunk loads after the borders, and a failure leaves the plain land fill.
+  const [ReliefLayer, setReliefLayer] = useState<AtlasReliefLayerComponent | null>(null);
+  const [reliefReady, setReliefReady] = useState(false);
+  useEffect(() => {
+    if (!topo || ReliefLayer) return;
+    let cancelled = false;
+    import("./AtlasReliefLayer")
+      .then(mod => { if (!cancelled) setReliefLayer(() => mod.AtlasReliefLayer); })
+      .catch(() => { /* decorative layer — keep the map without relief */ });
+    return () => { cancelled = true; };
+  }, [topo, ReliefLayer]);
 
   // Topology features (decoded once, only once the chunk is present)
   const focusFC = useMemo<FeatureCollection<Geometry, { name: string }> | null>(() => {
@@ -1026,40 +1038,6 @@ export const AtlasMap = memo(function AtlasMap({
     return out;
   }, [projection]);
 
-  /** Soft, clipped ellipses over major cordilleras — reads as relief without raster tiles. */
-  const terrainVeils = useMemo(() => {
-    const anchors: Array<{ lon: number; lat: number; rxk: number; ryk: number; rot: number; op: number }> = [
-      { lon: -122.2, lat: 47.4, rxk: 0.07, ryk: 0.16, rot: -6, op: 0.12 },
-      { lon: -128.4, lat: 54.8, rxk: 0.11, ryk: 0.13, rot: 14, op: 0.11 },
-      { lon: -116, lat: 46.5, rxk: 0.2, ryk: 0.12, rot: -32, op: 0.12 },
-      { lon: -109, lat: 40, rxk: 0.17, ryk: 0.14, rot: -18, op: 0.13 },
-      { lon: -106.4, lat: 36.4, rxk: 0.08, ryk: 0.13, rot: -14, op: 0.1 },
-      { lon: -119.5, lat: 38, rxk: 0.11, ryk: 0.26, rot: 15, op: 0.11 },
-      { lon: -82.5, lat: 36.2, rxk: 0.1, ryk: 0.22, rot: 22, op: 0.1 },
-      { lon: -105, lat: 29.5, rxk: 0.09, ryk: 0.15, rot: 38, op: 0.08 },
-      { lon: -126, lat: 53.5, rxk: 0.12, ryk: 0.09, rot: 8, op: 0.09 },
-      { lon: -107.2, lat: 26.2, rxk: 0.08, ryk: 0.18, rot: 16, op: 0.1 },
-      { lon: -100.2, lat: 24.1, rxk: 0.06, ryk: 0.15, rot: 28, op: 0.085 },
-      { lon: -97, lat: 19.5, rxk: 0.12, ryk: 0.06, rot: 78, op: 0.09 },
-      { lon: -97.4, lat: 17.1, rxk: 0.1, ryk: 0.07, rot: 68, op: 0.08 },
-      { lon: -147.2, lat: 63.4, rxk: 0.14, ryk: 0.07, rot: 8, op: 0.1 },
-    ];
-    const out: Array<{ id: string; cx: number; cy: number; rx: number; ry: number; rot: number; op: number }> = [];
-    anchors.forEach((a, i) => {
-      const xy = projection([a.lon, a.lat]);
-      if (!xy) return;
-      out.push({
-        id: `rel-${i}`,
-        cx: xy[0],
-        cy: xy[1],
-        rx: width * a.rxk,
-        ry: height * a.ryk,
-        rot: a.rot,
-        op: a.op,
-      });
-    });
-    return out;
-  }, [projection, width, height]);
 
   const climateRibbons = useMemo<ClimateRibbon[]>(() => {
     const ribbons: Array<{
@@ -2493,6 +2471,11 @@ export const AtlasMap = memo(function AtlasMap({
                 : "none",
             }}
           >
+            {/* Sea-floor relief (bathymetry tint) under every land layer. */}
+            {ReliefLayer ? (
+              <ReliefLayer kind="ocean" width={width} height={height} view={settledView} rich={richEffects} coarsePointer={coarsePointer} fade={topoFadeMs > 0} />
+            ) : null}
+
             {/* Distant countries — faint context silhouettes */}
             <path
               d={otherPath}
@@ -2543,38 +2526,30 @@ export const AtlasMap = memo(function AtlasMap({
                 data-atlas-fill="land-with-holes"
               />
 
-              {/* Hillshade overlays — phones get just one to keep the relief feel
-                  without three full-landmass fill repaints per pinch frame. */}
-              <path d={landPath.length > 8 ? landPath : focusPath} fill="url(#hillshade)" opacity={richEffects ? 0.95 : 0.72} />
-              {!coarsePointer ? (
+              {/* Stand-in texture until the real relief has painted (or if it
+                  never loads). Phones get just one pattern fill. */}
+              {!reliefReady ? (
                 <>
-                  <path d={landPath.length > 8 ? landPath : focusPath} fill="url(#hillshade2)" opacity={richEffects ? 0.82 : 0.55} />
-                  <path d={landPath.length > 8 ? landPath : focusPath} fill="url(#landGrain)" opacity={richEffects ? 0.35 : 0.12} />
+                  <path d={landPath.length > 8 ? landPath : focusPath} fill="url(#hillshade)" opacity={richEffects ? 0.95 : 0.72} />
+                  {!coarsePointer ? (
+                    <>
+                      <path d={landPath.length > 8 ? landPath : focusPath} fill="url(#hillshade2)" opacity={richEffects ? 0.82 : 0.55} />
+                      <path d={landPath.length > 8 ? landPath : focusPath} fill="url(#landGrain)" opacity={richEffects ? 0.35 : 0.12} />
+                    </>
+                  ) : null}
                 </>
               ) : null}
-            </g>
 
-            {/* Faux cordillera shading — clipped to land-with-holes so lakes stay water. */}
-            {topo && (landPath.length > 8 || focusPath.length > 8) ? (
-              <g
-                clipPath={landPath.length > 8 ? "url(#tc-land-holes-clip)" : "url(#tc-focus-land-clip)"}
-                pointerEvents="none"
-                opacity={richEffects ? 0.88 : 0.62}
-              >
-                {terrainVeils.map(v => (
-                  <ellipse
-                    key={v.id}
-                    cx={v.cx}
-                    cy={v.cy}
-                    rx={v.rx}
-                    ry={v.ry}
-                    transform={`rotate(${v.rot} ${v.cx} ${v.cy})`}
-                    fill="rgba(4,10,22,0.4)"
-                    opacity={v.op * (richEffects ? 1.15 : 0.85)}
-                  />
-                ))}
-              </g>
-            ) : null}
+              {/* Shaded relief from real elevation. The images are opaque and
+                  cover sea as well as land; the two clips (focus countries
+                  here, land-with-lake-holes inside) cut them to exactly the
+                  vector coastline, so raster and coast cannot disagree. */}
+              {ReliefLayer ? (
+                <g clipPath={landPath.length > 8 ? "url(#tc-land-holes-clip)" : undefined}>
+                  <ReliefLayer kind="land" width={width} height={height} view={settledView} rich={richEffects} coarsePointer={coarsePointer} fade={topoFadeMs > 0} onReady={setReliefReady} />
+                </g>
+              ) : null}
+            </g>
 
             {/* Hydrography — Natural Earth 1:50m lakes and rivers. Strokes are
                 non-scaling so rivers stay hairline-crisp at every zoom; the
@@ -3172,6 +3147,7 @@ export const AtlasMap = memo(function AtlasMap({
               <span className="text-[rgba(255,220,150,0.95)]">Mexico</span>
               {" "}— fill stays the climate driver.
             </p>
+            <p>Land shading is real relief: colour shows height only (dark teal lowlands, ochre uplands, pale summits), light falls from the upper left. Sea colour shows depth. Terrain: Mapzen / AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1 and others).</p>
             <p>Blue lines and fills are rivers and lakes (Natural Earth 1:50m). Soft coloured bands trace four climate corridors: the marine-layer coast, the Rocky Mountain rain shadow, the Gulf moisture corridor, and the Sierra Madre monsoon spine.</p>
             <p>Geospatial numbers are atlas screening analytics (terrain + climate + reference EO design goals). They are not live Sentinel, Landsat, or lidar products.</p>
             <p>Chart numbers use Daymet rolling {CLIMATE_NORMALS_PERIOD} climatology (not a WMO standard normal); 1991–2020 remains the official comparison period.</p>

@@ -1,0 +1,380 @@
+{
+ "id": "lethbridge-ab",
+ "group": "canada-1",
+ "place": {
+  "id": "lethbridge-ab",
+  "tier": "A",
+  "country": "Canada",
+  "region": "Alberta",
+  "municipality": "Lethbridge",
+  "name": "Lethbridge & the Chinook Belt",
+  "lat": 49.6956,
+  "lon": -112.8451,
+  "elevationM": 910,
+  "reliefContext": "Southwestern Alberta plains at the immediate lee of the Rocky Mountain front; one of Canada's defining chinook zones.",
+  "biome": "Northern mixed-grass prairie",
+  "koppen": "BSk / Dfb transition",
+  "archetypes": [
+   "chinook-corridor",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "chinook-foehn",
+   "gap-winds"
+  ],
+  "summaryShort": "Canadian prairie shaped by the most celebrated warm winter winds on the continent.",
+  "summaryImmersive": "A chinook in southern Alberta is a climatological thunderclap. On a January morning the temperature may be −25°C under a heavy prairie inversion; by afternoon a wall of lenticular cloud — the 'chinook arch' — appears over the Rockies, and within two hours the air is 10°C. Lethbridge averages roughly 30–40 chinook days each winter, making its climate meaningfully milder than its latitude suggests. Summers are warm and dry; the wind never really stops. Pincher Creek, nearer the mountains, is even more chinook-shaped, with the strongest wind statistics on the Canadian prairies. The sky here is enormous and always moving.",
+  "whyDistinct": "Stable westerly flow descends the Rockies, warming adiabatically and gusting across the foothills plains. Chinook frequency produces winters that are warm relative to the same latitude elsewhere on the prairies.",
+  "climate": {
+   "tempHighC": [
+    -1.5,
+    0.9,
+    5.4,
+    12.7,
+    18.3,
+    22.1,
+    26.2,
+    26.1,
+    20.3,
+    13,
+    4,
+    -1.7
+   ],
+   "tempLowC": [
+    -13.2,
+    -11.1,
+    -6.8,
+    -1.6,
+    3.6,
+    8.1,
+    10.7,
+    10.1,
+    5.2,
+    -0.3,
+    -7.4,
+    -13
+   ],
+   "precipMm": [
+    14,
+    12,
+    18,
+    28,
+    58,
+    78,
+    44,
+    40,
+    36,
+    24,
+    14,
+    16
+   ],
+   "snowCm": [
+    22,
+    20,
+    22,
+    14,
+    2,
+    0,
+    0,
+    0,
+    1,
+    8,
+    22,
+    26
+   ],
+   "sunshinePct": [
+    52,
+    56,
+    58,
+    60,
+    62,
+    62,
+    72,
+    72,
+    68,
+    60,
+    52,
+    46
+   ],
+   "humidity": [
+    72,
+    68,
+    62,
+    52,
+    52,
+    55,
+    50,
+    50,
+    58,
+    60,
+    68,
+    74
+   ],
+   "annualPrecipMm": 382,
+   "frostFreeDays": 122,
+   "gdd10": 1450,
+   "hardinessZone": "4b",
+   "chillHours": 2400,
+   "diurnalSummerC": 16,
+   "diurnalWinterC": 12
+  },
+  "soil": {
+   "texture": "Dark Brown chernozem on loess-veneered glacial till",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    7.8
+   ],
+   "organicMatterPct": [
+    2,
+    4
+   ],
+   "waterHolding": "moderate",
+   "notes": "Dark Brown chernozems are among the most productive dryland soils in Canada. Irrigation corridors along the Oldman River support intensive cropping."
+  },
+  "growability": {
+   "score": 68,
+   "hardinessZone": "4b",
+   "growsWell": [
+    "Hard red wheat",
+    "Durum",
+    "Canola",
+    "Sugar beet (irrigated)",
+    "Hardy apples",
+    "Saskatoon berries",
+    "Short-season vegetables"
+   ],
+   "tricky": [
+    "Most tree fruit (chinook freeze-thaw damages bark)",
+    "Mediterranean perennials",
+    "Blueberries"
+   ],
+   "orchard": "Chinook freeze-thaw cycles are notoriously hard on tree fruit. Saskatoon berries and hardy pears succeed.",
+   "homeGarden": "Drylanders thrive. Windbreaks are essential. Summer irrigation is helpful but not strictly necessary for prairie-adapted species."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Grassland fires; BC-origin smoke events."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Oldman River floods; 2013 southern Alberta event was catastrophic regionally."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving",
+    "note": "Chinooks already moderate but Arctic outbreaks still occur."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Summer supercells produce hail; Alberta is hail alley."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 160,
+    "winterLowDeltaC": 6,
+    "note": "vs Medicine Hat / Swift Current — less chinook-moderated."
+   },
+   {
+    "radiusKm": 200,
+    "winterLowDeltaC": 10,
+    "note": "vs Edmonton region — chinook differential creates a sharply milder winter envelope."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Pincher Creek, AB",
+    "note": "Windier, even stronger chinook effect; strongest winds on the Canadian prairies."
+   },
+   {
+    "label": "Edmonton, AB",
+    "note": "Winter routinely 8–10°C colder; no chinook moderation."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 48,
+   "microclimateUniqueness": 76,
+   "comfort": 62,
+   "resilience": 60,
+   "growability": 68,
+   "tradeoff": 40
+  },
+  "liveSignals": {
+   "costPressure": 50,
+   "accessFriction": 40,
+   "note": "Lethbridge remains easier than coastal Canadian metros, but its 2024 housing assessment flags rental and ownership stress for single, one-parent, and fixed-income households; the 2024-2029 wellbeing strategy treats housing insecurity, homelessness, and safety as active work. Regional access is buffered by Chinook Regional Hospital and intercity transit, while YQL's own 2026 FAQ says the only commercial carrier planned to discontinue Lethbridge-Calgary service on June 24, 2026 as the airport pursued replacement routes.",
+   "sources": [
+    {
+     "label": "City of Lethbridge - Municipal Housing Strategy Needs Assessment (2024)",
+     "url": "https://www.lethbridge.ca/media/gm3lkcq1/lethbridge-municipal-housing-strategy-needs-assessment-2024.pdf"
+    },
+    {
+     "label": "City of Lethbridge - Community Wellbeing & Safety Strategy Update (2024-2029)",
+     "url": "https://www.lethbridge.ca/media/jv0dlih0/community-wellbeing-and-safety-strategy_updated.pdf"
+    },
+    {
+     "label": "Alberta Health Services - Chinook Regional Hospital",
+     "url": "https://www.albertahealthservices.ca/crh/crh.aspx"
+    },
+    {
+     "label": "City of Lethbridge - Park 'n' Ride Transit Terminal",
+     "url": "https://www.lethbridge.ca/roads-parking-transit/parking/park-n-ride-transit-terminal/"
+    },
+    {
+     "label": "YQL Lethbridge Airport - The FAQ on YQL (2026)",
+     "url": "https://www.lethbridgeairport.ca/news/the-faq-on-yql"
+    }
+   ]
+  },
+  "relocationFit": [
+   "dryland farmers",
+   "families okay with big wind",
+   "prairie romantics"
+  ],
+  "travelFit": [
+   "Waterton Lakes",
+   "dinosaur badlands",
+   "chinook-watching"
+  ],
+  "whoWouldLove": "Anyone who finds huge sky and warm January winds romantic.",
+  "whoMightNot": "Wind-averse; gardeners wanting tree-fruit belts; humidity-lovers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Lethbridge feels like living inside a moving sky. Out on the southern Alberta prairie the wind almost never stops, and in winter the chinook arch over the Rockies can turn a −25°C morning into an afternoon thaw within hours — a climate of huge light and sudden reversals.",
+  "seasons": {
+   "winter": "Variable rather than simply frozen: deep prairie cold near −13°C is regularly broken by chinooks that lift the afternoon above freezing within hours, stripping the snow and rattling the windows. Roughly 30 to 40 chinook days a winter make it milder than its latitude suggests.",
+   "spring": "Late and blustery — snow can fall into May, but the days lengthen fast, the prairie greens, and afternoons climb through the teens between wind events.",
+   "summer": "Warm, dry, and bright — afternoons near 26°C with low humidity, enormous skies, and strong overnight cooling. Hail-bearing supercells are the prairie's summer drama.",
+   "autumn": "Often the prairie's finest season: golden, calm-between-winds days easing through the teens, crisp nights, and the first chinooks beginning to spar with early cold snaps."
+  },
+  "travelerFit": "Visitors come for Waterton Lakes, the dinosaur badlands, and the spectacle of chinook-arch skies stacked over the foothills.",
+  "residentFit": "It rewards dryland farmers, big-sky people, and anyone who finds warm January winds romantic rather than maddening.",
+  "texture": "A bracing place to settle: the main things to weigh are relentless wind, summer hail and storms, and a long-run drought trend on the southern prairie."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "ECCC Canadian Climate Normals — Lethbridge A 1991–2020",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+   },
+   {
+    "label": "University of Lethbridge chinook studies",
+    "kind": "academic"
+   },
+   {
+    "label": "Climate Atlas of Canada — Lethbridge profile",
+    "kind": "climate-atlas-canada",
+    "url": "https://climateatlas.ca/"
+   },
+   {
+    "label": "Agriculture & Agri-Food Canada — Soil Landscapes of Canada",
+    "kind": "other",
+    "url": "https://sis.agr.gc.ca/cansis/nsdb/slc/"
+   }
+  ],
+  "confidenceNotes": "Dense ECCC observation network; chinook frequency is well-studied by University of Lethbridge.",
+  "climateChange": {
+   "outlook2050": "Longer growing seasons; more erratic winters with fewer deep-cold spells but more variability. Drought risk elevated.",
+   "outlook2100": "Chinook pattern itself likely persists but winter inversions weaken. Prairie agriculture pushes northward; Lethbridge's heat-unit envelope shifts toward current Montana values.",
+   "keyShifts": [
+    {
+     "variable": "Winter extreme cold",
+     "direction": "down"
+    },
+    {
+     "variable": "Growing season length",
+     "direction": "up"
+    },
+    {
+     "variable": "Drought frequency",
+     "direction": "up"
+    },
+    {
+     "variable": "Smoke days",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Longer growing seasons are agriculturally advantageous; water stress is the main constraint."
+  },
+  "deepSections": [
+   {
+    "id": "lethbridge-chinook-engine",
+    "title": "The chinook engine",
+    "paragraphs": [
+     "Lethbridge is positioned where westerly flow descends the Rocky Mountain front and arrives on the prairie as compressed, dry, warm air. The signature cloud wall over the mountains is not decorative; it marks a real air-mass boundary moving across the foothills.",
+     "That is why winter here is variable rather than simply cold. A week of Arctic air can be interrupted by a rapid thaw, then replaced by cold again once the pressure pattern resets."
+    ]
+   },
+   {
+    "id": "lethbridge-wind-land",
+    "title": "Wind as landscape infrastructure",
+    "paragraphs": [
+     "Wind shapes everything from shelterbelts to road closures to how people experience winter. The same downslope pattern that warms the city can strip snow from fields, desiccate evergreens, and stress orchard bark through freeze-thaw cycles.",
+     "What matters for a house is its exposure. A lot on the open prairie takes the full west wind. One in the Oldman River valley or behind a shelterbelt is noticeably calmer."
+    ]
+   },
+   {
+    "id": "lethbridge-dryland-irrigation",
+    "title": "Dryland prairie with irrigation corridors",
+    "paragraphs": [
+     "Southern Alberta's soils can be productive, but climate and water rights decide the ceiling. Dryland grains fit the baseline; irrigated districts along the Oldman and related systems support more intensive crops.",
+     "Dryland grain covers most of the plain. The narrower irrigated belts grow sugar beets, potatoes and corn, and there the water licence matters as much as the summer heat."
+    ]
+   },
+   {
+    "id": "lethbridge-climate-change",
+    "title": "Warming does not remove the volatility",
+    "paragraphs": [
+     "Climate change likely reduces the depth and persistence of extreme cold while increasing hot, dry summer stress. The chinook mechanism itself remains tied to mountain-wave and pressure patterns, so volatility is part of the long-term identity rather than a temporary inconvenience.",
+     "Lethbridge is less humid and less cold than much of the prairie, and more exposed to drought, wind, smoke and rapid swings in the weather."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Westerlies that have crossed the Rockies descend the eastern slope and warm by compression. In Lethbridge that chinook arrives often enough to interrupt prairie cold rather than merely decorate it: a lenticular arch over the front, then a jump of tens of degrees in hours. Pincher Creek, closer to Crowsnest Pass, is windier still; Edmonton, four degrees farther north and beyond the chinook belt, stays colder for weeks. The same dry descent that makes winter volatile also keeps summer humidity low and the grass short. Wind is not weather here. It is the climate's delivery system.",
+  "history": [
+   "In 1869, after Montana outlawed selling liquor to the Blackfoot, two American traders named John Healy and Alfred Hamilton crossed into what is now southern Alberta and built a trading post where the St. Mary and Oldman rivers meet. They traded watered-down whisky, often laced with tobacco, pepper and worse, for buffalo robes, and their fort became notorious. It was called Fort Whoop-Up. The whisky trade brought violence and misery to the Blackfoot nations, and the reports reaching Ottawa were one of the reasons the Canadian government created the North-West Mounted Police. In 1874 the Mounties made their long march west across the prairies to shut the trade down. When they reached Fort Whoop-Up, the traders were gone.",
+   "The country around Lethbridge belongs to the Niitsitapi, the Blackfoot Confederacy of the Siksika, Kainai and Piikani nations, who hunted bison across these plains for thousands of years. They called the place Sikoohkotoki, the place of black rocks, for the coal seams exposed in the river coulees. In 1874 a man named Nicholas Sheran began mining that coal, and in the 1880s the company of the Canadian businessman Alexander Galt opened larger mines, building a railway to carry the coal east. The town that grew up was named after William Lethbridge, the company's president, who never set foot in it.",
+   "Irrigation canals, dug in the 1890s and 1900s partly by Mormon settlers from Utah, transformed the dry prairie into farmland, and Lethbridge became the centre of an agricultural district of wheat, sugar beets and cattle. In 1909 the Canadian Pacific Railway completed the High Level Bridge across the Oldman River valley, at the time one of the longest and highest railway bridges in the world. During the Second World War Lethbridge held one of the largest prisoner-of-war camps in Canada, with more than 12,000 German prisoners. Today it is a university city, famous for its fierce chinook winds."
+  ],
+  "deepTitle": "More of the story",
+  "deep": [
+   "The High Level Bridge, also called the Lethbridge Viaduct, is more than 1.6 km long and nearly 100 m high, and it still carries trains across the Oldman River coulees. It was built because the original railway line wound slowly down and up the valley; the bridge cut the route short and straight. Seen from the river bottoms, its steel trestles are one of the most dramatic sights on the prairies.",
+   "The Lethbridge prisoner-of-war camp, known as Camp 133, held German soldiers captured in North Africa and Europe. Many worked on local farms, where they helped with the harvest, and some returned to Canada after the war to settle. The war's violence among prisoners touched the city too: after committed Nazis at the Medicine Hat camp murdered two fellow prisoners they considered traitors, the men convicted of the killings were hanged at the Lethbridge provincial jail in 1946.",
+   "During the Second World War, Japanese Canadians were removed from the British Columbia coast, and many families were sent to work on the sugar-beet farms around Lethbridge under harsh conditions. Some stayed after the war, and in 1967 the city opened the Nikka Yuko Japanese Garden, a symbol of friendship and reconciliation that is now one of the finest Japanese gardens in North America.",
+   "Lethbridge is one of the windiest cities in Canada. Chinook winds blowing down from the Rockies can raise the winter temperature by 20°C or more in hours, melting snow and turning frozen fields into mud. The same winds make southern Alberta one of the centres of wind power in Canada, and rows of turbines now stand on the ridges west of the city."
+  ]
+ },
+ "hero": {
+  "file": "Oldman River at Indian Battle Park - October 2012 - panoramio.jpg",
+  "alt": "Oldman River coulees and the High Level Bridge at Lethbridge, Alberta"
+ }
+}

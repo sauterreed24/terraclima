@@ -26,6 +26,7 @@ const COLD_CHUNK_STEMS = [
   "LearnMode",
   "atlas-data",
   "atlas-hydro",
+  "atlas-relief",
   "site-history",
   "profile-fields",
 ] as const;
@@ -62,6 +63,10 @@ const BUDGETS = {
   atlasDataRaw: 280_000,
   /** Rivers + lakes cold chunk raw size ceiling (lazy). Baseline ~53 KB → 64 KB. */
   atlasHydroRaw: 64_000,
+  /** Shaded-relief cold chunk raw size ceiling (lazy): component + manifest + one URL per image. */
+  atlasReliefRaw: 110_000,
+  /** Relief overview images (land + sea floor): the only terrain bytes fetched before the reader zooms. */
+  reliefOverviewBytes: 330_000,
   /**
    * PlaceDetail cold chunk raw size ceiling (lazy). Baseline ~149 KB → 200 KB.
    * Photographing every corpus place plus the overview portrait (why / contrast /
@@ -171,6 +176,21 @@ if (largestEntry && largestEntry.gz > BUDGETS.largestEntryJsGzip) {
   );
 }
 
+// Experience copy (feel, seasons, fit, texture) is profile-only. The byte
+// ceiling alone would not notice it riding in first load again, so look for it.
+{
+  const corpusDir = join(ROOT, "data/corpus/places");
+  const sample = readdirSync(corpusDir).filter(f => f.endsWith(".json")).slice(0, 40);
+  const sentences = sample
+    .map(f => (JSON.parse(readFileSync(join(corpusDir, f), "utf8")) as { experience?: { texture?: string } }).experience?.texture)
+    .filter((t): t is string => typeof t === "string" && t.length > 60)
+    .map(t => t.slice(10, 50));
+  const initialText = initialJsHrefs.map(href => readFileSync(resolveAssetPath(href), "utf8")).join("\n");
+  const leaked = sentences.filter(fragment => initialText.includes(fragment));
+  if (sentences.length < 20) violations.push(`Experience-copy check found only ${sentences.length} sample sentences`);
+  if (leaked.length > 0) violations.push(`Experience copy is in first-load JS again (${leaked.length} of ${sentences.length} sampled sentences), e.g. "${leaked[0]}"`);
+}
+
 const atlasData = findAssetByStem("atlas-data");
 if (atlasData) {
   const raw = statSync(atlasData).size;
@@ -185,6 +205,24 @@ if (atlasHydro) {
   if (raw > BUDGETS.atlasHydroRaw) {
     violations.push(`Atlas hydrography chunk raw ${raw} > budget ${BUDGETS.atlasHydroRaw}`);
   }
+}
+
+const atlasRelief = findAssetByStem("atlas-relief");
+if (atlasRelief) {
+  const raw = statSync(atlasRelief).size;
+  if (raw > BUDGETS.atlasReliefRaw) {
+    violations.push(`Atlas relief chunk raw ${raw} > budget ${BUDGETS.atlasReliefRaw}`);
+  }
+}
+const reliefOverviews = existsSync(ASSETS)
+  ? readdirSync(ASSETS).filter(name => /^(?:land|ocean)-overview-[^/]+\.webp$/.test(name))
+  : [];
+const reliefOverviewBytes = reliefOverviews.reduce((sum, name) => sum + statSync(join(ASSETS, name)).size, 0);
+if (reliefOverviews.length !== 2) {
+  violations.push(`Expected 2 relief overview images in dist/assets, found ${reliefOverviews.length}`);
+}
+if (reliefOverviewBytes > BUDGETS.reliefOverviewBytes) {
+  violations.push(`Relief overview images ${reliefOverviewBytes} B > budget ${BUDGETS.reliefOverviewBytes}`);
 }
 
 const placeDetail = findAssetByStem("PlaceDetail");
@@ -230,6 +268,7 @@ console.log(
       (largestEntry ? ` (entry ${largestEntry.gz} / ${BUDGETS.largestEntryJsGzip})` : ""),
     atlasData ? `  atlas-data raw: ${statSync(atlasData).size} / ${BUDGETS.atlasDataRaw}` : null,
     atlasHydro ? `  atlas-hydro raw: ${statSync(atlasHydro).size} / ${BUDGETS.atlasHydroRaw}` : null,
+    atlasRelief ? `  atlas-relief raw: ${statSync(atlasRelief).size} / ${BUDGETS.atlasReliefRaw}; overview images: ${reliefOverviewBytes} / ${BUDGETS.reliefOverviewBytes}` : null,
     placeDetail ? `  PlaceDetail raw: ${statSync(placeDetail).size} / ${BUDGETS.placeDetailRaw}` : null,
   ]
     .filter(Boolean)

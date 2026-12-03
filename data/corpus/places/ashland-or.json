@@ -1,0 +1,387 @@
+{
+ "id": "ashland-or",
+ "group": "usa-1",
+ "place": {
+  "id": "ashland-or",
+  "tier": "B",
+  "country": "USA",
+  "region": "Oregon",
+  "municipality": "Ashland",
+  "name": "Ashland & the Rogue Valley",
+  "lat": 42.1946,
+  "lon": -122.7095,
+  "elevationM": 595,
+  "reliefContext": "Southern Oregon between the Siskiyous and the Cascades, a transitional basin with Mediterranean influence.",
+  "biome": "Interior oak savanna / Mediterranean scrub-woodland",
+  "koppen": "Csa (valley) / Csb (upslope)",
+  "archetypes": [
+   "mediterranean-pocket",
+   "rain-shadow-sanctuary",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "aspect-slope"
+  ],
+  "summaryShort": "Oregon's sunniest valley — a Mediterranean pocket between the Siskiyous and the Cascades.",
+  "summaryImmersive": "The Rogue Valley tilts south and catches light the way few other Oregon places do. Summer afternoons are warm and long, winters are mild with occasional snow, and the rain shadow off the Siskiyous keeps annual precipitation under 800 mm. Ashland itself sits at 600 m in a south-facing alcove — just high enough for breezes, just low enough for a real growing season. Pears, wine grapes, and heritage apple orchards define the agricultural landscape. The microclimate is one reason the Oregon Shakespeare Festival could thrive here for decades: outdoor summer evenings are comfortable in a way they are almost nowhere else in western Oregon.",
+  "whyDistinct": "The Siskiyous shelter the Rogue Valley from winter Pacific systems; summer high pressure settles for weeks. The valley floor develops a notable diurnal swing — hot afternoons, cool nights — rewarding both tree fruit and vineyard work.",
+  "climate": {
+   "tempHighC": [
+    8.9,
+    11.9,
+    15.2,
+    18.4,
+    23,
+    27.9,
+    32.2,
+    31.8,
+    27.3,
+    19.6,
+    11.8,
+    8.1
+   ],
+   "tempLowC": [
+    -0.6,
+    1,
+    2.7,
+    4.3,
+    7.3,
+    10.6,
+    13.1,
+    12.7,
+    9.2,
+    5.1,
+    1.3,
+    -0.7
+   ],
+   "precipMm": [
+    110,
+    90,
+    78,
+    45,
+    35,
+    17,
+    7,
+    13,
+    22,
+    48,
+    102,
+    130
+   ],
+   "snowCm": [
+    5,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4
+   ],
+   "sunshinePct": [
+    52,
+    58,
+    62,
+    68,
+    72,
+    86,
+    92,
+    90,
+    84,
+    68,
+    52,
+    46
+   ],
+   "humidity": [
+    72,
+    68,
+    62,
+    55,
+    50,
+    42,
+    35,
+    38,
+    45,
+    55,
+    68,
+    74
+   ],
+   "annualPrecipMm": 697,
+   "frostFreeDays": 195,
+   "gdd10": 1700,
+   "hardinessZone": "8a",
+   "chillHours": 1800,
+   "diurnalSummerC": 18,
+   "diurnalWinterC": 9
+  },
+  "soil": {
+   "texture": "Sandy loam over alluvium",
+   "drainage": "good",
+   "phRange": [
+    5.8,
+    6.8
+   ],
+   "organicMatterPct": [
+    2,
+    5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 82,
+   "hardinessZone": "8a",
+   "growsWell": [
+    "Pears",
+    "Wine grapes",
+    "Peaches",
+    "Figs",
+    "Lavender",
+    "Mediterranean herbs",
+    "Stone fruit"
+   ],
+   "tricky": [
+    "Citrus (marginal)",
+    "Humid-climate vegetables"
+   ],
+   "orchard": "World-class pear belt; wine production rising fast."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "2020 Almeda Fire burned into Ashland."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Among the worst wildfire-smoke burdens in the western US."
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 50,
+    "precipDeltaPct": -40,
+    "summerHighDeltaC": 4,
+    "note": "vs Eugene / Willamette."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Eugene (Willamette Valley)",
+    "note": "Cloudier, wetter, cooler summers."
+   },
+   {
+    "label": "Klamath Falls",
+    "note": "Higher plateau east; colder winters, drier summers."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 56,
+   "microclimateUniqueness": 70,
+   "comfort": 76,
+   "resilience": 54,
+   "growability": 82,
+   "tradeoff": 45
+  },
+  "liveSignals": {
+   "costPressure": 66,
+   "accessFriction": 32,
+   "note": "Ashland has unusually strong culture and Medford backup, but housing cost, smoke cancellations, water constraints, and evacuation realities shape the lived climate.",
+   "sources": [
+    {
+     "label": "City of Ashland - municipal services",
+     "url": "https://www.ashland.or.us/"
+    },
+    {
+     "label": "City of Ashland - wildfire risk reduction",
+     "url": "https://ashlandoregon.gov/487/Wildfire-and-Community-Risk-Reduction-Di"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Ashland",
+    "role": "town",
+    "population": "~21,000",
+    "note": "The culture, university, grocery, and foothill-neighborhood anchor."
+   },
+   {
+    "name": "Talent",
+    "role": "town",
+    "note": "Lower Rogue Valley contrast where the Almeda Fire made evacuation and smoke exposure tangible."
+   },
+   {
+    "name": "Medford",
+    "role": "hub",
+    "population": "~87,000",
+    "note": "Regional hospital, airport, shopping, and heat-island contrast just down-valley."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Lithia Park creek walk",
+    "kind": "trail",
+    "season": "spring and fall",
+    "note": "Shade, canyon airflow, and downtown access show why Ashland feels cooler than the valley floor."
+   },
+   {
+    "label": "Siskiyou Boulevard slope check",
+    "kind": "urban",
+    "season": "summer",
+    "note": "Good for reading sun exposure, evacuation routes, and hillside fire defensibility."
+   },
+   {
+    "label": "Talent-to-Medford valley transect",
+    "kind": "urban",
+    "season": "smoke season",
+    "note": "Shows the difference between Ashland's foothill identity and broader Rogue Valley heat/smoke."
+   },
+   {
+    "label": "Outdoor theatre evening",
+    "kind": "culture",
+    "season": "summer",
+    "note": "The classic Ashland comfort signal, with smoke risk as the real interruption."
+   }
+  ],
+  "relocationFit": [
+   "cultural families",
+   "orchardists",
+   "retirees wanting mild winters"
+  ],
+  "travelFit": [
+   "Shakespeare Festival",
+   "wine country",
+   "summer theater",
+   "autumn color"
+  ],
+  "whoWouldLove": "Those chasing Mediterranean character in the Pacific NW with arts/culture included.",
+  "whoMightNot": "Smoke-sensitive people; those seeking humidity or heavy snow.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Ashland feels like California's Mediterranean climate slipped north into Oregon. The Rogue Valley tilts south behind the Siskiyous, banking sun and warmth where the rest of western Oregon stays gray — warm dry summers and mild winters that let outdoor Shakespeare thrive for decades.",
+  "seasons": {
+   "winter": "Mild and damp — afternoons near 9°C, light valley snow now and then, and the year's rain arriving in soft Pacific spells between sunbreaks.",
+   "spring": "Green and brightening — afternoons climbing through the teens into the 20s, orchards and vineyards blossoming, and the rain easing toward the long dry summer.",
+   "summer": "Warm, dry, and brilliantly sunny — afternoons near 32°C with cool nights from the big diurnal swing, ideal for tree fruit, wine, and open-air evenings. Wildfire smoke is the season's recurring intruder.",
+   "autumn": "Long and golden — warm days easing into crisp nights, the vineyards harvesting, and the rains holding off well into October."
+  },
+  "travelerFit": "Visitors come for the Oregon Shakespeare Festival, Rogue Valley wine and pears, and Siskiyou and Cascade outdoor access.",
+  "residentFit": "It rewards arts-minded retirees, gardeners, and remote workers who want Mediterranean sun and a walkable town on Oregon's sunniest side.",
+  "texture": "An easy, sunny valley life with one big caveat: wildfire and smoke have become the defining summer risk, alongside a long-run drought trend and tight housing."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Medford Regional AP",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "OSU Southern Oregon Research & Extension",
+    "kind": "academic"
+   },
+   {
+    "label": "NOAA NCEI 1991-2020 U.S. Climate Normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Hotter summers, more fire, chill-hour decline.",
+   "outlook2100": "Rogue Valley increasingly Californianizes — more heat, more fire, less snow in nearby mountains.",
+   "keyShifts": [
+    {
+     "variable": "Fire season",
+     "direction": "up"
+    },
+    {
+     "variable": "Chill hours",
+     "direction": "down"
+    },
+    {
+     "variable": "Smoke",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Climate is drifting hotter but remains among the most livable in the Pacific NW."
+  },
+  "deepSections": [
+   {
+    "id": "ashland-siskiyou-shadow",
+    "title": "Siskiyou rain shadow and the Rogue Valley dry slot",
+    "paragraphs": [
+     "Southwest Oregon’s geography places the Rogue in a partial lee of the Siskiyou–Klamath knot: enough moisture for dryland oak savanna and irrigated orchards, not enough for Willamette-style gray winters. Summer subtropical high pressure caps the region with subsidence — long sunny runs broken by occasional north Pacific troughs.",
+     "The combination yields classic warm-day/cool-night diurnals that wine grapes and pears exploit for acid retention and sugar balance."
+    ]
+   },
+   {
+    "id": "ashland-theatre-climate",
+    "title": "Outdoor theatre season and the shoulder-season comfort window",
+    "paragraphs": [
+     "The Oregon Shakespeare Festival’s outdoor stages depend on summer evenings that cool reliably — a thermal pattern rare in humid eastern North America at the same temperatures. When smoke intrudes from regional fires, the festival’s economics and air-quality safety protocols intersect directly with climate variability."
+    ]
+   },
+   {
+    "id": "ashland-fire-smoke",
+    "title": "Klamath–Siskiyou fire regime and smoke climatology",
+    "paragraphs": [
+     "Southern Oregon sits in one of the West’s most lightning-prone, fuel-rich interfaces between interior dryness and coastal moisture penetration. Megafire smoke seasons are now a recurring constraint on tourism, viticulture, and respiratory health — as much a part of the lived climate as January frost."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Ashland sits at the southeastern end of the Rogue Valley, a pocket between the Siskiyous and the Cascades where a little marine air still leaks in along the Rogue River corridor but the Klamath Mountains block the worst coastal gray. Summers run warmer and drier than the Oregon coast; winters stay milder than the high Cascades. The valley floor develops a notable diurnal swing — hot afternoons, cool nights — that rewards tree fruit and vineyard work. Lithia water and theatre made the climate famous; the rain shadow and valley inversion made it true. Smoke can still cancel outdoor Shakespeare, which is the honest review of a drying Bear Creek corridor.",
+  "history": [
+   "In July 1935 a young English teacher named Angus Bowmer wanted to stage Shakespeare in the roofless shell of Ashland's old Chautauqua hall. The city fathers agreed on one condition: that boxing matches be held on the same stage in the afternoons, to cover the losses the plays were sure to make. The plays sold out and paid for the boxing. From that bargain grew the Oregon Shakespeare Festival, which now runs most of the year, employs hundreds of people and is the reason a town of about twenty thousand fills its hotels for most of the year.",
+   "The valley's first story is older and harsher. The Takelma and Shasta peoples lived along Bear Creek and the Rogue River, harvesting salmon and acorns from the oak savanna, until gold was found at nearby Jacksonville in 1851 and miners poured in. The Rogue River Wars of 1855–56 ended with survivors marched and shipped north to the Siletz and Grand Ronde reservations. A flour mill on Ashland Creek gave the new town its first name, Ashland Mills, after a settler's home county in Ohio. In December 1887 a golden spike was driven at Ashland to join the Oregon and California railroads, linking Portland to San Francisco by rail for the first time.",
+   "Boosters then tried to turn the town into a spa. In the 1910s voters approved bonds to pipe sulphurous, faintly fizzy lithia water from springs outside town into fountains on the plaza, and hired John McLaren, the designer of San Francisco's Golden Gate Park, to lay out a park of nearly a hundred acres along the creek. The spa never quite took off — the water is an acquired taste, and the fountains still let visitors find that out for themselves — but Lithia Park became the town's living room, and the festival gave visitors a better reason to come. In September 2020 the Almeda Fire raced down the Bear Creek valley through Talent and Phoenix, destroying some 2,500 homes just a few kilometres from the plaza."
+  ],
+  "deepTitle": "Bard and lithia",
+  "deep": [
+   "The gold rush that opened the Rogue Valley was violent even by the standards of its time. Miners and volunteer militias attacked Takelma villages, Takelma warriors struck back, and federal troops ended the war in 1856 by removing nearly every Native family from the valley. Descendants of those families are now part of the Confederated Tribes of Siletz Indians and the Grand Ronde community, and some of the valley's place names have begun to change as their histories are told.",
+   "The Chautauqua movement brought lecture circuits, music and summer education to small towns across America, and Ashland built a domed hall for it in 1893. When the dome was replaced, the circular wall that remained reminded Bowmer of an Elizabethan playhouse. The festival won a special Tony Award for regional theatre in 1983, and its outdoor Allen Elizabethan Theatre still stands roughly where the Chautauqua tents once rose.",
+   "The lithia water scheme was the dream of a few promoters who imagined Ashland as a western Saratoga Springs. The mineral water comes from springs a few kilometres east of town and is piped to the plaza fountains, where it tastes strongly of salt and sulphur. The grand hotel and bathhouses never got built; what remains is the park, with its duck ponds, Japanese garden and creekside trails, and a fountain that has embarrassed generations of first-time drinkers.",
+   "Ashland sits in one of Oregon's sunniest corners, and that same dry summer climate is what feeds the fires that now define the late season. The Almeda Fire started on the north edge of Ashland on a windy September morning and ran north for kilometres through mobile-home parks and neighbourhoods. Smoke from fires across southern Oregon and northern California has also forced the festival to cancel or move outdoor shows in several recent summers."
+  ]
+ },
+ "hero": {
+  "file": "Lithia Park Ashland November 2019 008.jpg",
+  "alt": "Lithia Park trees and creek in Ashland's Rogue Valley"
+ }
+}

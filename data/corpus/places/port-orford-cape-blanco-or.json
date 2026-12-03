@@ -1,0 +1,370 @@
+{
+ "id": "port-orford-cape-blanco-or",
+ "group": "usa-5",
+ "place": {
+  "id": "port-orford-cape-blanco-or",
+  "tier": "B",
+  "country": "USA",
+  "region": "Oregon",
+  "municipality": "Port Orford",
+  "name": "Port Orford & Cape Blanco",
+  "lat": 42.7457,
+  "lon": -124.497,
+  "elevationM": 18,
+  "reliefContext": "Small harbor town and headland belt on Oregon's most westward cape, exposed to cool Pacific upwelling and winter storm tracks.",
+  "biome": "Sitka spruce, coastal prairie, and wind-pruned headland scrub",
+  "koppen": "Csb / Cfb",
+  "archetypes": [
+   "cool-summer-maritime",
+   "coastal-upwelling",
+   "fog-belt-coast",
+   "hyper-maritime"
+  ],
+  "drivers": [
+   "upwelling",
+   "marine-layer",
+   "orographic-lift"
+  ],
+  "summaryShort": "A brutally specific live-here climate: wind, fog, bright headlands, and summers so cool that 20°C can feel like an event.",
+  "summaryImmersive": "Port Orford and Cape Blanco are for people who want the Pacific to be the room they live in. The cape pushes into the cold California Current, so summer afternoons stay restrained, marine cloud can arrive like a curtain, and winter storms arrive with full ocean force. It is not a generic Oregon coast town: the headland exposure, fishing-port scale, and nearby Coast Range make the weather feel immediate, salty, and legible. Gardens need windbreaks and patience, but summer heat is almost absent.",
+  "whyDistinct": "Cape Blanco's westward exposure puts the town directly in cool upwelling air while nearby ridges squeeze winter precipitation. The result is tiny annual temperature range, large wind exposure, and a summer climate that behaves more like a headland than an inland latitude.",
+  "climate": {
+   "tempHighC": [
+    11.4,
+    11.8,
+    12.2,
+    13,
+    14.1,
+    15.6,
+    16.8,
+    17.1,
+    16.8,
+    15.1,
+    12.8,
+    11.2
+   ],
+   "tempLowC": [
+    5,
+    5.2,
+    5.8,
+    6.8,
+    8.3,
+    10,
+    11.2,
+    11.5,
+    10.6,
+    8.6,
+    6.2,
+    5.1
+   ],
+   "precipMm": [
+    252,
+    207,
+    208,
+    142,
+    96,
+    58,
+    18,
+    24,
+    52,
+    132,
+    238,
+    284
+   ],
+   "humidity": [
+    82,
+    82,
+    82,
+    83,
+    84,
+    84,
+    85,
+    85,
+    84,
+    83,
+    82,
+    82
+   ],
+   "sunshinePct": [
+    38,
+    42,
+    46,
+    52,
+    54,
+    58,
+    62,
+    60,
+    56,
+    48,
+    40,
+    36
+   ],
+   "annualPrecipMm": 1711,
+   "frostFreeDays": 320,
+   "hardinessZone": "9b",
+   "diurnalSummerC": 6,
+   "diurnalWinterC": 6
+  },
+  "soil": {
+   "texture": "Coastal sandy loam and wind-worked marine terrace soils",
+   "drainage": "moderate",
+   "phRange": [
+    5.2,
+    6.5
+   ],
+   "organicMatterPct": [
+    3,
+    7
+   ],
+   "waterHolding": "moderate",
+   "notes": "Wind exposure and salt spray matter more than raw soil fertility on the open headlands."
+  },
+  "growability": {
+   "score": 64,
+   "hardinessZone": "9b",
+   "growsWell": [
+    "Kale",
+    "Brassicas",
+    "Potatoes",
+    "Berries in sheltered pockets",
+    "Wind-tolerant herbs"
+   ],
+   "tricky": [
+    "Tomatoes without shelter",
+    "Heat-loving fruit",
+    "Tall tender plants"
+   ],
+   "homeGarden": "Use hedges, hoop cover, and south-facing walls; the climate is kind to cool crops but hard on exposed plants."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "high",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 35,
+    "summerHighDeltaC": -4,
+    "precipDeltaPct": 40,
+    "note": "vs interior Rogue/Coquille foothill valleys, where summer warms quickly away from the upwelling layer."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Bandon, OR",
+    "note": "Still marine and windy, but a little less headland-exposed."
+   },
+   {
+    "label": "Grants Pass, OR",
+    "note": "Hotter, drier inland Rogue Valley climate within a few hours."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 88,
+   "microclimateUniqueness": 90,
+   "comfort": 60,
+   "resilience": 72,
+   "growability": 64,
+   "tradeoff": 56
+  },
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 68,
+   "note": "Cape Blanco is the windiest US headland; Curry County services are thin and Eugene / Medford are 2.5–3 h away on US-101.",
+   "sources": [
+    {
+     "label": "Niche — Port Orford OR",
+     "url": "https://www.niche.com/places-to-live/port-orford-curry-or/"
+    },
+    {
+     "label": "NOAA — Port Orford climate normals",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "heat-averse remote workers",
+   "storm-coast romantics",
+   "small-town ocean people"
+  ],
+  "travelFit": [
+   "Cape Blanco headlands",
+   "working harbor",
+   "coastal trails",
+   "storm watching"
+  ],
+  "whoWouldLove": "People who want quiet, cold-ocean weather, visible storms, and a town small enough that the harbor still sets the rhythm.",
+  "whoMightNot": "Sun-and-heat seekers, anyone allergic to wind, or buyers who want simple coastal parcel due diligence. Daily-services access is genuinely limited.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Port Orford",
+    "role": "town",
+    "population": "~1,100",
+    "note": "The main lived anchor: harbor, shops, and exposed headland neighborhoods in the same cool marine layer."
+   },
+   {
+    "name": "Langlois",
+    "role": "village",
+    "population": "~200",
+    "note": "A quieter dairy-and-coast crossroad just north, slightly more inland and less harbor-driven."
+   },
+   {
+    "name": "Sixes",
+    "role": "hamlet",
+    "note": "River-mouth and valley fringe where fog, floodplain, and coast-range rain meet."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Cape Blanco State Park",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The headland makes the wind and ocean-current story obvious in one walk."
+   },
+   {
+    "label": "Port Orford Heads",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Short trails above the harbor show the town's exposure and storm approach."
+   },
+   {
+    "label": "Redfish Rocks marine reserve",
+    "kind": "water",
+    "season": "summer",
+    "note": "A clear anchor for cold-water ecology rather than warm beach life."
+   },
+   {
+    "label": "Humbug Mountain",
+    "kind": "trail",
+    "season": "shoulder seasons",
+    "note": "A nearby climb into the coastal forest rain belt."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Port Orford feels like the Pacific as your living room — Oregon's most westward cape pushing into the cold California Current, where summer afternoons stay near 17°C, marine cloud arrives like a curtain, and 20°C can feel like an event.",
+  "seasons": {
+   "winter": "Storm season — afternoons near 12°C, nights near 5°C, 10 m swells hammering the headland, and some of the continent's most dramatic wave-watching from Cape Blanco.",
+   "spring": "Still wet but brightening — surf season, wildflowers on coastal prairie, and the first dry-ish stretches when afternoon sun breaks through the marine layer.",
+   "summer": "Cool and restrained — highs near 17°C, fog-prone mornings, long evenings on the harbor, and heat almost entirely absent thanks to upwelling.",
+   "autumn": "The second storm season — rainfall surging again, the fishing harbor setting the town rhythm, and a return to full Pacific exposure as tourist peak fades."
+  },
+  "travelerFit": "Visitors come for Cape Blanco headlands, storm watching, a working harbor, and a cool-ocean climate that behaves like a headland rather than an inland latitude.",
+  "residentFit": "It rewards heat-averse remote workers and storm-coast romantics who accept wind, thin Curry County services, and Eugene/Medford 2.5–3 h away on US-101.",
+  "texture": "An excellent heat refuge with brutal parcel uniformity — the main things to weigh are wind exposure, bluff and tsunami siting, landslide risk, and limited daily services."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA NCEI Port Orford monthly 1991-2020 normals service",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataTypes=MLY-TMAX-NORMAL%2CMLY-TMIN-NORMAL%2CMLY-TAVG-NORMAL%2CMLY-PRCP-NORMAL%2CMLY-SNOW-NORMAL&dataset=normals-monthly-1991-2020&format=pdf&stations=USC00356784"
+   },
+   {
+    "label": "NOAA NCEI U.S. Climate Normals overview",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+   },
+   {
+    "label": "USGS National Map coastal terrain and hydrography",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/programs/national-geospatial-program/national-map"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is anchored by NOAA Port Orford/Cape Blanco normals and official coastal terrain context; bluff exposure, wind shelter, and tsunami/landslide siting need parcel checks.",
+  "climateChange": {
+   "outlook2050": "Ocean moderation persists, but winter storms, erosion, and marine heatwaves become more consequential.",
+   "outlook2100": "Sea-level and bluff exposure dominate siting decisions while summer heat remains buffered.",
+   "keyShifts": [
+    {
+     "variable": "Coastal erosion",
+     "direction": "up"
+    },
+    {
+     "variable": "Marine heatwaves",
+     "direction": "up"
+    },
+    {
+     "variable": "Summer heat",
+     "direction": "mixed"
+    }
+   ],
+   "resilienceNote": "Excellent heat refuge, poor parcel uniformity: bluff, tsunami, wind, and landslide siting are decisive."
+  },
+  "deepSections": [
+   {
+    "id": "port-orford-upwelling-headland",
+    "title": "Cold upwelling and a town on the edge of the current",
+    "paragraphs": [
+     "Cape Blanco is the westernmost point of Oregon, and Port Orford lies just south of it. In summer, strong northerly winds blow along this coast and draw cold water to the surface. The sea air holds afternoons to about 20°C while the inland valleys of southern Oregon are above 30°C.",
+     "Wind is the constant here: Cape Blanco is one of the windiest places on the Oregon coast, with northerlies in summer and southerly gales in winter. Salt spray, fog and about 1800 mm of rain a year, nearly all of it from October to May, come with the cool air."
+    ]
+   },
+   {
+    "id": "port-orford-parcel-reality",
+    "title": "Shelter from the wind decides the lot",
+    "paragraphs": [
+     "Two houses a few hundred meters apart can feel very different here. One on the open bluff takes the wind and the salt directly. One behind a stand of shore pine or spruce, or on ground that faces south, has a usable garden and a quieter winter.",
+     "Look for shelter belts, south-facing ground and good drainage, and check the road in storm season. Highway 101 is the only route north and south, and slides close it from time to time. The nearest hospitals are in Gold Beach and Bandon, each about 45 km away."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Cape Blanco is Oregon’s westernmost headland, so Port Orford lives inside cold upwelling air rather than a generic Oregon-coast marine layer. Summer fog and wind are not decorations; they are the temperature control. Nearby Coast Range slopes squeeze winter rain until totals look rainforest-wet while the thermometer barely moves. The harbor has no bar to cross, which is a navigation fact with a climate cousin: the same exposure that makes launching easy also throws full-ocean storms at the heads. Shelter is a hedge and a hollow, not a latitude.",
+  "immersive": "Wind arrives here as a physical occupation. On the cape, Sitka spruce lean inland and coastal prairie stays cropped as if grazed by air. A bright afternoon can vanish behind a marine curtain in minutes, dropping the temperature enough that 20°C feels like a heat event worth remarking. Winter is less about snow than about fetch: long-period swell, salt on windows, and nights when the harbor crane is the only upright thing that looks intentional. Gardens survive in the lee of hedges. The town is small enough that the dock still sets the day’s rhythm, and the headland still sets the wind.",
+  "seasons": {
+   "summer": "Cool, bright and wind-blasted — afternoons near 20°C, nights around 12°C, and a strong north wind that blows down the coast on most afternoons, stirring up cold water from the depths offshore. Fog banks hover offshore and roll in at night. Rain almost vanishes, the headland grasses turn gold, and when the wind drops, the bay is calm and clear."
+  },
+  "history": [
+   "On 9 June 1851, a steamer dropped nine men on the beach at Port Orford, where its captain, William Tichenor, planned to found a town. The Qua-to-mah people, whose village stood nearby, did not want them there. When the men's small cannon fired into a crowd of warriors, killing several, a siege began. The nine settlers held out for about two weeks on a rocky sea stack at the water's edge, now called Battle Rock, until they slipped away one night and walked north through the forests to safety. Tichenor came back with a larger party a few weeks later, and the town was founded. Battle Rock still stands on the beach beside the highway.",
+   "The Tututni people had lived along this stretch of coast for thousands of years, in cedar-plank houses near the river mouths, fishing for salmon and gathering shellfish. In 1543 a Spanish expedition sighted the white cliffs of Cape Blanco, the westernmost point in Oregon. The Rogue River Wars of the 1850s ended with the Tututni forced onto reservations to the north. Gold was found on the beaches, and in 1868 a forest fire destroyed most of the young town. Port Orford rebuilt as a lumber and sheep-ranching settlement, shipping a fragrant, rot-resistant wood that came to be called Port Orford cedar.",
+   "Port Orford's harbour faces the open ocean with no protecting river bar or breakwater on its exposed side, so the fishing boats cannot be left in the water overnight. Instead, giant cranes lift them out of the sea and set them down on trailers on the dock each evening — one of the very few working docks of its kind in the world. In 1870 a lighthouse was built on Cape Blanco; it still stands, the oldest lighthouse standing on the Oregon coast. The town remains a working harbour of about a thousand people, surrounded by wild headlands, rivers and forest."
+  ],
+  "deepTitle": "Battle Rock",
+  "deep": [
+   "In 1856 a geologist named John Evans reported that he had found a large meteorite on a mountain near Port Orford, and sent a small sample to the Smithsonian Institution. When the sample was analysed, it proved to be a rare type of meteorite, and Evans claimed the main mass weighed some ten tonnes. He died before he could go back for it, and generations of searchers have hunted for it without success. Some researchers now suspect the whole thing was a hoax.",
+   "Port Orford cedar, a tall, aromatic tree that grows only in a small area of southwest Oregon and northwest California, was prized for ship-building, boxes and later for arrows and battery separators. In the twentieth century it became especially valuable in Japan, where its wood is used in temples and shrines. Since the 1950s a root disease spread by mud on vehicles has killed many of the trees, and foresters work to protect the remaining stands.",
+   "The Cape Blanco lighthouse keepers lived a lonely life on one of the windiest points on the West Coast. Mabel Bretherton, the first woman to serve as a keeper on the Oregon coast, served there in 1903. Nearby stands the Hughes House, a Victorian farmhouse built in 1898 for an Irish ranching family, and both are now open to visitors as part of Cape Blanco State Park.",
+   "The cold waters off Port Orford, fed by upwelling from the deep ocean, are among the richest on the Pacific coast. The Redfish Rocks Marine Reserve, created in 2012, protects a cluster of offshore rocks and their kelp forests, where rockfish, lingcod and sea lions thrive. Local fishermen helped design the reserve, an unusual partnership between the fishing community and conservationists."
+  ]
+ },
+ "hero": {
+  "file": "Cape Blanco Lighthouse (6) (10846022174).jpg",
+  "alt": "Cape Blanco headland and lighthouse on the southern Oregon coast"
+ }
+}

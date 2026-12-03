@@ -77,7 +77,7 @@ export function fourthHeroStat(place: Place): HeroFourthStat {
       kind: "sunshine",
       label: "Sunshine",
       value: `${sunshinePct}%`,
-      hint: "Share of daylight hours with sun, over the year. It is not a count of cloudless days.",
+      hint: "Share of daylight hours with sun, over the year. An editor’s figure: no sunshine recorder is cited for this place. It is not a count of cloudless days.",
     };
   }
 

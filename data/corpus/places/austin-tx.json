@@ -1,0 +1,297 @@
+{
+ "id": "austin-tx",
+ "group": "usa-6",
+ "place": {
+  "id": "austin-tx",
+  "tier": "C",
+  "country": "USA",
+  "region": "Texas",
+  "municipality": "Austin",
+  "name": "Austin (Edwards Plateau Edge)",
+  "lat": 30.2672,
+  "lon": -97.7431,
+  "elevationM": 149,
+  "reliefContext": "Colorado River corridor at the Balcones Escarpment — hill country to the west, coastal plain humidity to the east.",
+  "biome": "Juniper–oak savanna margin",
+  "koppen": "Cfa",
+  "archetypes": [
+   "river-valley-moderation",
+   "monsoon-edge",
+   "urban-heat-contrast"
+  ],
+  "drivers": [
+   "river-moderation",
+   "monsoon-lift",
+   "continentality"
+  ],
+  "summaryShort": "Central Texas heat island wrapped around a river corridor — humid subtropical with violent convective peaks and increasingly long warm seasons.",
+  "summaryImmersive": "Austin lies on the Balcones Escarpment, where the limestone Hill Country meets the coastal plain and humid Gulf air meets dry air from the west. Summer is long and hot: afternoons average about 36°C from June to August and nights stay near 23°C. Winter is brief and mild, with afternoons near 18°C, broken every few weeks by a sharp cold front. About 880 mm of rain falls in a year, with peaks in May and October, and it often comes in bursts. Creeks along the escarpment can flood within hours, and multi-year droughts draw down the Highland Lakes. The spring-fed pool at Barton Springs stays cool all summer.",
+  "whyDistinct": "Escarpment proximity + river + fast-growing UHI — meteorologically busy summers and warming nights.",
+  "climate": {
+   "tempHighC": [
+    16,
+    18,
+    22,
+    26,
+    30,
+    34,
+    36,
+    36,
+    33,
+    28,
+    22,
+    17
+   ],
+   "tempLowC": [
+    5,
+    7,
+    11,
+    15,
+    20,
+    23,
+    24,
+    24,
+    21,
+    16,
+    11,
+    6
+   ],
+   "precipMm": [
+    60,
+    55,
+    80,
+    75,
+    120,
+    90,
+    50,
+    65,
+    90,
+    100,
+    70,
+    70
+   ],
+   "annualPrecipMm": 925,
+   "frostFreeDays": 280,
+   "hardinessZone": "9a",
+   "humidity": [
+    72,
+    70,
+    68,
+    65,
+    68,
+    70,
+    72,
+    74,
+    74,
+    72,
+    72,
+    74
+   ],
+   "sunshinePct": [
+    50,
+    55,
+    60,
+    65,
+    65,
+    70,
+    75,
+    75,
+    70,
+    65,
+    60,
+    55
+   ]
+  },
+  "soil": {
+   "texture": "Clay over limestone",
+   "drainage": "moderate",
+   "phRange": [
+    7,
+    8.4
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 74,
+   "hardinessZone": "9a",
+   "growsWell": [
+    "Live oak",
+    "Pecan",
+    "Vegetables (spring/fall)"
+   ],
+   "tricky": [
+    "Cool-climate fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "high",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 18,
+   "microclimateUniqueness": 52,
+   "comfort": 58,
+   "resilience": 48,
+   "growability": 74,
+   "tradeoff": 50
+  },
+  "relocationFit": [
+   "tech workers",
+   "students"
+  ],
+  "travelFit": [
+   "live music",
+   "swimming holes"
+  ],
+  "whoWouldLove": "Those who embrace hot summers and mild winters.",
+  "whoMightNot": "Cool-summer seekers.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 80,
+   "accessFriction": 18,
+   "note": "Growth in technology jobs and the university has kept housing expensive. Hospitals, everyday services and Austin-Bergstrom International Airport cover most needs. Hot summer nights in the built-up centre and flooding along Shoal, Walnut and Onion creeks are the practical climate risks.",
+   "sources": [
+    {
+     "label": "U.S. Census QuickFacts — Austin city",
+     "url": "https://www.census.gov/quickfacts/fact/table/austincitytexas/PST045224"
+    },
+    {
+     "label": "City of Austin — housing and planning",
+     "url": "https://www.austintexas.gov/department/housing-and-planning"
+    },
+    {
+     "label": "Central Texas hospitals — Ascension Seton",
+     "url": "https://healthcare.ascension.org/Locations/Texas/AUSTN/AUSTN/seton-medical-center-austin"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Austin feels like the hinge between the Hill Country and the Gulf's humid plains. On the Balcones Escarpment, where limestone hills meet the coastal prairie, Gulf moisture and dry western air collide: August afternoons push toward 37°C, May and October bring the heaviest storms of a year that totals about 880 mm, and creeks can flash-flood within hours; winters are brief, with January nights near 4°C, and spring-fed Barton Springs stays cool all summer.",
+  "seasons": {
+   "winter": "Short and mostly gentle, with afternoons near 18°C and nights near 5°C. Every few weeks a blue norther drops the temperature sharply within an hour or two, and the rare ice storm shuts the city down.",
+   "spring": "Bluebonnets line the Hill Country roads in March and April. By May afternoons average 31°C and the year's heaviest storms arrive, sometimes with hail and fast-rising creeks.",
+   "summer": "Long and hot. Afternoons average about 36°C from June through August, nights stay near 23°C, and the spring-fed pools along Barton Creek become the practical way to cool off.",
+   "autumn": "Heat lingers through September until the first true cold front arrives, usually in October. Afternoons settle near 28°C for the season, and October brings a second peak of heavy rain."
+  },
+  "travelerFit": "People visit for live music, barbecue and swimming holes in the limestone creeks. March, April, October and November are the comfortable months; August is for the committed.",
+  "residentFit": "It suits tech workers, students and anyone who values a big-city job market with the Hill Country at the edge of town, and who can treat four months of serious heat as routine.",
+  "texture": "Two opposite water problems define the risk: flash floods along the Balcones Escarpment, where storms can stall, and multi-year droughts that draw down the Highland Lakes. Summer heat is the daily cost."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Camp Mabry",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Hotter nights; heavier extreme rain.",
+   "outlook2100": "Water stress in drought cycles.",
+   "keyShifts": [
+    {
+     "variable": "Urban heat",
+     "direction": "up"
+    }
+   ],
+   "resilienceNote": "Flash flood design is central to resilience."
+  },
+  "deepSections": [
+   {
+    "id": "austin-river-corridor-and-balcones-escarpment",
+    "title": "The Balcones Escarpment and the city's heat",
+    "paragraphs": [
+     "Austin sits on the Balcones Escarpment, the line where the limestone Hill Country drops to the coastal prairie. Humid air from the Gulf is lifted along that line, and that lift is one reason storms here can stall and drop extreme rain. The city itself holds heat. Pavement and buildings keep summer nights warmer in the centre than in the hills to the west.",
+     "The two sides of town differ. West of the escarpment the ground is thin soil over limestone, with oak and juniper, cooler nights and a higher wildfire risk. East of Interstate 35 it is deep black clay prairie, flatter and more humid. The Colorado River and its lakes run between them, and the creeks that feed the river are where flash floods happen."
+    ]
+   },
+   {
+    "id": "austin-growth-water-and-heat",
+    "title": "Water supply, flood and heat",
+    "paragraphs": [
+     "Austin's water comes from the Highland Lakes on the Colorado River, managed by the Lower Colorado River Authority. In the drought of 2011, the driest year on record in Texas, the lakes fell far below normal and stayed low for years. How much more growth the lakes and the Edwards Aquifer can support is the region's long-term question.",
+     "The hazards come in more than one form. Floods on Onion Creek in 2013 and 2015 destroyed hundreds of homes, the freeze of February 2021 cut power and water for days, and the summer of 2023 brought weeks of afternoons above 38°C. When looking at a property, check its floodplain status, the wildfire risk on the western edge, and what it costs to cool."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Austin sits on the Balcones Escarpment, where Edwards Plateau limestone and Hill Country relief meet Gulf moisture moving inland. The Colorado River corridor adds local humidity and flood routes; urban growth has raised nocturnal temperatures so that nights no longer reset as they did in a smaller town. Drylines and Gulf fetches collide here, which is why summers are both hot and stormy rather than merely one or the other. It is not coastal Texas and not dry west Texas. It is the hinge, with a strengthening heat island on top.",
+  "immersive": "Summer in Austin is a long argument between plateau dryness and Gulf steam. Afternoons commonly near 36 °C, nights that stay sticky, and a sky that builds towers over the hills when a dryline or front arrives. Barton Springs stays in the low 20s °C because it is aquifer water, not lake surface, which is why a swim can feel like a climate change in one body. Winter is brief and bright, then a rare Arctic plunge ices live oaks and pipes. Creeks rise fast on limestone. You smell cedar after rain and exhaust on I-35. The city feels youthful and overheated at once: music on a patio, heat stored in pavement, and a river that still organizes who floods.",
+  "feel": "Austin feels like a Texas city that marches to its own beat. It sits where the green, rocky Hill Country meets the flat coastal plains, with springs, lakes and limestone cliffs on its western edge and a river running through its heart. The climate is hot and humid for much of the year, with long, sultry summers and short, mild winters, broken by violent spring storms and sudden flash floods. Live music, tacos and the evening flight of a million bats are part of the rhythm.",
+  "seasons": {
+   "winter": "Short, mild and changeable — afternoons near 18°C, nights around 5°C, and blue northers that can drop the temperature sharply for a day or two. Freezes come a few times a winter, and rare ice storms or snow can paralyse the city, as in February 2021. Many days are sunny and pleasant enough for patios.",
+   "spring": "Beautiful and stormy — afternoons warming from about 23°C in March to 31°C by late May, bluebonnets and other wildflowers carpeting the roadsides in March and April, and powerful thunderstorms that can bring hail and flash floods. The South by Southwest festival fills the city in March.",
+   "summer": "Long, hot and humid — afternoons near 36°C and often above 38°C, nights barely falling below 23°C, and heat that lasts from June into September. Barton Springs pool, fed by cool spring water, and the lakes are the escapes, and at dusk crowds gather on the Congress Avenue Bridge to watch the bats emerge.",
+   "autumn": "Warm and slowly cooling — September is still hot, but by November afternoons ease to about 23°C, and the city enjoys some of its most pleasant weather. Autumn is also the season of heavy rains from Gulf storms, which can bring dangerous floods."
+  },
+  "travelerFit": "Visitors come for live music on Sixth Street and South Congress, the South by Southwest festival, barbecue and tacos, swimming at Barton Springs, and the bats emerging from the Congress Avenue Bridge on summer evenings.",
+  "contrasts": [
+   {
+    "label": "Fredericksburg & the Hill Country (≈110 km W, ≈350 m higher)",
+    "note": "Up on the Edwards Plateau, the air is drier, nights are cooler, and winter frosts are more frequent."
+   },
+   {
+    "label": "Houston (≈240 km E)",
+    "note": "On the coastal plain, the air is more humid and the summer nights stickier, with more rain and a greater hurricane risk."
+   }
+  ],
+  "history": [
+   "On 30 December 1842, a group of men sent by President Sam Houston of the Republic of Texas quietly began loading the government's archives onto wagons in Austin. Houston, who had always hated the frontier capital, wanted to move the government to his own namesake city. The people of Austin were determined to stop him, because they knew that whoever held the archives held the capital. A boarding-house keeper named Angelina Eberly saw what was happening and fired a cannon at the men, blowing a hole in the General Land Office building. The townspeople chased the wagons and recovered the archives. The Archive War, as it was called, kept Austin the capital, and a statue of Eberly firing her cannon now stands downtown.",
+   "Long before Texas became a republic, the Tonkawa, Lipan Apache and Comanche hunted along the Colorado River and drank from the springs at the foot of the Balcones Escarpment. In 1839 the Republic of Texas chose a tiny settlement called Waterloo as the site of its new capital and renamed it Austin, after Stephen F. Austin, the father of Texas. The city was laid out on a grid between two creeks. In 1888 a new capitol building was completed, built of pink granite and paid for by trading three million acres of land in the Panhandle to the builders; it is taller than the US Capitol in Washington.",
+   "The University of Texas opened in 1883, and Austin grew as a government and university town. In the 1970s it became a magnet for musicians, as Willie Nelson and other country rebels played at the Armadillo World Headquarters and the television show Austin City Limits began broadcasting in 1974. In 1984 a university student named Michael Dell started a computer company in his dorm room, and Austin became a tech hub. Its population has exploded since the 1990s, bringing traffic, high housing costs and fears that the city is losing the weirdness that made it famous."
+  ],
+  "deepTitle": "Capital of weird",
+  "deep": [
+   "Every evening from spring to autumn, about 1.5 million Mexican free-tailed bats emerge from crevices under the Congress Avenue Bridge, forming a dark ribbon across the sky as they head out to feed on insects. The bats moved in after the bridge was rebuilt in 1980, and at first residents feared them, but they have become one of Austin's most popular attractions; it is the largest urban bat colony in North America.",
+   "Barton Springs, a natural spring-fed pool in Zilker Park, stays at about 20°C all year. It was sacred to Native peoples and became a municipal swimming pool in 1918. Its waters are home to the Barton Springs salamander, an endangered species found nowhere else, and battles over development that might pollute the springs have shaped Austin's politics for decades.",
+   "The Texas Capitol was built by convicts and stonemasons, including Scottish granite cutters brought over to work the stone. The builders were paid with land in the Texas Panhandle, which became the XIT Ranch, once the largest cattle ranch in the world under a single fence. The capitol's dome rises higher than the US Capitol's, a fact Texans like to point out.",
+   "South by Southwest, which began in 1987 as a small music conference, has grown into one of the world's largest festivals of music, film and technology. Austin City Limits, the longest-running music programme in American television history, has featured performers from Willie Nelson to Radiohead. The city's unofficial slogan, Keep Austin Weird, was coined in 2000 to support local businesses."
+  ]
+ },
+ "hero": {
+  "file": "Downtown Austin Skyline - Lady Bird Lake (54987239041).jpg",
+  "alt": "Austin skyline across Lady Bird Lake"
+ }
+}

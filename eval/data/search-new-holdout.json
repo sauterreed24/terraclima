@@ -1,0 +1,65 @@
+{
+ "queries": [
+  {
+   "q": "brown county in",
+   "expect": [
+    "brown-county-in"
+   ]
+  },
+  {
+   "q": "south bend indiana",
+   "expect": [
+    "south-bend-in"
+   ]
+  },
+  {
+   "q": "madison ohio river",
+   "expect": [
+    "madison-in"
+   ]
+  },
+  {
+   "q": "mammoth cave ky",
+   "expect": [
+    "mammoth-cave-ky"
+   ]
+  },
+  {
+   "q": "slade ky",
+   "expect": [
+    "red-river-gorge-ky"
+   ]
+  },
+  {
+   "q": "red river gorge kentucky",
+   "expect": [
+    "red-river-gorge-ky"
+   ]
+  },
+  {
+   "q": "middlesboro ky",
+   "expect": [
+    "cumberland-gap-ky"
+   ]
+  },
+  {
+   "q": "cumberland gap kentucky",
+   "expect": [
+    "cumberland-gap-ky"
+   ]
+  },
+  {
+   "q": "sou ben",
+   "expect": [
+    "south-bend-in"
+   ]
+  },
+  {
+   "q": "mam cav",
+   "expect": [
+    "mammoth-cave-ky"
+   ]
+  }
+ ],
+ "note": "Search set 3, HELD-OUT half: never tune against these."
+}

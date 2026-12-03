@@ -1,0 +1,1505 @@
+{
+ "id": "leavenworth-wa",
+ "group": "usa-4",
+ "place": {
+  "id": "leavenworth-wa",
+  "tier": "A",
+  "country": "USA",
+  "region": "Washington",
+  "municipality": "Leavenworth",
+  "name": "Leavenworth (Cascade East Slope)",
+  "lat": 47.5962,
+  "lon": -120.6615,
+  "elevationM": 350,
+  "reliefContext": "Wenatchee River valley at the eastern foothills of the Cascades; strong rain shadow from Pacific storms.",
+  "biome": "Dry Douglas-fir forest and orchard valleys",
+  "koppen": "Dsa",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "orchard-valley",
+   "chinook-corridor"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "chinook-foehn",
+   "river-moderation"
+  ],
+  "summaryShort": "A Bavarian-styled town with a real east-slope climate: hot, dry summers near 29°C, deep winter snow, and irrigated pear and apple orchards along the Wenatchee River.",
+  "summaryImmersive": "Leavenworth sits at about 350 m in the Wenatchee River valley on the east slope of the Cascades. It is dry in summer and snowy in winter. Pacific storms that cross the crest leave most of the year's 650 mm of precipitation between November and February, much of it as snow, while July and August are nearly rainless. Summer afternoons average about 29°C and often pass 30°C, with cool nights. Winter afternoons average about 3°C and nights about −4°C. Pear and apple orchards are grown down the valley, irrigated from the river. Wildfire and smoke are the serious risks in late summer, and parts of the upper valley have been evacuated or put on alert more than once.",
+  "whyDistinct": "Leavenworth sits where the Wenatchee River leaves the Cascades, close enough to the crest to share its winter storms and far enough east to lose its summer cloud. Pacific systems drop most of their moisture climbing the west slope, but enough spills over from November to February to bring about 425 mm, much of it as snow. In summer the North Pacific high and the rain shadow together shut the rain off almost completely. Wenatchee, at the valley mouth, gets about 40% as much precipitation.",
+  "climate": {
+   "tempHighC": [
+    1,
+    4,
+    10,
+    16,
+    22,
+    26,
+    31,
+    30,
+    25,
+    16,
+    7,
+    1
+   ],
+   "tempLowC": [
+    -6,
+    -4,
+    0,
+    3,
+    7,
+    10,
+    12,
+    11,
+    6,
+    1,
+    -2,
+    -5
+   ],
+   "precipMm": [
+    55,
+    45,
+    35,
+    25,
+    30,
+    20,
+    10,
+    12,
+    18,
+    35,
+    55,
+    65
+   ],
+   "annualPrecipMm": 406,
+   "frostFreeDays": 155,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Alluvial sandy loam",
+   "drainage": "good",
+   "phRange": [
+    6.4,
+    7.4
+   ],
+   "waterHolding": "moderate",
+   "notes": "NRCS describes the Leavenworth series as very deep, moderately well drained soil formed in alluvium derived from granite, on bottomlands beside streams; Peshastin soils formed in glacial till and outwash. The town itself stands on a glacial terminal moraine. The pH and water-holding values shown are editorial estimates."
+  },
+  "growability": {
+   "score": 78,
+   "growsWell": [
+    "Apples",
+    "Pears"
+   ],
+   "tricky": [
+    "Acid peat lovers"
+   ],
+   "orchard": "Apples and pears, with Bartlett and d'Anjou well represented, are grown around Peshastin and Cashmere on water from irrigation ditches. Frosts stay frequent into the start of April, and one July hailstorm cost growers between Cashmere and Peshastin an estimated 1.1 million boxes of pears.",
+   "homeGarden": "The grid shows about 176 frost-free days, but the station's average last freeze is 16 May. Summers are nearly rainless, so gardens depend on irrigation from June to September."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Dry forest surrounds the town. The 1994 Rat Creek Fire burned about 9900 ha and put Leavenworth on evacuation alert for days; the 2014 Chiwaukum Creek Fire burned about 5600 ha, closed US 2 and forced the evacuation of nearly 900 homes around Plain."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The Wenatchee River crested at about 5.2 m in December 2025, flooding parts of town and cutting power. The same storm washed out US 2 in Tumwater Canyon, which did not fully reopen until 10 February 2026."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Summers bring only about 33 mm of rain and dry spells averaging about 57 days. Town water, orchards and the fish hatchery all draw on Icicle Creek, whose allocation was disputed for a decade before a 2023 agreement."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The grid shows about 11 days a year above 35°C, and the station record is 43°C, set in July 1941. Nights still cool to about 12°C, which makes heat easier to live with."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving",
+    "note": "About 128 frost days a year on the grid; the station record low is −38°C (December 1968). About 1.2 m of snow fell in 48 hours in January 2022, overwhelming snow storage."
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "The Chelan-Douglas Health District reported unhealthy air in Leavenworth during wildfire smoke in August 2021 and again in 2022. The town is surrounded by mountains 1,500 to 2,400 m high."
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Steep canyon walls above US 2 shed rock and debris. WSDOT began a slope-stabilisation project between Stevens Pass and Leavenworth in July 2025, and after the December 2025 storm an early report counted 16 washed-out sections of the highway in Tumwater Canyon."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 48,
+   "microclimateUniqueness": 70,
+   "comfort": 68,
+   "growability": 78,
+   "resilience": 50,
+   "tradeoff": 44
+  },
+  "relocationFit": [
+   "ski families",
+   "orchardists"
+  ],
+  "travelFit": [
+   "Oktoberfest",
+   "Enchantment peaks"
+  ],
+  "whoWouldLove": "Skiers, climbers, paddlers and hikers who want four sharply different seasons, real snow at low elevation, dry sunny summers, and a small town with festivals on its main street.",
+  "whoMightNot": "People sensitive to wildfire smoke, anyone who dislikes festival crowds and highway congestion, and those who need lower-cost housing or a mild winter without months of snow.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Leavenworth",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Leavenworth",
+    "role": "hub",
+    "population": "2,263 (2020 census)",
+    "note": "The Bavarian-themed town at the confluence of Icicle Creek and the Wenatchee River, with a 12-bed hospital, a daily Amtrak stop and about 3.4 million visitors in 2024."
+   },
+   {
+    "name": "Peshastin",
+    "role": "village",
+    "note": "An unincorporated orchard community just downstream, at about 315 m, that grew up around the Peshastin irrigation ditch begun in 1889."
+   },
+   {
+    "name": "Cashmere",
+    "role": "town",
+    "population": "3,248 (2020 census)",
+    "note": "Further down the valley at about 270 m; a pear and apple town, home of the Aplets & Cotlets confectionery."
+   },
+   {
+    "name": "Plain",
+    "role": "hamlet",
+    "note": "A small unincorporated community up the Chumstick Highway at about 570 m, higher than Leavenworth, with a 25 km network of cross-country ski trails."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "The Enchantments",
+    "kind": "trail",
+    "season": "permit season 15 May–31 October; larches turn gold in fall",
+    "note": "A basin of granite peaks and alpine lakes about 24 km southwest of town. Overnight stays need a permit from 15 May to 31 October, most are allocated by a lottery held from 15 February to 1 March, and the Forest Service says fewer than 10% of applicants succeed."
+   },
+   {
+    "label": "Leavenworth National Fish Hatchery and Icicle Creek Nature Trail",
+    "kind": "wildlife",
+    "season": "year-round, daylight hours",
+    "note": "A 1940 federal hatchery on Icicle Creek that releases about 1.2 million spring Chinook a year. The grounds are open daily, with a 1.6 km accessible nature trail and groomed ski trails in winter."
+   },
+   {
+    "label": "Wenatchee River rafting and kayaking",
+    "kind": "water",
+    "season": "spring and summer",
+    "note": "The river runs 85 km from Lake Wenatchee to the Columbia and draws kayakers and rafters."
+   },
+   {
+    "label": "Leavenworth Ski Hill",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A small club-run area at the edge of town with two downhill slopes, 26 km of cross-country trails, a ski jump and a tubing hill. Its 1936 lodge is part of a historic district listed in 2013."
+   },
+   {
+    "label": "Stevens Pass Ski Area",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "The crest-line ski area on US 2, with a base at 1238 m and a summit at 1782 m, operating since 1937. Check the pass report first: storm damage closed the highway for weeks in the winter of 2025–26."
+   },
+   {
+    "label": "Front Street and the festival calendar",
+    "kind": "culture",
+    "season": "year-round; Christmas lighting in December, Maifest in May, Oktoberfest in autumn",
+    "note": "The Bavarian-style centre is regulated by a design review board. December weekends bring the heaviest crowds and traffic."
+   },
+   {
+    "label": "Leavenworth Nutcracker Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Opened in 1995, with more than 7000 nutcrackers from the sixteenth century to the present."
+   },
+   {
+    "label": "Peshastin Pinnacles State Park",
+    "kind": "nature",
+    "season": "spring and autumn",
+    "note": "A 14 ha park of sandstone slabs and spires about 5 km northwest of Cashmere, used for rock climbing, with views over the orchards."
+   },
+   {
+    "label": "Lake Wenatchee State Park",
+    "kind": "water",
+    "season": "summer",
+    "note": "At the east end of the glacier- and snowmelt-fed lake, about 1000 ha in area, that is the source of the Wenatchee River."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "wenatchee-wa",
+    "label": "Wenatchee (valley mouth, about 140 m lower)",
+    "note": "On the Columbia, Wenatchee gets about 260 mm of precipitation a year against Leavenworth's 650 mm. Summer afternoons average about 31°C, and the grid shows snow on the ground for about a month a year instead of about two."
+   },
+   {
+    "label": "Stevens Pass (Cascade crest, about 890 m higher)",
+    "note": "The pass at 1238 m has a subarctic climate with short, mild summers and extremely heavy winter snowfall, the snowy counterpart to Leavenworth's dry-summer valley."
+   },
+   {
+    "placeId": "winthrop-wa",
+    "label": "Winthrop (Methow Valley, to the north)",
+    "note": "Another east-slope valley town, but colder and drier: winter nights average about −8°C against Leavenworth's −4°C, and annual precipitation is about 480 mm."
+   },
+   {
+    "placeId": "ellensburg-wa",
+    "label": "Ellensburg (Kittitas Valley, to the south)",
+    "note": "This valley to the south sits deeper in the rain shadow, with about 270 mm of precipitation a year."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Leavenworth feels like the sunny side of the Cascades: the Wenatchee River leaves the mountains here, the rain shadow takes hold, and hot, dry summer days give way to deep winter snow. Golden larches in the high country in fall and a Bavarian-styled main street complete the picture.",
+  "seasons": {
+   "winter": "Snow country. About 320 mm of precipitation falls from December to February, much of it as snow, with afternoons near 3°C and nights near −4°C.",
+   "spring": "Orchards blossom down the valley as the days warm; afternoons average 16°C and nights about 2°C. Frosts stay frequent into the start of April.",
+   "summer": "Hot, dry and bright: afternoons near 29°C, only about 33 mm of rain all season, and nights that cool to about 12°C.",
+   "autumn": "Larches turn gold in the Enchantments in fall. In the valley, afternoons average 16°C, and the rain and snow return in November."
+  },
+  "travelerFit": "Visitors come for the Bavarian-styled village and its festivals, river rafting and rock climbing, and the Enchantments, where overnight permits are rationed by lottery.",
+  "residentFit": "Tourism and orchards support the valley. It fits skiers and climbers who can handle busy festival weekends and a single highway over Stevens Pass.",
+  "texture": "Wildfire is the serious risk in the dry forest that surrounds the town, and smoke has pushed air quality to unhealthy levels in August and September."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Leavenworth area",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   },
+   {
+    "label": "Wikipedia — Leavenworth, Washington (history, station climate record, utilities)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Leavenworth,_Washington"
+   },
+   {
+    "label": "US Fish & Wildlife Service — Leavenworth National Fish Hatchery",
+    "kind": "other",
+    "url": "https://www.fws.gov/fish-hatchery/leavenworth"
+   },
+   {
+    "label": "USDA Forest Service — Enchantments overnight permits",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/enchantments-overnight-permits"
+   },
+   {
+    "label": "Wikipedia — 2014 Washington wildfires (Chiwaukum Creek fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2014_Washington_wildfires"
+   },
+   {
+    "label": "Wikipedia — 2025 Pacific Northwest floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Pacific_Northwest_floods"
+   },
+   {
+    "label": "Wikipedia — Icicle Creek",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Icicle_Creek"
+   },
+   {
+    "label": "Wikipedia — Wenatchee River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wenatchee_River"
+   },
+   {
+    "label": "Daymet V4 R1 — daily 1 km grid, 1996–2025 means (atlas data sheet)",
+    "kind": "daymet"
+   },
+   {
+    "label": "Wikipedia — Peshastin, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Peshastin,_Washington"
+   },
+   {
+    "label": "Wikipedia — Cashmere, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cashmere,_Washington"
+   },
+   {
+    "label": "Wikipedia — Plain, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Plain,_Washington"
+   },
+   {
+    "label": "Wikipedia — The Enchantments",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Enchantments"
+   },
+   {
+    "label": "Wikipedia — Leavenworth National Fish Hatchery",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Leavenworth_National_Fish_Hatchery"
+   },
+   {
+    "label": "Wikipedia — Leavenworth Ski Hill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Leavenworth_Ski_Hill"
+   },
+   {
+    "label": "Wikipedia — Stevens Pass Ski Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stevens_Pass_Ski_Area"
+   },
+   {
+    "label": "Wikipedia — Stevens Pass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stevens_Pass"
+   },
+   {
+    "label": "Wikipedia — Peshastin Pinnacles State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Peshastin_Pinnacles_State_Park"
+   },
+   {
+    "label": "Wikipedia — Lake Wenatchee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Wenatchee"
+   },
+   {
+    "label": "Wikipedia — Cascade Tunnel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cascade_Tunnel"
+   },
+   {
+    "label": "Wikipedia — Wellington, Washington (1910 avalanche)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1910_Wellington_avalanche"
+   },
+   {
+    "label": "Wikipedia — Wenatchee, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wenatchee,_Washington"
+   },
+   {
+    "label": "USDA NRCS — Leavenworth official soil series description",
+    "kind": "other",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEAVENWORTH.html"
+   },
+   {
+    "label": "USDA NRCS — Peshastin official soil series description",
+    "kind": "other",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//P/PESHASTIN.html"
+   },
+   {
+    "label": "WSDOT — US 2 Tumwater Canyon reopened to two-way traffic",
+    "kind": "other",
+    "url": "https://wsdot.wa.gov/about/news/2026/us-2-tumwater-canyon-reopened-two-way-traffic"
+   },
+   {
+    "label": "WSDOT — US 2 slope stabilization project begins mid-July 2025",
+    "kind": "other",
+    "url": "https://wsdot.wa.gov/about/news/2025/us-2-slope-stabilization-project-between-stevens-pass-and-leavenworth-begins-mid-july"
+   },
+   {
+    "label": "MyNorthwest — US 2 washouts, January 2026",
+    "kind": "other",
+    "url": "https://mynorthwest.com/chokepoints/us-2-reopen-new-years-day/4180632"
+   },
+   {
+    "label": "Chelan-Douglas Health District — wildfire smoke and unhealthy air quality, August 2021",
+    "kind": "other",
+    "url": "https://www.cdhd.wa.gov/2021-08-19-newsroom-wildfire-smoke-unhealthy-air-quality"
+   },
+   {
+    "label": "Chelan-Douglas Health District — unhealthy air quality and Labor Day weekend, 2022",
+    "kind": "other",
+    "url": "https://www.cdhd.wa.gov/press-releases/2022-26-unhealthy-air-quality-labor-day-weekend"
+   },
+   {
+    "label": "The Herald (Everett) — Pear growers reeling from hail",
+    "kind": "other",
+    "url": "https://www.heraldnet.com/news/pear-growers-reeling-from-hail/"
+   },
+   {
+    "label": "Leavenworth Chamber — Village of Lights guide",
+    "kind": "other",
+    "url": "https://leavenworth.org/guides/leavenworth-village-lights/"
+   },
+   {
+    "label": "Leavenworth Winter Sports Club — history",
+    "kind": "other",
+    "url": "https://skileavenworth.com/about"
+   },
+   {
+    "label": "City of Leavenworth — Housing Needs Assessment 2017",
+    "kind": "other",
+    "url": "https://www.ezview.wa.gov/Portals/_1976/Documents/HousingAssessments/Leavenworth%20Housing%20Needs%20Assessment_2017.pdf"
+   },
+   {
+    "label": "UW Climate Impacts Group — Washington Climate Change Impacts Assessment, hydrology chapter",
+    "kind": "other",
+    "url": "https://www.cascadepbs.org/content/files/wp-content/uploads/sites/2/2020/12/snoveretalsok2013sec6.pdf"
+   }
+  ],
+  "confidenceNotes": "Climate figures are 1996–2025 means from the Daymet 1 km grid and have not yet been validated against a station. Snowfall, record temperatures and freeze dates are quoted from the Leavenworth station record as published on Wikipedia; that record counts more freezing mornings (over 168 a year) than the grid's 128 frost days, so the grid may understate frost. Populations are 2020 census counts. Soil values, risk levels and scores are editorial estimates, and the climate-change entries are directional judgments.",
+  "climateChange": {
+   "outlook2050": "More heat stress in July–August; fire risk increases.",
+   "outlook2100": "Snowpack reliability declines.",
+   "keyShifts": [
+    {
+     "variable": "Fire weather",
+     "direction": "up",
+     "note": "Hot, nearly rainless summers already produce large fires in the surrounding forest; longer dry seasons extend the exposure."
+    },
+    {
+     "variable": "Snowpack",
+     "direction": "down",
+     "note": "University of Washington Climate Impacts Group work projects April snowpack statewide about 37–44% lower by the 2040s; low-elevation snow such as Leavenworth's is the most exposed (editorial inference)."
+    },
+    {
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "Grid summer highs for 1996–2025 run about 0.4°C above the 1991–2020 mean; about 11 days a year now pass 35°C."
+    },
+    {
+     "variable": "Late-summer streamflow",
+     "direction": "down",
+     "note": "Earlier snowmelt would leave less water in Icicle Creek and the Wenatchee in August and September, when demand peaks (editorial inference, not a local projection)."
+    }
+   ],
+   "resilienceNote": "River-fed irrigation helps but competes with ecosystem flow."
+  },
+  "deepSections": [
+   {
+    "id": "rain-shadow-with-snow",
+    "title": "A rain shadow that still gets deep snow",
+    "paragraphs": [
+     "Leavenworth is drier than the Cascade crest and much wetter than the Columbia Basin, and almost all of its moisture comes in the cold half of the year. November to February bring about 425 mm of the year's 650 mm. The station's average snowfall is about 229 cm a year; its snowiest month on record, December 1996, brought about 234 cm, and about 1.2 m fell in 48 hours in January 2022. The grid shows snow lying for about 54 days a year.",
+     "Summer reverses the pattern. The North Pacific high settles offshore, the mountains block what cloud there is, and July and August together average about 16 mm of rain. In 2003 the station went 114 consecutive days, from June into October, without measurable precipitation. Afternoons average about 30–31°C in July and August, but dry air and clear skies let nights fall to about 13°C, a daily swing of about 17°C. The station has recorded frost as early as 29 August.",
+     "The gradient across this stretch of US 2 is steep. Stevens Pass, on the crest, has a subarctic climate with extremely heavy snowfall; Leavenworth gets about 650 mm; Wenatchee, where the valley meets the Columbia, gets about 260 mm. Moving a short distance up or down the valley changes snow depth, summer heat and growing season noticeably, which is worth knowing when comparing addresses in Plain, Leavenworth, Peshastin and Cashmere."
+    ]
+   },
+   {
+    "id": "icicle-creek-and-the-river",
+    "title": "Icicle Creek, the Wenatchee and who uses the water",
+    "paragraphs": [
+     "Two streams define the town. The Wenatchee River begins at Lake Wenatchee and runs 85 km southeast to the Columbia, passing Plain, Leavenworth, Peshastin, Dryden and Cashmere. Icicle Creek rises at Josephine Lake, less than 2 km from the Cascade crest, and drains a mountainous, mostly undeveloped basin in the Alpine Lakes Wilderness before joining the river at Leavenworth. Lake Wenatchee is fed by glaciers and snowmelt.",
+     "That water is heavily committed. Diversions for orchards began in 1891, and the Peshastin ditch dates from 1889. Icicle Creek is the main source of the city's tap water, supplemented by three wells near the river, and it also supplies nearby orchards and the Leavenworth National Fish Hatchery, built in 1939–40 to offset salmon losses caused by Grand Coulee Dam. The city's use of the creek was disputed with the state and conservation groups for about a decade until a revised water-rights agreement in 2023."
+    ]
+   },
+   {
+    "id": "fire-smoke-and-one-highway",
+    "title": "Fire, smoke and a single highway",
+    "paragraphs": [
+     "Fire is part of the setting. The Rat Creek Fire of July 1994, one of 34 fires in the Hatchery Complex, grew to about 9900 ha, shut US 2 and kept Leavenworth on evacuation alert until 10 August. Fires burned near town again in 2001, 2004 and 2012, and in 2014 the Chiwaukum Creek Fire northwest of town closed the highway and forced the evacuation of nearly 900 homes. Smoke recurs too: the Chelan-Douglas Health District reported unhealthy air in Leavenworth in 2021 and 2022.",
+     "The town depends on one road. US 2 runs west over Stevens Pass and east to Wenatchee, and it is highly congested during seasonal events. At the December peak the daytime population reaches 33,000 in a town of about 2300 residents. In December 2025 an atmospheric river flooded the Wenatchee River, cut power in Leavenworth and washed out the highway in Tumwater Canyon; that section did not reopen to normal traffic until 10 February 2026. Amtrak's Empire Builder stops daily and Link Transit buses run to Wenatchee.",
+     "For residents this shapes ordinary planning. Cascade Medical Center in town has 12 acute-care beds, and Wenatchee, the nearest city, is east on the same highway. The city counts 869 hotel and motel rooms and 369 short-term rental rooms against 1,210 housing units, and a 2017 housing needs assessment found vacation rentals competing with full-time residents for a short supply. People who move here generally need a plan for smoke, for winter snow removal, and for days when the pass or the canyon is closed."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Leavenworth occupies the sharpest climate step on the Highway 2 crossing of the Cascades. Stevens Pass, on the crest, has extremely heavy winter snowfall; here, a few dozen kilometres east, summers are hot and nearly rainless, and annual precipitation is about 650 mm. Wenatchee, at the valley mouth, gets about 40% of that. The Wenatchee River supplies the irrigation that the rain shadow withholds, which is why apples and pears are still grown down the valley. The Bavarian overlay dates only from the 1960s. The east-slope rain shadow is the older reason the place feels unlike western Washington.",
+  "immersive": "Summer in Leavenworth can feel inland in a way the peaks deny: 31°C on Front Street in July, and the Wenatchee sliding through town. Winter returns the mountains to the story, with snow on the Bavarian fronts and half a million lights. Spring is orchard blossom in the irrigated valley. Autumn is larch gold on the high slopes and visitors for the festivals. About 650 mm of precipitation falls in a year, much of it as snow, little of it in July. Wildfire smoke is the late-summer asterisk. The climate is east-slope continental, not Bavarian.",
+  "seasons": {
+   "winter": "Snowy and storybook: afternoons a few degrees above freezing, nights near −4°C, and about 229 cm of snowfall in an average year at the town station. The town strings up half a million Christmas lights, and Stevens Pass skiers pass through on US 2.",
+   "spring": "Bright and quickly warming: afternoons rise from about 11°C in March to 21°C in May, with nights still near freezing early in the season and frosts frequent into the start of April. The orchards down the valley blossom, and the town holds its Maifest.",
+   "summer": "Hot, dry and sunny: afternoons near 30°C, nights cooling to about 13°C, and only about 16 mm of rain in July and August together. The Wenatchee River draws rafters and kayakers, permit holders head for the Enchantments, and wildfire smoke has brought unhealthy air in recent Augusts.",
+   "autumn": "Crisp and festive: September afternoons near 25°C cool to about 7°C by November, larches turn gold in the high country, and Oktoberfest fills the town. Rain and snow return in November, which brings about 105 mm of precipitation."
+  },
+  "travelerFit": "Visitors come for the Bavarian-style village and its Oktoberfest and Christmas lights, rafting the Wenatchee River, rock climbing at Peshastin Pinnacles, and hiking toward the Enchantments, regarded as one of the most spectacular regions in the Cascade Range.",
+  "residentFit": "It suits skiers, climbers, orchardists and families who want hot, dry summers and snowy winters in a mountain town, and who can live with tourist crowds, scarce housing and wildfire smoke in late summer.",
+  "contrasts": [
+   {
+    "label": "Stevens Pass (Cascade crest to the west, ≈880 m higher)",
+    "note": "Up on the Cascade crest, the ski area lists average snowfall of about 11 m a year."
+   },
+   {
+    "label": "Wenatchee (valley mouth to the southeast, ≈140 m lower)",
+    "note": "Out where the valley opens onto the Columbia, Wenatchee gets only about 40% of Leavenworth's precipitation, and its summer afternoons average about 31°C against Leavenworth's 29°C."
+   }
+  ],
+  "history": [
+   "By the early 1960s Leavenworth was a struggling logging town. The railroad had relocated decades before, the lumber mills had closed, and the population had been falling. In 1962 a committee called Project LIFE (Leavenworth Improvement For Everyone) was formed in partnership with the University of Washington to find a way to revive it. The Bavarian idea came from two Seattle businessmen, Ted Price and Bob Rodgers, and in 1965 they led a trip to Solvang, a Danish-themed town in California, to build support. The first building redone in the Bavarian style reopened as the Edelweiss Hotel on 1 July 1965. Leavenworth drew 3.4 million visitors in 2024, and a design review board still approves plans for every new business, chain restaurants included.",
+   "The meeting of Icicle Creek and the Wenatchee River lies within the traditional territory of the Wenatchi and Yakama peoples, who had settlements on both streams and gathered camas and other roots here. The 1855 Treaty of Walla Walla promised the Wenatchi a reservation around the fishery at the confluence, but it was never surveyed, and most Wenatchi moved to the Colville and Yakama reservations in the early twentieth century. In October 1892 the Great Northern Railway bought land here for a division point on its route over Stevens Pass, completed in January 1893, and the new town had about 700 people within weeks. Water has been diverted from the river for irrigation, mainly for orchards, since 1891.",
+   "The railroad relocated to Wenatchee in 1925, and in 1929 a new 12.5 km Cascade Tunnel, the longest railroad tunnel in the Americas until 1989, replaced the old line over the pass. Leavenworth's population declined into the 1950s as the lumber mills closed and stores moved away. The town opened a ski jump in 1929 in an early turn to recreation, but its real revival came only with the Bavarian makeover of the 1960s. Behind the costumes, Leavenworth is an east-slope town of orchards, snowy winters and hot, dry summers."
+  ],
+  "deepTitle": "Instant Bavaria",
+  "deep": [
+   "On 1 March 1910, an avalanche struck two trains, a passenger train and a mail train, that had been trapped by a blizzard at Wellington, at the west portal of the original Cascade Tunnel under Stevens Pass. The trains were thrown about 45 m downhill into the Tye River valley and 96 people died, the deadliest avalanche in United States history. Wellington was renamed Tye that October, and the Great Northern began building concrete snow sheds. The old track and snow sheds are preserved along the Iron Goat Trail.",
+   "The Leavenworth Winter Sports Club was formed in 1928 and held its first ski-jumping tournament in 1929. The large jump on Bakke Hill was first built in 1930 and rebuilt in 1957, and the 1936 lodge still stands. The Ski Hill was listed as a historic district in 2013 for its ski-jumping history and its Civilian Conservation Corps buildings, and the club still runs downhill and cross-country skiing there.",
+   "The Enchantments, in the Alpine Lakes Wilderness about 24 km southwest of Leavenworth, are regarded as one of the most spectacular regions in the Cascade Range, known for lakes, granite peaks and the gold of the larches in fall. Overnight permits are allotted mostly by lottery because demand far exceeds supply; the Forest Service says fewer than 10% of applicants typically succeed.",
+   "Leavenworth's Bavarian theme has brought its own strains. The town has about 2300 residents, but its daytime population reaches 33,000 at the December peak, and a 2017 housing needs assessment found vacation rentals competing with full-time residents for a short supply of homes. Fires in the surrounding forest, and the smoke they bring, threaten the summer season."
+  ]
+ },
+ "hero": {
+  "file": "Between Perfection and Leprechaun Lakes, Enchantments (11 October 2024).jpg",
+  "alt": "Alpine lakes in the Enchantments above Leavenworth"
+ },
+ "verification": {
+  "checkedOn": "2026-12-02",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "summers near 29°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet seasonal summer meanHighC 28.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "650 mm of precipitation a year, most of it November to February",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 652.7; Nov 104.7, Dec 130.9, Jan 115.7, Feb 73.7 (425 mm)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July and August nearly rainless",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm July 6.1, August 9.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "summer afternoons about 29°C; winter afternoons about 3°C and nights about −4°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 28.6; winter meanHighC 3.2, meanLowC -4.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Wenatchee gets about 40% as much precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wenatchee-wa annual precipMm 262.7 versus leavenworth-wa 652.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "about 176 frost-free days on the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet annual frostFreeDays 176",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "about 33 mm of summer rain; dry spells averaging about 57 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer precipMm 33.1; longestDrySpellDays 56.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "about 11 days a year above 35°C; nights about 12°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 11.4; summer meanLowC 11.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "about 128 frost days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet annual frostDays 128.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Wenatchee about 260 mm, summer afternoons about 31°C, snow on the ground about a month against about two",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wenatchee-wa precipMm 262.7, summer meanHighC 30.7, snowpackDays 27.9; leavenworth-wa snowpackDays 54.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Winthrop winter nights about −8°C; annual precipitation about 480 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winthrop-wa winter meanLowC -8.3; annual precipMm 478.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "claim": "Ellensburg about 270 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet ellensburg-wa annual precipMm 268.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "about 320 mm December to February; afternoons near 3°C, nights near −4°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 320.3, meanHighC 3.2, meanLowC -4.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "spring afternoons average 16°C, nights about 2°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "spring meanHighC 16.2, meanLowC 2.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "autumn afternoons average 16°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet seasonal autumn meanHighC 15.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "snow lying about 54 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet annual snowpackDays 54.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "July and August together about 16 mm; afternoons 30–31°C; nights about 13°C; daily swing about 17°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm 6.1 + 9.8; highC 30.7, 30.1; lowC 12.8, 12.5; summerDayNightSwingC 17",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "claim": "summer highs about 0.4°C above the 1991–2020 mean",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet changeSince1991to2020 jjaHighDeltaC 0.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.seasons.spring",
+    "claim": "about 11°C in March to 21°C in May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC March 11.2, May 21.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.seasons.autumn",
+    "claim": "September near 25°C, November about 7°C and about 105 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC September 24.8, November 6.9; precipMm November 104.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "claim": "Wenatchee summer afternoons about 31°C against 29°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wenatchee-wa summer meanHighC 30.7; leavenworth-wa 28.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Leavenworth sits at about 350 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "Leavenworth is situated in the Cascade Mountains at an elevation of 1,168 feet (356 m) above sea level",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "North Pacific high and rain shadow shut off summer rain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "Rainfall is limited by the Cascade rain shadow as well as by the anticyclone",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leavenworth series: very deep, moderately well drained, alluvium from granite",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LEAVENWORTH.html",
+    "quote": "The Leavenworth series consists of very deep, moderately well drained soils formed in alluvium derived from granite.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Peshastin soils formed in glacial till and outwash",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs//P/PESHASTIN.html",
+    "quote": "The Peshastin series consists of very deep, well drained soils formed in ablation glacial till and glacial outwash",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "town stands on a glacial terminal moraine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "Leavenworth sits on the terminal moraine of that glacier and has many glacial erratics",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Bartlett and d'Anjou pears and apples around Cashmere",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cashmere,_Washington",
+    "quote": "In addition to apples, the soils and climate are ideal for the production of pears, with Bartlett and D'Anjou varieties well represented.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "July hailstorm cost an estimated 1.1 million boxes of pears",
+    "verdict": "supported",
+    "sourceUrl": "https://www.heraldnet.com/news/pear-growers-reeling-from-hail/",
+    "quote": "growers between Cashmere and Peshastin estimated losses at about 1.1 million boxes of pears",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "frosts frequent into the start of April",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "though frosts remain frequent well into the start of April",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "average last freeze 16 May",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "May 16 is the average date of last freeze",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "1994 Rat Creek Fire about 9900 ha; city on evacuation alert for days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "the Rat Creek Fire was ignited in the Icicle Creek basin and grew to 24,371 acres (9,863 ha)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2014 Chiwaukum Creek Fire about 5600 ha, closed US 2, nearly 900 homes evacuated around Plain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2014_Washington_wildfires",
+    "quote": "this fire burned 13,895 acres. It required the closure of U.S. Route 2 and the evacuation of nearly 900 homes, threatening the communities of Coles Corner, Winton, and Plain",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Wenatchee River crested about 5.2 m in December 2025; power cut",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "The Wenatchee River underwent a major flood in December 2025 and crested at a maximum of 17 feet (5.2 m); a widespread power outage in Leavenworth",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "parts of town flooded",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Pacific_Northwest_floods",
+    "quote": "Due to flooding on the Wenatchee River, Leavenworth was partially flooded and lost power.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "US 2 in Tumwater Canyon fully reopened 10 February 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://wsdot.wa.gov/about/news/2026/us-2-tumwater-canyon-reopened-two-way-traffic",
+    "quote": "US 2 Tumwater Canyon (mileposts 90-99) near Leavenworth has reopened to normal, two-way traffic",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Icicle Creek supplies town, hatchery and orchards; decade-long dispute settled 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "The city's use of Icicle Creek was the subject of a decade-long dispute with the Washington State Department of Ecology and conservationists that was settled in 2023",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "station record 43°C in July 1941",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "the hottest temperature being 110 °F or 43.3 °C during the heatwave of July 1941",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "record low −38°C December 1968; about 1.2 m of snow in 48 hours in January 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "The lowest temperature recorded in Leavenworth was −36 °F (−37.8 °C) on December 30, 1968 ... 4 feet (1.2 m) of snow fell in a 48-hour period in January 2022",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "unhealthy air in Leavenworth, August 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cdhd.wa.gov/2021-08-19-newsroom-wildfire-smoke-unhealthy-air-quality",
+    "quote": "\"UNHEALTHY\" levels of air quality throughout Chelan, Leavenworth, Cashmere and Wenatchee",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "unhealthy air in Leavenworth, 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cdhd.wa.gov/press-releases/2022-26-unhealthy-air-quality-labor-day-weekend",
+    "quote": "air quality index monitors in Leavenworth and Orondo are currently reading \"unhealthy\"",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "surrounded by mountains 1,500 to 2,400 m high",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "surrounded by mountains that range from 5,000 to 8,000 feet (1,500 to 2,400 m) in height",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "WSDOT slope-stabilisation project began July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://wsdot.wa.gov/about/news/2025/us-2-slope-stabilization-project-between-stevens-pass-and-leavenworth-begins-mid-july",
+    "quote": "US 2 slope stabilization project between Stevens Pass and Leavenworth begins mid-July",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "16 washed-out sections in Tumwater Canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://mynorthwest.com/chokepoints/us-2-reopen-new-years-day/4180632",
+    "quote": "several sections of US 2 were completely washed away, including 16 sections of Tumwater Canyon",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "population 2,263 (2020); confluence of Icicle Creek and the Wenatchee; 12-bed hospital; daily Amtrak; 3.4 million visitors in 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "The population was 2,263 at the 2020 census ... drew 3.4 million visitors in 2024 ... Cascade Medical Center, with 12 beds designated for acute care",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "claim": "Peshastin: unincorporated, downstream, about 315 m, ditch begun 1889",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peshastin,_Washington",
+    "quote": "The community's roots are found in the \"Peshastin Ditch\" dug by pioneers beginning in 1889 ... valley floor is located at approximately 1,034 feet",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Cashmere: 3,248 (2020), about 270 m, Aplets & Cotlets",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cashmere,_Washington",
+    "quote": "The population was 3,248 at the 2020 census ... Elevation 879 ft (268 m) ... Liberty Orchards, the maker of Aplets & Cotlets",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "claim": "Plain: unincorporated, Chumstick Highway, about 570 m, 25 km of ski trails",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Plain,_Washington",
+    "quote": "Elevation 1,870 ft (570 m) ... Plain Valley Ski Trails, a 25-km network of cross-country skiing and snowshoeing trails",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Enchantments about 24 km southwest of town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Enchantments",
+    "quote": "The Enchantments is located 15 miles southwest of the popular Bavarian-themed town Leavenworth",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "permits 15 May–31 October; lottery 15 February–1 March; fewer than 10% succeed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/enchantments-overnight-permits",
+    "quote": "typically less than 10% of applicants are successful in obtaining a permit",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "hatchery built 1939–40; about 1.2 million Chinook a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth_National_Fish_Hatchery",
+    "quote": "the Bureau of Reclamation built the hatchery from 1939 to 1940 ... Approximately 1.2 million Chinook salmon are released each year",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "grounds open daily; groomed ski trails in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/fish-hatchery/leavenworth",
+    "quote": "You are welcome to visit the hatchery grounds during daylight hours every day of the year.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "1.6 km accessible nature trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Icicle_Creek",
+    "quote": "the wheelchair-accessible Icicle Creek Nature Trail, a National Recreation Trail designated in 2005, runs 1.0 mile (1.6 km)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "Wenatchee River runs 85 km from Lake Wenatchee to the Columbia; kayaking and rafting",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee_River",
+    "quote": "originating at Lake Wenatchee and flowing southeast for 53 miles (85 km) ... The river attracts kayaking and river rafting enthusiasts",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Ski Hill: two downhill slopes, 26 km of trails, ski jump, tubing; 1936 lodge; listed 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth_Ski_Hill",
+    "quote": "two small downhill ski hills, 26 km of cross-country ski trails, a ski jump, and a tubing hill",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Stevens Pass Ski Area base 1238 m, summit 1782 m, since 1937",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stevens_Pass_Ski_Area",
+    "quote": "base elevation of 4,061 feet (1,238 m) above sea level and peak elevation at 5,845 feet (1,782 m) ... The ski area opened in 1937",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "design review board regulates the Bavarian theme; December congestion",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "The Alpine German architectural theme is regulated by a design review board that approves plans for all new businesses",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "claim": "Nutcracker Museum opened 1995, more than 7000 nutcrackers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "opened in 1995 and contains more than 7,000 nutcrackers dating from the 16th and 17th centuries to modern examples",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "claim": "Peshastin Pinnacles: 14 ha, about 5 km northwest of Cashmere, sandstone, climbing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peshastin_Pinnacles_State_Park",
+    "quote": "a 34-acre (14 ha) public recreation area located three miles (4.8 km) northwest of Cashmere",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[8].note",
+    "claim": "Lake Wenatchee: glacier- and snowmelt-fed, about 1000 ha, source of the river, park at east end",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Wenatchee",
+    "quote": "Lake Wenatchee covers 2,480 acres (1,000 ha) ... Lake Wenatchee is the source of the Wenatchee River",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0].label",
+    "claim": "Wenatchee about 140 m lower",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee,_Washington",
+    "quote": "Wenatchee infobox: Elevation 715 ft (218 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Stevens Pass 1238 m, subarctic, short mild summers, extremely heavy snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stevens_Pass",
+    "quote": "alpine subarctic climate (Köppen Dsc), with short, mild, dry summers and extremely heavy winter snowfall",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "station snowfall about 229 cm a year; 234 cm in December 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "an annual mean snowfall of 90.1 inches or 2.29 metres and a maximum monthly total of 92.3 inches (2.34 m) recorded in December 1996",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "114 consecutive dry days in 2003; frost as early as 29 August",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "114 consecutive days without precipitation from June to October 2003 ... frosts have been recorded as early as August 29 in 1980",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Icicle Creek rises at Josephine Lake less than 2 km from the crest; basin mostly undeveloped",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Icicle_Creek",
+    "quote": "Icicle Creek begins as the outlet of Josephine Lake, less than a mile from the crest of the Cascade Range",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "diversions for orchards since 1891",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wenatchee_River",
+    "quote": "Water from the Wenatchee River and its tributaries has been diverted for irrigation since 1891, mainly for orchards.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "hatchery built to offset losses from Grand Coulee Dam",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth_National_Fish_Hatchery",
+    "quote": "authorized in 1937 to mitigate the loss of fish in the Columbia River system following the construction of the Grand Coulee Dam",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "city water from Icicle Creek plus three wells near the river",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "Leavenworth also sources a portion of its tap water from three wells near the Wenatchee River",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Rat Creek one of 34 Hatchery Complex fires; alert lifted 10 August; fires 2001, 2004, 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "It was one of 34 fires in the Hatchery Complex Fire ... The evacuation alert in Leavenworth was lifted by August 10 ... Later fires in 2001, 2004, and 2012",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "December daytime population 33,000; US 2 congested; Empire Builder daily; Link Transit to Wenatchee",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "At its peak in December, the city's daytime population increases to 33,000",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "December 2025 atmospheric river",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Pacific_Northwest_floods",
+    "quote": "The floods were triggered by an atmospheric river that was among the strongest and longest-lasting in the history of the Puget Sound region.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "869 hotel and motel rooms, 369 short-term rental rooms, 1,210 housing units",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "there are 869 hotel and motel rooms as well as 369 other short-term rental rooms ... There were 1,210 housing units",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "2017 housing needs assessment: vacation rentals compete with residents for short supply",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ezview.wa.gov/Portals/_1976/Documents/HousingAssessments/Leavenworth%20Housing%20Needs%20Assessment_2017.pdf",
+    "quote": "competition between vacation and short-term rentals and full-time residents",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "claim": "April snowpack statewide about 37–44% lower by the 2040s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cascadepbs.org/content/files/wp-content/uploads/sites/2/2020/12/snoveretalsok2013sec6.pdf",
+    "quote": "April 1 snow water equivalent (SWE) is projected to decrease by an average of approximately 27-29% across the State by the 2020s, 37-44% by the 2040s",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "station counts over 168 freezing mornings a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "During an average year, over 168 mornings see temperatures fall to freezing or below.",
+    "via": "page"
+   },
+   {
+    "field": "history.seasons.winter",
+    "claim": "half a million Christmas lights",
+    "verdict": "supported",
+    "sourceUrl": "https://leavenworth.org/guides/leavenworth-village-lights/",
+    "quote": "half a million lights wrap Leavenworth's rooftops, balconies, and trees",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.seasons.spring",
+    "claim": "Maifest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "Leavenworth had 19 annual weekend festivals and events, including a Maifest and Autumn Leaf Festival",
+    "via": "page"
+   },
+   {
+    "field": "history.travelerFit",
+    "claim": "Enchantments regarded as one of the most spectacular regions in the Cascade Range",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Enchantments",
+    "quote": "is regarded as one of the most spectacular regions in the Cascade Range",
+    "via": "page"
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "claim": "Stevens Pass ski area snowfall about 11 m a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stevens_Pass_Ski_Area",
+    "quote": "snowfall: 450 in (infobox)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Project LIFE formed 1962 with the University of Washington; Price and Rodgers; Solvang trip 1965; Edelweiss Hotel 1 July 1965",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "In 1962, the Project LIFE (Leavenworth Improvement For Everyone) Committee was formed in partnership with the University of Washington",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Wenatchi and Yakama territory; 1855 treaty reservation never surveyed; moved to Colville and Yakama reservations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "an Indian reservation for the Wenatchi ... around a fishery at the confluence was promised in the treaty but never surveyed by the federal government",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Great Northern bought land October 1892; route completed January 1893; about 700 people by February 1893",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "The Great Northern Railway purchased land on the north side of the river for a division point and railyard for its route across Stevens Pass in October 1892",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "railroad relocated to Wenatchee in 1925; population declined into the 1950s; ski jump 1929",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth,_Washington",
+    "quote": "The railroad relocated to Wenatchee in 1925, greatly affecting Leavenworth's economy.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "12.5 km Cascade Tunnel opened 1929, longest in the Americas until 1989",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cascade_Tunnel",
+    "quote": "It was the longest railroad tunnel in the Americas until 1989, when the Mount Macdonald Tunnel in British Columbia was completed",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Wellington avalanche 1 March 1910, 96 dead, deadliest in US history; renamed Tye; snow sheds; Iron Goat Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1910_Wellington_avalanche",
+    "quote": "The Wellington avalanche was the deadliest avalanche in the history of the United States, marked by the total death count of 96.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "club formed 1928, first tournament 1929",
+    "verdict": "supported",
+    "sourceUrl": "https://skileavenworth.com/about",
+    "quote": "The club was formed in November 1928 ... LWSC hosted its first ski jumping tournament in 1929",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Bakke Hill jump built 1930, rebuilt 1957; lodge 1936; historic district 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leavenworth_Ski_Hill",
+    "quote": "The 90-meter (Class A) Bakke Hill Sky Jump originally built in 1930 and rebuilt in 1957",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Enchantments in the Alpine Lakes Wilderness; lottery because demand far exceeds supply",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/enchantments-overnight-permits",
+    "quote": "Demand for overnight permits far exceeds the number available.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Pear and apple orchards fill the valley below town, watered from the river.",
+    "now": "Pear and apple orchards are grown down the valley, irrigated from the river.",
+    "why": "Sources support orchards around Peshastin and Cashmere irrigated from the river, not that they fill the valley."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Pears, chiefly d'Anjou and Bartlett, and apples fill the irrigated valley floor from Peshastin to Cashmere. Frost into April and occasional summer hail are the growers' hazards.",
+    "now": "Apples and pears, with Bartlett and d'Anjou well represented, are grown around Peshastin and Cashmere on water from irrigation ditches. Frosts stay frequent into the start of April, and one July hailstorm cost growers between Cashmere and Peshastin an estimated 1.1 million boxes of pears.",
+    "why": "Narrowed to what the Cashmere, Peshastin and hail sources state."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "WSDOT stabilised rockfall slopes west of town in 2025, and the December 2025 storm left washouts and mudslides at more than 16 places in Tumwater Canyon.",
+    "now": "WSDOT began a slope-stabilisation project between Stevens Pass and Leavenworth in July 2025, and after the December 2025 storm an early report counted 16 washed-out sections of the highway in Tumwater Canyon.",
+    "why": "Completion of the 2025 project not confirmed; the count found is 16 sections (early January report), not \"more than 16\", and mudslides there were not sourced."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "The Chelan-Douglas Health District issued unhealthy-air advisories covering Leavenworth during wildfire smoke in August 2021 and again in 2022. The valley is enclosed by mountains, so smoke lingers when winds are light.",
+    "now": "The Chelan-Douglas Health District reported unhealthy air in Leavenworth during wildfire smoke in August 2021 and again in 2022. The town is surrounded by mountains 1,500 to 2,400 m high.",
+    "why": "No source for smoke lingering under light winds; kept the sourced terrain fact."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "at about 570 m, higher and closer to the crest, with",
+    "now": "at about 570 m, higher than Leavenworth, with",
+    "why": "\"Closer to the crest\" not stated by a source."
+   },
+   {
+    "field": "place.thingsToDo[0].season",
+    "was": "permit season 15 May–31 October; larches turn in early October",
+    "now": "permit season 15 May–31 October; larches turn gold in fall",
+    "why": "Early-October timing of larch colour not sourced."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "most are allocated by a February lottery",
+    "now": "most are allocated by a lottery held from 15 February to 1 March",
+    "why": "Forest Service gives the lottery window as 15 February to 1 March."
+   },
+   {
+    "field": "place.thingsToDo[2].season",
+    "was": "spring snowmelt into summer",
+    "now": "spring and summer",
+    "why": "Season wording tied to snowmelt was not sourced."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "the highway closes in severe storms.",
+    "now": "storm damage closed the highway for weeks in the winter of 2025–26.",
+    "why": "Replaced a general claim with the documented closure."
+   },
+   {
+    "field": "place.nearbyContrasts[0].label",
+    "was": "Wenatchee (valley mouth, about 120 m lower)",
+    "now": "Wenatchee (valley mouth, about 140 m lower)",
+    "why": "Wikipedia gives Wenatchee 218 m and Leavenworth 356 m."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "The pass at 1238 m takes Pacific storms directly and has short, mild summers and extremely heavy winter snowfall. It is the wet, cloudy counterpart to Leavenworth's dry-summer valley.",
+    "now": "The pass at 1238 m has a subarctic climate with short, mild summers and extremely heavy winter snowfall, the snowy counterpart to Leavenworth's dry-summer valley.",
+    "why": "\"Wet, cloudy\" and \"takes storms directly\" were not in the source."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Leavenworth feels like the sunny side of the Cascades: the Wenatchee River leaves the mountains here, the rain shadow takes hold, and hot, dry summer days give way to deep, reliable winter snow in the canyon. Larch-lit autumns in the high country and a Bavarian-styled main street complete the picture.",
+    "now": "Leavenworth feels like the sunny side of the Cascades: the Wenatchee River leaves the mountains here, the rain shadow takes hold, and hot, dry summer days give way to deep winter snow. Golden larches in the high country in fall and a Bavarian-styled main street complete the picture.",
+    "why": "\"Reliable\" snow and \"in the canyon\" were not sourced."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "most of it as snow",
+    "now": "much of it as snow",
+    "why": "Share falling as snow is not measured by the grid; station snowfall supports \"much\"."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Larches turn gold in the Enchantments in early October.",
+    "now": "Larches turn gold in the Enchantments in fall.",
+    "why": "Early-October timing not sourced."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Wildfire is the serious risk in the dry forest that surrounds the town, and smoke can fill the valley for weeks in August and September.",
+    "now": "Wildfire is the serious risk in the dry forest that surrounds the town, and smoke has pushed air quality to unhealthy levels in August and September.",
+    "why": "\"For weeks\" not sourced; advisories document unhealthy air in August and around Labor Day."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "Smoke is the more frequent problem: the county health district issued unhealthy-air advisories for Leavenworth in 2021 and 2022.",
+    "now": "Smoke recurs too: the Chelan-Douglas Health District reported unhealthy air in Leavenworth in 2021 and 2022.",
+    "why": "No source compares smoke and fire frequency."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "it is congested during festivals, when the daytime population can reach 33,000 in a town of about 2300 residents.",
+    "now": "it is highly congested during seasonal events. At the December peak the daytime population reaches 33,000 in a town of about 2300 residents.",
+    "why": "Source ties the 33,000 figure to December specifically."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "For residents this shapes ordinary planning. Cascade Medical Center in town has 12 acute-care beds, and larger services are in Wenatchee, down the same highway. Housing is tight in a town with far more visitor rooms than a place of its size would otherwise have. People who move here generally need a plan for smoke weeks, for winter snow removal, and for days when the pass or the canyon is closed.",
+    "now": "For residents this shapes ordinary planning. Cascade Medical Center in town has 12 acute-care beds, and Wenatchee, the nearest city, is east on the same highway. The city counts 869 hotel and motel rooms and 369 short-term rental rooms against 1,210 housing units, and a 2017 housing needs assessment found vacation rentals competing with full-time residents for a short supply. People who move here generally need a plan for smoke, for winter snow removal, and for days when the pass or the canyon is closed.",
+    "why": "Replaced unsourced \"housing is tight / larger services in Wenatchee\" with sourced counts and the 2017 assessment."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "Hot, dry and sunny — afternoons near 30°C, nights cooling to about 13°C, and almost no rain from late June to September. The Wenatchee River offers rafting and tubing, the trails to the Enchantments fill with hikers, and wildfire smoke is a common late-summer visitor.",
+    "now": "Hot, dry and sunny: afternoons near 30°C, nights cooling to about 13°C, and only about 16 mm of rain in July and August together. The Wenatchee River draws rafters and kayakers, permit holders head for the Enchantments, and wildfire smoke has brought unhealthy air in recent Augusts.",
+    "why": "Tightened to sourced statements."
+   },
+   {
+    "field": "history.travelerFit",
+    "was": "Visitors come for the Bavarian-style village and its Oktoberfest and Christmas lights, rafting the Wenatchee River, climbing in Icicle Canyon, and hiking toward the Enchantments, one of the most beautiful alpine basins in the Cascades.",
+    "now": "Visitors come for the Bavarian-style village and its Oktoberfest and Christmas lights, rafting the Wenatchee River, rock climbing at Peshastin Pinnacles, and hiking toward the Enchantments, regarded as one of the most spectacular regions in the Cascade Range.",
+    "why": "Icicle Canyon climbing not found on pages read; Enchantments superlative matched to source wording."
+   },
+   {
+    "field": "history.residentFit",
+    "was": "high housing prices",
+    "now": "scarce housing",
+    "why": "Housing shortage is sourced; prices were not."
+   },
+   {
+    "field": "history.contrasts[0].label",
+    "was": "Stevens Pass (≈40 km W, ≈900 m higher)",
+    "now": "Stevens Pass (Cascade crest to the west, ≈880 m higher)",
+    "why": "Distance not sourced; elevations are 1238 m and 356 m."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "the ski area averages more than 10 m of snow a year, and Pacific storms hit with full force.",
+    "now": "the ski area lists average snowfall of about 11 m a year.",
+    "why": "Stevens Pass Ski Area page lists 450 in; storm wording unsourced."
+   },
+   {
+    "field": "history.contrasts[1].label",
+    "was": "Wenatchee (≈35 km SE, ≈120 m lower)",
+    "now": "Wenatchee (valley mouth to the southeast, ≈140 m lower)",
+    "why": "Distance not sourced; Wikipedia gives Wenatchee 218 m and Leavenworth 356 m."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "and its summers run a little hotter.",
+    "now": "and its summer afternoons average about 31°C against Leavenworth's 29°C.",
+    "why": "Made the comparison explicit from the data sheets."
+   },
+   {
+    "field": "history.history",
+    "was": "[\"In 1962 Leavenworth was a dying town. Its sawmill had closed, the railroad had moved away decades before, and its main street was lined with empty storefronts. A committee of local businesspeople, working with the University of Washington, came up with an unusual idea: they would turn the town into a Bavarian village. The inspiration was partly the alpine scenery and partly the success of Solvang, a Danish-themed town in California. One by one, the buildings on Front Street were given steep roofs, painted wooden balconies and murals. The idea worked spectacularly. Today Leavenworth attracts millions of visitors a year for its Christmas lights, Oktoberfest and German food \\u2014 even the fast-food restaurants must follow the Bavarian design rules.\", \"The Wenatchi people had lived at the meeting of Icicle Creek and the Wenatchee River for centuries, catching salmon and gathering camas. An 1855 treaty promised them a fishing reservation here that the government never created, and most were moved to the Colville and Yakama reservations. In 1892 the Great Northern Railway built its line over Stevens Pass, and Leavenworth became a division headquarters, a busy town of railroad workers and sawmill hands. Orchards spread across the valley, irrigated from the river.\", \"In 1922 the railroad moved its division point to Wenatchee and rerouted the line, and in 1929 a new 12.5-km Cascade Tunnel, then the longest railroad tunnel in North America, bypassed the old route. The mill closed, and Leavenworth fell into decline. In the 1930s a ski jump on the hills above town drew crowds to championship competitions, but the town's real revival came only with the Bavarian makeover of the 1960s. Behind the costumes, Leavenworth is a real east-slope town of orchards, snowy winters and hot, dry summers.\"]",
+    "now": "[\"By the early 1960s Leavenworth was a struggling logging town. The railroad had relocated decades before, the lumber mills had closed, and the population had been falling. In 1962 a committee called Project LIFE (Leavenworth Improvement For Everyone) was formed in partnership with the University of Washington to find a way to revive it. The Bavarian idea came from two Seattle businessmen, Ted Price and Bob Rodgers, and in 1965 they led a trip to Solvang, a Danish-themed town in California, to build support. The first building redone in the Bavarian style reopened as the Edelweiss Hotel on 1 July 1965. Leavenworth drew 3.4 million visitors in 2024, and a design review board still approves plans for every new business, chain restaurants included.\", \"The meeting of Icicle Creek and the Wenatchee River lies within the traditional territory of the Wenatchi and Yakama peoples, who had settlements on both streams and gathered camas and other roots here. The 1855 Treaty of Walla Walla promised the Wenatchi a reservation around the fishery at the confluence, but it was never surveyed, and most Wenatchi moved to the Colville and Yakama reservations in the early twentieth century. In October 1892 the Great Northern Railway bought land here for a division point on its route over Stevens Pass, completed in January 1893, and the new town had about 700 people within weeks. Water has been diverted from the river for irrigation, mainly for orchards, since 1891.\", \"The railroad relocated to Wenatchee in 1925, and in 1929 a new 12.5 km Cascade Tunnel, the longest railroad tunnel in the Americas until 1989, replaced the old line over the pass. Leavenworth's population declined into the 1950s as the lumber mills closed and stores moved away. The town opened a ski jump in 1929 in an early turn to recreation, but its real revival came only with the Bavarian makeover of the 1960s. Behind the costumes, Leavenworth is an east-slope town of orchards, snowy winters and hot, dry summers.\"]",
+    "why": "Corrected to the Wikipedia history: railroad relocated in 1925 (was 1922), land bought 1892 and line completed January 1893 (was \"built in 1892\"); removed unsourced details (empty storefronts, murals and balconies, \"for centuries\", catching salmon, rerouted line, championship crowds in the 1930s)."
+   },
+   {
+    "field": "history.deep",
+    "was": "[\"On 1 March 1910, an avalanche swept two snowbound passenger trains off the tracks at Wellington, just west of Stevens Pass, and down into the canyon below. The trains had been stranded for days by a blizzard, and 96 people died \\u2014 the deadliest avalanche in American history. The Great Northern renamed Wellington as Tye to escape the bad publicity and later built snowsheds and the new tunnel to avoid the dangerous slopes. The ruins can be reached by trail.\", \"The Leavenworth Winter Sports Club built a ski jump in the hills above town in 1929, and through the 1930s to the 1960s, it hosted national championships. Norwegian immigrants brought jumping skills to the town, and some jumps set North American distance records. The hill closed in 1978, but the club still runs cross-country and alpine skiing near town.\", \"The Enchantments, a basin of granite peaks, larches and turquoise lakes in the Alpine Lakes Wilderness above Leavenworth, are among the most coveted backcountry destinations in the country. Overnight permits are allotted by lottery because demand is so high. The larches, conifers that turn gold and drop their needles each autumn, draw crowds of hikers every October.\", \"Leavenworth's Bavarian theme has been both a triumph and a source of tension. The town's population is only about two thousand, but on festival weekends tens of thousands of visitors pack its streets, and housing has become scarce and expensive for workers. Wildfires in the surrounding forests, and the smoke they bring, have become a growing threat to the summer and autumn season.\"]",
+    "now": "[\"On 1 March 1910, an avalanche struck two trains, a passenger train and a mail train, that had been trapped by a blizzard at Wellington, at the west portal of the original Cascade Tunnel under Stevens Pass. The trains were thrown about 45 m downhill into the Tye River valley and 96 people died, the deadliest avalanche in United States history. Wellington was renamed Tye that October, and the Great Northern began building concrete snow sheds. The old track and snow sheds are preserved along the Iron Goat Trail.\", \"The Leavenworth Winter Sports Club was formed in 1928 and held its first ski-jumping tournament in 1929. The large jump on Bakke Hill was first built in 1930 and rebuilt in 1957, and the 1936 lodge still stands. The Ski Hill was listed as a historic district in 2013 for its ski-jumping history and its Civilian Conservation Corps buildings, and the club still runs downhill and cross-country skiing there.\", \"The Enchantments, in the Alpine Lakes Wilderness about 24 km southwest of Leavenworth, are regarded as one of the most spectacular regions in the Cascade Range, known for lakes, granite peaks and the gold of the larches in fall. Overnight permits are allotted mostly by lottery because demand far exceeds supply; the Forest Service says fewer than 10% of applicants typically succeed.\", \"Leavenworth's Bavarian theme has brought its own strains. The town has about 2300 residents, but its daytime population reaches 33,000 at the December peak, and a 2017 housing needs assessment found vacation rentals competing with full-time residents for a short supply of homes. Fires in the surrounding forest, and the smoke they bring, threaten the summer season.\"]",
+    "why": "Wellington: one passenger and one mail train (was \"two passenger trains\"); ski-jump paragraph rebuilt from sources (national championships, Norwegian immigrants, distance records and 1978 closure could not be confirmed); Enchantments and housing wording matched to sources."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.whyDistinct",
+    "claim": "cold air pooled in the valley keeps the snow on the ground",
+    "why": "No source found for cold-air pooling preserving the snow cover."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leavenworth series typed along Icicle Creek near town",
+    "why": "Type location along Icicle Creek could not be confirmed (soilseries host unreachable; search result did not state it)."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Stone fruit; Hops nearby",
+    "why": "No source found for hops or stone fruit in this valley; sources name apples and pears."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "claim": "Cashmere is nearer the dry end of the valley",
+    "why": "\"Nearer its dry end\" was an unsourced inference."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "flows depend on the year's snowpack",
+    "why": "No source read for flows depending on snowpack."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "claim": "strong gap winds define spring and summer in Ellensburg; it lies across the Wenatchee Mountains",
+    "why": "Gap-wind claim and Wenatchee Mountains geography were not sourced."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "blossom fills the valley in April while snowmelt roars down Icicle Creek and the Wenatchee",
+    "why": "April blossom timing and roaring snowmelt were not sourced."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "summer nights cool as air drains out of the canyons",
+    "why": "Cold-air drainage mechanism not sourced."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "both streams peak in spring and fall through the summer",
+    "why": "Spring flow peak not stated on the pages read."
+   },
+   {
+    "field": "history.why",
+    "claim": "Chinooks add a foehn that can erase snow in hours",
+    "why": "Removed unsourced chinook/foehn claim and \"forests drip\"; kept sourced gradient."
+   },
+   {
+    "field": "history.immersive",
+    "claim": "a chinook strips the streets to wet pavement overnight",
+    "why": "Removed unsourced chinook snow-melt image and other unsourced colour."
+   },
+   {
+    "field": "history.seasons.winter",
+    "claim": "east winds sweep cold air through the valley; a chinook melts the snow almost overnight",
+    "why": "Removed unsourced east-wind and chinook claims."
+   },
+   {
+    "field": "history.seasons.spring",
+    "claim": "balsamroot paints the hillsides yellow; snowmelt roaring down the Wenatchee and Icicle Creek",
+    "why": "Balsamroot, April blossom timing and snowmelt roar were not sourced."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "claim": "the first snow usually arrives on the mountains by October",
+    "why": "November high is 6.9°C on the grid (was 8°C); first-snow-by-October claim not sourced."
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "the ski jump hosted national championships from the 1930s to the 1960s, Norwegian immigrants set North American distance records, and the hill closed in 1978",
+    "why": "Search found no source for these specifics."
+   }
+  ]
+ }
+}

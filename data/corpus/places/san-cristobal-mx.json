@@ -1,0 +1,343 @@
+{
+ "id": "san-cristobal-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "san-cristobal-mx",
+  "tier": "A",
+  "country": "Mexico",
+  "region": "Chiapas",
+  "municipality": "San Cristóbal de las Casas",
+  "name": "San Cristóbal de las Casas",
+  "lat": 16.737,
+  "lon": -92.6376,
+  "elevationM": 2200,
+  "reliefContext": "Highland basin in the Chiapas Plateau; surrounded by cloud-forest ridges at 2400–2800 m.",
+  "biome": "Montane pine-oak with cloud-forest fringe",
+  "koppen": "Cwb",
+  "archetypes": [
+   "eternal-spring-highland",
+   "cloud-forest",
+   "basin-inversion"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "orographic-lift",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "A highland basin in Chiapas where tropical latitude meets cool highland climate — mist-draped mornings and crisp nights year-round.",
+  "summaryImmersive": "San Cristóbal sits at 2200 m in a high basin surrounded by cloud-forest ridges that rise another 600 m. At a latitude of 17°N, it should be sweltering — but altitude transforms everything. July afternoons rarely reach 23°C; January mornings can hover near freezing. Mornings frequently emerge from a low stratus deck, the surrounding ridges cloud-wrapped, the basin floor slowly lighting as the fog lifts. The local climate is further shaped by cold-air pooling: calm clear winter nights drop the basin floor near 0°C while ridges just 200 m above stay mild. A remarkable number of the world's 'eternal spring' lists miss San Cristóbal because its spring is cooler, stranger, and cloudier than the Cuernavaca archetype — more Scottish highland than Mediterranean.",
+  "whyDistinct": "2200 m elevation at subtropical latitude, in a closed basin, bordered by cloud-forest ridges, produces a genuinely cool tropical highland climate with strong diurnal variability.",
+  "climate": {
+   "tempHighC": [
+    19.1,
+    20.6,
+    22.8,
+    24.4,
+    24.1,
+    22.3,
+    21.5,
+    21.8,
+    21.2,
+    20.6,
+    19.8,
+    19.1
+   ],
+   "tempLowC": [
+    2.1,
+    3.2,
+    5.8,
+    8.6,
+    10.3,
+    11.1,
+    10.8,
+    10.9,
+    11,
+    8.6,
+    5.3,
+    2.8
+   ],
+   "precipMm": [
+    14,
+    10,
+    14,
+    42,
+    108,
+    220,
+    188,
+    202,
+    256,
+    134,
+    44,
+    16
+   ],
+   "humidity": [
+    72,
+    66,
+    62,
+    64,
+    72,
+    82,
+    84,
+    84,
+    86,
+    82,
+    78,
+    74
+   ],
+   "sunshinePct": [
+    68,
+    72,
+    72,
+    68,
+    60,
+    48,
+    54,
+    54,
+    44,
+    56,
+    68,
+    68
+   ],
+   "annualPrecipMm": 1248,
+   "frostFreeDays": 320,
+   "gdd10": 3200,
+   "hardinessZone": "10a equiv.",
+   "chillHours": 250,
+   "diurnalSummerC": 11,
+   "diurnalWinterC": 17
+  },
+  "soil": {
+   "texture": "Andisol on volcanic substrate; deep forest loams on ridges",
+   "drainage": "moderate",
+   "phRange": [
+    5.4,
+    6.4
+   ],
+   "organicMatterPct": [
+    4,
+    10
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 72,
+   "growsWell": [
+    "Maize",
+    "Beans",
+    "Potatoes",
+    "Cold-tolerant tree fruit (apples, pears)",
+    "Stone fruit at mid-slope",
+    "Flowers",
+    "Herbs"
+   ],
+   "tricky": [
+    "Tropical-lowland crops (too cool)",
+    "Heat-loving vegetables"
+   ],
+   "orchard": "Cold-tolerant apple and pear varieties succeed on surrounding slopes.",
+   "homeGarden": "A year-round garden climate, but cold-season greenhouses extend cropping into winter."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Saturated wet-season soils + convective storms."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 100,
+    "summerHighDeltaC": -8,
+    "note": "vs lowland Tuxtla Gutiérrez — highland is dramatically cooler."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Tuxtla Gutiérrez (500 m)",
+    "note": "Hot humid tropical; afternoons routinely over 32°C."
+   },
+   {
+    "label": "Montebello lakes district",
+    "note": "Slightly lower; similar character, different setting."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 70,
+   "microclimateUniqueness": 86,
+   "comfort": 80,
+   "resilience": 62,
+   "growability": 72,
+   "tradeoff": 42
+  },
+  "liveSignals": {
+   "costPressure": 24,
+   "accessFriction": 38,
+   "note": "Cool-highland Chiapas cost-of-living remains low; political tensions surface periodically, and Tuxtla airport is a 70-minute drive.",
+   "sources": [
+    {
+     "label": "INEGI — San Cristóbal de las Casas urban profile",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "INECC — Chiapas highland climate vulnerability assessment",
+     "url": "https://www.gob.mx/inecc"
+    }
+   ]
+  },
+  "relocationFit": [
+   "creatives",
+   "cool-climate seekers in the tropics",
+   "cultural immersion"
+  ],
+  "travelFit": [
+   "Maya culture",
+   "cloud-forest hikes",
+   "weaving villages"
+  ],
+  "whoWouldLove": "Those drawn to cool highlands, mist, and Mesoamerican cultural depth.",
+  "whoMightNot": "Heat-seekers; rainy-season-averse travelers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "San Cristóbal feels less like tropical Mexico than a Scottish highland that wandered south. At 2,200 m the basin wakes under a low stratus deck most mornings, the cloud-forest ridges wrapped in mist, and even July afternoons rarely top 23°C — a cooler, stranger 'eternal spring' than the postcard version.",
+  "seasons": {
+   "winter": "Clear, calm nights drain cold air onto the basin floor, dropping mornings near freezing while the ridges above stay milder — then afternoons recover to a bright, woodsmoke-scented 22°C.",
+   "spring": "The warmest, driest window — afternoons near 24°C, mornings still crisp, and the dry-season light at its sharpest before the rains gather in May.",
+   "summer": "Cool and wet: mist-draped mornings burn off slowly, afternoons hold near 23°C, and heavy highland rains build daily over the surrounding cloud forest.",
+   "autumn": "September is the wettest month before the skies begin to clear — mild afternoons near 22°C, saturated green ridges, and lengthening, crisp nights as the dry season returns."
+  },
+  "travelerFit": "Visitors come for the colonial highland streets, Tzotzil and Tzeltal Maya markets and villages, and the cool cloud-forest country of the Chiapas plateau.",
+  "residentFit": "It rewards travelers-turned-residents who love cool, misty highland air, a deep Indigenous cultural fabric, and a slower, layered mountain-town life.",
+  "texture": "A cool, characterful place to settle that asks for some adjustment: the things to weigh are chilly, often-unheated mornings, a long damp wet season, and the realities of a small highland city far from major services."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN — San Cristóbal station",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+   },
+   {
+    "label": "INECC vulnerability assessments (Chiapas highland)",
+    "kind": "inecc",
+    "url": "https://www.gob.mx/inecc"
+   },
+   {
+    "label": "WorldClim 2.1",
+    "kind": "worldclim",
+    "url": "https://www.worldclim.org/"
+   },
+   {
+    "label": "Atlas Nacional de Riesgos — Chiapas hazard context",
+    "kind": "atlas-riesgos",
+    "url": "https://www.atlasnacionalderiesgos.gob.mx/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because SMN/CONAGUA normals, INEGI relief context, and atlas elevation reasoning agree; neighborhood water, slope, and storm exposure still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warming ~1.5°C; cloud-forest cloud base rises, stressing montane ecosystems.",
+   "outlook2100": "Cloud-forest retreat on ridges; warmer basin; rain-season intensification.",
+   "keyShifts": [
+    {
+     "variable": "Cloud base elevation",
+     "direction": "up",
+     "note": "Cloud forests retreat upslope."
+    },
+    {
+     "variable": "Wet-season intensity",
+     "direction": "up"
+    },
+    {
+     "variable": "Winter cold nights",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Elevation provides thermal resilience; ecosystem pressure on the surrounding ridges is the key concern."
+  },
+  "deepSections": [
+   {
+    "id": "san-cristobal-basin-cold",
+    "title": "Tropical latitude, basin cold",
+    "paragraphs": [
+     "San Cristóbal is a reminder that elevation can dominate latitude. The city sits in a highland basin where dense air drains off surrounding slopes at night, so mornings can feel almost temperate-mountain despite the tropical sun angle.",
+     "That basin geometry also means pollution, fog, and cold air can linger until daytime mixing breaks the layer. The comfort is real, but the microclimate is more complex than a simple eternal-spring label."
+    ]
+   },
+   {
+    "id": "san-cristobal-cloud-forest-rim",
+    "title": "Cloud-forest rim and wet-season pulse",
+    "paragraphs": [
+     "The surrounding Chiapas highlands lift moist air from the Gulf and Caribbean side of Mexico. During the wet season, ridges collect cloud and rain while the basin cycles through misty mornings and afternoon convection.",
+     "This is why the region supports pine-oak, cloud-forest fragments, maize fields, and cool-weather crops in close proximity. Small changes in exposure and elevation produce visible ecological changes."
+    ]
+   },
+   {
+    "id": "san-cristobal-cultural-climate",
+    "title": "A climate people organize around",
+    "paragraphs": [
+     "Markets, weaving villages, and highland agriculture all use the cool basin setting. The climate makes long walking days possible in a part of Mexico where nearby lowlands can be oppressive in heat and humidity.",
+     "For travelers the choice is by season. The dry months bring brighter walking weather. The wet months bring green hillsides, more cloud and roads that can wash out."
+    ]
+   },
+   {
+    "id": "san-cristobal-warming-ridge-risk",
+    "title": "Warming pressure on a cloud-dependent landscape",
+    "paragraphs": [
+     "The main climate-change concern is not only warmer afternoons. Rising cloud bases, altered wet-season intensity, and forest fragmentation can move the ecological band upslope and stress water reliability.",
+     "The weather record here comes from the basin floor, and conditions on the slopes differ. For a particular lot, check the slope, the drainage and any history of landslides."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "At 16–17°N this basin should feel like lowland Chiapas heat. Elevation near 2200 m and a closed highland bowl reverse that: July afternoons often stay near 20–23 °C, while calm winter nights pool cold air on the floor until mornings brush frost. Cloud-forest ridges at 2400–2800 m wring Gulf and Pacific moisture into mist and a long wet season. The result is a cool, cloudy highland climate, not the Cuernavaca-style spring that tourism copy prefers.",
+  "history": [
+   "In the early hours of 1 January 1994, the day the North American Free Trade Agreement came into force, several thousand masked rebels, most of them Tzotzil and Tzeltal Maya, seized the town hall of San Cristóbal de las Casas and several other towns in the highlands of Chiapas. They called themselves the Zapatista Army of National Liberation, after the revolutionary hero Emiliano Zapata, and they demanded land, justice and rights for Mexico's Indigenous peoples. Their spokesman, a pipe-smoking masked man known as Subcomandante Marcos, became an international celebrity. After twelve days of fighting with the army, a ceasefire was declared, and the Zapatistas withdrew into the jungle and mountains, where they still govern their own autonomous communities.",
+   "The highland valley of Jovel, where San Cristóbal stands, has been home to the Tzotzil and Tzeltal Maya for centuries. In 1528 the Spanish conquistador Diego de Mazariegos founded a town here, and it became the colonial capital of Chiapas. In 1544 a Dominican friar named Bartolomé de las Casas became bishop of Chiapas. He had once been a colonist and slave owner himself, but he became the most famous defender of Indigenous peoples in the Spanish empire, denouncing the cruelty of the conquest and arguing for their rights before the king. The city later took his name. For centuries, San Cristóbal was a town of Spanish and mestizo landowners and merchants, surrounded by Maya villages whose people were forced to work on their estates.",
+   "In 1892 the state government moved to the warmer lowland city of Tuxtla Gutiérrez, and San Cristóbal became a quiet provincial town, its colonial churches and houses preserved. In the twentieth century, anthropologists and travellers came to study the Maya communities of the highlands, and after 1994 the Zapatista uprising drew activists, journalists and tourists from around the world. Today San Cristóbal is a lively city of cobblestone streets, colourful houses, markets and cafés, where Maya women in traditional dress sell textiles in the plazas."
+  ],
+  "deepTitle": "Highland Maya",
+  "deep": [
+   "Na Bolom, a house in San Cristóbal, was the home of the Danish archaeologist Frans Blom and his Swiss wife, Gertrude Duby Blom, a journalist and photographer, from 1950. They devoted their lives to studying and defending the Lacandon Maya of the Chiapas rainforest and campaigning against the destruction of the jungle. Their house is now a museum and research centre, and guests can stay in its rooms.",
+   "In the Tzotzil village of San Juan Chamula, just outside San Cristóbal, the church is a centre of a unique blend of Catholic and Maya religion. There are no pews; the floor is covered with pine needles, and families kneel among hundreds of candles, praying in Tzotzil, sometimes with offerings of eggs, chickens and soft drinks. Taking photographs inside is strictly forbidden.",
+   "The Zapatistas' autonomous communities, known as caracoles, run their own schools, health clinics and courts, independent of the Mexican government. The movement inspired activists around the world with its rejection of globalisation and its slogans, such as a world where many worlds fit. Its relationship with the government remains tense.",
+   "San Cristóbal's market is one of the busiest in southern Mexico, where Maya traders from the surrounding villages sell vegetables, flowers, textiles and pottery. The weavers of the highlands produce brightly coloured fabrics, and each village has its own patterns, worn proudly by its women. The city also has museums of Maya medicine, textiles and amber, a fossil resin found in Chiapas."
+  ]
+ },
+ "hero": {
+  "file": "Panorama coleta.JPG",
+  "alt": "Red-tile highland rooftops and parish church of San Cristóbal de las Casas"
+ }
+}

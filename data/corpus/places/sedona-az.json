@@ -1,0 +1,282 @@
+{
+ "id": "sedona-az",
+ "group": "usa-2",
+ "place": {
+  "id": "sedona-az",
+  "tier": "C",
+  "country": "USA",
+  "region": "Arizona",
+  "municipality": "Sedona",
+  "name": "Sedona (Red Rock Country)",
+  "lat": 34.8697,
+  "lon": -111.761,
+  "elevationM": 1372,
+  "reliefContext": "Mogollon Rim escarpment; red-rock canyon country where the Colorado Plateau drops to the Verde Valley.",
+  "biome": "Pinyon-juniper / riparian-canyon",
+  "koppen": "BSk / Csa margin",
+  "archetypes": [
+   "canyon-sheltered",
+   "high-desert-escape",
+   "thermal-belt"
+  ],
+  "drivers": [
+   "aspect-slope",
+   "cold-air-drainage",
+   "monsoon-lift"
+  ],
+  "summaryShort": "Red-rock canyon town in the sweet spot between Phoenix heat and Flagstaff snow — an elevation-tuned Goldilocks.",
+  "summaryImmersive": "Sedona sits at 1372 m in the shelter of the Mogollon Rim's red-rock cliffs. It's high enough to escape Phoenix's 45°C summers (Sedona tops out around 35°C) and low enough to avoid Flagstaff's real winter (rare snow, occasional freezes). The canyon geometry channels cool upslope afternoon breezes in summer and drains cool air into Oak Creek at night. The monsoon delivers dramatic thunderstorms against the cliffs — one of the most photogenic weather shows in the West.",
+  "whyDistinct": "Mid-elevation position between desert and plateau; canyon geometry modulates both solar exposure and airflow.",
+  "climate": {
+   "tempHighC": [
+    13.8,
+    15.9,
+    19.4,
+    23.6,
+    28.4,
+    33.7,
+    35.4,
+    34,
+    31,
+    25.2,
+    18.6,
+    13.9
+   ],
+   "tempLowC": [
+    -0.8,
+    1,
+    3.6,
+    6.9,
+    11.2,
+    15.6,
+    19.2,
+    18.4,
+    14.6,
+    8.4,
+    2.4,
+    -0.6
+   ],
+   "precipMm": [
+    50,
+    60,
+    52,
+    28,
+    16,
+    12,
+    56,
+    78,
+    52,
+    48,
+    36,
+    54
+   ],
+   "humidity": [
+    48,
+    46,
+    42,
+    34,
+    28,
+    26,
+    44,
+    50,
+    44,
+    40,
+    42,
+    48
+   ],
+   "sunshinePct": [
+    70,
+    72,
+    78,
+    84,
+    88,
+    88,
+    76,
+    74,
+    80,
+    80,
+    74,
+    70
+   ],
+   "annualPrecipMm": 542,
+   "frostFreeDays": 230,
+   "hardinessZone": "7b"
+  },
+  "soil": {
+   "texture": "Red sandy loam over sandstone/basalt",
+   "drainage": "good",
+   "phRange": [
+    7,
+    7.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 62,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Drought-tolerant fruit",
+    "Herbs",
+    "Peaches (warm pocket)"
+   ],
+   "tricky": [
+    "Humidity lovers"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "2014 Slide Fire."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Oak Creek flash floods."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Verde Valley floor",
+    "note": "Downvalley toward Cottonwood the red-rock benches give way to hotter, drier basin air and milder winter nights."
+   },
+   {
+    "label": "Mogollon Rim",
+    "note": "A short climb north flips the country to cool ponderosa forest with genuine winter snow."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 20,
+   "microclimateUniqueness": 68,
+   "comfort": 74,
+   "resilience": 50,
+   "growability": 62,
+   "tradeoff": 42
+  },
+  "liveSignals": {
+   "costPressure": 76,
+   "accessFriction": 52,
+   "note": "Red-rock tourism and second-home demand keep housing tight; the 2014 Slide Fire and ongoing Oak Creek flash-flood risk sharpen wildfire-insurance and parcel checks. Verde Valley Medical Center covers acute care, but Phoenix remains the specialty-care anchor.",
+   "sources": [
+    {
+     "label": "City of Sedona — housing & community development",
+     "url": "https://www.sedonaaz.gov/your-government/departments/community-development/housing"
+    },
+    {
+     "label": "Coconino National Forest — Slide Fire recovery",
+     "url": "https://www.fs.usda.gov/detail/coconino/home/?cid=fseprd555444"
+    },
+    {
+     "label": "Verde Valley Medical Center",
+     "url": "https://www.nahealth.com/location/verde-valley-medical-center/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "wellness retreat life",
+   "retirees"
+  ],
+  "travelFit": [
+   "red rock hiking",
+   "vortex tourism"
+  ],
+  "whoWouldLove": "Elevation-tuned Southwest lovers.",
+  "whoMightNot": "Those seeking anonymity — tourism crowded.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Sedona feels like red-rock Goldilocks — 1372 m in canyon country high enough to escape Phoenix's 45°C summers but low enough to avoid Flagstaff's real winter, with monsoon thunderstorms building against the cliffs in one of the West's most photogenic weather shows.",
+  "seasons": {
+   "winter": "Mild by Arizona standards — afternoons near 14°C, nights near freezing, rare snow on the red rocks, and Oak Creek quiet between tourist peaks.",
+   "spring": "Perfect hiking weather — afternoons climbing through the high teens to low 20s, wildflowers in the canyons, and the last comfortable window before summer heat builds.",
+   "summer": "Hot but not Phoenix-hot — highs near 35°C, afternoon monsoon cells building against the Mogollon Rim, and canyon breezes channeling cool upslope air by evening.",
+   "autumn": "The sweet return — highs easing back through the 20s, tourist crowds thinning, and red-rock light at its most dramatic in October."
+  },
+  "travelerFit": "Visitors come for red-rock hiking, vortex tourism, and monsoon storms against the cliffs — one of the Southwest's most photographed weather stages.",
+  "residentFit": "It rewards elevation-tuned Southwest lovers and wellness retreat seekers who accept tourism crowding, Slide Fire-era wildfire diligence, and Phoenix as specialty-care backup.",
+  "texture": "Mid-elevation canyon sweet spot — the main things to weigh are second-home housing pressure, Oak Creek flash-flood risk, and high wildfire exposure on the urban-wildland edge."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Sedona RS",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/",
+    "note": "Cross-checks the bimodal winter-and-monsoon precipitation across the Verde watershed."
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer, more fire pressure, uncertain monsoon.",
+   "outlook2100": "Prolonged drought stress.",
+   "keyShifts": [
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    },
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Elevation helps but water stress is real."
+  }
+ },
+ "history": {
+  "why": "Sedona occupies a bench where the Colorado Plateau breaks off the Mogollon Rim into the Verde Valley. At 1372 m it sits between Phoenix heat and Flagstaff snow. Red-rock canyons steer sun and shade: south faces bake, creek bottoms drain cold air at night, and summer upslope breezes slide along the cliffs. Monsoon cells stack against the sandstone and turn into the photogenic storms. The Goldilocks reputation is elevation plus canyon geometry, not a spiritual climate unique to vortex maps.",
+  "immersive": "Sedona sits at 1372 m in the shelter of the Mogollon Rim's red-rock cliffs. It is high enough to escape Phoenix's 45°C summers — Sedona tops out around 35°C — and low enough to avoid Flagstaff's real winter, with only rare snow and occasional freezes. The canyon geometry channels cool upslope afternoon breezes in summer and drains cool air into Oak Creek at night, so a south-facing wall and a creek bottom can be different climates a short walk apart. The monsoon delivers thunderstorms against the cliffs, one of the West's most photogenic weather shows, and also the flash-flood risk the photographs omit. Oak Creek is the desert rarity that made farms, then wells, then a crowded trail town.",
+  "seasons": {
+   "summer": "Hot and bright — June afternoons near 35°C under a hard sky, the red rock radiating heat into the evening, and swimming holes along Oak Creek crowded by noon. The monsoon arrives in July: storms tower over the Mogollon Rim, lightning flickers across the cliffs, and flash floods can roar down washes that were dry an hour before. Nights cool to around 16°C."
+  },
+  "history": [
+   "In 1902 a Missouri couple named Carl and Sedona Schnebly applied to open a post office in their farmhouse on Oak Creek. Carl's suggestions — Oak Creek Crossing, Schnebly Station — were rejected as too long to fit on a cancellation stamp. His brother told him to name it after his wife, and the postmaster general approved it. Few American towns owe their name to the size of a rubber stamp.",
+   "The red-rock country had been home to people for far longer. Between about 1150 and 1300, Sinagua farmers built cliff dwellings in the alcoves at Palatki and Honanki and painted the rock walls around them; Hopi tradition remembers a red-rock place called Palatkwapi. Later the Yavapai and Western Apache hunted and farmed along Oak Creek, until the army forced them out. In the winter of 1875 about 1,500 Yavapai and Apache people were marched some 300 km from the Verde Valley to the San Carlos reservation; many died on the way. The Yavapai-Apache Nation, which later won back land near Camp Verde, remembers the march each year as Exodus Day.",
+   "Homesteaders planted apple and peach orchards along the creek, and the cliffs soon caught Hollywood's eye: dozens of westerns were shot here from the 1920s on. The surrealist painter Max Ernst lived in Sedona with Dorothea Tanning after the Second World War, and in 1956 the Chapel of the Holy Cross was built into the rocks south of town. In August 1987 thousands of people gathered on the red rocks for the Harmonic Convergence, and Sedona's reputation as a centre of energy vortexes took off. The town incorporated in 1988 and now hosts millions of visitors a year — its building rules so strict that the local McDonald's arches are turquoise instead of gold."
+  ],
+  "deepTitle": "Red rock to vortex",
+  "deep": [
+   "The Sinagua — the name is Spanish for without water — were dry farmers who made the most of thin soils and seasonal rain. Their alcove villages at Palatki and Honanki were tucked into cliffs where the rock stored warmth in winter and shaded the rooms in summer, and their pictographs layer over even older rock art. Montezuma Castle, a five-storey cliff dwelling down the Verde Valley, belongs to the same people.",
+   "The 1875 removal was ordered over the objections of the army officers on the ground, and the march was made in winter, across swollen rivers, with little food. The Yavapai and Apache were not allowed to return to the Verde Valley for decades; when families began coming back around 1900, the best land had been taken. Today the Yavapai-Apache Nation runs a casino and businesses near Camp Verde, and its members are among the few residents of the area whose ties to the red rocks go back before the post office.",
+   "Max Ernst and Dorothea Tanning built a small house in West Sedona in 1946 and lived there for several years, painting the strange rock formations into their work; Ernst's sculpture Capricorn was made there. They were part of a trickle of artists who settled in the town, later joined by the Cowboy Artists of America, founded in Sedona in 1965 by a group of western painters in a local bar.",
+   "Sedona's vortex reputation dates largely from the 1980s, when psychics identified spots where the earth's energy supposedly swirled — Bell Rock, Cathedral Rock, Airport Mesa. The Harmonic Convergence of 1987 brought international attention and a wave of crystal shops, healers and tour jeeps. Geologists point instead to the layered sandstone of the Supai and Schnebly Hill formations, stained red by iron oxide. Either way, the visitors keep coming, the trailheads overflow, and Oak Creek — a rare year-round stream in the desert — remains the reason anyone could live here at all."
+  ]
+ },
+ "hero": {
+  "file": "Cathedral Rock - Sedona AZ-1.jpg",
+  "alt": "Cathedral Rock at sunset in Sedona's red-rock country",
+  "focusY": 35
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "id": "grand-marais-mi",
+ "group": "usa-1",
+ "place": {
+  "id": "grand-marais-mi",
+  "tier": "C",
+  "country": "USA",
+  "region": "Michigan",
+  "municipality": "Grand Marais",
+  "name": "Grand Marais (Upper Peninsula)",
+  "lat": 46.6722,
+  "lon": -85.9752,
+  "elevationM": 190,
+  "reliefContext": "South shore of Lake Superior; snowbelt downwind of cold dry northwesterlies over open water.",
+  "biome": "Northern hardwood-boreal",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-effect-snowbelt",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "lake-effect"
+  ],
+  "summaryShort": "One of the snowiest lake-effect shorelines in the Lower 48 — over 4 m of snow a winter.",
+  "summaryImmersive": "Grand Marais is a small harbour town on the south shore of Lake Superior, in Michigan's Upper Peninsula. In winter, northwest winds cross more than 200 km of open water before they reach this shore, and they bring about 380 cm of snow a year. Winter afternoons average about −2°C and nights about −10°C. Summer is short and cool. Afternoons reach about 23°C, nights drop to about 11°C, and the lake is cold enough to chill the beach on any day with an onshore wind. About 920 mm of precipitation falls in a year, with the most in September and October. The town is far from a hospital or an airport.",
+  "whyDistinct": "Prevailing northwesterly flow over unfrozen Superior produces intense lake-effect convection.",
+  "climate": {
+   "tempHighC": [
+    -5.4,
+    -4.1,
+    1.8,
+    8.4,
+    14.8,
+    19.2,
+    22.1,
+    21.3,
+    17.6,
+    11.1,
+    4.1,
+    -2.3
+   ],
+   "tempLowC": [
+    -13.8,
+    -14.2,
+    -9.1,
+    -2.4,
+    2.8,
+    7.4,
+    11.2,
+    11.1,
+    7.6,
+    2.3,
+    -3.8,
+    -10.6
+   ],
+   "precipMm": [
+    52,
+    38,
+    54,
+    56,
+    62,
+    70,
+    78,
+    86,
+    90,
+    82,
+    88,
+    66
+   ],
+   "snowCm": [
+    90,
+    66,
+    60,
+    20,
+    2,
+    0,
+    0,
+    0,
+    0,
+    8,
+    48,
+    90
+   ],
+   "humidity": [
+    78,
+    76,
+    74,
+    70,
+    70,
+    72,
+    74,
+    78,
+    80,
+    78,
+    82,
+    82
+   ],
+   "sunshinePct": [
+    35,
+    42,
+    48,
+    55,
+    62,
+    68,
+    72,
+    70,
+    62,
+    48,
+    35,
+    30
+   ],
+   "annualPrecipMm": 822,
+   "frostFreeDays": 130,
+   "hardinessZone": "4b"
+  },
+  "soil": {
+   "texture": "Sandy loam",
+   "drainage": "good",
+   "phRange": [
+    5.2,
+    6.5
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 38,
+   "growsWell": [
+    "Hardy perennials",
+    "Blueberries",
+    "Cool vegetables"
+   ],
+   "tricky": [
+    "Most tree fruit"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "mixed"
+   }
+  },
+  "scores": {
+   "hiddenGem": 74,
+   "microclimateUniqueness": 82,
+   "comfort": 48,
+   "resilience": 62,
+   "growability": 38,
+   "tradeoff": 55
+  },
+  "liveSignals": {
+   "costPressure": 28,
+   "accessFriction": 82,
+   "note": "Alger County's eastern shore is among the most isolated lake-effect snowbelts in the Lower 48; Munising Memorial Hospital is the nearest acute-care anchor and Marquette or Traverse City handles specialty care. Seasonal tourism and a thinning year-round base shape housing and service availability.",
+   "sources": [
+    {
+     "label": "Munising Memorial Hospital — services",
+     "url": "https://www.mgh.org/"
+    },
+    {
+     "label": "Alger County — community profile",
+     "url": "https://www.algercounty.com/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "serious winter lovers"
+  ],
+  "travelFit": [
+   "snow sports",
+   "Pictured Rocks"
+  ],
+  "whoWouldLove": "People who feel most alive in winter and deep forest.",
+  "whoMightNot": "Anyone needing warmth, services, or long growing seasons.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Grand Marais feels like Lake Superior made physical — a snowbelt shore where northwesterlies cross 300 km of open water and dump meters of snow, then surrender to a short, cool, luminous summer that makes winter people feel vindicated.",
+  "seasons": {
+   "winter": "Lake-effect season — afternoon highs near −5°C and nights near −14°C, with snow measured in meters and storms that can stack a meter in a week when Superior stays open.",
+   "spring": "Slow thaw — ice retreats from the shore, hardwood buds break under still-cool highs in the single digits, and the first warm afternoons feel earned after months of white.",
+   "summer": "Brief and exquisite — highs near 20°C, Superior-blue water, and a growing season just long enough for blueberries and hardy perennials before autumn returns.",
+   "autumn": "Color and return — maples and birches flare, the first gales rake the shore, and lake-effect snow can arrive before Halloween on a strong northwest flow."
+  },
+  "travelerFit": "Visitors come for Pictured Rocks ice caves, snowmobiling, and the rare experience of measuring winter in meters.",
+  "residentFit": "It rewards serious winter lovers and solitude-seekers who can tolerate Munising as the nearest acute-care anchor and a thin year-round service base.",
+  "texture": "A real-tradeoff place: the main things to weigh are extreme cold, storm exposure, and access friction — daily life runs through seasonal tourism and a long drive to specialty care."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Munising coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Less lake ice → potentially more lake-effect snow near-term; warming long-term reduces snow overall.",
+   "outlook2100": "Shift from snow to rain events.",
+   "keyShifts": [
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Snow-economy is vulnerable."
+  }
+ },
+ "history": {
+  "why": "Winter wind here has a 300 km run across open Lake Superior before it hits sand and forest, so snow is not a decoration but a structural season. Prevailing northwesterlies over unfrozen water produce intense lake-effect convection; Redfield-class totals are the U.P. version of that engine. Summers stay cool and short. The same lake that dumps metres of snow is the air conditioner that makes July exquisite. Ice loss may eventually change the snow machine — or make lake-effect more intense in windows when the lake stays open. Either way, a harbor this small feels the experiment first.",
+  "immersive": "Winter winds cross 300 km of open Lake Superior before reaching this sandy shore, dumping colossal snow totals. Summers are short, cool, and exquisite; winters are defining. Communities along the Grand Marais–Munising shore measure snow in meters, not centimeters. Pictured Rocks rise just west; the harbor itself is a dune-and-ice working edge, with July highs near 23°C because the lake is a heat sink. October gales can return the snow machine before the maples are fully bare. Isolation is structural: one highway, volunteer-scale services, and a lake that does not forgive a late crossing. Ice loss may change the snow bands, or intensify them in windows when Superior stays open.",
+  "seasons": {
+   "winter": "Deep, white, and wind-driven — afternoons just under freezing, nights near −10°C, and lake-effect squalls marching in off open Superior on every northwest wind until snowbanks top the car roofs. Skies stay gray for days while the lake is unfrozen; in a hard winter, when ice finally locks the shore, the bands slacken and the sun returns. On some weekends snowmobiles outnumber cars.",
+   "summer": "Short, bright, and cool — afternoons near 23°C, nights near 11°C, and a lake far too cold for long swims outside the shallow harbour. When warm air slides over the cold water, fog banks drift ashore and blot out the dunes for an hour or a day, but most days are clear, with sunsets after half past nine in late June and the occasional thunderstorm rolling off the land."
+  },
+  "contrasts": [
+   {
+    "label": "Seney flats (≈40 km S, inland)",
+    "note": "Away from the shore the lake-effect snow thins out, winter nights run colder, and summer afternoons warmer — a continental interior a short drive from a maritime harbour."
+   },
+   {
+    "label": "Au Sable Point (≈20 km W)",
+    "note": "The exposed headland takes Lake Superior's full fetch: gales, fog, and the shipwrecks that put a lighthouse there in 1874."
+   }
+  ],
+  "history": [
+   "Ernest Hemingway never actually fished the Two Hearted River. In the summer of 1919, back from the First World War with a leg full of shrapnel, he took the train to Seney and fished the Fox River in the cut-over pine country south of Grand Marais. When he turned the trip into his great short story Big Two-Hearted River, he borrowed the name of the stream that runs into Lake Superior east of town because, he later said, it sounded better. That mix of real and borrowed geography suits Grand Marais, a village that has reinvented itself several times on the same sand.",
+   "For centuries the harbour here — the only good shelter on a long, cliff-bound stretch of the south shore — served Ojibwe families as a fishing camp and a stop on canoe journeys along Gitche Gumee, the big lake. French voyageurs named it for the marsh behind the beach. In the lumber boom of the late nineteenth century the town filled with mills and saloons, and loggers on the Grand Sable Dunes sent pine logs thundering down a steep sand chute straight into the lake for shipment; the Log Slide is still there. When the timber ran out around 1910, the mills closed and most of the population left almost as fast as it had arrived.",
+   "What stayed was the lake. Lake Superior's long fetch and sudden gales wrecked so many ships along this coast that a lighthouse went up at Au Sable Point in 1874 and a life-saving station at Grand Marais a generation later; the ribs of old wrecks still surface on the beach after storms. In 1966 Congress made the cliffs and dunes to the west into Pictured Rocks, the first national lakeshore in the country, and Grand Marais became its quiet eastern gateway. Today the village lives on summer hikers, autumn colour and winter snowmobilers, with close to four metres of snow in a typical year."
+  ],
+  "deepTitle": "Dune harbour",
+  "deep": [
+   "The Grand Sable Dunes are perched dunes: sand blown up onto a bluff that already stands high above the lake, so they rise roughly 90 m from the water. The lumbermen's Log Slide used that drop as a free conveyor. A slide down was quick; the climb back up is a famous trap for tourists who underestimate it.",
+   "Au Sable Light, built in 1874, guarded a reef that had already claimed many ships. Keepers lived there through the shipping season, cut off by sand and water, and the station's foghorn sounded for days at a time when cold lake air met warmer summer winds. The wrecks of the steamers Sitka, Gale Staples and Mary Jarecki lie in the shallows nearby, and their timbers appear and disappear with shifting sand.",
+   "Hemingway's Upper Peninsula stories are full of the burned, cut-over country he saw in 1919 — the town of Seney nearly gone, blackened stumps, grasshoppers turned dark by the fire. That landscape is now the Seney National Wildlife Refuge, a vast marsh of cranes, loons and trumpeter swans, and the Fox River still runs through it.",
+   "Living in Grand Marais means planning around snow and distance. The village has a few hundred year-round residents, one road south, and a winter that can close it for days at a time when lake-effect bands stall overhead. Summer brings campers, boaters and agate hunters combing the beaches; by November the motels are shuttered and the lake takes over again."
+  ]
+ },
+ "hero": {
+  "file": "Grand Marais Agate Beach.jpg",
+  "alt": "Agate Beach on Lake Superior at Grand Marais, Michigan, with the Grand Sable bluffs beyond"
+ }
+}

@@ -1,0 +1,372 @@
+{
+ "id": "zacatlan-de-las-manzanas-mx",
+ "group": "mexico-1",
+ "place": {
+  "id": "zacatlan-de-las-manzanas-mx",
+  "tier": "B",
+  "country": "Mexico",
+  "region": "Puebla",
+  "municipality": "Zacatlan",
+  "name": "Zacatlan de las Manzanas",
+  "lat": 19.935,
+  "lon": -97.961,
+  "elevationM": 2040,
+  "reliefContext": "Sierra Norte de Puebla highland town on the humid Gulf-facing side of the Trans-Mexican volcanic belt.",
+  "biome": "Cloud-forest edge, pine-oak, apple orchards, and humid highland agriculture",
+  "koppen": "Cwb / Cfb",
+  "archetypes": [
+   "cloud-forest",
+   "orchard-valley",
+   "eternal-spring-highland",
+   "volcanic-upland"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "elevation-lapse-rate",
+   "trade-wind"
+  ],
+  "summaryShort": "A cool, mist-prone apple highland where Gulf moisture climbs the Sierra Norte and turns a Puebla town into orchard-cloud country.",
+  "summaryImmersive": "Zacatlan is one of those places a flat climate map undersells. It sits high enough for cool nights and apple culture, but close enough to the humid Gulf-facing mountains that fog, drizzle, and wet-season clouds keep the landscape green. Afternoons are mild, winters are cool rather than harsh, and the town has a lived orchard identity rather than just a pretty mountain label. The tradeoff is dampness: landslides, cloudy stretches, and road/slope exposure are part of the climate.",
+  "whyDistinct": "Elevation cools a tropical latitude while Sierra Norte orographic lift imports Gulf moisture. That combination makes Zacatlan greener, mistier, and more orchard-friendly than many drier central-Mexican highland towns.",
+  "climate": {
+   "tempHighC": [
+    19,
+    20.1,
+    22,
+    23,
+    22.8,
+    21,
+    20.2,
+    20.4,
+    20,
+    20,
+    19.2,
+    18.8
+   ],
+   "tempLowC": [
+    6,
+    7,
+    9,
+    10.8,
+    12,
+    12.8,
+    12,
+    12,
+    11.8,
+    10,
+    8,
+    6.2
+   ],
+   "precipMm": [
+    25,
+    20,
+    25,
+    55,
+    105,
+    220,
+    230,
+    215,
+    240,
+    135,
+    55,
+    30
+   ],
+   "sunshinePct": [
+    52,
+    54,
+    56,
+    58,
+    56,
+    48,
+    50,
+    52,
+    48,
+    52,
+    50,
+    48
+   ],
+   "humidity": [
+    72,
+    70,
+    68,
+    70,
+    78,
+    85,
+    88,
+    86,
+    84,
+    78,
+    72,
+    70
+   ],
+   "annualPrecipMm": 1355,
+   "frostFreeDays": 330,
+   "hardinessZone": "10a equiv.",
+   "diurnalSummerC": 8,
+   "diurnalWinterC": 13
+  },
+  "soil": {
+   "texture": "Volcanic andisol and humid mountain loams",
+   "drainage": "moderate",
+   "phRange": [
+    5.5,
+    6.8
+   ],
+   "organicMatterPct": [
+    4,
+    8
+   ],
+   "waterHolding": "high",
+   "notes": "Good water-holding soils can also mean soggy gardens and slope-instability issues."
+  },
+  "growability": {
+   "score": 82,
+   "growsWell": [
+    "Apples",
+    "Pears",
+    "Berries",
+    "Maize",
+    "Beans",
+    "Hydrangeas",
+    "Cool-season vegetables"
+   ],
+   "tricky": [
+    "Dry-climate herbs",
+    "Tropical heat crops",
+    "Poorly drained slopes"
+   ],
+   "orchard": "Apple identity is central; cultivar and disease pressure depend on fog, slope, and ventilation."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "mixed"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "mixed"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 100,
+    "precipDeltaPct": 45,
+    "summerHighDeltaC": -3,
+    "note": "vs drier Puebla/Tlaxcala highland interiors; the Sierra Norte intercepts much more Gulf moisture."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Chignahuapan, Puebla",
+    "note": "Similar highland setting, slightly more open and thermal-spring oriented."
+   },
+   {
+    "label": "Puebla city",
+    "note": "Drier, more urban, and less cloud-forest influenced."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 86,
+   "microclimateUniqueness": 78,
+   "comfort": 82,
+   "resilience": 60,
+   "growability": 82,
+   "tradeoff": 36
+  },
+  "liveSignals": {
+   "costPressure": 22,
+   "accessFriction": 42,
+   "note": "Sierra Norte de Puebla orchard town with low cost-of-living and quiet civic life; nearest commercial airport is Puebla, ~2.5 h south.",
+   "sources": [
+    {
+     "label": "INEGI — Zacatlán urban profile",
+     "url": "https://www.inegi.org.mx/"
+    },
+    {
+     "label": "SMN/Conagua — normales climatológicas por estado",
+     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    }
+   ]
+  },
+  "relocationFit": [
+   "orchard people",
+   "mist-loving remote workers",
+   "cool highland families",
+   "cloud-forest romantics"
+  ],
+  "travelFit": [
+   "apple festivals",
+   "waterfall walks",
+   "Sierra Norte viewpoints",
+   "historic center"
+  ],
+  "whoWouldLove": "People who want green Mexican highlands, cool evenings, orchards, fog, and a town that smells like wet pine and fruit.",
+  "whoMightNot": "Dry-air purists, sun-every-day seekers, or anyone unwilling to evaluate slope and drainage closely.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Zacatlan",
+    "role": "town",
+    "population": "~34,000",
+    "note": "The orchard-town anchor and best base for services."
+   },
+   {
+    "name": "Chignahuapan",
+    "role": "town",
+    "population": "~20,000",
+    "note": "Nearby highland counterpart with similar cool nights and wetter mountain context."
+   },
+   {
+    "name": "Aquixtla",
+    "role": "village",
+    "note": "Smaller Sierra Norte settlement context where slope, fog, and access become more rural."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Apple orchards and cider makers",
+    "kind": "food-drink",
+    "season": "late summer and fall",
+    "note": "The crop identity is not decorative; it reveals the cool humid highland climate."
+   },
+   {
+    "label": "Barranca de los Jilgueros",
+    "kind": "vista",
+    "season": "dry season",
+    "note": "A dramatic canyon edge that makes slope and fog exposure obvious."
+   },
+   {
+    "label": "Waterfall walks",
+    "kind": "trail",
+    "season": "wet season",
+    "note": "The Sierra Norte moisture engine shows up in water, moss, and cloud."
+   },
+   {
+    "label": "Historic center and clockmaking culture",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A lived town center, not a resort-only climate bubble."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "Zacatlan feels like apple country wrapped in Gulf moisture — a 2040 m Sierra Norte town where elevation cools a tropical latitude but orographic lift keeps the landscape green, misty, and smelling of wet pine and ripening fruit.",
+  "seasons": {
+   "winter": "Cool and damp — afternoons near 19°C, nights near 6°C, fog and drizzle threading through the orchards, and a lived apple identity rather than a decorative mountain label.",
+   "spring": "Green and building — bloom in the orchards, afternoons climbing through the low 20s, and the wet season approaching with clouds stacking against the Sierra Norte.",
+   "summer": "Mild and wet — highs near 20°C, humidity often above 80%, afternoon storms off the Gulf-facing slopes, and apple country at its most lush and fungal-pressure-aware.",
+   "autumn": "Harvest season — apple festivals, cider makers, mist lifting on clear mornings, and the sweet return to drier air as the wet season retreats."
+  },
+  "travelerFit": "Visitors come for apple festivals, waterfall walks, Sierra Norte viewpoints, and a green Mexican highland that smells like wet pine and fruit.",
+  "residentFit": "It rewards orchard people, mist-loving remote workers, and cool-highland families who accept dampness, slope diligence, and Puebla as the nearest commercial airport (~2.5 h).",
+  "texture": "A cool humid apple highland the flat map undersells — the main things to weigh are persistent cloudiness, landslide exposure on saturated slopes, and ventilation needs for orchard disease."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "SMN/CONAGUA climate data bank",
+    "kind": "smn",
+    "url": "https://www.gob.mx/smn/acciones-y-programas/banco-nacional-de-datos-climatologicos-del-smn"
+   },
+   {
+    "label": "INEGI digital map relief and hydrography",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/app/mapas/"
+   },
+   {
+    "label": "CONABIO biodiversity and cloud-forest context",
+    "kind": "other",
+    "url": "https://www.biodiversidad.gob.mx/"
+   }
+  ],
+  "confidenceNotes": "This moderate-confidence profile uses SMN/CONAGUA and INEGI highland context; Gulf-slope microgradients are strong enough that parcel exposure needs verification.",
+  "climateChange": {
+   "outlook2050": "Warmer nights and more intense rainfall, with cloud-forest stress and landslide exposure increasing.",
+   "outlook2100": "Moist highland crops may shift upslope while extreme rain management becomes more important.",
+   "keyShifts": [
+    {
+     "variable": "Extreme rainfall",
+     "direction": "up"
+    },
+    {
+     "variable": "Cloud-forest stress",
+     "direction": "up"
+    },
+    {
+     "variable": "Winter chill",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Cool elevation helps human comfort; moisture and slope hazards drive site risk."
+  },
+  "deepSections": [
+   {
+    "id": "zacatlan-gulf-slope-cloud",
+    "title": "Gulf moisture climbs into apple country",
+    "paragraphs": [
+     "Zacatlán, at about 2040 m, is on the edge of the Sierra Norte de Puebla, where the highland drops toward the Gulf of Mexico. Moist air from the Gulf rises up the slope and cools, and the town is often in fog or drizzle, even in the drier months. Afternoons stay between 21 and 26°C all year.",
+     "The cool, damp air suits apples, and the town holds an apple fair each August. Houses need ventilation, and fungal disease is a constant in gardens and orchards. September and October are the wettest months, with about 300 mm between them."
+    ]
+   },
+   {
+    "id": "zacatlan-slope-living",
+    "title": "The best climate is on the right slope",
+    "paragraphs": [
+     "The town stands on the rim of the Barranca de los Jilgueros, a deep ravine, and the ground around it is steep. A slope that faces the morning sun dries by midday. A shaded hollow nearby can stay wet for days, and its road with it.",
+     "Before choosing a house, look at the morning sun, the drainage and the road in the wet season, and ask about past landslides on the slope. The heavy rains of October 1999 caused many in the Sierra Norte."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "The Sierra Norte de Puebla stands in the Gulf’s path. Elevation near 2040 m cools a tropical latitude into apple weather, while orographic lift wrings mist, drizzle, and a greener wet season than the drier Puebla basin. Nights drop enough for chill hours; days stay mild rather than hot. Fog and slope aspect decide which orchards work. Puebla city, a few hours away, is sunnier, dustier, and less cloud-forest. Dampness and landslide risk are the price of that green.",
+  "immersive": "Zacatlán is one of those places a flat climate map undersells. It sits high enough, near 2040 m, for cool nights and apple culture, but close enough to the humid Gulf-facing mountains that fog, drizzle, and wet-season clouds keep the landscape green. Afternoons are mild, winters are cool rather than harsh, and the town has a lived orchard identity rather than just a pretty mountain label. Fog and slope aspect decide which rows pay; cider and the August fair are processing strategies for surplus and damaged fruit. The tradeoff is dampness: landslides, cloudy stretches, and road-and-slope exposure are part of the climate, not an inconvenience on the way to the apples.",
+  "seasons": {
+   "summer": "Cool, green and misty — afternoons near 24°C, nights around 12°C, and the rainy season in full swing, with moist air from the Gulf of Mexico climbing the Sierra Norte and wrapping the town in fog by afternoon, followed by heavy showers. The apple orchards are heavy with fruit by August, waterfalls thunder in the canyons, and the Apple Fair fills the town in mid-August."
+  },
+  "history": [
+   "In 1909 a young man named Alberto Olvera Hernández, who had taught himself mechanics, built a clock by hand in his workshop in Zacatlán, a small apple-growing town high in the mountains of Puebla. It was the beginning of Relojes Centenario, which grew into one of the most important clock factories in Latin America, making the great clocks that tell time from church towers and town halls across Mexico. In 1986 the company built a giant floral clock, its face planted with flowers, in Zacatlán's main square, and it has become the town's emblem. The family still runs the factory, and visitors can tour its museum of clocks.",
+   "The mountains of the Sierra Norte de Puebla were home to the Totonac people, and later Nahua and Chichimec groups moved into the region; the town's name, Zacatlán, means place of grass in Nahuatl. After the Spanish conquest, the region's peoples were gathered into towns under Spanish control, and Franciscan friars built a monastery in Zacatlán in the sixteenth century, one of the oldest in the Americas. In the early seventeenth century, apple trees were brought to the town and found the cool, moist mountain climate ideal, and orchards spread across the slopes.",
+   "Zacatlán became famous for its apples, ciders and fruit wines, and the town added de las Manzanas, of the apples, to its name. The Apple Fair, held every August since 1941, celebrates the harvest with a parade and an apple queen. Zacatlán was also the birthplace of Luis Cabrera, a lawyer and politician who wrote much of the land reform law of the Mexican Revolution. It was named a Pueblo Mágico in 2011, and its misty canyons, waterfalls and orchards draw visitors from Puebla and Mexico City."
+  ],
+  "deepTitle": "Apples and clocks",
+  "deep": [
+   "The Barranca de los Jilgueros, a deep canyon on the edge of Zacatlán, drops hundreds of metres below the town, and its walls are often filled with mist. A glass-floored viewing platform juts out over the edge, giving visitors dizzying views of the waterfalls below. On clear days, the canyon is a sea of green forest.",
+   "The Valle de Piedras Encimadas, about 25 km from Zacatlán, is a valley of huge rock formations, stacked boulders and pinnacles shaped by erosion over millions of years, surrounded by pine forest. Local legends tell of the rocks as petrified giants and animals, and the valley is a popular place for hiking and camping.",
+   "The Franciscan monastery of Zacatlán, founded in the 1560s, is one of the oldest surviving religious buildings in the Americas, its simple stone walls and arches still standing in the town centre. The Franciscans played a major role in converting the Indigenous peoples of the region, and many villages in the surrounding mountains still have strong Nahua and Totonac traditions.",
+   "Zacatlán's cool, humid climate comes from its location on the slopes facing the Gulf of Mexico. Moist air blowing inland from the Gulf rises up the mountains, cooling and forming fog and clouds, which bring rain to the slopes. The climate allows apples, pears and plums to grow at a latitude where most of Mexico is too warm for them."
+  ]
+ },
+ "hero": {
+  "file": "Mirador en Zacatlán de las Manzanas, Puebla 02.jpg",
+  "alt": "Highland overlook at Zacatlán de las Manzanas"
+ }
+}

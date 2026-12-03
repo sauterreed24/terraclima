@@ -1,0 +1,306 @@
+{
+ "id": "spearfish-sd",
+ "group": "usa-6",
+ "place": {
+  "id": "spearfish-sd",
+  "tier": "B",
+  "country": "USA",
+  "region": "South Dakota",
+  "municipality": "Spearfish",
+  "name": "Spearfish (Northern Black Hills)",
+  "lat": 44.4908,
+  "lon": -103.8591,
+  "elevationM": 1110,
+  "reliefContext": "Canyon mouth at the western edge of the Great Plains — lee of the Black Hills with documented extreme chinook warming events.",
+  "biome": "Ponderosa pine savanna and grassland ecotone",
+  "koppen": "Dwb",
+  "archetypes": [
+   "chinook-corridor",
+   "high-desert-escape",
+   "cold-air-pool"
+  ],
+  "drivers": [
+   "chinook-foehn",
+   "polar-jet-exposure",
+   "aspect-slope",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "Where winter temperatures can spike 11–17°C in minutes when downslope winds replace arctic air — a textbook High Plains foehn.",
+  "summaryImmersive": "Spearfish sits at about 1110 m at the mouth of Spearfish Canyon, on the northern edge of the Black Hills. It holds a world record: on 22 January 1943 a chinook raised the temperature by 27°C in two minutes. Such warm winds, coming down off the hills, break up the winter many times a season. Winter afternoons average about 4°C and nights about −9°C. The hills also wring out moisture, and the town gets about 610 mm of precipitation and about 245 cm of snow a year, far more than the plains to the north. Summer afternoons average about 29°C, with thunderstorms. Wildfire and drought are the main risks.",
+  "whyDistinct": "Documented extreme chinook temperature rises + ecotone position between montane forest and High Plains = one of the most meteorologically legible towns in the Great Plains.",
+  "climate": {
+   "tempHighC": [
+    4,
+    6,
+    10,
+    15,
+    20,
+    26,
+    30,
+    29,
+    24,
+    16,
+    8,
+    4
+   ],
+   "tempLowC": [
+    -10,
+    -8,
+    -4,
+    1,
+    7,
+    11,
+    14,
+    12,
+    6,
+    -1,
+    -6,
+    -9
+   ],
+   "precipMm": [
+    18,
+    22,
+    45,
+    70,
+    95,
+    95,
+    65,
+    55,
+    45,
+    40,
+    25,
+    20
+   ],
+   "snowCm": [
+    45,
+    40,
+    35,
+    25,
+    5,
+    0,
+    0,
+    0,
+    0,
+    15,
+    35,
+    45
+   ],
+   "sunshinePct": [
+    58,
+    62,
+    66,
+    72,
+    74,
+    78,
+    82,
+    80,
+    76,
+    68,
+    58,
+    52
+   ],
+   "humidity": [
+    65,
+    62,
+    58,
+    55,
+    58,
+    62,
+    55,
+    52,
+    48,
+    55,
+    62,
+    68
+   ],
+   "annualPrecipMm": 595,
+   "frostFreeDays": 145,
+   "hardinessZone": "4b"
+  },
+  "soil": {
+   "texture": "Sandy loam on sandstone and alluvium",
+   "drainage": "good",
+   "phRange": [
+    6,
+    7.5
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 54,
+   "hardinessZone": "4b",
+   "growsWell": [
+    "Cool-season hay",
+    "Apples (hardy)",
+    "Windbreak conifers"
+   ],
+   "tricky": [
+    "Long-season crops"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "mixed"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "elevated",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "scores": {
+   "hiddenGem": 62,
+   "microclimateUniqueness": 88,
+   "comfort": 56,
+   "resilience": 58,
+   "growability": 54,
+   "tradeoff": 46
+  },
+  "liveSignals": {
+   "costPressure": 40,
+   "accessFriction": 42,
+   "note": "Spearfish Regional Hospital and Black Hills State University anchor services, but chinook wind volatility, Rapid City specialty backup, and ecotone wildfire exposure are the lived-friction story behind the foehn fame.",
+   "sources": [
+    {
+     "label": "City of Spearfish — municipal services",
+     "url": "https://www.cityofspearfish.com/"
+    },
+    {
+     "label": "Spearfish Regional Hospital",
+     "url": "https://www.monument.health/locations/spearfish-regional-hospital"
+    },
+    {
+     "label": "NWS Rapid City — Black Hills climatology",
+     "url": "https://www.weather.gov/unr/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "outdoor workers",
+   "remote workers"
+  ],
+  "travelFit": [
+   "Spearfish Canyon",
+   "Sturgis proximity"
+  ],
+  "whoWouldLove": "Plains–mountain ecotone people who respect wind.",
+  "whoMightNot": "Those needing stable mild winters.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Spearfish feels like the Great Plains learning to breathe — a canyon mouth at the Black Hills edge where chinook winds can replace arctic cold with warm downslope air in minutes, and winter becomes a story of wind and rapid change rather than monolithic freeze.",
+  "seasons": {
+   "winter": "Volatile and legible — baseline afternoons near 4°C and nights near −10°C, but foehn events can spike temperatures 20°C in an hour, melting snow and crashing humidity while the valley floor still holds cold pool air.",
+   "spring": "Stormy on the Plains edge — afternoon highs climbing through the teens, thunderheads building over the Black Hills, and the ponderosa-grassland ecotone greening fast.",
+   "summer": "Warm and sunny — highs near 30°C, dry afternoons, and Spearfish Canyon a few minutes away for waterfall hikes and canyon shade.",
+   "autumn": "Golden and windy — cottonwoods in the canyon turning, the first chinook season ramping up, and a crisp return to single-digit afternoons by November."
+  },
+  "travelerFit": "Visitors come for Spearfish Canyon, Black Hills access, and a front-row seat to one of the continent's most readable foehn-wind climates.",
+  "residentFit": "It rewards outdoor workers and remote workers who want Plains–mountain ecotone life with a university town anchor — if they respect wind volatility and wildfire exposure.",
+  "texture": "A meteorologically famous Plains–mountain gateway — the main things to weigh are chinook-driven temperature whiplash, ecotone wildfire risk, and Rapid City as the specialty-care backup."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Spearfish",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "NWS Rapid City — Black Hills climatology notes",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/unr/"
+   }
+  ],
+  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because NOAA normals, federal terrain/hydrography sources, and atlas relief reasoning agree; parcel exposure, smoke, insurance, and water access still need local checks.",
+  "climateChange": {
+   "outlook2050": "Warmer winters; more rain vs snow.",
+   "outlook2100": "Fire–grass transition risk on ecotone.",
+   "keyShifts": [
+    {
+     "variable": "Winter snow fraction",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Water supply tied to Black Hills snowpack."
+  },
+  "deepSections": [
+   {
+    "id": "spearfish-chinook",
+    "title": "Foehn mechanics and surface traces",
+    "paragraphs": [
+     "When mid-latitude westerlies impinge on the Black Hills, stable flow can descend lee slopes as a warm, dry downslope wind. In narrow valleys, the replacement of cold pool air happens quickly enough to produce step changes in temperature readings that are visible on minute-resolution archives.",
+     "These are not merely ‘nice warm days’ — they are adiabatic warming events with real implications for snowmelt, road ice, and wildfire risk when relative humidity crashes."
+    ]
+   },
+   {
+    "id": "spearfish-ecotone",
+    "title": "Ecotone fire and water",
+    "paragraphs": [
+     "Spearfish sits where ponderosa pine meets grassland — a boundary that moves with fire frequency and winter moisture. Climate warming pushes some processes toward more rain-dominated winter precipitation, which changes both fire season length and plant recruitment.",
+     "Management here is applied climatology: fuel treatments, water rights, and recreation economies all depend on how snow and wind regimes shift together."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Lee of the Black Hills, Spearfish sits where downslope westerlies can replace a valley cold pool faster than a prairie town ever could. The canyon mouth funnels foehn air; adiabatic warming and a humidity crash show up as near-vertical traces on station records. That is not a mild chinook afternoon borrowed from ranges farther west. It is a local replacement of air masses, sometimes in minutes, with snowmelt, road ice, and fire weather changing in the same pulse. Ponderosa on the slopes and grassland on the plains sit close enough that one wind event rewrites both. Neighboring High Plains towns share Arctic outbreaks; few share this valve.",
+  "seasons": {
+   "summer": "Warm, bright and stormy — afternoons near 30°C in July, nights cooling to about 14°C in the dry air, and thunderstorms that build over the Black Hills in the afternoon and sweep onto the plains with lightning, hail and sudden downpours. Spearfish Canyon's limestone walls and cold creek offer shade and trout, and in early August hundreds of thousands of motorcycles roar through the area for the rally at nearby Sturgis."
+  },
+  "contrasts": [
+   {
+    "label": "Lead & Deadwood (≈20 km SE, ≈500 m higher)",
+    "note": "Up in the northern Hills, the old mining towns get far more snow and run several degrees cooler, with a longer, deeper winter."
+   },
+   {
+    "label": "Belle Fourche (≈15 km N, out on the plains)",
+    "note": "Away from the canyon mouth, winter nights can be colder and the chinook's sudden warmth less frequent."
+   }
+  ],
+  "history": [
+   "At 7:30 on the morning of 22 January 1943, the thermometer in Spearfish read about −20°C. Two minutes later, it read 7°C. A warm chinook wind had come pouring down off the Black Hills and swept the frigid arctic air away, raising the temperature by 27°C in two minutes — a world record that still stands. Over the next couple of hours, the warm and cold air sloshed back and forth across the town, and the temperature swung up and down like a yo-yo. Windows and windshields cracked from the sudden changes, and people walking from one block to another passed from spring into deep winter.",
+   "The Black Hills, which the Lakota call Ȟe Sápa, were sacred to them and to other Plains nations, and the 1868 Treaty of Fort Laramie guaranteed them to the Lakota forever. But in 1874 an army expedition led by George Armstrong Custer found gold in the Hills, miners poured in, and in 1877 the government seized the land. Spearfish was founded in 1876 at the mouth of a canyon, to grow food for the gold camps at Deadwood and Lead, and its farms and gardens prospered. A teachers' college founded in 1883 grew into Black Hills State University.",
+   "In 1896 the federal government opened a fish hatchery in Spearfish to stock the streams of the Black Hills with trout, and the D.C. Booth hatchery still operates as a museum. In 1939 a German actor named Josef Meier brought a Passion Play to Spearfish, and for nearly seventy years it was performed in an outdoor amphitheatre each summer. The canyon south of town, with its limestone cliffs and waterfalls, was used for the winter scenes of Dances with Wolves in 1990. In 1980 the Supreme Court ruled that the Black Hills had been taken illegally and awarded the Lakota compensation; they have refused the money, which now exceeds a billion dollars, insisting on the return of the land."
+  ],
+  "deepTitle": "Chinook country",
+  "deep": [
+   "Chinook winds are common along the eastern edge of the Rockies and the Black Hills. When westerly winds blow down the slopes of the mountains, the air is compressed and warms rapidly, melting snow and raising temperatures dramatically. In Spearfish, the canyon mouth funnels the wind, and the town sits right at the boundary where the warm air meets pools of arctic cold on the plains, which is why its temperature swings can be so extreme.",
+   "The Lakota claim to the Black Hills is one of the longest-running legal battles in American history. In United States v. Sioux Nation of Indians, the Supreme Court agreed that the land had been taken unlawfully and awarded the tribes the 1877 value of the land plus interest. The Lakota have refused to accept payment, saying that the Black Hills are not for sale, and the money sits in a trust account, growing every year.",
+   "The D.C. Booth Fish Hatchery was established to bring trout to the streams of the Black Hills, which had none of their own. Brown, rainbow and brook trout were raised and released into the creeks, creating a fishery that draws anglers today. The hatchery's historic buildings, ponds and a restored railroad car used to transport fish are now a museum.",
+   "The Black Hills Passion Play, depicting the last days of Christ, was performed in Spearfish from 1939 to 2008 by a cast that included local residents and a herd of animals. Josef Meier played Jesus for decades. The amphitheatre has since been used for other events, but the play was one of the longest-running outdoor productions in America."
+  ]
+ },
+ "hero": {
+  "file": "Roughlock Falls, Black Hills (52944723151).jpg",
+  "alt": "Mossy cascades at Roughlock Falls in Spearfish Canyon, northern Black Hills"
+ }
+}

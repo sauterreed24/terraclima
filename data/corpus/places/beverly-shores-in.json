@@ -1,0 +1,356 @@
+{
+ "id": "beverly-shores-in",
+ "group": "usa-5",
+ "place": {
+  "id": "beverly-shores-in",
+  "tier": "C",
+  "country": "USA",
+  "region": "Indiana",
+  "municipality": "Beverly Shores",
+  "name": "Beverly Shores (Lake Michigan)",
+  "lat": 41.6925,
+  "lon": -86.9786,
+  "elevationM": 185,
+  "reliefContext": "Dune-and-swale coast on southern Lake Michigan; part of the Indiana Dunes National Park ecosystem.",
+  "biome": "Great Lakes beachgrass and oak savanna",
+  "koppen": "Dfa",
+  "archetypes": [
+   "lake-effect-snowbelt",
+   "lake-moderated",
+   "humidity-refuge"
+  ],
+  "drivers": [
+   "lake-effect",
+   "sea-breeze",
+   "continentality"
+  ],
+  "summaryShort": "Chicago’s breezy eastern cousin — lake-effect snow in winter, sweater-weather June, and moderated midsummer peaks.",
+  "summaryImmersive": "Beverly Shores sits among the dunes at the southern end of Lake Michigan, inside Indiana Dunes National Park. The lake delays spring, cools summer afternoons with an onshore breeze and keeps autumn mild. In winter, cold north winds crossing the open water bring lake-effect cloud and about 190 cm of snow a year. Summer afternoons average about 27°C and winter nights about −6°C, and about 1000 mm of precipitation falls through the year. The dunes, wet hollows and oak woods lie within walking distance of each other, and the cool, damp hollows hold northern plants and orchids that are rare elsewhere in Indiana. Severe thunderstorms are the main weather risk.",
+  "whyDistinct": "Southern-lake snowbelt + dune topography creates sharp local contrasts between exposed dunes, sheltered swales, and backshore forest within walking distance.",
+  "climate": {
+   "tempHighC": [
+    1,
+    2,
+    6,
+    12,
+    18,
+    24,
+    27,
+    26,
+    22,
+    15,
+    8,
+    3
+   ],
+   "tempLowC": [
+    -8,
+    -7,
+    -2,
+    3,
+    9,
+    14,
+    17,
+    16,
+    12,
+    5,
+    -1,
+    -5
+   ],
+   "precipMm": [
+    55,
+    50,
+    65,
+    95,
+    95,
+    100,
+    95,
+    95,
+    90,
+    75,
+    70,
+    60
+   ],
+   "snowCm": [
+    55,
+    40,
+    25,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    15,
+    45
+   ],
+   "annualPrecipMm": 945,
+   "frostFreeDays": 175,
+   "hardinessZone": "6a",
+   "humidity": [
+    76,
+    74,
+    70,
+    66,
+    66,
+    68,
+    70,
+    72,
+    73,
+    72,
+    75,
+    78
+   ],
+   "sunshinePct": [
+    42,
+    48,
+    55,
+    60,
+    65,
+    70,
+    72,
+    70,
+    65,
+    58,
+    45,
+    38
+   ]
+  },
+  "soil": {
+   "texture": "Sandy dune soils with organics in swales",
+   "drainage": "excessive",
+   "phRange": [
+    5.5,
+    7
+   ],
+   "waterHolding": "low"
+  },
+  "growability": {
+   "score": 58,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Beachgrass stabilization plantings",
+    "Prairie natives",
+    "Cool greens",
+    "Blueberries (with mulch)"
+   ],
+   "tricky": [
+    "Drought-intolerant fruit without irrigation"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 50,
+   "microclimateUniqueness": 70,
+   "comfort": 66,
+   "resilience": 60,
+   "growability": 58,
+   "tradeoff": 42
+  },
+  "liveSignals": {
+   "costPressure": 58,
+   "accessFriction": 48,
+   "note": "Small resident base and park-adjacent housing keep costs and services uneven, while South Shore / Chicago access prevents true isolation.",
+   "sources": [
+    {
+     "label": "Town of Beverly Shores - municipal services",
+     "url": "https://www.in.gov/towns/beverlyshores/"
+    },
+    {
+     "label": "Indiana Dunes National Park - park context",
+     "url": "https://www.nps.gov/indu/"
+    }
+   ]
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Beverly Shores",
+    "role": "village",
+    "population": "~600",
+    "note": "Tiny lakefront municipality embedded in dunes, second homes, and national-park edges."
+   },
+   {
+    "name": "Michigan City",
+    "role": "town",
+    "note": "Closest larger service anchor and useful comparison for lake-effect snow, errands, and rail access."
+   },
+   {
+    "name": "Chesterton",
+    "role": "town",
+    "note": "Inland Duneland service base with less immediate lake exposure."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Indiana Dunes beach-to-swale walk",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A compact read on lake breeze, sand heat, shade, wetlands, and rare dune ecology."
+   },
+   {
+    "label": "South Shore Line commute check",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "Tests whether Chicago access offsets the small-town service gap."
+   },
+   {
+    "label": "Winter snowband watch",
+    "kind": "seasonal",
+    "season": "winter",
+    "note": "Lake-effect clouds and localized snow are part of the true lived climate."
+   },
+   {
+    "label": "Spring bird migration",
+    "kind": "wildlife",
+    "season": "spring",
+    "note": "The lakeshore flyway shows why this narrow strip carries outsized ecological value."
+   }
+  ],
+  "relocationFit": [
+   "Chicago commuters",
+   "park lovers"
+  ],
+  "travelFit": [
+   "Indiana Dunes trails",
+   "bird migration"
+  ],
+  "whoWouldLove": "Great Lakes beach people who want dunes, not crowds.",
+  "whoMightNot": "Sun-belt warmth seekers.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Beverly Shores feels like a quiet dune town between Chicago's industry and the open lake: Lake Michigan cools the early summer, warms the autumn and feeds lake-effect snow in winter, with the Indiana Dunes rising behind the beach.",
+  "seasons": {
+   "winter": "Gray and snowy whenever the wind blows down the length of Lake Michigan: about 140 cm falls from December to February. Afternoons sit near 2°C, and shelf ice builds along the beach in cold spells.",
+   "spring": "The lake lags the land. Afternoons average 15°C, but an onshore breeze can leave the beach far chillier than the oak woods just inland, and migrating birds funnel along the shore.",
+   "summer": "Afternoons near 27°C with a lake breeze on most days, and water warm enough to swim in by July. Nights settle to about 17°C.",
+   "autumn": "Lake Michigan gives back its stored heat, holding off the first frost and keeping afternoons near 17°C. The oaks on the dunes color late, into early November."
+  },
+  "travelerFit": "People come for the Indiana Dunes: beach, high dune trails, and spring and autumn bird migration along the lakeshore, all reachable from Chicago on the South Shore commuter train.",
+  "residentFit": "Residents get a small wooded dune community surrounded by national park land and a rail link to Chicago. They also get lake-effect snow and a short list of local services.",
+  "texture": "Severe thunderstorms and strong lake winds are the main weather hazards, and high lake levels eat into the beach and the shore road. Driving in winter snow squalls is the routine cost."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA - Michigan City IN climate normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "National Park Service - Indiana Dunes National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/indu/"
+   },
+   {
+    "label": "Town of Beverly Shores - municipal services",
+    "kind": "other",
+    "url": "https://www.in.gov/towns/beverlyshores/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Less ice cover may reduce snowband frequency but increase lake heat.",
+   "outlook2100": "Shifting shoreline ecology.",
+   "keyShifts": [
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Lake moderation still dominates local comfort."
+  },
+  "deepSections": [
+   {
+    "id": "beverly-shores-lake-season-lag",
+    "title": "The lake shifts the seasons",
+    "paragraphs": [
+     "Lake Michigan warms and cools more slowly than the land, and Beverly Shores follows it. In April and May the water is still cold and a breeze off the lake can chill the beach within minutes. In September and October the water is warm and holds off the first frost.",
+     "In July the lake breeze keeps the beach a few degrees cooler than towns inland. From November to January cold winds blowing down the length of the lake bring cloud and bands of snow, about 190 cm in a winter, and totals differ over a few kilometers."
+    ]
+   },
+   {
+    "id": "beverly-shores-small-town-friction",
+    "title": "A few hundred residents inside a national park",
+    "paragraphs": [
+     "Beverly Shores has a few hundred year-round residents and is surrounded by Indiana Dunes National Park. Many of the houses are seasonal. Shops, schools and medical care are in Chesterton and Michigan City, a short drive away, and the South Shore Line runs to Chicago.",
+     "The beach and the dune trails are the reason to live here. Against them stand the grey winters, the small number of houses for sale and the lake itself: high water in 2019 and 2020 cut away the beach and undermined parts of Lake Front Drive."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Southern Lake Michigan is a thermal battery. Beverly Shores, on the Indiana shore, gets delayed springs, lake-breeze June, and winter cloud when cold air fetches across open water. Dune and swale stack those effects in a few hundred metres: hot sand, cold wetland, oak shade. It is not Chicago’s heat island and not Michigan’s snowbelt maximum, but it is enough lake to grow boreal relicts and rare orchids beside a Dfa latitude. The train is how people use that microclimate as a suburb.",
+  "feel": "Beverly Shores feels like a quiet beach village hidden in the dunes, an hour from downtown Chicago. Tall dunes of golden sand and oak forests separate the village from the vast blue of Lake Michigan, which cools the summer, softens the autumn and, in winter, sends bands of lake-effect snow drifting over the dunes. The Chicago skyline shimmers on the horizon across the water on clear days.",
+  "seasons": {
+   "winter": "Grey and snowy — afternoons just above freezing, nights near −6°C, and lake-effect snow bands that roll in off Lake Michigan when cold northwest winds blow across the open water, sometimes burying the village while towns a few kilometres inland stay clear. The beach turns into a landscape of ice shelves and frozen spray.",
+   "spring": "Cool and slow — afternoons warming from about 6°C in March to 20°C by late May, but a breeze off the cold lake can make the shore much chillier than inland. Migrating birds stream along the lakeshore, wildflowers bloom in the dune forests, and the last ice melts off the lake.",
+   "summer": "Warm and breezy — afternoons near 28°C, nights around 17°C, and lake breezes that keep the beach cooler than the inland towns. The lake warms enough for swimming by July, and the beaches fill with visitors from Chicago. Thunderstorms roll across the lake on humid afternoons.",
+   "autumn": "Mild and colourful — the lake holds its warmth, so September afternoons stay near 24°C, and the oak and maple forests turn red and gold by October. By November, cold winds bring the first lake-effect rain and snow."
+  },
+  "travelerFit": "Visitors come for Indiana Dunes National Park, Mount Baldy and the beaches of Lake Michigan, the Century of Progress houses moved here from the 1933 Chicago World's Fair, and spring and autumn bird migrations.",
+  "contrasts": [
+   {
+    "label": "Chicago (≈70 km W)",
+    "note": "Across the lake's southern tip, the city is a little warmer at night thanks to the urban heat island, and usually misses the heaviest lake-effect snow."
+   },
+   {
+    "label": "Valparaiso (≈25 km S, inland)",
+    "note": "Away from the lake, summer afternoons run a few degrees hotter and winter brings less snow."
+   }
+  ],
+  "history": [
+   "In 1935 five houses from the Century of Progress world's fair in Chicago were moved to Beverly Shores, four of them on barges floated across Lake Michigan, where a developer named Robert Bartlett hoped they would help sell building lots in his new resort. The houses had been designed to show off the future of American living: one was built of a new artificial stone, one had walls of steel panels, one was a Florida-style tropical house painted pink. The most famous, the House of Tomorrow, was a twelve-sided glass house with a garage for the family car and a hangar for the family airplane. The houses still stand along the lakeshore, restored as historic landmarks.",
+   "The Potawatomi lived along the southern shore of Lake Michigan until treaties in the 1830s forced them west. The dunes and swamps remained wild for much of the nineteenth century, though in 1896 the aviation pioneer Octave Chanute tested gliders among the dunes, years before the Wright brothers flew. A few years later, a University of Chicago botanist named Henry Cowles studied how plants colonised the dunes, from bare sand to forest, and his work helped found the science of ecology in America. In 1927 Frederick Bartlett, a Chicago developer, bought about 1,500 hectares here and planned a grand resort; the Depression wrecked his plans, and only a fraction of the lots were ever built on.",
+   "In the twentieth century, steel mills spread along the Indiana shore, and conservationists fought for decades to save the remaining dunes from industry. Led by activists such as Dorothy Buell and Senator Paul Douglas, the campaign won the creation of the Indiana Dunes National Lakeshore in 1966, which surrounded Beverly Shores. In 2019 it became Indiana Dunes National Park. Today Beverly Shores is a village of a few hundred people, linked to Chicago by the South Shore commuter railway, and its residents share their streets with hikers and birdwatchers."
+  ],
+  "deepTitle": "Houses of Tomorrow",
+  "deep": [
+   "The House of Tomorrow, designed by the architect George Fred Keck for the 1933 fair, was one of the first houses in America to use large walls of glass, and it was so sunny that it overheated, inspiring Keck to experiment with passive solar design. It also featured central air conditioning and an automatic dishwasher, innovations at the time. After years of neglect, it is being restored.",
+   "Henry Cowles's studies of the Indiana Dunes, published in 1899, showed how the plants on a dune change over time, from grasses on bare sand to shrubs and finally to oak and maple forests. The idea of ecological succession, which he helped develop, became one of the foundations of modern ecology, and the dunes became known as the birthplace of the science in America.",
+   "Mount Baldy, a giant dune near Michigan City, moves inland a few metres a year as the wind blows sand over its crest. In 2013 a six-year-old boy fell into a hidden hole in the dune and was buried under several metres of sand for more than three hours before rescuers dug him out alive. Scientists later found that the holes were caused by buried trees rotting away inside the dune, and much of the dune has been closed to visitors.",
+   "The dunes of Indiana are one of the most biologically diverse places in the Midwest, with more than 1,100 species of plants, including arctic bearberry and prickly pear cactus growing within a short walk of each other. The park's beaches are also a major stopover for migrating birds, and in spring and autumn thousands of hawks, warblers and waterfowl pass along the shore."
+  ]
+ },
+ "hero": {
+  "file": "Indiana Sand Dunes - Dunbar Beach on Lake Michigan - Beverly Shores (52886936512).jpg",
+  "alt": "Lake Michigan dunes and beach at Beverly Shores"
+ }
+}

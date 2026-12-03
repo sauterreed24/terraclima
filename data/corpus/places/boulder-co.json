@@ -1,0 +1,315 @@
+{
+ "id": "boulder-co",
+ "group": "usa-1",
+ "place": {
+  "id": "boulder-co",
+  "tier": "C",
+  "country": "USA",
+  "region": "Colorado",
+  "municipality": "Boulder",
+  "name": "Boulder",
+  "lat": 40.015,
+  "lon": -105.2705,
+  "elevationM": 1655,
+  "reliefContext": "Base of the Colorado Front Range foothills; a classic chinook-zone city.",
+  "biome": "Mixed-grass prairie transition",
+  "koppen": "Dfb / BSk",
+  "archetypes": [
+   "chinook-corridor",
+   "mild-winter-foothills"
+  ],
+  "drivers": [
+   "chinook-foehn",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "Chinook-zone foothill city — sunny, dry, and warmer in winter than its elevation implies.",
+  "summaryImmersive": "Boulder sits at 1655 m where the Great Plains meet the foothills of the Colorado Front Range. When westerly winds cross the Continental Divide, the air warms as it comes down the eastern slope, and a winter day can warm by 20°C in a few hours. Snow rarely lasts more than a few days in town. Winter afternoons average about 9°C and nights about −5°C. Summer is warm and dry, with afternoons near 30°C, cool nights and thunderstorms building over the mountains. About 490 mm of precipitation falls in a year, most of it in April and May. The downslope winds can be destructive, and wildfire and smoke are real risks.",
+  "whyDistinct": "Chinook/foehn winds off the Front Range moderate winters; dry continental air keeps humidity low; elevation tempers summer.",
+  "climate": {
+   "tempHighC": [
+    6.7,
+    7.9,
+    12.3,
+    16.4,
+    21.6,
+    27.8,
+    31.1,
+    29.9,
+    25.3,
+    18.9,
+    11.7,
+    6.4
+   ],
+   "tempLowC": [
+    -8.2,
+    -6.7,
+    -3.4,
+    0.9,
+    6.4,
+    11.8,
+    14.9,
+    14.3,
+    9.4,
+    2.8,
+    -3.6,
+    -7.7
+   ],
+   "precipMm": [
+    18,
+    22,
+    32,
+    52,
+    66,
+    52,
+    50,
+    48,
+    36,
+    32,
+    28,
+    22
+   ],
+   "snowCm": [
+    22,
+    25,
+    35,
+    25,
+    4,
+    0,
+    0,
+    0,
+    0,
+    8,
+    22,
+    25
+   ],
+   "humidity": [
+    54,
+    54,
+    50,
+    48,
+    52,
+    50,
+    48,
+    50,
+    50,
+    48,
+    54,
+    56
+   ],
+   "sunshinePct": [
+    68,
+    68,
+    70,
+    68,
+    66,
+    72,
+    72,
+    72,
+    76,
+    74,
+    66,
+    64
+   ],
+   "annualPrecipMm": 458,
+   "frostFreeDays": 160,
+   "hardinessZone": "6a"
+  },
+  "soil": {
+   "texture": "Mixed alluvial loam",
+   "drainage": "good",
+   "phRange": [
+    7,
+    7.8
+   ],
+   "waterHolding": "moderate"
+  },
+  "growability": {
+   "score": 60,
+   "growsWell": [
+    "Hardy apples",
+    "Native prairie plants",
+    "Grapes (cold-hardy)"
+   ],
+   "tricky": [
+    "Humidity lovers",
+    "Long-season heat crops"
+   ],
+   "homeGarden": "Dry-climate gardening with strong irrigation discipline."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Marshall Fire 2021."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable"
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Denver and the plains",
+    "note": "East off the foothills the plains warm faster in summer, see less spring snow, and miss the upslope storms that bank against the Front Range."
+   },
+   {
+    "label": "Front Range high country",
+    "note": "West and far higher, the Indian Peaks stay alpine year-round, the snow reservoir that feeds Boulder Creek."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 18,
+   "microclimateUniqueness": 70,
+   "comfort": 74,
+   "resilience": 54,
+   "growability": 60,
+   "tradeoff": 40
+  },
+  "liveSignals": {
+   "costPressure": 82,
+   "accessFriction": 32,
+   "note": "Front Range foothill housing runs well above Colorado medians; the Marshall Fire (2021) sharpened wildfire-insurance and rebuild friction. Daily care is strong at Foothills Hospital and RTD/Denver International access is routine, but smoke-season air quality and water-right stress on the plains fringe are seasonal relocation realities.",
+   "sources": [
+    {
+     "label": "City of Boulder — Housing & Human Services",
+     "url": "https://bouldercolorado.gov/housing"
+    },
+    {
+     "label": "Boulder County Public Health — community health",
+     "url": "https://www.bouldercounty.org/departments/public-health/"
+    },
+    {
+     "label": "Boulder Community Health — Foothills Hospital",
+     "url": "https://www.uchealth.org/locations/uchealth-foothills-hospital/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "outdoor recreationists",
+   "tech workers"
+  ],
+  "travelFit": [
+   "mountain access",
+   "climbing"
+  ],
+  "whoWouldLove": "Dry-air enthusiasts who want mountain-city life.",
+  "whoMightNot": "Humidity-seekers; fire-sensitive.",
+  "confidence": "high"
+ },
+ "experience": {
+  "feel": "Boulder feels like descent made habitable — a Front Range foothill city where chinook winds can spike temperatures 20°C mid-winter, snow vanishes within a day, and dry air at 1655 m keeps summers warm but never swampy.",
+  "seasons": {
+   "winter": "Chinook season — baseline afternoons near 7°C and nights near −8°C, but foehn events can replace cold with warmth in hours; snow rarely lasts on south-facing slopes.",
+   "spring": "Windy and variable — afternoon thunderstorms building against the Flatirons, snow retreating up the Indian Peaks, and the first patio days when highs climb through the teens.",
+   "summer": "Dry and warm — highs near 31°C, afternoon convection climbing the range, low humidity, and open-window evenings that cool into the low teens.",
+   "autumn": "Golden and crisp — cottonwoods along Boulder Creek, the first upslope snow on the peaks, and a crisp return to single-digit afternoons by November."
+  },
+  "travelerFit": "Visitors come for Flatirons climbing, Pearl Street culture, and mountain access about 45 minutes from a major airport.",
+  "residentFit": "It rewards outdoor recreationists and tech workers who want dry mountain-city life — if they accept Marshall Fire-era wildfire insurance friction and housing well above Colorado medians.",
+  "texture": "A classic chinook-zone foothill city — the main things to weigh are wildfire and smoke on the urban-wildland edge, water-right stress, and cost pressure among the highest in the state."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Boulder",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   },
+   {
+    "label": "City of Boulder — climate and hazard planning",
+    "kind": "other",
+    "url": "https://bouldercolorado.gov/services/climate"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Warmer, drier; more wildfire on foothill flanks.",
+   "outlook2100": "Sustained aridification.",
+   "keyShifts": [
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    },
+    {
+     "variable": "Snowpack",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Elevation helps; water is tight."
+  },
+  "deepSections": [
+   {
+    "id": "boulder-front-range-chinook-and-basin-air",
+    "title": "Downslope winds and mild winter days",
+    "paragraphs": [
+     "Boulder sits where the Front Range drops to the plains. When westerly winds cross the Continental Divide and come down the eastern slope, the air warms as it sinks. A winter day can warm by 10 to 15°C within hours, and snow in town usually melts within a few days. The same winds can reach damaging speeds, with gusts above 150 km/h in the strongest events.",
+     "On calm nights cold air drains out of the canyons and across the lower parts of town toward the plains. Neighbourhoods on the mesas and in the foothills are cooler in summer and get more snow, and they are also closer to forest and grass that can burn."
+    ]
+   },
+   {
+    "id": "boulder-wildfire-flood-and-cost-pressure",
+    "title": "House prices, wildfire and flood",
+    "paragraphs": [
+     "The university, federal laboratories and a ring of protected open space have made Boulder one of the most expensive housing markets in Colorado. Medical care is good, with a community hospital in town and larger systems nearby. Denver International Airport is about 45 minutes away.",
+     "Fire and flood are the climate risks. The Marshall Fire of December 2021, driven by a windstorm across dry grass, destroyed more than a thousand homes in Superior and Louisville, just southeast of the city. In September 2013, days of rain sent floods down Boulder Creek and the other canyons. Check the flood zone and the wildfire exposure of any property, especially at the western edge of town."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Boulder leans on the first steep rise of the Front Range: west winds drop, compress, and warm as chinooks, while the Flatirons wring storms and throw a sharp lee. Sudden 20 °C warm-ups can erase snow in a day; summer hail and winter grass can share a week. Elevation near 1,655 m tempers afternoon heat, and dry continental air keeps humidity low. The mountain wall is the climate. Chinooks still melt snow in a day. Grass fires under the same wind can undo a neighborhood in an afternoon.",
+  "seasons": {
+   "summer": "Hot, dry mornings climbing toward 30°C, then — on many afternoons — thunderheads boiling up over the Flatirons and a short, violent storm with hail and lightning before the sky clears for sunset. Dry air at 1,655 m lets nights drop to around 14°C, so windows open after dark. Early summer brings snowmelt high and cold down Boulder Creek; later, fire watch in the foothills is part of the season."
+  },
+  "history": [
+   "There is a story, still told in Boulder, about the Curse of Niwot. Niwot — Left Hand, in English — was a leader of the Southern Arapaho who wintered his band in the Boulder Valley and greeted the first gold seekers in 1858 peacefully, even though they were trespassing on land guaranteed by treaty. People who see the beauty of this valley, the legend has him saying, will want to stay, and their staying will be the undoing of the beauty. The real history is grimmer than the legend: Niwot was at Sand Creek in November 1864, when Colorado militia massacred a peaceful Cheyenne and Arapaho camp, and is believed to have died of his wounds.",
+   "Gold seekers founded Boulder City in 1859 as a supply town for the mines in the mountains above, and it soon became a farming centre too, watered by ditches from Boulder Creek. The University of Colorado opened in 1877 with a single building, and in 1878 hired Mary Rippon, one of the first women to hold a professorship at a state university in the country. In 1898 Texas teachers looking for a cool summer retreat helped launch the Colorado Chautauqua at the foot of the Flatirons, where the dining hall and auditorium still host summer concerts.",
+   "Boulder's modern identity began with a series of votes. In 1959 residents drew a 'Blue Line' along the mountain front above which the city would not supply water, and in 1967 they became the first city in the United States to tax themselves to buy open space; later rules capped building heights so the mountains stayed in view. Federal science arrived at the same time — the National Bureau of Standards, NOAA, and the National Center for Atmospheric Research, whose mesa laboratory was designed by I.M. Pei — giving the town an unusual density of meteorologists. Two disasters have since tested it: the September 2013 flood, and the Marshall Fire of December 2021, which was driven by winds of more than 160 km/h and destroyed over a thousand homes in neighbouring towns."
+  ],
+  "deepTitle": "Blue Line town",
+  "deep": [
+   "Niwot spoke English and travelled widely, and he believed that peace with the Americans was possible. He visited Denver and even wintered near Boulder with miners nearby, and the town of Niwot north of Boulder and Left Hand Canyon carry his name. The Sand Creek Massacre, in which some 230 people, mostly women, children and elderly, were killed, is now a national historic site in eastern Colorado; Arapaho and Cheyenne descendants travel there each year for a healing run.",
+   "Mary Rippon taught German and French at the university for decades and became one of its best-loved figures; an outdoor theatre on campus is named for her. She also kept a secret that would have ended her career had it come out: a marriage to a former student and a daughter raised far from Boulder. The story only came to light long after her death and is now part of the university's own telling of its history.",
+   "The Blue Line and the open-space tax changed the look of the whole Front Range. The city now owns or protects more than 18,000 hectares of grassland, mesa and mountain around Boulder, and the Flatirons rise above public land instead of subdivisions. The policies also made the town famously expensive, since housing has nowhere to spread, and many people who work in Boulder live in towns to the east.",
+   "The Marshall Fire was a new kind of disaster for Colorado. It started in dry grass on the edge of open space on 30 December, a day with almost no snow on the ground, and a downslope windstorm drove it into suburban streets in Louisville and Superior faster than people could evacuate. It burned through neighbourhoods rather than forest, and it showed that the same winter chinooks that make Boulder's climate famously mild can turn a grass fire into a firestorm."
+  ]
+ },
+ "hero": {
+  "file": "Flatirons Sunrise.jpg",
+  "alt": "Sunrise light on the Flatirons above Boulder",
+  "focusY": 22
+ }
+}

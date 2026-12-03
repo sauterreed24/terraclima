@@ -3,92 +3,30 @@
 // ============================================================
 
 import type { Place } from "../types";
-import type { PolishProfileFields } from "./profile-extras/types";
 import { ARCHETYPE_LABELS, DRIVER_LABELS } from "../types";
 import { applyClimateV2Overlay } from "../lib/climate-v2/overlay";
 import { sanitizeLivedSignals } from "../lib/research/lived-indicators";
-import { PLACES_USA } from "./places.usa";
-import { PLACES_CANADA } from "./places.canada";
-import { PLACES_MEXICO } from "./places.mexico";
-import { TIER_C_POLISH, TIER_C_POLISH_SOURCES } from "./places.tier-c-polish";
-import { TIER_C_INDICATORS } from "./places.tier-c-indicators";
-import { EXPERIENCE_AUTHORED } from "./places.experience-authored";
 import { CLIMATE_V2_OVERLAY_BY_ID } from "./generated/climate-v2";
 import housingPressureJson from "./generated/research/housing-pressure-by-id.json";
+import usHousingJson from "./generated/research/us-housing-by-id.json";
+// One file per place lives in data/corpus/places; `npm run corpus:build` writes
+// these per-country lists (everything the atlas list, map, rankings and search
+// tiers need). Experience copy, sources and In depth chapters are profile-only
+// and load with a profile (src/data/profile-extras).
+import atlasUsaJson from "./generated/corpus/atlas-usa.json";
+import atlasCanadaJson from "./generated/corpus/atlas-canada.json";
+import atlasMexicoJson from "./generated/corpus/atlas-mexico.json";
+
+const PLACES_USA = atlasUsaJson as unknown as Place[];
+const PLACES_CANADA = atlasCanadaJson as unknown as Place[];
+const PLACES_MEXICO = atlasMexicoJson as unknown as Place[];
 
 const HOUSING_PRESSURE_BY_ID = (housingPressureJson as { byId: Record<string, number> }).byId;
-
-const TIER_C_POLISH_ALL: Record<string, typeof TIER_C_POLISH[keyof typeof TIER_C_POLISH]> = {
-  ...TIER_C_POLISH,
-  ...TIER_C_INDICATORS,
+const US_HOUSING = usHousingJson as {
+  period: string;
+  year: number;
+  byId: Record<string, { index: number; ratio: number; rentBurdenPct: number | null; homeValueUsd: number | null; rentUsd: number | null; geography: string }>;
 };
-
-// Layer the targeted source-additions on top of the merged polish map.
-// Places without an existing polish entry get a minimal entry that only
-// carries the additional sources; places with an existing entry get the
-// sources appended via the liveSignalsAdditionalSources field.
-for (const [id, sources] of Object.entries(TIER_C_POLISH_SOURCES)) {
-  const existing = TIER_C_POLISH_ALL[id];
-  TIER_C_POLISH_ALL[id] = {
-    ...existing,
-    liveSignalsAdditionalSources: [
-      ...(existing?.liveSignalsAdditionalSources ?? []),
-      ...sources,
-    ],
-  };
-}
-
-/**
- * Apply Tier C polish (humidity, sunshinePct, liveSignals, deepSections,
- * additional citations) into a base authored place. Polish is layered
- * *under* the authored fields so any hand-curated value in the original
- * data files wins. Citations and liveSignals sources are concatenated
- * (authored first, polish second) with URL de-duplication so the polish
- * never introduces a duplicate citation URL.
- */
-function applyPolish(p: Place): Place {
-  const polish = TIER_C_POLISH_ALL[p.id];
-  if (!polish) return p;
-  const climate = polish.climate
-    ? {
-        ...p.climate,
-        ...(polish.climate.humidity != null && p.climate.humidity == null
-          ? { humidity: polish.climate.humidity }
-          : {}),
-        ...(polish.climate.sunshinePct != null && p.climate.sunshinePct == null
-          ? { sunshinePct: polish.climate.sunshinePct }
-          : {}),
-      }
-    : p.climate;
-
-  // liveSignals: prefer the authored value. If the authored value exists
-  // but the polish supplies additional sources, merge them in (URL-deduped).
-  let liveSignals = p.liveSignals ?? polish.liveSignals;
-  if (p.liveSignals && polish.liveSignalsAdditionalSources?.length) {
-    const existing = p.liveSignals.sources ?? [];
-    const existingUrls = new Set(existing.map(s => s.url ?? ""));
-    const merged = [
-      ...existing,
-      ...polish.liveSignalsAdditionalSources.filter(s => !existingUrls.has(s.url ?? "")),
-    ];
-    liveSignals = { ...p.liveSignals, sources: merged };
-  }
-
-  // In depth chapters and citations (polish included) are profile-only:
-  // src/data/profile-extras puts them back when a profile needs them.
-  return { ...p, climate, liveSignals };
-}
-
-/** Tier C polish fields that belong with a place's profile (merged lazily). */
-export function polishProfileFields(id: string): PolishProfileFields | undefined {
-  const polish = TIER_C_POLISH_ALL[id];
-  if (!polish || (!polish.deepSections && !polish.additionalCitations)) return undefined;
-  return { deepSections: polish.deepSections, additionalCitations: polish.additionalCitations };
-}
-
-const POLISHED_USA = PLACES_USA.map(applyPolish);
-const POLISHED_CANADA = PLACES_CANADA.map(applyPolish);
-const POLISHED_MEXICO = PLACES_MEXICO.map(applyPolish);
 
 /**
  * Overlay generated Climate V2 Daymet normals onto Place.climate.
@@ -98,11 +36,17 @@ function applyClimateV2(p: Place): Place {
   return applyClimateV2Overlay(p, CLIMATE_V2_OVERLAY_BY_ID[p.id]);
 }
 
-/** Strip socialStress and attach transparent housing/access indices. */
+/**
+ * Strip socialStress and attach housing/access indices. US places use Census
+ * survey figures (home value against income, ranked among US atlas places);
+ * elsewhere, and for access everywhere, the index is an editor's estimate and
+ * the profile says so.
+ */
 function applyLivedIndicators(p: Place): Place {
   const ls = sanitizeLivedSignals(p.liveSignals);
   if (!ls) return p;
-  const housingPressureIndex = HOUSING_PRESSURE_BY_ID[p.id] ?? ls.housingPressureIndex ?? ls.costPressure;
+  const census = US_HOUSING.byId[p.id];
+  const housingPressureIndex = census?.index ?? HOUSING_PRESSURE_BY_ID[p.id] ?? ls.housingPressureIndex ?? ls.costPressure;
   const accessRemotenessIndex = ls.accessRemotenessIndex ?? ls.accessFriction;
   return {
     ...p,
@@ -110,46 +54,25 @@ function applyLivedIndicators(p: Place): Place {
       ...ls,
       housingPressureIndex,
       accessRemotenessIndex,
-    },
-  };
-}
-
-/**
- * Layer authored experience copy onto places that shipped with a partial or
- * missing `experience` block. Authored experience already present in the
- * base data files always wins — this only fills fields that are absent, so
- * a hand-curated place never gets a generated field overwritten underneath
- * it. Season sub-fields are filled independently of one another.
- */
-function applyExperienceAuthored(p: Place): Place {
-  const authored = EXPERIENCE_AUTHORED[p.id];
-  if (!authored) return p;
-  const existing = p.experience;
-  const seasons = {
-    winter: existing?.seasons?.winter ?? authored.seasons?.winter,
-    spring: existing?.seasons?.spring ?? authored.seasons?.spring,
-    summer: existing?.seasons?.summer ?? authored.seasons?.summer,
-    autumn: existing?.seasons?.autumn ?? authored.seasons?.autumn,
-  };
-  return {
-    ...p,
-    experience: {
-      feel: existing?.feel ?? authored.feel,
-      seasons,
-      travelerFit: existing?.travelerFit ?? authored.travelerFit,
-      residentFit: existing?.residentFit ?? authored.residentFit,
-      texture: existing?.texture ?? authored.texture,
-      history: existing?.history ?? authored.history,
-      why: existing?.why ?? authored.why,
+      ...(census ? {
+        housingBasis: "census-acs" as const,
+        housingGeography: census.geography,
+        housingPeriod: US_HOUSING.period,
+        homeValueToIncomeRatio: census.ratio,
+        homeValueToIncomeYear: US_HOUSING.year,
+        ...(census.rentBurdenPct != null ? { housingCostBurdenPct: census.rentBurdenPct, housingCostBurdenYear: US_HOUSING.year } : {}),
+        ...(census.homeValueUsd != null ? { medianHomeValueUsd: census.homeValueUsd } : {}),
+        ...(census.rentUsd != null ? { medianGrossRentUsd: census.rentUsd } : {}),
+      } : {}),
     },
   };
 }
 
 export const PLACES: Place[] = [
-  ...POLISHED_USA,
-  ...POLISHED_CANADA,
-  ...POLISHED_MEXICO,
-].map(p => applyLivedIndicators(applyClimateV2(applyExperienceAuthored(p))));
+  ...PLACES_USA,
+  ...PLACES_CANADA,
+  ...PLACES_MEXICO,
+].map(p => applyLivedIndicators(applyClimateV2(p)));
 
 export const PLACES_BY_ID: Record<string, Place> = Object.fromEntries(
   PLACES.map(p => [p.id, p]),
@@ -295,12 +218,32 @@ function searchField(parts: readonly string[]): string {
  * Cached fields carry the version they were built at, so every copy of a
  * place (scenario-projected ones included) picks the text up.
  */
-const DEFERRED_SEARCH_PROSE = new Map<string, readonly string[]>();
+interface DeferredSearchProse { experience: readonly string[]; chapters: readonly string[] }
+const DEFERRED_SEARCH_PROSE = new Map<string, DeferredSearchProse>();
 let deferredProseVersion = 0;
-export function addDeferredSearchProse(id: string, parts: readonly string[]): void {
-  if (parts.length === 0 || DEFERRED_SEARCH_PROSE.has(id)) return;
-  DEFERRED_SEARCH_PROSE.set(id, parts);
+/** Bumps whenever deferred text arrives; consumers that memoise search results depend on it. */
+export function deferredSearchProseVersion(): number {
+  return deferredProseVersion;
+}
+export function addDeferredSearchProse(id: string, experience: readonly string[], chapters: readonly string[]): void {
+  if ((experience.length === 0 && chapters.length === 0) || DEFERRED_SEARCH_PROSE.has(id)) return;
+  DEFERRED_SEARCH_PROSE.set(id, { experience, chapters });
   deferredProseVersion++;
+}
+
+/** A place's experience copy as search parts, in the order search has always read them. */
+export function experienceSearchParts(experience: Place["experience"]): string[] {
+  if (!experience) return [];
+  const history = experience.history;
+  return [
+    experience.feel ?? "",
+    ...Object.values(experience.seasons ?? {}),
+    experience.travelerFit ?? "",
+    experience.residentFit ?? "",
+    experience.texture ?? "",
+    ...(typeof history === "string" ? [history] : history ?? []),
+    experience.why ?? "",
+  ];
 }
 const FIELDS_VERSION = new WeakMap<PlaceSearchFields, number>();
 
@@ -312,8 +255,7 @@ export function getPlaceSearchFields(place: Place): PlaceSearchFields {
   const idSuffix = /-([a-z]{2})$/.exec(place.id)?.[1] ?? "";
   const settlements = place.settlementsWithinZone ?? [];
   const activities = place.thingsToDo ?? [];
-  const experience = place.experience;
-  const history = experience?.history;
+  const deferred = DEFERRED_SEARCH_PROSE.get(place.id);
   const fields: PlaceSearchFields = {
     name: normalizeSearchText(place.name),
     nameCore: normalizeSearchText(place.name.split(/\s*[(&—]|\s+and the\s+/i)[0] ?? place.name),
@@ -342,15 +284,9 @@ export function getPlaceSearchFields(place: Place): PlaceSearchFields {
       place.whoMightNot,
       ...settlements.map(s => s.note ?? ""),
       ...activities.map(a => `${a.label} ${a.note ?? ""}`),
-      experience?.feel ?? "",
-      ...Object.values(experience?.seasons ?? {}),
-      experience?.travelerFit ?? "",
-      experience?.residentFit ?? "",
-      experience?.texture ?? "",
-      ...(typeof history === "string" ? [history] : history ?? []),
-      experience?.why ?? "",
+      ...(place.experience ? experienceSearchParts(place.experience) : deferred?.experience ?? []),
       ...(place.deepSections ?? []).map(s => `${s.title} ${s.paragraphs.join(" ")}`),
-      ...(place.deepSections ? [] : DEFERRED_SEARCH_PROSE.get(place.id) ?? []),
+      ...(place.deepSections ? [] : deferred?.chapters ?? []),
     ]),
     crossReference: searchField((place.nearbyContrasts ?? []).map(c => `${c.label} ${c.note}`)),
   };

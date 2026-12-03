@@ -1,0 +1,59 @@
+{
+ "queries": [
+  {
+   "q": "brown county",
+   "expect": [
+    "brown-county-in"
+   ]
+  },
+  {
+   "q": "nashville indiana",
+   "expect": [
+    "brown-county-in"
+   ]
+  },
+  {
+   "q": "south bend",
+   "expect": [
+    "south-bend-in"
+   ]
+  },
+  {
+   "q": "madison in",
+   "expect": [
+    "madison-in"
+   ]
+  },
+  {
+   "q": "mammoth cave",
+   "expect": [
+    "mammoth-cave-ky"
+   ]
+  },
+  {
+   "q": "red river gorge",
+   "expect": [
+    "red-river-gorge-ky"
+   ]
+  },
+  {
+   "q": "cumberland gap",
+   "expect": [
+    "cumberland-gap-ky"
+   ]
+  },
+  {
+   "q": "middlesboro",
+   "expect": [
+    "cumberland-gap-ky"
+   ]
+  },
+  {
+   "q": "cave city",
+   "expect": [
+    "mammoth-cave-ky"
+   ]
+  }
+ ],
+ "note": "Search set 3, tuning half: places added in round 9, by name, town and landscape name."
+}

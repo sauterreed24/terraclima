@@ -297,7 +297,7 @@ export function rankPlaces(profile: RankingProfile, pool: Place[] = PLACES, now:
         const winterSun = meanWinterSunshinePct(p);
         if (winterSun == null) return { place: p, score: 0, note: "Winter sunshine unavailable" };
         const s = winterSunshineScore(p);
-        const basis = winterSunshineIsMeasured(p) ? "station record" : "estimated from solar energy";
+        const basis = winterSunshineIsMeasured(p) ? "editor’s figure, no station cited" : "estimated from solar energy";
         return { place: p, score: s, note: `Winter sunshine ~${Math.round(winterSun)}% of possible (${basis})`, tiebreak: winterSun };
       }
       case "best-shoulder-seasons": {

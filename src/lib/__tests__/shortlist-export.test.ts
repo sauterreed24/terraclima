@@ -165,7 +165,7 @@ describe("exportShortlistAsCSV", () => {
       expect(record.climate_normals_period).toBe(CLIMATE_NORMALS_PERIOD);
       // Station sunshine where the place has it (what the profile shows).
       expect(record.sunshine_pct).toBe(String(observedSunshinePct(place)));
-      expect(record.sunshine_basis).toBe("station");
+      expect(record.sunshine_basis).toBe("editor");
     }
     // Sanity anchors in plain numbers: a cool-summer rain-shadow town and a tropical highland.
     expect(Number(records[0]!.summer_high_f)).toBeGreaterThan(60);
@@ -486,8 +486,8 @@ describe("exportShortlistAsMarkdown", () => {
     expect(file.body).toContain("## How well sourced");
     expect(file.body).toContain("Least well-sourced places first.");
     expect(file.body).toContain("### Alpha Valley - Thinly sourced");
-    expect(file.body).toContain("- Sources: high confidence; 0 web sources; 1 researched chapter; no cost or access data; measured humidity; no measured sunshine.");
-    expect(file.body).toContain("- Gaps: finding a second web source; the thin in-depth text; missing cost and access data; missing measured sunshine.");
+    expect(file.body).toContain("- Sources: high confidence; 0 web sources; 1 researched chapter; no cost or access data; humidity figures; no sunshine figure.");
+    expect(file.body).toContain("- Gaps: finding a second web source; the thin in-depth text; missing cost and access data; missing sunshine figure.");
     expect(file.body).toContain("- Next step: Start with finding a second web source. Check it before planning a trip or a move.");
     expect(file.body).toContain("## Compare next");
     expect(file.body).toContain("Compare URL: https://example.test/terraclima/?cmp=alpha-valley,beta%2C%20ridge");

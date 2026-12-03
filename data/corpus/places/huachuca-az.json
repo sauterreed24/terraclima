@@ -1,0 +1,481 @@
+{
+ "id": "huachuca-az",
+ "group": "usa-1",
+ "place": {
+  "id": "huachuca-az",
+  "tier": "B",
+  "country": "USA",
+  "region": "Arizona",
+  "municipality": "Sierra Vista",
+  "name": "Huachuca Sky Island",
+  "lat": 31.5455,
+  "lon": -110.3069,
+  "elevationM": 1400,
+  "reliefContext": "Miller Peak (2,885 m) and the Huachuca crest rise nearly 1,500 m above the San Pedro River valley; the range is one of the richest Madrean sky islands by bird species and the single most intact example of US–Mexico sky-island continuity.",
+  "biome": "Madrean pine-oak and Mexican riparian corridor",
+  "koppen": "BSk (valley) / Csb analog (summit)",
+  "archetypes": [
+   "sky-island-refuge",
+   "monsoon-edge",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "elevation-lapse-rate",
+   "monsoon-lift"
+  ],
+  "summaryShort": "The most-visited Madrean sky island — Sierra Vista's anchor and the best US base for Mexican-affinity birds and upland monsoon hiking.",
+  "summaryImmersive": "The Huachuca Mountains punch out of the San Pedro–Sulphur Springs trough abruptly enough that you can stand in mesquite and desert grassland at 1,200 m in the morning and reach Douglas-fir and aspen near 2,800 meters by afternoon. The range is famous among birders: Ramsey and Miller canyons funnel Mexican species north into the US every spring, producing one of the continent's richest small-area species lists. Monsoon storms build reliably against the range from late June through September, dropping sudden sheets of rain on the high country while the valley floor can stay dry. Winters are mild and sunny in Sierra Vista itself — its elevation (~1,400 m) buffers summer heat that would be oppressive 60 km north on the flats — but morning lows below freezing are routine December through February. The San Pedro River, one of the last free-flowing desert rivers in the Southwest, threads the eastern foot of the range and anchors a cottonwood-willow gallery forest that shelters some 350–400 bird species, one of the richest bird lists in the US.",
+  "whyDistinct": "The combination of ~1,500 m of vertical relief, monsoon-season orographic lift, and binational biogeographic continuity with Mexico's Sierra Madre produces a compact archive of climate zones unmatched elsewhere on the US side of the border. The San Pedro riparian corridor adds a rare hydrologic exception to an otherwise arid regional baseline.",
+  "climate": {
+   "tempHighC": [
+    15.6,
+    17.2,
+    20.3,
+    24.4,
+    28.8,
+    33.6,
+    32.8,
+    31.4,
+    29.6,
+    25.1,
+    19.3,
+    15.3
+   ],
+   "tempLowC": [
+    -0.8,
+    0.8,
+    3.6,
+    6.8,
+    10.9,
+    15.6,
+    18.4,
+    17.8,
+    14.8,
+    8.4,
+    2.6,
+    -0.6
+   ],
+   "precipMm": [
+    24,
+    22,
+    18,
+    10,
+    6,
+    14,
+    96,
+    98,
+    48,
+    30,
+    18,
+    28
+   ],
+   "snowCm": [
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2
+   ],
+   "humidity": [
+    48,
+    42,
+    36,
+    28,
+    26,
+    30,
+    60,
+    64,
+    58,
+    50,
+    48,
+    50
+   ],
+   "sunshinePct": [
+    78,
+    80,
+    82,
+    86,
+    88,
+    82,
+    70,
+    68,
+    74,
+    82,
+    80,
+    76
+   ],
+   "annualPrecipMm": 412,
+   "frostFreeDays": 218,
+   "gdd10": 2500,
+   "hardinessZone": "8b",
+   "chillHours": 1300,
+   "diurnalSummerC": 15,
+   "diurnalWinterC": 15
+  },
+  "soil": {
+   "texture": "Gravelly loam on the alluvial fan; shallow rocky soils upslope on granite and limestone",
+   "drainage": "good",
+   "phRange": [
+    7.2,
+    8.2
+   ],
+   "organicMatterPct": [
+    1,
+    3
+   ],
+   "waterHolding": "low",
+   "notes": "San Pedro floodplain soils are deeper and more productive. Limestone outcrops occur in the Huachucas, but the region's famous karst, Kartchner Caverns, lies in the Whetstone Mountains to the north."
+  },
+  "growability": {
+   "score": 58,
+   "hardinessZone": "8b",
+   "growsWell": [
+    "Figs",
+    "Olives",
+    "Pomegranate",
+    "Stone fruit (with drip)",
+    "Mediterranean herbs",
+    "Peppers",
+    "Winter salad greens in elevated tunnels"
+   ],
+   "tricky": [
+    "Leafy greens in May heat",
+    "Humidity-demanding vegetables",
+    "Anything on shallow ridge soils without amendment"
+   ],
+   "homeGarden": "Sierra Vista's elevation buys real afternoon relief compared with low desert — summer vegetable gardening is viable but demands drip and mulch. Winter gardens on raised beds can carry kale, spinach, and lettuce almost continuously."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Monument Fire (2011) reached Hereford; Bighorn Fire in neighboring Catalinas a regional warning."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Monsoon flash flooding in canyon washes."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Sierra Vista's ~1,400-m elevation shaves 4–6°C off low-desert highs."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Severe convection with the North American Monsoon."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Post-fire debris flows in Miller and Ramsey canyons."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable"
+   }
+  },
+  "localContrast": [
+   {
+    "radiusKm": 20,
+    "summerHighDeltaC": -4,
+    "precipDeltaPct": 40,
+    "note": "vs Tombstone / Sulphur Springs Valley floor — Sierra Vista runs ~4°C cooler in summer and receives substantially more monsoon rain."
+   },
+   {
+    "radiusKm": 100,
+    "summerHighDeltaC": -6,
+    "precipDeltaPct": 70,
+    "note": "vs Tucson's central basin — the Huachuca apron is the cool, wet pocket of southeastern Arizona."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "portal-az",
+    "label": "Portal / Chiricahua Sky Island",
+    "note": "Sibling sky-island 100 km northeast — similar archetype but more remote and roughly 2°C cooler at matched elevation."
+   },
+   {
+    "label": "Tombstone, AZ",
+    "note": "30 km north on the valley floor; classic high-desert climate 1,400 m below the Huachuca crest."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 68,
+   "microclimateUniqueness": 88,
+   "comfort": 72,
+   "resilience": 58,
+   "growability": 58,
+   "tradeoff": 46
+  },
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 42,
+   "note": "Sierra Vista is a real southeast-Arizona service hub with a hospital and joint-use airport, but Fort Huachuca dependence, Tucson specialty backup, wildfire planning, and water diligence belong in the live-here screen.",
+   "sources": [
+    {
+     "label": "City of Sierra Vista - Municipal Airport",
+     "url": "https://www.sierravistaaz.gov/our-city/departments/airport"
+    },
+    {
+     "label": "Canyon Vista Medical Center - Sierra Vista hospital services",
+     "url": "https://www.canyonvistamedicalcenter.com/home"
+    },
+    {
+     "label": "Cochise County - Community Wildfire Protection Plan update",
+     "url": "https://www.cochise.az.gov/m/newsflash/Home/Detail/412"
+    }
+   ]
+  },
+  "relocationFit": [
+   "retirees",
+   "birders",
+   "remote workers",
+   "military families (Fort Huachuca)"
+  ],
+  "travelFit": [
+   "spring and fall birding",
+   "monsoon-season hiking",
+   "dark-sky stargazing",
+   "Old West heritage"
+  ],
+  "whoWouldLove": "Anyone who wants a US base for Mexican-affinity birds, elevation-cooled summers, and a real small city's amenities at the foot of a sky island.",
+  "whoMightNot": "Travelers expecting dense urban culture, or those who need humid-coastal relief.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Sierra Vista",
+    "role": "hub",
+    "population": "~45,000",
+    "note": "Anchor city at ~1,400 m; Fort Huachuca dominates employment and the east side."
+   },
+   {
+    "name": "Hereford",
+    "role": "town",
+    "population": "~5,200",
+    "note": "Unincorporated rural community along the southern San Pedro; Ramsey Canyon trailhead."
+   },
+   {
+    "name": "Bisbee",
+    "role": "town",
+    "population": "~5,000",
+    "note": "Historic copper-mining town in the Mule Mountains 35 km southeast; artist colony and a dense vertical downtown."
+   },
+   {
+    "name": "Huachuca City",
+    "role": "town",
+    "population": "~1,900",
+    "note": "Small service community on the northwest corner of the range."
+   },
+   {
+    "name": "Tombstone",
+    "role": "town",
+    "population": "~1,300",
+    "note": "Famous 1880s silver town on the valley floor 30 km north; preserved western-heritage district."
+   },
+   {
+    "name": "Benson",
+    "role": "town",
+    "population": "~5,200",
+    "note": "I-10 junction 50 km north; closest Amtrak stop and gateway to Kartchner Caverns."
+   },
+   {
+    "name": "Palominas",
+    "role": "hamlet",
+    "population": "~280",
+    "note": "Rural San Pedro River community just north of the Mexico border."
+   },
+   {
+    "name": "Naco",
+    "role": "village",
+    "population": "~850",
+    "note": "Border community with an open port of entry into Sonora."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Bird Ramsey Canyon Preserve",
+    "kind": "wildlife",
+    "season": "April – September; peak mid-August",
+    "note": "Nature Conservancy preserve famous for 15+ hummingbird species at the feeders; rare Mexican vagrants show up regularly."
+   },
+   {
+    "label": "Hike Miller Canyon to Beatty's Guest Ranch feeders",
+    "kind": "trail",
+    "season": "year-round; hummingbirds May – September",
+    "note": "Roadside preserve with some of the best sustained hummingbird watching in North America."
+   },
+   {
+    "label": "Summit Carr Peak or Miller Peak",
+    "kind": "trail",
+    "season": "May – October; snowpack possible at summit in winter",
+    "note": "~15-km round-trip hike into oak, pine-oak, and subalpine fir in a single day."
+   },
+   {
+    "label": "Stargaze at Cochise Stronghold or the State Parks' dark-sky sites",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "Cochise County has aggressive lighting ordinances; the Huachuca apron is Bortle 2–3."
+   },
+   {
+    "label": "Float or walk the San Pedro Riparian National Conservation Area",
+    "kind": "nature",
+    "season": "year-round; greenest in July – September",
+    "note": "~65 km of protected free-flowing desert river; cottonwood-willow gallery forest is a migration magnet."
+   },
+   {
+    "label": "Tour Kartchner Caverns State Park",
+    "kind": "nature",
+    "season": "year-round; reservations required",
+    "note": "Rare 'living' limestone cave on the Whetstone–Huachuca apron — temperature held at 20°C, 99% humidity year-round."
+   },
+   {
+    "label": "Walk Bisbee's Queen Mine & historic downtown",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Underground mine tour, Copper Queen Hotel, and one of the most intact 19th-century mining towns in the US."
+   },
+   {
+    "label": "Visit Tombstone's OK Corral & Boothill Graveyard",
+    "kind": "historic",
+    "season": "year-round; gunfight reenactments daily",
+    "note": "Undeniably touristy but a genuine preserved high-desert main street."
+   },
+   {
+    "label": "Drive Montezuma Pass for sunset over Mexico",
+    "kind": "vista",
+    "season": "year-round; road closed briefly for snow",
+    "note": "~2,100-m pass at the south end of the Huachucas with a straight-line view into Sonora."
+   },
+   {
+    "label": "Visit Fort Huachuca Historical Museum",
+    "kind": "historic",
+    "season": "year-round (weekday access)",
+    "note": "One of the most continuously active frontier-era forts in the US; Buffalo Soldier history is deep here."
+   }
+  ]
+ },
+ "experience": {
+  "feel": "The Huachucas feel like a Madrean sky island you can actually live on — 1400 m in Sierra Vista buys real summer relief from the low desert, while Miller Peak's subalpine fir sits just an afternoon's hike above saguaro country, and the San Pedro River anchors a cottonwood corridor that shelters more bird species than almost anywhere in the US.",
+  "seasons": {
+   "winter": "Mild and sunny by Arizona standards — afternoons near 16°C, nights near freezing, and the range's Mexican-affinity birds starting to arrive in Ramsey and Miller canyons.",
+   "spring": "The birder's season — warblers and trogons funneling north through canyon corridors, afternoons climbing through the low 20s, and the pre-monsoon dry stretch building toward June.",
+   "summer": "Monsoon country — afternoon highs near 33°C in town but dramatic storms building against the crest from late June, dropping sudden rain on the high country while the valley floor can stay dry.",
+   "autumn": "Clear and golden — monsoon retreating, afternoons easing back through the 20s, and the San Pedro cottonwoods turning along the last free-flowing desert river in the Southwest."
+  },
+  "travelerFit": "Visitors come for world-class birding, sky-island hiking, Kartchner Caverns, and the most accessible Madrean highland on the US side of the border.",
+  "residentFit": "It rewards birders, monsoon lovers, and southeast-Arizona transplants who want elevation relief, a real hospital town, and Mexican biogeographic continuity — if they accept water diligence and wildfire planning.",
+  "texture": "The richest US sky island for biodiversity — the main things to weigh are pre-monsoon drought, San Pedro aquifer drawdown, and post-fire debris flows in canyon washes."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Sierra Vista / Fort Huachuca coop",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "USFS Coronado National Forest — Huachuca ecosystem",
+    "kind": "academic"
+   },
+   {
+    "label": "San Pedro Riparian NCA — BLM",
+    "kind": "other",
+    "url": "https://www.blm.gov/programs/national-conservation-lands/arizona/san-pedro"
+   },
+   {
+    "label": "Tucson Audubon — Southeast Arizona birding site guides",
+    "kind": "field-observation"
+   }
+  ],
+  "confidenceNotes": "Values reflect Sierra Vista Muni/Fort Huachuca and Hereford stations 1991–2020; summit data extrapolated from Huachuca Peak and Carr Canyon.",
+  "climateChange": {
+   "outlook2050": "Warmer nights, extended fire seasons, monsoon timing increasingly erratic.",
+   "outlook2100": "Upslope ecosystem shifts; San Pedro baseflow under pressure from regional aquifer drawdown.",
+   "keyShifts": [
+    {
+     "variable": "Pre-monsoon drought",
+     "direction": "up"
+    },
+    {
+     "variable": "Fire risk",
+     "direction": "up"
+    },
+    {
+     "variable": "San Pedro baseflow",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Elevation protects human comfort, but the San Pedro riparian corridor depends on a shared aquifer under growing municipal demand."
+  },
+  "deepSections": [
+   {
+    "id": "huachuca-san-pedro",
+    "title": "San Pedro River — last free-flowing desert lifeline",
+    "paragraphs": [
+     "The San Pedro is one of the few perennial desert rivers in the US without a major mainstem dam. Cottonwood-willow gallery forest along the corridor creates a humid, cool island at dawn relative to the mesquite uplands — a classic riparian microclimate embedded in arid country. Baseflow depends on regional aquifers stressed by municipal pumping and climate-driven evaporation.",
+     "Migratory birds treat the corridor as a north–south highway; the hydrology and microclimate are inseparable — lose water and you unravel the entire biotic community within a few hot seasons."
+    ]
+   },
+   {
+    "id": "huachuca-urban-military",
+    "title": "Fort Huachuca, Sierra Vista, and local heat budgets",
+    "paragraphs": [
+     "Sierra Vista’s built area and irrigated turf modify nocturnal temperatures relative to open desert — a mild urban heat island, partly offset by elevation. Military land buffers large blocks from suburban sprawl, preserving dark skies and limiting road dust that would otherwise nucleate haze.",
+     "Training schedules and aviation can affect noise and access, but climatologically the fort’s footprint is secondary to elevation and monsoon timing for human comfort."
+    ]
+   },
+   {
+    "id": "huachuca-biogeography",
+    "title": "Sky-island biogeography and the Mexico connection",
+    "paragraphs": [
+     "Species richness peaks where Madrean woodlands connect across the international boundary — hummingbirds, trogons, and oaks do not respect passports. Climate change pushes elevational bands upward; sky islands are finite: species that run out of mountain have nowhere else to go.",
+     "Huachuca’s scientific value is the combination of accessibility (roads to mid-elevation trailheads) and intact vertical habitat — a living textbook for orographic precipitation and monsoon convection."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "About 1,500 m of relief, monsoon-season orographic lift, and a living biogeographic continuity with Mexico's Sierra Madre stack climate zones from San Pedro mesquite to Miller Peak fir in a compact range. The river corridor adds a rare hydrologic exception to an otherwise arid basin: cottonwood-willow gallery forest beside a desert floor that still cooks in June. Sierra Vista and the fort sit on the bajada, not on the crest, so summer heat is real even while the canyons hold Mexican-affinity birds. The Huachucas are a sky island with a military town at the door, not a generic Arizona valley.",
+  "seasons": {
+   "summer": "June is the furnace month — afternoons near 35°C, the grass bleached to straw, every ridge a fire risk. Then the monsoon breaks, usually in early July: anvil clouds stack over Miller Peak by noon, thunder rolls down Ramsey and Miller canyons, and the evening air smells of wet creosote. Nights stay mild near 18°C, and the canyons fill with hummingbirds riding the rains north from Mexico."
+  },
+  "history": [
+   "Thirteen thousand years ago, hunters with fluted Clovis points waited at the marshy edges of the San Pedro River for mammoths to come and drink. At the Lehner and Murray Springs sites, a few kilometres from today's Sierra Vista, archaeologists have found the bones of the animals they killed, the stone points that killed them, and even a bone tool for straightening spear shafts. The river valley has been a highway ever since: Sobaipuri O'odham farmers grew corn along its banks, and in 1540 Francisco Vázquez de Coronado probably marched north up this valley looking for the Seven Cities of Gold — a memorial now marks the pass at the range's southern tip. The mountains' name is popularly glossed as place of thunder, which anyone who has sat through a July afternoon here will find easy to believe.",
+   "On 3 March 1877, Captain Samuel Whitside led two companies of the 6th Cavalry into a well-watered canyon mouth and set up tents. The aim was to watch the Apache routes into Sonora and protect settlers in the San Pedro valley. Camp Huachuca became a fort in 1882, played its part in the final Geronimo campaign of 1886, and then did something most frontier posts failed to do: it survived. The border kept it useful. From 1913 the 10th Cavalry — the Buffalo Soldiers — made it their home for nearly two decades, and Colonel Charles Young, the first Black officer to reach that rank, served here in the era of the 1916 expedition into Mexico after Pancho Villa.",
+   "During the Second World War, Fort Huachuca became one of the main training bases for Black soldiers in the segregated army, hosting both the 92nd and 93rd Infantry Divisions. After the war it reinvented itself as an electronics and intelligence centre, and Sierra Vista grew up around its gate as the fort's civilian twin. The same decades brought birders to Ramsey Canyon, where Mexican-affinity hummingbirds earned the city its claim as the hummingbird capital of the United States, and in 1988 the San Pedro Riparian National Conservation Area was set aside to protect one of the last living rivers of the desert Southwest. The question that now ties the base, the town and the birds together is the aquifer under the valley."
+  ],
+  "deepTitle": "Fort and river",
+  "deep": [
+   "The Murray Springs site is unusual because it preserves a single bad day for a family of mammoths in remarkable detail. Researchers found butchered bones, a mammoth trackway pressed into the old spring mud, a bison kill nearby and a campsite where the hunters resharpened their points. A black organic layer, nicknamed the black mat, seals the whole scene and marks a sudden climate shift around 12,900 years ago that coincides with the disappearance of the mammoths and the end of the Clovis toolkit across the continent. The San Pedro, in other words, is one of the places where scientists argue about how the ice age ended.",
+   "The Old Post at Fort Huachuca, with its adobe and stone quarters around a shaded parade ground, is among the best-preserved Indian Wars cantonments in the country and a National Historic Landmark. The Buffalo Soldiers who lived there patrolled a border that was violent in both directions; Black troopers fought at Nogales in 1918 in one of the last real skirmishes on the line. The fort's museum keeps their story in the middle of an active base — visitors drive past drone hangars and intelligence schools to reach it.",
+   "Ramsey Canyon's fame came from a quirk of geography. The Huachucas are the first high, wet mountains north of the border, so species that live in the Sierra Madre of Mexico — the elegant trogon, Rivoli's and blue-throated hummingbirds, painted redstarts — ride the canyons north each spring. The Nature Conservancy has looked after the Ramsey Canyon preserve since the 1970s, and birders keep life lists here that would be impossible almost anywhere else in the United States.",
+   "Every one of those stories depends on water. The fort was sited where the canyon springs ran; the river's cottonwoods depend on groundwater that the growing city also pumps. For decades the Army, Sierra Vista and conservation groups have argued, sued and finally cooperated over recharge projects and pumping limits, because a dried-up San Pedro would hurt all three. In a warming climate with hotter Junes and less reliable monsoons, that bargain is going to be renegotiated again."
+  ]
+ },
+ "hero": {
+  "file": "Huachuca Mountains after Monsoon.jpg",
+  "alt": "Huachuca sky-island slopes after a monsoon storm"
+ }
+}

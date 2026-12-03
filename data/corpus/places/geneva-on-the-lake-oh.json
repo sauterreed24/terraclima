@@ -1,0 +1,259 @@
+{
+ "id": "geneva-on-the-lake-oh",
+ "group": "usa-5",
+ "place": {
+  "id": "geneva-on-the-lake-oh",
+  "tier": "C",
+  "country": "USA",
+  "region": "Ohio",
+  "municipality": "Geneva-on-the-Lake",
+  "name": "Geneva-on-the-Lake (Lake Erie Snowbelt)",
+  "lat": 41.8595,
+  "lon": -80.9481,
+  "elevationM": 185,
+  "reliefContext": "Lake Erie shoreline east of Cleveland where westerly flow produces long-fetch lake-effect streamers.",
+  "biome": "Beachgrass and lakeshore deciduous forest",
+  "koppen": "Dfa",
+  "archetypes": [
+   "lake-effect-snowbelt",
+   "lake-moderated",
+   "humidity-refuge"
+  ],
+  "drivers": [
+   "lake-effect",
+   "sea-breeze",
+   "continentality"
+  ],
+  "summaryShort": "Ohio’s snowiest shoreline resorts — June can feel like the Pacific Northwest until lake heat builds.",
+  "summaryImmersive": "Geneva-on-the-Lake is a small resort town on the Lake Erie shore of northeast Ohio. The lake governs the seasons. Spring arrives late, because the water is still cold. Summer afternoons average about 27°C and are cooled by a lake breeze. Autumn stays mild long enough to ripen the wine grapes grown just inland. From November to January, cold winds crossing the open lake bring bands of heavy snow, and about 240 cm falls in an average winter. Winter afternoons average about 3°C and nights about −5°C. About 1070 mm of precipitation falls in a year. The snow can be intense for a day or two and then stop a few kilometres down the road.",
+  "whyDistinct": "Eastern Erie fetch orientation + land-lake temperature contrast = maximized lake-effect potential for Ohio’s north coast.",
+  "climate": {
+   "tempHighC": [
+    1,
+    2,
+    6,
+    12,
+    18,
+    24,
+    26,
+    25,
+    22,
+    15,
+    9,
+    4
+   ],
+   "tempLowC": [
+    -7,
+    -6,
+    -2,
+    3,
+    9,
+    14,
+    17,
+    16,
+    12,
+    6,
+    1,
+    -4
+   ],
+   "precipMm": [
+    65,
+    55,
+    75,
+    90,
+    90,
+    100,
+    105,
+    100,
+    100,
+    85,
+    80,
+    75
+   ],
+   "snowCm": [
+    65,
+    50,
+    35,
+    12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    25,
+    55
+   ],
+   "annualPrecipMm": 1020,
+   "frostFreeDays": 170,
+   "hardinessZone": "6b"
+  },
+  "soil": {
+   "texture": "Clay loam on lake plain with sandy strips",
+   "drainage": "imperfect",
+   "phRange": [
+    6,
+    7.5
+   ],
+   "waterHolding": "high"
+  },
+  "growability": {
+   "score": 56,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Concord grapes",
+    "Apples",
+    "Cool greens"
+   ],
+   "tricky": [
+    "Peaches (late frost)"
+   ]
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening"
+   },
+   "drought": {
+    "level": "low",
+    "trend": "stable"
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving"
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening"
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening"
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable"
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "worsening"
+   }
+  },
+  "scores": {
+   "hiddenGem": 44,
+   "microclimateUniqueness": 72,
+   "comfort": 58,
+   "resilience": 54,
+   "growability": 56,
+   "tradeoff": 46
+  },
+  "relocationFit": [
+   "lake-house buyers"
+  ],
+  "travelFit": [
+   "wine trail",
+   "winter storm watching"
+  ],
+  "whoWouldLove": "Great Lakes maximalists.",
+  "whoMightNot": "Sunbelt retirees.",
+  "confidence": "high",
+  "liveSignals": {
+   "costPressure": 44,
+   "accessFriction": 42,
+   "sources": [
+    {
+     "label": "U.S. Census Bureau — QuickFacts search for Geneva-on-the-Lake",
+     "url": "https://www.census.gov/quickfacts/"
+    },
+    {
+     "label": "NOAA — U.S. Climate Normals 1991–2020",
+     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    }
+   ]
+  }
+ },
+ "experience": {
+  "feel": "Geneva-on-the-Lake feels like an old-fashioned summer strip on Lake Erie that turns into snowbelt country when the wind swings northwest. The lake keeps July nights mild and autumn lingering, then feeds the lake-effect bands that bury this shore east of Cleveland in winter.",
+  "seasons": {
+   "winter": "Shuttered and snowy. Afternoons average 3°C, and about 170 cm of snow falls from December to February as cold air crosses the open lake.",
+   "spring": "The lake keeps the shore cool, with afternoons near 14°C, and holds back bud break in the vineyards of the Grand River Valley until most frost danger has passed.",
+   "summer": "The strip comes alive. Afternoons near 27°C, mild nights near 16°C, and a breeze off Lake Erie.",
+   "autumn": "Grape harvest. Stored warmth in the lake stretches the growing season into October and keeps afternoons near 17°C; the first snow squalls follow in November."
+  },
+  "travelerFit": "The old resort strip, the state park beach and the wineries just inland fill up in summer. The covered bridges of Ashtabula County are close by.",
+  "residentFit": "Year-round residents are few. The place fits people who want a lake cottage and can handle heavy snow and a town that mostly closes for winter.",
+  "texture": "Snow is the main burden, with squalls that can close the interstate to the south. Summer storms off the lake and shoreline erosion are the others."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "NOAA — Geneva",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "PRISM Climate Group — gridded 1991–2020 normals",
+    "kind": "prism",
+    "url": "https://prism.oregonstate.edu/"
+   }
+  ],
+  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "climateChange": {
+   "outlook2050": "Less ice, shifting snowbands.",
+   "outlook2100": "More lake-effect rain vs snow events.",
+   "keyShifts": [
+    {
+     "variable": "Lake ice",
+     "direction": "down"
+    }
+   ],
+   "resilienceNote": "Shoreline erosion competes with winter tourism."
+  }
+ },
+ "history": {
+  "why": "Eastern Lake Erie’s long westerly fetch aims snowbands at this shore. Geneva-on-the-Lake gets the full Great Lakes syllabus: late leaf-out, midsummer lake breeze, and winter cloud that Columbus never sees. June can feel Pacific-Northwest gray until the lake finally warms. Thunderstorms ride outflow boundaries along the shore. It is Ohio’s snowbelt resort, not a generic Dfa inland town, because the water is the weather machine and the Strip is built on top of it.",
+  "immersive": "Off-season, the Strip’s arcades look like they are waiting for a ferry that does not come. Wind off Erie is cold even in May, and the water is the color of steel. When summer finally commits, the same wind is a relief, carrying fryer grease, grape-leaf, and lake smell down State Route 531. Nights stay humid. In January a snowband can erase the amusement lights in an hour, while inland I-90 stays merely wet. Cottages sit close enough to the bluff that surf on rock is the night sound, not a Florida wash. The season is short, loud, and then abruptly gone.",
+  "feel": "Geneva-on-the-Lake feels like a summer that never quite grew up. Ohio's oldest summer resort sits on a bluff above Lake Erie, with a strip of arcades, ice-cream stands, mini-golf and cottages that hasn't changed much since the 1950s. The lake keeps summers mild and breezy and autumns long and warm, perfect for the vineyards inland. In winter the resort empties, and the same lake, cold winds blowing across its open water, sends bands of snow onto the shore.",
+  "seasons": {
+   "winter": "Grey, cold and snowy — afternoons just above freezing, nights near −5°C, and lake-effect snow bands that can pile up quickly when cold winds blow down the length of Lake Erie, until the lake freezes over in the coldest months. The strip is closed, and the shoreline turns into a world of ice formations and frozen spray.",
+   "spring": "Cool and late — afternoons warming from about 6°C in March to 20°C by late May, but the cold lake keeps the shore chilly and foggy when the wind blows off the water. Ice can linger on the lake into April, and the vineyards bud late, protected from early frosts by the lake's cooling effect.",
+   "summer": "Warm and breezy — afternoons near 27°C, nights around 17°C, and lake breezes that take the edge off the heat. The lake warms enough for swimming by July. The strip comes alive with families, motorcyclists and teenagers, and the sunsets over the lake draw crowds to the bluff.",
+   "autumn": "Long and mellow — the lake holds its summer warmth, so September afternoons stay near 23°C, and frosts come late. Grapes are harvested in the vineyards of the Grand River Valley, the leaves turn colour by mid-October, and the first lake-effect rain and snow arrive in November."
+  },
+  "travelerFit": "Visitors come for the old-fashioned summer strip of arcades and ice-cream stands, Lake Erie beaches, the wineries of the Grand River Valley and covered bridges of Ashtabula County, and dramatic lake-effect storms in winter.",
+  "contrasts": [
+   {
+    "label": "Chardon (≈40 km SW, ≈180 m higher)",
+    "note": "Up on the hills inland, Chardon is the snowiest town in Ohio, receiving far more lake-effect snow than the shoreline."
+   },
+   {
+    "label": "Cleveland (≈70 km W)",
+    "note": "On the west side of the snowbelt, Cleveland gets less lake-effect snow and slightly warmer summer afternoons."
+   }
+  ],
+  "history": [
+   "On the snowy night of 29 December 1876, a passenger train called the Pacific Express, carrying about 160 people, was crossing an iron bridge over the Ashtabula River gorge, a few kilometres east of Geneva-on-the-Lake, when the bridge collapsed beneath it. The locomotive at the front made it across, but the rest of the train plunged some 20 m down into the frozen river. The wooden cars caught fire from their stoves and lamps, and 92 people were killed. The bridge's designer and the railroad were blamed for its flawed design, and the railroad's chief engineer, Charles Collins, was found dead in his home soon after. The disaster led to new rules for bridge design across the country.",
+   "This shore of Lake Erie was part of the Connecticut Western Reserve, land claimed by Connecticut and sold to settlers from New England in the early 1800s. They cleared the forests, farmed the land and burned limestone for lime. On 4 July 1869, two local men opened a picnic grove on Sturgeon Point, a bluff above the lake, and Geneva-on-the-Lake, Ohio's first summer resort, was born. Cottages, dance halls and a carousel followed, and the resort became a getaway for working families from Cleveland, Youngstown and Pittsburgh.",
+   "In the 1930s and 1940s, big bands played at the resort's dance halls, and an amusement park, Erieview Park, opened on the strip in 1945, with rides and a carousel that drew families until it closed in 2006. Many of the resort's arcades, stands and restaurants have barely changed since the 1950s, giving the strip a nostalgic charm. Inland, the Grand River Valley has become one of Ohio's leading wine regions, making the most of the lake's long, mild autumns."
+  ],
+  "deepTitle": "The strip",
+  "deep": [
+   "The Ashtabula bridge was a new kind of iron truss, and its failure, caused by poorly designed and badly made joints, shocked engineers across the nation. The death of Charles Collins, ruled a suicide but suspected by some to be murder, added to the mystery. A monument to the victims stands in Ashtabula's Chestnut Grove Cemetery, where many of the unidentified dead were buried.",
+   "Ashtabula, just east of Geneva-on-the-Lake, was an important stop on the Underground Railroad before the Civil War. Escapees from slavery hid in houses such as the Hubbard House, near the harbour, waiting for boats to carry them across Lake Erie to freedom in Canada. The Hubbard House is now a museum.",
+   "Eddie's Grill, a hot-dog and burger stand on the strip since 1950, is one of the resort's most famous institutions. The carousel and other old-fashioned rides, the arcade games and the summer cottages are part of what draws visitors back year after year, many of them the children and grandchildren of earlier vacationers.",
+   "Lake Erie is the shallowest of the Great Lakes, which means it warms up quickly in summer and often freezes over in winter. When it freezes, the lake-effect snow stops, so the heaviest snowfalls come in early winter, before the ice forms. The shallow lake also makes the summers warm enough for swimming, and its waters support a rich fishery for walleye and perch."
+  ]
+ },
+ "hero": {
+  "file": "Geneva-On-The-Lake Panoramic View June 2016 - panoramio.jpg",
+  "alt": "Summer view along the Lake Erie shore at Geneva-on-the-Lake, Ohio"
+ }
+}
