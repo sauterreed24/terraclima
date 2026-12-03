@@ -11,7 +11,7 @@
   "lat": 39.21,
   "lon": -86.2444,
   "elevationM": 203,
-  "reliefContext": "Maturely dissected, largely unglaciated plateau of the Norman Upland, cut into Mississippian siltstone, sandstone and shale. Nashville sits at about 190 m in the North Fork Salt Creek valley; Weed Patch Hill, the county high point, reaches 322 m.",
+  "reliefContext": "Maturely dissected upland of the Norman Upland, cut into Mississippian siltstone, sandstone and shale that the most recent ice sheets did not reach. Nashville sits at about 190 m in the North Fork Salt Creek valley; Weed Patch Hill, the county high point, reaches 322 m.",
   "biome": "Temperate deciduous forest: oak and hickory with maple, beech, black walnut and American yellowwood",
   "koppen": "Cfa / Dfa margin",
   "archetypes": [
@@ -23,9 +23,9 @@
    "inversion",
    "aspect-slope"
   ],
-  "summaryShort": "Steep, forested hills that largely escaped the ice sheets, where narrow hollows collect cold night air and the ridges above them stay milder until morning.",
-  "summaryImmersive": "Much of Indiana is low and gently rolling. Brown County is rugged instead: a maze of narrow ridges and steep hollows cut into siltstone and sandstone, nearly 90% of it under trees. Nashville, the county seat and only incorporated town, sits at about 190 m beside the North Fork of Salt Creek, and the ridges climb to 322 m at Weed Patch Hill. The climate is the humid, four-season one of the lower Midwest, with July afternoons near 30°C, January nights near −6°C and about 1,270 mm of rain and snow spread across the year. What the terrain adds is variety over short distances. On still, clear nights the hollows fill with colder air while the ridge crests stay warmer, and south-facing slopes dry out sooner than north-facing ones. Painters arrived for the hills in 1907; about 1.2 million people a year now visit the state park.",
-  "whyDistinct": "Most of the county lies in the part of south-central Indiana that the ice sheets did not cover, so streams have had time to carve a tight pattern of ridges and hollows with roughly 130 m between valley floor and crest. In terrain like this, air cooled at the ground on calm, clear nights becomes dense and slides downslope, pooling in the hollows beneath a layer of warmer air. Valley-floor sites such as Nashville should therefore see later spring frosts and earlier autumn ones than the ridge tops a few kilometres away. That contrast is inferred from the terrain and general meteorology: no long-record station in the county measures it, and the climate figures on this page are a 1 km grid estimate.",
+  "summaryShort": "Steep, forested hills the last ice sheets never flattened. Narrow hollows like these usually pool cold night air below milder ridges, though no local station has measured it.",
+  "summaryImmersive": "Much of Indiana is low and gently rolling. Brown County is rugged instead: a maze of narrow ridges and steep hollows cut into siltstone and sandstone, nearly 90% of it under trees. Nashville, the county seat and only incorporated town, sits at about 190 m beside the North Fork of Salt Creek, and the ridges climb to 322 m at Weed Patch Hill. The climate is the humid, four-season one of the lower Midwest, with July afternoons near 30°C, January nights near −6°C and about 1,270 mm of rain and snow spread across the year. What the terrain adds is variety over short distances. On still, clear nights hollows like these normally fill with colder air while the ridge crests stay warmer, and south-facing slopes generally dry out sooner than north-facing ones; neither effect has been measured here. Painters arrived for the hills in 1907; about 1.2 million people a year now visit the state park.",
+  "whyDistinct": "The glaciers of the most recent ice ages did not reach far enough south to flatten Brown County, so streams have carved a tight pattern of ridges and hollows; Nashville's valley floor lies about 130 m lower than the highest crest. In terrain like this, air cooled at the ground on calm, clear nights becomes dense and slides downslope, pooling in the hollows beneath a layer of warmer air. Valley-floor sites such as Nashville should therefore see later spring frosts and earlier autumn ones than the ridge tops a few kilometres away. That contrast is inferred from the terrain and general meteorology: no long-record station in the county measures it, and the climate figures on this page are a 1 km grid estimate.",
   "climate": {
    "tempHighC": [
     3.2,
@@ -84,7 +84,7 @@
     6
    ],
    "waterHolding": "moderate",
-   "notes": "Wellston silt loams, more than 1 m deep to bedrock, occupy ridgetops and gentler slopes; Trevlac and Berks-type (Brownstown) soils on the steep backslopes are only moderately deep over interbedded siltstone, sandstone and shale. Nineteenth-century clearing of the hillsides washed much topsoil away, so garden soil usually has to be rebuilt."
+   "notes": "Wellston silt loams, more than about 1 m deep to bedrock, occupy ridgetops and gentler slopes; Trevlac soils on the steep backslopes are moderately deep and well drained over interbedded siltstone, sandstone and shale, and are described as extremely to strongly acid. These points come from USDA soil series descriptions read as search results; the pages could not be opened. No pH range or water-holding figure is published for the area as a whole, so the pH range and the moderate water-holding rating shown here are an editor's estimate. Nineteenth-century clearing of the hillsides washed much topsoil away, so garden soil may need rebuilding."
   },
   "growability": {
    "score": 56,
@@ -100,11 +100,10 @@
    "tricky": [
     "Peaches and other early-blooming stone fruit",
     "Scab-susceptible apple varieties",
-    "Grain or row crops on hillsides",
-    "Blueberries without soil pH and organic-matter work"
+    "Grain or row crops on hillsides"
    ],
-   "orchard": "Purdue Extension steers Indiana home orchards toward scab-resistant apples; on this terrain a mid-slope or ridge site should escape the cold air that settles in hollows at bloom time.",
-   "homeGarden": "Thin, eroded hillside soils usually need rebuilding, and nearly continuous forest means shade and wildlife pressure; the estimated 194 frost-free days and reliable rain favour terraced or raised beds on open ground."
+   "orchard": "Purdue Extension steers Indiana home growers toward scab-immune apples such as GoldRush, Enterprise and Redfree. On this terrain a mid-slope or ridge site would be expected to escape the cold air that settles in hollows at bloom time, though that is inferred from the terrain, not measured.",
+   "homeGarden": "Eroded hillside soils may need rebuilding, and nearly continuous forest means shade; the estimated 194 frost-free days and reliable rain favour terraced or raised beds on open ground."
   },
   "risks": {
    "wildfire": {
@@ -115,7 +114,7 @@
    "flood": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "North Fork Salt Creek runs through Nashville; the NWS sets major flood stage at 6.4 m (21 ft), a level similar to the flood of 7 June 2008, and USGS has mapped inundation along 5 km of the creek."
+    "note": "North Fork Salt Creek runs through Nashville; the NWS sets major flood stage at a gauge height of 6.4 m, a level it compares to the flood of 7 June 2008, and USGS has mapped inundation along about 5 km of the creek."
    },
    "drought": {
     "level": "low",
@@ -145,7 +144,7 @@
    "landslide": {
     "level": "low",
     "trend": "stable",
-    "note": "Slopes are steep and soils shallow over shale and siltstone; the county hazard plan covers landslides, but no damaging slide was found in the sources consulted."
+    "note": "Slopes are steep and hillside soils only moderately deep over siltstone and shale; the county's 2022 draft hazard plan has a landslide and subsidence section, but no damaging slide was found in the sources consulted."
    },
    "coastal": {
     "level": "very-low",
@@ -156,7 +155,7 @@
   "nearbyContrasts": [
    {
     "label": "Columbus, IN",
-    "note": "Lowland county seat of Bartholomew County to the east. Early settlers moved from the low ground near Columbus into the Brown County hills to escape malaria."
+    "note": "Town in Bartholomew County to the east, on lower ground. Early settlers who had taken lowland near Columbus moved into the Brown County hills to escape malaria."
    },
    {
     "label": "Lake Monroe",
@@ -165,7 +164,7 @@
    {
     "placeId": "beverly-shores-in",
     "label": "Beverly Shores (Lake Michigan)",
-    "note": "Indiana's other climate outlier: a dune shore where Lake Michigan moderates summer and feeds lake-effect snow, with none of the ridge-and-hollow contrast found here."
+    "note": "A different kind of Indiana microclimate: a dune shore where Lake Michigan moderates summer and feeds lake-effect snow, with none of the ridge-and-hollow contrast found here."
    }
   ],
   "scores": {
@@ -192,17 +191,17 @@
    {
     "name": "Beanblossom",
     "role": "hamlet",
-    "note": "Crossroads about 6 km north of Nashville; home of the Bill Monroe Memorial Music Park and its June bluegrass festival."
+    "note": "Crossroads about 6 km north of Nashville; home of the Bill Monroe Memorial Music Park, whose June bluegrass festival was first held in 1967."
    },
    {
     "name": "Helmsburg",
     "role": "hamlet",
-    "note": "Former Illinois Central station village with a post office, surrounded by Yellowwood State Forest land."
+    "note": "Main station on the Illinois Central line built in 1905; it has a post office, and much of the surrounding forest is Yellowwood State Forest."
    },
    {
     "name": "Story",
     "role": "hamlet",
-    "note": "Village on the 1809 treaty line in the south of the county, at about 176 m; its old general store buildings now form the Story Inn."
+    "note": "Village on the 1809 treaty line in the south of the county, at about 176 m; its old general store is now the restaurant of the Story Inn."
    }
   ],
   "thingsToDo": [
@@ -216,7 +215,7 @@
     "label": "Walk Trail 10 to the fire tower on Weed Patch Hill",
     "kind": "trail",
     "season": "year-round",
-    "note": "The county high point, with a 30 m lookout tower beside the trail."
+    "note": "The county high point; a fire tower about 30 m high stands near the trail."
    },
    {
     "label": "Ride the state park mountain bike trails",
@@ -228,7 +227,7 @@
     "label": "Fish or paddle Yellowwood Lake in Yellowwood State Forest",
     "kind": "water",
     "season": "spring to autumn",
-    "note": "A 54 ha lake created in 1939; forest roads are unpaved and ford creeks."
+    "note": "A 54 ha lake created in 1939; many forest roads are unpaved, and drivers often have to ford creeks."
    },
    {
     "label": "Tour the T. C. Steele State Historic Site near Belmont",
@@ -240,7 +239,7 @@
     "label": "Hear the Bill Monroe Memorial Festival at Bean Blossom",
     "kind": "culture",
     "season": "June",
-    "note": "Bluegrass festival held every June since 1967."
+    "note": "Bluegrass festival held in June, first staged by Bill Monroe on 24 and 25 June 1967."
    },
    {
     "label": "Visit the Brown County Art Gallery and the Art Guild in Nashville",
@@ -286,23 +285,24 @@
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "Humid and green for half the year, bare and open for the other half. Brown County is steep, wooded hill country where summer afternoons reach about 30°C under a closed canopy, winter nights drop to around −6°C, and the cold settles first in the hollows.",
+  "feel": "Humid and green for half the year, bare and open for the other half. Brown County is steep, wooded hill country where summer afternoons reach about 30°C under a closed canopy, winter nights drop to around −6°C, and the cold probably settles first in the hollows, though nobody has measured it here.",
   "seasons": {
-   "winter": "Afternoons near 5°C and nights around −4°C, colder on the valley floors where still air collects. With the leaves down the ridge lines show, and the grid estimate puts snow on the ground on about 50 days.",
-   "spring": "The wettest season, with about 135 mm of rain in both April and May. Redbud, dogwood and serviceberry flower under the bare canopy, and late frosts linger longest in the hollows.",
-   "summer": "Afternoons near 29°C and nights near 17°C, with humid air held under continuous forest shade. June is among the wettest months at about 140 mm, and creeks can rise quickly after heavy rain.",
-   "autumn": "The busiest season. Oak, hickory and maple colour the ridges in October, afternoons ease from about 26°C in September to 12°C in November, and the first frosts arrive on the low ground."
+   "winter": "Afternoons near 5°C and nights around −4°C, probably colder on the valley floors, where still air tends to collect. With the leaves down the ridge lines show, and the grid estimate puts snow on the ground on about 50 days.",
+   "spring": "The wettest season, with about 135 mm of rain in both April and May. Redbud, dogwood and serviceberry flower under the bare canopy, and late frosts probably linger longest in the hollows.",
+   "summer": "Afternoons near 29°C and nights near 17°C, with humid air held under continuous forest shade. June is the wettest month at about 140 mm, and creeks can rise quickly after heavy rain.",
+   "autumn": "The busiest season. Oak, hickory and maple colour the ridges in October, afternoons ease from about 26°C in September to 12°C in November, and the first frosts probably arrive on the low ground."
   },
   "travelerFit": "Visitors come for the October hardwood colour, the state park vistas and trails, mountain biking, and the galleries of the Nashville art colony.",
-  "residentFit": "It suits people who want a house in the woods near a small arts town and accept steep roads, thin soils and a drive to Bloomington or Columbus for a city's services.",
-  "texture": "The hills that make the county attractive also made it poor farmland: slopes are steep, soils thin, the main creek floods Nashville's low ground, and autumn weekends bring heavy visitor traffic to a town of about 1,250 people."
+  "residentFit": "It suits people who want a house in the woods near a small arts town and accept steep roads, eroded soils and a drive to Bloomington or Columbus for a city's services.",
+  "texture": "The hills that make the county attractive also made it poor farmland: slopes are steep, soils eroded, the main creek floods Nashville's low ground, and autumn weekends bring heavy visitor traffic to a town of about 1,250 people."
  },
  "profile": {
   "citations": [
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Grid estimate; not checked against a station."
+    "note": "Grid estimate; not checked against a station.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
     "label": "USGS — Flood-inundation maps for North Fork Salt Creek at Nashville, Indiana (SIR 2017-5127)",
@@ -317,17 +317,20 @@
    {
     "label": "NOAA National Water Prediction Service — North Fork Salt Creek at Nashville gauge",
     "kind": "noaa",
-    "url": "https://water.noaa.gov/gauges/nfsi3"
+    "url": "https://water.noaa.gov/gauges/nfsi3",
+    "note": "Flood impact statements read as a search result; page not opened."
    },
    {
     "label": "USDA NRCS — Trevlac series official description",
     "kind": "usda",
-    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TREVLAC.html"
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TREVLAC.html",
+    "note": "Read as a search result; page not opened."
    },
    {
     "label": "USDA NRCS — Wellston series official description",
     "kind": "usda",
-    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WELLSTON.html"
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WELLSTON.html",
+    "note": "Read as a search result (quoted on the Trevlac page); page not opened."
    },
    {
     "label": "Wikipedia — Brown County, Indiana",
@@ -360,12 +363,113 @@
     "url": "https://en.wikipedia.org/wiki/Climate_change_in_Indiana"
    },
    {
-    "label": "Indiana Geological and Water Survey — GeoNotes: Brown County",
+    "label": "Wikipedia — Weed Patch Hill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Weed_Patch_Hill"
+   },
+   {
+    "label": "Wikipedia — Norman Upland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Norman_Upland"
+   },
+   {
+    "label": "Wikipedia — Treaty of St. Mary's",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_St._Mary%27s"
+   },
+   {
+    "label": "Wikipedia — Miami people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Miami_people"
+   },
+   {
+    "label": "Wikipedia — Lake Monroe (Indiana)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Monroe_(Indiana)"
+   },
+   {
+    "label": "Wikipedia — Cordry Sweetwater Lakes, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cordry_Sweetwater_Lakes,_Indiana"
+   },
+   {
+    "label": "Wikipedia — Bean Blossom, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bean_Blossom,_Indiana"
+   },
+   {
+    "label": "Wikipedia — Bean Blossom (album): festival history",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bean_Blossom_(album)"
+   },
+   {
+    "label": "Wikipedia — Helmsburg, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Helmsburg,_Indiana"
+   },
+   {
+    "label": "Wikipedia — Story, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Story,_Indiana"
+   },
+   {
+    "label": "Wikipedia — T. C. Steele State Historic Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/T._C._Steele_State_Historic_Site"
+   },
+   {
+    "label": "Wikipedia — Brown County Art Colony",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Brown_County_Art_Colony"
+   },
+   {
+    "label": "Wikipedia — Diospyros virginiana (native range)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diospyros_virginiana"
+   },
+   {
+    "label": "Wikimedia Commons — hero photograph file page",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Parque_Estatal_Brown_County,_Indiana,_Estados_Unidos,_2012-10-14,_DD_01.jpg"
+   },
+   {
+    "label": "Indiana Academy of Science — Gray (1988) on the Norman Upland",
     "kind": "academic",
-    "url": "https://legacy.igws.indiana.edu/ReferenceDocs/GeoNotes/GeoNotes_BrownCounty.pdf"
+    "url": "https://journals.indianapolis.iu.edu/index.php/ias/article/download/8026/8038/14203",
+    "note": "Read as a search result; page not opened."
+   },
+   {
+    "label": "PlantMaps — Nashville, Indiana hardiness zone listing",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/indiana/nashville/climate-data",
+    "note": "Read as a search result; page not opened."
+   },
+   {
+    "label": "Purdue Extension — HO-165-W, apple cultivars for home fruit growers",
+    "kind": "academic",
+    "url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-165-w.html",
+    "note": "Read as a search result; page not opened."
+   },
+   {
+    "label": "Purdue Facts for Fancy Fruit — Cold injury to fruit crops",
+    "kind": "academic",
+    "url": "https://fff.hort.purdue.edu/article/cold-injury-to-fruit-crops/",
+    "note": "Read as a search result; page not opened."
+   },
+   {
+    "label": "US Census QuickFacts — Brown County, Indiana",
+    "kind": "other",
+    "url": "https://census.gov/quickfacts/fact/table/browncountyindiana/AFN120222",
+    "note": "Read as a search result; page not opened."
+   },
+   {
+    "label": "Brown County — Multi-Hazard Mitigation Plan (December 2022 draft)",
+    "kind": "other",
+    "url": "https://browncounty-in.gov/DocumentCenter/View/544",
+    "note": "Read as a search result; page not opened."
    }
   ],
-  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation, and the grid cell is 10 m above the site elevation. The ridge-and-hollow temperature contrast is inferred from terrain, not measured. Hardiness zone and soil pH range rest on secondary sources. Flood stages and tornado counts are agency records; risk levels and scores are editorial.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation, and the grid cell is 10 m above the site elevation. The ridge-and-hollow temperature contrast is inferred from terrain, not measured. The hardiness zone comes from a secondary listing of the USDA 2023 map and agrees with the grid estimate of the coldest night of an average year; the soil pH range and water-holding rating are an editor's estimate, and the soil series details, flood-stage impacts, home values and the county hazard plan were read as search results only. Flood stage and tornado counts are agency records; risk levels and scores are editorial.",
   "climateChange": {
    "outlook2050": "Regional assessments expect a warmer and wetter Indiana by mid-century: fewer very cold days, wetter springs, heavier downpours, and summers in which evaporation outpaces rain more often. The EPA notes the state's south has so far warmed less than its north.",
    "outlook2100": "Later in the century EPA expects 5 to 15 more days a year above 35°C across much of Indiana, with intensifying rainstorms raising flood risk. No downscaled projection specific to Brown County was consulted.",
@@ -391,14 +495,14 @@
      "note": "Wetter springs but more severe summer droughts are expected."
     }
    ],
-   "resilienceNote": "Continuous forest shades the ground and steep relief offers cooler north slopes and hollows, but the same relief sheds heavy rain quickly into narrow valleys, so flooding along North Fork Salt Creek is the exposure most likely to grow."
+   "resilienceNote": "Continuous forest shades the ground and steep relief should offer cooler north slopes and hollows, but the same relief is likely to shed heavy rain quickly into narrow valleys, so flooding along North Fork Salt Creek is the exposure most likely to grow."
   },
   "deepSections": [
    {
     "id": "hollows-and-ridges",
     "title": "Hollows, ridges and what is not measured",
     "paragraphs": [
-     "The standard account of hill-country nights applies here. After sunset on a clear, calm evening the ground loses heat, the air touching it cools and grows denser, and it drains downslope into the hollows. A layer of warmer air is left above, which is why mid-slopes and crests in dissected country commonly stay milder until sunrise. Brown County has the ingredients in abundance: narrow valleys, about 130 m of relief, and long autumn and spring nights.",
+     "The standard account of hill-country nights applies here. After sunset on a clear, calm evening the ground loses heat, the air touching it cools and grows denser, and it drains downslope into the hollows. A layer of warmer air is left above, which is why mid-slopes and crests in dissected country commonly stay milder until sunrise. Brown County has the ingredients in abundance: narrow valleys, a height difference of about 130 m between Nashville and the highest hilltop, and long autumn and spring nights.",
      "What the county lacks is a record of it. No long-running weather station sits close enough to Nashville, at a similar elevation, to check the 1 km grid estimate used on this page, and a single grid cell cannot separate a hollow from the ridge beside it. Readers choosing a house or an orchard site should treat the frost dates here as a county-scale average and expect valley floors to run colder at night than the figures suggest."
     ]
    },
@@ -406,22 +510,22 @@
     "id": "forest-that-grew-back",
     "title": "A forest that grew back",
     "paragraphs": [
-     "The woods look old but are mostly second growth. From the 1840s to the end of the century nearly all of the county's forest was cut, first for building timber and then for furniture wood, barrels, railroad ties, tan bark and firewood. Farmers followed the loggers onto the slopes with wheat and other crops, and by 1900 the soil had washed off the hillsides so thoroughly that many farms were abandoned.",
-     "Recovery was deliberate. The state set aside a game preserve in 1924 and planned to reforest it; Civilian Conservation Corps crews who arrived in 1934 planted walnut, pine and spruce to hold the slopes. Forest now covers nearly 90% of the county. Among the regrowth are groves of American yellowwood, a tree that seldom grows north of central Kentucky and is listed as threatened in Indiana."
+     "The woods look old but are mostly second growth. From the 1840s to the end of the century most of the county's forest was cut, first for building timber and then for furniture wood, barrels, railroad ties, tan bark and firewood. Farmers followed the loggers onto the slopes with wheat and other crops, and by 1900 the soil had washed off the hillsides so thoroughly that many farms were abandoned.",
+     "Recovery was deliberate. The state set aside a game preserve in 1924 and planned to reforest it; Civilian Conservation Corps crews who arrived in 1934 planted walnut, pine and spruce to hold the slopes. Forest now covers nearly 90% of the county. The woods also shelter American yellowwood, a tree that seldom grows north of central Kentucky and is listed as threatened in Indiana."
     ]
    },
    {
     "id": "north-fork-salt-creek",
     "title": "North Fork Salt Creek and the valley floor",
     "paragraphs": [
-     "Nashville is built where the ground is flattest, which is beside the creek. The North Fork of Salt Creek drains steep, thin-soiled hills that shed heavy rain quickly, and the National Weather Service sets major flood stage at the town gauge at 6.4 m (21 ft). Water reached a similar level on 7 June 2008, and slightly lower stages already close roads and reach businesses and the county jail.",
+     "Part of Nashville lies on low ground beside the creek. The North Fork of Salt Creek drains steep hills, and the National Weather Service sets major flood stage at a gauge height of 6.4 m in the town. It describes that level as similar to the flood of 7 June 2008, and slightly lower stages already close roads and reach businesses and the county jail.",
      "The U.S. Geological Survey published flood-inundation maps for about 5 km of the creek at Nashville in 2017, showing the extent and depth of water for each stage so that residents and emergency managers can see which streets and buildings are affected. Anyone buying on low ground here should consult those maps and the federal flood maps before committing; houses on the ridges avoid the creek but depend on steep roads."
     ]
    }
   ]
  },
  "history": {
-  "why": "Most of Brown County lies in the part of south-central Indiana the ice sheets did not cover, so its siltstone and sandstone have been cut into narrow ridges and deep hollows instead of being buried under glacial deposits. That relief, about 130 m between Nashville and Weed Patch Hill, shapes the local weather more than latitude does. On calm, clear nights cold air drains into the hollows while the ridges stay milder, and slope direction decides how much sun and moisture a patch of ground receives. The contrast is inferred from the terrain; the climate numbers shown are a gridded estimate, not a station record.",
+  "why": "The glaciers of the most recent ice ages did not reach far enough south to flatten Brown County, so its siltstone and sandstone have been cut into narrow ridges and deep hollows instead of being buried under glacial deposits. That relief, a height difference of about 130 m between Nashville and Weed Patch Hill, is the reason to expect local differences in weather here. On calm, clear nights cold air should drain into the hollows while the ridges stay milder, and slope direction decides how much sun a patch of ground receives. The contrast is inferred from the terrain; the climate numbers shown are a gridded estimate, not a station record.",
   "history": [
    "Before American settlement the land belonged to Native nations, among them the Myaamia (Miami) and Lenape (Delaware); the Potawatomi and others were also party to the treaties that took it. The United States acquired the south-western part of the future county in the 1809 Treaty of Fort Wayne and the rest in the 1818 treaties of St. Mary's, under which the Lenape ceded all their land in Indiana. The boundary between the two cessions, the Ten O'Clock Line, crosses the county at the village of Story.",
    "Settlers from Kentucky, Tennessee, Virginia and the Carolinas arrived after the government survey of 1820; the county was created in 1836 and its population reached 2,364 by 1840. Farms occupied the ridge tops and creek bottoms, but cash came from the forest. Logging and hillside cropping stripped the soil, and the population fell from 10,308 in 1890 to 5,168 in 1930.",
@@ -430,350 +534,860 @@
   "deepTitle": "Painters and a park",
   "deep": [
    "Steele bought 24 ha south of Belmont in 1907, built a hilltop house and studio, and by 1911 had enlarged the property to 85 ha. He and his wife Selma lived there year-round from 1912. An art association was incorporated in 1926; in 1954 it divided into the Brown County Art Gallery and the Brown County Art Guild, both still open in Nashville. Selma Steele gave the property to the state in 1945, and it is now a state historic site.",
-   "The state park began as a workaround. Indiana law in the 1920s did not allow state funds to buy land for a park but did allow a game preserve, so Lee Bright of Nashville, acting as the state's agent, assembled land for one from 1924. County commissioners added 457 ha for a park in 1929, and the two were merged in 1941. At about 64 km² it is Indiana's largest state park, dedicated in 1932 to the humorist Kin Hubbard, whose Abe Martin cartoons were set in Brown County.",
+   "The state park began as a workaround. Indiana law in the 1920s did not allow state funds to buy land for a park but did allow a game preserve, so Lee Bright of Nashville, acting as the state's agent, bought land for one; the preserve dates from late 1924. County commissioners added 457 ha for a park in 1929, and the two were merged in 1941. At about 64 km² it is Indiana's largest state park, dedicated in 1932 to the humorist Kin Hubbard, whose Abe Martin cartoons were set in Brown County.",
    "Isolation shaped daily life well into the twentieth century. The Illinois Central reached Helmsburg in 1905, and horse-drawn hacks carried passengers on to Nashville. The first cars appeared in 1913; State Road 135 north to Morgantown was hard-surfaced only in 1934.",
-   "Later changes came from outside. Lake Monroe was built on Salt Creek between 1960 and 1965 for Bloomington's water supply and flood control, and the village of Elkinsville in southern Brown County was acquired by eminent domain for it, a taking later found to rest on a mistaken elevation estimate. At Bean Blossom, a bluegrass festival held every June since 1967 continues at the Bill Monroe Memorial Music Park."
+   "Later changes came from outside. Lake Monroe was built on Salt Creek between 1960 and 1965 for Bloomington's water supply and flood control, and the village of Elkinsville in southern Brown County was acquired by eminent domain for it, a taking later found to rest on a mistaken elevation estimate. At Bean Blossom, a June bluegrass festival that Bill Monroe first staged in 1967 continues at the Bill Monroe Memorial Music Park."
   ]
  },
  "hero": {
   "file": "Parque Estatal Brown County, Indiana, Estados Unidos, 2012-10-14, DD 01.jpg",
-  "alt": "Brown County State Park, Indiana, photographed in mid-October 2012"
+  "alt": "Brown County State Park, Indiana, photographed on 14 October 2012"
  },
- "draftSources": [
-  {
-   "field": "place.municipality",
-   "claim": "Nashville is a town in Washington Township and the county seat of Brown County, the county's only incorporated town",
-   "url": "https://en.wikipedia.org/wiki/Nashville,_Indiana"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Norman Upland: hilly terrain on outcropping Mississippian Borden rocks",
-   "url": "https://en.wikipedia.org/wiki/Norman_Upland"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Hills around Nashville are sandstone, siltstone and shale of the Borden delta; Nashville elevation 620 ft (190 m)",
-   "url": "https://en.wikipedia.org/wiki/Nashville,_Indiana"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "County high point Weed Patch Hill, 1,058 ft / 322 m",
-   "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Norman Upland described as a maturely dissected plateau occupying most of Brown County (H. Gray, 1988; search result read, page not opened)",
-   "url": "https://legacy.igws.indiana.edu/ReferenceDocs/GeoNotes/GeoNotes_BrownCounty.pdf"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Beanblossom Valley sits at the apex of the unglaciated south-central part of Indiana (search result read, page not opened)",
-   "url": "https://gsa.confex.com/gsa/2014NC/webprogram/Paper237853.html"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Unglaciated areas of the county are weathered bedrock residuum (search result read, page not opened)",
-   "url": "https://secure.in.gov/dnr/water/files/brown_unconsolidated_text.pdf"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Park trees include black, chestnut, red and white oak, three hickories, maples, American beech, black walnut and American yellowwood",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Brown County has nearly 90% forest cover, the highest of Indiana's 92 counties",
-   "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Painter T. C. Steele built a studio in 1907; Brown County State Park draws about 1.2 million visitors annually",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "An inversion is a layer of warmer air overlying cooler air near the ground",
-   "url": "https://en.wikipedia.org/wiki/Inversion_(meteorology)"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Relief of about 130 m: Nashville 190 m, Weed Patch Hill 322 m",
-   "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
-  },
-  {
-   "field": "place.climate.hardinessZone",
-   "claim": "Nashville, Indiana listed in USDA zone 6b (2012 map: 6a) — search result read, page not opened; USDA interactive map could not be queried",
-   "url": "https://www.plantmaps.com/en/clim/c/us/indiana/nashville/climate-data"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Trevlac: moderately deep, well drained soils formed in residuum from interbedded siltstone, sandstone and shale, slopes 6 to 70 percent, on backslopes (search result read)",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TREVLAC.html"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Wellston soils are more than 40 inches to bedrock and on ridgetops and less sloping side slopes; silt loam typical pedon (search result read)",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WELLSTON.html"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Berks: moderately deep, well drained soils in residuum from shale, siltstone and fine-grained sandstone (search result read)",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BERKS.html"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Brownstown soils were previously correlated as the Berks series in MLRA 120C in Indiana (search result read)",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BROWNSTOWN.html"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "By 1900 soil was washed from hillsides after trees were cleared and wheat planted on slopes",
-   "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Pawpaw patches throughout the park; black walnut on good moist soil; sugar maple; dogwood, redbud and serviceberry bloom in spring",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Purdue Extension recommends GoldRush, Enterprise, Redfree and other scab-resistant apples for home orchards (search result read)",
-   "url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-190-w.html"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Purdue publishes a persimmon bulletin (HO-108-W); persimmon and apple need a second compatible tree (search result read)",
-   "url": "https://www.purdue.edu/hla/sites/yardandgarden/pubcat/fruits-and-nuts"
-  },
-  {
-   "field": "place.growability.tricky",
-   "claim": "Purdue fruit newsletter documents bloom-time freezes in Indiana; blueberries need pH correction and organic matter (HO-65-W) (search results read)",
-   "url": "https://extension.purdue.edu/county/vigo/fruit-production-resources.html"
-  },
-  {
-   "field": "place.growability.tricky",
-   "claim": "Wheat and other crops planted on cleared hillsides led to severe erosion by 1900",
-   "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
-  },
-  {
-   "field": "place.risks.flood.note",
-   "claim": "NWS gauge NFSI3: major flooding at 21 ft, similar to 7 June 2008; at 19.5 ft flooding affects Brown County Jail and businesses (search result read, page not opened)",
-   "url": "https://water.noaa.gov/gauges/nfsi3"
-  },
-  {
-   "field": "place.risks.flood.note",
-   "claim": "USGS flood-inundation maps for a 3.2-mile reach of North Fork Salt Creek at Nashville (2017); NWS major flood stage 21 ft",
-   "url": "https://www.usgs.gov/publications/flood-inundation-maps-north-fork-salt-creek-nashville-indiana"
-  },
-  {
-   "field": "place.risks.drought.note",
-   "claim": "EPA: springtime likely wetter, summer droughts likely more severe in Indiana",
-   "url": "https://en.wikipedia.org/wiki/Climate_change_in_Indiana"
-  },
-  {
-   "field": "place.risks.extremeHeat.note",
-   "claim": "EPA: seventy years from now much of Indiana likely to have 5 to 15 more days per year above 95°F",
-   "url": "https://en.wikipedia.org/wiki/Climate_change_in_Indiana"
-  },
-  {
-   "field": "place.risks.extremeCold.note",
-   "claim": "Record low of −21°F (−29°C) recorded at Nashville in January 1985",
-   "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
-  },
-  {
-   "field": "place.risks.storm.note",
-   "claim": "7 tornadoes reported in Brown County 1950–2025; EF2 at Peoga 06/03/2008; totals 0 deaths, 1 injury",
-   "url": "https://www.weather.gov/ind/brown_torn"
-  },
-  {
-   "field": "place.risks.landslide.note",
-   "claim": "Trevlac soils on slopes of 6 to 70 percent; 2022 Brown County multi-hazard mitigation plan has a landslide/subsidence section (search results read)",
-   "url": "https://browncounty-in.gov/DocumentCenter/View/544"
-  },
-  {
-   "field": "place.nearbyContrasts[0].note",
-   "claim": "Pioneers who had settled on lowland near Columbus came to the hills to escape malaria; Bartholomew County adjoins on the east",
-   "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
-  },
-  {
-   "field": "place.nearbyContrasts[1].note",
-   "claim": "Lake Monroe: Salt Creek reservoir in Monroe and Brown counties, pool elevation about 538 ft (164 m)",
-   "url": "https://en.wikipedia.org/wiki/Lake_Monroe_(Indiana)"
-  },
-  {
-   "field": "place.settlementsWithinZone[0]",
-   "claim": "Nashville population 1,256 at the 2020 census; founded 1836",
-   "url": "https://en.wikipedia.org/wiki/Nashville,_Indiana"
-  },
-  {
-   "field": "place.settlementsWithinZone[1]",
-   "claim": "Cordry Sweetwater Lakes CDP population 1,274 (2020); dams completed in the 1960s; elevation 876 ft (267 m)",
-   "url": "https://en.wikipedia.org/wiki/Cordry_Sweetwater_Lakes,_Indiana"
-  },
-  {
-   "field": "place.settlementsWithinZone[2]",
-   "claim": "Beanblossom about four miles (6 km) north of Nashville; Bill Monroe Memorial Music Park; festival every June since 1967",
-   "url": "https://en.wikipedia.org/wiki/Bean_Blossom,_Indiana"
-  },
-  {
-   "field": "place.settlementsWithinZone[3]",
-   "claim": "Helmsburg was the main station on the 1905 Illinois Central line; has a post office; surrounded by Yellowwood State Forest",
-   "url": "https://en.wikipedia.org/wiki/Helmsburg,_Indiana"
-  },
-  {
-   "field": "place.settlementsWithinZone[4]",
-   "claim": "Story sat on the treaty boundary line; elevation 577 ft (176 m); store buildings now part of the Story Inn",
-   "url": "https://en.wikipedia.org/wiki/Story,_Indiana"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Hesitation Point vista; peak visitation in the fall; Trail 10 and 100 ft fire tower on Weed Patch Hill; nine mountain bike trails totalling 25 miles (40 km)",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
-  },
-  {
-   "field": "place.thingsToDo[3]",
-   "claim": "Yellowwood Lake, 133 acres (54 ha), created in 1939; unpaved roads ford creeks",
-   "url": "https://en.wikipedia.org/wiki/Yellowwood_State_Forest"
-  },
-  {
-   "field": "place.thingsToDo[4]",
-   "claim": "T. C. Steele State Historic Site: house and studio on 211 acres (85 ha), guided tours",
-   "url": "https://en.wikipedia.org/wiki/T._C._Steele_State_Historic_Site"
-  },
-  {
-   "field": "place.thingsToDo[6]",
-   "claim": "Brown County Art Gallery and Museum and Brown County Art Guild both maintain galleries in Nashville",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_Art_Colony"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "Median property value $242,500 in 2023 (ACS, via Data USA; search result read); Redfin median sale price $354K in November 2025 (search result read)",
-   "url": "https://datausa.io/profile/geo/brown-county-in"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "Major highways are state roads 45, 46 and 135; Interstate 65's Columbus exit is about 21 km east of the park; Bloomington less than 32 km away",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
-  },
-  {
-   "field": "experience.seasons.spring",
-   "claim": "Dogwood, redbud and serviceberry bloom in spring in the park",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
-  },
-  {
-   "field": "experience.seasons.autumn",
-   "claim": "Peak visitation is in the fall leaf-changing season",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "Most forest cleared from the 1840s to 1900 for lumber, furniture wood, barrels, railroad ties, firewood; game preserve 1924; CCC arrived 1934 and reforested with walnut, pine and spruce; yellowwood rarely north of central Kentucky, state threatened",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "Tan bark, cross ties, hoop poles and barrel staves sold; soil washed from hillsides by 1900",
-   "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "At 19.5 ft flooding affects Brown County Jail and local businesses and roads are closed; 21 ft similar to 7 June 2008 (search result read)",
-   "url": "https://water.noaa.gov/gauges/nfsi3"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "USGS flood-inundation maps for a 3.2-mile reach, published 2017, for flood response and recovery",
-   "url": "https://www.usgs.gov/publications/flood-inundation-maps-north-fork-salt-creek-nashville-indiana"
-  },
-  {
-   "field": "profile.climateChange",
-   "claim": "EPA quotes: southern Indiana warmed less than north; Midwest rain on four wettest days up about 35%; spring rainfall likely to increase; summer droughts more severe; 5–15 more days above 95°F; extreme cold days expected to decrease",
-   "url": "https://en.wikipedia.org/wiki/Climate_change_in_Indiana"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "1809 Treaty of Fort Wayne (south-west part) and 1818 Treaty of St. Mary's; survey completed 1820",
-   "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Parties to the 1809 treaty: Lenape, Potawatomi, Miami, Eel River band, Wea, Kickapoo; negotiations primarily involved the Lenape (Delaware)",
-   "url": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Wayne_(1809)"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "1818 treaty with the Delawares (Lenape) ceded all Lenape land in Indiana; Miami, Delaware, Potawatomi parties",
-   "url": "https://en.wikipedia.org/wiki/Treaty_of_St._Mary%27s"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Myaamia is the Miami autonym",
-   "url": "https://en.wikipedia.org/wiki/Miami_people"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Story sat directly on the Ten O'Clock treaty boundary line",
-   "url": "https://en.wikipedia.org/wiki/Story,_Indiana"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "Settlers from Kentucky, Tennessee, Virginia and the Carolinas; county formed 1836; 2,364 people in 1840; 10,308 in 1890, 5,168 in 1930; exceeded 1890 figure in 1980; 15,475 in 2020",
-   "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Steele built a studio near Belmont in 1907; Adolph Shulz came to Nashville; art colony began",
-   "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Park opened in 1929",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
-  },
-  {
-   "field": "history.deep[0]",
-   "claim": "Steele bought 60 acres (24 ha) in 1907, 211 acres (85 ha) by 1911, year-round from 1912; Selma donated the property in 1945",
-   "url": "https://en.wikipedia.org/wiki/T._C._Steele_State_Historic_Site"
-  },
-  {
-   "field": "history.deep[0]",
-   "claim": "Art association incorporated 1926; split in 1954 into Brown County Art Gallery and Museum and Brown County Art Guild",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_Art_Colony"
-  },
-  {
-   "field": "history.deep[1]",
-   "claim": "Law allowed funds for a game preserve, not a park; Lee Bright as state agent; preserve created late 1924; 1,129 acres (4.57 km²) given in 1929; unified 1941; 63.84 km²; dedicated 1932 to Kin Hubbard",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "Illinois Central line 1905 with Helmsburg station; first cars 1913; SR 135 hard surfaced 1934",
-   "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
-  },
-  {
-   "field": "history.deep[3]",
-   "claim": "Lake Monroe built 1960–1965 for Bloomington water supply and flood control; Elkinsville acquired by eminent domain, later found unnecessary due to elevation estimate mistake",
-   "url": "https://en.wikipedia.org/wiki/Lake_Monroe_(Indiana)"
-  },
-  {
-   "field": "history.deep[3]",
-   "claim": "Bluegrass festival held every June since 1967 at Bill Monroe Memorial Music Park",
-   "url": "https://en.wikipedia.org/wiki/Bean_Blossom,_Indiana"
-  },
-  {
-   "field": "hero.file",
-   "claim": "File page exists on Wikimedia Commons; Diego Delso, CC BY-SA; described as Brown County State Park, Indiana, USA; 5,278 × 3,137 px",
-   "url": "https://commons.wikimedia.org/wiki/File:Parque_Estatal_Brown_County,_Indiana,_Estados_Unidos,_2012-10-14,_DD_01.jpg"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Wisconsin glacial boundary crosses Indiana in midsection, roughly Terre Haute to Brookville; older outer boundary still being worked out (search result read, page not opened)",
-   "url": "https://legacy.igws.indiana.edu/Surficial/IndBoundaries"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Lee Bright believed a state park would restore the economic health of the region through tourism",
-   "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
-  }
- ]
+ "verification": {
+  "checkedOn": "2026-12-03",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons near 30°C, January nights near −6°C, about 1,270 mm precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 29.6; coldestMonthLowC -5.9; annual precipMm 1274.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 5°C, nights around −4°C; snow on the ground about 50 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 5, meanLowC -4.4; snowpackDays 49.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Spring is the wettest season; about 135 mm in both April and May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "spring precipMm 384; April 136.4, May 137.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 29°C, nights near 17°C; June wettest at about 140 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 29, meanLowC 17.4; June precip 139.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Afternoons ease from about 26°C in September to 12°C in November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC September 26.3, November 12",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 194 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays 194 (grid estimate)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 23 nights a year above 20°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual nightsAbove20C 22.9 (grid estimate)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year near −20°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC -19.6 (grid estimate)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa / Dfa margin: coldest-month mean about −1.4°C lies between the 0°C and −3°C thresholds; warmest month above 22°C; no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 3.2, lowC -5.9; July highC 29.6, lowC 18.3; driest month 80.2 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 6b (−20.6 to −17.8°C) is consistent with the grid's coldest night of an average year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC -19.6 (grid estimate)",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Grid-only estimate; grid cell 10 m above site elevation; no long-record station within 15 km and 100 m",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 10 m above the site elevation.",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Nashville is the county seat and only incorporated town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "The county seat (and only incorporated town) is Nashville.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Much of Indiana is low and rolling; Brown County is rugged",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "Unlike much of Indiana with its low rolling hills, the terrain of Brown County is rugged and hilly",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Weed Patch Hill is the county high point at 322 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "The county's highest point (1,058 feet/322 meters ASL) is Weed Patch Hill",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Nearly 90% of the county is forested",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "highest concentration of forested land of any of Indiana's 92 counties with nearly 90% coverage",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−29°C recorded at Nashville in January 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "a record low of −21 °F (−29 °C) was recorded in January 1985",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Settlers left lowland near Columbus for the hills to escape malaria",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "Pioneers who had settled on lowland near Columbus came to the hills to escape malaria.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "1809 Treaty of Fort Wayne took the south-west; 1818 St. Mary's the rest; survey completed 1820",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "part of which forms the southwest section of what is now Brown County, in the 1809 treaty of Fort Wayne",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Settlers from Kentucky, Tennessee, Virginia and the Carolinas; 2,364 people in 1840",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "The earliest pioneers came from Kentucky, Tennessee, Virginia, and the Carolinas ... census of 1840 reported 2,364 people.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "County created 1836",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "On February 4, 1836, both the House and Senate passed a bill providing for the formation",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Forest products for cash; hillside cropping eroded the soil by 1900",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "By 1900, soil was so completely washed from hillsides and creek bottoms that crops could not be grown.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Tan bark, ties and barrel wood sold; wheat planted on cleared hillsides",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "Lumber was taken to Indianapolis, also tan bark, cross ties, hoop poles, and barrel staves.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Population 10,308 in 1890, 5,168 in 1930; passed the 1890 figure only in 1980",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "In 1890, 10,308 people lived in Brown County. By 1930 only 5,168 remained. Not until 1980 did the population exceed the 1890 figure.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "2020 census counted 15,475",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "in 2020 had a population of 15,475",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Steele built a studio near Belmont in 1907; Adolph Shulz came to Nashville; art colony began",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "In 1907, artist T. C. Steele built a studio near Belmont in rural Brown County and Adolph Shulz came to Nashville and thus began the Brown County Art Colony.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Illinois Central 1905 with Helmsburg the main station; hacks to Nashville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "Helmsburg was the main station ... Horse drawn hacks took people and wagons transported mail and freight from the station to Nashville.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "First cars 1913; SR 135 to Morgantown hard-surfaced 1934",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "The first cars appeared in Nashville in 1913 ... By 1934 State Road 135 north from Nashville to Morgantown had been built and in that year was hard surfaced.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No interstate in the county: major highways are state roads 45, 46 and 135",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+    "quote": "Major highways: Indiana State Road 45, Indiana State Road 46, Indiana State Road 135",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Nashville elevation about 190 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nashville,_Indiana",
+    "quote": "Elevation 620 ft (190 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 1,256 (2020); founded 1836; centre of the art colony",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nashville,_Indiana",
+    "quote": "The population was 1,256 at the 2020 census ... best known as the center of the Brown County Art Colony ... Founded in 1836",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Hills of sandstone, siltstone and shale along the north fork of Salt Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nashville,_Indiana",
+    "quote": "a story of the north fork of Salt Creek. The surrounding hills are made of sandstone, siltstone and shale.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Nashville is classed Cfa in the cited source",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nashville,_Indiana",
+    "quote": "Nashville has a humid subtropical climate, abbreviated \"Cfa\" on climate maps.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Norman Upland: hilly terrain on Mississippian Borden rocks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Norman_Upland",
+    "quote": "hilly terrain caused by the outcropping of sandstone units ... The age of the rocks in the Norman Upland are Mississippian.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Norman Upland is a maturely dissected plateau occupying most of Brown County",
+    "verdict": "supported",
+    "sourceUrl": "https://journals.indianapolis.iu.edu/index.php/ias/article/download/8026/8038/14203",
+    "quote": "maturely dissected plateau, occupies most of Brown County and parts of adjacent counties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "The most recent ice sheets did not reach Brown County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "Glaciers from the most recent ice ages did not reach south far enough to flatten the land in Brown County",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1.2 million park visitors a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "It is among Indiana's most visited state parks with about 1.2 million visitors annually.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Oaks, hickories, maples, beech, black walnut, American yellowwood",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "at least four types of oak (black, chestnut, red, and white) and three types of hickory ... the black walnut tree grows ... American beech",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Pawpaw patches; dogwood, redbud and serviceberry bloom in spring",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "Patches of paw paw trees can be found throughout the park ... In spring the dogwood, redbud, and serviceberry trees are in bloom.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Hesitation Point vista; peak visitation in autumn",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "Peak visitation is in the fall during the leaf-changing season ... Hesitation Point is another vantage point for scenic views.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Trail 10, fire tower about 30 m high near the high point",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "The third highest point in Indiana is located on Trail 10 near a 100 feet (30 m) high fire tower.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Nine mountain bike trails totalling 40 km, beginner to expert",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "The park contains nine mountain bike trails totaling 25 miles (40 km). Four of the trails are rated as beginner trails",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Most forest cleared from the 1840s to 1900 for lumber, furniture wood, barrels, ties, firewood",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "Beginning in the 1840s and continuing for the rest of the century, most of Brown County's forests were cleared.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Game preserve 1924, to be reforested; CCC arrived 1934 and planted walnut, pine and spruce",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "workers from the Corps arrived in Brown County in 1934 ... They worked to prevent erosion by reforesting with walnut, pine, and spruce trees.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Yellowwood seldom grows north of central Kentucky; threatened in Indiana",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "typically does not grow further north than central Kentucky, and has been designated as a state threatened species in Indiana",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Park opened 1929, promoted as a way to restore the economy through tourism",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "Bright believed that creation of a state park would restore the economic health of the region through tourism.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Law allowed a game preserve, not a park; Bright as state agent; preserve created late 1924",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "Indiana law did not allow purchasing land for a state park using state funds. The law did allow funds to be used for a game preserve.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Commissioners gave 457 ha in 1929; merged 1941; about 64 km², the largest state park; dedicated 1932 to Kin Hubbard",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "In 1929, Brown County commissioners gave the state conservation department 1,129 acres (4.57 km2) ... Beginning in 1941 ... unified as a single state park.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Nearest cities Bloomington and Columbus",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+    "quote": "Interstate 65's Columbus exit is about 13 miles (21 km) east of the park ... Bloomington, Indiana, are less than 20 miles (32 km) away.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Yellowwood Lake, 54 ha, created 1939; unpaved roads ford creeks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yellowwood_State_Forest",
+    "quote": "The 133-acre (54 ha) lake, Yellowwood Lake, is thirty feet (9.1 m) deep and was created in 1939.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Steele bought 24 ha in 1907, 85 ha by 1911, year-round from 1912; Selma donated it in 1945; guided tours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/T._C._Steele_State_Historic_Site",
+    "quote": "In 1907 he purchased 60 acres (24 hectares) ... In 1911 they purchased additional acreage to increase their property to 211 acres (85 hectares)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Art association incorporated 1926; split 1954 into Gallery and Guild, both in Nashville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_County_Art_Colony",
+    "quote": "An art association was incorporated in 1926 ... In 1954, the association split into two organizations",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Lenape, Potawatomi, Miami and others party to the 1809 treaty",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Wayne_(1809)",
+    "quote": "The negotiations primarily involved the Lenape (Delaware) but included other tribes as well.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "1818 treaty: Lenape ceded all their land in Indiana",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_St._Mary%27s",
+    "quote": "The treaty with the Delawares (Lenape) of October 3 established the cession of all Lenape land in Indiana to the United States.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Myaamia is the Miami autonym",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Miami_people",
+    "quote": "The name Miami derives from Myaamia (plural Myaamiaki), the tribe's autonym",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Ten O'Clock Line boundary between the cessions passes Story",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Story,_Indiana",
+    "quote": "The area encompassing the village of Story was opened to European settlement on September 30, 1809, and sat directly on the boundary line.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Story at about 176 m; old general store now the inn's restaurant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Story,_Indiana",
+    "quote": "577 ft (176 m) ... Story's Old General Store is now a restaurant.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Cordry Sweetwater Lakes: 1,274 (2020); dams of the 1960s; about 267 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cordry_Sweetwater_Lakes,_Indiana",
+    "quote": "had a population of 1,274 ... had its start in the 1960s with the completion of the Cordry and Sweetwater dams ... 876 ft (267 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Beanblossom about 6 km north of Nashville; Bill Monroe Memorial Music Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bean_Blossom,_Indiana",
+    "quote": "Beanblossom is located about four miles (6 km) north of Nashville ... home of the Bill Monroe Memorial Music Park and Campground",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Monroe's first Bean Blossom festival was in June 1967",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bean_Blossom_(album)",
+    "quote": "to stage his first festival — dubbed the \"Big Blue Grass Celebration\" — on the weekend of June 24 and 25, 1967",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Helmsburg has a post office; surrounding forest largely Yellowwood State Forest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Helmsburg,_Indiana",
+    "quote": "it has a post office ... Areas surrounding Helmsburg are heavily forested, much of this being Yellowwood State Forest.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Lake Monroe on Salt Creek in Monroe and Brown counties, pool about 164 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Monroe_(Indiana)",
+    "quote": "The pool elevation (above sea level) is about 538 feet (164 m) year-round.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Built 1960–1965 for Bloomington water and flood control; Elkinsville taken by eminent domain through an elevation mistake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Monroe_(Indiana)",
+    "quote": "the town was acquired through the power of eminent domain. Later, this was found not to be necessary; the result of a mistake in elevation estimates.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "EPA: 5 to 15 more days above 35°C (95°F) in seventy years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Indiana",
+    "quote": "Seventy years from now, much of Indiana is likely to have 5 to 15 more days per year with temperatures above 95°F than it has today.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "EPA: wetter springs, more severe summer droughts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Indiana",
+    "quote": "Although springtime in Indiana is likely to be wetter, summer droughts are likely to be more severe. Higher evaporation and lower summer rainfall",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "claim": "Rain on the four wettest days up about 35% in the Midwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Indiana",
+    "quote": "rainfall during the four wettest days of the year has increased about 35 percent",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Southern Indiana warmed less than the north; fewer extreme cold days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Indiana",
+    "quote": "\"Northern Indiana has warmed more than Southern Indiana\" ... The number of extreme cold days is expected to decrease",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Seven tornadoes 1950–2025; strongest EF2 near Peoga 3 June 2008; one injury, no deaths",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/ind/brown_torn",
+    "quote": "7 TORNADOES were reported in Brown County, Indiana between 01/01/1950 and 12/31/2025 ... Peoga 06/03/2008 EF2 ... TOTALS: 0 1",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "USGS inundation maps (2017) for a 3.2-mile (about 5 km) reach; NWS major flood stage 21 ft (6.4 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/flood-inundation-maps-north-fork-salt-creek-nashville-indiana",
+    "quote": "Digital flood-inundation maps for a 3.2-mile reach ... 22.9 ft, which is ... 1.9 ft higher than the NWS \"major flood stage.\"",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "NWS: 21 ft similar to 7 June 2008; at 19.5 ft the jail and businesses are affected and roads closed",
+    "verdict": "supported",
+    "sourceUrl": "https://water.noaa.gov/gauges/nfsi3",
+    "quote": "Flood levels similar to those seen on June 7, 2008 ... extensive flooding in the Nashville area, which affects Brown County Jail and local busineses. Roads are closed.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Nashville, Indiana listed in zone 6b (2012 map: 6a)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/indiana/nashville/climate-data",
+    "quote": "PlantMaps lists the town in USDA Plant Hardiness Zone 6b; its 2012 entry shows 6a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Trevlac: moderately deep, well drained, over siltstone, sandstone and shale residuum; extremely to strongly acid; Wellston deeper than 40 inches on ridgetops",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TREVLAC.html",
+    "quote": "The Wellston soils contain less coarse fragments in the solum, are more than 40 inches to bedrock and are on ridgetops and less sloping side slopes.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Wellston typical pedon is a silt loam, with channery analogues",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WELLSTON.html",
+    "quote": "Texture (fine-earth fraction)--silty clay loam or silt loam or their channery analogues",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Purdue recommends scab-immune GoldRush, Enterprise, Redfree for home growers",
+    "verdict": "supported",
+    "sourceUrl": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-165-w.html",
+    "quote": "strongly suggests GoldRush, Enterprise, Redfree, Prima, Jonafree, Priscilla, and Sir Prize because they are immune to apple scab",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Early-blooming stone fruit such as peach is more exposed to spring frost",
+    "verdict": "supported",
+    "sourceUrl": "https://fff.hort.purdue.edu/article/cold-injury-to-fruit-crops/",
+    "quote": "Early blooming fruit crops (apricot, sweet cherry, peach) are more likely to be damaged due to the higher risk of frost",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "American persimmon's native range covers Indiana",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diospyros_virginiana",
+    "quote": "It ranges from southern Connecticut to Florida, and west to Texas, Louisiana, Oklahoma, Kansas, and Iowa.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Median owner-occupied home value $242,500 (ACS 2019–2023)",
+    "verdict": "supported",
+    "sourceUrl": "https://census.gov/quickfacts/fact/table/browncountyindiana/AFN120222",
+    "quote": "Median value of owner-occupied housing units, 2019-2023 $242,500",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "County's 2022 draft hazard plan has a Landslide/Subsidence section",
+    "verdict": "supported",
+    "sourceUrl": "https://browncounty-in.gov/DocumentCenter/View/544",
+    "quote": "December 2022 draft Brown County Multi-Hazard Mitigation Plan has a dedicated Landslide/Subsidence section (3.2.7)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero.file",
+    "claim": "File exists, CC BY-SA 3.0, described as Brown County State Park, Indiana, taken 14 October 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Estatal_Brown_County,_Indiana,_Estados_Unidos,_2012-10-14,_DD_01.jpg",
+    "quote": "English: Brown County State Park, Indiana, USA ... Taken on 14 October 2012 ... Creative Commons Attribution-Share Alike 3.0 Unported",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "Maturely dissected, largely unglaciated plateau of the Norman Upland, cut into Mississippian siltstone, sandstone and shale. Nashville sits at about 190 m in the North Fork Salt Creek valley; Weed Patch Hill, the county high point, reaches 322 m.",
+    "now": "Maturely dissected upland of the Norman Upland, cut into Mississippian siltstone, sandstone and shale that the most recent ice sheets did not reach. Nashville sits at about 190 m in the North Fork Salt Creek valley; Weed Patch Hill, the county high point, reaches 322 m.",
+    "why": "'Largely unglaciated plateau' rested on unopened search results; the opened source says only that glaciers of the most recent ice ages did not reach Brown County."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "Steep, forested hills that largely escaped the ice sheets, where narrow hollows collect cold night air and the ridges above them stay milder until morning.",
+    "now": "Steep, forested hills the last ice sheets never flattened. Narrow hollows like these usually pool cold night air below milder ridges, though no local station has measured it.",
+    "why": "Ridge-and-hollow temperature contrast is an inference with no local measurement; text must say so and not state it as fact."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Much of Indiana is low and gently rolling. Brown County is rugged instead: a maze of narrow ridges and steep hollows cut into siltstone and sandstone, nearly 90% of it under trees. Nashville, the county seat and only incorporated town, sits at about 190 m beside the North Fork of Salt Creek, and the ridges climb to 322 m at Weed Patch Hill. The climate is the humid, four-season one of the lower Midwest, with July afternoons near 30°C, January nights near −6°C and about 1,270 mm of rain and snow spread across the year. What the terrain adds is variety over short distances. On still, clear nights the hollows fill with colder air while the ridge crests stay warmer, and south-facing slopes dry out sooner than north-facing ones. Painters arrived for the hills in 1907; about 1.2 million people a year now visit the state park.",
+    "now": "Much of Indiana is low and gently rolling. Brown County is rugged instead: a maze of narrow ridges and steep hollows cut into siltstone and sandstone, nearly 90% of it under trees. Nashville, the county seat and only incorporated town, sits at about 190 m beside the North Fork of Salt Creek, and the ridges climb to 322 m at Weed Patch Hill. The climate is the humid, four-season one of the lower Midwest, with July afternoons near 30°C, January nights near −6°C and about 1,270 mm of rain and snow spread across the year. What the terrain adds is variety over short distances. On still, clear nights hollows like these normally fill with colder air while the ridge crests stay warmer, and south-facing slopes generally dry out sooner than north-facing ones; neither effect has been measured here. Painters arrived for the hills in 1907; about 1.2 million people a year now visit the state park.",
+    "why": "Ridge-and-hollow temperature contrast is an inference with no local measurement; text must say so and not state it as fact."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Most of the county lies in the part of south-central Indiana that the ice sheets did not cover, so streams have had time to carve a tight pattern of ridges and hollows with roughly 130 m between valley floor and crest. In terrain like this, air cooled at the ground on calm, clear nights becomes dense and slides downslope, pooling in the hollows beneath a layer of warmer air. Valley-floor sites such as Nashville should therefore see later spring frosts and earlier autumn ones than the ridge tops a few kilometres away. That contrast is inferred from the terrain and general meteorology: no long-record station in the county measures it, and the climate figures on this page are a 1 km grid estimate.",
+    "now": "The glaciers of the most recent ice ages did not reach far enough south to flatten Brown County, so streams have carved a tight pattern of ridges and hollows; Nashville's valley floor lies about 130 m lower than the highest crest. In terrain like this, air cooled at the ground on calm, clear nights becomes dense and slides downslope, pooling in the hollows beneath a layer of warmer air. Valley-floor sites such as Nashville should therefore see later spring frosts and earlier autumn ones than the ridge tops a few kilometres away. That contrast is inferred from the terrain and general meteorology: no long-record station in the county measures it, and the climate figures on this page are a 1 km grid estimate.",
+    "why": "'Most of the county' unglaciated was supported only by unopened search results; restated to what the opened page says. The 130 m figure is Nashville to Weed Patch Hill, not a typical hollow-to-ridge relief."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Wellston silt loams, more than 1 m deep to bedrock, occupy ridgetops and gentler slopes; Trevlac and Berks-type (Brownstown) soils on the steep backslopes are only moderately deep over interbedded siltstone, sandstone and shale. Nineteenth-century clearing of the hillsides washed much topsoil away, so garden soil usually has to be rebuilt.",
+    "now": "Wellston silt loams, more than about 1 m deep to bedrock, occupy ridgetops and gentler slopes; Trevlac soils on the steep backslopes are moderately deep and well drained over interbedded siltstone, sandstone and shale, and are described as extremely to strongly acid. These points come from USDA soil series descriptions read as search results; the pages could not be opened. No pH range or water-holding figure is published for the area as a whole, so the pH range and the moderate water-holding rating shown here are an editor's estimate. Nineteenth-century clearing of the hillsides washed much topsoil away, so garden soil may need rebuilding.",
+    "why": "Berks/Brownstown correlation could not be verified and was dropped; pH range and water holding are not published figures and are now labelled as an editor's estimate; soil-series facts flagged as search-snippet only."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Purdue Extension steers Indiana home orchards toward scab-resistant apples; on this terrain a mid-slope or ridge site should escape the cold air that settles in hollows at bloom time.",
+    "now": "Purdue Extension steers Indiana home growers toward scab-immune apples such as GoldRush, Enterprise and Redfree. On this terrain a mid-slope or ridge site would be expected to escape the cold air that settles in hollows at bloom time, though that is inferred from the terrain, not measured.",
+    "why": "Ridge-and-hollow temperature contrast is an inference with no local measurement; text must say so and not state it as fact."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Thin, eroded hillside soils usually need rebuilding, and nearly continuous forest means shade and wildlife pressure; the estimated 194 frost-free days and reliable rain favour terraced or raised beds on open ground.",
+    "now": "Eroded hillside soils may need rebuilding, and nearly continuous forest means shade; the estimated 194 frost-free days and reliable rain favour terraced or raised beds on open ground.",
+    "why": "Wildlife pressure and 'usually' had no source."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "North Fork Salt Creek runs through Nashville; the NWS sets major flood stage at 6.4 m (21 ft), a level similar to the flood of 7 June 2008, and USGS has mapped inundation along 5 km of the creek.",
+    "now": "North Fork Salt Creek runs through Nashville; the NWS sets major flood stage at a gauge height of 6.4 m, a level it compares to the flood of 7 June 2008, and USGS has mapped inundation along about 5 km of the creek.",
+    "why": "Removed the dual-unit parenthesis (app converts metric prose) and attributed the 2008 comparison to NWS."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Slopes are steep and soils shallow over shale and siltstone; the county hazard plan covers landslides, but no damaging slide was found in the sources consulted.",
+    "now": "Slopes are steep and hillside soils only moderately deep over siltstone and shale; the county's 2022 draft hazard plan has a landslide and subsidence section, but no damaging slide was found in the sources consulted.",
+    "why": "'Shallow' soils not supported (series description says moderately deep); plan identified as the 2022 draft seen in a search result."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "Lowland county seat of Bartholomew County to the east. Early settlers moved from the low ground near Columbus into the Brown County hills to escape malaria.",
+    "now": "Town in Bartholomew County to the east, on lower ground. Early settlers who had taken lowland near Columbus moved into the Brown County hills to escape malaria.",
+    "why": "'County seat' was not stated on any page opened; kept to what the source says."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "Indiana's other climate outlier: a dune shore where Lake Michigan moderates summer and feeds lake-effect snow, with none of the ridge-and-hollow contrast found here.",
+    "now": "A different kind of Indiana microclimate: a dune shore where Lake Michigan moderates summer and feeds lake-effect snow, with none of the ridge-and-hollow contrast found here.",
+    "why": "'Indiana's other climate outlier' is an unsupported superlative."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "Crossroads about 6 km north of Nashville; home of the Bill Monroe Memorial Music Park and its June bluegrass festival.",
+    "now": "Crossroads about 6 km north of Nashville; home of the Bill Monroe Memorial Music Park, whose June bluegrass festival was first held in 1967.",
+    "why": "'Every June since 1967' is tagged citation-needed on its source; the first festival on 24 and 25 June 1967 is sourced."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "Former Illinois Central station village with a post office, surrounded by Yellowwood State Forest land.",
+    "now": "Main station on the Illinois Central line built in 1905; it has a post office, and much of the surrounding forest is Yellowwood State Forest.",
+    "why": "Source says areas around are heavily forested, 'much of this' Yellowwood State Forest, not that the village is surrounded by it; 'former' station was not sourced."
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "was": "Village on the 1809 treaty line in the south of the county, at about 176 m; its old general store buildings now form the Story Inn.",
+    "now": "Village on the 1809 treaty line in the south of the county, at about 176 m; its old general store is now the restaurant of the Story Inn.",
+    "why": "Source says the old general store is now a restaurant and its upper floor inn rooms, not that the store buildings form the whole inn."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "The county high point, with a 30 m lookout tower beside the trail.",
+    "now": "The county high point; a fire tower about 30 m high stands near the trail.",
+    "why": "Rephrased so the height converts cleanly; source says the point is 'near' the tower."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "A 54 ha lake created in 1939; forest roads are unpaved and ford creeks.",
+    "now": "A 54 ha lake created in 1939; many forest roads are unpaved, and drivers often have to ford creeks.",
+    "why": "Source says 'many of the unpaved roads', not all roads."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "Bluegrass festival held every June since 1967.",
+    "now": "Bluegrass festival held in June, first staged by Bill Monroe on 24 and 25 June 1967.",
+    "why": "'Every June since 1967' is tagged citation-needed on its source."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Humid and green for half the year, bare and open for the other half. Brown County is steep, wooded hill country where summer afternoons reach about 30°C under a closed canopy, winter nights drop to around −6°C, and the cold settles first in the hollows.",
+    "now": "Humid and green for half the year, bare and open for the other half. Brown County is steep, wooded hill country where summer afternoons reach about 30°C under a closed canopy, winter nights drop to around −6°C, and the cold probably settles first in the hollows, though nobody has measured it here.",
+    "why": "Ridge-and-hollow temperature contrast is an inference with no local measurement; text must say so and not state it as fact."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 5°C and nights around −4°C, colder on the valley floors where still air collects. With the leaves down the ridge lines show, and the grid estimate puts snow on the ground on about 50 days.",
+    "now": "Afternoons near 5°C and nights around −4°C, probably colder on the valley floors, where still air tends to collect. With the leaves down the ridge lines show, and the grid estimate puts snow on the ground on about 50 days.",
+    "why": "Ridge-and-hollow temperature contrast is an inference with no local measurement; text must say so and not state it as fact."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "The wettest season, with about 135 mm of rain in both April and May. Redbud, dogwood and serviceberry flower under the bare canopy, and late frosts linger longest in the hollows.",
+    "now": "The wettest season, with about 135 mm of rain in both April and May. Redbud, dogwood and serviceberry flower under the bare canopy, and late frosts probably linger longest in the hollows.",
+    "why": "Ridge-and-hollow temperature contrast is an inference with no local measurement; text must say so and not state it as fact."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "The busiest season. Oak, hickory and maple colour the ridges in October, afternoons ease from about 26°C in September to 12°C in November, and the first frosts arrive on the low ground.",
+    "now": "The busiest season. Oak, hickory and maple colour the ridges in October, afternoons ease from about 26°C in September to 12°C in November, and the first frosts probably arrive on the low ground.",
+    "why": "Ridge-and-hollow temperature contrast is an inference with no local measurement; text must say so and not state it as fact."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 29°C and nights near 17°C, with humid air held under continuous forest shade. June is among the wettest months at about 140 mm, and creeks can rise quickly after heavy rain.",
+    "now": "Afternoons near 29°C and nights near 17°C, with humid air held under continuous forest shade. June is the wettest month at about 140 mm, and creeks can rise quickly after heavy rain.",
+    "why": "Datasheet: June (139.5 mm) is the wettest month."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "It suits people who want a house in the woods near a small arts town and accept steep roads, thin soils and a drive to Bloomington or Columbus for a city's services.",
+    "now": "It suits people who want a house in the woods near a small arts town and accept steep roads, eroded soils and a drive to Bloomington or Columbus for a city's services.",
+    "why": "'Thin' soils not supported; ridge soils are deep and hillside soils moderately deep per the series descriptions."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The hills that make the county attractive also made it poor farmland: slopes are steep, soils thin, the main creek floods Nashville's low ground, and autumn weekends bring heavy visitor traffic to a town of about 1,250 people.",
+    "now": "The hills that make the county attractive also made it poor farmland: slopes are steep, soils eroded, the main creek floods Nashville's low ground, and autumn weekends bring heavy visitor traffic to a town of about 1,250 people.",
+    "why": "Same as above."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Continuous forest shades the ground and steep relief offers cooler north slopes and hollows, but the same relief sheds heavy rain quickly into narrow valleys, so flooding along North Fork Salt Creek is the exposure most likely to grow.",
+    "now": "Continuous forest shades the ground and steep relief should offer cooler north slopes and hollows, but the same relief is likely to shed heavy rain quickly into narrow valleys, so flooding along North Fork Salt Creek is the exposure most likely to grow.",
+    "why": "Unmeasured mechanisms stated as fact; softened."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The standard account of hill-country nights applies here. After sunset on a clear, calm evening the ground loses heat, the air touching it cools and grows denser, and it drains downslope into the hollows. A layer of warmer air is left above, which is why mid-slopes and crests in dissected country commonly stay milder until sunrise. Brown County has the ingredients in abundance: narrow valleys, about 130 m of relief, and long autumn and spring nights.",
+    "now": "The standard account of hill-country nights applies here. After sunset on a clear, calm evening the ground loses heat, the air touching it cools and grows denser, and it drains downslope into the hollows. A layer of warmer air is left above, which is why mid-slopes and crests in dissected country commonly stay milder until sunrise. Brown County has the ingredients in abundance: narrow valleys, a height difference of about 130 m between Nashville and the highest hilltop, and long autumn and spring nights.",
+    "why": "130 m is Nashville to Weed Patch Hill; rephrased with a height cue for unit conversion."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The woods look old but are mostly second growth. From the 1840s to the end of the century nearly all of the county's forest was cut, first for building timber and then for furniture wood, barrels, railroad ties, tan bark and firewood. Farmers followed the loggers onto the slopes with wheat and other crops, and by 1900 the soil had washed off the hillsides so thoroughly that many farms were abandoned.",
+    "now": "The woods look old but are mostly second growth. From the 1840s to the end of the century most of the county's forest was cut, first for building timber and then for furniture wood, barrels, railroad ties, tan bark and firewood. Farmers followed the loggers onto the slopes with wheat and other crops, and by 1900 the soil had washed off the hillsides so thoroughly that many farms were abandoned.",
+    "why": "Source: 'most of Brown County's forests were cleared'."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Recovery was deliberate. The state set aside a game preserve in 1924 and planned to reforest it; Civilian Conservation Corps crews who arrived in 1934 planted walnut, pine and spruce to hold the slopes. Forest now covers nearly 90% of the county. Among the regrowth are groves of American yellowwood, a tree that seldom grows north of central Kentucky and is listed as threatened in Indiana.",
+    "now": "Recovery was deliberate. The state set aside a game preserve in 1924 and planned to reforest it; Civilian Conservation Corps crews who arrived in 1934 planted walnut, pine and spruce to hold the slopes. Forest now covers nearly 90% of the county. The woods also shelter American yellowwood, a tree that seldom grows north of central Kentucky and is listed as threatened in Indiana.",
+    "why": "Sources do not say the yellowwood groves are regrowth."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "Nashville is built where the ground is flattest, which is beside the creek. The North Fork of Salt Creek drains steep, thin-soiled hills that shed heavy rain quickly, and the National Weather Service sets major flood stage at the town gauge at 6.4 m (21 ft). Water reached a similar level on 7 June 2008, and slightly lower stages already close roads and reach businesses and the county jail.",
+    "now": "Part of Nashville lies on low ground beside the creek. The North Fork of Salt Creek drains steep hills, and the National Weather Service sets major flood stage at a gauge height of 6.4 m in the town. It describes that level as similar to the flood of 7 June 2008, and slightly lower stages already close roads and reach businesses and the county jail.",
+    "why": "'Built where the ground is flattest' and the thin-soil runoff mechanism had no source; removed dual-unit parenthesis; 2008 comparison attributed to NWS."
+   },
+   {
+    "field": "history.why",
+    "was": "Most of Brown County lies in the part of south-central Indiana the ice sheets did not cover, so its siltstone and sandstone have been cut into narrow ridges and deep hollows instead of being buried under glacial deposits. That relief, about 130 m between Nashville and Weed Patch Hill, shapes the local weather more than latitude does. On calm, clear nights cold air drains into the hollows while the ridges stay milder, and slope direction decides how much sun and moisture a patch of ground receives. The contrast is inferred from the terrain; the climate numbers shown are a gridded estimate, not a station record.",
+    "now": "The glaciers of the most recent ice ages did not reach far enough south to flatten Brown County, so its siltstone and sandstone have been cut into narrow ridges and deep hollows instead of being buried under glacial deposits. That relief, a height difference of about 130 m between Nashville and Weed Patch Hill, is the reason to expect local differences in weather here. On calm, clear nights cold air should drain into the hollows while the ridges stay milder, and slope direction decides how much sun a patch of ground receives. The contrast is inferred from the terrain; the climate numbers shown are a gridded estimate, not a station record.",
+    "why": "'Shapes the local weather more than latitude does' is an unsupported causal claim; 'most of the county' unglaciated restated to the opened source; inference marked as such."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "The state park began as a workaround. Indiana law in the 1920s did not allow state funds to buy land for a park but did allow a game preserve, so Lee Bright of Nashville, acting as the state's agent, assembled land for one from 1924. County commissioners added 457 ha for a park in 1929, and the two were merged in 1941. At about 64 km² it is Indiana's largest state park, dedicated in 1932 to the humorist Kin Hubbard, whose Abe Martin cartoons were set in Brown County.",
+    "now": "The state park began as a workaround. Indiana law in the 1920s did not allow state funds to buy land for a park but did allow a game preserve, so Lee Bright of Nashville, acting as the state's agent, bought land for one; the preserve dates from late 1924. County commissioners added 457 ha for a park in 1929, and the two were merged in 1941. At about 64 km² it is Indiana's largest state park, dedicated in 1932 to the humorist Kin Hubbard, whose Abe Martin cartoons were set in Brown County.",
+    "why": "Source: preserve created late 1924; Bright had bought enough land 'by 1926'. It does not say he began in 1924."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "Later changes came from outside. Lake Monroe was built on Salt Creek between 1960 and 1965 for Bloomington's water supply and flood control, and the village of Elkinsville in southern Brown County was acquired by eminent domain for it, a taking later found to rest on a mistaken elevation estimate. At Bean Blossom, a bluegrass festival held every June since 1967 continues at the Bill Monroe Memorial Music Park.",
+    "now": "Later changes came from outside. Lake Monroe was built on Salt Creek between 1960 and 1965 for Bloomington's water supply and flood control, and the village of Elkinsville in southern Brown County was acquired by eminent domain for it, a taking later found to rest on a mistaken elevation estimate. At Bean Blossom, a June bluegrass festival that Bill Monroe first staged in 1967 continues at the Bill Monroe Memorial Music Park.",
+    "why": "'Every June since 1967' is tagged citation-needed on its source."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Brown County State Park, Indiana, photographed in mid-October 2012",
+    "now": "Brown County State Park, Indiana, photographed on 14 October 2012",
+    "why": "File page gives the exact date; alt kept to what the description states."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation, and the grid cell is 10 m above the site elevation. The ridge-and-hollow temperature contrast is inferred from terrain, not measured. Hardiness zone and soil pH range rest on secondary sources. Flood stages and tornado counts are agency records; risk levels and scores are editorial.",
+    "now": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation, and the grid cell is 10 m above the site elevation. The ridge-and-hollow temperature contrast is inferred from terrain, not measured. The hardiness zone comes from a secondary listing of the USDA 2023 map and agrees with the grid estimate of the coldest night of an average year; the soil pH range and water-holding rating are an editor's estimate, and the soil series details, flood-stage impacts, home values and the county hazard plan were read as search results only. Flood stage and tornado counts are agency records; risk levels and scores are editorial.",
+    "why": "Made explicit which facts rest on search results and that soil pH is an estimate."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "Berks-type (Brownstown) soils on the steep backslopes",
+    "why": "No source stating this could be opened or found in search results."
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Blueberries without soil pH and organic-matter work",
+    "why": "No source found; the only soil reaction found for local hillside soils (Trevlac) is already extremely to strongly acid, so the pH caveat may not apply."
+   }
+  ]
+ }
 }

@@ -324,10 +324,12 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
     const whole = wholeNameTier(fields[i]!, parsed.normalized);
     // Whole-name hits sort ahead of everything; otherwise worst token tier, then the tier total.
     let tokenRank = worst === NO_MATCH ? Infinity : whole !== NO_MATCH ? whole * 100 : worst * 100 + Math.min(sum, 99);
-    // Several words that each match only as the start of a longer word
-    // ("big sur" in "Bight … surge") are a coincidence, not the place meant:
-    // rank such a hit behind every literal one.
-    if (tokenRank !== Infinity && whole === NO_MATCH && parsed.tokens.length >= 2) {
+    // Several words that each match only as the start of a longer word in
+    // descriptive text ("big sur" in "Bight … surge") are a coincidence, not
+    // the place meant: rank such a hit behind every literal one. Words that
+    // reach a name, town, region or classification are left alone, so partial
+    // typing ("crest but", "mt char") still finds its place.
+    if (tokenRank !== Infinity && whole === NO_MATCH && parsed.tokens.length >= 2 && worst >= SEARCH_TIER.headline) {
       const f = fields[i]!;
       const text = `${f.name}${f.locality}${f.classification}${f.headline}${f.summary}${f.prose}`;
       if (parsed.tokens.every(t => !t.phrase && !text.includes(` ${t.text} `))) {

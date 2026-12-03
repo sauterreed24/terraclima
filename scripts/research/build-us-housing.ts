@@ -49,6 +49,23 @@ const num = (v: string | undefined): number | null => {
   return Number.isFinite(n) && n >= 0 ? n : null; // negative = Census jam value (suppressed / open-ended)
 };
 
+/**
+ * A survey median, or null when it is not a real figure: the Census marks
+ * open-ended medians with fixed codes (home value 9,999 = under $10,000 and
+ * 2,000,001 = over $2 million; income 2,499 and 250,001; rent 99 and 3,501),
+ * and publishes no margin of error for them or for samples too small to
+ * estimate one.
+ */
+const OPEN_ENDED_CODES = new Set([9999, 2_000_001, 2499, 250_001, 99, 3501]);
+const median = (estimate: string | undefined, marginOfError: string | undefined): number | null => {
+  const value = num(estimate);
+  if (value === null || OPEN_ENDED_CODES.has(value) || num(marginOfError) === null) return null;
+  return value;
+};
+
+/** Fewer renter households than this and a percentage is noise, not a finding. */
+const MIN_RENTER_HOUSEHOLDS = 100;
+
 const fold = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 const SUFFIX = / (city|town|village|borough|cdp|municipality|city and borough|urban county|metropolitan government|unified government|consolidated government|\(balance\)|census designated place)$/;
 
@@ -103,7 +120,8 @@ function main(): void {
   const burden = readTable("b25070", ids), pop = readTable("b01003", ids);
   const out: Record<string, unknown> = {};
   for (const [id, geo] of [...matched].sort((a, b) => a[0].localeCompare(b[0]))) {
-    const v = num(value.get(geo.geoId)?.B25077_E001), inc = num(income.get(geo.geoId)?.B19013_E001);
+    const v = median(value.get(geo.geoId)?.B25077_E001, value.get(geo.geoId)?.B25077_M001);
+    const inc = median(income.get(geo.geoId)?.B19013_E001, income.get(geo.geoId)?.B19013_M001);
     const b = burden.get(geo.geoId);
     const renters = num(b?.B25070_E001), notComputed = num(b?.B25070_E011);
     const over30 = ["B25070_E007", "B25070_E008", "B25070_E009", "B25070_E010"].map(k => num(b?.[k]));
@@ -114,12 +132,12 @@ function main(): void {
       level: geo.level,
       population: num(pop.get(geo.geoId)?.B01003_E001),
       medianHomeValueUsd: v,
-      medianHomeValueMoeUsd: num(value.get(geo.geoId)?.B25077_M001),
+      medianHomeValueMoeUsd: v === null ? null : num(value.get(geo.geoId)?.B25077_M001),
       medianHouseholdIncomeUsd: inc,
       medianHouseholdIncomeMoeUsd: num(income.get(geo.geoId)?.B19013_M001),
-      medianGrossRentUsd: num(rent.get(geo.geoId)?.B25064_E001),
+      medianGrossRentUsd: median(rent.get(geo.geoId)?.B25064_E001, rent.get(geo.geoId)?.B25064_M001),
       homeValueToIncome: v !== null && inc ? Math.round((v / inc) * 10) / 10 : null,
-      rentersPaying30PctOrMore: base && over30.every(n => n !== null) ? Math.round((over30.reduce((s, n) => s! + n!, 0)! / base) * 1000) / 10 : null,
+      rentersPaying30PctOrMore: base && base >= MIN_RENTER_HOUSEHOLDS && over30.every(n => n !== null) ? Math.round((over30.reduce((s, n) => s! + n!, 0)! / base) * 1000) / 10 : null,
     };
   }
   writeFileSync(`${ROOT}data/research/us-housing.json`, `${JSON.stringify({

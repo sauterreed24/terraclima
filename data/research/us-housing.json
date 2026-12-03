@@ -105,7 +105,7 @@
    "medianHouseholdIncomeMoeUsd": 19193,
    "medianGrossRentUsd": 1675,
    "homeValueToIncome": 5.1,
-   "rentersPaying30PctOrMore": 53.8
+   "rentersPaying30PctOrMore": null
   },
   "bishop-ca": {
    "geoId": "1600000US0606798",
@@ -157,7 +157,7 @@
    "medianHouseholdIncomeMoeUsd": 29822,
    "medianGrossRentUsd": null,
    "homeValueToIncome": 15.6,
-   "rentersPaying30PctOrMore": 25.7
+   "rentersPaying30PctOrMore": null
   },
   "boone-nc": {
    "geoId": "1600000US3707080",
@@ -287,7 +287,7 @@
    "medianHouseholdIncomeMoeUsd": 21148,
    "medianGrossRentUsd": 550,
    "homeValueToIncome": 3.7,
-   "rentersPaying30PctOrMore": 75
+   "rentersPaying30PctOrMore": null
   },
   "cannon-beach-or": {
    "geoId": "1600000US4110850",
@@ -365,7 +365,7 @@
    "medianHouseholdIncomeMoeUsd": 34872,
    "medianGrossRentUsd": null,
    "homeValueToIncome": 4.2,
-   "rentersPaying30PctOrMore": 48.9
+   "rentersPaying30PctOrMore": null
   },
   "cody-wy": {
    "geoId": "1600000US5615760",
@@ -424,13 +424,13 @@
    "geography": "Furnace Creek CDP, California",
    "level": "place",
    "population": 73,
-   "medianHomeValueUsd": 9999,
+   "medianHomeValueUsd": null,
    "medianHomeValueMoeUsd": null,
    "medianHouseholdIncomeUsd": 47917,
    "medianHouseholdIncomeMoeUsd": 47595,
    "medianGrossRentUsd": null,
-   "homeValueToIncome": 0.2,
-   "rentersPaying30PctOrMore": 0
+   "homeValueToIncome": null,
+   "rentersPaying30PctOrMore": null
   },
   "des-moines-ia": {
    "geoId": "1600000US1921000",
@@ -521,7 +521,7 @@
    "medianHouseholdIncomeMoeUsd": 14202,
    "medianGrossRentUsd": 432,
    "homeValueToIncome": 2.7,
-   "rentersPaying30PctOrMore": 22.4
+   "rentersPaying30PctOrMore": null
   },
   "erie-pa": {
    "geoId": "1600000US4224000",
@@ -599,7 +599,7 @@
    "medianHouseholdIncomeMoeUsd": 7562,
    "medianGrossRentUsd": 838,
    "homeValueToIncome": 1.7,
-   "rentersPaying30PctOrMore": 31.6
+   "rentersPaying30PctOrMore": null
   },
   "forks-wa": {
    "geoId": "1600000US5324810",
@@ -625,7 +625,7 @@
    "medianHouseholdIncomeMoeUsd": null,
    "medianGrossRentUsd": 1282,
    "homeValueToIncome": null,
-   "rentersPaying30PctOrMore": 51.1
+   "rentersPaying30PctOrMore": null
   },
   "friday-harbor-wa": {
    "geoId": "1600000US5325615",
@@ -690,7 +690,7 @@
    "medianHouseholdIncomeMoeUsd": 15688,
    "medianGrossRentUsd": null,
    "homeValueToIncome": 3.4,
-   "rentersPaying30PctOrMore": 0
+   "rentersPaying30PctOrMore": null
   },
   "grand-marais-mn": {
    "geoId": "1600000US2724992",
@@ -1067,7 +1067,7 @@
    "medianHouseholdIncomeMoeUsd": 21152,
    "medianGrossRentUsd": null,
    "homeValueToIncome": 6.4,
-   "rentersPaying30PctOrMore": 0
+   "rentersPaying30PctOrMore": null
   },
   "missoula-mt": {
    "geoId": "1600000US3050200",
@@ -1145,7 +1145,7 @@
    "medianHouseholdIncomeMoeUsd": 26949,
    "medianGrossRentUsd": null,
    "homeValueToIncome": 6.3,
-   "rentersPaying30PctOrMore": 50
+   "rentersPaying30PctOrMore": null
   },
   "mount-washington-nh": {
    "geoId": "0500000US33007",
@@ -1249,7 +1249,7 @@
    "medianHouseholdIncomeMoeUsd": 37593,
    "medianGrossRentUsd": 1125,
    "homeValueToIncome": 4.7,
-   "rentersPaying30PctOrMore": 20
+   "rentersPaying30PctOrMore": null
   },
   "oakland-md": {
    "geoId": "1600000US2457650",
@@ -1353,7 +1353,7 @@
    "medianHouseholdIncomeMoeUsd": 95254,
    "medianGrossRentUsd": 1898,
    "homeValueToIncome": 14.2,
-   "rentersPaying30PctOrMore": 75.3
+   "rentersPaying30PctOrMore": null
   },
   "port-orford-cape-blanco-or": {
    "geoId": "1600000US4159250",
@@ -1613,7 +1613,7 @@
    "medianHouseholdIncomeMoeUsd": null,
    "medianGrossRentUsd": null,
    "homeValueToIncome": null,
-   "rentersPaying30PctOrMore": 0
+   "rentersPaying30PctOrMore": null
   },
   "state-college-pa": {
    "geoId": "1600000US4273808",
@@ -1782,7 +1782,7 @@
    "medianHouseholdIncomeMoeUsd": 19507,
    "medianGrossRentUsd": 1128,
    "homeValueToIncome": 7.1,
-   "rentersPaying30PctOrMore": 10.8
+   "rentersPaying30PctOrMore": null
   },
   "yuma-az": {
    "geoId": "1600000US0485540",

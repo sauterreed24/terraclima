@@ -960,7 +960,8 @@ export default function App() {
   const [searchTextSettled, setSearchTextSettled] = useState(false);
   const hasSearch = (deferredFilters.search ?? "").trim() !== "";
   useEffect(() => {
-    const fetchAll = () => void loadProfileFieldsFor(PLACES).then(() => {
+    const fetchAll = () => void loadProfileFieldsFor(PLACES).then(complete => {
+      searchTextCompleteRef.current = complete;
       setSearchEpoch(n => n + 1);
       setSearchTextSettled(true);
     });
@@ -974,6 +975,17 @@ export default function App() {
     const timer = window.setTimeout(() => { fetchAll(); void scoutPanels().catch(() => {}); }, 5000);
     return () => window.clearTimeout(timer);
   }, [hasSearch]);
+  // Some files failed (offline, a dropped connection): try again as the search
+  // text changes, so that text is not missing for the rest of the visit.
+  const searchTextCompleteRef = useRef(false);
+  useEffect(() => {
+    if (!hasSearch || !searchTextSettled || searchTextCompleteRef.current) return;
+    void loadProfileFieldsFor(PLACES).then(complete => {
+      if (!complete) return;
+      searchTextCompleteRef.current = true;
+      setSearchEpoch(n => n + 1);
+    });
+  }, [hasSearch, searchTextSettled, deferredFilters.search]);
   // eslint-disable-next-line react-hooks/exhaustive-deps -- searchEpoch: same filters, new search text
   const filtered = useMemo(() => applyFilters(pool, deferredFilters), [pool, deferredFilters, searchEpoch]);
   const activeTripTheme = useMemo(
@@ -1203,6 +1215,8 @@ export default function App() {
   }, [toggleCompare]);
 
   const openPlace = useCallback((id: string, opts?: { trigger?: HTMLElement | null; entryIntent?: "surprise" | null }) => {
+    // An Enter still waiting for search text must not replace this choice later.
+    pendingSearchSubmitRef.current = null;
     preloadPlaceDetail();
     // The profile waits for this place's site-history file; fetch it alongside
     // the profile code (the registry is a small chunk of its own).

@@ -1319,6 +1319,8 @@ function sectionQuality() {
     const ls = p.liveSignals;
     if (ls?.housingBasis === "census-acs" && (ls.homeValueToIncomeRatio == null || !ls.housingGeography)) mislabelled.push(`${p.id}: census basis without a ratio or geography`);
     if (p.country !== "USA" && ls?.housingBasis) mislabelled.push(`${p.id}: non-US place claims a census basis`);
+    // Survey placeholders (9,999 = under $10,000 …) and tiny samples must not read as findings.
+    if (ls?.housingBasis === "census-acs" && (ls.homeValueToIncomeRatio! < 1 || ls.homeValueToIncomeRatio! > 30 || [9999, 2_000_001].includes(ls.medianHomeValueUsd ?? 0))) mislabelled.push(`${p.id}: census figure is a placeholder (value ${ls.medianHomeValueUsd}, ratio ${ls.homeValueToIncomeRatio})`);
   }
   record("S9d", "hand-entered values presented as measured or calculated (ratings in receipts, sunshine notes, housing basis)", mislabelled.length, "0", mislabelled.length === 0, mislabelled.slice(0, 20));
 }
