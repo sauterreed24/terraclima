@@ -60,6 +60,10 @@ describe("units: tide and surge heights convert, unrelated figures do not", () =
   it("converts a tidal range", () => {
     expect(localizeProse("The tide range on the Georgia coast is roughly 2–3 m.", "F", "imperial")).toMatch(/7–10 ft/);
   });
+  it("converts river gauge heights", () => {
+    expect(localizeProse("The NWS sets major flood stage at a gauge height of 6.4 m.", "F", "imperial")).toMatch(/21 ft/);
+    expect(localizeProse("The river crested at a record 3.87 m in 2018; the previous record was 3.32 m.", "F", "imperial")).not.toMatch(/\d m\b/);
+  });
   it("leaves a non-height figure alone", () => {
     expect(localizeProse("The town reaches 2–3 m visitors a year.", "F", "imperial")).toContain("2–3 m visitors");
   });

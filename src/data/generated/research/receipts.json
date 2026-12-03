@@ -11277,6 +11277,775 @@
       "unresolved": []
     },
     {
+      "placeId": "brown-county-in",
+      "reviewedOn": "2026-12-03",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "brown-county-in-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=39.2100 lon=-86.2444 placeId=brown-county-in",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "brown-county-in-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for brown-county-in",
+          "geography": "point"
+        },
+        {
+          "id": "brown-county-in-src-gnis-or-census",
+          "title": "U.S. place identity — Nashville, Indiana",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Brown County (Nashville) · Indiana · 39.2100,-86.2444",
+          "geography": "municipality"
+        },
+        {
+          "id": "brown-county-in-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "locator": "SSURGO context near 39.2100,-86.2444",
+          "geography": "point"
+        },
+        {
+          "id": "brown-county-in-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "locator": "Indiana National Risk Index context for brown-county-in",
+          "geography": "county"
+        },
+        {
+          "id": "brown-county-in-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Grid estimate; not checked against a station.",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-1",
+          "title": "USGS — Flood-inundation maps for North Fork Salt Creek at Nashville, Indiana (SIR 2017-5127)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/flood-inundation-maps-north-fork-salt-creek-nashville-indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-2",
+          "title": "NWS Indianapolis — Brown County tornadoes, 1950–2025",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/ind/brown_torn",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-3",
+          "title": "NOAA National Water Prediction Service — North Fork Salt Creek at Nashville gauge",
+          "publisher": "NOAA",
+          "url": "https://water.noaa.gov/gauges/nfsi3",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Flood impact statements read as a search result; page not opened.",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-4",
+          "title": "USDA NRCS — Trevlac series official description",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TREVLAC.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read as a search result; page not opened.",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-5",
+          "title": "USDA NRCS — Wellston series official description",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WELLSTON.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read as a search result (quoted on the Trevlac page); page not opened.",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-6",
+          "title": "Wikipedia — Brown County, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-7",
+          "title": "Wikipedia — Nashville, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Nashville,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-8",
+          "title": "Wikipedia — Brown County State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-9",
+          "title": "Wikipedia — Yellowwood State Forest",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Yellowwood_State_Forest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-10",
+          "title": "Wikipedia — Treaty of Fort Wayne (1809)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Wayne_(1809)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-11",
+          "title": "Wikipedia — Climate change in Indiana (quoting US EPA)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Climate_change_in_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-12",
+          "title": "Wikipedia — Weed Patch Hill",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Weed_Patch_Hill",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-13",
+          "title": "Wikipedia — Norman Upland",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Norman_Upland",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-14",
+          "title": "Wikipedia — Treaty of St. Mary's",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_St._Mary%27s",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-15",
+          "title": "Wikipedia — Miami people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Miami_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-16",
+          "title": "Wikipedia — Lake Monroe (Indiana)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Monroe_(Indiana)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-17",
+          "title": "Wikipedia — Cordry Sweetwater Lakes, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cordry_Sweetwater_Lakes,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-18",
+          "title": "Wikipedia — Bean Blossom, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bean_Blossom,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-19",
+          "title": "Wikipedia — Bean Blossom (album): festival history",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bean_Blossom_(album)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-20",
+          "title": "Wikipedia — Helmsburg, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Helmsburg,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-21",
+          "title": "Wikipedia — Story, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Story,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-22",
+          "title": "Wikipedia — T. C. Steele State Historic Site",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/T._C._Steele_State_Historic_Site",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-23",
+          "title": "Wikipedia — Brown County Art Colony",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Brown_County_Art_Colony",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-24",
+          "title": "Wikipedia — Diospyros virginiana (native range)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Diospyros_virginiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-25",
+          "title": "Wikimedia Commons — hero photograph file page",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Parque_Estatal_Brown_County,_Indiana,_Estados_Unidos,_2012-10-14,_DD_01.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-26",
+          "title": "Indiana Academy of Science — Gray (1988) on the Norman Upland",
+          "publisher": "ACADEMIC",
+          "url": "https://journals.indianapolis.iu.edu/index.php/ias/article/download/8026/8038/14203",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "locator": "Read as a search result; page not opened.",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-27",
+          "title": "PlantMaps — Nashville, Indiana hardiness zone listing",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/indiana/nashville/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read as a search result; page not opened.",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-28",
+          "title": "Purdue Extension — HO-165-W, apple cultivars for home fruit growers",
+          "publisher": "ACADEMIC",
+          "url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-165-w.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "locator": "Read as a search result; page not opened.",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-29",
+          "title": "Purdue Facts for Fancy Fruit — Cold injury to fruit crops",
+          "publisher": "ACADEMIC",
+          "url": "https://fff.hort.purdue.edu/article/cold-injury-to-fruit-crops/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "locator": "Read as a search result; page not opened.",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-30",
+          "title": "US Census QuickFacts — Brown County, Indiana",
+          "publisher": "OTHER",
+          "url": "https://census.gov/quickfacts/fact/table/browncountyindiana/AFN120222",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read as a search result; page not opened.",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-cite-31",
+          "title": "Brown County — Multi-Hazard Mitigation Plan (December 2022 draft)",
+          "publisher": "OTHER",
+          "url": "https://browncounty-in.gov/DocumentCenter/View/544",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read as a search result; page not opened.",
+          "geography": "region"
+        },
+        {
+          "id": "brown-county-in-src-lived-0",
+          "title": "Data USA — Brown County, IN profile (ACS median property value)",
+          "publisher": "Lived indicator source",
+          "url": "https://datausa.io/profile/geo/brown-county-in",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "municipality"
+        },
+        {
+          "id": "brown-county-in-src-lived-1",
+          "title": "Redfin — Brown County, IN housing market",
+          "publisher": "Lived indicator source",
+          "url": "https://www.redfin.com/county/820/IN/Brown-County/housing-market",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "municipality"
+        }
+      ],
+      "claims": [
+        {
+          "id": "brown-county-in-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "brown-county-in-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "brown-county-in-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "brown-county-in-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "brown-county-in-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "brown-county-in-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "brown-county-in-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "brown-county-in-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "brown-county-in-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "brown-county-in-claim-deep-hollows-and-ridges",
+          "fieldPaths": [
+            "deepSections.hollows-and-ridges"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "brown-county-in-claim-deep-forest-that-grew-back",
+          "fieldPaths": [
+            "deepSections.forest-that-grew-back"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "brown-county-in-claim-deep-north-fork-salt-creek",
+          "fieldPaths": [
+            "deepSections.north-fork-salt-creek"
+          ],
+          "sourceIds": [
+            "brown-county-in-src-gnis-or-census",
+            "brown-county-in-src-daymet-v4r1",
+            "brown-county-in-src-lived-0",
+            "brown-county-in-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "buffalo-ny",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -50625,6 +51394,848 @@
       "unresolved": []
     },
     {
+      "placeId": "mammoth-cave-ky",
+      "reviewedOn": "2026-12-03",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "mammoth-cave-ky-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=37.1372 lon=-85.9569 placeId=mammoth-cave-ky",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "mammoth-cave-ky-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for mammoth-cave-ky",
+          "geography": "point"
+        },
+        {
+          "id": "mammoth-cave-ky-src-gnis-or-census",
+          "title": "U.S. place identity — Cave City, Kentucky",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Mammoth Cave (karst plain) · Kentucky · 37.1372,-85.9569",
+          "geography": "municipality"
+        },
+        {
+          "id": "mammoth-cave-ky-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "locator": "SSURGO context near 37.1372,-85.9569",
+          "geography": "point"
+        },
+        {
+          "id": "mammoth-cave-ky-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "locator": "Kentucky National Risk Index context for mammoth-cave-ky",
+          "geography": "county"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (ORNL DAAC)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Source of every climate figure; grid-only, not checked against a station.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-1",
+          "title": "NPS — Mammoth Cave: Weather (USCRN station, cave temperature, hazards)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/maca/planyourvisit/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-2",
+          "title": "NPS — Mammoth Cave: Native Americans",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/maca/learn/historyculture/native-americans.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-3",
+          "title": "NPS Geodiversity Atlas — Mammoth Cave National Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-mammoth-cave-national-park-kentucky.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-4",
+          "title": "NPS — Mammoth Cave Railroad Bike and Hike Trail",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/thingstodo/mammoth-cave-railroad-bike-and-hike-trail.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-5",
+          "title": "NPS — Mammoth Cave: Cave Tours",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/maca/planyourvisit/cave-tours.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-6",
+          "title": "NPS — Mammoth Cave: Stargazing",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/maca/planyourvisit/stargazing.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-7",
+          "title": "NPS — Cedar Sink Trail",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/thingstodo/cedar-sink-trail.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-8",
+          "title": "NPS — Mammoth Cave: Waterways",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/maca/learn/nature/waterways.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-9",
+          "title": "NWS Louisville — Tornado climatology of Barren County",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/lmk/tornado_climatology_barren",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-10",
+          "title": "NWS Louisville — January 2009 ice and snow storm",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/lmk/jan_2009_ice_and_snow",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-11",
+          "title": "EPA — What Climate Change Means for Kentucky (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-12",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Kentucky state map",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/KY300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Barren County is shaded 7a on the official state map image.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-13",
+          "title": "USDA NRCS — Crider official series description",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CRIDER.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results; the host was not reachable directly.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-14",
+          "title": "USDA NRCS — Baxter official series description",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//B/BAXTER.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-15",
+          "title": "USDA NRCS — Pembroke official series description",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PEMBROKE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-16",
+          "title": "Kentucky Geological Survey — Barren County groundwater atlas: topography",
+          "publisher": "OTHER",
+          "url": "https://www.uky.edu/KGS/water/library/gwatlas/Barren/Topography.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-17",
+          "title": "Kentucky Geological Survey — Edmonson County groundwater atlas: topography",
+          "publisher": "OTHER",
+          "url": "https://www.uky.edu/KGS/water/library/gwatlas/Edmonson/Topography.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results; source of the plain and escarpment elevations.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-18",
+          "title": "Kentucky Geological Survey — Karst and sinkholes",
+          "publisher": "OTHER",
+          "url": "https://www.uky.edu/KGS/karst/karst_sinkhole.php",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-19",
+          "title": "Kentucky Geological Survey — Report of Investigations 39 (cover-collapse costs)",
+          "publisher": "OTHER",
+          "url": "https://uknowledge.uky.edu/kgs_ri/39",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-20",
+          "title": "Barren River Area Development District — Karst and sinkhole hazard page",
+          "publisher": "OTHER",
+          "url": "https://hazards.bradd.org/?p=94",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-21",
+          "title": "PreventionWeb — Multitemporal lidar study of cover-collapse sinkholes, Hart County",
+          "publisher": "OTHER",
+          "url": "https://www.preventionweb.net/quick/102851",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-22",
+          "title": "University of Kentucky — HO-57, Growing Peaches in Kentucky",
+          "publisher": "OTHER",
+          "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ho57.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-23",
+          "title": "University of Kentucky Extension — Barren County program report",
+          "publisher": "OTHER",
+          "url": "https://kers.ca.uky.edu/core/reports/Story/s/13232/2023",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-24",
+          "title": "University of Kentucky — 2026 winter damage update (fruit buds)",
+          "publisher": "OTHER",
+          "url": "https://fruit.mgcafe.uky.edu/2026-winter-damage-update",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "Read through search results; samples from Lexington research farms.",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-25",
+          "title": "Wikipedia — Mammoth Cave National Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-26",
+          "title": "Wikipedia — Cave City, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-27",
+          "title": "Wikipedia — Barren County, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Barren_County,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-28",
+          "title": "Wikipedia — Glasgow, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Glasgow,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-29",
+          "title": "Wikipedia — Horse Cave, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Horse_Cave,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-30",
+          "title": "Wikipedia — Munfordville, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Munfordville,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-31",
+          "title": "Wikipedia — Park City, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Park_City,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-32",
+          "title": "Wikipedia — Brownsville, Kentucky",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Brownsville,_Kentucky",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-33",
+          "title": "Wikipedia — Pennyroyal Plateau",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pennyroyal_Plateau",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-34",
+          "title": "Wikipedia — Cold-air pool",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cold-air_pool",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-35",
+          "title": "Wikipedia — Crider (soil)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Crider_(soil)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-36",
+          "title": "Wikipedia — Wigwam Motel",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wigwam_Motel",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-cite-37",
+          "title": "Wikimedia Commons — Doyel Valley Overlook in Winter (NPS photo, public domain)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Doyel_Valley_Overlook_in_Winter_(2c65fe35-433b-4f46-a6a0-cbebe651fbf3).jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "mammoth-cave-ky-src-lived-0",
+          "title": "City of Cave City — municipal site",
+          "publisher": "Lived indicator source",
+          "url": "https://cavecity.ky.gov/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "municipality"
+        },
+        {
+          "id": "mammoth-cave-ky-src-lived-1",
+          "title": "U.S. Census Bureau QuickFacts — Barren County, Kentucky",
+          "publisher": "Lived indicator source",
+          "url": "https://www.census.gov/quickfacts/fact/table/barrencountykentucky/PST045224",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "municipality"
+        }
+      ],
+      "claims": [
+        {
+          "id": "mammoth-cave-ky-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "mammoth-cave-ky-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "mammoth-cave-ky-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mammoth-cave-ky-claim-deep-plain-without-streams",
+          "fieldPaths": [
+            "deepSections.plain-without-streams"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "mammoth-cave-ky-claim-deep-cold-air-in-the-bowls",
+          "fieldPaths": [
+            "deepSections.cold-air-in-the-bowls"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "mammoth-cave-ky-claim-deep-twelve-degrees-underground",
+          "fieldPaths": [
+            "deepSections.twelve-degrees-underground"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "mammoth-cave-ky-claim-deep-living-on-karst",
+          "fieldPaths": [
+            "deepSections.living-on-karst"
+          ],
+          "sourceIds": [
+            "mammoth-cave-ky-src-gnis-or-census",
+            "mammoth-cave-ky-src-daymet-v4r1",
+            "mammoth-cave-ky-src-lived-0",
+            "mammoth-cave-ky-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "mammoth-lakes-ca",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -83340,6 +84951,632 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "south-bend-in",
+      "reviewedOn": "2026-12-03",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "south-bend-in-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=41.6764 lon=-86.2694 placeId=south-bend-in",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "south-bend-in-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for south-bend-in",
+          "geography": "point"
+        },
+        {
+          "id": "south-bend-in-src-gnis-or-census",
+          "title": "U.S. place identity — South Bend, Indiana",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "locator": "South Bend · Indiana · 41.6764,-86.2694",
+          "geography": "municipality"
+        },
+        {
+          "id": "south-bend-in-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "locator": "SSURGO context near 41.6764,-86.2694",
+          "geography": "point"
+        },
+        {
+          "id": "south-bend-in-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-03",
+          "locator": "Indiana National Risk Index context for south-bend-in",
+          "geography": "county"
+        },
+        {
+          "id": "south-bend-in-src-cite-0",
+          "title": "NWS Northern Indiana — South Bend climate description",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/iwx/climatology_southbend_climate",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-1",
+          "title": "NWS Northern Indiana — January 7–9, 2011 lake effect snow event",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/iwx/20110108_les",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-2",
+          "title": "NWS Northern Indiana — Heavy rain and flooding, February 19–21, 2018",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/iwx/Flooding_February2018",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-3",
+          "title": "NWS Northern Indiana — spring frost climatology",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/iwx/springfrostinfo",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-4",
+          "title": "NWS Northern Indiana — fall frost climatology",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/iwx/fallfrostinfo",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-5",
+          "title": "NWS Technical Service Publication 16 — A winter weather climatology for northern and central Indiana",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/crh/publications/TSP/TSP-16.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-6",
+          "title": "Wikipedia — South Bend, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/South_Bend,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-7",
+          "title": "Wikipedia — St. Joseph River (Lake Michigan)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/St._Joseph_River_(Lake_Michigan)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-8",
+          "title": "Wikipedia — Pokagon Band of Potawatomi Indians",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pokagon_Band_of_Potawatomi_Indians",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-9",
+          "title": "Wikipedia — Mishawaka, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mishawaka,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-10",
+          "title": "Wikipedia — Granger, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Granger,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-11",
+          "title": "Wikipedia — Notre Dame, Indiana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Notre_Dame,_Indiana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-12",
+          "title": "Wikimedia Commons — File:Downtown South Bend.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Downtown_South_Bend.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-13",
+          "title": "USDA NRCS official soil series description — Tyner (read as a search excerpt)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TYNER.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-14",
+          "title": "USDA NRCS official soil series description — Crosier (read as a search excerpt)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CROSIER.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-15",
+          "title": "USDA NRCS official soil series description — Riddles (read as a search excerpt)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RIDDLES.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-16",
+          "title": "Plantmaps — South Bend hardiness zone listing (search excerpt; secondary to the 2023 USDA map)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/indiana/south-bend/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-17",
+          "title": "LawnStarter — Planting zones of northern Indiana (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.lawnstarter.com/blog/indiana/planting-zones-northern-indiana/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-18",
+          "title": "Purdue University — Indiana's Past & Future Climate, Indiana Climate Change Impacts Assessment (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://ag.purdue.edu/indianaclimate/?p=1711",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-19",
+          "title": "Purdue University — The Future of Indiana's Water Resources (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://ag.purdue.edu/indianaclimate/?p=1826",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-20",
+          "title": "Purdue University — Hoosiers' Health in a Changing Climate (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://ag.purdue.edu/indianaclimate/hoosier-health-report/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-21",
+          "title": "Hamlet et al., Climatic Change — Impacts of climate change on the state of Indiana (abstract, search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://link.springer.com/doi/10.1007/s10584-018-2309-9",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        },
+        {
+          "id": "south-bend-in-src-cite-22",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USW00014848",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-03",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "south-bend-in-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "south-bend-in-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "south-bend-in-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "south-bend-in-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "south-bend-in-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "south-bend-in-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "south-bend-in-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "south-bend-in-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-daymet-v4r1",
+            "south-bend-in-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-03",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "south-bend-in-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "south-bend-in-claim-deep-lake-effect-bands",
+          "fieldPaths": [
+            "deepSections.lake-effect-bands"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "south-bend-in-claim-deep-st-joseph-river-floods",
+          "fieldPaths": [
+            "deepSections.st-joseph-river-floods"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "id": "south-bend-in-claim-deep-lake-moderation-and-gardens",
+          "fieldPaths": [
+            "deepSections.lake-moderation-and-gardens"
+          ],
+          "sourceIds": [
+            "south-bend-in-src-gnis-or-census",
+            "south-bend-in-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-03"
         }
       ],
       "unresolved": []

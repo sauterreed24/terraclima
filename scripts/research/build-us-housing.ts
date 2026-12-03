@@ -89,7 +89,7 @@ function main(): void {
     const comma = full.lastIndexOf(", ");
     const state = full.slice(comma + 2);
     let core = fold(full.slice(0, comma));
-    while (SUFFIX.test(core)) core = core.replace(SUFFIX, "");
+    core = core.replace(SUFFIX, ""); // once: "Cave City city" is Cave City, not Cave
     const geo: Geo = { geoId: c[40]!, name: full, core, state, level };
     byGeoId.set(geo.geoId, geo);
     STATE_NAME_TO_FIPS_SOURCE.set(state, c[7]!);

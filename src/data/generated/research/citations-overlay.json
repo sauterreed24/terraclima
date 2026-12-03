@@ -1174,6 +1174,212 @@
         "url": "https://prism.oregonstate.edu/"
       }
     ],
+    "brown-county-in": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=39.2100 lon=−86.2444 placeId=brown-county-in · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Nashville, Indiana",
+        "kind": "usgs",
+        "note": "Brown County (Nashville) · Indiana · 39.2100,−86.2444",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 39.2100,−86.2444",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Indiana National Risk Index context for brown-county-in",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid estimate; not checked against a station.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "USGS — Flood-inundation maps for North Fork Salt Creek at Nashville, Indiana (SIR 2017-5127)",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/flood-inundation-maps-north-fork-salt-creek-nashville-indiana"
+      },
+      {
+        "label": "NWS Indianapolis — Brown County tornadoes, 1950–2025",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/ind/brown_torn"
+      },
+      {
+        "label": "NOAA National Water Prediction Service — North Fork Salt Creek at Nashville gauge",
+        "kind": "noaa",
+        "note": "Flood impact statements read as a search result; page not opened.",
+        "url": "https://water.noaa.gov/gauges/nfsi3"
+      },
+      {
+        "label": "USDA NRCS — Trevlac series official description",
+        "kind": "usda",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TREVLAC.html"
+      },
+      {
+        "label": "USDA NRCS — Wellston series official description",
+        "kind": "usda",
+        "note": "Read as a search result (quoted on the Trevlac page); page not opened.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WELLSTON.html"
+      },
+      {
+        "label": "Wikipedia — Brown County, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Brown_County,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Nashville, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Nashville,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Brown County State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Brown_County_State_Park"
+      },
+      {
+        "label": "Wikipedia — Yellowwood State Forest",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Yellowwood_State_Forest"
+      },
+      {
+        "label": "Wikipedia — Treaty of Fort Wayne (1809)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Wayne_(1809)"
+      },
+      {
+        "label": "Wikipedia — Climate change in Indiana (quoting US EPA)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Climate_change_in_Indiana"
+      },
+      {
+        "label": "Wikipedia — Weed Patch Hill",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Weed_Patch_Hill"
+      },
+      {
+        "label": "Wikipedia — Norman Upland",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Norman_Upland"
+      },
+      {
+        "label": "Wikipedia — Treaty of St. Mary's",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_St._Mary%27s"
+      },
+      {
+        "label": "Wikipedia — Miami people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Miami_people"
+      },
+      {
+        "label": "Wikipedia — Lake Monroe (Indiana)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Monroe_(Indiana)"
+      },
+      {
+        "label": "Wikipedia — Cordry Sweetwater Lakes, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cordry_Sweetwater_Lakes,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Bean Blossom, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bean_Blossom,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Bean Blossom (album): festival history",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bean_Blossom_(album)"
+      },
+      {
+        "label": "Wikipedia — Helmsburg, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Helmsburg,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Story, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Story,_Indiana"
+      },
+      {
+        "label": "Wikipedia — T. C. Steele State Historic Site",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/T._C._Steele_State_Historic_Site"
+      },
+      {
+        "label": "Wikipedia — Brown County Art Colony",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Brown_County_Art_Colony"
+      },
+      {
+        "label": "Wikipedia — Diospyros virginiana (native range)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Diospyros_virginiana"
+      },
+      {
+        "label": "Wikimedia Commons — hero photograph file page",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Parque_Estatal_Brown_County,_Indiana,_Estados_Unidos,_2012-10-14,_DD_01.jpg"
+      },
+      {
+        "label": "Indiana Academy of Science — Gray (1988) on the Norman Upland",
+        "kind": "academic",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://journals.indianapolis.iu.edu/index.php/ias/article/download/8026/8038/14203"
+      },
+      {
+        "label": "PlantMaps — Nashville, Indiana hardiness zone listing",
+        "kind": "other",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://www.plantmaps.com/en/clim/c/us/indiana/nashville/climate-data"
+      },
+      {
+        "label": "Purdue Extension — HO-165-W, apple cultivars for home fruit growers",
+        "kind": "academic",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-165-w.html"
+      },
+      {
+        "label": "Purdue Facts for Fancy Fruit — Cold injury to fruit crops",
+        "kind": "academic",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://fff.hort.purdue.edu/article/cold-injury-to-fruit-crops/"
+      },
+      {
+        "label": "US Census QuickFacts — Brown County, Indiana",
+        "kind": "other",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://census.gov/quickfacts/fact/table/browncountyindiana/AFN120222"
+      },
+      {
+        "label": "Brown County — Multi-Hazard Mitigation Plan (December 2022 draft)",
+        "kind": "other",
+        "note": "Read as a search result; page not opened.",
+        "url": "https://browncounty-in.gov/DocumentCenter/View/544"
+      },
+      {
+        "label": "Data USA — Brown County, IN profile (ACS median property value)",
+        "kind": "other",
+        "url": "https://datausa.io/profile/geo/brown-county-in"
+      },
+      {
+        "label": "Redfin — Brown County, IN housing market",
+        "kind": "other",
+        "url": "https://www.redfin.com/county/820/IN/Brown-County/housing-market"
+      }
+    ],
     "buffalo-ny": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -5075,6 +5281,240 @@
         "url": "https://prism.oregonstate.edu/"
       }
     ],
+    "mammoth-cave-ky": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=37.1372 lon=−85.9569 placeId=mammoth-cave-ky · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Cave City, Kentucky",
+        "kind": "usgs",
+        "note": "Mammoth Cave (karst plain) · Kentucky · 37.1372,−85.9569",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 37.1372,−85.9569",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Kentucky National Risk Index context for mammoth-cave-ky",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "NPS — Mammoth Cave: Weather (USCRN station, cave temperature, hazards)",
+        "kind": "other",
+        "url": "https://www.nps.gov/maca/planyourvisit/weather.htm"
+      },
+      {
+        "label": "NPS — Mammoth Cave: Native Americans",
+        "kind": "other",
+        "url": "https://www.nps.gov/maca/learn/historyculture/native-americans.htm"
+      },
+      {
+        "label": "NPS Geodiversity Atlas — Mammoth Cave National Park",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-mammoth-cave-national-park-kentucky.htm"
+      },
+      {
+        "label": "NPS — Mammoth Cave Railroad Bike and Hike Trail",
+        "kind": "other",
+        "url": "https://www.nps.gov/thingstodo/mammoth-cave-railroad-bike-and-hike-trail.htm"
+      },
+      {
+        "label": "NPS — Mammoth Cave: Cave Tours",
+        "kind": "other",
+        "url": "https://www.nps.gov/maca/planyourvisit/cave-tours.htm"
+      },
+      {
+        "label": "NPS — Mammoth Cave: Stargazing",
+        "kind": "other",
+        "url": "https://www.nps.gov/maca/planyourvisit/stargazing.htm"
+      },
+      {
+        "label": "NPS — Cedar Sink Trail",
+        "kind": "other",
+        "url": "https://www.nps.gov/thingstodo/cedar-sink-trail.htm"
+      },
+      {
+        "label": "NPS — Mammoth Cave: Waterways",
+        "kind": "other",
+        "url": "https://www.nps.gov/maca/learn/nature/waterways.htm"
+      },
+      {
+        "label": "NWS Louisville — Tornado climatology of Barren County",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/lmk/tornado_climatology_barren"
+      },
+      {
+        "label": "NWS Louisville — January 2009 ice and snow storm",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/lmk/jan_2009_ice_and_snow"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Kentucky (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Kentucky state map",
+        "kind": "usda",
+        "note": "Barren County is shaded 7a on the official state map image.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/KY300_HS.png"
+      },
+      {
+        "label": "USDA NRCS — Crider official series description",
+        "kind": "usda",
+        "note": "Read through search results; the host was not reachable directly.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CRIDER.html"
+      },
+      {
+        "label": "USDA NRCS — Baxter official series description",
+        "kind": "usda",
+        "note": "Read through search results.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//B/BAXTER.html"
+      },
+      {
+        "label": "USDA NRCS — Pembroke official series description",
+        "kind": "usda",
+        "note": "Read through search results.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PEMBROKE.html"
+      },
+      {
+        "label": "Kentucky Geological Survey — Barren County groundwater atlas: topography",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.uky.edu/KGS/water/library/gwatlas/Barren/Topography.htm"
+      },
+      {
+        "label": "Kentucky Geological Survey — Edmonson County groundwater atlas: topography",
+        "kind": "other",
+        "note": "Read through search results; source of the plain and escarpment elevations.",
+        "url": "https://www.uky.edu/KGS/water/library/gwatlas/Edmonson/Topography.htm"
+      },
+      {
+        "label": "Kentucky Geological Survey — Karst and sinkholes",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.uky.edu/KGS/karst/karst_sinkhole.php"
+      },
+      {
+        "label": "Kentucky Geological Survey — Report of Investigations 39 (cover-collapse costs)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://uknowledge.uky.edu/kgs_ri/39"
+      },
+      {
+        "label": "Barren River Area Development District — Karst and sinkhole hazard page",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://hazards.bradd.org/?p=94"
+      },
+      {
+        "label": "PreventionWeb — Multitemporal lidar study of cover-collapse sinkholes, Hart County",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.preventionweb.net/quick/102851"
+      },
+      {
+        "label": "University of Kentucky — HO-57, Growing Peaches in Kentucky",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ho57.pdf"
+      },
+      {
+        "label": "University of Kentucky Extension — Barren County program report",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://kers.ca.uky.edu/core/reports/Story/s/13232/2023"
+      },
+      {
+        "label": "University of Kentucky — 2026 winter damage update (fruit buds)",
+        "kind": "other",
+        "note": "Read through search results; samples from Lexington research farms.",
+        "url": "https://fruit.mgcafe.uky.edu/2026-winter-damage-update"
+      },
+      {
+        "label": "Wikipedia — Mammoth Cave National Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+      },
+      {
+        "label": "Wikipedia — Cave City, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cave_City,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Barren County, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Barren_County,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Glasgow, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Glasgow,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Horse Cave, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Horse_Cave,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Munfordville, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Munfordville,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Park City, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Park_City,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Brownsville, Kentucky",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Brownsville,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Pennyroyal Plateau",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pennyroyal_Plateau"
+      },
+      {
+        "label": "Wikipedia — Cold-air pool",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cold-air_pool"
+      },
+      {
+        "label": "Wikipedia — Crider (soil)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Crider_(soil)"
+      },
+      {
+        "label": "Wikipedia — Wigwam Motel",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wigwam_Motel"
+      },
+      {
+        "label": "Wikimedia Commons — Doyel Valley Overlook in Winter (NPS photo, public domain)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Doyel_Valley_Overlook_in_Winter_(2c65fe35-433b-4f46-a6a0-cbebe651fbf3).jpg"
+      },
+      {
+        "label": "City of Cave City — municipal site",
+        "kind": "other",
+        "url": "https://cavecity.ky.gov/"
+      },
+      {
+        "label": "U.S. Census Bureau QuickFacts — Barren County, Kentucky",
+        "kind": "other",
+        "url": "https://www.census.gov/quickfacts/fact/table/barrencountykentucky/PST045224"
+      }
+    ],
     "mammoth-lakes-ca": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -8259,6 +8699,147 @@
         "label": "Niche — Sitka AK",
         "kind": "other",
         "url": "https://www.niche.com/places-to-live/sitka-and-borough-of-sitka-ak/"
+      }
+    ],
+    "south-bend-in": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=41.6764 lon=−86.2694 placeId=south-bend-in · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — South Bend, Indiana",
+        "kind": "usgs",
+        "note": "South Bend · Indiana · 41.6764,−86.2694",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 41.6764,−86.2694",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Indiana National Risk Index context for south-bend-in",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "NWS Northern Indiana — South Bend climate description",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/iwx/climatology_southbend_climate"
+      },
+      {
+        "label": "NWS Northern Indiana — January 7–9, 2011 lake effect snow event",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/iwx/20110108_les"
+      },
+      {
+        "label": "NWS Northern Indiana — Heavy rain and flooding, February 19–21, 2018",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/iwx/Flooding_February2018"
+      },
+      {
+        "label": "NWS Northern Indiana — spring frost climatology",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/iwx/springfrostinfo"
+      },
+      {
+        "label": "NWS Northern Indiana — fall frost climatology",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/iwx/fallfrostinfo"
+      },
+      {
+        "label": "NWS Technical Service Publication 16 — A winter weather climatology for northern and central Indiana",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/media/crh/publications/TSP/TSP-16.pdf"
+      },
+      {
+        "label": "Wikipedia — South Bend, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/South_Bend,_Indiana"
+      },
+      {
+        "label": "Wikipedia — St. Joseph River (Lake Michigan)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/St._Joseph_River_(Lake_Michigan)"
+      },
+      {
+        "label": "Wikipedia — Pokagon Band of Potawatomi Indians",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pokagon_Band_of_Potawatomi_Indians"
+      },
+      {
+        "label": "Wikipedia — Mishawaka, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mishawaka,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Granger, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Granger,_Indiana"
+      },
+      {
+        "label": "Wikipedia — Notre Dame, Indiana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Notre_Dame,_Indiana"
+      },
+      {
+        "label": "Wikimedia Commons — File:Downtown South Bend.jpg",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Downtown_South_Bend.jpg"
+      },
+      {
+        "label": "USDA NRCS official soil series description — Tyner (read as a search excerpt)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TYNER.html"
+      },
+      {
+        "label": "USDA NRCS official soil series description — Crosier (read as a search excerpt)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CROSIER.html"
+      },
+      {
+        "label": "USDA NRCS official soil series description — Riddles (read as a search excerpt)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RIDDLES.html"
+      },
+      {
+        "label": "Plantmaps — South Bend hardiness zone listing (search excerpt; secondary to the 2023 USDA map)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/indiana/south-bend/climate-data"
+      },
+      {
+        "label": "LawnStarter — Planting zones of northern Indiana (search excerpt)",
+        "kind": "other",
+        "url": "https://www.lawnstarter.com/blog/indiana/planting-zones-northern-indiana/"
+      },
+      {
+        "label": "Purdue University — Indiana's Past & Future Climate, Indiana Climate Change Impacts Assessment (search excerpt)",
+        "kind": "academic",
+        "url": "https://ag.purdue.edu/indianaclimate/?p=1711"
+      },
+      {
+        "label": "Purdue University — The Future of Indiana's Water Resources (search excerpt)",
+        "kind": "academic",
+        "url": "https://ag.purdue.edu/indianaclimate/?p=1826"
+      },
+      {
+        "label": "Purdue University — Hoosiers' Health in a Changing Climate (search excerpt)",
+        "kind": "academic",
+        "url": "https://ag.purdue.edu/indianaclimate/hoosier-health-report/"
+      },
+      {
+        "label": "Hamlet et al., Climatic Change — Impacts of climate change on the state of Indiana (abstract, search excerpt)",
+        "kind": "academic",
+        "url": "https://link.springer.com/doi/10.1007/s10584-018-2309-9"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USW00014848",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       }
     ],
     "south-padre-tx": [

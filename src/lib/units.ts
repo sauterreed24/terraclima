@@ -995,7 +995,9 @@ function localizeDistanceProse(text: string): string {
         // Parenthetical form: "(3,429 m)" after a proper noun → elevation.
         /\(\s*$/.test(beforeRaw) ||
         // Comma-introduced parenthetical: "White Mtn Peak, 4344 m".
-        /,\s*$/.test(beforeRaw);
+        /,\s*$/.test(beforeRaw) ||
+        // River and tide gauges: "a gauge height of 6.4 m", "crested at a record 3.87 m", "the previous record was 3.32 m".
+        /\b(?:gauge|crest(?:ed|s)?|flood stage|record was)\b[^.;]{0,40}$/.test(before);
 
       // After-context: immediate vertical / dimensional neighbours.
       const afterHit =

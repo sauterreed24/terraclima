@@ -411,7 +411,7 @@
     }
    ],
    "bias": {
-    "annualTempMaeC": 1.0
+    "annualTempMaeC": 1
    },
    "notes": "Daymet grid checked against GHCN-Daily USC00049855 (YOSEMITE PARK HQ, 1.4 km, 19 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown."
   },
@@ -579,30 +579,9 @@
     }
    ],
    "bias": {
-    "annualTempMaeC": 1.0
+    "annualTempMaeC": 1
    },
    "notes": "Daymet grid checked against GHCN-Daily USC00518165 (PRINCEVILLE RCH 1117, 2.7 km, 15 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown."
-  },
-  "south-bend-in": {
-   "status": "validated",
-   "stations": [
-    {
-     "network": "GHCNd",
-     "stationId": "USW00014848",
-     "name": "S BEND AP",
-     "lat": 41.7072,
-     "lon": -86.3164,
-     "elevationM": 235.3,
-     "distanceKm": 5.2,
-     "elevationDeltaM": 16,
-     "usableYears": 35,
-     "monthCompletenessMin": 0.8
-    }
-   ],
-   "bias": {
-    "annualTempMaeC": 0.2
-   },
-   "notes": "Daymet grid checked against GHCN-Daily USW00014848 (S BEND AP, 5.2 km, 35 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 5 %. No correction needed; grid values shown."
   },
   "cumberland-gap-ky": {
    "status": "validated",
@@ -862,11 +841,6 @@
    "stations": [],
    "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 9 m below the site elevation."
   },
-  "brown-county-in": {
-   "status": "grid-only",
-   "stations": [],
-   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 10 m above the site elevation."
-  },
   "madison-in": {
    "status": "grid-only",
    "stations": [],
@@ -876,11 +850,6 @@
    "status": "grid-only",
    "stations": [],
    "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 42 m above the site elevation."
-  },
-  "mammoth-cave-ky": {
-   "status": "grid-only",
-   "stations": [],
-   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 1 m above the site elevation."
   },
   "put-in-bay-oh": {
    "status": "grid-only",

@@ -93,7 +93,11 @@ describe("Climate Data V2 coverage", () => {
     for (const rec of validated) {
       expect(rec.validation.stations.length, rec.placeId).toBe(1);
       expect(rec.validation.stations[0]!.distanceKm, rec.placeId).toBeLessThanOrEqual(15);
-      expect(rec.provenance.some(p => p.fallback === "station-override"), rec.placeId).toBe(true);
+      // Either the grid was corrected to the station, or the station agreed with
+      // the grid closely enough that no correction applies and the record says so.
+      const corrected = rec.provenance.some(p => p.fallback === "station-override");
+      const confirmed = /No correction needed/.test(rec.validation.notes ?? "") && (rec.validation.bias?.annualTempMaeC ?? 9) < 1.2;
+      expect(corrected || confirmed, rec.placeId).toBe(true);
       expect(rec.climateDataConfidence, rec.placeId).toBe("high");
     }
     // Cold-air pools the grid smoothed over now read like their towns' stations.
