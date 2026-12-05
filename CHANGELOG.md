@@ -4,6 +4,14 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Six more places: Bend, St. George, Big Sur, Door County, Tryon, Lake Placid
+
+- **Bend, Oregon** (Cascade rain shadow, high desert), **St. George, Utah** (Mojave edge below the Colorado Plateau), **Big Sur, California** (fog coast under the Santa Lucia Range), **Door County, Wisconsin** (peninsula between Green Bay and Lake Michigan), **Tryon, North Carolina** (the Blue Ridge thermal belt) and **Lake Placid, New York** (Adirondack High Peaks). Full profiles, each independently checked statement by statement (about 540 statements; 147 corrected, 41 removed). Five of the six have their climate confirmed or corrected by a nearby weather station; Bend’s rainfall is scaled to the Bend station.
+- **“big sur” now opens Big Sur** itself; the new places are in Collections → New in the Atlas.
+- **Housing figures show their uncertainty:** where the Census survey’s margin of error is more than a tenth of the median home value or rent, the margin is shown beside it (Big Sur’s median home value is $1,673,600 ± $601,358; Marfa’s $251,400 ± $112,207). 55 of 147 US places show one.
+- **Checked again:** a separate pass re-verified 72 randomly chosen statements from the profiles checked earlier and found 2 worded wrongly (a compass direction and “hurricane” for tropical cyclones); a new automatic check of every “N km <direction>” against map coordinates then found and fixed four more (the Enchantments, Lynx Lake, Oro Valley, Burlington).
+- **Not added yet:** Kailua-Kona. Its rainfall had been scaled to the Kona airport, which sits on a dry lava headland and is not representative of the town; it waits until that is redone.
+
 ### The ground around each place
 
 - **Two cross-sections on every profile:** under “What shapes the climate here”, a west–east and a south–north line of ground height through the place, out to 30 km (19 mi) each side, drawn from the same elevation data as the map. Rain shadows, basins and gorges show as shapes: Sequim’s Olympics rising to the south-west of a flat strait, Death Valley between the Panamint and Amargosa ranges, the Red River Gorge cut below its ridges. The caption gives the highest and lowest ground and where they are.
