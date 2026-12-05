@@ -86,6 +86,37 @@
       "notes": "housingPressureIndex percentile=21"
     },
     {
+      "placeId": "alamosa-co",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 28,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=37"
+    },
+    {
       "placeId": "anchorage-ak",
       "country": "USA",
       "tier": "C",
@@ -3400,6 +3431,37 @@
       "notes": "housingPressureIndex percentile=58"
     },
     {
+      "placeId": "homestead-fl",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 26,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=55"
+    },
+    {
       "placeId": "honolulu-hi",
       "country": "USA",
       "tier": "C",
@@ -5404,6 +5466,37 @@
       "notes": "housingPressureIndex percentile=39"
     },
     {
+      "placeId": "nantucket-ma",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 29,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=91"
+    },
+    {
       "placeId": "napa-ca",
       "country": "USA",
       "tier": "C",
@@ -7385,6 +7478,37 @@
       "notes": "housingPressureIndex percentile=54"
     },
     {
+      "placeId": "shawnee-hills-il",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 37,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=11"
+    },
+    {
       "placeId": "silver-city-nm",
       "country": "USA",
       "tier": "B",
@@ -7718,6 +7842,37 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=26"
+    },
+    {
+      "placeId": "st-michaels-md",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 37,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=73"
     },
     {
       "placeId": "stanley-id",
@@ -8841,6 +8996,37 @@
       "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=53"
+    },
+    {
+      "placeId": "wichita-mountains-ok",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 36,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=8"
     },
     {
       "placeId": "wilmington-de",

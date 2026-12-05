@@ -10,7 +10,7 @@
   "name": "Brown County (Nashville)",
   "lat": 39.21,
   "lon": -86.2444,
-  "elevationM": 203,
+  "elevationM": 190,
   "reliefContext": "Maturely dissected upland of the Norman Upland, cut into Mississippian siltstone, sandstone and shale that the most recent ice sheets did not reach. Nashville sits at about 190 m in the North Fork Salt Creek valley; Weed Patch Hill, the county high point, reaches 322 m.",
   "biome": "Temperate deciduous forest: oak and hickory with maple, beech, black walnut and American yellowwood",
   "koppen": "Cfa / Dfa margin",
@@ -469,7 +469,7 @@
     "note": "Read as a search result; page not opened."
    }
   ],
-  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation, and the grid cell is 10 m above the site elevation. The ridge-and-hollow temperature contrast is inferred from terrain, not measured. The hardiness zone comes from a secondary listing of the USDA 2023 map and agrees with the grid estimate of the coldest night of an average year; the soil pH range and water-holding rating are an editor's estimate, and the soil series details, flood-stage impacts, home values and the county hazard plan were read as search results only. Flood stage and tornado counts are agency records; risk levels and scores are editorial.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation, and the grid cell is about 23 m above the town's published elevation. The ridge-and-hollow temperature contrast is inferred from terrain, not measured. The hardiness zone comes from a secondary listing of the USDA 2023 map and agrees with the grid estimate of the coldest night of an average year; the soil pH range and water-holding rating are an editor's estimate, and the soil series details, flood-stage impacts, home values and the county hazard plan were read as search results only. Flood stage and tornado counts are agency records; risk levels and scores are editorial.",
   "climateChange": {
    "outlook2050": "Regional assessments expect a warmer and wetter Indiana by mid-century: fewer very cold days, wetter springs, heavier downpours, and summers in which evaporation outpaces rain more often. The EPA notes the state's south has so far warmed less than its north.",
    "outlook2100": "Later in the century EPA expects 5 to 15 more days a year above 35°C across much of Indiana, with intensifying rainstorms raising flood risk. No downscaled projection specific to Brown County was consulted.",
@@ -1375,6 +1375,18 @@
     "was": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation, and the grid cell is 10 m above the site elevation. The ridge-and-hollow temperature contrast is inferred from terrain, not measured. Hardiness zone and soil pH range rest on secondary sources. Flood stages and tornado counts are agency records; risk levels and scores are editorial.",
     "now": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation, and the grid cell is 10 m above the site elevation. The ridge-and-hollow temperature contrast is inferred from terrain, not measured. The hardiness zone comes from a secondary listing of the USDA 2023 map and agrees with the grid estimate of the coldest night of an average year; the soil pH range and water-holding rating are an editor's estimate, and the soil series details, flood-stage impacts, home values and the county hazard plan were read as search results only. Flood stage and tornado counts are agency records; risk levels and scores are editorial.",
     "why": "Made explicit which facts rest on search results and that soil pH is an estimate."
+   },
+   {
+    "field": "place.elevationM",
+    "was": "203",
+    "now": "190",
+    "why": "2026-12-05 elevation decision (owner): the town's published elevation (USGS GNIS, via the Wikipedia infobox) replaces the terrain-tile reading at the climate anchor."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation, and the grid cell is 10 m above the site elevation. The ridge-and-hollow temperature contrast is inferred from terrain, not measured. The hardiness zone comes from a secondary listing of the USDA 2023 map and agrees with the grid estimate of the coldest night of an average year; the soil pH range and water-holding rating are an editor's estimate, and the soil series details, flood-stage impacts, home values and the county hazard plan were read as search results only. Flood stage and tornado counts are agency records; risk levels and scores are editorial.",
+    "now": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation, and the grid cell is about 23 m above the town's published elevation. The ridge-and-hollow temperature contrast is inferred from terrain, not measured. The hardiness zone comes from a secondary listing of the USDA 2023 map and agrees with the grid estimate of the coldest night of an average year; the soil pH range and water-holding rating are an editor's estimate, and the soil series details, flood-stage impacts, home values and the county hazard plan were read as search results only. Flood stage and tornado counts are agency records; risk levels and scores are editorial.",
+    "why": "2026-12-05 elevation decision (owner): the town's published elevation (USGS GNIS, via the Wikipedia infobox) replaces the terrain-tile reading at the climate anchor. Nashville's published elevation 190 m (620 ft, GNIS); the Daymet grid cell is at 213 m."
    }
   ],
   "removed": [

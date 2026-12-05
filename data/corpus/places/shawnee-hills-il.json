@@ -1,0 +1,1294 @@
+{
+ "id": "shawnee-hills-il",
+ "group": "usa-9",
+ "place": {
+  "id": "shawnee-hills-il",
+  "tier": "A",
+  "country": "USA",
+  "region": "Illinois",
+  "municipality": "Makanda",
+  "name": "Shawnee Hills (Makanda)",
+  "lat": 37.6283,
+  "lon": -89.2431,
+  "elevationM": 206,
+  "reliefContext": "Makanda lies at an elevation of 206 m in the western Shawnee Hills, a belt of sandstone and limestone ridges at the southern limit of the ice sheets that rises 120–240 m above the glaciated plain to the north and the river delta to the south. Carbondale, about 10 km north, lies at an elevation of 137 m, and the base of the Bald Knob Cross near Alto Pass stands at an elevation of about 315 m.",
+  "biome": "Oak–hickory forest of the Shawnee Hills, with xeric woods at Giant City",
+  "koppen": "Cfa",
+  "archetypes": [
+   "thermal-belt",
+   "frost-hollow",
+   "driftless-relief"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "inversion",
+   "aspect-slope"
+  ],
+  "summaryShort": "A village of 547 in southern Illinois’s unglaciated Shawnee Hills, where vineyards keep to ridge tops and benches; frost is thought, not measured, to pool in the hollows below.",
+  "summaryImmersive": "On the Giant City Nature Trail the path runs between massive sandstone blocks, split along their joints and slid apart into narrow “streets”. Makanda sits a few kilometres to the west-northwest, at an elevation of 206 m: a village of 547 beside the Illinois Central railroad, with a boardwalk of craft shops and a water tower wearing a bow tie for Senator Paul Simon. This is the western edge of the Shawnee Hills, sandstone and limestone ridges at the southern limit of the ice sheets that rise 120–240 m above the plain to the north and the river delta to the south. Summers are hot and humid, with July afternoons near 31 °C, and January nights fall to about −4 °C. Vineyards keep to the ridge tops and benches, where the petition for the local wine appellation reported little or no frost injury, while the cold air of calm nights is expected to drain into the hollows instead.",
+  "whyDistinct": "The Shawnee Hills are hard sandstone and limestone that the ice sheets did not grind down, so the land is cut into ridges, benches and narrow hollows rather than the rolling plain to the north. On clear, calm nights, air chilled against the ground slides off the ridges and should collect in the creek bottoms, leaving the ridge tops milder. That is where the region’s vineyards sit, at elevations of 180–270 m, and the federal appellation petition reported little or no spring frost or winter freeze injury there. No station here measures ridge against hollow, so the contrast is inferred from terrain and from growers’ siting, not measured.",
+  "climate": {
+   "tempHighC": [
+    5.6,
+    8.4,
+    14.3,
+    20.3,
+    25.1,
+    29.8,
+    31.2,
+    30.8,
+    27.7,
+    21.2,
+    13.7,
+    7.8
+   ],
+   "tempLowC": [
+    -4.3,
+    -2.5,
+    2.3,
+    7.5,
+    13.1,
+    17.9,
+    19.8,
+    18.7,
+    14.3,
+    7.9,
+    2.1,
+    -1.9
+   ],
+   "precipMm": [
+    95.5,
+    95.1,
+    132.5,
+    156.7,
+    151.1,
+    120.5,
+    122,
+    87,
+    87.8,
+    104.6,
+    100.5,
+    105.3
+   ],
+   "annualPrecipMm": 1358.6,
+   "frostFreeDays": 199,
+   "gdd10": 2354,
+   "hardinessZone": "7a",
+   "diurnalSummerC": 11.8,
+   "diurnalWinterC": 10.2
+  },
+  "soil": {
+   "texture": "Silt loam formed in thin loess over sandstone, siltstone, shale or limestone (mainly the Alford, Hosmer, Wellston and Zanesville series)",
+   "drainage": "moderate",
+   "phRange": [
+    4.5,
+    5.5
+   ],
+   "waterHolding": "moderate",
+   "notes": "The appellation petition describes the main soils as light coloured, moderately well drained and of low fertility, deeper on limestone in the west and south. The official Alford description, read in search results, gives its reaction as very strongly or strongly acid where not limed; the pH 4.5–5.5 range is the editor’s translation of those reaction classes, not a published figure. The official Hosmer description puts a fragipan at moderate depth."
+  },
+  "growability": {
+   "score": 74,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Peaches and apples, the orchard crops of nearby Cobden",
+    "Chambourcin and Norton wine grapes, late varieties that ripen more fully before leaf drop here than farther north",
+    "Traminette and Chardonel wine grapes on ridge-top vineyards",
+    "Strawberries and blackberries, long-standing Union County fruit crops",
+    "Raspberries and pears, also named in Union County’s fruit history"
+   ],
+   "tricky": [
+    "Fruit trees and vines in creek bottoms and low hollows, where Illinois Extension warns frost pockets form",
+    "Peaches in a winter with a deep freeze: a cold snap on 23 December 2022 cost a Cobden orchard about 90% of its 2023 crop",
+    "Wine grapes in still, humid spells, when fungal disease is a risk without the summer breezes that dry ridge-top vines",
+    "Deep-rooted plantings on Hosmer soils, where a fragipan lies at moderate depth"
+   ],
+   "orchard": "Put fruit on ridge tops and upper benches with open ground below for cold air to drain away, as the appellation petition describes for vineyards and Illinois Extension advises for orchards, and keep out of creek bottoms. Even established orchards lose crops in hard winters: one Cobden orchard kept only about 10% of its 2023 peaches after the cold of 23 December 2022.",
+   "homeGarden": "The 2023 USDA map puts Makanda in zone 7a. About 199 frost-free days, roughly 2,350 growing degree-days above 10 °C and rain in every month suit a long vegetable season. The acid silt loams may need lime for vegetables, and low spots are likely to frost later in spring than slopes."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Humid oak–hickory forest; the atlas record has rain in every month and a longest dry spell of about 20 days in an average year."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "On 9–11 July 2026 a volunteer gauge south of Carbondale caught about 275 mm in 48 hours, close to Jackson County’s two-day record, and flash flooding washed out roads across southern Illinois; EPA expects severe rainstorms to intensify."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Rain averages about 85–155 mm in every month, but EPA expects Illinois summer droughts to grow more severe as evaporation rises; the 2012 drought grounded barges on the Mississippi."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The atlas record averages about five days a year above 35 °C and about 40 nights above 20 °C; EPA expects southern Illinois to have 15–20 more days above 35 °C within about 70 years."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −18 °C in the atlas record; a cold snap on 23 December 2022 ruined most of a Cobden orchard’s 2023 peach crop, and the late-January 2009 ice storm brought outages lasting days or weeks across the region."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No recurring local smoke source was found in the agency material reviewed."
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable",
+    "note": "The derecho of 8 May 2009 drove winds of about 110–145 km/h, with pockets up to about 177 km/h, through the Carbondale and Marion area, and the 1925 Tri-State Tornado crossed Jackson County (NWS Paducah; county history)."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Steep sandstone bluffs and ravines; the Giant City blocks slid apart in the geologic past, but no recent damaging landslides were found."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland; no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Mount Vernon Hill Country (to the north)",
+    "note": "Glaciated, rolling farm country that the appellation petition describes as lower and flatter, with no high ridges, cliffs or gorges; its deeper, more fertile but more poorly drained loess suits corn and soybeans, and the petition counts about 104 days a year below −1 °C there against about 81 in the hills."
+   },
+   {
+    "label": "Cairo Delta (to the south)",
+    "note": "Flat bottomland at an elevation of about 90–120 m where the Mississippi, Ohio and Cache rivers converge, often flooded and with poorly drained alluvial soils; the petition calls the country to the south often too hot in summer for quality grapes."
+   },
+   {
+    "placeId": "paducah-ky",
+    "label": "Paducah, KY",
+    "note": "About 83 km southeast on the Ohio River: the atlas record gives about 200 frost-free days and about 1,315 mm of rain, close to Makanda’s 199 days and 1,360 mm, but on low ground by the river rather than on ridges."
+   },
+   {
+    "placeId": "eminence-mo",
+    "label": "Eminence, MO",
+    "note": "About 195 km west-southwest in the Missouri Ozarks, the geologically similar upland across the Mississippi floodplain: the atlas record gives about 185 frost-free days and 1,145 mm of rain, against 199 days and about 1,360 mm here."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 60,
+   "microclimateUniqueness": 62,
+   "comfort": 60,
+   "resilience": 56,
+   "growability": 74,
+   "tradeoff": 42
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Makanda",
+    "role": "village",
+    "population": "547 (2020)",
+    "note": "A Jackson County village at an elevation of 206 m, named after a local Native American chief; its smiley-face water tower wears a bow tie added to honour Senator Paul Simon, one of its notable residents."
+   },
+   {
+    "name": "Carbondale",
+    "role": "hub",
+    "population": "25,083 (2020)",
+    "note": "About 10 km north, at an elevation of 137 m on the northern edge of the Shawnee National Forest: main campus of Southern Illinois University and a daily Amtrak stop on the City of New Orleans."
+   },
+   {
+    "name": "Cobden",
+    "role": "town",
+    "population": "1,074 (2020)",
+    "note": "About 11 km south in Union County, a peach and apple town in Cobden Col, a valley cut by water near the crest of the hills; its school teams are the Appleknockers."
+   },
+   {
+    "name": "Alto Pass",
+    "role": "village",
+    "population": "342 (2020)",
+    "note": "About 9 km southwest, at an elevation of 226 m; platted in 1875 when the narrow-gauge Cairo and St. Louis Railroad arrived, it grew as a fruit and vegetable shipping point, and the Bald Knob Cross stands to its southwest."
+   },
+   {
+    "name": "Stone Fort",
+    "role": "hamlet",
+    "note": "An unincorporated place in Makanda Township beside the Late Woodland stone enclosure in Giant City State Park."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Giant City Nature Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "The trail threads the park’s sandstone “streets”, massive joint-bounded blocks of Pennsylvanian sandstone that the National Park Service lists as a National Natural Landmark for gravity sliding."
+   },
+   {
+    "label": "Giant City Stone Fort",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A Late Woodland stone enclosure built and used about AD 600–900 on a sloping ridge, one of ten such sites known in southern Illinois; the Civilian Conservation Corps rebuilt its wall in 1934, and a nature trail reaches it."
+   },
+   {
+    "label": "Stay or eat at Giant City Lodge",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Built in 1934–35 by the 696th Company of the Civilian Conservation Corps from locally quarried sandstone and local timber; the lodge holds a restaurant and gift shop, with rental cabins beside it."
+   },
+   {
+    "label": "Makanda Vulture Fest",
+    "kind": "wildlife",
+    "season": "autumn",
+    "note": "A two-day village festival on the third weekend of October that celebrates the migration of black and turkey vultures to the area."
+   },
+   {
+    "label": "Browse the Makanda Boardwalk",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A historic boardwalk downtown lined with local artisans’ shops; the two-day Makanda Spring Fest adds artists and live music."
+   },
+   {
+    "label": "Bald Knob Cross of Peace",
+    "kind": "vista",
+    "season": "spring",
+    "note": "A cross 34 m tall near Alto Pass, its base at an elevation of about 315 m overlooking the Shawnee National Forest; an Easter sunrise service has been held there every year since 1937."
+   },
+   {
+    "label": "Shawnee Hills Wine Trail",
+    "kind": "food-drink",
+    "season": "autumn",
+    "note": "Wineries clustered south of Route 13 and west of Interstate 57 in Illinois’s first wine appellation; five wineries formed the trail in 1996."
+   },
+   {
+    "label": "Hamburg Hill, Trail of Tears",
+    "kind": "historic",
+    "season": "winter",
+    "note": "In the Shawnee National Forest near Jonesboro, an out-and-back of about 1.6 km on the roadbed Cherokee detachments followed in the forced removal of 1838–39, when ice on the Mississippi trapped eight detachments, some for over a month."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 30,
+   "accessFriction": 38,
+   "note": "Carbondale, about 10 km north, has Southern Illinois University and a daily Amtrak stop on the City of New Orleans line between Chicago and New Orleans; Makanda itself had only 256 housing units at the 2020 census.",
+   "sources": [
+    {
+     "label": "Wikipedia — Carbondale, Illinois (Amtrak, university, 2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Carbondale,_Illinois"
+    },
+    {
+     "label": "Wikipedia — Makanda, Illinois (2020 census housing units)",
+     "url": "https://en.wikipedia.org/wiki/Makanda,_Illinois"
+    }
+   ]
+  },
+  "relocationFit": [
+   "small-village life",
+   "fruit and vine growing",
+   "university city nearby",
+   "wooded acreage"
+  ],
+  "travelFit": [
+   "sandstone bluff hiking",
+   "wine trail tasting",
+   "vulture watching",
+   "historic lodge stays",
+   "scenic overlooks"
+  ],
+  "whoWouldLove": "Hikers drawn to sandstone bluffs, small fruit and wine growers willing to site plantings on ridge tops, and people who want a wooded village with Carbondale’s university, Amtrak station and services close by.",
+  "whoMightNot": "Anyone who wants cool summer nights, a large city close at hand or a lot sheltered from storms: derecho winds, ice and flash floods have all struck the region since 2009, and low lots in the hollows are likely to be frostier and wetter.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Humid and green for most of the year. July afternoons reach about 31 °C with nights near 20 °C, January nights dip to about −4 °C, and about 1,360 mm of rain falls, most heavily in April and May, with no month averaging much less than 85 mm.",
+  "seasons": {
+   "winter": "Afternoons near 7 °C and nights near −3 °C, with snow on the ground on about 28 days; the Anna station’s normal snowfall is about 26 cm a year. On cold, clear nights the chilled air should slide into the creek bottoms, an inference from the terrain rather than a local measurement.",
+   "spring": "Spring warms fast: about 14 °C in March afternoons, 25 °C by May, with nights rising from about 2 °C to 13 °C. It is the wettest season, about 440 mm of rain, and the season of violent storms: the derecho of 8 May 2009 tore through the Carbondale area.",
+   "summer": "Hot and humid: afternoons near 31 °C and nights near 19 °C, with about five days a year above 35 °C and about 40 nights above 20 °C. Training thunderstorms can bring flash floods, as the downpours of 9–11 July 2026 did across southern Illinois.",
+   "autumn": "Afternoons ease from about 28 °C in September to 14 °C in November, and September is among the driest months, at about 90 mm, as the late grapes ripen. On the third weekend of October Makanda holds its Vulture Fest for the migrating black and turkey vultures."
+  },
+  "travelerFit": "Visitors come for the sandstone streets and Late Woodland stone fort at Giant City State Park, the lodge the Civilian Conservation Corps built, the Shawnee Hills Wine Trail, the view from the Bald Knob Cross, and Makanda’s boardwalk shops and October Vulture Fest.",
+  "residentFit": "It suits people who want a small wooded village within reach of a university city and an Amtrak stop, gardeners and growers prepared to read slope and frost, and anyone at ease with humid summers, ice storms and severe thunderstorms.",
+  "texture": "The broken ground that gives ridge-top vines their frost advantage also gathers water: the creeks that cut the hollows can rise fast in cloudbursts, and wooded ridges take the brunt of derechos and ice. The village is tiny, with few homes, so most shopping and services mean the drive to Carbondale."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Anna 2 NNE, IL (USC00110187), annual normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 195 m; annual snowfall normal 10.4 in (about 26 cm).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00110187&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Illinois",
+    "kind": "usda",
+    "note": "Jackson and Union counties shaded zone 7a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/IL300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Shawnee Hills AVA (incorporates the 2006 TTB final rule)",
+    "kind": "other",
+    "note": "Elevation contrasts, ridge-top vineyards, frost and soils.",
+    "url": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA"
+   },
+   {
+    "label": "Wikipedia — Shawnee Hills",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shawnee_Hills"
+   },
+   {
+    "label": "National Park Service — National Natural Landmarks, Giant City Geologic Area",
+    "kind": "other",
+    "url": "https://www.nps.gov/locations/lowermsdeltaregion/appendix-a-national-natural-landmarks.htm"
+   },
+   {
+    "label": "NWS Paducah — Top 10 weather events of 2009 (ice storm, 8 May windstorm)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pah/Top10of2009"
+   },
+   {
+    "label": "NWS Paducah — Flash flooding and severe storms, 9–11 July 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pah/July9-11_2026_Flooding_Severe"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Illinois (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-il.pdf"
+   },
+   {
+    "label": "USDA Forest Service — Shawnee National Forest, tribal relations",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/r09/shawnee/working-with-us/tribal-relations"
+   },
+   {
+    "label": "National Park Service — Hamburg Hill, Trail of Tears",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/hamburg-hill.htm"
+   },
+   {
+    "label": "Wikipedia — Makanda, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Makanda,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Giant City State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Giant_City_State_Park"
+   },
+   {
+    "label": "Wikipedia — Giant City Stone Fort Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Giant_City_Stone_Fort_Site"
+   },
+   {
+    "label": "Wikipedia — Jackson County, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jackson_County,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Cobden, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cobden,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Carbondale, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carbondale,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Alto Pass, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alto_Pass,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Bald Knob Cross",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bald_Knob_Cross"
+   },
+   {
+    "label": "Wikipedia — Makanda Township, Jackson County, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Makanda_Township,_Jackson_County,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Paducah, Kentucky (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Paducah,_Kentucky"
+   },
+   {
+    "label": "Wikipedia — Eminence, Missouri (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eminence,_Missouri"
+   },
+   {
+    "label": "NWS Paducah — Anniversary of the Super Derecho, 8 May 2009",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pah/SuperDerechoEvent2009"
+   },
+   {
+    "label": "Plantmaps — Makanda, Illinois (2023 hardiness zone, read in search results)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/illinois/makanda/climate-data"
+   },
+   {
+    "label": "Illinois State Climatologist — New USDA plant hardiness zones map (search results)",
+    "kind": "academic",
+    "url": "https://stateclimatologist.isws.illinois.edu/2023/11/16/new-usda-plant-hardiness-zones-map/"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Alford (search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ALFORD.html"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Hosmer (search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOSMER.html"
+   },
+   {
+    "label": "Illinois Extension — Use winter to plan fruit garden (search results)",
+    "kind": "academic",
+    "url": "https://extension.illinois.edu/news-releases/use-winter-plan-fruit-garden"
+   },
+   {
+    "label": "St. Louis Public Radio — Slim pickings for southern Illinois peaches, 2023 (search results)",
+    "kind": "other",
+    "url": "https://news.stlpublicradio.org/economy-business/2023-07-26/its-slim-pickings-for-southern-illinois-peaches-this-year-and-youll-pay-more"
+   },
+   {
+    "label": "History of Union County, 1941, chapter 23 (search results)",
+    "kind": "other",
+    "url": "https://ilunion.whalen-family.org/histories/1941chapter23.html"
+   },
+   {
+    "label": "History of Alexander, Union and Pulaski Counties, 1883, part 43 (search results)",
+    "kind": "other",
+    "url": "https://ldsgenealogy.com/IL/books/History-of-Alexander-Union-and-Pulaski-Counties-Illinois-part-43.htm"
+   },
+   {
+    "label": "Wikimedia Commons — Giant City SP 20140809-081.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Giant_City_SP_20140809-081.jpg"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, checked against GHCN-Daily USC00110187 (ANNA 4 N, 11.8 km away, 22 overlapping years): monthly temperatures agree within 0.3 °C on average and precipitation within 3 %, so no correction was applied; NCEI now lists the station as Anna 2 NNE. The grid cell sits at an elevation of about 190 m, below the village’s published 206 m, and cannot resolve ridge against hollow, so that contrast is inferred from terrain and from the vineyard siting in the 2006 appellation ruling. Hardiness zone and soils come from USDA material; risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA expects Illinois to see more extremely hot days, wetter springs and heavier rainstorms, along with more severe summer droughts. Most of the state warmed by about 0.5 °C over the last century, northern Illinois more than the south, and the atlas record for 1996–2025 differs from the 1991–2020 normals by only about 0.1 °C.",
+   "outlook2100": "Within about seventy years EPA expects southern Illinois to have 15–20 more days a year above 35 °C than today, against about five in the atlas record now. Spring rain and heavy downpours are likely to increase, adding to flash-flood risk in the hollows, while hotter summers raise drought stress for crops.",
+   "keyShifts": [
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "EPA: 15–20 more a year in southern Illinois within about 70 years; the atlas record averages about five now."
+    },
+    {
+     "variable": "Heavy rainstorms",
+     "direction": "up",
+     "note": "Rain on the four wettest days of the year has risen about 35% across the Midwest over the last half century, and EPA expects severe rainstorms to intensify."
+    },
+    {
+     "variable": "Spring rainfall",
+     "direction": "up",
+     "note": "EPA expects spring rainfall and average precipitation in Illinois to increase."
+    },
+    {
+     "variable": "Summer drought",
+     "direction": "up",
+     "note": "EPA expects summer droughts to grow more severe as evaporation rises and summer rain declines."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, the night-time drainage of cold air off the ridges depends on terrain and on calm, clear weather rather than on a set temperature, so ridge sites should keep their frost advantage as the climate warms; the growing risks are heat, heavier cloudbursts in the creek valleys and summer drought stress."
+  },
+  "deepSections": [
+   {
+    "id": "where-the-ice-stopped",
+    "title": "Where the ice sheets stopped",
+    "paragraphs": [
+     "Most of Illinois is glacial plain, but in the south the Mississippian and Pennsylvanian rock layers that lie deep beneath the centre of the state come to the surface. The Shawnee Hills are the more weather-resistant sandstone and limestone of those layers, left standing because the ice sheets that ground down and buried hills farther north did not reach them. Their backbone is the Shawneetown Ridge, Pennsylvanian sandstone up to 180 m thick that runs from the Ohio River near Shawneetown to the Mississippi near Chester.",
+     "The ice came close. Cobden’s local history describes the Illinoian ice sheet, about 100,000 years ago, pushing up against the hills and stopping short of their summits, with a lake ponded between ice and ridge that drained through the gap now called Cobden Col. Today the hills rise 120–240 m above the glaciated country to the north and the delta to the south, and their mix of sandstone, chert and limestone holds sinkholes, caves and springs that shed heavy rain quickly.",
+     "At Giant City, a few kilometres east-southeast of Makanda, the National Park Service’s landmark listing describes an exceptional example of gravity sliding: massive, joint-bounded blocks of Pennsylvanian sandstone that have pulled apart into the corridors the nature trail follows. Xeric woods and oak–hickory forest grow around them, and the state park that protects them covers about 1,620 ha across Jackson and Union counties."
+    ]
+   },
+   {
+    "id": "vines-on-the-ridges",
+    "title": "Vines on the ridges, frost in the hollows",
+    "paragraphs": [
+     "The 2006 federal ruling that created the Shawnee Hills wine appellation, Illinois’s first, rests partly on terrain. Nearly all of its vineyards sit on ridge tops and bench lands at elevations of 180–270 m, and the petition reported little or no spring frost or winter freeze injury in them. It also credited steady summer breezes on the ridges with drying leaves and fruit after rain, which cuts the risk of fungal disease in a humid, wet climate.",
+     "The physics behind that siting is familiar to fruit growers: chilled air is dense, flows downhill on calm nights and settles in low ground, which is why Illinois Extension advises keeping fruit plantings out of low-lying areas to avoid frost pockets. Around Makanda no station measures ridge against hollow, and the atlas record is a 1 km grid average, so the size of the contrast here is an inference from terrain and from growers’ choices, not a measurement.",
+     "Established orchards still have bad years. In the winter of 2022–23 a cold snap on 23 December left a Cobden peach orchard with only about 10% of its crop. Ridge tops lower the odds of a spring frost; they do not remove the risk of a hard continental freeze."
+    ]
+   },
+   {
+    "id": "derechos-ice-and-cloudbursts",
+    "title": "Derechos, ice and cloudbursts",
+    "paragraphs": [
+     "The weather that matters most here arrives in bursts. On 8 May 2009 a derecho drove winds of about 110–145 km/h, with pockets up to about 177 km/h, across a corridor 32–48 km wide that took in the Carbondale and Marion areas; power outages lasted for several days, and Williamson County alone counted more than 10,000 damaged structures. Months earlier a devastating late-January ice storm had struck the region, and between the two storms residents learned to cope without electricity for days or even weeks.",
+     "Rain can be just as sudden. From 9 to 11 July 2026 training thunderstorms dropped a swath of 150–280 mm across southern Illinois; a volunteer gauge south of Carbondale caught about 275 mm in 48 hours, just short of Jackson County’s two-day record of about 277 mm from June 2000, and flash flooding left many roads impassable or washed out. Further back, the Tri-State Tornado of 18 March 1925 crossed Jackson County and hit Murphysboro, De Soto and Gorham especially hard."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Makanda lies in a fold of the Shawnee Hills, where sandstone and limestone ridges that the ice sheets never planed down break the flat farm country of southern Illinois. That relief matters most on still, clear nights. Air cooled by the ground runs off the ridges like water and gathers in the creek bottoms, so a hollow may frost while the ridge above it stays clear. Growers read the land this way, putting vines on ridge tops and benches. Summer teaches the opposite lesson: the same creeks can rise fast in cloudbursts, as the flash floods of July 2026 showed. No station here measures ridge against hollow, so the pattern is inferred.",
+  "history": [
+   "People have lived in southern Illinois for about 12,000 years. In Giant City State Park a stone enclosure on a sloping ridge dates to the Late Woodland period, about AD 600–900, one of ten such sites known in the region. The earliest written accounts, from about 1639, place the Illinois, who called themselves Inoca, across the land between the Wisconsin, Ohio, Wabash and Mississippi rivers; the Cahokia, Kaskaskia, Michigamea, Peoria and Tamaroa later ceded most of what is now the Shawnee National Forest, in treaties of 1803 and 1818. The Delaware, Shawnee, Potawatomi, Miami, Wea, Kickapoo and Piankashaw also lived on and used these lands.",
+   "In the 18th and 19th centuries pioneer farmers settled the cheap land along the Mississippi and in the forested Shawnee hills, and Jackson County was organized in 1816. Regular Illinois Central trains then opened a new era of fruit growing, felt most in Union County just to the south: its first peach shipments to northern markets drew attention for their quality. Grapes have been grown in the hills since 1860, and by 1890 the region held about 510 ha of vineyards. Alto Pass was platted in 1875 when a narrow-gauge railroad reached it and grew as a fruit and vegetable shipping point.",
+   "Makanda is named after a local Native American chief. After Lincoln’s inauguration, Theodore and Al Thompson flew the Union flag from a hilltop between Makanda and Cobden in defiance of the secessionist Knights of the Golden Circle. In the winter of 1838–39 Cherokee detachments on the forced removal crossed southern Illinois and waited out the frozen Mississippi in Union County. The region’s record also holds exclusion: Alto Pass appears in a database of former sundown towns, and Black residents were driven from the Anna–Jonesboro area after a 1909 lynching in Cairo. Makanda counted 547 people in 2020."
+  ],
+  "deepTitle": "Lodge, cross, vines",
+  "deep": [
+   "Giant City State Park began in 1927, when Illinois acquired more than 450 ha. From 1934 to 1935 the 696th Company of the Civilian Conservation Corps built the lodge and its first six cabins from locally quarried sandstone and local timber, and made the furniture so well that Pere Marquette State Park asked the company to furnish its lodge too. Governor Henry Horner dedicated the lodge in 1936; it joined the National Register of Historic Places in 1985.",
+   "Wayman Presley, a rural mail carrier from Makanda, and the Reverend W. H. Lirely organized the first Easter sunrise service on Bald Knob in 1937, drawing about 250 people. A foundation was in place by 1953, and the cross was finished in 1963, 34 m tall and clad in white porcelain-veneer steel panels. Flight students from Southern Illinois University use it as a landmark because it can be seen from so far away.",
+   "Five wineries formed the Shawnee Hills Wine Trail in 1996, and on 27 November 2006 the federal government recognized the Shawnee Hills as Illinois’s first American Viticultural Area, covering about 5,540 square kilometres across eleven counties. Research from around 2010 found that about 40% of wine-trail visitors came from at least 80 km away, and the trade has since filled the hills with cabins and bed-and-breakfasts.",
+   "Makanda had its own brush with the sky: the centre lines of the total solar eclipses of 21 August 2017 and 8 April 2024 crossed in the village. After Senator Paul Simon died in 2003, the village added a bow tie to its smiley-face water tower in his honour."
+  ]
+ },
+ "hero": {
+  "file": "Giant City SP 20140809-081.jpg",
+  "alt": "One of the city “streets” on the Giant City Nature Trail in Giant City State Park in Illinois"
+ },
+ "verification": {
+  "checkedOn": "2026-12-05",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Makanda is a village in Jackson County, Illinois",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "Makanda … is a village in Jackson County, Illinois, United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Coordinates 37.6283, −89.2431",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "Coordinates: 37°37′42″N 89°14′35″W / 37.62833°N 89.24306°W",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Makanda at an elevation of 206 m (676 ft, GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "elevation_ft 676 … GNIS feature ID 2399228",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Population 547 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "As of the 2020 United States census, the population was 547",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "256 housing units at the 2020 census",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "There were 256 housing units at an average density of 48.01 per square mile",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "claim": "Named after a local Native American chief",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "The village was named after Makanda, a local Native American chieftain.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Smiley-face water tower given a bow tie for Paul Simon after 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "After former U.S. Senator Paul Simon died in 2003, Makanda added a \"bow tie\" to the smiley face water tower to honor Simon.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Vulture Fest, two days, third weekend of October, black and turkey vultures",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "Makanda Vulture Fest, an annual two-day event held during the third weekend in October that celebrates the migration of the black vulture and turkey vulture",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Historic boardwalk with artisan shops; two-day Spring Fest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "Historic Boardwalk located downtown is home to local artisan retail shops … Makanda Spring Fest, an annual two-day event featuring local artists and live music",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Thompson brothers flew the Union flag between Makanda and Cobden",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "Theodore and Al Thompson flew the Union flag from a tree atop a hill between Makanda and Cobden in defiance of the Knights of the Golden Circle",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Centre lines of the 2017 and 2024 total eclipses crossed in Makanda",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "The center lines of the paths of the solar eclipse of August 21, 2017 and the solar eclipse of April 8, 2024 crossed in Makanda.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Wayman Presley, rural mail carrier of Makanda",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "Wayman Presley, Rural mail carrier and founder of the Bald Knob Cross",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Makanda beside the Illinois Central railroad",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois",
+    "quote": "citizens of Makanda rallied against the Illinois Central Railroad Company after an announcement of a tower set to be built in the downtown area",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Shawnee Hills rise 120–240 m above glaciated land to the north and delta to the south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "the Shawnee Hills range from 400 to 800 feet (120–240 m) higher in elevation than the glaciated land to the north and the river delta land to the south",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Shawnee Hills mark the southern limit of the ice sheets",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "the Shawnee Hills [which mark] the southernmost limit of the prehistoric ice sheets",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Vineyards on ridge tops and benches at 180–270 m with little or no frost injury",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "Nearly all vineyards … are on ridge tops and bench lands ranging between 600 and 900 feet … little or no spring frost or winter freeze injury.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Constant summer breezes dry leaves and fruit, reducing fungal infection",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "enhanced air circulation caused by constant summer breezes … minimizing the risk of fungal infections in an otherwise humid, wet climate",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "claim": "Chambourcin and Norton ripen more fully before leaf drop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "late varieties such as Chambourcin and Norton ripen more fully before leaf drop",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell[2]",
+    "claim": "Traminette and Chardonel grown in the appellation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "Grapes produced Cabernet Franc, Chambourcin, Chancellor, Chardonel, Frontenac, Riesling, Traminette",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Main soils Alford, Hosmer, Wellston, Zanesville on thin loess over limestone or sandstone, siltstone, shale",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "thin loess with or without residuum on limestone or interbedded sandstone, siltstone, and shale. The main soils are Alford, Hosmer, Wellston, and Zanesville.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Soils moderately well drained, low fertility, deeper on limestone in west and south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "moderately well drained and are of low fertility … The western and southern parts of the area tend to have deeper soils … on limestone.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Mt. Vernon Hill Country glaciated, flatter, deeper fertile poorly drained soils for corn and soybeans; 104 vs 81 days below 30 °F",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "relatively flatter with no high ridges, cliffs, or gorges … more fertile but with poorer drainage … 104 days below 30 °F",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Cairo Delta 300–400 ft, flat, often flooded, poorly drained alluvium, south too hot for quality grapes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "averaging about 300 to 400 feet (91–122 m) in elevation, with an extremely flat topography that is often totally flooded",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Shawneetown Ridge sandstone up to 180 m thick from the Ohio near Shawneetown to the Mississippi near Chester; sinkholes, caves, springs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "Battery Rock sandstone up to 600 feet (180 m) thick, which runs … from the Ohio River south of … Shawneetown to the Mississippi River near … Chester",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "AVA established 27 November 2006, Illinois’s first, 2,140 sq mi in eleven counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "encompasses over 2,140 square miles … established as the nation's 185th and the state's initial AVA on November 27, 2006",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Five wineries formed the wine trail in 1996; about 40% of visitors from at least 50 miles",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "five wineries within the viticultural area formed the Shawnee Hills Wine Trail in 1996 … approximately 40 percent of the visitors … at least 50 miles away",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Wineries south of Route 13 and west of I-57",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "Most of the wineries are located along the Shawnee Hills Wine Trail, south of Route 13 and west of Interstate 57",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Grapes since 1860; 1,250 acres (510 ha) of vineyards in 1890",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA",
+    "quote": "People have raised grapes in southern Illinois and the Shawnee Hills since 1860 … 1,250 acres (510 ha) of vineyards in 1890",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Mississippian and Pennsylvanian strata surface in the south; resistant limestone and sandstone; glaciation did not reach",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills",
+    "quote": "these strata pierce the surface in southern Illinois. The Shawnee Hills are surface expressions of the more weather-resistant limestone and sandstone layers.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Ozarks geologically similar, across the Mississippi floodplain in Missouri",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills",
+    "quote": "The Ozarks, a geologically similar area that for the most part begins just to the west across the Mississippi River floodplain in southeastern Missouri.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Carbondale 25,083 (2020), SIU main campus, northern edge of Shawnee NF, at 449 ft (137 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carbondale,_Illinois",
+    "quote": "the city had a population of 25,083 … on the northern edge of the Shawnee National Forest. It is the home of the main campus of Southern Illinois University.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Daily Amtrak City of New Orleans at Carbondale",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carbondale,_Illinois",
+    "quote": "Amtrak Train 59, the southbound City of New Orleans, departs Carbondale daily",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Carbondale about 10 km north (Wikipedia coordinates 37.72222, −89.24167; 10.4 km at 1°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carbondale,_Illinois",
+    "quote": "37.72222°N 89.24167°W; elevation_ft 449",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Cobden 1,074 (2020), Union County, Cobden Col near the crest, peach and apple orchards, Appleknockers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cobden,_Illinois",
+    "quote": "Cobden is located near the crest of the Shawnee Hills. It is in \"Cobden Col\", a valley cut into rock by water near the summit",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Illinoian ice sheet about 100,000 years ago stopped short of the summits; Cobden Col drained the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cobden,_Illinois",
+    "quote": "Approximately 100,000 years ago, the Illinoian ice sheet … stopped before it reached their summits. As it melted, a lake formed … Cobden Col was the outlet of this lake.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Alto Pass 342 (2020), 742 ft (226 m), platted 1875 with narrow-gauge railroad, fruit and vegetable trade",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alto_Pass,_Illinois",
+    "quote": "The community was platted on January 20, 1875, when the narrow-gauge Cairo and St. Louis Railroad was extended to that point.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Alto Pass in the Sundown Towns Database; expulsion of Black residents from Anna–Jonesboro after 1909 Cairo lynching",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alto_Pass,_Illinois",
+    "quote": "after the 1909 lynching of William James in Cairo and the subsequent expulsion of Black residents from the Anna-Jonesboro area",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Presley and Lirely, first Easter sunrise service 1937 with about 250; foundation by 1953; completed 1963 with porcelain-veneer steel panels",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alto_Pass,_Illinois",
+    "quote": "In 1937, Wayman Presley and the Reverend W. H. Lirely organized the first Easter sunrise service on nearby Bald Knob, drawing about 250 people.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Cross 34 m tall, base 1,034 ft (315 m), overlooks Shawnee NF, service annually since 1937",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bald_Knob_Cross",
+    "quote": "The structure is 111 feet (34 m) tall. The base of the cross is 1,034 feet above sea level and overlooks the Shawnee National Forest.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "SIU flight students use the cross as a landmark",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bald_Knob_Cross",
+    "quote": "Flight students from Southern Illinois University often use the cross as a landmark because it is visible from such a great distance.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Giant City State Park 4,000 acres (1,619 ha) in Jackson and Union counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Giant_City_State_Park",
+    "quote": "Giant City State Park is an Illinois state park on 4,000 acres (1,619 ha) in Jackson and Union Counties",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Illinois acquired more than 1,100 acres in 1927; 696th CCC Company built lodge and six cabins 1934–35; Pere Marquette furniture; Horner 1936; NRHP 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Giant_City_State_Park",
+    "quote": "The park's lodge and original six cabins were constructed by the 696th Company of the Civilian Conservation Corps from 1934 to 1935.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Lodge of local sandstone and lumber; restaurant and gift shop; rental cabins",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Giant_City_State_Park",
+    "quote": "The CCC used locally quarried sandstone and locally harvested lumber … the lodge houses a restaurant and gift shop.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Stone Fort, Late Woodland c. AD 600–900, one of ten, sloped ridge, CCC rebuilt wall 1934, nature trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Giant_City_Stone_Fort_Site",
+    "quote": "constructed and used in the period from c. AD 600–900; it is one of ten such sites known in Southern Illinois … it sits atop a sloped ridge.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Stone Fort, unincorporated place in Makanda Township",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makanda_Township,_Jackson_County,_Illinois",
+    "quote": "Unincorporated towns … Stone Fort at 37°37′24″N 89°11′48″W",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Jackson County organized 1816; pioneer farmers settled cheap land in the forested Shawnee hills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jackson_County,_Illinois",
+    "quote": "pioneer farmers began to settle in the area's inexpensive land along the Mississippi River and in the forested Shawnee hills",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "1925 Tri-State Tornado crossed Jackson County; Gorham, De Soto, Murphysboro hit hard",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jackson_County,_Illinois",
+    "quote": "On March 18, 1925, the great Tri-State Tornado ripped through Jackson County … Gorham and De Soto and the city of Murphysboro were hit especially hard.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Giant City: NNL, gravity sliding of joint-bounded Pennsylvanian sandstone blocks; xeric woods, oak–hickory",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/locations/lowermsdeltaregion/appendix-a-national-natural-landmarks.htm",
+    "quote": "This area is an exceptional example of gravity sliding, consisting of massive joint- bounded sandstone blocks of Pennsylvania Age. Rich flora include zeric woods and oak/ hickory forest.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "8 May 2009 windstorm 70–90 mph, pockets to 110 mph, 20–30-mile corridor incl. Marion and Carbondale; outages; >10,000 structures in Williamson County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/Top10of2009",
+    "quote": "Widespread damaging winds from 70 to 90 mph, with pockets of winds up to 110 mph, raked a 20 to 30-mile wide corridor that included the Marion and Carbondale areas.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Late-January 2009 ice storm; residents without power for days or weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/Top10of2009",
+    "quote": "2009 will be remembered most for a devastating ice storm in late January … residents learned how to cope without electricity for days or even weeks.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "The 8 May 2009 storm is called a derecho",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/SuperDerechoEvent2009",
+    "quote": "A widespread damaging wind event, which was eventually labeled the Super Derecho event, occurred in southern Illinois",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "9–11 July 2026: 6–11 in swath; CoCoRaHS 10.82 in in 48 h 6 mi south of Carbondale; county record 10.90 in June 2000; roads washed out",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/July9-11_2026_Flooding_Severe",
+    "quote": "a CoCoRaHS site 6 miles south of Carbondale reporting 10.82\" over a 48 hour period … record for Jackson County which is 10.90\"",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "EPA: southern Illinois 15–20 more days above 95 °F in seventy years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-il.pdf",
+    "quote": "Seventy years from now, southern Illinois is likely to have 15 to 20 more days with temperatures above 95°F than it has today.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "EPA: about 1 °F warming, north more than south; four wettest days +35%; spring rain up; severe rainstorms intensify; summer droughts more severe; 2012 barges aground",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-il.pdf",
+    "quote": "Although springtime in Illinois is likely to be wetter, summer droughts are likely to be more severe.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "12,000 years; Illinois called themselves inoca, c. 1639 accounts; cessions 1803 and 1818; other tribes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r09/shawnee/working-with-us/tribal-relations",
+    "quote": "Native Americans have lived in southern Illinois for the last 12,000 years.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Hamburg Hill near Jonesboro, one-mile out-and-back, eight detachments trapped by ice, some over a month",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/hamburg-hill.htm",
+    "quote": "tremendous blocks and walls of ice reared and crashed, preventing eight of the Cherokee detachments from any attempt to cross … Some waited over a month",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Anna 2 NNE normal snowfall 10.4 in (about 26 cm); station at 195 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00110187&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "\"USC00110187\",\"ANNA 2 NNE, IL US\",\" 37.4814\",\" -89.2344\",\" 195.1\",\"   51.13\",\"    10.4\"",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Photo shows a “street” on the Giant City Nature Trail, CC BY 4.0, by Kbh3rd",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_City_SP_20140809-081.jpg",
+    "quote": "One of the city \"streets\" on the Giant City Nature Trail in Giant City State Park in Illinois. … Creative Commons Attribution 4.0 International",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA zone 7a for Makanda",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/illinois/makanda/climate-data",
+    "quote": "Makanda … Zone 7a : 0°F to 5°F (2023)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Most of southern Illinois is 7a on the 2023 map; 7b only in Pulaski County",
+    "verdict": "supported",
+    "sourceUrl": "https://stateclimatologist.isws.illinois.edu/2023/11/16/new-usda-plant-hardiness-zones-map/",
+    "quote": "most of southern Illinois is in zone 7a … a small part of Illinois is in zone 7b",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.phRange",
+    "claim": "Alford reaction very strongly or strongly acid in non-limed areas",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ALFORD.html",
+    "quote": "Reaction: very strongly acid or strongly acid in non-limed areas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky[3]",
+    "claim": "Hosmer moderately deep to a fragipan",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOSMER.html",
+    "quote": "very deep, moderately well drained … moderately deep to a fragipan",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Illinois Extension: keep fruit out of low-lying areas to avoid frost pockets",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.illinois.edu/news-releases/use-winter-plan-fruit-garden",
+    "quote": "keeping out of low-laying areas helps to avoid frost pockets",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "claim": "Cold of 23 December 2022 left a Cobden orchard about 10% of its 2023 peach crop",
+    "verdict": "supported",
+    "sourceUrl": "https://news.stlpublicradio.org/economy-business/2023-07-26/its-slim-pickings-for-southern-illinois-peaches-this-year-and-youll-pay-more",
+    "quote": "the cold knocked out all but 10% of their crop",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell[3-4]",
+    "claim": "Strawberries, blackberries, raspberries, apples, peaches, pears best Union County crops",
+    "verdict": "supported",
+    "sourceUrl": "https://ilunion.whalen-family.org/histories/1941chapter23.html",
+    "quote": "strawberries, blackberries, and raspberries and apples, peaches and pears were the best crops to raise",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Illinois Central trains opened a new era of horticulture; first peach shipments north drew attention",
+    "verdict": "supported",
+    "sourceUrl": "https://ldsgenealogy.com/IL/books/History-of-Alexander-Union-and-Pulaski-Counties-Illinois-part-43.htm",
+    "quote": "arrival of Illinois Central trains opened a new chapter for horticulture … first peach shipment to northern markets drew attention for its quality",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: coldest month mean about 0.7 °C, warmest about 25.5 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 5.6 low −4.3; Jul high 31.2 low 19.8; driest month 87 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons near 31 °C, January nights about −4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul highC 31.2; Jan lowC −4.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "About 1,360 mm a year, wettest April–May, no month much under 85 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1358.6; Apr 156.7, May 151.1; Aug 87.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 7 °C, nights near −3 °C, snow on the ground about 28 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 7.3, meanLowC −2.9; snowpackDays 28.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Mar 14 → May 25 °C highs, 2 → 13 °C lows, about 440 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar 14.3/2.3, May 25.1/13.1; spring precipMm 440.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 31 °C, nights near 19 °C; about 5 days above 35 °C; about 40 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 30.6, meanLowC 18.8; daysAbove35C 5.4; nightsAbove20C 41.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Sep 28 → Nov 14 °C highs; September about 90 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep highC 27.7, Nov 13.7; Sep precipMm 87.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −17.6 °C (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Longest dry spell about 20 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 20.3 days (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 199 frost-free days and 2,350 GDD above 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 199; growingDegreeDaysBase10C 2354",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "1996–2025 differs from 1991–2020 by about 0.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.1; janLowDeltaC 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Grid cell about 190 m; validated against ANNA 4 N, 11.8 km, within 0.3 °C and 3 %",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "gridCellM 190; temperatures agree within 0.3 °C on average, precipitation within 3 %",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Paducah about 200 frost-free days and 1,315 mm in the atlas record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "paducah-ky climate frostFreeDays 200, annualPrecipMm 1315",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Eminence about 185 frost-free days and 1,145 mm in the atlas record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "eminence-mo climate frostFreeDays 185, annualPrecipMm 1145",
+    "via": "datasheet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.biome",
+    "was": "with xeric woods on sandstone bluffs at Giant City",
+    "now": "with xeric woods at Giant City",
+    "why": "The NPS landmark listing names xeric woods and oak–hickory forest at Giant City but does not place them on sandstone bluffs."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Makanda sits a few kilometres to the west",
+    "now": "Makanda sits a few kilometres to the west-northwest",
+    "why": "From the park’s coordinates Makanda lies at a bearing of about 300°, west-northwest rather than due west."
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "was": "late varieties that ripen fully before leaf drop here",
+    "now": "late varieties that ripen more fully before leaf drop here than farther north",
+    "why": "The appellation ruling says later first frosts let Chambourcin and Norton ripen “more fully before leaf drop”, a comparison with areas to the north, not full ripeness."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "when fungal disease is the main threat without ridge-top breezes",
+    "now": "when fungal disease is a risk without the summer breezes that dry ridge-top vines",
+    "why": "The ruling credits ridge-top breezes with reducing fungal infection; it does not call fungal disease the main threat."
+   },
+   {
+    "field": "place.growability.tricky[3]",
+    "was": "where a slowly permeable fragipan lies at moderate depth",
+    "now": "where a fragipan lies at moderate depth",
+    "why": "The official Hosmer description (search result) gives the fragipan depth; the permeability wording differs between sources."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Good sites still lose crops in hard winters, as Cobden peach growers did after December 2022.",
+    "now": "Even established orchards lose crops in hard winters: one Cobden orchard kept only about 10% of its 2023 peaches after the cold of 23 December 2022.",
+    "why": "No source says the Cobden orchard is a ridge-top “good site”; the sentence now states only the reported loss."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The appellation petition describes the main soils as light coloured, moderately well drained and of low fertility, deeper on limestone in the west and south. Official series descriptions (read in search results) list Alford surface soils as very strongly or strongly acid where not limed, pH 4.5–5.5, and Hosmer soils as moderately deep to a slowly permeable fragipan.",
+    "now": "The appellation petition describes the main soils as light coloured, moderately well drained and of low fertility, deeper on limestone in the west and south. The official Alford description, read in search results, gives its reaction as very strongly or strongly acid where not limed; the pH 4.5–5.5 range is the editor’s translation of those reaction classes, not a published figure. The official Hosmer description puts a fragipan at moderate depth.",
+    "why": "The Alford description publishes reaction classes, not a pH range; house rule requires saying the range is an editor’s estimate. Hosmer permeability wording was not confirmed on the official page."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "and it counts more hard-freeze days a year than the hills",
+    "now": "and the petition counts about 104 days a year below −1 °C there against about 81 in the hills",
+    "why": "Replaced a vague “hard-freeze” label with the petition’s figures (104 vs 81 days below 30 °F)."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 83 km southeast on the Ohio River floodplain, at an elevation of about 113 m: the atlas record",
+    "now": "About 83 km southeast on the Ohio River: the atlas record",
+    "why": "Paducah’s published GNIS elevation is 341 ft (104 m), not 113 m; the elevation was dropped rather than contradict the atlas entry, and “floodplain” was not checked."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "but on flat river ground rather than ridges",
+    "now": "but on low ground by the river rather than on ridges",
+    "why": "Wording follows the removal of the floodplain claim."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "a few kilometres east of Makanda",
+    "now": "a few kilometres east-southeast of Makanda",
+    "why": "Giant City State Park’s coordinates lie about 5.5 km from Makanda at a bearing of about 118°."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "Good sites still have bad years. In the winter of 2022–23 a cold snap on 23 December cost a Cobden peach orchard about 90% of its crop, and in 2024 the same orchard blamed deep cold in mid-January and frost at bloom in March for the losses it had.",
+    "now": "Established orchards still have bad years. In the winter of 2022–23 a cold snap on 23 December left a Cobden peach orchard with only about 10% of its crop.",
+    "why": "No source places that orchard on a ridge-top site; the 2024 claim was removed (see removed)."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Illinois bought more than 450 ha around the sandstone streets",
+    "now": "Illinois acquired more than 450 ha",
+    "why": "The source says Illinois “acquired” the land; it does not say it was bought or that it surrounded the streets."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 14 °C in March to 25 °C in May and nights from about 2 °C to 13 °C. It is the wettest season, about 440 mm of rain, and the season of violent storms: the derecho of 8 May 2009 tore through the Carbondale area.",
+    "now": "Spring warms fast: about 14 °C in March afternoons, 25 °C by May, with nights rising from about 2 °C to 13 °C. It is the wettest season, about 440 mm of rain, and the season of violent storms: the derecho of 8 May 2009 tore through the Carbondale area.",
+    "why": "2026-12-05 voice check: sentence pattern repeated across six places; figures unchanged."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "In 2024 the same Cobden orchard blamed deep cold in mid-January and frost at bloom in March for its losses",
+    "why": "Search results report that Flamm Orchards recovered to 100% production in 2024; the 2024 loss attribution could not be confirmed for that orchard."
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "its first peach shipments to northern markets drew attention, and from 1860 to 1865 newcomers planted orchards fast.",
+    "why": "The 1860–65 influx of orchardists was not confirmed in the county-history search results."
+   }
+  ]
+ }
+}

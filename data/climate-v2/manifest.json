@@ -11,7 +11,7 @@
     "version": "4.0 R1",
     "pinnedSoftwareMajor": "4.0"
   },
-  "placeCount": 238,
+  "placeCount": 244,
   "placeHashes": {
     "sequim-wa": "44e7d9c3d9815bb1dd4793d3ab2598acd45092d5ced8b290600fd735d8474486",
     "portal-az": "472edfb7414ff0cb1a95e04605555c12467eacffa8c4d4419c2c0e2689f425a7",
@@ -250,7 +250,13 @@
     "big-sur-ca": "3136d3b1cee7956d5050c11db13900aef9c15cb1778ea03044da874d7d0ba0c2",
     "door-county-wi": "c59d0d8f973f281cc7f08ff2c6c2aabee70f88fe84618394c0cf3cee3a98a5be",
     "tryon-nc": "9a5620ee06600a5d45ca1bd0db89f5f909227578846f946d38133f6246fb429e",
-    "lake-placid-ny": "7e0c78ad071a985c4b30f6103247250890a8889e7f7353827cfd025327b3330d"
+    "lake-placid-ny": "7e0c78ad071a985c4b30f6103247250890a8889e7f7353827cfd025327b3330d",
+    "nantucket-ma": "65459038f1ad1bf51d58d2d3a9b3144fb0f4c28d414463c081a9ad01898bf757",
+    "st-michaels-md": "92c55b2d1f70747ac173b87efe339d4a25ef4d0c152d179a4b7eed12467aeca6",
+    "shawnee-hills-il": "ac7d90fefa0df970ad08092934f46e4dfa55761c8633d06113e9852f1ca884b8",
+    "wichita-mountains-ok": "a0f5d4b76cee41b92e78f3f2c1624c4695a787049447b12eef19ed4808e5fc49",
+    "alamosa-co": "1a82d4249b4f234bc083167c835c6c39f9592696b55348fd7bf6fc90e44e52f6",
+    "homestead-fl": "3a2ba9b2632dfac9278fc8f0f354ff05a9629869cd64e9460a46f3eb085461d9"
   },
   "placeSourceHashes": {
     "sequim-wa": "8806660b9a654c86ae5058072f990db37ef20e113cea4d79b3a853411662efbc",
@@ -490,7 +496,13 @@
     "big-sur-ca": "f9f0540377eaa38d6ffd6a4840a4ab471b796b0c3ce694a1fb3e74088874f924",
     "door-county-wi": "0916d54d6593a4a607ae4bf1097417fd2654bd0b1b0e231998ca75162f9522c8",
     "tryon-nc": "45fe45f1bd19ddba527e5b68445f6fe7122c4731ce9497377c6e251e9be6e721",
-    "lake-placid-ny": "db801326cf38eafa6769f829bda9a2b5eedabe0b40e82df77418d96f22625010"
+    "lake-placid-ny": "db801326cf38eafa6769f829bda9a2b5eedabe0b40e82df77418d96f22625010",
+    "nantucket-ma": "ed5c74287a5fe1d834dd4d9c06a47beb845d4a470a059ef3895fe37724db6974",
+    "st-michaels-md": "17674c434255d3e4d7ed61516cb765d875ddf5a3fbad40435ca9c33641fa9e99",
+    "shawnee-hills-il": "5ae0a8d3a44df558d29620ca14b8525c84f3d33a204f4175b5c14179cbdc0d31",
+    "wichita-mountains-ok": "7d10967fd01231e1cd4d8a41ae37a6e7ed91219cc04885f1025861359f737c85",
+    "alamosa-co": "f02b7cd4b79a9b464ba3b7c76b7a45522cde295d24ec73fe9035021265b46241",
+    "homestead-fl": "099562c5c55550e82bc56b811811634aa6a30ab6ffcc0aed1e0edf65663bdc87"
   },
   "elevOutliers": [
     {
@@ -512,5 +524,5 @@
     "Daymet SWE is exposed as snowpack/SWE metrics only — never as snowfall cm.",
     "Humidity is estimated from vapor pressure."
   ],
-  "manifestHash": "b24764a9811953487f9b7e77aafbee9c1293c5539e8ee557fa9aeaf839c3f139"
+  "manifestHash": "e6fdb0ec12d043a98247ec14d201b78232697236778b532bf3aae0cbec3f7f82"
 }

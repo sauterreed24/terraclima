@@ -101,6 +101,54 @@
    "expect": [
     "bend-or"
    ]
+  },
+  {
+   "q": "nantucket island",
+   "expect": [
+    "nantucket-ma"
+   ]
+  },
+  {
+   "q": "saint michaels md",
+   "expect": [
+    "st-michaels-md"
+   ]
+  },
+  {
+   "q": "makanda",
+   "expect": [
+    "shawnee-hills-il"
+   ]
+  },
+  {
+   "q": "medicine park",
+   "expect": [
+    "wichita-mountains-ok"
+   ]
+  },
+  {
+   "q": "san luis valley",
+   "expect": [
+    "alamosa-co"
+   ]
+  },
+  {
+   "q": "homestead fl",
+   "expect": [
+    "homestead-fl"
+   ]
+  },
+  {
+   "q": "great sand dunes",
+   "expect": [
+    "alamosa-co"
+   ]
+  },
+  {
+   "q": "chesapeake bay",
+   "expect": [
+    "st-michaels-md"
+   ]
   }
  ],
  "note": "Search set 3, HELD-OUT half: never tune against these."

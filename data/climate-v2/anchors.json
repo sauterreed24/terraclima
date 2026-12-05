@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 238,
+  "count": 244,
   "anchors": [
     {
       "id": "sequim-wa",
@@ -3809,6 +3809,102 @@
         "lat": 44.2856,
         "lon": -73.9853,
         "elevationM": 582,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "nantucket-ma",
+      "name": "Nantucket",
+      "country": "USA",
+      "tier": "A",
+      "lat": 41.2828,
+      "lon": -70.0994,
+      "elevationM": 9,
+      "region": "Massachusetts",
+      "climateAnchor": {
+        "lat": 41.2828,
+        "lon": -70.0994,
+        "elevationM": 9,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "st-michaels-md",
+      "name": "St. Michaels (Chesapeake)",
+      "country": "USA",
+      "tier": "A",
+      "lat": 38.7836,
+      "lon": -76.2222,
+      "elevationM": 3,
+      "region": "Maryland",
+      "climateAnchor": {
+        "lat": 38.7836,
+        "lon": -76.2222,
+        "elevationM": 3,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "shawnee-hills-il",
+      "name": "Shawnee Hills (Makanda)",
+      "country": "USA",
+      "tier": "A",
+      "lat": 37.6283,
+      "lon": -89.2431,
+      "elevationM": 190,
+      "region": "Illinois",
+      "climateAnchor": {
+        "lat": 37.6283,
+        "lon": -89.2431,
+        "elevationM": 190,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "wichita-mountains-ok",
+      "name": "Wichita Mountains (Medicine Park)",
+      "country": "USA",
+      "tier": "A",
+      "lat": 34.7242,
+      "lon": -98.4531,
+      "elevationM": 388,
+      "region": "Oklahoma",
+      "climateAnchor": {
+        "lat": 34.7242,
+        "lon": -98.4531,
+        "elevationM": 388,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "alamosa-co",
+      "name": "Alamosa (San Luis Valley)",
+      "country": "USA",
+      "tier": "A",
+      "lat": 37.4761,
+      "lon": -105.8778,
+      "elevationM": 2300,
+      "region": "Colorado",
+      "climateAnchor": {
+        "lat": 37.4761,
+        "lon": -105.8778,
+        "elevationM": 2300,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "homestead-fl",
+      "name": "Homestead (Everglades edge)",
+      "country": "USA",
+      "tier": "A",
+      "lat": 25.4659,
+      "lon": -80.446,
+      "elevationM": 2,
+      "region": "Florida",
+      "climateAnchor": {
+        "lat": 25.4659,
+        "lon": -80.446,
+        "elevationM": 2,
         "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
       }
     }

@@ -1,0 +1,1233 @@
+{
+ "id": "nantucket-ma",
+ "group": "usa-9",
+ "place": {
+  "id": "nantucket-ma",
+  "tier": "A",
+  "country": "USA",
+  "region": "Massachusetts",
+  "municipality": "Nantucket",
+  "name": "Nantucket",
+  "lat": 41.2828,
+  "lon": -70.0994,
+  "elevationM": 9,
+  "reliefContext": "A low glacial island: a moraine ridge runs across the north and an outwash plain slopes south to the Atlantic. The highest ground, Saul’s Hill, reaches an elevation of 31 m, with Altar Rock and Sankaty Head almost as high; the town lies at an elevation of 9 m at the western end of Nantucket Harbor.",
+  "biome": "Coastal sandplain grassland, heathland and scrub-oak shrubland on glacial outwash, with maritime dunes, beaches and freshwater wetlands",
+  "koppen": "Cfb",
+  "archetypes": [
+   "cool-summer-maritime",
+   "fog-belt-coast"
+  ],
+  "drivers": [
+   "marine-layer"
+  ],
+  "summaryShort": "An island across Nantucket Sound from Cape Cod, where the Atlantic on every side holds July afternoons near 25 °C and January nights a few degrees below freezing.",
+  "summaryImmersive": "Cobblestoned Main Street runs through a town of whaling-era houses that survived because the island emptied once whaling failed. Beyond the town a low glacial island spreads into grassland, heath and scrub oak; its highest ground reaches an elevation of 31 m at Saul’s Hill, and a 2011 federal plan counted about 45% of it as protected by conservation groups. The climate follows the surrounding Atlantic: July afternoons reach about 25 °C, an average year brings no day above 35 °C, and January nights settle only a few degrees below freezing. Spring comes late, with April afternoons about 5 °C cooler than October’s, and the island’s nickname, the Little Grey Lady of the Sea, describes how it looks from the ocean in fog. Summer swells the population to around 80,000; winter leaves a year-round town reached only by ferry or plane, on shores that are eroding at ’Sconset and elsewhere.",
+  "whyDistinct": "Air reaching Nantucket has crossed open water from every direction, and water warms and cools slowly, so the island lags the mainland and trims both extremes. April afternoons average about 12 °C and October’s about 17 °C; an average year has no day above 35 °C and only about 14 nights above 20 °C. The result is an oceanic climate, Köppen Cfb, a type rarely found on the east coast of North America. The 2023 USDA map shades Nantucket zone 7b, while most of Martha’s Vineyard, the neighbouring island to the west-northwest, is 7a. In the editor’s reading, fog comes from the same exchange between air and sea, but no count of foggy days was found in the sources used.",
+  "climate": {
+   "tempHighC": [
+    4.5,
+    4.8,
+    7.3,
+    11.7,
+    16.4,
+    21,
+    24.8,
+    24.7,
+    22,
+    16.9,
+    11.9,
+    7.6
+   ],
+   "tempLowC": [
+    -2.7,
+    -2.5,
+    0,
+    4.1,
+    8.8,
+    13.7,
+    17.6,
+    17.4,
+    14.5,
+    9.6,
+    4.6,
+    0.4
+   ],
+   "precipMm": [
+    90.7,
+    79.1,
+    104.6,
+    95.2,
+    83.4,
+    75.6,
+    66.5,
+    73.5,
+    102,
+    118.2,
+    90.7,
+    95.6
+   ],
+   "annualPrecipMm": 1075.1,
+   "frostFreeDays": 208,
+   "gdd10": 1397,
+   "hardinessZone": "7b",
+   "diurnalSummerC": 7.3,
+   "diurnalWinterC": 7.2
+  },
+  "soil": {
+   "texture": "Deep glacial-outwash sands (Eastchop series, formerly mapped as Evesboro on Nantucket) on the southern outwash plain; well-drained loamy soils formed in dense glacial till (Nantucket series) on the moraine",
+   "drainage": "excessive",
+   "phRange": [
+    4.5,
+    5.5
+   ],
+   "waterHolding": "low",
+   "notes": "NRCS’s Dry Outwash ecological site (F149BY005MA) for the Long Island–Cape Cod coastal lowland describes very deep, excessively drained sands formed in glaciofluvial deposits, represented by the Carver, Eastchop, Evesboro and Plymouth series; Eastchop, found on Nantucket, was formerly mapped there as Evesboro. The Nantucket series, on and near the terminal moraine, is very deep and well drained, formed in dense glacial till. The pH range is an editor’s estimate: NRCS gives reaction classes rather than numbers, strongly or very strongly acid for the Nantucket series and extremely to strongly acid for Eastchop (series descriptions read via search results)."
+  },
+  "growability": {
+   "score": 50,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Cranberries (in bogs)",
+    "Sweet corn",
+    "Climbing roses such as ‘New Dawn’ and ‘American Pillar’",
+    "Hydrangeas",
+    "Beach plum",
+    "Lowbush blueberry"
+   ],
+   "tricky": [
+    "Trees on wind-exposed ground",
+    "Thirsty plants in fast-draining sand",
+    "Heat-demanding crops (only about 1,400 growing degree days)",
+    "Cranberries after mild winters and early springs"
+   ],
+   "orchard": "The island’s fruit crop is the cranberry, which the Fish and Wildlife Service calls one of the few crops that thrive in its sandy, nutrient-poor soil. Milestone Bog, once the largest contiguous cranberry bog in the world, is still in production; the vines need cold winters to set blossoms and cold autumn nights to colour the berries. No commercial tree-fruit orchard was found in the sources used.",
+   "homeGarden": "The 2023 USDA map puts Nantucket in zone 7b, but the season is cool: about 208 frost-free days with only about 1,400 growing degree days. Sandy, acid soils drain fast, so compost and watering matter. Strong ocean winds limit tree growth, which is why climbing roses give cottage gardens their height; mophead hydrangeas fill many gardens, and sweet corn is among Bartlett’s Farm’s most popular produce."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No significant wildfire was found in the sources used."
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The town’s 2021 coastal resilience plan targets rising groundwater, coastal flooding and high-tide flooding; in the January 2018 winter storm, waterfront streets downtown flooded and several roads were closed."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Rain falls in every month, about 65–120 mm, and the longest dry spell of an average year is about 20 days; the sands hold little water, and EPA expects summer and autumn droughts in Massachusetts to worsen."
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening",
+    "note": "An average year has no day above 35 °C and about 14 nights above 20 °C; the airport’s record is 38 °C, on 2 August 1975."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving",
+    "note": "An average year’s lowest reading is about −14 °C; the airport record is −19 °C, reached three times, most recently on 4 February 2023."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No recurring smoke source was found in the sources used."
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In the January 2018 winter storm, news reports described downtown waterfront streets under water and several downtown roads closed; EPA expects storm surges on the Massachusetts coast to grow as sea level rises and shorelines erode."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No steep inland slopes; collapse of the ’Sconset bluffs is counted here as coastal erosion."
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "’Sconset’s bluffs have eroded enough that Sankaty Head Light was moved back from the edge by about 120 m in 2007; the town’s resilience coordinator anticipated about $3.4 billion in damage through 2070 if nothing is done about sea-level rise."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "block-island-ri",
+    "label": "Block Island, Rhode Island",
+    "note": "About 124 km west, another island off southern New England; the atlas gives it about 200 frost-free days, close to Nantucket’s 208."
+   },
+   {
+    "label": "Edgartown, Martha’s Vineyard",
+    "note": "About 37 km west-northwest on the neighbouring island; the 2023 USDA map shades most of Martha’s Vineyard zone 7a, half a zone colder than Nantucket’s 7b, with some 7b."
+   },
+   {
+    "placeId": "pittsfield-ma",
+    "label": "Pittsfield, Massachusetts",
+    "note": "About 291 km west-northwest in the Berkshire hills; the atlas record gives January minimums averaging −11 °C, about 150 frost-free days and zone 5b, against −3 °C, 208 days and 7b on Nantucket."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 30,
+   "microclimateUniqueness": 74,
+   "comfort": 66,
+   "resilience": 42,
+   "growability": 50,
+   "tradeoff": 64
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Nantucket",
+    "role": "hub",
+    "population": "10,166 (2020)",
+    "note": "The town proper at the western end of Nantucket Harbor; the consolidated town and county, which includes Tuckernuck and Muskeget, had 14,255 people in 2020."
+   },
+   {
+    "name": "Siasconset (’Sconset)",
+    "role": "village",
+    "population": "505 (2020)",
+    "note": "About 11 km east at the island’s eastern end; settled as a 17th-century fishing village and later a summer actors’ colony, with eroding bluffs."
+   },
+   {
+    "name": "Madaket",
+    "role": "village",
+    "population": "377 (2020)",
+    "note": "About 8 km west at the western end of the island; home of the Madaket Ditch, one of the earliest public works projects in America."
+   },
+   {
+    "name": "Wauwinet",
+    "role": "hamlet",
+    "note": "At the end of Wauwinet Road, where the gatehouse admits visitors to the Coskata-Coatue refuge and Great Point."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Nantucket Whaling Museum",
+    "kind": "culture",
+    "season": "rainy or foggy days",
+    "note": "Whaling-era history in the town; the original Fresnel lens from Sankaty Head Light, removed in 1950, is kept here."
+   },
+   {
+    "label": "Sankaty Head Light",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "Lit in 1850 at the island’s easternmost point, about 11 km east of town; in 2007 the ’Sconset Trust moved it back from the eroding bluff by about 120 m."
+   },
+   {
+    "label": "Great Point and Nantucket National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "year-round, subject to nesting and weather closures",
+    "note": "At the island’s northern tip, through the Coskata-Coatue gatehouse and about 8 km of sand (over-sand vehicle permit from The Trustees); piping plovers and American oystercatchers nest, and gray and harbor seals use the shores. Keep at least 46 m from seals."
+   },
+   {
+    "label": "Windswept Bog boardwalks",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A century-old cranberry bog draining to Polpis Harbor, returned to wetland by the Nantucket Conservation Foundation in 2024–2025; low boardwalks let hikers and birdwatchers cross it."
+   },
+   {
+    "label": "Cycle the island bike paths",
+    "kind": "trail",
+    "season": "summer and shoulder seasons",
+    "note": "An extensive network of bike paths crosses the island; the year-round Nantucket Regional Transit Authority bus can fill the gaps."
+   },
+   {
+    "label": "Walk the Nantucket Historic District",
+    "kind": "historic",
+    "season": "shoulder seasons",
+    "note": "Cobblestoned Main Street lies in a National Historic Landmark District designated in 1966; in 1975 the historic district was extended to cover the whole island."
+   },
+   {
+    "label": "Brant Point Light",
+    "kind": "vista",
+    "season": "summer",
+    "note": "Lighthouse on Nantucket Harbor, listed on the National Register of Historic Places in 1987."
+   },
+   {
+    "label": "Daffodil Festival",
+    "kind": "seasonal",
+    "season": "spring",
+    "note": "One of the island’s festivals, alongside its book, wine and food, comedy and cranberry festivals."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 95,
+   "accessFriction": 66,
+   "note": "In late 2021 Nantucket County ranked first in the US by median home value, and at the 2020 census 5,478 of its 12,619 housing units were occupied, most of the rest held for seasonal use; the island is reached by year-round Steamship Authority and Hy-Line ferries or by air through Nantucket Memorial Airport.",
+   "sources": [
+    {
+     "label": "Wikipedia — Nantucket (2020 census housing; home values; transportation)",
+     "url": "https://en.wikipedia.org/wiki/Nantucket"
+    },
+    {
+     "label": "U.S. Fish and Wildlife Service — Nantucket NWR Land Protection Plan (development pressure on remaining land)",
+     "url": "https://www.fws.gov/sites/default/files/documents/14w_Appendix_G_Land_Protection_Plan%28532KB%29_0.pdf"
+    }
+   ]
+  },
+  "relocationFit": [
+   "seasonal residents",
+   "cool-summer seekers",
+   "retirees with means",
+   "conservation and maritime work"
+  ],
+  "travelFit": [
+   "whaling history",
+   "lighthouses",
+   "seals and shorebirds",
+   "island cycling",
+   "cool summer escape"
+  ],
+  "whoWouldLove": "People who want summer afternoons that stay mild, winters with little lasting snow, a walkable historic town, beaches, heathland walks and birdlife, and who are content on an island reached by boat or plane.",
+  "whoMightNot": "Anyone who cannot absorb housing costs that ranked highest of any US county in 2021, who needs big-city services within a drive, wants hot summers, or is worn down by grey skies and the ferry or flight that every trip off the island requires.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Mild in both directions. July afternoons reach about 25 °C and almost never pass 35 °C, January nights settle just below freezing, and about 1,075 mm of rain and snow arrive spread fairly evenly through the year under skies that are often grey outside summer.",
+  "seasons": {
+   "winter": "Afternoons near 5 °C and nights near −2 °C. Frost comes on about 79 nights a year, yet snow lies on the ground on only about 14 days, because the surrounding sea keeps the deepest cold away; cloudy and overcast days are common.",
+   "spring": "The slow season: afternoons climb only from about 7 °C in March to 16 °C in May, and April runs about 5 °C cooler than October because the sea around the island warms slowly. The Daffodil Festival marks the season.",
+   "summer": "Afternoons near 24 °C and nights near 16 °C; an average summer has no day above 35 °C and only about 14 nights above 20 °C. July is the driest month, at about 65 mm, and the island’s nickname, the Little Grey Lady of the Sea, comes from how it looks from the water in fog.",
+   "autumn": "The sea gives back summer heat, so September afternoons still reach about 22 °C and October’s about 17 °C. October is the wettest month, at about 120 mm, and the bog cranberries colour on cold autumn nights just before harvest."
+  },
+  "travelerFit": "Visitors come for the whaling-era town and its museum, the lighthouses at Brant Point, Sankaty Head and Great Point, beaches, seals and shorebirds at the Great Point refuge, bike paths across the island, and summers that stay cool; nearly everyone arrives by ferry or small plane.",
+  "residentFit": "It suits people who want cool summers, mild winters and a small year-round community, 14,255 at the 2020 census, and who can absorb extreme housing costs, ferry-dependent supply and a quiet, grey off-season.",
+  "texture": "The sea that softens heat and cold also takes the land: Sankaty Head Light had to be moved back from the eroding bluff in 2007, and the town’s 2021 coastal resilience plan lists forty projects against rising water. In summer the island’s population swells to around 80,000; winter thins it to the year-round town."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Validated against GHCN-Daily USW00014756 (Nantucket Memorial Airport, 4.6 km away); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Massachusetts",
+    "kind": "usda",
+    "note": "Nantucket shaded 7b; most of Martha’s Vineyard 7a; Berkshires largely 5b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MA300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Massachusetts (EPA 430-F-16-023, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ma.pdf"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Nantucket National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/nantucket"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Cranberry bog restoration builds resilience (Windswept Bog)",
+    "kind": "other",
+    "url": "https://www.fws.gov/story/cranberry-bog-restoration-builds-resilience"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Nantucket NWR Land Protection Plan (2011)",
+    "kind": "other",
+    "url": "https://www.fws.gov/sites/default/files/documents/14w_Appendix_G_Land_Protection_Plan%28532KB%29_0.pdf"
+   },
+   {
+    "label": "USDA NRCS — Ecological site F149BY005MA, Dry Outwash (read via search results)",
+    "kind": "usda",
+    "url": "https://edit.sc.egov.usda.gov/catalogs/esd/149B/F149BY005MA"
+   },
+   {
+    "label": "USDA NRCS — Official series description, Nantucket (read via search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NANTUCKET.html"
+   },
+   {
+    "label": "USDA NRCS — Official series description, Eastchop (read via search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/E/EASTCHOP.html"
+   },
+   {
+    "label": "Massachusetts NHESP — Sandplain Heathland community (read via search results)",
+    "kind": "other",
+    "url": "https://www.mass.gov/doc/sandplain-heathland-0/download"
+   },
+   {
+    "label": "Wikipedia — Nantucket (geology, NOAA normals and extremes, history, 2020 census, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nantucket"
+   },
+   {
+    "label": "Wikipedia — Sankaty Head Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sankaty_Head_Light"
+   },
+   {
+    "label": "Wikipedia — Siasconset, Massachusetts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Siasconset,_Massachusetts"
+   },
+   {
+    "label": "Wikipedia — Madaket, Massachusetts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Madaket,_Massachusetts"
+   },
+   {
+    "label": "Wikipedia — Nantucket (CDP), Massachusetts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nantucket_(CDP),_Massachusetts"
+   },
+   {
+    "label": "Wikipedia — Edgartown, Massachusetts (coordinates for the distance)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Edgartown,_Massachusetts"
+   },
+   {
+    "label": "HGTV — Tour the classic, charming gardens of Nantucket (read via search results)",
+    "kind": "other",
+    "url": "https://www.hgtv.com/gardening/garden-design/tour-the-classic-charming-gardens-of-nantucket-pictures"
+   },
+   {
+    "label": "Yesterday’s Island — Generations of farming (Bartlett’s Farm; read via search results)",
+    "kind": "other",
+    "url": "https://yesterdaysisland.com/generations-of-farming-island-fresh-flavors/"
+   },
+   {
+    "label": "Yesterday’s Island — A look back at shearing festivals (sheep commons; read via search results)",
+    "kind": "other",
+    "url": "https://yesterdaysisland.com/a-look-back-at-shearing-festivals-of-the-past/"
+   },
+   {
+    "label": "University of Maryland Extension — Beach plum (read via search results)",
+    "kind": "academic",
+    "url": "https://www.extension.umd.edu/resource/beach-plum"
+   },
+   {
+    "label": "ENR — East Coast evaluates damage after fast-moving bomb cyclone, January 2018 (read via search results)",
+    "kind": "other",
+    "url": "https://enr.com/articles/53528-east-coast-evaluates-damage-after-fast-moving-bomb-cyclone"
+   },
+   {
+    "label": "NBC — Significant flooding a cause for concern along Massachusetts coast, January 2018 (read via search results)",
+    "kind": "other",
+    "url": "https://www.nbcwashington.com/news/national-international/significant-flooding-a-cause-for-concern-along-massachusetts-coast/2033712/?amp=1"
+   },
+   {
+    "label": "CAI (Cape and Islands NPR) — Nantucket sewer break discharges more than a million gallons into harbor, January 2018 (read via search results)",
+    "kind": "other",
+    "url": "https://www.capeandislands.org/news/2018-01-05/nantucket-sewer-break-discharges-more-than-a-million-gallons-into-harbor"
+   },
+   {
+    "label": "Wikimedia Commons — File:Great Point Light.jpg (hero photo, CC BY-SA 3.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Great_Point_Light.jpg"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, checked against GHCN-Daily USW00014756 (Nantucket Memorial Airport, 4.6 km away, 28 overlapping years): monthly temperatures agree within 0.1 °C on average and precipitation within 6%, so no correction was applied. Record temperatures are the airport’s NOAA extremes as tabulated on Wikipedia. The hardiness zone is read from the 2023 USDA map. Fog frequency was not measured in any source used, the soil pH range is an editor’s estimate, and risk levels and scores are editorial judgements.",
+  "climateChange": {
+   "outlook2050": "EPA expects rising temperatures in Massachusetts to come with more rain in winter and spring, heavier downpours, and drier soils in summer and autumn; sea level keeps rising, and storm surges become higher as shorelines erode. In the editor’s reading the surrounding ocean should keep heat waves rare here. No downscaled projection for Nantucket is used.",
+   "outlook2100": "EPA expects key fisheries such as cod and lobster south of Cape Cod to decline, and warmer winters to lengthen the season for the ticks that carry Lyme disease. For the island the larger question is water at its edges: the town’s plan already addresses rising groundwater and high-tide flooding, and a Nantucket Conservation Foundation scientist compares the island’s climate for cranberries with New Jersey’s or Delaware’s.",
+   "keyShifts": [
+    {
+     "variable": "Sea level and coastal flooding",
+     "direction": "up",
+     "note": "EPA: rising seas erode beaches and raise storm damage; the town’s 2021 plan targets high-tide flooding and groundwater rise."
+    },
+    {
+     "variable": "Heavy rainstorms",
+     "direction": "up",
+     "note": "Precipitation from extremely heavy storms in the Northeast rose 70% from 1958 (EPA)."
+    },
+    {
+     "variable": "Winter minimum temperatures",
+     "direction": "up",
+     "note": "January lows in the 1996–2025 grid record run 0.4 °C warmer than in 1991–2020; EPA says Massachusetts warmed more than 1.1 °C (2 °F) in the last century."
+    },
+    {
+     "variable": "Cranberry growing conditions",
+     "direction": "down",
+     "note": "Cranberries need cold winters and cold autumn nights; shifting conditions have reduced Massachusetts production (FWS)."
+    },
+    {
+     "variable": "Tick season",
+     "direction": "up",
+     "note": "EPA: Lyme-carrying ticks are active above about 7 °C, so warmer winters lengthen exposure."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading the ocean that buffers heat and cold will keep doing so, so the island’s mild extremes should outlast the mainland’s; the weak points are its edges and links: low sandy shores, eroding bluffs, a harbor-front downtown, and supplies and services that depend on ferries and flights."
+  },
+  "deepSections": [
+   {
+    "id": "water-on-every-side",
+    "title": "Water on every side",
+    "paragraphs": [
+     "Nantucket’s numbers read like a temperature curve with both ends clipped. The 1996–2025 grid record gives July afternoons of about 25 °C and January lows of about −3 °C, 208 frost-free days and an average year without a single day above 35 °C. The lag is the clearest sign of the sea: April afternoons average about 12 °C and October’s about 17 °C, because the water around the island is still cold in spring and still warm in autumn. Wikipedia’s summary of the airport normals calls the climate oceanic, Köppen Cfb, rare on the east coast of North America.",
+     "The airport’s records, kept since 1948, show what the moderation is worth. The hottest reading is 38 °C, on 2 August 1975, and the coldest is −19 °C, reached on 31 December 1962, 16 January 2004 and 4 February 2023; the lowest reading of an ordinary year is about −14 °C. The 2023 USDA hardiness map shades Nantucket zone 7b, while most of Martha’s Vineyard to the west is 7a and the Berkshires of western Massachusetts fall to 5b. The trade is a modest heat sum, about 1,400 growing degree days, which limits crops that need hot summers."
+    ]
+   },
+   {
+    "id": "the-grey-lady",
+    "title": "The Grey Lady and the shoals",
+    "paragraphs": [
+     "The island’s nickname, the Little Grey Lady of the Sea, refers to how Nantucket looks from the ocean when it is fog-bound, and the waters around it have a long record of fog and wreck. In May 1934 the liner Olympic rammed and sank the Nantucket Lightship in heavy fog, and four of its eleven crew survived. In July 1956 the Andrea Doria and the Stockholm collided in heavy fog about 72 km off the island’s south coast, and 51 people died.",
+     "Shoals add to the danger. Those off the eastern shore were hazardous enough that Congress paid for a lighthouse on Sankaty Head, lit in 1850 and one of the first in the United States to receive a Fresnel lens. How often fog actually covers the island is not counted in any source used here; Wikipedia notes only that cloudy or overcast days are common, particularly outside summer. In the editor’s reading, warm, humid air crossing cooler water is the likely mechanism, but that is an inference, not a measurement."
+    ]
+   },
+   {
+    "id": "moraine-outwash-and-heath",
+    "title": "Moraine, outwash and heath",
+    "paragraphs": [
+     "Nantucket is the outermost reach of the Laurentide ice sheet. A low ridge of moraine, left while the ice front stood still, crosses the north of the island; to the south an outwash plain slopes away to the Atlantic, and longshore drift shapes its margins. Rising seas cut the island off from the mainland about 5,000–6,000 years ago. NRCS describes the outwash sands as very deep and excessively drained, while the Nantucket soil series, formed in dense till, is well drained.",
+     "Those thin, acid sands carry habitats the Fish and Wildlife Service calls rare and unique: sandplain grassland and heathland of scrub oak, black huckleberry and lowbush blueberry. One parcel at Head of the Plains, near Madaket, is 30–40% grassland and 60–70% shrubland and holds state-listed rare plants including sandplain blue-eyed grass, bushy rockrose and Nantucket shadbush. When the Fish and Wildlife Service drew up a land protection plan in the early 2010s, about 45% of the island was protected long-term by conservation groups, and the plan warns that development could fragment the large shrubland parcels."
+    ]
+   },
+   {
+    "id": "the-shrinking-edge",
+    "title": "The shrinking edge",
+    "paragraphs": [
+     "Sand moves. Sankaty Head Light stood at ’Sconset for more than 150 years until the ’Sconset Trust, which acquired it in 2007, moved it back from the eroding edge by about 120 m that October. The village’s exposed bluffs have kept losing ground, and a local programme of geotubes to hold them has proven controversial among neighbours.",
+     "In 2021 the town drafted a 270-page coastal resilience plan covering rising groundwater, coastal flooding, high-tide flooding and erosion, with forty projects over fifteen years. Its advisory coordinator put the damage through 2070 at about $3.4 billion if nothing is done about sea-level rise. The January 2018 winter storm showed the stakes: news reports described downtown waterfront streets under water and several roads closed, and that night a sewer line broke and sent untreated sewage into the harbor."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "Wampanoag people had lived on the island for thousands of years when English settlers arrived in 1659; as many as 3,000 lived in groups governed by sachems. The name probably comes from a Wampanoag word of uncertain meaning, perhaps “far away island”. Thomas Mayhew had secured the island in 1641 and in 1659 sold most of his interest to investors led by Tristram Coffin. Within two years the sachems Wanackmamack and Nickanoose were persuaded to give up their rights, and in 1750 a judge upheld the deeds despite Wampanoag petitions that they had lacked the authority to sell.",
+   "The first settlers farmed and kept sheep on common pastures before turning to the sea. Their town, Sherburne, stood by Capaum Pond until its harbor entrance silted up and the houses were taken down and moved about 3 km to the present site; it was renamed Nantucket in 1795. Whaling began from small boats off the beaches, rowed mostly by Wampanoag men held in debt servitude. The Great Fire of 13 July 1846, fed by whale oil and lumber, burned about 16 ha of the town, and a silting harbor, New Bedford’s rail links, the 1849 gold rush and Confederate raiders on the last whaleships ended the trade.",
+   "The Wampanoag community had fallen to 358 people by 1763, when an epidemic killed 222; Abram Quary and Dorcas Esop, who lived until 1854 and 1855, are acknowledged as the island’s last Native Americans, though Wampanoag from Martha’s Vineyard and Cape Cod have lived here since. Free African Americans built the New Guinea neighbourhood on the south-west edge of town, home also to Hawaiian whalemen, and the largely Quaker island became part of the Underground Railroad. In 2021 town meeting replaced Columbus Day with Indigenous Peoples’ Day."
+  ],
+  "deepTitle": "After the whalers",
+  "deep": [
+   "Decline preserved the town. The population fell from 9,012 in 1840 to 2,797 in 1920, and with few people and little money, pre-Civil War buildings stayed intact. A narrow-gauge railway ran from town to Surfside and later to ’Sconset between 1881 and 1917, and from 1900 to 1918 the island banned automobiles; its mail carrier, Clinton Folger, had his car towed to the state highway before driving on to ’Sconset.",
+   "Artists followed the quiet. The island has been an art colony since the 1920s; the illustrator and puppeteer Tony Sarg moved here in 1922 and in 1937 sent an inflatable sea monster across the harbor as a hoax. ’Sconset, a 17th-century fishing village, became an actors’ summer colony in the early 20th century, after Edward Underhill began building cottages in the style of its fishing shacks in 1877 to rent to tourists.",
+   "Preservation became policy. The town was designated a National Historic Landmark District in 1966, and in 1975 the district was extended to the whole island; the National Park Service ranks it as the best-surviving example of a New England seaport of the late 1700s and early 1800s. From the 1950s developers bought and restored large parts of the island for wealthy visitors, and in 1977 Nantucket and towns on Martha’s Vineyard weighed seceding from Massachusetts over a plan to cut their seats in the legislature.",
+   "Cranberries gave islanders income outside the tourist season for more than 150 years. The Nantucket Conservation Foundation has worked Milestone Bog, once the largest contiguous cranberry bog in the world, since buying it in 1968; at Windswept Bog it stopped growing in 2018, and in 2024 and 2025 crews removed berms, water-control structures and a century of applied sand to return 16 ha of cultivated bog to wetland."
+  ],
+  "why": "Nantucket was built by the outermost reach of the Laurentide ice sheet and cut off from the mainland when the sea rose 5,000–6,000 years ago. That water now runs the climate. It warms slowly in spring and gives up heat slowly in autumn, so April afternoons here average about 12 °C and October’s about 17 °C, and both extremes are trimmed: an average year has no day above 35 °C, and its lowest reading is about −14 °C. The 2023 USDA map shades the island zone 7b. How often fog forms has not been counted in the sources used, but the island’s nickname, the Little Grey Lady of the Sea, comes from its fog-bound look from the water."
+ },
+ "hero": {
+  "file": "Great Point Light.jpg",
+  "alt": "Great Point Light, Nantucket, just after dawn, photographed on 8 April 2009"
+ },
+ "verification": {
+  "checkedOn": "2026-12-05",
+  "claims": [
+   {
+    "field": "place.koppen",
+    "claim": "Cfb from the sheet: coldest month mean about 0.9 °C (>0), warmest about 21.2 °C (<22), six months ≥10 °C, rain every month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 4.5, low −2.7; Jul high 24.8, low 17.6; driest month 66.5 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "July afternoons near 25 °C, January nights a few degrees below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC Jul 24.8; lowC Jan −2.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 5 °C, nights near −2 °C; frost on about 79 nights; snow on the ground on about 14 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 5.6, meanLowC −1.6; frostDays 79.1; snowpackDays 14.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 24 °C, nights near 16 °C; no day above 35 °C; about 14 nights above 20 °C; July driest at about 65 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 23.5, meanLowC 16.2; daysAbove35C 0; nightsAbove20C 13.6; Jul precip 66.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons from about 7 °C in March to 16 °C in May; April about 5 °C cooler than October",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 7.3, Apr 11.7, May 16.4, Oct 16.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September afternoons about 22 °C, October about 17 °C; October wettest at about 120 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 22, Oct 16.9; precipMm Oct 118.2, the highest month",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Lowest reading of an average year about −14 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual: coldestNightOfAnAverageYearC is −13.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Monthly rain about 65–120 mm; longest dry spell about 20 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm range 66.5 to 118.2; longestDrySpellDays 20.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 208 frost-free days and about 1,400 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 208; growingDegreeDaysBase10C 1397",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "January lows 0.4 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: janLowDeltaC is 0.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Pittsfield January minimums about −11 °C and about 150 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "pittsfield-ma sheet: Jan low −10.1, frostFreeDays 154",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Block Island about 200 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "block-island-ri sheet frostFreeDays 205; published record 200",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 9 m; coordinates 41.28278, −70.09944",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "Elevation 30 ft (9 m) ... Coordinates: 41°16′58″N 70°5′58″W 41.28278; -70.09944",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Saul’s Hill 31 m, Altar Rock 30 m, Sankaty Head 28 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "highest points on the island include Saul's Hill at 102 feet (31 m), Altar Rock at 100 feet (30 m), and Sankaty Head at 92 feet (28 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Moraine ridge across the north, outwash plain to the south; town at western end of Nantucket Harbor",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "The low ridge across the northern section of the island was deposited as glacial moraine ... The southern part of the island is an outwash plain",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Laurentide ice sheet; island cut off about 5,000–6,000 years ago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "formed by the outermost reach of the Laurentide Ice Sheet ... became an island when rising sea levels covered the connection with the mainland, about 5,000–6,000 years ago",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Köppen Cfb, rare on the east coast of North America",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "Nantucket features a climate that is Cfb (oceanic), a climate type rarely found on the east coast of North America",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Record high 38 °C on 2 August 1975",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "The highest daily maximum temperature was 100 °F (38 °C) on August 2, 1975",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Record low −19 °C on 31 Dec 1962, 16 Jan 2004 and 4 Feb 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "lowest daily minimum temperature was −3 °F (−19 °C) on December 31, 1962, January 16, 2004, and February 4, 2023",
+    "via": "page"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Cloudy or overcast days common outside summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "Nantucket features a large number of cloudy or overcast days, particularly outside the summer months",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Nickname Little Grey Lady of the Sea refers to its fog-bound look",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "nickname, “The Little Grey Lady of the Sea”, refers to the island as it appears from the ocean when it is fog-bound",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer population around 80,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "the population of the island increases to around 80,000 during the summer months",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Depopulation kept pre-Civil War buildings intact; cobblestone Main Street",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "Isolation from the mainland kept many of the pre-Civil War buildings intact",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Town and county 14,255 (2020), including Tuckernuck and Muskeget",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "As of the 2020 census, the population was 14,255 ... Together with the small islands of Tuckernuck and Muskeget, it constitutes the Town and County of Nantucket",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "2021 coastal resilience plan, 270 pages, forty projects over fifteen years; $3.4 billion damages through 2070",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "a 270-page coastal resilience plan was drafted ... forty proposed projects over the next fifteen years ... anticipated damages through 2070 of $3.4 billion",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Q4 2021 median home value ranked highest in US; 12,619 housing units, 5,478 occupied",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "There were 12,619 housing units on the island; 5,478 were occupied ... ranked the highest in the US by median home value",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Year-round ferries and airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "Ferry service is provided year-round by the Steamship Authority and Hy-Line Cruises",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Bike path network; year-round NRTA bus",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "The Nantucket Regional Transit Authority operates year-round bus service on the island. The island also supports an extensive network of bike paths",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "National Historic Landmark District 1966, extended to whole island 1975",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "Nantucket Historic District, a National Historic Landmark District (added December 13, 1966); Expanded to encompass the entire island in 1975.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "claim": "Brant Point Light Station listed on the National Register in 1987",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "Brant Point Light Station—Brant Point (added October 28, 1987)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "claim": "Book, wine and food, comedy, daffodil and cranberry festivals",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "including a book festival, wine and food festival, comedy festival, daffodil festival, and a cranberry festival",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Olympic sank the Nantucket Lightship in fog, May 1934, 4 of 11 survived; Andrea Doria–Stockholm July 1956, 72 km south, 51 died",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "collided with the MS Stockholm in heavy fog 45 miles (72 km) south of Nantucket, resulting in the deaths of 51 people",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Wampanoag; up to 3,000; sachems Wanackmamack and Nickanoose; 1750 judge upheld deeds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "As many as three thousand people lived on the island in groups governed by sachems ... In 1750 the deeds were upheld by a judge",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Mayhew 1641; 1659 sale of most of his interest to investors led by Tristram Coffin",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "in 1659, when Thomas Mayhew sold nine-tenths of his interest to a group of investors, led by Tristram Coffin",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Sherburne at Capaum Pond moved two miles; renamed 1795",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "forcing the settlers to dismantle their houses and move them northeast by two miles to the present location",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Great Fire 13 July 1846, about 16 ha; decline causes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "the “Great Fire” of July 13, 1846, that, fueled by whale oil and lumber, devastated the main town, burning some 40 acres (16 hectares)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Shore whaling crewed mostly by Wampanoag men under debt servitude",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "with mostly Wampanoag manpower, sourced from a system of debt servitude established by local colonists",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "358 people by 1763; epidemic killed 222; Quary and Esop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "by 1763 they numbered only 358 people ... an epidemic of unknown origin, which killed 222 of them",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "New Guinea neighbourhood; Quaker island on the Underground Railroad; Hawaiian whalemen",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "Nantucket, which by this time was predominantly Quaker and supported the abolition of slavery, became part of the Underground Railroad",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "2021 town meeting replaced Columbus Day",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "In 2021, the Nantucket Annual Town Meeting voted to replace the Columbus Day holiday with Indigenous People's Day",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Population 9,012 (1840), 2,797 (1920); railway 1881–1917; car ban 1900–1918",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "A narrow-gauge railway, the Nantucket Railroad, operated from 1881 to 1917 ... From 1900 to 1918, Nantucket was one of few jurisdictions ... that banned automobiles",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Art colony since 1920s; Tony Sarg 1922, sea monster hoax 1937",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "Tony Sarg moved to the island in 1922, and in 1937 created an inflatable creature which sailed across the harbour",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "NPS: finest surviving late 18th/early 19th-century New England seaport; 1977 secession votes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "“finest surviving architectural and environmental example of a late 18th- and early 19th-century New England seaport town”",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 7b (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket",
+    "quote": "The hardiness zone is 7b. [citing the 2023 USDA Plant Hardiness Zone Map]",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 map shades Nantucket 7b, most of Dukes (Martha’s Vineyard) 7a, Pittsfield area 5b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MA300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Massachusetts; legend 7a 0 to 5 °F, 7b 5 to 10 °F; island colours read from the image",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Sankaty Head Light lit 1850 at the easternmost point; moved about 120 m in 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sankaty_Head_Light",
+    "quote": "The 'Sconset Trust acquired the lighthouse in 2007, and had it moved away from the eroding bluff (approximately 400 feet (120 m)) in October",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Shoals off the eastern shore; Congress funded the light; one of first US lights with a Fresnel lens",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sankaty_Head_Light",
+    "quote": "It was one of the first lighthouses in the United States to receive a Fresnel lens.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Sankaty lens removed in 1950 is at the Whaling Museum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sankaty_Head_Light",
+    "quote": "Its original lens was removed in 1950, and is now at the Nantucket Whaling Museum.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Siasconset 505 (2020); 17th-century fishing village; actors’ colony; bluff erosion and geotubes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Siasconset,_Massachusetts",
+    "quote": "As of the 2020 census, Siasconset had a population of 505 ... The area was settled as a fishing village in the 17th century.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Underhill cottages from 1877 rented to summer tourists",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Siasconset,_Massachusetts",
+    "quote": "In 1877 Edward Underhill ... constructed new cottages in the fashion of the original fishing shacks, and then rented them to summer tourists",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Madaket 377 (2020), western end, Madaket Ditch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madaket,_Massachusetts",
+    "quote": "As of the 2020 census, Madaket had a population of 377 ... home to the Madaket Ditch, one of the earliest public works projects in America",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Nantucket CDP 10,166 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket_(CDP),_Massachusetts",
+    "quote": "The population was 10,166 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "Great Point at the northern tip; about 5 miles over sand; OSV permits from The Trustees; plovers, oystercatchers, seals; 150 ft from seals",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/nantucket",
+    "quote": "approximately five miles of travel over sandy terrain ... maintaining a safe distance of at least 150 feet from seals",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Coskata-Coatue entrance at the end of Wauwinet Road via gatehouse",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/nantucket",
+    "quote": "The entrance to the Coskata-Coatue Refuge is at the end of Wauwinet Rd; all visitors coming by land access need to enter through the gatehouse.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Cranberries thrive in sandy, nutrient-poor soil; Milestone once largest contiguous bog; need cold winters and cold fall nights",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/story/cranberry-bog-restoration-builds-resilience",
+    "quote": "cranberries are one of the few crops that thrive in Nantucket’s sandy, nutrient-poor soil",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Windswept stopped in 2018; 2024–2025 removal of berms, structures and sand; 40 cultivated acres",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/story/cranberry-bog-restoration-builds-resilience",
+    "quote": "Over two phases, in 2024 and 2025, crews ... removed more than 2,500 feet of berms and 28 water-control structures, filled ditches, and dug up the sand layer",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Century-old bog draining to Polpis Harbor; low boardwalks for hikers and birdwatchers",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/story/cranberry-bog-restoration-builds-resilience",
+    "quote": "low-profile boardwalks were built so hikers and birdwatchers can explore the restored bog without harming sensitive plants",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "NCF scientist: climate now more like New Jersey or Delaware for cranberries",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/story/cranberry-bog-restoration-builds-resilience",
+    "quote": "“Our climate is now more like New Jersey, or even Delaware and areas farther south,” said Beattie.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Head of the Plains 30–40% grassland, 60–70% shrubland; three state-listed rare plants",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/sites/default/files/documents/14w_Appendix_G_Land_Protection_Plan%28532KB%29_0.pdf",
+    "quote": "The habitat consists of 30-40 percent grassland, and 60-70 percent shrubland ... sandplain blue-eyed grass ... bushy rockrose ... Nantucket shadbush",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 45% of the island protected long-term (2011 plan); development fragments shrubland",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/sites/default/files/documents/14w_Appendix_G_Land_Protection_Plan%28532KB%29_0.pdf",
+    "quote": "Approximately 45 percent of the island is protected long-term by many conservation organizations.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "More rain winter and spring, heavier downpours, drier soils summer and fall; surges higher as shorelines erode",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ma.pdf",
+    "quote": "Average precipitation is likely to increase during winter and spring ... dry the soil during summer and fall",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "Heavy-storm precipitation up 70% since 1958 in the Northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ma.pdf",
+    "quote": "precipitation from extremely heavy storms has increased 70 percent since 1958",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Cod and lobster south of Cape Cod expected to decline; ticks active above 45 °F",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ma.pdf",
+    "quote": "key ocean fisheries, such as cod and lobster south of Cape Cod, are expected to decline",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "Massachusetts warmed more than 2 °F in the last century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ma.pdf",
+    "quote": "The commonwealth has warmed by more than two degrees (F) in the last century.",
+    "via": "page"
+   },
+   {
+    "field": "hero.file",
+    "claim": "Great Point Light, Nantucket, just after dawn; 8 April 2009; CC BY-SA 3.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Point_Light.jpg",
+    "quote": "English: Great Point Light, Nantucket, just after dawn. Date 8 April 2009. Creative Commons Attribution-Share Alike 3.0 Unported license",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Eastchop formerly mapped as Evesboro in Nantucket and Dukes; excessively drained; F149BY005MA very deep excessively drained glaciofluvial sands",
+    "verdict": "supported",
+    "sourceUrl": "https://edit.sc.egov.usda.gov/catalogs/esd/149B/F149BY005MA",
+    "quote": "This site consists of very deep, excessively drained sandy soils formed in glaciofluvial deposits. Representative soils are Carver, Eastchop, Evesboro, and Plymouth.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Nantucket series very deep, well drained, dense glacial till, on or near terminal moraines",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NANTUCKET.html",
+    "quote": "The Nantucket series consists of very deep, well drained soils formed in dense glacial till.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Eastchop reaction extremely to strongly acid",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/E/EASTCHOP.html",
+    "quote": "Reaction ranges from extremely acid to strongly acid in the surface and upper part of the subsoil",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Sandplain heathland with scrub oak, black huckleberry and lowbush blueberry",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mass.gov/doc/sandplain-heathland-0/download",
+    "quote": "a taller shrub layer of scrub oak, black huckleberry, and/or lowbush blueberry",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Ocean winds limit trees; climbing roses ‘American Pillar’ and ‘New Dawn’; mophead hydrangeas",
+    "verdict": "supported",
+    "sourceUrl": "https://www.hgtv.com/gardening/garden-design/tour-the-classic-charming-gardens-of-nantucket-pictures",
+    "quote": "strong ocean winds limit tree growth, so climbing roses provide needed vertical interest",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Sweet corn among Bartlett’s Farm’s most popular produce",
+    "verdict": "supported",
+    "sourceUrl": "https://yesterdaysisland.com/generations-of-farming-island-fresh-flavors/",
+    "quote": "the corn is some of its most popular produce",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Beach plum abundant on Nantucket",
+    "verdict": "supported",
+    "sourceUrl": "https://www.extension.umd.edu/resource/beach-plum",
+    "quote": "very abundant on the New Jersey Shore, Cape Cod, and the islands of Martha's Vineyard and Nantucket",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "January 2018: downtown waterfront streets under water",
+    "verdict": "supported",
+    "sourceUrl": "https://enr.com/articles/53528-east-coast-evaluates-damage-after-fast-moving-bomb-cyclone",
+    "quote": "leaving streets along its downtown waterfront under water",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "January 2018: several downtown roads closed by high water",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nbcwashington.com/news/national-international/significant-flooding-a-cause-for-concern-along-massachusetts-coast/2033712/?amp=1",
+    "quote": "several roads in downtown Nantucket closed because of high waters",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "Sewer break the night of 4 January 2018 sent untreated sewage into the harbor",
+    "verdict": "supported",
+    "sourceUrl": "https://www.capeandislands.org/news/2018-01-05/nantucket-sewer-break-discharges-more-than-a-million-gallons-into-harbor",
+    "quote": "notified at 8:14 PM on January 4 of a sewer break at South Beach and Broad Streets ... discharge of untreated sewage into the harbor",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Early settlers kept sheep on common pastures before turning to the sea",
+    "verdict": "supported",
+    "sourceUrl": "https://yesterdaysisland.com/a-look-back-at-shearing-festivals-of-the-past/",
+    "quote": "Land was divided into sheep commons, one sheep common being equal to the 1-1/2 acres needed to pasture one sheep",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Cobblestoned Main Street runs through a town of whaling-era houses that survived because the island emptied once whaling failed. Beyond the town a low glacial island spreads into grassland, heath and scrub oak; its highest ground reaches an elevation of 31 m at Saul’s Hill, and about 45% of the island is protected by conservation groups. The Atlantic surrounds all of it, and the climate follows the water: July afternoons reach about 25 °C, an average year brings no day above 35 °C, and January nights settle only a few degrees below freezing. Spring comes late, with April afternoons about 5 °C cooler than October’s, and the island’s nickname, the Little Grey Lady of the Sea, describes how it looks from the ocean in fog. Summer swells the population to around 80,000; winter leaves a year-round town reached only by ferry or plane, on shores that are eroding at ’Sconset and elsewhere.",
+    "now": "Cobblestoned Main Street runs through a town of whaling-era houses that survived because the island emptied once whaling failed. Beyond the town a low glacial island spreads into grassland, heath and scrub oak; its highest ground reaches an elevation of 31 m at Saul’s Hill, and a 2011 federal plan counted about 45% of it as protected by conservation groups. The climate follows the surrounding Atlantic: July afternoons reach about 25 °C, an average year brings no day above 35 °C, and January nights settle only a few degrees below freezing. Spring comes late, with April afternoons about 5 °C cooler than October’s, and the island’s nickname, the Little Grey Lady of the Sea, describes how it looks from the ocean in fog. Summer swells the population to around 80,000; winter leaves a year-round town reached only by ferry or plane, on shores that are eroding at ’Sconset and elsewhere.",
+    "why": "The 45% figure comes from the Fish and Wildlife Service land protection plan, a PDF created in 2011; it is dated, not current. Two clauses were tightened to keep the block near 150 words."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Deep glacial-outwash sands (Evesboro and Plymouth types) on the southern outwash plain; well-drained loamy soils formed in dense glacial till (Nantucket series) on the moraine",
+    "now": "Deep glacial-outwash sands (Eastchop series, formerly mapped as Evesboro on Nantucket) on the southern outwash plain; well-drained loamy soils formed in dense glacial till (Nantucket series) on the moraine",
+    "why": "NRCS: the Eastchop series was formerly mapped as Evesboro in Nantucket and Dukes counties; Plymouth was not found tied to Nantucket in any source read."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "NRCS’s ecological site for sandy outwash on Nantucket and Martha’s Vineyard describes very deep, excessively drained sands formed in glaciofluvial deposits, represented by the Carver, Eastchop, Evesboro and Plymouth series; the Nantucket series, formed in dense till, is well drained. The pH range is an editor’s estimate: the Evesboro typical profile reads pH 4.6 near the surface and 5.2 below (official series descriptions read via search results).",
+    "now": "NRCS’s Dry Outwash ecological site (F149BY005MA) for the Long Island–Cape Cod coastal lowland describes very deep, excessively drained sands formed in glaciofluvial deposits, represented by the Carver, Eastchop, Evesboro and Plymouth series; Eastchop, found on Nantucket, was formerly mapped there as Evesboro. The Nantucket series, on and near the terminal moraine, is very deep and well drained, formed in dense glacial till. The pH range is an editor’s estimate: NRCS gives reaction classes rather than numbers, strongly or very strongly acid for the Nantucket series and extremely to strongly acid for Eastchop (series descriptions read via search results).",
+    "why": "The Evesboro pedon pH cited is from the series’ type location, not Nantucket; replaced with the NRCS reaction classes for the Eastchop and Nantucket series, and named the ecological site correctly (MLRA 149B, not a Nantucket–Dukes site)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map puts Nantucket in zone 7b, but the season is cool: about 208 frost-free days with only about 1,400 growing degree days. Sandy, acid soils drain fast, so compost and watering matter. Strong ocean winds limit tree growth, which is why climbing roses give cottage gardens their height; hydrangeas and daylilies are garden staples, and Bartlett’s Farm grows sweet corn as its signature crop.",
+    "now": "The 2023 USDA map puts Nantucket in zone 7b, but the season is cool: about 208 frost-free days with only about 1,400 growing degree days. Sandy, acid soils drain fast, so compost and watering matter. Strong ocean winds limit tree growth, which is why climbing roses give cottage gardens their height; mophead hydrangeas fill many gardens, and sweet corn is among Bartlett’s Farm’s most popular produce.",
+    "why": "Daylilies unsupported; ‘signature crop’ overstated what the source says (‘some of its most popular produce’)."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "News reports from the January 2018 winter storm gave Nantucket a storm surge of about 2 m, with downtown waterfront streets under water; EPA expects storm surges on the Massachusetts coast to grow as sea level rises and shorelines erode.",
+    "now": "In the January 2018 winter storm, news reports described downtown waterfront streets under water and several downtown roads closed; EPA expects storm surges on the Massachusetts coast to grow as sea level rises and shorelines erode.",
+    "why": "The 7-ft (about 2 m) surge figure from one trade report conflicts with another source giving 4 ft for Boston and Nantucket; the figure was dropped."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "At the island’s northern tip, through the Coskata-Coatue gatehouse and about 8 km of sand (over-sand vehicle permit from The Trustees); piping plovers and American oystercatchers nest, and gray and harbor seals haul out. Keep at least 45 m from seals.",
+    "now": "At the island’s northern tip, through the Coskata-Coatue gatehouse and about 8 km of sand (over-sand vehicle permit from The Trustees); piping plovers and American oystercatchers nest, and gray and harbor seals use the shores. Keep at least 46 m from seals.",
+    "why": "FWS gives 150 feet, which is 45.7 m; ‘haul out’ was not in the source."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 124 km west, another island off southern New England; the atlas record gives July highs of about 24 °C and about 200 frost-free days, close to Nantucket’s 25 °C and 208.",
+    "now": "About 124 km west, another island off southern New England; the atlas gives it about 200 frost-free days, close to Nantucket’s 208.",
+    "why": "Block Island’s 1 km grid datasheet gives a July high of 26.3 °C (unvalidated, grid-only), not 24 °C; the July comparison was dropped and the frost-free comparison kept (200 published, 205 on the sheet)."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "About 37 km west-northwest on the neighbouring island; the 2023 USDA map shades most of Martha’s Vineyard zone 7a, half a zone colder than Nantucket’s 7b, with 7b only on parts of its edge.",
+    "now": "About 37 km west-northwest on the neighbouring island; the 2023 USDA map shades most of Martha’s Vineyard zone 7a, half a zone colder than Nantucket’s 7b, with some 7b.",
+    "why": "The map shows some 7b on Martha’s Vineyard, but its placement on the edge could not be confirmed."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The sea that softens heat and cold also takes the land: Sankaty Head Light had to be moved back from the eroding bluff in 2007, and the town’s 2021 coastal resilience plan lists forty projects against rising water. Summer brings around 80,000 people; winter thins to the year-round town.",
+    "now": "The sea that softens heat and cold also takes the land: Sankaty Head Light had to be moved back from the eroding bluff in 2007, and the town’s 2021 coastal resilience plan lists forty projects against rising water. In summer the island’s population swells to around 80,000; winter thins it to the year-round town.",
+    "why": "Wikipedia says the population rises to around 80,000 in summer, not that 80,000 people arrive."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "EPA expects Massachusetts to keep warming, with more rain in winter and spring, heavier downpours, and drier soils in late summer and autumn; sea level keeps rising, and storm surges become higher as shorelines erode. In the editor’s reading the surrounding ocean should keep heat waves rare here. No downscaled projection for Nantucket is used.",
+    "now": "EPA expects rising temperatures in Massachusetts to come with more rain in winter and spring, heavier downpours, and drier soils in summer and autumn; sea level keeps rising, and storm surges become higher as shorelines erode. In the editor’s reading the surrounding ocean should keep heat waves rare here. No downscaled projection for Nantucket is used.",
+    "why": "EPA says soils dry ‘during summer and fall’, not late summer."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "The 1996–2025 grid record runs 0.4 °C warmer in January than 1991–2020; EPA says Massachusetts warmed more than 1.1 °C (2 °F) in the last century.",
+    "now": "January lows in the 1996–2025 grid record run 0.4 °C warmer than in 1991–2020; EPA says Massachusetts warmed more than 1.1 °C (2 °F) in the last century.",
+    "why": "The datasheet’s 0.4 °C change is for January lows, not January as a whole."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "Those thin, acid sands carry habitats that are rare elsewhere: sandplain grassland and heathland of scrub oak, black huckleberry and lowbush blueberry. One parcel at Head of the Plains, near Madaket, is 30–40% grassland and 60–70% shrubland and holds state-listed rare plants including sandplain blue-eyed grass, bushy rockrose and Nantucket shadbush. About 45% of the island is protected long-term by conservation groups, but the Fish and Wildlife Service warns that development continues to fragment the large shrubland parcels.",
+    "now": "Those thin, acid sands carry habitats the Fish and Wildlife Service calls rare and unique: sandplain grassland and heathland of scrub oak, black huckleberry and lowbush blueberry. One parcel at Head of the Plains, near Madaket, is 30–40% grassland and 60–70% shrubland and holds state-listed rare plants including sandplain blue-eyed grass, bushy rockrose and Nantucket shadbush. About 45% of the island is protected long-term by conservation groups, but the Fish and Wildlife Service warns that development continues to fragment the large shrubland parcels.",
+    "why": "‘Rare elsewhere’ was not in a source; FWS speaks of ‘rare and unique habitats on Nantucket Island’."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "Those thin, acid sands carry habitats the Fish and Wildlife Service calls rare and unique: sandplain grassland and heathland of scrub oak, black huckleberry and lowbush blueberry. One parcel at Head of the Plains, near Madaket, is 30–40% grassland and 60–70% shrubland and holds state-listed rare plants including sandplain blue-eyed grass, bushy rockrose and Nantucket shadbush. About 45% of the island is protected long-term by conservation groups, but the Fish and Wildlife Service warns that development continues to fragment the large shrubland parcels.",
+    "now": "Those thin, acid sands carry habitats the Fish and Wildlife Service calls rare and unique: sandplain grassland and heathland of scrub oak, black huckleberry and lowbush blueberry. One parcel at Head of the Plains, near Madaket, is 30–40% grassland and 60–70% shrubland and holds state-listed rare plants including sandplain blue-eyed grass, bushy rockrose and Nantucket shadbush. When the Fish and Wildlife Service drew up a land protection plan around 2011, about 45% of the island was protected long-term by conservation groups, but the plan warns that development continues to fragment the large shrubland parcels.",
+    "why": "The 45% figure is from a plan created in 2011 and is dated accordingly."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "Sand moves. Sankaty Head Light stood near the bluff at ’Sconset for more than 150 years until the ’Sconset Trust, which acquired it in 2007, moved it back from the eroding edge by about 120 m that October. The village’s exposed bluffs have kept losing ground, and a local programme of geotubes to hold them has proven controversial among neighbours.",
+    "now": "Sand moves. Sankaty Head Light stood at ’Sconset for more than 150 years until the ’Sconset Trust, which acquired it in 2007, moved it back from the eroding edge by about 120 m that October. The village’s exposed bluffs have kept losing ground, and a local programme of geotubes to hold them has proven controversial among neighbours.",
+    "why": "No source says the light stood near the bluff edge for its whole life; it was moved because erosion brought the edge close."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "In 2021 the town drafted a 270-page coastal resilience plan covering rising groundwater, coastal flooding, high-tide flooding and erosion, with forty projects over fifteen years. Its advisory coordinator put the damage through 2070 at about $3.4 billion if nothing is done about sea-level rise. The January 2018 winter storm showed the stakes: news reports described downtown waterfront streets under water, a sewer line failure that sent untreated sewage into the harbor, and several roads closed.",
+    "now": "In 2021 the town drafted a 270-page coastal resilience plan covering rising groundwater, coastal flooding, high-tide flooding and erosion, with forty projects over fifteen years. Its advisory coordinator put the damage through 2070 at about $3.4 billion if nothing is done about sea-level rise. The January 2018 winter storm showed the stakes: news reports described downtown waterfront streets under water and several roads closed, and that night a sewer line broke and sent untreated sewage into the harbor.",
+    "why": "Reports place the sewer break the night of the storm but officials had not found its precise cause, so it is no longer presented as part of the flooding."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "The first settlers farmed and grazed sheep until overgrazing turned them to the sea. Their town, Sherburne, stood by Capaum Pond until its harbor entrance silted up and the houses were taken down and moved about 3 km to the present site; it was renamed Nantucket in 1795. Whaling began from small boats off the beaches, rowed mostly by Wampanoag men held in debt servitude. The Great Fire of 13 July 1846, fed by whale oil and lumber, burned about 16 ha of the town, and a silting harbor, New Bedford’s rail links, the 1849 gold rush and Confederate raiders on the last whaleships ended the trade.",
+    "now": "The first settlers farmed and kept sheep on common pastures before turning to the sea. Their town, Sherburne, stood by Capaum Pond until its harbor entrance silted up and the houses were taken down and moved about 3 km to the present site; it was renamed Nantucket in 1795. Whaling began from small boats off the beaches, rowed mostly by Wampanoag men held in debt servitude. The Great Fire of 13 July 1846, fed by whale oil and lumber, burned about 16 ha of the town, and a silting harbor, New Bedford’s rail links, the 1849 gold rush and Confederate raiders on the last whaleships ended the trade.",
+    "why": "The overgrazing cause appears only in a search snippet of an older copy of the Wikipedia article and is absent from the current page; softened to the supported sequence."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "Those thin, acid sands carry habitats the Fish and Wildlife Service calls rare and unique: sandplain grassland and heathland of scrub oak, black huckleberry and lowbush blueberry. One parcel at Head of the Plains, near Madaket, is 30–40% grassland and 60–70% shrubland and holds state-listed rare plants including sandplain blue-eyed grass, bushy rockrose and Nantucket shadbush. When the Fish and Wildlife Service drew up a land protection plan around 2011, about 45% of the island was protected long-term by conservation groups, but the plan warns that development continues to fragment the large shrubland parcels.",
+    "now": "Those thin, acid sands carry habitats the Fish and Wildlife Service calls rare and unique: sandplain grassland and heathland of scrub oak, black huckleberry and lowbush blueberry. One parcel at Head of the Plains, near Madaket, is 30–40% grassland and 60–70% shrubland and holds state-listed rare plants including sandplain blue-eyed grass, bushy rockrose and Nantucket shadbush. When the Fish and Wildlife Service drew up a land protection plan in the early 2010s, about 45% of the island was protected long-term by conservation groups, and the plan warns that development could fragment the large shrubland parcels.",
+    "why": "2026-12-05 third-pass re-check: the plan says fragmentation might occur and cites 2012 sources."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Daylilies",
+    "why": "No source tying daylilies to Nantucket gardens was found."
+   }
+  ]
+ }
+}

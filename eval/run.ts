@@ -890,8 +890,12 @@ async function sectionAccuracy(browser: Browser) {
     for (const p of sample(PLACES.filter(x => x.id !== HOME), 8, seed)) {
       const pg = await open(c3, `/?q=${encodeURIComponent(p.name)}`);
       await firstCard(pg);
-      const text = await pg.locator(".place-card").first().innerText();
-      if (!text.toLowerCase().includes(p.name.toLowerCase())) { out.push(`${p.id} card: not found by name`); await pg.close(); continue; }
+      // Name, region and country together: two places are called "Durango" (Colorado, USA and
+      // Durango, Mexico), and the search for the name alone can list the other one first.
+      const country = p.country === "USA" ? "united states" : p.country.toLowerCase();
+      const texts = await pg.locator(".place-card").allInnerTexts();
+      const text = texts.find(t => { const l = t.toLowerCase(); return l.includes(p.name.toLowerCase()) && l.includes(p.region.toLowerCase()) && l.includes(country); }) ?? "";
+      if (!text) { out.push(`${p.id} card: not found by name, region and country`); await pg.close(); continue; }
       const r = ref(p.id);
       const chk = (label: string, shown: number | null, want: number | null, tol = 0.51) => {
         if (shown == null || want == null) return;

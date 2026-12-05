@@ -1,0 +1,1366 @@
+{
+ "id": "st-michaels-md",
+ "group": "usa-9",
+ "place": {
+  "id": "st-michaels-md",
+  "tier": "A",
+  "country": "USA",
+  "region": "Maryland",
+  "municipality": "St. Michaels",
+  "name": "St. Michaels (Chesapeake)",
+  "lat": 38.7836,
+  "lon": -76.2222,
+  "elevationM": 3,
+  "reliefContext": "St. Michaels stands at an elevation of 3 m on a long, narrow neck of land along the Miles River, a tidal tributary of Eastern Bay on the Chesapeake. The country around it is flat Coastal Plain: Easton, about 13 km east, lies at an elevation of 7 m, and Tilghman Island, about 13 km southwest, at an elevation of 2 m.",
+  "biome": "Middle Atlantic coastal forests: mixed pine–oak woodland of the lower Atlantic Coastal Plain with tidal marsh along the creeks, here largely cleared for farming, which covers about half the Miles River watershed’s land.",
+  "koppen": "Cfa",
+  "archetypes": [
+   "hurricane-coast",
+   "river-valley-moderation"
+  ],
+  "drivers": [
+   "river-moderation",
+   "hurricane-track"
+  ],
+  "summaryShort": "A former shipbuilding and oyster town on a low Miles River neck, where the 2023 USDA map puts the bayside shore a half zone milder than inland Talbot County.",
+  "summaryImmersive": "On Navy Point stands an 1879 screw-pile lighthouse, moved from Hooper Strait in 1966 and now part of the Chesapeake Bay Maritime Museum. Around it, St. Michaels fills a long, narrow neck along the Miles River, a tidal tributary of Eastern Bay, and the town’s published elevation is only 3 m. The water sets the terms of the year. January nights average about −2 °C, July afternoons about 31 °C, and about 1,255 mm of rain falls, with no month much drier than 80 mm. The bay and its creeks seem to take the edge off the coldest nights: the 2023 USDA map draws the shoreline necks here in zone 8a while inland Talbot County is 7b, though no local measurements isolate the effect. The same low ground lets the tide back up the storm drains, and the town now has a commission working on harbor flooding and sea-level rise.",
+  "whyDistinct": "Water holds heat far longer than farmland. St. Michaels has its harbor on the Miles River on one side and San Domingo Creek on its west side, with Eastern Bay and the open Chesapeake beyond, so on a winter night much of the air reaching town has crossed water that has not cooled as far as the fields. The 2023 USDA map, built from 1991–2020 extreme minimums, shows the likely result: the bayside necks of Talbot County, this one included, fall in zone 8a, while the interior east of Easton is 7b. That is an inference from geography and a gridded map; no local station pair isolates it. The same position exposes the town. The strongest tidal floods here have come only with southerly winds pushing bay water up the rivers, and the National Weather Service lists St. Michaels among the first Talbot County places to flood in minor tidal events.",
+  "climate": {
+   "tempHighC": [
+    7,
+    8.8,
+    13.4,
+    19.4,
+    24.1,
+    28.8,
+    31.2,
+    30.1,
+    26.6,
+    20.6,
+    14.5,
+    9.4
+   ],
+   "tempLowC": [
+    -1.9,
+    -1,
+    2.6,
+    7.9,
+    13.3,
+    18.5,
+    21.2,
+    20.2,
+    16.7,
+    10.3,
+    4.5,
+    0.4
+   ],
+   "precipMm": [
+    89.4,
+    79.4,
+    103.6,
+    98.7,
+    111.1,
+    113.9,
+    129.3,
+    124.8,
+    116.2,
+    102.8,
+    81.6,
+    104.8
+   ],
+   "annualPrecipMm": 1255.6,
+   "frostFreeDays": 230,
+   "gdd10": 2399,
+   "hardinessZone": "8a",
+   "diurnalSummerC": 10.1,
+   "diurnalWinterC": 9.2
+  },
+  "soil": {
+   "texture": "Coastal Plain silt loams; official series descriptions for the Eastern Shore name well-drained Matapeake, moderately well drained Mattapex and poorly drained Othello soils, but the series under the town were not confirmed",
+   "drainage": "moderate",
+   "phRange": [
+    4.5,
+    6.0
+   ],
+   "waterHolding": "moderate",
+   "notes": "Official series descriptions, read in search results, place well-drained Matapeake silt loams on slightly higher ground, moderately well drained Mattapex soils with a seasonal high water table about 46–102 cm down on slightly lower ground, and poorly drained Othello soils lower still. Which series underlie the town was not confirmed. The pH range is an editor’s estimate for unlimed Coastal Plain soils, not a published figure, and the water-holding rating is also an editor’s estimate."
+  },
+  "growability": {
+   "score": 66,
+   "hardinessZone": "8a",
+   "growsWell": [
+    "Figs, which UMD Extension says overwinter most easily in the warmer parts of Maryland, the Eastern Shore among them",
+    "Sweet corn, Maryland’s largest vegetable crop by area",
+    "Watermelons and snap beans, the state’s next-largest vegetable crops",
+    "Corn, soybeans and wheat, the base of Talbot County farming",
+    "Switchgrass, bayberry and wax myrtle, natives Maryland’s shoreline-resilience guidance lists for waterfront buffers"
+   ],
+   "tricky": [
+    "Peaches and other stone fruit, whose blossoms can be caught by late spring frosts and which carry disease and insect problems",
+    "Apples, which need close pest management even in the disease-resistant cultivars UMD Extension recommends for backyards",
+    "Single-stem, tree-form figs, harder to protect in a hard winter than multi-stem bushes",
+    "Crops and trees on the lowest ground, where EPA warns a rising sea can make soils too salty for what grows there now"
+   ],
+   "orchard": "Small fruits are the easier start: UMD Extension suggests beginners begin with blackberries, raspberries, blueberries and strawberries, and warns that stone-fruit blossoms can be caught by late spring frosts. Figs are the local exception worth planting, ideally as multi-stem bushes that are easier to protect in a hard winter.",
+   "homeGarden": "Zone 8a and about 230 frost-free days give a long season for sweet corn, tomatoes, melons and beans. In the editor’s reading, raised beds earn their keep here, lifting roots above wet silt loams and above the salt that a surge or a high tide can leave on the lowest yards."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Flat farmland, marsh and woodlots on a tidal neck; no notable local wildfire history was found, though dry sandy ground in this forest type can burn."
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "From 2010 to 2012 heavy rain, an underperforming storm-drain system and tide backing up the drains flooded Talbot Street badly; the town counts three mapped tidal outfalls prone to backwatering."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Rain falls in every month, about 80–130 mm on average, but EPA expects warming to dry soils and intensify drought in Maryland’s summers and autumns."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The grid record averages about four days a year above 35 °C and 58 nights above 20 °C, and EPA notes that hot days can be dangerous for the old, the young and the sick."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −12 °C in the grid record, and the 2023 USDA map puts the town in zone 8a."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "No local source of recurring smoke, but in June 2023 smoke from Canadian wildfires put most of Maryland under Code Red air-quality alerts."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Hurricane Isabel’s surge in September 2003 flooded several Eastern Shore communities, and EPA expects hurricane wind speeds and rainfall rates to increase as the climate warms."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Flat Coastal Plain with no slopes to fail; shoreline erosion, not landslides, is the ground hazard here."
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "The town’s published elevation is 3 m; NWS lists St. Michaels among the first Talbot County places to flood in minor tidal events, Isabel’s 2003 tide is the highest in the Cambridge gauge record since 1970, and EPA says Maryland’s sea is rising about 2.5 cm every seven to eight years."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "lewes-de",
+    "label": "Lewes, DE",
+    "note": "About 94 km east, where Delaware Bay narrows toward the Atlantic. The atlas puts Lewes in zone 7b against 8a here; January nights are much the same, near −2 °C, and its July afternoons run slightly cooler."
+   },
+   {
+    "placeId": "washington-dc",
+    "label": "Washington, DC",
+    "note": "About 72 km west-northwest, inland across the bay. The grid record there has snow on the ground on about 25 days a year against about 13 here, and a coldest night of an average year near −13 °C against about −12 °C."
+   },
+   {
+    "label": "Easton, MD",
+    "note": "About 13 km east of St. Michaels, the county seat lies at an elevation of 7 m near the headwaters of the Tred Avon River; on the 2023 USDA map it sits close to the line where the shoreline’s zone 8a gives way to 7b inland."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 54,
+   "comfort": 62,
+   "resilience": 36,
+   "growability": 66,
+   "tradeoff": 58
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "St. Michaels",
+    "role": "hub",
+    "population": "1,049 (2020)",
+    "note": "Incorporated in 1804 on a long, narrow neck along the Miles River; MD 33, its only state highway, links it to Easton and Tilghman Island."
+   },
+   {
+    "name": "Tilghman Island",
+    "role": "village",
+    "population": "807 (2020)",
+    "note": "About 13 km southwest of St. Michaels across the Knapps Narrows drawbridge; once Great Choptank Island, it turned from farming to oystering and fishing, and many of its historic working boats are on the National Register."
+   },
+   {
+    "name": "Oxford",
+    "role": "town",
+    "population": "611 (2020)",
+    "note": "About 12 km south-southeast of St. Michaels on the Tred Avon River; a former colonial port first named as a seaport in 1683, linked to Bellevue by a seasonal ferry."
+   },
+   {
+    "name": "Easton",
+    "role": "hub",
+    "population": "17,101 (2020)",
+    "note": "The county seat, about 13 km east of St. Michaels, with the University of Maryland Shore Medical Center at Easton and US 50 toward the Chesapeake Bay Bridge."
+   },
+   {
+    "name": "Unionville",
+    "role": "hamlet",
+    "note": "With Copperville, one of two all-Black settlements established along the Miles River neck by the mid-1880s; NWS lists it among the first Talbot County places to flood in minor tidal events."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Chesapeake Bay Maritime Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A campus of about 7 ha on Navy Point, founded in 1965 where seafood packing houses stood, with the 1879 Hooper Strait screw-pile lighthouse and the bugeye Edna E. Lockwood, a National Historic Landmark."
+   },
+   {
+    "label": "Watch log canoe racing",
+    "kind": "water",
+    "season": "summer",
+    "note": "The museum preserves its own racing log canoe, Edmee S., crewed by staff on summer weekends; log canoes such as Island Bird and Jay Dee are on the National Register in and around town."
+   },
+   {
+    "label": "Ride the Oxford–Bellevue Ferry",
+    "kind": "water",
+    "season": "April–November",
+    "note": "Operating since 1683 and thought to be the oldest privately owned ferry service in the United States, it crosses the Tred Avon River in about 10 minutes and is closed from December to March."
+   },
+   {
+    "label": "Saturday farmers market",
+    "kind": "food-drink",
+    "season": "April–November",
+    "note": "Local produce from around the region, held in town on Saturdays from April to November."
+   },
+   {
+    "label": "Frederick Douglass Driving Tour",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Talbot County’s tour of places from Douglass’s early life, including Frederick Douglass Park on the Tuckahoe near his 1818 birthplace; county programs joined the National Park Service’s Network to Freedom in 2008."
+   },
+   {
+    "label": "Walk the harbor and historic district",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The Saint Michaels Historic District and the Cannonball House, reportedly struck during the British bombardment of 1813, are on the National Register, as is the 19th-century Saint Michaels Mill."
+   },
+   {
+    "label": "Drive out to Tilghman Island",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "About 13 km southwest of St. Michaels on MD 33, across the Knapps Narrows drawbridge; historic boats such as the Rebecca T. Ruark are on the National Register."
+   },
+   {
+    "label": "St. Michaels Running Festival",
+    "kind": "seasonal",
+    "season": "May",
+    "note": "A running festival and half marathon each May that draws amateur runners from around the region."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 66,
+   "accessFriction": 46,
+   "note": "MD 33 is the only state highway into town, the nearest hospital is the University of Maryland Shore Medical Center at Easton, and the nearest airports with commercial service are at Salisbury and BWI; at the 2010 census the town had 711 housing units for 509 households, a gap that suggests many seasonal or vacant homes.",
+   "sources": [
+    {
+     "label": "Wikipedia — Saint Michaels, Maryland (transport, 2010 census)",
+     "url": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland"
+    },
+    {
+     "label": "Wikipedia — Easton, Maryland (hospital and airports)",
+     "url": "https://en.wikipedia.org/wiki/Easton,_Maryland"
+    }
+   ]
+  },
+  "relocationFit": [
+   "boating life",
+   "retirees",
+   "second-home owners",
+   "walkable historic town"
+  ],
+  "travelFit": [
+   "maritime history",
+   "log canoes and sailing",
+   "seafood",
+   "weekend getaway",
+   "Douglass heritage"
+  ],
+  "whoWouldLove": "Sailors, history readers and gardeners who want January nights near −2 °C rather than far below, a walkable harbor town and a hospital about 13 km away in Easton.",
+  "whoMightNot": "Anyone who needs high ground, low flood exposure, big-city services or more than one road out: MD 33 is the only state highway, and the lowest streets already take tidewater.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Soft, damp and close to the water. January nights settle near −2 °C rather than far below, July afternoons reach about 31 °C in humid air, and about 1,255 mm of rain falls through the year, roughly 80 mm or more in every month.",
+  "seasons": {
+   "winter": "Afternoons near 8 °C and nights near −1 °C, with snow on the ground on only about 13 days a year. Frost comes on about 67 nights a year, mostly in winter, and the bayside necks map as zone 8a, half a zone milder than inland Talbot County.",
+   "spring": "March afternoons near 13 °C give way to about 24 °C by May, with nights warming from 3 °C to 13 °C, and about 315 mm of rain falls. The Saturday farmers market opens in April, the Oxford–Bellevue Ferry resumes, and the running festival comes in May.",
+   "summer": "Hot and humid: afternoons near 30 °C, 31 °C in July, and nights near 20 °C, with about 58 nights a year above 20 °C and four days above 35 °C. July is the wettest month at about 130 mm, and log canoes race on summer weekends.",
+   "autumn": "Afternoons ease from about 27 °C in September to 15 °C in November, and nights from 17 °C to 5 °C. It is the season of tropical storms: Isabel’s surge on 19 September 2003 set the Cambridge gauge record, and Fran in September 1996 ranks second."
+  },
+  "travelerFit": "Visitors come for the Chesapeake Bay Maritime Museum and its floating fleet, harbor inns and seafood, tour boats to Annapolis, the seasonal Oxford–Bellevue Ferry and the Frederick Douglass Driving Tour of Talbot County.",
+  "residentFit": "It suits sailors, retirees and second-home owners who want a walkable historic town, mild winters and a hospital in Easton about 13 km away, provided they choose ground above the tide and budget for flood risk.",
+  "texture": "The water that softens winter is also the town’s main hazard. Minor tides already reach the lowest streets, Isabel’s surge in 2003 set the record at the Cambridge tide gauge, and Maryland’s sea is rising about 2.5 cm every seven to eight years, faster than most coasts because the land is sinking."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USC00187806 Royal Oak 2 SSW (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Maryland & District of Columbia",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MD_DC300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Maryland (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf"
+   },
+   {
+    "label": "NWS Mount Holly — Tidal flooding guide for Queen Anne’s, Talbot and Caroline counties (Cambridge gauge)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/phi/talbot.pdf"
+   },
+   {
+    "label": "Wikipedia — Saint Michaels, Maryland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland"
+   },
+   {
+    "label": "Wikipedia — Talbot County, Maryland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Talbot_County,_Maryland"
+   },
+   {
+    "label": "Wikipedia — Chesapeake Bay Maritime Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chesapeake_Bay_Maritime_Museum"
+   },
+   {
+    "label": "Wikipedia — Choptank people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Choptank_people"
+   },
+   {
+    "label": "Wikipedia — Miles River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Miles_River"
+   },
+   {
+    "label": "Wikipedia — Oxford–Bellevue Ferry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oxford%E2%80%93Bellevue_Ferry"
+   },
+   {
+    "label": "Wikipedia — Middle Atlantic coastal forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Middle_Atlantic_coastal_forests"
+   },
+   {
+    "label": "NPS — Frederick Douglass Driving Tour of Talbot County",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/000/frederick-douglass-driving-tour-of-talbot-county-takeoverthenetwork.htm"
+   },
+   {
+    "label": "Wikimedia Commons — St. Michaels Harbor from Mill Street (public domain)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:St._Michaels_Harbor_from_Mill_Street.JPG"
+   },
+   {
+    "label": "Wikipedia — Easton, Maryland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Easton,_Maryland"
+   },
+   {
+    "label": "Wikipedia — Tilghman Island, Maryland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tilghman_Island,_Maryland"
+   },
+   {
+    "label": "Wikipedia — Oxford, Maryland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oxford,_Maryland"
+   },
+   {
+    "label": "NPS — Frederick Douglass chronology",
+    "kind": "other",
+    "url": "https://www.nps.gov/frdo/learn/kidsyouth/chronology.htm"
+   },
+   {
+    "label": "UMD Environmental Finance Center — Community-supported flooding and stormwater management in St. Michaels (search result)",
+    "kind": "academic",
+    "url": "https://www.arch.umd.edu/research-creative-practice/centers/environmental-finance-center/resources/publications/community-supported-flooding-and-stormwater-management-st-michaels-md"
+   },
+   {
+    "label": "Town of St. Michaels — Climate Change / Sea Level Rise Commission (search result)",
+    "kind": "other",
+    "url": "https://stmichaelsmd.gov/climate-change-sea-level-rise-commission"
+   },
+   {
+    "label": "Town of St. Michaels — San Domingo Creek and West Side Flood Mitigation Study (search result)",
+    "kind": "other",
+    "url": "https://stmichaelsmd.gov/wp/wp-content/uploads/2023/11/San-Domingo-Creek-and-West-Side-Flood-Mitigation-Study-1.pdf"
+   },
+   {
+    "label": "Town of St. Michaels — Commissioners presentation, 13 December 2023 (search result)",
+    "kind": "other",
+    "url": "https://stmichaelsmd.gov/wp/wp-content/uploads/2023/12/2023-12-13-St.-Michaels-Commissioners-Presentation-1.pdf"
+   },
+   {
+    "label": "Town of St. Michaels — Community meeting slides, 25 January 2024 (search result)",
+    "kind": "other",
+    "url": "https://stmichaelsmd.gov/wp/wp-content/uploads/2024/01/St.-Michaels-Community-Meeting-25-Jan-2024-FINAL-2.pdf"
+   },
+   {
+    "label": "UMD Extension — Growing figs in Maryland (search result)",
+    "kind": "other",
+    "url": "https://extension.umd.edu/resource/growing-figs-maryland"
+   },
+   {
+    "label": "USDA — Maryland agriculture blog post (search result)",
+    "kind": "usda",
+    "url": "https://www.usda.gov/node/30116"
+   },
+   {
+    "label": "UMD Extension — Talbot County agriculture and food systems (search result)",
+    "kind": "other",
+    "url": "https://extension.umd.edu/locations/talbot-county/talbot-county-agriculture-and-food-systems"
+   },
+   {
+    "label": "Maryland DNR — How to make your shoreline more resilient (search result)",
+    "kind": "other",
+    "url": "https://dnr.maryland.gov/criticalarea/Documents/How-to-Make-Your-Shoreline-More-Resilient.pdf"
+   },
+   {
+    "label": "USDA NRCS — Mattapex official series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MATTAPEX.html"
+   },
+   {
+    "label": "USDA NRCS — Matapeake official series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MATAPEAKE.html"
+   },
+   {
+    "label": "Maryland Matters — Most of Maryland in Code Red, 7 June 2023 (search result)",
+    "kind": "other",
+    "url": "https://marylandmatters.org/2023/06/07/most-of-maryland-in-code-red-for-air-quality-due-to-wildfires-in-canada/"
+   },
+   {
+    "label": "UMD Extension — Peaches and stone fruit (search result)",
+    "kind": "other",
+    "url": "https://extension.umd.edu/resources/yard-garden/fruit/peaches"
+   },
+   {
+    "label": "UMD Extension — Apples (search result)",
+    "kind": "other",
+    "url": "https://extension.umd.edu/resources/yard-garden/fruit/apples"
+   },
+   {
+    "label": "Maryland Grows — Start with small fruits, not tree fruits (search result)",
+    "kind": "other",
+    "url": "https://marylandgrows.umd.edu/2023/01/20/fruit-in-your-future-start-with-small-fruits-not-tree-fruits/"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025. Daymet grid checked against GHCN-Daily USC00187806 (ROYAL OAK 2 SSW, 8.1 km, 35 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 3 %. No correction needed; grid values shown. The hardiness zone is read from pixel colours on the 2023 USDA Maryland state map, and agrees with the grid’s coldest night of an average year. The bay’s moderating effect is inferred from geography and that map, not measured by a local station pair. Soil series are from official descriptions read in search results; soil pH, risk levels and ratings are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA expects Maryland to keep warming, with heavier downpours and a rising sea; most of the state warmed by about 0.5–1 °C over the last century, and the sea is rising about 2.5 cm every seven to eight years, faster than most coasts because the land is sinking. For a town at an elevation of 3 m the most direct change is more frequent tidal flooding of low streets; the town’s Floodwatch tool maps sea-level rise and nuisance flooding over the next 30 years.",
+   "outlook2100": "EPA gives a likely rise of 40 cm to 1.2 m along the Maryland coast over the next century, and expects flooding to intensify in winter and spring and drought in summer and autumn. Wetlands along the Eastern Shore south of the Bay Bridge are likely to be lost if the sea rises about 60 cm, and hurricane wind speeds and rainfall rates are likely to increase.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up",
+     "note": "About 2.5 cm every seven to eight years in Maryland now; EPA gives 40 cm to 1.2 m over the next century."
+    },
+    {
+     "variable": "Heavy rainstorms",
+     "direction": "up",
+     "note": "Precipitation from extremely heavy storms in the eastern United States has risen by more than 25% since 1958."
+    },
+    {
+     "variable": "Tidal marsh",
+     "direction": "down",
+     "note": "EPA expects Eastern Shore wetlands south of the Bay Bridge to be lost if the sea rises about 60 cm."
+    },
+    {
+     "variable": "Summer and autumn soil moisture",
+     "direction": "down",
+     "note": "Warmer temperatures raise evaporation, which EPA expects to dry soils and intensify drought in summer and fall."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, the bay that blunts the coldest nights offers no shelter from the change that matters most here: water rising around a town whose published elevation is 3 m. The grid shows little change yet in summer highs or January lows against 1991–2020, but EPA’s sea-level outlook and the town’s own flood studies point one way."
+  },
+  "deepSections": [
+   {
+    "id": "a-half-zone-from-the-water",
+    "title": "A half zone from the water",
+    "paragraphs": [
+     "The 2023 USDA hardiness map is drawn from the average coldest night of each year from 1991 to 2020, and on the Maryland sheet the pattern around Talbot County is plain. The necks that reach into the bay, St. Michaels among them, are shaded zone 8a, an average annual extreme minimum of −12.2 to −9.4 °C, while the farm country east of Easton is 7b. The grid record for the town agrees: the coldest night of an average year is about −12 °C, just inside the 8a range.",
+     "What the map shows is an edge at the extremes rather than a different climate. In the grid record January nights still average about −2 °C, much as at Lewes or Washington, frost comes on about 67 nights a year, and the frost-free season runs about 230 days. The likely reason for the softer extremes is the water on every side, but that is an inference: the nearest long record, at Royal Oak about 8 km away, matches the grid rather than measuring the contrast with inland fields."
+    ]
+   },
+   {
+    "id": "when-the-tide-comes-up-the-drains",
+    "title": "When the tide comes up the drains",
+    "paragraphs": [
+     "The National Weather Service measures flood tides here against the Cambridge gauge on the Choptank River; high tide at St. Michaels comes about 15–30 minutes later. When that gauge reaches about 1.07 m above mean lower low water, flooding begins in St. Michaels, Neavitt, Oxford and Trappe. Moderate and major tidal floods in these counties have come only with southerly winds, and northeasters produce minor flooding at most. Isabel’s water level crested at about 1.89 m on 19 September 2003, Fran’s at about 1.49 m in 1996.",
+     "Rain and tide work together in town. From 2010 to 2012 heavy rain, an underperforming storm-drain system and tidal backflow through the drains flooded Talbot Street badly, and a 2023 town presentation counted three mapped tidal outfalls that sea-level rise leaves prone to backwatering. A 2023 town study of the San Domingo Creek side proposed a living shoreline at Back Creek Park and a tide gate at the nature-trail bridge, and harbor concept plans shown in January 2024 would raise the Mill Street sidewalk and Burns Street."
+    ]
+   },
+   {
+    "id": "gardening-on-a-low-neck",
+    "title": "Gardening on a low neck",
+    "paragraphs": [
+     "Zone 8a, about 230 frost-free days and long, humid summers give gardeners a long season to work with. University of Maryland Extension singles out the Eastern Shore, with Southern Maryland and Baltimore, as where figs overwinter most easily, though severe winter injury can cost a plant two growing seasons, and multi-stem bushes are easier to protect than tree forms. Sweet corn, watermelons and snap beans lead Maryland’s vegetable acreage, in that order.",
+     "The soil is the harder part. Official series descriptions place well-drained Matapeake silt loams on higher ground, moderately well drained Mattapex soils with a seasonal water table about 46–102 cm down a little lower, and poorly drained Othello soils lower still. Near the water there is salt too: EPA warns that a rising sea can make low-lying soils too salty for the crops and trees that grow there now, and Maryland’s shoreline guidance lists natives such as switchgrass, bayberry and wax myrtle for waterfront buffers."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "St. Michaels feels different because so little separates it from the water. The town fills a narrow neck between its Miles River harbor and San Domingo Creek, and the bay around it appears to soften the coldest winter nights: the 2023 USDA map draws this shore in zone 8a, half a zone milder than inland Talbot County. The same closeness brings the tide into town. High water here follows the Cambridge gauge by 15–30 minutes, southerly winds have driven the worst floods, and the lowest streets already take water through their drains. Shipbuilders, oystermen and crab packers built the town on that edge, and its museum and inns now trade on it.",
+  "history": [
+   "Before English settlement the Choptank, an Algonquian-speaking people who spoke Nanticoke and were related to the Nanticoke to their south, lived along the lower Choptank River basin, which takes in parts of present-day Talbot County. The county existed by 1661, and the Miles River was first called the St. Michaels River, after the patron saint of colonial Maryland. The town takes its name from the parish established there in 1677; James Braddock laid it out as a speculative development in the 1770s, and it was incorporated in 1804.",
+   "Its first industry was shipbuilding: as many as six builders worked in or near town by the War of 1812, turning out fast schooners of the type later called the Baltimore Clipper. When shipbuilding declined, oysters revived the town, and by the late nineteenth century most households had someone tonging oysters in the Miles River and Eastern Bay or working in the shucking houses along the waterfront. Steamboats brought excursionists from Baltimore from the mid-nineteenth century, but tourism became a major part of the economy only in the 1970s, after the maritime museum opened in 1965.",
+   "Frederick Douglass spent part of his enslaved youth in and around St. Michaels and across the Miles River at Wye House. By the mid-1880s two all-Black settlements, Unionville and Copperville, had been established along the Miles River neck, and in 1902 the Black-owned Coulbourne and Jewett seafood packing company was founded in town; it became the town’s largest employer before closing in 1962. At the 2010 census about 27% of residents were African American, and the median age was 50."
+  ],
+  "deepTitle": "Clippers to crabmeat",
+  "deep": [
+   "Before dawn on 10 August 1813 a British force under Admiral George Cockburn, working up the Chesapeake, sent a landing party ashore just south of town to silence the militia battery that guarded the shipyards. Barges and a brig then shelled the town but failed to destroy the yards, while the militia fired back from batteries at the foot of Mulberry and Carpenter streets. Nearly a century later a story was recorded that townspeople had hung lanterns in the trees so the shot would fly long; the 1963 sesquicentennial made “the town that fooled the British” its nickname, and the Cannonball House survives as one building reportedly hit.",
+   "Douglass’s own chronology runs through here. Born on Tuckahoe Creek in Talbot County in 1818, he was sent at the age of six to the Lloyd plantation, Wye House, on the Wye River, was sent to St. Michaels to live with Thomas Auld in March 1833, and escaped from Maryland on 3 September 1838, at the age of 20. On 17 June 1877 he came back to St. Michaels after 41 years away and met Auld again. Talbot County’s Frederick Douglass Driving Tour now links the places of his early life.",
+   "Navy Point shows how the town turned from packing seafood to showing it. The Historical Society of Talbot County opened the maritime museum in three waterfront houses in 1965, bought land from the former Coulbourne and Jewett crab and oyster packing house in 1966, moved the threatened Hooper Strait Lighthouse there that year, and by 1971 owned all the point’s former industrial land. The campus now holds what the museum calls the world’s largest collection of Chesapeake Bay boats, including Edna E. Lockwood, the last sailing log-bottom bugeye.",
+   "The town also became a place to write about the bay. James Michener wrote much of his novel Chesapeake at a waterfront estate outside St. Michaels, and its early chapters feature fictional members of the Choptank. During the COVID-19 pandemic the museum’s digital photography exhibition Island Life: Changing Cultures, Changing Shorelines turned to shore erosion and climate-driven displacement around the bay."
+  ]
+ },
+ "hero": {
+  "file": "St. Michaels Harbor from Mill Street.JPG",
+  "alt": "A view of the harbor in St. Michaels, Maryland, from Mill Street, photographed on 28 June 2008"
+ },
+ "verification": {
+  "checkedOn": "2026-12-05",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January nights about −2 °C, July afternoons about 31 °C, about 1,255 mm of rain, no month much drier than 80 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lowC Jan −1.9; highC Jul 31.2; annual precipMm 1255.6; driest month Feb 79.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 8 °C, nights near −1 °C, snow on the ground about 13 days, frost on about 67 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 8.4, meanLowC −0.8; snowpackDays 13.4; frostDays 67.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons 13 °C in March to 24 °C in May, nights 3 °C to 13 °C, about 315 mm of rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 13.4, May 24.1; lowC Mar 2.6, May 13.3; spring precipMm 313.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 30 °C, 31 °C in July, nights near 20 °C, 58 nights above 20 °C, four days above 35 °C, July wettest at about 130 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 30, meanLowC 20; nightsAbove20C 58.2; daysAbove35C 4.1; precipMm Jul 129.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Afternoons 27 °C in September to 15 °C in November, nights 17 °C to 5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 26.6, Nov 14.5; lowC Sep 16.7, Nov 4.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: coldest month mean above 0 °C, warmest month mean above 22 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan mean (7 + −1.9)/2 = 2.6 °C; Jul mean (31.2 + 21.2)/2 = 26.2 °C; every month 79–129 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −12 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −11.8, inside zone 8a (−12.2 to −9.4 °C)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 230 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual frostFreeDays 230; frostDays 67.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Little change yet in summer highs or January lows against 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0; janLowDeltaC 0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Nearest long record at Royal Oak about 8 km away matches the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "GHCN-Daily USC00187806 (ROYAL OAK 2 SSW, 8.1 km): monthly temperatures agree within 0.3 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Washington has snow on the ground about 25 days and a coldest night near −13 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "washington-dc sheet: snowpackDays 24.9; coldestNightOfAnAverageYearC −12.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Lewes January nights near −2 °C and slightly cooler July afternoons; atlas zone 7b",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lewes-de record: tempLowC Jan −2, tempHighC Jul 29, hardinessZone 7b",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "St. Michaels and the bayside necks are zone 8a on the 2023 map; interior Talbot east of Easton is 7b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MD_DC300_HS.png",
+    "quote": "Pixels at the St. Michaels neck are the tan 8a fill; the green 7b fill begins near Easton and covers the county to the east",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Zone 8a is an average annual extreme minimum of −12.2 to −9.4 °C, mapped from 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MD_DC300_HS.png",
+    "quote": "Average Annual Extreme Minimum Temperature 1991-2020 … 10 to 15 [°F] 8a −12.2 to −9.4",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 3 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "Elevation 9.8 ft (3 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0].population",
+    "claim": "1,049 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "Population (2020) • Total 1,049",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Long, narrow neck of land along the Miles River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "St. Michaels is located in a long, narrow neck of land along the Miles River.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "claim": "Incorporated 1804; MD 33 the only state highway, to Easton and Tilghman Island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "Maryland Route 33 is the only state highway serving the town, connecting it to Tilghman Island and Easton.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Named for the parish established in 1677; laid out by James Braddock in the 1770s; incorporated 1804",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "The town was laid out as a speculative development in the 1770s by James Braddock. … The town was incorporated in 1804.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Up to six shipbuilders by the War of 1812 building Baltimore Clipper-type schooners; oysters revived the town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "as many as six shipbuilders were active in or near the town by the War of 1812 … a type later known as the Baltimore Clipper.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Most households tonged oysters in the Miles River and Eastern Bay or worked in shucking houses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "tonging oysters from the nearby waters of Miles River and Eastern Bay, or engaged in the shucking houses that came to line the waterfront",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Steamboat excursionists from Baltimore; tourism major only from the 1970s after the 1965 museum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "tourism was not a major part of the town’s economy until the 1970s. The impetus started with a maritime museum, which opened its doors in 1965",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Douglass lived in and around St. Michaels and at Wye House across the Miles River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "He lived within the St. Michaels village limits on several occasions as well as Wye House, a prominent plantation situated across the Miles River",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Coulbourne and Jewett, Black-owned, founded 1902, largest employer, closed 1962",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "In 1902, Coulbourne and Jewett Seafood Packing Company was founded. … St. Michaels’ largest employer. It closed in 1962.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "2010 census: about 27% African American, median age 50",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "27.4% African American … The median age in the town was 50.2 years.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Battle of St. Michaels 10 August 1813 under Cockburn; landing party south of town; batteries at Mulberry and Carpenter streets",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "August 10, 1813, the Battle of St. Michaels commenced as the British sent a landing party ashore just south of the town",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Lantern story recorded a century later; 1963 nickname; Cannonball House reportedly struck",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "St. Michaels became known as “the town that fooled the British,” a nickname selected during the sesquicentennial celebration of the battle in 1963",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Michener wrote much of Chesapeake at a waterfront estate outside St. Michaels",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "James A. Michener wrote much of his epic novel “Chesapeake” while living at a water-front estate, “Southwind,” outside St. Michaels.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Island Bird and Jay Dee log canoes on the National Register",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "National Register of Historic Places listings include … Island Bird (log canoe) … Jay Dee (log canoe)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "Cannonball House, historic district and 19th-century Saint Michaels Mill on the National Register",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "The Saint Michaels Mill is a 19th century gristmill and was added to the U.S. National Register of Historical Places in 1982.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Saturday farmers market April to November",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "From April to November, the town hosts a Saturday farmer’s market featuring local produce from around the region.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "claim": "Running festival and half marathon each May",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "Each May, the St. Michaels Running Festival and St. Michaels Half Marathon attracts amateur runners from around the region.",
+    "via": "page"
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "Tour boats to Annapolis; inns and seafood restaurants",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "Tour boat cruises connect the town with Annapolis across the Chesapeake Bay.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2010 census: 711 housing units, 509 households",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland",
+    "quote": "There were 711 housing units … There were 509 households",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "About 7 ha campus founded 1965 on Navy Point where packing houses stood; Edna E. Lockwood a National Historic Landmark",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chesapeake_Bay_Maritime_Museum",
+    "quote": "This 18-acre (73,000 m2) interactive museum was founded in 1965 on Navy Point, once a site of seafood packing houses, docks, and work boats.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "1879 Hooper Strait screw-pile lighthouse moved to Navy Point in 1966",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chesapeake_Bay_Maritime_Museum",
+    "quote": "By the end of the year, the Hooper Strait Lighthouse, which had been threatened by demolition, was moved to the newly acquired parcel.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Historical Society of Talbot County opened the museum in three waterfront houses in 1965; Coulbourne and Jewett land in 1966; all of Navy Point by 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chesapeake_Bay_Maritime_Museum",
+    "quote": "a project of the Historical Society of Talbot County, which acquired three waterfront houses … By 1971, all of the former industrial land of Navy Point had been acquired",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "World’s largest collection of Chesapeake Bay boats; Edna E. Lockwood the last sailing log-bottom bugeye",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chesapeake_Bay_Maritime_Museum",
+    "quote": "Edna E. Lockwood, a National Historic Landmark, and the last sailing log-bottom bugeye",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Edmee S. crewed and raced by museum staff on summer weekends",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chesapeake_Bay_Maritime_Museum",
+    "quote": "the Edmee S., the museum’s own log racing canoe, which is crewed and raced by Museum staff on weekends in the summer",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Island Life: Changing Cultures, Changing Shorelines on erosion and displacement",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chesapeake_Bay_Maritime_Museum",
+    "quote": "Themes explore rapid climate change, shore erosion, and environmentally motivated community displacement.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Talbot County existed by 1661",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Talbot_County,_Maryland",
+    "quote": "It existed by February 12, 1661, when a writ was issued to its sheriff.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Miles River originally the St. Michael’s River after colonial Maryland’s patron saint",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Talbot_County,_Maryland",
+    "quote": "St. Michael was considered to be the patron saint of colonial Maryland, and as such was honored by the river being named for him.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "claim": "Unionville and Copperville, all-Black settlements on the Miles River neck by the mid-1880s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Talbot_County,_Maryland",
+    "quote": "By the mid-1880s, two all-black settlements, Unionville and Copperville, had been established along the Miles River neck.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Easton, the county seat, near the headwaters of the Tred Avon River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Talbot_County,_Maryland",
+    "quote": "The seat of Talbot County, located one mile (1.6 km) from the headwaters of Tred Avon River",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Miles River a tidal tributary of Eastern Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Miles_River",
+    "quote": "The Miles River is a 12.9-mile-long (20.8 km) tidal river in Talbot County, Maryland. It is a tributary of the Eastern Bay",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Agriculture covers about half the Miles River watershed’s land",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Miles_River",
+    "quote": "The predominant land use is agricultural with 22 square miles (57 km2), or 52% of the land area.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Choptank: Algonquian-speaking, spoke Nanticoke, related to the Nanticoke to their south, lived on the lower Choptank basin including parts of Talbot",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Choptank_people",
+    "quote": "They occupied an area along the lower Choptank River basin, which included parts of present-day Talbot, Dorchester and Caroline counties. They spoke Nanticoke",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Fictional Choptank characters in the early chapters of Chesapeake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Choptank_people",
+    "quote": "Fictional members of the tribe are characters in the early chapters of James Michener’s 1978 novel, Chesapeake.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Middle Atlantic coastal forests: mixed pine–oak forests on the lower Atlantic coastal plain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Middle_Atlantic_coastal_forests",
+    "quote": "They cover the lower Atlantic coastal plain … The mixed pine-oak forests occur on dry or sandy soils",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Drier sandy ground in this forest type can burn",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Middle_Atlantic_coastal_forests",
+    "quote": "The drier areas with porous sandy soils are susceptible to fires and drought.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Easton elevation 7 m; about 13 km east (coordinates 38.77167, −76.07056: 13.2 km at 96°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Easton,_Maryland",
+    "quote": "Elevation 23 ft (7 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Easton 17,101 (2020), county seat, UM Shore Medical Center at Easton, US 50 toward the Bay Bridge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Easton,_Maryland",
+    "quote": "The population was 17,101 at the 2020 census … University of Maryland Shore Medical Center at Easton",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Nearest commercial airports are Salisbury and BWI",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Easton,_Maryland",
+    "quote": "The nearest airports to Easton with commercial air service are the Salisbury–Ocean City–Wicomico Regional Airport near Salisbury and the Baltimore–Washington International Airport",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Tilghman Island elevation 2 m; about 13 km southwest (12.8 km at 230°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tilghman_Island,_Maryland",
+    "quote": "Elevation 6.6 ft (2 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Tilghman Island 807 (2020); formerly Great Choptank Island; farming to oystering and fishing; Rebecca T. Ruark and other boats on the National Register",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tilghman_Island,_Maryland",
+    "quote": "Initially known as Great Choptank Island … The economy shifted from farming to greater reliance on oystering and fishing",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Oxford 611 (2020), former colonial port first named a seaport in 1683; about 12 km south-southeast (11.7 km at 158°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oxford,_Maryland",
+    "quote": "As of the 2020 census, Oxford had a population of 611. … in that year it was first named by the Maryland General Assembly as a seaport",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "Ferry since 1683, thought the oldest privately owned in the US, about 10 minutes, closed December to March, runs April–November",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oxford%E2%80%93Bellevue_Ferry",
+    "quote": "The ferry began operations in 1683 and is thought to be the oldest privately owned ferry service in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Public-domain photo of St. Michaels harbor from Mill Street, 28 June 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Michaels_Harbor_from_Mill_Street.JPG",
+    "quote": "A view of the harbor in St. Michaels, Maryland from Mill Street … 28 June 2008 … release this work into the public domain",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "High tide at St. Michaels 15–30 minutes after Cambridge",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/phi/talbot.pdf",
+    "quote": "High tide at Saint Michaels on the Miles River (Talbot County) occurs about 15 to 30 minutes later than the high tide at Cambridge.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Minor flooding begins at about 1.07 m MLLW in St. Michaels, Neavitt, Oxford and Trappe (and Unionville)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/phi/talbot.pdf",
+    "quote": "3.5 FT — MINOR TIDAL FLOODING BEGINS. … Flooding begins in Unionville, Saint Michaels, Neavitt, Oxford and Trappe.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Moderate and major tidal floods only with southerly flow; northeasters minor at most",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/phi/talbot.pdf",
+    "quote": "moderate to major tidal flooding has only occurred with a southerly flow. Northeasters tend to produce minor tidal flooding at most",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Isabel 1.89 m on 19 September 2003 highest; Fran 1.49 m in September 1996 second",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/phi/talbot.pdf",
+    "quote": "6.2 FT — September 19, 2003 (Hurricane Isabel) … 4.9 FT — September 7, 1996 (Hurricane Fran)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Sea rising about 2.5 cm every seven to eight years, faster because the land is sinking",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf",
+    "quote": "the sea is rising about one inch every seven to eight years … rising more rapidly in Maryland than in most coastal areas because the land is sinking.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Most of Maryland warmed about 0.5–1 °C in the last century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf",
+    "quote": "Most of the state has warmed one to two degrees (F) in the last century",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "40 cm to 1.2 m rise; Eastern Shore wetlands south of the Bay Bridge lost at about 60 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf",
+    "quote": "sea level along the Maryland coast is likely to rise sixteen inches to four feet in the next century … likely to be lost if the sea rises two feet",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Heavy-storm precipitation in the eastern US up more than 25% since 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf",
+    "quote": "precipitation from extremely heavy storms has increased in the eastern United States by more than 25 percent since 1958",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Warming expected to dry soils and intensify drought in summer and fall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf",
+    "quote": "changing the climate is likely to intensify flooding during winter and spring, and drought during summer and fall",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Hot days can be dangerous for the old, the young and the sick",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf",
+    "quote": "Hot days can be unhealthy—even dangerous. Certain people are especially vulnerable, including children, the elderly, the sick, and the poor.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Isabel’s 2003 surge flooded several Eastern Shore communities; hurricane winds and rain rates likely to increase",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf",
+    "quote": "In 2003, the storm surge in Chesapeake Bay from Hurricane Isabel flooded downtown Annapolis, North Beach, and several communities on the Eastern Shore",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Rising sea can make low-lying soils too salty for current crops and trees",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf",
+    "quote": "Soils may become too salty for the crops and trees that currently grow in low-lying areas.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Born 1818 on Tuckahoe Creek; escaped from Maryland 3 September 1838 at 20; Network to Freedom 2008; Frederick Douglass Park on the Tuckahoe",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/frederick-douglass-driving-tour-of-talbot-county-takeoverthenetwork.htm",
+    "quote": "his 1818 birth on Tuckahoe Creek in Talbot County … September 3rd, 1838, at the age of 20, he escaped from Maryland",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Sent to the Lloyd plantation (Wye House) in 1824; to St. Michaels and Thomas Auld in March 1833; returned 17 June 1877 after 41 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/frdo/learn/kidsyouth/chronology.htm",
+    "quote": "1833, March Sent to St. Michaels to live with Thomas Auld. … 1877, June 17 Returns to St. Michaels after forty-one year absence",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "2010–2012 Talbot Street flooding from heavy rain, an underperforming stormwater system and tidal backflow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.arch.umd.edu/research-creative-practice/centers/environmental-finance-center/resources/publications/community-supported-flooding-and-stormwater-management-st-michaels-md",
+    "quote": "From 2010 to 2012, the community experienced particularly severe flooding on Talbot Street as a result of heavy rain events, an underperforming stormwater conveyance system, and tidal backflow",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Town commission and Floodwatch tool showing sea-level rise and nuisance flooding over the next 30 years",
+    "verdict": "supported",
+    "sourceUrl": "https://stmichaelsmd.gov/climate-change-sea-level-rise-commission",
+    "quote": "residents and visitors see how sea level rise and nuisance flooding could affect the town over the next 30 years",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "San Domingo Creek on the town’s west side",
+    "verdict": "supported",
+    "sourceUrl": "https://stmichaelsmd.gov/wp/wp-content/uploads/2023/11/San-Domingo-Creek-and-West-Side-Flood-Mitigation-Study-1.pdf",
+    "quote": "tidal, sea level rise, and stormwater assessment … for the San Domingo watershed side of town",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Back Creek Park living shoreline and nature-trail tide gate proposed",
+    "verdict": "supported",
+    "sourceUrl": "https://stmichaelsmd.gov/wp/wp-content/uploads/2023/11/San-Domingo-Creek-and-West-Side-Flood-Mitigation-Study-1.pdf",
+    "quote": "The implementation plan includes a Back Creek Park living shoreline and a tide gate at the St. Michaels Nature Trail bridge",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Three mapped tidal outfalls susceptible to backwatering",
+    "verdict": "supported",
+    "sourceUrl": "https://stmichaelsmd.gov/wp/wp-content/uploads/2023/12/2023-12-13-St.-Michaels-Commissioners-Presentation-1.pdf",
+    "quote": "3 mapped tidal outfalls are affected by sea level rise and are susceptible to backwatering",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Concept to raise the Mill Street sidewalk and Burns Street",
+    "verdict": "supported",
+    "sourceUrl": "https://stmichaelsmd.gov/wp/wp-content/uploads/2024/01/St.-Michaels-Community-Meeting-25-Jan-2024-FINAL-2.pdf",
+    "quote": "Phase 2 concept for the Mill Street Sidewalk and Burns Street – Raise to Elevation 5.0+",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Figs overwinter most easily on the Eastern Shore; multi-stem bushes easier to protect; severe injury costs two seasons",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.umd.edu/resource/growing-figs-maryland",
+    "quote": "gardeners in warmer areas (Eastern Shore, Southern Maryland, and Baltimore City) have the least difficulty overwintering plants",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Sweet corn the largest Maryland vegetable by acreage, then watermelon, then snap beans",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usda.gov/node/30116",
+    "quote": "sweet corn at the top of the list at over 8,000 acres. Watermelon follows at over 3,700 acres, and snap beans … over 3,100 acres",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Corn, soybeans and wheat the base of Talbot County farming",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.umd.edu/locations/talbot-county/talbot-county-agriculture-and-food-systems",
+    "quote": "The foundation of agriculture in Talbot County is grains and continues to rank in the top counties in Maryland for corn, soybean, and wheat production.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Switchgrass, bayberry and wax myrtle listed for shoreline buffers",
+    "verdict": "supported",
+    "sourceUrl": "https://dnr.maryland.gov/criticalarea/Documents/How-to-Make-Your-Shoreline-More-Resilient.pdf",
+    "quote": "groups switchgrass, bayberry, and wax myrtle among shoreline grasses, shrubs, and trees",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Mattapex moderately well drained, water table 18–40 in; Matapeake well drained higher; Othello poorly drained lower",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MATTAPEX.html",
+    "quote": "moderately well drained, and its seasonal high water table sits at about 18 to 40 inches … Othello as poorly drained soils",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Matapeake well drained, moderate to moderately slow permeability",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MATAPEAKE.html",
+    "quote": "PERMEABILITY: Moderate to moderately slow, and DRAINAGE CLASS: Well drained",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "June 2023 Canadian wildfire smoke put most of Maryland under Code Red",
+    "verdict": "supported",
+    "sourceUrl": "https://marylandmatters.org/2023/06/07/most-of-maryland-in-code-red-for-air-quality-due-to-wildfires-in-canada/",
+    "quote": "Most of Maryland in ‘Code Red’ for air quality due to wildfires in Canada",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Stone-fruit blooms damaged by late spring frosts, diseases and insect pests",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.umd.edu/resources/yard-garden/fruit/peaches",
+    "quote": "blooms suffering damage from late spring frosts, diseases, and insect pests",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Disease-resistant apples need close pest management",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.umd.edu/resources/yard-garden/fruit/apples",
+    "quote": "disease-resistant apples are excellent candidates for the backyard garden as long as you are committed to the attention to detail and pest management",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Beginners start with blackberries, raspberries, blueberries and strawberries",
+    "verdict": "supported",
+    "sourceUrl": "https://marylandgrows.umd.edu/2023/01/20/fruit-in-your-future-start-with-small-fruits-not-tree-fruits/",
+    "quote": "They recommend starting with blackberry, raspberry, blueberry, and strawberry.",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "At the tip of Navy Point stands",
+    "now": "On Navy Point stands",
+    "why": "The museum history says the lighthouse was moved to a parcel on Navy Point; no source places it at the tip."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "about −12 °C, right on that boundary",
+    "now": "about −12 °C, just inside the 8a range",
+    "why": "The datasheet gives −11.8 °C, 0.4 °C inside zone 8a (−12.2 to −9.4 °C), not on the boundary."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "the town’s harbor project plans to raise the Mill Street sidewalk and Burns Street",
+    "now": "harbor concept plans shown in January 2024 would raise the Mill Street sidewalk and Burns Street",
+    "why": "The January 2024 community-meeting slides show this as a Phase 2 concept, not an adopted plan."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "seasonal water table 51–102 cm down",
+    "now": "seasonal water table about 46–102 cm down",
+    "why": "The Mattapex official series description gives 18 to 40 inches (46–102 cm); 51–102 cm came from a different series’ cross-reference."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "tidal flooding and storm surge leave it on the soil surface ... flood-tolerant natives",
+    "now": "EPA warns that a rising sea can make low-lying soils too salty ... natives ... for waterfront buffers",
+    "why": "The salt-on-surface source could not be opened (EPA fact sheet states the salinity risk); DNR lists the plants for shoreline buffers but does not call them flood-tolerant."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "seasonal water table 51–102 cm down; Maryland DNR notes that some Talbot County soils drain poorly because of high clay content",
+    "now": "seasonal high water table about 46–102 cm down; DNR clay sentence removed; water holding marked as an editor’s estimate",
+    "why": "Mattapex description gives 18–40 inches; the DNR statement could not be confirmed; no published water-holding figure was found."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Switchgrass, bayberry and wax myrtle in flood-tolerant shoreline buffers",
+    "now": "Switchgrass, bayberry and wax myrtle, natives Maryland’s shoreline-resilience guidance lists for waterfront buffers",
+    "why": "DNR lists them as shoreline buffer plants but does not describe them as flood-tolerant."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Crops and trees on low ground reached by tidal flooding or storm surge, which leave salt on the soil surface",
+    "now": "Crops and trees on the lowest ground, where EPA warns a rising sea can make soils too salty for what grows there now",
+    "why": "The UMD salt fact sheet could not be opened; the EPA Maryland fact sheet states the soil-salinity risk."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "a UMD horticulturist notes that tree fruits bring more insect pests and diseases",
+    "now": "UMD Extension suggests beginners begin with blackberries, raspberries, blueberries and strawberries",
+    "why": "The search result for the UMD post states the small-fruit recommendation, not the pest-and-disease comparison."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "taken as a small boy to the Wye plantation near Wye House",
+    "now": "sent at the age of six to the Lloyd plantation, Wye House, on the Wye River",
+    "why": "NPS chronology: August 1824, “Sent to live on Lloyd Plantation, Wye River”; 1881, “Lloyd Plantation, called Wye House”."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Isabel set the Cambridge gauge record in 2003",
+    "now": "Isabel’s 2003 tide is the highest in the Cambridge gauge record since 1970",
+    "why": "NWS notes the record begins in September 1970 and has gaps."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The National Weather Service measures flood tides here against the Cambridge gauge on the Choptank River; high tide at St. Michaels comes about 15–30 minutes later. When that gauge reaches about 1.07 m above mean lower low water, flooding begins in St. Michaels, Neavitt, Oxford and Trappe. Moderate and major tidal floods in these counties have come only with southerly winds, and northeasters produce minor flooding at most. Isabel reached about 1.89 m on 19 September 2003, Fran about 1.49 m in 1996.",
+    "now": "The National Weather Service measures flood tides here against the Cambridge gauge on the Choptank River; high tide at St. Michaels comes about 15–30 minutes later. When that gauge reaches about 1.07 m above mean lower low water, flooding begins in St. Michaels, Neavitt, Oxford and Trappe. Moderate and major tidal floods in these counties have come only with southerly winds, and northeasters produce minor flooding at most. Isabel’s water level crested at about 1.89 m on 19 September 2003, Fran’s at about 1.49 m in 1996.",
+    "why": "2026-12-05 unit check: reworded so the height converts for US-unit readers; figures unchanged."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 13 °C in March to 24 °C in May, nights from 3 °C to 13 °C, and about 315 mm of rain falls. The Saturday farmers market opens in April, the Oxford–Bellevue Ferry resumes, and the running festival comes in May.",
+    "now": "March afternoons near 13 °C give way to about 24 °C by May, with nights warming from 3 °C to 13 °C, and about 315 mm of rain falls. The Saturday farmers market opens in April, the Oxford–Bellevue Ferry resumes, and the running festival comes in May.",
+    "why": "2026-12-05 voice check: sentence pattern repeated across six places; figures unchanged."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "A town flood-mitigation study examined eight problem areas and produced six flooding and sea-level rise projection maps",
+    "why": "Town PDFs are not reachable and no search result stated the counts; replaced with the study’s proposals that a search result did state."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "sustained cold below about −7 °C can still kill fig wood",
+    "why": "The UMD fig page could not be opened and no search result gave the 20 °F threshold."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "cantaloupes and tomatoes are among the Shore’s harvests",
+    "why": "Supported only by a produce trade-paper search snippet; dropped in favour of USDA state acreage figures."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "some county soils drain poorly because of their clay (Maryland DNR)",
+    "why": "The DNR county profile could not be opened and no search result stated it."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Cantaloupes, cucumbers and tomatoes, all listed among Eastern Shore harvests",
+    "why": "Only a produce trade-paper search snippet; not confirmed by an extension or USDA source."
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "UMD Extension points to fire-blight-resistant Harrow Crisp",
+    "why": "No reachable page or search result confirmed the Harrow Crisp recommendation."
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "sustained cold below about −7 °C injures fig wood",
+    "why": "The 20 °F threshold was not confirmed by any opened page or search result."
+   }
+  ]
+ }
+}

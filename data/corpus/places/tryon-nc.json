@@ -10,7 +10,7 @@
   "name": "Tryon",
   "lat": 35.2086,
   "lon": -82.2508,
-  "elevationM": 392,
+  "elevationM": 324,
   "reliefContext": "Tryon sits where the Blue Ridge escarpment drops to the Piedmont. Polk County runs from an elevation of about 240 m at the Green River–Broad River confluence to more than 980 m on Tryon Peak and Wildcat Spur, and the old Saluda Grade railway rises about 310 m from Tryon to Saluda; the North Pacolet River passes the town on its way into South Carolina.",
   "biome": "Oak and oak–hickory forest with mixed oak–pine stands at the Blue Ridge–Piedmont transition, with deciduous climax forest in the glen at Pearson’s Falls, off the Pacolet River",
   "koppen": "Cfa",
@@ -1184,6 +1184,12 @@
     "was": "Regional assessments expect North Carolina to keep warming",
     "now": "EPA expects North Carolina to see more hot days and heavier rainstorms as the climate warms.",
     "why": "Only the EPA document was read."
+   },
+   {
+    "field": "place.elevationM",
+    "was": "392",
+    "now": "324",
+    "why": "2026-12-05 elevation decision (owner): the town's published elevation (USGS GNIS, via the Wikipedia infobox) replaces the terrain-tile reading at the climate anchor."
    }
   ],
   "removed": [

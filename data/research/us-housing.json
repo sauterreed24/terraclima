@@ -3,6 +3,20 @@
  "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/",
  "note": "Medians for the named town or county, not for the climate zone. Small places carry wide margins of error.",
  "byId": {
+  "alamosa-co": {
+   "geoId": "1600000US0801090",
+   "geography": "Alamosa city, Colorado",
+   "level": "place",
+   "population": 9879,
+   "medianHomeValueUsd": 225200,
+   "medianHomeValueMoeUsd": 36648,
+   "medianHouseholdIncomeUsd": 49688,
+   "medianHouseholdIncomeMoeUsd": 6281,
+   "medianGrossRentUsd": 837,
+   "medianGrossRentMoeUsd": 121,
+   "homeValueToIncome": 4.5,
+   "rentersPaying30PctOrMore": 35.8
+  },
   "anchorage-ak": {
    "geoId": "1600000US0203000",
    "geography": "Anchorage municipality, Alaska",
@@ -871,6 +885,20 @@
    "homeValueToIncome": 5.9,
    "rentersPaying30PctOrMore": 54.1
   },
+  "homestead-fl": {
+   "geoId": "1600000US1232275",
+   "geography": "Homestead city, Florida",
+   "level": "place",
+   "population": 82807,
+   "medianHomeValueUsd": 380000,
+   "medianHomeValueMoeUsd": 12301,
+   "medianHouseholdIncomeUsd": 65423,
+   "medianHouseholdIncomeMoeUsd": 3803,
+   "medianGrossRentUsd": 1674,
+   "medianGrossRentMoeUsd": 57,
+   "homeValueToIncome": 5.8,
+   "rentersPaying30PctOrMore": 64.1
+  },
   "honolulu-hi": {
    "geoId": "1600000US1571550",
    "geography": "Urban Honolulu CDP, Hawaii",
@@ -1389,6 +1417,20 @@
    "homeValueToIncome": 5.4,
    "rentersPaying30PctOrMore": 64
   },
+  "nantucket-ma": {
+   "geoId": "1600000US2543755",
+   "geography": "Nantucket CDP, Massachusetts",
+   "level": "place",
+   "population": 10017,
+   "medianHomeValueUsd": 1465300,
+   "medianHomeValueMoeUsd": 264731,
+   "medianHouseholdIncomeUsd": 148017,
+   "medianHouseholdIncomeMoeUsd": 19008,
+   "medianGrossRentUsd": 2228,
+   "medianGrossRentMoeUsd": 404,
+   "homeValueToIncome": 9.9,
+   "rentersPaying30PctOrMore": 55.4
+  },
   "napa-ca": {
    "geoId": "1600000US0650258",
    "geography": "Napa city, California",
@@ -1781,6 +1823,20 @@
    "homeValueToIncome": 6.8,
    "rentersPaying30PctOrMore": 55.9
   },
+  "shawnee-hills-il": {
+   "geoId": "1600000US1746214",
+   "geography": "Makanda village, Illinois",
+   "level": "place",
+   "population": 612,
+   "medianHomeValueUsd": 242600,
+   "medianHomeValueMoeUsd": 43217,
+   "medianHouseholdIncomeUsd": 79000,
+   "medianHouseholdIncomeMoeUsd": 13376,
+   "medianGrossRentUsd": 954,
+   "medianGrossRentMoeUsd": 82,
+   "homeValueToIncome": 3.1,
+   "rentersPaying30PctOrMore": null
+  },
   "silver-city-nm": {
    "geoId": "1600000US3573260",
    "geography": "Silver City town, New Mexico",
@@ -1878,6 +1934,20 @@
    "medianGrossRentMoeUsd": 81,
    "homeValueToIncome": 6.5,
    "rentersPaying30PctOrMore": 57.4
+  },
+  "st-michaels-md": {
+   "geoId": "1600000US2469825",
+   "geography": "St. Michaels town, Maryland",
+   "level": "place",
+   "population": 1240,
+   "medianHomeValueUsd": 565600,
+   "medianHomeValueMoeUsd": 262413,
+   "medianHouseholdIncomeUsd": 78265,
+   "medianHouseholdIncomeMoeUsd": 9671,
+   "medianGrossRentUsd": 917,
+   "medianGrossRentMoeUsd": 162,
+   "homeValueToIncome": 7.2,
+   "rentersPaying30PctOrMore": 45.8
   },
   "stanley-id": {
    "geoId": "1600000US1676780",
@@ -2060,6 +2130,20 @@
    "medianGrossRentMoeUsd": 81,
    "homeValueToIncome": 5.9,
    "rentersPaying30PctOrMore": 43.2
+  },
+  "wichita-mountains-ok": {
+   "geoId": "1600000US4047350",
+   "geography": "Medicine Park town, Oklahoma",
+   "level": "place",
+   "population": 418,
+   "medianHomeValueUsd": 331500,
+   "medianHomeValueMoeUsd": 41575,
+   "medianHouseholdIncomeUsd": 124000,
+   "medianHouseholdIncomeMoeUsd": 60867,
+   "medianGrossRentUsd": 1167,
+   "medianGrossRentMoeUsd": 657,
+   "homeValueToIncome": 2.7,
+   "rentersPaying30PctOrMore": null
   },
   "wilmington-de": {
    "geoId": "1600000US1077580",

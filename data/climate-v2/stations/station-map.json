@@ -131,6 +131,132 @@
         "annualTempMaeC": 0.4
       },
       "notes": "Daymet grid checked against GHCN-Daily USC00304555 (LAKE PLACID 2 S, 2.1 km, 28 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 5 %. No correction needed; grid values shown."
+    },
+    "nantucket-ma": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00014756",
+          "name": "NANTUCKET MEM AP",
+          "lat": 41.2542,
+          "lon": -70.0589,
+          "elevationM": 11.3,
+          "distanceKm": 4.6,
+          "elevationDeltaM": 2,
+          "usableYears": 28,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.1
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00014756 (NANTUCKET MEM AP, 4.6 km, 28 overlapping years): monthly temperatures agree within 0.1 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+    },
+    "st-michaels-md": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00187806",
+          "name": "ROYAL OAK 2 SSW",
+          "lat": 38.7153,
+          "lon": -76.1908,
+          "elevationM": 3,
+          "distanceKm": 8.1,
+          "elevationDeltaM": 0,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00187806 (ROYAL OAK 2 SSW, 8.1 km, 35 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+    },
+    "shawnee-hills-il": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00110187",
+          "name": "ANNA 4 N",
+          "lat": 37.5222,
+          "lon": -89.2486,
+          "elevationM": 180.7,
+          "distanceKm": 11.8,
+          "elevationDeltaM": -9,
+          "usableYears": 22,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00110187 (ANNA 4 N, 11.8 km, 22 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+    },
+    "wichita-mountains-ok": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00345775",
+          "name": "MEDICINE PARK 3W MESONET",
+          "lat": 34.7292,
+          "lon": -98.5694,
+          "elevationM": 486.8,
+          "distanceKm": 10.6,
+          "elevationDeltaM": 99,
+          "usableYears": 17,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.7
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00345775 (MEDICINE PARK 3W MESONET, 10.6 km, 17 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 7 %. No correction needed; grid values shown."
+    },
+    "alamosa-co": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00050128",
+          "name": "ALAMOSA 1E",
+          "lat": 37.4703,
+          "lon": -105.8569,
+          "elevationM": 2298.2,
+          "distanceKm": 2,
+          "elevationDeltaM": -2,
+          "usableYears": 20,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.7
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00050128 (ALAMOSA 1E, 2 km, 20 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "homestead-fl": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00084095",
+          "name": "HOMESTEAD GEN AVIATION AP",
+          "lat": 25.5011,
+          "lon": -80.55,
+          "elevationM": 2.7,
+          "distanceKm": 11.1,
+          "elevationDeltaM": 1,
+          "usableYears": 31,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.8
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00084095 (HOMESTEAD GEN AVIATION AP, 11.1 km, 31 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 6 %. No correction needed; grid values shown."
     }
   }
 }
