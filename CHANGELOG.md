@@ -4,6 +4,16 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Six more places: Nantucket, St. Michaels, Shawnee Hills, Wichita Mountains, Alamosa, Homestead
+
+- **Nantucket, Massachusetts** (an island across Nantucket Sound from Cape Cod, with the Atlantic on every side), **St. Michaels, Maryland** (a Chesapeake Bay town at 3 m above sea level), **the Shawnee Hills of southern Illinois** (unglaciated ridges where vineyards keep to the high ground, above hollows thought to collect frost), **the Wichita Mountains, Oklahoma** (granite peaks rising out of the plains, at Medicine Park), **Alamosa, Colorado** (a high valley floor in the San Luis Valley where January nights average near −16 °C) and **Homestead, Florida** (frost-free farmland at the Everglades edge). Chosen for the regions the atlas covered least. Each was checked statement by statement by a second, independent pass (546 statements examined; 98 corrected, 11 removed), and every one has its climate figures confirmed by a nearby weather station.
+- **Housing** for the six comes from the same Census survey as the other US places, with the margin of error where it is wide (St. Michaels: $565,600 ± $262,413).
+- **Find them** under Collections → New in the Atlas, or search by name or landscape (“makanda”, “medicine park”, “san luis valley”).
+
+### Town elevations are the published figures
+
+- **Five places now show the town’s published elevation** (US Geological Survey, as given in each town’s Wikipedia entry) instead of a reading from elevation tiles at the climate point: Tryon 324 m (was 392), Lake Placid 549 m (582), St. George 770 m (817), Prescott 1,621 m (1,636) and Nashville in Brown County 190 m (203). Text that stated the old height is updated, and Prescott’s comparisons are recomputed (Sedona about 290 m lower, Flagstaff about 460 m higher). New places use published elevations from the start.
+
 ### Six more places: Bend, St. George, Big Sur, Door County, Tryon, Lake Placid
 
 - **Bend, Oregon** (Cascade rain shadow, high desert), **St. George, Utah** (Mojave edge below the Colorado Plateau), **Big Sur, California** (fog coast under the Santa Lucia Range), **Door County, Wisconsin** (peninsula between Green Bay and Lake Michigan), **Tryon, North Carolina** (the Blue Ridge thermal belt) and **Lake Placid, New York** (Adirondack High Peaks). Full profiles, each independently checked statement by statement (562 statements examined; 147 corrected, 41 removed). All six have their climate figures confirmed by a weather station in or beside town, or corrected to it (Bend’s rainfall and Tryon’s temperatures).
