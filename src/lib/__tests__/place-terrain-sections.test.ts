@@ -37,3 +37,71 @@ describe("terrain cross-sections", () => {
     expect(await loadTerrainSection("not-a-place")).toBeNull();
   });
 });
+
+describe("terrain figures after independent review (round 10)", () => {
+  it("does not read single-pixel spikes as hills on flat coasts", async () => {
+    const { measuredLocalRelief } = await import("../geospatial-analysis");
+    // Key West's real high point is about 5.5 m; spikes in the source gave it 67 m.
+    for (const id of ["key-west-fl", "naples-fl", "new-orleans-la", "cape-may-nj", "south-padre-tx"]) {
+      expect(measuredLocalRelief(id)!.reliefM, id).toBeLessThan(40);
+    }
+  });
+
+  it("never puts ground below sea level around a place that is above it", async () => {
+    const { measuredLocalRelief } = await import("../geospatial-analysis");
+    for (const p of PLACES.filter(x => x.elevationM > 0)) {
+      expect(measuredLocalRelief(p.id)!.lowM, p.id).toBeGreaterThanOrEqual(0);
+      const s = (await loadTerrainSection(p.id))!;
+      expect(Math.min(...s.we, ...s.sn), p.id).toBeGreaterThanOrEqual(0);
+    }
+  });
+
+  it("never reads below Badwater (−86 m)", async () => {
+    const { measuredLocalRelief } = await import("../geospatial-analysis");
+    expect(measuredLocalRelief("death-valley-ca")!.lowM).toBeGreaterThanOrEqual(-86);
+    const s = (await loadTerrainSection("death-valley-ca"))!;
+    expect(Math.min(...s.we, ...s.sn)).toBeGreaterThanOrEqual(-86);
+  });
+
+  it("is centred on the place's current climate anchor", async () => {
+    const { readFileSync } = await import("node:fs");
+    const anchors = JSON.parse(readFileSync("data/climate-v2/anchors.json", "utf8")).anchors as Array<{ id: string; climateAnchor: { lat: number; lon: number } }>;
+    const relief = JSON.parse(readFileSync("src/data/generated/terrain/place-relief.json", "utf8")).byId as Record<string, { lat?: number; lon?: number }>;
+    for (const a of anchors) {
+      // If this fails, the anchor moved: TERRACLIMA_HTTP=curl npx tsx scripts/terrain/place-relief.ts
+      expect([relief[a.id]?.lat, relief[a.id]?.lon], a.id).toEqual([a.climateAnchor.lat, a.climateAnchor.lon]);
+    }
+  });
+
+  it("captions never say '0 mi' or '0 km'", async () => {
+    const { describeSection } = await import("../place-terrain-sections");
+    for (const p of PLACES) {
+      const s = (await loadTerrainSection(p.id))!;
+      for (const dist of ["imperial", "metric"] as const) {
+        const text = describeSection("West to east", s.we, s, dist, "west", "east") + describeSection("South to north", s.sn, s, dist, "south", "north");
+        expect(text, p.id).not.toMatch(/\(0 (mi|km) /);
+      }
+    }
+  });
+
+  it("draws flat places flat: the vertical scale spans at least 150 m", async () => {
+    const { sectionScale } = await import("../place-terrain-sections");
+    const s = (await loadTerrainSection("key-west-fl"))!;
+    const { lo, hi } = sectionScale([...s.we, ...s.sn]);
+    expect(hi - lo).toBeGreaterThanOrEqual(150);
+  });
+
+  it("puts the place's own ground inside its local relief range (summits included)", async () => {
+    // Mount Washington's summit read 1,898 m while "highest ground within 10 km" said 1,882 m:
+    // the spike filter shaved the top. The place's own reading must always count.
+    const { measuredLocalRelief } = await import("../geospatial-analysis");
+    for (const p of PLACES) {
+      const s = (await loadTerrainSection(p.id))!;
+      const here = sectionExtremes(s.we, s.halfKm, s.stepKm).here;
+      expect(sectionExtremes(s.sn, s.halfKm, s.stepKm).here, p.id).toBe(here);
+      const r = measuredLocalRelief(p.id)!;
+      expect(here, p.id).toBeGreaterThanOrEqual(r.lowM);
+      expect(here, p.id).toBeLessThanOrEqual(r.highM);
+    }
+  });
+});

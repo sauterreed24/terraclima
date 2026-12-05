@@ -255,7 +255,7 @@
     "label": "Kitt Peak National Observatory",
     "kind": "stargazing",
     "season": "year-round",
-    "note": "More than twenty optical telescopes in the Quinlan Mountains on the Tohono O'odham Nation, 88 km west-southwest of Tucson."
+    "note": "More than twenty optical telescopes in the Quinlan Mountains on the Tohono O'odham Nation, about 66 km west-southwest of Tucson in a straight line."
    },
    {
     "label": "Mount Lemmon Ski Valley",
@@ -1632,6 +1632,12 @@
     "was": "Suburban town about 10 km north of Tucson, incorporated in 1974; it had 29,700 residents in 2000.",
     "now": "Suburban town about 20 km north of downtown Tucson, incorporated in 1974; 47,070 residents in 2020, up from 29,700 in 2000.",
     "why": "2026-12-05 bearing check: Oro Valley's Wikipedia coordinates lie 22 km due north of Tucson's; 2020 census population 47,070 (Wikipedia, Oro Valley, Arizona)."
+   },
+   {
+    "field": "place.thingsToDo[Kitt Peak National Observatory].note",
+    "was": "More than twenty optical telescopes in the Quinlan Mountains on the Tohono O'odham Nation, 88 km west-southwest of Tucson.",
+    "now": "More than twenty optical telescopes in the Quinlan Mountains on the Tohono O'odham Nation, about 66 km west-southwest of Tucson in a straight line.",
+    "why": "2026-12-05 bearing check: Wikipedia coordinates for Kitt Peak National Observatory lie 66 km from Tucson at 244°; the source’s 88 km is longer than the straight line (probably the distance by road)."
    }
   ],
   "removed": [

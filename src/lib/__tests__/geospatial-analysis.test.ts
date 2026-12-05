@@ -75,7 +75,7 @@ describe("measured local relief (round 10)", () => {
     expect(steep.reliefEnergyMPerKm).toBeGreaterThan(flat.reliefEnergyMPerKm * 10);
     // Lowest ground never below North America's lowest dry land (Badwater, −86 m).
     const dv = buildGeospatialAnalysis(PLACES_BY_ID["death-valley-ca"]!);
-    expect(dv.localRelief!.lowM).toBeGreaterThanOrEqual(-90);
+    expect(dv.localRelief!.lowM).toBeGreaterThanOrEqual(-86);
   });
 
   it("falls back to a labelled rough proxy for a place without a measurement", () => {

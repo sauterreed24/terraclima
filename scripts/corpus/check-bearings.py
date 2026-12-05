@@ -99,6 +99,7 @@ def main():
             text = html.unescape(note)
             for m in PHRASE.finditer(text):
                 km, direction, ref = float(m.group(1)), m.group(2).lower(), m.group(3)
+                ref = ref.rstrip(".") if ref else ref  # "… west of Tucson." ends a sentence
                 after = text[m.end(2):m.end(2) + 12]
                 # "west and east" (two places) or "north of the border" (a reference we cannot place): skip.
                 if after.startswith(" and "):

@@ -7,6 +7,7 @@
 // ============================================================
 
 import { PLACE_GROUP_BY_ID, TERRAIN_SECTION_LOADERS, type PlaceGroup } from "../data/generated/corpus/groups";
+import { fmtElev as fmtElevRaw, type DistUnit } from "./units";
 
 export interface TerrainSection {
   /** Ground height (m), west to east, centred on the place. */
@@ -62,4 +63,39 @@ export function sectionExtremes(values: readonly number[], halfKm: number, stepK
     high: { m: values[hi]!, km: km(hi) },
     here: values[Math.round(halfKm / stepKm)]!,
   };
+}
+
+/** Elevation with a true minus sign (below-sea-level ground, as in Death Valley). */
+export const fmtSectionElev = (m: number, dist: DistUnit) => fmtElevRaw(m, dist).replace(/^-/, "−");
+
+/** A distance along a section, rounded in the reader's units. */
+export function fmtSectionDistance(km: number, dist: DistUnit): string {
+  const v = Math.abs(km);
+  return dist === "imperial" ? `${Math.round(v * 0.621371)} mi` : `${Math.round(v)} km`;
+}
+
+/**
+ * The shared vertical scale for both lines. At least 150 m tall, so a coastal town with 4 m of
+ * ground variation draws as the flat line it is, not as mountains.
+ */
+export function sectionScale(values: readonly number[]): { lo: number; hi: number } {
+  const lo = Math.min(...values);
+  return { lo, hi: Math.max(Math.max(...values), lo + 150) };
+}
+
+/** One caption sentence: highest and lowest ground along a line and where they lie. */
+export function describeSection(
+  name: string,
+  values: readonly number[],
+  s: Pick<TerrainSection, "halfKm" | "stepKm">,
+  dist: DistUnit,
+  neg: string,
+  pos: string,
+): string {
+  const e = sectionExtremes(values, s.halfKm, s.stepKm);
+  const where = (km: number) => {
+    const d = fmtSectionDistance(km, dist);
+    return d.startsWith("0 ") ? "at the place" : `${d} ${km < 0 ? neg : pos}`;
+  };
+  return `${name}: highest ground ${fmtSectionElev(e.high.m, dist)} (${where(e.high.km)}), lowest ${fmtSectionElev(e.low.m, dist)} (${where(e.low.km)}).`;
 }
