@@ -11,6 +11,7 @@
  *
  *   npx tsx scripts/climate-data/generate.ts
  *   npx tsx scripts/research/build-us-housing.ts
+ *   TERRACLIMA_HTTP=curl npx tsx scripts/terrain/place-relief.ts   (if the place is not measured yet)
  *   npm run corpus:build
  */
 import { existsSync, readFileSync, renameSync, writeFileSync } from "node:fs";

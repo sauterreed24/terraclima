@@ -1500,8 +1500,10 @@ function DetailBody({
             <KeyValue label="Satellite visibility" value={`${geospatial.eoObservabilityScore}/100`} />
             <KeyValue label="Analysis confidence" value={titleCaseLocal(geospatial.analysisConfidence)} />
             <KeyValue
-              label="Relief (elevation change)"
-              value={`${Math.round(geospatial.reliefEnergyMPerKm * FT_PER_MI_PER_M_PER_KM)} ft/mi`}
+              label={geospatial.localRelief ? "Local relief (within 10 km)" : "Relief (rough estimate)"}
+              value={geospatial.localRelief
+                ? `${fmtElev(geospatial.localRelief.reliefM, dist)}, from ${fmtElev(geospatial.localRelief.lowM, dist)} to ${fmtElev(geospatial.localRelief.highM, dist)}`
+                : `${Math.round(geospatial.reliefEnergyMPerKm * FT_PER_MI_PER_M_PER_KM)} ft/mi`}
             />
             <KeyValue
               label="Rain seasonality"

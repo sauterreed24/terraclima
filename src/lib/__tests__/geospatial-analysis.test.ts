@@ -56,3 +56,31 @@ describe("buildGeospatialAnalysis", () => {
     expect(g.hydroSeasonalityRatio).toBeGreaterThan(0);
   });
 });
+
+describe("measured local relief (round 10)", () => {
+  it("every atlas place has relief measured from elevation data", async () => {
+    const { PLACES } = await import("../../data/places");
+    const { measuredLocalRelief } = await import("../geospatial-analysis");
+    const missing = PLACES.filter(p => measuredLocalRelief(p.id) == null).map(p => p.id);
+    // If this fails after adding places, run: TERRACLIMA_HTTP=curl npx tsx scripts/terrain/place-relief.ts
+    expect(missing).toEqual([]);
+  });
+
+  it("reads flat plains as flat and mountain fronts as steep", async () => {
+    const { PLACES_BY_ID } = await import("../../data/places");
+    const flat = buildGeospatialAnalysis(PLACES_BY_ID["lubbock-tx"]!);
+    const steep = buildGeospatialAnalysis(PLACES_BY_ID["palm-springs-ca"]!);
+    expect(flat.localRelief!.reliefM).toBeLessThan(150);
+    expect(steep.localRelief!.reliefM).toBeGreaterThan(2000);
+    expect(steep.reliefEnergyMPerKm).toBeGreaterThan(flat.reliefEnergyMPerKm * 10);
+    // Lowest ground never below North America's lowest dry land (Badwater, −86 m).
+    const dv = buildGeospatialAnalysis(PLACES_BY_ID["death-valley-ca"]!);
+    expect(dv.localRelief!.lowM).toBeGreaterThanOrEqual(-90);
+  });
+
+  it("falls back to a labelled rough proxy for a place without a measurement", () => {
+    const g = buildGeospatialAnalysis(makePlace({ id: "not-a-real-place" }));
+    expect(g.localRelief).toBeNull();
+    expect(g.contextLine).toMatch(/not measured/);
+  });
+});

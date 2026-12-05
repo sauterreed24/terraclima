@@ -1,6 +1,17 @@
 import type { MicroclimateArchetype, Place, TopographicDriver } from "../types";
 import { getPlaceCorpusRanks } from "./atlas-corpus-stats";
 import { getAnnualPrecipMm, RISK_VALUE as RISK_NUMERIC } from "./climate-metrics";
+// [relief within 10 km, lowest ground, highest ground] in metres, measured from elevation
+// tiles by scripts/terrain/place-relief.ts.
+import placeReliefJson from "../data/generated/terrain/place-relief-compact.json";
+
+const PLACE_RELIEF = placeReliefJson as unknown as Record<string, [number, number, number]>;
+
+/** Highest minus lowest ground within 10 km of a place, measured from elevation data; null when not measured. */
+export function measuredLocalRelief(placeId: string): { reliefM: number; lowM: number; highM: number } | null {
+  const r = PLACE_RELIEF[placeId];
+  return r ? { reliefM: r[0], lowM: r[1], highM: r[2] } : null;
+}
 
 /** 1 m of relief per km of distance is 5.28 ft per mile. */
 export const FT_PER_MI_PER_M_PER_KM = 5.28;
@@ -189,7 +200,10 @@ export interface SpectralSignal {
 }
 
 export interface GeospatialAnalysis {
+  /** Relief per km: measured (highest minus lowest ground within 10 km, ÷ 10) where available. */
   reliefEnergyMPerKm: number;
+  /** Measured local relief, or null for a place without an elevation measurement (relief is then a rough proxy). */
+  localRelief: { reliefM: number; lowM: number; highM: number } | null;
   annualThermalAmplitudeC: number;
   hydroSeasonalityRatio: number;
   terrainExposureIndex: number;
@@ -302,7 +316,10 @@ export function buildGeospatialAnalysis(place: Place): GeospatialAnalysis {
   // "local contrast ring" represents physically.
   const authoredRadius = place.localContrast?.[0]?.radiusKm;
   const radiusKm = Math.max(8, authoredRadius && authoredRadius > 0 ? authoredRadius : 24);
-  const reliefEnergyMPerKm = place.elevationM / radiusKm;
+  // Measured relief where the place has it; otherwise the old rough proxy (elevation ÷ radius),
+  // which only test fixtures and unmeasured places fall back to.
+  const localRelief = measuredLocalRelief(place.id);
+  const reliefEnergyMPerKm = localRelief ? localRelief.reliefM / 10 : place.elevationM / radiusKm;
   const annualThermalAmplitudeC = Math.max(...place.climate.tempHighC) - Math.min(...place.climate.tempLowC);
   const hydroSeasonalityRatio = safeRatio(wettest, driest);
   const annualPrecipMm = getAnnualPrecipMm(place);
@@ -384,7 +401,9 @@ export function buildGeospatialAnalysis(place: Place): GeospatialAnalysis {
         : "moderate";
 
   const contextLine =
-    `Relief energy ~${Math.round(reliefEnergyMPerKm * FT_PER_MI_PER_M_PER_KM)} ft/mi, ` +
+    (localRelief
+      ? `Local relief of about ${localRelief.reliefM} m within 10 km, `
+      : `Relief proxy ~${Math.round(reliefEnergyMPerKm * FT_PER_MI_PER_M_PER_KM)} ft/mi (not measured), `) +
     `hydro seasonality ${hydroSeasonalityRatio.toFixed(1)}x, ` +
     `thermal span ${annualThermalAmplitudeC.toFixed(1)}°C, ` +
     `structure texture ${structuralTexture}/100, ` +
@@ -395,6 +414,7 @@ export function buildGeospatialAnalysis(place: Place): GeospatialAnalysis {
 
   const out: GeospatialAnalysis = {
     reliefEnergyMPerKm,
+    localRelief,
     annualThermalAmplitudeC,
     hydroSeasonalityRatio,
     terrainExposureIndex,
