@@ -25,7 +25,7 @@
    "elevation-lapse-rate"
   ],
   "summaryShort": "A railroad and college town on the Rio Grande in the San Luis Valley, where January nights average near −16 °C and about 195 mm of precipitation falls yearly.",
-  "summaryImmersive": "The Rio Grande slides through Alamosa under cottonwoods, the trees that gave the town its Spanish name, and beyond the last streets the valley floor runs flat to a ring of mountains: the Sangre de Cristo Range to the east, the San Juans to the west. The town sits at an elevation of 2,299 m, and the air is thin and dry. On clear, calm winter nights the ground sheds its heat quickly; January nights average near −16 °C, and the station has recorded −46 °C. Afternoons still recover, to about 2 °C in January and 28 °C in July, with a summer day-to-night swing of about 20 °C. Only about 195 mm of precipitation falls in a year, so the potatoes, lettuce and barley on the center-pivot circles live on mountain snowmelt and groundwater. The Great Sand Dunes lie about 48 km away by road, and sandhill cranes pass through every spring and fall.",
+  "summaryImmersive": "The Rio Grande slides through Alamosa under cottonwoods, the trees that gave the town its Spanish name, and beyond the last streets the valley floor runs flat to a ring of mountains: the Sangre de Cristo Range to the east, the San Juans to the west. The town sits at an elevation of 2,299 m, and the air is thin and dry. On clear, calm winter nights the ground sheds its heat quickly; January nights average near −16 °C, and the station has recorded −46 °C. Afternoons still recover, to about 2 °C in January and 28 °C in July, with a summer day-to-night swing of about 20 °C. Only about 195 mm of precipitation falls in a year, so the potatoes, lettuce and barley on the center-pivot circles live on mountain snowmelt and groundwater. The Great Sand Dunes lie about 60 km away by road, and sandhill cranes pass through every spring and fall.",
   "whyDistinct": "Alamosa’s cold is a valley-floor effect. The National Weather Service describes the town as lying in a high mountain valley between two ranges, where dry air lets heat radiate away efficiently on clear, calm nights. In the editor’s reading, air chilled on the surrounding slopes also drains onto the broad, flat floor and pools there, though no slope-and-floor measurements were found to confirm it. Alamosa, at an elevation of 2,299 m, sits below the valley’s average elevation of 2,336 m, and the atlas record gives it January nights near −16 °C, against about −11 °C at Taos on the Taos Plateau at the valley’s southern end.",
   "climate": {
    "tempHighC": [
@@ -216,7 +216,7 @@
     "label": "Great Sand Dunes National Park and Preserve",
     "kind": "nature",
     "season": "year-round",
-    "note": "The tallest dunes in North America, up to 230 m tall, about 48 km by road from Alamosa; sandboards and sleds can be rented in town, and the sand can reach 66 °C on summer afternoons."
+    "note": "The tallest dunes in North America, up to 230 m tall, about 60 km by road from Alamosa; sandboards and sleds can be rented in town, and the sand can reach 66 °C on summer afternoons."
    },
    {
     "label": "Wade Medano Creek’s surge flow",
@@ -1258,6 +1258,18 @@
     "was": "Afternoons climb from about 11 °C in March to 21 °C in May, while nights rise from about −7 °C to 1 °C, so frost lingers into May. Afternoon winds can blow hard, and at the dunes Medano Creek swells with mountain snowmelt toward late May.",
     "now": "Nights stay cold long after the afternoons warm: about −7 °C in March and still near 1 °C in May, so frost lingers, while afternoons go from about 11 °C to 21 °C. Afternoon winds can blow hard, and at the dunes Medano Creek swells with mountain snowmelt toward late May.",
     "why": "2026-12-05 voice check: sentence pattern repeated across six places; figures unchanged."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The Rio Grande slides through Alamosa under cottonwoods, the trees that gave the town its Spanish name, and beyond the last streets the valley floor runs flat to a ring of mountains: the Sangre de Cristo Range to the east, the San Juans to the west. The town sits at an elevation of 2,299 m, and the air is thin and dry. On clear, calm winter nights the ground sheds its heat quickly; January nights average near −16 °C, and the station has recorded −46 °C. Afternoons still recover, to about 2 °C in January and 28 °C in July, with a summer day-to-night swing of about 20 °C. Only about 195 mm of precipitation falls in a year, so the potatoes, lettuce and barley on the center-pivot circles live on mountain snowmelt and groundwater. The Great Sand Dunes lie about 48 km away by road, and sandhill cranes pass through every spring and fall.",
+    "now": "The Rio Grande slides through Alamosa under cottonwoods, the trees that gave the town its Spanish name, and beyond the last streets the valley floor runs flat to a ring of mountains: the Sangre de Cristo Range to the east, the San Juans to the west. The town sits at an elevation of 2,299 m, and the air is thin and dry. On clear, calm winter nights the ground sheds its heat quickly; January nights average near −16 °C, and the station has recorded −46 °C. Afternoons still recover, to about 2 °C in January and 28 °C in July, with a summer day-to-night swing of about 20 °C. Only about 195 mm of precipitation falls in a year, so the potatoes, lettuce and barley on the center-pivot circles live on mountain snowmelt and groundwater. The Great Sand Dunes lie about 60 km away by road, and sandhill cranes pass through every spring and fall.",
+    "why": "2026-12-05 third-pass re-check: NPS directions: 37 miles from Alamosa to the visitor center."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "The tallest dunes in North America, up to 230 m tall, about 48 km by road from Alamosa; sandboards and sleds can be rented in town, and the sand can reach 66 °C on summer afternoons.",
+    "now": "The tallest dunes in North America, up to 230 m tall, about 60 km by road from Alamosa; sandboards and sleds can be rented in town, and the sand can reach 66 °C on summer afternoons.",
+    "why": "2026-12-05 third-pass re-check: NPS directions: 37 miles from Alamosa to the visitor center."
    }
   ],
   "removed": []

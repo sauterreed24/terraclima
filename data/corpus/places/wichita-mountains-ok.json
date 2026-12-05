@@ -192,7 +192,7 @@
     "name": "Cache",
     "role": "town",
     "population": "2,930 (2020)",
-    "note": "Beside the refuge to the south; site of Star House, the home of the Comanche leader Quanah Parker."
+    "note": "A few kilometres south of the refuge; site of Star House, the home of the Comanche leader Quanah Parker."
    },
    {
     "name": "Meers",
@@ -1473,6 +1473,12 @@
     "was": "The refuge built landmarks of its own. Cedars planted in the early 1900s in rows exactly 1.8 m apart became the Parallel Forest, and Rocky Mountain elk from Jackson Hole, Wyoming, arrived in 1911 in place of the extinct Merriam’s elk. In the 1930s the Holy City of the Wichitas rose in native granite as the set for an Easter passion play first staged in 1926 and described as the longest-running in North America.",
     "now": "The refuge built landmarks of its own. Cedars planted in the early 1900s in exact, evenly spaced rows became the Parallel Forest, and Rocky Mountain elk from Jackson Hole, Wyoming, arrived in 1911 in place of the extinct Merriam’s elk. In the 1930s the Holy City of the Wichitas rose in native granite as the set for an Easter passion play first staged in 1926 and described as the longest-running in North America.",
     "why": "2026-12-05 unit check: the spacing did not convert for US-unit readers; the exact figure is dropped (the point is the even rows)."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "Beside the refuge to the south; site of Star House, the home of the Comanche leader Quanah Parker.",
+    "now": "A few kilometres south of the refuge; site of Star House, the home of the Comanche leader Quanah Parker.",
+    "why": "2026-12-05 third-pass re-check: Cache (34.627 N) lies south of the refuge, reached from it by Hwy 115 and the Cache Gate; not beside it."
    }
   ],
   "removed": [

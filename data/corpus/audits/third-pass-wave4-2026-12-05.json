@@ -1,0 +1,302 @@
+{
+ "results": [
+  {
+   "place": "nantucket-ma",
+   "field": "place.reliefContext",
+   "claim": "Saul’s Hill 31 m, Altar Rock 30 m, Sankaty Head 28 m",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Saul's Hill 102 ft (31 m), Altar Rock 100 ft (30 m), Sankaty Head 92 ft (28 m); text's 'almost as high' fits.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket"
+  },
+  {
+   "place": "nantucket-ma",
+   "field": "profile.deepSections[2].paragraphs[1]",
+   "claim": "Head of the Plains 30–40% grassland, 60–70% shrubland; three state-listed rare plants",
+   "verdict": "correct",
+   "evidence": "FWS Nantucket NWR Land Protection Plan: Head of the Plains (Madaket) 30–40% grassland, 60–70% shrubland; state-listed sandplain blue-eyed grass, bushy rockrose, Nantucket shadbush; ~45% of island protected.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/14w_Appendix_G_Land_Protection_Plan%28919KB%29.pdf",
+   "sideNote": "Minor: plan says fragmentation 'might occur' (text: 'continues to fragment'); plan cites 2012 communications and was finalized c.2014, not 'around 2011'."
+  },
+  {
+   "place": "nantucket-ma",
+   "field": "history.history[2]",
+   "claim": "New Guinea neighbourhood; Quaker island on the Underground Railroad; Hawaiian whalemen",
+   "verdict": "correct",
+   "evidence": "Wikipedia: New Guinea on south-west outskirts of town, home also to Hawaiian whalemen; predominantly Quaker island became part of the Underground Railroad.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket"
+  },
+  {
+   "place": "nantucket-ma",
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "Nantucket CDP 10,166 (2020)",
+   "verdict": "correct",
+   "evidence": "Wikipedia Nantucket CDP: population 10,166 at 2020 census.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket_(CDP),_Massachusetts"
+  },
+  {
+   "place": "nantucket-ma",
+   "field": "history.history[1]",
+   "claim": "Early settlers kept sheep on common pastures before turning to the sea",
+   "verdict": "correct",
+   "evidence": "Wikipedia: first settlers focused on farming and raising sheep before turning to the sea; Great Fire burned ~40 acres (16 ha); Sherburne renamed 1795.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Nantucket"
+  },
+  {
+   "place": "nantucket-ma",
+   "field": "place.growability.growsWell",
+   "claim": "Beach plum abundant on Nantucket",
+   "verdict": "correct",
+   "evidence": "UMass Nantucket Field Station write-up: beach plum 'very abundant' on Cape Cod, Martha's Vineyard and Nantucket.",
+   "sourceUrl": "https://yesterdaysisland.com/nantuckets-beach-plums/"
+  },
+  {
+   "place": "st-michaels-md",
+   "field": "place.risks.coastal.note",
+   "claim": "Sea rising about 2.5 cm every seven to eight years, faster because the land is sinking",
+   "verdict": "correct",
+   "evidence": "EPA Maryland factsheet: sea rising about one inch every seven to eight years; rising faster than most coasts because land is sinking.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf"
+  },
+  {
+   "place": "st-michaels-md",
+   "field": "place.risks.storm.note",
+   "claim": "Isabel’s 2003 surge flooded several Eastern Shore communities; hurricane winds and rain rates likely to increase",
+   "verdict": "correct",
+   "evidence": "EPA Maryland: Isabel 2003 surge flooded Annapolis, North Beach and several Eastern Shore communities; hurricane wind speeds and rainfall rates likely to increase.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf"
+  },
+  {
+   "place": "st-michaels-md",
+   "field": "place.risks.smoke.note",
+   "claim": "June 2023 Canadian wildfire smoke put most of Maryland under Code Red",
+   "verdict": "correct",
+   "evidence": "Maryland Matters 7 June 2023: 'Most of Maryland in Code Red for air quality due to wildfires in Canada'.",
+   "sourceUrl": "https://marylandmatters.org/2023/06/07/most-of-maryland-in-code-red-for-air-quality-due-to-wildfires-in-canada/"
+  },
+  {
+   "place": "st-michaels-md",
+   "field": "place.summaryImmersive",
+   "claim": "1879 Hooper Strait screw-pile lighthouse moved to Navy Point in 1966",
+   "verdict": "correct",
+   "evidence": "Wikipedia Hooper Strait Light: 1879 screw-pile light, moved 1966 by the Chesapeake Bay Maritime Museum, reassembled on Navy Point.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hooper_Strait_Light"
+  },
+  {
+   "place": "st-michaels-md",
+   "field": "history.deep[0]",
+   "claim": "Battle of St. Michaels 10 August 1813 under Cockburn; landing party south of town; batteries at Mulberry and Carpenter streets",
+   "verdict": "correct",
+   "evidence": "Wikipedia St. Michaels: 10 Aug 1813, Cockburn, landing party just south of town, barges and a brig, batteries at foot of Mulberry and Carpenter streets, 1963 nickname, Cannonball House.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/St._Michaels,_Maryland"
+  },
+  {
+   "place": "st-michaels-md",
+   "field": "place.growability.growsWell",
+   "claim": "Sweet corn the largest Maryland vegetable by acreage, then watermelon, then snap beans",
+   "verdict": "correct",
+   "evidence": "USDA blog (2017 Census data): Maryland vegetables led by sweet corn (>8,000 acres), then watermelon (>3,700) and snap beans (>3,100).",
+   "sourceUrl": "https://www.usda.gov/node/30116"
+  },
+  {
+   "place": "shawnee-hills-il",
+   "field": "history.history[2]",
+   "claim": "Thompson brothers flew the Union flag between Makanda and Cobden",
+   "verdict": "correct",
+   "evidence": "Wikipedia Makanda: Theodore and Al Thompson flew the Union flag from a hilltop tree between Makanda and Cobden, defying the Knights of the Golden Circle.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois"
+  },
+  {
+   "place": "shawnee-hills-il",
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Cobden 1,074 (2020), Union County, Cobden Col near the crest, peach and apple orchards, Appleknockers",
+   "verdict": "correct",
+   "evidence": "Wikipedia Cobden: 1,074 (2020), Union County, in Cobden Col near crest of Shawnee Hills, peach/apple orchards, Appleknockers. ~10.6 km south of Makanda by coordinates.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cobden,_Illinois"
+  },
+  {
+   "place": "shawnee-hills-il",
+   "field": "place.growability.growsWell[2]",
+   "claim": "Traminette and Chardonel grown in the appellation",
+   "verdict": "correct",
+   "evidence": "Wikipedia Shawnee Hills AVA: grapes include Chardonel and Traminette.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA"
+  },
+  {
+   "place": "shawnee-hills-il",
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Alto Pass 342 (2020), 742 ft (226 m), platted 1875 with narrow-gauge railroad, fruit and vegetable trade",
+   "verdict": "correct",
+   "evidence": "Wikipedia Alto Pass: 342 (2020), 742 ft (226 m), platted 20 Jan 1875 with narrow-gauge Cairo and St. Louis RR, fruit/vegetable trade; ~9.3 km SW of Makanda.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Alto_Pass,_Illinois"
+  },
+  {
+   "place": "shawnee-hills-il",
+   "field": "place.lat/lon",
+   "claim": "Coordinates 37.6283, −89.2431",
+   "verdict": "correct",
+   "evidence": "Wikipedia Makanda coordinates 37.62833, -89.24306; field (place labelled 'Shawnee Hills (Makanda)') matches.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Makanda,_Illinois"
+  },
+  {
+   "place": "shawnee-hills-il",
+   "field": "history.deep[2]",
+   "claim": "Five wineries formed the wine trail in 1996; about 40% of visitors from at least 50 miles",
+   "verdict": "correct",
+   "evidence": "Wikipedia AVA (citing TTB rule): five wineries formed trail 1996; AVA 27 Nov 2006, 2,140 sq mi, 11 counties; ~40% of visitors non-local (50+ miles) c.2010.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA"
+  },
+  {
+   "place": "wichita-mountains-ok",
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Cache adjacent to the refuge",
+   "verdict": "framing",
+   "evidence": "Cache (34.627 N) lies south of the refuge, not beside it: refuge's Quanah Parker Lake is ~10 km north; FWS directions go north on Hwy 115 from the Cache exit to the 'Cache Gate'.",
+   "sourceUrl": "https://www.fws.gov/refuge/wichita-mountains/visit-us",
+   "fix": "Say Cache lies several km (roughly 6–8 km) south of the refuge's southern Cache Gate, on Hwy 115, rather than 'beside the refuge'."
+  },
+  {
+   "place": "wichita-mountains-ok",
+   "field": "place.liveSignals.note",
+   "claim": "Regional airport and hospitals in Lawton",
+   "verdict": "correct",
+   "evidence": "Lawton is ~14 km SE of Medicine Park by coordinates; Lawton has Lawton–Fort Sill Regional Airport and the area hospitals; Medicine Park 2020 vacancy 27.3%, rental 19.4% (Wikipedia).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+  },
+  {
+   "place": "wichita-mountains-ok",
+   "field": "profile.deepSections[2]",
+   "claim": "Lake Lawtonka just north of Medicine Park",
+   "verdict": "correct",
+   "evidence": "Wikipedia Lake Lawtonka: supplies Lawton and Fort Sill; 'Medicine Park is south of the lake' (lake centroid ~6 km NW of town, dam at its edge).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Lawtonka"
+  },
+  {
+   "place": "wichita-mountains-ok",
+   "field": "place.risks.wildfire",
+   "claim": "Rush Fire 12,488 acres (about 5,050 ha) on refuge, BIA and OFS land",
+   "verdict": "correct",
+   "evidence": "FWS 1 Nov 2024 update: Rush Fire 12,488 acres (≈5,054 ha) on refuge and BIA and Oklahoma Forestry Services land.",
+   "sourceUrl": "https://www.fws.gov/press-release/2024-11/rush-fire-wichita-mountains-wildlife-refuge-11012024"
+  },
+  {
+   "place": "wichita-mountains-ok",
+   "field": "profile.deepSections[1]",
+   "claim": "Disjunct bigtooth maple 640 km from West Texas population",
+   "verdict": "correct",
+   "evidence": "Wikipedia refuge: disjunct bigtooth maple population 400 miles (640 km) from nearest natural population in West Texas; text hedges species identity.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "place": "wichita-mountains-ok",
+   "field": "profile.deepSections[2]",
+   "claim": "Rush Fire began 24 October 2024 just east of Rush Lake",
+   "verdict": "correct",
+   "evidence": "FWS: fire began ~3 pm 24 Oct 2024 just east of Rush Lake on the refuge; all entrances incl. Medicine Park entrance closed for smoke and safety.",
+   "sourceUrl": "https://www.fws.gov/press-release/2024-10/updated-information-cause-rush-fire"
+  },
+  {
+   "place": "alamosa-co",
+   "field": "place.summaryImmersive",
+   "claim": "Crops potatoes, head lettuce, wheat, barley; center pivots",
+   "verdict": "correct",
+   "evidence": "Wikipedia San Luis Valley: principal crops potatoes, head lettuce, wheat, barley; cropland irrigated by quarter-mile center pivots.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+   "sideNote": "Side issue in same field: dunes are 37 mi (~60 km) by road from Alamosa per NPS, not ~48 km."
+  },
+  {
+   "place": "alamosa-co",
+   "field": "place.biome",
+   "claim": "Uncultivated land covered with chico: rabbitbrush, greasewood",
+   "verdict": "correct",
+   "evidence": "Wikipedia San Luis Valley: uncultivated land often covered with 'chico', low brush such as rabbitbrush and greasewood.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley"
+  },
+  {
+   "place": "alamosa-co",
+   "field": "place.risks.drought",
+   "claim": "July 2023 driest July on record, 0.01 inch",
+   "verdict": "correct",
+   "evidence": "NWS Pueblo July 2023 review: Alamosa 0.01 in (0.25 mm), driest July on record, beating 0.02 in in 2003.",
+   "sourceUrl": "https://www.weather.gov/pub/climate2023JulyReviewAugustPreview"
+  },
+  {
+   "place": "alamosa-co",
+   "field": "place.thingsToDo[0]",
+   "claim": "Sandboards rented in Alamosa",
+   "verdict": "correct",
+   "evidence": "Wikipedia Great Sand Dunes: sandboard/sled equipment rented just outside park entrance or in Alamosa; dunes 750 ft (230 m); sand to 150 °F (66 °C).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve",
+   "sideNote": "Same field says ~48 km by road; NPS gives Alamosa→Visitor Center 37 miles (~60 km) (https://www.nps.gov/grsa/planyourvisit/directions.htm)."
+  },
+  {
+   "place": "alamosa-co",
+   "field": "place.liveSignals.note",
+   "claim": "9.1 % vacant; rental vacancy 7.5 %; regional airport; Bustang Outrider to Pueblo; regional hospital",
+   "verdict": "correct",
+   "evidence": "Wikipedia Alamosa: 4,223 units, 9.1% vacant, rental vacancy 7.5%; San Luis Valley Regional Airport; SLV Regional Medical Center; Bustang Alamosa–Pueblo Outrider.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado"
+  },
+  {
+   "place": "alamosa-co",
+   "field": "history.deep[2]",
+   "claim": "1920s mining and concrete fears; P.E.O. Sisterhood; Hoover 1932; park 2004",
+   "verdict": "correct",
+   "evidence": "Wikipedia Great Sand Dunes: 1920s gold mining/concrete fears in Alamosa and Monte Vista; P.E.O. Sisterhood bill; Hoover 1932; park and preserve established 2004.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve"
+  },
+  {
+   "place": "homestead-fl",
+   "field": "history.history[2]",
+   "claim": "Base buildings severely damaged or unusable; >100,000 residents moved north; base reopened 1994; Speedway opened 1995",
+   "verdict": "framing",
+   "evidence": "Facts right (1,167/1,176 mobile homes; base 'severely damaged or unusable'; >100,000 moved north; Speedway opened Nov 1995), but in 1994 base became Homestead Air Reserve Station; renamed Air Reserve Base Dec 2003.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Homestead_Air_Reserve_Base",
+   "fix": "Say the base reopened in 1994 as Homestead Air Reserve Station (renamed Homestead Air Reserve Base in 2003)."
+  },
+  {
+   "place": "homestead-fl",
+   "field": "settlementsWithinZone[Leisure City]",
+   "claim": "26,324 (2020); bordered south and east by Homestead; includes Modello and Coral Castle",
+   "verdict": "correct",
+   "evidence": "Wikipedia Leisure City: 26,324 (2020); bordered south and east by Homestead; includes Modello; Coral Castle Museum in Modello area.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Leisure_City,_Florida"
+  },
+  {
+   "place": "homestead-fl",
+   "field": "climateChange / risks",
+   "claim": "Warmed >1 °F; sea rising ~1 inch/decade; 1–4 ft next century; Biscayne Aquifer; 95 °F on 45–90 days vs <15; 27% heavy rain; demand +25%; freezes very rare; insurance",
+   "verdict": "correct",
+   "evidence": "EPA Florida factsheet: >1 °F warming; ~1 in/decade; 1–4 ft next century; Biscayne Aquifer salinity; 95 °F on 45–90 days vs <15; +27% heavy rain; demand >25%; freezes very rare; wind insurance.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-fl.pdf"
+  },
+  {
+   "place": "homestead-fl",
+   "field": "settlementsWithinZone[Redland] / history",
+   "claim": "Zoning requires houses on at least 5 acres (2 ha)",
+   "verdict": "correct",
+   "evidence": "Wikipedia Redland: agricultural/residential zoning requires houses on minimum 5 acres (≈2 ha); virtually all Redland outside the UDB.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Redland,_Florida"
+  },
+  {
+   "place": "homestead-fl",
+   "field": "place.climate.hardinessZone (station)",
+   "claim": "Station mean annual minimum 37.4 °F, within 10b (35–40 °F)",
+   "verdict": "correct",
+   "evidence": "My computation from NCEI GHCN-Daily USC00084095 1991–2020 annual minima (dropping a spurious 0 °F in 1997): ~37.0–37.6 °F, within zone 10b (35–40 °F).",
+   "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00084095&dataTypes=TMIN&startDate=1991-01-01&endDate=2020-12-31&units=standard"
+  },
+  {
+   "place": "homestead-fl",
+   "field": "summaryImmersive / homeGarden",
+   "claim": "Tomatoes, squash and truck crops grown in winter",
+   "verdict": "correct",
+   "evidence": "UF history: Homestead famous for winter tomatoes from 1890s; UF/IFAS: Miami-Dade squash sold nationwide in winter, major crops incl. snap beans, squash, tomatoes.",
+   "sourceUrl": "https://journals.flvc.org/fshs/article/view/85834"
+  }
+ ],
+ "counts": {
+  "correct": 34,
+  "framing": 2
+ },
+ "notes": "Wave 4 (Nantucket, St. Michaels, Shawnee Hills, Wichita Mountains, Alamosa, Homestead): 36 claims drawn at random (6 per place, seed 20261205, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 34 correct, 2 framing (5.6%): Cache called 'beside' the refuge (it lies a few km south) and the base's 1994 name (Homestead Air Reserve Station; 'Base' only from 2003). Side issues inside confirmed fields, also fixed: Great Sand Dunes 'about 48 km by road' from Alamosa (NPS: 37 miles, about 60 km) and a Fish and Wildlife Service plan dated 'around 2011' that says fragmentation might occur (text said 'continues'). All recorded in each place's verification.corrected list on 2026-12-05."
+}
