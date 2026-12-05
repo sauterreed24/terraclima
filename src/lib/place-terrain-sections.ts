@@ -50,18 +50,23 @@ export interface SectionExtremes {
   here: number;
 }
 
-/** Lowest and highest ground along a line, with signed distance from the place (negative = west / south). */
+/**
+ * Lowest and highest ground along a line, with signed distance from the place (negative = west / south).
+ * On a tie (open sea reads 0 m along much of a coastal line) the point nearest the place is named.
+ */
 export function sectionExtremes(values: readonly number[], halfKm: number, stepKm: number): SectionExtremes {
+  const mid = Math.round(halfKm / stepKm);
+  const nearer = (i: number, j: number) => Math.abs(i - mid) < Math.abs(j - mid);
   let lo = 0, hi = 0;
   values.forEach((v, i) => {
-    if (v < values[lo]!) lo = i;
-    if (v > values[hi]!) hi = i;
+    if (v < values[lo]! || (v === values[lo] && nearer(i, lo))) lo = i;
+    if (v > values[hi]! || (v === values[hi] && nearer(i, hi))) hi = i;
   });
   const km = (i: number) => Math.round((i * stepKm - halfKm) * 10) / 10;
   return {
     low: { m: values[lo]!, km: km(lo) },
     high: { m: values[hi]!, km: km(hi) },
-    here: values[Math.round(halfKm / stepKm)]!,
+    here: values[mid]!,
   };
 }
 

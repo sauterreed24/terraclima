@@ -91,6 +91,22 @@ describe("terrain figures after independent review (round 10)", () => {
     expect(hi - lo).toBeGreaterThanOrEqual(150);
   });
 
+  it("names the nearest point when the lowest or highest ground is a tie (open sea)", async () => {
+    // Key West sits in the sea; "lowest 0 ft (19 mi west)" pointed at the far end of the line.
+    for (const id of ["key-west-fl", "twillingate-nl"]) {
+      const s = (await loadTerrainSection(id))!;
+      for (const values of [s.we, s.sn]) {
+        const e = sectionExtremes(values, s.halfKm, s.stepKm);
+        const nearest = Math.min(...values.map((v, i) => (v === e.low.m ? Math.abs(i * s.stepKm - s.halfKm) : Infinity)));
+        expect(Math.abs(e.low.km), id).toBe(nearest);
+        expect(Math.abs(e.low.km), id).toBeLessThan(10);
+      }
+    }
+    expect(sectionExtremes([0, 5, 9, 5, 0], 1, 0.5).low.km).toBe(-1);
+    expect(sectionExtremes([0, 0, 9, 0, 3], 1, 0.5).low.km).toBe(-0.5);
+    expect(sectionExtremes([7, 0, 3, 7, 0], 1, 0.5).high.km).toBe(0.5);
+  });
+
   it("puts the place's own ground inside its local relief range (summits included)", async () => {
     // Mount Washington's summit read 1,898 m while "highest ground within 10 km" said 1,882 m:
     // the spike filter shaved the top. The place's own reading must always count.
