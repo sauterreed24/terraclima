@@ -4,6 +4,16 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The ground around each place
+
+- **Two cross-sections on every profile:** under “What shapes the climate here”, a west–east and a south–north line of ground height through the place, out to 30 km (19 mi) each side, drawn from the same elevation data as the map. Rain shadows, basins and gorges show as shapes: Sequim’s Olympics rising to the south-west of a flat strait, Death Valley between the Panamint and Amargosa ranges, the Red River Gorge cut below its ridges. The caption gives the highest and lowest ground and where they are.
+- **Local relief is measured now:** the profile’s “Relief” figure used to be the place’s own elevation divided by a distance, which said nothing about terrain. It now reads the highest minus the lowest ground within 10 km (Lubbock 71 m, Sequim 775 m, Palm Springs 2,721 m), and the terrain scores use it.
+
+### Season descriptions match the climate figures
+
+- **46 winter and summer highs and lows corrected in 37 places** whose season text disagreed with their own climate figures by 2–5 °C (Cloudcroft’s winter afternoons “near 4°C” are about 7°C; Santa Cruz–Felton’s summer highs “near 24°C” are about 30°C; Houghton’s winter nights “near −14°C” are about −11°C). A new check keeps every season figure within reach of the record.
+- **Climate classes:** Leavenworth is Dsb (cool-summer), not Dsa; Mystic is Dfa, not Dfb. Leavenworth no longer carries a “chinook” tag that no source supports.
+
 ### Six new places: Indiana and Kentucky
 
 - **Brown County, South Bend and Madison (Indiana); Mammoth Cave, Red River Gorge and Cumberland Gap (Kentucky).** Each has a full profile: nearby towns, things to do, risks with notes, soil and garden notes, In depth chapters and a short history. Climate figures come from the same 1996–2025 records as the rest of the atlas; South Bend and Middlesboro are confirmed by a nearby weather station, the other four are grid estimates and say so.
