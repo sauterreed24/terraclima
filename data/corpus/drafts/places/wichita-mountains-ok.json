@@ -1,30 +1,29 @@
 {
  "id": "wichita-mountains-ok",
  "group": "usa-9",
- "draft": {
-  "mechanism": "Granite range rising from the southern plains: wind exposure and sheltered canyons",
-  "wikipedia": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma",
-  "climateBasis": "Daymet grid checked against GHCN-Daily USC00345775 (MEDICINE PARK 3W MESONET, 10.6 km, 17 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 7 %. No correction needed; grid values shown.",
-  "todo": "Writer fills every TODO; delete this draft block when done."
- },
  "place": {
   "id": "wichita-mountains-ok",
   "tier": "A",
   "country": "USA",
   "region": "Oklahoma",
-  "municipality": "TODO",
+  "municipality": "Medicine Park",
   "name": "Wichita Mountains (Medicine Park)",
   "lat": 34.7242,
   "lon": -98.4531,
   "elevationM": 389,
-  "reliefContext": "TODO",
-  "biome": "TODO",
-  "koppen": "TODO (computed class is checked by npm run sanity)",
-  "archetypes": [],
-  "drivers": [],
-  "summaryShort": "TODO",
-  "summaryImmersive": "TODO",
-  "whyDistinct": "TODO",
+  "reliefContext": "Medicine Park sits at an elevation of 389 m on Medicine Creek, at the eastern end of the Wichita Mountains, a north-west to south-east chain of granite knobs about 97 km long. The eastern end of the range offers about 305 m of relief above rolling grassland, and Mount Scott, seen from the town’s creek, rises to 751 m.",
+  "biome": "Mixed-grass prairie and Cross Timbers oak woodland around granite rocklands, with streamside forest in the more enclosed valleys",
+  "koppen": "Cfa",
+  "archetypes": [
+   "canyon-sheltered"
+  ],
+  "drivers": [
+   "aspect-slope",
+   "continentality"
+  ],
+  "summaryShort": "A cobblestone resort town at the eastern gate of the Wichita Mountains, where granite knobs and a bison refuge rise from prairie that brings plains heat, wind and storms.",
+  "summaryImmersive": "Houses here are built of rounded red granite cobbles, and Medicine Creek runs over low falls through the middle of town with Mount Scott behind it. Medicine Park, 411 people at the 2020 census, sits at an elevation of 389 m where the eastern Wichita Mountains break out of the prairie: knobs of 500-million-year-old granite, boulder fields and scrubby oak, with bison, longhorns and elk on the refuge next door. The climate is the southern plains’ own. July afternoons reach about 35 °C and about 47 days a year pass 35 °C; January afternoons are near 11 °C, and about 840 mm of rain falls, most of it in spring and early-summer storms. What the mountains add is texture rather than a different climate: wind on the bare tops, and enclosed valleys where deeper soils hold enough moisture for streamside forest and isolated maple stands.",
+  "whyDistinct": "Lawton, 14 km to the south-south-east on the open plain, shares the same regional climate; what changes at Medicine Park is the ground. The eastern Wichitas lift about 305 m of granite out of rolling grassland. The exposed knobs meet the plains wind with open country on every side (a wind farm lines the Slick Hills to the north, and the Mesonet station west of town measured a 70-knot thunderstorm gust in June 2011), while enclosed valleys hold deeper soils and more available moisture, where streamside forest and isolated maple stands grow. No study has measured the valley climate directly; the shelter is inferred from vegetation and terrain. The modelled 2023 USDA hardiness map also shades much of the mountain block half a zone warmer than Lawton.",
   "climate": {
    "tempHighC": [
     11.3,
@@ -71,128 +70,781 @@
    "annualPrecipMm": 840.9,
    "frostFreeDays": 226,
    "gdd10": 3053,
-   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "hardinessZone": "7b",
    "diurnalSummerC": 13.2,
    "diurnalWinterC": 13.3
   },
   "soil": {
-   "texture": "TODO",
-   "drainage": "TODO",
+   "texture": "Cobbly loam over cobbly or very cobbly clay loam (Brico series) on granitic footslopes, between bare granite outcrops",
+   "drainage": "good",
    "phRange": [
-    0,
-    0
+    6.1,
+    7.3
    ],
-   "waterHolding": "TODO",
-   "notes": "TODO"
+   "waterHolding": "moderate",
+   "notes": "The Brico series, the most common soil in the Wichita Mountains, is very deep and well drained, formed in colluvium weathered from granitic rock, and slightly acid or neutral throughout; the pH range shown is the USDA span of those two reaction classes. Soils on gabbro are thicker than those on granite. Water-holding is an editor’s estimate, and the creek-bottom soils in town were not confirmed from a soil survey."
   },
   "growability": {
-   "score": 0,
-   "hardinessZone": "TODO",
-   "growsWell": [],
-   "tricky": [],
-   "orchard": "TODO",
-   "homeGarden": "TODO"
+   "score": 62,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Blackberries, including OSU-listed cultivars such as Choctaw and Shawnee",
+    "Okra, which flowers and fruits through Oklahoma summers once established",
+    "Sweet potatoes",
+    "Melons and cucumbers",
+    "Eggplant",
+    "Cherry tomatoes, more reliable than slicing types in hot weather"
+   ],
+   "tricky": [
+    "Raspberries, which OSU does not generally recommend for Oklahoma because of spring freezes and poor heat tolerance",
+    "Sweet cherries, many of which are not adapted to a hot, dry climate",
+    "Blueberries, which need a soil pH near 5.0–5.2, well below the slightly acid to neutral local soils",
+    "Large slicing tomatoes through the hottest weeks"
+   ],
+   "orchard": "OSU calls apples well adapted to many parts of Oklahoma and blackberries among the easiest fruits to grow, while it warns that many sweet cherries are not adapted to a hot, dry climate. On cobbly granite footslopes, plant in the deeper pockets of soil and plan to irrigate through dry spells that run about five weeks in an average year.",
+   "homeGarden": "The 2023 USDA map puts Medicine Park at the edge between zone 7b and the 8a that covers much of the mountain block, so plants hardy to 7b are the safer choice. About 226 frost-free days allow a spring and an autumn garden, but about 47 days a year above 35 °C stall many crops in midsummer; heat-tolerant okra, sweet potatoes and melons carry the garden through July and August."
   },
   "risks": {
    "wildfire": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In June 2011 a fire that began on Fort Sill burned about 2,200 ha and destroyed 13 homes near Medicine Park; the Rush Fire of October 2024 burned about 5,050 ha on and around the refuge."
    },
    "flood": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "On 26 April 2025 flash flooding in and around Lawton forced multiple water rescues and drowned a motorist; the wettest five days of an average year bring about 118 mm here, and EPA expects heavier downpours."
    },
    "drought": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In 2011 drought across western Oklahoma left most wheat unharvested and much cotton likely abandoned; the longest dry spell of an average year runs about 37 days, and EPA expects hotter, drier summers."
    },
    "extremeHeat": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "high",
+    "trend": "worsening",
+    "note": "About 47 days a year top 35 °C and about 76 nights stay above 20 °C in the atlas record; EPA expects Oklahoma to have three to four times as many days above 38 °C within about 70 years."
    },
    "extremeCold": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −13 °C in the grid record; the refuge station’s lowest reading is −27 °C."
    },
    "smoke": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The Rush Fire of October 2024 closed the whole refuge, including the Medicine Park entrance, because of smoke impacts; the 2011 fire burned homes near town."
    },
    "storm": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "high",
+    "trend": "mixed",
+    "note": "Lawton lies in Tornado Alley, and F4 (1957) and F3 (1979) tornadoes struck the city; the Mesonet station west of Medicine Park measured a 70-knot thunderstorm gust in June 2011. EPA says the future tornado trend is unknown."
    },
    "landslide": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "stable",
+    "note": "No landslide record was found; in the editor’s reading the steep ground is largely bare granite and boulder fields with a low slide hazard."
    },
    "coastal": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland on the southern plains; no coastal exposure."
    }
   },
-  "nearbyContrasts": [],
+  "nearbyContrasts": [
+   {
+    "label": "Lawton, OK",
+    "note": "The county seat and Comanche Nation headquarters, 14 km to the south-south-east on the open plain: the 2023 USDA map puts it in zone 7b, and its streets flooded fast in April 2025, but it holds the hospitals, the airport and Fort Sill’s jobs."
+   },
+   {
+    "placeId": "broken-bow-ok",
+    "label": "Broken Bow, OK",
+    "note": "Across the state in the Ouachita foothills, about 350 km to the east-south-east: similar July heat but about 1,345 mm of rain a year against about 840 mm, and shortleaf pine–oak forest rather than prairie and granite."
+   },
+   {
+    "placeId": "lubbock-tx",
+    "label": "Lubbock, TX",
+    "note": "On the Llano Estacado about 340 km to the west-south-west and about 590 m higher: similar July afternoons, a January mean minimum about 1 °C colder and about 470 mm of rain a year, little more than half of Medicine Park’s."
+   }
+  ],
   "scores": {
-   "hiddenGem": 0,
-   "microclimateUniqueness": 0,
-   "comfort": 0,
-   "resilience": 0,
-   "growability": 0,
-   "tradeoff": 0
+   "hiddenGem": 70,
+   "microclimateUniqueness": 60,
+   "comfort": 56,
+   "resilience": 56,
+   "growability": 62,
+   "tradeoff": 46
   },
-  "settlementsWithinZone": [],
-  "thingsToDo": [],
+  "settlementsWithinZone": [
+   {
+    "name": "Medicine Park",
+    "role": "resort",
+    "population": "411 (2020)",
+    "note": "Founded on 4 July 1908 by Elmer Thomas as a resort; built of red granite cobbles and known as America’s first cobblestone community."
+   },
+   {
+    "name": "Lawton",
+    "role": "hub",
+    "population": "90,381 (2020)",
+    "note": "County seat, home of Fort Sill and Cameron University, and headquarters of the Comanche Nation."
+   },
+   {
+    "name": "Cache",
+    "role": "town",
+    "population": "2,930 (2020)",
+    "note": "On the range’s southern side; site of Star House, the home of the Comanche leader Quanah Parker."
+   },
+   {
+    "name": "Meers",
+    "role": "hamlet",
+    "note": "Unincorporated gold-rush camp of 1901 on State Highway 115; the Meers Store survives and is listed on the National Register of Historic Places."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Drive to the summit of Mount Scott",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A paved road of about 5 km climbs to 751 m, with views over the granite promontories to the west, the Slick Hills wind farm to the north, the lakes, Fort Sill and Lawton."
+   },
+   {
+    "label": "Hike or camp in Charon’s Garden Wilderness",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "About 2,320 ha of rugged granite, oak forest and mixed-grass prairie in the west of the refuge; day use and limited backcountry camping by permit."
+   },
+   {
+    "label": "Watch bison, longhorns and elk",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "The refuge holds about 650 bison and about 1,000 elk, and charges no admission; the animals roam free, so keep your distance."
+   },
+   {
+    "label": "Climb the Narrows, Mount Scott or Charon’s Garden",
+    "kind": "nature",
+    "season": "spring and autumn",
+    "note": "Rock climbing has drawn climbers to the refuge since the 1960s and 1970s; Echo Dome and Crab Eyes are popular formations."
+   },
+   {
+    "label": "Attend the Holy City of the Wichitas Easter pageant",
+    "kind": "culture",
+    "season": "spring",
+    "note": "A passion play first staged in 1926, performed among granite sets built in the 1930s on a 27 ha site listed on the National Register."
+   },
+   {
+    "label": "Walk Medicine Park’s cobblestone streets and creek",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Cobblestone houses, bridges and archways line Medicine Creek and its small waterfalls; the Medicine Park Hotel and Annex is on the National Register."
+   },
+   {
+    "label": "Ride or walk the Lake Lawtonka trails",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "Trails around the lake and town that one mountain-bike site has ranked the best in Oklahoma; the city of Lawton also runs fishing and camping on the lake."
+   },
+   {
+    "label": "Visit the Comanche National Museum and Cultural Center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Operated by the Comanche Nation in Lawton, with exhibits and art on Comanche culture and travelling exhibitions."
+   }
+  ],
   "liveSignals": {
-   "costPressure": 0,
-   "accessFriction": 0,
-   "note": "TODO",
-   "sources": []
+   "costPressure": 32,
+   "accessFriction": 34,
+   "note": "At the 2020 census 27.3% of Medicine Park’s 289 housing units stood vacant and the rental vacancy rate was 19.4%, the mark of a weekend and rental town; Interstate 44, the regional airport and the hospitals are in Lawton, 14 km away.",
+   "sources": [
+    {
+     "label": "Wikipedia — Medicine Park, Oklahoma (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+    },
+    {
+     "label": "Wikipedia — Lawton, Oklahoma (transport and employers)",
+     "url": "https://en.wikipedia.org/wiki/Lawton,_Oklahoma"
+    },
+    {
+     "label": "U.S. Fish and Wildlife Service — Wichita Mountains Wildlife Refuge (directions)",
+     "url": "https://www.fws.gov/refuge/wichita-mountains"
+    }
+   ]
   },
-  "relocationFit": [],
-  "travelFit": [],
-  "whoWouldLove": "TODO",
-  "whoMightNot": "TODO",
+  "relocationFit": [
+   "retirees",
+   "Fort Sill households",
+   "outdoor recreation",
+   "small-town living"
+  ],
+  "travelFit": [
+   "wildlife watching",
+   "rock climbing",
+   "hiking",
+   "scenic drives",
+   "historic architecture"
+  ],
+  "whoWouldLove": "People who want wild country at the door (bison on the road, granite to climb, a lake and trails) in a small historic town, with Lawton’s jobs and hospitals close by, and who can live with long, hot summers.",
+  "whoMightNot": "Anyone who needs relief from summer heat or a low-hazard lot: the area sees about 47 days a year above 35 °C, lies in Tornado Alley and has had wildfire reach homes. Those who want a larger town’s services on the doorstep will find them only in Lawton.",
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "TODO",
+  "feel": "Big-sky heat with rock underfoot. July afternoons reach about 35 °C and about 76 nights a year stay above 20 °C, while January afternoons are near 11 °C with frost on about 67 nights. About 840 mm of rain comes mostly in spring thunderstorms, and winter is the driest season.",
   "seasons": {
-   "winter": "TODO",
-   "spring": "TODO",
-   "summer": "TODO",
-   "autumn": "TODO"
+   "winter": "Afternoons near 12 °C and nights near −1 °C, with frost on about 67 nights a year and snow on the ground on only about 7 days; the refuge station averages about 11 cm of snowfall a year. It is the driest season, about 110 mm in three months, and the dormant grass leaves the granite knobs bare against it.",
+   "spring": "Afternoons climb from about 19 °C in March to 28 °C in May and nights from 5 °C to 15 °C. About 275 mm of rain falls, May alone about 120 mm, much of it in thunderstorms; Lawton’s severe-weather season runs from late April into early June, and spring wildflowers spread across the refuge prairie.",
+   "summer": "Afternoons near 34 °C and nights near 21 °C, with about 47 days a year above 35 °C and 76 nights above 20 °C. June is still wet, about 113 mm, but July falls to about 63 mm. At 389 m the town gets no relief from elevation; shade, creek water and early starts on the trails are the local answers.",
+   "autumn": "Afternoons ease from about 31 °C in September to 18 °C in November, and October brings a second rain peak of about 90 mm. It is also fire weather: the Rush Fire of October 2024 burned about 5,050 ha on and around the refuge. Lottery-drawn elk and deer hunts each fall keep the herds in check."
   },
-  "travelerFit": "TODO",
-  "residentFit": "TODO",
-  "texture": "TODO"
+  "travelerFit": "The refuge charges no admission: visitors come for free-roaming bison, longhorns and elk, the road to the summit of Mount Scott, climbing in Charon’s Garden and the Narrows, and the Holy City Easter pageant. Spring and autumn are the comfortable seasons; summer afternoons near 34 °C push hiking into early morning.",
+  "residentFit": "It suits retirees (the town’s median age was 52.8 at the 2020 census), households tied to Fort Sill and Lawton’s jobs, and climbers and hikers who want the refuge as a back yard, provided they accept tornado season, wildfire smoke and about 47 days a year above 35 °C.",
+  "texture": "The granite that makes Medicine Park beautiful does little to soften its climate. The town sits on the plains’ edge with the plains’ hazards: a 2011 fire that began on Fort Sill destroyed 13 homes near town, the 2024 Rush Fire closed the refuge, and Lawton lies in Tornado Alley. Hospitals and the airport are in Lawton, 14 km away."
  },
  "profile": {
-  "citations": [],
-  "confidenceNotes": "TODO",
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USC00345775 (Medicine Park 3W Mesonet) (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oklahoma",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/OK300_HS.png",
+    "note": "Medicine Park reads at the 7b/8a edge; much of the mountain block is 8a and Lawton 7b."
+   },
+   {
+    "label": "EPA — What Climate Change Means for Oklahoma (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ok.pdf"
+   },
+   {
+    "label": "NWS Norman — Storm Data, June 2011",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/oun/stormdata/oun201106.pdf",
+    "note": "Drought summary and the 70-knot Mesonet gust west of Medicine Park on 16 June 2011."
+   },
+   {
+    "label": "NWS Norman — Storm Data, April 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/oun/stormdata/oun202504.pdf",
+    "note": "Flash flooding in and around Lawton on 26 April 2025."
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Wichita Mountains Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/wichita-mountains"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Rush Fire update, 1 November 2024",
+    "kind": "other",
+    "url": "https://www.fws.gov/press-release/2024-11/rush-fire-wichita-mountains-wildlife-refuge-11012024"
+   },
+   {
+    "label": "Wikipedia — Medicine Park, Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+   },
+   {
+    "label": "Wikipedia — Wichita Mountains (geology, relief, soils)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wichita_Mountains"
+   },
+   {
+    "label": "Wikipedia — Wichita Mountains Wildlife Refuge (history, wildlife, refuge station climate table from WRCC)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Lawton, Oklahoma (history, Tornado Alley, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lawton,_Oklahoma"
+   },
+   {
+    "label": "Wikipedia — Lake Lawtonka",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Lawtonka"
+   },
+   {
+    "label": "Wikipedia — Cache, Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cache,_Oklahoma"
+   },
+   {
+    "label": "Wikipedia — Meers, Oklahoma",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Meers,_Oklahoma"
+   },
+   {
+    "label": "Wikimedia Commons — Waterfalls with Mount Scott in the background (hero photograph)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Waterfalls_with_Mount_Scott_in_the_background_IMG_6985.JPG"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, checked against GHCN-Daily USC00345775 (Medicine Park 3W Mesonet, 10.6 km away, 17 overlapping years): monthly temperatures agree within 0.7 °C on average and precipitation within 7%, so grid values are shown without correction. Snowfall and the record low come from the refuge station’s long-term table, not the grid. The wind exposure and valley shelter are inferred from terrain, vegetation and agency descriptions; no local study measures them. The hardiness zone was read from the 2023 USDA state map at the 7b/8a edge. Risk levels, scores and soil water-holding are editorial.",
   "climateChange": {
-   "outlook2050": "TODO",
-   "outlook2100": "TODO",
-   "keyShifts": [],
-   "resilienceNote": "TODO"
+   "outlook2050": "EPA expects Oklahoma to become warmer, with summers increasingly hot and dry and both floods and droughts possibly more severe. The atlas record shows little change so far here: 1996–2025 summer afternoons are about 0.2 °C warmer than 1991–2020, January nights are unchanged and annual rain is about 1% lower.",
+   "outlook2100": "EPA’s 2016 fact sheet expects Oklahoma to have three to four times as many days above 38 °C about 70 years on, a longest rainless spell each year at least three days longer, and less spring and summer rain; Medicine Park already averages about 47 days a year above 35 °C.",
+   "keyShifts": [
+    {
+     "variable": "Very hot days",
+     "direction": "up",
+     "note": "EPA expects three to four times as many days above 38 °C in Oklahoma within about 70 years."
+    },
+    {
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Rain in the wettest four days of the year rose about 15% in the Great Plains over 50 years, and EPA expects the increase to continue."
+    },
+    {
+     "variable": "Spring and summer rain and soil moisture",
+     "direction": "down",
+     "note": "EPA expects average spring and summer rainfall to decrease and soils to become drier."
+    },
+    {
+     "variable": "Tornadoes",
+     "direction": "mixed",
+     "note": "EPA says scientists do not know how tornado frequency and severity will change."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, the granite does not shelter the town from the regional trend: Medicine Park sits on the plains’ edge at 389 m and will share the hotter, drier summers. The enclosed valleys where maples grow on deeper, moister soils may hold moisture longer than open prairie, but that is an inference, not a measured buffer. Lake Lawtonka, which supplies Lawton and Fort Sill, is the practical cushion and the one most exposed to long droughts."
   },
-  "deepSections": []
+  "deepSections": [
+   {
+    "id": "granite-island-in-the-grass",
+    "title": "A granite island in rolling grassland",
+    "paragraphs": [
+     "The Wichita Mountains are the main relief of the Southern Oklahoma Aulacogen, a failed continental rift. Magma intruded around the Cambrian formed the red granites and rhyolites and the dark gabbros; the rocks were buried beneath shallow seas, pushed up as mountains in the Pennsylvanian, then worn down and buried again by Permian river sediments. Recent erosion has dug these fossil mountains out only in part, most of all toward the south-east, which is why the eastern end around Medicine Park offers about 305 m of relief over rolling grassland.",
+     "The rock decides what grows. Soils weathered from gabbro are thicker and carry more vegetation than those on granite, so on the north side of Mount Sheridan the tree line roughly follows the contact between the two. The most common soil in the range, the Brico series, is a very deep, well-drained cobbly loam over cobbly clay loam formed in granitic colluvium on footslopes, slightly acid to neutral. Above the footslopes the granite stands bare, weathered into the tors of Charon’s Garden and a river of boulders down the west slope of Mount Scott."
+    ]
+   },
+   {
+    "id": "wind-on-the-knobs-shelter-below",
+    "title": "Wind on the knobs, shelter in the valleys",
+    "paragraphs": [
+     "The range rises from open grassland, so in the editor’s reading the wind reaches it with nothing on the plain to slow it, and signs of exposure are easy to find. A wind farm lines the Slick Hills north of the refuge, in view from the summit of Mount Scott, and on 16 June 2011 the Medicine Park Mesonet station, west of town, measured a thunderstorm gust of 70 knots, about 130 km/h, as storms that had battered Altus died away over Comanche County.",
+     "Inside the range the pattern turns around. An Oklahoma Academy of Science paper placed the isolated maple populations of the Wichitas in localities with deeper soils and more available moisture, beside the mesophytic forest that borders streams in the more enclosed valleys. Whether those maples are bigtooth or sugar maple is still argued; if bigtooth, the nearest natural population is about 640 km away in West Texas. No published study measures temperature or humidity in these valleys, so the shelter they give is read from what grows there, not from a record.",
+     "The refuge’s cooperative station, at an elevation of about 507 m in the interior of the range, hints at the range’s own climate: its table from the Western Regional Climate Center shows a mean January minimum of −3.7 °C and about 786 mm of precipitation a year, against −2.3 °C and about 840 mm in the 1996–2025 grid record for Medicine Park. The sites and periods differ, so the gap suggests colder valley nights and a slightly drier interior without proving either."
+    ]
+   },
+   {
+    "id": "fire-storms-and-a-reservoir",
+    "title": "Fire, storms and a reservoir town",
+    "paragraphs": [
+     "Fire is the hazard that has reached homes. In June 2011 a fire that began on Fort Sill ran before high winds through tinder-dry grass, burned about 2,200 ha, destroyed 13 homes near Medicine Park and forced about 1,500 people to evacuate; FEMA issued a fire management declaration. On 24 October 2024 the Rush Fire started just east of Rush Lake on the refuge and grew to about 5,050 ha of refuge, Bureau of Indian Affairs and Oklahoma Forestry Services land, closing every refuge entrance, the Medicine Park gate included, because of smoke.",
+     "Storms are the other constant. Lawton lies in Tornado Alley, with severe weather most likely from late April through early June; an F4 tornado in 1957 and an F3 in 1979 struck the south of the city. On 26 April 2025 persistent heavy rain brought extensive flash flooding in and around Lawton, with multiple water rescues and a man drowned when his vehicle was submerged beneath an underpass.",
+     "Drought works more slowly. In June 2011 the National Weather Service reported drought across the western two-thirds of Oklahoma, burn bans in several counties, a wheat crop from which most farmers could harvest little and a cotton crop likely to be abandoned. Lawton and Fort Sill draw their water from Lake Lawtonka, just north of Medicine Park, and EPA warns that lower lake and reservoir levels in a hotter, drier Oklahoma may limit municipal supplies."
+    ]
+   }
+  ]
  },
  "history": {
-  "history": [],
-  "deepTitle": "TODO",
-  "deep": []
+  "history": [
+   "The mountains carry the name of the Wichita people, who lived in the area centuries ago; the Caddoan-speaking Wichita and Caddo descend from the Mississippian culture that developed in the Arkansas and Red River valleys from about 800 CE. Around the 1700s the Comanche and Kiowa moved into the Oklahoma and Texas plains from the north. The Medicine Lodge Treaty of 1867 assigned the south-western part of former Choctaw and Chickasaw lands to the Comanche, Kiowa and Apache, and Fort Sill was founded in 1869; after the Red River War of 1874–75 the army forced the tribes back onto the reservation.",
+   "On 4 July 1901 President McKinley proclaimed the Wichita Forest Reserve, and the federal government took control of about 810,000 ha of “surplus” reservation land left after allotment to tribal households under the Dawes Act; lots in the new town of Lawton went to auction from 6 August 1901. Rumours of gold drew prospectors into the mountains and towns such as Meers were laid out for them, but no economic deposits were found. The reserve became Wichita National Forest in 1907 and was later redesignated to protect game animals and birds, while ranches and granite quarries worked the range and Fort Sill took much of its south-eastern end.",
+   "Elmer Thomas, a young lawyer newly seated in the Oklahoma State Senate who served as a U.S. senator until 1951, founded Medicine Park on 4 July 1908 as a resort and a permanent water source for Lawton. A year earlier, when 15 bison arrived from the Bronx Zoo, the Comanche leader Quanah Parker had turned out to welcome them; his Star House still stands in Cache. The Comanche Nation is headquartered in Lawton, a city of 90,381 (2020), and Medicine Park itself had 411 residents at the 2020 census, with a median age of 52.8."
+  ],
+  "deepTitle": "Cobblestone resort",
+  "deep": [
+   "The resort began as a large surplus army tent with a wooden floor where hot meals were served. Two dams on Medicine Creek formed the Bath Lake swimming hole, visitors came from across Oklahoma and North Texas, and soon there were two inns, the Outside Inn and the Apache Inn. Bob Wills and The Texas Playboys played the dance hall regularly from 1929 through the late 1930s.",
+   "The town’s look comes from its stone. Weathering in the Permian left bowling-ball-sized boulders in the Post Oak Conglomerate, and those red granite cobbles went into Medicine Park’s houses, bridges and archways, the reason for its nickname, America’s First Cobblestone Community. The Medicine Park Hotel and Annex on East Lake Drive is listed on the National Register of Historic Places.",
+   "A dam 18 m high and 114 m long across Medicine Creek holds Lake Lawtonka, the water supply for Lawton and Fort Sill. In the First World War that supply helped persuade the War Department to set up a large cantonment, Camp Doniphan, which lasted until 1922. Today the city of Lawton runs fishing and camping on the lake.",
+   "The refuge built landmarks of its own. Cedars planted in the early 1900s in rows exactly 1.8 m apart became the Parallel Forest, and Rocky Mountain elk from Jackson Hole, Wyoming, arrived in 1911 in place of the extinct Merriam’s elk. In the 1930s the Holy City of the Wichitas rose in native granite as the set for an Easter passion play first staged in 1926 and described as the longest-running in North America."
+  ],
+  "why": "Medicine Park lies where the Wichita Mountains break out of the southern plains, and the place is shaped more by its ground than by a climate of its own. What differs is the granite: bare knobs that meet the wind with open grassland on every side, and enclosed valleys where deeper soils and more available moisture support streamside forest and isolated maple stands. That shelter is inferred from vegetation and terrain rather than measured. The same rock gave the town its building stone, its creek-side waterfalls and its reason to exist as a resort beside the oldest managed wildlife refuge in the Fish and Wildlife Service system."
  },
  "hero": {
-  "file": "TODO",
-  "alt": "TODO"
- }
+  "file": "Waterfalls with Mount Scott in the background IMG 6985.JPG",
+  "alt": "Waterfalls at Medicine Park, Oklahoma, with Mount Scott in the background, photographed on 6 April 2013"
+ },
+ "draftSources": [
+  {
+   "field": "place.municipality",
+   "claim": "Medicine Park is a town in Comanche County, Oklahoma",
+   "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Medicine Park elevation 389 m (GNIS, Wikipedia infobox); on Medicine Creek",
+   "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Wichita Mountains 97 km long, north-west to south-east; eastern end offers about 305 m of relief above rolling grassland",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Mount Scott 751 m; photographed behind Medicine Park’s creek waterfalls",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Refuge habitats: rocklands, aquatic, mixed-grass prairie and Cross Timbers; scrubby forest of mixed oaks",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Mesophytic forest borders streams of the more enclosed valleys (Oklahoma Academy of Science paper; search result read)",
+   "url": "https://ojs.library.okstate.edu/osu/index.php/OAS/article/view/4006/3680"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Houses and structures built of red granite cobblestones; 411 residents at the 2020 census",
+   "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Granite about 500 million years old; tors and boulders",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Bison, longhorns and elk on the refuge",
+   "url": "https://www.fws.gov/refuge/wichita-mountains"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Lawton is 14 km SSE of Medicine Park (computed from Wikipedia coordinates 34.60417, −98.39556 and the place’s 34.7242, −98.4531)",
+   "url": "https://en.wikipedia.org/wiki/Lawton,_Oklahoma"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "A wind farm stands on the Slick Hills to the north, visible from Mount Scott",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Mesonet station 3 W of Medicine Park measured a 70-kt thunderstorm gust on 16 June 2011",
+   "url": "https://www.weather.gov/media/oun/stormdata/oun201106.pdf"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Isolated maple populations occur in localities with deeper soils and more available moisture (search result read)",
+   "url": "https://ojs.library.okstate.edu/osu/index.php/OAS/article/view/4006/3680"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "2023 USDA map shades most of the mountain block 8a while Lawton is 7b",
+   "url": "https://planthardiness.ars.usda.gov/system/files/OK300_HS.png"
+  },
+  {
+   "field": "place.climate.hardinessZone",
+   "claim": "Medicine Park reads in zone 7b at the edge of the 8a area on the 2023 Oklahoma state map (pixel reading georeferenced to Lawton’s dot); grid coldest night −12.7 °C agrees",
+   "url": "https://planthardiness.ars.usda.gov/system/files/OK300_HS.png"
+  },
+  {
+   "field": "place.soil",
+   "claim": "Brico series: very deep, well drained, colluvium weathered from granitic rock, footslopes of the Wichita Mountains, all horizons slightly acid or neutral (search result read; host not reachable)",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BRICO.html"
+  },
+  {
+   "field": "place.soil",
+   "claim": "Brico is the most common soil in the Wichita Mountains: brown cobbly loam over reddish cobbly clay loam or clay; gabbro soils thicker than granite soils",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Blackberries among the easiest fruits; cultivars Cherokee, Cheyenne, Chickasaw, Choctaw, Shawnee (search result read)",
+   "url": "https://extension.okstate.edu/fact-sheets/blackberry-and-raspberry-culture-for-the-home-garden"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Okra flowers and fruits throughout Oklahoma summers once established (search result read)",
+   "url": "https://extension.okstate.edu/fact-sheets/okra-production"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Melons, cucumbers, sweet potato, okra and eggplant most tolerant of high temperature; cherry tomatoes more reliable than slicing types in heat (Noble Foundation 1980, search result read)",
+   "url": "https://webarchive.library.unt.edu/web/20090116083415/http://www.noble.org/Ag/Horticulture/Summer1980/index.html"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Raspberries not generally recommended for Oklahoma: spring freezes and poor heat tolerance (search result read)",
+   "url": "https://extension.okstate.edu/fact-sheets/blackberry-and-raspberry-culture-for-the-home-garden"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Many sweet cherries not adapted to a hot, dry climate (search result read)",
+   "url": "https://extension.okstate.edu/fact-sheets/home-fruit-planting-guide"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Blueberries require soil pH 5.0–5.2 (search result read)",
+   "url": "https://extension.okstate.edu/fact-sheets/blueberry-production-for-the-home-garden"
+  },
+  {
+   "field": "place.growability.orchard",
+   "claim": "Apples well adapted to many areas of Oklahoma (search result read)",
+   "url": "https://extension.okstate.edu/fact-sheets/growing-apples-in-the-home-garden"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "June 2011 fire started on Fort Sill, burned about 5,500 acres (2,200 ha), destroyed 13 homes near Medicine Park, about 1,500 evacuated (search result read)",
+   "url": "https://insurancejournal.com/news/southcentral/2011/06/27/204159.htm"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "FEMA fire management declaration FM-2932-OK, Oklahoma Medicine Park Fire, June 2011 (search result read; page blocked)",
+   "url": "https://www.fema.gov/disaster/2932"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "Rush Fire 12,488 acres (about 5,050 ha) on the refuge and BIA and Oklahoma Forestry Services land",
+   "url": "https://www.fws.gov/press-release/2024-11/rush-fire-wichita-mountains-wildlife-refuge-11012024"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Rush Fire began 24 October 2024 just east of Rush Lake (search result read)",
+   "url": "https://www.fws.gov/press-release/2024-10/rush-fire-wichita-mountains-wildlife-refuge-10282024"
+  },
+  {
+   "field": "place.risks.smoke",
+   "claim": "Refuge closed because of smoke impacts; all entrances closed including the Medicine Park refuge entrance",
+   "url": "https://www.fws.gov/press-release/2024-11/rush-fire-wichita-mountains-wildlife-refuge-11012024"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "26 April 2025 extensive flash flooding in and around Lawton, multiple water rescues, a man drowned when his vehicle was submerged",
+   "url": "https://www.weather.gov/media/oun/stormdata/oun202504.pdf"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "Wettest four days of the year rose about 15% in the Great Plains; heavier rain expected",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ok.pdf"
+  },
+  {
+   "field": "place.risks.drought",
+   "claim": "June 2011 drought over western two-thirds of Oklahoma; burn bans; most farmers could not harvest much wheat; cotton crop likely abandoned",
+   "url": "https://www.weather.gov/media/oun/stormdata/oun201106.pdf"
+  },
+  {
+   "field": "place.risks.extremeHeat",
+   "claim": "Oklahoma likely to have three to four times as many days above 100 °F (38 °C) seventy years from now",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ok.pdf"
+  },
+  {
+   "field": "place.risks.extremeCold",
+   "claim": "Refuge station (WMWR, 1,665 ft) record low −16 °F (−27 °C); average snowfall 4.5 in (11 cm); mean Jan minimum −3.7 °C; annual precipitation 786 mm (WRCC table)",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "Lawton in Tornado Alley, severe weather late April through early June; F4 tornado 1957, F3 1979 struck south Lawton",
+   "url": "https://en.wikipedia.org/wiki/Lawton,_Oklahoma"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "EPA: scientists do not know how tornado frequency and severity will change",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ok.pdf"
+  },
+  {
+   "field": "place.nearbyContrasts[0]",
+   "claim": "Lawton county seat; Comanche Nation headquartered there; hospitals, regional airport, Fort Sill largest employer",
+   "url": "https://en.wikipedia.org/wiki/Lawton,_Oklahoma"
+  },
+  {
+   "field": "place.nearbyContrasts[1]",
+   "claim": "Broken Bow 350 km ESE (computed from coordinates); atlas record 1,345 mm and shortleaf pine–oak forest biome",
+   "url": "https://en.wikipedia.org/wiki/Broken_Bow,_Oklahoma"
+  },
+  {
+   "field": "place.nearbyContrasts[2]",
+   "claim": "Lubbock 338 km WSW (computed from coordinates), elevation 980 m in the atlas record vs 389 m; 470 mm",
+   "url": "https://en.wikipedia.org/wiki/Lubbock,_Texas"
+  },
+  {
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "Founded 4 July 1908 by Elmer Thomas; nickname America’s First Cobblestone Community; 411 (2020)",
+   "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+  },
+  {
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Lawton 90,381 (2020); county seat; Cameron University; Comanche Nation headquarters",
+   "url": "https://en.wikipedia.org/wiki/Lawton,_Oklahoma"
+  },
+  {
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Cache 2,930 (2020); Star House, home of Quanah Parker",
+   "url": "https://en.wikipedia.org/wiki/Cache,_Oklahoma"
+  },
+  {
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Meers unincorporated on SH 115, founded 1901 as gold prospecting town; Meers Store on NRHP 1978",
+   "url": "https://en.wikipedia.org/wiki/Meers,_Oklahoma"
+  },
+  {
+   "field": "place.thingsToDo[0]",
+   "claim": "3-mile (about 5 km) paved road to the summit of Mount Scott; views of promontories, Slick Hills wind farm, lakes, Fort Sill, Lawton",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains"
+  },
+  {
+   "field": "place.thingsToDo[1]",
+   "claim": "Charon’s Garden Wilderness 5,723 acres (about 2,320 ha); day use and limited backcountry camping by permit; Echo Dome and Crab Eyes",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "place.thingsToDo[2]",
+   "claim": "About 650 bison, about 1,000 elk; no admission charge; bison and longhorn free roaming, do not approach",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "place.thingsToDo[3]",
+   "claim": "Climbing popular since the 1960s and 1970s; routes on Mt. Scott, the Narrows and Charon’s Garden",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "place.thingsToDo[4]",
+   "claim": "Holy City of the Wichitas: 66-acre (27 ha) NRHP site, 1930s buildings, passion play since 1926",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "place.thingsToDo[5]",
+   "claim": "Cobblestone houses, bridges, archways; waterfalls on Medicine Creek; Medicine Park Hotel and Annex NRHP",
+   "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+  },
+  {
+   "field": "place.thingsToDo[6]",
+   "claim": "Lake Lawtonka Trails rated No. 1 mountain bike trail area in Oklahoma by one site",
+   "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+  },
+  {
+   "field": "place.thingsToDo[6]",
+   "claim": "Fishing and camping facilities maintained by the city of Lawton",
+   "url": "https://en.wikipedia.org/wiki/Lake_Lawtonka"
+  },
+  {
+   "field": "place.thingsToDo[7]",
+   "claim": "Comanche National Museum and Cultural Center operated by the Comanche Nation in Lawton",
+   "url": "https://en.wikipedia.org/wiki/Lawton,_Oklahoma"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "289 housing units, 27.3% vacant; rental vacancy 19.4% (2020 census)",
+   "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+  },
+  {
+   "field": "place.liveSignals.note",
+   "claim": "Interstate 44 and Lawton–Fort Sill Regional Airport serve Lawton; hospitals are major employers",
+   "url": "https://en.wikipedia.org/wiki/Lawton,_Oklahoma"
+  },
+  {
+   "field": "experience.residentFit",
+   "claim": "Median age 52.8; 28.7% aged 65 or older (2020 census)",
+   "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+  },
+  {
+   "field": "experience.seasons.spring",
+   "claim": "Spring wildflowers in the refuge (infobox photograph)",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "experience.seasons.autumn",
+   "claim": "Managed elk and deer hunts each fall, hunters chosen by lottery",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "experience.travelerFit",
+   "claim": "Free to visit; bison, longhorn and Rocky Mountain elk; hiking, camping, fishing",
+   "url": "https://www.fws.gov/refuge/wichita-mountains"
+  },
+  {
+   "field": "profile.climateChange",
+   "claim": "Oklahoma warmer; summers increasingly hot and dry; longest period without rain at least three days longer; spring and summer rainfall likely to decrease; lower lake levels may limit municipal supplies",
+   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ok.pdf"
+  },
+  {
+   "field": "profile.deepSections[0]",
+   "claim": "Southern Oklahoma Aulacogen; Cambrian magmatism; Pennsylvanian uplift; Permian burial; fossil landforms exposed most toward the south-east; Mount Sheridan tree line follows gabbro–granite contact; tors of Charon Gardens; river of boulders on Mount Scott",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Maple identity disputed between sugar maple and bigtooth maple (search result read)",
+   "url": "https://www1.usgs.gov/csas/nvcs/unitDetails/686333"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Disjunct bigtooth maple population 640 km from nearest natural population in West Texas",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Storms battered Altus, then very strong gusts over Comanche County on 16 June 2011",
+   "url": "https://www.weather.gov/media/oun/stormdata/oun201106.pdf"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Wichita Mountains named after the tribe that inhabited the area centuries ago",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Caddoan Mississippian culture from about 800 CE, ancestors of Caddo and Wichita; Comanche and Kiowa arrived around the 1700s; Medicine Lodge Treaty 1867; Fort Sill 1869; Red River War 1874–75",
+   "url": "https://en.wikipedia.org/wiki/Lawton,_Oklahoma"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "McKinley proclamation 4 July 1901 over 2,000,000 acres (810,000 ha) of surplus lands; Lawton lot auction from 6 August 1901",
+   "url": "https://en.wikipedia.org/wiki/Lawton,_Oklahoma"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Wichita Forest Reserve established 4 July 1901; Wichita National Forest 4 March 1907",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Later redesignated for the protection of game animals and birds",
+   "url": "https://www.fws.gov/refuge/wichita-mountains"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "Gold rumours, prospectors, towns laid out, no economic deposits; ranches and quarries; Fort Sill occupies the south-eastern end",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "Elmer Thomas founded Medicine Park on 4 July 1908; recreational area and water source for Lawton; U.S. senator until 1951",
+   "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "15 bison from the Bronx Zoo in 1907; Quanah Parker welcomed them",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "history.deep[0]",
+   "claim": "Army tent with wooden floor; two dams forming Bath Lake swimming hole; Outside Inn and Apache Inn; Bob Wills and The Texas Playboys 1929–late 1930s",
+   "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+  },
+  {
+   "field": "history.deep[1]",
+   "claim": "Boulders of the Permian Post Oak Conglomerate preserved in the rock buildings of Medicine Park",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains"
+  },
+  {
+   "field": "history.deep[2]",
+   "claim": "Dam 18 m high and 114 m long across Medicine Creek; supplies Fort Sill and Lawton",
+   "url": "https://en.wikipedia.org/wiki/Lake_Lawtonka"
+  },
+  {
+   "field": "history.deep[2]",
+   "claim": "Lake Lawtonka water a catalyst for Camp Doniphan, active until 1922",
+   "url": "https://en.wikipedia.org/wiki/Lawton,_Oklahoma"
+  },
+  {
+   "field": "history.deep[3]",
+   "claim": "Parallel Forest cedars planted early 1900s in rows 6 ft apart; elk from Jackson Hole 1911; Merriam’s elk extinct",
+   "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+  },
+  {
+   "field": "history.deep[3]",
+   "claim": "Holy City: longest running passion play in North America (1926), sets built with native granite",
+   "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+  },
+  {
+   "field": "hero",
+   "claim": "Photo of waterfalls at Medicine Park, OK, with Mount Scott in the background, 6 April 2013; CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Waterfalls_with_Mount_Scott_in_the_background_IMG_6985.JPG"
+  }
+ ]
 }
