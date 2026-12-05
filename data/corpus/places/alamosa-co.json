@@ -295,7 +295,7 @@
   "feel": "Dry, thin-aired and wide open. From December to February nights fall near −14 °C while afternoons recover to about 4 °C, and in summer afternoons near 27 °C give way to nights near 8 °C, a swing of about 20 °C.",
   "seasons": {
    "winter": "Afternoons near 4 °C and nights near −14 °C, with snow on the ground on about 140 days a year but only about 70 cm of snowfall in a normal season at the town station. Dry air and clear, calm nights let the valley floor lose its heat fast.",
-   "spring": "Afternoons climb from about 11 °C in March to 21 °C in May, while nights rise from about −7 °C to 1 °C, so frost lingers into May. Afternoon winds can blow hard, and at the dunes Medano Creek swells with mountain snowmelt toward late May.",
+   "spring": "Nights stay cold long after the afternoons warm: about −7 °C in March and still near 1 °C in May, so frost lingers, while afternoons go from about 11 °C to 21 °C. Afternoon winds can blow hard, and at the dunes Medano Creek swells with mountain snowmelt toward late May.",
    "summer": "Afternoons near 27 °C, but nights near 8 °C, because the thin, dry air gives up its heat quickly after sunset. July and August are the wettest months, at about 30 mm each, and afternoon thundershowers with lightning are common.",
    "autumn": "Afternoons ease from about 24 °C in September to 10 °C in November as nights slide from about 4 °C to −9 °C. Frost returns early, since the frost-free season averages only about 118 days, and sandhill cranes pass back through the valley."
   },
@@ -1252,6 +1252,12 @@
     "was": "looking south",
     "now": "looking generally south",
     "why": "Matches the Commons file description."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 11 °C in March to 21 °C in May, while nights rise from about −7 °C to 1 °C, so frost lingers into May. Afternoon winds can blow hard, and at the dunes Medano Creek swells with mountain snowmelt toward late May.",
+    "now": "Nights stay cold long after the afternoons warm: about −7 °C in March and still near 1 °C in May, so frost lingers, while afternoons go from about 11 °C to 21 °C. Afternoon winds can blow hard, and at the dunes Medano Creek swells with mountain snowmelt toward late May.",
+    "why": "2026-12-05 voice check: sentence pattern repeated across six places; figures unchanged."
    }
   ],
   "removed": []

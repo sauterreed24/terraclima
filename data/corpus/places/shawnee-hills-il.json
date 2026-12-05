@@ -298,7 +298,7 @@
   "feel": "Humid and green for most of the year. July afternoons reach about 31 °C with nights near 20 °C, January nights dip to about −4 °C, and about 1,360 mm of rain falls, most heavily in April and May, with no month averaging much less than 85 mm.",
   "seasons": {
    "winter": "Afternoons near 7 °C and nights near −3 °C, with snow on the ground on about 28 days; the Anna station’s normal snowfall is about 26 cm a year. On cold, clear nights the chilled air should slide into the creek bottoms, an inference from the terrain rather than a local measurement.",
-   "spring": "Afternoons climb from about 14 °C in March to 25 °C in May and nights from about 2 °C to 13 °C. It is the wettest season, about 440 mm of rain, and the season of violent storms: the derecho of 8 May 2009 tore through the Carbondale area.",
+   "spring": "Spring warms fast: about 14 °C in March afternoons, 25 °C by May, with nights rising from about 2 °C to 13 °C. It is the wettest season, about 440 mm of rain, and the season of violent storms: the derecho of 8 May 2009 tore through the Carbondale area.",
    "summer": "Hot and humid: afternoons near 31 °C and nights near 19 °C, with about five days a year above 35 °C and about 40 nights above 20 °C. Training thunderstorms can bring flash floods, as the downpours of 9–11 July 2026 did across southern Illinois.",
    "autumn": "Afternoons ease from about 28 °C in September to 14 °C in November, and September is among the driest months, at about 90 mm, as the late grapes ripen. On the third weekend of October Makanda holds its Vulture Fest for the migrating black and turkey vultures."
   },
@@ -1270,6 +1270,12 @@
     "was": "Illinois bought more than 450 ha around the sandstone streets",
     "now": "Illinois acquired more than 450 ha",
     "why": "The source says Illinois “acquired” the land; it does not say it was bought or that it surrounded the streets."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 14 °C in March to 25 °C in May and nights from about 2 °C to 13 °C. It is the wettest season, about 440 mm of rain, and the season of violent storms: the derecho of 8 May 2009 tore through the Carbondale area.",
+    "now": "Spring warms fast: about 14 °C in March afternoons, 25 °C by May, with nights rising from about 2 °C to 13 °C. It is the wettest season, about 440 mm of rain, and the season of violent storms: the derecho of 8 May 2009 tore through the Carbondale area.",
+    "why": "2026-12-05 voice check: sentence pattern repeated across six places; figures unchanged."
    }
   ],
   "removed": [

@@ -292,7 +292,7 @@
   "feel": "Soft, damp and close to the water. January nights settle near −2 °C rather than far below, July afternoons reach about 31 °C in humid air, and about 1,255 mm of rain falls through the year, roughly 80 mm or more in every month.",
   "seasons": {
    "winter": "Afternoons near 8 °C and nights near −1 °C, with snow on the ground on only about 13 days a year. Frost comes on about 67 nights a year, mostly in winter, and the bayside necks map as zone 8a, half a zone milder than inland Talbot County.",
-   "spring": "Afternoons climb from about 13 °C in March to 24 °C in May, nights from 3 °C to 13 °C, and about 315 mm of rain falls. The Saturday farmers market opens in April, the Oxford–Bellevue Ferry resumes, and the running festival comes in May.",
+   "spring": "March afternoons near 13 °C give way to about 24 °C by May, with nights warming from 3 °C to 13 °C, and about 315 mm of rain falls. The Saturday farmers market opens in April, the Oxford–Bellevue Ferry resumes, and the running festival comes in May.",
    "summer": "Hot and humid: afternoons near 30 °C, 31 °C in July, and nights near 20 °C, with about 58 nights a year above 20 °C and four days above 35 °C. July is the wettest month at about 130 mm, and log canoes race on summer weekends.",
    "autumn": "Afternoons ease from about 27 °C in September to 15 °C in November, and nights from 17 °C to 5 °C. It is the season of tropical storms: Isabel’s surge on 19 September 2003 set the Cambridge gauge record, and Fran in September 1996 ranks second."
   },
@@ -1317,6 +1317,12 @@
     "was": "The National Weather Service measures flood tides here against the Cambridge gauge on the Choptank River; high tide at St. Michaels comes about 15–30 minutes later. When that gauge reaches about 1.07 m above mean lower low water, flooding begins in St. Michaels, Neavitt, Oxford and Trappe. Moderate and major tidal floods in these counties have come only with southerly winds, and northeasters produce minor flooding at most. Isabel reached about 1.89 m on 19 September 2003, Fran about 1.49 m in 1996.",
     "now": "The National Weather Service measures flood tides here against the Cambridge gauge on the Choptank River; high tide at St. Michaels comes about 15–30 minutes later. When that gauge reaches about 1.07 m above mean lower low water, flooding begins in St. Michaels, Neavitt, Oxford and Trappe. Moderate and major tidal floods in these counties have come only with southerly winds, and northeasters produce minor flooding at most. Isabel’s water level crested at about 1.89 m on 19 September 2003, Fran’s at about 1.49 m in 1996.",
     "why": "2026-12-05 unit check: reworded so the height converts for US-unit readers; figures unchanged."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 13 °C in March to 24 °C in May, nights from 3 °C to 13 °C, and about 315 mm of rain falls. The Saturday farmers market opens in April, the Oxford–Bellevue Ferry resumes, and the running festival comes in May.",
+    "now": "March afternoons near 13 °C give way to about 24 °C by May, with nights warming from 3 °C to 13 °C, and about 315 mm of rain falls. The Saturday farmers market opens in April, the Oxford–Bellevue Ferry resumes, and the running festival comes in May.",
+    "why": "2026-12-05 voice check: sentence pattern repeated across six places; figures unchanged."
    }
   ],
   "removed": [
