@@ -105,6 +105,27 @@ async function measure(a: Anchor) {
   return [a.id, out] as const;
 }
 
+/** Cross-sections through the place: west→east and south→north, every 500 m out to 30 km each side. */
+const SECTION_HALF_KM = 30;
+const SECTION_STEP_KM = 0.5;
+async function sections(a: Anchor) {
+  const { lat, lon } = a.climateAnchor;
+  const kmPerDegLat = 111.32;
+  const kmPerDegLon = 111.32 * Math.cos((lat * Math.PI) / 180);
+  const we: number[] = [], sn: number[] = [];
+  // The source carries sea-floor depth. Where the place itself is above sea level, anything
+  // below 0 m is read as sea level (the sea, or rarely a dry basin, which then reads 0 m);
+  // below-sea-level places (Death Valley) keep their floor. Below Badwater is an artifact.
+  const floor = (await elevationAt(lat, lon)) > 0 ? 0 : LOWEST_LAND_M;
+  for (let k = -SECTION_HALF_KM; k <= SECTION_HALF_KM + 1e-9; k += SECTION_STEP_KM) {
+    const ew = await elevationAt(lat, lon + k / kmPerDegLon);
+    const ns = await elevationAt(lat + k / kmPerDegLat, lon);
+    we.push(Math.round(Math.max(floor, ew)));
+    sn.push(Math.round(Math.max(floor, ns)));
+  }
+  return [a.id, { we, sn }] as const;
+}
+
 async function main() {
   mkdirSync(CACHE, { recursive: true });
   mkdirSync(OUT_DIR, { recursive: true });
@@ -114,6 +135,13 @@ async function main() {
     source: "Mapzen / AWS Terrain Tiles (terrarium, zoom 11; USGS 3DEP, SRTM, GMTED2010, ETOPO1 and others)",
     method: `Highest and lowest ground sampled every ${STEP_M} m within ${RADII_KM.join(" and ")} km of the place's climate anchor; water bodies read as their surface or as sea level.`,
     byId,
+  })}\n`);
+  // Cross-sections, loaded lazily with a profile (src/lib/place-terrain-sections.ts).
+  const sectionRows = await mapPool(anchors, 4, sections);
+  writeFileSync(`${OUT_DIR}place-sections.json`, `${JSON.stringify({
+    halfKm: SECTION_HALF_KM,
+    stepKm: SECTION_STEP_KM,
+    byId: Object.fromEntries([...sectionRows].sort((a, b) => a[0].localeCompare(b[0]))),
   })}\n`);
   // Compact table the app reads: [relief within 10 km, lowest, highest] in metres.
   writeFileSync(`${OUT_DIR}place-relief-compact.json`, `${JSON.stringify(Object.fromEntries(

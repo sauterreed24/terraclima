@@ -34,6 +34,7 @@ import { clearDossierHash } from "../lib/dossier-url-hash";
 import { CLIMATE_NORMALS_PERIOD, EARTH_OBSERVATION_SOURCES, GEOSPATIAL_ANALYSIS_METHOD, STRUCTURAL_BASELINE_NOTE } from "../lib/atlas-metadata";
 import { getCorpusSynthesisLines, getCorpusContextPanelRows } from "../lib/atlas-corpus-stats";
 import { buildGeospatialAnalysis, FT_PER_MI_PER_M_PER_KM } from "../lib/geospatial-analysis";
+import { PlaceTerrainSections } from "./place-detail/PlaceTerrainSections";
 import { assessLiveFit, type LiveFitFilters } from "../lib/live-fit";
 import { formatLivedSources } from "../lib/lived-sources";
 import { effectiveAccessRemoteness, effectiveHousingPressure } from "../lib/research/lived-indicators";
@@ -954,6 +955,7 @@ function DetailBody({
         )}
 
         <div className="text-sm text-stone mt-3 italic">Terrain: {prose(place.reliefContext)}</div>
+        <PlaceTerrainSections placeId={place.id} />
       </Section>
 
       {deepMerged.length > 0 ? (

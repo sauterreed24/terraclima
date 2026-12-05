@@ -268,3 +268,18 @@ export const PROFILE_FIELD_LOADERS: Record<PlaceGroup, () => Promise<never>> = {
   "mexico-1": () => import("../../profile-extras/generated/mexico-1.json").then(m => m.default as never),
   "mexico-2": () => import("../../profile-extras/generated/mexico-2.json").then(m => m.default as never),
 };
+
+/** Terrain cross-sections, one small file per group (empty when the terrain script has not run). */
+export const TERRAIN_SECTION_LOADERS: Partial<Record<PlaceGroup, () => Promise<never>>> = {
+  "usa-1": () => import("./sections-usa-1.json").then(m => m.default as never),
+  "usa-2": () => import("./sections-usa-2.json").then(m => m.default as never),
+  "usa-3": () => import("./sections-usa-3.json").then(m => m.default as never),
+  "usa-4": () => import("./sections-usa-4.json").then(m => m.default as never),
+  "usa-5": () => import("./sections-usa-5.json").then(m => m.default as never),
+  "usa-6": () => import("./sections-usa-6.json").then(m => m.default as never),
+  "usa-8": () => import("./sections-usa-8.json").then(m => m.default as never),
+  "canada-1": () => import("./sections-canada-1.json").then(m => m.default as never),
+  "canada-2": () => import("./sections-canada-2.json").then(m => m.default as never),
+  "mexico-1": () => import("./sections-mexico-1.json").then(m => m.default as never),
+  "mexico-2": () => import("./sections-mexico-2.json").then(m => m.default as never),
+};

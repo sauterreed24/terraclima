@@ -13,6 +13,7 @@ const COLD_HTML_PRELOAD_CHUNK_STEMS = [
   "atlas-relief",
   "site-history",
   "profile-fields",
+  "terrain-sections",
 ];
 
 // Country corpus chunks are the app's reality payload; suffix deploy builds so
@@ -156,6 +157,8 @@ export default defineConfig({
           if (atlasCountry) return `places-${atlasCountry}`;
           // Site history: one chunk per group file, so a profile downloads only the
           // file holding its place (src/data/site-history/registry.ts).
+          const sectionFile = /\/data\/generated\/corpus\/sections-((?:usa|canada|mexico)-\d+)\.json$/.exec(id)?.[1];
+          if (sectionFile) return `terrain-sections-${sectionFile}`;
           const siteHistoryFile = /\/data\/generated\/corpus\/history-((?:usa|canada|mexico)-\d+)\.json$/.exec(id)?.[1];
           if (siteHistoryFile) return `site-history-${siteHistoryFile}`;
           // Its id → file index and loaders: a few KB, fetched when a profile opens, never on first load.

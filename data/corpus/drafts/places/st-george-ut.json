@@ -1,30 +1,31 @@
 {
  "id": "st-george-ut",
  "group": "usa-7",
- "draft": {
-  "mechanism": "Mojave Desert edge below the Colorado Plateau; Utah's lowest, hottest corner",
-  "wikipedia": "https://en.wikipedia.org/wiki/St._George,_Utah",
-  "climateBasis": "Daymet grid checked against GHCN-Daily USC00427516 (ST GEORGE, 3.2 km, 29 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 3 %. No correction needed; grid values shown.",
-  "todo": "Writer fills every TODO; delete this draft block when done."
- },
  "place": {
   "id": "st-george-ut",
   "tier": "A",
   "country": "USA",
   "region": "Utah",
-  "municipality": "TODO",
+  "municipality": "St. George",
   "name": "St. George",
   "lat": 37.1025,
   "lon": -113.5771,
   "elevationM": 817,
-  "reliefContext": "TODO",
-  "biome": "TODO",
-  "koppen": "TODO (computed class is checked by npm run sanity)",
-  "archetypes": [],
-  "drivers": [],
-  "summaryShort": "TODO",
-  "summaryImmersive": "TODO",
-  "whyDistinct": "TODO",
+  "reliefContext": "A desert valley where the Virgin River, the Santa Clara River and the seasonal Fort Pearce Wash meet; most of the city lies below an elevation of 900 m, and its neighbourhoods range from an elevation of about 760 m to about 1,070 m. The Pine Valley Mountains reach an elevation of 3,159 m at Signal Peak to the north, the Beaver Dam Mountains lie to the west, and the Colorado Plateau begins to the east at the Hurricane Fault.",
+  "biome": "Mojave Desert at its northeastern edge, habitat of the threatened Mojave desert tortoise, grading into Great Basin and Colorado Plateau country; riparian strips line the Virgin River and its creeks",
+  "koppen": "BWh / BWk margin",
+  "archetypes": [
+   "desert-oasis",
+   "monsoon-edge"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "continentality",
+   "monsoon-lift"
+  ],
+  "summaryShort": "Low in the Mojave’s northeastern tip, St. George runs warmer than the rest of Utah: about 100 afternoons a year pass 35 °C, and winter afternoons average 14 °C.",
+  "summaryImmersive": "July afternoons average about 40 °C, and the heat lingers after sunset: about 65 nights a year stay above 20 °C. Then the year swings the other way. Winter afternoons average about 14 °C, mild enough for year-round golf and for the part-year residents who come from colder places, though clear nights still bring frost about 50 times a year. The reason is position and height. St. George lies at the northeastern tip of the Mojave Desert, mostly below an elevation of 900 m, where the Virgin and Santa Clara rivers meet beneath the red Navajo sandstone of the Red Cliffs, with the Pine Valley Mountains to the north. Rain is scarce, about 230 mm a year, brought by Pacific storms in winter and by short, intense monsoon thunderstorms from July to September. The metro area is one of the fastest-growing in the country, and it depends on one small, drought-prone river for its water.",
+  "whyDistinct": "St. George is warm mainly because it is low. Most of the city lies below an elevation of 900 m in the Virgin River basin, below the edge of the Colorado Plateau at the Hurricane Fault and south of the Pine Valley Mountains, which mark the southern boundary of the Great Basin. Cedar City, farther up Interstate 15 at an elevation of about 1,780 m, has a semi-arid steppe climate in which heavy snow is possible. Air cools as it rises, so the lower valley keeps more heat; that explanation is inferred from terrain, not from a local study. Dry, clear air does the rest: summer afternoons run about 18 °C warmer than the nights, and winter nights still freeze through radiational cooling.",
   "climate": {
    "tempHighC": [
     13.5,
@@ -71,128 +72,833 @@
    "annualPrecipMm": 231.3,
    "frostFreeDays": 255,
    "gdd10": 3328,
-   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "hardinessZone": "8b",
    "diurnalSummerC": 17.5,
    "diurnalWinterC": 13.7
   },
   "soil": {
-   "texture": "TODO",
-   "drainage": "TODO",
+   "texture": "Coarse-silty alluvium from sandstone, siltstone and shale, limy and gypsum-bearing (St. George series); soils vary by lot and were not confirmed for any one address",
+   "drainage": "good",
    "phRange": [
-    0,
-    0
+    7.9,
+    8.6
    ],
-   "waterHolding": "TODO",
-   "notes": "TODO"
+   "waterHolding": "moderate",
+   "notes": "USDA official series descriptions, read as search excerpts, describe the St. George series, established in 1937 in the Virgin River Valley area, as very deep, well-drained soils on flood plains and alluvial fans, with disseminated lime, fine gypsum granules and a pH of about 8.0 to 8.2. Typical pedons of the nearby Tobler, Schmutz and Laverkin series run from about 7.9 to 8.6, the range given here. The Utah Geological Survey maps gypsum-bearing soils and weak clay-rich bedrock across the St. George–Hurricane area as hazards for building, so site studies matter. The water-holding rating is an editor’s estimate."
   },
   "growability": {
-   "score": 0,
-   "hardinessZone": "TODO",
-   "growsWell": [],
-   "tricky": [],
-   "orchard": "TODO",
-   "homeGarden": "TODO"
+   "score": 60,
+   "hardinessZone": "8b",
+   "growsWell": [
+    "Figs (Brown Turkey, Chicago Hardy)",
+    "Pomegranates",
+    "Apricots",
+    "Peaches (Desert Gold, Early Grand)",
+    "Grapes",
+    "Persimmons (Hachiya)",
+    "Jujube",
+    "Cool-season vegetables planted from March or for fall"
+   ],
+   "tricky": [
+    "Apples and pears (USU steers them to higher towns)",
+    "Raspberries and blackberries",
+    "Tomatoes and other summer vegetables through June–August heat",
+    "Fuyu persimmon (sensitive to cold)",
+    "Mexican fan palms and other tender plants in a hard freeze"
+   ],
+   "orchard": "USU Extension lists apricots, cherries, figs, grapes, peaches, persimmons and plums as fruit that does well in southwest Utah, and its county office has been testing 23 pomegranate varieties in local plots. Figs need more water than most fruit trees, and apples, pears and cane berries are better suited to the county’s higher towns.",
+   "homeGarden": "USU Extension puts the average last frost at St. George on 30 March and the first on 1 November, and the grid gives about 255 frost-free days. Plant from early March and again for fall: the middle of summer is too hot for most vegetables, and June–August heat can sterilise pollen and stop tomatoes and squash from setting fruit."
   },
   "risks": {
    "wildfire": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The Turkey Farm Road Fire of July 2020, started by fireworks, burned nearly 4,900 ha (12,000 acres) near St. George and threatened hundreds of homes, though none were lost; in 2025 the Forsyth Fire destroyed 17 homes in Pine Valley to the north."
    },
    "flood": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In January 2005 prolonged rain sent the Virgin and Santa Clara rivers over their banks; one person died and the Santa Clara River destroyed 28 homes. Monsoon storms also flash-flood washes, and NOAA expects larger extreme-rain events in Utah. Check flood maps near rivers and washes."
    },
    "drought": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The metro area depends on the Virgin River, a small, drought-prone and fully developed tributary of the Colorado, and by July 2026 Washington County had declared a drought emergency amid statewide extreme drought."
    },
    "extremeHeat": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-high",
+    "trend": "worsening",
+    "note": "About 100 afternoons a year pass 35 °C on the climate grid and about 60 pass 38 °C at the city station; Utah’s highest temperature on record, 48 °C, was measured in south St. George on 4 July 2007."
    },
    "extremeCold": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "stable",
+    "note": "Hard freezes are rare but real: a December 2013 cold spell brought −17 °C at the airport and killed or badly damaged non-native plants such as Mexican fan palms; the record low is −24 °C, from January 1937."
    },
    "smoke": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "No smoke-day count was read for the city; the 2025 Forsyth Fire burned about 6,300 ha in the Pine Valley Mountains to the north, and in July 2026 the Weather Service reported above-normal fire potential across Utah."
    },
    "storm": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The monsoon brings localized, often intense thunderstorms from early July to mid-September, with downpours that can flood washes; the city station’s greatest 24-hour rain is 61 mm, in August 1909."
    },
    "landslide": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The Utah Geological Survey reports landslides in clay-rich Petrified Forest Member bedrock along slopes above the Santa Clara and Virgin rivers, including the active Truman Drive landslide; gypsum-bearing soils add settlement risk."
    },
    "coastal": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "An inland desert city with no coastal exposure."
    }
   },
-  "nearbyContrasts": [],
+  "nearbyContrasts": [
+   {
+    "label": "Pine Valley Mountains, UT",
+    "note": "The range north of the city reaches an elevation of 3,159 m at Signal Peak and holds forest in Dixie National Forest, a mountain climate within sight of the desert floor."
+   },
+   {
+    "label": "Cedar City, UT",
+    "note": "At an elevation of about 1,780 m in the Great Basin, Cedar City has a semi-arid steppe (BSk) climate; a record 94 cm of snow fell there in January 1949."
+   },
+   {
+    "label": "Springdale, UT",
+    "note": "At an elevation of 1,175 m beside Zion National Park, the town sits inside Zion Canyon on the North Fork of the Virgin River, upstream of the St. George valley."
+   }
+  ],
   "scores": {
-   "hiddenGem": 0,
-   "microclimateUniqueness": 0,
-   "comfort": 0,
-   "resilience": 0,
-   "growability": 0,
-   "tradeoff": 0
+   "hiddenGem": 22,
+   "microclimateUniqueness": 66,
+   "comfort": 54,
+   "resilience": 38,
+   "growability": 60,
+   "tradeoff": 62
   },
-  "settlementsWithinZone": [],
-  "thingsToDo": [],
+  "settlementsWithinZone": [
+   {
+    "name": "St. George",
+    "role": "hub",
+    "population": "95,342 (2020)",
+    "note": "Washington County seat on Interstate 15, with the regional airport, Utah Tech University and most services."
+   },
+   {
+    "name": "Washington",
+    "role": "town",
+    "population": "27,993 (2020)",
+    "note": "Fast-growing suburb, the county’s second-largest city, at an elevation of 882 m, where the cotton mission’s mill processed the crop."
+   },
+   {
+    "name": "Hurricane",
+    "role": "town",
+    "population": "20,036 (2020)",
+    "note": "Eastern end of the metro area at an elevation of 993 m, settled in 1896 and known for peach, pecan and pistachio growing."
+   },
+   {
+    "name": "Ivins",
+    "role": "town",
+    "population": "8,978 (2020)",
+    "note": "Bedroom community at an elevation of 962 m near Snow Canyon State Park, home to the Tuacahn Center for the Arts."
+   },
+   {
+    "name": "Santa Clara",
+    "role": "town",
+    "population": "7,553 (2020)",
+    "note": "Western suburb on the Santa Clara River, settled in 1854; Jacob Hamblin’s house is kept as a museum."
+   },
+   {
+    "name": "Shivwits Band of Paiutes Reservation",
+    "role": "tribal",
+    "note": "Reservation established in 1891 on the Santa Clara River west of St. George."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Snow Canyon State Park",
+    "kind": "trail",
+    "season": "autumn to spring",
+    "note": "Red and white Navajo sandstone, the extinct Santa Clara Volcano, lava tubes and sand dunes; the Johnson Canyon trail opens only from 15 November to 1 March."
+   },
+   {
+    "label": "Red Cliffs National Conservation Area",
+    "kind": "nature",
+    "season": "autumn to spring",
+    "note": "About 18,450 ha (45,600 acres) of Mojave desert-tortoise habitat with more than 200 km of hiking, biking and riding trails, plus dinosaur tracks in the Kayenta Formation."
+   },
+   {
+    "label": "St. George Dinosaur Discovery Site at Johnson Farm",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Thousands of Early Jurassic footprints preserved where a resident uncovered them while excavating his land on 26 February 2000."
+   },
+   {
+    "label": "St. George Utah Temple and the Brigham Young Winter Home",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The temple, completed in April 1877, is the oldest Latter-day Saint temple still in use; Brigham Young’s winter home and office is also preserved."
+   },
+   {
+    "label": "Tuacahn Center for the Arts, Ivins",
+    "kind": "culture",
+    "season": "check the performance calendar",
+    "note": "Utah’s largest professional outdoor theatre, with a 1,920-seat amphitheatre and an indoor theatre."
+   },
+   {
+    "label": "Zion National Park",
+    "kind": "nature",
+    "season": "spring and autumn",
+    "note": "The Southern Paiute name for the canyon is Mukuntuweap, “straight canyon”; it lies east of the city, up the Virgin River."
+   },
+   {
+    "label": "Red Hills Desert Garden",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A city water-conservation garden of native and other plants suited to the local climate."
+   }
+  ],
   "liveSignals": {
-   "costPressure": 0,
-   "accessFriction": 0,
-   "note": "TODO",
-   "sources": []
+   "costPressure": 68,
+   "accessFriction": 28,
+   "note": "One of the country’s fastest-growing metro areas, where Redfin’s 2025 median sale price was well above the national figure; the regional airport has flights to Salt Lake City, Denver, Phoenix, Los Angeles and Dallas–Fort Worth, and Interstate 15 runs to Las Vegas, about 190 km southwest.",
+   "sources": [
+    {
+     "label": "Wikipedia — St. George, Utah (transportation)",
+     "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+    },
+    {
+     "label": "Stacker — St. George’s 2025 housing market year in review (Redfin data, search excerpt)",
+     "url": "https://stacker.com/stories/utah/st-george/st-georges-2025-housing-market-year-review"
+    },
+    {
+     "label": "Axios Salt Lake City — St. George’s growth surge, April 2026 (search excerpt)",
+     "url": "https://www.axios.com/local/salt-lake-city/2026/04/10/st-george-surge-fastest-growing-metro-utah"
+    }
+   ]
   },
-  "relocationFit": [],
-  "travelFit": [],
-  "whoWouldLove": "TODO",
-  "whoMightNot": "TODO",
+  "relocationFit": [
+   "retirees",
+   "winter-sun seekers",
+   "trail runners and cyclists",
+   "desert gardeners",
+   "heat-tolerant households"
+  ],
+  "travelFit": [
+   "winter and spring hiking",
+   "red-rock state parks",
+   "gateway to Zion",
+   "golf",
+   "dinosaur tracks"
+  ],
+  "whoWouldLove": "People who want winters spent outside on trails, golf courses and climbing rock, desert gardeners growing figs, pomegranates and apricots, and anyone who would rather manage dry heat than snow.",
+  "whoMightNot": "Anyone who wilts in heat, since about 100 afternoons a year pass 35 °C and many summer nights stay above 20 °C, and anyone wary of a fast-growing city whose water depends on one drought-prone river.",
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "TODO",
+  "feel": "Dry heat builds from May and peaks near 40 °C in July, then gives way to a long cool season of mild afternoons around 14 °C and clear nights that touch freezing; the air stays dry most of the year.",
   "seasons": {
-   "winter": "TODO",
-   "spring": "TODO",
-   "summer": "TODO",
-   "autumn": "TODO"
+   "winter": "Afternoons average about 14 °C while nights hover near 0 °C, so a frosty dawn can turn into a mild afternoon. Pacific storms from late fall to early spring bring most of the year’s rain, and snow is rare: the station’s normal is 3.6 cm a season.",
+   "spring": "March afternoons reach about 21 °C and May about 31 °C. April to June is the driest stretch of the year, after the Pacific storm track lifts north and before the monsoon arrives in July.",
+   "summer": "July averages about 40 °C by afternoon and 23 °C at dawn, and about 100 days a year pass 35 °C. From early July to mid-September monsoon moisture builds afternoon thunderstorms with brief downpours that can flood washes.",
+   "autumn": "September still averages 34 °C, but October cools to about 27 °C and November to about 19 °C by day and 4 °C at night; Pacific storms return, and USU Extension puts the first frost around 1 November."
   },
-  "travelerFit": "TODO",
-  "residentFit": "TODO",
-  "texture": "TODO"
+  "travelerFit": "Best from October to April, when trails in Snow Canyon and the Red Cliffs are comfortable and Zion lies up the Virgin River to the east; summer visits mean early starts and shade by midday.",
+  "residentFit": "Suits retirees, winter residents and outdoor athletes who accept a long, dangerous hot season, fast growth, rising housing costs and a water supply tied to one river.",
+  "texture": "The trade is simple and steep: a winter much of Utah would envy, paid for with a June-to-September stretch of dangerous heat, a city spreading fast into fragile desert, and water that may not keep pace with it."
  },
  "profile": {
-  "citations": [],
-  "confidenceNotes": "TODO",
+  "citations": [
+   {
+    "label": "Wikipedia — St. George, Utah (geography, climate, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Utah (state map image, read by colour at St. George)",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/UT300_HS.png"
+   },
+   {
+    "label": "Bureau of Land Management — Red Cliffs National Conservation Area",
+    "kind": "other",
+    "url": "https://www.blm.gov/programs/national-conservation-lands/utah/red-cliffs-nca"
+   },
+   {
+    "label": "National Park Service — Zion National Park history and culture",
+    "kind": "other",
+    "url": "https://www.nps.gov/zion/learn/historyculture/index.htm"
+   },
+   {
+    "label": "NWS Salt Lake City — Drought Information Statement, valid 1 July 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/slc/DGT/DGT_SLC_07022026.txt"
+   },
+   {
+    "label": "Wikipedia — Shivwits Band of Paiutes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shivwits_Band_of_Paiutes"
+   },
+   {
+    "label": "Wikipedia — Snow Canyon State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Snow_Canyon_State_Park"
+   },
+   {
+    "label": "Wikipedia — Red Cliffs National Conservation Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Red_Cliffs_National_Conservation_Area"
+   },
+   {
+    "label": "Wikipedia — Pine Valley Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pine_Valley_Mountains"
+   },
+   {
+    "label": "Wikipedia — Cedar City, Utah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cedar_City,_Utah"
+   },
+   {
+    "label": "Wikipedia — Santa Clara, Utah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Clara,_Utah"
+   },
+   {
+    "label": "Wikipedia — St. George Dinosaur Discovery Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._George_Dinosaur_Discovery_Site"
+   },
+   {
+    "label": "Wikimedia Commons — File:St. George, Utah.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:St._George,_Utah.jpg"
+   },
+   {
+    "label": "USDA NRCS official soil series description — St. George (read as a search excerpt)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/ST._GEORGE.html"
+   },
+   {
+    "label": "USDA NRCS official soil series description — Tobler (read as a search excerpt)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TOBLER.html"
+   },
+   {
+    "label": "Utah Geological Survey — Geologic-hazard and adverse-construction-condition maps for the St. George–Hurricane area (search excerpt)",
+    "kind": "other",
+    "url": "https://geology.utah.gov/map-pub/survey-notes/geologic-hazard-map-of-st-george/"
+   },
+   {
+    "label": "Utah Geological Survey — Truman Drive landslide (search excerpt)",
+    "kind": "other",
+    "url": "https://geology.utah.gov/portfolio-item/truman-drive-landslide"
+   },
+   {
+    "label": "USU Extension Washington County — Suggested fruit varieties for southern Utah (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.usu.edu/washington/gardening/fruits/index.php"
+   },
+   {
+    "label": "USU Extension Washington County — Vegetable gardening (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.usu.edu/washington/gardening/vegetables/index.php"
+   },
+   {
+    "label": "NOAA NCEI / NCICS — State Climate Summary for Utah, 2022 (search excerpt)",
+    "kind": "noaa",
+    "url": "https://statesummaries.ncics.org/chapter/ut/"
+   },
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USC00427516",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   }
+  ],
+  "confidenceNotes": "Measured: monthly temperature and precipitation come from the Daymet 1 km grid for 1996–2025, checked against GHCN-Daily USC00427516 (ST GEORGE, 3.2 km away, 29 overlapping years); temperatures agree within 0.4 °C on average and precipitation within 3 %, so no correction was applied. Records, the snowfall normal, the 1937 and 2013 cold spells and the 2005 flood are quoted from Wikipedia’s summary of station data and events, not from the grid. Estimated: the soil water-holding rating and how well the plant lists fit a given yard. Editorial: risk levels and trends, scores, cost and access ratings. The hardiness zone (8b) was read by colour from the USDA 2023 Utah map image and agrees with the grid’s coldest night of an average year, about −7 °C. Soil series, USU Extension guidance, Utah Geological Survey material, the NOAA state summary and housing figures were read through search results. That low elevation explains most of the warmth is an inference from terrain.",
   "climateChange": {
-   "outlook2050": "TODO",
-   "outlook2100": "TODO",
-   "keyShifts": [],
-   "resilienceNote": "TODO"
+   "outlook2050": "NOAA’s 2022 State Climate Summary for Utah reports that the state has warmed by more than 1.4 °C (2.5 °F) since the start of the 20th century and projects more numerous and larger extreme-precipitation events. Its models do not agree on whether total precipitation will rise or fall. For St. George that points to more very hot days and harder downpours on dry ground, an editorial reading of statewide results; no local projection was read.",
+   "outlook2100": "By the end of the century the summary’s coolest projections, under lower emissions, are about 1 °C (2 °F) warmer than the historical average, while its hottest, under higher emissions, are about 7 °C (13 °F) warmer than the hottest year on record. These are statewide figures, not a forecast for the city.",
+   "keyShifts": [
+    {
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "Warming continues in every NOAA scenario; the grid already shows about 100 days a year above 35 °C."
+    },
+    {
+     "variable": "Extreme rainfall",
+     "direction": "up",
+     "note": "NOAA projects more numerous and larger extreme-precipitation events in Utah, potentially raising flood risk."
+    },
+    {
+     "variable": "Total precipitation",
+     "direction": "mixed",
+     "note": "NOAA’s models are not consistent about future precipitation in Utah; the grid’s 1996–2025 total is about 7 % below 1991–2020."
+    },
+    {
+     "variable": "Water supply",
+     "direction": "down",
+     "note": "An editorial expectation, not a projection: statewide drought in 2026 and record-low Lake Powell inflow strain a county already living on one small river."
+    }
+   ],
+   "resilienceNote": "The city’s strengths are mild winters, modern services and a water district that expects recycled wastewater to supply more than half of its added demand into the 2040s. Its exposures are heat that is already extreme, a single river supply with the Lake Powell Pipeline in doubt, and growth across ground where the Utah Geological Survey maps landslide and problem-soil hazards."
   },
-  "deepSections": []
+  "deepSections": [
+   {
+    "id": "heat-in-the-low-valley",
+    "title": "Why the valley runs hot",
+    "paragraphs": [
+     "St. George sits where three physiographic regions meet. The Mojave Desert reaches its northeastern tip here; the Great Basin begins beyond the Pine Valley Mountains to the north; and the Colorado Plateau rises to the east at the Hurricane Fault. Most of the city lies below an elevation of 900 m, and Cedar City, up the interstate, sits about 1,000 m above it. That height difference is the likeliest reason St. George is so much warmer than the rest of Utah, though no local study isolates it.",
+     "The grid puts July afternoons at about 40 °C and dawns at about 23 °C, with about 100 days a year above 35 °C and about 65 nights above 20 °C. At the city station about 60 afternoons a year pass 38 °C, and Utah’s highest temperature on record, 48 °C, was measured in south St. George on 4 July 2007, beating 47 °C set in the city in 1985. Winter is the reward: afternoons near 14 °C and about 255 frost-free days.",
+     "Dry air shapes both seasons. Summer afternoons run about 18 °C warmer than the nights, and in winter clear skies let the ground lose heat quickly, so frosts form by radiational cooling on about 50 nights a year. Higher neighbourhoods such as Diamond Valley and Winchester Hills are colder and snowier than the lower valley, a reminder that a few hundred metres matter here."
+    ]
+   },
+   {
+    "id": "two-rainy-seasons-and-floods",
+    "title": "Two rainy seasons and the flood of 2005",
+    "paragraphs": [
+     "About 230 mm of rain falls in an average year, in two seasons. Pacific storms arrive from late fall to early spring, February being the wettest month at about 35 mm. The storm track usually lifts north by mid-April, and April to June is the driest stretch, with June averaging about 3 mm. Then the southwest monsoon arrives, usually in mid-July, and brings localized, often intense thunderstorms until mid-September.",
+     "Rain that rare can still be dangerous. In January 2005 prolonged heavy rain overflowed both the Virgin and Santa Clara rivers; one person was killed and the Santa Clara River destroyed 28 homes, and the rain year from July 2004 to June 2005 was the wettest recorded, at least 398 mm. Settlers met the same river much earlier: the flood of early 1862 destroyed Fort Clara at Santa Clara. Anyone buying near a river, a wash or the foot of a slope should read the flood maps first."
+    ]
+   },
+   {
+    "id": "growth-on-one-river",
+    "title": "A growing city on one small river",
+    "paragraphs": [
+     "The metro area grew faster by percentage than any other in the country between 2020 and 2021, and in 2024–25 it was the only Western metro among the ten fastest growing. Its major population centres depend on the Virgin River, a small, drought-prone tributary of the Colorado that is already fully developed. The county water district estimates it will need about 57 million cubic metres (46,615 acre-feet) more water a year into the early 2040s.",
+     "The district expects recycled wastewater to provide more than half of that, and it has shifted toward long-term conservation. Its 2022 master plan leaned on the Lake Powell Pipeline being in service by 2035, a project whose future is uncertain with Lake Powell low. In July 2026 the Weather Service reported that Washington County had declared a drought emergency and that the main well in Apple Valley had run dry."
+    ]
+   },
+   {
+    "id": "ground-that-moves",
+    "title": "Gypsum soils, clay slopes and faults",
+    "paragraphs": [
+     "The valley floor is built largely on limy, gypsum-bearing alluvium; the St. George soil series was described from this area in 1937. The Utah Geological Survey maps gypsum-bearing soils, along with other adverse construction conditions, across the St. George–Hurricane area to guide planning, while noting that site-specific studies are still needed.",
+     "Slopes are a second concern. The Survey traces many local landslides to the weak, clay-rich Petrified Forest Member of the Chinle Formation, especially on slopes above the Santa Clara and Virgin rivers, and lists the Truman Drive landslide as active. Faults matter too: the Colorado Plateau ends at the Hurricane Fault, and the 1992 St. George earthquake destroyed three houses and caused about US$1 million in damage."
+    ]
+   }
+  ]
  },
  "history": {
-  "history": [],
-  "deepTitle": "TODO",
-  "deep": []
+  "why": "St. George is Utah’s warm exception because it sits low, at the northeastern tip of the Mojave Desert, mostly below an elevation of 900 m where the Virgin and Santa Clara rivers meet. The Colorado Plateau ends at the Hurricane Fault to the east, and the Pine Valley Mountains to the north mark the southern edge of the Great Basin; higher towns beyond them are colder and snowier. That height difference is the likeliest reason for the warmth, though it is inferred from terrain rather than measured. Dry, clear air does the rest, with summer afternoons about 18 °C warmer than the nights and winter frosts that form by radiational cooling.",
+  "history": [
+   "Long before the city, Ancestral Puebloan farmers grew maize along the Santa Clara and Virgin rivers; excavated sites near the Santa Clara River date to about 900–1150. The Shivwits Band of Paiutes, who today call themselves See’veets eng, “Whitish Earth People”, lived here as hunters and gatherers, moving with the seasons for pine nuts, berries, roots, rabbits and deer. The Southern Paiute name for the great canyon upstream is Mukuntuweap, “straight canyon”.",
+   "Latter-day Saint settlers arrived in the 1850s, and by 1858 they had permanently settled on Paiute lands, cutting off foraging grounds; disease and hunger followed. In 1861, with the Civil War threatening cotton supplies, church leaders called about 300 families to a cotton mission here under Erastus Snow, and the town was named for the apostle George A. Smith. Cotton never became a successful commodity, but the nickname “Dixie” stuck, and the temple completed in 1877 remains the oldest still in use.",
+   "The Shivwits reservation was established in 1891 on the Santa Clara River without water rights, and after federal termination in 1954 about half of all tribal members died before 1980. In the 1950s fallout from atmospheric nuclear tests in Nevada repeatedly drifted over the town. Since then St. George has grown into a city of 95,342 people (2020), a retirement and winter-home destination with a university, a regional airport and an economy built on tourism, manufacturing and new homes."
+  ],
+  "deepTitle": "Utah’s Dixie",
+  "deep": [
+   "Santa Clara, now a western suburb, is older than St. George. In 1854 Jacob Hamblin was sent as a missionary to the Southern Paiute and settled there; the first settlers built Fort Clara in the winter of 1855–56, and Swiss converts arrived in 1861. Early in 1862 a flood in the Santa Clara River valley destroyed the fort, most buildings and the irrigation dams and ditches, part of the Great Flood of 1862. Hamblin rebuilt on a hill, and that house is now a museum.",
+   "The mission work reached the Shivwits directly. On 19 March 1875 the photographer C. R. Savage recorded the baptism of at least 160 Shivwits, men, women and children, beginning with Chief Qui-Tuss, “Burning Fire”. In the late 1880s the rancher Anthony W. Ivins pressed the federal government to move the band to the Santa Clara River, and a 1916 order enlarged the reservation to about 10,900 ha (26,880 acres), land still too poor to live from.",
+   "Cold War testing left a long shadow. A 1962 Atomic Energy Commission report found that children in St. George during the fallout may have received thyroid doses of 120 to 440 rads, and increases in leukaemia, thyroid and other cancers were reported from the mid-1950s into the early 1980s. Claims about cancers among the cast and crew of the 1956 film The Conqueror, shot nearby, remain disputed.",
+   "The land itself keeps older records. In February 2000 a resident excavating his property uncovered dinosaur footprints, and the St. George Dinosaur Discovery Site now preserves thousands of tracks where they were found. North of town, the Red Cliffs Desert Reserve was created in 1996 to protect the desert tortoise, and the Red Cliffs National Conservation Area followed in 2009."
+  ]
  },
  "hero": {
-  "file": "TODO",
-  "alt": "TODO"
- }
+  "file": "St. George, Utah.jpg",
+  "alt": "View of St. George, Utah, with Zion National Park in the background and the St. George Utah Temple in the foreground"
+ },
+ "draftSources": [
+  {
+   "field": "place.municipality",
+   "claim": "St. George, county seat of Washington County",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Virgin River, Santa Clara River and seasonal Fort Pearce Wash converge in the St. George valley; most of the city lies below 900 m",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "City elevations range from about 760 m to about 1,070 m",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Pine Valley Mountains reach 3,159 m at Signal Peak, north of St. George",
+   "url": "https://en.wikipedia.org/wiki/Pine_Valley_Mountains"
+  },
+  {
+   "field": "place.reliefContext",
+   "claim": "Beaver Dam Mountains to the west; Colorado Plateau ends at the Hurricane Fault",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.biome",
+   "claim": "Northeasternmost Mojave Desert; convergence of Mojave, Colorado Plateau and Great Basin; threatened Mojave desert tortoise; riparian zones along Virgin River and creeks",
+   "url": "https://www.blm.gov/programs/national-conservation-lands/utah/red-cliffs-nca"
+  },
+  {
+   "field": "place.koppen",
+   "claim": "Station normals classify as BWk about 1 °F below the hot-arid threshold; grid mean annual temperature 18.2 °C computes BWh",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.summaryShort",
+   "claim": "St. George is significantly warmer than the rest of Utah, in the northeasternmost Mojave Desert",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Year-round golfing; vacation homes for people who live in colder areas",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Red and white Navajo sandstone; Navajo Sandstone exposures in the Red Cliffs NCA",
+   "url": "https://www.blm.gov/programs/national-conservation-lands/utah/red-cliffs-nca"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Precipitation from the Pacific in late fall to early spring; monsoon thunderstorms early July to mid-September",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "St. George metro among the fastest-growing in the country",
+   "url": "https://www.axios.com/local/salt-lake-city/2026/04/10/st-george-surge-fastest-growing-metro-utah"
+  },
+  {
+   "field": "place.summaryImmersive",
+   "claim": "Population centres depend on the Virgin River, a small drought-prone tributary",
+   "url": "https://www.kunc.org/news/2024-02-06/how-one-of-the-nations-fastest-growing-counties-plans-to-find-water-in-the-desert"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Pine Valley Mountains mark the southern boundary of the Great Basin; Colorado Plateau ends at the Hurricane Fault",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Cedar City elevation 5,846 ft (1,782 m); semi-arid BSk climate; snowfall can be heavy",
+   "url": "https://en.wikipedia.org/wiki/Cedar_City,_Utah"
+  },
+  {
+   "field": "place.whyDistinct",
+   "claim": "Nighttime freezes are common in winter due to radiational cooling",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.climate.hardinessZone",
+   "claim": "USDA 2023 map colour at St. George matches zone 8b (−9.4 to −6.7 °C)",
+   "url": "https://planthardiness.ars.usda.gov/system/files/UT300_HS.png"
+  },
+  {
+   "field": "place.soil",
+   "claim": "St. George series: very deep, well drained, alluvium from sandstone, siltstone and shale; pH 8.0–8.2; lime and gypsum granules; established 1937 in the Virgin River Valley area",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/ST._GEORGE.html"
+  },
+  {
+   "field": "place.soil.phRange",
+   "claim": "Tobler around pH 7.9–8.0; Schmutz 8.0–8.6; Laverkin 8.6 at depth",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TOBLER.html"
+  },
+  {
+   "field": "place.soil.phRange",
+   "claim": "Schmutz soils formed in gypsiferous material, pH up to 8.6",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SCHMUTZ.html"
+  },
+  {
+   "field": "place.soil.phRange",
+   "claim": "Laverkin soils pH 8.6 in lower horizons",
+   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LAVERKIN.html"
+  },
+  {
+   "field": "place.soil.notes",
+   "claim": "UGS maps gypsum-bearing soils and weak clay-rich bedrock in the St. George–Hurricane area; site studies needed",
+   "url": "https://geology.utah.gov/map-pub/survey-notes/geologic-hazard-map-of-st-george/"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Apricots, cherries, figs, grapes, peaches, persimmons, plums do well in southwest Utah; apples, pears, raspberries and blackberries suit higher towns",
+   "url": "https://extension.usu.edu/washington/gardening/fruits/index.php"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Fig varieties Brown Turkey, Olympian, Chicago Hardy; peaches Desert Gold, Early Grand; jujube; figs need more water",
+   "url": "https://www.ivinsutah.gov/wp-content/uploads/2021/03/Southern-Utah-Fruits.pdf"
+  },
+  {
+   "field": "place.growability.growsWell",
+   "claim": "Washington County testing 23 pomegranate varieties; spring planting advised",
+   "url": "https://extension.usu.edu/news_sections/general_news/pomegranates-seasonal-fruits-with-ancient-roots.php"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "Fuyu persimmon is sensitive to cold; Hachiya listed",
+   "url": "https://extension.usu.edu/washington/gardening/fruits/index.php"
+  },
+  {
+   "field": "place.growability.tricky",
+   "claim": "December 2013 cold killed or damaged non-native vegetation such as Mexican fan palms",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "Average last frost 30 March, first frost 1 November at St. George; midsummer too hot for most vegetables",
+   "url": "https://extension.usu.edu/washington/gardening/vegetables/index.php"
+  },
+  {
+   "field": "place.growability.homeGarden",
+   "claim": "June–August 95–115 °F days can sterilise pollen and prevent fruit set, especially in tomatoes and squash",
+   "url": "https://extension.usu.edu/washington/files/gardening-tips.pdf"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "Turkey Farm Road Fire, July 2020, fireworks, nearly 12,000 acres, hundreds of homes threatened, no structures lost",
+   "url": "https://www.cedarcityutah.com/news/archive/2020/07/15/cgb-crews-continue-battle-12000-acre-turkey-farm-road-fire-veyo-fire-0-contained"
+  },
+  {
+   "field": "place.risks.wildfire",
+   "claim": "Forsyth Fire 2025 burned 15,662 acres and destroyed 17 homes in Pine Valley",
+   "url": "https://www.kuer.org/science-environment/2026-06-18/pine-valley-is-still-picking-up-the-pieces-one-year-after-the-forsyth-fire"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "January 2005 flood: Virgin and Santa Clara rivers overflowed; one killed; 28 homes destroyed by the Santa Clara River",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.risks.flood",
+   "claim": "Extreme precipitation events projected to become more numerous and larger in Utah",
+   "url": "https://statesummaries.ncics.org/chapter/ut/"
+  },
+  {
+   "field": "place.risks.drought",
+   "claim": "Virgin River is small, drought-prone and fully developed; population centres depend on it exclusively",
+   "url": "https://www.kunc.org/news/2024-02-06/how-one-of-the-nations-fastest-growing-counties-plans-to-find-water-in-the-desert"
+  },
+  {
+   "field": "place.risks.drought",
+   "claim": "Washington County among counties that have declared a drought emergency; extreme drought across much of Utah",
+   "url": "https://www.weather.gov/media/slc/DGT/DGT_SLC_07022026.txt"
+  },
+  {
+   "field": "place.risks.extremeHeat",
+   "claim": "About 60 afternoons over 100 °F (38 °C); state record 118 °F (48 °C) in south St. George on 4 July 2007; 117 °F in 1985",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.risks.extremeCold",
+   "claim": "December 2013 low of 1 °F (−17 °C) at the airport; record low −11 °F (−24 °C) in January 1937",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.risks.smoke",
+   "claim": "Above-normal significant fire potential forecast across Utah in July 2026",
+   "url": "https://www.weather.gov/media/slc/DGT/DGT_SLC_07022026.txt"
+  },
+  {
+   "field": "place.risks.storm",
+   "claim": "Monsoon brings localized, often intense thunderstorms early July to mid-September; greatest 24-hour rain 2.40 in (61 mm) on 31 August 1909",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.risks.landslide",
+   "claim": "Landslides in clay-rich Petrified Forest Member of the Chinle Formation; Truman Drive landslide active",
+   "url": "https://geology.utah.gov/portfolio-item/truman-drive-landslide"
+  },
+  {
+   "field": "place.nearbyContrasts[0]",
+   "claim": "Signal Peak 10,365 ft (3,159 m); range part of Dixie National Forest",
+   "url": "https://en.wikipedia.org/wiki/Pine_Valley_Mountains"
+  },
+  {
+   "field": "place.nearbyContrasts[1]",
+   "claim": "Cedar City at 5,846 ft (1,782 m); BSk; 36.9 in (0.94 m) of snow in January 1949",
+   "url": "https://en.wikipedia.org/wiki/Cedar_City,_Utah"
+  },
+  {
+   "field": "place.nearbyContrasts[2]",
+   "claim": "Springdale at 3,855 ft (1,175 m), adjacent to Zion, in Zion Canyon on the North Fork Virgin River",
+   "url": "https://en.wikipedia.org/wiki/Springdale,_Utah"
+  },
+  {
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "St. George population 95,342 at the 2020 census; regional airport; Utah Tech University",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Washington population 27,993 (2020); fast-growing suburb, second largest city in the county; elevation 882 m; cotton milled at the cotton mill in Washington",
+   "url": "https://en.wikipedia.org/wiki/Washington,_Utah"
+  },
+  {
+   "field": "place.settlementsWithinZone[2]",
+   "claim": "Hurricane population 20,036 (2020); elevation 993 m; settled 1896; peaches, pecans, pistachios",
+   "url": "https://en.wikipedia.org/wiki/Hurricane,_Utah"
+  },
+  {
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Ivins population 8,978 (2020); elevation 962 m; Tuacahn; near Snow Canyon State Park",
+   "url": "https://en.wikipedia.org/wiki/Ivins,_Utah"
+  },
+  {
+   "field": "place.settlementsWithinZone[4]",
+   "claim": "Santa Clara population 7,553 (2020); founded 1854; Jacob Hamblin house museum",
+   "url": "https://en.wikipedia.org/wiki/Santa_Clara,_Utah"
+  },
+  {
+   "field": "place.settlementsWithinZone[5]",
+   "claim": "Shivwits reservation established 1891 on the Santa Clara River west of St. George",
+   "url": "https://en.wikipedia.org/wiki/Shivwits_Band_of_Paiutes"
+  },
+  {
+   "field": "place.thingsToDo[0]",
+   "claim": "Snow Canyon: Navajo sandstone, Santa Clara Volcano, lava tubes, sand dunes; Johnson Canyon open 15 November to 1 March",
+   "url": "https://en.wikipedia.org/wiki/Snow_Canyon_State_Park"
+  },
+  {
+   "field": "place.thingsToDo[1]",
+   "claim": "Red Cliffs NCA: 45,600 acres; Mojave desert tortoise; more than 130 miles of trails; Kayenta Formation dinosaur tracks",
+   "url": "https://www.blm.gov/programs/national-conservation-lands/utah/red-cliffs-nca"
+  },
+  {
+   "field": "place.thingsToDo[2]",
+   "claim": "Dinosaur Discovery Site at Johnson Farm; discovered 26 February 2000; thousands of footprints",
+   "url": "https://en.wikipedia.org/wiki/St._George_Dinosaur_Discovery_Site"
+  },
+  {
+   "field": "place.thingsToDo[3]",
+   "claim": "St. George Utah Temple completed April 1877, oldest still in active use; Brigham Young Winter Home",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.thingsToDo[4]",
+   "claim": "Tuacahn: largest professional outdoor theater in Utah, 1,920-seat amphitheater and an indoor theater",
+   "url": "https://en.wikipedia.org/wiki/Ivins,_Utah"
+  },
+  {
+   "field": "place.thingsToDo[5]",
+   "claim": "Southern Paiute called the place Mukuntuweap, “straight canyon”",
+   "url": "https://www.nps.gov/zion/learn/historyculture/index.htm"
+  },
+  {
+   "field": "place.thingsToDo[6]",
+   "claim": "Red Hills Desert Garden, a public water-conservation garden",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.liveSignals",
+   "claim": "Redfin 2025 median sale price $546,576 versus $428,039 nationally",
+   "url": "https://stacker.com/stories/utah/st-george/st-georges-2025-housing-market-year-review"
+  },
+  {
+   "field": "place.liveSignals",
+   "claim": "Flights to Salt Lake City, Denver, Phoenix, Los Angeles and Dallas–Fort Worth; Las Vegas 190 km southwest on I-15",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "place.whoWouldLove",
+   "claim": "Rock-climbing and mountain-biking destination; year-round golf",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "experience.seasons.winter",
+   "claim": "Normal seasonal snowfall 1.4 in (3.6 cm)",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "experience.seasons.spring",
+   "claim": "Drier April–June after the Pacific storm track lifts north by mid-April, before the monsoon in mid-July",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "profile.climateChange.outlook2050",
+   "claim": "Utah has warmed more than 2.5 °F since the early 20th century; precipitation projections inconsistent",
+   "url": "https://statesummaries.ncics.org/chapter/ut/"
+  },
+  {
+   "field": "profile.climateChange.outlook2100",
+   "claim": "Lower emissions about 2 °F above historical average; higher emissions about 13 °F above hottest year on record",
+   "url": "https://statesummaries.ncics.org/chapter/ut/"
+  },
+  {
+   "field": "profile.climateChange.keyShifts",
+   "claim": "Lake Powell inflow at a historic low in 2026; statewide drought",
+   "url": "https://water.utah.gov/drought-update-05-14-26/"
+  },
+  {
+   "field": "profile.climateChange.resilienceNote",
+   "claim": "Reuse expected to supply more than half of added demand; 2022 plan contingent on Lake Powell Pipeline by 2035",
+   "url": "https://www.kunc.org/news/2024-02-06/how-one-of-the-nations-fastest-growing-counties-plans-to-find-water-in-the-desert"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Metro had the most growth by percentage of any US metro 2020–21; 46,615 acre-feet of added need into the early 2040s",
+   "url": "https://www.kunc.org/news/2024-02-06/how-one-of-the-nations-fastest-growing-counties-plans-to-find-water-in-the-desert"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Only Western metro in the top 10 fastest-growing in 2024–25",
+   "url": "https://www.axios.com/local/salt-lake-city/2026/04/10/st-george-surge-fastest-growing-metro-utah"
+  },
+  {
+   "field": "profile.deepSections[3]",
+   "claim": "1992 St. George earthquake destroyed three houses, about US$1 million in damage",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "profile.deepSections[3]",
+   "claim": "Most landslides in the Petrified Forest Member along slopes bordering the Santa Clara and Virgin rivers",
+   "url": "https://archives.datapages.com/data/uga/data/063/063001/99_ugs630099.htm"
+  },
+  {
+   "field": "profile.deepSections[2]",
+   "claim": "Main well in Apple Valley has run dry",
+   "url": "https://www.weather.gov/media/slc/DGT/DGT_SLC_07022026.txt"
+  },
+  {
+   "field": "profile.deepSections[1]",
+   "claim": "Wettest rain year July 2004–June 2005, at least 398 mm",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "history.history[0]",
+   "claim": "Ancestral Puebloan sites near the Santa Clara River dated ca 900–1150 with maize; Shivwits identify as See’veets eng, Whitish Earth People",
+   "url": "https://en.wikipedia.org/wiki/Shivwits_Band_of_Paiutes"
+  },
+  {
+   "field": "history.history[1]",
+   "claim": "About 300 families called to the cotton mission in October 1861 under Erastus Snow; named for George A. Smith; temple 1877",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "Reservation 1891 without water rights; termination 1954; half of members died 1954–1980",
+   "url": "https://en.wikipedia.org/wiki/Shivwits_Band_of_Paiutes"
+  },
+  {
+   "field": "history.history[2]",
+   "claim": "1950s fallout from Nevada Test Site; tourism, manufacturing and new-home construction economy; retirement destination",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "history.deep[0]",
+   "claim": "Hamblin settled Santa Clara 1854; Fort Clara 1855–56; Swiss settlers 1861; 1862 flood destroyed the fort",
+   "url": "https://en.wikipedia.org/wiki/Santa_Clara,_Utah"
+  },
+  {
+   "field": "history.deep[1]",
+   "claim": "19 March 1875 baptism of at least 160 Shivwits photographed by C. R. Savage; Chief Qui-Tuss; Anthony W. Ivins; 1916 enlargement to 26,880 acres",
+   "url": "https://en.wikipedia.org/wiki/Shivwits_Band_of_Paiutes"
+  },
+  {
+   "field": "history.deep[2]",
+   "claim": "1962 AEC report: thyroid doses of 120 to 440 rads for St. George children; The Conqueror (1956) cancer claims near expected average",
+   "url": "https://en.wikipedia.org/wiki/St._George,_Utah"
+  },
+  {
+   "field": "history.deep[3]",
+   "claim": "Red Cliffs Desert Reserve created in 1996 for the desert tortoise; NCA created 2009",
+   "url": "https://en.wikipedia.org/wiki/Red_Cliffs_National_Conservation_Area"
+  },
+  {
+   "field": "hero",
+   "claim": "View of St. George, Utah with Zion National Park in the background and the St. George Utah Temple in the foreground; CC BY 2.5, MojaveNC",
+   "url": "https://commons.wikimedia.org/wiki/File:St._George,_Utah.jpg"
+  }
+ ]
 }
