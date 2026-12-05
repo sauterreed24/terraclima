@@ -184,7 +184,7 @@
     "elevationDeltaM": -52,
     "usableYears": 28
    },
-   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "reason": "Kona airport station on the Keahole lava headland, 11 km north of the town: temperatures corrected to it; precipitation NOT scaled, because the airport (251 mm a year, NOAA 1991–2020) sits on the dry end of Kona's steep coastal rain gradient and is not representative of Kailua village.",
    "tmaxDeltaC": [
     0.8,
     0.8,
@@ -212,8 +212,7 @@
     2.5,
     2.3,
     2.3
-   ],
-   "precipRatio": 0.44
+   ]
   },
   "homer-ak": {
    "station": {

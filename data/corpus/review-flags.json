@@ -269,5 +269,22 @@
     "Hosts that would need to be allowed to upgrade snippet-only claims to page reads: soilseries.sc.egov.usda.gov, www.army.mil, publications.ca.uky.edu, news.mgcafe.uky.edu, www.census.gov (returned 403), datausa.io, lawnlove.com."
    ]
   }
- }
+ },
+ "decided": [
+  {
+   "place": "leavenworth-wa",
+   "on": "2026-12-05",
+   "decision": "Köppen Dsa → Dsb (warmest-month mean 21.8 °C in the record, under the 22 °C line; Wikipedia gives Dsb). Removed the chinook-corridor archetype and chinook-foehn driver: no source supports chinook melt at Leavenworth and the checked prose no longer claims it."
+  },
+  {
+   "place": "mystic-ct",
+   "on": "2026-12-05",
+   "decision": "Köppen Dfb → Dfa (warmest-month mean about 22.7 °C, coldest about −0.7 °C in the record; the app's own classifier agrees)."
+  },
+  {
+   "place": "kailua-kona-hi (draft)",
+   "on": "2026-12-05",
+   "decision": "Staged rainfall scaling to Kona airport (×0.44) removed: the airport sits on the dry Keahole headland across a steep rain gradient. Temperature correction kept. Draft held back until its record is regenerated and town rainfall is checked against a published source."
+  }
+ ]
 }

@@ -5,7 +5,8 @@
   "mechanism": "Leeward coast with a rare summer-afternoon rain regime; the Kona coffee belt above",
   "wikipedia": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
   "climateBasis": "Daymet temperature and precipitation corrected to GHCN-Daily USW00021510 (KAILUA KONA KE-AHOLE AP, 11.3 km, 28 overlapping years): Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
-  "todo": "Writer fills every TODO; delete this draft block when done."
+  "todo": "Writer fills every TODO; delete this draft block when done.",
+  "blocker": "Before writing: regenerate this draft's climate record (its staged record still carries the airport rainfall scaling, x0.44, which was removed on 2026-12-05). Then check Kailua village's rainfall against a published source; the airport's 251 mm is not the town's."
  },
  "place": {
   "id": "kailua-kona-hi",
