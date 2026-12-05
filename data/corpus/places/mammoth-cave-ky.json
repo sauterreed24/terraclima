@@ -185,7 +185,7 @@
     "name": "Glasgow",
     "role": "hub",
     "population": "15,014 (2020)",
-    "note": "Barren County seat, 16 km southeast of Cave City; by far the largest town nearby."
+    "note": "Barren County seat, 16 km south of Cave City; by far the largest town nearby."
    },
    {
     "name": "Horse Cave",
@@ -1501,6 +1501,18 @@
     "claim": "collapses were reported across farmland there after flooding in 2021",
     "why": "Could not be confirmed in the search results for the lidar study."
    }
-  ]
+  ],
+  "thirdPass": {
+   "checkedOn": "2026-12-05",
+   "sampled": 6,
+   "confirmed": 5,
+   "fixed": [
+    {
+     "field": "place.settlementsWithinZone[1]",
+     "was": "Glasgow population 15,014 (2020), county seat, 16 km southeast",
+     "why": "Population, county-seat status and ~16 km distance are right, but Glasgow lies almost due south of Cave City (bearing ~168 deg, south by east / SSE), not southeast."
+    }
+   ]
+  }
  }
 }

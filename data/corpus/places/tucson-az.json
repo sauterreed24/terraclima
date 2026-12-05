@@ -199,7 +199,7 @@
     "name": "Oro Valley",
     "role": "town",
     "population": "47,070 (2020)",
-    "note": "Suburban town about 10 km north of Tucson, incorporated in 1974; it had 29,700 residents in 2000."
+    "note": "Suburban town about 20 km north of downtown Tucson, incorporated in 1974; 47,070 residents in 2020, up from 29,700 in 2000."
    },
    {
     "name": "Sahuarita",
@@ -1626,6 +1626,12 @@
     "was": "The Tucson Gem and Mineral Show, held every February since 1955, has grown into the largest event of its kind in the world, with dealers from dozens of countries setting up in hotels, tents and parking lots across the city to sell minerals, fossils, meteorites and jewellery.",
     "now": "The Tucson Gem and Mineral Show has been held every year since 1955 and now fills the Tucson Convention Center. Around it has grown a wider showcase of gem, mineral and fossil shows at many locations across the city in late January and February; one estimate put the average at about thirteen hundred dealers from thirty-two countries.",
     "why": "'Largest event of its kind in the world' rests only on promotional statements; hotels, tents and parking lots not confirmed on the page."
+   },
+   {
+    "field": "place.settlementsWithinZone[Oro Valley].note",
+    "was": "Suburban town about 10 km north of Tucson, incorporated in 1974; it had 29,700 residents in 2000.",
+    "now": "Suburban town about 20 km north of downtown Tucson, incorporated in 1974; 47,070 residents in 2020, up from 29,700 in 2000.",
+    "why": "2026-12-05 bearing check: Oro Valley's Wikipedia coordinates lie 22 km due north of Tucson's; 2020 census population 47,070 (Wikipedia, Oro Valley, Arizona)."
    }
   ],
   "removed": [
@@ -1679,6 +1685,12 @@
     "claim": "Planting holes must break through caliche or be built up above it",
     "why": "Source pages were never opened by the writer and are not on a reachable host."
    }
-  ]
+  ],
+  "thirdPass": {
+   "checkedOn": "2026-12-05",
+   "sampled": 6,
+   "confirmed": 6,
+   "fixed": []
+  }
  }
 }

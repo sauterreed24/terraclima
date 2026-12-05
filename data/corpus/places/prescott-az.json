@@ -229,7 +229,7 @@
     "label": "Lynx Lake",
     "kind": "water",
     "season": "year-round",
-    "note": "A 22 ha reservoir in ponderosa forest about 8 km east of Prescott, at about 1690 m, stocked with rainbow trout; bald eagles and osprey are among the wildlife recorded there."
+    "note": "A 22 ha reservoir in ponderosa forest about 10 km south-east of Prescott, at about 1690 m, stocked with rainbow trout; bald eagles and osprey are among the wildlife recorded there."
    },
    {
     "label": "Courthouse Plaza and Whiskey Row",
@@ -1548,6 +1548,12 @@
     "was": "The Granite Mountain Hotshots were a city fire crew, unusual for an elite wildland team, and the loss of nineteen of its twenty members devastated the town. A memorial state park now follows the trail to the place where they died. The tragedy changed how crews are trained to watch for wind shifts in chaparral and focused attention on the thousands of houses built among the ponderosa pines around Prescott, where a growing population has moved into forests that evolved to burn.",
     "now": "The Granite Mountain Hotshots belonged to the Prescott Fire Department, the first municipal fire department in the United States to have a hotshot-qualified crew. Nineteen died; the one survivor had been posted as a lookout. Granite Mountain Hotshots Memorial State Park now has a path of about 4.8 km to an observation deck, and a trail on to the place where they died. The tragedy is attributed mainly to an extreme and sudden shift in the weather that intensified the fire and cut off the crew's escape route.",
     "why": "No source for changed training on wind shifts, 'thousands of houses' among the pines, or forests 'that evolved to burn'."
+   },
+   {
+    "field": "place.thingsToDo[Lynx Lake].note",
+    "was": "A 22 ha reservoir in ponderosa forest about 8 km east of Prescott, at about 1690 m, stocked with rainbow trout; bald eagles and osprey are among the wildlife recorded there.",
+    "now": "A 22 ha reservoir in ponderosa forest about 10 km south-east of Prescott, at about 1690 m, stocked with rainbow trout; bald eagles and osprey are among the wildlife recorded there.",
+    "why": "2026-12-05 bearing check: Wikipedia coordinates place Lynx Lake 10 km from Prescott at 143°."
    }
   ],
   "removed": [
@@ -1651,6 +1657,12 @@
     "claim": "Phoenix ≈150 km SE; Flagstaff ≈140 km NE",
     "why": "Distances not supported; coordinates imply roughly 125 km and 105 km."
    }
-  ]
+  ],
+  "thirdPass": {
+   "checkedOn": "2026-12-05",
+   "sampled": 6,
+   "confirmed": 6,
+   "fixed": []
+  }
  }
 }
