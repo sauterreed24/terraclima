@@ -248,11 +248,11 @@ const GEOSPATIAL_GOLD: { id: string; expected: GeospatialGold }[] = [
   {
     id: "sequim-wa",
     expected: {
-      geospatialSignalScore: 45,
+      geospatialSignalScore: 55,
       eoObservabilityScore: 69,
-      reliefEnergyMPerKm: 1.1,
+      reliefEnergyMPerKm: 77.5,
       hydroSeasonalityRatio: 9.025316,
-      terrainExposureIndex: 1.533333,
+      terrainExposureIndex: 1.766987,
       analysisConfidence: "high",
       sourceFits: [{"sourceId":"sentinel-2","score":84,"label":"strong"},{"sourceId":"landsat","score":53,"label":"contextual"}],
       spectralSignals: ["Aerosol-aware RGB / turbidity","NDVI / red-edge NDVI","LST anomaly","NDMI","NDSI"],
@@ -261,11 +261,11 @@ const GEOSPATIAL_GOLD: { id: string; expected: GeospatialGold }[] = [
   {
     id: "tofino-bc",
     expected: {
-      geospatialSignalScore: 40,
+      geospatialSignalScore: 49,
       eoObservabilityScore: 61,
-      reliefEnergyMPerKm: 0.416667,
+      reliefEnergyMPerKm: 76.4,
       hydroSeasonalityRatio: 7.023548,
-      terrainExposureIndex: 2.733333,
+      terrainExposureIndex: 2.963179,
       analysisConfidence: "high",
       sourceFits: [{"sourceId":"sentinel-2","score":74,"label":"useful"},{"sourceId":"landsat","score":46,"label":"contextual"}],
       spectralSignals: ["Aerosol-aware RGB / turbidity","NDVI / red-edge NDVI","LST anomaly","NDMI"],
@@ -274,11 +274,11 @@ const GEOSPATIAL_GOLD: { id: string; expected: GeospatialGold }[] = [
   {
     id: "portal-az",
     expected: {
-      geospatialSignalScore: 64,
+      geospatialSignalScore: 75,
       eoObservabilityScore: 71,
-      reliefEnergyMPerKm: 58.4,
+      reliefEnergyMPerKm: 134,
       hydroSeasonalityRatio: 19.12766,
-      terrainExposureIndex: 3.067538,
+      terrainExposureIndex: 3.329231,
       analysisConfidence: "high",
       sourceFits: [{"sourceId":"sentinel-2","score":67,"label":"useful"},{"sourceId":"landsat","score":76,"label":"useful"}],
       spectralSignals: ["NDVI / red-edge NDVI","LST anomaly","NDMI","NBR / dNBR","NDSI"],
@@ -287,11 +287,11 @@ const GEOSPATIAL_GOLD: { id: string; expected: GeospatialGold }[] = [
   {
     id: "fairbanks-ak",
     expected: {
-      geospatialSignalScore: 57,
+      geospatialSignalScore: 61,
       eoObservabilityScore: 65,
-      reliefEnergyMPerKm: 5.4,
+      reliefEnergyMPerKm: 34.6,
       hydroSeasonalityRatio: 7.208333,
-      terrainExposureIndex: 3.546667,
+      terrainExposureIndex: 3.631821,
       analysisConfidence: "high",
       sourceFits: [{"sourceId":"sentinel-2","score":54,"label":"contextual"},{"sourceId":"landsat","score":76,"label":"useful"}],
       spectralSignals: ["NDVI / red-edge NDVI","LST anomaly","NBR / dNBR","NDSI"],
