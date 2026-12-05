@@ -11,8 +11,8 @@
   "lat": 44.2856,
   "lon": -73.9853,
   "elevationM": 582,
-  "reliefContext": "A village at an elevation of about 549 m on low ground at the south end of the lake called Lake Placid, with Mirror Lake between village and lake, in the middle of the Adirondack dome. The High Peaks rise to the south, where Mount Marcy reaches an elevation of 1,629 m, and Whiteface Mountain (1,483 m) stands about 21 km away in Wilmington.",
-  "biome": "Northern hardwoods and spruce (Küchler type 108) in the Eastern forest–boreal transition; above about 790 m balsam fir and red spruce mix with or replace the hardwoods, and a small alpine zone tops the highest peaks.",
+  "reliefContext": "A village at an elevation of about 550–580 m on lower ground near the south end of the lake called Lake Placid, with Mirror Lake between village and lake, inside the Adirondack dome. The High Peaks rise to the south, where Mount Marcy reaches an elevation of 1,629 m, and Whiteface Mountain, at an elevation of 1,483 m, stands about 21 km away in Wilmington.",
+  "biome": "Northern hardwoods and spruce (Küchler type 108) in the Eastern forest–boreal transition; above an elevation of about 790 m balsam fir and red spruce mix with or replace the hardwoods, and a small alpine zone tops the highest peaks.",
   "koppen": "Dfb",
   "archetypes": [
    "cold-air-pool",
@@ -23,9 +23,9 @@
    "inversion",
    "elevation-lapse-rate"
   ],
-  "summaryShort": "An Olympic village on low ground among the Adirondack High Peaks, where January nights average −15 °C and snow lies on the ground about half the year.",
-  "summaryImmersive": "January afternoons in Lake Placid stay below freezing, around −4 °C, and nights drop to about −15 °C. Mirror Lake freezes hard enough for a February pond-hockey tournament, and on the climate grid snow lies on the ground on about 185 days of an average year. The plain cause is height and position: the village sits at an elevation of about 580 m in the middle of the Adirondacks, below peaks that reach 1,629 m on Mount Marcy. On calm, clear nights cold air probably also drains off the surrounding slopes onto the low ground by the lakes, but that is inferred from the terrain; no slope-versus-valley record has been published here. Summers repay the winter with July afternoons near 25 °C, nights near 12 °C and rain in every month. The cost is a growing season of about 123 frost-free days and a long, snowy cold season.",
-  "whyDistinct": "Lake Placid’s cold comes mostly from elevation and position: at about 580 m near the centre of the Adirondack dome, its January nights average −15 °C, and Essex County’s extension service puts the average last frost here about two weeks later than in the Champlain Valley lowlands to the east. The village also lies on low ground between Mirror Lake and Lake Placid, under higher slopes. On calm, clear nights that shape should let cold air drain in and pool, as a meteorologist has described for the bowl at the Lake Clear airport near Saranac Lake. No local slope-versus-valley record confirms it for the village itself.",
+  "summaryShort": "An Olympic village on lower ground below the Adirondack High Peaks, where January nights average −15 °C and snow lies on the ground about half the year.",
+  "summaryImmersive": "January afternoons in Lake Placid stay below freezing, around −4 °C, and nights drop to about −15 °C. Mirror Lake freezes hard enough for a February pond-hockey tournament, and on the climate grid snow lies on the ground on about 185 days of an average year. The plain cause is height and position: the village sits at an elevation of about 580 m within the Adirondack Mountains, below peaks that reach an elevation of 1,629 m on Mount Marcy. On calm, clear nights cold air probably also drains off the surrounding slopes onto the low ground by the lakes, but that is inferred from the terrain; no slope-versus-valley record has been published here. Summers repay the winter with July afternoons near 25 °C, nights near 12 °C and rain in every month. The cost is a growing season of about 123 frost-free days and a long, snowy cold season.",
+  "whyDistinct": "Lake Placid’s cold comes mostly from elevation and position: at an elevation of about 580 m inside the Adirondack dome, its January nights average −15 °C, and Essex County’s extension service puts the average last frost here about two weeks later than in the Champlain Valley lowlands to the east. The village also sits on lower ground around Mirror Lake, just south of the lake called Lake Placid, under higher slopes. On calm, clear nights that shape should let cold air drain in and pool, as a meteorologist has described for the bowl at the Lake Clear airport near Saranac Lake. No local slope-versus-valley record confirms it for the village itself.",
   "climate": {
    "tempHighC": [
     -3.7,
@@ -77,20 +77,19 @@
    "diurnalWinterC": 10.8
   },
   "soil": {
-   "texture": "Mixed: sand on low sand plains and terraces (the Naumburg series has its type location in North Elba) and loamy soil over dense sandy till on uplands (Becket series); which soil underlies a given lot was not confirmed",
+   "texture": "Mixed: sand on low sand plains and terraces (the Naumburg series has its type location in North Elba) and very deep loamy soil over dense sandy till on glaciated uplands (Becket series); which soil underlies a given lot was not confirmed",
    "drainage": "moderate",
    "phRange": [
     4.5,
     6
    ],
    "waterHolding": "low",
-   "notes": "Official USDA series descriptions, read as search excerpts, describe Naumburg as very deep, poorly and somewhat poorly drained sandy soil on low sand plains and terraces, and Becket as deep, well-drained loamy soil over dense sandy till with a reaction from extremely acid to slightly acid. Wikipedia’s Adirondack summary calls the region’s soils generally thin, sandy, acidic and infertile. The pH range is an editor’s estimate within those published reaction classes, and drainage is rated moderate only because the two soils differ so much."
+   "notes": "Official USDA series descriptions, read as search excerpts, describe Naumburg as very deep, poorly and somewhat poorly drained sandy soil in deltaic or glaciofluvial deposits, with its type location in North Elba, and Becket as very deep, well-drained soil in a loamy mantle over dense sandy till. Wikipedia’s Adirondack summary calls the region’s soils generally thin, sandy, acidic and infertile. No published reaction class was confirmed, so the pH range is an editor’s estimate for acidic glacial soils, and drainage is rated moderate only because the two soils differ so much."
   },
   "growability": {
    "score": 30,
    "hardinessZone": "4a",
    "growsWell": [
-    "Potatoes",
     "Spinach",
     "Radishes",
     "Frost-tolerant cool-season greens"
@@ -100,21 +99,21 @@
     "Peppers",
     "Eggplant",
     "Cucumbers and zucchini",
-    "Cold-hardy wine grapes such as Frontenac and Marquette (trialled in the warmer Champlain Valley)"
+    "Grapes, even the cold-hardy hybrids such as Frontenac and Marquette grown in the Champlain Valley"
    ],
-   "orchard": "No orchard tradition was documented for the village. Cornell’s cold-hardy grape nursery is at the Willsboro Research Farm in the Champlain Valley, which Essex County’s extension service places in zone 5, while it puts the High Peaks in zone 3 and the foothills in zone 4 with an average last frost around 1 June; tree fruit here is an experiment with hardy varieties.",
-   "homeGarden": "About 123 frost-free days on the climate grid and an average last frost around 1 June. Frost-hardy crops such as spinach and radishes go in early, potatoes are the mainstay of farms on the plateau north of Saranac Lake, and warm-season crops wait until the danger of frost has passed or go under row covers and high tunnels, which the county extension service suggests."
+   "orchard": "No orchard tradition was documented for the village. The federal petition for the Champlain Valley of New York wine region, as summarized on Wikipedia, names Lake Placid as colder, with a growing season much shorter than the valley’s, and calls the Adirondack season too short for commercial grapes. Essex County’s extension service puts the foothills in zone 4 and the High Peaks in zone 3, with an average last frost around 1 June, so tree fruit here is an experiment with hardy varieties.",
+   "homeGarden": "About 123 frost-free days on the climate grid and an average last frost around 1 June. Cool-season crops such as radishes and spinach tolerate cold and can go in early, while warm-season crops wait until the danger of frost has passed or go under row covers and high tunnels, which the county extension service suggests for lengthening the season."
   },
   "risks": {
    "wildfire": {
     "level": "low",
     "trend": "stable",
-    "note": "Humid northern forest with rain in every month, but the Great Fire of 1903 began when a farmer near Lake Placid lost control of a fallow-field fire after a 72-day drought; about 14,000 acres (roughly 5,700 ha) burned around Lake Placid."
+    "note": "Humid northern forest with rain in every month, but in April 1903, after a 72-day drought, a farmer in Lake Placid lost control of a fallow-field fire that became part of the Great Fire of 1903; about 5,700 ha (14,000 acres) burned around Lake Placid."
    },
    "flood": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "On 28 August 2011 Tropical Storm Irene brought a flash flood that closed Route 86 between Lake Placid and Upper Jay, with about 151 mm of rain reported at Mount Van Hoevenberg; the state climate assessment expects precipitation to keep increasing."
+    "note": "On 28 August 2011 Tropical Storm Irene brought a flash flood that closed Route 86 between Lake Placid and Upper Jay, with about 151 mm of rain reported at Mount Van Hoevenberg."
    },
    "drought": {
     "level": "low",
@@ -134,12 +133,12 @@
    "smoke": {
     "level": "low",
     "trend": "stable",
-    "note": "In June 2023 smoke from Quebec wildfires drew state air-quality advisories for the Adirondacks, though the region was rated moderate while other parts of New York reached unhealthy levels."
+    "note": "In June 2023 smoke from Quebec wildfires drew state air-quality health advisories that covered the Adirondacks, and the Adirondack Daily Enterprise reported black-carbon readings in the haze that topped records set during a 2021 smoke event."
    },
    "storm": {
     "level": "moderate",
     "trend": "stable",
-    "note": "About 264 cm of snowfall a year at the Lake Placid station, with measurable snow on about 97 days; Irene’s 2011 rains washed out roads, and the January 1998 ice storm coated northern New York with freezing rain for more than 80 hours."
+    "note": "About 264 cm of snowfall a year at the Lake Placid station, with at least 0.25 cm of snow falling on about 57 days; Irene’s 2011 rains washed out roads, and the January 1998 ice storm brought more than 80 hours of freezing rain to parts of northern New York."
    },
    "landslide": {
     "level": "low",
@@ -156,7 +155,7 @@
    {
     "placeId": "burlington-vt",
     "label": "Burlington, VT (Champlain Valley)",
-    "note": "Low ground by Lake Champlain, which North Elba lies about 95 km west-southwest of; Essex County’s extension service puts its own Champlain Valley lowlands in zone 5 with a last frost around 15 May, against 1 June in the Adirondack foothills and High Peaks."
+    "note": "Burlington lies about 67 km east-northeast of North Elba in a straight line, across Lake Champlain, on low lakeside ground; Essex County’s extension service puts its own Champlain Valley lowlands in zone 5 with a last frost around 15 May, against 1 June in the Adirondack foothills and High Peaks."
    },
    {
     "label": "Whiteface Mountain summit",
@@ -164,7 +163,7 @@
    },
    {
     "label": "Lake Clear (Adirondack Regional Airport)",
-    "note": "The weather station near Saranac Lake that sits in a bowl-shaped hollow where cold air drains and settles; local reporting puts Saranac Lake village 10–15 °F (about 6–8 °C) warmer on those nights."
+    "note": "The weather station near Saranac Lake that sits in a bowl-shaped hollow where cold air drains and settles; local reporting says its readings run well below the village’s on calm, clear nights."
    }
   ],
   "scores": {
@@ -197,7 +196,7 @@
    {
     "name": "Ray Brook",
     "role": "hamlet",
-    "note": "Hamlet in North Elba with a federal correctional institution that served as the athletes’ village during its construction for the 1980 Games."
+    "note": "Hamlet in North Elba with a federal correctional institution that was used as an Olympic village for competitors while it was being built."
    }
   ],
   "thingsToDo": [
@@ -223,7 +222,7 @@
     "label": "Hike the High Peaks from the Adirondak Loj trailhead",
     "kind": "trail",
     "season": "summer and early autumn",
-    "note": "The busiest High Peaks trailhead lies just outside Lake Placid; the traditional list of 46 High Peaks counts summits over 1,200 m."
+    "note": "The Adirondack Explorer has called the Adirondak Loj trailhead, south of the village, the High Peaks’ busiest; the traditional list of 46 High Peaks counts summits above an elevation of 1,200 m."
    },
    {
     "label": "Pond hockey on Mirror Lake",
@@ -283,10 +282,10 @@
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "Snow underfoot for about half the year, then a short green summer with cool nights: at about 580 m among the High Peaks, January nights average −15 °C and even July nights settle near 12 °C.",
+  "feel": "Snow underfoot for about half the year, then a short green summer with cool nights: at an elevation of about 580 m below the High Peaks, January nights average −15 °C and even July nights settle near 12 °C.",
   "seasons": {
-   "winter": "Afternoons around −4 °C and nights near −15 °C in January, snow on the ground on about 185 days of the year and about 264 cm of snowfall at the village station, because the village sits high in the Adirondack interior.",
-   "spring": "Late and muddy: March afternoons barely reach 3 °C, May warms to about 18 °C, the spring bloom peaks around 12 May, and the county extension service puts the average last frost here around 1 June.",
+   "winter": "Afternoons around −4 °C and nights near −15 °C in January, snow on the ground on about 185 days of the year and about 264 cm of snowfall at the Lake Placid station, because the village sits high in the Adirondack interior.",
+   "spring": "Late and slow: March afternoons barely reach 3 °C, May warms to about 18 °C, the spring bloom peaks around 12 May, and the county extension service puts the average last frost here around 1 June.",
    "summer": "Warm afternoons and sweater nights: July days average about 25 °C and nights 12 °C, nights above 20 °C almost never happen at this elevation, and June is the wettest month at about 140 mm.",
    "autumn": "Leaf colour usually peaks around 1 October; September afternoons are still near 20 °C, but October nights average about 2 °C and the frost-free season, about 123 days long, ends early."
   },
@@ -297,7 +296,7 @@
  "profile": {
   "citations": [
    {
-    "label": "Wikipedia — Lake Placid, New York (village facts, NOAA 1991–2020 station table, history, recreation)",
+    "label": "Wikipedia — Lake Placid, New York (village facts, NOAA station table, history, recreation)",
     "kind": "other",
     "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
    },
@@ -327,14 +326,45 @@
     "url": "https://en.wikipedia.org/wiki/Adirondack_Fire"
    },
    {
-    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New York",
-    "kind": "usda",
-    "url": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png"
+    "label": "Wikipedia — January 1998 North American ice storm",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/January_1998_North_American_ice_storm"
+   },
+   {
+    "label": "Wikipedia — Champlain Valley of New York AVA (growing season compared with Lake Placid)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Champlain_Valley_of_New_York_AVA"
+   },
+   {
+    "label": "Wikipedia — Radish",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Radish"
+   },
+   {
+    "label": "Wikipedia — Spinach",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spinach"
+   },
+   {
+    "label": "NOAA NCEI — 1991–2020 annual normals, Lake Placid 2 S (USC00304555)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00304555&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-SNOW-AVGNDS-GE001TI"
    },
    {
     "label": "NWS Burlington — Tropical Storm Irene local storm reports, August 2011",
     "kind": "noaa",
     "url": "https://www.weather.gov/media/btv/events/Irene2011/LSR.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New York",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png"
+   },
+   {
+    "label": "Plantmaps — Lake Placid, New York climate data (hardiness zone)",
+    "kind": "other",
+    "note": "Read as a search excerpt.",
+    "url": "https://www.plantmaps.com/en/clim/c/us/new-york/lake-placid/climate-data"
    },
    {
     "label": "New York State Climate Impacts Assessment — the Adirondack region",
@@ -347,6 +377,12 @@
     "kind": "academic",
     "note": "Read as search excerpts.",
     "url": "https://nysclimateimpacts.org/wp-content/uploads/2025/11/Climate-Region-Adirondacks_508.pdf"
+   },
+   {
+    "label": "Ausable River Association — Mirror Lake ice record",
+    "kind": "other",
+    "note": "Read as a search excerpt.",
+    "url": "https://ausableriver.org/watershed/lakes/mirror-lake/mirror-lake-ice-record"
    },
    {
     "label": "USDA NRCS — Becket official soil series description",
@@ -373,10 +409,28 @@
     "url": "https://www.adirondackdailyenterprise.com/news/local-news/2013/02/lake-clear-cold-pocket-explained/"
    },
    {
+    "label": "Adirondack Daily Enterprise — Canadian wildfire haze lingers over Adirondacks (June 2023)",
+    "kind": "other",
+    "note": "Read as a search excerpt.",
+    "url": "https://www.adirondackdailyenterprise.com/news/local-news/2023/06/canadian-wildfire-haze-lingers-over-adirondacks/"
+   },
+   {
+    "label": "NYS DEC — air quality health advisory issued for the Adirondacks (June 2023)",
+    "kind": "other",
+    "note": "Read as a search result title.",
+    "url": "https://dec.ny.gov/news/press-releases/2023/6/air-quality-health-advisory-issued-for-adirondacks-eastern-lake-ontario-central-new-york-and-western-new-york"
+   },
+   {
     "label": "Adirondack Explorer — Irene slides and road washouts in the High Peaks",
     "kind": "other",
     "note": "Read as search excerpts.",
     "url": "https://www.adirondackexplorer.org/?p=6584"
+   },
+   {
+    "label": "WAMC — A look back at Tropical Storm Irene’s impact in the Adirondacks (2021)",
+    "kind": "other",
+    "note": "Read as a search excerpt.",
+    "url": "https://www.wamc.org/news/2021-08-27/a-look-back-at-tropical-storm-irenes-impact-in-the-adirondacks"
    },
    {
     "label": "Wikimedia Commons — Lake Placid from McKenzie Mountain",
@@ -388,10 +442,10 @@
     "kind": "daymet"
    }
   ],
-  "confidenceNotes": "Measured: monthly temperature and precipitation come from the Daymet 1 km grid for 1996–2025, checked against GHCN-Daily USC00304555 (LAKE PLACID 2 S, 2.1 km away, 28 overlapping years); monthly temperatures agree within 0.4 °C on average and precipitation within 5 %, so no correction was applied. Snowfall, snowy days and record temperatures come from NOAA’s 1991–2020 table for the Lake Placid station as reproduced on Wikipedia; snow-on-the-ground days come from the grid. Inferred: cold-air pooling on the village’s low ground is reasoned from terrain and from measurements at Lake Clear, not measured here. Editorial: the hardiness zone is read from the 2023 USDA state map, the soil pH range is an estimate, and the risk levels and scores are editor’s judgements.",
+  "confidenceNotes": "Measured: monthly temperature and precipitation come from the Daymet 1 km grid for 1996–2025, checked against GHCN-Daily USC00304555 (LAKE PLACID 2 S, 2.1 km away, 28 overlapping years); monthly temperatures agree within 0.4 °C on average and precipitation within 5 %, so no correction was applied. Annual snowfall and days with snowfall come from NOAA’s 1991–2020 normals for that station, read from NCEI; record temperatures and snow depth come from the station table reproduced on Wikipedia, whose 97 snowy days is a typo for 57. Snow-on-the-ground days come from the grid. Inferred: cold-air pooling on the village’s lower ground is reasoned from terrain and from reporting on Lake Clear, not measured here. Editorial: the hardiness zone is read from the 2023 USDA state map (the station’s and grid’s extreme lows sit near the 4a/4b line), the soil pH range is an estimate, and the risk levels and scores are editor’s judgements.",
   "climateChange": {
-   "outlook2050": "The New York State Climate Impacts Assessment expects the Adirondacks to stay the state’s coldest region but projects average temperatures about 2.6–3.7 °C (4.6–6.6 °F) above the 1981–2010 baseline by the 2050s, with days below −18 °C (0 °F) at Lake Placid falling from about 33 a year to 9–15.",
-   "outlook2100": "By the 2080s the assessment’s regional range is about 3.4–5.9 °C (6.1–10.6 °F) of warming, with 2–11 days a year below −18 °C; statewide it projects less snowfall, shallower snow, a shorter snow season and more winter precipitation falling as rain.",
+   "outlook2050": "The New York State Climate Impacts Assessment projects average temperatures in the Adirondacks about 2.6–3.7 °C (4.6–6.6 °F) above the 1981–2010 baseline by the 2050s, with days below −18 °C (0 °F) at Lake Placid falling from about 33 a year to 9–15.",
+   "outlook2100": "By the 2080s the assessment’s regional range is about 3.4–5.9 °C (6.1–10.6 °F) of warming, with 2–11 days a year below −18 °C at Lake Placid; its Adirondack fact sheet lists less snowfall and lake ice among the key changes for the region.",
    "keyShifts": [
     {
      "variable": "Days below −18 °C (0 °F)",
@@ -404,14 +458,14 @@
      "note": "About 2.6–3.7 °C warmer by the 2050s and 3.4–5.9 °C by the 2080s across the Adirondack region."
     },
     {
-     "variable": "Snowfall and snow season",
+     "variable": "Snowfall and lake ice",
      "direction": "down",
-     "note": "Statewide projections show less snow, shallower snowpack and a shorter season, with more rain in winter."
+     "note": "The state assessment’s Adirondack fact sheet lists less snowfall and lake ice among the region’s key changes."
     },
     {
      "variable": "Lake ice",
      "direction": "down",
-     "note": "Mirror Lake already freezes about 11 days later on average than it did in 1903."
+     "note": "Mirror Lake’s ice record, kept since 1903, shows ice-in about 17 days later on average than in 1903, by the Ausable River Association’s count."
     }
    ],
    "resilienceNote": "Height and a cold baseline mean the village should remain among New York’s coolest places, and ample year-round rain makes drought unlikely. The exposures are flash floods on steep ground, a shorter and less reliable natural snow season for a winter-sports economy, and a regional workforce in which outdoor tourism accounts for about 19% of jobs, according to the state assessment."
@@ -422,15 +476,15 @@
     "title": "Where the cold settles",
     "paragraphs": [
      "The numbers that matter most here are the night-time ones. On the Daymet grid, checked against the Lake Placid station, January nights average about −15 °C and the coldest night of an average year falls near −31 °C. NOAA’s 1991–2020 table for the station lists a record of −39 °C, and the state’s climate assessment counts about 33 days a year below −18 °C in the historical record.",
-     "Part of that is plain height: the village sits at about 580 m, inside a mountain dome about 260 km across whose highest summit, Mount Marcy, reaches 1,629 m. The other part is shape. On calm, clear nights cold air slides downhill and collects in hollows; a meteorologist quoted by the Adirondack Daily Enterprise explained the notorious readings at the Lake Clear airport near Saranac Lake exactly this way. Lake Placid’s low ground between its two lakes is a similar landform, but no paired slope-and-valley record has been published for the village, so pooling here remains an inference."
+     "Part of that is plain height: the village sits at an elevation of about 580 m, inside a mountain dome about 260 km across whose highest summit, Mount Marcy, rises to an elevation of 1,629 m. The other part is shape. On calm, clear nights cold air slides downhill and collects in hollows; a meteorologist quoted by the Adirondack Daily Enterprise explained the cold readings at the Lake Clear airport near Saranac Lake exactly this way. Lake Placid’s lower ground around Mirror Lake, ringed by higher slopes, is a similar landform, but no paired slope-and-valley record has been published for the village, so pooling here remains an inference."
     ]
    },
    {
     "id": "a-winter-long-enough",
     "title": "A winter long enough to build on",
     "paragraphs": [
-     "NOAA’s 1991–2020 normals for the Lake Placid station put average snowfall at about 264 cm a year, with measurable snow on about 97 days and the deepest snow of an average winter near 59 cm. On the Daymet grid, snow lies on the ground on about 185 days of an average year. That reliability is what the Lake Placid Club relied on when Melvil Dewey kept it open through the winter of 1905, a step that helped winter sports take root.",
-     "By 1921 the area had a ski jump, a speed-skating venue and a ski association, and the Winter Olympics followed in 1932 and 1980; Wikipedia counts Lake Placid among only four places to host the Winter Games twice. The ice is changing more quietly than the snow. The state’s climate assessment notes that Mirror Lake now freezes about 11 days later on average than it did in 1903, an early local sign of shorter winters."
+     "NOAA’s 1991–2020 normals for the Lake Placid station put average snowfall at about 264 cm a year, with at least 0.25 cm of snow falling on about 57 days and the deepest snow of an average winter near 59 cm. On the Daymet grid, snow lies on the ground on about 185 days of an average year. Melvil Dewey kept the Lake Placid Club open through the winter of 1905, a step Wikipedia credits with aiding the development of winter sports here.",
+     "By 1921 the area had a ski jump, a speed-skating venue and a ski association, and the Winter Olympics followed in 1932 and 1980; Wikipedia counts Lake Placid among only four places to host the Winter Games twice. The ice is changing more quietly than the snow. Mirror Lake’s ice record, kept since 1903, shows the lake freezing about 17 days later on average than it did then, by the Ausable River Association’s count, an early local sign of shorter winters."
     ]
    },
    {
@@ -438,7 +492,7 @@
     "title": "When the High Peaks shed rain",
     "paragraphs": [
      "Rain here is steady rather than seasonal, about 1,220 mm a year with June the wettest month, and the wettest five days of an average year bring about 90 mm. The danger comes when tropical moisture meets steep ground. On 28 August 2011, as Tropical Storm Irene crossed the region, the National Weather Service logged a flash flood that closed Route 86 between Lake Placid and Upper Jay, and a public report of about 151 mm of rain at Mount Van Hoevenberg.",
-     "The same rain saturated the thin soils of the upper slopes. Adirondack Explorer reported numerous slides in the Great Range, the MacIntyre Range and on Mount Colden, and the West Branch of the Ausable undercut the Adirondak Loj Road, stranding more than thirty guests and cutting off the busiest High Peaks trailhead. The worst flood damage to homes came downstream, in the Ausable valleys of Keene and Jay."
+     "The same rain saturated the thin soils of the upper slopes. Adirondack Explorer reported numerous slides in the Great Range, the MacIntyre Range and on Mount Colden, and the West Branch of the Ausable undercut the Adirondak Loj Road, stranding more than thirty guests and cutting off the busiest High Peaks trailhead. The hardest-hit communities lay farther east, in the Ausable valleys of Keene and Jay, where a town official expected the worst flooding in Jay’s history."
     ]
    },
    {
@@ -452,359 +506,867 @@
   ]
  },
  "history": {
-  "why": "Lake Placid is cold because of where it sits. The village stands at about 580 m near the middle of the Adirondack dome, a massif about 260 km wide whose highest summit, Mount Marcy, reaches 1,629 m. It also lies on low ground between Mirror Lake and the lake called Lake Placid, under higher slopes, where calm, clear nights probably let cold air drain in and settle; that is an inference from terrain rather than a local measurement. The result is a long, snowy winter, on average about 264 cm of snowfall at the village station, which turned an iron-mining settlement into a winter-sports resort and twice into an Olympic host.",
+  "why": "Lake Placid is cold because of where it sits. The village stands at an elevation of about 580 m inside the Adirondack dome, a massif about 260 km wide whose highest summit, Mount Marcy, rises to an elevation of 1,629 m. It also sits on lower ground around Mirror Lake, just south of the lake called Lake Placid, under higher slopes, where calm, clear nights probably let cold air drain in and settle; that is an inference from terrain rather than a local measurement. The result is a long, snowy winter, on average about 264 cm of snowfall at the Lake Placid station, which turned an iron-mining settlement into a winter-sports resort and twice into an Olympic host.",
   "history": [
    "The Adirondacks were hunting country long before they were mapped. The Mohawk (Kanienʼkehá꞉ka) and the Oneida (Onʌyoteˀa·ká·) both claimed the mountains as hunting grounds, which Haudenosaunee historian Rick Hill describes as a “Dish with One Spoon”, shared among them; the Mohawk called the range Tsiiononteskowa, “big mountains”. Euro-American settlement of what became North Elba began around 1814, tied to an iron-ore venture. By 1840 there were six families, and the town was formed from part of Keene in 1849.",
    "The land proved poor for family farming. From 1845 the abolitionist philanthropist Gerrit Smith granted tracts around North Elba to Black families, and John Brown bought land there to support the settlement later called Timbuctoo, which lasted from about 1850 to 1870. Brown left his farm for the raid on Harpers Ferry and was buried there after his execution in 1859. On the lake, the Peru Steel Ore Company built a wooden dam in 1846 to power ironworks, and by the late nineteenth century camps, many reachable only by boat, lined the shore.",
-   "Tourism remade the place. The Lake Placid Club, founded by Melvil Dewey in 1895, barred Jews and Catholics, while other hotels catered to them; the club later served as headquarters for the 1932 and 1980 Winter Olympics. During and after the Second World War, refugees from Germany and Austria spent their summers here. The 2020 census counted 2,205 people in the village and 7,480 in the town of North Elba, and 40.7% of the village’s housing units were vacant at the count."
+   "Tourism remade the place. The Lake Placid Club, founded by Melvil Dewey in 1895, barred Jews and Catholics, while other hotels catered to them; the club later served as the International Olympic Committee’s headquarters for the 1932 and 1980 Winter Olympics. During and after the Second World War, refugees from Germany and Austria spent their summers here. The 2020 census counted 2,205 people in the village and 7,480 in the town of North Elba, and 40.7% of the village’s housing units were vacant at the count."
   ],
   "deepTitle": "Iron, abolition, ice",
   "deep": [
-   "The name came before the village. A map of 1804 already shows the water as Placid Lake, a form still used to tell the lake from the town, and the settlement was long known as North Elba. Dewey’s club, first called the Placid Park Club, inspired the village to take the name Lake Placid, and it was incorporated under that name in 1900.",
+   "The name came before the village. A map of 1804 already shows the water as Placid Lake, a form still used to tell the lake from the village. Dewey’s club, first called the Placid Park Club, inspired the village to change its name to Lake Placid, and it was incorporated under that name in 1900.",
    "The mountains drew filmmakers early. Around 1914 Harry Handworth and others began shooting silent films in and around the village, among them The Avalanche and Out of the Snows. The Happy Hour Theatre on Mirror Lake showed films from 1911 to 1928, and the Palace Theatre, opened in 1926, still operates on Main Street.",
    "Music arrived with the summer residents. The Lake Placid Sinfonietta, a professional summer chamber orchestra, dates from 1917; musicians from New York City’s Greenwich House Music School summered here around 1920, as did the opera singers Marcella Sembrich and George Hamlin, and the composer Victor Herbert owned a camp in town.",
-   "Sport became the lasting identity. Jack Shea, born in the village, became the first person to win two gold medals at a Winter Games, doubling in speed skating in 1932; in 1980 the American college players’ 4–3 upset of the Soviet team, the “Miracle on Ice”, was played here. The Ironman Lake Placid triathlon has been held since 1999."
+   "Sport became the lasting identity. Jack Shea, born in the village, became the first person to win two gold medals, doubling in speed skating at the 1932 Games; in 1980 a team of American college students and amateurs beat the Soviet national team 4–3 here, the game remembered as the “Miracle on Ice”. The Ironman Lake Placid triathlon has been held since 1999."
   ]
  },
  "hero": {
   "file": "Lake Placid from McKenzie Mountain.jpg",
-  "alt": "Lake Placid from McKenzie Mountain, with Mirror Lake at left and the Gothics in the back centre, photographed in May 2009"
+  "alt": "Lake Placid seen from McKenzie Mountain, with Mirror Lake at left and Gothics in the back centre, photographed in May 2009"
  },
- "draftSources": [
-  {
-   "field": "place.municipality",
-   "claim": "Lake Placid is a village in Essex County within the town of North Elba",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Village elevation 549 m; near the southern end of Lake Placid lake, with Mirror Lake between the village and the lake",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Mount Marcy is the highest point in New York at 1,629 m; the Adirondacks form a dome about 260 km wide",
-   "url": "https://en.wikipedia.org/wiki/Adirondack_Mountains"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Whiteface Mountain, 1,483 m, in nearby Wilmington about 21 km from Lake Placid; the only High Peak reachable by auto road",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Küchler potential vegetation Northern Hardwoods/Spruce (108)",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Eastern forest–boreal transition; above about 790 m balsam fir and red spruce mix with or replace hardwoods; small alpine area on the highest peaks",
-   "url": "https://en.wikipedia.org/wiki/Adirondack_Mountains"
-  },
-  {
-   "field": "place.koppen",
-   "claim": "Lake Placid has a Dfb climate (also supported by the sheet’s monthly means: coldest month about −9 °C, warmest below 22 °C, five months at or above 10 °C)",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.climate.hardinessZone",
-   "claim": "USDA 2023 map shows the Lake Placid dot in zone 4a (−34.4 to −31.7 °C)",
-   "url": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Essex County last average frost June 1 for zones 3 and 4 (High Peaks, foothills) and May 15 for zone 5 (Champlain Valley)",
-   "url": "https://essex.cce.cornell.edu/gardening/food-gardening/first-planting-dates"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Bowl-shaped terrain at the Lake Clear airport lets cold air settle or drain into the airport area; Saranac Lake town is 10–15 degrees warmer on those nights",
-   "url": "https://www.adirondackdailyenterprise.com/news/local-news/2013/02/lake-clear-cold-pocket-explained/"
-  },
-  {
-   "field": "place.soil.texture",
-   "claim": "Naumburg series has its type location in the town of North Elba; very deep, poorly and somewhat poorly drained soils in sandy deltaic or glaciofluvial deposits on low sand plains and terraces",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NAUMBURG.html"
-  },
-  {
-   "field": "place.soil.texture",
-   "claim": "Becket: deep, well-drained soils in a loamy layer over dense sandy till; reaction extremely acid to slightly acid in the mineral solum",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BECKET.html"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Adirondack soils are generally thin, sandy, acidic and infertile",
-   "url": "https://en.wikipedia.org/wiki/Adirondack_Mountains"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Potatoes regarded as king among crops at Tucker Farms on a plateau north of Saranac Lake",
-   "url": "https://www.saranaclake.com/story/2016/05/tucker-farms-three-seasons-goodness"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Saranac Lake community garden planted spinach, radishes and other frost-hardy plants in spring",
-   "url": "https://adirondackdailyenterprise.com/news/local-news/2024/05/garden-season-picks-up"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Cool-season vegetables stand up to frost and go out early in spring",
-   "url": "https://monroe.cce.cornell.edu/resources/cool-season-veggies"
-  },
-  {
-   "field": "place.growability.tricky",
-   "claim": "Tomatoes, peppers, zucchini, eggplant and cucumber are warm-season crops planted after all danger of frost",
-   "url": "https://monroe.cce.cornell.edu/resources/cool-season-veggies"
-  },
-  {
-   "field": "place.growability.tricky",
-   "claim": "Cold-hardy grape nursery at the Cornell Willsboro Research Farm (Champlain Valley), established 2005 with NNY Agricultural Development Program funding; Frontenac and Marquette named as regional cold-hardy hybrids",
-   "url": "https://fruitgrowersnews.com/?p=12216"
-  },
-  {
-   "field": "place.growability.homeGarden",
-   "claim": "CCE Essex suggests season extension with high tunnels and row covers",
-   "url": "https://essex.cce.cornell.edu/gardening/food-gardening/first-planting-dates"
-  },
-  {
-   "field": "place.risks.wildfire.note",
-   "claim": "1903 fire began when a Lake Placid farmer lost control of a fallow fire after a 72-day drought; 14,000 acres burned in Lake Placid",
-   "url": "https://en.wikipedia.org/wiki/Adirondack_Fire"
-  },
-  {
-   "field": "place.risks.flood.note",
-   "claim": "Flash flood 28 Aug 2011 at Lake Placid: Route 86 closed between Lake Placid and Upper Jay; 5.93 inches of rain at Mount Van Hoevenberg",
-   "url": "https://www.weather.gov/media/btv/events/Irene2011/LSR.pdf"
-  },
-  {
-   "field": "place.risks.flood.note",
-   "claim": "State assessment projects temperature and precipitation to increase further this century",
-   "url": "https://nysclimateimpacts.org/explore-by-region/the-adirondack-region/"
-  },
-  {
-   "field": "place.risks.extremeHeat.note",
-   "claim": "Lake Placid station record high 97 °F (36 °C), extremes 1897–present",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.risks.extremeCold.note",
-   "claim": "Station record low −39 °F (−39 °C)",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.risks.extremeCold.note",
-   "claim": "Lake Placid historically about 33 days a year below 0 °F; 9–15 projected for the 2050s",
-   "url": "https://nysclimateimpacts.org/explore-by-region/the-adirondack-region/"
-  },
-  {
-   "field": "place.risks.smoke.note",
-   "claim": "June 2023 Quebec wildfire smoke; Air Quality Health Advisories issued for the Adirondacks; Adirondacks rated moderate on 7 June while other regions were unhealthy",
-   "url": "https://www.adirondackdailyenterprise.com/news/local-news/2023/06/canadian-wildfire-haze-lingers-over-adirondacks/"
-  },
-  {
-   "field": "place.risks.smoke.note",
-   "claim": "Eastern Canadian wildfire smoke drove poor air quality across New York 6–8 June 2023",
-   "url": "https://www.cdc.gov/mmwr/volumes/72/wr/mm7234a6.htm"
-  },
-  {
-   "field": "place.risks.storm.note",
-   "claim": "Lake Placid station average snowfall 104.1 in (264 cm); 97.0 snowy days (≥ 0.1 in), NOAA 1991–2020",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.risks.storm.note",
-   "claim": "January 1998 ice storm: more than 80 hours of freezing rain over areas including northern New York",
-   "url": "https://en.wikipedia.org/wiki/January_1998_North_American_ice_storm"
-  },
-  {
-   "field": "place.risks.landslide.note",
-   "claim": "Irene triggered numerous slides in the eastern High Peaks, most notably the Great Range, MacIntyre Range and Mount Colden; Adirondak Loj Road undercut by the West Branch of the Ausable, stranding more than thirty guests",
-   "url": "https://www.adirondackexplorer.org/?p=6584"
-  },
-  {
-   "field": "profile.deepSections[2].paragraphs[1]",
-   "claim": "Worst flood damage in the Ausable valleys of Keene and Jay",
-   "url": "https://www.wamc.org/news/2021-08-27/a-look-back-at-tropical-storm-irenes-impact-in-the-adirondacks"
-  },
-  {
-   "field": "place.nearbyContrasts[0].note",
-   "claim": "North Elba is 59 miles (95 km) west-southwest of Burlington, Vermont",
-   "url": "https://en.wikipedia.org/wiki/North_Elba,_New_York"
-  },
-  {
-   "field": "place.nearbyContrasts[2].note",
-   "claim": "Saranac Lake Airport climate station at 507 m (1,663 ft)",
-   "url": "https://en.wikipedia.org/wiki/Saranac_Lake,_New_York"
-  },
-  {
-   "field": "place.settlementsWithinZone[0].population",
-   "claim": "2,205 (2020)",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.settlementsWithinZone[1].population",
-   "claim": "7,480 (2020); North Elba contains all of Lake Placid village and part of Saranac Lake; NY 73 and NY 86 intersect at Lake Placid",
-   "url": "https://en.wikipedia.org/wiki/North_Elba,_New_York"
-  },
-  {
-   "field": "place.settlementsWithinZone[2].population",
-   "claim": "4,887 (2020), largest community in the Adirondack Park; TB treatment centre; winter carnival since 1897",
-   "url": "https://en.wikipedia.org/wiki/Saranac_Lake,_New_York"
-  },
-  {
-   "field": "place.settlementsWithinZone[3].note",
-   "claim": "Federal Correctional Institution, Ray Brook, used as an Olympic village during its construction",
-   "url": "https://en.wikipedia.org/wiki/North_Elba,_New_York"
-  },
-  {
-   "field": "place.thingsToDo[1].note",
-   "claim": "Mount Van Hoevenberg Olympic Bobsled Run on the National Register; one of only 16 bobsled runs in the Western Hemisphere",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.thingsToDo[2].note",
-   "claim": "John Brown and son Watson buried on the farm; twelve other raid participants moved to a common grave nearby in 1899",
-   "url": "https://en.wikipedia.org/wiki/North_Elba,_New_York"
-  },
-  {
-   "field": "place.thingsToDo[3].note",
-   "claim": "Adirondak Loj trailhead outside Lake Placid is the High Peaks’ busiest; 46 High Peaks over 4,000 ft (1,200 m)",
-   "url": "https://en.wikipedia.org/wiki/Adirondack_Mountains"
-  },
-  {
-   "field": "place.thingsToDo[4].note",
-   "claim": "CAN/AM pond hockey tournament held in February on Mirror Lake",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.thingsToDo[5].note",
-   "claim": "About 225 camp sites on the shores and islands; shores often accessible only by boat; guided boat tour available",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid_(New_York)"
-  },
-  {
-   "field": "place.thingsToDo[6].note",
-   "claim": "Lake Placid is near the West Branch of the Ausable River, a well-known fly-fishing stretch",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.thingsToDo[7].note",
-   "claim": "Annual 10-day winter carnival since 1897; ice palace built from blocks of Lake Flower ice",
-   "url": "https://en.wikipedia.org/wiki/Saranac_Lake,_New_York"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "2,064 housing units, 40.7% vacant (2020); 80 km southwest of Plattsburgh",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "Lake Placid Airport (LKP) is a general aviation airport south of the village",
-   "url": "https://en.wikipedia.org/wiki/North_Elba,_New_York"
-  },
-  {
-   "field": "experience.seasons.spring",
-   "claim": "Spring bloom peaks around May 12; fall colour peaks around October 1",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "profile.climateChange.outlook2050",
-   "claim": "Adirondack average temperatures projected to rise 4.6–6.6 °F by the 2050s vs 1981–2010; region historically the coldest in the state",
-   "url": "https://nysclimateimpacts.org/explore-by-region/the-adirondack-region/"
-  },
-  {
-   "field": "profile.climateChange.outlook2100",
-   "claim": "6.1–10.6 °F warming by the 2080s; 2–11 days below 0 °F in the 2080s",
-   "url": "https://nysclimateimpacts.org/wp-content/uploads/2025/11/Climate-Region-Adirondacks_508.pdf"
-  },
-  {
-   "field": "profile.climateChange.outlook2100",
-   "claim": "Snowfall, depth, extent and water equivalent projected to decrease statewide; shorter snow season, more precipitation as rain",
-   "url": "https://nysclimateimpacts.org/explore-by-region/the-adirondack-region/"
-  },
-  {
-   "field": "profile.climateChange.keyShifts[3].note",
-   "claim": "Since 1903 Mirror Lake’s freeze date is 11 days later on average",
-   "url": "https://nysclimateimpacts.org/explore-by-region/the-adirondack-region/"
-  },
-  {
-   "field": "profile.climateChange.resilienceNote",
-   "claim": "Outdoor tourism accounts for 19% of employment in the Adirondack region",
-   "url": "https://nysclimateimpacts.org/explore-by-region/the-adirondack-region/"
-  },
-  {
-   "field": "profile.deepSections[0].paragraphs[1]",
-   "claim": "Meteorologist: bowl-shaped terrain lets cold air settle into the Lake Clear airport area",
-   "url": "https://www.adirondackdailyenterprise.com/news/local-news/2013/02/lake-clear-cold-pocket-explained/"
-  },
-  {
-   "field": "profile.deepSections[1].paragraphs[0]",
-   "claim": "Average extreme snow depth 23.3 in (59 cm); Dewey kept the club open through the winter of 1905, aiding winter sports",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "profile.deepSections[1].paragraphs[1]",
-   "claim": "By 1921 a ski jump, speed skating venue and ski association; Olympics 1932 and 1980; one of four sites to host twice",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "profile.deepSections[3].paragraphs[1]",
-   "claim": "1903 fire total 600,000 acres; fires in 1908 and 1909; fire towers in the 1910s; slash regulated; Giant Mountain and Rocky Peak Ridge stripped to bedrock",
-   "url": "https://en.wikipedia.org/wiki/Adirondack_Fire"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Mohawk (Kanienʼkehá꞉ka) and Oneida claimed the Adirondacks as hunting grounds; Rick Hill: “Dish with One Spoon”; Mohawk name Tsiiononteskowa, “big mountains”",
-   "url": "https://en.wikipedia.org/wiki/Adirondack_Mountains"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Founded in the early 19th century for iron ore mining; six families by 1840",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "First settled around 1814; town formed from part of Keene in 1849",
-   "url": "https://en.wikipedia.org/wiki/North_Elba,_New_York"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "Gerrit Smith arrived 1845 and granted tracts to former slaves; John Brown bought 244 acres; Timbuctoo 1850–1870; land not suitable for family farming",
-   "url": "https://en.wikipedia.org/wiki/North_Elba,_New_York"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "Peru Steel Ore Company built a wooden dam in 1846; camps on the shores often accessible only by boat",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid_(New_York)"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Lake Placid Club designed by Dewey 1895, barred Jews and Catholics; IOC headquarters 1932 and 1980; wartime refugees summered",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "history.deep[0]",
-   "claim": "Lake first mapped in 1804 as Placid Lake; club inspired the village name; incorporated 1900",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid_(New_York)"
-  },
-  {
-   "field": "history.deep[1]",
-   "claim": "Silent films from around 1914; Happy Hour Theatre 1911–1928; Palace Theatre opened 1926 still operating",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "Lake Placid Sinfonietta since 1917; Greenwich House musicians around 1920; Sembrich, Hamlin; Victor Herbert camp",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "history.deep[3]",
-   "claim": "Jack Shea first to win two golds, 1932; Miracle on Ice 4–3; Ironman since 1999",
-   "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York"
-  },
-  {
-   "field": "hero.file",
-   "claim": "Lake Placid from McKenzie Mountain.jpg, CC BY-SA 3.0 / GFDL, by Mwanner, 11 May 2009; description: Lake Placid from McKenzie Mountain, Mirror Lake at left, Gothics in back center",
-   "url": "https://commons.wikimedia.org/wiki/File:Lake_Placid_from_McKenzie_Mountain.jpg"
-  }
- ]
+ "verification": {
+  "checkedOn": "2026-12-05",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "January nights average −15 °C; snow on the ground about half the year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lowC Jan -14.6; snowpackDays 185.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January highs about −4 °C, nights −15 °C; July 25 °C / 12 °C; 123 frost-free days; snow on the ground about 185 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jan -3.7, Jul 24.9; lowC Jan -14.6, Jul 12.2; frostFreeDays 123; snowpackDays 185.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb supported by the sheet: coldest month below 0 °C, warmest below 22 °C, five months at or above 10 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan mean (−3.7, −14.6) −9.2; Jul mean (24.9, 12.2) 18.6; May–Sep means above 10; precipMm 67–140 every month",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "March highs 3 °C, May 18 °C, September 20 °C; October nights 2 °C; June wettest at 140 mm; nights above 20 °C almost never",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 3.3, May 18.2, Sep 20.4; lowC Oct 1.7; precipMm Jun 140.1; nightsAbove20C 0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "About 180 frost days, 123 frost-free days, snow on the ground about half the year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 182.5; frostFreeDays 123; snowpackDays 185.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 1,220 mm a year; longest dry spell about 13 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1216.2; longestDrySpellDays 13.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year near −31 °C; no days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -31; daysAbove35C 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Wettest five days of an average year bring about 90 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest5DayMm 87.7; annual precipMm 1216.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Daymet grid validated against Lake Placid 2 S, 2.1 km, 28 years, within 0.4 °C and 5 %",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "checked against GHCN-Daily USC00304555 (LAKE PLACID 2 S, 2.1 km, 28 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 5 %",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Village in Essex County within the town of North Elba",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "Lake Placid is a village in Essex County, New York ... The village is near the center of the town of North Elba",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Village elevation 549 m; Mirror Lake between village and the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "Elevation 1,801 ft (549 m) ... More immediate to the village is Mirror Lake, which lies between the village and Lake Placid.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Whiteface 1,483 m in Wilmington about 21 km away; only High Peak with an auto road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "Whiteface Mountain (4,867 ft or 1,483 m), in nearby Wilmington about 13 miles (21 km) from Lake Placid ... the only one of the High Peaks",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Küchler Northern Hardwoods / Spruce (108)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "Lake Placid would have a dominant vegetation type of Northern Hardwoods / Spruce (108)",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "According to the Köppen climate classification system, Lake Placid has a warm-summer, humid continental climate (Dfb).",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Station record high 36 °C since 1897; record low −39 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "Since 1897, the highest air temperature was 97 °F (36.1 °C) ... the coldest air temperature was −39 °F (−39.4 °C).",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Deepest snow of an average winter near 59 cm; Dewey kept the club open in winter 1905",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "Average extreme snow depth inches (cm) ... 23.3 (59) ... Dewey kept the club open through the winter in 1905, which aided the development of winter sports",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Ski jump, speed-skating venue and ski association by 1921; one of four two-time Winter Olympic hosts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "By 1921, the Lake Placid area boasted a ski jump, speed skating venue, and ski association ... the only sites to have twice hosted the Winter Olympic Games.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0].population",
+    "claim": "2,205 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "Its population was 2,205 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2,064 housing units, 40.7% vacant; Plattsburgh about 80 km away",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "There were 2,064 housing units, of which 40.7% were vacant. ... 50 miles (80 km) southwest of Plattsburgh.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Bobsled run on the National Register; one of only 16 bobsled runs in the Western Hemisphere",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "Mount Van Hoevenberg Olympic Bobsled Run ... listed on the National Register of Historic Places ... one of only 16 bobsled runs in the Western Hemisphere.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Canadian American pond hockey tournament on Mirror Lake in February",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "The Canadian American pond hockey tournament is held in February on Mirror Lake.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "claim": "West Branch of the Ausable is a well-known fly-fishing stretch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "Lake Placid is near the West Branch of the Ausable River, a well-known stretch of water for fly fishing.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Spring bloom peaks about 12 May; fall colour about 1 October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "The spring bloom typically peaks on approximately May 12 and fall color usually peaks around October 1.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Founded for iron-ore mining; six families by 1840",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "Lake Placid was founded in the early 19th century to develop an iron ore mining operation. By 1840, the population of “North Elba” ... was six families.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Gerrit Smith granted tracts from 1845; John Brown bought land later known as Timbuctoo; executed 1859, buried on farm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "In 1845, the philanthropist Gerrit Smith arrived in North Elba ... granted large tracts to former slaves. ... later became known as ... Timbuctoo.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Dewey’s club of 1895 barred Jews and Catholics; IOC headquarters 1932 and 1980; refugees summered",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "The Lake Placid Club was the headquarters for the IOC for the 1932 and the 1980 Winter Olympics ... The Club did not allow Jews or Catholics",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Placid Park Club inspired the name; incorporated 1900",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "designed what was then called “Placid Park Club” in 1895. This inspired the village to change its name to Lake Placid, an incorporated village in 1900.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Silent films from about 1914; Happy Hour Theatre 1911–1928; Palace Theatre opened 1926, still operating",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "The Happy Hour Theatre, located directly on Mirror Lake ... in business from 1911 to 1928 ... the newer Palace Theatre (opened in 1926)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Sinfonietta since 1917; Greenwich House musicians, Sembrich and Hamlin around 1920; Victor Herbert’s camp",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "Lake Placid Sinfonietta, a professional summer chamber orchestra that has existed since 1917. Musicians associated with New York City's Greenwich House Music School summered in Lake Placid around 1920",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Jack Shea first to win two golds, 1932; Miracle on Ice 4–3; Ironman since 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+    "quote": "Jack Shea ... became the first person to win two gold medals when he doubled in speed skating at the 1932 Winter Olympics.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "North Elba 7,480 (2020); contains all of Lake Placid and part of Saranac Lake; NY 73 and 86 meet in the village",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_Elba,_New_York",
+    "quote": "The population was 7,480 at the 2020 census. ... The entirety of the village of Lake Placid is located within the boundaries of North Elba",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "North Elba first settled around 1814; formed from part of Keene in 1849",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_Elba,_New_York",
+    "quote": "The town was first settled around 1814. In 1840 there were six families in the future North Elba, which was formed from part of the town of Keene in 1849.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "John Brown buried on his farm with other Harpers Ferry raiders",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_Elba,_New_York",
+    "quote": "is buried on his family's farm in North Elba ... Twelve other participants in Brown's raid on Harpers Ferry ... were moved in 1899 to a common grave",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "claim": "Ray Brook federal prison used as an Olympic village during construction",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_Elba,_New_York",
+    "quote": "Federal Correctional Institution, Ray Brook ... During its construction, it was used as an Olympic village for competitors.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Lake Placid Airport is general aviation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_Elba,_New_York",
+    "quote": "Lake Placid Airport (LKP) – A general aviation airport south of Lake Placid village.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Burlington about 95 km east-northeast across Lake Champlain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_Elba,_New_York",
+    "quote": "it is only 59 miles (95 km) west-southwest of Burlington, Vermont, one would have to either take a ferry across Lake Champlain",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Land unsuitable for family farming; Timbuctoo lasted 1850–1870",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_Elba,_New_York",
+    "quote": "Smith was trying to resettle free blacks on land in the area, but it was not suitable for family farming. ... Timbuctoo (1850–1870)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "The lake appears on an 1804 map as Placid Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid_(New_York)",
+    "quote": "The earliest appearance of Lake Placid on a map dates back to 1804. In that map, it is known as Placid Lake.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Peru Steel Ore Company built a wooden dam in 1846 to power ironworking",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid_(New_York)",
+    "quote": "Original settlement of the lake was done by the Peru Steel Ore Company in 1846. They built a wooden dam for the purposes of providing power to ironworking",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "About 225 camp sites, often reachable only by boat; guided boat tour",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Placid_(New_York)",
+    "quote": "often only accessible by boat ... There are now about 225 camp sites on the shores and islands of the lake. ... there is a guided boat tour",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Marcy 1,629 m; dome about 260 km wide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Adirondack_Mountains",
+    "quote": "form a circular dome approximately 160 miles (260 km) wide ... Mount Marcy, which is the highest point in New York at 5,344 feet (1,629 m).",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Eastern forest–boreal transition; balsam fir and red spruce above 790 m; small alpine area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Adirondack_Mountains",
+    "quote": "Above 2,600 feet (790 meters), conditions are too poor for hardwoods to thrive, and the trees become mixed with or replaced by balsam fir and red spruce.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "46 High Peaks above 4,000 ft (1,200 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Adirondack_Mountains",
+    "quote": "The Adirondack High Peaks, a traditional list of 46 peaks over 4,000 feet (1,200 m), are popular hiking destinations.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Mohawk and Oneida hunting grounds; Rick Hill’s “Dish with One Spoon”; Tsiiononteskowa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Adirondack_Mountains",
+    "quote": "Both groups claimed the Adirondack Mountains as hunting grounds. According to Haudenosaunee historian Rick Hill, the region was considered a ' Dish with One Spoon '",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Adirondack soils generally thin, sandy, acidic and infertile",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Adirondack_Mountains",
+    "quote": "Soils in the area are generally thin, sandy, acidic, and infertile, having developed since the glacial retreat.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Saranac Lake 4,887 (2020), largest community in the Park, partly in North Elba",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saranac_Lake,_New_York",
+    "quote": "As of the 2020 census, the population was 4,887, making it the largest community by population in the Adirondack Park.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "claim": "Ten-day winter carnival since 1897 with an ice palace of Lake Flower ice",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saranac_Lake,_New_York",
+    "quote": "an annual 10-day winter carnival, an event held in celebration of winter since 1897. ... ice palace, which is made with blocks of ice taken from Lake Flower",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Lake Placid farmer’s fallow fire after a 72-day drought; 14,000 acres burned at Lake Placid",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Adirondack_Fire",
+    "quote": "In April, a farmer in Lake Placid lost control of a fallow fire. The fire was fueled by a 72-day-long drought",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "Less snow than usual; high winds; tract about 10 km long; 1904 Bureau of Forestry report",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Adirondack_Fire",
+    "quote": "8 inches less snowfall than the ten-year-average ... The high winds spread the fire to a tract 6 miles long by 3 miles in width.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "600,000 acres; fires in 1908 and 1909; fire towers in the 1910s; slash rules; Giant and Rocky Peak Ridge to bedrock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Adirondack_Fire",
+    "quote": "The 1903 fire and smaller subsequent fires in 1908 and 1909 ... Fire towers were built on several mountains in the 1910s ... regulated to prevent the accumulation of slash.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "January 1998 ice storm: more than 80 hours of freezing rain in northern New York",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/January_1998_North_American_ice_storm",
+    "quote": "For more than 80 hours, steady freezing rain and drizzle fell over an area ... an extensive area in southern Quebec, northern New York",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Lake Placid’s growing season much shorter than the Champlain Valley’s; too short for commercial grapes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Champlain_Valley_of_New_York_AVA",
+    "quote": "in Lake Placid within the Adirondack Mountains, the higher elevations bring colder temperatures and a growing season that is much shorter than that of the AVA.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Frontenac and Marquette are cold-hardy hybrids grown in the Champlain Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Champlain_Valley_of_New_York_AVA",
+    "quote": "conducive to growing cold-hardy North American hybrid grape varieties, i.e., Frontenac, La Crescent, and Marquette",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Radishes are a cool-season crop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Radish",
+    "quote": "Radishes are a fast-growing, annual, cool-season crop.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Spinach tolerates cold",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spinach",
+    "quote": "Spinach may overwinter in temperate regions.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 264 cm of snowfall a year; snow falling on about 57 days (≥ 0.1 in)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00304555&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-SNOW-AVGNDS-GE001TI",
+    "quote": "\"USC00304555\" ANN-SNOW-AVGNDS-GE001TI 57.0; ANN-SNOW-NORMAL 104.1",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Flash flood 28 August 2011 closed Route 86 between Lake Placid and Upper Jay; 5.93 in (151 mm) at Mount Van Hoevenberg",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/btv/events/Irene2011/LSR.pdf",
+    "quote": "FLASH FLOOD LAKE PLACID ... RTE 86 CLOSED BETWEEN LAKE PLACID AND UPPER JAY ... MOUNT VAN HOEVENBERG M5.93 INCH",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 4a on the 2023 USDA map",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map New York ... 4a -34.4 to -31.7 °C; the Lake Placid dot sits in the 4a shading",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 4a (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/new-york/lake-placid/climate-data",
+    "quote": "Lake Placid is located in USDA Plant Hardiness Zone 4a.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "About 33 days a year below 0 °F historically; 9–15 in the 2050s",
+    "verdict": "supported",
+    "sourceUrl": "https://nysclimateimpacts.org/explore-by-region/the-adirondack-region/",
+    "quote": "Lake Placid ... has historically experienced an average of 33 days below 0°F per year.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "2–11 days below 0 °F at Lake Placid by the 2080s",
+    "verdict": "supported",
+    "sourceUrl": "https://nysclimateimpacts.org/explore-by-region/the-adirondack-region/",
+    "quote": "Near the end of this century (the 2080s), Lake Placid is projected to have only 2 to 11 days below 0°F per year.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "4.6–6.6 °F warmer by the 2050s vs 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://nysclimateimpacts.org/wp-content/uploads/2025/11/Climate-Region-Adirondacks_508.pdf",
+    "quote": "Average temperatures are expected to increase by 4.6°F to 6.6°F by the 2050s, compared to the 1981–2010 baseline",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "6.1–10.6 °F warmer by the 2080s",
+    "verdict": "supported",
+    "sourceUrl": "https://nysclimateimpacts.org/explore-by-region/the-adirondack-region/",
+    "quote": "and by 6.1°F to 10.6°F by the 2080s",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Outdoor tourism 19% of regional employment",
+    "verdict": "supported",
+    "sourceUrl": "https://nysclimateimpacts.org/explore-by-region/the-adirondack-region/",
+    "quote": "outdoor tourism is an important source of local revenue and accounts for 19% of employment in the region",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "claim": "Fact sheet lists less snowfall and lake ice as key changes",
+    "verdict": "supported",
+    "sourceUrl": "https://nysclimateimpacts.org/wp-content/uploads/2025/11/Climate-Region-Adirondacks_508.pdf",
+    "quote": "less snowfall and lake ice",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "claim": "Mirror Lake ice-in about 17 days later than in 1903",
+    "verdict": "supported",
+    "sourceUrl": "https://ausableriver.org/watershed/lakes/mirror-lake/mirror-lake-ice-record",
+    "quote": "Presently, the ice-in date is occuring 17.4 days later on average than it did in 1903.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Becket: very deep, well drained, loamy mantle over dense sandy till",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BECKET.html",
+    "quote": "very deep, well drained soils that formed in a loamy mantle overlying dense, sandy till on drumlins and glaciated uplands",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Naumburg: type location in North Elba; very deep, poorly drained sandy deposits",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NAUMBURG.html",
+    "quote": "very deep and poorly to somewhat poorly drained, formed in sandy deltaic or glaciofluvial deposits ... Essex County, New York, Town of North Elba",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Average last frost 1 June in zones 3–4 vs 15 May in the Champlain Valley (zone 5)",
+    "verdict": "supported",
+    "sourceUrl": "https://essex.cce.cornell.edu/gardening/food-gardening/first-planting-dates",
+    "quote": "In Essex County, the last average frost date for Zones 3 and 4 is June 1, but for Zone 5 is May 15.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Extension suggests high tunnels and row covers",
+    "verdict": "supported",
+    "sourceUrl": "https://essex.cce.cornell.edu/gardening/food-gardening/first-planting-dates",
+    "quote": "home gardeners can use season extending techniques, such as high tunnels and row covers to lengthen the season",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Meteorologist: bowl-shaped terrain lets cold air settle at the Lake Clear airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.adirondackdailyenterprise.com/news/local-news/2013/02/lake-clear-cold-pocket-explained/",
+    "quote": "The bowl-shaped terrain around the airport pulls cold air downhill into that area, leaving its readings well below those in the village.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "June 2023 haze: black carbon topped records from a 2021 smoke event",
+    "verdict": "supported",
+    "sourceUrl": "https://www.adirondackdailyenterprise.com/news/local-news/2023/06/canadian-wildfire-haze-lingers-over-adirondacks/",
+    "quote": "black carbon in the air reached up to 2,000 nanograms per cubic meter on Tuesday ... topped record levels that were previously set during a 2021 smoke event",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "State air-quality health advisory covered the Adirondacks",
+    "verdict": "supported",
+    "sourceUrl": "https://dec.ny.gov/news/press-releases/2023/6/air-quality-health-advisory-issued-for-adirondacks-eastern-lake-ontario-central-new-york-and-western-new-york",
+    "quote": "Air quality health advisory issued for Adirondacks, Eastern Lake Ontario, Central New York and Western New York",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Irene slides in the Great Range, MacIntyre Range and on Mount Colden",
+    "verdict": "supported",
+    "sourceUrl": "https://www.adirondackexplorer.org/?p=6584",
+    "quote": "slides were most notable in the Great Range and the MacIntyre Range and on Mount Colden",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Loj Road undercut; more than thirty guests stranded; busiest trailhead cut off",
+    "verdict": "supported",
+    "sourceUrl": "https://www.adirondackexplorer.org/?p=6584",
+    "quote": "The river destroyed a section of the road, stranding more than thirty guests and cutting off access to the High Peaks' busiest trailhead.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Jay faced its worst flooding",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wamc.org/news/2021-08-27/a-look-back-at-tropical-storm-irenes-impact-in-the-adirondacks",
+    "quote": "the town was about to face the worst flooding in the history of the Town of Jay",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero.file",
+    "claim": "Commons file: Lake Placid from McKenzie Mountain, Mirror Lake at left, Gothics in back center; CC BY-SA 3.0 / GFDL; 11 May 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Placid_from_McKenzie_Mountain.jpg",
+    "quote": "Lake Placid from McKenzie Mountain, Mirror Lake at left, Gothics in back center ... Date=11 May, 2009 ... CC BY-SA 3.0",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "An Olympic village on low ground among the Adirondack High Peaks, where January nights average −15 °C and snow lies on the ground about half the year.",
+    "now": "An Olympic village on lower ground below the Adirondack High Peaks, where January nights average −15 °C and snow lies on the ground about half the year.",
+    "why": "The village is not among the High Peaks; North Elba’s page says the High Peaks lie in the southern part of the town, south of the village."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "A village at an elevation of about 550–580 m on low ground at the south end of the lake called Lake Placid, with Mirror Lake between village and lake, in the middle of the Adirondack dome. The High Peaks rise to the south, where Mount Marcy reaches an elevation of 1,629 m, and Whiteface Mountain, at an elevation of 1,483 m, stands about 21 km away in Wilmington.",
+    "now": "A village at an elevation of about 550–580 m on lower ground near the south end of the lake called Lake Placid, with Mirror Lake between village and lake, inside the Adirondack dome. The High Peaks rise to the south, where Mount Marcy reaches an elevation of 1,629 m, and Whiteface Mountain, at an elevation of 1,483 m, stands about 21 km away in Wilmington.",
+    "why": "No source places the village in the middle of the Adirondack dome; it lies in the northeastern High Peaks country, so “in the middle” was softened to “inside”."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "January afternoons in Lake Placid stay below freezing, around −4 °C, and nights drop to about −15 °C. Mirror Lake freezes hard enough for a February pond-hockey tournament, and on the climate grid snow lies on the ground on about 185 days of an average year. The plain cause is height and position: the village sits at an elevation of about 580 m in the middle of the Adirondacks, below peaks that reach an elevation of 1,629 m on Mount Marcy. On calm, clear nights cold air probably also drains off the surrounding slopes onto the low ground by the lakes, but that is inferred from the terrain; no slope-versus-valley record has been published here. Summers repay the winter with July afternoons near 25 °C, nights near 12 °C and rain in every month. The cost is a growing season of about 123 frost-free days and a long, snowy cold season.",
+    "now": "January afternoons in Lake Placid stay below freezing, around −4 °C, and nights drop to about −15 °C. Mirror Lake freezes hard enough for a February pond-hockey tournament, and on the climate grid snow lies on the ground on about 185 days of an average year. The plain cause is height and position: the village sits at an elevation of about 580 m within the Adirondack Mountains, below peaks that reach an elevation of 1,629 m on Mount Marcy. On calm, clear nights cold air probably also drains off the surrounding slopes onto the low ground by the lakes, but that is inferred from the terrain; no slope-versus-valley record has been published here. Summers repay the winter with July afternoons near 25 °C, nights near 12 °C and rain in every month. The cost is a growing season of about 123 frost-free days and a long, snowy cold season.",
+    "why": "“In the middle of the Adirondacks” is unsupported; the source says only that the village is within the Adirondack Mountains."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Lake Placid’s cold comes mostly from elevation and position: at an elevation of about 580 m near the centre of the Adirondack dome, its January nights average −15 °C, and Essex County’s extension service puts the average last frost here about two weeks later than in the Champlain Valley lowlands to the east. The village also lies on low ground between Mirror Lake and Lake Placid, under higher slopes. On calm, clear nights that shape should let cold air drain in and pool, as a meteorologist has described for the bowl at the Lake Clear airport near Saranac Lake. No local slope-versus-valley record confirms it for the village itself.",
+    "now": "Lake Placid’s cold comes mostly from elevation and position: at an elevation of about 580 m inside the Adirondack dome, its January nights average −15 °C, and Essex County’s extension service puts the average last frost here about two weeks later than in the Champlain Valley lowlands to the east. The village also sits on lower ground around Mirror Lake, just south of the lake called Lake Placid, under higher slopes. On calm, clear nights that shape should let cold air drain in and pool, as a meteorologist has described for the bowl at the Lake Clear airport near Saranac Lake. No local slope-versus-valley record confirms it for the village itself.",
+    "why": "Wikipedia says Mirror Lake lies between the village and Lake Placid, so the village is not “between Mirror Lake and Lake Placid”; “near the centre of the dome” is unsupported."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Mixed: sand on low sand plains and terraces (the Naumburg series has its type location in North Elba) and loamy soil over dense sandy till on uplands (Becket series); which soil underlies a given lot was not confirmed",
+    "now": "Mixed: sand on low sand plains and terraces (the Naumburg series has its type location in North Elba) and very deep loamy soil over dense sandy till on glaciated uplands (Becket series); which soil underlies a given lot was not confirmed",
+    "why": "The Becket description says “very deep”, not “deep”, and places it on drumlins and glaciated uplands."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Official USDA series descriptions, read as search excerpts, describe Naumburg as very deep, poorly and somewhat poorly drained sandy soil on low sand plains and terraces, and Becket as deep, well-drained loamy soil over dense sandy till with a reaction from extremely acid to slightly acid. Wikipedia’s Adirondack summary calls the region’s soils generally thin, sandy, acidic and infertile. The pH range is an editor’s estimate within those published reaction classes, and drainage is rated moderate only because the two soils differ so much.",
+    "now": "Official USDA series descriptions, read as search excerpts, describe Naumburg as very deep, poorly and somewhat poorly drained sandy soil in deltaic or glaciofluvial deposits, with its type location in North Elba, and Becket as very deep, well-drained soil in a loamy mantle over dense sandy till. Wikipedia’s Adirondack summary calls the region’s soils generally thin, sandy, acidic and infertile. No published reaction class was confirmed, so the pH range is an editor’s estimate for acidic glacial soils, and drainage is rated moderate only because the two soils differ so much.",
+    "why": "The Becket reaction class (“extremely acid to slightly acid”) could not be confirmed in any excerpt; the pH range is now labelled a plain estimate."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "[\"Tomatoes (set out after the average last frost around 1 June)\", \"Peppers\", \"Eggplant\", \"Cucumbers and zucchini\", \"Cold-hardy wine grapes such as Frontenac and Marquette (associated with the warmer Champlain Valley)\"]",
+    "now": "[\"Tomatoes (set out after the average last frost around 1 June)\", \"Peppers\", \"Eggplant\", \"Cucumbers and zucchini\", \"Grapes, even the cold-hardy hybrids such as Frontenac and Marquette grown in the Champlain Valley\"]",
+    "why": "The Champlain Valley AVA petition, as summarized on Wikipedia, says the Adirondack growing season around Lake Placid is too short for commercial grapes; the hybrids are grown in the valley."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "No orchard tradition was documented for the village. Cornell’s cold-hardy grape trials for northern New York are at its Willsboro Research Farm, and hybrids such as Frontenac and Marquette are associated with the Champlain Valley, which Essex County’s extension service places in zone 5; it puts the foothills in zone 4 and the High Peaks in zone 3, with an average last frost around 1 June, so tree fruit here is an experiment with hardy varieties.",
+    "now": "No orchard tradition was documented for the village. The federal petition for the Champlain Valley of New York wine region, as summarized on Wikipedia, names Lake Placid as colder, with a growing season much shorter than the valley’s, and calls the Adirondack season too short for commercial grapes. Essex County’s extension service puts the foothills in zone 4 and the High Peaks in zone 3, with an average last frost around 1 June, so tree fruit here is an experiment with hardy varieties.",
+    "why": "The Cornell Willsboro grape-trial lead could not be opened or confirmed; replaced with the AVA petition’s statement about Lake Placid, read on Wikipedia."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "About 123 frost-free days on the climate grid and an average last frost around 1 June. Frost-hardy crops such as spinach and radishes go in early, potatoes are the mainstay of farms on the plateau north of Saranac Lake, and warm-season crops wait until the danger of frost has passed or go under row covers and high tunnels, which the county extension service suggests.",
+    "now": "About 123 frost-free days on the climate grid and an average last frost around 1 June. Cool-season crops such as radishes and spinach tolerate cold and can go in early, while warm-season crops wait until the danger of frost has passed or go under row covers and high tunnels, which the county extension service suggests for lengthening the season.",
+    "why": "Removed the unconfirmed claim that potatoes are the mainstay of farms on the plateau north of Saranac Lake."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Humid northern forest with rain in every month, but in April 1903, after a 72-day drought, a farmer in Lake Placid lost control of a fallow-field fire that became part of the Great Fire of 1903; about 14,000 acres (roughly 5,700 ha) burned around Lake Placid.",
+    "now": "Humid northern forest with rain in every month, but in April 1903, after a 72-day drought, a farmer in Lake Placid lost control of a fallow-field fire that became part of the Great Fire of 1903; about 5,700 ha (14,000 acres) burned around Lake Placid.",
+    "why": "House rule: metric first."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "On 28 August 2011 Tropical Storm Irene brought a flash flood that closed Route 86 between Lake Placid and Upper Jay, with about 151 mm of rain reported at Mount Van Hoevenberg; the state climate assessment expects precipitation to keep increasing.",
+    "now": "On 28 August 2011 Tropical Storm Irene brought a flash flood that closed Route 86 between Lake Placid and Upper Jay, with about 151 mm of rain reported at Mount Van Hoevenberg.",
+    "why": "The state-assessment projection of further precipitation increase could not be confirmed in any excerpt read."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "In June 2023 smoke from Quebec wildfires drew state air-quality advisories for the Adirondacks, though the region was rated moderate while other parts of New York reached unhealthy levels.",
+    "now": "In June 2023 smoke from Quebec wildfires drew state air-quality health advisories that covered the Adirondacks, and the Adirondack Daily Enterprise reported black-carbon readings in the haze that topped records set during a 2021 smoke event.",
+    "why": "The claim that the Adirondacks were rated moderate while other regions were unhealthy came from an unattributed search summary; replaced with the Enterprise’s own reported reading and the state advisory."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "About 264 cm of snowfall a year at the Lake Placid station, with measurable snow on about 97 days; Irene’s 2011 rains washed out roads, and the January 1998 ice storm brought more than 80 hours of freezing rain to parts of northern New York.",
+    "now": "About 264 cm of snowfall a year at the Lake Placid station, with at least 0.25 cm of snow falling on about 57 days; Irene’s 2011 rains washed out roads, and the January 1998 ice storm brought more than 80 hours of freezing rain to parts of northern New York.",
+    "why": "NOAA’s 1991–2020 normals for USC00304555 give 57.0 days with snowfall of 0.1 in or more; the 97.0 on Wikipedia is a typo (its own monthly values sum to 57.0)."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "The weather station near Saranac Lake that sits in a bowl-shaped hollow where cold air drains and settles; local reporting puts Saranac Lake village 10–15 °F (about 6–8 °C) warmer on those nights.",
+    "now": "The weather station near Saranac Lake that sits in a bowl-shaped hollow where cold air drains and settles; local reporting says its readings run well below the village’s on calm, clear nights.",
+    "why": "The 10–15 °F figure could not be confirmed in any excerpt; the Enterprise excerpt says only that the airport reads well below the village."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "The busiest High Peaks trailhead lies just outside Lake Placid; the traditional list of 46 High Peaks counts summits above an elevation of 1,200 m.",
+    "now": "The Adirondack Explorer has called the Adirondak Loj trailhead, south of the village, the High Peaks’ busiest; the traditional list of 46 High Peaks counts summits above an elevation of 1,200 m.",
+    "why": "“Just outside Lake Placid” is unsupported (the Loj road leaves from the old North Elba hamlet, about 6 km south-east); the busiest-trailhead claim is now attributed."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Snow underfoot for about half the year, then a short green summer with cool nights: at an elevation of about 580 m among the High Peaks, January nights average −15 °C and even July nights settle near 12 °C.",
+    "now": "Snow underfoot for about half the year, then a short green summer with cool nights: at an elevation of about 580 m below the High Peaks, January nights average −15 °C and even July nights settle near 12 °C.",
+    "why": "The village is not among the High Peaks; they rise to the south."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The New York State Climate Impacts Assessment expects the Adirondacks to stay the state’s coldest region but projects average temperatures about 2.6–3.7 °C (4.6–6.6 °F) above the 1981–2010 baseline by the 2050s, with days below −18 °C (0 °F) at Lake Placid falling from about 33 a year to 9–15.",
+    "now": "The New York State Climate Impacts Assessment projects average temperatures in the Adirondacks about 2.6–3.7 °C (4.6–6.6 °F) above the 1981–2010 baseline by the 2050s, with days below −18 °C (0 °F) at Lake Placid falling from about 33 a year to 9–15.",
+    "why": "“Stay the state’s coldest region” was not found in any excerpt of the assessment."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "By the 2080s the assessment’s regional range is about 3.4–5.9 °C (6.1–10.6 °F) of warming, with 2–11 days a year below −18 °C; statewide it projects less snowfall, shallower snow, a shorter snow season and more winter precipitation falling as rain.",
+    "now": "By the 2080s the assessment’s regional range is about 3.4–5.9 °C (6.1–10.6 °F) of warming, with 2–11 days a year below −18 °C at Lake Placid; its Adirondack fact sheet lists less snowfall and lake ice among the key changes for the region.",
+    "why": "The statewide list (shallower snow, shorter season, more winter rain) could not be confirmed; the fact sheet excerpt names less snowfall and lake ice."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "Statewide projections show less snow, shallower snowpack and a shorter season, with more rain in winter.",
+    "now": "The state assessment’s Adirondack fact sheet lists less snowfall and lake ice among the region’s key changes.",
+    "why": "Narrowed to what the fact-sheet excerpt says."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "Mirror Lake already freezes about 11 days later on average than it did in 1903.",
+    "now": "Mirror Lake’s ice record, kept since 1903, shows ice-in about 17 days later on average than in 1903, by the Ausable River Association’s count.",
+    "why": "The 11-day figure was not found in the state assessment; the record keeper (Ausable River Association) gives 17.4 days, and other local counts range from 11 to 17 days."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Part of that is plain height: the village sits at an elevation of about 580 m, inside a mountain dome about 260 km across whose highest summit, Mount Marcy, rises to an elevation of 1,629 m. The other part is shape. On calm, clear nights cold air slides downhill and collects in hollows; a meteorologist quoted by the Adirondack Daily Enterprise explained the notorious readings at the Lake Clear airport near Saranac Lake exactly this way. Lake Placid’s low ground between its two lakes is a similar landform, but no paired slope-and-valley record has been published for the village, so pooling here remains an inference.",
+    "now": "Part of that is plain height: the village sits at an elevation of about 580 m, inside a mountain dome about 260 km across whose highest summit, Mount Marcy, rises to an elevation of 1,629 m. The other part is shape. On calm, clear nights cold air slides downhill and collects in hollows; a meteorologist quoted by the Adirondack Daily Enterprise explained the cold readings at the Lake Clear airport near Saranac Lake exactly this way. Lake Placid’s lower ground around Mirror Lake, ringed by higher slopes, is a similar landform, but no paired slope-and-valley record has been published for the village, so pooling here remains an inference.",
+    "why": "The village is not between its two lakes; Mirror Lake lies between the village and Lake Placid."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "NOAA’s 1991–2020 normals for the Lake Placid station put average snowfall at about 264 cm a year, with measurable snow on about 97 days and the deepest snow of an average winter near 59 cm. On the Daymet grid, snow lies on the ground on about 185 days of an average year. Melvil Dewey kept the Lake Placid Club open through the winter of 1905, a step Wikipedia credits with aiding the development of winter sports here.",
+    "now": "NOAA’s 1991–2020 normals for the Lake Placid station put average snowfall at about 264 cm a year, with at least 0.25 cm of snow falling on about 57 days and the deepest snow of an average winter near 59 cm. On the Daymet grid, snow lies on the ground on about 185 days of an average year. Melvil Dewey kept the Lake Placid Club open through the winter of 1905, a step Wikipedia credits with aiding the development of winter sports here.",
+    "why": "NOAA normals give 57.0 snowfall days, not 97 (a Wikipedia typo)."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "By 1921 the area had a ski jump, a speed-skating venue and a ski association, and the Winter Olympics followed in 1932 and 1980; Wikipedia counts Lake Placid among only four places to host the Winter Games twice. The ice is changing more quietly than the snow. The state’s climate assessment notes that Mirror Lake now freezes about 11 days later on average than it did in 1903, an early local sign of shorter winters.",
+    "now": "By 1921 the area had a ski jump, a speed-skating venue and a ski association, and the Winter Olympics followed in 1932 and 1980; Wikipedia counts Lake Placid among only four places to host the Winter Games twice. The ice is changing more quietly than the snow. Mirror Lake’s ice record, kept since 1903, shows the lake freezing about 17 days later on average than it did then, by the Ausable River Association’s count, an early local sign of shorter winters.",
+    "why": "The 11-day figure was not found in the state assessment; the record keeper gives 17.4 days."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "The same rain saturated the thin soils of the upper slopes. Adirondack Explorer reported numerous slides in the Great Range, the MacIntyre Range and on Mount Colden, and the West Branch of the Ausable undercut the Adirondak Loj Road, stranding more than thirty guests and cutting off the busiest High Peaks trailhead. The worst flood damage to homes came downstream, in the Ausable valleys of Keene and Jay.",
+    "now": "The same rain saturated the thin soils of the upper slopes. Adirondack Explorer reported numerous slides in the Great Range, the MacIntyre Range and on Mount Colden, and the West Branch of the Ausable undercut the Adirondak Loj Road, stranding more than thirty guests and cutting off the busiest High Peaks trailhead. The hardest-hit communities lay farther east, in the Ausable valleys of Keene and Jay, where a town official expected the worst flooding in Jay’s history.",
+    "why": "Keene is not downstream of Lake Placid (it is on the East Branch); claim narrowed to what the WAMC excerpt says."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Tourism remade the place. The Lake Placid Club, founded by Melvil Dewey in 1895, barred Jews and Catholics, while other hotels catered to them; the club later served as headquarters for the 1932 and 1980 Winter Olympics. During and after the Second World War, refugees from Germany and Austria spent their summers here. The 2020 census counted 2,205 people in the village and 7,480 in the town of North Elba, and 40.7% of the village’s housing units were vacant at the count.",
+    "now": "Tourism remade the place. The Lake Placid Club, founded by Melvil Dewey in 1895, barred Jews and Catholics, while other hotels catered to them; the club later served as the International Olympic Committee’s headquarters for the 1932 and 1980 Winter Olympics. During and after the Second World War, refugees from Germany and Austria spent their summers here. The 2020 census counted 2,205 people in the village and 7,480 in the town of North Elba, and 40.7% of the village’s housing units were vacant at the count.",
+    "why": "Source says the club was the IOC’s headquarters, not the Games’ headquarters."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "The name came before the village. A map of 1804 already shows the water as Placid Lake, a form still used to tell the lake from the town. Dewey’s club, first called the Placid Park Club, inspired the village to change its name to Lake Placid, and it was incorporated under that name in 1900.",
+    "now": "The name came before the village. A map of 1804 already shows the water as Placid Lake, a form still used to tell the lake from the village. Dewey’s club, first called the Placid Park Club, inspired the village to change its name to Lake Placid, and it was incorporated under that name in 1900.",
+    "why": "Source says the name distinguishes the lake from the village."
+   },
+   {
+    "field": "history.why",
+    "was": "Lake Placid is cold because of where it sits. The village stands at an elevation of about 580 m near the middle of the Adirondack dome, a massif about 260 km wide whose highest summit, Mount Marcy, rises to an elevation of 1,629 m. It also lies on low ground between Mirror Lake and the lake called Lake Placid, under higher slopes, where calm, clear nights probably let cold air drain in and settle; that is an inference from terrain rather than a local measurement. The result is a long, snowy winter, on average about 264 cm of snowfall at the Lake Placid station, which turned an iron-mining settlement into a winter-sports resort and twice into an Olympic host.",
+    "now": "Lake Placid is cold because of where it sits. The village stands at an elevation of about 580 m inside the Adirondack dome, a massif about 260 km wide whose highest summit, Mount Marcy, rises to an elevation of 1,629 m. It also sits on lower ground around Mirror Lake, just south of the lake called Lake Placid, under higher slopes, where calm, clear nights probably let cold air drain in and settle; that is an inference from terrain rather than a local measurement. The result is a long, snowy winter, on average about 264 cm of snowfall at the Lake Placid station, which turned an iron-mining settlement into a winter-sports resort and twice into an Olympic host.",
+    "why": "Village is not between the two lakes, and “near the middle of the dome” is unsupported."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Lake Placid from McKenzie Mountain, with Mirror Lake at left and the Gothics in the back centre, photographed in May 2009",
+    "now": "Lake Placid seen from McKenzie Mountain, with Mirror Lake at left and Gothics in the back centre, photographed in May 2009",
+    "why": "Commons description names the peak “Gothics”; alt now follows the description and date (11 May 2009) only."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Measured: monthly temperature and precipitation come from the Daymet 1 km grid for 1996–2025, checked against GHCN-Daily USC00304555 (LAKE PLACID 2 S, 2.1 km away, 28 overlapping years); monthly temperatures agree within 0.4 °C on average and precipitation within 5 %, so no correction was applied. Snowfall, snowy days and record temperatures come from NOAA’s 1991–2020 table for the Lake Placid station as reproduced on Wikipedia; snow-on-the-ground days come from the grid. Inferred: cold-air pooling on the village’s low ground is reasoned from terrain and from measurements at Lake Clear, not measured here. Editorial: the hardiness zone is read from the 2023 USDA state map, the soil pH range is an estimate, and the risk levels and scores are editor’s judgements.",
+    "now": "Measured: monthly temperature and precipitation come from the Daymet 1 km grid for 1996–2025, checked against GHCN-Daily USC00304555 (LAKE PLACID 2 S, 2.1 km away, 28 overlapping years); monthly temperatures agree within 0.4 °C on average and precipitation within 5 %, so no correction was applied. Annual snowfall and days with snowfall come from NOAA’s 1991–2020 normals for that station, read from NCEI; record temperatures and snow depth come from the station table reproduced on Wikipedia, whose 97 snowy days is a typo for 57. Snow-on-the-ground days come from the grid. Inferred: cold-air pooling on the village’s lower ground is reasoned from terrain and from reporting on Lake Clear, not measured here. Editorial: the hardiness zone is read from the 2023 USDA state map (the station’s and grid’s extreme lows sit near the 4a/4b line), the soil pH range is an estimate, and the risk levels and scores are editor’s judgements.",
+    "why": "Snowfall figures were re-read from NCEI normals directly; the Wikipedia table’s annual snowy-day total (97.0) contradicts its own monthly values and NCEI (57.0)."
+   },
+   {
+    "field": "place.nearbyContrasts[Burlington].note",
+    "was": "Burlington lies about 95 km east-northeast of North Elba, across Lake Champlain, on low lakeside ground; Essex County’s extension service puts its own Champlain Valley lowlands in zone 5 with a last frost around 15 May, against 1 June in the Adirondack foothills and High Peaks.",
+    "now": "Burlington lies about 67 km east-northeast of North Elba in a straight line, across Lake Champlain, on low lakeside ground; Essex County’s extension service puts its own Champlain Valley lowlands in zone 5 with a last frost around 15 May, against 1 June in the Adirondack foothills and High Peaks.",
+    "why": "2026-12-05 bearing check: Wikipedia coordinates put Burlington, Vermont 67 km from North Elba at 72°."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Potatoes as a crop that grows well here",
+    "why": "The only lead (a Saranac Lake promotional story about one farm) could not be opened or confirmed in search; no other source was found."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Cornell’s cold-hardy grape trials for northern New York are at its Willsboro Research Farm",
+    "why": "The only lead (a trade-magazine page) could not be opened and no search result confirming it was available."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Potatoes are the mainstay of farms on the plateau north of Saranac Lake",
+    "why": "Lead page could not be opened and no search result confirming it was found."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "The state climate assessment expects precipitation to keep increasing",
+    "why": "No excerpt of the assessment read during checking states a precipitation projection."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "The Adirondacks were rated moderate while other parts of New York reached unhealthy levels",
+    "why": "Seen only in a search summary that did not identify the publishing page."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Saranac Lake village is 10–15 °F (about 6–8 °C) warmer on those nights",
+    "why": "Not in any excerpt of the cited article that could be read."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "The Adirondacks will stay the state’s coldest region",
+    "why": "Not found in any excerpt of the assessment read during checking."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Statewide projections of shallower snow, a shorter snow season and more winter precipitation as rain",
+    "why": "Not in any excerpt of the assessment read during checking."
+   }
+  ]
+ }
 }

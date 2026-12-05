@@ -11,7 +11,7 @@
   "lat": 45.1278,
   "lon": -87.2469,
   "elevationM": 183,
-  "reliefContext": "Fish Creek lies at an elevation of about 181 m on the Green Bay shore of the Door Peninsula, at the foot of the Niagara Escarpment. In the state park beside the village the limestone face of Eagle Bluff rises about 55 m, and Sven’s Bluff reaches an elevation of 193 m; inland the peninsula is mostly flat, and named bluffs in the north reach an elevation of about 222 m.",
+  "reliefContext": "Fish Creek is in the town of Gibraltar, which lies at an elevation of about 181 m on the Green Bay shore of the Door Peninsula, where the Niagara Escarpment faces the bay. In the state park beside the village the limestone face of Eagle Bluff rises about 55 m, and Sven’s Bluff reaches an elevation of 193 m; the middle of the peninsula is mostly flat, and Deathdoor Bluff, near the northern tip, reaches an elevation of about 222 m.",
   "biome": "Northern mixed forest: sugar maple, American beech, hemlock and birch, with northern white cedar on the dolomite bluffs",
   "koppen": "Dfb",
   "archetypes": [
@@ -23,8 +23,8 @@
    "sea-breeze"
   ],
   "summaryShort": "A harbour village under dolomite bluffs on the Green Bay side of the Door Peninsula, where the cold surrounding water is credited with holding back spring and the cherry bloom.",
-  "summaryImmersive": "From Eagle Bluff, in the state park beside Fish Creek, the view is mostly water: Green Bay to the west, the park’s Horseshoe Island offshore, and the steeples and white buildings of Ephraim across Eagle Harbor. The village sits at the foot of the Niagara Escarpment, whose dolomite bluffs carry northern white cedar, maple and beech. Winter afternoons stay below freezing, and snow lies on the ground on about 115 days. Spring comes slowly: April afternoons average only about 10 °C while the bay and Lake Michigan are still cold, and the University of Wisconsin research farm near Sturgeon Bay credits that water with the late springs and long, mild autumns that suit its cherries and apples. July afternoons reach about 26 °C, and warm nights are rare. The costs are a resort economy, thin soil over rock and a long winter; four in ten of the county’s homes were counted vacant in 2020.",
-  "whyDistinct": "Fish Creek sits on a narrow peninsula with Green Bay on one side and Lake Michigan on the other. Both bodies of water warm slowly in spring and cool slowly in autumn, so the air over the peninsula lags the mainland: the University of Wisconsin’s Peninsular Agricultural Research Station credits them with late springs, cool summers and mild, extended autumns, and the county has fewer extremely cold and extremely hot days than the parts of Wisconsin directly to the west. Accounts of the orchards credit this late spring with making damaging late frosts less likely, the climatic basis of the Door cherry industry. How many days the bloom is delayed at Fish Creek itself has not been measured in the sources used here.",
+  "summaryImmersive": "From Eagle Bluff, in the state park beside Fish Creek, the old observation tower looked out over the park, its islands and the Michigan shore; across Eagle Harbor lies Ephraim, known for its white buildings and church steeples. The village sits where the Niagara Escarpment faces Green Bay, and its dolomite bluffs carry northern white cedar, maple and beech. Winter afternoons stay below freezing, and snow lies on the ground on about 115 days. Spring comes slowly: April afternoons average only about 10 °C while the bay and Lake Michigan are still cold, and the lake waters are credited with delaying spring, extending mild autumns and making late frosts on the cherry and apple blossom less likely. July afternoons reach about 26 °C, and warm nights are rare. The costs are a resort economy, thin soil over rock and a long winter; four in ten of the county’s homes were counted vacant in 2020.",
+  "whyDistinct": "Fish Creek sits on a narrow peninsula with Green Bay on one side and Lake Michigan on the other. The two bodies of water temper the climate: Door County has fewer extremely cold days and fewer hot days than the parts of Wisconsin directly to the west, and the lake waters delay the coming of spring and extend mild temperatures into autumn. University of Wisconsin accounts of the orchards credit the lake effect with making late frosts unlikely, the climatic basis of the Door cherry industry. How many days the bloom is delayed at Fish Creek itself has not been measured in the sources used here.",
   "climate": {
    "tempHighC": [
     -3.2,
@@ -76,14 +76,14 @@
    "diurnalWinterC": 8.1
   },
   "soil": {
-   "texture": "Thin loamy soils over dolomite bedrock, with deeper loamy and silty soils on calcareous till",
+   "texture": "Thin loamy soils over dolomite bedrock; elsewhere a generally thin mantle of soil or glacial drift",
    "drainage": "good",
    "phRange": [
-    6.5,
-    8
+    6.1,
+    8.4
    ],
    "waterHolding": "low",
-   "notes": "Namur soils are excessively drained and very shallow to dolostone, and Summerville soils are 25–51 cm deep to it; Emmet soils have deeper loamy material over calcareous till. USGS reports bedrock exposed across much of the county north of Sturgeon Bay. No published pH range was found: the range given is an editor’s estimate for soils over calcareous dolomite and till."
+   "notes": "Namur soils are excessively drained and very shallow to dolostone, and nearby Summerville soils are 25–51 cm deep to it. USGS reports bedrock exposed across much of the county north of Sturgeon Bay, with a generally thin mantle of soil or drift elsewhere. The pH range is the Namur series’ published reaction, slightly acid to moderately alkaline; deeper soils on till may differ."
   },
   "growability": {
    "score": 64,
@@ -103,8 +103,8 @@
     "Deep-rooted trees and crops on very shallow Namur soils",
     "Tart cherries in a year with frost after bloom"
    ],
-   "orchard": "Tart cherries, mostly Montmorency, and apples are the established orchard crops; the University of Wisconsin research farm near Sturgeon Bay also trials grapes and hazelnuts. A frost after bloom can still kill buds, and deep soil is patchy, so site choice matters.",
-   "homeGarden": "About 163 frost-free days and roughly 1,150 growing degree days (base 10 °C) favour potatoes, berries and cool-season vegetables over heat-loving crops; where rock lies close under the surface, raised beds or brought-in soil are the usual answer."
+   "orchard": "Tart cherries, mostly Montmorency, and apples are the established orchard crops; the University of Wisconsin research farm near Sturgeon Bay also studies grapes and hazelnuts. A frost at bloom can still kill the blossoms, and deep soil is patchy, so site choice matters.",
+   "homeGarden": "About 163 frost-free days and roughly 1,150 growing degree days (base 10 °C) favour potatoes, berries and cool-season vegetables over heat-loving crops; where rock lies close under the surface, raised beds or brought-in soil may be needed."
   },
   "risks": {
    "wildfire": {
@@ -135,22 +135,22 @@
    "smoke": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Canadian wildfire smoke caused all six Wisconsin air-quality advisories in spring 2023, and that June the state issued its first “very unhealthy” advisory."
+    "note": "In 2023 Canadian wildfire smoke brought Wisconsin its most air-quality advisories in more than a decade, and that June the state issued its first “very unhealthy” advisory."
    },
    "storm": {
     "level": "moderate",
     "trend": "stable",
-    "note": "An F3 tornado tracked about 8 km through Egg Harbor on 23 August 1998; hail over 5 cm across has been reported four times in the county, and 43 cm of snow fell at the research station on 14 April 2018."
+    "note": "An F3 tornado with a path of about 8 km hit Egg Harbor on 23 August 1998; hail over 5 cm across has been reported four times in the county, and 43 cm of snow fell at the research station on 14 April 2018."
    },
    "landslide": {
     "level": "low",
     "trend": "stable",
-    "note": "Escarpment bluffs about 55 m high line the shore, but no landslide record was found; hundreds of sinkholes are mapped in the county, most formed by slow subsidence."
+    "note": "Escarpment bluffs up to about 55 m high line the bay shore, but no landslide record was found; hundreds of sinkholes are mapped in the county, most formed by slow subsidence."
    },
    "coastal": {
     "level": "moderate",
     "trend": "mixed",
-    "note": "Lake Michigan rose more than 1.8 m from its 2013 record low to its 2020 record high; in December 2019 a Baileys Harbor road collapsed into the lake, and a dock at Rock Island State Park went under."
+    "note": "Lake Michigan rose more than 1.8 m from its 2013 record low to its 2020 record high; in December 2019 a Baileys Harbor road collapsed into the lake, and in 2020 high water swamped the dock at Rock Island State Park."
    }
   },
   "nearbyContrasts": [
@@ -165,7 +165,7 @@
    {
     "placeId": "traverse-city-mi",
     "label": "Traverse City, Michigan",
-    "note": "Michigan’s tart-cherry country across Lake Michigan, also sheltered by lake water; even so, a spring freeze cost Michigan more than 90% of its tart cherry crop in 2012."
+    "note": "Michigan’s main tart-cherry district lies around Grand Traverse Bay, across Lake Michigan; a late spring frost there cost Michigan more than 90% of its tart cherry crop in 2012."
    }
   ],
   "scores": {
@@ -219,7 +219,7 @@
     "label": "Climb the rebuilt Eagle Tower on Eagle Bluff",
     "kind": "vista",
     "season": "spring to autumn",
-    "note": "The new tower, about 18 m high, has an accessible ramp from the bluff and looks over the bay and islands."
+    "note": "The replacement tower, about 18 m high, is reached by an accessible ramp from the bluff; the old tower here looked out over the park and its islands."
    },
    {
     "label": "Tour Eagle Bluff Lighthouse",
@@ -255,13 +255,13 @@
     "label": "Catch the cherry bloom",
     "kind": "seasonal",
     "season": "May",
-    "note": "Orchard blossom usually peaks in mid-May and moves north up the peninsula over one to two weeks."
+    "note": "Blossom usually comes in mid- to late May, starting in the southern orchards, and the show lasts one to two weeks."
    }
   ],
   "liveSignals": {
    "costPressure": 66,
    "accessFriction": 52,
-   "note": "Door County is a resort and retirement county where 41% of housing units were counted vacant in 2020; no scheduled public transport serves the general public, and the nearest intercity bus and commercial airport are in Green Bay.",
+   "note": "Door County is a high-recreation retirement county where 41% of housing units were counted vacant in 2020; no ground transport has regularly scheduled stops for the general public, the nearest intercity bus stop is in Green Bay, and a private shuttle links Sturgeon Bay to Green Bay’s airport.",
    "sources": [
     {
      "label": "Wikipedia — Door County, Wisconsin (2020 census housing; transportation)",
@@ -291,16 +291,16 @@
    "summer theatre"
   ],
   "whoWouldLove": "People who want cool lake summers, dolomite bluffs and orchards on a peninsula, and who prefer small harbour villages to a city’s services.",
-  "whoMightNot": "Anyone who needs year-round city jobs, a commercial airport close by, deep garden soil, or quiet roads in summer; snow lies on the ground for nearly four months.",
+  "whoMightNot": "Anyone who needs year-round city jobs, a commercial airport close by, deep garden soil, or quiet roads in summer; snow lies on the ground for three to four months.",
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "Cool and fresh for most of the year. The bay keeps July afternoons near 26 °C and nights near 15 °C, while afternoons stay below freezing from December to February and snow lies on the ground on about 115 days.",
+  "feel": "Cool and fresh for most of the year. July afternoons reach about 26 °C and nights about 15 °C, while afternoons stay below freezing from December to February and snow lies on the ground on about 115 days.",
   "seasons": {
-   "winter": "Afternoons around −2 °C and nights near −10 °C, with January the coldest month. Snow lies on the ground on about 115 days, and the Ephraim station averages about 155 cm of snowfall a year. Some park features close outside the peak season, and the ski trails take over.",
-   "spring": "Slow to arrive. April afternoons average about 10 °C and nights sit near freezing because the bay and lake are still cold; the research farm near Sturgeon Bay credits that water with the late spring that suits its fruit. Orchard bloom usually peaks in mid-May, though a frost after bloom can still damage a crop.",
+   "winter": "Afternoons around −2 °C and nights near −10 °C, with January the coldest month. Snow lies on the ground on about 115 days, and the Ephraim station averages about 155 cm of snowfall a year. Peninsula State Park stays open all year, with ski trails, though some features close outside the peak season.",
+   "spring": "Slow to arrive. April afternoons average about 10 °C and nights sit near freezing while the bay and lake are still cold, and the lake waters are credited with delaying spring on the peninsula. Orchard bloom usually comes in mid- to late May, though a frost at bloom can still kill the blossoms.",
    "summer": "July afternoons near 26 °C and nights near 15 °C, with about two nights a year above 20 °C in the grid estimate. On hot days a lake breeze can set in around noon, strongest near the shore. June is the wettest month, with about 100 mm.",
-   "autumn": "The water gives back stored warmth, so mild weather lingers: September afternoons still average about 21 °C and October about 14 °C. October is also wet, at about 85 mm, and in November average nights drop just below freezing."
+   "autumn": "The lake waters extend mild temperatures into autumn: September afternoons still average about 21 °C and October about 14 °C. October is also wet, at about 85 mm, and in November average nights drop just below freezing."
   },
   "travelerFit": "Visitors come for Peninsula State Park’s bluffs, bike trail and lighthouse, summer theatre, sunsets over Green Bay, the cherry bloom and harvest, and the ferry to Washington Island.",
   "residentFit": "It suits retirees and seasonal residents who want a cool summer and a small harbour village, and who accept a long winter, thin soil, wells drawn from fractured rock, and a drive to Green Bay for an airport and intercity bus.",
@@ -369,25 +369,139 @@
    {
     "label": "UW–Madison Peninsular Agricultural Research Station — About",
     "kind": "academic",
-    "note": "Read as a search result, not opened.",
+    "note": "Read as a search result; the site could not be opened from here.",
     "url": "https://peninsular.ars.wisc.edu/about"
    },
    {
     "label": "Wisconsin DNR — Peninsula Park White Cedar Forest State Natural Area",
     "kind": "other",
-    "note": "Read as a search result, not opened.",
+    "note": "Read as a search result; the site could not be opened from here.",
     "url": "https://dnr.wisconsin.gov/topic/statenaturalareas/PeninsulaParkWhiteCedarForest"
    },
    {
     "label": "Wisconsin Watch — As Lake Michigan shoreline vanishes, Wisconsinites fight waves with walls (2021)",
     "kind": "other",
-    "note": "Read as a search result, not opened.",
+    "note": "Read as a search result; the site could not be opened from here.",
     "url": "https://wisconsinwatch.org/2021/11/as-lake-michigan-shoreline-vanishes-wisconsinites-fight-waves-with-walls/"
+   },
+   {
+    "label": "Wikipedia — Ephraim, Wisconsin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ephraim,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Egg Harbor, Wisconsin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Egg_Harbor,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Sister Bay, Wisconsin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sister_Bay,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Sturgeon Bay, Wisconsin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sturgeon_Bay,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Cherry production in Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cherry_production_in_Michigan"
+   },
+   {
+    "label": "Wikimedia Commons — FishCreekWisconsinMarinaSkylinePeninsulaStatePark.jpg (CC BY-SA 3.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:FishCreekWisconsinMarinaSkylinePeninsulaStatePark.jpg"
+   },
+   {
+    "label": "Wisconsin Department of Natural Resources — Peninsula Park Beech Forest State Natural Area",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://dnr.wisconsin.gov/topic/statenaturalareas/PeninsulaParkBeechForest"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: Namur",
+    "kind": "usda",
+    "note": "Read as a search result.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NAMUR.html"
+   },
+   {
+    "label": "University of Wisconsin WI 101 — The cherry industry in Door County",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://wi101.wisc.edu/the-cherry-industry-in-door-county"
+   },
+   {
+    "label": "Good Fruit Grower — Tarts to tourism",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.goodfruit.com/tarts-to-tourism/"
+   },
+   {
+    "label": "Journal of the American Pomological Society — The Badgerbelle strawberry",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://journal.americanpomological.org/index.php/jofaps/article/view/1029"
+   },
+   {
+    "label": "Destination Door County — When do the cherry trees blossom?",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.doorcounty.com/newsletter/march-2019/when-do-the-cherry-trees-blossom"
+   },
+   {
+    "label": "Destination Door County — Cherries A–Z",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.doorcounty.com/experience/cherries/?letter=S"
+   },
+   {
+    "label": "Fruit Growers News — April freezes harmed Wisconsin tart cherry crop (2012)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://fruitgrowersnews.com/news/april-freezes-harmed-wisconsin-tart-cherry-crop/"
+   },
+   {
+    "label": "Colorado State University Extension — Spring cold hardiness of peach at different phenology stages",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://extension.colostate.edu/wp-content/uploads/2024/03/Spring-Cold-hardiness-of-peach-at-different-phenology-stages-2-2.pdf"
+   },
+   {
+    "label": "Ontario Ministry of Agriculture — The effects of winter on tree fruit",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.ontario.ca/page/effects-winter-tree-fruit"
+   },
+   {
+    "label": "University of Minnesota Extension — Cold-climate grapes",
+    "kind": "academic",
+    "note": "Read as a search result.",
+    "url": "https://extension.umn.edu/fruit/cold-climate-grapes"
+   },
+   {
+    "label": "WPR — Worst air quality in more than a decade (2023 wildfire smoke)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://wpr.org/worst-air-quality-more-decade-wisconsin-communities-continue-deal-wildfire-smoke"
+   },
+   {
+    "label": "Wisconsin Watch — Wisconsin state parks battered as Lake Michigan shrinks beaches, smashes boardwalks (2021)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://wisconsinwatch.org/2021/12/wisconsin-state-parks-battered-as-lake-michigan-shrinks-beaches-smashes-boardwalks/"
+   },
+   {
+    "label": "Wisconsin Watch — ‘The water always wins’: calls to protect shorelines (2021)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://wisconsinwatch.org/2021/10/calls-to-protect-shorelines"
    }
   ],
-  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, checked against GHCN-Daily USC00472626 (Ephraim 1NE-WWTP, 8.7 km away, 16 overlapping years): monthly temperatures agree within 0.2 °C on average and precipitation within 2 %, so no correction was applied. Snowfall comes from that station’s 1991–2020 NOAA normals, and records from the Peninsular Agricultural Research Station. That the lakes delay spring is documented in general terms, but the delay at Fish Creek is not measured here. The hardiness zone is read from the 2023 USDA map; the soil pH range, risk levels and scores are editorial.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, checked against GHCN-Daily USC00472626 (Ephraim 1NE-WWTP, 8.7 km away, 16 overlapping years): monthly temperatures agree within 0.2 °C on average and precipitation within 2 %, so no correction was applied. Snowfall comes from that station’s 1991–2020 NOAA normals, and records from the Peninsular Agricultural Research Station. That the lakes delay spring is documented in general terms, but the delay at Fish Creek is not measured here. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (−23.6 °C); the soil pH range is the Namur series’ published reaction; risk levels and scores are editorial. Several orchard, smoke and shoreline facts rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Regional assessments expect a warmer Wisconsin with wetter springs, heavier rainstorms and less Great Lakes ice. The surrounding water should keep damping the extremes, but the seasons of lake ice and snow cover are likely to shorten. No downscaled projection for Fish Creek is used here.",
+   "outlook2050": "EPA expects a warmer Wisconsin with more spring rain, more intense rainstorms, and Great Lakes ice that forms later or melts sooner. The surrounding water should keep damping the extremes, but the season of snow cover is likely to shorten. No downscaled projection for Fish Creek is used here.",
    "outlook2100": "EPA expects the Great Lakes to warm by a further 1.7–3.9 °C within 70 years and much of Wisconsin to gain 5–10 days a year above 35 °C. Warmer water raises the risk of algal blooms in Lake Michigan; how lake levels will respond is not yet known.",
    "keyShifts": [
     {
@@ -423,8 +537,8 @@
     "id": "cold-water-late-spring",
     "title": "Cold water and a late spring",
     "paragraphs": [
-     "Green Bay and Lake Michigan hold winter’s cold long after the land has thawed. The University of Wisconsin’s Peninsular Agricultural Research Station, north of Sturgeon Bay, credits these waters with the late springs, cool summers and mild, extended autumns that suit fruit growing, and Door County has fewer extremely cold and extremely hot days than the parts of Wisconsin directly to the west. In the grid estimate April afternoons at Fish Creek average only about 10 °C, and frost-free days number about 163.",
-     "A late spring matters because fruit buds that stay closed are harder to kill. Orchard blossom on the peninsula usually peaks in mid-May, and colder weather just before bloom stretches the blooming period out. The protection is partial: frost after bloom has still killed part of a Door County cherry crop. No record of bloom dates at Fish Creek was used here, so the size of the delay is not measured.",
+     "Green Bay and Lake Michigan hold winter’s cold long after the land has thawed. The lake waters delay the coming of spring and extend mild temperatures into autumn, and Door County has fewer extremely cold days and fewer hot days than the parts of Wisconsin directly to the west. In the grid estimate April afternoons at Fish Creek average only about 10 °C, and frost-free days number about 163.",
+     "A late spring matters because fruit buds lose their cold hardiness quickly as they develop toward bloom, and University of Wisconsin accounts of the orchards credit the lake effect with making late frosts unlikely. Blossom on the peninsula usually comes in mid- to late May, and colder weather just before bloom stretches the blooming period out. The protection is partial: April freezes in 2012 harmed Wisconsin’s tart cherry crop. No record of bloom dates at Fish Creek was used here, so the size of the delay is not measured.",
      "On hot summer days the water works the other way. Cool lake breezes typically start around noon and strengthen by mid-afternoon, felt at the shoreline and for about 1.5 km inland before the air warms over land. Where the shore curves inward, as at Sister Bay, breezes from opposite sides of the bay converge and grow stronger."
     ]
    },
@@ -440,366 +554,783 @@
     "id": "lake-levels-shoreline",
     "title": "Lake levels and a moving shoreline",
     "paragraphs": [
-     "Lake Michigan does not hold still. It went from record lows in 2013 to record highs in 2020, a rise of more than 1.8 m, and the high water reshaped the Door County shore. In December 2019 a road in Baileys Harbor collapsed into the lake and crews used limestone boulders to restore access, while in 2020 high water swamped most of the beach at Whitefish Dunes and put a dock at Rock Island State Park under water.",
-     "Property owners responded by armouring their shorelines, which can shift erosion along the coast to neighbouring land. Wisconsin shoreline communities expected erosion to cost at least $245 million over five years. EPA says that the effect of a warming climate on Great Lakes water levels is not yet known, so the shoreline risk here is better described as volatile than as steadily rising."
+     "Lake Michigan does not hold still. It went from record lows in 2013 to record highs in 2020, a rise of more than 1.8 m, and the high water reshaped the Door County shore. In December 2019 a road in Baileys Harbor collapsed into the lake, and in 2020 high water swamped most of the beach at Whitefish Dunes and the dock at Rock Island State Park, closing the island to campers for most of that year.",
+     "Across Wisconsin, shoreline owners have answered the waves with walls, and the state’s Great Lakes communities expected to spend more than $245 million over five years to protect their shorelines. EPA says that the effect of a warming climate on Great Lakes water levels is not yet known, so the shoreline risk here is better described as volatile than as steadily rising."
     ]
    }
   ]
  },
  "history": {
-  "why": "Water on two sides is what sets Fish Creek apart. Green Bay laps the village and Lake Michigan lies across the narrow peninsula, and both stay cold well into spring. The University of Wisconsin research farm near Sturgeon Bay credits them with late springs, cool summers and long, mild autumns, the pattern credited with sparing the cherry and apple blossom from most late frosts. The dolomite bluffs of the Niagara Escarpment add shelter and drama but little soil. How many days the bloom is delayed here has not been measured in the sources used.",
+  "why": "Water on two sides is what sets Fish Creek apart. Green Bay laps the village and Lake Michigan lies across the narrow peninsula. The lake waters delay the coming of spring and extend mild weather into autumn, and the county has fewer extremely cold and hot days than the land directly to the west. University of Wisconsin accounts credit that lake effect with making late frosts on the cherry blossom unlikely. The dolomite bluffs of the Niagara Escarpment add views but little soil. How many days the bloom is delayed here has not been measured in the sources used.",
   "history": [
    "Fish Creek stands on the site of a Menominee and Ojibwa village called Ma-go-she-kah-ning, “trout fishing”. The Potawatomi also lived on the peninsula, which the Menominee called Kenatao, “cape”; French travellers wintered with the Potawatomi in the 1660s. The Menominee ceded their claim in the 1831 Treaty of Washington, while the Potawatomi lost their land without compensation, and many moved to Canada. The Potawatomi leader Simon Kahquados pressed for its return, and 15,000 people attended his burial in Peninsula State Park in 1931.",
    "Increase Claflin and his family settled about 1844, and the merchant Asa Thorp owned much of the land by 1853, when loggers and fishermen began arriving; he built Fish Creek’s first dock in 1855. In 1862 most of the county’s farmers were squatters living mainly from timber, alongside about 1,000 fishermen and their families. Orchards followed: Door County’s Montmorency crop now makes up about 95% of Wisconsin’s tart cherries, though orchard area has fallen from a 1949 peak of about 4,000 ha.",
-   "Tourists came first by water, many by rail to Menominee, Michigan, and then by steamer across the bay, because roads in the north of the county stayed poor until the early 1920s. The state chose land beside Fish Creek for Peninsula State Park in 1909, buying it for about $20 an acre, to give people who could not afford summer cottages a place by the water. Visitors to the county grew from at least 1,000 a year in 1909 to about 1.9 million in 1995."
+   "Tourists came first by water, many by rail to Menominee, Michigan, and then by steamer across the bay, because roads in the north of the county stayed poor until the early 1920s. Peninsula State Park was established beside Fish Creek in 1909, on land bought for an average of $20 an acre, to give people who could not afford summer cottages a place by the water. Visitors to the county grew from at least 1,000 a year in 1909 to about 1.9 million in 1995."
   ],
   "deepTitle": "Bluff and harbour",
   "deep": [
    "A lighthouse for Eagle Bluff was authorised in 1866 and built in 1868 for $12,000. It was automated in 1926, and the keeper’s house has been a museum since 1963. An observation tower first stood on Eagle Bluff in 1914; its 1932 replacement closed for disrepair in 2015, and the tower built after it, about 18 m high, is reached by an accessible ramp from the bluff.",
    "During the Depression a Civilian Conservation Corps camp in the park built roads and cleared dead wood, over the objections of Jens Jensen, who held that a park should be a place apart from the man-made world. In the summer of 1945 Fish Creek held a camp for German prisoners of war, who worked on construction, cut wood and picked cherries in the park and around it.",
-   "The writer Hjalmar Holand, whose embellished retelling of the Death’s Door legend describes a failed Ho-Chunk raid on Potawatomi-held Washington Island, owned land beside the site of today’s Eagle Tower until 1911, when it was added to the park. Offshore, Jean Nicolet, the first European known to have visited what is now Wisconsin, is believed to have landed in 1634 on Rock Island or on Horseshoe Island, now part of the park.",
-   "Horseshoe Island is the only nearby island owned by the state and is reached only by private boat. It has a hiking trail, a pit toilet and the foundations of buildings the Folda family occupied in the 1890s. Across Eagle Harbor, Ephraim’s Fyr Bal festival still lights bonfires along the shore near the solstice each June to drive out the winter."
+   "The writer Hjalmar Holand, whose embellished retelling of the Death’s Door legend describes a failed Ho-Chunk raid on Potawatomi-held Washington Island, owned land beside the site of today’s Eagle Tower until 1911, when it was added to the park. Offshore, Jean Nicolet, the first European known to have visited what is now Wisconsin, may have landed in 1634 on Rock Island or on Horseshoe Island, now part of the park.",
+   "Horseshoe Island is the only nearby island owned by the state and is reached by private boat. It has a hiking trail, a pit toilet and the foundations of buildings the Folda family occupied in the 1890s. Across Eagle Harbor, Ephraim’s Fyr Bal festival still lights bonfires along the shore near the solstice each June to drive out the winter."
   ]
  },
  "hero": {
   "file": "FishCreekWisconsinMarinaSkylinePeninsulaStatePark.jpg",
   "alt": "The marina at Fish Creek, Wisconsin, seen from Peninsula State Park in July 2008"
  },
- "draftSources": [
-  {
-   "field": "place.municipality",
-   "claim": "Fish Creek is in the town of Gibraltar",
-   "url": "https://en.wikipedia.org/wiki/Fish_Creek,_Wisconsin"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Gibraltar elevation 181 m",
-   "url": "https://en.wikipedia.org/wiki/Gibraltar,_Wisconsin"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Eagle Bluff is a 180-foot (55 m) limestone bluff in Peninsula State Park",
-   "url": "https://en.wikipedia.org/wiki/Peninsula_State_Park"
-  },
-  {
-   "field": "place.reliefContext",
-   "claim": "Svens Bluff elevation 193 m; Deathdoor Bluff 222 m; middle of the peninsula mostly flat; Niagara Escarpment",
-   "url": "https://en.wikipedia.org/wiki/Door_Peninsula"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Sugar maple, American beech, hemlock, birch; white cedar on the escarpment bluffs (search result)",
-   "url": "https://dnr.wisconsin.gov/topic/statenaturalareas/PeninsulaParkBeechForest"
-  },
-  {
-   "field": "place.biome",
-   "claim": "Mixed upland forest of white cedar, white birch and sugar maple at the escarpment summit (search result)",
-   "url": "https://dnr.wisconsin.gov/topic/statenaturalareas/PeninsulaParkWhiteCedarForest"
-  },
-  {
-   "field": "place.koppen",
-   "claim": "Door County classified Dfb",
-   "url": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Green Bay and Lake Michigan produce late springs, cool summers and mild extended autumns well suited to fruit (search result)",
-   "url": "https://peninsular.ars.wisc.edu/about"
-  },
-  {
-   "field": "place.whyDistinct",
-   "claim": "Fewer extremely cold and hot days than areas of Wisconsin directly to the west; lake waters delay spring and extend mild autumn",
-   "url": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.climate.hardinessZone",
-   "claim": "USDA 2023 zone 5b on the Door Peninsula; Washington Island and the tip 6a",
-   "url": "https://planthardiness.ars.usda.gov/system/files/WI300_HS.png"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Namur soils excessively drained, very shallow to dolostone; Summerville 25–51 cm to dolostone (search result)",
-   "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NAMUR.html"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Emmet soils have 24–50 inches of loamy material over calcareous till; Kewaunee silt over calcareous clay till (search result)",
-   "url": "https://search.library.wisc.edu/digital/AXF6R5VAIXPXFS8Y/text/ATNF6U6EN2WJC38D"
-  },
-  {
-   "field": "place.soil.notes",
-   "claim": "Bedrock exposed in much of the county, particularly north of Sturgeon Bay; elsewhere a thin mantle of soil or drift",
-   "url": "https://www.usgs.gov/publications/geology-and-ground-water-door-county-wisconsin-emphasis-contamination-potential"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Station research covers apples, tart cherries, grapes, hazelnuts, small grains and potatoes; three strawberry cultivars released (search result)",
-   "url": "https://peninsular.ars.wisc.edu/about"
-  },
-  {
-   "field": "place.growability.growsWell",
-   "claim": "Montmorency is about 95% of Wisconsin tart cherries, grown in Door County (search result)",
-   "url": "https://wi101.wisc.edu/the-cherry-industry-in-door-county"
-  },
-  {
-   "field": "place.growability.tricky",
-   "claim": "Vitis vinifera grapes are not hardy in Wisconsin (search result)",
-   "url": "https://fruit.wisc.edu/grapes/graperesources/"
-  },
-  {
-   "field": "place.growability.tricky",
-   "claim": "Peach fruit buds injured near −10 °F; among the most cold-tender tree fruits (search result)",
-   "url": "https://www.canr.msu.edu/news/how_cold_is_too_cold_for_michigan_fruit_crops"
-  },
-  {
-   "field": "place.growability.tricky",
-   "claim": "Late spring frost damaged buds and killed part of a Door County cherry crop (search result)",
-   "url": "https://fox11online.com/community/sweet-and-tart-start-to-door-county-cherry-season-seaquist-orchards-alexanders-cherry-orchard-frost-pick-your-own-orchard"
-  },
-  {
-   "field": "place.risks.wildfire.note",
-   "claim": "Chambers Island fire, 10 July 1963, nearly 40 acres during drought",
-   "url": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.risks.flood.note",
-   "claim": "Record one-day rainfall 4.57 in (116 mm) at the research station, 25 August 1910",
-   "url": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.risks.flood.note",
-   "claim": "EPA: severe rainstorms likely to intensify in Wisconsin",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wi.pdf"
-  },
-  {
-   "field": "place.risks.drought.note",
-   "claim": "4.24 in of rain in April–June 1963 against a normal 8.90 in",
-   "url": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.risks.extremeHeat.note",
-   "claim": "Research station record 105 °F (41 °C), 9 July 1936",
-   "url": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.risks.extremeHeat.note",
-   "claim": "5 to 10 more days per year above 95 °F in much of Wisconsin in seventy years",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wi.pdf"
-  },
-  {
-   "field": "place.risks.extremeCold.note",
-   "claim": "−29 °F (−34 °C) recorded five times at the research station, most recently 17 January 1982",
-   "url": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.risks.smoke.note",
-   "claim": "All six Wisconsin air-quality advisories in spring 2023 due to Canadian wildfire smoke (search result)",
-   "url": "https://dnr.wisconsin.gov/newsroom/release/79421"
-  },
-  {
-   "field": "place.risks.smoke.note",
-   "claim": "First “very unhealthy” advisory in June 2023 (search result)",
-   "url": "https://www.wpr.org/health/worst-air-quality-more-decade-wisconsin-communities-continue-deal-wildfire-smoke"
-  },
-  {
-   "field": "place.risks.storm.note",
-   "claim": "F3 Door County tornado, 23 August 1998, 5.1 miles, Egg Harbor; hail over 2 in reported four times; 17 in of snow on 14 April 2018",
-   "url": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.risks.landslide.note",
-   "claim": "Hundreds of sinkholes mapped; most form by gradual subsidence",
-   "url": "https://en.wikipedia.org/wiki/Door_Peninsula"
-  },
-  {
-   "field": "place.risks.coastal.note",
-   "claim": "Lake Michigan from record low 2013 to record high 2020, more than 6 feet; Baileys Harbor road collapse December 2019 (search result)",
-   "url": "https://wisconsinwatch.org/2021/11/as-lake-michigan-shoreline-vanishes-wisconsinites-fight-waves-with-walls/"
-  },
-  {
-   "field": "place.risks.coastal.note",
-   "claim": "Submerged dock at Rock Island State Park; Whitefish Dunes beach swamped in 2020 (search result)",
-   "url": "https://wisconsinwatch.org/2021/12/wisconsin-state-parks-battered-as-lake-michigan-shrinks-beaches-smashes-boardwalks/"
-  },
-  {
-   "field": "place.nearbyContrasts[0].note",
-   "claim": "Washington Island car ferry from Northport, 30 minutes; Porte des Morts passage",
-   "url": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.nearbyContrasts[1].note",
-   "claim": "Research station normals 1981–2010, extremes 1905–present; snowfall 129 cm; record low −34 °C",
-   "url": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.nearbyContrasts[2].note",
-   "claim": "Michigan lost over 90% of its tart cherry crop to frost in 2012 (search result)",
-   "url": "https://en.wikipedia.org/wiki/Cherry_production_in_Michigan"
-  },
-  {
-   "field": "place.settlementsWithinZone[0]",
-   "claim": "Gibraltar population 1,228 at the 2020 census; includes Fish Creek and Juddville",
-   "url": "https://en.wikipedia.org/wiki/Gibraltar,_Wisconsin"
-  },
-  {
-   "field": "place.settlementsWithinZone[0].note",
-   "claim": "Peninsula State Park main entrance in Fish Creek",
-   "url": "https://en.wikipedia.org/wiki/Fish_Creek,_Wisconsin"
-  },
-  {
-   "field": "place.settlementsWithinZone[1]",
-   "claim": "Ephraim population 345 (2020); founded 1853 by Rev. Andreas Iverson as a Moravian community; white buildings",
-   "url": "https://en.wikipedia.org/wiki/Ephraim,_Wisconsin"
-  },
-  {
-   "field": "place.settlementsWithinZone[2]",
-   "claim": "Egg Harbor population 358 (2020); adjacent to the Town of Gibraltar",
-   "url": "https://en.wikipedia.org/wiki/Egg_Harbor,_Wisconsin"
-  },
-  {
-   "field": "place.settlementsWithinZone[3]",
-   "claim": "Sister Bay population 1,148 (2020); Al Johnson’s Swedish Restaurant",
-   "url": "https://en.wikipedia.org/wiki/Sister_Bay,_Wisconsin"
-  },
-  {
-   "field": "place.settlementsWithinZone[3].note",
-   "claim": "Al Johnson’s Swedish Restaurant features goats on its grassy roof",
-   "url": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.settlementsWithinZone[4]",
-   "claim": "Sturgeon Bay county seat and largest city, population 9,646; canal completed 1881",
-   "url": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.thingsToDo",
-   "claim": "Sunset Bike Trail 8.2 km, full route 15.3 km; Eagle Tower rebuilt 60 ft with ramp; lighthouse 1868, automated 1926, museum since 1963; Northern Sky Theater over 50,000 a year; ski trails; park open year-round",
-   "url": "https://en.wikipedia.org/wiki/Peninsula_State_Park"
-  },
-  {
-   "field": "place.thingsToDo[4]",
-   "claim": "Fyr Bal bonfires along the shoreline near the solstice in mid-June",
-   "url": "https://en.wikipedia.org/wiki/Ephraim,_Wisconsin"
-  },
-  {
-   "field": "place.thingsToDo[7]",
-   "claim": "Blooms peak in mid-May and move north over one to two weeks (search result)",
-   "url": "https://www.doorcounty.com/experience/cherries/?letter=S"
-  },
-  {
-   "field": "profile.deepSections[0]",
-   "claim": "Colder weather just before bloom lengthens the blooming period, which can last up to 10 days (search result)",
-   "url": "https://www.doorcounty.com/experience/cherries/?letter=S"
-  },
-  {
-   "field": "place.nearbyContrasts[2].note",
-   "claim": "Traverse City is lake-moderated tart-cherry country",
-   "url": "https://en.wikipedia.org/wiki/Cherry_production_in_Michigan"
-  },
-  {
-   "field": "place.liveSignals.note",
-   "claim": "41.1% of housing units vacant (2020 census); high-recreation retirement destination; no scheduled public ground transport; nearest intercity bus in Green Bay; shuttle from Green Bay airport",
-   "url": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Ephraim across Eagle Harbor from Peninsula State Park; known for white buildings; steeples seen from Eagle Harbor",
-   "url": "https://en.wikipedia.org/wiki/Ephraim,_Wisconsin"
-  },
-  {
-   "field": "place.summaryImmersive",
-   "claim": "Horseshoe Island is part of Peninsula State Park",
-   "url": "https://en.wikipedia.org/wiki/Peninsula_State_Park"
-  },
-  {
-   "field": "experience.seasons.winter",
-   "claim": "Ephraim 1NE-WWTP 1991–2020 snowfall normal 61.6 in (about 156 cm)",
-   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00472626&format=csv"
-  },
-  {
-   "field": "experience.seasons.summer",
-   "claim": "Lake breezes start around noon and strengthen by mid-afternoon near the shore",
-   "url": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin"
-  },
-  {
-   "field": "experience.texture",
-   "claim": "Peninsula State Park visited by about one million people a year",
-   "url": "https://en.wikipedia.org/wiki/Peninsula_State_Park"
-  },
-  {
-   "field": "profile.climateChange",
-   "claim": "Great Lakes ice cover down 63% since early 1970s; lakes to warm 3–7 °F in 70 years; four-wettest-days rainfall up 35%; snow-cover season likely shorter; lake-level impact not yet known",
-   "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wi.pdf"
-  },
-  {
-   "field": "profile.deepSections[1]",
-   "claim": "Silurian dolomite aquifer; joints; transmissivity above 13,000 ft²/day in the Alexandrian aquifer near Fish Creek; chronic coliform contamination near septic systems and fractured bedrock",
-   "url": "https://www.usgs.gov/publications/geology-and-ground-water-door-county-wisconsin-emphasis-contamination-potential"
-  },
-  {
-   "field": "profile.deepSections[2]",
-   "claim": "$245 million erosion cost expected over five years; armouring shifts erosion (search result)",
-   "url": "https://wisconsinwatch.org/2021/11/as-lake-michigan-shoreline-vanishes-wisconsinites-fight-waves-with-walls/"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Fish Creek on the site of a Menominee and Ojibwa village Ma-go-she-kah-ning (“trout fishing”)",
-   "url": "https://en.wikipedia.org/wiki/Fish_Creek,_Wisconsin"
-  },
-  {
-   "field": "history.history[0]",
-   "claim": "Kenatao; Potawatomi; 1831 Treaty of Washington; Kahquados burial 1931 with 15,000 attending",
-   "url": "https://en.wikipedia.org/wiki/Door_Peninsula"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "Claflin c. 1844; Thorp; loggers and fishermen 1853; first dock 1855",
-   "url": "https://en.wikipedia.org/wiki/Fish_Creek,_Wisconsin"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "1862: farmers mostly squatters living from timber; about 1,000 fishermen and families",
-   "url": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin"
-  },
-  {
-   "field": "history.history[1]",
-   "claim": "1949 peak of 10,000 acres of cherries (search result)",
-   "url": "https://goodfruit.com/tarts-to-tourism"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Rail to Menominee then steamer; poor roads until early 1920s; 1,000 tourists in 1909 to 1.9 million in 1995",
-   "url": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin"
-  },
-  {
-   "field": "history.history[2]",
-   "claim": "Park established 1909, land about $20 an acre, for those who could not afford summer cottages",
-   "url": "https://en.wikipedia.org/wiki/Peninsula_State_Park"
-  },
-  {
-   "field": "history.deep",
-   "claim": "Lighthouse, Eagle Tower history, CCC and Jens Jensen, 1945 POW camp, Holand lot line, Horseshoe Island and Folda family, Nicolet",
-   "url": "https://en.wikipedia.org/wiki/Peninsula_State_Park"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "Holand’s embellished Death’s Door legend of a failed Ho-Chunk raid on the Potawatomi",
-   "url": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin"
-  },
-  {
-   "field": "history.deep[2]",
-   "claim": "Jean Nicolet believed to have landed at Rock Island or Horseshoe Island in 1634",
-   "url": "https://en.wikipedia.org/wiki/Door_Peninsula"
-  },
-  {
-   "field": "history.deep[3]",
-   "claim": "Fyr Bal bonfires near the solstice in mid-June to drive out the winter witch",
-   "url": "https://en.wikipedia.org/wiki/Ephraim,_Wisconsin"
-  },
-  {
-   "field": "hero",
-   "claim": "Looking at the marina for Fish Creek, Wisconsin from Peninsula State Park, 23 July 2008; CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:FishCreekWisconsinMarinaSkylinePeninsulaStatePark.jpg"
-  }
- ]
+ "verification": {
+  "checkedOn": "2026-12-05",
+  "claims": [
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: warmest month mean about 20.3 °C (<22), coldest about −7.2 °C, five months ≥10 °C, rain every month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul high 25.8, low 14.8; Jan high −3.2, low −11.1; May–Sep means above 10 °C; driest month 33.3 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Door County is classified Dfb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin",
+    "quote": "The county features a humid continental climate (classified as Dfb in Köppen) with warm summers and cold snowy winters.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snow on the ground on about 115 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual snowpackDays 116.8 (Daymet snow water on the ground, not snowfall)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April afternoons about 10 °C, nights near freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC April 10.3; lowC April 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "July afternoons about 26 °C, nights about 15 °C, about two nights a year above 20 °C, none above 35 °C; June wettest at about 100 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jul 25.8; lowC Jul 14.8; nightsAbove20C 2.2; daysAbove35C 0; precipMm Jun 99.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September about 21 °C, October about 14 °C and about 85 mm, November nights just below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 21, Oct 13.6; precipMm Oct 86.7; lowC Nov −1.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons around −2 °C, nights near −10 °C; afternoons below freezing December to February",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −1.7, meanLowC −9.7; highC Dec −0.2, Jan −3.2, Feb −1.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 163 frost-free days and about 1,150 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 163; growingDegreeDaysBase10C 1146",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −24 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −23.6 °C in the grid",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA 2023 zone 5b at Fish Creek; Washington Island and the northern tip 6a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WI300_HS.png",
+    "quote": "Map legend: 5b = −15 to −10 °F; Door Peninsula shaded 5b, Washington Island and the peninsula tip shaded 6a (−10 to −5 °F)",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Fish Creek is in the town of Gibraltar; Peninsula State Park’s main entrance is in the village",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fish_Creek,_Wisconsin",
+    "quote": "Fish Creek is an unincorporated community in Door County, Wisconsin, United States, located within the town of Gibraltar.",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Coordinates 45.1278, −87.2469 are Fish Creek’s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fish_Creek,_Wisconsin",
+    "quote": "Coordinates: 45°07′40″N 87°14′49″W / 45.12778; -87.24694",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Menominee and Ojibwa village Ma-go-she-kah-ning; Claflin about 1844; Thorp; first dock 1855",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fish_Creek,_Wisconsin",
+    "quote": "Fish Creek sits on the site of a Menominee and Ojibwa village known as Ma-go-she-kah-ning, or “trout fishing”.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Gibraltar at an elevation of 181 m; population 1,228 (2020) including Fish Creek and Juddville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gibraltar,_Wisconsin",
+    "quote": "The population was 1,228 at the 2020 census. The unincorporated communities of Fish Creek and Juddville are located in the town. Elevation 594 ft (181 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Eagle Bluff is a 55 m limestone bluff; tower history; new 18 m tower with accessible ramp",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_State_Park",
+    "quote": "Eagle Tower was a 76-foot (23 m) observation tower located atop the 180-foot (55 m) limestone Eagle Bluff.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Sunset Bike Trail 8.2 km, full route 15.3 km, through hardwoods and marshes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_State_Park",
+    "quote": "Sunset Bike Trail is a 5.1-mile (8.2 km) paved/gravel trail that snakes through Peninsula's hardwoods and marshes. The entire route is 9.5 miles (15.3 km)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Eagle Bluff Lighthouse built 1868, automated 1926, museum since 1963; authorised 1866; $12,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_State_Park",
+    "quote": "Construction was authorized in 1866 … not actually built until 1868, at a cost of $12,000. It was automated in 1926. … a museum since 1963.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Northern Sky Theater in the park; over 50,000 attend a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_State_Park",
+    "quote": "Original musical comedies are performed Monday through Saturday nights during the summer. Over fifty thousand people attend the musicals each year.",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "About a million visitors a year to Peninsula State Park; open year-round with ski trails",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_State_Park",
+    "quote": "visited by an estimated one million visitors annually … The park is open year-round but some features may not be accessible outside the peak season.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Park established 1909, land at an average of $20 an acre, for those who could not afford summer cottages",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_State_Park",
+    "quote": "Peninsula State Park was established in 1909. Land was acquired for an average of $20 per acre.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "CCC camp and Jens Jensen’s objection; 1945 POW camp picking cherries; Holand’s lot line added 1911; Horseshoe Island and the Folda family",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peninsula_State_Park",
+    "quote": "In the summer of 1945, Fish Creek was the site of a German POW camp … picked cherries in the park and surrounding area.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Sven’s Bluff 193 m; Deathdoor Bluff 222 m; middle of the peninsula mostly flat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Door_Peninsula",
+    "quote": "Svens Bluff … elevation 633 ft (193 meters) … Deathdoor Bluff … elevation 728 ft (222 meters) … The middle of the peninsula is mostly flat.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Kenatao; French wintered with the Potawatomi 1665 and 1669; 1831 Treaty of Washington; Potawatomi without compensation; Kahquados burial with 15,000 in 1931",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Door_Peninsula",
+    "quote": "The Menominee ceded their claim to the Door Peninsula to the United States in the 1831 Treaty of Washington.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Hundreds of sinkholes mapped; most formed by gradual subsidence",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Door_Peninsula",
+    "quote": "Hundreds of sinkholes in Door County have been found and marked on an electronic map. Most sinkholes on the peninsula are formed by gradual subsidence",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Nicolet may have landed in 1634 on Rock Island or Horseshoe Island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Door_Peninsula",
+    "quote": "In 1634, Jean Nicolet, the first European to visit what is now Wisconsin, is believed to have possibly landed at Rock Island or Horseshoe Island",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Fewer extremely cold and hot days than areas directly west; lake waters delay spring and extend mild autumn",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin",
+    "quote": "There are fewer extremely cold days and fewer hot days than in areas of Wisconsin directly to the west. Lake waters delay the coming of spring",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "Lake breezes start around noon, strengthen by mid-afternoon, felt about a mile inland; converge at Sister Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin",
+    "quote": "cool lake breezes start in around noon and grow more intense by mid-afternoon. This effect can be noticed at the shoreline and around a mile or so inland.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks",
+    "claim": "116 mm one-day record 1910; 41 °C on 9 July 1936; −34 °C five times, last 17 January 1982",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin",
+    "quote": "The most one-day rainfall at the Peninsular Agricultural Research Station was 4.57 inches (116 mm), recorded on August 25, 1910.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Chambers Island fire of July 1963 burned nearly 40 acres in a drought; county had 4.24 in of rain April–June against 8.90 normal",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin",
+    "quote": "Nearly 40 acres were burned … The county had only 4.24 inches of rain during April, May, and June, compared to the normal figure of 8.90 inches.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "F3 tornado 23 August 1998, 5.1-mile path, hit Egg Harbor; hail over 2 in four times; 17 in snow on 14 April 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin",
+    "quote": "including the F3 “Door County tornado” which hit Egg Harbor in 1998 … Hail over two inches in diameter has been reported four times in the county.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Research station north of Sturgeon Bay; 1981–2010 normals; extremes from 1905; snowfall 129 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin",
+    "quote": "Climate data for Peninsular Agricultural Research Station north of Sturgeon Bay, 1981-2010 normals, extremes 1905-present … Average snowfall 50.7 (129)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Ephraim station snowfall normal 61.6 in (about 155 cm); snow depth ≥1 in on 95 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00472626&format=csv",
+    "quote": "ANN-SNOW-NORMAL 61.6; ANN-SNWD-AVGNDS-GE001WI 95.0",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "41.1% of housing units vacant (2020); no scheduled public ground transport; intercity bus in Green Bay; shuttle to Green Bay airport; high-recreation retirement destination",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin",
+    "quote": "There were 23,738 housing units, of which 41.1% were vacant.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "30-minute car ferry from Northport to Washington Island; county named for Porte des Morts, Death’s Door",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin",
+    "quote": "One route is a 30-minute ride on a freight, automobile, and passenger ferry that departs from the Northport Pier at the northern terminus of WIS 42.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Holand’s greatly embellished Death’s Door legend of a failed Ho-Chunk raid on Potawatomi Washington Island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin",
+    "quote": "published in greatly embellished form by Hjalmar Holand, which described a failed raid by the Ho-Chunk (Winnebago) tribe to capture Washington Island from the rival Potawatomi",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1862: most farmers squatters living from lumber; about 1,000 fishermen and families",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin",
+    "quote": "most of the county's nearly 2,000 farmers were squatters earning most of their revenue from lumber and wood products … about 1,000 fishermen and their families.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Rail to Menominee then steamer; poor northern roads until early 1920s; 1,000 tourists in 1909 to 1.9 million in 1995",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin",
+    "quote": "By 1909 at least 1,000 tourists visited per year, a figure which grew … and 1.9 million in 1995.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "claim": "Al Johnson’s Swedish Restaurant with goats on its grassy roof",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin",
+    "quote": "Al Johnson's Swedish Restaurant, which features goats on its grassy roof.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Sturgeon Bay county seat and largest city, 9,646 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin",
+    "quote": "Its county seat and largest city is Sturgeon Bay, with a population of 9,646.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "claim": "Canal completed 1881 made the northern half of the peninsula an island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Door_Peninsula",
+    "quote": "With the 1881 completion of the Sturgeon Bay Ship Canal, the northern half of the peninsula became an island.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "claim": "Sturgeon Bay has a major shipyard",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sturgeon_Bay,_Wisconsin",
+    "quote": "A major shipbuilding and repair facility and the Coast Guard Station Sturgeon Bay is located at the port.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Ephraim 345 (2020); founded 1853 by Rev. Andreas Iverson as a Moravian community; white buildings across Eagle Harbor",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ephraim,_Wisconsin",
+    "quote": "The village was founded in 1853 by the Reverend Andreas Iverson as a Moravian Church community.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Fyr Bal bonfires along the shoreline near the solstice in mid-June",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ephraim,_Wisconsin",
+    "quote": "Fyr Bal, a Scandinavian celebration held near the solstice in mid-June to drive out the wicked winter witch … Bonfires burn along the shoreline",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Egg Harbor 358 (2020), adjacent to the Town of Gibraltar",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Egg_Harbor,_Wisconsin",
+    "quote": "The population was 358 at the 2020 census. It is adjacent to the Town of Egg Harbor and the Town of Gibraltar",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Sister Bay 1,148 (2020) on the Green Bay shore",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sister_Bay,_Wisconsin",
+    "quote": "The population was 1,148 at the 2020 census. It is situated along the shore of Green Bay on the Door Peninsula",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Grand Traverse Bay region grows most Michigan cherries; over 90% of the crop lost to late spring frost in 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cherry_production_in_Michigan",
+    "quote": "Michigan's cherry industry is highly vulnerable to a late spring frost … This occurred most recently in 2012, when over 90% of the crop was lost.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Fish Creek marina seen from Peninsula State Park, 23 July 2008, CC BY-SA 3.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FishCreekWisconsinMarinaSkylinePeninsulaStatePark.jpg",
+    "quote": "Looking at the marina for Fish Creek, Wisconsin from Peninsula State Park. 23 July 2008",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Dolomite exposed north of Sturgeon Bay; thin mantle elsewhere; fractures and bedding-plane joints; highest transmissivity near Fish Creek; very hard water; chronic coliform near septic systems; fast contaminant travel",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/geology-and-ground-water-door-county-wisconsin-emphasis-contamination-potential",
+    "quote": "This bedrock is exposed in much of the county, particularly north of Sturgeon Bay; elsewhere, it is covered by a generally thin mantle of soil or drift.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Transmissivity highest in the Alexandrian aquifer near Fish Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/geology-and-ground-water-door-county-wisconsin-emphasis-contamination-potential",
+    "quote": "to more than 13 000 feet squared per day for the Alexandrian aquifer near Fish Creek",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Great Lakes ice down 63% since early 1970s; lakes to warm 3–7 °F in 70 years; 5–10 more days above 95 °F; four-wettest-days rain up 35%; snow-cover season shorter; lake-level effect unknown; algal blooms",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wi.pdf",
+    "quote": "Since the early 1970s, winter ice coverage in the Great Lakes has decreased by 63 percent.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "5–10 more days a year above 35 °C across much of Wisconsin within 70 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wi.pdf",
+    "quote": "Seventy years from now, much of Wisconsin is likely to have 5 to 10 more days per year with temperatures above 95°F",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Severe rainstorms likely to intensify",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wi.pdf",
+    "quote": "spring rainfall and annual precipitation are likely to increase, and severe rainstorms are likely to intensify.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Sugar maple, American beech, hemlock and birch; white cedar on the escarpment",
+    "verdict": "supported",
+    "sourceUrl": "https://dnr.wisconsin.gov/topic/statenaturalareas/PeninsulaParkBeechForest",
+    "quote": "The northern mesic forest is old second-growth, with sugar maple, American beech, hemlock, yellow birch, white birch, and ironwood.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Mixed upland forest of white cedar, white birch and sugar maple at the escarpment summit",
+    "verdict": "supported",
+    "sourceUrl": "https://dnr.wisconsin.gov/topic/statenaturalareas/PeninsulaParkWhiteCedarForest",
+    "quote": "A mixed upland forest dominated by white cedar, white birch, and sugar maple is found at the summit of the escarpment.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Namur excessively drained, very shallow to dolostone; Summerville 25–51 cm to dolostone; reaction slightly acid to moderately alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NAMUR.html",
+    "quote": "The Namur series consists of excessively drained soils which are very shallow to a lithic contact with dolostone.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Montmorency is about 95% of Wisconsin tart cherries; lake effect credited with making late frosts unlikely",
+    "verdict": "supported",
+    "sourceUrl": "https://wi101.wisc.edu/the-cherry-industry-in-door-county",
+    "quote": "Door County's Montmorency crop accounts for 95% of all tart cherries grown in Wisconsin",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1949 peak of 10,000 acres (about 4,000 ha)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.goodfruit.com/tarts-to-tourism/",
+    "quote": "peaked in 1949, when 400 growers produced 50 million pounds on 10,000 acres",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Station research covers apples, cherries, grapes and hazelnuts; small grains; potato genebank",
+    "verdict": "supported",
+    "sourceUrl": "https://peninsular.ars.wisc.edu/about",
+    "quote": "research projects to help improve yield and quality of apples, cherries, grapes, and hazelnuts",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Strawberry cultivars selected at the station",
+    "verdict": "supported",
+    "sourceUrl": "https://journal.americanpomological.org/index.php/jofaps/article/view/1029",
+    "quote": "This variety (tested as Wis. 5827) … was selected at the Peninsular Experiment Station, Sturgeon Bay, Wisconsin.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "claim": "Blossom mid- to late May; display one to two weeks; southern orchards first",
+    "verdict": "supported",
+    "sourceUrl": "https://www.doorcounty.com/newsletter/march-2019/when-do-the-cherry-trees-blossom",
+    "quote": "the white and pink petals typically emerge mid- to late May",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Colder weather just before bloom lengthens the blooming period",
+    "verdict": "supported",
+    "sourceUrl": "https://www.doorcounty.com/experience/cherries/?letter=S",
+    "quote": "Colder temperatures just prior to bloom will result in a longer blooming period.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Fruit buds lose cold hardiness quickly as they develop toward bloom",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.colostate.edu/wp-content/uploads/2024/03/Spring-Cold-hardiness-of-peach-at-different-phenology-stages-2-2.pdf",
+    "quote": "cold hardiness is rapidly lost as the buds begin to develop toward bloom",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "April freezes harmed Wisconsin’s tart cherry crop in 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://fruitgrowersnews.com/news/april-freezes-harmed-wisconsin-tart-cherry-crop/",
+    "quote": "May 07, 2012 April freezes harmed Wisconsin tart cherry crop",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Vitis vinifera not hardy enough for the Upper Midwest without burying vines",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.umn.edu/fruit/cold-climate-grapes",
+    "quote": "V. vinifera varieties are not cold-hardy enough to thrive and survive in cold-climate regions such as Minnesota and the Upper Midwest without interventions",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Peach flower buds begin to die at about −25 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ontario.ca/page/effects-winter-tree-fruit",
+    "quote": "peach flower buds begin to freeze and die at -25°C",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "2023 smoke: most advisories in more than a decade; first “very unhealthy” advisory in June",
+    "verdict": "supported",
+    "sourceUrl": "https://wpr.org/worst-air-quality-more-decade-wisconsin-communities-continue-deal-wildfire-smoke",
+    "quote": "The haze got so thick in June the state issued its first “very unhealthy” advisory.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Lake Michigan from record low in 2013 to record high in 2020, more than 6 feet; Baileys Harbor road collapse December 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://wisconsinwatch.org/2021/11/as-lake-michigan-shoreline-vanishes-wisconsinites-fight-waves-with-walls/",
+    "quote": "record-low waters in January 2013 and a record high in July 2020 … more than 6 feet",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Whitefish Dunes beach swamped in 2020; Rock Island dock swamped, island closed to campers most of 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://wisconsinwatch.org/2021/12/wisconsin-state-parks-battered-as-lake-michigan-shrinks-beaches-smashes-boardwalks/",
+    "quote": "Water swamped the dock at Rock Island State Park, closing the island to campers for most of 2020",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Wisconsin Great Lakes communities expect to spend more than $245 million in five years on shoreline protection",
+    "verdict": "supported",
+    "sourceUrl": "https://wisconsinwatch.org/2021/10/calls-to-protect-shorelines",
+    "quote": "Wisconsin's Great Lakes communities expect to spend more than $245 million in five years to protect shorelines",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "Fish Creek lies at an elevation of about 181 m on the Green Bay shore of the Door Peninsula, at the foot of the Niagara Escarpment. In the state park beside the village the limestone face of Eagle Bluff rises about 55 m, and Sven’s Bluff reaches an elevation of 193 m; inland the peninsula is mostly flat, and named bluffs in the north reach an elevation of about 222 m.",
+    "now": "Fish Creek is in the town of Gibraltar, which lies at an elevation of about 181 m on the Green Bay shore of the Door Peninsula, where the Niagara Escarpment faces the bay. In the state park beside the village the limestone face of Eagle Bluff rises about 55 m, and Sven’s Bluff reaches an elevation of 193 m; the middle of the peninsula is mostly flat, and Deathdoor Bluff, near the northern tip, reaches an elevation of about 222 m.",
+    "why": "The 181 m elevation is the town of Gibraltar’s, not the village’s; the 222 m figure belongs to one named bluff (Deathdoor Bluff), so it is named."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "From Eagle Bluff, in the state park beside Fish Creek, the view is mostly water: Green Bay to the west, the park’s Horseshoe Island offshore, and the steeples and white buildings of Ephraim across Eagle Harbor. The village sits at the foot of the Niagara Escarpment, whose dolomite bluffs carry northern white cedar, maple and beech. Winter afternoons stay below freezing, and snow lies on the ground on about 115 days. Spring comes slowly: April afternoons average only about 10 °C while the bay and Lake Michigan are still cold, and the University of Wisconsin research farm near Sturgeon Bay credits that water with the late springs and long, mild autumns that suit its cherries and apples. July afternoons reach about 26 °C, and warm nights are rare. The costs are a resort economy, thin soil over rock and a long winter; four in ten of the county’s homes were counted vacant in 2020.",
+    "now": "From Eagle Bluff, in the state park beside Fish Creek, the old observation tower looked out over the park, its islands and the Michigan shore; across Eagle Harbor lies Ephraim, known for its white buildings and church steeples. The village sits where the Niagara Escarpment faces Green Bay, and its dolomite bluffs carry northern white cedar, maple and beech. Winter afternoons stay below freezing, and snow lies on the ground on about 115 days. Spring comes slowly: April afternoons average only about 10 °C while the bay and Lake Michigan are still cold, and the lake waters are credited with delaying spring, extending mild autumns and making late frosts on the cherry and apple blossom less likely. July afternoons reach about 26 °C, and warm nights are rare. The costs are a resort economy, thin soil over rock and a long winter; four in ten of the county’s homes were counted vacant in 2020.",
+    "why": "No source says Ephraim is visible from Eagle Bluff; the attribution of late springs and long autumns to the UW research farm could not be confirmed, so the lake effect is attributed to the sources that state it."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Fish Creek sits on a narrow peninsula with Green Bay on one side and Lake Michigan on the other. Both bodies of water warm slowly in spring and cool slowly in autumn, so the air over the peninsula lags the mainland: the University of Wisconsin’s Peninsular Agricultural Research Station credits them with late springs, cool summers and mild, extended autumns, and the county has fewer extremely cold and extremely hot days than the parts of Wisconsin directly to the west. Accounts of the orchards credit this late spring with making damaging late frosts less likely, the climatic basis of the Door cherry industry. How many days the bloom is delayed at Fish Creek itself has not been measured in the sources used here.",
+    "now": "Fish Creek sits on a narrow peninsula with Green Bay on one side and Lake Michigan on the other. The two bodies of water temper the climate: Door County has fewer extremely cold days and fewer hot days than the parts of Wisconsin directly to the west, and the lake waters delay the coming of spring and extend mild temperatures into autumn. University of Wisconsin accounts of the orchards credit the lake effect with making late frosts unlikely, the climatic basis of the Door cherry industry. How many days the bloom is delayed at Fish Creek itself has not been measured in the sources used here.",
+    "why": "The quoted research-station wording (late springs, cool summers, mild extended autumns) was not found on any page or snippet; replaced with the wording the climate page and the UW cherry-industry account actually use."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Thin loamy soils over dolomite bedrock, with deeper loamy and silty soils on calcareous till",
+    "now": "Thin loamy soils over dolomite bedrock; elsewhere a generally thin mantle of soil or glacial drift",
+    "why": "Deeper loamy and silty soils on calcareous till in Door County could not be confirmed; USGS describes a generally thin mantle of soil or drift."
+   },
+   {
+    "field": "place.soil.phRange",
+    "was": "[6.5, 8]",
+    "now": "[6.1, 8.4]",
+    "why": "The Namur series description publishes a reaction of slightly acid to moderately alkaline (USDA classes pH 6.1–8.4); a published range replaces the editor’s estimate."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Namur soils are excessively drained and very shallow to dolostone, and Summerville soils are 25–51 cm deep to it; Emmet soils have deeper loamy material over calcareous till. USGS reports bedrock exposed across much of the county north of Sturgeon Bay. No published pH range was found: the range given is an editor’s estimate for soils over calcareous dolomite and till.",
+    "now": "Namur soils are excessively drained and very shallow to dolostone, and nearby Summerville soils are 25–51 cm deep to it. USGS reports bedrock exposed across much of the county north of Sturgeon Bay, with a generally thin mantle of soil or drift elsewhere. The pH range is the Namur series’ published reaction, slightly acid to moderately alkaline; deeper soils on till may differ.",
+    "why": "Emmet soils removed (only a regional description found); pH range now published."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Tart cherries, mostly Montmorency, and apples are the established orchard crops; the University of Wisconsin research farm near Sturgeon Bay also trials grapes and hazelnuts. A frost after bloom can still kill buds, and deep soil is patchy, so site choice matters.",
+    "now": "Tart cherries, mostly Montmorency, and apples are the established orchard crops; the University of Wisconsin research farm near Sturgeon Bay also studies grapes and hazelnuts. A frost at bloom can still kill the blossoms, and deep soil is patchy, so site choice matters.",
+    "why": "The station is described as studying grapes and hazelnuts, not trialling them; frost risk is at bloom."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "About 163 frost-free days and roughly 1,150 growing degree days (base 10 °C) favour potatoes, berries and cool-season vegetables over heat-loving crops; where rock lies close under the surface, raised beds or brought-in soil are the usual answer.",
+    "now": "About 163 frost-free days and roughly 1,150 growing degree days (base 10 °C) favour potatoes, berries and cool-season vegetables over heat-loving crops; where rock lies close under the surface, raised beds or brought-in soil may be needed.",
+    "why": "“The usual answer” is an unsourced claim about local practice; softened to advice."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Canadian wildfire smoke caused all six Wisconsin air-quality advisories in spring 2023, and that June the state issued its first “very unhealthy” advisory.",
+    "now": "In 2023 Canadian wildfire smoke brought Wisconsin its most air-quality advisories in more than a decade, and that June the state issued its first “very unhealthy” advisory.",
+    "why": "No source confirms that all six spring 2023 advisories were for smoke (WPR reported a fifth advisory by mid-June); replaced with the reported decade-high count."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "An F3 tornado tracked about 8 km through Egg Harbor on 23 August 1998; hail over 5 cm across has been reported four times in the county, and 43 cm of snow fell at the research station on 14 April 2018.",
+    "now": "An F3 tornado with a path of about 8 km hit Egg Harbor on 23 August 1998; hail over 5 cm across has been reported four times in the county, and 43 cm of snow fell at the research station on 14 April 2018.",
+    "why": "The source gives the tornado’s path length and says it hit Egg Harbor, not that the whole track ran through the village."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Escarpment bluffs about 55 m high line the shore, but no landslide record was found; hundreds of sinkholes are mapped in the county, most formed by slow subsidence.",
+    "now": "Escarpment bluffs up to about 55 m high line the bay shore, but no landslide record was found; hundreds of sinkholes are mapped in the county, most formed by slow subsidence.",
+    "why": "Eagle Bluff is 55 m; the park’s bluffs are otherwise given as about 46 m (150 ft), so 55 m is a maximum."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Lake Michigan rose more than 1.8 m from its 2013 record low to its 2020 record high; in December 2019 a Baileys Harbor road collapsed into the lake, and a dock at Rock Island State Park went under.",
+    "now": "Lake Michigan rose more than 1.8 m from its 2013 record low to its 2020 record high; in December 2019 a Baileys Harbor road collapsed into the lake, and in 2020 high water swamped the dock at Rock Island State Park.",
+    "why": "Dock was swamped in 2020, not in December 2019."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "Michigan’s tart-cherry country across Lake Michigan, also sheltered by lake water; even so, a spring freeze cost Michigan more than 90% of its tart cherry crop in 2012.",
+    "now": "Michigan’s main tart-cherry district lies around Grand Traverse Bay, across Lake Michigan; a late spring frost there cost Michigan more than 90% of its tart cherry crop in 2012.",
+    "why": "The cited page does not describe Traverse City as sheltered by lake water; kept to what it says."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "The new tower, about 18 m high, has an accessible ramp from the bluff and looks over the bay and islands.",
+    "now": "The replacement tower, about 18 m high, is reached by an accessible ramp from the bluff; the old tower here looked out over the park and its islands.",
+    "why": "The source describes the old tower’s view, not the new one’s."
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "was": "Orchard blossom usually peaks in mid-May and moves north up the peninsula over one to two weeks.",
+    "now": "Blossom usually comes in mid- to late May, starting in the southern orchards, and the show lasts one to two weeks.",
+    "why": "Sources give mid- to late May, not a mid-May peak; the one-to-two-week figure is the length of the display."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Door County is a resort and retirement county where 41% of housing units were counted vacant in 2020; no scheduled public transport serves the general public, and the nearest intercity bus and commercial airport are in Green Bay.",
+    "now": "Door County is a high-recreation retirement county where 41% of housing units were counted vacant in 2020; no ground transport has regularly scheduled stops for the general public, the nearest intercity bus stop is in Green Bay, and a private shuttle links Sturgeon Bay to Green Bay’s airport.",
+    "why": "The page says the nearest intercity bus stop is in Green Bay and names a shuttle to Green Bay’s airport; it does not call that the nearest commercial airport."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "Anyone who needs year-round city jobs, a commercial airport close by, deep garden soil, or quiet roads in summer; snow lies on the ground for nearly four months.",
+    "now": "Anyone who needs year-round city jobs, a commercial airport close by, deep garden soil, or quiet roads in summer; snow lies on the ground for three to four months.",
+    "why": "The Ephraim station records snow depth of 2.5 cm or more on 95 days and the grid shows snow on about 117 days; “three to four months” covers both."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Cool and fresh for most of the year. The bay keeps July afternoons near 26 °C and nights near 15 °C, while afternoons stay below freezing from December to February and snow lies on the ground on about 115 days.",
+    "now": "Cool and fresh for most of the year. July afternoons reach about 26 °C and nights about 15 °C, while afternoons stay below freezing from December to February and snow lies on the ground on about 115 days.",
+    "why": "“The bay keeps July afternoons near 26 °C” states a cause no source measures."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons around −2 °C and nights near −10 °C, with January the coldest month. Snow lies on the ground on about 115 days, and the Ephraim station averages about 155 cm of snowfall a year. Some park features close outside the peak season, and the ski trails take over.",
+    "now": "Afternoons around −2 °C and nights near −10 °C, with January the coldest month. Snow lies on the ground on about 115 days, and the Ephraim station averages about 155 cm of snowfall a year. Peninsula State Park stays open all year, with ski trails, though some features close outside the peak season.",
+    "why": "“The ski trails take over” is unsourced; the park page says only that it has ski trails and is open year-round."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Slow to arrive. April afternoons average about 10 °C and nights sit near freezing because the bay and lake are still cold; the research farm near Sturgeon Bay credits that water with the late spring that suits its fruit. Orchard bloom usually peaks in mid-May, though a frost after bloom can still damage a crop.",
+    "now": "Slow to arrive. April afternoons average about 10 °C and nights sit near freezing while the bay and lake are still cold, and the lake waters are credited with delaying spring on the peninsula. Orchard bloom usually comes in mid- to late May, though a frost at bloom can still kill the blossoms.",
+    "why": "Research-farm attribution not confirmed; bloom timing corrected to mid- to late May."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "The water gives back stored warmth, so mild weather lingers: September afternoons still average about 21 °C and October about 14 °C. October is also wet, at about 85 mm, and in November average nights drop just below freezing.",
+    "now": "The lake waters extend mild temperatures into autumn: September afternoons still average about 21 °C and October about 14 °C. October is also wet, at about 85 mm, and in November average nights drop just below freezing.",
+    "why": "“The water gives back stored warmth” restated as the source’s own wording."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "Regional assessments expect a warmer Wisconsin with wetter springs, heavier rainstorms and less Great Lakes ice. The surrounding water should keep damping the extremes, but the seasons of lake ice and snow cover are likely to shorten. No downscaled projection for Fish Creek is used here.",
+    "now": "EPA expects a warmer Wisconsin with more spring rain, more intense rainstorms, and Great Lakes ice that forms later or melts sooner. The surrounding water should keep damping the extremes, but the season of snow cover is likely to shorten. No downscaled projection for Fish Creek is used here.",
+    "why": "Only one assessment (EPA) was used, not several; lake-ice wording matched to EPA."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs",
+    "was": "Green Bay and Lake Michigan hold winter’s cold long after the land has thawed. The University of Wisconsin’s Peninsular Agricultural Research Station, north of Sturgeon Bay, credits these waters with the late springs, cool summers and mild, extended autumns that suit fruit growing, and Door County has fewer extremely cold and extremely hot days than the parts of Wisconsin directly to the west. In the grid estimate April afternoons at Fish Creek average only about 10 °C, and frost-free days number about 163. A late spring matters because fruit buds that stay closed are harder to kill. Orchard blossom on the peninsula usually peaks in mid-May, and colder weather just before bloom stretches the blooming period out. The protection is partial: frost after bloom has still killed part of a Door County cherry crop. No record of bloom dates at Fish Creek was used here, so the size of the delay is not measured.",
+    "now": "Green Bay and Lake Michigan hold winter’s cold long after the land has thawed. The lake waters delay the coming of spring and extend mild temperatures into autumn, and Door County has fewer extremely cold days and fewer hot days than the parts of Wisconsin directly to the west. In the grid estimate April afternoons at Fish Creek average only about 10 °C, and frost-free days number about 163. A late spring matters because fruit buds lose their cold hardiness quickly as they develop toward bloom, and University of Wisconsin accounts of the orchards credit the lake effect with making late frosts unlikely. Blossom on the peninsula usually comes in mid- to late May, and colder weather just before bloom stretches the blooming period out. The protection is partial: April freezes in 2012 harmed Wisconsin’s tart cherry crop. No record of bloom dates at Fish Creek was used here, so the size of the delay is not measured.",
+    "why": "Research-station attribution unconfirmed; bloom timing corrected; the unsourced Door County post-bloom frost loss replaced with the reported 2012 April freeze damage."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs",
+    "was": "Lake Michigan does not hold still. It went from record lows in 2013 to record highs in 2020, a rise of more than 1.8 m, and the high water reshaped the Door County shore. In December 2019 a road in Baileys Harbor collapsed into the lake and crews used limestone boulders to restore access, while in 2020 high water swamped most of the beach at Whitefish Dunes and put a dock at Rock Island State Park under water. Property owners responded by armouring their shorelines, which can shift erosion along the coast to neighbouring land. Wisconsin shoreline communities expected erosion to cost at least $245 million over five years. EPA says that the effect of a warming climate on Great Lakes water levels is not yet known, so the shoreline risk here is better described as volatile than as steadily rising.",
+    "now": "Lake Michigan does not hold still. It went from record lows in 2013 to record highs in 2020, a rise of more than 1.8 m, and the high water reshaped the Door County shore. In December 2019 a road in Baileys Harbor collapsed into the lake, and in 2020 high water swamped most of the beach at Whitefish Dunes and the dock at Rock Island State Park, closing the island to campers for most of that year. Across Wisconsin, shoreline owners have answered the waves with walls, and the state’s Great Lakes communities expected to spend more than $245 million over five years to protect their shorelines. EPA says that the effect of a warming climate on Great Lakes water levels is not yet known, so the shoreline risk here is better described as volatile than as steadily rising.",
+    "why": "The $245 million is expected spending on shoreline protection, not the cost of erosion; boulder repair and erosion-shifting claims unsourced."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, checked against GHCN-Daily USC00472626 (Ephraim 1NE-WWTP, 8.7 km away, 16 overlapping years): monthly temperatures agree within 0.2 °C on average and precipitation within 2 %, so no correction was applied. Snowfall comes from that station’s 1991–2020 NOAA normals, and records from the Peninsular Agricultural Research Station. That the lakes delay spring is documented in general terms, but the delay at Fish Creek is not measured here. The hardiness zone is read from the 2023 USDA map; the soil pH range, risk levels and scores are editorial.",
+    "now": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, checked against GHCN-Daily USC00472626 (Ephraim 1NE-WWTP, 8.7 km away, 16 overlapping years): monthly temperatures agree within 0.2 °C on average and precipitation within 2 %, so no correction was applied. Snowfall comes from that station’s 1991–2020 NOAA normals, and records from the Peninsular Agricultural Research Station. That the lakes delay spring is documented in general terms, but the delay at Fish Creek is not measured here. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (−23.6 °C); the soil pH range is the Namur series’ published reaction; risk levels and scores are editorial. Several orchard, smoke and shoreline facts rest on search results rather than opened pages.",
+    "why": "pH is now a published range; notes which facts rest on search results."
+   },
+   {
+    "field": "history.why",
+    "was": "Water on two sides is what sets Fish Creek apart. Green Bay laps the village and Lake Michigan lies across the narrow peninsula, and both stay cold well into spring. The University of Wisconsin research farm near Sturgeon Bay credits them with late springs, cool summers and long, mild autumns, the pattern credited with sparing the cherry and apple blossom from most late frosts. The dolomite bluffs of the Niagara Escarpment add shelter and drama but little soil. How many days the bloom is delayed here has not been measured in the sources used.",
+    "now": "Water on two sides is what sets Fish Creek apart. Green Bay laps the village and Lake Michigan lies across the narrow peninsula. The lake waters delay the coming of spring and extend mild weather into autumn, and the county has fewer extremely cold and hot days than the land directly to the west. University of Wisconsin accounts credit that lake effect with making late frosts on the cherry blossom unlikely. The dolomite bluffs of the Niagara Escarpment add views but little soil. How many days the bloom is delayed here has not been measured in the sources used.",
+    "why": "Research-farm attribution unconfirmed; “shelter” from the bluffs unsourced."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Tourists came first by water, many by rail to Menominee, Michigan, and then by steamer across the bay, because roads in the north of the county stayed poor until the early 1920s. The state chose land beside Fish Creek for Peninsula State Park in 1909, buying it for about $20 an acre, to give people who could not afford summer cottages a place by the water. Visitors to the county grew from at least 1,000 a year in 1909 to about 1.9 million in 1995.",
+    "now": "Tourists came first by water, many by rail to Menominee, Michigan, and then by steamer across the bay, because roads in the north of the county stayed poor until the early 1920s. Peninsula State Park was established beside Fish Creek in 1909, on land bought for an average of $20 an acre, to give people who could not afford summer cottages a place by the water. Visitors to the county grew from at least 1,000 a year in 1909 to about 1.9 million in 1995.",
+    "why": "The park board chose the site after a 1908 visit; the source says the park was established in 1909 with land at an average of $20 an acre."
+   },
+   {
+    "field": "history.deep[2], history.deep[3]",
+    "was": "The writer Hjalmar Holand, whose embellished retelling of the Death’s Door legend describes a failed Ho-Chunk raid on Potawatomi-held Washington Island, owned land beside the site of today’s Eagle Tower until 1911, when it was added to the park. Offshore, Jean Nicolet, the first European known to have visited what is now Wisconsin, is believed to have landed in 1634 on Rock Island or on Horseshoe Island, now part of the park. / Horseshoe Island is the only nearby island owned by the state and is reached only by private boat. It has a hiking trail, a pit toilet and the foundations of buildings the Folda family occupied in the 1890s. Across Eagle Harbor, Ephraim’s Fyr Bal festival still lights bonfires along the shore near the solstice each June to drive out the winter.",
+    "now": "The writer Hjalmar Holand, whose embellished retelling of the Death’s Door legend describes a failed Ho-Chunk raid on Potawatomi-held Washington Island, owned land beside the site of today’s Eagle Tower until 1911, when it was added to the park. Offshore, Jean Nicolet, the first European known to have visited what is now Wisconsin, may have landed in 1634 on Rock Island or on Horseshoe Island, now part of the park. / Horseshoe Island is the only nearby island owned by the state and is reached by private boat. It has a hiking trail, a pit toilet and the foundations of buildings the Folda family occupied in the 1890s. Across Eagle Harbor, Ephraim’s Fyr Bal festival still lights bonfires along the shore near the solstice each June to drive out the winter.",
+    "why": "Sources say Nicolet is believed to have possibly landed; Horseshoe Island is accessible by private boat (not “only”)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "Emmet soils have deeper loamy material over calcareous till (in Door County)",
+    "why": "Only a regional bulletin snippet found, not tied to Door County or Fish Creek."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Canadian wildfire smoke caused all six Wisconsin air-quality advisories in spring 2023",
+    "why": "Not found in any source; counts reported elsewhere differ."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Frost after bloom has still killed part of a Door County cherry crop",
+    "why": "The cited news story could not be found; replaced with a reported 2012 freeze."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Crews used limestone boulders to restore access after the Baileys Harbor road collapse",
+    "why": "Not found in any source."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Shoreline armouring shifts erosion to neighbouring land",
+    "why": "Not stated in any source opened or found."
+   }
+  ]
+ }
 }

@@ -62,9 +62,23 @@ def bearing_km(a, b):
     return (math.degrees(math.atan2(y, x)) + 360) % 360, d
 
 
+STATES = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado", "CT": "Connecticut",
+          "DE": "Delaware", "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho", "IL": "Illinois", "IN": "Indiana", "IA": "Iowa",
+          "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana", "ME": "Maine", "MD": "Maryland", "MA": "Massachusetts", "MI": "Michigan",
+          "MN": "Minnesota", "MS": "Mississippi", "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada", "NH": "New Hampshire",
+          "NJ": "New Jersey", "NM": "New Mexico", "NY": "New York", "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma",
+          "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota", "TN": "Tennessee",
+          "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming"}
+
+
 def subject_title(name, region):
-    core = re.split(r"\s*[(,—–]", name)[0].strip()
-    return [f"{core}, {region}", core]
+    """Candidate article titles: a state code in the name wins over the place's own state."""
+    head = re.split(r"\s*[(—–]", name)[0].strip()
+    parts = [x.strip() for x in head.split(",")]
+    core = parts[0]
+    named = STATES.get(parts[1]) if len(parts) > 1 else None
+    titles = [f"{core}, {named}"] if named else []
+    return titles + [f"{core}, {region}", core]
 
 
 def main():
@@ -95,7 +109,10 @@ def main():
                     ref = downtown.group(1)
                 elif not ref and not town and re.match(r"\s+of\s+[a-z]", after):
                     continue
-                subj = next((c for t in subject_title(name, p["region"]) if (c := coords(t))), None)
+                # "Mount Bachelor is about 29 km southwest": the clause's own subject, not the item's name.
+                lead = re.search(r"([A-Z][\w'’.-]*(?:\s+[A-Z][\w'’.-]*){0,3})\s+(?:is|lies|sits|stands)\s+$", text[:m.start()])
+                subject = lead.group(1) if lead and not name.startswith(lead.group(1)) else name
+                subj = next((c for t in subject_title(subject, p["region"]) if (c := coords(t))), None)
                 base = here
                 if ref:
                     base = next((c for t in subject_title(ref, p["region"]) if (c := coords(t))), None)
@@ -105,7 +122,7 @@ def main():
                 checked += 1
                 off = abs((b - DIRS[direction] + 180) % 360 - 180)
                 if off > 30 or abs(dist - km) > max(3, 0.25 * dist):
-                    problems.append(f"{d['id']} {kind} “{name}”: says {km:g} km {direction}{' of ' + ref if ref else ''}; coordinates give {dist:.0f} km at {b:.0f}°")
+                    problems.append(f"{d['id']} {kind} “{subject}”: says {km:g} km {direction}{' of ' + ref if ref else ''}; coordinates give {dist:.0f} km at {b:.0f}°")
     print(f"check-bearings: {checked} stated directions checked; {len(problems)} disagree with coordinates")
     for x in problems:
         print("  " + x)
