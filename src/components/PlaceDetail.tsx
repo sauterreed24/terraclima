@@ -1193,14 +1193,17 @@ function DetailBody({
               if (ls.airportRouteMinutes != null) {
                 factualRows.push({ label: "Airport route", value: `${Math.round(ls.airportRouteMinutes)} min` });
               }
+              // A survey margin over a tenth of the figure is shown with it: small towns carry wide ones.
+              const withMargin = (value: number, moe: number | undefined) =>
+                `$${value.toLocaleString("en-US")}${moe != null && moe > value * 0.1 ? ` (± $${moe.toLocaleString("en-US")})` : ""}`;
               if (ls.medianHomeValueUsd != null) {
-                factualRows.push({ label: "Median home value", value: `$${ls.medianHomeValueUsd.toLocaleString("en-US")}` });
+                factualRows.push({ label: "Median home value", value: withMargin(ls.medianHomeValueUsd, ls.medianHomeValueMoeUsd) });
               }
               if (ls.homeValueToIncomeRatio != null) {
                 factualRows.push({ label: "Home value ÷ household income", value: `${ls.homeValueToIncomeRatio.toFixed(1)}×` });
               }
               if (ls.medianGrossRentUsd != null) {
-                factualRows.push({ label: "Median rent (month)", value: `$${ls.medianGrossRentUsd.toLocaleString("en-US")}` });
+                factualRows.push({ label: "Median rent (month)", value: withMargin(ls.medianGrossRentUsd, ls.medianGrossRentMoeUsd) });
               }
               if (ls.housingCostBurdenPct != null) {
                 factualRows.push({ label: "Renters paying 30%+ of income", value: `${Math.round(ls.housingCostBurdenPct)}%` });

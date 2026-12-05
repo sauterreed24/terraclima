@@ -59,6 +59,48 @@
    "expect": [
     "mammoth-cave-ky"
    ]
+  },
+  {
+   "q": "bend oregon",
+   "expect": [
+    "bend-or"
+   ]
+  },
+  {
+   "q": "saint george utah",
+   "expect": [
+    "st-george-ut"
+   ]
+  },
+  {
+   "q": "big sur california",
+   "expect": [
+    "big-sur-ca"
+   ]
+  },
+  {
+   "q": "fish creek wi",
+   "expect": [
+    "door-county-wi"
+   ]
+  },
+  {
+   "q": "tryon nc",
+   "expect": [
+    "tryon-nc"
+   ]
+  },
+  {
+   "q": "lake placid ny",
+   "expect": [
+    "lake-placid-ny"
+   ]
+  },
+  {
+   "q": "deschutes",
+   "expect": [
+    "bend-or"
+   ]
   }
  ],
  "note": "Search set 3, HELD-OUT half: never tune against these."

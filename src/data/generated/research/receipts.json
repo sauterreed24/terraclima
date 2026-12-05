@@ -6170,6 +6170,789 @@
       "unresolved": []
     },
     {
+      "placeId": "bend-or",
+      "reviewedOn": "2026-12-05",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "bend-or-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=44.0567 lon=-121.3080 placeId=bend-or",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "bend-or-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for bend-or",
+          "geography": "point"
+        },
+        {
+          "id": "bend-or-src-gnis-or-census",
+          "title": "U.S. place identity — Bend, Oregon",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Bend · Oregon · 44.0567,-121.3080",
+          "geography": "municipality"
+        },
+        {
+          "id": "bend-or-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "locator": "SSURGO context near 44.0567,-121.3080",
+          "geography": "point"
+        },
+        {
+          "id": "bend-or-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "locator": "Oregon National Risk Index context for bend-or",
+          "geography": "county"
+        },
+        {
+          "id": "bend-or-src-cite-0",
+          "title": "Wikipedia — Bend, Oregon (climate, history, economy, transportation)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-1",
+          "title": "Wikipedia — Central Oregon (vegetation, history, rain shadow, recreation)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Central_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-2",
+          "title": "Wikipedia — Eastern Cascades Slopes and Foothills (EPA Level III ecoregion)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Eastern_Cascades_Slopes_and_Foothills",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-3",
+          "title": "Wikipedia — Mount Bachelor (rain shadow, ski area, history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Bachelor",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-4",
+          "title": "Wikipedia — Pilot Butte State Scenic Viewpoint",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pilot_Butte_State_Scenic_Viewpoint",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-5",
+          "title": "Wikipedia — Deschutes River (Oregon)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Deschutes_River_(Oregon)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-6",
+          "title": "Wikipedia — Confederated Tribes of Warm Springs",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Confederated_Tribes_of_Warm_Springs",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-7",
+          "title": "Wikipedia — Redmond, Oregon (1991–2020 Roberts Field normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Redmond,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-8",
+          "title": "Wikipedia — Sisters, Oregon (1991–2020 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sisters,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-9",
+          "title": "Wikipedia — La Pine, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/La_Pine,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-10",
+          "title": "Wikipedia — Tumalo, Oregon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tumalo,_Oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-11",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon (map image)",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/OR150_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-12",
+          "title": "Capital Press — New plant hardiness map shows higher temps, 2023 (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.capitalpress.com/2023/11/28/new-plant-hardiness-map-shows-higher-temps",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-13",
+          "title": "USDA Forest Service — South Central Oregon Adaptation Partnership climate facts (2021)",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/r06/2021-SouthCentralOregonClimateFactSheetFinal.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-14",
+          "title": "USDA Forest Service — Lava Lands Visitor Center, Newberry National Volcanic Monument",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/r06/deschutes/recreation/lava-lands-visitor-center",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-15",
+          "title": "USDA Forest Service — Lava River Cave timed reservation tickets, May 2025 (search excerpt)",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/r06/deschutes/newsroom/releases/lava-river-cave-timed-reservation-tickets-available-may-9",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-16",
+          "title": "USGS Volcano Hazards Program — Newberry",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/volcanoes/newberry",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-17",
+          "title": "NWS Pendleton — Spring 2019 newsletter (February 2019 snowfall)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/pdt/Vol24-2019Spring.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-18",
+          "title": "Deschutes Basin Board of Control — drought statement, 12 August 2021 (hosted by USFWS)",
+          "publisher": "OTHER",
+          "url": "https://www.fws.gov/sites/default/files/documents/DBBC%20Statement%208-12-21.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-19",
+          "title": "Wikimedia Commons — File:BendORPanoramic.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:BendORPanoramic.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-20",
+          "title": "USDA NRCS official soil series description — Deskamp (search excerpt)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DESKAMP.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-21",
+          "title": "USDA NRCS official soil series description — Gosney (search excerpt)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GOSNEY.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-22",
+          "title": "OSU Extension — Growing vegetables in Central Oregon, EM 9128 (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.oregonstate.edu/catalog/pub/em-9128-growing-vegetables-central-oregon",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-23",
+          "title": "OSU Extension — Gardening in Central Oregon’s climate, EM 9662 (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.oregonstate.edu/catalog/em-9662-gardening-central-oregons-climate",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-24",
+          "title": "OSU Extension — Central Oregon climate and how it relates to gardening (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.oregonstate.edu/gardening/techniques/central-oregon-climate-how-it-relates-gardening",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-25",
+          "title": "OSU Extension — Central Oregon vegetable garden calendar (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.oregonstate.edu/gardening/vegetables/central-oregon-vegetable-garden-calendar",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-26",
+          "title": "OSU Extension — Selecting fruit tree varieties for Central Oregon, EC 1622 (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.oregonstate.edu/catalog/ec-1622-selecting-fruit-tree-varieties-central-oregon-landscaping-home-orchards",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-27",
+          "title": "OSU Extension — Grow your own tomatoes and tomatillos, EC 1333 (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.oregonstate.edu/es/catalog/ec-1333-grow-your-own-tomatoes-tomatillos",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-28",
+          "title": "OSU Extension — Vegetable gardening in Oregon, EC 871 (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.oregonstate.edu/catalog/ec-871-vegetable-gardening-oregon",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-29",
+          "title": "Oregon Watershed Enhancement Board — Central Oregon climate fact sheet, 2023 (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.oregon.gov/oweb/Documents/climate-R4-variables.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-30",
+          "title": "Oregon State Parks — Pilot Butte State Scenic Viewpoint (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://stateparks.oregon.gov/park_42.php",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-31",
+          "title": "US Census Bureau QuickFacts — Bend city, Oregon (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.census.gov/quickfacts/fact/table/bendcityoregon/PST045224",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-32",
+          "title": "KTVZ — Awbrey Hall 20 years later (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://ktvz.com/news/2010/08/01/awbrey-hall-20-years-later-fiery-legacy-lingers/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-33",
+          "title": "Bend Bulletin — Skeleton Fire 25 years later (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://bendbulletin.com/?p=567126",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-34",
+          "title": "Bend Bulletin — Wildfires created worst air in the world in Oregon, September 2020 (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://bendbulletin.com/2020/09/13/wildfires-created-worst-air-in-the-world-in-oregon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-35",
+          "title": "KTVZ — DEQ wildfire smoke trends for Bend (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://ktvz.com/?p=628189",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-36",
+          "title": "KTVZ — Deschutes, Crook and Jefferson request drought declaration, June 2021 (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://ktvz.com/news/crook-county/2021/06/07/deschutes-crook-and-jefferson-among-7-oregon-counties-requesting-drought-declaration/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-37",
+          "title": "OPB — Drought emergency declared in Deschutes, Umatilla and Baker counties, April 2026 (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.opb.org/article/2026/04/01/oregon-drought-emergency-deschutes-umatilla-baker-counties/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "bend-or-src-cite-38",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to GHCN-Daily USC00350694",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "bend-or-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "bend-or-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "bend-or-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "bend-or-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "bend-or-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "bend-or-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "bend-or-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "bend-or-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "bend-or-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "bend-or-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "bend-or-src-daymet-v4r1",
+            "bend-or-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "bend-or-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "bend-or-claim-deep-cascade-rain-shadow",
+          "fieldPaths": [
+            "deepSections.cascade-rain-shadow"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "bend-or-claim-deep-cold-nights-short-season",
+          "fieldPaths": [
+            "deepSections.cold-nights-short-season"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "bend-or-claim-deep-fire-and-smoke",
+          "fieldPaths": [
+            "deepSections.fire-and-smoke"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "bend-or-claim-deep-volcanic-ground",
+          "fieldPaths": [
+            "deepSections.volcanic-ground"
+          ],
+          "sourceIds": [
+            "bend-or-src-gnis-or-census",
+            "bend-or-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "beverly-shores-in",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -6598,6 +7381,688 @@
           "method": "editorial-synthesis",
           "verification": "primary-only",
           "checkedOn": "2026-08-10"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "big-sur-ca",
+      "reviewedOn": "2026-12-05",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "big-sur-ca-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=36.2703 lon=-121.8075 placeId=big-sur-ca",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "big-sur-ca-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for big-sur-ca",
+          "geography": "point"
+        },
+        {
+          "id": "big-sur-ca-src-gnis-or-census",
+          "title": "U.S. place identity — Big Sur (unincorporated, Monterey County), California",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Big Sur · California · 36.2703,-121.8075",
+          "geography": "municipality"
+        },
+        {
+          "id": "big-sur-ca-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "locator": "SSURGO context near 36.2703,-121.8075",
+          "geography": "point"
+        },
+        {
+          "id": "big-sur-ca-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "locator": "California National Risk Index context for big-sur-ca",
+          "geography": "county"
+        },
+        {
+          "id": "big-sur-ca-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Checked against GHCN-Daily station USC00040790 (Big Sur Stn); no correction needed.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-1",
+          "title": "NOAA GHCN-Daily, Big Sur Stn (USC00040790)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:USC00040790/detail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Validation station, 29 overlapping years.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-2",
+          "title": "USDA ARS 2023 Plant Hardiness Zone Map, Southern California state map",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Zone 10a read at the Big Sur River valley.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-3",
+          "title": "Wikipedia — Big Sur",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Big_Sur",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Geography, fog and upwelling, rainfall, fire history, history, visitor pressure.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-4",
+          "title": "Wikipedia — Big Sur Village, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Village services, post office name, 1972 mudflow, bus service.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-5",
+          "title": "Wikipedia — Pfeiffer Big Sur State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pfeiffer_Big_Sur_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Pfeiffer family, 1933 land sale, Pfeiffer Falls Trail, Basin Complex damage.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-6",
+          "title": "Wikipedia — Esselen",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Esselen",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Esselen districts, mission era, 2020 Adler Ranch return.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-7",
+          "title": "Wikipedia — Soberanes Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Soberanes_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "2016 fire size, losses, cost and smoke.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-8",
+          "title": "USGS — Big Sur Landslides",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/special-topics/big-sur-landslides",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Landslide, debris-flow and coastal-erosion hazards on the Big Sur coast.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-9",
+          "title": "USGS — Mud Creek",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/special-topics/big-sur-landslides/science/science-topics/mud-creek",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "The 2017 Mud Creek landslide on Highway 1.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-10",
+          "title": "EPA — What Climate Change Means for California (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Regional expectations for drought, wildfire, smoke and sea-level rise.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-11",
+          "title": "USDA Forest Service — Pine Ridge Trailhead from Big Sur",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r05/lospadres/recreation/pine-ridge-trailhead-big-sur",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Trail, camps and winter river crossings.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-12",
+          "title": "USDA NRCS Official Series Description — Sur series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SUR.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read through search results; the page itself was not reachable from this session.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-13",
+          "title": "USDA NRCS Official Series Description — Pfeiffer series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PFEIFFER.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read through search results; the page itself was not reachable from this session.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-14",
+          "title": "UC Master Gardeners — coastal fog-zone vegetable guidance",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/node/106037",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read through search results: cool-summer crops that struggle and squash-family crops that cope.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-15",
+          "title": "Caltrans District 5 — Highway 1 reopens at Regent’s Slide",
+          "publisher": "OTHER",
+          "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-1-14-26",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read through search results; Paul’s and Regent’s Slide dates.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-16",
+          "title": "Johnstone and Dawson (2010), Climatic context and ecological implications of summer fog decline in the coast redwood region, PNAS",
+          "publisher": "ACADEMIC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2822705",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "locator": "Read through search results and UC Berkeley’s summary; the paper itself was not opened.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-17",
+          "title": "USGS — Intense storm washes out Highway 1 in Big Sur, again (January 2021)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/news/intense-storm-washes-out-highway-1-big-sur-again",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Rat Creek debris flow from the 26–28 January 2021 storm.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-18",
+          "title": "Commons — Big Sur Coast California.JPG (Joseph Plotz, CC BY-SA 3.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Big_Sur_Coast_California.JPG",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Hero photo; description names Big Sur and Julia Pfeiffer Burns State Park.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-19",
+          "title": "Caltrans District 5 — Highway 1 on Big Sur coast fully closed due to threat of post-fire debris flow (18 November 2026)",
+          "publisher": "OTHER",
+          "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-11-18-2026",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-20",
+          "title": "Caltrans District 5 — Highway 1 reopens on Big Sur coast (20 November 2026)",
+          "publisher": "OTHER",
+          "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-11-20-2026",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-21",
+          "title": "Caltrans District 5 — Highway 1 on Big Sur coast remains closed near Regent’s Slide (17 February 2026)",
+          "publisher": "OTHER",
+          "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-2-17-2026",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-22",
+          "title": "Local News Matters — Highway 1 at Paul’s Slide reopens (24 June 2024)",
+          "publisher": "OTHER",
+          "url": "https://localnewsmatters.org/2024/06/24/highway-1-at-pauls-slide-reopens-bringing-normalcy-after-more-than-a-year-of-closure/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-23",
+          "title": "UC Berkeley News — Fog declined over the century in the redwood region (2010)",
+          "publisher": "ACADEMIC",
+          "url": "https://news.berkeley.edu/2010/02/16/fog_redwoods/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "big-sur-ca-src-cite-24",
+          "title": "UC Master Gardeners — planting calendar for foggy areas of San Francisco and coastal San Mateo County",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/media/291724",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read through search results.",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "big-sur-ca-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "big-sur-ca-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "big-sur-ca-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "big-sur-ca-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "big-sur-ca-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "big-sur-ca-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "big-sur-ca-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "big-sur-ca-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-daymet-v4r1",
+            "big-sur-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "big-sur-ca-claim-deep-upwelling-fog-and-the-lid",
+          "fieldPaths": [
+            "deepSections.upwelling-fog-and-the-lid"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "big-sur-ca-claim-deep-what-the-station-measures",
+          "fieldPaths": [
+            "deepSections.what-the-station-measures"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "big-sur-ca-claim-deep-a-wet-wall-and-a-dry-season",
+          "fieldPaths": [
+            "deepSections.a-wet-wall-and-a-dry-season"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "big-sur-ca-claim-deep-living-at-the-end-of-one-road",
+          "fieldPaths": [
+            "deepSections.living-at-the-end-of-one-road"
+          ],
+          "sourceIds": [
+            "big-sur-ca-src-gnis-or-census",
+            "big-sur-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
         }
       ],
       "unresolved": []
@@ -24809,6 +26274,751 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "door-county-wi",
+      "reviewedOn": "2026-12-05",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "door-county-wi-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=45.1278 lon=-87.2469 placeId=door-county-wi",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "door-county-wi-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for door-county-wi",
+          "geography": "point"
+        },
+        {
+          "id": "door-county-wi-src-gnis-or-census",
+          "title": "U.S. place identity — Town of Gibraltar, Wisconsin",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Door County (Fish Creek) · Wisconsin · 45.1278,-87.2469",
+          "geography": "municipality"
+        },
+        {
+          "id": "door-county-wi-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "locator": "SSURGO context near 45.1278,-87.2469",
+          "geography": "point"
+        },
+        {
+          "id": "door-county-wi-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "locator": "Wisconsin National Risk Index context for door-county-wi",
+          "geography": "county"
+        },
+        {
+          "id": "door-county-wi-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Validated against GHCN-Daily USC00472626 (Ephraim 1NE-WWTP); no correction needed.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Ephraim 1NE-WWTP (USC00472626)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00472626&format=csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Snowfall normal 61.6 in (about 156 cm); snow depth of 1 in or more on 95 days.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-2",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Wisconsin",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/WI300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Door Peninsula shaded 5b; Washington Island and the northern tip 6a.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-3",
+          "title": "USGS — Geology and ground water in Door County, Wisconsin, with emphasis on contamination potential in the Silurian dolomite (WSP 2047)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/geology-and-ground-water-door-county-wisconsin-emphasis-contamination-potential",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-4",
+          "title": "EPA — What Climate Change Means for Wisconsin (EPA 430-F-16-051, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wi.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-5",
+          "title": "Wikipedia — Climate of Door County, Wisconsin (NOAA station tables, lake breeze, records, tornadoes)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Climate_of_Door_County,_Wisconsin",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-6",
+          "title": "Wikipedia — Door Peninsula (escarpment, bluff elevations, Potawatomi and Menominee history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Door_Peninsula",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-7",
+          "title": "Wikipedia — Door County, Wisconsin (2020 census, history, tourism, transport)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Door_County,_Wisconsin",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-8",
+          "title": "Wikipedia — Peninsula State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Peninsula_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-9",
+          "title": "Wikipedia — Fish Creek, Wisconsin",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fish_Creek,_Wisconsin",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-10",
+          "title": "Wikipedia — Gibraltar, Wisconsin",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gibraltar,_Wisconsin",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-11",
+          "title": "UW–Madison Peninsular Agricultural Research Station — About",
+          "publisher": "ACADEMIC",
+          "url": "https://peninsular.ars.wisc.edu/about",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result; the site could not be opened from here.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-12",
+          "title": "Wisconsin DNR — Peninsula Park White Cedar Forest State Natural Area",
+          "publisher": "OTHER",
+          "url": "https://dnr.wisconsin.gov/topic/statenaturalareas/PeninsulaParkWhiteCedarForest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result; the site could not be opened from here.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-13",
+          "title": "Wisconsin Watch — As Lake Michigan shoreline vanishes, Wisconsinites fight waves with walls (2021)",
+          "publisher": "OTHER",
+          "url": "https://wisconsinwatch.org/2021/11/as-lake-michigan-shoreline-vanishes-wisconsinites-fight-waves-with-walls/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result; the site could not be opened from here.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-14",
+          "title": "Wikipedia — Ephraim, Wisconsin",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ephraim,_Wisconsin",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-15",
+          "title": "Wikipedia — Egg Harbor, Wisconsin",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Egg_Harbor,_Wisconsin",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-16",
+          "title": "Wikipedia — Sister Bay, Wisconsin",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sister_Bay,_Wisconsin",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-17",
+          "title": "Wikipedia — Sturgeon Bay, Wisconsin",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sturgeon_Bay,_Wisconsin",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-18",
+          "title": "Wikipedia — Cherry production in Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cherry_production_in_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-19",
+          "title": "Wikimedia Commons — FishCreekWisconsinMarinaSkylinePeninsulaStatePark.jpg (CC BY-SA 3.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:FishCreekWisconsinMarinaSkylinePeninsulaStatePark.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-20",
+          "title": "Wisconsin Department of Natural Resources — Peninsula Park Beech Forest State Natural Area",
+          "publisher": "OTHER",
+          "url": "https://dnr.wisconsin.gov/topic/statenaturalareas/PeninsulaParkBeechForest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-21",
+          "title": "USDA NRCS — Official soil series description: Namur",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NAMUR.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-22",
+          "title": "University of Wisconsin WI 101 — The cherry industry in Door County",
+          "publisher": "ACADEMIC",
+          "url": "https://wi101.wisc.edu/the-cherry-industry-in-door-county",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-23",
+          "title": "Good Fruit Grower — Tarts to tourism",
+          "publisher": "OTHER",
+          "url": "https://www.goodfruit.com/tarts-to-tourism/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-24",
+          "title": "Journal of the American Pomological Society — The Badgerbelle strawberry",
+          "publisher": "ACADEMIC",
+          "url": "https://journal.americanpomological.org/index.php/jofaps/article/view/1029",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-25",
+          "title": "Destination Door County — When do the cherry trees blossom?",
+          "publisher": "OTHER",
+          "url": "https://www.doorcounty.com/newsletter/march-2019/when-do-the-cherry-trees-blossom",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-26",
+          "title": "Destination Door County — Cherries A–Z",
+          "publisher": "OTHER",
+          "url": "https://www.doorcounty.com/experience/cherries/?letter=S",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-27",
+          "title": "Fruit Growers News — April freezes harmed Wisconsin tart cherry crop (2012)",
+          "publisher": "OTHER",
+          "url": "https://fruitgrowersnews.com/news/april-freezes-harmed-wisconsin-tart-cherry-crop/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-28",
+          "title": "Colorado State University Extension — Spring cold hardiness of peach at different phenology stages",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.colostate.edu/wp-content/uploads/2024/03/Spring-Cold-hardiness-of-peach-at-different-phenology-stages-2-2.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-29",
+          "title": "Ontario Ministry of Agriculture — The effects of winter on tree fruit",
+          "publisher": "OTHER",
+          "url": "https://www.ontario.ca/page/effects-winter-tree-fruit",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-30",
+          "title": "University of Minnesota Extension — Cold-climate grapes",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.umn.edu/fruit/cold-climate-grapes",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-31",
+          "title": "WPR — Worst air quality in more than a decade (2023 wildfire smoke)",
+          "publisher": "OTHER",
+          "url": "https://wpr.org/worst-air-quality-more-decade-wisconsin-communities-continue-deal-wildfire-smoke",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-32",
+          "title": "Wisconsin Watch — Wisconsin state parks battered as Lake Michigan shrinks beaches, smashes boardwalks (2021)",
+          "publisher": "OTHER",
+          "url": "https://wisconsinwatch.org/2021/12/wisconsin-state-parks-battered-as-lake-michigan-shrinks-beaches-smashes-boardwalks/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "door-county-wi-src-cite-33",
+          "title": "Wisconsin Watch — ‘The water always wins’: calls to protect shorelines (2021)",
+          "publisher": "OTHER",
+          "url": "https://wisconsinwatch.org/2021/10/calls-to-protect-shorelines",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "door-county-wi-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "door-county-wi-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "door-county-wi-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "door-county-wi-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "door-county-wi-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "door-county-wi-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "door-county-wi-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "door-county-wi-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-daymet-v4r1",
+            "door-county-wi-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "door-county-wi-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "door-county-wi-claim-deep-cold-water-late-spring",
+          "fieldPaths": [
+            "deepSections.cold-water-late-spring"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "door-county-wi-claim-deep-thin-soil-fractured-rock",
+          "fieldPaths": [
+            "deepSections.thin-soil-fractured-rock"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "door-county-wi-claim-deep-lake-levels-shoreline",
+          "fieldPaths": [
+            "deepSections.lake-levels-shoreline"
+          ],
+          "sourceIds": [
+            "door-county-wi-src-gnis-or-census",
+            "door-county-wi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
         }
       ],
       "unresolved": []
@@ -47029,6 +49239,684 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "lake-placid-ny",
+      "reviewedOn": "2026-12-05",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "lake-placid-ny-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=44.2856 lon=-73.9853 placeId=lake-placid-ny",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "lake-placid-ny-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for lake-placid-ny",
+          "geography": "point"
+        },
+        {
+          "id": "lake-placid-ny-src-gnis-or-census",
+          "title": "U.S. place identity — Village of Lake Placid, town of North Elba, Essex County, New York",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Lake Placid (Adirondacks) · New York · 44.2856,-73.9853",
+          "geography": "municipality"
+        },
+        {
+          "id": "lake-placid-ny-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "locator": "SSURGO context near 44.2856,-73.9853",
+          "geography": "point"
+        },
+        {
+          "id": "lake-placid-ny-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "locator": "New York National Risk Index context for lake-placid-ny",
+          "geography": "county"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-0",
+          "title": "Wikipedia — Lake Placid, New York (village facts, NOAA station table, history, recreation)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Placid,_New_York",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-1",
+          "title": "Wikipedia — North Elba, New York",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/North_Elba,_New_York",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-2",
+          "title": "Wikipedia — Lake Placid (New York), the lake",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Placid_(New_York)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-3",
+          "title": "Wikipedia — Adirondack Mountains (geology, Indigenous history, soils, forests)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Adirondack_Mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-4",
+          "title": "Wikipedia — Saranac Lake, New York",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Saranac_Lake,_New_York",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-5",
+          "title": "Wikipedia — Adirondack Fire (1903)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Adirondack_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-6",
+          "title": "Wikipedia — January 1998 North American ice storm",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/January_1998_North_American_ice_storm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-7",
+          "title": "Wikipedia — Champlain Valley of New York AVA (growing season compared with Lake Placid)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Champlain_Valley_of_New_York_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-8",
+          "title": "Wikipedia — Radish",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Radish",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-9",
+          "title": "Wikipedia — Spinach",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Spinach",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-10",
+          "title": "NOAA NCEI — 1991–2020 annual normals, Lake Placid 2 S (USC00304555)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00304555&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-SNOW-AVGNDS-GE001TI",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-11",
+          "title": "NWS Burlington — Tropical Storm Irene local storm reports, August 2011",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/btv/events/Irene2011/LSR.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-12",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, New York",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-13",
+          "title": "Plantmaps — Lake Placid, New York climate data (hardiness zone)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/new-york/lake-placid/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search excerpt.",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-14",
+          "title": "New York State Climate Impacts Assessment — the Adirondack region",
+          "publisher": "ACADEMIC",
+          "url": "https://nysclimateimpacts.org/explore-by-region/the-adirondack-region/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as search excerpts.",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-15",
+          "title": "New York State Climate Impacts Assessment — Adirondack region fact sheet",
+          "publisher": "ACADEMIC",
+          "url": "https://nysclimateimpacts.org/wp-content/uploads/2025/11/Climate-Region-Adirondacks_508.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as search excerpts.",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-16",
+          "title": "Ausable River Association — Mirror Lake ice record",
+          "publisher": "OTHER",
+          "url": "https://ausableriver.org/watershed/lakes/mirror-lake/mirror-lake-ice-record",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search excerpt.",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-17",
+          "title": "USDA NRCS — Becket official soil series description",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BECKET.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as search excerpts.",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-18",
+          "title": "USDA NRCS — Naumburg official soil series description",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NAUMBURG.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as search excerpts.",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-19",
+          "title": "Cornell Cooperative Extension Essex County — first planting dates",
+          "publisher": "ACADEMIC",
+          "url": "https://essex.cce.cornell.edu/gardening/food-gardening/first-planting-dates",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as search excerpts.",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-20",
+          "title": "Adirondack Daily Enterprise — Lake Clear cold pocket explained (2013)",
+          "publisher": "OTHER",
+          "url": "https://www.adirondackdailyenterprise.com/news/local-news/2013/02/lake-clear-cold-pocket-explained/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as search excerpts.",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-21",
+          "title": "Adirondack Daily Enterprise — Canadian wildfire haze lingers over Adirondacks (June 2023)",
+          "publisher": "OTHER",
+          "url": "https://www.adirondackdailyenterprise.com/news/local-news/2023/06/canadian-wildfire-haze-lingers-over-adirondacks/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search excerpt.",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-22",
+          "title": "NYS DEC — air quality health advisory issued for the Adirondacks (June 2023)",
+          "publisher": "OTHER",
+          "url": "https://dec.ny.gov/news/press-releases/2023/6/air-quality-health-advisory-issued-for-adirondacks-eastern-lake-ontario-central-new-york-and-western-new-york",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search result title.",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-23",
+          "title": "Adirondack Explorer — Irene slides and road washouts in the High Peaks",
+          "publisher": "OTHER",
+          "url": "https://www.adirondackexplorer.org/?p=6584",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as search excerpts.",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-24",
+          "title": "WAMC — A look back at Tropical Storm Irene’s impact in the Adirondacks (2021)",
+          "publisher": "OTHER",
+          "url": "https://www.wamc.org/news/2021-08-27/a-look-back-at-tropical-storm-irenes-impact-in-the-adirondacks",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Read as a search excerpt.",
+          "geography": "region"
+        },
+        {
+          "id": "lake-placid-ny-src-cite-25",
+          "title": "Wikimedia Commons — Lake Placid from McKenzie Mountain",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Lake_Placid_from_McKenzie_Mountain.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "lake-placid-ny-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "lake-placid-ny-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "lake-placid-ny-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "lake-placid-ny-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "lake-placid-ny-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "lake-placid-ny-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "lake-placid-ny-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "lake-placid-ny-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-daymet-v4r1",
+            "lake-placid-ny-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "lake-placid-ny-claim-deep-where-the-cold-settles",
+          "fieldPaths": [
+            "deepSections.where-the-cold-settles"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "lake-placid-ny-claim-deep-a-winter-long-enough",
+          "fieldPaths": [
+            "deepSections.a-winter-long-enough"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "lake-placid-ny-claim-deep-when-the-high-peaks-shed-rain",
+          "fieldPaths": [
+            "deepSections.when-the-high-peaks-shed-rain"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "lake-placid-ny-claim-deep-the-spring-the-forest-burned",
+          "fieldPaths": [
+            "deepSections.the-spring-the-forest-burned"
+          ],
+          "sourceIds": [
+            "lake-placid-ny-src-gnis-or-census",
+            "lake-placid-ny-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
         }
       ],
       "unresolved": []
@@ -89614,6 +92502,825 @@
       "unresolved": []
     },
     {
+      "placeId": "st-george-ut",
+      "reviewedOn": "2026-12-05",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "st-george-ut-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=37.1025 lon=-113.5771 placeId=st-george-ut",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "st-george-ut-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for st-george-ut",
+          "geography": "point"
+        },
+        {
+          "id": "st-george-ut-src-gnis-or-census",
+          "title": "U.S. place identity — St. George, Utah",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "St. George · Utah · 37.1025,-113.5771",
+          "geography": "municipality"
+        },
+        {
+          "id": "st-george-ut-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "locator": "SSURGO context near 37.1025,-113.5771",
+          "geography": "point"
+        },
+        {
+          "id": "st-george-ut-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "locator": "Utah National Risk Index context for st-george-ut",
+          "geography": "county"
+        },
+        {
+          "id": "st-george-ut-src-cite-0",
+          "title": "Wikipedia — St. George, Utah (geography, climate, history, economy)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/St._George,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-1",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Utah (state map image, colour sampled at St. George)",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/UT300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-2",
+          "title": "Plantmaps — List of hardiness zones for Utah cities (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/list-of-hardiness-zones-for-utah-cities.php",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-3",
+          "title": "Bureau of Land Management — Red Cliffs National Conservation Area",
+          "publisher": "OTHER",
+          "url": "https://www.blm.gov/programs/national-conservation-lands/utah/red-cliffs-nca",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-4",
+          "title": "National Park Service — Zion National Park history and culture",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/zion/learn/historyculture/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-5",
+          "title": "NWS Salt Lake City — Drought Information Statement, valid 1 July 2026",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/slc/DGT/DGT_SLC_07022026.txt",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-6",
+          "title": "U.S. Geological Survey — Geologic hazards in the region of the Hurricane fault",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/geologic-hazards-region-hurricane-fault",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-7",
+          "title": "U.S. Census Bureau — 2021 county and metro population estimates release (Table 5)",
+          "publisher": "OTHER",
+          "url": "https://www.census.gov/newsroom/press-releases/2022/population-estimates-counties-decrease.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-8",
+          "title": "Wikipedia — Shivwits Band of Paiutes",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Shivwits_Band_of_Paiutes",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-9",
+          "title": "Wikipedia — Snow Canyon State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Snow_Canyon_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-10",
+          "title": "Wikipedia — Red Cliffs National Conservation Area",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Red_Cliffs_National_Conservation_Area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-11",
+          "title": "Wikipedia — Pine Valley Mountains",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pine_Valley_Mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-12",
+          "title": "Wikipedia — Cedar City, Utah",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cedar_City,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-13",
+          "title": "Wikipedia — Santa Clara, Utah",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Santa_Clara,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-14",
+          "title": "Wikipedia — Washington, Utah",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Washington,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-15",
+          "title": "Wikipedia — Hurricane, Utah",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hurricane,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-16",
+          "title": "Wikipedia — Ivins, Utah",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ivins,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-17",
+          "title": "Wikipedia — Springdale, Utah",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Springdale,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-18",
+          "title": "Wikipedia — St. George Dinosaur Discovery Site",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/St._George_Dinosaur_Discovery_Site",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-19",
+          "title": "Wikipedia — Forsyth Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Forsyth_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-20",
+          "title": "Wikipedia — 2020 Utah wildfires",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2020_Utah_wildfires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-21",
+          "title": "KSL — Teenagers charged with starting the Turkey Farm Road Fire (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.ksl.com/article/news/utah/3-teenagers-charged-with-starting-washington-county-wildfire-that-burned-nearly-12k-acres/50020567",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-22",
+          "title": "Wikimedia Commons — File:St. George, Utah.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:St._George,_Utah.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-23",
+          "title": "USDA NRCS official soil series description — St. George (search excerpt)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/ST._GEORGE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-24",
+          "title": "USDA NRCS official soil series description — Tobler (search excerpt)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TOBLER.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-25",
+          "title": "USDA NRCS official soil series description — Schmutz (search excerpt)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SCHMUTZ.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-26",
+          "title": "USDA NRCS official soil series description — Laverkin (search excerpt)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LAVERKIN.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-27",
+          "title": "Utah Geological Survey — Geologic-hazard and adverse-construction-condition maps for the St. George–Hurricane area (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://geology.utah.gov/map-pub/survey-notes/geologic-hazard-map-of-st-george/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-28",
+          "title": "Utah Geological Survey — Truman Drive landslide (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://geology.utah.gov/portfolio-item/truman-drive-landslide",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-29",
+          "title": "USU Extension Washington County — Suggested fruit varieties for southern Utah (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.usu.edu/washington/gardening/fruits/index.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-30",
+          "title": "USU Extension Washington County — Persimmon varieties (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.usu.edu/washington/gardening/fruits/persimmon.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-31",
+          "title": "City of Ivins — Southern Utah Fruits guide (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.ivinsutah.gov/wp-content/uploads/2021/03/Southern-Utah-Fruits.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-32",
+          "title": "USU Extension — Pomegranates: seasonal fruits with ancient roots (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.usu.edu/news_sections/general_news/pomegranates-seasonal-fruits-with-ancient-roots.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-33",
+          "title": "USU Extension Washington County — Gardening tips (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.usu.edu/washington/files/gardening-tips.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-34",
+          "title": "USU Extension Washington County — Vegetable gardening (search excerpt)",
+          "publisher": "ACADEMIC",
+          "url": "https://extension.usu.edu/washington/gardening/vegetables/vegetable-gardening.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-35",
+          "title": "NOAA NCEI / NCICS — State Climate Summary for Utah, 2022 (search excerpt)",
+          "publisher": "NOAA",
+          "url": "https://statesummaries.ncics.org/chapter/ut/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-36",
+          "title": "KUNC — How one of the nation’s fastest-growing counties plans to find water in the desert, February 2024 (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.kunc.org/news/2024-02-06/how-one-of-the-nations-fastest-growing-counties-plans-to-find-water-in-the-desert",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-37",
+          "title": "KUER — Southwest Utah water shortages, October 2025 (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.kuer.org/science-environment/2025-10-21/getting-serious-about-southwest-utah-water-shortages-may-take-a-plan-with-teeth",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-38",
+          "title": "Salt Lake Tribune — St. George area drought, January 2025 (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.sltrib.com/news/2025/01/29/utahs-st-george-area-suffering/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-39",
+          "title": "Bureau of Reclamation — 24-Month Study, April 2026 (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.usbr.gov/lc/region/g4000/24mo/2026/APR26.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-40",
+          "title": "Axios Salt Lake City — St. George’s growth surge, April 2026 (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://www.axios.com/local/salt-lake-city/2026/04/10/st-george-surge-fastest-growing-metro-utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-41",
+          "title": "Stacker — St. George’s 2025 housing market year in review, Redfin data (search excerpt)",
+          "publisher": "OTHER",
+          "url": "https://stacker.com/stories/utah/st-george/st-georges-2025-housing-market-year-review",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "st-george-ut-src-cite-42",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USC00427516",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "st-george-ut-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "st-george-ut-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "st-george-ut-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "st-george-ut-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "st-george-ut-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "st-george-ut-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "st-george-ut-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "st-george-ut-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-daymet-v4r1",
+            "st-george-ut-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "st-george-ut-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "st-george-ut-claim-deep-heat-in-the-low-valley",
+          "fieldPaths": [
+            "deepSections.heat-in-the-low-valley"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "st-george-ut-claim-deep-two-rainy-seasons-and-floods",
+          "fieldPaths": [
+            "deepSections.two-rainy-seasons-and-floods"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "st-george-ut-claim-deep-growth-on-one-river",
+          "fieldPaths": [
+            "deepSections.growth-on-one-river"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "st-george-ut-claim-deep-ground-that-moves",
+          "fieldPaths": [
+            "deepSections.ground-that-moves"
+          ],
+          "sourceIds": [
+            "st-george-ut-src-gnis-or-census",
+            "st-george-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "st-johns-nl",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -97676,6 +101383,599 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "tryon-nc",
+      "reviewedOn": "2026-12-05",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "tryon-nc-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=35.2086 lon=-82.2508 placeId=tryon-nc",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "tryon-nc-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for tryon-nc",
+          "geography": "point"
+        },
+        {
+          "id": "tryon-nc-src-gnis-or-census",
+          "title": "U.S. place identity — Tryon, North Carolina",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Tryon · North Carolina · 35.2086,-82.2508",
+          "geography": "municipality"
+        },
+        {
+          "id": "tryon-nc-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "locator": "SSURGO context near 35.2086,-82.2508",
+          "geography": "point"
+        },
+        {
+          "id": "tryon-nc-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-05",
+          "locator": "North Carolina National Risk Index context for tryon-nc",
+          "geography": "county"
+        },
+        {
+          "id": "tryon-nc-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Tryon station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Tryon, NC (USC00318744), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00318744&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Station at an elevation of 402 m; annual snowfall normal 4.9 in (about 12 cm).",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-2",
+          "title": "NWS Greenville-Spartanburg — 26–27 September 2024 flood event summary (Helene)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Tryon area in Polk County shaded zone 8a, with patches of 7b on higher ground to the west.",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-4",
+          "title": "US EPA — What Climate Change Means for North Carolina (EPA 430-F-16-035, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-5",
+          "title": "Wikipedia — Tryon, North Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-6",
+          "title": "Wikipedia — Polk County, North Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Polk_County,_North_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-7",
+          "title": "Wikipedia — Saluda, North Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Saluda,_North_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-8",
+          "title": "Wikipedia — Columbus, North Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Columbus,_North_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-9",
+          "title": "Wikipedia — Landrum, South Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Landrum,_South_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-10",
+          "title": "Wikipedia — Pacolet River",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pacolet_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-11",
+          "title": "Wikipedia — Nina Simone",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Nina_Simone",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-12",
+          "title": "Wikipedia — Blue Ridge Mountains (forest types)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Blue_Ridge_Mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-13",
+          "title": "H. J. Cox, Thermal Belts and Fruit Growing in North Carolina (U.S. Weather Bureau, Monthly Weather Review Supplement 19, 1923)",
+          "publisher": "NOAA",
+          "url": "https://archive.org/details/thermalbeltsfrui00coxh",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "locator": "Publication details read through search results; the report’s text and station tables were not read.",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-14",
+          "title": "Wikimedia Commons — 2023-03-14 Tryon Peak.jpg (CC0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:2023-03-14_Tryon_Peak.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-15",
+          "title": "Wikipedia — Tryon Foothills AVA (petition summary, history, varieties)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tryon_Foothills_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-16",
+          "title": "Wikipedia — Saluda Grade",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Saluda_Grade",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-17",
+          "title": "Wikipedia — Pearson’s Falls",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pearson%27s_Falls",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        },
+        {
+          "id": "tryon-nc-src-cite-18",
+          "title": "Wikipedia — 2025 North Carolina wildfires",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2025_North_Carolina_wildfires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-05",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "tryon-nc-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "tryon-nc-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "tryon-nc-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "tryon-nc-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "tryon-nc-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "tryon-nc-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "tryon-nc-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "tryon-nc-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-daymet-v4r1",
+            "tryon-nc-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-05",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "tryon-nc-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "tryon-nc-claim-deep-warm-band-above-the-valley",
+          "fieldPaths": [
+            "deepSections.warm-band-above-the-valley"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "tryon-nc-claim-deep-water-and-fire-on-the-slopes",
+          "fieldPaths": [
+            "deepSections.water-and-fire-on-the-slopes"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "id": "tryon-nc-claim-deep-tryon-foothills-wine",
+          "fieldPaths": [
+            "deepSections.tryon-foothills-wine"
+          ],
+          "sourceIds": [
+            "tryon-nc-src-gnis-or-census",
+            "tryon-nc-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-05"
         }
       ],
       "unresolved": []

@@ -270,6 +270,10 @@ export interface LivedSignals {
   medianHomeValueUsd?: number;
   /** Median gross rent (USD a month), same survey. */
   medianGrossRentUsd?: number;
+  /** The survey's 90 % margin of error for the median home value (USD). */
+  medianHomeValueMoeUsd?: number;
+  /** The survey's 90 % margin of error for the median rent (USD a month). */
+  medianGrossRentMoeUsd?: number;
   /** Short clause naming the dominant dated driver. */
   note?: string;
   /** Citations for the indicators above. */

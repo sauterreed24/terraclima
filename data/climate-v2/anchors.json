@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 232,
+  "count": 238,
   "anchors": [
     {
       "id": "sequim-wa",
@@ -3713,6 +3713,102 @@
         "lat": 36.6103,
         "lon": -83.7233,
         "elevationM": 350,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "bend-or",
+      "name": "Bend",
+      "country": "USA",
+      "tier": "A",
+      "lat": 44.0567,
+      "lon": -121.308,
+      "elevationM": 1109,
+      "region": "Oregon",
+      "climateAnchor": {
+        "lat": 44.0567,
+        "lon": -121.308,
+        "elevationM": 1109,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "st-george-ut",
+      "name": "St. George",
+      "country": "USA",
+      "tier": "A",
+      "lat": 37.1025,
+      "lon": -113.5771,
+      "elevationM": 817,
+      "region": "Utah",
+      "climateAnchor": {
+        "lat": 37.1025,
+        "lon": -113.5771,
+        "elevationM": 817,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "big-sur-ca",
+      "name": "Big Sur",
+      "country": "USA",
+      "tier": "A",
+      "lat": 36.2703,
+      "lon": -121.8075,
+      "elevationM": 43,
+      "region": "California",
+      "climateAnchor": {
+        "lat": 36.2703,
+        "lon": -121.8075,
+        "elevationM": 43,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "door-county-wi",
+      "name": "Door County (Fish Creek)",
+      "country": "USA",
+      "tier": "A",
+      "lat": 45.1278,
+      "lon": -87.2469,
+      "elevationM": 183,
+      "region": "Wisconsin",
+      "climateAnchor": {
+        "lat": 45.1278,
+        "lon": -87.2469,
+        "elevationM": 183,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "tryon-nc",
+      "name": "Tryon",
+      "country": "USA",
+      "tier": "A",
+      "lat": 35.2086,
+      "lon": -82.2508,
+      "elevationM": 392,
+      "region": "North Carolina",
+      "climateAnchor": {
+        "lat": 35.2086,
+        "lon": -82.2508,
+        "elevationM": 392,
+        "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
+      }
+    },
+    {
+      "id": "lake-placid-ny",
+      "name": "Lake Placid (Adirondacks)",
+      "country": "USA",
+      "tier": "A",
+      "lat": 44.2856,
+      "lon": -73.9853,
+      "elevationM": 582,
+      "region": "New York",
+      "climateAnchor": {
+        "lat": 44.2856,
+        "lon": -73.9853,
+        "elevationM": 582,
         "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
       }
     }

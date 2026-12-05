@@ -26,7 +26,8 @@ describe("search: partial typing of a place's own name still finds it (independe
     ["ell wash", "ellensburg-wa"],
     ["was dist", "washington-dc"],
     ["savanna geor", "savannah-ga"],
-    ["big sur", "monterey-ca"],
+    // Big Sur has its own place since round 10 (it used to resolve to Monterey through chapter text).
+    ["big sur", "big-sur-ca"],
     // A new place whose name contains "Nashville" must not capture a typo for Asheville.
     ["ashvile", "asheville-nc"],
     ["nashvile", "brown-county-in"],

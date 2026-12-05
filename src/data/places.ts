@@ -25,7 +25,7 @@ const HOUSING_PRESSURE_BY_ID = (housingPressureJson as { byId: Record<string, nu
 const US_HOUSING = usHousingJson as {
   period: string;
   year: number;
-  byId: Record<string, { index: number; ratio: number; rentBurdenPct: number | null; homeValueUsd: number | null; rentUsd: number | null; geography: string }>;
+  byId: Record<string, { index: number; ratio: number; rentBurdenPct: number | null; homeValueUsd: number | null; rentUsd: number | null; homeValueMoeUsd?: number | null; rentMoeUsd?: number | null; geography: string }>;
 };
 
 /**
@@ -63,6 +63,8 @@ function applyLivedIndicators(p: Place): Place {
         ...(census.rentBurdenPct != null ? { housingCostBurdenPct: census.rentBurdenPct, housingCostBurdenYear: US_HOUSING.year } : {}),
         ...(census.homeValueUsd != null ? { medianHomeValueUsd: census.homeValueUsd } : {}),
         ...(census.rentUsd != null ? { medianGrossRentUsd: census.rentUsd } : {}),
+        ...(census.homeValueMoeUsd != null ? { medianHomeValueMoeUsd: census.homeValueMoeUsd } : {}),
+        ...(census.rentMoeUsd != null ? { medianGrossRentMoeUsd: census.rentMoeUsd } : {}),
       } : {}),
     },
   };
