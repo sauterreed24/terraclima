@@ -10,7 +10,7 @@
   "name": "St. George",
   "lat": 37.1025,
   "lon": -113.5771,
-  "elevationM": 817,
+  "elevationM": 770,
   "reliefContext": "A desert valley where the Virgin River, the Santa Clara River and the seasonal Fort Pearce Wash meet; most of the city lies below an elevation of 900 m, and its neighbourhoods range from an elevation of about 760 m to about 1,070 m. The Pine Valley Mountains reach an elevation of 3,159 m at Signal Peak to the north, the Beaver Dam Mountains lie to the west, and the Colorado Plateau begins to the east at the Hurricane Fault.",
   "biome": "Mojave Desert at its northeastern edge, habitat of the threatened Mojave desert tortoise, grading into Great Basin and Colorado Plateau country; riparian strips line the Virgin River and its creeks",
   "koppen": "BWh / BWk margin",
@@ -1409,6 +1409,12 @@
     "was": "Soil series, USU Extension guidance, Utah Geological Survey material, the NOAA state summary and housing figures were read through search results.",
     "now": "Soil series, USU Extension guidance, Utah Geological Survey material, the NOAA state summary, the water-district plan, the Lake Powell forecast and housing figures were read through search results. The soil pH range is an editor’s span of typical-pedon readings.",
     "why": "Added the other search-read sources and the status of the pH range."
+   },
+   {
+    "field": "place.elevationM",
+    "was": "817",
+    "now": "770",
+    "why": "2026-12-05 elevation decision (owner): the town's published elevation (USGS GNIS, via the Wikipedia infobox) replaces the terrain-tile reading at the climate anchor."
    }
   ],
   "removed": [
