@@ -119,6 +119,147 @@
         "url": "https://www.thinkhazard.org/es/report/20898-mexico-sonora-alamos/UF"
       }
     ],
+    "alamosa-co": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=37.4761 lon=−105.8778 placeId=alamosa-co · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Alamosa, Colorado",
+        "kind": "usgs",
+        "note": "Alamosa (San Luis Valley) · Colorado · 37.4761,−105.8778",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 37.4761,−105.8778",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Colorado National Risk Index context for alamosa-co",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USC00050128 (ALAMOSA 1E); generated climate record",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NWS Pueblo — A record high and record low temperature set in Alamosa (10 July 2020), with notes on dry air and radiational cooling",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/pub/RecordHighandLowAlamosa"
+      },
+      {
+        "label": "NWS Pueblo — 2023 climate summary for southern Colorado (driest July on record in Alamosa)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/pub/climateALS2023"
+      },
+      {
+        "label": "NWS Pueblo — 2013 wildfires summary (West Fork Complex)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/pub/2013_Fires"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+      },
+      {
+        "label": "Wikipedia — Alamosa, Colorado (history, 2020 census, NOAA 1991–2020 normals and extremes)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Alamosa,_Colorado"
+      },
+      {
+        "label": "Wikipedia — San Luis Valley (Utes, settlement, geology, irrigation and water law)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/San_Luis_Valley"
+      },
+      {
+        "label": "Wikipedia — Great Sand Dunes National Park and Preserve (dune formation, Indigenous names, history)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve"
+      },
+      {
+        "label": "National Park Service — Medano Creek, Great Sand Dunes",
+        "kind": "other",
+        "url": "https://www.nps.gov/grsa/planyourvisit/medano-creek.htm"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Alamosa National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://www.fws.gov/refuge/alamosa"
+      },
+      {
+        "label": "USDA NRCS — Official series description, Alamosa series (read via search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ALAMOSA.html"
+      },
+      {
+        "label": "Colorado Water Conservation Board — Alamosa Rio Grande levee report (read via search results)",
+        "kind": "other",
+        "url": "https://dnrweblink.state.co.us/CWCB/0/doc/96948/Page13.aspx"
+      },
+      {
+        "label": "Wikipedia — Spring Creek Fire (2018)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Spring_Creek_Fire"
+      },
+      {
+        "label": "USDA NRCS — Official series description, San Luis series (read via search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SAN_LUIS.html"
+      },
+      {
+        "label": "CIMSS Satellite Blog — Cold temperatures in the high elevations of Colorado (3 January 2013; read via search results)",
+        "kind": "academic",
+        "url": "https://cimss.ssec.wisc.edu/satellite-blog/archives/12096"
+      },
+      {
+        "label": "CSU Extension — Vegetable gardening in the mountains (read via search results)",
+        "kind": "academic",
+        "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains"
+      },
+      {
+        "label": "National Park Service — Fort Massachusetts and Fort Garland (read via search results)",
+        "kind": "other",
+        "url": "https://home.nps.gov/grsa/learn/historyculture/fort-massachusetts-and-fort-garland.htm"
+      },
+      {
+        "label": "Wikipedia — Monte Vista, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Monte_Vista,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Mosca, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mosca,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Blanca, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Blanca,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Hooper, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hooper,_Colorado"
+      },
+      {
+        "label": "Wikimedia Commons — File:Rio Grande in Alamosa, Colorado.JPG (Jeffrey Beall, CC BY 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Rio_Grande_in_Alamosa,_Colorado.JPG"
+      }
+    ],
     "anchorage-ak": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -4796,6 +4937,137 @@
         "url": "https://www.hawaiicounty.gov/departments/civil-defense"
       }
     ],
+    "homestead-fl": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=25.4659 lon=−80.4460 placeId=homestead-fl · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Homestead, Florida",
+        "kind": "usgs",
+        "note": "Homestead (Everglades edge) · Florida · 25.4659,−80.4460",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 25.4659,−80.4460",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Florida National Risk Index context for homestead-fl",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Homestead General Aviation Airport station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NWS Miami — Hurricane Andrew (landfall, winds, Homestead mobile-home losses)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/mfl/andrew"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Florida",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/FL300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Florida (EPA 430-F-16-011, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-fl.pdf"
+      },
+      {
+        "label": "NPS — Everglades National Park: Pinelands",
+        "kind": "other",
+        "url": "https://www.nps.gov/ever/learn/nature/pinelands.htm"
+      },
+      {
+        "label": "NPS — Ernest F. Coe Visitor Center",
+        "kind": "other",
+        "url": "https://www.nps.gov/ever/planyourvisit/coedirections.htm"
+      },
+      {
+        "label": "Wikipedia — Homestead, Florida (history, climate summary, census, transport)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Homestead,_Florida"
+      },
+      {
+        "label": "Wikipedia — Redland, Florida (farming history, crops, zoning)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Redland,_Florida"
+      },
+      {
+        "label": "Wikipedia — Miami Rock Ridge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Miami_Rock_Ridge"
+      },
+      {
+        "label": "Wikipedia — Florida City, Florida (ridge elevation, East Glade, history)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Florida_City,_Florida"
+      },
+      {
+        "label": "Wikipedia — Everglades National Park (trails, history, Indigenous peoples)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Everglades_National_Park"
+      },
+      {
+        "label": "Wikipedia — Biscayne National Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Biscayne_National_Park"
+      },
+      {
+        "label": "Wikipedia — Effects of Hurricane Andrew in Florida",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Andrew_in_Florida"
+      },
+      {
+        "label": "Wikipedia — Leisure City, Florida",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Leisure_City,_Florida"
+      },
+      {
+        "label": "Wikipedia — Naranja, Florida",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Naranja,_Florida"
+      },
+      {
+        "label": "Wikimedia Commons — Fruit and Spice Park, Homestead, Florida (hero photograph, CC0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Fruit_and_Spice_Park_-_Homestead,_Florida_-_DSC08794.jpg"
+      },
+      {
+        "label": "USDA NRCS — Krome soil series official description (read as search-result summary)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KROME.html"
+      },
+      {
+        "label": "UF/IFAS — Calcareous Soils in Miami-Dade County (TR004)",
+        "kind": "academic",
+        "url": "https://ask.ifas.ufl.edu/publication/TR004"
+      },
+      {
+        "label": "UF/IFAS — Laurel wilt control in commercial avocado groves (HS1360)",
+        "kind": "academic",
+        "url": "https://ask.ifas.ufl.edu/publication/HS1360"
+      },
+      {
+        "label": "UF/IFAS — Tropical fruit and a warming climate in Florida (HS1499)",
+        "kind": "academic",
+        "url": "https://ask.ifas.ufl.edu/publication/HS1499"
+      },
+      {
+        "label": "Axios Miami — South Florida’s plant hardiness zones have changed (2023)",
+        "kind": "other",
+        "url": "https://www.axios.com/local/miami/2023/11/27/south-florida-plant-hardiness-zones-new"
+      }
+    ],
     "honolulu-hi": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -7600,6 +7872,154 @@
         "url": "https://prism.oregonstate.edu/"
       }
     ],
+    "nantucket-ma": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=41.2828 lon=−70.0994 placeId=nantucket-ma · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Nantucket, Massachusetts",
+        "kind": "usgs",
+        "note": "Nantucket · Massachusetts · 41.2828,−70.0994",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 41.2828,−70.0994",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Massachusetts National Risk Index context for nantucket-ma",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Validated against GHCN-Daily USW00014756 (Nantucket Memorial Airport, 4.6 km away); no correction needed.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Massachusetts",
+        "kind": "usda",
+        "note": "Nantucket shaded 7b; most of Martha’s Vineyard 7a; Berkshires largely 5b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/MA300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Massachusetts (EPA 430-F-16-023, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ma.pdf"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Nantucket National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://www.fws.gov/refuge/nantucket"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Cranberry bog restoration builds resilience (Windswept Bog)",
+        "kind": "other",
+        "url": "https://www.fws.gov/story/cranberry-bog-restoration-builds-resilience"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Nantucket NWR Land Protection Plan (2011)",
+        "kind": "other",
+        "url": "https://www.fws.gov/sites/default/files/documents/14w_Appendix_G_Land_Protection_Plan%28532KB%29_0.pdf"
+      },
+      {
+        "label": "USDA NRCS — Ecological site F149BY005MA, Dry Outwash (read via search results)",
+        "kind": "usda",
+        "url": "https://edit.sc.egov.usda.gov/catalogs/esd/149B/F149BY005MA"
+      },
+      {
+        "label": "USDA NRCS — Official series description, Nantucket (read via search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NANTUCKET.html"
+      },
+      {
+        "label": "USDA NRCS — Official series description, Eastchop (read via search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/E/EASTCHOP.html"
+      },
+      {
+        "label": "Massachusetts NHESP — Sandplain Heathland community (read via search results)",
+        "kind": "other",
+        "url": "https://www.mass.gov/doc/sandplain-heathland-0/download"
+      },
+      {
+        "label": "Wikipedia — Nantucket (geology, NOAA normals and extremes, history, 2020 census, transport)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Nantucket"
+      },
+      {
+        "label": "Wikipedia — Sankaty Head Light",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sankaty_Head_Light"
+      },
+      {
+        "label": "Wikipedia — Siasconset, Massachusetts",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Siasconset,_Massachusetts"
+      },
+      {
+        "label": "Wikipedia — Madaket, Massachusetts",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Madaket,_Massachusetts"
+      },
+      {
+        "label": "Wikipedia — Nantucket (CDP), Massachusetts",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Nantucket_(CDP),_Massachusetts"
+      },
+      {
+        "label": "Wikipedia — Edgartown, Massachusetts (coordinates for the distance)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Edgartown,_Massachusetts"
+      },
+      {
+        "label": "HGTV — Tour the classic, charming gardens of Nantucket (read via search results)",
+        "kind": "other",
+        "url": "https://www.hgtv.com/gardening/garden-design/tour-the-classic-charming-gardens-of-nantucket-pictures"
+      },
+      {
+        "label": "Yesterday’s Island — Generations of farming (Bartlett’s Farm; read via search results)",
+        "kind": "other",
+        "url": "https://yesterdaysisland.com/generations-of-farming-island-fresh-flavors/"
+      },
+      {
+        "label": "Yesterday’s Island — A look back at shearing festivals (sheep commons; read via search results)",
+        "kind": "other",
+        "url": "https://yesterdaysisland.com/a-look-back-at-shearing-festivals-of-the-past/"
+      },
+      {
+        "label": "University of Maryland Extension — Beach plum (read via search results)",
+        "kind": "academic",
+        "url": "https://www.extension.umd.edu/resource/beach-plum"
+      },
+      {
+        "label": "ENR — East Coast evaluates damage after fast-moving bomb cyclone, January 2018 (read via search results)",
+        "kind": "other",
+        "url": "https://enr.com/articles/53528-east-coast-evaluates-damage-after-fast-moving-bomb-cyclone"
+      },
+      {
+        "label": "NBC — Significant flooding a cause for concern along Massachusetts coast, January 2018 (read via search results)",
+        "kind": "other",
+        "url": "https://www.nbcwashington.com/news/national-international/significant-flooding-a-cause-for-concern-along-massachusetts-coast/2033712/?amp=1"
+      },
+      {
+        "label": "CAI (Cape and Islands NPR) — Nantucket sewer break discharges more than a million gallons into harbor, January 2018 (read via search results)",
+        "kind": "other",
+        "url": "https://www.capeandislands.org/news/2018-01-05/nantucket-sewer-break-discharges-more-than-a-million-gallons-into-harbor"
+      },
+      {
+        "label": "Wikimedia Commons — File:Great Point Light.jpg (hero photo, CC BY-SA 3.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Great_Point_Light.jpg"
+      }
+    ],
     "napa-ca": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -10039,6 +10459,195 @@
         "url": "https://www.clallamcountywa.gov/"
       }
     ],
+    "shawnee-hills-il": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=37.6283 lon=−89.2431 placeId=shawnee-hills-il · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Makanda, Illinois",
+        "kind": "usgs",
+        "note": "Shawnee Hills (Makanda) · Illinois · 37.6283,−89.2431",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 37.6283,−89.2431",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Illinois National Risk Index context for shawnee-hills-il",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Anna 2 NNE, IL (USC00110187), annual normals",
+        "kind": "noaa",
+        "note": "Station at an elevation of 195 m; annual snowfall normal 10.4 in (about 26 cm).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00110187&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL&includeStationName=true&includeStationLocation=1"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Illinois",
+        "kind": "usda",
+        "note": "Jackson and Union counties shaded zone 7a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/IL300_HS.png"
+      },
+      {
+        "label": "Wikipedia — Shawnee Hills AVA (incorporates the 2006 TTB final rule)",
+        "kind": "other",
+        "note": "Elevation contrasts, ridge-top vineyards, frost and soils.",
+        "url": "https://en.wikipedia.org/wiki/Shawnee_Hills_AVA"
+      },
+      {
+        "label": "Wikipedia — Shawnee Hills",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Shawnee_Hills"
+      },
+      {
+        "label": "National Park Service — National Natural Landmarks, Giant City Geologic Area",
+        "kind": "other",
+        "url": "https://www.nps.gov/locations/lowermsdeltaregion/appendix-a-national-natural-landmarks.htm"
+      },
+      {
+        "label": "NWS Paducah — Top 10 weather events of 2009 (ice storm, 8 May windstorm)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/pah/Top10of2009"
+      },
+      {
+        "label": "NWS Paducah — Flash flooding and severe storms, 9–11 July 2026",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/pah/July9-11_2026_Flooding_Severe"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Illinois (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-il.pdf"
+      },
+      {
+        "label": "USDA Forest Service — Shawnee National Forest, tribal relations",
+        "kind": "usda",
+        "url": "https://www.fs.usda.gov/r09/shawnee/working-with-us/tribal-relations"
+      },
+      {
+        "label": "National Park Service — Hamburg Hill, Trail of Tears",
+        "kind": "other",
+        "url": "https://www.nps.gov/places/hamburg-hill.htm"
+      },
+      {
+        "label": "Wikipedia — Makanda, Illinois",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Makanda,_Illinois"
+      },
+      {
+        "label": "Wikipedia — Giant City State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Giant_City_State_Park"
+      },
+      {
+        "label": "Wikipedia — Giant City Stone Fort Site",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Giant_City_Stone_Fort_Site"
+      },
+      {
+        "label": "Wikipedia — Jackson County, Illinois",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jackson_County,_Illinois"
+      },
+      {
+        "label": "Wikipedia — Cobden, Illinois",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cobden,_Illinois"
+      },
+      {
+        "label": "Wikipedia — Carbondale, Illinois",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Carbondale,_Illinois"
+      },
+      {
+        "label": "Wikipedia — Alto Pass, Illinois",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Alto_Pass,_Illinois"
+      },
+      {
+        "label": "Wikipedia — Bald Knob Cross",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bald_Knob_Cross"
+      },
+      {
+        "label": "Wikipedia — Makanda Township, Jackson County, Illinois",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Makanda_Township,_Jackson_County,_Illinois"
+      },
+      {
+        "label": "Wikipedia — Paducah, Kentucky (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Paducah,_Kentucky"
+      },
+      {
+        "label": "Wikipedia — Eminence, Missouri (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Eminence,_Missouri"
+      },
+      {
+        "label": "NWS Paducah — Anniversary of the Super Derecho, 8 May 2009",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/pah/SuperDerechoEvent2009"
+      },
+      {
+        "label": "Plantmaps — Makanda, Illinois (2023 hardiness zone, read in search results)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/illinois/makanda/climate-data"
+      },
+      {
+        "label": "Illinois State Climatologist — New USDA plant hardiness zones map (search results)",
+        "kind": "academic",
+        "url": "https://stateclimatologist.isws.illinois.edu/2023/11/16/new-usda-plant-hardiness-zones-map/"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Alford (search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ALFORD.html"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Hosmer (search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HOSMER.html"
+      },
+      {
+        "label": "Illinois Extension — Use winter to plan fruit garden (search results)",
+        "kind": "academic",
+        "url": "https://extension.illinois.edu/news-releases/use-winter-plan-fruit-garden"
+      },
+      {
+        "label": "St. Louis Public Radio — Slim pickings for southern Illinois peaches, 2023 (search results)",
+        "kind": "other",
+        "url": "https://news.stlpublicradio.org/economy-business/2023-07-26/its-slim-pickings-for-southern-illinois-peaches-this-year-and-youll-pay-more"
+      },
+      {
+        "label": "History of Union County, 1941, chapter 23 (search results)",
+        "kind": "other",
+        "url": "https://ilunion.whalen-family.org/histories/1941chapter23.html"
+      },
+      {
+        "label": "History of Alexander, Union and Pulaski Counties, 1883, part 43 (search results)",
+        "kind": "other",
+        "url": "https://ldsgenealogy.com/IL/books/History-of-Alexander-Union-and-Pulaski-Counties-Illinois-part-43.htm"
+      },
+      {
+        "label": "Wikimedia Commons — Giant City SP 20140809-081.jpg",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Giant_City_SP_20140809-081.jpg"
+      }
+    ],
     "silver-city-nm": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -10711,6 +11320,192 @@
         "label": "City of St. John's - municipal services",
         "kind": "other",
         "url": "https://www.stjohns.ca/"
+      }
+    ],
+    "st-michaels-md": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=38.7836 lon=−76.2222 placeId=st-michaels-md · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — St. Michaels, Maryland",
+        "kind": "usgs",
+        "note": "St. Michaels (Chesapeake) · Maryland · 38.7836,−76.2222",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 38.7836,−76.2222",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Maryland National Risk Index context for st-michaels-md",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USC00187806 Royal Oak 2 SSW (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Maryland & District of Columbia",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/MD_DC300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Maryland (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-md.pdf"
+      },
+      {
+        "label": "NWS Mount Holly — Tidal flooding guide for Queen Anne’s, Talbot and Caroline counties (Cambridge gauge)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/media/phi/talbot.pdf"
+      },
+      {
+        "label": "Wikipedia — Saint Michaels, Maryland",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Saint_Michaels,_Maryland"
+      },
+      {
+        "label": "Wikipedia — Talbot County, Maryland",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Talbot_County,_Maryland"
+      },
+      {
+        "label": "Wikipedia — Chesapeake Bay Maritime Museum",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chesapeake_Bay_Maritime_Museum"
+      },
+      {
+        "label": "Wikipedia — Choptank people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Choptank_people"
+      },
+      {
+        "label": "Wikipedia — Miles River",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Miles_River"
+      },
+      {
+        "label": "Wikipedia — Oxford–Bellevue Ferry",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Oxford%E2%80%93Bellevue_Ferry"
+      },
+      {
+        "label": "Wikipedia — Middle Atlantic coastal forests",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Middle_Atlantic_coastal_forests"
+      },
+      {
+        "label": "NPS — Frederick Douglass Driving Tour of Talbot County",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/000/frederick-douglass-driving-tour-of-talbot-county-takeoverthenetwork.htm"
+      },
+      {
+        "label": "Wikimedia Commons — St. Michaels Harbor from Mill Street (public domain)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:St._Michaels_Harbor_from_Mill_Street.JPG"
+      },
+      {
+        "label": "Wikipedia — Easton, Maryland",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Easton,_Maryland"
+      },
+      {
+        "label": "Wikipedia — Tilghman Island, Maryland",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tilghman_Island,_Maryland"
+      },
+      {
+        "label": "Wikipedia — Oxford, Maryland",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Oxford,_Maryland"
+      },
+      {
+        "label": "NPS — Frederick Douglass chronology",
+        "kind": "other",
+        "url": "https://www.nps.gov/frdo/learn/kidsyouth/chronology.htm"
+      },
+      {
+        "label": "UMD Environmental Finance Center — Community-supported flooding and stormwater management in St. Michaels (search result)",
+        "kind": "academic",
+        "url": "https://www.arch.umd.edu/research-creative-practice/centers/environmental-finance-center/resources/publications/community-supported-flooding-and-stormwater-management-st-michaels-md"
+      },
+      {
+        "label": "Town of St. Michaels — Climate Change / Sea Level Rise Commission (search result)",
+        "kind": "other",
+        "url": "https://stmichaelsmd.gov/climate-change-sea-level-rise-commission"
+      },
+      {
+        "label": "Town of St. Michaels — San Domingo Creek and West Side Flood Mitigation Study (search result)",
+        "kind": "other",
+        "url": "https://stmichaelsmd.gov/wp/wp-content/uploads/2023/11/San-Domingo-Creek-and-West-Side-Flood-Mitigation-Study-1.pdf"
+      },
+      {
+        "label": "Town of St. Michaels — Commissioners presentation, 13 December 2023 (search result)",
+        "kind": "other",
+        "url": "https://stmichaelsmd.gov/wp/wp-content/uploads/2023/12/2023-12-13-St.-Michaels-Commissioners-Presentation-1.pdf"
+      },
+      {
+        "label": "Town of St. Michaels — Community meeting slides, 25 January 2024 (search result)",
+        "kind": "other",
+        "url": "https://stmichaelsmd.gov/wp/wp-content/uploads/2024/01/St.-Michaels-Community-Meeting-25-Jan-2024-FINAL-2.pdf"
+      },
+      {
+        "label": "UMD Extension — Growing figs in Maryland (search result)",
+        "kind": "other",
+        "url": "https://extension.umd.edu/resource/growing-figs-maryland"
+      },
+      {
+        "label": "USDA — Maryland agriculture blog post (search result)",
+        "kind": "usda",
+        "url": "https://www.usda.gov/node/30116"
+      },
+      {
+        "label": "UMD Extension — Talbot County agriculture and food systems (search result)",
+        "kind": "other",
+        "url": "https://extension.umd.edu/locations/talbot-county/talbot-county-agriculture-and-food-systems"
+      },
+      {
+        "label": "Maryland DNR — How to make your shoreline more resilient (search result)",
+        "kind": "other",
+        "url": "https://dnr.maryland.gov/criticalarea/Documents/How-to-Make-Your-Shoreline-More-Resilient.pdf"
+      },
+      {
+        "label": "USDA NRCS — Mattapex official series description (search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MATTAPEX.html"
+      },
+      {
+        "label": "USDA NRCS — Matapeake official series description (search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MATAPEAKE.html"
+      },
+      {
+        "label": "Maryland Matters — Most of Maryland in Code Red, 7 June 2023 (search result)",
+        "kind": "other",
+        "url": "https://marylandmatters.org/2023/06/07/most-of-maryland-in-code-red-for-air-quality-due-to-wildfires-in-canada/"
+      },
+      {
+        "label": "UMD Extension — Peaches and stone fruit (search result)",
+        "kind": "other",
+        "url": "https://extension.umd.edu/resources/yard-garden/fruit/peaches"
+      },
+      {
+        "label": "UMD Extension — Apples (search result)",
+        "kind": "other",
+        "url": "https://extension.umd.edu/resources/yard-garden/fruit/apples"
+      },
+      {
+        "label": "Maryland Grows — Start with small fruits, not tree fruits (search result)",
+        "kind": "other",
+        "url": "https://marylandgrows.umd.edu/2023/01/20/fruit-in-your-future-start-with-small-fruits-not-tree-fruits/"
       }
     ],
     "stanley-id": [
@@ -12104,6 +12899,190 @@
         "label": "Government of Yukon — health and social services",
         "kind": "other",
         "url": "https://yukon.ca/en/health-and-wellness"
+      }
+    ],
+    "wichita-mountains-ok": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=34.7242 lon=−98.4531 placeId=wichita-mountains-ok · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Medicine Park, Oklahoma",
+        "kind": "usgs",
+        "note": "Wichita Mountains (Medicine Park) · Oklahoma · 34.7242,−98.4531",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 34.7242,−98.4531",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Oklahoma National Risk Index context for wichita-mountains-ok",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USC00345775 (Medicine Park 3W Mesonet) (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oklahoma",
+        "kind": "usda",
+        "note": "Medicine Park reads at the 7b/8a edge; much of the mountain block is 8a and Lawton 7b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/OK300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Oklahoma (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ok.pdf"
+      },
+      {
+        "label": "NWS Norman — Storm Data, June 2011",
+        "kind": "noaa",
+        "note": "Drought summary and the 70-knot Mesonet gust west of Medicine Park on 16 June 2011.",
+        "url": "https://www.weather.gov/media/oun/stormdata/oun201106.pdf"
+      },
+      {
+        "label": "NWS Norman — Storm Data, April 2025",
+        "kind": "noaa",
+        "note": "Flash flooding in and around Lawton on 26 April 2025.",
+        "url": "https://www.weather.gov/media/oun/stormdata/oun202504.pdf"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Wichita Mountains Wildlife Refuge",
+        "kind": "other",
+        "url": "https://www.fws.gov/refuge/wichita-mountains"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Rush Fire update, 1 November 2024",
+        "kind": "other",
+        "url": "https://www.fws.gov/press-release/2024-11/rush-fire-wichita-mountains-wildlife-refuge-11012024"
+      },
+      {
+        "label": "Wikipedia — Medicine Park, Oklahoma",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Medicine_Park,_Oklahoma"
+      },
+      {
+        "label": "Wikipedia — Wichita Mountains (geology, relief, soils)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wichita_Mountains"
+      },
+      {
+        "label": "Wikipedia — Wichita Mountains Wildlife Refuge (history, wildlife, refuge station climate table from WRCC)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge"
+      },
+      {
+        "label": "Wikipedia — Lawton, Oklahoma (history, Tornado Alley, 2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lawton,_Oklahoma"
+      },
+      {
+        "label": "Wikipedia — Lake Lawtonka",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Lawtonka"
+      },
+      {
+        "label": "Wikipedia — Cache, Oklahoma",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cache,_Oklahoma"
+      },
+      {
+        "label": "Wikipedia — Meers, Oklahoma",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Meers,_Oklahoma"
+      },
+      {
+        "label": "Wikimedia Commons — Waterfalls with Mount Scott in the background (hero photograph)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Waterfalls_with_Mount_Scott_in_the_background_IMG_6985.JPG"
+      },
+      {
+        "label": "Oklahoma State University Extension — Blackberry and Raspberry Culture for the Home Garden",
+        "kind": "other",
+        "url": "https://extension.okstate.edu/fact-sheets/blackberry-and-raspberry-culture-for-the-home-garden"
+      },
+      {
+        "label": "Oklahoma State University Extension — Home Fruit Planting Guide",
+        "kind": "other",
+        "url": "https://extension.okstate.edu/fact-sheets/home-fruit-planting-guide"
+      },
+      {
+        "label": "Oklahoma State University Extension — Growing Apples in the Home Garden",
+        "kind": "other",
+        "url": "https://extension.okstate.edu/fact-sheets/growing-apples-in-the-home-garden"
+      },
+      {
+        "label": "Oklahoma State University Extension — Acidifying Lawns and Garden Soils in Oklahoma",
+        "kind": "other",
+        "url": "https://extension.okstate.edu/fact-sheets/acidifying-lawns-and-garden-soils-in-oklahoma"
+      },
+      {
+        "label": "Noble Foundation — summer vegetable gardening, 1980 (archived)",
+        "kind": "other",
+        "url": "https://webarchive.library.unt.edu/web/20090116083415/http://www.noble.org/Ag/Horticulture/Summer1980/index.html"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Brico series",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BRICO.html"
+      },
+      {
+        "label": "Insurance Journal — Oklahoma wildfire that destroyed 13 homes, June 2011",
+        "kind": "other",
+        "url": "https://www.insurancejournal.com/news/southcentral/2011/06/27/204159.htm"
+      },
+      {
+        "label": "News On 6 — Medicine Park fire, 23 June 2011",
+        "kind": "other",
+        "url": "https://www.newson6.com/story/14967782/med"
+      },
+      {
+        "label": "CBS News — Flames destroy 13 homes in Oklahoma town",
+        "kind": "other",
+        "url": "https://www.cbsnews.com/news/flames-destroy-13-homes-oklahoma-town-threatened"
+      },
+      {
+        "label": "KLAW — Medicine Park wildfire update",
+        "kind": "other",
+        "url": "https://klaw.com/medicine-park-wildfire-update/"
+      },
+      {
+        "label": "Public Radio Tulsa — Wildfire victims to get help, 2011",
+        "kind": "other",
+        "url": "https://www.publicradiotulsa.org/local-regional/2011-07-01/wildfire-victims-to-get-help"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Updated information on the cause of the Rush Fire",
+        "kind": "other",
+        "url": "https://www.fws.gov/press-release/2024-10/updated-information-cause-rush-fire"
+      },
+      {
+        "label": "Proceedings of the Oklahoma Academy of Science — Wichita Mountains refuge paper (1958)",
+        "kind": "academic",
+        "url": "https://ojs.library.okstate.edu/osu/index.php/OAS/article/view/4006/3680"
+      },
+      {
+        "label": "USGS — US National Vegetation Classification unit 686333 (maple identity)",
+        "kind": "other",
+        "url": "https://www1.usgs.gov/csas/nvcs/unitDetails/686333"
+      },
+      {
+        "label": "Wikipedia — Broken Bow, Oklahoma (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Broken_Bow,_Oklahoma"
+      },
+      {
+        "label": "Wikipedia — Lubbock, Texas (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lubbock,_Texas"
       }
     ],
     "wilmington-de": [

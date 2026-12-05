@@ -21,9 +21,9 @@ export const COLLECTIONS: Collection[] = [
     id: "new-in-the-atlas",
     title: "New in the Atlas",
     subtitle: "Places added most recently, each checked line by line",
-    description: "The newest places in the atlas: Bend in the Cascade rain shadow, St. George at the Mojave’s edge, Big Sur’s fog coast, Door County between two lakes, Tryon’s thermal belt and Lake Placid in the Adirondack High Peaks; and from the wave before, Brown County’s wooded hollows, South Bend in the Lake Michigan snowbelt, Madison on the Ohio River, the sinkhole plain beside Mammoth Cave, the Red River Gorge and the basin town of Middlesboro under Cumberland Gap. Each was written from its climate record and then checked statement by statement against its sources by a second pass.",
+    description: "The newest places in the atlas: Nantucket out in the Atlantic, St. Michaels on the Chesapeake, the Shawnee Hills of southern Illinois, the Wichita Mountains rising from the Oklahoma plains, Alamosa in the cold San Luis Valley and Homestead at the Everglades edge; before them Bend, St. George, Big Sur, Door County, Tryon and Lake Placid; and before those Brown County, South Bend, Madison, Mammoth Cave, the Red River Gorge and Middlesboro under Cumberland Gap. Each was written from its climate record and then checked statement by statement against its sources by a second pass.",
     tone: "glacier",
-    placeIds: ["bend-or", "st-george-ut", "big-sur-ca", "door-county-wi", "tryon-nc", "lake-placid-ny", "brown-county-in", "south-bend-in", "madison-in", "mammoth-cave-ky", "red-river-gorge-ky", "cumberland-gap-ky"],
+    placeIds: ["nantucket-ma", "st-michaels-md", "shawnee-hills-il", "wichita-mountains-ok", "alamosa-co", "homestead-fl", "bend-or", "st-george-ut", "big-sur-ca", "door-county-wi", "tryon-nc", "lake-placid-ny", "brown-county-in", "south-bend-in", "madison-in", "mammoth-cave-ky", "red-river-gorge-ky", "cumberland-gap-ky"],
   },
   {
     id: "rain-shadows",

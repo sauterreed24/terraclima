@@ -504,7 +504,7 @@
     "id": "when-the-tide-comes-up-the-drains",
     "title": "When the tide comes up the drains",
     "paragraphs": [
-     "The National Weather Service measures flood tides here against the Cambridge gauge on the Choptank River; high tide at St. Michaels comes about 15–30 minutes later. When that gauge reaches about 1.07 m above mean lower low water, flooding begins in St. Michaels, Neavitt, Oxford and Trappe. Moderate and major tidal floods in these counties have come only with southerly winds, and northeasters produce minor flooding at most. Isabel reached about 1.89 m on 19 September 2003, Fran about 1.49 m in 1996.",
+     "The National Weather Service measures flood tides here against the Cambridge gauge on the Choptank River; high tide at St. Michaels comes about 15–30 minutes later. When that gauge reaches about 1.07 m above mean lower low water, flooding begins in St. Michaels, Neavitt, Oxford and Trappe. Moderate and major tidal floods in these counties have come only with southerly winds, and northeasters produce minor flooding at most. Isabel’s water level crested at about 1.89 m on 19 September 2003, Fran’s at about 1.49 m in 1996.",
      "Rain and tide work together in town. From 2010 to 2012 heavy rain, an underperforming storm-drain system and tidal backflow through the drains flooded Talbot Street badly, and a 2023 town presentation counted three mapped tidal outfalls that sea-level rise leaves prone to backwatering. A 2023 town study of the San Domingo Creek side proposed a living shoreline at Back Creek Park and a tide gate at the nature-trail bridge, and harbor concept plans shown in January 2024 would raise the Mill Street sidewalk and Burns Street."
     ]
    },
@@ -1311,6 +1311,12 @@
     "was": "Isabel set the Cambridge gauge record in 2003",
     "now": "Isabel’s 2003 tide is the highest in the Cambridge gauge record since 1970",
     "why": "NWS notes the record begins in September 1970 and has gaps."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The National Weather Service measures flood tides here against the Cambridge gauge on the Choptank River; high tide at St. Michaels comes about 15–30 minutes later. When that gauge reaches about 1.07 m above mean lower low water, flooding begins in St. Michaels, Neavitt, Oxford and Trappe. Moderate and major tidal floods in these counties have come only with southerly winds, and northeasters produce minor flooding at most. Isabel reached about 1.89 m on 19 September 2003, Fran about 1.49 m in 1996.",
+    "now": "The National Weather Service measures flood tides here against the Cambridge gauge on the Choptank River; high tide at St. Michaels comes about 15–30 minutes later. When that gauge reaches about 1.07 m above mean lower low water, flooding begins in St. Michaels, Neavitt, Oxford and Trappe. Moderate and major tidal floods in these counties have come only with southerly winds, and northeasters produce minor flooding at most. Isabel’s water level crested at about 1.89 m on 19 September 2003, Fran’s at about 1.49 m in 1996.",
+    "why": "2026-12-05 unit check: reworded so the height converts for US-unit readers; figures unchanged."
    }
   ],
   "removed": [

@@ -145,22 +145,6 @@
    }
   },
   {
-   "id": "alamosa-co",
-   "name": "Alamosa (San Luis Valley)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 37.4761,
-   "lon": -105.8778,
-   "elevationM": 2300,
-   "region": "Colorado",
-   "climateAnchor": {
-    "lat": 37.4761,
-    "lon": -105.8778,
-    "elevationM": 2300,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
    "id": "alta-ut",
    "name": "Alta",
    "country": "USA",
@@ -401,38 +385,6 @@
    }
   },
   {
-   "id": "shawnee-hills-il",
-   "name": "Shawnee Hills (Makanda)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 37.6283,
-   "lon": -89.2431,
-   "elevationM": 190,
-   "region": "Illinois",
-   "climateAnchor": {
-    "lat": 37.6283,
-    "lon": -89.2431,
-    "elevationM": 190,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "wichita-mountains-ok",
-   "name": "Wichita Mountains (Medicine Park)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 34.7242,
-   "lon": -98.4531,
-   "elevationM": 388,
-   "region": "Oklahoma",
-   "climateAnchor": {
-    "lat": 34.7242,
-    "lon": -98.4531,
-    "elevationM": 388,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
    "id": "mount-magazine-ar",
    "name": "Mount Magazine",
    "country": "USA",
@@ -461,22 +413,6 @@
     "lat": 38.5222,
     "lon": -78.4369,
     "elevationM": 1076,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "homestead-fl",
-   "name": "Homestead (Everglades edge)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 25.4659,
-   "lon": -80.446,
-   "elevationM": 2,
-   "region": "Florida",
-   "climateAnchor": {
-    "lat": 25.4659,
-    "lon": -80.446,
-    "elevationM": 2,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },
@@ -510,22 +446,6 @@
     "lon": -88.11,
     "elevationM": 8,
     "note": "Moved about 1 km from the Wikipedia article coordinates onto the nearest Daymet land pixel; elevation is that pixel's"
-   }
-  },
-  {
-   "id": "nantucket-ma",
-   "name": "Nantucket",
-   "country": "USA",
-   "tier": "A",
-   "lat": 41.2828,
-   "lon": -70.0994,
-   "elevationM": 9,
-   "region": "Massachusetts",
-   "climateAnchor": {
-    "lat": 41.2828,
-    "lon": -70.0994,
-    "elevationM": 9,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },
   {
@@ -573,22 +493,6 @@
     "lat": 39.8175,
     "lon": -74.535,
     "elevationM": 29,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "st-michaels-md",
-   "name": "St. Michaels (Chesapeake)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 38.7836,
-   "lon": -76.2222,
-   "elevationM": 3,
-   "region": "Maryland",
-   "climateAnchor": {
-    "lat": 38.7836,
-    "lon": -76.2222,
-    "elevationM": 3,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   }

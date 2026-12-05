@@ -89,6 +89,42 @@
    "expect": [
     "lake-placid-ny"
    ]
+  },
+  {
+   "q": "nantucket",
+   "expect": [
+    "nantucket-ma"
+   ]
+  },
+  {
+   "q": "st michaels",
+   "expect": [
+    "st-michaels-md"
+   ]
+  },
+  {
+   "q": "shawnee hills",
+   "expect": [
+    "shawnee-hills-il"
+   ]
+  },
+  {
+   "q": "wichita mountains",
+   "expect": [
+    "wichita-mountains-ok"
+   ]
+  },
+  {
+   "q": "alamosa",
+   "expect": [
+    "alamosa-co"
+   ]
+  },
+  {
+   "q": "homestead",
+   "expect": [
+    "homestead-fl"
+   ]
   }
  ],
  "note": "Search set 3, tuning half: places added in round 9, by name, town and landscape name."

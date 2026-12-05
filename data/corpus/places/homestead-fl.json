@@ -1,0 +1,1082 @@
+{
+ "id": "homestead-fl",
+ "group": "usa-9",
+ "place": {
+  "id": "homestead-fl",
+  "tier": "A",
+  "country": "USA",
+  "region": "Florida",
+  "municipality": "Homestead",
+  "name": "Homestead (Everglades edge)",
+  "lat": 25.4659,
+  "lon": -80.446,
+  "elevationM": 1,
+  "reliefContext": "Homestead lies on the low southern end of the Miami Rock Ridge, a karst outcrop of oolitic limestone; the city sits at an elevation of about 1 m, and under neighbouring Florida City the ridge rises only 1.5–2.4 m above sea level. West of town lie the Everglades, where Long Pine Key, the national park’s largest upland, rises to about 5 m above sea level; to the east, coastal glades and mangroves lead to Biscayne Bay.",
+  "biome": "Pine rockland of South Florida slash pine and tropical hardwood hammock on the limestone ridge, now mostly farmland and suburbs, giving way to Everglades sawgrass marsh and marl prairie to the west and to mangrove swamp along Biscayne Bay to the east",
+  "koppen": "Am",
+  "archetypes": [
+   "tropical-dry",
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "tropical-convection",
+   "hurricane-track"
+  ],
+  "summaryShort": "A farm city at the Everglades edge whose winters, with afternoons near 25 °C and almost never a frost, grow tomatoes, mangoes and avocados between two national parks.",
+  "summaryImmersive": "January is growing season in the Redland, the farm belt west of Krome Avenue. Tomatoes, beans and squash have long been planted here for the winter, when afternoons reach about 25 °C, nights fall near 15 °C and only about 40 mm of rain falls in the month. Homestead sits on the southern end of the Miami Rock Ridge, a low limestone spine that early farmers broke with dynamite and, from 1914, with a steam scarifier, opening ground for citrus, then avocado and mango groves. Everglades National Park lies west of the farm belt and Biscayne National Park on the bay to the east. Summer turns the year around: afternoons near 32 °C, nights near 24 °C and about 680 mm of rain in three months. On 24 August 1992 Hurricane Andrew came ashore at Fender Point, just east-northeast of Homestead Air Force Base, and destroyed more than 99% of its mobile homes.",
+  "whyDistinct": "Homestead lies near 25.5° N on mainland Florida’s southern tip, and its coldest month still averages about 20 °C, above the 18 °C line for Köppen’s tropical climates; the record shows no frost in an average year. Rain, not cold, divides the year: about 1,240 mm of the annual 1,615 mm falls from May to October, while most dry-season rain comes with passing cold fronts. What sets it apart from coastal Miami is distance from the sea and open farmland: Wikipedia’s climate summary says Homestead’s lows average about 3 °C cooler than coastal Miami’s, mainly because of its inland, rural location. No local study measuring that difference was found.",
+  "climate": {
+   "tempHighC": [
+    24.7,
+    26.1,
+    27.3,
+    28.9,
+    30.6,
+    31.8,
+    32.6,
+    32.8,
+    32,
+    30.1,
+    27.6,
+    25.8
+   ],
+   "tempLowC": [
+    14.7,
+    16.1,
+    17.2,
+    19.3,
+    21.7,
+    23.8,
+    24.5,
+    24.7,
+    24.3,
+    22.6,
+    19.2,
+    16.9
+   ],
+   "precipMm": [
+    41,
+    55.1,
+    55.6,
+    82.2,
+    149.5,
+    249.8,
+    189.9,
+    240.9,
+    250.8,
+    158.3,
+    78.3,
+    62.5
+   ],
+   "annualPrecipMm": 1613.9,
+   "frostFreeDays": 365,
+   "gdd10": 5412,
+   "hardinessZone": "10b",
+   "diurnalSummerC": 8.1,
+   "diurnalWinterC": 9.6
+  },
+  "soil": {
+   "texture": "Very shallow, very gravelly loam (Krome series) made by rock-plowing porous oolitic limestone; limey Biscayne marl on the lower glades to the east",
+   "drainage": "moderate",
+   "phRange": [
+    7.4,
+    8.4
+   ],
+   "waterHolding": "low",
+   "notes": "The official Krome series description, read only as a search-result summary, calls it very shallow and moderately well drained over limestone, known only in Miami-Dade County, with tomatoes, beans, avocados and limes as its principal crops. UF/IFAS gives the county’s calcareous marl and rock soils a pH of about 7.4–8.4; low water holding is an editor’s estimate from the shallow, gravelly profile."
+  },
+  "growability": {
+   "score": 82,
+   "hardinessZone": "10b",
+   "growsWell": [
+    "Mango, with about 150 varieties at the Fruit & Spice Park",
+    "Avocado, the Redland’s largest commercial crop",
+    "Mamey sapote, sapodilla, canistel and black sapote",
+    "Carambola, guava, passion fruit, longan and jackfruit",
+    "Soursop, caimito and sugar apple, cold-sensitive fruits whose acreage has grown in Miami-Dade",
+    "Winter tomatoes and beans on rock-plowed Krome soils",
+    "Orchids and other nursery ornamentals"
+   ],
+   "tricky": [
+    "Avocado groves where laurel wilt is now endemic",
+    "Lychee, which UF/IFAS says now rarely flowers or fruits well in Miami-Dade’s warmer winters",
+    "Peaches, apples and other fruits that need winter chilling",
+    "Plants prone to lime-induced iron chlorosis on alkaline, calcareous soil",
+    "Vegetables grown through the wet summer rather than in the dry winter season",
+    "Tender tropicals in the occasional freeze year"
+   ],
+   "orchard": "The Redland grows tropical fruits that are not grown commercially elsewhere in the continental United States, but every grove starts with broken rock: early farmers dynamited planting holes, and the Krome soil is a very shallow layer of crushed limestone. Laurel wilt, first detected in a Homestead avocado grove in 2012, is now endemic in the county’s avocado production area, and hurricanes, Andrew above all, have repeatedly wrecked crops and nurseries.",
+   "homeGarden": "The 2023 USDA map puts Homestead in zone 10b, with zone 11a along the coast. The cool, dry months from about November to April are the vegetable season; summer brings heavy rain and heat. With soil pH near 7.4–8.4 over limestone, iron chlorosis is the commonest nutritional problem; in the editor’s reading, raised beds and iron for susceptible plants are worth planning for."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Everglades National Park burns its slash pine rocklands on purpose with prescribed fire; the town itself is ringed by farms and suburbs."
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Katrina flooded parts of Homestead in 2005 and Irma’s rain flooded the South Dade Center farmworker housing in 2017; the wettest five days of an average year bring about 185 mm, and EPA notes that water collects in low areas that drain slowly."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Only about 375 mm of rain falls from November to April, and EPA expects Florida’s water demand to rise more than 25% over the next half century while supply is unlikely to grow."
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "About 225 nights a year stay above 20 °C, though the grid gives under one day above 35 °C; EPA expects most of Florida to pass 35 °C on 45–90 days a year within about 70 years, against fewer than 15 now, with humidity raising the heat index."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving",
+    "note": "No frost in an average year and the coldest night is about 5 °C, but the station record holds −3 °C from December 1934 and flurries were reported at the air base in January 1977; EPA expects freezes to become very rare."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Prescribed burns in the national park’s pinelands, west of town, are the likeliest local source of smoke."
+   },
+   "storm": {
+    "level": "very-high",
+    "trend": "worsening",
+    "note": "Hurricane Andrew, a Category 5 with sustained winds of about 265 km/h, came ashore just east-northeast of the air base in 1992 and destroyed more than 99% of Homestead’s mobile homes; EPA expects hurricane winds and rainfall rates to increase."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Flat limestone plain with no slopes to fail."
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The city lies inland of Biscayne Bay at an elevation of about 1 m; Andrew’s storm surge peaked at about 5.2 m just north of Homestead, at the Burger King headquarters, and EPA expects the sea to rise 0.3–1.2 m over the next century, with salt water threatening the Biscayne Aquifer."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "key-west-fl",
+    "label": "Key West, FL",
+    "note": "About 168 km southwest at the end of the Keys: the atlas record puts its January low at about 20 °C against Homestead’s 15 °C, and its rain at about 1,025 mm a year against 1,615 mm, so the island has milder winter nights and a drier year."
+   },
+   {
+    "placeId": "naples-fl",
+    "label": "Naples, FL",
+    "note": "About 155 km west-northwest on the Gulf coast: the atlas record puts its January low at about 13 °C, a little below Homestead’s 15 °C, and its rain at about 1,435 mm a year."
+   },
+   {
+    "label": "Miami, FL",
+    "note": "About 42 km northeast on Biscayne Bay: Wikipedia’s Homestead climate summary says lows here average about 3 °C cooler than on the Miami coast, mainly because Homestead is inland and rural."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 50,
+   "microclimateUniqueness": 64,
+   "comfort": 58,
+   "resilience": 28,
+   "growability": 82,
+   "tradeoff": 66
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Homestead",
+    "role": "hub",
+    "population": "80,737 (2020)",
+    "note": "Incorporated in 1913, the second-oldest city in Miami-Dade County; its town site was laid out around the railway station that opened in 1904."
+   },
+   {
+    "name": "Florida City",
+    "role": "town",
+    "population": "13,085 (2020)",
+    "note": "About 4 km west-southwest; founded as the “Detroit” land promotion in 1910 and renamed on incorporation in 1914, it is the mainland gateway to the Keys and to Everglades National Park."
+   },
+   {
+    "name": "Leisure City",
+    "role": "town",
+    "population": "26,324 (2020)",
+    "note": "Bordered on the south and east by Homestead; it includes the older community of Modello and the Coral Castle Museum."
+   },
+   {
+    "name": "Naranja",
+    "role": "town",
+    "population": "13,509 (2020)",
+    "note": "Named for the orange groves that once grew here and once a Florida East Coast Railway stop; it lies about 6 km north-northeast of Homestead."
+   },
+   {
+    "name": "Redland",
+    "role": "village",
+    "note": "The farm and nursery belt northwest of Homestead, where county zoning requires houses to stand on at least 2 ha and tropical fruits are grown that are not grown commercially elsewhere in the continental United States."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Anhinga Trail at Royal Palm",
+    "kind": "wildlife",
+    "season": "dry season (December–March)",
+    "note": "A self-guided trail of about 800 m through a sawgrass marsh in Everglades National Park, with alligators, wading birds, turtles and bromeliads; its nearness to Homestead makes it one of the park’s most visited sites."
+   },
+   {
+    "label": "Gumbo Limbo Trail",
+    "kind": "trail",
+    "season": "dry season (December–March)",
+    "note": "Also about 800 m and self-guided, it loops through hardwood hammock of gumbo limbo, royal palms, strangler figs and epiphytes."
+   },
+   {
+    "label": "Drive the park road to Flamingo",
+    "kind": "vista",
+    "season": "dry season (December–March)",
+    "note": "From the Ernest F. Coe Visitor Center, open every day of the year, a 61 km road crosses pine rockland, cypress, marl prairie, coastal prairie and mangrove to Flamingo, with boardwalks at Pa-Hay-Okee and Mahogany Hammock on the way."
+   },
+   {
+    "label": "Long Pine Key pinelands",
+    "kind": "trail",
+    "season": "dry season",
+    "note": "About 45 km of trails start near the Long Pine Key campground and wind through slash pine rockland, the park’s largest upland, suited to off-road cycling."
+   },
+   {
+    "label": "Biscayne National Park at Convoy Point",
+    "kind": "water",
+    "season": "year-round",
+    "note": "The Dante Fascell Visitor Center, beside Homestead Bayfront Park, is the park’s only direct mainland access; tours from park headquarters include snorkelling, paddling and sailing."
+   },
+   {
+    "label": "Fruit & Spice Park",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "A 15 ha county park in the Redland with about 150 varieties of mango and 70 types of banana, offering samples of the tropical fruits grown locally."
+   },
+   {
+    "label": "Redland International Orchid Festival",
+    "kind": "seasonal",
+    "season": "May",
+    "note": "Held each May at the Fruit & Spice Park and described as the largest annual orchid show in the United States."
+   },
+   {
+    "label": "Coral Castle",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "In Leisure City, which borders Homestead: the roadside landmark Edward Leedskalnin built over 28 years, from 1923 to 1951."
+   },
+   {
+    "label": "Homestead National Parks Trolley",
+    "kind": "seasonal",
+    "season": "weekends, January–April",
+    "note": "The city’s free trolley, run with the National Park Service, is the only public transport to Everglades and Biscayne national parks."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 56,
+   "accessFriction": 38,
+   "note": "Between the 2010 and 2020 censuses Homestead’s population grew by a third, to 80,737, while its housing units rose only from 23,419 to 26,357; US 1 and Florida’s Turnpike are the main roads north to Miami, and US 1 is the only road on to the Keys.",
+   "sources": [
+    {
+     "label": "Wikipedia — Homestead, Florida (census counts, housing units, transport)",
+     "url": "https://en.wikipedia.org/wiki/Homestead,_Florida"
+    },
+    {
+     "label": "Wikipedia — Redland, Florida (agricultural zoning and lot sizes)",
+     "url": "https://en.wikipedia.org/wiki/Redland,_Florida"
+    }
+   ]
+  },
+  "relocationFit": [
+   "tropical fruit growing",
+   "frost-free winters",
+   "national park gateway",
+   "rural acreage"
+  ],
+  "travelFit": [
+   "Everglades wildlife",
+   "Biscayne Bay paddling",
+   "tropical fruit",
+   "winter escape",
+   "birding"
+  ],
+  "whoWouldLove": "Gardeners who want mango, avocado and mamey in the ground, birders and paddlers who want the Everglades and Biscayne Bay close at hand, and anyone who wants winter afternoons near 25 °C.",
+  "whoMightNot": "Anyone who wilts in long, humid summers, fears hurricanes or flooding, dislikes mosquitoes outside the winter months, wants hills or acid soil, or needs a short commute to downtown Miami, about 42 km away.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Warm and dry in winter, hot and wet in summer. January afternoons reach about 25 °C with only about 40 mm of rain in the month; from June to September nights stay near 24 °C and most of the year’s 1,615 mm of rain falls.",
+  "seasons": {
+   "winter": "Afternoons near 25 °C and nights near 16 °C, with about 160 mm of rain from December to February, the driest stretch of the year. Cold fronts bring short cool spells from November to March; the coldest night of an average year is about 5 °C, and flurries were reported at the air base in January 1977.",
+   "spring": "Afternoons climb from about 27 °C in March to 31 °C in May, nights from 17 °C to 22 °C. April still gets only about 80 mm of rain; the wet season begins in mid-May, and May’s total nearly doubles to about 150 mm.",
+   "summer": "Hot and humid: afternoons near 32 °C and nights near 24 °C, with about 225 nights a year above 20 °C but under one day above 35 °C in the gridded record. About 680 mm of rain falls from June to August, and this is hurricane season; Andrew struck on 24 August 1992.",
+   "autumn": "September is the wettest month, at about 250 mm, and September afternoons still reach about 32 °C. The wet season ends in early October, and by November afternoons ease to about 28 °C and nights to about 19 °C; Irma cut power across parts of Homestead in September 2017."
+  },
+  "travelerFit": "Visitors come for Everglades National Park (the Anhinga Trail, Long Pine Key and the road to Flamingo), for Biscayne National Park’s bay and reefs, and for the Fruit & Spice Park and Coral Castle. December to March is the busy season, when temperatures are lowest and mosquitoes least active.",
+  "residentFit": "It suits growers, nursery and park workers, air-base families and gardeners who want tropical fruit and two national parks close by, provided they accept summer heat and humidity, hurricane exposure, low ground and a long drive north to Miami.",
+  "texture": "The warmth that makes winter farming possible comes with a low, flat, hurricane-exposed landscape. Andrew devastated the city in 1992, the land lies barely above sea level, and EPA expects rising seas to push salt water toward the Biscayne Aquifer that supplies South Florida’s drinking water."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Homestead General Aviation Airport station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NWS Miami — Hurricane Andrew (landfall, winds, Homestead mobile-home losses)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mfl/andrew"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Florida",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/FL300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Florida (EPA 430-F-16-011, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-fl.pdf"
+   },
+   {
+    "label": "NPS — Everglades National Park: Pinelands",
+    "kind": "other",
+    "url": "https://www.nps.gov/ever/learn/nature/pinelands.htm"
+   },
+   {
+    "label": "NPS — Ernest F. Coe Visitor Center",
+    "kind": "other",
+    "url": "https://www.nps.gov/ever/planyourvisit/coedirections.htm"
+   },
+   {
+    "label": "Wikipedia — Homestead, Florida (history, climate summary, census, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Homestead,_Florida"
+   },
+   {
+    "label": "Wikipedia — Redland, Florida (farming history, crops, zoning)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Redland,_Florida"
+   },
+   {
+    "label": "Wikipedia — Miami Rock Ridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Miami_Rock_Ridge"
+   },
+   {
+    "label": "Wikipedia — Florida City, Florida (ridge elevation, East Glade, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Florida_City,_Florida"
+   },
+   {
+    "label": "Wikipedia — Everglades National Park (trails, history, Indigenous peoples)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Everglades_National_Park"
+   },
+   {
+    "label": "Wikipedia — Biscayne National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Biscayne_National_Park"
+   },
+   {
+    "label": "Wikipedia — Effects of Hurricane Andrew in Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Andrew_in_Florida"
+   },
+   {
+    "label": "Wikipedia — Leisure City, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Leisure_City,_Florida"
+   },
+   {
+    "label": "Wikipedia — Naranja, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Naranja,_Florida"
+   },
+   {
+    "label": "Wikimedia Commons — Fruit and Spice Park, Homestead, Florida (hero photograph, CC0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Fruit_and_Spice_Park_-_Homestead,_Florida_-_DSC08794.jpg"
+   },
+   {
+    "label": "USDA NRCS — Krome soil series official description (read as search-result summary)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KROME.html"
+   },
+   {
+    "label": "UF/IFAS — Calcareous Soils in Miami-Dade County (TR004)",
+    "kind": "academic",
+    "url": "https://ask.ifas.ufl.edu/publication/TR004"
+   },
+   {
+    "label": "UF/IFAS — Laurel wilt control in commercial avocado groves (HS1360)",
+    "kind": "academic",
+    "url": "https://ask.ifas.ufl.edu/publication/HS1360"
+   },
+   {
+    "label": "UF/IFAS — Tropical fruit and a warming climate in Florida (HS1499)",
+    "kind": "academic",
+    "url": "https://ask.ifas.ufl.edu/publication/HS1499"
+   },
+   {
+    "label": "Axios Miami — South Florida’s plant hardiness zones have changed (2023)",
+    "kind": "other",
+    "url": "https://www.axios.com/local/miami/2023/11/27/south-florida-plant-hardiness-zones-new"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, checked against GHCN-Daily USC00084095 (Homestead General Aviation Airport, 11.1 km away, 31 overlapping years): monthly temperatures agree within 0.8 °C on average and precipitation within 6 %, so grid values are shown uncorrected. The 2023 hardiness zone was read from the USDA state map and agrees with the Homestead station’s mean annual minimum of about 3 °C (37 °F, 1991–2020), but the zone and the soil facts rest partly on search-result summaries. Homestead’s cooler nights than coastal Miami rest on Wikipedia’s climate summary; no local study was found. The soil series and pH come from search-result summaries of NRCS and UF/IFAS material, and the pH is a county-wide range, not a site test. Hazard levels, scores, drainage and water holding are editorial estimates.",
+  "climateChange": {
+   "outlook2050": "EPA reports that the Florida peninsula warmed by more than 0.5 °C over the last century, with South Florida warming more than the rest of the state, and that the sea is rising about 2.5 cm a decade. It expects more hot days, stronger hurricane winds and rainfall, and heavier rainstorms. In this atlas record, 1996–2025 summer afternoons run only 0.1 °C warmer than the 1991–2020 normals.",
+   "outlook2100": "EPA expects sea level along Florida’s coast to rise 0.3–1.2 m over the next century, submerging low parts of the Everglades and pushing salt water toward the Biscayne Aquifer, and expects most of Florida to pass 35 °C on 45–90 days a year within about 70 years, against fewer than 15 now. Freezes should become very rare, which favours winter crops.",
+   "keyShifts": [
+    {
+     "variable": "Sea level and salt water in the aquifer",
+     "direction": "up",
+     "note": "The sea is rising about 2.5 cm a decade and could rise 0.3–1.2 m over the next century, per EPA; salt water may reach the Biscayne Aquifer."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "EPA expects 45–90 days a year across most of Florida within about 70 years, against fewer than 15 now."
+    },
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Southeastern heavy-rainstorm totals rose 27% after 1958, and EPA expects the trend to continue."
+    },
+    {
+     "variable": "Hurricane intensity",
+     "direction": "up",
+     "note": "EPA expects hurricane wind speeds and rainfall rates to increase as the climate warms."
+    },
+    {
+     "variable": "Freeze risk to crops",
+     "direction": "down",
+     "note": "EPA expects freezing temperatures to become very rare in most of Florida."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, Homestead’s frost-free winters will persist and may widen the range of tropical crops, but its resilience is limited by a city at an elevation of about 1 m, a porous aquifer open to salt water, and full exposure to major hurricanes."
+  },
+  "deepSections": [
+   {
+    "id": "a-wet-season-and-a-dry-one",
+    "title": "A wet season and a dry one",
+    "paragraphs": [
+     "The year here is divided by rain rather than by cold. In the gridded record about 1,240 mm of the annual 1,615 mm falls from May through October, with roughly 250 mm in each of June and September, while January, the driest month, gets about 40 mm. Wikipedia’s climate summary places the wet season from mid-May to early October and says most dry-season rain arrives with passing cold fronts.",
+     "That split decides the climate class. The coldest month averages about 20 °C, above the 18 °C line for Köppen’s tropical group, and January’s roughly 40 mm narrowly clears the 35 mm threshold, set by the annual total, that separates a tropical monsoon climate (Am) from a tropical savanna (Aw). Wikipedia describes Homestead as Am bordering on Aw, and the longest rainless run of an average year is still about 26 days."
+    ]
+   },
+   {
+    "id": "farming-on-scraped-limestone",
+    "title": "Farming on scraped limestone",
+    "paragraphs": [
+     "Homestead stands on the Miami Rock Ridge, an outcrop of oolitic Miami Limestone of Late Pleistocene age whose surface is karst, pitted with solution holes, sinkholes and shallow caves. Beneath it lies the Biscayne Aquifer, described as one of the most permeable aquifers in the world and, per EPA, the main source of South Florida’s drinking water. Under Florida City the ridge rises only 1.5–2.4 m above sea level.",
+     "Most of the farm soil was made by machine. The red, iron-rich soil that named the Redland lay only in scattered potholes until Alvin Lindgren’s steam scarifier began crushing the rock in 1914. The Krome series that resulted, mapped only in Miami-Dade, is a very shallow, very gravelly loam over limestone, and UF/IFAS gives the county’s calcareous soils a pH of about 7.4–8.4, high enough that iron chlorosis is the commonest nutritional disorder in crops."
+    ]
+   },
+   {
+    "id": "andrew-and-the-storms-after",
+    "title": "Andrew and the storms before and after",
+    "paragraphs": [
+     "Hurricane Andrew’s eye crossed the northern tip of Elliott Key and came ashore at 5:05 a.m. on 24 August 1992 at Fender Point in Biscayne National Park, just east-northeast of Homestead Air Force Base, with sustained winds of about 265 km/h. Most of the damage in Miami-Dade came from wind rather than water, although the storm surge peaked at about 5.2 m just north of Homestead, at the Burger King headquarters.",
+     "Andrew was not the first. The Redland suffered severe damage in the 1926 Great Miami hurricane, the 1929 Bahamas hurricane and the 1935 Labor Day hurricane; later, Katrina flooded parts of Homestead in 2005, Wilma wrecked grandstands and fencing at the Speedway that October, and Irma cut power in 2017. EPA expects hurricane winds and rainfall rates to rise, and warns that stronger winds can make wind insurance dearer or harder to get."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Homestead feels different because it sits where a farm belt growing fruits grown commercially nowhere else in the continental United States meets the Everglades. The coldest month averages about 20 °C and an average year brings no frost, so the dry months from November to April are the growing season rather than a rest. The ground is the other half of the story: a thin skin of soil over the porous limestone of the Miami Rock Ridge, which settlers broke with dynamite and then crushed with steam scarifiers to plant groves. On land barely above sea level, between sawgrass and bay, hurricanes have repeatedly reset the town, most completely in 1992.",
+  "history": [
+   "People of the Glades culture lived around Biscayne Bay as early as 10,000 years ago, before rising seas filled it, and the Tequesta held its shores and islands from about 4,000 years ago until Spanish times. Disease, war and capture for slavery had ended the Tequesta and the Calusa as peoples by about 1800; in the nineteenth century Seminole and Miccosukee people made their homes in and around the Everglades, and members of both tribes still live within the national park. John Brinsell became the first settler of the Redland district in 1897, the Florida East Coast Railway opened a station here in July 1904, and Homestead was incorporated in 1913.",
+   "The ridge was pine rockland, and the red soil that named the Redland lay only in scattered potholes, so early farmers dynamited holes in the rock to plant trees. From 1914 steam scarifiers made broad fields possible: citrus came first, then avocados, mangoes, papayas and other tropical fruit, while tomatoes, squash and other truck crops were grown through the winter. By 1990 the area was the country’s largest producer of winter tomatoes and supplied 95% of its limes; nurseries spread from the 1980s, and county zoning requires houses in almost all of the Redland to stand on at least 2 ha.",
+   "On 24 August 1992 Hurricane Andrew destroyed 1,167 of the city’s 1,176 mobile homes and left most buildings at Homestead Air Force Base severely damaged or unusable; more than 100,000 residents left Miami-Dade for the north. The base reopened as Homestead Air Reserve Base in 1994, the Homestead–Miami Speedway opened in 1995, and the city has since grown fast, to 80,737 (2020), about 68% of them Hispanic or Latino."
+  ],
+  "deepTitle": "Rock land and rails",
+  "deep": [
+   "The town owes its name to the railway. When Henry Flagler’s line pushed toward Key West, supplies for the construction camp at the end of track were consigned to “Homestead Country”, after the area opened for homesteading that the line crossed, and in October 1904 William D. Horne bought the first lot on the new town site; the store, rooming house and post office he built still stands as the Redland Hotel. The Seaboard Air Line came through the Redland in 1927.",
+   "Royal Palm State Park was created in 1916 to protect Paradise Key. Ernest F. Coe, a land developer turned conservationist, led the commission that pressed for a national park; it was authorized in 1934 and dedicated in 1947, the first area in the country protected for its native plants and animals rather than its geologic scenery. Biscayne Bay, cut from the original plan, became a national monument in 1968 after a backlash against a proposed seaport and refinery, and a national park in 1980.",
+   "Tourism followed the farms. Orchid Jungle opened in 1923 as one of South Florida’s first roadside attractions and lasted some 70 years, until Andrew destroyed it; Monkey Jungle opened in 1933 and is still known for its line “where the humans are caged and the monkeys run wild”. In 2013 Homestead named itself the gateway community for both national parks.",
+   "The farm economy rests on people who are often the least protected from the weather. When Irma struck in September 2017, the South Dade Center, a low-income housing project for farmworkers, flooded with rainwater, and residents went about a week without power or rubbish collection."
+  ]
+ },
+ "hero": {
+  "file": "Fruit and Spice Park - Homestead, Florida - DSC08794.jpg",
+  "alt": "Fruit and Spice Park in Homestead, Florida"
+ },
+ "verification": {
+  "checkedOn": "2026-12-05",
+  "claims": [
+   {
+    "field": "place.lat/lon",
+    "claim": "Coordinates 25.4659, −80.446",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "Coordinates: 25°27′57″N 80°26′46″W / 25.4659°N 80.4460°W",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM / reliefContext",
+    "claim": "Town elevation about 1 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "Elevation 3.0 ft (0.9 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "City of Homestead, Miami-Dade County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "Homestead is a city within Miami-Dade County, Florida",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Am bordering Aw; driest month 41 mm ≥ 100 − 1614/25 ≈ 35 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "Homestead experiences a tropical monsoon climate (Köppen climate classification Am) that borders on a tropical savanna climate (Aw).",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen (sheet)",
+    "claim": "Coldest month mean ≈ 19.7 °C; January 41 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jan 24.7, lowC Jan 14.7; precipMm Jan 41; annual 1613.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort / experience.seasons.winter",
+    "claim": "Winter afternoons near 25 °C, nights near 16 °C, about 160 mm Dec–Feb, no frost in average year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 25.5, meanLowC 15.9, precipMm 158.6; frostDays 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer / summaryImmersive",
+    "claim": "Summer afternoons near 32 °C, nights near 24 °C, about 680 mm Jun–Aug; ~225 nights above 20 °C; under one day above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 32.4, meanLowC 24.3, precipMm 680.6; nightsAbove20C 225.1; daysAbove35C 0.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring/autumn",
+    "claim": "Mar 27 °C to May 31 °C; nights 17–22 °C; April 80 mm, May 150 mm; Sept 250 mm and 32 °C; Nov 28/19 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 27.3, May 30.6, Sep 32, Nov 27.6; lowC Mar 17.2, May 21.7, Nov 19.2; precip Apr 82.2, May 149.5, Sep 250.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct / deepSections",
+    "claim": "About 1,240 mm of 1,615 mm falls May–October; about 375 mm November–April",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm May–Oct 149.5+249.8+189.9+240.9+250.8+158.3 = 1239; annual 1613.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "risks / experience",
+    "claim": "Coldest night of an average year about 5 °C; wettest 5 days about 185 mm; longest dry spell about 26 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC 4.8; wettest5DayMm 182.9; longestDrySpellDays 25.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "1996–2025 summer afternoons 0.1 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC 0.1 (summer afternoon highs)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 zone 10b, 11a along the coast",
+    "verdict": "supported",
+    "sourceUrl": "https://www.axios.com/local/miami/2023/11/27/south-florida-plant-hardiness-zones-new",
+    "quote": "the area is now 11A along the coast and 10B inland",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone (station)",
+    "claim": "Station mean annual minimum 37.4 °F, within 10b (35–40 °F)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "Mean minimum °F (°C) … 37.4 (3.0)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / nearbyContrasts[Miami]",
+    "claim": "Lows average about 3 °C (5 °F) cooler than coastal Miami, mainly from inland, rural location",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "low temperatures in all times of year averaging 5 degrees cooler than coastal Miami, mainly because of its inland and rural location",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons / deepSections",
+    "claim": "Wet season mid-May to early October; dry-season rain mostly from cold fronts; cold fronts Nov–Mar",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "Homestead has a wet season lasting from mid-May to early October. The dry season sees some rain, with most of it coming with the passing of cold fronts.",
+    "via": "page"
+   },
+   {
+    "field": "risks.extremeCold / seasons.winter",
+    "claim": "Record −3 °C on 13 December 1934; flurries at the air base 20 January 1977",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "The lowest temperature ever recorded is 26 °F (–3 °C), on December 13, 1934 … Snow flurries were reported … January 20, 1977",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood / history.deep[3] / seasons.autumn",
+    "claim": "Katrina flooding 2005; Irma power loss and South Dade Center flooding, about a week without power or rubbish collection",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "Hurricane Katrina caused flooding in Homestead in August 2005 … South Dade Center … was flooded with rainwater. Residents were without electricity and waste collection for about a week",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[andrew]",
+    "claim": "Wilma damaged grandstands and catch fence at the Speedway, October 2005",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "Hurricane Wilma damaged light poles, grandstands, garages, and sections of catch fence at the Homestead–Miami Speedway",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[Homestead] / history",
+    "claim": "80,737 (2020); incorporated 1913, second-oldest city in county; station July 1904",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "Homestead was incorporated in 1913 and is the second oldest city in Miami-Dade County … In July 1904, the Florida East Coast Railway opened the first station",
+    "via": "page"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "Population 60,512 (2010) to 80,737 (2020), +33.4%; housing units 23,419 to 26,357",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "2010 60,512 89.6% 2020 80,737 33.4% … 26,357 housing units … 23,419 housing units",
+    "via": "page"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "US 1, Turnpike, SR 997 principal roads; US 1 only way to the Keys",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "The principal roadways linking Homestead with the rest of Miami-Dade County are US 1, the Florida Turnpike and State Road 997 … the only way to continue to the Florida Keys",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "About 68% Hispanic or Latino (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "Hispanic or Latino (any race) … 55,051 (68.19%)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "“Homestead Country”; Horne bought first lot October 1904; building stands as Redland Hotel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "supplies for the workers were consigned to \"Homestead Country\" … Today that building still stands as the historic Redland Hotel.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "2013 gateway community for both parks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "In 2013, Homestead officially designated itself the gateway community for Biscayne and Everglades National Parks.",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[Coral Castle]",
+    "claim": "Leedskalnin built it over 28 years, 1923–1951, in Leisure City",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "Coral Castle, built by a jilted lover, Edward Leedskalnin, over the course of 28 years from 1923 to 1951",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[Trolley]",
+    "claim": "Free trolley with NPS, weekends January–April, only public transport to both parks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "Operating on weekends between January and April, the service is the only public transportation option available to these two parks.",
+    "via": "page"
+   },
+   {
+    "field": "nearbyContrasts[Miami] / whoMightNot",
+    "claim": "About 42 km northeast of Homestead",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homestead,_Florida",
+    "quote": "located approximately 26 miles (42 km) southwest of Miami",
+    "via": "page"
+   },
+   {
+    "field": "nearbyContrasts[Key West, Naples]",
+    "claim": "Key West 168 km SW (233°), Jan low 19.6 °C, 1,026 mm; Naples 155 km WNW (299°), Jan low 13 °C, 1,435 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "atlas records key-west-fl and naples-fl; great-circle distances from place coordinates",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive / settlementsWithinZone[Redland]",
+    "claim": "Redland lies west of Krome Avenue, just northwest of Homestead",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redland,_Florida",
+    "quote": "the area west of S.W. 177th Avenue (Krome Avenue) to the Everglades … just northwest of Homestead, Florida",
+    "via": "page"
+   },
+   {
+    "field": "history / deepSections / orchard",
+    "claim": "Red soil only in scattered potholes; farmers dynamited holes; Lindgren’s steam scarifier 1914; citrus then avocados, mangoes, papayas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redland,_Florida",
+    "quote": "could only be found in scattered \"potholes\" … farmers first had to dynamite holes in the oolite rock … In 1914, Alvin Lindgren … citrus, followed by avocados, mangoes, papayas",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "John Brinsell first settler of the Redland district, 1897",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redland,_Florida",
+    "quote": "In 1897, John Brinsell became the first settler in the redland district",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "By 1990 largest winter-tomato producer and 95% of limes; nurseries from the 1980s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redland,_Florida",
+    "quote": "by 1990, the area was the country's largest producer of tomatoes in the winter, and provided 95 percent of the limes to the whole country",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[Redland] / history",
+    "claim": "Zoning requires houses on at least 5 acres (2 ha)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redland,_Florida",
+    "quote": "zoning requires houses built in the area to be on a minimum of 5 acres",
+    "via": "page"
+   },
+   {
+    "field": "growability.growsWell",
+    "claim": "Tropical fruits not grown commercially elsewhere in continental US; avocados largest crop; mango, guava, carambola, etc.",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redland,_Florida",
+    "quote": "many tropical fruit crops are grown in Redland that are not grown commercially elsewhere in the continental United States … Avocados constitute the largest commercial crop",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[Fruit & Spice Park, Orchid Festival]",
+    "claim": "15 ha park, 150 mango varieties, 70 bananas; orchid festival each May, largest in US",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redland,_Florida",
+    "quote": "a 37-acre (15-hectare) county-run park … 150 varieties of mango and 70 types of bananas … largest annual orchid show in the United States",
+    "via": "page"
+   },
+   {
+    "field": "deepSections[andrew] / history",
+    "claim": "1926, 1929, 1935 hurricanes; Orchid Jungle 1923 destroyed by Andrew; Monkey Jungle 1933; Seaboard 1927",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redland,_Florida",
+    "quote": "1926 Great Miami hurricane, the 1929 Bahamas hurricane, the 1935 Labor Day hurricane … In 1933, another famed roadside attraction, Monkey Jungle, opened",
+    "via": "page"
+   },
+   {
+    "field": "reliefContext / deepSections",
+    "claim": "Ridge under Florida City 1.5–2.4 m; East Glade marsh, mangroves, Biscayne marl",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Florida_City,_Florida",
+    "quote": "The range of elevation of the ridge is from 5 to 8 feet (1.5–2.4 meters) … Soils in the East Glade primarily consisted of a limey soil called Biscayne Marl.",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[Florida City]",
+    "claim": "13,085 (2020); began as “Detroit” in 1910, renamed on incorporation 1914; Keys and park gateway",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Florida_City,_Florida",
+    "quote": "originated as a land promotion named \"Detroit\" … 1910 … The name was changed to \"Florida City\" when the town incorporated in 1914.",
+    "via": "page"
+   },
+   {
+    "field": "summaryImmersive / homeGarden",
+    "claim": "Tomatoes, squash and truck crops grown in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Florida_City,_Florida",
+    "quote": "Tomatoes, squash, and other truck crops were grown in the area during the winter months",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[Naranja]",
+    "claim": "13,509 (2020); named for orange groves; FEC stop; 6 km NNE of Homestead by coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Naranja,_Florida",
+    "quote": "Many orange groves were once located in this area … Naranja was also a stop for the Florida East Coast Railroad",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[Leisure City]",
+    "claim": "26,324 (2020); bordered south and east by Homestead; includes Modello and Coral Castle",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leisure_City,_Florida",
+    "quote": "It is bordered to the south and east by the city of Homestead … includes the smaller, older community of Modello",
+    "via": "page"
+   },
+   {
+    "field": "reliefContext / deepSections / biome",
+    "claim": "Oolitic Miami Limestone, Late Pleistocene, karst; Biscayne Aquifer very permeable; Long Pine Key largest upland, about 5 m; pine rockland mostly removed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Miami_Rock_Ridge",
+    "quote": "The ridge is of Late Pleistocene origin … one of the most permeable aquifers in the world … maximum elevation of about 5 metres",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[Anhinga, Gumbo Limbo, Long Pine Key, Flamingo]",
+    "claim": "Half-mile trails; 38-mile (61 km) road; 28 miles (45 km) of Long Pine Key trails",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Everglades_National_Park",
+    "quote": "the Anhinga Trail is a half-mile self-guided tour … a 38-mile (61 km) road begins … Twenty-eight miles (45 km) of trails start near the Long Pine Key campgrounds",
+    "via": "page"
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "Busiest December–March, temperatures lowest, mosquitoes least active",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Everglades_National_Park",
+    "quote": "The busiest season for visitors is from December to March, when temperatures are lowest and mosquitoes are least active.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Royal Palm State Park 1916; Coe led commission; authorized 1934, dedicated 1947; first to protect flora and fauna",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Everglades_National_Park",
+    "quote": "Royal Palm State Park was created in 1916 and protected Paradise Key … first area within the U.S. to protect flora and fauna native to a region",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Tequesta and Calusa gone by 1800; Seminole and Miccosukee still live within park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Everglades_National_Park",
+    "quote": "Neither the Tequesta nor Calusa tribe existed by 1800 … Some members of the Miccosukee and Seminole tribes continue to live within park boundaries.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0] / deep[1] / thingsToDo[Biscayne]",
+    "claim": "Glades culture 10,000 years ago; Tequesta from 4,000 years ago; monument 1968, park 1980; Convoy Point only mainland access",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Biscayne_National_Park",
+    "quote": "The people of the Glades culture inhabited the Biscayne Bay region as early as 10,000 years ago … only direct mainland access … Convoy Point Visitor Center",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[Biscayne]",
+    "claim": "Dante Fascell Visitor Center; Bayfront Park adjacent; snorkelling, paddling, sailing tours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Biscayne_National_Park",
+    "quote": "Homestead Bayfront Park is directly adjacent to the park headquarters at Convoy Point … tours … snorkeling, hiking, paddling and sailing",
+    "via": "page"
+   },
+   {
+    "field": "risks.storm / summaryImmersive / deepSections",
+    "claim": "Category 5, 165 mph (265 km/h); Fender Point just ENE of air base, 5:05 a.m.; 1,167 of 1,176 mobile homes destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mfl/andrew",
+    "quote": "Category 5 at landfall, with maximum sustained winds of 165 mph … landfall … at Fender Point … just ENE of Homestead Air Force Base at 505 AM EDT",
+    "via": "page"
+   },
+   {
+    "field": "risks.coastal / deepSections[andrew]",
+    "claim": "Surge peaked about 5.2 m at Burger King HQ just north of Homestead; most damage from wind",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Andrew_in_Florida",
+    "quote": "peaking at around 16.9 feet (5.2 m) just north of Homestead near the Burger King International Headquarters",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Base buildings severely damaged or unusable; >100,000 residents moved north; base reopened 1994; Speedway opened 1995",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Andrew_in_Florida",
+    "quote": "more than 100,000 residents moved northward … On March 5, 1994, the base reopened as Homestead Air Reserve Base",
+    "via": "page"
+   },
+   {
+    "field": "climateChange / risks",
+    "claim": "Warmed >1 °F; sea rising ~1 inch/decade; 1–4 ft next century; Biscayne Aquifer; 95 °F on 45–90 days vs <15; 27% heavy rain; demand +25%; freezes very rare; insurance",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-fl.pdf",
+    "quote": "sea level along the Florida coast is likely to rise one to four feet in the next century … Increasing salinity may also threaten the Biscayne Aquifer",
+    "via": "page"
+   },
+   {
+    "field": "risks.wildfire / smoke",
+    "claim": "Park uses prescribed burns in pine rocklands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/ever/learn/nature/pinelands.htm",
+    "quote": "The park utilizes a regimen of prescribed burns to mimic the natural pattern or fire and keep these areas healthy.",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[Flamingo road]",
+    "claim": "Coe Visitor Center open every day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/ever/planyourvisit/coedirections.htm",
+    "quote": "The Ernest F. Coe Visitor Center is open 365 days a year.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Krome: very shallow, moderately well drained over limestone, Dade County only; tomatoes, beans, avocados, limes",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KROME.html",
+    "quote": "Depth Class: Very shallow. Drainage Class: Moderately well drained … tomatoes, beans, avocadoes, and limes are the principle crops",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.phRange / deepSections",
+    "claim": "Calcareous soils pH 7.4–8.4; iron chlorosis most frequent nutritional disorder",
+    "verdict": "supported",
+    "sourceUrl": "https://ask.ifas.ufl.edu/publication/TR004",
+    "quote": "The pH values of calcareous soils are greater than 7, usually in the range of 7.4–8.4 … iron chlorosis is the most frequent nutritional disorder",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.orchard / tricky",
+    "claim": "Laurel wilt endemic in Miami-Dade avocado area; detected in a Homestead grove in 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://ask.ifas.ufl.edu/publication/HS1360",
+    "quote": "laurel wilt is now endemic in the avocado production area of Miami-Dade County … by 2012 LW was detected in a commercial avocado grove in Homestead",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.growsWell / tricky",
+    "claim": "Soursop, caimito, sugar apple acreage expanded in Miami-Dade; lychee now rarely flowers or fruits well",
+    "verdict": "supported",
+    "sourceUrl": "https://ask.ifas.ufl.edu/publication/HS1499",
+    "quote": "the acreage of cold-sensitive fruit crops such as guanábana (soursop), caimito, and sugar apple has expanded in Miami-Dade County",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file, CC0, described as Fruit and Spice Park, Homestead, Florida",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_and_Spice_Park_-_Homestead,_Florida_-_DSC08794.jpg",
+    "quote": "English: Fruit and Spice Park - Homestead, Florida, USA. … Creative Commons CC0 1.0 Universal Public Domain Dedication",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "opening ground for avocado, mango and lime groves",
+    "now": "opening ground for citrus, then avocado and mango groves",
+    "why": "Wikipedia (Redland): scarified land was planted first to citrus, followed by avocados, mangoes and papayas."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "came ashore on the bay shore northeast of the city",
+    "now": "came ashore at Fender Point, just east-northeast of Homestead Air Force Base,",
+    "why": "NWS Miami places landfall at Fender Point just ENE of the air base; “northeast of the city” was the writer’s own direction."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Homestead’s lows average a few degrees cooler, mainly",
+    "now": "Homestead’s lows average about 3 °C cooler than coastal Miami’s, mainly",
+    "why": "Wikipedia gives the figure: lows average 5 degrees (°F) cooler than coastal Miami."
+   },
+   {
+    "field": "place.settlementsWithinZone[Florida City].note",
+    "was": "About 4 km southwest;",
+    "now": "About 4 km west-southwest;",
+    "why": "Straight-line bearing from Homestead (25.4659, −80.446) to Florida City (25.4478, −80.4844) is 242°, west-southwest."
+   },
+   {
+    "field": "place.settlementsWithinZone[Naranja].note",
+    "was": "Homestead lies about 8 km to the southwest.",
+    "now": "it lies about 6 km north-northeast of Homestead.",
+    "why": "Wikipedia’s 8 km is a centre-to-centre text figure; straight-line distance between the two Wikipedia coordinates is 6.1 km at 23° from Homestead."
+   },
+   {
+    "field": "place.settlementsWithinZone[Redland].note",
+    "was": "where county zoning sets a minimum lot of about 2 ha",
+    "now": "where county zoning requires houses to stand on at least 2 ha",
+    "why": "Wikipedia (Redland): agricultural/residential zoning requires houses to be on a minimum of 5 acres."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Laurel wilt, which reached Miami-Dade in 2011, is now endemic in its avocado groves",
+    "now": "Laurel wilt, first detected in a Homestead avocado grove in 2012, is now endemic in the county’s avocado production area",
+    "why": "UF/IFAS (search-result summary): 2011 was the first swampbay death in a natural area; laurel wilt was detected in a commercial grove in Homestead in 2012."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "with 11a a few kilometres east toward the bay",
+    "now": "with zone 11a along the coast",
+    "why": "The few-kilometre distance came from the writer’s pixel reading of the state map; a published report says only that the coast is 11a and inland areas 10b."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Andrew’s surge rose about 5.2 m above normal on the bay shore farther north",
+    "now": "Andrew’s storm surge peaked at about 5.2 m just north of Homestead, at the Burger King headquarters",
+    "why": "Wikipedia gives a 16.9 ft (5.2 m) surge “in height” at that site, not “above normal”."
+   },
+   {
+    "field": "profile.deepSections[andrew-and-the-storms-after].paragraphs[0]",
+    "was": "although the surge rose about 5.2 m above normal on the bay shore farther north, near the Burger King headquarters.",
+    "now": "although the storm surge peaked at about 5.2 m just north of Homestead, at the Burger King headquarters.",
+    "why": "Wikipedia gives a 16.9 ft (5.2 m) surge in height there, not above normal."
+   },
+   {
+    "field": "history.why",
+    "was": "a farm belt growing fruits found nowhere else in the continental United States",
+    "now": "a farm belt growing fruits grown commercially nowhere else in the continental United States",
+    "why": "Wikipedia (Redland) says the fruits are not grown commercially elsewhere in the continental US, not found nowhere else."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Homesteaders began clearing the rock land northwest of the future town in 1897,",
+    "now": "John Brinsell became the first settler of the Redland district in 1897,",
+    "why": "Wikipedia (Redland) dates the first settler, not the clearing, to 1897; his house stood north of the town, not northwest."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "county zoning keeps most of the Redland in farm lots of at least 2 ha",
+    "now": "county zoning requires houses in almost all of the Redland to stand on at least 2 ha",
+    "why": "Wikipedia (Redland): the 5-acre minimum applies to houses outside the urban development boundary, not to farm lots."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "after the homesteading lands to the northwest,",
+    "now": "after the area opened for homesteading that the line crossed,",
+    "why": "Wikipedia says the line passed through an area opened for homesteading; “to the northwest” is unsupported."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "his store and rooming house still stands",
+    "now": "the store, rooming house and post office he built still stands",
+    "why": "Wikipedia: Horne’s building served as a store, rooming house and post office."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Fruit and Spice Park, Homestead, Florida, photographed on 16 March 2017",
+    "now": "Fruit and Spice Park in Homestead, Florida",
+    "why": "Alt text kept to what the Commons description states; the date is file metadata, not a description of the scene."
+   },
+   {
+    "field": "place.nearbyContrasts[Miami].note",
+    "was": "lows here average a few degrees cooler than on the Miami coast",
+    "now": "lows here average about 3 °C cooler than on the Miami coast",
+    "why": "Wikipedia states the difference as 5 °F."
+   }
+  ],
+  "removed": []
+ }
+}

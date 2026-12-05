@@ -210,6 +210,8 @@ function checkConsistency(p: Place, where: string, text: string) {
       if (/\bfrom\b[^.]{0,60}$/i.test(before)) continue;
       // A threshold, not the place's own height: "most of the city lies below an elevation of 900 m".
       if (/\b(?:below|above|under|over)\s+(?:an?\s+)?$/i.test(before)) continue;
+      // The size of something, not an elevation: "dunes up to 230 m tall".
+      if (/^\s*(?:tall|high|deep|thick|long|wide)\b/i.test(text.slice((m.index ?? 0) + m[0].length))) continue;
       // Another proper-noun before "at N m" typically means "some other city
       // at N m". Skip if a capitalized multi-word phrase (not at start of
       // sentence) appears in the 60 chars just before the claim.

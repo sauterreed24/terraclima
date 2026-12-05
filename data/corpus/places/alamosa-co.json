@@ -1,0 +1,1259 @@
+{
+ "id": "alamosa-co",
+ "group": "usa-7",
+ "place": {
+  "id": "alamosa-co",
+  "tier": "A",
+  "country": "USA",
+  "region": "Colorado",
+  "municipality": "Alamosa",
+  "name": "Alamosa (San Luis Valley)",
+  "lat": 37.4761,
+  "lon": -105.8778,
+  "elevationM": 2299,
+  "reliefContext": "Alamosa stands on the Rio Grande at an elevation of 2,299 m, on the broad, generally flat floor of the San Luis Valley, a basin of about 21,000 km² with an average elevation of 2,336 m. The Sangre de Cristo Range rises to the east, with peaks reaching an elevation of more than 4,300 m within 37 km of town, and the San Juan Mountains close the valley to the west.",
+  "biome": "Cold-desert shrubland of rabbitbrush and greasewood (“chico”) on the uncultivated valley floor, irrigated cropland, and wet meadows, oxbows and cottonwoods along the Rio Grande floodplain",
+  "koppen": "BSk / BWk margin",
+  "archetypes": [
+   "cold-air-pool",
+   "basin-inversion",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "inversion",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "A railroad and college town on the Rio Grande in the San Luis Valley, where January nights average near −16 °C and about 195 mm of precipitation falls yearly.",
+  "summaryImmersive": "The Rio Grande slides through Alamosa under cottonwoods, the trees that gave the town its Spanish name, and beyond the last streets the valley floor runs flat to a ring of mountains: the Sangre de Cristo Range to the east, the San Juans to the west. The town sits at an elevation of 2,299 m, and the air is thin and dry. On clear, calm winter nights the ground sheds its heat quickly; January nights average near −16 °C, and the station has recorded −46 °C. Afternoons still recover, to about 2 °C in January and 28 °C in July, with a summer day-to-night swing of about 20 °C. Only about 195 mm of precipitation falls in a year, so the potatoes, lettuce and barley on the center-pivot circles live on mountain snowmelt and groundwater. The Great Sand Dunes lie about 48 km away by road, and sandhill cranes pass through every spring and fall.",
+  "whyDistinct": "Alamosa’s cold is a valley-floor effect. The National Weather Service describes the town as lying in a high mountain valley between two ranges, where dry air lets heat radiate away efficiently on clear, calm nights. In the editor’s reading, air chilled on the surrounding slopes also drains onto the broad, flat floor and pools there, though no slope-and-floor measurements were found to confirm it. Alamosa, at an elevation of 2,299 m, sits below the valley’s average elevation of 2,336 m, and the atlas record gives it January nights near −16 °C, against about −11 °C at Taos on the Taos Plateau at the valley’s southern end.",
+  "climate": {
+   "tempHighC": [
+    2.3,
+    5.3,
+    11.3,
+    15.7,
+    20.8,
+    26.4,
+    28.1,
+    26.8,
+    23.6,
+    17.1,
+    9.8,
+    3.1
+   ],
+   "tempLowC": [
+    -15.6,
+    -12.2,
+    -7.2,
+    -3.6,
+    1.4,
+    5.8,
+    9.1,
+    8,
+    3.8,
+    -2.5,
+    -8.9,
+    -14.5
+   ],
+   "precipMm": [
+    8.3,
+    6.9,
+    12.1,
+    15.3,
+    18.4,
+    13.5,
+    30.8,
+    30.7,
+    24.3,
+    18.2,
+    8.6,
+    6.8
+   ],
+   "annualPrecipMm": 193.9,
+   "frostFreeDays": 118,
+   "gdd10": 874,
+   "hardinessZone": "4b",
+   "diurnalSummerC": 19.5,
+   "diurnalWinterC": 17.7
+  },
+  "soil": {
+   "texture": "Deep alluvial soils of the valley floor; the Alamosa series formed in moderately fine-textured mixed alluvium, and the San Luis series, a sandy loam formed in alluvium from basalt, also lies on the valley’s floodplains",
+   "drainage": "imperfect",
+   "phRange": [
+    7.4,
+    9
+   ],
+   "waterHolding": "moderate",
+   "notes": "The Alamosa series, established in Alamosa County in 1903, is deep and poorly to somewhat poorly drained, on flood plains, old lake basins and alluvial fans, with lower horizons described as weakly calcareous and moderately alkaline; the San Luis series is somewhat poorly drained, with a sodium-rich (natric) subsoil. Both come from search results for the NRCS official series descriptions, which could not be opened. No published pH range was read, so 7.4–9.0 is an editor’s estimate; soils vary from lot to lot, so test before planting."
+  },
+  "growability": {
+   "score": 34,
+   "hardinessZone": "4b",
+   "growsWell": [
+    "Potatoes",
+    "Head lettuce",
+    "Barley",
+    "Wheat",
+    "Quinoa",
+    "Alfalfa",
+    "Root vegetables"
+   ],
+   "tricky": [
+    "Tomatoes",
+    "Green beans",
+    "Squash",
+    "Long-season vegetables"
+   ],
+   "orchard": "The valley’s farms grow potatoes, lettuce, grain and alfalfa rather than tree fruit. NOAA’s 1991–2020 normals put the lowest reading of an average June just below freezing, and every month of the year has a record below 0 °C, so blossoms and young fruit are exposed; in the editor’s reading tree fruit here is a sheltered-yard gamble rather than a crop.",
+   "homeGarden": "The 2023 USDA map puts Alamosa in zone 4b. With about 118 frost-free days and cool nights, CSU Extension’s advice for Colorado’s mountain gardens applies: cool-season vegetables are the most successful, while warm-season crops such as tomatoes, beans and squash struggle with the short season and cool nights. Every garden needs irrigation."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "The town sits among irrigated fields and low shrubland on the valley floor, but large forest fires burn in the surrounding mountains: the lightning-caused West Fork Complex near Wolf Creek Pass burned about 49,000 ha in 2013, and the 2018 Spring Creek Fire, which started near Fort Garland, east of Alamosa, burned about 43,700 ha and destroyed more than 140 structures. EPA expects Colorado’s fire risk to keep rising."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The Rio Grande runs through town between levees. Its 1927 flood is the highest since stream gauge records began, according to a state flood report; local citizens built the levee system in the 1940s, and a 1980s Colorado Water Conservation Board report says a June flood left as little as 30 cm of freeboard in places. Earlier snowmelt may shift the timing of high water."
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Only about 195 mm of precipitation falls a year, and farms depend on snowmelt and aquifers: the state stopped new wells in much of the valley in 1972, drought became the norm in the 2010s, and July 2023 was Alamosa’s driest July on record, with just 0.25 mm. EPA expects longer dry spells."
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening",
+    "note": "The atlas record has no days above 35 °C, and the station’s all-time record is 36 °C; thin, dry air cools quickly after sunset. EPA notes heat waves are becoming more common across the West."
+   },
+   "extremeCold": {
+    "level": "very-high",
+    "trend": "stable",
+    "note": "NOAA normals put the lowest reading of an average year near −30 °C and the record at −46 °C, and in 1981–2010 the town averaged 46 nights a year at −18 °C or colder. The atlas record shows January lows only 0.2 °C warmer than in 1991–2020."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Large fires in the ring of mountains, such as the 2013 West Fork Complex and the 2018 Spring Creek Fire, can in the editor’s reading put smoke into the valley; EPA notes wildfire smoke raises medical visits for breathing and heart problems and expects Colorado fires to grow."
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Climate notes for the nearby dunes describe common July and August afternoon thundershowers with heavy rain and lightning, and high afternoon winds in spring."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "The town lies on the flat valley floor, far from steep slopes."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland; no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "gunnison-co",
+    "label": "Gunnison, CO",
+    "note": "About 150 km northwest, across the mountains, at an elevation of about 2,350 m in its own cold valley: the atlas record gives January nights near −22 °C and only about 70 frost-free days, colder still than Alamosa, with about 330 mm of precipitation a year."
+   },
+   {
+    "placeId": "taos-nm",
+    "label": "Taos, NM",
+    "note": "About 122 km south-southeast, on the Taos Plateau at the valley’s southern end and at an elevation of about 2,125 m: January nights near −11 °C, about 430 mm of precipitation and some 130 frost-free days."
+   },
+   {
+    "label": "Great Sand Dunes",
+    "note": "About 43 km northeast, where southwest winds pile sand against the Sangre de Cristo Range: the dunes stand up to 230 m tall, and their surface can reach 66 °C on sunny summer afternoons."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 66,
+   "microclimateUniqueness": 84,
+   "comfort": 44,
+   "resilience": 46,
+   "growability": 34,
+   "tradeoff": 66
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Alamosa",
+    "role": "hub",
+    "population": "9,806 (2020)",
+    "note": "County seat and the commercial center of the San Luis Valley, with Adams State University and San Luis Valley Regional Medical Center; founded by the Denver and Rio Grande Railroad in 1878."
+   },
+   {
+    "name": "Monte Vista",
+    "role": "town",
+    "population": "4,247 (2020)",
+    "note": "About 26 km west-northwest; laid out in 1884 at a railroad watering stop, and home of the Monte Vista Crane Festival each March."
+   },
+   {
+    "name": "Mosca",
+    "role": "village",
+    "population": "1,072 (2020)",
+    "note": "About 19 km north; an unincorporated community named for Mosca Pass, best known for its nearness to Great Sand Dunes National Park."
+   },
+   {
+    "name": "Blanca",
+    "role": "village",
+    "population": "322 (2020)",
+    "note": "About 32 km east in Costilla County, named for Blanca Peak; a 1908 land lottery spurred its growth."
+   },
+   {
+    "name": "Hooper",
+    "role": "hamlet",
+    "population": "81 (2020)",
+    "note": "About 30 km north; named for a railroad official, and part of Costilla County until Alamosa County was formed in 1913."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Great Sand Dunes National Park and Preserve",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "The tallest dunes in North America, up to 230 m tall, about 48 km by road from Alamosa; sandboards and sleds can be rented in town, and the sand can reach 66 °C on summer afternoons."
+   },
+   {
+    "label": "Wade Medano Creek’s surge flow",
+    "kind": "water",
+    "season": "late May – early June",
+    "note": "In average or wetter years snowmelt sends small waves down the creek across the sand at the foot of the dunes; flow peaks in late May or early June."
+   },
+   {
+    "label": "Alamosa National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Established in 1963 on the Rio Grande floodplain southeast of town: wet meadows and old river oxbows, a wildlife drive of about 5 km and nature trails, open from an hour before sunrise to an hour after sunset."
+   },
+   {
+    "label": "Monte Vista Crane Festival",
+    "kind": "wildlife",
+    "season": "March",
+    "note": "Sandhill cranes migrate through the valley every spring and fall; the festival centers on Monte Vista National Wildlife Refuge, south of Monte Vista."
+   },
+   {
+    "label": "Dark skies at the dunes",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "Great Sand Dunes is an International Dark Sky Park, and a moonless night shows the most stars."
+   },
+   {
+    "label": "Colorado Gators Reptile Park",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "A reptile rescue open to the public that keeps alligators through the valley’s winters with thermal hot-spring water."
+   },
+   {
+    "label": "Summer Fest on the Rio",
+    "kind": "seasonal",
+    "season": "first weekend in June",
+    "note": "Alamosa’s riverside summer festival; the Early Iron car show follows over Labor Day weekend."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 34,
+   "accessFriction": 56,
+   "note": "At the 2020 census 9.1% of Alamosa’s housing units stood vacant and the rental vacancy rate was 7.5%, and the valley is among Colorado’s poorest rural areas; the town has a regional airport, a regional hospital and Bustang Outrider buses to Pueblo, but Denver and Colorado Springs are a few hours away by car.",
+   "sources": [
+    {
+     "label": "Wikipedia — Alamosa, Colorado (2020 census housing, transport, facilities)",
+     "url": "https://en.wikipedia.org/wiki/Alamosa,_Colorado"
+    },
+    {
+     "label": "Wikipedia — San Luis Valley (poverty rate, economy)",
+     "url": "https://en.wikipedia.org/wiki/San_Luis_Valley"
+    },
+    {
+     "label": "Wikipedia — Great Sand Dunes National Park and Preserve (drive times to Front Range cities)",
+     "url": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve"
+    }
+   ]
+  },
+  "relocationFit": [
+   "regional service hub",
+   "college town",
+   "cold, dry winters",
+   "public lands and wildlife"
+  ],
+  "travelFit": [
+   "sand dunes",
+   "crane migration",
+   "wildlife refuges",
+   "dark skies",
+   "road-trip base"
+  ],
+  "whoWouldLove": "People who like dry cold, big skies and long views, birders drawn by cranes, runners and cyclists training at altitude, and anyone wanting a small regional hub with a university and a hospital.",
+  "whoMightNot": "Anyone who dreads dozens of nights a year at −18 °C or colder, wants a long growing season or green ground without irrigation, or needs a big city’s services and flights close at hand.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Dry, thin-aired and wide open. From December to February nights fall near −14 °C while afternoons recover to about 4 °C, and in summer afternoons near 27 °C give way to nights near 8 °C, a swing of about 20 °C.",
+  "seasons": {
+   "winter": "Afternoons near 4 °C and nights near −14 °C, with snow on the ground on about 140 days a year but only about 70 cm of snowfall in a normal season at the town station. Dry air and clear, calm nights let the valley floor lose its heat fast.",
+   "spring": "Afternoons climb from about 11 °C in March to 21 °C in May, while nights rise from about −7 °C to 1 °C, so frost lingers into May. Afternoon winds can blow hard, and at the dunes Medano Creek swells with mountain snowmelt toward late May.",
+   "summer": "Afternoons near 27 °C, but nights near 8 °C, because the thin, dry air gives up its heat quickly after sunset. July and August are the wettest months, at about 30 mm each, and afternoon thundershowers with lightning are common.",
+   "autumn": "Afternoons ease from about 24 °C in September to 10 °C in November as nights slide from about 4 °C to −9 °C. Frost returns early, since the frost-free season averages only about 118 days, and sandhill cranes pass back through the valley."
+  },
+  "travelerFit": "Visitors come for the Great Sand Dunes, the tallest in North America, Medano Creek’s surge flow in late spring, sandhill cranes at the Monte Vista Crane Festival in March, wildlife drives on the Alamosa refuge, and dark night skies.",
+  "residentFit": "It suits people who want a small regional hub with a university, a regional hospital and an airport, who can live with hard cold, and who value public land, wildlife and the valley’s deep Hispanic roots.",
+  "texture": "The same dry, clear air that makes the nights so cold leaves the land short of water. About 195 mm of precipitation a year cannot raise crops alone, and the farms live on mountain snow and aquifers that the state has capped and a court has ordered refilled. Incomes are low, winters are long, and the nearest big city is hours away."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USC00050128 (ALAMOSA 1E); generated climate record",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NWS Pueblo — A record high and record low temperature set in Alamosa (10 July 2020), with notes on dry air and radiational cooling",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pub/RecordHighandLowAlamosa"
+   },
+   {
+    "label": "NWS Pueblo — 2023 climate summary for southern Colorado (driest July on record in Alamosa)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pub/climateALS2023"
+   },
+   {
+    "label": "NWS Pueblo — 2013 wildfires summary (West Fork Complex)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pub/2013_Fires"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Colorado (EPA 430-F-16-008, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+   },
+   {
+    "label": "Wikipedia — Alamosa, Colorado (history, 2020 census, NOAA 1991–2020 normals and extremes)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alamosa,_Colorado"
+   },
+   {
+    "label": "Wikipedia — San Luis Valley (Utes, settlement, geology, irrigation and water law)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Luis_Valley"
+   },
+   {
+    "label": "Wikipedia — Great Sand Dunes National Park and Preserve (dune formation, Indigenous names, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve"
+   },
+   {
+    "label": "National Park Service — Medano Creek, Great Sand Dunes",
+    "kind": "other",
+    "url": "https://www.nps.gov/grsa/planyourvisit/medano-creek.htm"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Alamosa National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/alamosa"
+   },
+   {
+    "label": "USDA NRCS — Official series description, Alamosa series (read via search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ALAMOSA.html"
+   },
+   {
+    "label": "Colorado Water Conservation Board — Alamosa Rio Grande levee report (read via search results)",
+    "kind": "other",
+    "url": "https://dnrweblink.state.co.us/CWCB/0/doc/96948/Page13.aspx"
+   },
+   {
+    "label": "Wikipedia — Spring Creek Fire (2018)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spring_Creek_Fire"
+   },
+   {
+    "label": "USDA NRCS — Official series description, San Luis series (read via search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SAN_LUIS.html"
+   },
+   {
+    "label": "CIMSS Satellite Blog — Cold temperatures in the high elevations of Colorado (3 January 2013; read via search results)",
+    "kind": "academic",
+    "url": "https://cimss.ssec.wisc.edu/satellite-blog/archives/12096"
+   },
+   {
+    "label": "CSU Extension — Vegetable gardening in the mountains (read via search results)",
+    "kind": "academic",
+    "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains"
+   },
+   {
+    "label": "National Park Service — Fort Massachusetts and Fort Garland (read via search results)",
+    "kind": "other",
+    "url": "https://home.nps.gov/grsa/learn/historyculture/fort-massachusetts-and-fort-garland.htm"
+   },
+   {
+    "label": "Wikipedia — Monte Vista, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monte_Vista,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Mosca, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mosca,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Blanca, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blanca,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Hooper, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hooper,_Colorado"
+   },
+   {
+    "label": "Wikimedia Commons — File:Rio Grande in Alamosa, Colorado.JPG (Jeffrey Beall, CC BY 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Rio_Grande_in_Alamosa,_Colorado.JPG"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, checked against GHCN-Daily station USC00050128 (ALAMOSA 1E, 2 km away, 20 overlapping years): monthly temperatures agree within 0.7 °C on average and precipitation within 1 %, so no correction was applied and grid values are shown. Snowfall, record temperatures and the mean extreme minimum come from NOAA 1991–2020 normals as quoted on Wikipedia. Cold-air drainage onto the valley floor is the editor’s inference from terrain, not a measurement. Risk levels, scores and the soil pH range are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that most of Colorado has warmed by about 0.5–1 °C over the last century, that April snowpack has fallen by 20–60 % at most monitoring sites, and that summer rain is more likely to decrease than increase, with longer dry spells and more severe droughts. For an irrigated valley that means less dependable runoff. The atlas’s own record shows little change yet: its 1996–2025 summer afternoons run 0.3 °C warmer than the 1991–2020 normals.",
+   "outlook2100": "No downscaled projection for Alamosa is held in this atlas. In the editor’s cautious reading of EPA’s regional expectations, later decades bring earlier snowmelt, greater drought and wildfire risk, and warmer seasons; the valley floor should still see hard winter cold, because the clear, dry air that drives it remains.",
+   "keyShifts": [
+    {
+     "variable": "Mountain snowpack and runoff",
+     "direction": "down",
+     "note": "April snowpack has declined 20–60 % at most Colorado monitoring sites, and snow melts earlier in spring (EPA)."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects longer periods without rain and more severe droughts in Colorado."
+    },
+    {
+     "variable": "Wildfire and smoke",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of Colorado wildfires."
+    },
+    {
+     "variable": "Winter nights",
+     "direction": "up",
+     "note": "January lows in the atlas record are only 0.2 °C warmer than 1991–2020; the editor expects slow warming rather than loss of the deep cold."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading the cold itself is durable, since it comes from dry air, clear nights and the valley’s shape. The fragile part is water: farms and towns live on snowmelt and aquifers already under legal limits, so a warmer, drier future tests the valley’s economy more than its comfort."
+  },
+  "deepSections": [
+   {
+    "id": "cold-on-the-valley-floor",
+    "title": "Cold that settles on the valley floor",
+    "paragraphs": [
+     "The National Weather Service describes Alamosa as a high-desert town in a high mountain valley between two ranges, with about 186 mm of precipitation in a normal year. Its explanation for the town’s big daily swings is plain: dry soil and dry air heat quickly in the sun, and on clear, calm nights the same dry air lets heat radiate away efficiently. On 10 July 2020 the town reached a record 33 °C and tied a record 3 °C within twelve hours.",
+     "NOAA’s 1991–2020 normals for the town, as quoted on Wikipedia, put the coldest reading of an average year near −30 °C, and the station has recorded −46 °C; in 1981–2010 it averaged 46 nights a year at −18 °C or colder. In the editor’s reading, cold air draining off the Sangre de Cristo and San Juan slopes adds to this on the broad, flat floor, but no slope-and-floor record was found to measure it. A weather satellite blog reported Alamosa’s −36 °C as the lowest reading in the United States, Alaska included, on 3 January 2013.",
+     "The atlas record shows how lopsided the year is. The valley floor sees frost on about 213 nights and snow on the ground on about 140 days, the frost-free season lasts about 118 days, and the record holds no days above 35 °C. Yet winter afternoons recover to about 4 °C, because the dry air and soil that lose heat so fast at night also let the sun warm the ground quickly by day."
+    ]
+   },
+   {
+    "id": "farming-on-mountain-water",
+    "title": "Farming a desert on mountain water",
+    "paragraphs": [
+     "Agriculture in the San Luis Valley runs on irrigation. Precipitation on the floor averages only 18–25 cm a year, roughly half what most crops need, while the ranges around it receive about 250 cm of snow. Center-pivot sprinklers with arms about 400 m long water circles of potatoes, head lettuce, wheat and barley; the valley’s barley is the main supply for the Coors brewing company, and quinoa was grown here in 1982, the first time outside South America.",
+     "Beneath the floor, clay layers in the Alamosa Formation trap groundwater in a confined aquifer that feeds artesian wells when tapped, while a shallow unconfined aquifer above it is tied to the rivers. Surface water rights began with the People’s Ditch near San Luis in 1852, and irrigated land grew from about 200 km² in the 1870s to about 3,200 km² in the 1880s. By the First World War more than 5,000 wells had been drilled.",
+     "The limits came later. The state stopped new wells in much of the valley in 1972 and ended all new appropriations in 1981. After wetter decades in the 1980s and 1990s, drought became the norm in the 2010s, and a court order now requires about 490 million m³ of water to be restored to the aquifer, so cutbacks in water use are expected."
+    ]
+   },
+   {
+    "id": "wind-sand-and-cranes",
+    "title": "Wind, sand and cranes",
+    "paragraphs": [
+     "After lakes on the valley floor receded, predominant southwest winds carried the exposed sand toward a low curve in the Sangre de Cristo Range, where it funnels toward Mosca, Medano and Music passes. Storm winds blow back the other way, so the dunes grow upward, and Medano and Sand creeks carry sand around the field and back to the valley. The result, about 43 km northeast of Alamosa, holds the tallest dunes in North America, in a field of about 78 km² of sand.",
+     "Medano Creek usually reaches the main parking area in April and peaks in late May or early June. In average or wetter years the flow arrives in pulses, the National Park Service’s ‘surge flow’, high enough for children to float short distances. West of the dunes lies the sabkha, where rising groundwater seasonally saturates the sand; when the water evaporates in late summer, minerals like baking soda cement the grains into a hard white crust.",
+     "Sandhill cranes migrate through the valley every spring and fall, and Monte Vista marks their spring passage with a festival in March. Closer to town, the Alamosa National Wildlife Refuge, established in 1963, protects about 4,870 ha of wet meadows, old river oxbows and riparian corridor on the Rio Grande floodplain, part of a refuge complex that supports more than 200 bird species."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "Before 1868 the Capote (Kapota) band of Utes lived in the San Luis Valley, and Apache and Navajo peoples also have cultural ties to the area. Spain and then Mexico governed the valley as part of New Mexico and reserved it to the Utes. After the Mexican–American War, Hispanic farmers and ranchers from New Mexico settled it in the 1850s, and in 1868 the Utes were removed to a reservation in western Colorado.",
+   "Alamosa itself came with the railroad. Its post office opened on 12 March 1878 and the town was incorporated on 12 August that year, founded by the Denver and Rio Grande, whose terminus it remained until 1881. The railroad kept a large construction, repair and shipping yard here and ran its remaining narrow-gauge service from the town, while irrigated farming spread across the valley floor around it.",
+   "Alamosa County was created in 1913 with the town as its seat, and Adams State opened in 1921 as a teachers’ college. At the 2020 census the city had 9,806 residents, about 53 % of them Hispanic or Latino. The valley holds Colorado’s largest native Hispanic population, many of its families descended from the first New Mexican settlers, and the city remains the valley’s commercial center."
+  ],
+  "deepTitle": "Rails, river, dunes",
+  "deep": [
+   "The first European on record in the valley was Diego de Vargas, who in 1694 hunted a herd of 500 bison in its southern part before returning to Santa Fe; herders and hunters from New Mexico probably came earlier. In 1776 Juan Bautista de Anza probably passed near the dunes on his return from a raid against Comanches, when the valley was a travel route between the High Plains and Santa Fe for Comanches, Utes and Spanish soldiers.",
+   "In 1843 New Mexico’s government made the Sangre de Cristo Land Grant, about 4,000 km² of the valley, to the family of Carlos Beaubien. Settlers dedicated a church at San Luis on 21 June 1851, and Fort Massachusetts, built in 1852 to protect settlers and later moved to Fort Garland, drew more of them in. The valley joined Colorado Territory in 1861 and, unlike the rest of the state, was surveyed from the New Mexico Meridian.",
+   "The dunes became a civic cause in the 1920s, when gold mining along Medano Creek and the prospect of concrete manufacturing alarmed residents of Alamosa and Monte Vista. Members of the P.E.O. Sisterhood sponsored a bill for monument status, which President Herbert Hoover signed in 1932; similar local support in the late 1990s led to the national park and preserve, established in 2004.",
+   "The land carries older names. Utes call the dunes Saa waap maa nache, ‘sand that moves’; Jicarilla Apaches call them Sei-anyedi, ‘it goes up and down’; the Navajo know Blanca Peak as Sisnaajini, one of their four sacred mountains; and Tewa- and Tiwa-speaking pueblos remember Sip’opheh, a lake near the dunes through which their people emerged into this world."
+  ],
+  "why": "Alamosa lies on the Rio Grande on the floor of the San Luis Valley, a broad, flat basin with an average elevation of 2,336 m, walled by the Sangre de Cristo and San Juan ranges. The National Weather Service notes that the valley’s dry air lets heat escape quickly on clear, calm nights, and the editor infers that cold air sliding off the surrounding slopes collects on the floor as well, though no slope-and-floor measurement was found. The result is a town with January nights near −16 °C, a record of −46 °C and about 118 frost-free days, yet afternoons that warm quickly under the thin, dry air."
+ },
+ "hero": {
+  "file": "Rio Grande in Alamosa, Colorado.JPG",
+  "alt": "The Rio Grande in Alamosa, Colorado, looking generally south from a pedestrian bridge at Cole Park, with the U.S. Highway 160 bridge in the distance"
+ },
+ "verification": {
+  "checkedOn": "2026-12-05",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Alamosa is a home rule city, seat of Alamosa County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "Alamosa is the home rule city that is the county seat of, and the most populous municipality in, Alamosa County, Colorado",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 2,299 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "Elevation 7,543 ft (2,299 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Coordinates 37.476 N, 105.878 W",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "coord 37 28 34 N 105 52 40 W",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Peaks over 4,300 m within 37 km in the Sangre de Cristo Range",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "peaks over 14,000 feet (4,300 m) within 23 miles (37 km) of town in the Sangre de Cristo Range",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Valley about 21,000 km², average elevation 2,336 m, broad and generally flat, between Sangre de Cristo and San Juan ranges",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "basin of approximately 8,000 square miles (21,000 km2) with an average elevation of 7,664 feet (2,336 m) above sea level",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Uncultivated land covered with chico: rabbitbrush, greasewood",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "Uncultivated land is often covered with “chico”, low brush such as rabbitbrush, greasewood and other woody species",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Wet meadows, oxbows and riparian corridors on the Rio Grande floodplain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/alamosa",
+    "quote": "diverse habitats including wet meadows, old river oxbows, and riparian corridors along the Rio Grande floodplain",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Name from Spanish for cottonwood, for cottonwoods along the Rio Grande",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "takes its name from the Spanish adjective Alamosa, meaning “of cottonwood”, for the cottonwood forests which grow along the Rio Grande",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk / BWk margin: Apr–Sep share 69 % of 194 mm; mean 6.4 °C; P/threshold 0.72 (BSk) vs 0.47 if ≥70 % summer (BWk)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 193.9; monthly highs/lows give mean 6.4 °C; Apr–Sep precip 133 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Station classed as cold desert",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "Alamosa features a cold desert climate (Köppen BWk)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA 2023 zone 4b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map, Colorado: the Rio Grande floor around Alamosa is shaded 4b (−31.7 to −28.9 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Mean annual extreme minimum −29.8 °C fits zone 4b",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "Mean minimum °F (°C) ... −21.6 (−29.8)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Railroad and college town; January nights near −16 °C; about 195 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lowC Jan −15.6; annual precipMm 193.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Afternoons 2 °C January, 28 °C July; summer swing about 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jan 2.3, Jul 28.1; summerDayNightSwingC 19.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Station record low −46 °C; record high 36 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "Record low °F (°C) −50 (−46) ... Record high 96 (36)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Crops potatoes, head lettuce, wheat, barley; center pivots",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "Principal crops include potatoes, head lettuce, wheat, and barley ... irrigated with large (1⁄4 mile radius) center-pivot irrigation systems",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Great Sand Dunes about 48 km by road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve",
+    "quote": "which is about 30 mi (48 km) away by road to the southwest",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Sandhill cranes migrate through every spring and fall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "Sandhill cranes migrate through the valley every spring and fall.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "NWS: high mountain valley between two ranges; dry air cools efficiently under clear, calm conditions",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pub/RecordHighandLowAlamosa",
+    "quote": "the dry air mass can also help cool temperatures efficiently under clear and calm conditions, due to radiational cooling effects",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Taos Plateau included in the southern valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "generally used to include the San Luis Hills of southern Colorado and the Taos Plateau of northern New Mexico",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Taos: Jan low −11.3 °C, 428 mm, 130 frost-free days, 2,124 m; Gunnison: −21.8 °C, 328 mm, 70 days, 2,347 m",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "taos-nm tempLowC[0] −11.3, 428 mm, 130 days; gunnison-co −21.8, 328 mm, 70 days (atlas records)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Bearings and distances to Gunnison, Taos, the dunes and settlements",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "check-bearings: 7 stated directions checked; 0 disagree with coordinates",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Dunes up to 230 m tall, formed by southwest winds; sand surface up to 66 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve",
+    "quote": "tallest sand dunes in North America, up to 750 feet (230 m) tall ... sand surface temperatures can soar to 150 °F (66 °C) on sunny afternoons",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "West Fork Complex: lightning, 121,806 acres, near Wolf Creek Pass, 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pub/2013_Fires",
+    "quote": "West Fork Complex Fire located near Wolf Creek Pass ... 121,806 acres ... all started by lightning",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Spring Creek Fire 2018 began near Fort Garland; 437 km²; more than 140 structures",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spring_Creek_Fire",
+    "quote": "started on Wednesday, June 27, 2018 near Fort Garland ... burned a total of 108,045 acres ... More than 140 structures were destroyed",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "EPA: fire risk rising in Colorado",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires in Colorado",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "1927 flood highest since gauge records; levee built by citizens in the 1940s; freeboard as little as 1 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://dnrweblink.state.co.us/CWCB/0/doc/96948/Page13.aspx",
+    "quote": "levee withstood the June flood with 2-3 feet of freeboard with a number of locations maintaining only a 1-foot freeboard",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Well moratorium 1972; drought the norm in the 2010s; court order for 400,000 acre-feet",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "moratorium on new wells in much of the valley in 1972 ... drought conditions becoming the norm in the 2010s ... restoration of 400,000 acre-feet",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "July 2023 driest July on record, 0.01 inch",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pub/climateALS2023",
+    "quote": "Alamosa received 0.01 inches of precipitation through out the month July, making July of 2023 the driest July on record in Alamosa",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "No days above 35 °C in the atlas record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual daysAbove35C 0 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "EPA: heat waves becoming more common in the West",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "Throughout the western United States, heat waves are becoming more common",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "46 nights at or below −18 °C in 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "In the 1981–2010 period, there was an average of 46 nights with minima at or below 0 °F (−18 °C).",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "January lows 0.2 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 janLowDeltaC 0.2 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "EPA: smoke increases medical visits",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "Wildfire smoke can reduce air quality and increase medical visits",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "July–August thundershowers with heavy rain and lightning; spring afternoon high winds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve",
+    "quote": "Afternoon thundershowers are common in July and August with cool winds, heavy rain, and lightning",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Alamosa 9,806 (2020); commercial center; Adams State; SLV Regional Medical Center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "The city population was 9,806 in the 2020 United States census. The city is the commercial center of the San Luis Valley",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Monte Vista 4,247 (2020); laid out 1884 at a railroad watering stop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monte_Vista,_Colorado",
+    "quote": "Monte Vista was laid out in 1884. The site had previously served as a watering stop for the Denver and Rio Grande Western Railroad.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Monte Vista Crane Festival in March at Monte Vista NWR south of town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "The Monte Vista Crane Festival takes place in March, centering on the Monte Vista National Wildlife Refuge located six miles (9.7 km) south of town",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Mosca 1,072 (2020); unincorporated; named for Mosca Pass; near the dunes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mosca,_Colorado",
+    "quote": "Mosca's population is 1,072 as of the 2020 census. It was named for the nearby Mosca Pass",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Blanca 322 (2020), Costilla County, named for Blanca Peak, 1908 land lottery",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blanca,_Colorado",
+    "quote": "The town population was 322 at the 2020 census ... Blanca is named for Blanca Peak, A land lottery in August 1908 spurred growth.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Hooper 81 (2020); named for a railroad official; in Costilla County until 1913",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hooper,_Colorado",
+    "quote": "The population was 81 at the 2020 census ... honors Major S. Hooper, a railroad official. Hooper was in Costilla County, Colorado until March 8, 1913",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Sandboards rented in Alamosa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve",
+    "quote": "can be rented just outside the park entrance or in Alamosa",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Surge flow in average or wetter years; peak late May or early June",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grsa/planyourvisit/medano-creek.htm",
+    "quote": "In average or wetter years, surge flow waves are high enough for children to float down limited distances on flat inflatable toys.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Refuge est. 1963, 12,026 acres, 3-mile Wildlife Drive, open 1 h before sunrise to 1 h after sunset, over 200 bird species",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/alamosa",
+    "quote": "established in 1963 ... The 12,026-acre refuge ... 3-mile Wildlife Drive ... support over 200 bird species",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "International Dark Sky Park; moonless night",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "Stay on a moonless night to experience countless stars in this International Dark Sky Park.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Gator rescue uses thermal hot spring water through winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "The rescue uses thermal hot springs water to maintain the gators through the winter months",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Summer Fest on the Rio first weekend in June; Early Iron over Labor Day",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "hosts “Summer Fest on the Rio” which occurs the first weekend in June, the Early Iron car show over the Labor Day weekend",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "9.1 % vacant; rental vacancy 7.5 %; regional airport; Bustang Outrider to Pueblo; regional hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "There were 4,223 housing units, of which 9.1% were vacant ... rental vacancy rate was 7.5%",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Valley among Colorado’s poorest rural areas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "one of the poorest rural areas of Colorado, with a poverty rate estimated at between 20 and 25% in 2019",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Denver and Colorado Springs a few hours by car",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve",
+    "quote": "Colorado Springs and Denver are located a few hours away by car to the northeast",
+    "via": "page"
+   },
+   {
+    "field": "place.whoWouldLove",
+    "claim": "Altitude draws runners; cycling program",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "attracts many athletes (especially runners) to the school's athletic program. In 2014, ASU added a cycling program",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Quinoa first grown outside South America here in 1982; alfalfa in less favored areas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "In 1982, quinoa was successfully grown for the first time outside of South America in the San Luis Valley",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Cool-season vegetables most successful in Colorado mountain gardens",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+    "quote": "Mountain gardens excel ... with cool season vegetables; cool-season vegetables are the most successful",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Average June minimum just below freezing; record lows below 0 °C every month",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "Mean minimum ... June 30.7 (−0.7); Record low ... Jul 28 (−2), Aug 29 (−2)",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Alamosa series deep, poorly to somewhat poorly drained, moderately fine alluvium, flood plains, lake basins, fans; established 1903",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ALAMOSA.html",
+    "quote": "deep, poorly to somewhat poorly drained soils that formed in moderately fine-textured mixed alluvium ... alluvial flood plains, old lake basins or alluvial fans",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "San Luis series somewhat poorly drained, alluvium from basalt, sandy loam, natric, floodplains",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SAN_LUIS.html",
+    "quote": "very deep and somewhat poorly drained, formed in alluvium from basalt ... Aquic Natrargids ... typical pedon is a sandy loam",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Dec–Feb nights −14 °C, afternoons 4 °C; summer 27 °C / 8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 3.6, meanLowC −14.1; summer meanHighC 27.1, meanLowC 7.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Snow on the ground about 140 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual snowpackDays 141.6 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 70 cm of snowfall in a normal season at the station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "normal seasonal (July through June of the following year) snowfall to 27.6 inches (70 cm)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March 11 °C to May 21 °C; nights −7 °C to 1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 11.3, May 20.8; lowC Mar −7.2, May 1.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Medano Creek peak late May",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grsa/planyourvisit/medano-creek.htm",
+    "quote": "Peak flow in an average year occurs in late May or early June",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "July and August about 30 mm each",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Jul 30.8, Aug 30.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Sep 24 °C to Nov 10 °C; nights 4 °C to −9 °C; 118 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 23.6, Nov 9.8; lowC Sep 3.8, Nov −8.9; frostFreeDays 118",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Record 33 °C and tied record 3 °C on 10 July 2020; 7.31 in annual precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pub/RecordHighandLowAlamosa",
+    "quote": "A new record high temperature of 92 degrees ... 37 degrees in the morning. This ties the record low ... annual precipitation of only 7.31 inches",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "−36 °C at Alamosa lowest in the US including Alaska on 3 January 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://cimss.ssec.wisc.edu/satellite-blog/archives/12096",
+    "quote": "coldest temperature in the United States (including Alaska) was -33 F (-36 C) at Alamosa, Colorado on 03 January 2013",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Frost on about 213 nights; no days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 213.3; daysAbove35C 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Precip 18–25 cm; 100 in of mountain snow; Coors barley; People’s Ditch 1852; 200 to 3,200 km² irrigated; 5,000 wells by WWI; 1981",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "In the 1870s, some 50,000 acres (78 sq mi; 200 km2) ... rose to 800,000 acres (1,200 sq mi; 3,200 km2) in the 1880s",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Alamosa Formation clay layers trap confined aquifer; unconfined aquifer tied to rivers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "The relatively impermeable clay layers trap ground water in the “confined aquifer” which, if tapped, supplies artesian wells.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Southwest winds, Mosca, Medano and Music passes; opposing storm winds; creeks recycle sand",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve",
+    "quote": "The wind funnels toward three mountain passes—Mosca, Medano, and Music Passes ... during storms, the winds blow back toward the valley",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Dune field about 78 km²; sabkha crust",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve",
+    "quote": "The dunes cover an area of about 30 sq mi (78 km2)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Medano Creek reaches parking area in April",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grsa/planyourvisit/medano-creek.htm",
+    "quote": "Medano Creek usually arrives at the Dunes Parking Area sometime in April, at first just a trickle.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Colorado warmed 1–2 °F; April snowpack down 20–60 %; summer rain more likely to decrease; longer dry spells",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "Most of the state has warmed one or two degrees (F) in the last century ... rainfall during summer is more likely to decrease than increase",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Summer afternoons 0.3 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC 0.3 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Capote Utes before 1868; valley reserved to the Utes; Hispanic settlement 1850s; removal 1868",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "Prior to 1868 the Capote (Kapota) band of Ute Indians lived in the valley ... in 1868 the Utes were removed to a reservation in western Colorado",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Apache and Navajo cultural connections",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve",
+    "quote": "Apaches and Navajo also have cultural connections in the area",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Post office 12 March 1878; incorporated 12 August 1878; D&RG terminus until 1881; narrow-gauge headquarters",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "post office opened on March 12, 1878, and the Town of Alamosa was incorporated on August 12, 1878 ... terminus of the D&RG until 1881",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "County 1913; Adams State 1921; 53 % Hispanic",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamosa,_Colorado",
+    "quote": "Alamosa County was created on March 8, 1913 ... Hispanic or Latino 5,216 53.19%",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Largest native Hispanic population in Colorado",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "the San Luis Valley has the largest native Hispanic population in Colorado; many families are directly descended from the original New Mexican settlers",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "De Vargas 1694, 500 bison; Anza 1776 probably near dunes; travel route",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve",
+    "quote": "In 1694, Don Diego de Vargas became the first European known to have entered the San Luis Valley",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Sangre de Cristo Grant 1843, 4,000 km²; San Luis church 21 June 1851; Colorado Territory 1861; New Mexico Meridian",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+    "quote": "In 1843, the government of New Mexico created the Sangre de Cristo Land Grant consisting of 1,000,000 acres (4,000 km2)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Fort Massachusetts built 1852, replaced by Fort Garland",
+    "verdict": "supported",
+    "sourceUrl": "https://home.nps.gov/grsa/learn/historyculture/fort-massachusetts-and-fort-garland.htm",
+    "quote": "The U.S. Army established Fort Massachusetts on June 22, 1852 ... Fort Garland was built ... completed in 1858",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "1920s mining and concrete fears; P.E.O. Sisterhood; Hoover 1932; park 2004",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve",
+    "quote": "Members of the P.E.O. Sisterhood sponsored a bill ... signed into law in 1932 by President Herbert Hoover",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Saa waap maa nache; Sei-anyedi; Sisnaajini; Sip’opheh",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve",
+    "quote": "The traditional Ute phrase for the Great Sand Dunes is Saa waap maa nache (sand that moves).",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Rio Grande in Alamosa, Colorado.JPG — CC BY 4.0, Jeffrey Beall; looking generally south from Cole Park pedestrian bridge, US 160 bridge in distance",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rio_Grande_in_Alamosa,_Colorado.JPG",
+    "quote": "The view is looking generally south from a pedestrian bridge that goes over the river at Cole Park ... The bridge in the distance carries U.S. Highway 160.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.soil.texture",
+    "was": "and sandy loams occur in the San Luis series nearby",
+    "now": "and the San Luis series, a sandy loam formed in alluvium from basalt, also lies on the valley’s floodplains",
+    "why": "The San Luis series description places it on floodplains or valley floors of the San Luis Valley; no source puts it “nearby” the town."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "its official description shows a pH of 8.0",
+    "now": "lower horizons described as weakly calcareous and moderately alkaline",
+    "why": "The pH 8.0 value could not be read in any source; the search result for the series description gives only “weakly calcareous; moderately alkaline”."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "No orchard district is documented in the valley.",
+    "now": "The valley’s farms grow potatoes, lettuce, grain and alfalfa rather than tree fruit.",
+    "why": "An unsourced negative replaced with the valley’s documented principal crops."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "tomatoes need a long, hot season, and beans and squash do better under floating row covers",
+    "now": "warm-season crops such as tomatoes, beans and squash struggle with the short season and cool nights",
+    "why": "The row-cover advice could not be confirmed in a CSU source; CSU material found says cool-season vegetables are most successful at high elevation and warm-season crops are poorly suited."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Its 1927 flood, from snowmelt swollen by rain, ... in June 1985 they held with as little as 30 cm of freeboard",
+    "now": "Its 1927 flood is the highest since stream gauge records began ... a 1980s report says a June flood left as little as 30 cm of freeboard",
+    "why": "Search results for the CWCB reports confirm the 1927 ranking and the freeboard but neither the cause of the 1927 flood nor that the June flood was in 1985."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "with 0.01 inch (0.25 mm)",
+    "now": "with just 0.25 mm",
+    "why": "House rule: metric units."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "the dunes rise as much as 230 m above the valley floor",
+    "now": "the dunes stand up to 230 m tall",
+    "why": "Source gives dune height (“up to 750 feet (230 m) tall”), not height above the valley floor."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "rising as much as 230 m above the valley floor",
+    "now": "up to 230 m tall",
+    "why": "Source gives dune height, not height above the valley floor."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "because the thin air that loses heat so fast at night also lets the sun warm the ground quickly by day.",
+    "now": "because the dry air and soil that lose heat so fast at night also let the sun warm the ground quickly by day.",
+    "why": "NWS attributes quick daytime heating to dry soils and the dry air mass, not to thin air."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "400,000 acre-feet",
+    "now": "about 490 million m³",
+    "why": "House rule: metric units (400,000 acre-feet ≈ 493 million m³)."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "is the tallest dune field in North America, about 78 km² of sand.",
+    "now": "holds the tallest dunes in North America, in a field of about 78 km² of sand.",
+    "why": "Source says the park contains the tallest dunes, not the tallest dune field."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "In 1776 Juan Bautista de Anza passed near the dunes",
+    "now": "In 1776 Juan Bautista de Anza probably passed near the dunes",
+    "why": "Source says Anza “probably passed near the dunes”."
+   },
+   {
+    "field": "hero.alt",
+    "was": "looking south",
+    "now": "looking generally south",
+    "why": "Matches the Commons file description."
+   }
+  ],
+  "removed": []
+ }
+}
