@@ -34,6 +34,7 @@ import { clearDossierHash } from "../lib/dossier-url-hash";
 import { CLIMATE_NORMALS_PERIOD, EARTH_OBSERVATION_SOURCES, GEOSPATIAL_ANALYSIS_METHOD, STRUCTURAL_BASELINE_NOTE } from "../lib/atlas-metadata";
 import { getCorpusSynthesisLines, getCorpusContextPanelRows } from "../lib/atlas-corpus-stats";
 import { buildGeospatialAnalysis, FT_PER_MI_PER_M_PER_KM } from "../lib/geospatial-analysis";
+import { PlaceTerrainSections } from "./place-detail/PlaceTerrainSections";
 import { assessLiveFit, type LiveFitFilters } from "../lib/live-fit";
 import { formatLivedSources } from "../lib/lived-sources";
 import { effectiveAccessRemoteness, effectiveHousingPressure } from "../lib/research/lived-indicators";
@@ -954,6 +955,7 @@ function DetailBody({
         )}
 
         <div className="text-sm text-stone mt-3 italic">Terrain: {prose(place.reliefContext)}</div>
+        <PlaceTerrainSections placeId={place.id} />
       </Section>
 
       {deepMerged.length > 0 ? (
@@ -1191,14 +1193,17 @@ function DetailBody({
               if (ls.airportRouteMinutes != null) {
                 factualRows.push({ label: "Airport route", value: `${Math.round(ls.airportRouteMinutes)} min` });
               }
+              // A survey margin over a tenth of the figure is shown with it: small towns carry wide ones.
+              const withMargin = (value: number, moe: number | undefined) =>
+                `$${value.toLocaleString("en-US")}${moe != null && moe > value * 0.1 ? ` (± $${moe.toLocaleString("en-US")})` : ""}`;
               if (ls.medianHomeValueUsd != null) {
-                factualRows.push({ label: "Median home value", value: `$${ls.medianHomeValueUsd.toLocaleString("en-US")}` });
+                factualRows.push({ label: "Median home value", value: withMargin(ls.medianHomeValueUsd, ls.medianHomeValueMoeUsd) });
               }
               if (ls.homeValueToIncomeRatio != null) {
                 factualRows.push({ label: "Home value ÷ household income", value: `${ls.homeValueToIncomeRatio.toFixed(1)}×` });
               }
               if (ls.medianGrossRentUsd != null) {
-                factualRows.push({ label: "Median rent (month)", value: `$${ls.medianGrossRentUsd.toLocaleString("en-US")}` });
+                factualRows.push({ label: "Median rent (month)", value: withMargin(ls.medianGrossRentUsd, ls.medianGrossRentMoeUsd) });
               }
               if (ls.housingCostBurdenPct != null) {
                 factualRows.push({ label: "Renters paying 30%+ of income", value: `${Math.round(ls.housingCostBurdenPct)}%` });
@@ -1500,8 +1505,10 @@ function DetailBody({
             <KeyValue label="Satellite visibility" value={`${geospatial.eoObservabilityScore}/100`} />
             <KeyValue label="Analysis confidence" value={titleCaseLocal(geospatial.analysisConfidence)} />
             <KeyValue
-              label="Relief (elevation change)"
-              value={`${Math.round(geospatial.reliefEnergyMPerKm * FT_PER_MI_PER_M_PER_KM)} ft/mi`}
+              label={geospatial.localRelief ? `Local relief (within ${dist === "imperial" ? "6 mi" : "10 km"})` : "Relief (rough estimate)"}
+              value={geospatial.localRelief
+                ? `${fmtElev(geospatial.localRelief.reliefM, dist)}, from ${fmtElev(geospatial.localRelief.lowM, dist)} to ${fmtElev(geospatial.localRelief.highM, dist)}`
+                : `${Math.round(geospatial.reliefEnergyMPerKm * FT_PER_MI_PER_M_PER_KM)} ft/mi`}
             />
             <KeyValue
               label="Rain seasonality"

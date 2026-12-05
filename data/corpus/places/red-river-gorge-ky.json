@@ -1321,6 +1321,12 @@
     "claim": "USDA 2023 zone 6b confirmed",
     "why": "Not removed from the data (checker may not change climate fields) but NOT verified: the USDA ZIP lookup could not be opened and no page states the 2023 zone for Slade; only a third-party listing of 6b for Stanton of unknown map edition."
    }
-  ]
+  ],
+  "thirdPass": {
+   "checkedOn": "2026-12-05",
+   "sampled": 6,
+   "confirmed": 6,
+   "fixed": []
+  }
  }
 }

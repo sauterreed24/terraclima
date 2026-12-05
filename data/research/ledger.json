@@ -1,7 +1,7 @@
 {
   "version": 1,
   "baseSha": "4ac96e6654c4b9bc3f3654844c7c147538bca7c3",
-  "updatedOn": "2026-12-03",
+  "updatedOn": "2026-12-05",
   "batchSizeHint": [
     12,
     20
@@ -515,6 +515,37 @@
       "notes": "housingPressureIndex percentile=70"
     },
     {
+      "placeId": "bend-or",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 44,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=75"
+    },
+    {
       "placeId": "beverly-shores-in",
       "country": "USA",
       "tier": "C",
@@ -552,6 +583,37 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=64"
+    },
+    {
+      "placeId": "big-sur-ca",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 30,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=100"
     },
     {
       "placeId": "bishop-ca",
@@ -2057,6 +2119,37 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=89"
+    },
+    {
+      "placeId": "door-county-wi",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 39,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=44"
     },
     {
       "placeId": "driggs-id",
@@ -3968,6 +4061,37 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=37"
+    },
+    {
+      "placeId": "lake-placid-ny",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 31,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=88"
     },
     {
       "placeId": "lander-sinks-canyon-wy",
@@ -7526,6 +7650,37 @@
       "notes": "housingPressureIndex percentile=23"
     },
     {
+      "placeId": "st-george-ut",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 48,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=67"
+    },
+    {
       "placeId": "st-johns-nl",
       "country": "Canada",
       "tier": "C",
@@ -8226,6 +8381,37 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=96"
+    },
+    {
+      "placeId": "tryon-nc",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 24,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=49"
     },
     {
       "placeId": "tucson-az",

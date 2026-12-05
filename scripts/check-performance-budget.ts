@@ -29,6 +29,7 @@ const COLD_CHUNK_STEMS = [
   "atlas-relief",
   "site-history",
   "profile-fields",
+  "terrain-sections",
 ] as const;
 
 /**

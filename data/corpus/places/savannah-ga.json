@@ -257,7 +257,7 @@
    {
     "placeId": "charleston-sc",
     "label": "Charleston, South Carolina (up the coast)",
-    "note": "On the harbour's edge rather than upriver, Charleston has cooler summer afternoons (about 30°C against 33°C) and warmer nights, but more hurricane landfalls: 17 in Charleston County against 6 in Chatham County between 1851 and 2018."
+    "note": "On the harbour's edge rather than upriver, Charleston has cooler summer afternoons (about 30°C against 33°C) and warmer nights, but more tropical-cyclone landfalls (hurricanes, tropical storms and depressions): 17 in Charleston County against 6 in Chatham County between 1851 and 2018."
    }
   ]
  },
@@ -1612,6 +1612,18 @@
     "claim": "NOAA U.S. Climate Normals (Savannah Intl) and PRISM normals as sources",
     "why": "No figure in the text comes from either; climate figures are from the Daymet data sheet."
    }
-  ]
+  ],
+  "thirdPass": {
+   "checkedOn": "2026-12-05",
+   "sampled": 6,
+   "confirmed": 5,
+   "fixed": [
+    {
+     "field": "place.nearbyContrasts[1].note",
+     "was": "17 landfalls in Charleston County against 6 in Chatham County, 1851–2018",
+     "why": "Counts and period (1851-2018) are right, but they are tropical-cyclone landfalls (hurricanes, tropical storms and depressions); the atlas sentence calls them \"hurricane landfalls\"."
+    }
+   ]
+  }
  }
 }

@@ -136,6 +136,7 @@ function main(): void {
       medianHouseholdIncomeUsd: inc,
       medianHouseholdIncomeMoeUsd: num(income.get(geo.geoId)?.B19013_M001),
       medianGrossRentUsd: median(rent.get(geo.geoId)?.B25064_E001, rent.get(geo.geoId)?.B25064_M001),
+      medianGrossRentMoeUsd: median(rent.get(geo.geoId)?.B25064_E001, rent.get(geo.geoId)?.B25064_M001) === null ? null : num(rent.get(geo.geoId)?.B25064_M001),
       homeValueToIncome: v !== null && inc ? Math.round((v / inc) * 10) / 10 : null,
       rentersPaying30PctOrMore: base && base >= MIN_RENTER_HOUSEHOLDS && over30.every(n => n !== null) ? Math.round((over30.reduce((s, n) => s! + n!, 0)! / base) * 1000) / 10 : null,
     };
@@ -147,7 +148,7 @@ function main(): void {
     byId: out,
   }, null, 1)}\n`);
   // Compact projection the app loads: ratio, its rank among US atlas places, and the facts shown on a profile.
-  const rows = Object.entries(out as Record<string, { homeValueToIncome: number | null; rentersPaying30PctOrMore: number | null; medianHomeValueUsd: number | null; medianGrossRentUsd: number | null; geography: string }>);
+  const rows = Object.entries(out as Record<string, { homeValueToIncome: number | null; rentersPaying30PctOrMore: number | null; medianHomeValueUsd: number | null; medianHomeValueMoeUsd: number | null; medianGrossRentUsd: number | null; medianGrossRentMoeUsd: number | null; geography: string }>);
   const ranked = rows.filter(([, r]) => r.homeValueToIncome !== null).sort((a, b) => a[1].homeValueToIncome! - b[1].homeValueToIncome!);
   const rankOf = new Map(ranked.map(([id], i) => [id, Math.round((i / (ranked.length - 1)) * 100)]));
   writeFileSync(`${ROOT}src/data/generated/research/us-housing-by-id.json`, `${JSON.stringify({
@@ -156,6 +157,8 @@ function main(): void {
     byId: Object.fromEntries(rows.filter(([id]) => rankOf.has(id)).map(([id, r]) => [id, {
       index: rankOf.get(id), ratio: r.homeValueToIncome, rentBurdenPct: r.rentersPaying30PctOrMore,
       homeValueUsd: r.medianHomeValueUsd, rentUsd: r.medianGrossRentUsd, geography: r.geography,
+      // Survey margins of error (90 %), shown beside a median when they exceed a tenth of it.
+      homeValueMoeUsd: r.medianHomeValueMoeUsd, rentMoeUsd: r.medianGrossRentMoeUsd,
     }])),
   })}\n`);
   console.log(`us-housing: ${matched.size} of ${places.length} US places matched → data/research/us-housing.json`);

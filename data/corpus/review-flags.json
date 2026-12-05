@@ -268,6 +268,120 @@
     "Burke's Garden contrast: removed the unsourced comparison 'Middlesboro's low floor is milder'; kept only the Koppen classes recorded in the two existing atlas entries.",
     "Hosts that would need to be allowed to upgrade snippet-only claims to page reads: soilseries.sc.egov.usda.gov, www.army.mil, publications.ca.uky.edu, news.mgcafe.uky.edu, www.census.gov (returned 403), datausa.io, lawnlove.com."
    ]
+  },
+  "bend-or": {
+   "claimsChecked": 102,
+   "corrected": 22,
+   "removed": 4,
+   "flags": [
+    "Köppen: the sheet does not support BSk on its own. 70.2 % of precipitation falls October–March, just over Köppen's 70 % winter rule, so the threshold drops to 174 mm and 260.7 mm is no longer dry: classifyKoppen gives Csb. NOAA 1991–2020 normals (Wikipedia) give BSk. I relabelled it 'BSk / Csb margin' so sanity-check does not report an ERROR. If editors would rather show plain BSk, add a KOPPEN_AUDIT_ALLOWLIST entry instead.",
+    "Hardiness 6b: confirmed on the official 2023 USDA Oregon map image (pixel hue at the Bend dot matches the 6b swatch) and by a Capital Press search snippet. The grid's coldest night of an average year (−17.9 °C) is only 0.1 °C inside 6b, at the 6b/7a line.",
+    "Growing season matters for movers and the figures disagree. A sentence attributed to the NRCS (half of 1971–2000 years had a last freeze after 3 July and a first freeze before 31 August, i.e. under 60 frost-free days) conflicts with the 1981–2010 freeze window of 13 September to 19 June on the same Wikipedia page. It also conflicts with the grid's 105 frost-free days and OSU's 80–100 days. The identical sentence appears on Redmond's Wikipedia page, a possible copy error there. I kept it with attribution.",
+    "Supported only by search snippets: Census QuickFacts home value $718,400 and income $88,792 (census.gov is blocked by Cloudflare); OWEB projections (32 °C days 12 to 26, fire-danger days 11 to 15, dry days 186 to 192, county snowfall 2.3 m to 1.6 m), with the snowfall figure from one document only; the 2021 and 2026 drought declarations; Awbrey Hall and Skeleton Fire figures; the AQI 483 reading (another Bend Bulletin report gives 499 the same day); DEQ smoke-day counts; Deskamp and Gosney soil series; all OSU Extension guidance; Pilot Butte trails open year-round.",
+    "soil.phRange 6.6–7.8 remains an editor's estimate. No published range was read; the only measured value found is Gosney surface pH 7.2.",
+    "Elevation: elevationM 1109 against the grid cell's 1104 and Wikipedia's 1,104 m, which is fine. Lat/lon 44.0567, −121.308 is plausible for central Bend.",
+    "Risk levels left as written. No source contradicts wildfire high, smoke high, drought elevated, flood low or the others.",
+    "Workflow note: the shared scratchpad pages/ directory is being written by other concurrent agents. A Commons fetch of mine was overwritten mid-check by another place's file, so I re-fetched into a private subdirectory. Other checkers may read the wrong page text."
+   ]
+  },
+  "st-george-ut": {
+   "claimsChecked": 83,
+   "corrected": 22,
+   "removed": 4,
+   "flags": [
+    "Elevation: the authored 817 m is close to the Daymet cell (811 m), but Wikipedia's infobox gives 770 m. Both lie inside the city's 760–1,070 m range. I left elevationM unchanged.",
+    "Hardiness zone 8b: the datasheet's coldest night of an average year is −7.4 °C, which falls in 8b. Most pixels sampled from the USDA 2023 Utah map image around the Saint George dot match 8b, but the shaded relief makes the state-scale map ambiguous and a few pixels match 9a. One third-party search result lists St. George as 8a/8b and another says 8a–9a. I could not reach the official ZIP lookup.",
+    "Köppen: the grid's mean annual temperature (18.2 °C) gives BWh, while Wikipedia's station normals give BWk, about 1 °F below the hot-desert line. The 'BWh / BWk margin' label is right. Annual precipitation (231 mm) is also only about 20 mm below the desert/steppe threshold of 251 mm.",
+    "Supported only by search results, and these matter for a decision to move: the water district's figures (46,615 acre-feet of added need, reuse of about 24,200 acre-feet, the 2022 plan's reliance on the Lake Powell Pipeline by 2035), the Axios 2024–25 growth ranking, the Stacker/Redfin median price ($546,576 against $428,039 nationally), the USDA soil series pH values, the UGS hazard-map and Truman Drive details, the USU frost dates (USU's own tables disagree: 30 Mar/1 Nov against 6 Apr/28 Oct), Reclamation's Lake Powell forecast, and the NOAA state-summary projections.",
+    "geology.utah.gov and statesummaries.ncics.org did not resolve (ENOTFOUND). They need to be added to the session's allowed network hosts before the UGS and NOAA state-summary pages can be read directly.",
+    "The NWS drought statement says the main well in 'Apple Valley' ran dry but does not name the county. The text puts it next to the Washington County emergency, which assumes it is Apple Valley, Utah, in that county.",
+    "Hero photo: the Commons file is CC BY 2.5 (MojaveNC). Its description says Zion National Park is in the background, and the alt text follows that wording, but Zion is a long way from the city and the description cannot be checked against the image.",
+    "Risk levels are unchanged. I found no source that contradicts them. Drought 'high' and extreme heat 'very-high' match the sources; wildfire 'moderate' is editorial."
+   ]
+  },
+  "door-county-wi": {
+   "claimsChecked": 69,
+   "corrected": 28,
+   "removed": 5,
+   "flags": [
+    "Coordinates are fine: lat/lon match the Fish Creek page exactly (45.12778, −87.24694). elevationM 183 is plausible: the town of Gibraltar is at 181 m, but the climate grid cell is at 204 m (21 m higher).",
+    "Hardiness zone 5b is read straight from the 2023 USDA Wisconsin map image, with Washington Island and the peninsula tip at 6a. The grid's coldest night of an average year (−23.6 °C) is only 0.3 °C inside the 5b band, so Fish Creek sits near the 6a edge. A ZIP-code lookup for 54212 could not be done.",
+    "Köppen Dfb is supported by the datasheet and by the climate page. The warmest month averages 20.3 °C, 1.7 °C under the cutoff for the warmer Dfa class.",
+    "Snow days disagree between sources. The grid shows snow on the ground on about 117 days; the Ephraim station's 1991–2020 normals give 2.5 cm or more on 95 days. The prose says about 115 days, and whoMightNot now says three to four months.",
+    "The UW Peninsular station 'About' page (late springs, cool summers, mild autumns) could not be opened or confirmed by search. The lake effect is now credited to the Wikipedia climate page and to a UW WI 101 cherry-industry search result.",
+    "Several facts that matter for a move rest only on search results, because those sites could not be opened from here: soils and pH (the Namur soil series page), forest types (Wisconsin DNR), the 95% Montmorency share and 1949 peak, bloom timing, the 2023 smoke advisories, and the shoreline figures (2013–2020 rise, Baileys Harbor road collapse, Rock Island dock, $245 million).",
+    "Some search-result URLs may not be the exact page holding the quote: the two doorcounty.com bloom pages, and the Wisconsin Watch calls-to-protect-shorelines URL used for the $245 million.",
+    "soil.phRange [6.1, 8.4] is the Namur series range converted from USDA reaction classes. Deeper soils on glacial till may differ.",
+    "The orchard-valley archetype is loose, since Fish Creek is not in a valley. It matches how the corpus labels Leamington and Traverse City. limestone-karst would also fit, given the dolomite, sinkholes and caves.",
+    "Risk levels are unchanged and no source contradicts them. Smoke (moderate) and coastal (moderate) rest partly on search results."
+   ]
+  },
+  "big-sur-ca": {
+   "claimsChecked": 94,
+   "corrected": 22,
+   "removed": 5,
+   "flags": [
+    "Highway 1 status matters for anyone deciding to move here, and it rests only on search snippets: closures in February 2026 and on 18–20 November 2026 (dot.ca.gov cannot be reached from this session). The 20 November reopening had one-way traffic control at Fernwood; status after 24 November 2026 is unconfirmed. One snippet names the Timber Fire as the burn scar; I left the name out because it was not confirmed.",
+    "The Paul's Slide dates (14 January 2023 to 23 June 2024) and the Regent's Slide dates (9 February 2024 to 14 January 2026) come from search snippets only (KQED, Local News Matters, Caltrans).",
+    "Hardiness zone 10a: I read it from the colour of the USDA 2023 state map image at a scale where one pixel is about 0.3 km, and the valley sits near zone 9b on the map. The grid's coldest night of 0.3 °C supports 10a. I could not get a USDA ZIP lookup (phzmapi.org is not reachable).",
+    "Population: no 2020 census count exists for Big Sur. The figure used is the Census Bureau's 2018 tract estimate (1,728) as quoted by Wikipedia, alongside the local estimate of 1,800–2,000. The Big Sur Village page instead gives about 1,463 for the coastal region.",
+    "Soberanes Fire suppression cost: the Soberanes Fire page says about $260 million and the Big Sur page says about $236 million. I kept $260 million.",
+    "Garden guidance (UC Master Gardeners) and the soil series descriptions rest only on search snippets; ucanr.edu and soilseries.sc.egov.usda.gov cannot be reached. The pH range 5.8–7.0 is an editor's estimate, and which soil series lie under the village is unconfirmed.",
+    "The datasheet grid cell sits at 178 m against the authored 43 m, though it was validated against the Big Sur station 3.5 km away. That the valley is about 5 °C warmer than Monterey in August is presented as an inference.",
+    "The hero photo was taken near Julia Pfeiffer Burns State Park, about 18 km south of the village, not of the village itself.",
+    "Risk levels were left unchanged. The landslide and wildfire levels are both high, and the November 2026 closure supports that."
+   ]
+  },
+  "lake-placid-ny": {
+   "claimsChecked": 114,
+   "corrected": 29,
+   "removed": 8,
+   "flags": [
+    "Elevation: authored elevationM 582 m vs 549 m (1,801 ft) for the village on Wikipedia, 552 m for the Daymet grid cell, and 566 m for the surface of the lake. 582 m is plausible for higher parts of the village but sits 30 m above the grid cell. lat/lon (44.2856, −73.9853) match Wikipedia's coordinates exactly.",
+    "Hardiness zone 4a: confirmed on the 2023 USDA New York map image (the Lake Placid dot sits in 4a shading, with 4b patches close by) plus a Plantmaps search snippet. But the station's average annual extreme low (−31.4 °C) and the grid's coldest night of an average year (−31 °C) both fall in the 4b range (−31.7 to −28.9 °C). The place is on the 4a/4b line; a lot could rate 4b.",
+    "Köppen Dfb is well supported: on the sheet the January mean is −9.2 °C, the July mean 18.6 °C, five months average at least 10 °C, and there is no dry season. Wikipedia also gives Dfb.",
+    "Archetypes cold-air-pool and frost-hollow, and the cold-air-drainage and inversion drivers, are inferred from terrain only. The only measured local example is the Lake Clear airport about 11 km northwest of Saranac Lake, reported in a search snippet. The text says this is an inference.",
+    "Smoke risk is rated low, but the Adirondack Daily Enterprise (search snippet) reported June 2023 black-carbon readings that topped a 2021 record, under state health advisories. No source clearly contradicts 'low', so I left it, but it may understate recurring smoke.",
+    "Flood rated moderate/worsening with no confirmed source for a precipitation projection; the trend is now editorial only.",
+    "Search-snippet-only facts that matter for a move: about 33 days a year below 0 °F at Lake Placid falling to 9–15 by the 2050s and 2–11 by the 2080s; 2.6–3.7 °C warming by the 2050s; outdoor tourism at 19 % of regional jobs; last frost 1 June (vs 15 May in the Champlain Valley); the soil series descriptions; and the Lake Clear cold-pocket explanation.",
+    "nysclimateimpacts.org, adirondackdailyenterprise.com, adirondackexplorer.org, soilseries.sc.egov.usda.gov, essex.cce.cornell.edu and ausableriver.org could not be opened; these sources rest on search excerpts. The session's web-search limit was reached before potato farming and the Willsboro grape trials could be searched, so both were removed.",
+    "Wikipedia's Lake Placid climate table gives an annual total of 97.0 snowy days, but its monthly values add up to 57.0 and NCEI gives 57.0; the Wikipedia figure is a typo, so other places that relied on it may need checking."
+   ]
+  },
+  "tryon-nc": {
+   "claimsChecked": 100,
+   "corrected": 24,
+   "removed": 15,
+   "flags": [
+    "Elevation doubt: elevationM is 392 m, but the town's official elevation is 324 m (Wikipedia infobox, from the USGS names database). The bottom of the Saluda Grade in Tryon is 329 m, the Daymet grid cell is 371 m and the Tryon station is 402 m. The authored value looks about 65 m too high for the town centre. Not changed. lat/lon match Wikipedia's coordinates exactly.",
+    "Hardiness zone 8a: confirmed only by reading the USDA 2023 North Carolina state map image (the colour at Tryon's approximate position matches the 8a legend) and by the datasheet's coldest night of an average year, −10.1°C. No ZIP-level lookup was possible. The map shows 7b patches within a few km on higher ground to the west, which matters for anyone buying a higher lot.",
+    "Köppen Cfa is supported by the sheet: January mean 5.6°C, July mean 25.6°C, driest month 110 mm.",
+    "The place's defining effect, the thermal belt, has no local measurement. The 1923 Cox report's publication details were confirmed only by a search snippet, and its text was not read. The microclimateUniqueness score of 84 may be generous.",
+    "Wikipedia's summary of the AVA petition puts a thermal belt inside the wine region, which lies mostly in the Piedmont at an average of 301 m. So the mild band may not be special to Tryon's escarpment slopes, which weakens the whyDistinct contrast.",
+    "Landslide risk stays 'elevated', but it now rests only on the NWS statement about hundreds of Helene debris flows across the North Carolina mountains. The local fatal May 2018 Pacolet Valley debris flow could not be verified and should be re-checked with a reachable source.",
+    "Wildfire acreage comes from the Wikipedia 2025 North Carolina wildfires table (Black Cove 3,502 acres, Deep Woods 3,969 acres), which cites newspaper wildfire maps. The NC Forest Service final total for the whole complex was not verified.",
+    "Soil texture, the pH range 4.5–6.0 and moderate water holding are all editor's estimates. The NRCS soil series and survey hosts were unreachable.",
+    "liveSignals.costPressure (55) no longer has a home-value figure behind it. The ZIP value could not be checked: the third-party site was unreachable and Census QuickFacts returned 403.",
+    "The Saluda Wikipedia page contradicts itself on the 2020 population: the lead says 631, the body says 641. 631 was kept.",
+    "The web-search budget was exhausted after one query. A follow-up pass with search could restore several removed claims: the soil series, the extension fruit lists, the 2018 debris flow, the home value and 'Polk County's first AVA'."
+   ]
   }
- }
+ },
+ "decided": [
+  {
+   "place": "leavenworth-wa",
+   "on": "2026-12-05",
+   "decision": "Köppen Dsa → Dsb (warmest-month mean 21.8 °C in the record, under the 22 °C line; Wikipedia gives Dsb). Removed the chinook-corridor archetype and chinook-foehn driver: no source supports chinook melt at Leavenworth and the checked prose no longer claims it."
+  },
+  {
+   "place": "mystic-ct",
+   "on": "2026-12-05",
+   "decision": "Köppen Dfb → Dfa (warmest-month mean about 22.7 °C, coldest about −0.7 °C in the record; the app's own classifier agrees)."
+  },
+  {
+   "place": "kailua-kona-hi (draft)",
+   "on": "2026-12-05",
+   "decision": "Staged rainfall scaling to Kona airport (×0.44) removed: the airport sits on the dry Keahole headland across a steep rain gradient. Temperature correction kept. Draft held back until its record is regenerated and town rainfall is checked against a published source."
+  }
+ ]
 }

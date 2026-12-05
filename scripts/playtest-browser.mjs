@@ -468,11 +468,33 @@ async function main() {
         }
       }
 
-      const pin = page.locator("[data-atlas-marker='true']").first();
-      if (await pin.count()) {
-        // On a cold start the pins mount before the map has laid out.
-        await pin.waitFor({ state: "visible", timeout: 10_000 });
-        await pin.click({ force: true });
+      if (await page.locator("[data-atlas-marker='true']").count()) {
+        // The pan and zoom keys above re-lay out the pins for a few hundred ms: the first pin in the
+        // DOM can be one the zoom is carrying off the map (Key West, removed ~300 ms after "="), and a
+        // forced click on it fails with "Element is not visible". Click a pin that is inside the
+        // viewport and has held still for 400 ms instead.
+        const settled = await page.waitForFunction(
+          () => {
+            const w = window;
+            const inView = [...document.querySelectorAll("[data-atlas-marker='true']")].find((m) => {
+              const r = m.getBoundingClientRect();
+              return r.width > 0 && r.top >= 0 && r.left >= 0 && r.bottom <= innerHeight && r.right <= innerWidth;
+            });
+            if (!inView) return false;
+            const r = inView.getBoundingClientRect();
+            const key = `${inView.getAttribute("data-marker-id")}@${Math.round(r.x)},${Math.round(r.y)}`;
+            if (w.__tcPinKey !== key) {
+              w.__tcPinKey = key;
+              w.__tcPinSince = performance.now();
+              return false;
+            }
+            return performance.now() - w.__tcPinSince > 400 ? inView.getAttribute("data-marker-id") : false;
+          },
+          null,
+          { timeout: 10_000, polling: 50 },
+        );
+        const pinId = await settled.jsonValue();
+        await page.locator(`[data-atlas-marker='true'][data-marker-id='${pinId}']`).click({ force: true });
         await page.waitForTimeout(250);
         await page.keyboard.press("Escape");
       }

@@ -1,0 +1,1267 @@
+{
+ "id": "tryon-nc",
+ "group": "usa-9",
+ "place": {
+  "id": "tryon-nc",
+  "tier": "A",
+  "country": "USA",
+  "region": "North Carolina",
+  "municipality": "Tryon",
+  "name": "Tryon",
+  "lat": 35.2086,
+  "lon": -82.2508,
+  "elevationM": 392,
+  "reliefContext": "Tryon sits where the Blue Ridge escarpment drops to the Piedmont. Polk County runs from an elevation of about 240 m at the Green River–Broad River confluence to more than 980 m on Tryon Peak and Wildcat Spur, and the old Saluda Grade railway rises about 310 m from Tryon to Saluda; the North Pacolet River passes the town on its way into South Carolina.",
+  "biome": "Oak and oak–hickory forest with mixed oak–pine stands at the Blue Ridge–Piedmont transition, with deciduous climax forest in the glen at Pearson’s Falls, off the Pacolet River",
+  "koppen": "Cfa",
+  "archetypes": [
+   "thermal-belt",
+   "mild-winter-foothills",
+   "piedmont-transition"
+  ],
+  "drivers": [
+   "inversion",
+   "cold-air-drainage",
+   "aspect-slope"
+  ],
+  "summaryShort": "A horse and railroad town on the Blue Ridge escarpment, near a thermal belt whose slopes, a 1920s Weather Bureau study reported, can stay milder than the valley floor.",
+  "summaryImmersive": "Trade Street runs along the bottom of a mountain wall. West of town the Blue Ridge rises abruptly from the Piedmont: the old Saluda Grade railway climbs about 310 m to Saluda, and Tryon Peak reaches an elevation of more than 980 m. On clear, still nights the coldest air is thought to slide off those slopes into the Pacolet River valley, leaving milder air along the mountainside above it; a 1923 Weather Bureau study of North Carolina’s thermal belts reported that slopes here may be warmer than the valley floor, and Tryon’s south-facing hills carried vineyards from the late 1800s. The station-corrected record gives January nights near 0°C, July afternoons near 31°C and about 1,525 mm of rain spread through the year. Tryon is also a horse town and the birthplace of Nina Simone, and Helene’s floods in 2024 and wildfires in 2025 have both struck Polk County.",
+  "whyDistinct": "On clear, calm nights the ground cools, the air touching it grows dense and drains downhill, and the coldest air should collect on the Pacolet valley floor while milder air lies against the mountainside above. The Weather Bureau’s 1923 study of North Carolina’s thermal belts reported that in this part of the Blue Ridge slopes may be warmer than valley bottoms, particularly in spring and autumn, and the Tryon Foothills wine petition credits the same belt for its warmth; no modern slope-and-valley record was found. Behind the escarpment, at an elevation of about 650 m, Asheville’s January nights average about −4°C against Tryon’s 0°C.",
+  "climate": {
+   "tempHighC": [
+    10.9,
+    13.4,
+    17.6,
+    22.2,
+    25.7,
+    29.3,
+    30.9,
+    30.1,
+    27,
+    22.1,
+    16.8,
+    12.3
+   ],
+   "tempLowC": [
+    0.2,
+    1.8,
+    5.2,
+    9.7,
+    14,
+    18.2,
+    20.3,
+    19.6,
+    16.6,
+    10.9,
+    5.5,
+    2.2
+   ],
+   "precipMm": [
+    128.6,
+    113.3,
+    131.8,
+    123.9,
+    130.5,
+    118.2,
+    139.4,
+    134.5,
+    142.7,
+    110.1,
+    114.1,
+    138.9
+   ],
+   "annualPrecipMm": 1526,
+   "frostFreeDays": 244,
+   "gdd10": 2622,
+   "hardinessZone": "8a",
+   "diurnalSummerC": 10.7,
+   "diurnalWinterC": 10.8
+  },
+  "soil": {
+   "texture": "Deep, rocky upland soils on well-drained slopes; detailed texture not confirmed from a soil survey",
+   "drainage": "good",
+   "phRange": [
+    4.5,
+    6
+   ],
+   "waterHolding": "moderate",
+   "notes": "Local accounts of the Tryon Foothills wine region credit well-drained mountain slopes, southern exposure and deep, rocky soils for its grapes. The county soil survey and official series descriptions could not be opened for this check, so the texture detail, the pH range of 4.5–6.0 and moderate water holding are an editor’s estimate; test before planting."
+  },
+  "growability": {
+   "score": 78,
+   "hardinessZone": "8a",
+   "growsWell": [
+    "Petit Manseng and Chambourcin wine grapes on thermal-belt slopes",
+    "Chardonnay and Cabernet Franc, grown in the Tryon Foothills wine region",
+    "Muscadine grapes, also grown in the Tryon Foothills wine region",
+    "Orchard fruit on the south-facing hills, which have long supported orchards and vineyards"
+   ],
+   "tricky": [
+    "Wine grapes and fruit trees on low valley-floor sites where cold air is expected to settle",
+    "Plants rated only for zone 8b or warmer",
+    "Tender plants on the higher ground to the west, where the 2023 USDA map shows patches of zone 7b"
+   ],
+   "orchard": "The Weather Bureau’s 1923 study tied North Carolina’s thermal belts to fruit growing, and in the editor’s reading its lesson still holds: put fruit trees and vines on the mid-slope, where cold air drains away, rather than on the valley floor where it is expected to collect. Tryon’s south-facing hills support orchards and vineyards, and grapes have been grown here since at least 1890.",
+   "homeGarden": "The 2023 USDA map puts Tryon in zone 8a, with patches of 7b on higher ground to the west, so choosing plants hardy to 7b gives a margin on lots where cold air settles. About 244 frost-free days and rain in every month allow a long season, but steep lots limit where a level, sunny bed can go."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Helene’s downed trees and low humidity fed early-season fires in 2025; from 19 March to 10 April the Black Cove and Deep Woods fires burned about 3,000 ha in Polk County, and two homes were reported destroyed."
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Helene’s rainbands dropped widespread totals of 360–510 mm along the Blue Ridge escarpment in September 2024, with record flash flooding in basins rising there and considerable damage in Tryon; EPA reports Southeastern heavy-rain totals up 27% since 1958."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Rain falls in every month, about 110–145 mm on average, though EPA warns that more severe droughts could cause crop failures in North Carolina."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The station-corrected record averages two or three days a year above 35°C and about 49 nights above 20°C; EPA expects 20–40 days a year above 35°C across most of North Carolina within seventy years."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −10°C in the station-corrected record; the Tryon station’s lowest reading in records since 1917 is −22°C."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "No recurring smoke source was found, but the large fires of March 2025 burned inside Polk County."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Helene brought frequent gusts of 90–110 km/h across the western Carolinas in 2024, dropping trees on houses and power lines; EPA expects hurricane wind speeds and rainfall rates to increase."
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Helene set off hundreds of debris flows across the North Carolina mountains in September 2024; in the editor’s reading, the steep escarpment slopes around Tryon share that exposure."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland; no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "asheville-nc",
+    "label": "Asheville, NC",
+    "note": "On the plateau behind the escarpment, at an elevation of about 650 m: the atlas record gives January nights near −4°C and about 180 frost-free days, against about 0°C and 244 days at Tryon."
+   },
+   {
+    "label": "Saluda, NC",
+    "note": "At the top of the Saluda Grade, once the steepest standard-gauge mainline railway grade in the United States; Main Street lies at an elevation of 639 m, about 310 m above the bottom of the grade in Tryon."
+   },
+   {
+    "label": "Eastern Polk County (Columbus, Green Creek, Mill Spring)",
+    "note": "The Piedmont two-thirds of the county, rolling ground crossed by Interstate 26 and home to the Tryon International Equestrian Center; the Tryon Foothills wine region lies largely here, at an average elevation of about 300 m, with the escarpment to its west and northwest."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 84,
+   "comfort": 74,
+   "resilience": 54,
+   "growability": 78,
+   "tradeoff": 42
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Tryon",
+    "role": "hub",
+    "population": "1,562 (2020)",
+    "note": "Incorporated in 1885 where railroad construction paused at the foot of the Saluda Grade; Trade Street (US 176) is its main street."
+   },
+   {
+    "name": "Columbus",
+    "role": "town",
+    "population": "1,060 (2020)",
+    "note": "Polk County seat, at the interchange of Interstate 26 and the US 74 freeway."
+   },
+   {
+    "name": "Saluda",
+    "role": "town",
+    "population": "631 (2020)",
+    "note": "Small city at the top of the Saluda Grade, with Main Street at an elevation of 639 m; partly in Henderson County."
+   },
+   {
+    "name": "Landrum, SC",
+    "role": "town",
+    "population": "2,481 (2020)",
+    "note": "Spartanburg County city just across the state line, founded in 1880 after the railroad was extended north from Spartanburg."
+   },
+   {
+    "name": "Mill Spring",
+    "role": "hamlet",
+    "note": "Unincorporated Polk County community beside the Tryon International Equestrian Center, opened in 2014 and host of the 2018 FEI World Equestrian Games."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk to Pearson’s Falls",
+    "kind": "trail",
+    "season": "spring",
+    "note": "A botanical preserve owned by the Tryon Garden Club between Tryon and Saluda; a walk of about 400 m reaches a waterfall about 27 m high, among more than 200 species of wildflowers and plants."
+   },
+   {
+    "label": "Drive the Pacolet Scenic Byway (US 176) to Saluda",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "About 16 km of state scenic byway with views of the Pacolet River and its waterfalls; check road status after storms."
+   },
+   {
+    "label": "Hike or ride at the Foothills Equestrian Nature Center (FENCE)",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A preserve of about 150 ha with trails for hiking, riding and bird-watching; it hosts the Tryon Horse Show and live concerts."
+   },
+   {
+    "label": "See a performance at the Tryon Fine Arts Center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Founded in 1969 on Melrose Avenue; its theatre seats 345."
+   },
+   {
+    "label": "Visit Nina Simone Plaza on Trade Street",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A bronze sculpture by Zenos Frudakis honours the singer, who was born in Tryon in 1933."
+   },
+   {
+    "label": "Taste wines of the Tryon Foothills wine region",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "North Carolina’s seventh wine appellation, established in 2025, takes in about 456 km² of Polk County; four of its five established vineyards have wineries open to the public."
+   },
+   {
+    "label": "Take a class at Tryon Arts and Crafts School",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Studios for fiber arts, pottery, jewellery, woodworking and blacksmithing beside Harmon Field."
+   },
+   {
+    "label": "Walk the trails at Harmon Field",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A town park of about 19 ha with walking trails, a dog park and four horse rings."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 55,
+   "accessFriction": 40,
+   "note": "Interstate 26 passes just east of town toward Asheville and Spartanburg, and passenger trains stopped in 1968. At the 2020 census 20.8% of Polk County’s housing units stood vacant and the county’s median age was 53.8.",
+   "sources": [
+    {
+     "label": "Wikipedia — Tryon, North Carolina (transport and rail history)",
+     "url": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina"
+    },
+    {
+     "label": "Wikipedia — Polk County, North Carolina (Interstate 26, 2020 census housing and age)",
+     "url": "https://en.wikipedia.org/wiki/Polk_County,_North_Carolina"
+    }
+   ]
+  },
+  "relocationFit": [
+   "equestrian life",
+   "mild winters",
+   "arts community",
+   "retirees and second homes"
+  ],
+  "travelFit": [
+   "waterfalls",
+   "horse shows",
+   "wine tasting",
+   "scenic drives",
+   "spring wildflowers"
+  ],
+  "whoWouldLove": "People who want winter nights near freezing rather than far below it, horses and open country nearby, a small town with an arts centre and a membership library, and room for vines or fruit on a sunny slope.",
+  "whoMightNot": "Anyone who needs flat land, cool summer nights or a large city’s services close at hand, or who wants a lot free of steep-slope hazards: Helene’s flooding in 2024 and wildfires in 2025 both struck Polk County, and steep ground here shares the mountains’ debris-flow risk.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Mild, humid and green. January nights hover near freezing rather than far below it, July afternoons reach about 31°C, and about 1,525 mm of rain is spread across every month, so the escarpment forest rarely dries out and summer air sits heavy in the valley.",
+  "seasons": {
+   "winter": "Afternoons near 12°C and nights near 1°C, with frost on about 45 nights and snow on the ground on only about 7 days; the Tryon station’s normal snowfall is about 12 cm a year. On calm nights frost should be likeliest on the valley floor, where drained cold air collects.",
+   "spring": "Afternoons climb from about 18°C in March to 26°C in May, nights from 5°C to 14°C, and about 385 mm of rain falls. More than 200 species of wildflowers and plants grow in the preserve at Pearson’s Falls, and late frost, the fruit grower’s worry, is expected to be least likely on the warm mid-slopes.",
+   "summer": "Hot and humid: afternoons near 30–31°C and nights near 19–20°C, with about 49 nights a year above 20°C but only two or three days above 35°C. About 390 mm of rain falls through the season, so the forest stays green and the creeks keep running.",
+   "autumn": "Afternoons ease from about 27°C in September to 17°C in November. September is the wettest month, at about 145 mm, the season when tropical remnants such as Helene in 2024 can unload heavy rain along the escarpment; October is the driest, at about 110 mm."
+  },
+  "travelerFit": "Visitors come for waterfalls and spring wildflowers at Pearson’s Falls, the Pacolet Scenic Byway, horse events at FENCE and the Tryon International Equestrian Center, the arts centre and crafts school, and tasting rooms in the new Tryon Foothills wine region.",
+  "residentFit": "It suits horse people, retirees and second-home owners, artists, and gardeners who want a long season, provided they accept steep lots, storm and fire exposure, and a drive to Spartanburg or Asheville for larger services.",
+  "texture": "The steep, south-facing ground that holds the mild night air also gathers water and carries fire. Helene in 2024 and the Polk County wildfires of 2025 both struck nearby, and the best thermal-belt lots are, by nature, on hillsides."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Tryon station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Tryon, NC (USC00318744), annual normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 402 m; annual snowfall normal 4.9 in (about 12 cm).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00318744&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "NWS Greenville-Spartanburg — 26–27 September 2024 flood event summary (Helene)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
+    "kind": "usda",
+    "note": "Tryon area in Polk County shaded zone 8a, with patches of 7b on higher ground to the west.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for North Carolina (EPA 430-F-16-035, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf"
+   },
+   {
+    "label": "Wikipedia — Tryon, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Polk County, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Polk_County,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Saluda, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saluda,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Columbus, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbus,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Landrum, South Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Landrum,_South_Carolina"
+   },
+   {
+    "label": "Wikipedia — Pacolet River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pacolet_River"
+   },
+   {
+    "label": "Wikipedia — Nina Simone",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nina_Simone"
+   },
+   {
+    "label": "Wikipedia — Blue Ridge Mountains (forest types)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blue_Ridge_Mountains"
+   },
+   {
+    "label": "H. J. Cox, Thermal Belts and Fruit Growing in North Carolina (U.S. Weather Bureau, Monthly Weather Review Supplement 19, 1923)",
+    "kind": "noaa",
+    "note": "Publication details read through search results; the report’s text and station tables were not read.",
+    "url": "https://archive.org/details/thermalbeltsfrui00coxh"
+   },
+   {
+    "label": "Wikimedia Commons — 2023-03-14 Tryon Peak.jpg (CC0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:2023-03-14_Tryon_Peak.jpg"
+   },
+   {
+    "label": "Wikipedia — Tryon Foothills AVA (petition summary, history, varieties)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tryon_Foothills_AVA"
+   },
+   {
+    "label": "Wikipedia — Saluda Grade",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saluda_Grade"
+   },
+   {
+    "label": "Wikipedia — Pearson’s Falls",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pearson%27s_Falls"
+   },
+   {
+    "label": "Wikipedia — 2025 North Carolina wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_North_Carolina_wildfires"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to the Tryon station (GHCN-Daily USC00318744, 0.3 km away, 35 overlapping years), because the raw grid differed from it by a material margin; snowfall is the station’s 1991–2020 normal. The thermal belt rests on a 1923 Weather Bureau study whose text was not read and on the Tryon Foothills wine petition as summarised by Wikipedia; no modern slope-and-valley record was found, so where the mild band lies today is inference from terrain. Hazard levels, scores, soil texture, the pH range and water holding are editorial estimates.",
+  "climateChange": {
+   "outlook2050": "EPA expects North Carolina to see more hot days and heavier rainstorms as the climate warms. It notes that most of the state warmed by about 0.3–0.6°C over the last century, less than most of the country, and that heavy-rainstorm totals in the Southeast have risen 27% since 1958, a trend it expects to continue.",
+   "outlook2100": "Later in the century EPA expects most of North Carolina to see about 20–40 days a year above 35°C, against about 10 now; Tryon’s station-corrected record averages only two or three. Hurricane wind speeds and rainfall rates are expected to rise, which matters most on a slope that already wrings heavy rain from tropical systems.",
+   "keyShifts": [
+    {
+     "variable": "Heavy rainfall on the escarpment",
+     "direction": "up",
+     "note": "Southeastern heavy-rainstorm totals rose 27% from 1958, and EPA expects the trend to continue."
+    },
+    {
+     "variable": "Days above 35°C",
+     "direction": "up",
+     "note": "EPA: about 20–40 a year across most of North Carolina within seventy years, up from about 10."
+    },
+    {
+     "variable": "Hurricane wind and rain",
+     "direction": "up",
+     "note": "EPA expects hurricane wind speeds and rainfall rates to increase as the climate warms."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "mixed",
+     "note": "EPA warns more severe droughts could cause crop failures even as heavy downpours increase."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, the night-time drainage that makes the belt depends on terrain and calm, clear weather rather than on a particular temperature, so the pattern should persist as the climate warms; the risks likely to grow are water, landslides and fire on the same steep slopes."
+  },
+  "deepSections": [
+   {
+    "id": "warm-band-above-the-valley",
+    "title": "A warm band above the valley",
+    "paragraphs": [
+     "The thermal belt is an old idea in western North Carolina, a climatic zone commonly thought to lie in Polk and neighbouring Rutherford counties. The Tryon Foothills wine petition describes how it works: at night, air cooled at height grows heavier and sinks, displacing warmer air below, and that warmer layer settles on the mountain slopes above the cascading cold air.",
+     "The closest official look came from the U.S. Weather Bureau. Henry J. Cox’s Thermal Belts and Fruit Growing in North Carolina, published in 1923 as Supplement 19 to the Monthly Weather Review with a horticultural appendix by W. N. Hutt, is the study that accounts of Tryon cite for the observation that, in this region, air may be warmer on the slopes than at the base of a valley, particularly in spring and autumn.",
+     "What is missing is a modern record. No network of slope and valley thermometers was found, and the 1923 report itself was not read for this profile. The one long series is the town’s own weather station, at an elevation of about 400 m, which corrects the 1 km grid here. How far a given hillside lot sits inside the mild band, and how large the night-time contrast is today, remains inference from terrain and the old study."
+    ]
+   },
+   {
+    "id": "water-and-fire-on-the-slopes",
+    "title": "Water and fire on the same slopes",
+    "paragraphs": [
+     "Ground steep enough to drain cold air also sheds rain fast. US 176, the Pacolet Scenic Byway to Saluda, follows the river up the same valley and gorge the railway used, and the Saluda Grade line, idle since 2001, has suffered multiple washouts of its roadbed between Zirconia and the South Carolina border, enough to leave it impassable.",
+     "Helene, in September 2024, showed what that means. The National Weather Service reports that its rainbands crossed already saturated mountains and foothills early on the 27th, producing record, catastrophic flash flooding in basins with headwaters near the Blue Ridge escarpment, where totals of 360–510 mm were widespread. Gusts of 90–110 km/h brought down trees and power lines, hundreds of debris flows struck the North Carolina mountains, and Tryon took considerable damage.",
+     "The next spring the hazard was fire. Helene’s downed trees and low humidity fed early-season fires across western North Carolina, and from 19 March to 10 April 2025 the Black Cove and Deep Woods fires burned about 3,000 ha in Polk County, with two homes reported destroyed. The mild winters here are real, but so is the exposure of a steep, forested slope."
+    ]
+   },
+   {
+    "id": "tryon-foothills-wine",
+    "title": "Grapes return to the foothills",
+    "paragraphs": [
+     "Grapes followed the warm slopes early. Tryon’s hills face south, and vineyards were established in the Pacolet Valley, on Old Howard Gap and elsewhere around town. In 1890 Tryon township was the centre of grape and wine production in western North Carolina, an estimated 22 vineyards worked the Tryon area from the late 1800s to the mid-1900s, and vendors met the daily trains to sell “Tryon grapes”. By the 1950s the trade had faded, undercut by declining rail service and competition from California grapes.",
+     "The revival began in 1991, when a couple planted a small vineyard for their own use that grew into the 4 ha Rockhouse Vineyard. In 2025 the federal Alcohol and Tobacco Tax and Trade Bureau established the Tryon Foothills American Viticultural Area, North Carolina’s seventh, covering about 456 km² of Polk County, with five established vineyards on about 31 ha and four wineries. Its petition credits a thermal belt for temperatures warmer than the surrounding regions, and the varieties grown include Chardonnay, Cabernet Franc, Petit Manseng, Chambourcin and Muscadine."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Tryon lies where the Blue Ridge breaks off to the Piedmont, and that edge shapes its nights. When skies are clear and winds light, air chilled by the ground slides downhill, and the coldest of it is expected to settle in the Pacolet valley, leaving a band of milder air along the mountainside above. A 1923 Weather Bureau study of North Carolina’s thermal belts reported that slopes in this region may be warmer than the valley floor, especially in spring and autumn, though no modern slope-and-valley record was found. The result is a town where January nights hover near freezing, the frost-free season runs about 244 days, and growers have long sought the south-facing slopes.",
+  "history": [
+   "Before colonial settlement the land around Tryon was part of the Cherokee hunting grounds of western North Carolina, and archaeological evidence of people in the region reaches back more than 11,000 years. In 1767 Governor William Tryon negotiated a boundary with the Cherokee that ran to the highest point of White Oak Mountain, later renamed Tryon Peak. Settlers did not keep to it. In the spring of 1776 Cherokee warriors planned attacks on frontier forts; a Cherokee man named Skyuka warned his friend Captain Thomas Howard, and militia defeated the Cherokee at the gap now called Howard Gap. Skyuka Creek and Skyuka Road carry his name.",
+   "The railroad made the town. By 1877 a line linked South Carolina’s ports to the mountains, and construction toward Asheville stopped for two years at the spot that became Tryon, at the foot of the Saluda Grade. Polk County had been formed in 1855; Tryon was incorporated in 1885, and by the 1890s trains stopped six times a day. Southern exposure suited orchards and vineyards, and mountain air drew health-seekers: the Pine Crest Inn opened in 1906 as a tuberculosis sanitarium and became an inn in 1917. Passenger service ended in 1968.",
+   "The Tryon Hotel, built in 1881 and later known as Oak Hall, drew guests such as Thomas Edison and F. Scott Fitzgerald, and northern visitors came to ride and play golf in winter. Carter Brown, who arrived from Michigan in 1917, founded the Tryon Riding and Hunt Club in 1925, and horses have been central ever since. In 1889 five women from Tryon conceived the Lanier Library, still a membership library. The town also had a substantial Black community, about 21% of residents in 2000, into which Nina Simone was born. More than half of Tryon’s full-time residents are transplants from elsewhere."
+  ],
+  "deepTitle": "Rails, horses, art",
+  "deep": [
+   "West of town the railway climbed the Saluda Grade, the steepest standard-gauge mainline grade in the United States, rising about 310 m to Saluda. Before Interstate 26 was finally completed in 1976, US 176 through Tryon and Saluda was the main road between Hendersonville and Spartanburg. Norfolk Southern suspended freight on the grade indefinitely in December 2001; the track remains but is cut near Flat Rock and near Landrum.",
+   "The town’s emblem is a wooden horse. Morris, a large version of the toys made by the Tryon Toymakers and Woodcarvers, was commissioned by the Riding and Hunt Club in 1928; the present Morris is the fifth, three earlier ones having been lost to fire, a prank kidnapping and age. Crafts became an institution after the blizzard of 1959, when a resident trapped at home for three weeks proposed a crafts centre; in April 1960 some 200 residents pledged a dollar each.",
+   "Nina Simone was born Eunice Kathleen Waymon on 21 February 1933 in a three-room clapboard house in Tryon, the sixth of eight children of a barber and a Methodist preacher. She said that at her first classical recital, at 12, her parents were moved to the back of the hall to make way for white people, and that she refused to play until they were reseated. A local fund paid for her schooling; four artists later bought her childhood home to preserve it.",
+   "Horses carried the town’s name abroad. The U.S. Equestrian Team trained in Tryon before the 1956 Olympics; the Tryon Horse Show at FENCE, organised in 1929, is described as the third-oldest horse show; and the Tryon International Equestrian Center near Mill Spring, opened in 2014, hosted the 2018 FEI World Equestrian Games. The Block House Steeplechase dates from 1934."
+  ]
+ },
+ "hero": {
+  "file": "2023-03-14 Tryon Peak.jpg",
+  "alt": "View from Tryon Peak, North Carolina, photographed on 14 March 2023"
+ },
+ "verification": {
+  "checkedOn": "2026-12-05",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January nights near 0°C, July afternoons near 31°C, about 1,525 mm of rain a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestMonthLowC 0.2; warmestMonthHighC 30.9; annual precipMm 1526",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 12°C, nights near 1°C, frost on about 45 nights, snow on the ground about 7 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 12.2, meanLowC 1.4; frostDays 45.1; snowpackDays 7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons 18°C in March to 26°C in May, nights 5–14°C, about 385 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "March high 17.6, May high 25.7; March low 5.2, May low 14; spring precipMm 386.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 30–31°C, nights near 19–20°C, about 49 nights above 20°C, two or three days above 35°C, about 390 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 30.1, meanLowC 19.4; nightsAbove20C 48.6; daysAbove35C 2.5; summer precipMm 392.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September about 27°C to November 17°C; September wettest at about 145 mm, October driest at about 110 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "September high 27, November high 16.8; September precip 142.7 (highest month); October precip 110.1 (lowest month)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: coldest month mean above 0°C, warmest month mean above 22°C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January mean (10.9 + 0.2)/2 = 5.6°C; July mean (30.9 + 20.3)/2 = 25.6°C; driest month 110.1 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Coldest night of an average year about −10°C, consistent with zone 8a; also used in risks.extremeCold",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -10.1; zone 8a spans -12.2 to -9.4°C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Asheville at about 650 m, January nights near −4°C, about 180 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "asheville-nc atlas record: elevationM 650, January tempLowC -4.1, frostFreeDays 180",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "The 2023 USDA map shades the Tryon area zone 8a, with 7b patches on higher ground to the west",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map North Carolina; legend 8a, 10 to 15°F; Tryon area in southwestern Polk shaded 8a",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Tryon station normal snowfall about 12 cm a year; station at about 400 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00318744&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "USC00318744, TRYON, NC US, ELEVATION 402.3, ANN-SNOW-NORMAL 4.9",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Tryon is a town in Polk County, North Carolina, in the Blue Ridge escarpment",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "Tryon is a town in Polk County, on the southwestern border of North Carolina",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 1,562 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "As of the 2020 census, the city population was 1,562.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Incorporated 1885 where railroad construction paused; US 176 is Trade Street",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "the point where construction of the railroad to Asheville stopped for two years ... in 1885, Tryon was incorporated",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Six daily stops by the 1890s; passenger service ended 1968",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "By the 1890s, the railway made six daily stops in Tryon ... passenger service to Tryon ended in 1968",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Pine Crest Inn opened 1906 as a tuberculosis sanitarium, an inn from 1917",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "The Pine Crest Inn was built in 1906 as a sanitarium for those with tuberculosis ... In 1917 the sanitarium was converted to an inn.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "1767 boundary ran to the highest point of White Oak Mountain, later Tryon Peak",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "the highest point on White Oak Mountain (renamed Tryon Peak by the settlers)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Skyuka warned Captain Thomas Howard in 1776; militia defeated the Cherokee at Howard Gap",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "a Cherokee named Skyuka went to the Block House, where he warned his friend Capt. Thomas Howard of the impending attacks",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Carter Brown from Michigan in 1917; founded the Tryon Riding and Hunt Club in 1925",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "When Carter Brown came to Tryon from Michigan in 1917 ... In 1925 Brown founded and was the first president of the Tryon Riding and Hunt Club.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "About 21% of residents Black in 2000; more than half of full-time residents are transplants",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "77.16% White, 21.02% African American ... More than half of Tryon's full-time residents are transplants",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Lanier Library conceived in 1889 and still a membership library",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "In 1889 five women from Tryon developed the idea for a library ... Lanier Library remains a membership library",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Morris commissioned 1928 by the Riding and Hunt Club; present Morris the fifth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "the Tryon Horse was commissioned in 1928 by the Tryon Riding and Hunt Club. The current Morris is the fifth generation",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "After the 1959 blizzard, some 200 residents pledged a dollar each in April 1960",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "In April 1960, 200 area residents pledged a one-dollar membership fee",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "US Equestrian Team trained in Tryon for 1956; Tryon Horse Show third oldest; Block House Steeplechase 1934",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "Tryon Horse Show and the Block House Steeplechase in 1929 and 1934, respectively ... it is the third oldest horse show",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Pearson’s Falls, owned by the Tryon Garden Club, 27 m waterfall, quarter-mile walk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "named for its 90-foot (27 m) waterfall, is owned and maintained by the Tryon Garden Club",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Pacolet Scenic Byway: about 16 km of US 176 to Saluda with river and waterfall views",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "a ten-mile (16 km) portion of US 176 that runs from Tryon to Saluda. It provides views of the Pacolet River and waterfalls.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "FENCE, about 150 ha, trails for hiking, riding and bird-watching",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "a 380-acre (1.5 km2) nature preserve with trails established for hiking, horseback riding, and bird-watching",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Tryon Fine Arts Center founded 1969 on Melrose Avenue; theatre seats 345",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "located on Melrose Avenue ... Founded in 1969 ... The center's theater seats 345 individuals",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Nina Simone Plaza with a bronze by Zenos Frudakis",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "Nina Simone Plaza in downtown Tryon features a bronze sculpture by Zenos Frudakis.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Harmon Field about 19 ha with trails, dog park and four horse rings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "Harmon Field, a 46-acre (190,000 m2) park ... Facilities include four horse rings and 140 stalls.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Station record low −22°C, records since 1917",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "Climate data for Tryon (1991–2020 normals, extremes 1917–present) ... Record low −8 (−22)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Helene caused considerable damage in Tryon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "On September 27, 2024, Helene caused considerable damage in Tryon.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Vineyards in the Pacolet Valley and on Old Howard Gap; decline by the 1950s; revival since the 1990s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "Vineyards were established in the Pacolet Valley, on Old Howard Gap ... By the 1950s the industry suffered due to decline in railroad transportation",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "A 1920s Weather Bureau study reported slopes here can be warmer than the valley floor",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "In this region of the Blue Ridge mountains, air may be warmer on the slopes than in the base of a valley, particularly in the spring and fall.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "South-facing hills support orchards and vineyards",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "The southern exposure of Tryon's hills supports the production of orchards and vineyards.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Interstate 26 passes just east of town toward Asheville and Spartanburg",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon,_North_Carolina",
+    "quote": "Tryon is located west of Interstate 26, which runs northwest to Asheville and southeast to Spartanburg",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Born Eunice Kathleen Waymon on 21 February 1933 in a three-room clapboard house, sixth of eight children",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nina_Simone",
+    "quote": "born Eunice Kathleen Waymon on February 21, 1933, in a 650-square-foot, three-room clapboard house in Tryon, North Carolina, the sixth of eight children",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Recital at 12; parents moved to the back; she refused to play until they were reseated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nina_Simone",
+    "quote": "Her concert debut, a classical recital, was given when she was 12 ... she refused to play until her parents were moved back to the front",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "The Nina Simone statue stands on Trade Street",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nina_Simone",
+    "quote": "In 2010, a statue in her honor was erected on Trade Street in her native Tryon, North Carolina.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Polk County runs from about 240 m to more than 980 m on Tryon Peak and Wildcat Spur",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Polk_County,_North_Carolina",
+    "quote": "ranges from just under 800 feet (240 m) near the confluence of the Green River and Broad River to over 3,200 feet (980 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Blue Ridge in the western third, Piedmont in the eastern two-thirds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Polk_County,_North_Carolina",
+    "quote": "the Blue Ridge Mountains in the western third of the county and Piedmont for the eastern two-thirds",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Columbus at the I-26 and US 74 interchange",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Polk_County,_North_Carolina",
+    "quote": "The interchange for I-26 and the US 74 freeway is located in Columbus.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "I-26 completed 1976; freight suspended December 2001; track cut near Flat Rock and Landrum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Polk_County,_North_Carolina",
+    "quote": "delayed completion of I-26 in 1976 ... Norfolk Southern suspended freight traffic indefinitely along this route in December 2001",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "20.8% of Polk County housing units vacant and median age 53.8 in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Polk_County,_North_Carolina",
+    "quote": "the median age was 53.8 years ... There were 10,775 housing units, of which 20.8% were vacant.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Saluda 631 (2020), in Polk and Henderson counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saluda,_North_Carolina",
+    "quote": "Saluda is a city in Polk and Henderson counties ... The population was 631 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Saluda Main Street at 639 m, about 310 m above the bottom of the grade in Tryon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saluda,_North_Carolina",
+    "quote": "The elevation on Main Street is 2,097 feet (639 m) above sea level, while the elevation at the bottom end of the Saluda Grade, in Tryon, is 1,080 feet",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Columbus 1,060 (2020), county seat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbus,_North_Carolina",
+    "quote": "Columbus is a town and the county seat of Polk County ... The population was 1,060 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Landrum, a Spartanburg County city, 2,481 (2020), founded 1880 after the railroad came north",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Landrum,_South_Carolina",
+    "quote": "Landrum is a city in Spartanburg County ... founded in 1880 after the railroad was extended north from Spartanburg",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The North Pacolet passes Tryon on its way into South Carolina",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pacolet_River",
+    "quote": "It then passes near the town of Tryon and turns southeastwardly into northern Spartanburg County, South Carolina.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Oak and oak–hickory forest with mixed oak–pine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blue_Ridge_Mountains",
+    "quote": "The Blue Ridge Mountains have stunted oak and oak-hickory forest habitats ... hemlock and mixed-oak pine forests.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Deciduous climax forest and more than 200 species of wildflowers and plants at Pearson’s Falls",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pearson%27s_Falls",
+    "quote": "There are over 200 species of rare wildflowers and plants ... classified as a deciduous climax forest.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Saluda Grade roadbed washouts between Zirconia and the South Carolina border leave the line impassable",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saluda_Grade",
+    "quote": "multiple washouts of the roadbed have occurred between Zirconia and the South Carolina border, rendering the line impassable",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Saluda Grade, the steepest standard-gauge mainline grade in the United States, began at Tryon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saluda_Grade",
+    "quote": "Saluda Grade was the steepest standard-gauge mainline railway grade in the United States ... The line began its climb at the bottom of Melrose Mountain, where Tryon is today",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "AVA of about 456 km², five vineyards on about 31 ha, four wineries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon_Foothills_AVA",
+    "quote": "encompasses about 176 square miles (113,000 acres) with five vineyards cultivating approximately 77.70 planted acres (31 ha) ... four wineries within the AVA",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Established in 2025 as North Carolina’s seventh appellation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon_Foothills_AVA",
+    "quote": "established as the nation's 277th and the state's seventh wine appellation on September 29, 2025",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Chardonnay, Cabernet Franc, Petit Manseng, Chambourcin and Muscadine grown in the AVA",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon_Foothills_AVA",
+    "quote": "Cabernet Franc, Cabernet Sauvignon, Chambourcin, Chardonnay, Malbec, Malvasia, Merlot, Muscadine, Muscat, Petit Manseng, Petit Verdot",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Thermal belt mechanism and its location in Polk and Rutherford counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon_Foothills_AVA",
+    "quote": "The warm air settles on the mountain slopes above the cascading cooler air ... commonly thought to exist in Polk and adjacent Rutherford County.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Tryon township the 1890 centre of grape and wine production; about 22 vineyards; revival from 1991",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon_Foothills_AVA",
+    "quote": "In 1890 the county's Tryon township was the center of grape and wine production in western North Carolina ... estimated 22 vineyards in the Tryon area",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "The wine region lies in the Piedmont at an average of about 300 m, escarpment to the west and northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tryon_Foothills_AVA",
+    "quote": "The average elevation within the area is 988 ft (301 m) ... To the west and northwest of the AVA are the Blue Ridge Escarpment",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Black Cove and Deep Woods fires burned about 3,000 ha in Polk County, 19 March–10 April 2025; two homes destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_North_Carolina_wildfires",
+    "quote": "Black Cove, Polk, 3,502, March 19, April 10; Deep Woods, Polk, 3,969, March 19, April 10; 2 residences reported to be destroyed.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Helene’s downed trees and low humidity fed early-season fires in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_North_Carolina_wildfires",
+    "quote": "In 2025, Hurricane Helene’s downed trees and low humidity contributed to multiple early-season fires, including the Black Cove Fire",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Widespread 360–510 mm along the escarpment, record flash flooding in basins rising there",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "areas along and near the Blue Ridge escarpment saw widespread totals of 14 to 20 inches",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Frequent gusts of 90–110 km/h; trees down on houses and power lines",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "Frequent wind gusts of 55 to 70 mph ... Hundreds of trees fell on houses, vehicles, and power lines",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Hundreds of debris flows across the North Carolina mountains during Helene",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+    "quote": "Hundreds of debris flows occurred across the North Carolina mountains",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Southeastern heavy-rainstorm totals up 27% since 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "Since 1958, the amount of precipitation during heavy rainstorms has increased by 27 percent in the Southeast",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "20–40 days a year above 35°C across most of the state within seventy years, against about 10",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "Seventy years from now, temperatures are likely to rise above 95°F approximately 20 to 40 days per year in most of the state, compared with about 10",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Hurricane wind speeds and rainfall rates expected to increase",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "hurricane wind speeds and rainfall rates are likely to increase as the climate continues to warm",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "More severe droughts could cause crop failures",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "More severe droughts however, could cause crop failures.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Most of the state warmed about 0.3–0.6°C last century, less than most of the country",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "Most of the state has warmed one-half to one degree (F) in the last century ... North Carolina has warmed less than most of the United States.",
+    "via": "page"
+   },
+   {
+    "field": "hero.alt",
+    "claim": "View from Tryon Peak, North Carolina, 14 March 2023; CC0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-03-14_Tryon_Peak.jpg",
+    "quote": "View from Tryon Peak North Carolina ... Date 14 March 2023 ... Creative Commons CC0 1.0 Universal Public Domain Dedication",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Cox, Thermal Belts and Fruit Growing in North Carolina, Monthly Weather Review Supplement 19, 1923, appendix by W. N. Hutt",
+    "verdict": "supported",
+    "sourceUrl": "https://archive.org/details/thermalbeltsfrui00coxh",
+    "quote": "issued as Monthly Weather Review Supplement No. 19 by the U.S. Weather Bureau, dated February 7, 1923 ... appendix ... by W. N. Hutt",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "A horse and railroad town on the Blue Ridge escarpment, where a 1920s Weather Bureau study found milder night air resting on slopes above the valley floor.",
+    "now": "A horse and railroad town on the Blue Ridge escarpment, near a thermal belt whose slopes, a 1920s Weather Bureau study reported, can stay milder than the valley floor.",
+    "why": "The study’s Tryon findings could not be read; the opened source says only that in this region air may be warmer on slopes than in the valley. Stated as a report, not a measured local fact."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "In the 1920s the Weather Bureau set stations at several heights on Warrior Mountain to measure that warm band, and vineyards were planted on the favoured slopes.",
+    "now": "a 1923 Weather Bureau study of North Carolina’s thermal belts reported that slopes here may be warmer than the valley floor, and Tryon’s south-facing hills carried vineyards from the late 1800s",
+    "why": "Warrior Mountain stations unverifiable; Tryon vineyards date from at least 1890 (Tryon Foothills AVA page), not the 1920s. Cold-air drainage now phrased as inference."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "a 1923 Weather Bureau study set stations at several heights on Warrior Mountain and found the middle of the warm band only about 120 m above the valley floor ... A Polk County conservation newsletter judges thermal belts unlikely in the county’s eastern, Piedmont half",
+    "now": "The Weather Bureau’s 1923 study ... reported that in this part of the Blue Ridge slopes may be warmer than valley bottoms ... the Tryon Foothills wine petition credits the same belt for its warmth; no modern slope-and-valley record was found.",
+    "why": "The 120 m figure and newsletter rested on unreachable pages read only through the writer’s search results; the AVA petition places a thermal belt in the Piedmont part of the county, contradicting the newsletter claim."
+   },
+   {
+    "field": "place.biome",
+    "was": "with rich deciduous cove forest along the Pacolet River",
+    "now": "with deciduous climax forest in the glen at Pearson’s Falls, off the Pacolet River",
+    "why": "Sources describe a deciduous climax forest at Pearson’s Falls, not a rich cove forest along the river."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "Spartanburg County town",
+    "now": "Spartanburg County city",
+    "why": "Landrum is a city (Wikipedia)."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "Polk County’s first American Viticultural Area, recognised in 2025, has four commercial wineries, including Overmountain and Mountain Brook in Tryon.",
+    "now": "North Carolina’s seventh wine appellation, established in 2025, takes in about 456 km² of Polk County; four of its five established vineyards have wineries open to the public.",
+    "why": "“Polk County’s first” and the winery names came only from search results on an unreachable host; the AVA page gives seventh in the state, five vineyards and four wineries."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "In November 2025 ... granted ... with 12 vineyards on nearly 32 ha growing 14 varieties and four commercial wineries ... Parker-Binns near Mill Spring lists Chardonnay, Cabernet Franc, Petit Manseng and Chambourcin",
+    "now": "In 2025 ... established ... with five established vineyards on about 31 ha and four wineries ... the varieties grown include Chardonnay, Cabernet Franc, Petit Manseng, Chambourcin and Muscadine",
+    "why": "The AVA page gives establishment on 29 September 2025, five vineyards and 77.7 acres (31 ha); the Parker-Binns variety list was not verifiable."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "a Polk County conservation newsletter suggests that the sites of the earliest vineyards, planted in the 1920s and 1930s, mark the most favourable thermal-belt land",
+    "now": "In 1890 Tryon township was the centre of grape and wine production in western North Carolina, an estimated 22 vineyards worked the Tryon area ...",
+    "why": "Vineyards were flourishing by 1890, so the earliest were not planted in the 1920s; the newsletter could not be opened."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In March 2025 the 3910 Fire, blamed on a tree falling into power lines, burned about 250 ha between Tryon and Saluda, and the Black Cove Complex burned about 3,100 ha in Polk and Henderson counties.",
+    "now": "Helene’s downed trees and low humidity fed early-season fires in 2025; from 19 March to 10 April the Black Cove and Deep Woods fires burned about 3,000 ha in Polk County, and two homes were reported destroyed.",
+    "why": "3910 Fire details and the complex total rested on unreachable news pages; Wikipedia lists Black Cove 3,502 and Deep Woods 3,969 acres in Polk (about 3,000 ha)."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "the 3910 Fire ... burned about 250 ha between Tryon and Saluda, and the Black Cove Complex, two of its three fires traced to downed power lines, burned about 3,100 ha",
+    "now": "the Black Cove and Deep Woods fires burned about 3,000 ha in Polk County, with two homes reported destroyed",
+    "why": "Same as risks.wildfire."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "though Polk County Extension’s older checklist still advises plants hardy to 7b ... steep lots and clay subsoils limit",
+    "now": "with patches of 7b on higher ground to the west, so choosing plants hardy to 7b gives a margin ... steep lots limit",
+    "why": "Extension checklist and clay subsoil unverifiable; the USDA map itself shows 7b patches nearby."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "The 1923 Weather Bureau report ... photographed one of its Tryon stations on a slope above a vineyard ... Henderson County Extension favours apples, pears and plums ...",
+    "now": "The Weather Bureau’s 1923 study tied North Carolina’s thermal belts to fruit growing, and in the editor’s reading its lesson still holds: put fruit trees and vines on the mid-slope, where cold air drains away, rather than on the valley floor where it is expected to collect. Tryon’s south-facing hills support orchards and vineyards, and grapes have been grown here since at least 1890.",
+    "why": "Photograph caption and extension advice were read only through the writer’s search results on unreachable hosts; mid-slope advice now marked as the editor’s reading."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Sandy loam and sandy clay loam over clayey subsoil, weathered from felsic igneous and metamorphic rock",
+    "now": "Deep, rocky upland soils on well-drained slopes; detailed texture not confirmed from a soil survey",
+    "why": "Soil survey and series descriptions could not be opened; only ‘deep, rocky soils’ and well-drained slopes are supported."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "Piedmont ground of horse farms, Interstate 26 and the Tryon International Equestrian Center; a county conservation newsletter judges thermal belts unlikely anywhere in the county’s eastern half.",
+    "now": "The Piedmont two-thirds of the county, rolling ground crossed by Interstate 26 and home to the Tryon International Equestrian Center; the Tryon Foothills wine region lies largely here, at an average elevation of about 300 m, with the escarpment to its west and northwest.",
+    "why": "Newsletter unverifiable and contradicted by the AVA petition."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "ACS estimates for the 28782 ZIP code put the median owner-occupied home value near $345,000 (2020–2024)",
+    "now": "At the 2020 census 20.8% of Polk County’s housing units stood vacant and the county’s median age was 53.8.",
+    "why": "The ZIP home value came from an unreachable third-party page; Census QuickFacts refused the request."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "On 18 May 2018 a mudslide in the Pacolet Valley killed a Tryon resident after as much as 200 mm of rain in a few hours; Helene set off hundreds of debris flows",
+    "now": "Helene set off hundreds of debris flows across the North Carolina mountains in September 2024; in the editor’s reading, the steep escarpment slopes around Tryon share that exposure.",
+    "why": "The 2018 event rested on unreachable news and catalogue pages; kept only the NWS-supported Helene debris flows."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "A warm band on Warrior Mountain (McDowell 1858; NCpedia; Warrior Mountain stations; belt centre 120 m above the valley)",
+    "now": "A warm band above the valley (AVA petition mechanism; Cox 1923 publication details; regional slope-warmer finding)",
+    "why": "Warrior Mountain, McDowell and NCpedia details could not be opened; replaced with what the opened pages and a search result state."
+   },
+   {
+    "field": "history.why",
+    "was": "Silas McDowell described such belts in 1858, and a Weather Bureau study in 1923 measured one on Warrior Mountain, finding its centre unusually close to the valley floor. Higher ranges to the north and northwest add shelter.",
+    "now": "A 1923 Weather Bureau study of North Carolina’s thermal belts reported that slopes in this region may be warmer than the valley floor, especially in spring and autumn, though no modern slope-and-valley record was found.",
+    "why": "McDowell, Warrior Mountain and sheltering-range claims unverifiable; the mechanism is now stated as expectation."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Resort guests filled the Tryon Hotel ... A literary circle formed around the Lanier Library, begun in 1889.",
+    "now": "The Tryon Hotel ... drew guests such as Thomas Edison and F. Scott Fitzgerald ... In 1889 five women from Tryon conceived the Lanier Library, still a membership library.",
+    "why": "No source describes a literary circle around the library; the source says five women developed the idea in 1889."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "earlier ones having been lost to fire, a prank kidnapping and age",
+    "now": "three earlier ones having been lost to fire, a prank kidnapping and age",
+    "why": "Source: three previous versions were lost; the fourth was refurbished."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Wildflowers fill the cove forest at Pearson’s Falls, and late frost ... is least likely on the warm slopes where the first vineyards went.",
+    "now": "More than 200 species of wildflowers and plants grow in the preserve at Pearson’s Falls, and late frost ... is expected to be least likely on the warm mid-slopes.",
+    "why": "‘First vineyards’ location unverifiable; frost pattern is inference."
+   },
+   {
+    "field": "experience.texture",
+    "was": "A fatal debris flow in the Pacolet Valley in 2018, Helene in 2024 and wildfires in 2025 all struck nearby slopes",
+    "now": "Helene in 2024 and the Polk County wildfires of 2025 both struck nearby",
+    "why": "2018 debris flow unverifiable."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "floods, debris flows and wildfire have all struck this corner of the county since 2018",
+    "now": "Helene’s flooding in 2024 and wildfires in 2025 both struck Polk County, and steep ground here shares the mountains’ debris-flow risk",
+    "why": "2018 event unverifiable."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "Regional assessments expect North Carolina to keep warming",
+    "now": "EPA expects North Carolina to see more hot days and heavier rainstorms as the climate warms.",
+    "why": "Only the EPA document was read."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.whyDistinct",
+    "claim": "Weather Bureau stations on Warrior Mountain found the middle of the warm band about 120 m above the valley floor, closer than on any other slope",
+    "why": "polkcounty.org and archive.org could not be opened and the search budget was exhausted; no opened page states it."
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "A Polk County conservation newsletter judges thermal belts unlikely in the county’s eastern half",
+    "why": "Newsletter unreachable; the Tryon Foothills AVA petition, which lies largely in the Piedmont, credits a thermal belt there."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Silas McDowell of Franklin named the isothermal belt in 1858 after an April freeze",
+    "why": "NCpedia unreachable; no opened page states it."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Thermal belts lie on southern slopes sheltered by higher mountains to the north and northwest",
+    "why": "NCpedia unreachable."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "The 1923 report photographed a Tryon station on a slope above a vineyard",
+    "why": "Report text not readable."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Blueberries, blackberries, strawberries; ‘Brown Turkey’ and ‘Brunswick’ figs fruit after winter dieback",
+    "why": "Henderson County Extension page unreachable."
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Peaches perform poorly most years; camellias and gardenias suffer in hard freezes",
+    "why": "Extension pages unreachable."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Henderson County Extension favours apples, pears and plums, with Gala, Fuji, Pink Lady and Granny Smith",
+    "why": "Extension page unreachable."
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Fatal Pacolet Valley mudslide on 18 May 2018 after up to 200 mm of rain; published case studies of the debris flows",
+    "why": "Only news and library-catalogue search results; no reachable page."
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "3910 Fire of about 250 ha between Tryon and Saluda, caused by a tree falling into power lines; two of three Black Cove Complex fires from power lines",
+    "why": "News pages unreachable; Wikipedia does not give these details."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "NRCS maps Pacolet sandy clay loams and Evard–Cowee complexes; Pacolet very deep; Cowee 51–102 cm to bedrock",
+    "why": "Soil series and survey hosts unreachable."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Median owner-occupied home value near $345,000 for ZIP 28782 (ACS 2020–2024)",
+    "why": "zip-codes.com unreachable and Census QuickFacts refused the request."
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Polk County’s first AVA; Overmountain and Mountain Brook wineries in Tryon",
+    "why": "NC Department of Agriculture page unreachable."
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The Block House Steeplechase was suspended for 2025 while its club weighs whether it can return",
+    "why": "Tryon Daily Bulletin unreachable."
+   },
+   {
+    "field": "history.why",
+    "claim": "Higher ranges to the north and northwest add shelter",
+    "why": "No opened source."
+   }
+  ]
+ }
+}

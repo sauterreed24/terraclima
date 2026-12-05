@@ -1,0 +1,1571 @@
+{
+ "id": "bend-or",
+ "group": "usa-7",
+ "place": {
+  "id": "bend-or",
+  "tier": "A",
+  "country": "USA",
+  "region": "Oregon",
+  "municipality": "Bend",
+  "name": "Bend",
+  "lat": 44.0567,
+  "lon": -121.308,
+  "elevationM": 1109,
+  "reliefContext": "Volcanic lava plains at the eastern foot of the Cascades, at an elevation of about 1,100 m where the Deschutes River runs through town. Mount Bachelor (2,764 m) stands about 29 km southwest, and Pilot Butte, a cinder cone inside the city, rises nearly 150 m above the surrounding plains.",
+  "biome": "Eastern Cascades pine-and-juniper edge: the Deschutes roughly divides ponderosa pine forest at the foot of the Cascades from western juniper woodland with sagebrush and bitterbrush to the east; soils formed largely in ash from Mount Mazama.",
+  "koppen": "BSk / Csb margin",
+  "archetypes": [
+   "rain-shadow-sanctuary",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "elevation-lapse-rate",
+   "continentality"
+  ],
+  "summaryShort": "A high-desert city on the Deschutes in the Cascades’ rain shadow: about 260 mm of precipitation a year, warm dry afternoons, cold nights and frost possible in any month.",
+  "summaryImmersive": "Bend sits where the Cascades give way to the high desert. West of town ponderosa pine grows on soils of Mazama ash; east of the Deschutes, western juniper, sagebrush and bitterbrush take over. Pacific storms drop most of their water on the far side of the range, so the city gets about 260 mm a year, much of it between November and January. July afternoons average about 30 °C, yet nights fall to about 9 °C, and a frost is possible in any month. Winter days hover near 6 °C after nights below freezing, with snow on the ground on about 39 days a year. The same dryness brings the trade-offs. Fires destroyed homes at the city’s edges in 1990 and 1996, wildfire smoke set the city’s worst air record in September 2020, and Oregon State University Extension puts the growing season at only about 90–100 days.",
+  "whyDistinct": "Moist Pacific air climbs the Cascades and sheds most of its water on the western slopes, which receive 200–320 cm a year; it then descends the eastern side warmer and drier. Bend, about 29 km northeast of Mount Bachelor, gets about 260 mm. Its elevation and dry air let summer days and nights differ by about 20 °C. The gradient is short: Sisters, nearer the mountains, averages about 386 mm in NOAA’s 1991–2020 normals, and Redmond, about 27 km north and lower, about 215 mm. The Deschutes, running through the city, roughly marks where ponderosa forest gives way to juniper.",
+  "climate": {
+   "tempHighC": [
+    5.9,
+    7.3,
+    10.8,
+    14.3,
+    19,
+    23.8,
+    30,
+    29.1,
+    24.4,
+    16.9,
+    9.2,
+    4.9
+   ],
+   "tempLowC": [
+    -4.2,
+    -4.3,
+    -2.7,
+    -1.1,
+    2.6,
+    5.7,
+    9.3,
+    8.9,
+    5.2,
+    0.8,
+    -2.1,
+    -4.6
+   ],
+   "precipMm": [
+    36,
+    27.5,
+    20.6,
+    16.2,
+    23.2,
+    14.1,
+    6.2,
+    8,
+    9.9,
+    17.8,
+    32.2,
+    49
+   ],
+   "annualPrecipMm": 260.7,
+   "frostFreeDays": 105,
+   "gdd10": 996,
+   "hardinessZone": "6b",
+   "diurnalSummerC": 19.7,
+   "diurnalWinterC": 10.4
+  },
+  "soil": {
+   "texture": "Ashy loamy sand formed in volcanic ash over basalt on the lava plains; shallow to moderately deep (Gosney and Deskamp series)",
+   "drainage": "excessive",
+   "phRange": [
+    6.6,
+    7.8
+   ],
+   "waterHolding": "low",
+   "notes": "USDA series descriptions, read as search excerpts, describe Deskamp soils as ashy loamy sand formed in ash on lava plains at elevations of 910–1,220 m, with basalt at about 80 cm in a typical profile, and Gosney soils as shallow, with bedrock at 25–50 cm, and somewhat excessively drained. The EPA ecoregion account says the area’s well-drained soils derive from Mazama ash. No published pH range was read: the range given is an editor’s estimate around the near-neutral surface horizon reported for Gosney (pH 7.2)."
+  },
+  "growability": {
+   "score": 40,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Apples",
+    "Sour cherries",
+    "European plums",
+    "Asian pears",
+    "Garlic (planted in autumn)",
+    "Lettuce",
+    "Peas",
+    "Potatoes"
+   ],
+   "tricky": [
+    "Peaches and nectarines (rarely bear consistently)",
+    "Apricots (early bloom often frost-damaged)",
+    "Sweet cherries",
+    "Japanese plums",
+    "Tomatoes (cool nights slow ripening)",
+    "Peppers"
+   ],
+   "orchard": "OSU Extension ranks apples as the most reliable fruit tree in Central Oregon, followed by hardy Asian pears, European pears, plums and sour cherries. Apricot blossoms and young fruit are often frost-damaged, peaches and nectarines rarely bear consistently, and Extension advises planting on a high spot with good air flow.",
+   "homeGarden": "OSU Extension puts Bend’s growing season at about 90–100 days, and nights below 4 °C are not unusual even in July and August. Cool evenings slow tomatoes and peppers and cut their yields; Extension suggests short-season tomato varieties, frost cloth or walls of water, and row covers for heat-loving crops."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "The Awbrey Hall Fire of 4 August 1990 burned about 1,360 ha and destroyed 22 homes on the west side; the 1996 Skeleton Fire burned more than 7,000 ha on the eastern flank and destroyed 19 homes. Late-summer lightning, heat and dryness make fire common in the region."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The upper Deschutes is regulated by Crane Prairie and Wickiup reservoirs, and streams in this ecoregion flow consistently year-round thanks to volcanic hydrogeology; Forest Service projections expect larger winter peak flows on streams in the wider region."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Drought emergencies were declared for Deschutes County in 2021 and again in 2026. In 2021 the river’s natural flows fell well below pre-season predictions, and many basin water users had a much shorter irrigation season than planned. The longest dry spell of an average year is about 55 days."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Bend’s record is 41.7 °C, on 30 June 2021. The grid averages about five days a year above 35 °C, and a state fact sheet projects days at or above 32 °C rising from 12 a year in the 2020s to 26 by the 2050s."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The record low is −32.2 °C (1933 and 1950); the coldest night of an average year is near −18 °C on the climate grid, and 1981–2010 normals allow freezing temperatures from 13 September to 19 June."
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Bend recorded an air-quality index of 483 on 11 September 2020, its first hazardous smoke under state monitoring; 2015–2020 brought 13 unhealthy, five very unhealthy and six hazardous days, against three unhealthy days in 1987–2014."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Snowstorms can be heavy: the Weather Service counted 53 cm at Bend in February 2019 alone, about a normal year’s total. Late-summer lightning storms, with heat and dryness, make wildfire common in the region."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Lava plains with gentle slopes; steep ground is limited to buttes and river canyon rims, and no landslide history was found in the sources read."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland, on the dry side of the Cascade Range."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Sisters, OR",
+    "note": "Nearer the Cascades and wetter: about 386 mm of precipitation a year and January nights near −6 °C in NOAA’s 1991–2020 normals, against about 260 mm in Bend."
+   },
+   {
+    "label": "Redmond, OR",
+    "note": "About 27 km north, at an elevation of 918 m; drier, with about 215 mm of precipitation and 38 cm of snowfall a year in NOAA’s normals for Roberts Field."
+   },
+   {
+    "label": "Mount Bachelor",
+    "note": "About 29 km southwest, rising to 2,764 m; the eastern slopes of the Cascades there receive 100–200 cm of precipitation a year, against about 260 mm in Bend."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 18,
+   "microclimateUniqueness": 60,
+   "comfort": 64,
+   "resilience": 46,
+   "growability": 40,
+   "tradeoff": 52
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Bend",
+    "role": "hub",
+    "population": "99,178 (2020)",
+    "note": "Deschutes County seat on the Deschutes River; St. Charles Health System is the largest employer, and Mount Bachelor is about 29 km southwest."
+   },
+   {
+    "name": "Redmond",
+    "role": "town",
+    "population": "33,274 (2020)",
+    "note": "About 27 km north and lower; Roberts Field, the region’s commercial airport, is here."
+   },
+   {
+    "name": "Sisters",
+    "role": "town",
+    "population": "3,064 (2020)",
+    "note": "Closer to the Cascade peaks and noticeably wetter than Bend; part of the Bend metropolitan area."
+   },
+   {
+    "name": "La Pine",
+    "role": "town",
+    "population": "2,512 (2020)",
+    "note": "About 48 km southwest along US 97, at an elevation of 1,289 m, with Cascade peaks in view."
+   },
+   {
+    "name": "Tumalo",
+    "role": "hamlet",
+    "population": "558 (2020)",
+    "note": "Unincorporated community; its name is linked to Klamath words for wild plum (tumolo) and ground fog (tumola)."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Pilot Butte State Scenic Viewpoint",
+    "kind": "vista",
+    "season": "year-round on foot; summit road closed in winter",
+    "note": "Trails climb about 150 m up a cinder cone inside the city to views of Mount Bachelor, the Three Sisters and Mount Jefferson."
+   },
+   {
+    "label": "Lava Lands Visitor Center and Lava Butte",
+    "kind": "nature",
+    "season": "mid-May to early October",
+    "note": "Interpretive hub of Newberry National Volcanic Monument south of town, with a summer shuttle to the top of Lava Butte; nearby Lava River Cave runs on its own timed-entry tickets and season, so check before going."
+   },
+   {
+    "label": "Newberry Volcano caldera",
+    "kind": "nature",
+    "season": "summer",
+    "note": "The largest volcano in the Cascade arc, with two lakes in its summit caldera; it last erupted about 1,300 years ago."
+   },
+   {
+    "label": "Skiing at Mount Bachelor",
+    "kind": "winter-sport",
+    "season": "winter and spring",
+    "note": "One of the largest ski areas in the Pacific Northwest, with 1,026 m of vertical; a summit chairlift also runs in summer."
+   },
+   {
+    "label": "High Desert Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Founded by conservationist Donald M. Kerr; Bend’s other listed museum, the Deschutes Historical Museum, occupies the historic Reid School building."
+   },
+   {
+    "label": "Whitewater on the Deschutes at Big Eddy",
+    "kind": "water",
+    "season": "summer",
+    "note": "A short run upstream of the city between Dillon and Lava Island falls."
+   },
+   {
+    "label": "Bend Ale Trail",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "More than 30 breweries in the city as of 2024, including Deschutes Brewery; Worthy Brewing runs a small observatory."
+   },
+   {
+    "label": "Cascade Lakes Scenic Byway",
+    "kind": "vista",
+    "season": "summer and early autumn",
+    "note": "A scenic drive to the Cascade Lakes, a major draw for visitors; many of the Deschutes National Forest’s developed campsites lie along it."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 78,
+   "accessFriction": 32,
+   "note": "Housing is expensive for the region: Census QuickFacts lists a median owner-occupied home value of $718,400 (2020–2024) against a median household income of $88,792 (2019–2023); flights leave from Redmond, about 29 km north, and the nearest Amtrak stop is at Chemult, about 105 km south.",
+   "sources": [
+    {
+     "label": "US Census Bureau QuickFacts — Bend city, Oregon (search excerpt)",
+     "url": "https://www.census.gov/quickfacts/fact/table/bendcityoregon/PST045224"
+    },
+    {
+     "label": "Wikipedia — Bend, Oregon (transportation)",
+     "url": "https://en.wikipedia.org/wiki/Bend,_Oregon"
+    }
+   ]
+  },
+  "relocationFit": [
+   "outdoor-recreation households",
+   "dry-climate seekers",
+   "higher housing budgets",
+   "smoke-tolerant residents"
+  ],
+  "travelFit": [
+   "skiing and snow sports",
+   "volcanic landscapes",
+   "river floats and rafting",
+   "brewery trail",
+   "mountain biking"
+  ],
+  "whoWouldLove": "People who want four real seasons in dry air, cool summer nights, skiing, rivers, lava country and mountain-bike trails close by, and a regional city with a hospital system and breweries.",
+  "whoMightNot": "Anyone stretched by housing costs, sensitive to wildfire smoke, or hoping for a long frost-free season for tomatoes and stone fruit; summer is also fire season here.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Dry, thin air with big daily swings: July afternoons near 30 °C that fall to about 9 °C by dawn, and winter days a few degrees above freezing after nights below it, because the Cascades wring out Pacific moisture before it arrives.",
+  "seasons": {
+   "winter": "Cold, mostly dry days near 6 °C and nights around −4 °C, with snow on the ground on about 39 days a year; the wettest months, December and January, still bring only about 35–50 mm because storms unload on the Cascades first.",
+   "spring": "A slow, frosty spring: March afternoons near 11 °C, May near 19 °C, and April nights still averaging about −1 °C. Thin dry air cools fast after dark, so tomatoes usually go out only in late May or early June.",
+   "summer": "Hot, very dry afternoons around 30 °C in July with only about 6 mm of rain, then crisp nights near 9 °C, a swing of about 20 °C. This is also fire and smoke season, when wildfire smoke can haze the sky for days.",
+   "autumn": "Warm, dry days, about 24 °C in September and 17 °C in October, with cooler nights; Bend is known for its Indian summer. Freezing nights can return from mid-September and are routine by November as the dry air loses heat."
+  },
+  "travelerFit": "Visitors come for Mount Bachelor, the lava country of Newberry National Volcanic Monument, river floats, mountain biking and the breweries; summer and early autumn are driest, with wildfire smoke the main gamble.",
+  "residentFit": "Suits people who value dry air and outdoor access in every season and who can afford Bend’s housing and live with fire season, smoke and a short growing season.",
+  "texture": "The dryness that makes Bend pleasant also makes it flammable. Fires destroyed homes at the city’s edge in 1990 and 1996, smoke set its worst air record in 2020, irrigation water ran short in the 2021 drought, and gardens get about three frost-free months."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Wikipedia — Bend, Oregon (climate, history, economy, transportation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bend,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Central Oregon (vegetation, history, rain shadow, recreation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Central_Oregon"
+   },
+   {
+    "label": "Wikipedia — Eastern Cascades Slopes and Foothills (EPA Level III ecoregion)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eastern_Cascades_Slopes_and_Foothills"
+   },
+   {
+    "label": "Wikipedia — Mount Bachelor (rain shadow, ski area, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Bachelor"
+   },
+   {
+    "label": "Wikipedia — Pilot Butte State Scenic Viewpoint",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pilot_Butte_State_Scenic_Viewpoint"
+   },
+   {
+    "label": "Wikipedia — Deschutes River (Oregon)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Deschutes_River_(Oregon)"
+   },
+   {
+    "label": "Wikipedia — Confederated Tribes of Warm Springs",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Confederated_Tribes_of_Warm_Springs"
+   },
+   {
+    "label": "Wikipedia — Redmond, Oregon (1991–2020 Roberts Field normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Redmond,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Sisters, Oregon (1991–2020 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sisters,_Oregon"
+   },
+   {
+    "label": "Wikipedia — La Pine, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Pine,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Tumalo, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tumalo,_Oregon"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon (map image)",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/OR150_HS.png"
+   },
+   {
+    "label": "Capital Press — New plant hardiness map shows higher temps, 2023 (search excerpt)",
+    "kind": "other",
+    "url": "https://www.capitalpress.com/2023/11/28/new-plant-hardiness-map-shows-higher-temps"
+   },
+   {
+    "label": "USDA Forest Service — South Central Oregon Adaptation Partnership climate facts (2021)",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/r06/2021-SouthCentralOregonClimateFactSheetFinal.pdf"
+   },
+   {
+    "label": "USDA Forest Service — Lava Lands Visitor Center, Newberry National Volcanic Monument",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/r06/deschutes/recreation/lava-lands-visitor-center"
+   },
+   {
+    "label": "USDA Forest Service — Lava River Cave timed reservation tickets, May 2025 (search excerpt)",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/r06/deschutes/newsroom/releases/lava-river-cave-timed-reservation-tickets-available-may-9"
+   },
+   {
+    "label": "USGS Volcano Hazards Program — Newberry",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/volcanoes/newberry"
+   },
+   {
+    "label": "NWS Pendleton — Spring 2019 newsletter (February 2019 snowfall)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/pdt/Vol24-2019Spring.pdf"
+   },
+   {
+    "label": "Deschutes Basin Board of Control — drought statement, 12 August 2021 (hosted by USFWS)",
+    "kind": "other",
+    "url": "https://www.fws.gov/sites/default/files/documents/DBBC%20Statement%208-12-21.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:BendORPanoramic.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:BendORPanoramic.jpg"
+   },
+   {
+    "label": "USDA NRCS official soil series description — Deskamp (search excerpt)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DESKAMP.html"
+   },
+   {
+    "label": "USDA NRCS official soil series description — Gosney (search excerpt)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GOSNEY.html"
+   },
+   {
+    "label": "OSU Extension — Growing vegetables in Central Oregon, EM 9128 (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/catalog/pub/em-9128-growing-vegetables-central-oregon"
+   },
+   {
+    "label": "OSU Extension — Gardening in Central Oregon’s climate, EM 9662 (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/catalog/em-9662-gardening-central-oregons-climate"
+   },
+   {
+    "label": "OSU Extension — Central Oregon climate and how it relates to gardening (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/gardening/techniques/central-oregon-climate-how-it-relates-gardening"
+   },
+   {
+    "label": "OSU Extension — Central Oregon vegetable garden calendar (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/gardening/vegetables/central-oregon-vegetable-garden-calendar"
+   },
+   {
+    "label": "OSU Extension — Selecting fruit tree varieties for Central Oregon, EC 1622 (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/catalog/ec-1622-selecting-fruit-tree-varieties-central-oregon-landscaping-home-orchards"
+   },
+   {
+    "label": "OSU Extension — Grow your own tomatoes and tomatillos, EC 1333 (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/es/catalog/ec-1333-grow-your-own-tomatoes-tomatillos"
+   },
+   {
+    "label": "OSU Extension — Vegetable gardening in Oregon, EC 871 (search excerpt)",
+    "kind": "academic",
+    "url": "https://extension.oregonstate.edu/catalog/ec-871-vegetable-gardening-oregon"
+   },
+   {
+    "label": "Oregon Watershed Enhancement Board — Central Oregon climate fact sheet, 2023 (search excerpt)",
+    "kind": "other",
+    "url": "https://www.oregon.gov/oweb/Documents/climate-R4-variables.pdf"
+   },
+   {
+    "label": "Oregon State Parks — Pilot Butte State Scenic Viewpoint (search excerpt)",
+    "kind": "other",
+    "url": "https://stateparks.oregon.gov/park_42.php"
+   },
+   {
+    "label": "US Census Bureau QuickFacts — Bend city, Oregon (search excerpt)",
+    "kind": "other",
+    "url": "https://www.census.gov/quickfacts/fact/table/bendcityoregon/PST045224"
+   },
+   {
+    "label": "KTVZ — Awbrey Hall 20 years later (search excerpt)",
+    "kind": "other",
+    "url": "https://ktvz.com/news/2010/08/01/awbrey-hall-20-years-later-fiery-legacy-lingers/"
+   },
+   {
+    "label": "Bend Bulletin — Skeleton Fire 25 years later (search excerpt)",
+    "kind": "other",
+    "url": "https://bendbulletin.com/?p=567126"
+   },
+   {
+    "label": "Bend Bulletin — Wildfires created worst air in the world in Oregon, September 2020 (search excerpt)",
+    "kind": "other",
+    "url": "https://bendbulletin.com/2020/09/13/wildfires-created-worst-air-in-the-world-in-oregon"
+   },
+   {
+    "label": "KTVZ — DEQ wildfire smoke trends for Bend (search excerpt)",
+    "kind": "other",
+    "url": "https://ktvz.com/?p=628189"
+   },
+   {
+    "label": "KTVZ — Deschutes, Crook and Jefferson request drought declaration, June 2021 (search excerpt)",
+    "kind": "other",
+    "url": "https://ktvz.com/news/crook-county/2021/06/07/deschutes-crook-and-jefferson-among-7-oregon-counties-requesting-drought-declaration/"
+   },
+   {
+    "label": "OPB — Drought emergency declared in Deschutes, Umatilla and Baker counties, April 2026 (search excerpt)",
+    "kind": "other",
+    "url": "https://www.opb.org/article/2026/04/01/oregon-drought-emergency-deschutes-umatilla-baker-counties/"
+   },
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to GHCN-Daily USC00350694",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   }
+  ],
+  "confidenceNotes": "Measured: monthly temperature and precipitation come from the Daymet 1 km grid for 1996–2025, with precipitation corrected to the Bend station (GHCN-Daily USC00350694, 1.8 km away, 31 overlapping years) because the grid differed from it by a material margin. Record temperatures, snowfall normals and freeze dates are quoted from NOAA normals as given on Wikipedia and from the Weather Service in Pendleton, not from the grid. The rain-shadow mechanism is documented in regional sources, not inferred. The Köppen label is marginal: NOAA normals give BSk, while the grid’s averages give Csb by a fraction of a percent of winter precipitation share. The 2023 USDA zone (6b) was read from the official Oregon map image and agrees with the grid’s coldest night of an average year. Estimated: the soil pH range, drainage and water-holding ratings, and the vegetable list. Editorial: risk levels and trends, scores, cost and access ratings. Soil series, Extension guidance, fire, smoke and drought figures, housing figures and the state climate fact sheet were read through search results, not the pages themselves.",
+  "climateChange": {
+   "outlook2050": "A 2023 Oregon Watershed Enhancement Board fact sheet for Central Oregon projects that Bend’s days at or above 32 °C will roughly double, from 12 a year in the 2020s to 26 by the 2050s, with high fire-danger days rising from 11 to 15 and dry days from 186 in the 1990s to 192. Average snowfall across Deschutes County as a whole is projected to fall from 2.3 m a year in 1981–2010 to 1.6 m in 2025–2049.",
+   "outlook2100": "For 2070–2099 under a high-emissions scenario, the Forest Service’s South Central Oregon assessment, which covers the national forests and grassland of the region rather than the city, projects mean annual temperature there rising from a historical 6.1 °C to a model average near 10.8 °C (range about 8.7–12.2 °C), with no clear change in annual precipitation but more of it in December–March and less from April to October. Longer growing seasons would be offset by a near doubling of drought stress.",
+   "keyShifts": [
+    {
+     "variable": "Hot days",
+     "direction": "up",
+     "note": "Days at or above 32 °C projected to rise from 12 to 26 a year by the 2050s."
+    },
+    {
+     "variable": "Snowfall and snowpack",
+     "direction": "down",
+     "note": "County mean snowfall projected to drop from 2.3 m to 1.6 m a year by 2025–2049; summer streamflows decline."
+    },
+    {
+     "variable": "Drought stress",
+     "direction": "up",
+     "note": "Near doubling at most elevations by late century in the Forest Service assessment."
+    },
+    {
+     "variable": "Seasonal precipitation",
+     "direction": "mixed",
+     "note": "Most models put more in winter and less from April to October, with no annual trend."
+    },
+    {
+     "variable": "Fire-danger days",
+     "direction": "up",
+     "note": "High fire-danger days in summer and autumn projected to rise from 11 to 15 by the 2050s."
+    }
+   ],
+   "resilienceNote": "Streams in this volcanic country flow unusually steadily, and the upper Deschutes is regulated by reservoirs, yet irrigation still ran short in 2021. The larger exposures are fire, smoke, heat and summer water; flood and coastal hazards are minor here."
+  },
+  "deepSections": [
+   {
+    "id": "cascade-rain-shadow",
+    "title": "Where the Cascades wring out the rain",
+    "paragraphs": [
+     "Air arriving from the Pacific has to climb the Cascades before it reaches Bend. As it rises it cools and drops its moisture: the western slopes of the range near Mount Bachelor receive 200–320 cm a year. Descending the eastern side, the same air warms and dries. Bend, about 29 km northeast of Mount Bachelor, ends up with about 260 mm a year on the climate grid, much of it from November to January.",
+     "The gradient is steep and close. Sisters, nearer the mountains, averages about 386 mm a year in NOAA’s 1991–2020 normals; Redmond, about 27 km north and lower, about 215 mm. Vegetation follows the water. The Deschutes, which runs through the city, roughly divides ponderosa pine forest at the foot of the Cascades from the smaller western juniper woodland to the east, and Pilot Butte already carries juniper, sagebrush and bitterbrush.",
+     "Bend sits on a Köppen line. NOAA’s 1991–2020 normals make it cool semi-arid steppe (BSk): about 270 mm a year, well above the roughly 155 mm that would make it desert. On this atlas’s 1996–2025 grid just over 70 % of the year’s precipitation falls from October to March, which under Köppen’s rules tips the class to dry-summer Csb. People still call it high desert, a name its elevation and dryness earn, and immediately to the west the Cascades grade into the wetter Dsb type."
+    ]
+   },
+   {
+    "id": "cold-nights-short-season",
+    "title": "Cold nights and a short growing season",
+    "paragraphs": [
+     "Dry air holds little heat, and at this elevation clear nights cool quickly. The grid’s average July day of 30 °C is followed by a night near 9 °C, a swing of about 20 °C, and summer frost, though not common, is part of local experience. The 1981–2010 normals allow freezing temperatures as late as 19 June and as early as 13 September, and Extension notes nights below 4 °C even in July.",
+     "Different measures give different seasons. The 1 km climate grid averages about 105 frost-free days; one Oregon State University Extension guide puts Bend’s growing season at about 90–100 days and another at 80–90. A USDA station in Bend, as reported by the NRCS for 1971–2000, recorded its last spring freeze after 3 July and its first autumn freeze before 31 August in half of those years. Extension advises fruit growers to plant on high spots with good air flow."
+    ]
+   },
+   {
+    "id": "fire-and-smoke",
+    "title": "Fire at the edge of town, smoke in the air",
+    "paragraphs": [
+     "Ponderosa pine is built for fire, with thick bark and a forest that small, frequent fires once kept open. Decades of suppression changed that, and lightning in the hot, dry late summer still starts fires. On 4 August 1990 the Awbrey Hall Fire burned more than 1,300 ha within ten hours, jumped the Deschutes and destroyed 22 homes on Bend’s west side; most of the lost homes lacked defensible space.",
+     "In 1996 the Skeleton Fire burned more than 7,000 ha on the eastern flank of town and destroyed 19 homes, and it helped start the local push to clear vegetation around houses. Smoke is the more frequent visitor. Bend recorded an air-quality index of 483 on 11 September 2020, its first hazardous day under state monitoring, and a later state report counted six hazardous days in 2015–2020, where 1987–2014 had none."
+    ]
+   },
+   {
+    "id": "volcanic-ground",
+    "title": "A city built on lava and pumice",
+    "paragraphs": [
+     "Bend stands on young volcanic ground. Pilot Butte, a Pleistocene cinder cone inside the city, rises nearly 150 m above the surrounding plains, and its summit looks across to Mount Bachelor, the Three Sisters and Mount Jefferson. Before about 80,000 years ago the Deschutes ran east of the butte; later lava flows filled that channel, and the river now follows a course set by lava.",
+     "To the south, Newberry Volcano covers about 3,100 km², the largest volcano in the Cascade arc. The USGS rates its threat potential very high; it last erupted about 1,300 years ago, and hot springs and young lava flows show it is still active. The soils around Bend formed in ash and pumice from the eruption of Mount Mazama about 6,845 years ago, which is why they drain so fast and hold so little water."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Pacific storms cross the Cascades from the west. Rising over the range, they cool and drop most of their moisture, 200–320 cm a year on the western slopes, then descend the eastern side warmer and drier. Bend lies in that shadow at an elevation of about 1,100 m, where the year brings about 260 mm, much of it from November to January. Dry air cools quickly at night, so a July day near 30 °C can fall to about 9 °C before dawn, and frost is possible in any month. The Deschutes River, running through town, roughly marks where ponderosa forest gives way to western juniper.",
+  "history": [
+   "Before settlers arrived, Central Oregon was home to the southernmost Sahaptin-speaking peoples and the northernmost Northern Paiute, and tribes hunted and fished in the area. Hudson’s Bay Company trappers under Peter Skene Ogden came through in the 1820s, and John C. Frémont’s survey party camped near Bend on 4 December 1843. Emigrants forded the Deschutes at a canyonless double bend; in the 1870s John Young Todd named his claim there Farewell Bend Ranch, and when a post office was sought in 1886 the Post Office shortened the name to Bend.",
+   "Timber built the town. The Pilot Butte Development Company’s plant of 1901 was Bend’s first commercial sawmill and also supplied its first irrigation, and the city held its first official meeting on 4 January 1905. A 1910 dam created Mirror Pond and the town’s first electricity. By 1915 the Shevlin-Hixon and Brooks-Scanlon companies had built large mills south of town, and in 1924 Shevlin-Hixon alone processed about 200 million board feet of lumber (some 500,000 cubic metres). Irrigation canals still draw on the river from April to October.",
+   "Warm Springs and Wasco leaders signed a treaty in 1855 that gave up about 40,000 km² and kept about 2,600 km², and Northern Paiute people were moved onto the Warm Springs Reservation from 1879; today the three peoples form the Confederated Tribes of Warm Springs. In Bend, the 1950 closure of Shevlin-Hixon for lack of timber was the region’s hardest blow since the Depression. The city then grew as a centre of recreation and retirement, reaching 99,178 people in 2020."
+  ],
+  "deepTitle": "From mills to skis",
+  "deep": [
+   "Place names keep older layers. Tumalo, a small community in Deschutes County, carries a name linked to the Klamath language, in which tumolo means “wild plum”, a plentiful shrub in south-central Oregon, and tumola means “ground fog”, which may once have described Tumalo Creek. The Northern Paiute language, Numu, is related to Mono and had about 1,600 speakers in 1999.",
+   "The river also set the railroad era. In 1908 Edward H. Harriman’s Deschutes Railroad and James J. Hill’s Oregon Trunk Railway raced to build a line from the river’s mouth up to Bend. Passenger trains ran from Bend to Wishram, Washington, six days a week until some point between 1968 and 1970; today the nearest Amtrak stop is at Chemult, about 105 km south.",
+   "Recreation took root while the mills still ran. During the Second World War about 90,000 soldiers trained at Camp Abbot near Bend, and a small ski area opened on Mount Bachelor in 1941; by 1958 it had grown into a resort. Tourism is now one of the city’s largest sectors, and room-tax revenue helps pay for streets, police and fire services.",
+   "Timber ties with Warm Springs outlasted the big mills. In 1967 the Johnson family, whose first Central Oregon mill opened in Sisters in the early 1930s, sold its last mill, at Warm Springs, to the tribal council and supplied plywood and veneer equipment that helped the tribe establish Warm Springs Forest Products Industries."
+  ]
+ },
+ "hero": {
+  "file": "BendORPanoramic.jpg",
+  "alt": "Bend, Oregon, seen looking west from Pilot Butte, a panoramic photograph from June 2008"
+ },
+ "verification": {
+  "checkedOn": "2026-12-05",
+  "claims": [
+   {
+    "field": "place.summaryShort",
+    "claim": "About 260 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 260.7 (Daymet 1996–2025, corrected to GHCN-Daily USC00350694 BEND, 1.8 km)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons about 30 °C, nights about 9 °C; summer day–night swing about 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 30, July lowC 9.3; summerDayNightSwingC 19.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter days near 6 °C after nights below freezing; snow on the ground on about 39 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 6, meanLowC −4.4; snowpackDays 39.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Much of the precipitation falls November–January",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Nov 32.2, Dec 49, Jan 36 of an annual 260.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March highs near 11 °C, May near 19 °C, April nights about −1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 10.8, May 19; lowC Apr −1.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "About 6 mm of rain in July",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm July 6.2; August 8; September 9.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "About 24 °C in September and 17 °C in October",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC September 24.4, October 16.9; lowC November −2.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "risks.extremeHeat.note",
+    "claim": "About five days a year above 35 °C on the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 5.3; nightsAbove20C 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "risks.extremeCold.note",
+    "claim": "Coldest night of an average year near −18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −17.9 (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "risks.drought.note",
+    "claim": "Longest dry spell of an average year about 55 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 54.9; wettest5DayMm 38.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "The 1 km grid averages about 105 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 105; frostDays 166.3; growingDegreeDaysBase10C 996",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "The grid’s monthly averages classify as Csb, on the aridity knife-edge (BSk under NOAA normals)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "classifyKoppen on sheet values: code Csb, mapMm 260.7, aridityThresholdMm 174.25, thotC 19.65, tcoldC 0.15",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Bend is a city and the county seat of Deschutes County, on the Deschutes River east of the Cascades",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "Bend is a city in Central Oregon and the county seat of Deschutes County",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Elevation about 1,100 m; the Deschutes runs through Bend",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "The Deschutes River runs through Bend, where it is dammed to form Mirror Pond. Bend's elevation is 3,623 feet (1,104 metres) above sea level.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "NOAA normals give Bend a cool semi-arid climate (BSk); areas immediately west grade into Dsb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "In the Köppen climate classification, however, Bend has a cool semi-arid climate (BSk).",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "About 270 mm a year, well above the roughly 155 mm desert threshold",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "The city receives about 10.6 in (270 mm) of precipitation annually, considerably more than the roughly 6 inches or 155 millimeters that would define a true desert",
+    "via": "page"
+   },
+   {
+    "field": "risks.extremeHeat.note",
+    "claim": "Record high 41.7 °C on 30 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "The hottest temperature on record has been 107 °F or 41.7 °C on June 30, 2021.",
+    "via": "page"
+   },
+   {
+    "field": "risks.extremeCold.note",
+    "claim": "Record low −32.2 °C in 1933 and 1950",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "The coldest temperature ever recorded in Bend is −26 °F or −32.2 °C, which occurred on February 9, 1933 and again on January 31, 1950",
+    "via": "page"
+   },
+   {
+    "field": "risks.extremeCold.note",
+    "claim": "1981–2010 freezing window 13 September to 19 June",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "Based on 1981–2010 normals, the average window for freezing temperatures is September 13 through June 19.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "NRCS: last freeze after 3 July and first before 31 August in half of 1971–2000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "in half of the years between 1971 and 2000, the USDA weather station in Bend recorded the last below-freezing temperatures after July 3",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Summer frost is part of local experience",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "Hard frosts are not unheard of during the summer months.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Warm dry autumn days; Bend known for its Indian summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "Autumn usually brings warm, dry days and cooler nights. Bend is known for its annual Indian summer.",
+    "via": "page"
+   },
+   {
+    "field": "risks.storm.note",
+    "claim": "A normal year’s snowfall is about 55 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "In Bend, annual average snowfall is 21.6 inches or 0.55 meters",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 99,178 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "The population was 99,178 as of the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "claim": "St. Charles Health System is the largest employer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "the largest employers in the city are: 1 St. Charles Health System Health care 3,506",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Roberts Field in Redmond, 29 km north; Amtrak at Chemult about 105 km south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "The closest Amtrak station is in Chemult, approximately 65 mi (105 km) to the south",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "claim": "Roberts Field in Redmond is the nearest commercial airport, 29 km north",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "The nearest commercial airport is Roberts Field (RDM) in Redmond, 18 mi (29 km) north of Bend.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "High Desert Museum and Deschutes Historical Museum in the Reid School building",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "Deschutes Historical Museum (located in the historic Reid School building) High Desert Museum",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "High Desert Museum founded by conservationist Donald M. Kerr",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "Donald M. Kerr, conservationist and founder of the High Desert Museum",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Over 30 breweries as of 2024; Bend Ale Trail; Deschutes Brewery; Worthy Brewing observatory",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "Beer aficionados can also visit many of the breweries along the Bend Ale Trail. As of 2024, there were over 30 breweries in Bend",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Ogden’s fur trappers in the 1820s; emigrants forded at a canyonless double bend",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "In late 1824, members of a fur-trapping party led by Peter Skene Ogden visited the area.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Todd’s Farewell Bend Ranch; 1886 post office; name shortened to Bend",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "it was shortened to \"Bend\" by the United States Post Office Department.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1901 Pilot Butte Development Company plant was the first commercial sawmill and first irrigation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "the Pilot Butte Development Company's little plant was the first commercial sawmill in Bend, also providing the town's first irrigation.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "First official meeting on 4 January 1905; 1910 dam created Mirror Pond and first electricity",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "On January 4, 1905, the city held its first official meeting as an incorporated municipality",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "1950 Shevlin-Hixon closure was the region’s largest drop since the Depression; later growth in recreation and retirement",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "caused the largest economic drop in the region since the Great Depression. In later decades, it experienced rapid growth as a center for both recreation and retirement.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Bend–Wishram passenger trains six days a week until 1968–1970",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "ran passenger service six days a week on a mixed train along that line from Bend to Wishram, Washington until some point between 1968 and 1970",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Tourism one of the largest sectors; room taxes fund streets, fire and police",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bend,_Oregon",
+    "quote": "Tourism is one of Bend's largest sectors.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Ponderosa forest at the foot of the Cascades, western juniper to the east, Deschutes a rough boundary",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_Oregon",
+    "quote": "divided between the Ponderosa forests at the foot of the Cascades, and the smaller Western Juniper forests to the east, with the Deschutes River being a rough boundary",
+    "via": "page"
+   },
+   {
+    "field": "place.archetypes",
+    "claim": "Climate is arid because of the Cascades’ rain shadow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_Oregon",
+    "quote": "The climate of the area is primarily arid due to the rain shadow effect of the Cascades on the western boundary of the region.",
+    "via": "page"
+   },
+   {
+    "field": "risks.wildfire.note",
+    "claim": "Late-summer lightning, heat and dryness make wildfire common; decades of suppression",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_Oregon",
+    "quote": "Because of the lack of precipitation, high temperatures, and lightning storms during the late summer, wildfires are a common occurrence.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Ponderosa pine has thick bark and depends on small fires",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_Oregon",
+    "quote": "Trees, such as the ponderosa pine, have thicker bark and do not bleed sap as profusely as trees to the west.",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood.note",
+    "claim": "Crane Prairie and Wickiup reservoirs regulate the Deschutes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_Oregon",
+    "quote": "Along its way, dams control its flow creating Crane Prairie Reservoir and Wickiup Reservoir.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Many Deschutes National Forest campsites off the Cascade Lakes Scenic Byway",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_Oregon",
+    "quote": "The Deschutes National Forest contains about 104 developed campsites. Many of these are right outside Bend off the Cascade Lakes Scenic Byway.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "One of the largest ski areas in the Pacific Northwest, 1,026 m vertical; winter and spring seasons",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_Oregon",
+    "quote": "The Mount Bachelor ski area is one of the largest in the Pacific Northwest, covering 3,683 acres (14.9 km2) with 3,365 feet (1,026 m) of vertical.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Southernmost Sahaptin and northernmost Northern Paiute peoples; Frémont camped near Bend 4 December 1843",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_Oregon",
+    "quote": "The Fremont party, including Kit Carson and Thomas Fitzpatrick, camped near Bend on 4 December 1843.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "By 1915 Shevlin-Hixon and Brooks-Scanlon mills; 1924 Shevlin-Hixon processed 500,000 m³",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_Oregon",
+    "quote": "In 1924, the Shevlin-Hixon mill alone processed 200,000,000 board feet (500,000 m3) of lumber.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "1967 Johnson sale of the Warm Springs mill to the tribal council; Warm Springs Forest Products Industries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_Oregon",
+    "quote": "In 1967, Johnson sold his last mill at Warm Springs to the Warm Springs tribal council",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Soils derived from Mazama ash, about 6,845 years ago; frequent fires kept pine groves open",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastern_Cascades_Slopes_and_Foothills",
+    "quote": "The well-drained, frigid soils are derived from Mazama Ash, which was produced by the catastrophic eruption of Mount Mazama about 6,845 years ago",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood.note",
+    "claim": "Stream flow consistent year-round due to volcanic hydrogeology",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastern_Cascades_Slopes_and_Foothills",
+    "quote": "Stream flow is consistent year-round, due to the volcanic hydrogeology.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Bachelor 2,764 m, 29 km southwest of Bend",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Bachelor",
+    "quote": "reaches an elevation of 9,068 feet (2,764 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Air rises and drops moisture on western slopes (200–320 cm), descends warmer and drier; eastern slopes 100–200 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Bachelor",
+    "quote": "On the western slopes, precipitation ranges from 80 to 125 inches (200 to 320 cm) annually, while precipitation over the eastern slopes varies from 40 to 80 inches",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "A chairlift runs to the summit in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Bachelor",
+    "quote": "Mount Bachelor ski area operates a chairlift during the summer as well as during the ski season (weather permitting)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "90,000 soldiers trained at Camp Abbot; small ski area 1941; resort by 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Bachelor",
+    "quote": "90,000 soldiers were stationed to train at Camp Abbot near Bend. ... with a small ski area opening at Mount Bachelor in 1941.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Pilot Butte, a cinder cone in Bend, rises nearly 150 m above the plains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pilot_Butte_State_Scenic_Viewpoint",
+    "quote": "It is a cinder cone butte which rises nearly 500 feet (150 m) above the surrounding plains.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Summit road closed in winter; views of Bachelor, Three Sisters, Jefferson",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pilot_Butte_State_Scenic_Viewpoint",
+    "quote": "A winding paved road spirals to the top of the summit, which is accessible by car during daylight hours but is closed in winter.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Pilot Butte carries juniper, sagebrush and bitterbrush",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pilot_Butte_State_Scenic_Viewpoint",
+    "quote": "The most common tree on Pilot Butte is Western juniper ... Also abundant are sagebrush and the similar plants bitterbrush and rabbitbrush.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "Pilot Butte is a Pleistocene cinder cone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pilot_Butte_State_Scenic_Viewpoint",
+    "quote": "Pilot Butte is a Pleistocene cinder cone volcano.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "Before 80,000 years ago the river ran east of Pilot Butte; lava filled the channel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Deschutes_River_(Oregon)",
+    "quote": "Prior to 80,000 years ago, the river ran along the east side of Pilot Butte and a lava flow from Lava Top Butte filled in this ancient channel.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Big Eddy whitewater upriver of Bend between Dillon and Lava Island falls",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Deschutes_River_(Oregon)",
+    "quote": "The upstream section known as the Big Eddy is a short segment upriver from the city of Bend between Dillon and Lava Island falls.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Irrigation canals draw on the river from April to October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Deschutes_River_(Oregon)",
+    "quote": "From April through October, diversions to Central Oregon Irrigation District canals reduce the river flow between Bend and Pelton Reregulating Dam",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "1908 Harriman–Hill railroad race up the Deschutes to Bend",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Deschutes_River_(Oregon)",
+    "quote": "In 1908, two competing railroad companies, the Deschutes Railroad and the Oregon Trunk Railway, raced to build a line from the mouth of the river to Bend.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "1855 treaty gave up about 40,000 km² and kept about 2,600 km²; Paiutes moved to Warm Springs from 1879",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Confederated_Tribes_of_Warm_Springs",
+    "quote": "the Wasco and Warm Springs tribes relinquished 10 million acres of land to the United States and kept 640,000 acres for their own use.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Numu is related to Mono; about 1,600 speakers in 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Confederated_Tribes_of_Warm_Springs",
+    "quote": "The Northern Paiutes' language is an Uto-Aztecan language called Numu, which had around 1600 speakers in 1999. It is closely related to the Mono language.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Redmond 33,274 (2020), 27 km north of Bend",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redmond,_Oregon",
+    "quote": "Redmond is 17 miles (27 km) north of Bend",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Redmond at 918 m; Roberts Field 215 mm precipitation and 38 cm snowfall (1991–2020 normals)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Redmond,_Oregon",
+    "quote": "Average precipitation inches (mm) ... 8.46 (215.4) Average snowfall inches (cm) ... 15.1 (38)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Sisters 3,064 (2020), part of the Bend metropolitan area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sisters,_Oregon",
+    "quote": "It is part of the Bend, Oregon Metropolitan Statistical Area. The population was 3,064 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Sisters about 386 mm a year; January nights near −6 °C (1991–2020 normals)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sisters,_Oregon",
+    "quote": "Average precipitation inches (mm) ... 15.20 (386); Mean daily minimum °F (°C) 20.8 (−6.2)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "La Pine 2,512 (2020), 48 km southwest on US 97, 1,289 m, Cascade peaks visible",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Pine,_Oregon",
+    "quote": "along U.S. Highway 97 about 30 miles (48 km) southwest of Bend. Several peaks of the Cascade Range are prominently visible from the community.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Tumalo 558 (2020); Klamath tumolo ‘wild plum’, tumola ‘ground fog’",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tumalo,_Oregon",
+    "quote": "As of the 2020 census, Tumalo had a population of 558. In the Klamath language, tumolo means \"wild plum,\"",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Newberry is the largest volcano in the Cascade arc, about 3,100 km²",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/volcanoes/newberry",
+    "quote": "Newberry Volcano is the largest volcano in the Cascades volcanic arc that covers an area the size of Rhode Island (about 3100 square kilometers",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "Caldera lakes; last eruption about 1,300 years ago; hot springs and young flows show it is active; threat very high",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/volcanoes/newberry",
+    "quote": "Newberry last erupted about 1,300 years ago, and present-day hot springs and geologically young lava flows indicate that it is still an active volcano.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Lava Lands is the monument’s interpretive hub; summer shuttle to Lava Butte; season mid-May to early October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r06/deschutes/recreation/lava-lands-visitor-center",
+    "quote": "Lava Lands Visitor Center is the interpretive hub of Newberry National Volcanic Monument.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].season",
+    "claim": "2026 season 15 May to 11 October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r06/deschutes/recreation/lava-lands-visitor-center",
+    "quote": "2026 Operating Season May 15 - September 15 ... October 2 - October 11 | 9 a.m. to 4 p.m.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "2070–2099: historical 43 °F to 47.6–54 °F, model average 51.4 °F; no annual precipitation trend",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/r06/2021-SouthCentralOregonClimateFactSheetFinal.pdf",
+    "quote": "From a historical 43 °F, projections of annual average temperature range between 47.6 °F to 54 °F, with a model average of 51.4 °F.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Longer growing seasons offset by near doubling of drought stress",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/r06/2021-SouthCentralOregonClimateFactSheetFinal.pdf",
+    "quote": "Warming leads to longer growing seasons, but this will be offset by a near doubling of drought stress for most elevations",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood.note",
+    "claim": "Larger winter peak flows projected",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/r06/2021-SouthCentralOregonClimateFactSheetFinal.pdf",
+    "quote": "Increased magnitude of peak stream flows in winter will potentially damage roads and other facilities",
+    "via": "page"
+   },
+   {
+    "field": "risks.storm.note",
+    "claim": "53 cm of snow at Bend in February 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pdt/Vol24-2019Spring.pdf",
+    "quote": "February Snow Totals for Select Cities ... Bend, OR 20.9",
+    "via": "page"
+   },
+   {
+    "field": "risks.drought.note",
+    "claim": "2021 live flows fell below predictions; irrigation season much shorter",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/sites/default/files/documents/DBBC%20Statement%208-12-21.pdf",
+    "quote": "Live flows ... fell well below pre-season predictions ... As a result, the irrigation season will be much shorter than originally planned for many basin water users",
+    "via": "page"
+   },
+   {
+    "field": "hero.file",
+    "claim": "Bend seen looking west from Pilot Butte, June 2008; CC BY-SA 3.0 / GFDL",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BendORPanoramic.jpg",
+    "quote": "English: Bend, Oregon seen looking west from Pilot Butte. 9x1 panoramic image. Date 15 June 2008",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA zone 6b for Bend",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/OR150_HS.png",
+    "quote": "Map pixel hue at the Bend dot (0.283) equals the 6b legend swatch (−20.6 to −17.8 °C), not 6a (0.333)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA zone 6b for Bend (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.capitalpress.com/2023/11/28/new-plant-hardiness-map-shows-higher-temps",
+    "quote": "A Capital Press table lists Bend at 6b, with an average yearly lowest temperature of -5 to 0°F",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Median owner-occupied home value $718,400 (2020–2024)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.census.gov/quickfacts/fact/table/bendcityoregon/PST045224",
+    "quote": "Median value of owner-occupied housing units (QuickFacts, 2020–2024): $718,400.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Median household income $88,792 (2019–2023)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.census.gov/quickfacts/fact/table/bendcityoregon/PST045224",
+    "quote": "Median households income (in 2023 dollars), 2019-2023 $88,792",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.wildfire.note",
+    "claim": "Awbrey Hall Fire, 4 August 1990: about 3,350 acres, 22 homes; jumped the Deschutes in 10 hours; homes lacked defensible space",
+    "verdict": "supported",
+    "sourceUrl": "https://ktvz.com/news/2010/08/01/awbrey-hall-20-years-later-fiery-legacy-lingers/",
+    "quote": "grew to 3,500 acres in 10 short hours and jumped three major roads and the Deschutes River ... the majority of the homes ... were lacking in their defensible space",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.wildfire.note",
+    "claim": "1996 Skeleton Fire burned more than 17,700 acres and destroyed 19 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://bendbulletin.com/?p=567126",
+    "quote": "The Bulletin's 2021 retrospective gives more than 17,700 acres ... the fire destroyed 19 homes",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.smoke.note",
+    "claim": "AQI 483 in Bend on Friday 11 September 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://bendbulletin.com/2020/09/13/wildfires-created-worst-air-in-the-world-in-oregon",
+    "quote": "14 sites reported \"Hazardous\" air, led by Bend at 483",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.smoke.note",
+    "claim": "First hazardous day 2020; 2015–2020 13 unhealthy, 5 very unhealthy, 6 hazardous; 1987–2014 three unhealthy",
+    "verdict": "supported",
+    "sourceUrl": "https://ktvz.com/?p=628189",
+    "quote": "Bend recorded its first \"Hazardous\" day in 2020 ... The KTVZ report lists 13 \"Unhealthy,\" five \"Very Unhealthy,\" and six \"Hazardous\" days",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.drought.note",
+    "claim": "Drought emergency declared for Deschutes County in 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.opb.org/article/2026/04/01/oregon-drought-emergency-deschutes-umatilla-baker-counties/",
+    "quote": "Gov. Tina Kotek declared a drought emergency for Deschutes County, along with Baker and Umatilla",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.drought.note",
+    "claim": "Drought emergency for Deschutes County in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://ktvz.com/news/crook-county/2021/06/07/deschutes-crook-and-jefferson-among-7-oregon-counties-requesting-drought-declaration/",
+    "quote": "Gov. Kate Brown signed an order on a Tuesday, June 8, declaring drought in Jefferson and Deschutes counties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Bend 90 °F days 12 → 26 by 2050s; fire-danger days 11 → 15; dry days 186 → 192",
+    "verdict": "supported",
+    "sourceUrl": "https://www.oregon.gov/oweb/Documents/climate-R4-variables.pdf",
+    "quote": "OWEB's figure is 12 days in the 2020s and 26 days by the 2050s ... high fire danger days ... 11 in the 2020s, rising to 15 by the 2050s",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Deschutes County snowfall 7.4 ft (2.3 m) in 1981–2010 to 5.4 ft (1.6 m) in 2025–2049",
+    "verdict": "supported",
+    "sourceUrl": "https://www.oregon.gov/oweb/Documents/climate-R4-variables.pdf",
+    "quote": "average annual snowfall drops from 7.4 ft (2.3 m) in 1981-2010 to 5.4 ft (1.6 m) in 2025-2049",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Bend growing season 90–100 days (EM 9128); nights below 40 °F in July and August; cool evenings cut tomato and pepper yields",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/catalog/pub/em-9128-growing-vegetables-central-oregon",
+    "quote": "lists Bend's average season at 90 - 100 days at 3,650 feet ... the nightly minimum temperature to drop below 40°F is not unusual during the growing season",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Another OSU guide gives Bend 80–90 days",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/catalog/em-9662-gardening-central-oregons-climate",
+    "quote": "A separate OSU climate guide (EM 9662) gives Bend 80–90 days",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Frost can occur in any month at high elevation in Central Oregon",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/gardening/techniques/central-oregon-climate-how-it-relates-gardening",
+    "quote": "the high-elevation Central and eastern Oregon short growing season is 90 to 120 days, and frost can occur any month",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apples most reliable, then Asian pears, European pears, plums, sour cherries; apricots frost-damaged; plant on high spots",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/catalog/ec-1622-selecting-fruit-tree-varieties-central-oregon-landscaping-home-orchards",
+    "quote": "Apples are the most reliable, followed by hardy Asian pears, European pears, plums, and sour cherries ... their blossoms or young fruit often are damaged by frost",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Short-season tomatoes protected with frost cloths and walls of water",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/es/catalog/ec-1333-grow-your-own-tomatoes-tomatillos",
+    "quote": "Compact plants are easier to protect from frost using techniques such as frost cloths and \"walls of water\"",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Row covers help heat-loving crops such as peppers and tomatoes",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/catalog/ec-871-vegetable-gardening-oregon",
+    "quote": "Row covers can help heat-loving crops like peppers and tomatoes.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Tomato transplanting late May to early June in Central Oregon",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.oregonstate.edu/gardening/vegetables/central-oregon-vegetable-garden-calendar",
+    "quote": "OSU's Central Oregon vegetable calendar (EM 9473) lists tomato transplanting for late May–early June.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Deskamp: ashy loamy sand formed in ash on lava plains, 3,000–4,000 ft, basalt at 32 in",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DESKAMP.html",
+    "quote": "The typical pedon is an ashy loamy sand ... Deskamp soils are on lava plains at elevations of 3000 to 4,000 feet. ... The soils formed in ash.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Gosney: surface pH 7.2, bedrock at 10–20 in, somewhat excessively drained",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GOSNEY.html",
+    "quote": "The surface horizon is an ashy loamy sand with a reported reaction of neutral (pH 7.2). ... bedrock at a depth of 10 to 20 inches",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[0].season",
+    "claim": "Trails open year-round; summit road closed to vehicles in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://stateparks.oregon.gov/park_42.php",
+    "quote": "there is year-round access from the east side parking lot to all trails and the summit",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Lava River Cave uses timed-entry tickets",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r06/deschutes/newsroom/releases/lava-river-cave-timed-reservation-tickets-available-may-9",
+    "quote": "timed tickets were going on sale for the 2025 season, and that the cave opens for the season Friday, May 16",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.koppen",
+    "was": "BSk",
+    "now": "BSk / Csb margin",
+    "why": "The datasheet’s monthly values classify as Csb in the app’s own Köppen classifier (70.2 % of precipitation falls October–March, just over the 70 % winter rule), while NOAA normals on Wikipedia give BSk. The label now records both."
+   },
+   {
+    "field": "place.biome",
+    "was": "Eastern Cascades pine-and-juniper edge: the Deschutes roughly divides ponderosa pine forest at the foot of the Cascades from western juniper woodland with sagebrush and bitterbrush to the east; soils derive from Mount Mazama ash and pumice.",
+    "now": "Eastern Cascades pine-and-juniper edge: the Deschutes roughly divides ponderosa pine forest at the foot of the Cascades from western juniper woodland with sagebrush and bitterbrush to the east; soils formed largely in ash from Mount Mazama.",
+    "why": "The ecoregion source says the soils derive from Mazama ash; ‘and pumice’ was not stated for this area."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Bend sits where the Cascades give way to the high desert. West of town ponderosa pines grow tall on Mazama pumice; east of the Deschutes, western juniper, sagebrush and bitterbrush take over. Pacific storms drop most of their water on the far side of the range, so the city gets about 260 mm a year, much of it between November and January. July afternoons average about 30 °C, yet nights fall to about 9 °C, and a frost is possible in any month. Winter days hover near 6 °C after nights below freezing, with snow on the ground on about 39 days a year. The same dryness brings the trade-offs. Fires destroyed homes at the city’s edges in 1990 and 1996, wildfire smoke set the city’s worst air record in September 2020, and Oregon State University Extension puts the growing season at only about 90–100 days.",
+    "now": "Bend sits where the Cascades give way to the high desert. West of town ponderosa pine grows on soils of Mazama ash; east of the Deschutes, western juniper, sagebrush and bitterbrush take over. Pacific storms drop most of their water on the far side of the range, so the city gets about 260 mm a year, much of it between November and January. July afternoons average about 30 °C, yet nights fall to about 9 °C, and a frost is possible in any month. Winter days hover near 6 °C after nights below freezing, with snow on the ground on about 39 days a year. The same dryness brings the trade-offs. Fires destroyed homes at the city’s edges in 1990 and 1996, wildfire smoke set the city’s worst air record in September 2020, and Oregon State University Extension puts the growing season at only about 90–100 days.",
+    "why": "No source says the pines ‘grow tall’ or names pumice for Bend; the ecoregion account says Mazama ash."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Ashy loamy sand and sandy loam formed in Mount Mazama ash and pumice over basalt; shallow to moderately deep (Gosney and Deskamp series)",
+    "now": "Ashy loamy sand formed in volcanic ash over basalt on the lava plains; shallow to moderately deep (Gosney and Deskamp series)",
+    "why": "The series excerpts read give ashy loamy sand formed in ash over basalt; ‘sandy loam’ and ‘pumice’ were not found."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "USDA series descriptions, read as search excerpts, describe Deskamp soils as moderately deep, somewhat excessively drained ashy loamy sand on lava plains at elevations of 910–1,220 m, and Gosney soils as shallow over basalt. The EPA ecoregion account says the area’s well-drained soils derive from Mazama ash. No published pH range was read: the range given is an editor’s estimate bracketing a neutral Deskamp surface (pH 7.0) and a slightly alkaline Gosney horizon (pH 7.4).",
+    "now": "USDA series descriptions, read as search excerpts, describe Deskamp soils as ashy loamy sand formed in ash on lava plains at elevations of 910–1,220 m, with basalt at about 80 cm in a typical profile, and Gosney soils as shallow, with bedrock at 25–50 cm, and somewhat excessively drained. The EPA ecoregion account says the area’s well-drained soils derive from Mazama ash. No published pH range was read: the range given is an editor’s estimate around the near-neutral surface horizon reported for Gosney (pH 7.2).",
+    "why": "The excerpt read gives Gosney’s surface at pH 7.2, not 7.4, and no Deskamp pH; depth figures added from the same excerpts."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "[\"Peaches and nectarines (early bloom lost to frost)\", \"Apricots\", \"Sweet cherries\", \"Japanese plums\", \"Tomatoes (cool nights slow ripening)\", \"Peppers\"]",
+    "now": "[\"Peaches and nectarines (rarely bear consistently)\", \"Apricots (early bloom often frost-damaged)\", \"Sweet cherries\", \"Japanese plums\", \"Tomatoes (cool nights slow ripening)\", \"Peppers\"]",
+    "why": "OSU Extension says peaches and nectarines are among the least likely to bear consistently; early bloom and frost damage are stated for apricots."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "OSU Extension ranks apples as the most reliable fruit tree around Bend, followed by Asian pears, plums, European pears and sour cherries; peaches, nectarines and apricots bloom early and often lose the crop to spring frost, so plant on high spots with good air flow.",
+    "now": "OSU Extension ranks apples as the most reliable fruit tree in Central Oregon, followed by hardy Asian pears, European pears, plums and sour cherries. Apricot blossoms and young fruit are often frost-damaged, peaches and nectarines rarely bear consistently, and Extension advises planting on a high spot with good air flow.",
+    "why": "Extension’s order is Asian pears, European pears, plums, then sour cherries, and the ranking is for Central Oregon, not Bend alone; the early-bloom frost loss is stated for apricots only."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "OSU Extension puts Bend’s growing season at about 90–100 days, and nights can drop below 4 °C even in July and August. Cool-season crops do best; tomatoes and peppers need row covers, Walls-O-Water or a greenhouse because cool evenings slow them and cut yields.",
+    "now": "OSU Extension puts Bend’s growing season at about 90–100 days, and nights below 4 °C are not unusual even in July and August. Cool evenings slow tomatoes and peppers and cut their yields; Extension suggests short-season tomato varieties, frost cloth or walls of water, and row covers for heat-loving crops.",
+    "why": "‘Need … a greenhouse’ was not in any source read; the protective measures are now as OSU Extension publications state them."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Drought emergencies were declared for Deschutes County in 2021 and again in 2026. In 2021 basin irrigation districts reported river flows far below forecasts and a much shorter irrigation season. The longest dry spell of an average year is about 55 days.",
+    "now": "Drought emergencies were declared for Deschutes County in 2021 and again in 2026. In 2021 the river’s natural flows fell well below pre-season predictions, and many basin water users had a much shorter irrigation season than planned. The longest dry spell of an average year is about 55 days.",
+    "why": "Wording brought in line with the irrigation districts’ statement (live flows below pre-season predictions; season shorter for many users)."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Snowstorms can be heavy: the Weather Service counted 53 cm at Bend in February 2019 alone, about a normal year’s total. Late-summer lightning storms are a main cause of regional wildfires.",
+    "now": "Snowstorms can be heavy: the Weather Service counted 53 cm at Bend in February 2019 alone, about a normal year’s total. Late-summer lightning storms, with heat and dryness, make wildfire common in the region.",
+    "why": "The source lists lightning among the causes alongside heat and dryness; ‘a main cause’ overstated it."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 29 km southwest, rising to 2,764 m; the eastern slopes of the range there receive 100–200 cm of precipitation a year, moisture that mostly never reaches Bend.",
+    "now": "About 29 km southwest, rising to 2,764 m; the eastern slopes of the Cascades there receive 100–200 cm of precipitation a year, against about 260 mm in Bend.",
+    "why": "‘Moisture that mostly never reaches Bend’ was an interpretation; replaced by the measured contrast."
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "was": "Unincorporated community whose name comes from Klamath words for wild plum or ground fog.",
+    "now": "Unincorporated community; its name is linked to Klamath words for wild plum (tumolo) and ground fog (tumola).",
+    "why": "The source gives the Klamath words and meanings without stating outright that the name comes from them."
+   },
+   {
+    "field": "place.thingsToDo[1].season",
+    "was": "mid-May to mid-October",
+    "now": "mid-May to early October",
+    "why": "The Forest Service’s 2026 operating season runs 15 May to 11 October."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "Interpretive hub of Newberry National Volcanic Monument south of town, with a summer shuttle to the top of Lava Butte; check whether nearby Lava River Cave is open, as it was closed for the 2025 season.",
+    "now": "Interpretive hub of Newberry National Volcanic Monument south of town, with a summer shuttle to the top of Lava Butte; nearby Lava River Cave runs on its own timed-entry tickets and season, so check before going.",
+    "why": "Sources disagree on whether Lava River Cave was closed for 2025 (Recreation.gov says closed; a Forest Service release of May 2025 announced tickets and a 16 May opening)."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "One of two museums listed for Bend, alongside the Deschutes Historical Museum in the old Reid School building.",
+    "now": "Founded by conservationist Donald M. Kerr; Bend’s other listed museum, the Deschutes Historical Museum, occupies the historic Reid School building.",
+    "why": "The note described the source’s list rather than the museum; replaced with facts stated on the Bend page."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "A slow, frosty spring: March afternoons near 11 °C, May near 19 °C, and April nights still averaging about −1 °C. Thin dry air cools fast after dark, so gardeners hold tender plants back into June.",
+    "now": "A slow, frosty spring: March afternoons near 11 °C, May near 19 °C, and April nights still averaging about −1 °C. Thin dry air cools fast after dark, so tomatoes usually go out only in late May or early June.",
+    "why": "‘Into June’ was unsourced; OSU’s Central Oregon calendar puts tomato transplanting in late May to early June."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Hot, very dry afternoons around 30 °C in July with only about 5 mm of rain, then crisp nights near 9 °C, a swing of about 20 °C. This is also fire and smoke season, when wildfire smoke can haze the sky for days.",
+    "now": "Hot, very dry afternoons around 30 °C in July with only about 6 mm of rain, then crisp nights near 9 °C, a swing of about 20 °C. This is also fire and smoke season, when wildfire smoke can haze the sky for days.",
+    "why": "The datasheet gives 6.2 mm for July; ‘about 5 mm’ was outside the 10 % tolerance."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "By Köppen’s arithmetic Bend is cool semi-arid steppe (BSk), not desert: its precipitation is well above the desert threshold for its temperature. People still call it high desert, a name its elevation and dryness earn. Immediately to the west, the land rises into the Cascades and the climate grades into the wetter, dry-summer continental type.",
+    "now": "Bend sits on a Köppen line. NOAA’s 1991–2020 normals make it cool semi-arid steppe (BSk): about 270 mm a year, well above the roughly 155 mm that would make it desert. On this atlas’s 1996–2025 grid just over 70 % of the year’s precipitation falls from October to March, which under Köppen’s rules tips the class to dry-summer Csb. People still call it high desert, a name its elevation and dryness earn, and immediately to the west the Cascades grade into the wetter Dsb type.",
+    "why": "The datasheet does not support BSk on its own; the app’s classifier gives Csb on a seasonality knife-edge. The paragraph now says so."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Different measures give different seasons. The 1 km climate grid averages about 105 frost-free days; Oregon State University Extension puts Bend’s growing season at about 90–100 days. A USDA station in Bend, as reported by the NRCS for 1971–2000, recorded its last spring freeze after 3 July and its first autumn freeze before 31 August in half of those years. Extension advises fruit growers to plant on high spots with good air flow.",
+    "now": "Different measures give different seasons. The 1 km climate grid averages about 105 frost-free days; one Oregon State University Extension guide puts Bend’s growing season at about 90–100 days and another at 80–90. A USDA station in Bend, as reported by the NRCS for 1971–2000, recorded its last spring freeze after 3 July and its first autumn freeze before 31 August in half of those years. Extension advises fruit growers to plant on high spots with good air flow.",
+    "why": "A second OSU Extension guide (EM 9662) gives 80–90 days; both figures are now shown."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "A 2023 Oregon Watershed Enhancement Board fact sheet for Central Oregon projects that Bend’s days at or above 32 °C will roughly double, from 12 a year in the 2020s to 26 by the 2050s, with high fire-danger days rising from 11 to 15 and dry days from 186 in the 1990s to 192. Mean snowfall across Deschutes County, mountains included, is projected to fall from 2.3 m to 1.6 m a year by 2025–2049.",
+    "now": "A 2023 Oregon Watershed Enhancement Board fact sheet for Central Oregon projects that Bend’s days at or above 32 °C will roughly double, from 12 a year in the 2020s to 26 by the 2050s, with high fire-danger days rising from 11 to 15 and dry days from 186 in the 1990s to 192. Average snowfall across Deschutes County as a whole is projected to fall from 2.3 m a year in 1981–2010 to 1.6 m in 2025–2049.",
+    "why": "‘Mountains included’ was an inference; the figure is stated as a county-wide average with its periods."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "For 2070–2099 under a high-emissions scenario, the Forest Service’s South Central Oregon assessment projects mean annual temperature rising from a historical 6.1 °C to a model average near 10.8 °C (range about 8.7–12.2 °C), with no clear change in annual precipitation but more of it in December–March and less from April to October. Longer growing seasons would be offset by a near doubling of drought stress.",
+    "now": "For 2070–2099 under a high-emissions scenario, the Forest Service’s South Central Oregon assessment, which covers the national forests and grassland of the region rather than the city, projects mean annual temperature there rising from a historical 6.1 °C to a model average near 10.8 °C (range about 8.7–12.2 °C), with no clear change in annual precipitation but more of it in December–March and less from April to October. Longer growing seasons would be offset by a near doubling of drought stress.",
+    "why": "The 6.1 °C baseline is for the assessment’s federal-land study area, which is higher and cooler than Bend (the datasheet’s mean is near 8.7 °C); readers could take it as Bend’s own."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Place names keep older layers. Tumalo, a small community in Deschutes County, takes its name from the Klamath language, in which tumolo means “wild plum”, a plentiful shrub in south-central Oregon, and tumola means “ground fog”, which may once have described Tumalo Creek. The Northern Paiute language, Numu, is related to Mono and had about 1,600 speakers in 1999.",
+    "now": "Place names keep older layers. Tumalo, a small community in Deschutes County, carries a name linked to the Klamath language, in which tumolo means “wild plum”, a plentiful shrub in south-central Oregon, and tumola means “ground fog”, which may once have described Tumalo Creek. The Northern Paiute language, Numu, is related to Mono and had about 1,600 speakers in 1999.",
+    "why": "The source gives the Klamath words without stating that the name derives from them."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Lava River Cave was closed for the 2025 season",
+    "why": "Sources conflict: Recreation.gov showed the cave closed for 2025, but a Forest Service release of May 2025 announced timed tickets and a 16 May opening."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Tomatoes and peppers need a greenhouse",
+    "why": "No source read says a greenhouse is needed; Extension mentions frost cloth, walls of water and row covers."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Moisture on the eastern slopes mostly never reaches Bend",
+    "why": "An interpretation not stated in the source; replaced with the measured contrast."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "The county snowfall mean includes the mountains",
+    "why": "The source excerpt gives a county average without saying how it was built."
+   }
+  ]
+ }
+}

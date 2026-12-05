@@ -13,15 +13,13 @@
   "elevationM": 350,
   "reliefContext": "Wenatchee River valley at the eastern foothills of the Cascades; strong rain shadow from Pacific storms.",
   "biome": "Dry Douglas-fir forest and orchard valleys",
-  "koppen": "Dsa",
+  "koppen": "Dsb",
   "archetypes": [
    "rain-shadow-sanctuary",
-   "orchard-valley",
-   "chinook-corridor"
+   "orchard-valley"
   ],
   "drivers": [
    "rain-shadow",
-   "chinook-foehn",
    "river-moderation"
   ],
   "summaryShort": "A Bavarian-styled town with a real east-slope climate: hot, dry summers near 29°C, deep winter snow, and irrigated pear and apple orchards along the Wenatchee River.",
@@ -203,7 +201,7 @@
     "label": "The Enchantments",
     "kind": "trail",
     "season": "permit season 15 May–31 October; larches turn gold in fall",
-    "note": "A basin of granite peaks and alpine lakes about 24 km southwest of town. Overnight stays need a permit from 15 May to 31 October, most are allocated by a lottery held from 15 February to 1 March, and the Forest Service says fewer than 10% of applicants succeed."
+    "note": "A basin of granite peaks and alpine lakes about 17 km south-west of town in a straight line. Overnight stays need a permit from 15 May to 31 October, most are allocated by a lottery held from 15 February to 1 March, and the Forest Service says fewer than 10% of applicants succeed."
    },
    {
     "label": "Leavenworth National Fish Hatchery and Icicle Creek Nature Trail",
@@ -1422,6 +1420,12 @@
     "was": "[\"On 1 March 1910, an avalanche swept two snowbound passenger trains off the tracks at Wellington, just west of Stevens Pass, and down into the canyon below. The trains had been stranded for days by a blizzard, and 96 people died \\u2014 the deadliest avalanche in American history. The Great Northern renamed Wellington as Tye to escape the bad publicity and later built snowsheds and the new tunnel to avoid the dangerous slopes. The ruins can be reached by trail.\", \"The Leavenworth Winter Sports Club built a ski jump in the hills above town in 1929, and through the 1930s to the 1960s, it hosted national championships. Norwegian immigrants brought jumping skills to the town, and some jumps set North American distance records. The hill closed in 1978, but the club still runs cross-country and alpine skiing near town.\", \"The Enchantments, a basin of granite peaks, larches and turquoise lakes in the Alpine Lakes Wilderness above Leavenworth, are among the most coveted backcountry destinations in the country. Overnight permits are allotted by lottery because demand is so high. The larches, conifers that turn gold and drop their needles each autumn, draw crowds of hikers every October.\", \"Leavenworth's Bavarian theme has been both a triumph and a source of tension. The town's population is only about two thousand, but on festival weekends tens of thousands of visitors pack its streets, and housing has become scarce and expensive for workers. Wildfires in the surrounding forests, and the smoke they bring, have become a growing threat to the summer and autumn season.\"]",
     "now": "[\"On 1 March 1910, an avalanche struck two trains, a passenger train and a mail train, that had been trapped by a blizzard at Wellington, at the west portal of the original Cascade Tunnel under Stevens Pass. The trains were thrown about 45 m downhill into the Tye River valley and 96 people died, the deadliest avalanche in United States history. Wellington was renamed Tye that October, and the Great Northern began building concrete snow sheds. The old track and snow sheds are preserved along the Iron Goat Trail.\", \"The Leavenworth Winter Sports Club was formed in 1928 and held its first ski-jumping tournament in 1929. The large jump on Bakke Hill was first built in 1930 and rebuilt in 1957, and the 1936 lodge still stands. The Ski Hill was listed as a historic district in 2013 for its ski-jumping history and its Civilian Conservation Corps buildings, and the club still runs downhill and cross-country skiing there.\", \"The Enchantments, in the Alpine Lakes Wilderness about 24 km southwest of Leavenworth, are regarded as one of the most spectacular regions in the Cascade Range, known for lakes, granite peaks and the gold of the larches in fall. Overnight permits are allotted mostly by lottery because demand far exceeds supply; the Forest Service says fewer than 10% of applicants typically succeed.\", \"Leavenworth's Bavarian theme has brought its own strains. The town has about 2300 residents, but its daytime population reaches 33,000 at the December peak, and a 2017 housing needs assessment found vacation rentals competing with full-time residents for a short supply of homes. Fires in the surrounding forest, and the smoke they bring, threaten the summer season.\"]",
     "why": "Wellington: one passenger and one mail train (was \"two passenger trains\"); ski-jump paragraph rebuilt from sources (national championships, Norwegian immigrants, distance records and 1978 closure could not be confirmed); Enchantments and housing wording matched to sources."
+   },
+   {
+    "field": "place.thingsToDo[The Enchantments].note",
+    "was": "A basin of granite peaks and alpine lakes about 24 km southwest of town. Overnight stays need a permit from 15 May to 31 October, most are allocated by a lottery held from 15 February to 1 March, and the Forest Service says fewer than 10% of applicants succeed.",
+    "now": "A basin of granite peaks and alpine lakes about 17 km south-west of town in a straight line. Overnight stays need a permit from 15 May to 31 October, most are allocated by a lottery held from 15 February to 1 March, and the Forest Service says fewer than 10% of applicants succeed.",
+    "why": "2026-12-05 bearing check: Wikipedia coordinates for The Enchantments lie 17 km from Leavenworth at 220°."
    }
   ],
   "removed": [
@@ -1500,6 +1504,12 @@
     "claim": "the ski jump hosted national championships from the 1930s to the 1960s, Norwegian immigrants set North American distance records, and the hill closed in 1978",
     "why": "Search found no source for these specifics."
    }
-  ]
+  ],
+  "thirdPass": {
+   "checkedOn": "2026-12-05",
+   "sampled": 6,
+   "confirmed": 6,
+   "fixed": []
+  }
  }
 }

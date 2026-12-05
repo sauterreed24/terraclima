@@ -47,6 +47,90 @@
         "annualTempMaeC": 0.3
       },
       "notes": "Daymet grid checked against GHCN-Daily USR0000KYEL (YELLOW CREEK KENTUCKY, 2.5 km, 23 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation not compared (no gauge record). No correction needed; grid values shown."
+    },
+    "st-george-ut": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00427516",
+          "name": "ST GEORGE",
+          "lat": 37.1189,
+          "lon": -113.6067,
+          "elevationM": 870.8,
+          "distanceKm": 3.2,
+          "elevationDeltaM": 54,
+          "usableYears": 29,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00427516 (ST GEORGE, 3.2 km, 29 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+    },
+    "big-sur-ca": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00040790",
+          "name": "BIG SUR STN",
+          "lat": 36.2472,
+          "lon": -121.7803,
+          "elevationM": 61,
+          "distanceKm": 3.5,
+          "elevationDeltaM": 18,
+          "usableYears": 29,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00040790 (BIG SUR STN, 3.5 km, 29 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 14 %. No correction needed; grid values shown."
+    },
+    "door-county-wi": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00472626",
+          "name": "EPHRAIM 1NE-WWTP",
+          "lat": 45.1708,
+          "lon": -87.1539,
+          "elevationM": 223.4,
+          "distanceKm": 8.7,
+          "elevationDeltaM": 40,
+          "usableYears": 16,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.2
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00472626 (EPHRAIM 1NE-WWTP, 8.7 km, 16 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "lake-placid-ny": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00304555",
+          "name": "LAKE PLACID 2 S",
+          "lat": 44.3042,
+          "lon": -73.9839,
+          "elevationM": 575.5,
+          "distanceKm": 2.1,
+          "elevationDeltaM": -6,
+          "usableYears": 28,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00304555 (LAKE PLACID 2 S, 2.1 km, 28 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 5 %. No correction needed; grid values shown."
     }
   }
 }

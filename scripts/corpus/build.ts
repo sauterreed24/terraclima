@@ -104,6 +104,18 @@ for (const group of groupOrder) {
   write(`history-${group}.json`, Object.fromEntries(groupIds.get(group)!.map(id => [id, byId.get(id)!.history])));
 }
 
+// Terrain cross-sections (scripts/terrain/place-relief.ts), split by group so a profile loads ~10 KB.
+const sectionsPath = `${ROOT}src/data/generated/terrain/place-sections.json`;
+const sections = existsSync(sectionsPath)
+  ? (JSON.parse(readFileSync(sectionsPath, "utf8")) as { halfKm: number; stepKm: number; byId: Record<string, unknown> })
+  : null;
+if (sections) {
+  for (const group of groupOrder) {
+    const byId = Object.fromEntries(groupIds.get(group)!.filter(id => sections.byId[id]).map(id => [id, sections.byId[id]]));
+    write(`sections-${group}.json`, { halfKm: sections.halfKm, stepKm: sections.stepKm, byId });
+  }
+}
+
 const union = groupOrder.map(g => `"${g}"`).join(" | ");
 const loaders = (prefix: string, dir: string) =>
   groupOrder.map(g => `  "${g}": () => import("${dir}${prefix}${g}.json").then(m => m.default as never),`).join("\n");
@@ -126,6 +138,11 @@ ${loaders("history-", "./")}
 
 export const PROFILE_FIELD_LOADERS: Record<PlaceGroup, () => Promise<never>> = {
 ${loaders("", "../../profile-extras/generated/")}
+};
+
+/** Terrain cross-sections, one small file per group (empty when the terrain script has not run). */
+export const TERRAIN_SECTION_LOADERS: Partial<Record<PlaceGroup, () => Promise<never>>> = {
+${sections ? loaders("sections-", "./") : ""}
 };
 `);
 

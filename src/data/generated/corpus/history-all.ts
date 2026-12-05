@@ -5,10 +5,12 @@ import h2 from "./history-usa-3.json";
 import h3 from "./history-usa-4.json";
 import h4 from "./history-usa-5.json";
 import h5 from "./history-usa-6.json";
-import h6 from "./history-usa-8.json";
-import h7 from "./history-canada-1.json";
-import h8 from "./history-canada-2.json";
-import h9 from "./history-mexico-1.json";
-import h10 from "./history-mexico-2.json";
+import h6 from "./history-usa-7.json";
+import h7 from "./history-usa-8.json";
+import h8 from "./history-usa-9.json";
+import h9 from "./history-canada-1.json";
+import h10 from "./history-canada-2.json";
+import h11 from "./history-mexico-1.json";
+import h12 from "./history-mexico-2.json";
 
-export const SITE_HISTORY_ALL = { ...h0, ...h1, ...h2, ...h3, ...h4, ...h5, ...h6, ...h7, ...h8, ...h9, ...h10 };
+export const SITE_HISTORY_ALL = { ...h0, ...h1, ...h2, ...h3, ...h4, ...h5, ...h6, ...h7, ...h8, ...h9, ...h10, ...h11, ...h12 };

@@ -1,0 +1,1466 @@
+{
+ "id": "big-sur-ca",
+ "group": "usa-7",
+ "place": {
+  "id": "big-sur-ca",
+  "tier": "A",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Big Sur (unincorporated, Monterey County)",
+  "name": "Big Sur",
+  "lat": 36.2703,
+  "lon": -121.8075,
+  "elevationM": 43,
+  "reliefContext": "The village lies in the Big Sur River valley at an elevation of about 43 m, under slopes that rise more than 1,000 m above it. Along this coast the Santa Lucia Range climbs straight from the shore, and Cone Peak reaches an elevation of 1,571 m only about 4.8 km from the ocean.",
+  "biome": "Coast redwood forest in the canyons with tanoak, coast live oak and California bay laurel; coastal shrubs and chaparral on the slopes, and the rare Santa Lucia fir, found only in these mountains",
+  "koppen": "Csb",
+  "archetypes": [
+   "fog-belt-coast",
+   "coastal-upwelling",
+   "canyon-sheltered"
+  ],
+  "drivers": [
+   "marine-layer",
+   "upwelling",
+   "inversion",
+   "orographic-lift"
+  ],
+  "summaryShort": "A redwood river valley under mountains that rise straight from a cold Pacific: nearly frost-free, foggy in summer, soaked in winter, and reached by one cliffside highway.",
+  "summaryImmersive": "Coast redwoods crowd the Big Sur River where Highway 1 follows its valley, and the slopes above climb more than 1,000 m to chaparral-covered ridges. The village is a loose string of lodges, cafés, a bakery, a post office and the Big Sur Station visitor centre along about 1.6 km of road. Offshore, summer northwesterlies pull cold water up from depth, chilling the air above it into the fog that is common on this coast below an elevation of about 600 m. The station-checked climate record gives August afternoons near 25 °C, nights near 11 °C and almost no rain from June to September, then about 190–200 mm in each winter month. That rain feeds the redwoods and the river; it also loosens the mountains. Its single highway has been closed more than 55 times by landslides, and fires in 2008, 2013 and 2016 destroyed homes along this coast.",
+  "whyDistinct": "Big Sur sits where the Santa Lucia Range meets the Pacific with almost no coastal plain. In summer the North Pacific High drives northwesterly winds that push surface water offshore, so colder water upwells along the coast; warm air crossing it is chilled into a surface-based inversion and fog. In winter the same wall lifts Pacific storms, so rain rises sharply with height. On the station-checked grid the village gets about twice Monterey’s rain (some 960 mm a year against 480 mm) and August afternoons about 5 °C warmer. The warmth probably reflects a river valley set back from the open shore; that part is an inference, not a measurement.",
+  "climate": {
+   "tempHighC": [
+    16.6,
+    16.5,
+    17.7,
+    18.9,
+    20.9,
+    23.3,
+    24.6,
+    25.1,
+    25.2,
+    23.2,
+    19.1,
+    16.1
+   ],
+   "tempLowC": [
+    6.4,
+    6.3,
+    6.6,
+    6.9,
+    8.3,
+    9.8,
+    11.3,
+    11.5,
+    11.4,
+    10.1,
+    8.1,
+    6.5
+   ],
+   "precipMm": [
+    197.1,
+    190.5,
+    139.8,
+    67,
+    24.6,
+    3.3,
+    0.3,
+    1,
+    4.5,
+    39.8,
+    100.1,
+    190.8
+   ],
+   "annualPrecipMm": 958.8,
+   "frostFreeDays": 365,
+   "gdd10": 1752,
+   "hardinessZone": "10a",
+   "diurnalSummerC": 13.5,
+   "diurnalWinterC": 10
+  },
+  "soil": {
+   "texture": "Gravelly and stony sandy loams over schist, gneiss, sandstone and granitic rock",
+   "drainage": "good",
+   "phRange": [
+    5.8,
+    7
+   ],
+   "waterHolding": "low",
+   "notes": "NRCS official series descriptions, read only through search results, describe the Sur soils of the Santa Lucia Range as moderately deep, somewhat excessively drained stony sandy loams on 30–85 percent slopes, medium acid to neutral, and the associated Pfeiffer soils as deep, well-drained gravelly coarse sandy loams from sandstone, schist, gneiss and granitic rock. Which series lie under the village itself was not confirmed. The pH range is an editor’s estimate, not a published range, and the low water-holding rating is inferred from the stony, gravelly textures."
+  },
+  "growability": {
+   "score": 52,
+   "hardinessZone": "10a",
+   "growsWell": [
+    "Kale",
+    "Broccoli",
+    "Peas",
+    "Carrots",
+    "Zucchini",
+    "Cucumbers"
+   ],
+   "tricky": [
+    "Tomatoes",
+    "Peppers",
+    "Eggplant",
+    "Melons",
+    "High-chill apples and stone fruit"
+   ],
+   "orchard": "UC Master Gardeners in the Monterey Bay area advise matching fruit trees to chill hours, summer heat and coastal influence, and EPA expects chilling to become insufficient in much of California for the fruit trees grown today. With winter nights near 6 °C and frost on about one night a year, low-chill varieties are the safer choice here, and level, sunny ground is scarce on these steep slopes.",
+   "homeGarden": "UC Master Gardener planting calendars for foggy coastal gardens list kale, broccoli, carrots and peas, which suit mild, wet winters like these. For cool coastal summers UC Master Gardeners favour squash-family crops such as zucchini and cucumbers and warn that tomatoes, peppers, eggplant and melons are likely to struggle; the valley’s August afternoons near 25 °C are warmer than the open coast, but nights near 11 °C still favour early varieties and the sunniest spot."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "The 2008 Basin Complex Fire forced an eight-day evacuation and destroyed 27 homes, the December 2013 Pfeiffer Fire destroyed 34 homes near Pfeiffer Ridge Road and Sycamore Canyon, and the 2016 Soberanes Fire destroyed 57; EPA expects more frequent, larger fires in California."
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "After the 1972 Molera Fire, rain on the burned tributaries sent a mudflow that buried ground around the village post office; USGS calls post-fire flash floods and debris flows a major concern on this coast."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Rain almost stops from June to September and year-to-year swings are large: Pfeiffer Big Sur State Park received about 390 mm in 1975–76 against an average near 1,090 mm; EPA expects longer dry periods."
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "The grid gives about two days a year above 35 °C, but the station recorded 43.9 °C on 7 September 2020."
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Frost on about one night a year in the grid estimate; the station’s record low is −3.3 °C, set on 9 February 2009."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Large fires in the surrounding Santa Lucia Range burn for weeks or months, and the 2016 Soberanes Fire produced heavy smoke during burnout operations; EPA notes wildfire smoke reduces air quality."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Winter storms bring about 190–200 mm of rain a month and can interrupt the Monterey bus service; the storm of 26–28 January 2021 sent a debris flow down Rat Creek, south of the village, that blew out part of Highway 1."
+   },
+   "landslide": {
+    "level": "high",
+    "trend": "mixed",
+    "note": "Highway 1 has been closed more than 55 times by landslides; Mud Creek buried about 400 m of road in 2017, Paul’s and Regent’s slides kept sections shut from January 2023 to January 2026, and a post-fire debris-flow threat closed it again in November 2026."
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "The village sits inland on the river valley floor, but EPA expects bluffs and cliffs to erode as sea level rises, threatening coastal highways such as Highway 1."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "monterey-ca",
+    "label": "Monterey, CA",
+    "note": "On the same climate grid, Monterey’s August afternoons average about 20 °C against about 25 °C in the Big Sur valley, and it receives about half the rain, some 480 mm a year against 960 mm."
+   },
+   {
+    "label": "Cone Peak and the North Coast Ridge",
+    "note": "Cone Peak rises to an elevation of 1,571 m about 4.8 km from the sea. Summer fog is common below an elevation of about 600 m, rain near the ridge tops is estimated at about 2,300 mm a year, and snow is common on the higher ridges in winter."
+   },
+   {
+    "label": "The inland, rain-shadow side of the Santa Lucia Range",
+    "note": "Across the crest rainfall drops sharply, forest gives way to open oak woodland and then chaparral, and away from the ocean’s influence temperatures are much more variable."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 22,
+   "microclimateUniqueness": 90,
+   "comfort": 74,
+   "resilience": 40,
+   "growability": 52,
+   "tradeoff": 70
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Big Sur Village (Posts)",
+    "role": "hub",
+    "note": "About 1.6 km of lodges, cafés, a bakery, a post office and the Big Sur Station visitor centre in the Big Sur River valley; the post office took the name Big Sur in 1915."
+   },
+   {
+    "name": "Palo Colorado Canyon",
+    "role": "hamlet",
+    "note": "Canyon community to the north where about 300 homes were evacuated in the 2016 Soberanes Fire, which destroyed 57 homes here and in Garrapata Canyon."
+   },
+   {
+    "name": "Lucia",
+    "role": "hamlet",
+    "note": "Small cluster near Limekiln State Park; the Harlan family, who homesteaded nearby in 1885, still ran the Lucia Lodge as of 2017."
+   },
+   {
+    "name": "Gorda",
+    "role": "hamlet",
+    "note": "Southern settlement far from the electrical grid; its filling station has some of the highest fuel prices in the United States, partly to pay for a diesel generator."
+   },
+   {
+    "name": "Esalen Institute",
+    "role": "resort",
+    "note": "Institute at natural hot springs, named after the Native Americans who gathered there; it helped popularize the Human Potential Movement in the 1960s."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Pfeiffer Falls Trail through the redwoods of Pfeiffer Big Sur State Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Rerouted after mudslides that followed the 2008 Basin Complex Fire, the trail reopened in 2021."
+   },
+   {
+    "label": "Backpack the Pine Ridge Trail from Big Sur Station into the Ventana Wilderness",
+    "kind": "trail",
+    "season": "late spring to autumn",
+    "note": "Strenuous, with five camps in the first 19 km and river crossings that can be impossible in winter high water."
+   },
+   {
+    "label": "See McWay Falls at Julia Pfeiffer Burns State Park",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "Described as one of only two California waterfalls that plunge directly into the ocean; parking is usually full on summer weekends."
+   },
+   {
+    "label": "See the offshore arch rock at Pfeiffer Beach",
+    "kind": "water",
+    "season": "year-round",
+    "note": "Reached by the narrow Sycamore Canyon Road; the 60-car lot is usually full on summer weekends, when a shuttle van runs from Big Sur Station."
+   },
+   {
+    "label": "Learn about condor recovery at the Ventana Wildlife Society Discovery Center",
+    "kind": "wildlife",
+    "note": "Free centre near Andrew Molera State Park; captive-bred condors have been released on this coast since 1997."
+   },
+   {
+    "label": "Browse the Henry Miller Memorial Library",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Nonprofit bookstore and arts centre opened in 1981 as a tribute to the writer, who lived in Big Sur from 1944."
+   },
+   {
+    "label": "Tour the Point Sur Lightstation",
+    "kind": "historic",
+    "note": "Described as the only complete 19th-century lighthouse complex open to the public in California."
+   },
+   {
+    "label": "Run or cheer the Big Sur River Run",
+    "kind": "seasonal",
+    "season": "October",
+    "note": "Founded in 1971 and staged each October to raise money for the Big Sur Volunteer Fire Brigade and the Big Sur Health Center."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 86,
+   "accessFriction": 82,
+   "note": "Housing is scarce and costly: the Census Bureau’s 2018 estimate put the median owner-occupied home value at $877,100, and terrain and the 1986 Big Sur Local Coastal Plan sharply limit building. Highway 1, the single road along the coast, was closed for months at a time by landslides until January 2026 and shut again for storm debris in February and November 2026.",
+   "sources": [
+    {
+     "label": "Wikipedia — Big Sur (population, land use plan, visitor services)",
+     "url": "https://en.wikipedia.org/wiki/Big_Sur"
+    },
+    {
+     "label": "Caltrans District 5 — Highway 1 reopens at Regent’s Slide (14 January 2026)",
+     "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-1-14-26"
+    },
+    {
+     "label": "Wikipedia — Big Sur Village (services and Monterey–Salinas Transit bus)",
+     "url": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California"
+    },
+    {
+     "label": "Caltrans District 5 — Highway 1 on Big Sur coast fully closed due to threat of post-fire debris flow (18 November 2026)",
+     "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-11-18-2026"
+    },
+    {
+     "label": "Caltrans District 5 — Highway 1 reopens on Big Sur coast (20 November 2026)",
+     "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-11-20-2026"
+    }
+   ]
+  },
+  "relocationFit": [
+   "self-reliant households",
+   "artists and writers",
+   "hospitality workers",
+   "wildfire-ready homeowners"
+  ],
+  "travelFit": [
+   "Highway 1 drive",
+   "redwood camping",
+   "wilderness backpacking",
+   "condor watching",
+   "coastal state parks"
+  ],
+  "whoWouldLove": "People who want redwood shade, an almost frost-free garden, wilderness trails from the valley and a very small community, and who are ready for fire and isolation.",
+  "whoMightNot": "Anyone who needs a dependable road, full shops and services close by, affordable housing, a hot summer vegetable garden or quiet roads on summer weekends.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Mild and damp in the redwood shade, with the cold sea never far off: winter afternoons near 16 °C under heavy rain, summer afternoons near 25 °C with almost none, and frost on about one night a year.",
+  "seasons": {
+   "winter": "December to February brings about 190–200 mm of rain a month, afternoons near 16 °C and nights near 6 °C. Storms swell the Big Sur River until the Pine Ridge Trail’s crossings can become impossible, and they loosen the slopes that close Highway 1.",
+   "spring": "Rain eases from about 140 mm in March to about 25 mm in May while afternoons climb from about 18 °C to 21 °C. The hillsides are still green from winter; photographs of the same slopes show them dry by October.",
+   "summer": "June to August is almost rainless, with afternoons near 23–25 °C and nights near 10–11 °C. Fog fed by cold upwelled water is common on this coast below an elevation of about 600 m, and on peak weekends northbound traffic often backs up about 32 km toward Carmel Highlands.",
+   "autumn": "September is the warmest month on the grid, with afternoons near 25 °C, and the station’s record of 43.9 °C came on 7 September 2020. The first rains arrive in October (about 40 mm) and November (about 100 mm); until then the dry chaparral carries fire."
+  },
+  "travelerFit": "Visitors come for the Highway 1 drive, redwood campgrounds on the Big Sur River, the Pine Ridge Trail into the Ventana Wilderness, McWay Falls, condor watching and lodging that ranges from campgrounds to high-end resorts.",
+  "residentFit": "It suits self-reliant people who accept scarce and costly housing, long drives for most supplies, fire evacuations and months-long road closures in exchange for redwoods, mountains and a very small community.",
+  "texture": "The beauty and the hazard are the same landform. Steep, fractured slopes and dry summers bring fire, debris flows and landslides; strict coastal rules keep the land open but housing scarce; and millions of visitors share one narrow highway with fewer than 300 hotel rooms along it."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily station USC00040790 (Big Sur Stn); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA GHCN-Daily, Big Sur Stn (USC00040790)",
+    "kind": "noaa",
+    "note": "Validation station, 29 overlapping years.",
+    "url": "https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:USC00040790/detail"
+   },
+   {
+    "label": "USDA ARS 2023 Plant Hardiness Zone Map, Southern California state map",
+    "kind": "usda",
+    "note": "Zone 10a read at the Big Sur River valley.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Big Sur",
+    "kind": "other",
+    "note": "Geography, fog and upwelling, rainfall, fire history, history, visitor pressure.",
+    "url": "https://en.wikipedia.org/wiki/Big_Sur"
+   },
+   {
+    "label": "Wikipedia — Big Sur Village, California",
+    "kind": "other",
+    "note": "Village services, post office name, 1972 mudflow, bus service.",
+    "url": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California"
+   },
+   {
+    "label": "Wikipedia — Pfeiffer Big Sur State Park",
+    "kind": "other",
+    "note": "Pfeiffer family, 1933 land sale, Pfeiffer Falls Trail, Basin Complex damage.",
+    "url": "https://en.wikipedia.org/wiki/Pfeiffer_Big_Sur_State_Park"
+   },
+   {
+    "label": "Wikipedia — Esselen",
+    "kind": "other",
+    "note": "Esselen districts, mission era, 2020 Adler Ranch return.",
+    "url": "https://en.wikipedia.org/wiki/Esselen"
+   },
+   {
+    "label": "Wikipedia — Soberanes Fire",
+    "kind": "other",
+    "note": "2016 fire size, losses, cost and smoke.",
+    "url": "https://en.wikipedia.org/wiki/Soberanes_Fire"
+   },
+   {
+    "label": "USGS — Big Sur Landslides",
+    "kind": "usgs",
+    "note": "Landslide, debris-flow and coastal-erosion hazards on the Big Sur coast.",
+    "url": "https://www.usgs.gov/special-topics/big-sur-landslides"
+   },
+   {
+    "label": "USGS — Mud Creek",
+    "kind": "usgs",
+    "note": "The 2017 Mud Creek landslide on Highway 1.",
+    "url": "https://www.usgs.gov/special-topics/big-sur-landslides/science/science-topics/mud-creek"
+   },
+   {
+    "label": "EPA — What Climate Change Means for California (2016)",
+    "kind": "epa",
+    "note": "Regional expectations for drought, wildfire, smoke and sea-level rise.",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "USDA Forest Service — Pine Ridge Trailhead from Big Sur",
+    "kind": "other",
+    "note": "Trail, camps and winter river crossings.",
+    "url": "https://www.fs.usda.gov/r05/lospadres/recreation/pine-ridge-trailhead-big-sur"
+   },
+   {
+    "label": "USDA NRCS Official Series Description — Sur series",
+    "kind": "usda",
+    "note": "Read through search results; the page itself was not reachable from this session.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SUR.html"
+   },
+   {
+    "label": "USDA NRCS Official Series Description — Pfeiffer series",
+    "kind": "usda",
+    "note": "Read through search results; the page itself was not reachable from this session.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PFEIFFER.html"
+   },
+   {
+    "label": "UC Master Gardeners — coastal fog-zone vegetable guidance",
+    "kind": "other",
+    "note": "Read through search results: cool-summer crops that struggle and squash-family crops that cope.",
+    "url": "https://ucanr.edu/node/106037"
+   },
+   {
+    "label": "Caltrans District 5 — Highway 1 reopens at Regent’s Slide",
+    "kind": "other",
+    "note": "Read through search results; Paul’s and Regent’s Slide dates.",
+    "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-1-14-26"
+   },
+   {
+    "label": "Johnstone and Dawson (2010), Climatic context and ecological implications of summer fog decline in the coast redwood region, PNAS",
+    "kind": "academic",
+    "note": "Read through search results and UC Berkeley’s summary; the paper itself was not opened.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2822705"
+   },
+   {
+    "label": "USGS — Intense storm washes out Highway 1 in Big Sur, again (January 2021)",
+    "kind": "usgs",
+    "note": "Rat Creek debris flow from the 26–28 January 2021 storm.",
+    "url": "https://www.usgs.gov/news/intense-storm-washes-out-highway-1-big-sur-again"
+   },
+   {
+    "label": "Commons — Big Sur Coast California.JPG (Joseph Plotz, CC BY-SA 3.0)",
+    "kind": "other",
+    "note": "Hero photo; description names Big Sur and Julia Pfeiffer Burns State Park.",
+    "url": "https://commons.wikimedia.org/wiki/File:Big_Sur_Coast_California.JPG"
+   },
+   {
+    "label": "Caltrans District 5 — Highway 1 on Big Sur coast fully closed due to threat of post-fire debris flow (18 November 2026)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-11-18-2026"
+   },
+   {
+    "label": "Caltrans District 5 — Highway 1 reopens on Big Sur coast (20 November 2026)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-11-20-2026"
+   },
+   {
+    "label": "Caltrans District 5 — Highway 1 on Big Sur coast remains closed near Regent’s Slide (17 February 2026)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-2-17-2026"
+   },
+   {
+    "label": "Local News Matters — Highway 1 at Paul’s Slide reopens (24 June 2024)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://localnewsmatters.org/2024/06/24/highway-1-at-pauls-slide-reopens-bringing-normalcy-after-more-than-a-year-of-closure/"
+   },
+   {
+    "label": "UC Berkeley News — Fog declined over the century in the redwood region (2010)",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://news.berkeley.edu/2010/02/16/fog_redwoods/"
+   },
+   {
+    "label": "UC Master Gardeners — planting calendar for foggy areas of San Francisco and coastal San Mateo County",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://ucanr.edu/media/291724"
+   }
+  ],
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid for 1996–2025, checked against GHCN-Daily station USC00040790 (Big Sur Stn, 3.5 km away, 29 overlapping years): monthly temperatures agree within 0.4 °C on average and precipitation within 14%, so no correction was applied. The grid cell sits at 178 m against the village’s 43 m. They describe the river valley, not the exposed headlands or the ridges. Monterey’s comparison figures come from the same tool, corrected to its own station. Record temperatures are station values quoted by Wikipedia. The hardiness zone is read from the USDA 2023 state map image, where the Big Sur valley falls in the 10a colour at that scale; the grid’s coldest night of an average year, 0.3 °C, also sits in 10a. Soil series and garden guidance were read through search results, and the pH range is an editor’s estimate. Risk levels, scores and the valley-sheltering explanation are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA expects California to keep warming, with longer dry periods, more severe droughts and more frequent, larger wildfires; here that most likely means a longer and more dangerous fire season on the chaparral slopes. On the station-checked grid, 1996–2025 summer afternoons already average about 0.4 °C warmer than the 1991–2020 normal.",
+   "outlook2100": "EPA expects sea level to rise between about 30 and 120 cm over the next century, with bluffs and cliffs eroding and coastal highways threatened; the village sits inland, but Highway 1’s cliff sections do not. Whether summer fog will thin is unresolved.",
+   "keyShifts": [
+    {
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfires in California."
+    },
+    {
+     "variable": "Drought and dry-season length",
+     "direction": "up",
+     "note": "EPA expects longer periods without rain; the grid’s typical longest dry spell is already about 127 days."
+    },
+    {
+     "variable": "Sea level and cliff erosion",
+     "direction": "up",
+     "note": "EPA expects sea level to rise between about 30 and 120 cm in the next century, with bluffs and cliffs eroding."
+    },
+    {
+     "variable": "Summer fog",
+     "direction": "mixed",
+     "note": "A 2010 study inferred from temperature records that summer fog along the redwood coast has declined by about a third since the early 20th century; whether the decline is natural or human-caused was left unclear."
+    }
+   ],
+   "resilienceNote": "The ocean should keep winters nearly frost-free and blunt most summer heat in the valley, and coast redwoods’ thick bark helps them survive fire. The weakness is access: fractured slopes, post-fire debris flows and a single highway mean one fire or wet winter can isolate the community for months."
+  },
+  "deepSections": [
+   {
+    "id": "upwelling-fog-and-the-lid",
+    "title": "Upwelling, fog and the warm lid above",
+    "paragraphs": [
+     "Big Sur’s summers are made offshore. The North Pacific High sits off California in the warm season, blocking rain and driving northwesterly winds along the coast. Those winds push surface water slightly offshore through the Ekman effect, and colder water rises to replace it. Warm air moving over that cold strip is chilled from beneath, forming a surface-based inversion, cool moist air under warmer air, and the fog that is common on this coast below an elevation of about 600 m.",
+     "The fog is more than shade. Researchers measured fog drip under open coastal shrubs totalling 125 cm in the summer of 2014 and 31 cm in 2015, and concluded that it can equal as much as half of average annual rainfall under those canopies. Coast redwoods follow the same moisture: in Big Sur they grow mostly in canyon bottoms and along creeks, and the southernmost natural grove of the species lies at the south end of this coast."
+    ]
+   },
+   {
+    "id": "what-the-station-measures",
+    "title": "What the station measures, and what it does not",
+    "paragraphs": [
+     "The climate figures here come from a Daymet 1 km grid checked against the Big Sur cooperative station, with 29 overlapping years: monthly temperatures agree within about 0.4 °C on average and precipitation within 14%. They describe the valley floor, not the headlands. They give August afternoons near 25 °C and nights near 11 °C, a summer day–night swing of about 13.5 °C, and about 960 mm of precipitation a year, almost all of it from October to April.",
+     "The same grid gives Monterey August afternoons near 20 °C and about half the rain. A plausible reason for the warmer valley is that it lies back from the open shore, behind ridges that may block some wind and fog, while the extra rain reflects the mountains lifting winter storms; neither cause has been measured here. Exposed points such as Point Sur, and ridges above the fog, will likely differ, and the station’s record of 43.9 °C in September 2020 shows how hot the valley can get."
+    ]
+   },
+   {
+    "id": "a-wet-wall-and-a-dry-season",
+    "title": "A wet mountain wall and a long dry season",
+    "paragraphs": [
+     "Winter storms meet the Santa Lucia Range head-on, and rainfall rises steeply with height. Scientists estimate that about 2,300 mm falls in an average year near the ridge tops, and a county gauge on Mining Ridge, at an elevation of about 1,200 m near Cone Peak, often records more rain than any gauge in the Monterey or San Francisco Bay areas. On the far side of the crest, in the rain shadow, totals fall away sharply.",
+     "Year-to-year swings are large. Pfeiffer Big Sur State Park averaged about 1,090 mm a year from 1914 to 1987, yet received only about 390 mm in 1975–76 and about 2,160 mm in 1982–83. On the grid, the wettest five days of an average year bring about 175 mm, and the longest dry spell runs about 127 days, which is why slopes that run with water in February can be ready to burn by September."
+    ]
+   },
+   {
+    "id": "living-at-the-end-of-one-road",
+    "title": "Living at the end of one road",
+    "paragraphs": [
+     "Highway 1 is the single highway along this coast. It has been closed more than 55 times by landslides, and on summer weekends and holidays northbound traffic often backs up for about 32 km from the village toward Carmel Highlands. Public transport is a single Monterey–Salinas Transit route, running three times a day in summer and only at weekends in winter, and it can be interrupted by high winds and severe weather.",
+     "Services are thin by design. The 1986 Big Sur Local Coastal Plan is among the most restrictive land-use programmes in California, and about 60% of the coastal region is held by public or private owners that allow no development. There are no chain hotels, supermarkets or fast-food outlets, fewer than 300 hotel rooms between Carmel and San Simeon, and 16 public restrooms for almost 5 million visitors a year."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Two things meet at Big Sur: the tallest coastal mountain in the contiguous United States and a cold ocean. Each summer, northwesterly winds around the North Pacific High drive surface water offshore and draw colder water up from below; air crossing it is cooled from beneath, forming a surface-based inversion and the fog that is common here below an elevation of about 600 m. Ridges higher than that stand above the usual fog. In winter the mountains lift Pacific storms, so rain increases with height; scientists estimate about 2,300 mm a year near the ridge tops. The village, in the redwood-lined Big Sur River valley, gets wet winters, dry summers and almost no frost.",
+  "history": [
+   "The Esselen lived along this coast and in the Santa Lucia Range for thousands of years; archaeological evidence places them in Big Sur by about 3500 BC. Their Ekheahan district is believed to have taken in the upper Big Sur River and Arroyo Seco watersheds and the coast between Posts and Big Creek, with Rumsen neighbours to the north and Salinan people to the south. From the 1770s the Esselen were made to labour at Missions San Carlos, Soledad and San Antonio, where disease, starvation, forced labour and torture devastated them. In 1834 Governor José Figueroa granted Rancho El Sur to Juan Bautista Alvarado. John Davis claimed land on the Big Sur River and built a cabin there in 1853; in 1868 the Innocentis, a Native American couple, bought it, and Michael and Barbara Pfeiffer settled at Sycamore Canyon in 1869.",
+   "From the 1860s into the early 1900s lumbermen cut most of the readily accessible coast redwoods, and large amounts fuelled lime kilns east of Bixby Creek and at Limekiln Creek. Tanoak bark was stripped for the tanning trade, and in the 1880s gold drew a short-lived town, Manchester, to the mountains east of Gorda. Most residents ranched or farmed: 47 of the 61 men on the 1900 voting register were farmers or ranchers. The rough road from Monterey was often impassable in winter; the paved Carmel–San Simeon highway was completed in 1937, and in 1933 John Pfeiffer sold land to the state for what became Pfeiffer Big Sur State Park.",
+   "The Census Bureau estimated 1,728 residents in the Big Sur census tract in 2018, and local estimates run to 1,800–2,000, only a few hundred more than in 1900; about half of local businesses depend on hospitality. Henry Miller lived here from 1944 to 1962, and the Esalen Institute at the hot springs helped popularize the Human Potential Movement in the 1960s. The 1986 Big Sur Local Coastal Plan keeps the coast sparsely built. In July 2020 the Esselen Tribe of Monterey County took ownership of 485 ha of the former Adler Ranch on the Little Sur River, bought with a state grant; its chairman, Tom Little Bear Nason, called it “the highest honor.”"
+  ],
+  "deepTitle": "Fire, rock and road",
+  "deep": [
+   "Fire is old here. Native Americans burned chaparral to increase food production, and fire scars on sugar pines on Junipero Serra Peak record at least six fires between 1790 and 1901. In August 1972 the Molera Fire burned the hills above the village; that November, heavy rain on four tributaries of the Big Sur River sent a mudflow that deposited mud around the post office and a few nearby buildings.",
+   "The Basin Complex Fire of 2008 forced an eight-day evacuation and closed Highway 1 over the July 4 weekend, destroying 27 homes and costing the tourist economy about a third of its expected summer revenue. In December 2013 the Pfeiffer Fire destroyed 34 homes near Pfeiffer Ridge Road and Sycamore Canyon. The 2016 Soberanes Fire, started by an illegal campfire, burned about 53,500 ha, killed a bulldozer operator and cost about $260 million to suppress. In 2020 the deliberately set Dolan Fire killed a dozen California condors at the Ventana Wildlife Society’s sanctuary.",
+   "The road is the other constant. On 20 May 2017 the Mud Creek slide buried about 400 m of Highway 1 under rock and soil some 20 m deep; the road reopened in July 2018. Paul’s Slide closed the highway from 14 January 2023 to 23 June 2024, and Regent’s Slide, which began on 9 February 2024, kept another section shut until 14 January 2026. Within weeks a stretch of about 11 km near Regent’s Slide closed again for storm cleanup, and on 18–20 November 2026 Caltrans shut the highway south of Nepenthe because storms threatened post-fire debris flows. USGS scientists study this coast, where deep-seated landslides, post-fire debris flows and cliff collapse are all hazards.",
+   "Recovery belongs to the story too. The Ventana Wildlife Society began releasing captive-bred California condors in Big Sur in 1997, and in 2006 a pair nested in a redwood, the first condor nest seen in Northern California in more than 100 years. Their diet of carcasses washed up from the sea, unlikely to carry lead, has helped the birds survive here."
+  ]
+ },
+ "hero": {
+  "file": "Big Sur Coast California.JPG",
+  "alt": "Big Sur coast in Central California, looking south near Julia Pfeiffer Burns State Park"
+ },
+ "verification": {
+  "checkedOn": "2026-12-05",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Big Sur Village is an unincorporated community in Monterey County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California",
+    "quote": "Big Sur Village is an unincorporated community in the Big Sur region, in Monterey County, California",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Village coordinates 36.2703, −121.8075",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California",
+    "quote": "Coordinates: 36°16′13″N 121°48′27″W / 36.27028°N 121.80750°W",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Valley floor at about 41–43 m under slopes rising more than 1,000 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California",
+    "quote": "The slopes above the village rise abruptly from around 135 feet (41 m) to more than 3,500 feet (1,100 m).",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Cone Peak reaches 1,571 m about 4.8 km from the ocean; tallest coastal mountain in the contiguous US",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "Big Sur's Cone Peak, at an elevation of 5,155 feet (1,571 m), is only 3 miles (4.8 km) from the ocean and is the tallest coastal mountain",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Tanoak, coast live oak and California bay laurel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "There are many broadleaved trees as well, such as the tanoak (Lithocarpus densiflorus), coast live oak (Quercus agrifolia), and California bay laurel",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Santa Lucia fir found only in the Santa Lucia Mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "The rare Santa Lucia fir (Abies bracteata) is found only in the Santa Lucia mountains.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb: warmest month mean about 18 °C, summer months nearly rainless",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep high 25.2, low 11.4 (mean 18.3 °C); Jul precip 0.3 mm vs Jan 197.1 mm; Dec low 6.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA 2023 zone 10a in the Big Sur valley",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+    "quote": "Map legend: 10a, 30 to 35 °F, −1.1 to 1.7 °C; valley pixels match the 10a colour",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Grid coldest night of an average year in the 10a band",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC 0.3; frostDays 0.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "August afternoons near 25 °C, nights near 11 °C; about 190–200 mm in each winter month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Aug highC 25.1, lowC 11.5; precip Dec 190.8, Jan 197.1, Feb 190.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Village services along about 1.6 km including a post office, bakery, lodge and Big Sur Station visitor center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California",
+    "quote": "Services along about 1 mile (1.6 km) of the highway include a post office, the Big Sur Bakery, the Big Sur Lodge",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "North Pacific High, northwesterly winds, Ekman upwelling and a surface-based inversion",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "These prevailing summer winds from the northwest drive the ocean surface water slightly offshore (through the Ekman effect) which generates an upwelling of colder subsurface water.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer fog common below about 600 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "Summer fog is common below about 2,000 feet (610 m) elevation.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Big Sur about 960 mm a year and Monterey about 480 mm; August highs about 25 °C vs 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Big Sur annual precipMm 958.8, Aug highC 25.1; Monterey (same tool) Aug highC 20.4, precipMm 479.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Highway closed more than 55 times by landslides",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "The highway has been closed more than 55 times by landslides",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Basin Complex eight-day evacuation and 27 homes; Pfeiffer Fire 34 homes near Pfeiffer Ridge Road and Sycamore Canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "it destroyed 27 homes … The Pfeiffer Fire from December 17 to 20, 2013 … destroyed 34 homes in an area near Pfeiffer Ridge Road and Sycamore Canyon Road.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Soberanes Fire destroyed 57 homes in Garrapata and Palo Colorado Canyon areas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Soberanes_Fire",
+    "quote": "The fire destroyed 57 homes and 11 outbuildings in the Garrapata Canyon and Palo Colorado Canyon areas",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "EPA expects more severe, frequent and extensive wildfires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "1972 Molera Fire followed by a November mudflow around the post office",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California",
+    "quote": "on November 18, 1972, a mudflow deposited several feet of mud around the Post Office and a few other nearby buildings.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Post-fire flash floods and debris flows a major concern",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/special-topics/big-sur-landslides",
+    "quote": "Flash floods and debris flows are a major concern following wildfire.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Pfeiffer Big Sur averaged about 1,090 mm (1914–1987) but got about 390 mm in 1975–76 and 2,160 mm in 1982–83",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "rainfall averaged about 43 in. (109 cm) annually from 1914 to 1987. In 1975–1976, it rained only 15 in. (39 cm)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "EPA expects longer dry periods and more severe droughts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "periods without rain are likely to become longer, making droughts more severe.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Station record 43.9 °C on 7 September 2020; record low −3.3 °C on 9 February 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "The record maximum temperature was 111 °F (43.9 °C) on September 7, 2020, and the record low was 26 °F (−3.3 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About two days a year above 35 °C on the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual daysAbove35C 1.9 on the grid",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Heavy smoke from Soberanes burnout operations; fire burned July to October 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Soberanes_Fire",
+    "quote": "Heavy smoke resulted from the burnouts.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "EPA: wildfire smoke reduces air quality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Wildfire smoke can reduce air quality and increase medical visits",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Bus service interrupted by high winds and severe weather",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California",
+    "quote": "Service can be interrupted by high winds and severe weather.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "January 2021 storm sent a debris flow down Rat Creek that blew out part of Highway 1",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/news/intense-storm-washes-out-highway-1-big-sur-again",
+    "quote": "The intense storm that hit California’s coast between January 26 and 28, 2021, blew out a portion of Highway 1 near Big Sur.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Mud Creek buried about 400 m of Highway 1 under more than 20 m of rock and dirt on 20 May 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/special-topics/big-sur-landslides/science/science-topics/mud-creek",
+    "quote": "In 2017, the massive Mud Creek landslide buried a quarter-mile of the famous coastal Highway 1 of California, with rocks and dirt more than 65 feet deep.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Mud Creek road reopened July 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "The road was reopened on July 18, 2018.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Regent’s Slide began 9 February 2024; highway reopened 14 January 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-1-14-26",
+    "quote": "The slide originated on February 9, 2024 … Caltrans will open the portion of Highway 1 closed by Regent's Slide",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Paul’s Slide closed the highway on 14 January 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kqed.org/news/12069761/californias-highway-1-fully-opens-through-big-sur-years-after-major-landslides",
+    "quote": "Paul's Slide, located about six miles south of Regent's Slide, hit … on Jan. 14, 2023",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Paul’s Slide section reopened in June 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://localnewsmatters.org/2024/06/24/highway-1-at-pauls-slide-reopens-bringing-normalcy-after-more-than-a-year-of-closure/",
+    "quote": "Highway 1 at Paul’s Slide reopens, bringing normalcy after more than a year of closure",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "6.8-mile (11 km) section near Regent’s Slide closed again in February 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-2-17-2026",
+    "quote": "Highway 1 on Big Sur Coast Remains Closed Near Regent's Slide",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Full closure from 18 November 2026 over post-fire debris-flow threat",
+    "verdict": "supported",
+    "sourceUrl": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-11-18-2026",
+    "quote": "Highway 1 on Big Sur Coast to Fully Closed Due to Threat of Post-Fire Debris Flow",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Reopened 20 November 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-11-20-2026",
+    "quote": "Highway 1 on the Big Sur coast has reopened as of 8:30 am Friday, November 20",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2018 census estimate: median owner-occupied home value $877,100",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "the median value of owner-occupied housing units was $877,100.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Terrain, the coastal plan and building costs keep Big Sur undeveloped",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "The mountainous terrain, restrictions imposed by the Big Sur Coastal Use Plan, limited availability of property that can be developed, and the expense required to build",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "About 2,300 mm near ridge tops; snow common on higher ridges",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "Scientists estimate that about 90 in. (230 cm) falls on average near the ridge tops.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Rain shadow: forest gives way to oak woodland then chaparral",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "In the rain shadow, the forests disappear and the vegetation becomes open oak woodland, then transitions into the more familiar fire-tolerant California chaparral scrub.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "claim": "Post office renamed Big Sur in 1915",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California",
+    "quote": "the rubber stamp using that name was returned on March 6, 1915, cementing the name in place.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "claim": "About 300 homes evacuated along Palo Colorado Canyon in 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Soberanes_Fire",
+    "quote": "forced the evacuation of about 300 homes in the community along Palo Colorado Canyon.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "claim": "Harlan homestead near Lucia in 1885; Lucia Lodge still run by descendants as of 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "Wilber Harlan, a native of Indiana, homesteaded near Lucia in 1885. … still operating the Lucia Lodge.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "claim": "Gorda filling station prices high to support a diesel generator",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "The filling station in Gorda has one of the highest prices in the United States, as it is far from the electrical grid",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "claim": "Esalen named after Native Americans at the hot springs; Human Potential Movement",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "Esalen is named after the Native Americans who congregated there at the natural hot springs possibly for thousands of years.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Pfeiffer Falls Trail rerouted after Basin Complex mudslides, reopened 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pfeiffer_Big_Sur_State_Park",
+    "quote": "Mud slides caused by the Basin Complex fire necessitated rerouting the Pfeiffer Falls Trail, re-opened 13 years later in 2021.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Five camps in the 19 km (12 miles) from Big Sur Station; winter crossings can be impossible; strenuous",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/lospadres/recreation/pine-ridge-trailhead-big-sur",
+    "quote": "There are five camps located along the Pine Ridge Trail in the 12 miles of trail between the Big Sur Station and Redwood Camp.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Pine Ridge river crossings can be impossible in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/lospadres/recreation/pine-ridge-trailhead-big-sur",
+    "quote": "During the winter, these crossings can be impossible due to high water levels and dangerous river flow.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "McWay Falls one of two California waterfalls plunging into the ocean; parking usually unavailable summer weekends",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "one of only two waterfalls in California that plunge directly into the ocean. … parking is very limited and usually unavailable on summer weekends and holidays.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Pfeiffer Beach via narrow Sycamore Canyon Road; 60-car lot usually full; summer shuttle",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "The parking lot at the beach only accommodates 60 vehicles and is usually full on summer and holiday weekends. During the summer, a shuttle operates",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Free Discovery Center near Andrew Molera; condor releases since 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "In 1997, the Ventana Wildlife Society began releasing captive-bred California Condors in Big Sur.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "Henry Miller Memorial Library opened 1981; Miller in Big Sur 1944–1962",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "The Henry Miller Memorial Library is a nonprofit bookstore and arts center that opened in 1981 as a tribute to the writer.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "claim": "Point Sur Lightstation the only complete 19th-century lighthouse complex open to the public in California",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "Point Sur Lightstation, the only complete nineteenth century lighthouse complex open to the public in California.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "claim": "River Run founded 1971, held in October for the Fire Brigade and Health Center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "Civic leaders in Big Sur stage a run each year in October to raise funds for the Big Sur Volunteer Fire Brigade and the Big Sur Health Center.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Northbound traffic backs up about 32 km to Carmel Highlands on peak weekends",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "North-bound traffic during the peak summer season and holiday weekends is often backed up for about 20 miles (32 km) from Big Sur Village to Carmel Highlands.",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Fewer than 300 hotel rooms; 16 public restrooms for almost 5 million visitors",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "There are only 16 public restrooms along the entire coast to accommodate the almost 5 million annual visitors.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "About 60% of the coastal region allows no development; no chain hotels, supermarkets or fast food",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "About 60% of the coastal region is owned by governmental or private agencies which do not allow any development.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "MST bus three times a day in summer, weekends only in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California",
+    "quote": "The summer schedule operates from Memorial Day to Labor Day three times a day, while the winter schedule only offers bus service on weekends.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Fog drip 125 cm (2014) and 31 cm (2015), up to half of annual rainfall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "researchers recorded summer seasonal totals of 125 centimetres (49 in) and 31 centimetres (12 in) of fog water drip under open shrub canopies.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Southernmost natural redwood grove lies in the Big Sur region",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "The southernmost naturally occurring grove of redwoods is found within the Big Sur region in the Southern Redwood Botanical Area",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Mining Ridge gauge at 1,200 m near Cone Peak often the wettest in Monterey and SF Bay areas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "The gauge frequently receives more rain than any gauge in the Monterey and San Francisco Bay Areas.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Wettest five days about 175 mm; longest dry spell about 127 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest5DayMm 174.3; longestDrySpellDays 126.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons about 0.4 °C warmer than the 1991–2020 normal",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.4, janLowDeltaC 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "EPA: sea level likely to rise one to four feet (30–120 cm); bluffs and cliffs erode; coastal highways threatened",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Sea level is likely to rise between one and four feet in the next century.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "claim": "Summer fog about a third more frequent early in the 20th century",
+    "verdict": "supported",
+    "sourceUrl": "https://news.berkeley.edu/2010/02/16/fog_redwoods/",
+    "quote": "early in the 20th century the frequency of summer fog was 33 percent greater than it has been in recent decades",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Coast redwood thick bark protects against fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "Its thick bark, along with foliage that starts high above the ground, protect the species from both fire and insect damage",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Esselen in Big Sur by 3500 BC",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "Archaeological evidence shows that the Esselen lived in Big Sur as early as 3500 BC",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Ekheahan district: upper Arroyo Seco and Big Sur River watersheds, coast between Posts and Big Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Esselen",
+    "quote": "Ekheahan, including the upper watersheds of the Arroyo Seco and Big Sur Rivers along with a section of the Big Sur coast between Posts and Big Creek",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Esselen made to labour at Missions San Carlos, Soledad and San Antonio",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Esselen",
+    "quote": "The Esselen were required to labor at the three nearby missions, Mission San Carlos, Mission Nuestra Señora de la Soledad, and Mission San Antonio de Padua.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Rancho El Sur granted by Figueroa to Alvarado in 1834",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "On July 30, 1834, Figueroa granted Rancho El Sur, two square leagues of land totalling 8,949-acres (3,622 ha), to Juan Bautista Alvarado.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "John Davis on the Big Sur River in 1853; Innocentis bought in 1868",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "John Davis who in 1853 built a cabin … In 1868, Native Americans Manual and Florence Innocenti bought Davis' cabin and land for $50.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Pfeiffers stopped at Sycamore Canyon in 1869",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California",
+    "quote": "In the winter of 1869, Michael and Barbara Laquet Pfeiffer … were forced to stop for the season in the Sycamore Canyon area",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Redwoods cut from the 1860s; lime kilns east of Bixby Creek and at Limekiln Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "From the 1860s through the start of the twentieth century, lumbermen cut down most of the readily accessible coast redwoods.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Tanbark for the tanning industry",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "Tanbark was used to manufacture tannic acid, necessary to the growing leather tanning industry located in Santa Cruz",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1900 register: 47 of 61 men farmers or ranchers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "The 1900 Monterey County voting register indicates 61 male voters in the Big Sur area. The majority (47) were either farmers or ranchers.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Rough road often impassable in winter; paved road begun 1924, completed 1937",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California",
+    "quote": "Until about 1924, a rough dirt road that was often impassible in winter connected residents with Carmel and Monterey",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "John Pfeiffer sold land to the state in 1933",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pfeiffer_Big_Sur_State_Park",
+    "quote": "sold 700 acres (2.8 km2) to the state of California in 1933.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Census Bureau 2018 estimate 1,728 residents; local estimates 1,800–2,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "In 2018, the Census Bureau estimated there were 1,728 residents",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "About half of businesses depend on hospitality",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "about half the businesses derive their income from the hospitality industry",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Esselen Tribe acquired 1,199 acres (485 ha) of Adler Ranch in July 2020 with a state grant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Esselen",
+    "quote": "The Adler family agreed to sell 1,199 acres (485 ha) of the Adler Ranch. The land was purchased through a $4.52 million grant",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Tom Little Bear Nason quote",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Esselen",
+    "quote": "“It is beyond words for us, the highest honor,” said Tom Little Bear Nason, chairman of the Esselen Tribe of Monterey County.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Fire scars on sugar pines record at least six fires 1790–1901",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "A study of fire scars on sugar pines on Junipero Serra Peak found that at least six fires had burned the region between 1790 and 1901.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Molera Fire August 1972",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur_Village,_California",
+    "quote": "In August 1972, the Molera Fire burned the hills above Big Sur.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Basin Complex closed Highway 1 over the July 4 weekend; tourism lost a third of summer revenue",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "forced an eight-day evacuation of Big Sur and the closure of Highway 1, beginning just before the July 4, 2008 holiday weekend.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Soberanes Fire: illegal campfire, 53,470 ha, bulldozer operator killed, about $260 million",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Soberanes_Fire",
+    "quote": "It destroyed 57 homes and killed a bulldozer operator, and cost about $260 million to suppress",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Dolan Fire, deliberately set, killed a dozen condors at the VWS sanctuary",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "The Dolan Fire killed a dozen Critically Endangered California Condors when it burned through the 80 acres (32 ha) Big Sur Condor Sanctuary",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Condor nest in a redwood in 2006, first in Northern California in over 100 years; sea-carcass diet low in lead",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Sur",
+    "quote": "carcasses of large sea creatures that have washed ashore, which are unlikely to be contaminated with lead",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Sur series: moderately deep, somewhat excessively drained stony sandy loam, 30–85 percent slopes",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SUR.html",
+    "quote": "Sur soils are moderately deep, somewhat excessively drained … on uplands and have slopes of 30 to 85 percent",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Pfeiffer series: deep, well drained, from sandstone, schist, gneiss and granitic rock; gravelly coarse sandy loam surface",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PFEIFFER.html",
+    "quote": "Pfeiffer soils are deep and well drained, formed from material weathered from sandstone, schist, gneiss, and granitic rocks",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Tomatoes, eggplant, melons and peppers likely to struggle in cool coastal summers",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/node/106037",
+    "quote": "Cool temperatures for most of the summer means that tomatoes, eggplant, melons and peppers are likely to struggle in most coastal areas.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Foggy coastal planting calendar lists kale, broccoli, carrots and peas",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/media/291724",
+    "quote": "Planting calendar for foggy areas of San Francisco and coastal San Mateo County … kale, broccoli, lettuce, carrots, peas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "EPA: chilling insufficient for many of today’s fruit trees",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Chilling will be insufficient in much of California for the types of fruit trees found in the state today.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Monterey Bay Master Gardeners: choose fruit trees for chill hours, summer heat and coastal influence",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/site/uc-master-gardeners-monterey-santa-cruz-counties/class-resources-handouts",
+    "quote": "weighing chill hours, summer heat, and coastal influence when picking fruit trees",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file describes Big Sur coast near Julia Pfeiffer Burns State Park; CC BY-SA 3.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Sur_Coast_California.JPG",
+    "quote": "Big Sur Coast in Central California looking south near Julia Pfeiffer Burns State Park",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.biome",
+    "was": "Coast redwood forest in the canyons with tanoak, coast live oak and California bay laurel; coastal scrub and chaparral on the slopes, and the rare Santa Lucia fir on the range",
+    "now": "Coast redwood forest in the canyons with tanoak, coast live oak and California bay laurel; coastal shrubs and chaparral on the slopes, and the rare Santa Lucia fir, found only in these mountains",
+    "why": "The source speaks of coastal shrub canopies and chaparral; no page read names coastal scrub as a community here."
+   },
+   {
+    "field": "history.why",
+    "was": "Two things meet at Big Sur: the tallest coastal mountain in the contiguous United States and a cold ocean. Each summer, northwesterly winds around the North Pacific High drive surface water offshore and draw colder water up from below; air crossing it is cooled from beneath, forming an inversion and the fog that is common here below an elevation of about 600 m. Ridges above that lid usually rise into warmer, clearer air. In winter the mountains lift Pacific storms, so rain increases with height; scientists estimate about 2,300 mm a year near the ridge tops. The village, in the redwood-lined Big Sur River valley, gets wet winters, dry summers and almost no frost.",
+    "now": "Two things meet at Big Sur: the tallest coastal mountain in the contiguous United States and a cold ocean. Each summer, northwesterly winds around the North Pacific High drive surface water offshore and draw colder water up from below; air crossing it is cooled from beneath, forming a surface-based inversion and the fog that is common here below an elevation of about 600 m. Ridges higher than that stand above the usual fog. In winter the mountains lift Pacific storms, so rain increases with height; scientists estimate about 2,300 mm a year near the ridge tops. The village, in the redwood-lined Big Sur River valley, gets wet winters, dry summers and almost no frost.",
+    "why": "No source read says the ridges usually rise into warmer, clearer air; the sentence now says only what follows from fog being common below about 610 m."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "The Esselen lived along this coast and in the Santa Lucia Range for thousands of years; archaeological evidence places them in Big Sur by about 3500 BC. Their Ekheahan district took in the upper Big Sur River and Arroyo Seco watersheds and the coast between Posts and Big Creek, with Rumsen neighbours to the north and Salinan people to the south. From the 1770s Spanish soldiers and missionaries forced Esselen families into Missions San Carlos, Soledad and San Antonio, where disease, forced labour and violence devastated them. In 1834 Governor José Figueroa granted Rancho El Sur to Juan Bautista Alvarado. A settler built a cabin on the Big Sur River in 1853, and in 1868 the Innocentis, a Native American couple, bought it; Michael and Barbara Pfeiffer settled at Sycamore Canyon in 1869.",
+    "now": "The Esselen lived along this coast and in the Santa Lucia Range for thousands of years; archaeological evidence places them in Big Sur by about 3500 BC. Their Ekheahan district is believed to have taken in the upper Big Sur River and Arroyo Seco watersheds and the coast between Posts and Big Creek, with Rumsen neighbours to the north and Salinan people to the south. From the 1770s the Esselen were made to labour at Missions San Carlos, Soledad and San Antonio, where disease, starvation, forced labour and torture devastated them. In 1834 Governor José Figueroa granted Rancho El Sur to Juan Bautista Alvarado. John Davis claimed land on the Big Sur River and built a cabin there in 1853; in 1868 the Innocentis, a Native American couple, bought it, and Michael and Barbara Pfeiffer settled at Sycamore Canyon in 1869.",
+    "why": "Esselen page says the districts are what researchers believe, and describes required mission labour with disease, starvation, forced labour and torture; the 1853 settler is named on the Pfeiffer Big Sur State Park page."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "The year-round population is estimated at 1,800 to 2,000, only a few hundred more than in 1900, and about half of local businesses depend on hospitality. Henry Miller lived here for almost 20 years from 1944, and the Esalen Institute at the hot springs helped popularize the human potential movement in the 1960s. The 1986 Big Sur Local Coastal Plan keeps the coast sparsely built. In July 2020 the Esselen Tribe of Monterey County took ownership of 485 ha of the former Adler Ranch on the Little Sur River, bought with a state grant; its chairman, Tom Little Bear Nason, called it “the highest honor.”",
+    "now": "The Census Bureau estimated 1,728 residents in the Big Sur census tract in 2018, and local estimates run to 1,800–2,000, only a few hundred more than in 1900; about half of local businesses depend on hospitality. Henry Miller lived here from 1944 to 1962, and the Esalen Institute at the hot springs helped popularize the Human Potential Movement in the 1960s. The 1986 Big Sur Local Coastal Plan keeps the coast sparsely built. In July 2020 the Esselen Tribe of Monterey County took ownership of 485 ha of the former Adler Ranch on the Little Sur River, bought with a state grant; its chairman, Tom Little Bear Nason, called it “the highest honor.”",
+    "why": "Added the Census Bureau tract estimate the Big Sur page quotes (no 2020 count exists for Big Sur); Miller’s years given exactly as the source states."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Fire is old here. The Esselen burned to favour food plants, and fire scars on sugar pines on Junipero Serra Peak record at least six fires between 1790 and 1901. In August 1972 the Molera Fire burned the slopes above the village; that November, heavy rain on four tributaries of the Big Sur River sent a mudflow that buried ground around the post office and nearby buildings.",
+    "now": "Fire is old here. Native Americans burned chaparral to increase food production, and fire scars on sugar pines on Junipero Serra Peak record at least six fires between 1790 and 1901. In August 1972 the Molera Fire burned the hills above the village; that November, heavy rain on four tributaries of the Big Sur River sent a mudflow that deposited mud around the post office and a few nearby buildings.",
+    "why": "The source says Native Americans burned chaparral to increase food production; it does not name the Esselen or food plants."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The road is the other constant. On 20 May 2017 the Mud Creek slide buried about 400 m of Highway 1 under rock and soil more than 20 m deep; the road reopened in July 2018. Caltrans closed the highway at Paul’s Slide from 14 January 2023 to 23 June 2024, and Regent’s Slide, which began on 9 February 2024, kept another section shut until 14 January 2026. USGS scientists monitor this coast because cliff collapse, deep slides and post-fire debris flows all threaten it.",
+    "now": "The road is the other constant. On 20 May 2017 the Mud Creek slide buried about 400 m of Highway 1 under rock and soil some 20 m deep; the road reopened in July 2018. Paul’s Slide closed the highway from 14 January 2023 to 23 June 2024, and Regent’s Slide, which began on 9 February 2024, kept another section shut until 14 January 2026. Within weeks a stretch of about 11 km near Regent’s Slide closed again for storm cleanup, and on 18–20 November 2026 Caltrans shut the highway south of Nepenthe because storms threatened post-fire debris flows. USGS scientists study this coast, where deep-seated landslides, post-fire debris flows and cliff collapse are all hazards.",
+    "why": "USGS gives the depth as more than 65 feet (about 20 m), not more than 20 m; the paragraph ended in January 2026 although the highway closed again in February and November 2026."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Winter storms bring about 190–200 mm of rain a month, interrupt the Monterey bus service, and in January 2021 a storm caused mudslides and debris flows along Highway 1.",
+    "now": "Winter storms bring about 190–200 mm of rain a month and can interrupt the Monterey bus service; the storm of 26–28 January 2021 sent a debris flow down Rat Creek, south of the village, that blew out part of Highway 1.",
+    "why": "The source opened (USGS) describes the Rat Creek debris flow of the 26–28 January 2021 storm, not mudslides along the whole highway."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Highway 1 has been closed more than 55 times by landslides; Mud Creek buried about 400 m of road in 2017, and Paul’s and Regent’s slides kept sections shut from January 2023 to January 2026.",
+    "now": "Highway 1 has been closed more than 55 times by landslides; Mud Creek buried about 400 m of road in 2017, Paul’s and Regent’s slides kept sections shut from January 2023 to January 2026, and a post-fire debris-flow threat closed it again in November 2026.",
+    "why": "Caltrans closed the highway again on 18–20 November 2026; the note stopped at January 2026."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Housing is scarce and costly because terrain and the 1986 Big Sur Local Coastal Plan sharply limit building, and its single highway, Highway 1, has been closed for months at a time by landslides, most recently until January 2026.",
+    "now": "Housing is scarce and costly: the Census Bureau’s 2018 estimate put the median owner-occupied home value at $877,100, and terrain and the 1986 Big Sur Local Coastal Plan sharply limit building. Highway 1, the single road along the coast, was closed for months at a time by landslides until January 2026 and shut again for storm debris in February and November 2026.",
+    "why": "“Most recently until January 2026” was out of date: Caltrans closed sections again in February 2026 and on 18–20 November 2026. Housing cost now rests on the census figure the Big Sur page quotes."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "NRCS official series descriptions (read through search results) describe the Monterey County Sur soils on steep uplands as moderately deep, somewhat excessively drained stony sandy loams on 30–85 percent slopes, and the associated Pfeiffer soils as deep, well-drained gravelly coarse sandy loams with a neutral surface (pH 6.6). Which series lie under the village itself was not confirmed. The pH range is an editor’s estimate, not a published range.",
+    "now": "NRCS official series descriptions, read only through search results, describe the Sur soils of the Santa Lucia Range as moderately deep, somewhat excessively drained stony sandy loams on 30–85 percent slopes, medium acid to neutral, and the associated Pfeiffer soils as deep, well-drained gravelly coarse sandy loams from sandstone, schist, gneiss and granitic rock. Which series lie under the village itself was not confirmed. The pH range is an editor’s estimate, not a published range, and the low water-holding rating is inferred from the stony, gravelly textures.",
+    "why": "No search result confirmed a neutral Pfeiffer surface at pH 6.6; the Sur reaction class and the basis of the water-holding rating are now stated."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Kale, Broccoli, Snow peas, Carrots, Zucchini, Cucumbers",
+    "now": "Kale, Broccoli, Peas, Carrots, Zucchini, Cucumbers",
+    "why": "UC planting calendars for foggy coastal gardens list peas, not specifically snow peas."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "UC Master Gardeners in the Monterey Bay area advise choosing fruit trees for chill hours, summer heat and coastal influence. With winter nights near 6 °C and frost on about one night a year, low-chill varieties are probably the safer choice, and flat, sunny ground is scarce in this canyon.",
+    "now": "UC Master Gardeners in the Monterey Bay area advise matching fruit trees to chill hours, summer heat and coastal influence, and EPA expects chilling to become insufficient in much of California for the fruit trees grown today. With winter nights near 6 °C and frost on about one night a year, low-chill varieties are the safer choice here, and level, sunny ground is scarce on these steep slopes.",
+    "why": "Adds the EPA chilling statement the draft relied on for the tricky list; wording kept to what the sources say."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Cool-season crops such as kale, broccoli, carrots and snow peas suit the mild winters, and fog-tolerant zucchini and cucumbers can follow in summer. UC Master Gardeners warn that tomatoes, peppers, eggplant and melons struggle where summers are cool; August nights near 11 °C here argue for early varieties and the sunniest spot.",
+    "now": "UC Master Gardener planting calendars for foggy coastal gardens list kale, broccoli, carrots and peas, which suit mild, wet winters like these. For cool coastal summers UC Master Gardeners favour squash-family crops such as zucchini and cucumbers and warn that tomatoes, peppers, eggplant and melons are likely to struggle; the valley’s August afternoons near 25 °C are warmer than the open coast, but nights near 11 °C still favour early varieties and the sunniest spot.",
+    "why": "The draft applied a cool-summer warning without noting that the valley’s grid afternoons (25 °C) are warm; the night-temperature rule from Sonoma could not be confirmed and was dropped."
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "was": "Retreat centre at natural hot springs, named for the Esselen people; it helped popularize the human potential movement in the 1960s.",
+    "now": "Institute at natural hot springs, named after the Native Americans who gathered there; it helped popularize the Human Potential Movement in the 1960s.",
+    "why": "The source says Esalen is named after the Native Americans who congregated at the hot springs; it does not say the Esselen people."
+   },
+   {
+    "field": "place.thingsToDo[3].label",
+    "was": "Walk to the arch rock at Pfeiffer Beach",
+    "now": "See the offshore arch rock at Pfeiffer Beach",
+    "why": "The source describes a scenic arch rock offshore, not one reached on foot."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "Reached by narrow Sycamore Canyon Road; the small lot fills on summer weekends, when a shuttle runs from Big Sur Station.",
+    "now": "Reached by the narrow Sycamore Canyon Road; the 60-car lot is usually full on summer weekends, when a shuttle van runs from Big Sur Station.",
+    "why": "Lot size and shuttle as the Big Sur and Big Sur Village pages give them."
+   },
+   {
+    "field": "place.thingsToDo[7].label",
+    "was": "Run or cheer the Big Sur River Run through the redwoods",
+    "now": "Run or cheer the Big Sur River Run",
+    "why": "No source read says the course runs through the redwoods."
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "was": "Held since 1971 to raise money for the Big Sur Volunteer Fire Brigade and the Big Sur Health Center.",
+    "now": "Founded in 1971 and staged each October to raise money for the Big Sur Volunteer Fire Brigade and the Big Sur Health Center.",
+    "why": "The source gives the founding year and an annual October run; “held since 1971” implied an unbroken record the source does not give (the 2017 run was cancelled)."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "Cone Peak rises to an elevation of 1,571 m about 4.8 km from the sea. Summer fog is common only below an elevation of about 600 m, rain near the ridge tops is estimated at about 2,300 mm a year, and snow is common on the higher ridges in winter.",
+    "now": "Cone Peak rises to an elevation of 1,571 m about 4.8 km from the sea. Summer fog is common below an elevation of about 600 m, rain near the ridge tops is estimated at about 2,300 mm a year, and snow is common on the higher ridges in winter.",
+    "why": "The source says fog is common below about 610 m, not only below it."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "A 2010 study inferred from temperature records that redwood-coast summer fog declined during the 20th century, perhaps by about 30%, but its lead author saw no clear link to climate change.",
+    "now": "A 2010 study inferred from temperature records that summer fog along the redwood coast has declined by about a third since the early 20th century; whether the decline is natural or human-caused was left unclear.",
+    "why": "Summaries of the study give a decline of about a third (33 %) and say its cause, natural or human, was unclear; “no clear link to climate change” overstated that."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The climate figures here come from a Daymet 1 km grid checked against the Big Sur cooperative station, with 29 overlapping years: monthly temperatures agree within about 0.4 °C and precipitation within 14%. They describe the valley floor, not the headlands. They give August afternoons near 25 °C and nights near 11 °C, a summer day–night swing of about 13.5 °C, and about 960 mm of precipitation a year, almost all of it from October to April.",
+    "now": "The climate figures here come from a Daymet 1 km grid checked against the Big Sur cooperative station, with 29 overlapping years: monthly temperatures agree within about 0.4 °C on average and precipitation within 14%. They describe the valley floor, not the headlands. They give August afternoons near 25 °C and nights near 11 °C, a summer day–night swing of about 13.5 °C, and about 960 mm of precipitation a year, almost all of it from October to April.",
+    "why": "The datasheet gives 0.4 °C as an average agreement, not a maximum."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are a Daymet 1 km grid for 1996–2025, checked against GHCN-Daily station USC00040790 (Big Sur Stn, 3.5 km away, 29 overlapping years): monthly temperatures agree within 0.4 °C on average and precipitation within 14%, so no correction was applied. The grid cell sits at 178 m against the village’s 43 m. They describe the river valley, not the exposed headlands or the ridges. Record temperatures are station values quoted by Wikipedia. The hardiness zone is read from the USDA 2023 state map image. Soil series come from search results and the pH range is an editor’s estimate. Risk levels, scores and the valley-sheltering explanation are editorial.",
+    "now": "Climate figures are a Daymet 1 km grid for 1996–2025, checked against GHCN-Daily station USC00040790 (Big Sur Stn, 3.5 km away, 29 overlapping years): monthly temperatures agree within 0.4 °C on average and precipitation within 14%, so no correction was applied. The grid cell sits at 178 m against the village’s 43 m. They describe the river valley, not the exposed headlands or the ridges. Monterey’s comparison figures come from the same tool, corrected to its own station. Record temperatures are station values quoted by Wikipedia. The hardiness zone is read from the USDA 2023 state map image, where the Big Sur valley falls in the 10a colour at that scale; the grid’s coldest night of an average year, 0.3 °C, also sits in 10a. Soil series and garden guidance were read through search results, and the pH range is an editor’s estimate. Risk levels, scores and the valley-sheltering explanation are editorial.",
+    "why": "Notes now say how the zone was checked, that Monterey’s grid was station-corrected, and that garden guidance also rests on search results."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "Pfeiffer soils have a neutral surface (pH 6.6)",
+    "why": "Search results for the Pfeiffer description gave drainage, parent material and texture but no pH; the page itself was unreachable."
+   },
+   {
+    "field": "place.thingsToDo[7].label",
+    "claim": "The Big Sur River Run goes through the redwoods",
+    "why": "No page read describes the course."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Night temperatures near 11 °C harm warm-season crops (Sonoma 55 °F rule)",
+    "why": "The Sonoma UC page was not reachable and search results did not repeat the rule."
+   },
+   {
+    "field": "history.why",
+    "claim": "Ridges above the fog usually rise into warmer, clearer air",
+    "why": "Not stated by any source read; replaced with what follows from fog being common below about 610 m."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "USDA Forest Service — Ventana Wilderness page",
+    "why": "No claim in the file rests on it."
+   }
+  ]
+ }
+}

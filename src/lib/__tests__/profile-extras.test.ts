@@ -47,7 +47,9 @@ describe("experience copy (feel, seasons, fit, texture) is profile-only", () => 
     // The literal phrase (Monterey's chapter text) outranks places whose words merely start
     // with the same letters ("Bight … surge").
     const bigSur = [...searchPlaces(PLACES, "big sur").rankByPlace.entries()].sort((a, b) => a[1] - b[1]).map(([p]) => p.id);
-    expect(bigSur[0]).toBe("monterey-ca");
+    expect(bigSur[0]).toBe("big-sur-ca");
+    // Monterey's chapter text still mentions Big Sur, so it stays in the results, behind the place itself.
+    expect(bigSur).toContain("monterey-ca");
   });
 });
 
