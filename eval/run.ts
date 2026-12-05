@@ -1329,6 +1329,32 @@ function sectionQuality() {
     // Survey placeholders (9,999 = under $10,000 …) and tiny samples must not read as findings.
     if (ls?.housingBasis === "census-acs" && (ls.homeValueToIncomeRatio! < 1 || ls.homeValueToIncomeRatio! > 30 || [9999, 2_000_001].includes(ls.medianHomeValueUsd ?? 0))) mislabelled.push(`${p.id}: census figure is a placeholder (value ${ls.medianHomeValueUsd}, ratio ${ls.homeValueToIncomeRatio})`);
   }
+  // S9b: winter and summer highs/lows quoted in season text = the record. A figure passes when it is
+  // within 2 °C of the season mean or 1.5 °C of one of its months; sentences that name a month or
+  // qualify the spot ("away from the water", "on the valley floor") are left to the claim checkers.
+  const RECS = new Map((RECORDS as Array<{ placeId: string; periods: Record<string, { tempHighC: number[]; tempLowC: number[] }> }>).map(r => [r.placeId, r.periods["rolling-1996-2025"]!]));
+  const SEASON_MONTHS: Record<string, number[]> = { winter: [11, 0, 1], summer: [5, 6, 7] };
+  const QUALIFIED = /away from|up the hill|by the lake|on the floor|inland|in town|on the coast|at the shore|waterfront|ridge|valley floor|January|February|March|April|May|June|July|August|September|October|November|December/i;
+  const offSeason: string[] = [];
+  let seasonFigures = 0;
+  for (const e of entries) {
+    const rec = RECS.get(e.id); if (!rec) continue;
+    for (const holder of [e.experience?.seasons, e.history?.seasons]) for (const [season, months] of Object.entries(SEASON_MONTHS)) {
+      const text: string | undefined = holder?.[season]; if (!text) continue;
+      for (const [re, series] of [[/\b(?:afternoons|highs|days|afternoon highs)\s+(?:near|about|around|averaging|average|of)\s+([−-]?\d{1,2})°C/gi, rec.tempHighC], [/\b(?:nights|lows|mornings)\s+(?:near|about|around|averaging|average|of)\s+([−-]?\d{1,2})°C/gi, rec.tempLowC]] as const) {
+        for (const m of text.matchAll(re)) {
+          const ctx = text.slice(Math.max(0, m.index! - 60), m.index! + m[0].length + 60);
+          if (QUALIFIED.test(ctx)) continue;
+          seasonFigures++;
+          const x = Number(m[1]!.replace("−", "-"));
+          const vals = months.map(i => series[i]!);
+          const mean = vals.reduce((a, b) => a + b, 0) / vals.length;
+          if (Math.abs(x - mean) >= 2 && !vals.some(v => Math.abs(v - x) <= 1.5)) offSeason.push(`${e.id} ${season}: "${m[0]}" vs ${mean.toFixed(1)} °C`);
+        }
+      }
+    }
+  }
+  record("S9b", "winter and summer highs/lows in season text that differ from the record (all places)", `${offSeason.length} of ${seasonFigures}`, "0", offSeason.length === 0, offSeason.slice(0, 20));
   record("S9d", "hand-entered values presented as measured or calculated (ratings in receipts, sunshine notes, housing basis)", mislabelled.length, "0", mislabelled.length === 0, mislabelled.slice(0, 20));
 }
 
