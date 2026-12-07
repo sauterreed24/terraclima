@@ -46,12 +46,14 @@ Read this first each session. Keep sections short; condense old rounds.
 | S2n | phone: set home base from scratch (Find home base → Flagstaff), steps | ≤ 3 | — | — | 5 → **3** (round 8, kept trial) |
 | S2m | Compare on a phone (390×664): px to the summary / first figure | summary < 664 | — | — | 1516 / 4170 → **415 / 2576** (round 8, kept trial) |
 | S8a / S8b | "High confidence" over unchecked data / profiles misstating how figures were checked | 0 / 0+0 | — | same | same |
-| S9a | places at flagship depth with an independent claim check on file (ratchet) | never falls | — | — | — → 12 of 232 (round 9) → 18 of 238 (round 10) → **24 of 244** (round 11) |
-| S9b | winter and summer highs/lows in season text vs the record (all places) | 0 | — | — | 46 → 0 of 925 (round 10; spaced and ranged figures counted after review) → **0 of 946** (round 11) |
+| S9a | places at flagship depth with an independent claim check on file (ratchet) | never falls | — | — | — → 12 of 232 (round 9) → 18 of 238 (round 10) → 24 of 244 (round 11) → **30 of 250** (round 13) |
+| S9b | winter and summer highs/lows in season text vs the record (all places) | 0 | — | — | 46 → 0 of 925 (round 10; spaced and ranged figures counted after review) → 0 of 946 (round 11) → **0 of 965** (round 13) |
 | S9d | hand-entered values presented as measured or calculated (ratings in receipts, sunshine, housing basis, survey placeholders) | 0 | — | — | 355+ → **0** (round 9; old sunshine wording alone fails it 129 times) |
-| S1c / S1d | search for places added this round, tuning / **held-out** | ≥ 95% / ≥ 90% | — | — | 9/9 / 10/10 (round 9) → 15/15 / 17/17 (round 10) → **21/21 / 25/25** (round 11, held-out queries written before any run) |
+| S1c / S1d | search for places added this round, tuning / **held-out** | ≥ 95% / ≥ 90% | — | — | 9/9 / 10/10 (round 9) → 15/15 / 17/17 (round 10) → 21/21 / 25/25 (round 11) → **27/27 / 32/32** (round 13) |
 
 Round 9 final (two runs, non-timing rows identical, 38/38 at target after one check fix): S5a 824–836 ms (was 654 at this round's start: about 180 ms slower on desktop, inside the 1,500 target; terrain images and six more places load at start-up; not A/B-isolated), S5b 5984–6341 ms, S5c 560 KiB (was 636), S5d 2295–2385 ms, S5e 190 KB (was 139: experience text now rides with the profile).
+
+Round 13 final (two runs, non-timing rows identical, 39/39 and 38/38 at target): S5a 510–610 ms, S5b 5473–5634 ms, S5c 596 KiB, S5d 2218–2316 ms, S5e 203 KB. Initial JS 610,406 / 670,000 B gzip (six places ≈ 3.2 KB each; about 18 more fit).
 
 Round 12 final (two runs, non-timing rows identical, 39/39 and 38/38 at target): S5a 556–743 ms (second run noisy, 539–802), S5b 5271–5287 ms (was ~5820), S5c 577 KiB (was 616), S5d 2067–2089 ms, S5e 202 KB. Initial JS 591,219 / 670,000 B gzip.
 
