@@ -22,7 +22,7 @@
    "marine-layer",
    "upwelling"
   ],
-  "summaryShort": "The easternmost city in the contiguous US, an island between Passamaquoddy and Cobscook bays with 7.6 m tides, July afternoons near 24°C and water near 11°C in August.",
+  "summaryShort": "The easternmost city in the contiguous US, an island between Passamaquoddy and Cobscook bays with 7.6 m tides, July afternoons near 24°C and water near 12°C in August.",
   "summaryImmersive": "Twice a day the sea at Eastport’s piers fills and drains again, with tides of about 7.6 m. The city sits on Moose Island between Cobscook Bay and Passamaquoddy Bay, and about 3 km north-northeast of downtown the tide spins up Old Sow, described as the largest tidal whirlpool in the Western Hemisphere. That churn matters for the air. Strong tidal currents keep much of the Bay of Fundy mixed from top to bottom, so its surface stays cold, and warm, moist summer air moving over cold water off Maine condenses into the advection fog the coast is known for. The record here shows July afternoons near 24°C and nights near 13°C, about 164 frost-free days and about 1,350 mm of precipitation spread through every month. Winters are long: January nights near −10°C, frost on about 146 nights and snow on the ground on about 147 days. Across the water lie the Canadian islands of Deer Island and Campobello.",
   "whyDistinct": "Fundy-region tides are among the largest anywhere, and their currents stir the water column so thoroughly that the sea surface stays cold through summer; on the Maine coast, tides also bring colder water up and hasten fog when warm, moist air arrives from the south. Eastport sits in that churned water, an island ringed by tidal passages. National Weather Service near-shore normals put Eastport’s water at about 11°C even in July and August, but no fog count for the town was found, so its fog is inferred from the regional mechanism. The water also tempers winter: on the 2023 USDA map, Moose Island and the shore are zone 6a, while land a short distance inland is 5b.",
   "climate": {
@@ -116,7 +116,7 @@
    "flood": {
     "level": "low",
     "trend": "worsening",
-    "note": "Flood exposure here is mainly coastal (see coastal); EPA reports Northeast precipitation from extremely heavy storms has risen 70% since 1958."
+    "note": "Flood exposure here is mainly coastal (see coastal); EPA’s 2016 Maine fact sheet reported that precipitation from extremely heavy storms in the Northeast had risen 70% since 1958."
    },
    "drought": {
     "level": "low",
@@ -296,7 +296,7 @@
   "seasons": {
    "winter": "Afternoons near 1°C and nights near −9°C, with frost on about 146 nights a year and snow on the ground on about 147 days; the Eastport station’s 1991–2020 normal snowfall is about 157 cm. With tides of about 7.6 m, the spacious harbour has historically stayed free of ice.",
    "spring": "Slow to warm: afternoons climb from about 5°C in March to 16°C in May, and nights stay near or below freezing until April. In the editor’s reading the sea, still cold from winter, holds the season back; about 335 mm falls over the three months.",
-   "summer": "Afternoons near 23°C and nights near 12°C, with no days above 35°C in an average year of the grid record. July and August are the driest months, at about 85–90 mm each. Fog off the cold water is possible all summer; the near-shore sea stays near 11°C even in August.",
+   "summer": "Afternoons near 23°C and nights near 12°C, with no days above 35°C in an average year of the grid record. July and August are the driest months, at about 85–90 mm each. Fog off the cold water is possible all summer; the near-shore sea stays near 12°C even in August.",
    "autumn": "September afternoons still reach about 20°C, but by November they are down near 8°C, and October to December is the wettest stretch, about 125–145 mm a month. September brings the Maine Salmon Festival and the Pirate Festival to the downtown waterfront."
   },
   "travelerFit": "Visitors come for the tides and Old Sow, the summer ferry to Deer Island, Shackford Head’s trails and the Fourth of July, with day trips to West Quoddy Head Lighthouse and Roosevelt Campobello International Park.",
@@ -1256,6 +1256,24 @@
     "was": "Afternoons ease from about 20°C in September to 8°C in November, and October to December is the wettest stretch, about 125–145 mm a month. September brings the Maine Salmon Festival and the Pirate Festival to the downtown waterfront.",
     "now": "September afternoons still reach about 20°C, but by November they are down near 8°C, and October to December is the wettest stretch, about 125–145 mm a month. September brings the Maine Salmon Festival and the Pirate Festival to the downtown waterfront.",
     "why": "2026-12-07 voice check: sentence pattern repeated across nine places; figures unchanged."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "The easternmost city in the contiguous US, an island between Passamaquoddy and Cobscook bays with 7.6 m tides, July afternoons near 24°C and water near 11°C in August.",
+    "now": "The easternmost city in the contiguous US, an island between Passamaquoddy and Cobscook bays with 7.6 m tides, July afternoons near 24°C and water near 12°C in August.",
+    "why": "2026-12-07 third-pass re-check: NOAA coastal water temperature guide, Eastport: August 53.5 °F (11.9 °C); July 50.6 °F."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 23°C and nights near 12°C, with no days above 35°C in an average year of the grid record. July and August are the driest months, at about 85–90 mm each. Fog off the cold water is possible all summer; the near-shore sea stays near 11°C even in August.",
+    "now": "Afternoons near 23°C and nights near 12°C, with no days above 35°C in an average year of the grid record. July and August are the driest months, at about 85–90 mm each. Fog off the cold water is possible all summer; the near-shore sea stays near 12°C even in August.",
+    "why": "2026-12-07 third-pass re-check: NOAA coastal water temperature guide, Eastport: August 53.5 °F (11.9 °C)."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Flood exposure here is mainly coastal (see coastal); EPA reports Northeast precipitation from extremely heavy storms has risen 70% since 1958.",
+    "now": "Flood exposure here is mainly coastal (see coastal); EPA’s 2016 Maine fact sheet reported that precipitation from extremely heavy storms in the Northeast had risen 70% since 1958.",
+    "why": "2026-12-07 third-pass re-check: the 70% figure is from EPA’s 2016 fact sheet, not a current report."
    }
   ],
   "removed": [

@@ -1,0 +1,333 @@
+{
+ "results": [
+  {
+   "place": "eastport-me",
+   "field": "place.growability.homeGarden",
+   "claim": "Many vegetables sensitive to cold, grow only in frost-free months",
+   "verdict": "correct",
+   "evidence": "UMaine Extension Bulletin #2752 'Extending the Gardening Season': many vegetable crops are very sensitive to cold weather and the majority grow only during the frost-free months. (Seen in search snippet; extension.umaine.edu not reachable from sandbox.)",
+   "sourceUrl": "https://extension.umaine.edu/publications/2752e/",
+   "fix": ""
+  },
+  {
+   "place": "eastport-me",
+   "field": "place.climate.hardinessZone",
+   "claim": "2023 USDA zone 6a on the Eastport shore, 5b inland",
+   "verdict": "correct",
+   "evidence": "Official 2023 USDA PHZM Maine state map (1991-2020) shows the Eastport dot on the green 6a coastal strip, with teal 5b immediately inland across Washington County.",
+   "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/ME150_HS.png",
+   "fix": ""
+  },
+  {
+   "place": "eastport-me",
+   "field": "place.growability.homeGarden",
+   "claim": "Start lettuce, greens, radishes, scallions in a cold frame",
+   "verdict": "correct",
+   "evidence": "UMaine news item 'BDN cites UMaine Extension information about growing crops in cold frames': starting lettuce, other greens, radishes or scallions in cold frames gives harvests before the regular season. Couldn't open the bulletin text itself (host blocked).",
+   "sourceUrl": "https://umaine.edu/news/?p=96339",
+   "fix": ""
+  },
+  {
+   "place": "eastport-me",
+   "field": "place.summaryShort",
+   "claim": "Near-shore water about 11°C in July and August",
+   "verdict": "wrong",
+   "evidence": "NCEI Coastal Water Temperature Guide, Eastport ME monthly means: Jul 50.6°F (10.3°C), Aug 53.5°F (11.9°C), Sep 54.5°F (12.5°C). So August is about 12°C, and September is the warmest month. The text says 'near 11°C in August'.",
+   "sourceUrl": "https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html",
+   "fix": "'water near 12°C in August' (or 'about 10-12°C in July and August')"
+  },
+  {
+   "place": "eastport-me",
+   "field": "place.liveSignals.note",
+   "claim": "Population 5,311 in 1900; median age 54.5 in 2010",
+   "verdict": "correct",
+   "evidence": "Wikipedia census table: 1900 5,311 (peak), 2020 1,288. 2010 census: 'The median age in the city was 54.5 years.' Causeway and summer-only Deer Island ferry also confirmed.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+   "fix": ""
+  },
+  {
+   "place": "eastport-me",
+   "field": "place.risks.flood.note",
+   "claim": "Northeast extreme-storm precipitation up 70% since 1958",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Maine' (Aug 2016): precipitation from extremely heavy storms has increased 70 percent since 1958 (Northeast). Side note: this is a 2016 figure; NCA5 gives 60% for 1958-2021, and 'reports' is present tense.",
+   "sourceUrl": "https://archive.epa.gov/epa/production/files/2016-09/documents/climate-change-me.pdf",
+   "fix": ""
+  },
+  {
+   "place": "mackinac-island-mi",
+   "field": "profile.deepSections[3]",
+   "claim": "Half the shoreline and adjacent waters in the Straits of Mackinac Shipwreck Preserve; M-185 hugs the shoreline",
+   "verdict": "correct",
+   "evidence": "Wikipedia: 'About half of the shoreline and adjacent waters off Mackinac Island... is protected as part of the Straits of Mackinac Shipwreck Preserve.' M-185 circles the island along its shoreline (8.0 mi/12.9 km). NWS APX confirms the 21 Oct 2019 washout between mile markers 1.5 and 4.5, and MDOT's rebuild ran in 2021.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+   "fix": ""
+  },
+  {
+   "place": "mackinac-island-mi",
+   "field": "experience.texture",
+   "claim": "Crossing the ice bridge is strongly discouraged and not an official route",
+   "verdict": "correct",
+   "evidence": "Mackinac Island Tourism Bureau (February guide): although an ice bridge sometimes forms, 'crossing over the ice is strongly discouraged'. Officials give no status or safety info for it.",
+   "sourceUrl": "https://www.mackinacisland.org/blog/post/mackinac-island-in-february/",
+   "fix": ""
+  },
+  {
+   "place": "mackinac-island-mi",
+   "field": "history.deep[1]",
+   "claim": "Car ban exceptions; 1980 Somewhere in Time exception",
+   "verdict": "wrong",
+   "evidence": "The exceptions list matches Wikipedia. But the film was shot on the island in 1979: Wikipedia (M-185) says 'In 1979, while filming Somewhere in Time, a car was brought on the island', and NYT on-location coverage is dated 6 July 1979. The film was released in 1980.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/M-185_(Michigan_highway)",
+   "fix": "'the city relaxed it in 1979 for the filming of Somewhere in Time (released 1980)'"
+  },
+  {
+   "place": "mackinac-island-mi",
+   "field": "place.summaryImmersive",
+   "claim": "Population 583 in the 2020 census",
+   "verdict": "correct",
+   "evidence": "Wikipedia: 'According to the 2020 United States census, the island has a year-round population of 583.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+   "fix": ""
+  },
+  {
+   "place": "mackinac-island-mi",
+   "field": "experience.seasons.winter",
+   "claim": "Ferry runs until the ice is too thick, usually January or February; air taxis from St. Ignace; one medical center",
+   "verdict": "correct",
+   "evidence": "Island tourism and Arnold Transit sources: the winter ferry runs until ice is too thick, usually January or February; air taxis fly from St. Ignace. NOAA St. Ignace normals for Dec-Feb are about -1.6°C highs and -8.6°C lows. The medical center is not in the current text.",
+   "sourceUrl": "https://www.mackinacisland.org/mackinac-island-winter-season/",
+   "fix": ""
+  },
+  {
+   "place": "mackinac-island-mi",
+   "field": "history.history[0]",
+   "claim": "Mishimikinaak “Big Turtle”; fishing camps around AD 900; Gitche Manitou; burial place of chiefs",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Anishinaabe named it mishimikinaak 'Big Turtle'. The French spelled it Michilimackinac and the British shortened it to Mackinac. Fishing camps with fishhooks and pottery date to about AD 900. The island is the home of Gitche Manitou and a burial place of chiefs. Blackbird's 1887 account is also confirmed.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+   "fix": ""
+  },
+  {
+   "place": "medora-nd",
+   "field": "risks.smoke",
+   "claim": "Smoke closed Interstate 94 between Belfield and Beach",
+   "verdict": "correct",
+   "evidence": "AP/NBC (April 2021): smoke from the Medora fire closed a 43-45 mile stretch of I-94 between Belfield and Beach for about four hours.",
+   "sourceUrl": "https://www.nbcnews.com/news/us-news/north-dakota-tourist-town-evacuated-because-wildfire-n1262893",
+   "fix": ""
+  },
+  {
+   "place": "medora-nd",
+   "field": "profile.deepSections[1]",
+   "claim": "Clinker from burned lignite; last burn at Buck Hill 1951–1977",
+   "verdict": "correct",
+   "evidence": "Wikipedia (TRNP geology): underground coal fires burned most of the HT Butte Lignite to form a continuous, erosion-resistant clinker layer in the South Unit, the last at Buck Hill 1951-1977. The NPS Coal Vein brochure gives the same dates.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+   "fix": ""
+  },
+  {
+   "place": "medora-nd",
+   "field": "history[0]",
+   "claim": "Archaic artifacts incl. Knife River flint spear point; Mandan and Hidatsa; eagle-trapping lodges still standing; Crow; Arikara and Lakota; waypoints and vision quests",
+   "verdict": "correct",
+   "evidence": "NPS TRNP Cultural History page: Archaic artifacts include a Knife River flint spear point. 'The most significant groups were the Mandan and Hidatsa.' Timbered lodges for eagle trapping still stand. The Crow, the Arikara and Lakota bands (1800s), buttes as waypoints and vision quest sites all match.",
+   "sourceUrl": "https://www.nps.gov/thro/learn/historyculture/cultural-history.htm",
+   "fix": ""
+  },
+  {
+   "place": "medora-nd",
+   "field": "growability.growsWell[3]",
+   "claim": "Cherry plums need two cultivars",
+   "verdict": "correct",
+   "evidence": "NDSU Extension 'Cherry plums for North Dakota': cherry plums are self-unfruitful; plant at least two cultivars for fruit set.",
+   "sourceUrl": "https://www.ndsu.edu/agriculture/extension/extension-topics/gardening-and-horticulture/fruits/best-cherry-plum-cultivars-north",
+   "fix": ""
+  },
+  {
+   "place": "medora-nd",
+   "field": "risks.wildfire",
+   "claim": "Fire began 1 April 2021 from a sagging, arcing electrical line",
+   "verdict": "correct",
+   "evidence": "AP, 1 April 2021, quoting Billings County Chief Deputy Wyckoff: 'an electrical line that sagged and arced and started the fire'. Wikipedia: 2,276 acres (about 920 ha) burned and the town was spared.",
+   "sourceUrl": "https://www.nbcnews.com/news/us-news/north-dakota-tourist-town-evacuated-because-wildfire-n1262893",
+   "fix": ""
+  },
+  {
+   "place": "medora-nd",
+   "field": "summaryImmersive / thingsToDo",
+   "claim": "Presidential library, privately operated, opened 2026 about 2.4 km west of Medora near the South Unit entrance",
+   "verdict": "correct",
+   "evidence": "Wikipedia: a non-NARA museum built by a private non-profit, on a site about 1.5 mi (2.4 km) west of Medora near the South Unit entrance. It opened to the public on 4 July 2026 (dedication 1 July).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_Presidential_Library",
+   "fix": ""
+  },
+  {
+   "place": "dauphin-island-al",
+   "field": "place.municipality",
+   "claim": "Town of Dauphin Island, Mobile County, incorporated 1988",
+   "verdict": "correct",
+   "evidence": "Wikipedia: 'an island town in Mobile County, Alabama... It was incorporated in 1988.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+   "fix": ""
+  },
+  {
+   "place": "dauphin-island-al",
+   "field": "place.growability.growsWell[0]",
+   "claim": "Alabama growers favor satsumas for hardiness, mostly Owari",
+   "verdict": "correct",
+   "evidence": "Alabama Extension 'Peel into Alabama citrus production': producers favor satsumas for their natural hardiness, and most stick to one variety, Owari.",
+   "sourceUrl": "https://www.aces.edu/blog/topics/farming/peel-into-alabama-citrus-production/",
+   "fix": ""
+  },
+  {
+   "place": "dauphin-island-al",
+   "field": "place.risks.storm.note",
+   "claim": "Frederic centre crossed the west end; 233 km/h gust atop the bridge",
+   "verdict": "correct",
+   "evidence": "NWS Mobile: 'The storm center crossed over the western end of Dauphin Island at 10pm.' A gust recorder 'at the top of the Dauphin Island Bridge' logged 145 mph (233 km/h).",
+   "sourceUrl": "https://www.weather.gov/mob/frederic",
+   "fix": ""
+  },
+  {
+   "place": "dauphin-island-al",
+   "field": "place.liveSignals.note",
+   "claim": "Rising sea level likely to increase flood insurance rates",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Alabama' (2016): 'Rising sea level is likely to increase flood insurance rates.' The Gordon Persons Bridge (SR 193) as the sole road link and the Fort Morgan ferry match Wikipedia.",
+   "sourceUrl": "https://19january2021snapshot.epa.gov/sites/static/files/2016-08/documents/climate-change-al.pdf",
+   "fix": ""
+  },
+  {
+   "place": "dauphin-island-al",
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "Population 1,778 (2020); 824 in 1990",
+   "verdict": "correct",
+   "evidence": "Wikipedia census table: 1990 824; 2020 1,778. Incorporated 1988; the town is home to Fort Gaines and the Sea Lab.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+   "fix": ""
+  },
+  {
+   "place": "dauphin-island-al",
+   "field": "place.whyDistinct",
+   "claim": "NOAA normals: July mean high 31.2 °C, mean low 25.7 °C, record low −13 °C at Dauphin Island #2",
+   "verdict": "correct",
+   "evidence": "NCEI 1991-2020 normals for Dauphin Is #2 (USC00012172), July: TMAX 88.2°F (31.2°C), TMIN 78.2°F (25.7°C). Mobile Dwtn AP: 91.7°F (33.2°C) and 75.3°F (24.1°C). The record low of 9°F (−13°C) is per Wikipedia. Width under 0.4 km matches.",
+   "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00012172.csv",
+   "fix": ""
+  },
+  {
+   "place": "paso-robles-ca",
+   "field": "place.reliefContext / deepSections[0]",
+   "claim": "Hills east of the Salinas River at 396–436 m temper the cooling; ridge along Summit, Kiler, Peachy canyons separates warmer Adelaida District",
+   "verdict": "correct",
+   "evidence": "From the 2014 TTB final rule via Wikipedia: a ridgeline along Summit, Kiler and Peachy canyons separates Templeton Gap from the warmer Adelaida District. Hills at 1,300-1,432 ft (396-436 m), 1-4 mi east of the Salinas River, temper further eastward cooling, and fog often settles there. The marine layer reaches 430-550 m.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Templeton_Gap_District_AVA",
+   "fix": ""
+  },
+  {
+   "place": "paso-robles-ca",
+   "field": "growability.tricky",
+   "claim": "Young walnut and pistachio trees vulnerable to early autumn frosts",
+   "verdict": "correct",
+   "evidence": "UC Cooperative Extension: vigorous young walnut trees growing late into fall can be damaged by high-20s°F at first frost. A UC Kern pistachio newsletter describes juvenile-tree dieback from late-October freezes.",
+   "sourceUrl": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2019-06/Pistachio_Notes_Newsletter80446.pdf",
+   "fix": ""
+  },
+  {
+   "place": "paso-robles-ca",
+   "field": "nearbyContrasts[1] / thingsToDo[3]",
+   "claim": "Most maritime part of the AVA, more fog, persistent sea breezes, harvest 10–14 days later",
+   "verdict": "correct",
+   "evidence": "The TTB 2014 rule (via Wikipedia) calls Templeton Gap 'the most maritime climate within the Paso Robles viticultural area', with more fog and more persistent sea breezes, and harvest about 10-14 days later. Templeton is 9.9 km from Paso Robles at a bearing of 213° (SSW), matching the text.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Templeton_Gap_District_AVA",
+   "fix": ""
+  },
+  {
+   "place": "paso-robles-ca",
+   "field": "profile.climateChange / risks",
+   "claim": "EPA: state warming, heat waves more common; more need for water, less supply, more severe droughts; more wildfire; smoke; insufficient chill; top-quality grape area may shrink by more than 50% in 75 years",
+   "verdict": "correct",
+   "evidence": "EPA CA fact sheet (2016): all of the state is becoming warmer and heat waves are more common. It cites more need for water but less supply, more severe droughts, and wildfires growing in severity, frequency and extent. Smoke reduces air quality, chilling will be insufficient, and top-quality grape area shrinks by more than 50% in 75 years.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+   "fix": ""
+  },
+  {
+   "place": "paso-robles-ca",
+   "field": "profile.deepSections[1]",
+   "claim": "Wine alliance claims a greater day-to-night swing than any other California appellation",
+   "verdict": "correct",
+   "evidence": "Paso Robles Wine Country Alliance Geography & Climate page: 'a greater day-to-night temperature swing than any other appellation in California'. The text rightly labels it promotional. NOAA July normals (90.5-93.2°F highs, about 53°F lows) fit a swing of about 21°C.",
+   "sourceUrl": "https://pasowine.com/paso-robles/geography-climate/",
+   "fix": ""
+  },
+  {
+   "place": "paso-robles-ca",
+   "field": "settlementsWithinZone[2]",
+   "claim": "Atascadero 29,773 (2020); founded 1913 by Edward Gardner Lewis as a planned agricultural colony",
+   "verdict": "correct",
+   "evidence": "Wikipedia: population 29,773 at the 2020 census. Edward Gardner Lewis founded the Atascadero Colony in 1913 as a planned agricultural community. It lies 15.6 km at a bearing of 187° (south) from Paso Robles.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Atascadero,_California",
+   "fix": ""
+  },
+  {
+   "place": "hanalei-hi",
+   "field": "profile.climateChange.resilienceNote",
+   "claim": "Drought may threaten taro",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Hawaii' (2016): 'increased drought may threaten taro and breadfruit, which are important traditional food sources'.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf",
+   "fix": ""
+  },
+  {
+   "place": "hanalei-hi",
+   "field": "place.thingsToDo[3]",
+   "claim": "Missionaries 1834; 1841 hall; 1912 church; museum; NRHP 1973",
+   "verdict": "correct",
+   "evidence": "Wikipedia: the first permanent missionaries arrived in 1834. The district has the 1836 mission house (now a small private museum), the 1841 Hall and the 1912 church, and was added to the NRHP in 1973.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Waioli_Mission_District",
+   "fix": ""
+  },
+  {
+   "place": "hanalei-hi",
+   "field": "profile.deepSections[2]",
+   "claim": "Botulism killed or sickened >1,300 waterbirds since 2011; detector dogs; endangered waterbirds and nēnē",
+   "verdict": "correct",
+   "evidence": "FWS Hanalei NWR: 'Since 2011, more than 1,300 waterbirds have been killed or sickened by the disease', and trained detector dogs find carcasses. The refuge is closed to the public, with a viewpoint near Princeville. Refuge founded 1972, 917 acres (about 370 ha).",
+   "sourceUrl": "https://www.fws.gov/refuge/hanalei",
+   "fix": ""
+  },
+  {
+   "place": "hanalei-hi",
+   "field": "history.deep[1]",
+   "claim": "Hoʻopulapula Haraguchi Rice Mill on the National Register",
+   "verdict": "correct",
+   "evidence": "Wikipedia: the Haraguchi Rice Mill (built 1930) is listed on the National Register of Historic Places (1983).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Haraguchi_Rice_Mill",
+   "fix": ""
+  },
+  {
+   "place": "hanalei-hi",
+   "field": "experience.seasons.winter",
+   "claim": "Very strong winter currents reported at Hāʻena",
+   "verdict": "correct",
+   "evidence": "GoHawaii (Hawaii Tourism) says Hāʻena Beach Park has pounding shorebreak and powerful rip currents in winter. Kauai Ocean Safety issued a Haʻena advisory for high surf and strong currents in Nov 2026.",
+   "sourceUrl": "https://www.gohawaii.com/islands/kauai/things-to-do/beaches/haena-beach-park-kauai",
+   "fix": ""
+  },
+  {
+   "place": "hanalei-hi",
+   "field": "place.settlementsWithinZone[1]",
+   "claim": "Princeville 2,157 (2020); master-planned homes, golf, hotel, condos; 61.3% vacant",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Princeville is mostly master-planned homes, a 27-hole golf course, a hotel and condos. It had 2,157 people in 2020, and 61.3% of its 2,502 housing units were vacant. Hanalei borders it to the west.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Princeville,_Hawaii",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 34,
+  "wrong": 2
+ },
+ "notes": "Wave 5 (Eastport, Mackinac Island, Medora, Dauphin Island, Paso Robles, Hanalei): 36 claims drawn at random (6 per place, seed 20261207, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 34 correct, 2 wrong (5.6%): Eastport's August water (NOAA coastal guide 53.5 °F, about 12 °C, not 11) and the year Somewhere in Time was filmed on Mackinac Island (1979, not 1980). Side issue fixed: Eastport's EPA 70% figure dated to the 2016 fact sheet. All recorded in each place's verification.corrected list on 2026-12-07."
+}
