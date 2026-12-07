@@ -746,7 +746,7 @@ export function livedRealityCoverage(p: Place): LivedRealityCoverage {
   const housing = ls.housingPressureIndex ?? ls.costPressure ?? ls.housingCostBurdenPct;
   const access = ls.accessRemotenessIndex ?? ls.accessFriction ?? ls.hospitalRouteMinutes;
   const axes = [housing, access].filter(v => v != null).length;
-  const sourceCount = countLivedSourceEvidence(ls.sources);
+  const sourceCount = ls.sources ? countLivedSourceEvidence(ls.sources) : (ls.sourceCount ?? 0);
   if (axes >= 2 && sourceCount > 0 && ls.note?.trim()) {
     return { axes, sourceCount, confidence: "source-backed" };
   }

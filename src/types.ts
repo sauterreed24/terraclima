@@ -276,8 +276,10 @@ export interface LivedSignals {
   medianGrossRentMoeUsd?: number;
   /** Short clause naming the dominant dated driver. */
   note?: string;
-  /** Citations for the indicators above. */
+  /** Citations for the indicators above. Profile-only: they arrive with the place's profile fields. */
   sources?: { label: string; url?: string }[];
+  /** How many sources the entry lists (written at build time, so scores never wait for the list). */
+  sourceCount?: number;
 
   /**
    * @deprecated Prefer housingPressureIndex / housingCostBurdenPct.

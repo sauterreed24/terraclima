@@ -19,6 +19,7 @@ import { PROFILE_FIELD_LOADERS } from "../generated/corpus/groups";
 import { SITE_HISTORY_GROUP_BY_ID } from "../site-history/group-index";
 import type { SiteHistoryGroup } from "../site-history/registry";
 import type { ProfileFields } from "../../lib/profile-stats-compute";
+import { applyPlaceNotes } from "./merge";
 
 type Group = SiteHistoryGroup;
 type GroupData = Record<string, ProfileFields>;
@@ -71,7 +72,8 @@ export function withProfileExtras(place: Place): Place {
   if (!fields) return place;
   let out = merged.get(place);
   if (!out) {
-    out = { ...place, ...fields };
+    const { placeNotes, ...rest } = fields;
+    out = applyPlaceNotes({ ...place, ...rest }, placeNotes);
     merged.set(place, out);
   }
   return out;
@@ -138,6 +140,34 @@ export function profileExtrasThenable(place: Place): Promise<boolean> {
     if (!ok) failed.add(group);
   });
   thenables.set(group, pending);
+  return pending;
+}
+
+let everyGroup: Thenable | null = null;
+/**
+ * One stable promise for every group's file, for React's `use` in Climate Trips (which shows risk and
+ * soil notes for every place). Fulfilled at once when all files are cached (the idle warm-up usually
+ * has them). A failed group leaves the answer false and settled: those places show without notes
+ * rather than suspending again (opening such a place's profile retries its own file).
+ */
+export function allProfileExtrasThenable(): Promise<boolean> {
+  if (ALL_GROUPS.every(group => loaded.has(group))) {
+    const done = Promise.resolve(true) as Thenable;
+    done.status = "fulfilled";
+    done.value = true;
+    return done;
+  }
+  if (everyGroup) return everyGroup;
+  const pending = Promise.all(ALL_GROUPS.map(group => {
+    const ids = Object.keys(SITE_HISTORY_GROUP_BY_ID).filter(id => SITE_HISTORY_GROUP_BY_ID[id] === group);
+    return ids.length ? loadProfileExtras({ id: ids[0]! }) : Promise.resolve(true);
+  })).then(results => results.every(Boolean)) as Thenable;
+  pending.status = "pending";
+  void pending.then(ok => {
+    pending.status = "fulfilled";
+    pending.value = ok;
+  });
+  everyGroup = pending;
   return pending;
 }
 

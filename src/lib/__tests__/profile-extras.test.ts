@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { PLACES, getPlaceSearchFields } from "../../data/places";
 import { PLACES_FULL } from "../../data/places.full";
@@ -93,7 +94,10 @@ describe("profile-only fields (citations, confidence notes, climate-change outlo
       expect(values(assessLiveFit(p)), p.id).toEqual(values(assessLiveFit(f)));
       expect(values(scorePlaceFeel(p)), p.id).toEqual(values(scorePlaceFeel(f)));
       expect(values(scoreLivability(p)), p.id).toEqual(values(scoreLivability(f)));
-      expect(values(getClimateTourismProfile(p)), p.id).toEqual(values(getClimateTourismProfile(f)));
+      // Trip scores (which App ranks by on first load) never wait for notes; the Trips view's text
+      // (risk and soil notes) is read from the merged place.
+      expect(getClimateTourismProfile(p).scores, p.id).toEqual(getClimateTourismProfile(f).scores);
+      expect(values(getClimateTourismProfile(withProfileExtras(p))), p.id).toEqual(values(getClimateTourismProfile(f)));
       expect(values(getPlaceVisualSignature(p)), p.id).toEqual(values(getPlaceVisualSignature(f)));
     });
   });
@@ -110,5 +114,52 @@ describe("profile-only fields (citations, confidence notes, climate-change outlo
       const b = [...searchPlaces(PLACES_FULL, q).rankByPlace].map(([p, r]) => [p.id, r]);
       expect(a, q).toEqual(b);
     }
+  });
+});
+
+describe("long notes load with the profile, not on first load (round 12)", () => {
+  it("atlas places carry no risk, soil or home-garden notes and no housing source list", () => {
+    for (const p of PLACES) {
+      for (const [key, risk] of Object.entries(p.risks)) expect(risk.note, `${p.id} ${key}`).toBeUndefined();
+      expect(p.soil.notes, p.id).toBeUndefined();
+      expect(p.growability.homeGarden, p.id).toBeUndefined();
+      expect(p.liveSignals?.sources, p.id).toBeUndefined();
+    }
+    // The full list carries exactly the corpus files' notes, so the profile, Trips and exports lose nothing.
+    let riskNotes = 0, soilNotes = 0, sources = 0;
+    for (const p of PLACES_FULL) {
+      const src = JSON.parse(readFileSync(`data/corpus/places/${p.id}.json`, "utf8")).place;
+      for (const [key, risk] of Object.entries(p.risks)) { expect(risk.note, `${p.id} ${key}`).toBe(src.risks[key].note); if (risk.note) riskNotes++; }
+      expect(p.soil.notes, p.id).toBe(src.soil.notes);
+      expect(p.growability.homeGarden, p.id).toBe(src.growability.homeGarden);
+      expect(p.liveSignals?.sources, p.id).toEqual(src.liveSignals?.sources);
+      if (p.soil.notes) soilNotes++;
+      if (p.liveSignals?.sources?.length) sources++;
+    }
+    expect(riskNotes).toBeGreaterThan(250);
+    expect(soilNotes).toBeGreaterThan(50);
+    expect(sources).toBeGreaterThan(50);
+  });
+
+  it("the build-time source count is the list's length and the livability score's count", async () => {
+    const { countLivedSourceEvidence } = await import("../lived-sources");
+    PLACES.forEach((p, i) => {
+      const sources = PLACES_FULL[i]!.liveSignals?.sources;
+      if (!sources) return;
+      expect(p.liveSignals?.sourceCount, p.id).toBe(sources.length);
+      expect(countLivedSourceEvidence(sources), p.id).toBe(sources.length);
+    });
+  });
+
+  it("merging notes keeps a projected copy's risk levels and the Census housing figures", () => {
+    const base = PLACES.find(p => p.id === "sequim-wa")!;
+    const projected = { ...base, risks: { ...base.risks, extremeHeat: { ...base.risks.extremeHeat, level: "high" as const } } };
+    const merged = withProfileExtras(projected);
+    expect(merged.risks.extremeHeat.level).toBe("high");
+    expect(merged.risks.extremeHeat.note).toBeTruthy();
+    const us = PLACES.find(p => p.liveSignals?.housingBasis === "census-acs")!;
+    const usMerged = withProfileExtras(us);
+    expect(usMerged.liveSignals?.medianHomeValueUsd).toBe(us.liveSignals?.medianHomeValueUsd);
+    expect(usMerged.liveSignals?.sources?.length).toBe(us.liveSignals?.sourceCount);
   });
 });

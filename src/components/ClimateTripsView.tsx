@@ -1,7 +1,8 @@
-import { useCallback, useMemo, type ReactNode } from "react";
+import { use, useCallback, useMemo, type ReactNode } from "react";
 import { ArrowLeftRight, Compass, ExternalLink, Leaf, Map as MapIcon, Route, ShieldAlert, Sprout, Telescope } from "lucide-react";
 import { CLIMATE_TRIP_THEMES, type ClimateTripTheme } from "../data/climate-trip-themes";
 import { PLACES, PLACES_BY_ID } from "../data/places";
+import { allProfileExtrasThenable, withProfileExtras } from "../data/profile-extras/registry";
 import { getClimateTourismProfile, type ClimateTourismProfile } from "../lib/climate-tourism";
 import { COMPARE_LIMIT } from "../lib/app-url";
 import { useProse } from "../lib/units";
@@ -25,7 +26,7 @@ function themePlaces(theme: ClimateTripTheme): ProfileRow[] {
   return theme.placeIds
     .map(id => PLACES_BY_ID[id])
     .filter((place): place is (typeof PLACES)[number] => place != null)
-    .map(place => ({ place, profile: getClimateTourismProfile(place) }));
+    .map(place => ({ place, profile: getClimateTourismProfile(withProfileExtras(place)) }));
 }
 
 function rowsForTheme(theme: ClimateTripTheme, rowsById: Map<string, ProfileRow>): ProfileRow[] {
@@ -44,12 +45,15 @@ function scoreTone(score: number): "glacier" | "sage" | "ochre" | "ember" {
 
 export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces, onPreloadPlaceDetail, onPreloadCompare, activeThemeId }: Props) {
   const prose = useProse();
+  // Risk and soil notes travel with the profile files; wait for them (usually already cached).
+  const notesReady = use(allProfileExtrasThenable());
   const allProfiles = useMemo<ProfileRow[]>(
     () =>
       PLACES
-        .map(place => ({ place, profile: getClimateTourismProfile(place) }))
+        .map(place => ({ place, profile: getClimateTourismProfile(withProfileExtras(place)) }))
         .sort((a, b) => b.profile.scores.tourismAppeal - a.profile.scores.tourismAppeal),
-    [],
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- recompute once the notes have arrived
+    [notesReady],
   );
   const rowsById = useMemo(() => new Map(allProfiles.map(row => [row.place.id, row])), [allProfiles]);
   const tourismPicks = useMemo(() => allProfiles.slice(0, 9), [allProfiles]);
