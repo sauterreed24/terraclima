@@ -147,7 +147,7 @@ function checkUnitResidues(where: string, text: string) {
 // Tokens that legitimately repeat (e.g. "had had" isn't in our corpus, but
 // some idioms like "one-on-one" can look like repeats if tokenized badly).
 // "choo": the song title "Chattanooga Choo Choo". Place names: Walla Walla, Paw Paw, Pago Pago, Bora Bora.
-const REPEAT_WORD_WHITELIST = new Set(["that", "had", "is", "choo", "walla", "paw", "pago", "bora"]);
+const REPEAT_WORD_WHITELIST = new Set(["that", "had", "is", "choo", "walla", "paw", "pago", "bora", "tityu"]); // tityu: the yak tityu tityu yak tiłhini Northern Chumash Tribe
 
 function checkTypography(where: string, text: string) {
   // Repeated adjacent words (case-insensitive, word chars only, min length 2).

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "baseSha": "4ac96e6654c4b9bc3f3654844c7c147538bca7c3",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-07",
   "batchSizeHint": [
     12,
     20
@@ -2035,6 +2035,37 @@
       "notes": "housingPressureIndex percentile=2"
     },
     {
+      "placeId": "dauphin-island-al",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 30,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=64"
+    },
+    {
       "placeId": "dawson-city-yt",
       "country": "Canada",
       "tier": "C",
@@ -2337,6 +2368,37 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=91"
+    },
+    {
+      "placeId": "eastport-me",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 37,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=30"
     },
     {
       "placeId": "ellensburg-wa",
@@ -3312,6 +3374,37 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=56"
+    },
+    {
+      "placeId": "hanalei-hi",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 29,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=84"
     },
     {
       "placeId": "hermosillo-mx",
@@ -4585,6 +4678,37 @@
       "notes": "housingPressureIndex percentile=50"
     },
     {
+      "placeId": "mackinac-island-mi",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 29,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=77"
+    },
+    {
       "placeId": "madison-in",
       "country": "USA",
       "tier": "A",
@@ -4918,6 +5042,37 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=37"
+    },
+    {
+      "placeId": "medora-nd",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 41,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=2"
     },
     {
       "placeId": "mentone-al",
@@ -6197,6 +6352,37 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=65"
+    },
+    {
+      "placeId": "paso-robles-ca",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 29,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=66"
     },
     {
       "placeId": "patzcuaro-mx",

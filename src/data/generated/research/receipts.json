@@ -25579,6 +25579,652 @@
       "unresolved": []
     },
     {
+      "placeId": "dauphin-island-al",
+      "reviewedOn": "2026-12-07",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "dauphin-island-al-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=30.2530 lon=-88.1100 placeId=dauphin-island-al",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "dauphin-island-al-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for dauphin-island-al",
+          "geography": "point"
+        },
+        {
+          "id": "dauphin-island-al-src-gnis-or-census",
+          "title": "U.S. place identity — Dauphin Island, Alabama",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Dauphin Island · Alabama · 30.2530,-88.1100",
+          "geography": "municipality"
+        },
+        {
+          "id": "dauphin-island-al-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "locator": "SSURGO context near 30.2530,-88.1100",
+          "geography": "point"
+        },
+        {
+          "id": "dauphin-island-al-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "locator": "Alabama National Risk Index context for dauphin-island-al",
+          "geography": "county"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00012172 (Dauphin Is #2)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Dauphin Is #2, AL (USC00012172), as tabulated on Wikipedia",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "July mean high 31.2 °C, January mean low 7.8 °C; record low −13 °C (extremes since 1948).",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-2",
+          "title": "NWS Mobile — Hurricane Frederic, 12–13 September 1979",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/mob/frederic",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-3",
+          "title": "NWS Mobile — Hurricane Katrina, August 2005",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/mob/katrina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-4",
+          "title": "NWS Mobile — Hurricane Sally, September 2020",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/mob/sally",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-5",
+          "title": "NWS Mobile — Historic January 21, 2025 snowstorm, snowfall reports",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/mob/2025_January_Snow",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-6",
+          "title": "USGS — Barrier island vulnerability to breaching: a case study on Dauphin Island, Alabama (Hansen and Sallenger, 2007)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/barrier-island-vulnerability-breaching-case-study-dauphin-island-alabama",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-7",
+          "title": "USGS — Extreme changes to barrier islands along the central Gulf of Mexico coast during Hurricane Katrina (Sallenger and others, 2007)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/extreme-changes-barrier-islands-along-central-gulf-mexico-coast-during-hurricane",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-8",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Alabama",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/AL300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Island’s east end shaded zone 9b; adjacent mainland Mobile County 9a.",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-9",
+          "title": "US EPA — What Climate Change Means for Alabama (EPA 430-F-16-003, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-al.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-10",
+          "title": "Wikipedia — Dauphin Island, Alabama",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-11",
+          "title": "Wikipedia — Indian Mound Park (Dauphin Island, Alabama)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Indian_Mound_Park_(Dauphin_Island,_Alabama)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-12",
+          "title": "Wikipedia — Mobile, Alabama (NOAA 1991–2020 normals, Mobile Downtown Airport)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mobile,_Alabama",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-13",
+          "title": "Wikipedia — Fort Gaines (Alabama)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Gaines_(Alabama)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-14",
+          "title": "Wikipedia — Dauphin Island Sea Lab",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Dauphin_Island_Sea_Lab",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-15",
+          "title": "Wikipedia — Dauphin Island Bridge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Dauphin_Island_Bridge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-16",
+          "title": "Wikipedia — Bayou La Batre, Alabama",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bayou_La_Batre,_Alabama",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-17",
+          "title": "Wikipedia — Fort Morgan, Alabama",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Morgan,_Alabama",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-18",
+          "title": "USGS — Dauphin Island during Hurricane Katrina (2005)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/media/images/dauphin-island-during-hurricane-katrina-2005",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-19",
+          "title": "USGS — Hydrogeology and water-supply potential of the water-table aquifer on Dauphin Island, Alabama (Kidd, 1988)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/hydrogeology-and-water-supply-potential-water-table-aquifer-dauphin-island-alabama",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-20",
+          "title": "UF/IFAS Gardening Solutions — Salt-tolerant plants",
+          "publisher": "OTHER",
+          "url": "https://gardeningsolutions.ifas.ufl.edu/design/landscaping-for-specific-sites/salt-tolerant-plants/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-21",
+          "title": "UGA Extension — Citrus fruit for southern and coastal Georgia (B804)",
+          "publisher": "OTHER",
+          "url": "https://fieldreport.caes.uga.edu/publications/B804/citrus-fruit-for-southern-and-coastal-georgia/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-22",
+          "title": "Alabama Cooperative Extension — Peel into Alabama citrus production",
+          "publisher": "OTHER",
+          "url": "https://www.aces.edu/blog/topics/farming/peel-into-alabama-citrus-production/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-23",
+          "title": "Alabama Department of Agriculture and Industries — Citrus canker",
+          "publisher": "OTHER",
+          "url": "https://agi.alabama.gov/plantprotection/?p=5339",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "dauphin-island-al-src-cite-24",
+          "title": "Farm Progress — HLB citrus greening disease confirmed in Alabama",
+          "publisher": "OTHER",
+          "url": "https://www.farmprogress.com/fruit/hlb-citrus-greening-disease-confirmed-in-alabama",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "dauphin-island-al-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "dauphin-island-al-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "dauphin-island-al-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "dauphin-island-al-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "dauphin-island-al-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "dauphin-island-al-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "dauphin-island-al-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "dauphin-island-al-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-daymet-v4r1",
+            "dauphin-island-al-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "dauphin-island-al-claim-deep-warm-nights-capped-afternoons",
+          "fieldPaths": [
+            "deepSections.warm-nights-capped-afternoons"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "dauphin-island-al-claim-deep-an-island-that-moves",
+          "fieldPaths": [
+            "deepSections.an-island-that-moves"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "dauphin-island-al-claim-deep-first-landfall-for-migrants",
+          "fieldPaths": [
+            "deepSections.first-landfall-for-migrants"
+          ],
+          "sourceIds": [
+            "dauphin-island-al-src-gnis-or-census",
+            "dauphin-island-al-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "dawson-city-yt",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -29430,6 +30076,729 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "eastport-me",
+      "reviewedOn": "2026-12-07",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "eastport-me-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=44.9033 lon=-67.0033 placeId=eastport-me",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "eastport-me-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for eastport-me",
+          "geography": "point"
+        },
+        {
+          "id": "eastport-me-src-gnis-or-census",
+          "title": "U.S. place identity — Eastport, Maine",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Eastport · Maine · 44.9033,-67.0033",
+          "geography": "municipality"
+        },
+        {
+          "id": "eastport-me-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "locator": "SSURGO context near 44.9033,-67.0033",
+          "geography": "point"
+        },
+        {
+          "id": "eastport-me-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "locator": "Maine National Risk Index context for eastport-me",
+          "geography": "county"
+        },
+        {
+          "id": "eastport-me-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Eastport station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Eastport, ME (USC00172426), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00172426&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-PRCP-NORMAL",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Annual snowfall normal 61.8 in (about 157 cm); annual precipitation 47.65 in.",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-2",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Maine",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/ME150_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Moose Island and the coastal strip in zone 6a; zone 5b inland.",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-3",
+          "title": "EPA — What Climate Change Means for Maine (EPA 430-F-16-021, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-me.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-4",
+          "title": "NWS Caribou — Coastal flooding reports, 13 January 2024",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/car/Jan13CoastalFlood",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-5",
+          "title": "NOAA Tides and Currents — U.S. station linear relative sea level trends (Eastport 8410140), read in search results",
+          "publisher": "NOAA",
+          "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "2.31 ± 0.16 mm/yr, 1929–2024.",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-6",
+          "title": "USDA NRCS — Official Series Description, Creasey series (read in search results)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CREASEY.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-7",
+          "title": "NPS — Roosevelt Campobello International Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/roca/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-8",
+          "title": "Wikipedia — Eastport, Maine",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-9",
+          "title": "Wikipedia — Old Sow whirlpool",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Old_Sow_whirlpool",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-10",
+          "title": "Wikipedia — Bay of Fundy",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bay_of_Fundy",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-11",
+          "title": "Wikipedia — Gulf of Maine",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gulf_of_Maine",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-12",
+          "title": "Wikipedia — Passamaquoddy",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Passamaquoddy",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-13",
+          "title": "Wikipedia — 1976 Groundhog Day gale",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/1976_Groundhog_Day_gale",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-14",
+          "title": "Wikipedia — New England–Acadian forests",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/New_England-Acadian_forests",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-15",
+          "title": "Wikipedia — Shackford Head State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Shackford_Head_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-16",
+          "title": "Wikipedia — Pleasant Point, Maine",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pleasant_Point,_Maine",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-17",
+          "title": "Wikipedia — Lubec, Maine",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lubec,_Maine",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-18",
+          "title": "Wikipedia — Perry, Maine",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Perry,_Maine",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-19",
+          "title": "Wikipedia — Campobello Island",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Campobello_Island",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-20",
+          "title": "Wikipedia — Cobscook Bay State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cobscook_Bay_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-21",
+          "title": "Wikipedia — Passamaquoddy Bay",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Passamaquoddy_Bay",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-22",
+          "title": "NWS Gray — Near-shore water temperature normals (Eastport)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/gyx/water_temperature_normals.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-23",
+          "title": "Island Institute, The Working Waterfront — Maine coast fog (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://www.islandinstitute.org/?p=35575",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-24",
+          "title": "NWS Gray 2009 technical attachment on Gulf of Maine fog, NOAA repository (read in search results)",
+          "publisher": "NOAA",
+          "url": "https://repository.library.noaa.gov/view/noaa/6628",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-25",
+          "title": "The Canadian Encyclopedia — Bay of Fundy and Gulf of Maine (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://thecanadianencyclopedia.ca/en/article/bay-of-fundy-and-gulf-of-maine",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-26",
+          "title": "USGS Geologic Folio 192, Eastport quadrangle (read in search results)",
+          "publisher": "USGS",
+          "url": "https://pubs.usgs.gov/gf/192/illustration.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-27",
+          "title": "UMaine Extension — Wild blueberry harvested acres by county (read in search results)",
+          "publisher": "USDA",
+          "url": "https://extension.umaine.edu/blueberries/?p=1568",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-28",
+          "title": "UMaine — Cold frames for early crops (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://umaine.edu/news/?p=96339",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-29",
+          "title": "UMaine Extension Bulletin #2752, Extending the Gardening Season (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://extension.umaine.edu/publications/?p=5546",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-30",
+          "title": "Cruising Club of America — Safety priorities for cruising Maine (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://guides.cruisingclub.org/safety-priorities-for-cruising-maine/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "eastport-me-src-cite-31",
+          "title": "Wikimedia Commons — File:CobscookBay.jpg (hero photo, CC BY-SA 3.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:CobscookBay.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "eastport-me-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "eastport-me-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "eastport-me-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "eastport-me-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "eastport-me-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "eastport-me-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "eastport-me-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "eastport-me-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "eastport-me-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "eastport-me-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "eastport-me-src-daymet-v4r1",
+            "eastport-me-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "eastport-me-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "eastport-me-claim-deep-tides-that-mix-the-sea",
+          "fieldPaths": [
+            "deepSections.tides-that-mix-the-sea"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "eastport-me-claim-deep-fog-and-a-cool-summer",
+          "fieldPaths": [
+            "deepSections.fog-and-a-cool-summer"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "eastport-me-claim-deep-a-harbour-that-stays-open",
+          "fieldPaths": [
+            "deepSections.a-harbour-that-stays-open"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "eastport-me-claim-deep-storms-at-high-water",
+          "fieldPaths": [
+            "deepSections.storms-at-high-water"
+          ],
+          "sourceIds": [
+            "eastport-me-src-gnis-or-census",
+            "eastport-me-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
         }
       ],
       "unresolved": []
@@ -40764,6 +42133,646 @@
           "method": "editorial-synthesis",
           "verification": "primary-only",
           "checkedOn": "2026-08-10"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "hanalei-hi",
+      "reviewedOn": "2026-12-07",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "hanalei-hi-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=22.2000 lon=-159.5000 placeId=hanalei-hi",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "hanalei-hi-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for hanalei-hi",
+          "geography": "point"
+        },
+        {
+          "id": "hanalei-hi-src-gnis-or-census",
+          "title": "U.S. place identity — Hanalei (census-designated place), Kauaʻi County, Hawaii",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Hanalei · Hawaii · 22.2000,-159.5000",
+          "geography": "municipality"
+        },
+        {
+          "id": "hanalei-hi-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "locator": "SSURGO context near 22.2000,-159.5000",
+          "geography": "point"
+        },
+        {
+          "id": "hanalei-hi-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "locator": "Hawaii National Risk Index context for hanalei-hi",
+          "geography": "county"
+        },
+        {
+          "id": "hanalei-hi-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Princeville station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-1",
+          "title": "NOAA National Weather Service Honolulu — Climate of Hawaii",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/hfo/climate_summary",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Orographic trade-wind rain on windward slopes; winter storms October–April.",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-2",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Hawaii",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Kauaʻi’s north-shore coast at Hanalei Bay shaded zone 12b.",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-3",
+          "title": "U.S. Fish & Wildlife Service — Hanalei National Wildlife Refuge",
+          "publisher": "OTHER",
+          "url": "https://www.fws.gov/refuge/hanalei",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-4",
+          "title": "EPA — What Climate Change Means for Hawaii (August 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-5",
+          "title": "Wikipedia — 2018 Hawaii floods",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2018_Hawaii_floods",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-6",
+          "title": "Wikipedia — Hanalei River",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hanalei_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-7",
+          "title": "Wikipedia — Hanalei, Hawaii",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-8",
+          "title": "Wikipedia — Mount Waiʻaleʻale",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Wai%CA%BBale%CA%BBale",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-9",
+          "title": "Wikipedia — Hurricane Iniki",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Iniki",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-10",
+          "title": "Wikipedia — Hanalei National Wildlife Refuge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hanalei_National_Wildlife_Refuge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-11",
+          "title": "Wikipedia — Hanalei Pier",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hanalei_Pier",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-12",
+          "title": "Wikipedia — Waiʻoli Mission District",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wai%CA%BBoli_Mission_House",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-13",
+          "title": "Wikipedia — Hāʻena State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/H%C4%81%CA%BBena_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-14",
+          "title": "Wikipedia — Princeville, Hawaii",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Princeville,_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-15",
+          "title": "Wikipedia — Hanalei Bay",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hanalei_Bay",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-16",
+          "title": "Wikipedia — Wainiha, Hawaii",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wainiha,_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-17",
+          "title": "Wikipedia — Hāʻena, Kauai County, Hawaii",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/H%C4%81%CA%BBena,_Kauai_County,_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-18",
+          "title": "Wikipedia — Kauai",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kauai",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-19",
+          "title": "NOAA National Weather Service / ITIC — Kauaʻi tsunami runup map",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/itic-car/hawaii_runup_observations/Kauai_2013_11x17.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-20",
+          "title": "USDA NRCS — Official Series Description, Hanalei series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HANALEI.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-21",
+          "title": "University of Hawaiʻi CTAHR — Mango anthracnose",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ctahr.hawaii.edu/nelsons/mango/Mango%20anthracnose.htm",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-22",
+          "title": "University of Hawaiʻi CTAHR — Growing lychee in Hawaii",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/f_n-2.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "hanalei-hi-src-cite-23",
+          "title": "Wikimedia Commons — File:Hanalei, Kauai HI.JPG",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Hanalei,_Kauai_HI.JPG",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "hanalei-hi-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "hanalei-hi-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "hanalei-hi-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "hanalei-hi-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "hanalei-hi-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "hanalei-hi-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "hanalei-hi-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "hanalei-hi-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-daymet-v4r1",
+            "hanalei-hi-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hanalei-hi-claim-deep-rain-off-the-trade-winds",
+          "fieldPaths": [
+            "deepSections.rain-off-the-trade-winds"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "hanalei-hi-claim-deep-april-2018-flood",
+          "fieldPaths": [
+            "deepSections.april-2018-flood"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "hanalei-hi-claim-deep-kalo-and-waterbirds",
+          "fieldPaths": [
+            "deepSections.kalo-and-waterbirds"
+          ],
+          "sourceIds": [
+            "hanalei-hi-src-gnis-or-census",
+            "hanalei-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
         }
       ],
       "unresolved": []
@@ -56233,6 +58242,668 @@
       "unresolved": []
     },
     {
+      "placeId": "mackinac-island-mi",
+      "reviewedOn": "2026-12-07",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "mackinac-island-mi-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=45.8806 lon=-84.6231 placeId=mackinac-island-mi",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "mackinac-island-mi-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for mackinac-island-mi",
+          "geography": "point"
+        },
+        {
+          "id": "mackinac-island-mi-src-gnis-or-census",
+          "title": "U.S. place identity — City of Mackinac Island, Michigan",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Mackinac Island · Michigan · 45.8806,-84.6231",
+          "geography": "municipality"
+        },
+        {
+          "id": "mackinac-island-mi-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "locator": "SSURGO context near 45.8806,-84.6231",
+          "geography": "point"
+        },
+        {
+          "id": "mackinac-island-mi-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "locator": "Michigan National Risk Index context for mackinac-island-mi",
+          "geography": "county"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Temperature corrected to GHCN-Daily USC00207274 (St. Ignace Mackinac Bridge, 8.5 km, 18 overlapping years).",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-1",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Most of Mackinac Island shaded 6a, with a small 5b patch inland on the north; inland Mackinac County north of St. Ignace 5a and 4b.",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-2",
+          "title": "EPA — What Climate Change Means for Michigan (EPA 430-F-16-024, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-3",
+          "title": "NWS Gaylord — 21 October 2019 strong winds, waves and lakeshore impacts",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/apx/Oct212019StrongWindWavesLakeshoreImpacts",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Gust of 45 mph (72 km/h) at Mackinac Island; M-185 washed out between mile markers 1.5 and 4.5.",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-4",
+          "title": "Wikipedia — Mackinac Island, Michigan (city: 2020 census, history, car ban, neighbourhoods)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mackinac_Island,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-5",
+          "title": "Wikipedia — Mackinac Island (geology, Fort Holmes elevation, wildlife, transport, history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mackinac_Island",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-6",
+          "title": "Wikipedia — Lake Michigan–Huron (Straits of Mackinac, mean lake level)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Michigan%E2%80%93Huron",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-7",
+          "title": "Wikipedia — Lilac Festival (Mackinac Island)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lilac_Festival_(Mackinac_Island)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-8",
+          "title": "Wikipedia — St. Ignace, Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/St._Ignace,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-9",
+          "title": "Wikipedia — Mackinaw City, Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mackinaw_City,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-10",
+          "title": "Wikipedia — Bois Blanc Township, Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bois_Blanc_Township,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-11",
+          "title": "Wikipedia — Traverse City, Michigan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-12",
+          "title": "Wikimedia Commons — Aerial view of Mackinac Island 2020-09-04.jpg (CC BY 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Mackinac_Island_2020-09-04.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-13",
+          "title": "USDA NRCS — Official soil series description: St. Ignace",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/ST._IGNACE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read as a search result; the site could not be opened from here.",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-14",
+          "title": "Michigan EGLE — Wildfire smoke and pollution: a primer on Michigan’s attainment status (2023)",
+          "publisher": "OTHER",
+          "url": "https://www.michigan.gov/egle/newsroom/mi-environment/2023/08/28/wildfire-smoke-and-pollution-a-primer-on-michigans-attainment-status",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-15",
+          "title": "Bridge Michigan — Lake Huron’s waves are destroying Mackinac Island’s iconic highway",
+          "publisher": "OTHER",
+          "url": "https://www.bridgemi.com/michigan-environment-watch/mackinac-island-lake-hurons-waves-are-destroying-iconic-highway",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-16",
+          "title": "America’s Transportation Awards — MDOT M-185 shoreline repair and pavement restoration",
+          "publisher": "OTHER",
+          "url": "https://americastransportationawards.org/michigan-department-of-transportation-m-185-shoreline-repair-and-pavement-restoration/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-17",
+          "title": "Mackinac State Historic Parks — Chimney Rock revisited",
+          "publisher": "OTHER",
+          "url": "https://www.mackinacparks.com/blog/chimney-rock-revisited",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-18",
+          "title": "Mackinac Island Tourism Bureau — Visiting in June",
+          "publisher": "OTHER",
+          "url": "https://www.mackinacisland.org/blog/visiting-in-june-mackinac-island/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-19",
+          "title": "WorldAtlas — What happens to Mackinac Island when the ferries stop for winter",
+          "publisher": "OTHER",
+          "url": "https://www.worldatlas.com/places/what-happens-to-mackinac-island-when-the-ferries-stop-for-winter.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-20",
+          "title": "Mackinac Island Tourism Bureau — What to know about snowmobiles on Mackinac Island",
+          "publisher": "OTHER",
+          "url": "https://www.mackinacisland.org/blog/post/what-to-know-about-snowmobiles-on-mackinac-island/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-21",
+          "title": "Mackinac State Historic Parks — Snowmobile permits policy (2025)",
+          "publisher": "OTHER",
+          "url": "https://www.mackinacparks.com/wp-content/uploads/2025/10/Snowmobiles15-2.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-22",
+          "title": "Mackinac Island Tourism Bureau — Mackinac Island in the winter",
+          "publisher": "OTHER",
+          "url": "https://www.mackinacisland.org/blog/post/mackinac-island-in-the-winter/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "mackinac-island-mi-src-cite-23",
+          "title": "Mackinac Island Tourism Bureau — Where to see flower gardens on Mackinac Island",
+          "publisher": "OTHER",
+          "url": "https://mackinacisland.org/blog/post/where-to-see-flower-gardens-on-mackinac-island",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "mackinac-island-mi-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "mackinac-island-mi-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "mackinac-island-mi-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "mackinac-island-mi-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "mackinac-island-mi-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "mackinac-island-mi-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "mackinac-island-mi-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "mackinac-island-mi-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-daymet-v4r1",
+            "mackinac-island-mi-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mackinac-island-mi-claim-deep-lake-on-every-side",
+          "fieldPaths": [
+            "deepSections.lake-on-every-side"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "mackinac-island-mi-claim-deep-breccia-and-old-shorelines",
+          "fieldPaths": [
+            "deepSections.breccia-and-old-shorelines"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "mackinac-island-mi-claim-deep-when-the-ferries-stop",
+          "fieldPaths": [
+            "deepSections.when-the-ferries-stop"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "mackinac-island-mi-claim-deep-shore-road-and-lake",
+          "fieldPaths": [
+            "deepSections.shore-road-and-lake"
+          ],
+          "sourceIds": [
+            "mackinac-island-mi-src-gnis-or-census",
+            "mackinac-island-mi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "madison-in",
       "reviewedOn": "2026-12-03",
       "status": "needs-review",
@@ -60948,6 +63619,764 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "medora-nd",
+      "reviewedOn": "2026-12-07",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "medora-nd-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=46.9113 lon=-103.5265 placeId=medora-nd",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "medora-nd-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for medora-nd",
+          "geography": "point"
+        },
+        {
+          "id": "medora-nd-src-gnis-or-census",
+          "title": "U.S. place identity — Medora, North Dakota",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Medora (Badlands) · North Dakota · 46.9113,-103.5265",
+          "geography": "municipality"
+        },
+        {
+          "id": "medora-nd-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "locator": "SSURGO context near 46.9113,-103.5265",
+          "geography": "point"
+        },
+        {
+          "id": "medora-nd-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "locator": "North Dakota National Risk Index context for medora-nd",
+          "geography": "county"
+        },
+        {
+          "id": "medora-nd-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Medora station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-1",
+          "title": "Wikipedia — Medora, North Dakota (NOAA 1991–2020 normals for station USC00325813, 2020 census, history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Medora,_North_Dakota",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-2",
+          "title": "Wikipedia — Theodore Roosevelt National Park (geology, vegetation, wildlife, history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, North Dakota",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/ND300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "The Little Missouri valley at Medora is shaded zone 4a, with 4b on much of the surrounding upland.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-4",
+          "title": "US EPA — What Climate Change Means for North Dakota (EPA 430-F-16-036, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nd.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-5",
+          "title": "National Park Service — Theodore Roosevelt NP, Weather",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/thro/planyourvisit/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-6",
+          "title": "National Park Service — Theodore Roosevelt NP, Directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/thro/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-7",
+          "title": "National Park Service — Theodore Roosevelt NP, Cultural History",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/thro/learn/historyculture/cultural-history.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-8",
+          "title": "National Park Service — Theodore Roosevelt NP, Hydrologic Activity",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/thro/learn/nature/hydrologicactivity.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-9",
+          "title": "National Park Service — Section of South Unit Scenic Loop Drive closed indefinitely (2019)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/thro/learn/news/section-of-south-unit-scenic-loop-drive-closed-indefinitely.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-10",
+          "title": "National Park Service — South Unit Scenic Road repair project completed (2025)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/thro/learn/news/theodore-roosevelt-national-park-celebrates-completion-of-south-unit-scenic-road-repair-project.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-11",
+          "title": "NWS Bismarck — Storm Data, March 2009",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/bis/sd2009March.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-12",
+          "title": "North Dakota Department of Water Resources — historic flood crests",
+          "publisher": "OTHER",
+          "url": "https://www.dwr.nd.gov/pdfs/historic_crest_flood.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-13",
+          "title": "USDA NRCS — Official Series Description, Littlemo series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/Littlemo.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-14",
+          "title": "Wikipedia — Billings County, North Dakota",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Billings_County,_North_Dakota",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-15",
+          "title": "Wikipedia — Little Missouri National Grassland",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Little_Missouri_National_Grassland",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-16",
+          "title": "Wikipedia — Little Missouri River (North Dakota)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Little_Missouri_River_(North_Dakota)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-17",
+          "title": "Wikipedia — Dickinson, North Dakota (NOAA 1991–2020 normals for the airport)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Dickinson,_North_Dakota",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-18",
+          "title": "Wikipedia — Marquis de Morès",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Marquis_de_Mor%C3%A8s",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-19",
+          "title": "Wikipedia — Maah Daah Hey Trail",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Maah_Daah_Hey_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-20",
+          "title": "Wikimedia Commons — Medora, North Dakota 01.jpg (CC BY-SA 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Medora,_North_Dakota_01.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-21",
+          "title": "Wikipedia — Sentinel Butte, North Dakota",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sentinel_Butte,_North_Dakota",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-22",
+          "title": "Wikipedia — Beach, North Dakota",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Beach,_North_Dakota",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-23",
+          "title": "Wikipedia — Belfield, North Dakota",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Belfield,_North_Dakota",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-24",
+          "title": "NBC News — North Dakota tourist town evacuated because of wildfire (2021)",
+          "publisher": "OTHER",
+          "url": "https://www.nbcnews.com/news/us-news/north-dakota-tourist-town-evacuated-because-wildfire-n1262893",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-25",
+          "title": "FreightWaves — Grass fire smoke shuts down North Dakota highway (2021)",
+          "publisher": "OTHER",
+          "url": "https://www.freightwaves.com/news/grass-fire-smoke-shuts-down-north-dakota-highway",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-26",
+          "title": "Office of the Governor of North Dakota — statewide fire emergency declared (April 2021)",
+          "publisher": "OTHER",
+          "url": "https://www.governor.nd.gov/news/burgum-declares-statewide-fire-emergency-national-guard-helicopters-deployed-help-fight",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-27",
+          "title": "North Dakota Department of Environmental Quality — smoke advisory (August 2023)",
+          "publisher": "OTHER",
+          "url": "https://deq.nd.gov/PressReleases/2023-08-29-638289156311535698.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-28",
+          "title": "North Dakota Department of Environmental Quality — smoke advisory (July 2025)",
+          "publisher": "OTHER",
+          "url": "https://deq.nd.gov/PressReleases/2025-07-30-638894746097277316.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-29",
+          "title": "Office of the Governor of North Dakota — Theodore Roosevelt Presidential Library grand opening (2026)",
+          "publisher": "OTHER",
+          "url": "https://www.governor.nd.gov/news/armstrong-strinden-celebrate-grand-opening-theodore-roosevelt-presidential-library-medora",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-30",
+          "title": "NDSU Carrington Research Extension Center — fruit recommendations",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ag.ndsu.edu/carringtonrec/archive/northern-hardy-fruit-evaluation-project/fruit-project-results/crec-fruit-recommendations",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-31",
+          "title": "NDSU Carrington Research Extension Center — apple update",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ag.ndsu.edu/carringtonrec/archive/northern-hardy-fruit-evaluation-project/fruit-index/apple",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-32",
+          "title": "NDSU North Dakota Tree Selector — Juneberry",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ag.ndsu.edu/trees/treeinfo/juneberry",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-33",
+          "title": "NDSU Dakota Gardener — The best new fruit for the Dakotas",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ag.ndsu.edu/news/columns/dakota-gardener/dakota-gardener-the-best-new-fruit-for-the-dakotas",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-34",
+          "title": "NDSU Extension — Best cherry plum cultivars for the north",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ndsu.edu/agriculture/extension/extension-topics/gardening-and-horticulture/fruits/best-cherry-plum-cultivars-north",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "medora-nd-src-cite-35",
+          "title": "NDSU Extension — Iron chlorosis in trees",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ag.ndsu.edu/publications/lawns-gardens-trees/iron-chlorosis-in-trees/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results.",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "medora-nd-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "medora-nd-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "medora-nd-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "medora-nd-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "medora-nd-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "medora-nd-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "medora-nd-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "medora-nd-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "medora-nd-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "medora-nd-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "medora-nd-src-daymet-v4r1",
+            "medora-nd-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "medora-nd-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "medora-nd-claim-deep-a-valley-that-holds-the-cold",
+          "fieldPaths": [
+            "deepSections.a-valley-that-holds-the-cold"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "medora-nd-claim-deep-clay-that-moves",
+          "fieldPaths": [
+            "deepSections.clay-that-moves"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "medora-nd-claim-deep-a-river-that-rises-fast",
+          "fieldPaths": [
+            "deepSections.a-river-that-rises-fast"
+          ],
+          "sourceIds": [
+            "medora-nd-src-gnis-or-census",
+            "medora-nd-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
         }
       ],
       "unresolved": []
@@ -75773,6 +79202,643 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "paso-robles-ca",
+      "reviewedOn": "2026-12-07",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "paso-robles-ca-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=35.6285 lon=-120.6504 placeId=paso-robles-ca",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "paso-robles-ca-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for paso-robles-ca",
+          "geography": "point"
+        },
+        {
+          "id": "paso-robles-ca-src-gnis-or-census",
+          "title": "U.S. place identity — Paso Robles (City of El Paso de Robles), California",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Paso Robles · California · 35.6285,-120.6504",
+          "geography": "municipality"
+        },
+        {
+          "id": "paso-robles-ca-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "locator": "SSURGO context near 35.6285,-120.6504",
+          "geography": "point"
+        },
+        {
+          "id": "paso-robles-ca-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-07",
+          "locator": "California National Risk Index context for paso-robles-ca",
+          "geography": "county"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Paso Robles Municipal Airport station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-1",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California (state map)",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "North San Luis Obispo County around Paso Robles is shaded zone 9a.",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-2",
+          "title": "EPA — What Climate Change Means for California (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-3",
+          "title": "NPS — Mission San Miguel Arcàngel: Home of Indigenous Salinan Art",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/000/mission-san-miguel-arc%C3%A0ngel-ca.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-4",
+          "title": "Wikipedia — Paso Robles, California (history, NOAA 1991–2020 normals for USC00046730, water, transport)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Paso_Robles,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-5",
+          "title": "Wikipedia — Templeton Gap District AVA (gap topography, marine-layer heights, soils, from the 2014 TTB ruling)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Templeton_Gap_District_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-6",
+          "title": "Wikipedia — Paso Robles AVA (establishment, varieties, wineries)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Paso_Robles_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-7",
+          "title": "USDA NRCS — Official soil series description, Linne",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LINNE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "locator": "Read through search results; the page itself could not be opened.",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-8",
+          "title": "Wikipedia — Templeton, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Templeton,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-9",
+          "title": "Wikipedia — Atascadero, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Atascadero,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-10",
+          "title": "Wikipedia — San Miguel, San Luis Obispo County, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/San_Miguel,_San_Luis_Obispo_County,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-11",
+          "title": "Wikipedia — Morro Bay, California (NOAA 1991–2020 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Morro_Bay,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-12",
+          "title": "CAL FIRE — Estrella Fire, July 2026 (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.fire.ca.gov/incidents/2026/7/29/estrella-fire/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-13",
+          "title": "CAL FIRE — Chimney Fire, August 2016 (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.fire.ca.gov/incidents/2016/8/13/chimney-fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-14",
+          "title": "Paso Robles Daily News — 13th Street Bridge reopens as Salinas River recedes (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://pasoroblesdailynews.com/?p=168684",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-15",
+          "title": "Paso Robles Press — Three rescued from Salinas River (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://pasoroblespress.com/three-rescued-from-salinas-river-in-paso-robles-monday",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-16",
+          "title": "Paso Robles Wine Country Alliance — Geography & Climate (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://pasowine.com/paso-robles/geography-climate/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-17",
+          "title": "Third-party lookup of the 2023 USDA hardiness map for El Paso de Robles (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/zones/CA/693",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-18",
+          "title": "USDA NRCS — Official soil series description, Arbuckle (read through search results)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ARBUCKLE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-19",
+          "title": "USDA NRCS — Official soil series description, Positas (read through search results)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/POSITAS.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-20",
+          "title": "Colony Magazine — almonds and nut orchards of the north county (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://issuu.com/colonymagazine/docs/pm262-feb23/s/18185053",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-21",
+          "title": "Growing Produce — Saving young pistachios from dieback (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.growingproduce.com/?p=29020",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-22",
+          "title": "West Coast Nut — Preventing frost damage in young walnut trees (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.wcngg.com/2020/08/27/preventing-frost-damage-in-young-walnut-trees/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        },
+        {
+          "id": "paso-robles-ca-src-cite-23",
+          "title": "Wikimedia Commons — Open Spaces in Paso Robles (NARA 7721442), hero photograph",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Route_1_-_San_Luis_Obispo_North_Coast_Byway_-_Open_Spaces_in_Paso_-_NARA_-_7721442.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-07",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "paso-robles-ca-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "paso-robles-ca-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "paso-robles-ca-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "paso-robles-ca-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "paso-robles-ca-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "paso-robles-ca-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "paso-robles-ca-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "paso-robles-ca-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-daymet-v4r1",
+            "paso-robles-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-07",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "paso-robles-ca-claim-deep-a-gap-in-the-santa-lucias",
+          "fieldPaths": [
+            "deepSections.a-gap-in-the-santa-lucias"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "paso-robles-ca-claim-deep-hot-days-cool-nights",
+          "fieldPaths": [
+            "deepSections.hot-days-cool-nights"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "id": "paso-robles-ca-claim-deep-water-under-the-vines",
+          "fieldPaths": [
+            "deepSections.water-under-the-vines"
+          ],
+          "sourceIds": [
+            "paso-robles-ca-src-gnis-or-census",
+            "paso-robles-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-07"
         }
       ],
       "unresolved": []

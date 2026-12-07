@@ -4,6 +4,13 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Six more places: Eastport, Mackinac Island, Medora, Dauphin Island, Paso Robles, Hanalei
+
+- **Eastport, Maine** (the easternmost US city, on the Bay of Fundy’s cold tidal water), **Mackinac Island, Michigan** (a car-free island town in Lake Huron), **Medora, North Dakota** (in the badlands at Theodore Roosevelt National Park), **Dauphin Island, Alabama** (a Gulf barrier island), **Paso Robles, California** (hot days and cool nights in the Salinas River wine country) and **Hanalei, Hawaii** (Kauaʻi’s wet north shore). Each was checked statement by statement by a second, independent pass (415 statements examined; 116 corrected, 18 removed), and every one has its climate figures confirmed by a nearby weather station.
+- **Paso Robles’ climate figures match the town, not the airport:** the first draft had been corrected to the airport weather station, which sits on higher, drier ground 5 km away. The town’s own station (records since 1894) is wetter and frostier, so the profile now gives about 375 mm of rain a year (not 300), about 41 frost nights (not 29) and summer afternoons near 33 °C, and the climate class is hot-summer Mediterranean (Csa) rather than semi-arid. A check of every other place found no similar case.
+- **Housing** for all six comes from the Census survey (Hanalei’s home value is left out: the survey’s sample there is too small).
+- **Checked a third time:** a separate pass re-verified 36 randomly chosen statements from scratch and found 2 wrong (Eastport’s August sea water is about 12 °C, not 11; *Somewhere in Time* was filmed on Mackinac Island in 1979, not 1980). Both are corrected.
+
 ### Room for more places
 
 - **The app loads about 40 KB less at start-up** (591 KB of JavaScript instead of 631, compressed), which leaves room for about twenty more places within the laptop budget. Risk notes, soil and home-garden notes and the housing source list now load with a place’s profile, or a few seconds after start-up, instead of with the first screen. Rankings, scores, search, Compare and exports are unchanged (a test compares them with and without these notes). Climate Trips shows its stops at once and adds each stop’s risk note as it arrives.

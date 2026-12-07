@@ -1,0 +1,1120 @@
+{
+ "id": "mackinac-island-mi",
+ "group": "usa-8",
+ "place": {
+  "id": "mackinac-island-mi",
+  "tier": "A",
+  "country": "USA",
+  "region": "Michigan",
+  "municipality": "City of Mackinac Island",
+  "name": "Mackinac Island",
+  "lat": 45.8806,
+  "lon": -84.6231,
+  "elevationM": 177,
+  "reliefContext": "The town lines the harbor (Haldimand Bay) on the island’s south shore at an elevation of about 177 m, just above Lake Michigan–Huron, whose surface lies at an elevation of about 176 m. Limestone bluffs rise behind it to Fort Holmes, the island’s highest point, which stands 98 m above the lake at an elevation of about 271 m.",
+  "biome": "Northern mixed forest of maple, birch, elm, cedar, pine and spruce, with fields, marshes, bogs and limestone outcrops",
+  "koppen": "Dfb",
+  "archetypes": [
+   "lake-moderated",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "lake-effect"
+  ],
+  "summaryShort": "A car-free limestone island in the Straits of Mackinac, where cool weather and lake water are credited with late lilacs; milder winter nights than the mainland are inferred, not measured.",
+  "summaryImmersive": "Horses, bicycles and feet set the pace on Mackinac Island. Motor vehicles have been barred since the end of the nineteenth century, and the only state highway is a shore road about 13 km around. Behind the harbor town, limestone bluffs rise about 98 m above the lake to Fort Holmes. Water surrounds everything: the island sits where Lake Michigan and Lake Huron meet, about 4.8 km from the mainland, and July afternoons average about 24 °C with nights near 15 °C. Lilacs, some planted more than 150 years ago, bloom in June, later than downstate, which the island’s tourism bureau credits to cool weather and lake conditions. Winter is a different island: snow lies on the ground on about 140 days, the ferries usually stop once the ice thickens, and the 2020 census counted 583 year-round residents.",
+  "whyDistinct": "Mackinac Island is a small block of limestone, about 13 km around, at the eastern end of the Straits of Mackinac, where Lake Michigan and Lake Huron exchange water. No point on it is far from the shore, so the surrounding lake should set its temperature: cold spring water holding back warmth, and heat stored over summer lingering into autumn. The 2023 USDA hardiness map shades most of the island zone 6a, while inland Mackinac County north of St. Ignace is 5a and 4b. No measurement comparing the island with the mainland was found; the lake effect described here is inferred from its position and the hardiness map.",
+  "climate": {
+   "tempHighC": [
+    -3.1,
+    -2.2,
+    2.3,
+    8.6,
+    15.5,
+    21.2,
+    24.3,
+    23.9,
+    20.5,
+    13,
+    6.2,
+    0.2
+   ],
+   "tempLowC": [
+    -9.9,
+    -10.4,
+    -6.6,
+    -0.5,
+    5.4,
+    11.3,
+    15,
+    15.2,
+    11.7,
+    5.3,
+    -0.2,
+    -5.5
+   ],
+   "precipMm": [
+    48.6,
+    37.6,
+    52.3,
+    74.7,
+    71.4,
+    83.1,
+    74.1,
+    84.1,
+    87.4,
+    106.1,
+    72.2,
+    62.7
+   ],
+   "annualPrecipMm": 854.3,
+   "frostFreeDays": 161,
+   "gdd10": 1078,
+   "hardinessZone": "6a",
+   "diurnalSummerC": 9.3,
+   "diurnalWinterC": 6.9
+  },
+  "soil": {
+   "texture": "Shallow loam over fractured limestone breccia",
+   "drainage": "good",
+   "phRange": [
+    6.5,
+    8
+   ],
+   "waterHolding": "low",
+   "notes": "The St. Ignace series, described from a type location on the south side of Mackinac Island, is a shallow, well-drained soil formed in loamy drift over fractured limestone or breccia on old lake beaches, terraces and benches, with rock at roughly 38–64 cm. The pH range is an editor’s estimate for soils over limestone, and low water holding is judged from the shallow depth to rock; no published figures were read."
+  },
+  "growability": {
+   "score": 46,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Common lilac",
+    "Cedars",
+    "Maples",
+    "Hostas",
+    "Ferns",
+    "Hydrangeas",
+    "Lilies"
+   ],
+   "tricky": [
+    "Tomatoes, peppers and melons in a cool summer",
+    "Peaches",
+    "Vitis vinifera wine grapes",
+    "Deep-rooted trees on shallow soil over limestone"
+   ],
+   "orchard": "No commercial orchards on the island were found in the sources. With about 1,080 growing degree days (base 10 °C) and thin soil over limestone, fruit trees are a garden project here, unlike the cherry country around Grand Traverse Bay.",
+   "homeGarden": "About 161 frost-free days and roughly 1,080 growing degree days (base 10 °C) favour perennials, shrubs and cool-season vegetables over heat-loving crops. The island’s gardens feature lilacs, hostas, ferns, hydrangeas and lilies, its forests maple, birch, cedar, pine and spruce; much of the ground is thin soil over limestone."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Humid mixed forest with rain in every month; no wildfire on the island was found in the sources used."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "The island has no sizeable streams, so flooding is mainly a shoreline matter (see coastal); EPA reports that rain on the four wettest days of the year has risen about 35% across the Midwest."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Rain falls in every month, about 855 mm a year, but the shallow St. Ignace soils over limestone hold little water and dry quickly in a dry spell."
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening",
+    "note": "The grid estimate shows no days above 35 °C and about five nights a year above 20 °C; EPA expects more hot days across Michigan."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −25 °C in the grid estimate, and ice usually halts ferry service in January or February; EPA reports that northern Michigan has warmed more than southern Michigan."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In 2023 smoke from Canadian wildfires led Michigan to issue its first statewide air quality alert and the first one for the Upper Peninsula, EGLE reports."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "On 21 October 2019 the National Weather Service recorded a gust of 72 km/h at Mackinac Island as southeasterly winds drove waves that washed out part of the shore road."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Limestone bluffs and sea stacks ring the island, but the state parks report Chimney Rock, whose middle section slumped towards the road, as the only formation known to have collapsed naturally."
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "In October 2019, with lake levels already high, waves washed out M-185 between mile markers 1.5 and 4.5; the state repaired its armour stone, mostly on the east and north shores, in 2021."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Inland Mackinac County",
+    "note": "North of St. Ignace, away from the Straits, the 2023 USDA hardiness map shades the forest zone 5a and 4b, one to two zones colder than the 6a of most of Mackinac Island."
+   },
+   {
+    "label": "Bois Blanc Island",
+    "note": "A larger island about 18 km southeast of the town, forming Bois Blanc Township, which counted 100 residents in 2020; its resort community of Pointe Aux Pins was platted in 1888."
+   },
+   {
+    "placeId": "traverse-city-mi",
+    "label": "Traverse City, Michigan",
+    "note": "About 147 km south-southwest, on Grand Traverse Bay; the city of 15,678 (2020) calls itself the Cherry Capital of the World, where Lake Michigan and the bay temper the peninsulas enough for cherry orchards and vineyards."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 30,
+   "microclimateUniqueness": 70,
+   "comfort": 56,
+   "resilience": 54,
+   "growability": 46,
+   "tradeoff": 62
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Mackinac Island",
+    "role": "resort",
+    "population": "583 (2020)",
+    "note": "Car-free city on the island’s harbor; its limits also take in uninhabited Round Island, and 82% of Mackinac Island is state park."
+   },
+   {
+    "name": "Harrisonville",
+    "role": "village",
+    "note": "Neighbourhood of the city known as “the village”, just past the Grand Hotel and up a hill."
+   },
+   {
+    "name": "St. Ignace",
+    "role": "hub",
+    "population": "2,306 (2020)",
+    "note": "County seat about 8 km west at the north end of the Mackinac Bridge; ferries to the island leave from its waterfront."
+   },
+   {
+    "name": "Mackinaw City",
+    "role": "town",
+    "population": "846 (2020)",
+    "note": "Village about 13 km southwest at the tip of the Lower Peninsula, the other ferry port and the site of Fort Michilimackinac, built by the French in 1715."
+   },
+   {
+    "name": "Bois Blanc Township",
+    "role": "hamlet",
+    "population": "100 (2020)",
+    "note": "Island township about 18 km southeast of the town, including the resort community of Pointe Aux Pins."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ride the shore road around the island",
+    "kind": "trail",
+    "season": "late spring to autumn",
+    "note": "M-185 circles the island for about 13 km and is closed to cars; bicycles, carriages and saddle horses can be rented in town."
+   },
+   {
+    "label": "Arch Rock and the breccia formations",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A natural limestone arch that rises about 45 m above the ground, one of several formations of Mackinac Breccia along with Sugar Loaf, Skull Cave and Devil’s Kitchen."
+   },
+   {
+    "label": "Fort Mackinac",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Built by the British on the bluffs in 1780, captured in the first battle of the War of 1812, and restored to its late 19th-century state from the 1930s onward."
+   },
+   {
+    "label": "Fort Holmes",
+    "kind": "vista",
+    "season": "late spring to autumn",
+    "note": "The island’s highest point, 98 m above the lake, first built by the British as Fort George during the War of 1812."
+   },
+   {
+    "label": "Lilac Festival",
+    "kind": "seasonal",
+    "season": "June",
+    "note": "Ten days from the second Friday of June, timed to the lilac bloom and ending with a parade of floats drawn by draft horses."
+   },
+   {
+    "label": "Richard and Jane Manoogian Mackinac Art Museum",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Mackinac art from prehistory to the present, in the restored Indian Dormitory built after the 1836 Treaty of Washington."
+   },
+   {
+    "label": "Spring bird migration",
+    "kind": "wildlife",
+    "season": "April to early summer",
+    "note": "The island lies on a major migration route: eagles and hawks are abundant in April and May, and yellow warblers, American redstarts and indigo buntings in early summer."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 72,
+   "accessFriction": 80,
+   "note": "In 2010 the census counted 1,002 housing units against 240 households, four units for every household, which suggests much of the housing is seasonal; access is by ferry from St. Ignace and Mackinaw City and by air taxi to a paved runway about 1,070 m long, and in mid-winter, once ice stops the ferries, by air or, at the rider’s own risk, by snowmobile over an ice bridge.",
+   "sources": [
+    {
+     "label": "Wikipedia — Mackinac Island, Michigan (2010 and 2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Mackinac_Island,_Michigan"
+    },
+    {
+     "label": "Wikipedia — Mackinac Island (transport, airport)",
+     "url": "https://en.wikipedia.org/wiki/Mackinac_Island"
+    },
+    {
+     "label": "Mackinac Island Tourism Bureau — Mackinac Island in the winter",
+     "url": "https://www.mackinacisland.org/blog/post/mackinac-island-in-the-winter/"
+    }
+   ]
+  },
+  "relocationFit": [
+   "car-free living",
+   "small year-round community",
+   "seasonal workers",
+   "summer residents"
+  ],
+  "travelFit": [
+   "car-free cycling",
+   "Lilac Festival",
+   "historic forts",
+   "limestone formations",
+   "Victorian architecture"
+  ],
+  "whoWouldLove": "People who want a walkable, car-free island with forts, limestone bluffs and cool summers, and who would rather hear horses and bicycles than traffic.",
+  "whoMightNot": "Anyone who needs a hospital, a large airport or a car close at hand, dislikes summer crowds, or cannot face winter months when the ferries stop and travel depends on small planes.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Cool and lake-damp for much of the year. July afternoons reach about 24 °C and nights about 15 °C, while from December to February afternoons stay just below freezing and, on the coldest night of an average year, the grid estimate falls to about −25 °C.",
+  "seasons": {
+   "winter": "Afternoons near −2 °C and nights near −9 °C, with February the coldest month by night. Snow lies on the ground on about 140 days; ferries usually stop in January or February when the ice thickens, and air taxis and snowmobiles carry island life until spring.",
+   "spring": "Slow and late. April afternoons average about 9 °C and nights sit near freezing while the surrounding lake is still cold. Lilacs, planted here since Victorian times, usually bloom in the second week of June, and the Lilac Festival is timed for them.",
+   "summer": "Afternoons near 23 °C and nights near 14 °C, with about five nights a year above 20 °C and no days above 35 °C in the grid estimate. The lake keeps the air mild; it is also the busy season, when tens of thousands of visitors arrive between May and October.",
+   "autumn": "The lake gives back its stored warmth slowly: September afternoons still average about 20 °C and October about 13 °C. October is the wettest month, at about 105 mm, and autumn gales drive the waves that washed out the shore road in October 2019."
+  },
+  "travelerFit": "Visitors come for a car-free island: cycling the shore road, Arch Rock and the other limestone formations, Fort Mackinac and Fort Holmes, Victorian cottages and the Grand Hotel, the June Lilac Festival and migrating birds in spring.",
+  "residentFit": "It suits people who want a small, walkable year-round community without cars, and who accept a long winter, supplies that depend on boats and planes, and a summer crowd that outnumbers residents many times over.",
+  "texture": "The water that softens the climate also sets every practical limit. Supplies, visitors and residents cross about 4.8 km of open lake; in mid-winter the ferries stop, and crossing the ice is strongly discouraged. The 2010 census found about four housing units for every household, and waves at high lake levels tore out the shore road in 2019."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Temperature corrected to GHCN-Daily USC00207274 (St. Ignace Mackinac Bridge, 8.5 km, 18 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+    "kind": "usda",
+    "note": "Most of Mackinac Island shaded 6a, with a small 5b patch inland on the north; inland Mackinac County north of St. Ignace 5a and 4b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Michigan (EPA 430-F-16-024, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf"
+   },
+   {
+    "label": "NWS Gaylord — 21 October 2019 strong winds, waves and lakeshore impacts",
+    "kind": "noaa",
+    "note": "Gust of 45 mph (72 km/h) at Mackinac Island; M-185 washed out between mile markers 1.5 and 4.5.",
+    "url": "https://www.weather.gov/apx/Oct212019StrongWindWavesLakeshoreImpacts"
+   },
+   {
+    "label": "Wikipedia — Mackinac Island, Michigan (city: 2020 census, history, car ban, neighbourhoods)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mackinac_Island,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Mackinac Island (geology, Fort Holmes elevation, wildlife, transport, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mackinac_Island"
+   },
+   {
+    "label": "Wikipedia — Lake Michigan–Huron (Straits of Mackinac, mean lake level)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Michigan%E2%80%93Huron"
+   },
+   {
+    "label": "Wikipedia — Lilac Festival (Mackinac Island)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lilac_Festival_(Mackinac_Island)"
+   },
+   {
+    "label": "Wikipedia — St. Ignace, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._Ignace,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Mackinaw City, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mackinaw_City,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Bois Blanc Township, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bois_Blanc_Township,_Michigan"
+   },
+   {
+    "label": "Wikipedia — Traverse City, Michigan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan"
+   },
+   {
+    "label": "Wikimedia Commons — Aerial view of Mackinac Island 2020-09-04.jpg (CC BY 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Mackinac_Island_2020-09-04.jpg"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description: St. Ignace",
+    "kind": "usda",
+    "note": "Read as a search result; the site could not be opened from here.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/ST._IGNACE.html"
+   },
+   {
+    "label": "Michigan EGLE — Wildfire smoke and pollution: a primer on Michigan’s attainment status (2023)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.michigan.gov/egle/newsroom/mi-environment/2023/08/28/wildfire-smoke-and-pollution-a-primer-on-michigans-attainment-status"
+   },
+   {
+    "label": "Bridge Michigan — Lake Huron’s waves are destroying Mackinac Island’s iconic highway",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.bridgemi.com/michigan-environment-watch/mackinac-island-lake-hurons-waves-are-destroying-iconic-highway"
+   },
+   {
+    "label": "America’s Transportation Awards — MDOT M-185 shoreline repair and pavement restoration",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://americastransportationawards.org/michigan-department-of-transportation-m-185-shoreline-repair-and-pavement-restoration/"
+   },
+   {
+    "label": "Mackinac State Historic Parks — Chimney Rock revisited",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.mackinacparks.com/blog/chimney-rock-revisited"
+   },
+   {
+    "label": "Mackinac Island Tourism Bureau — Visiting in June",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.mackinacisland.org/blog/visiting-in-june-mackinac-island/"
+   },
+   {
+    "label": "WorldAtlas — What happens to Mackinac Island when the ferries stop for winter",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.worldatlas.com/places/what-happens-to-mackinac-island-when-the-ferries-stop-for-winter.html"
+   },
+   {
+    "label": "Mackinac Island Tourism Bureau — What to know about snowmobiles on Mackinac Island",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.mackinacisland.org/blog/post/what-to-know-about-snowmobiles-on-mackinac-island/"
+   },
+   {
+    "label": "Mackinac State Historic Parks — Snowmobile permits policy (2025)",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.mackinacparks.com/wp-content/uploads/2025/10/Snowmobiles15-2.pdf"
+   },
+   {
+    "label": "Mackinac Island Tourism Bureau — Mackinac Island in the winter",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://www.mackinacisland.org/blog/post/mackinac-island-in-the-winter/"
+   },
+   {
+    "label": "Mackinac Island Tourism Bureau — Where to see flower gardens on Mackinac Island",
+    "kind": "other",
+    "note": "Read as a search result.",
+    "url": "https://mackinacisland.org/blog/post/where-to-see-flower-gardens-on-mackinac-island"
+   }
+  ],
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025. Daymet temperature corrected to GHCN-Daily USC00207274 (ST IGNACE MACKINAC BR, 8.5 km, 18 overlapping years): Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin. That station is on the mainland shore, not the island. The lake’s effect on the island is inferred from its position and the 2023 USDA map, not measured there. The soil pH range, hazard levels, ratings and the tricky-plant list are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA expects Michigan to keep warming, with more spring rain, more intense rainstorms, and Great Lakes ice that forms later or melts sooner; northern Michigan has already warmed more than the south. EPA adds that declining ice cover and more severe storms bring erosion and flooding. No downscaled projection for the island is used here.",
+   "outlook2100": "EPA expects the Great Lakes to warm a further 1.7–3.9 °C within 70 years. Paper birch, quaking aspen, balsam fir and black spruce may decline in the Upper Peninsula as oak, hickory and pine become more numerous, and EPA says the effect of warming on Great Lakes water levels is not yet known.",
+   "keyShifts": [
+    {
+     "variable": "Great Lakes ice cover",
+     "direction": "down",
+     "note": "Winter ice coverage has fallen 63% since the early 1970s (EPA)."
+    },
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Rain on the four wettest days of the year has risen about 35% across the Midwest in the last half century (EPA)."
+    },
+    {
+     "variable": "Lake water temperature",
+     "direction": "up",
+     "note": "EPA expects the lakes to warm a further 3–7 °F (about 1.7–3.9 °C) in 70 years."
+    },
+    {
+     "variable": "Snow-cover season",
+     "direction": "down",
+     "note": "Warmer temperatures are likely to shorten the time the ground is snow-covered, though snowfall has risen in much of the Great Lakes region (EPA)."
+    },
+    {
+     "variable": "Boreal trees",
+     "direction": "down",
+     "note": "Paper birch, quaking aspen, balsam fir and black spruce may decline in the Upper Peninsula (EPA)."
+    }
+   ],
+   "resilienceNote": "Water on every side should keep buffering heat waves and deep cold better than inland Mackinac County, but the island depends on that water for every delivery and crossing, and the 2019 washout of its shore road showed how exposed it is to high lake levels and autumn gales."
+  },
+  "deepSections": [
+   {
+    "id": "lake-on-every-side",
+    "title": "Lake on every side",
+    "paragraphs": [
+     "The city of Mackinac Island, which also takes in uninhabited Round Island, has 11.3 km² of land and more than three times as much water. It lies at the eastern end of the Straits of Mackinac, the passage through which Lake Michigan and Lake Huron exchange water so freely that the two are hydrologically one lake; its surface lies at an elevation of about 176 m. No part of the island is far from that water.",
+     "The climate figures used here are a 1 km grid estimate corrected to the mainland station at the Mackinac Bridge, 8.5 km away, so the island’s own effect is not measured. The clearest sign of it is the 2023 USDA hardiness map, which shades most of the island zone 6a while inland Mackinac County north of St. Ignace is 5a and 4b. The grid’s coldest night of an average year, about −25 °C, would fall in zone 5b.",
+     "The island’s tourism bureau says its lilacs usually bloom in the second week of June, later than downstate, and credits cool weather and lake conditions; the Lilac Festival, held since 1949, is timed for the bloom. Wikipedia’s account of the festival credits the island’s microclimate with letting common lilacs grow larger and live longer than in most American gardens. How many days the lake delays bloom has not been measured in the sources used."
+    ]
+   },
+   {
+    "id": "breccia-and-old-shorelines",
+    "title": "Breccia and old shorelines",
+    "paragraphs": [
+     "The bedrock is Late Silurian and Early Devonian, about 400 to 420 million years old. Beds of rock salt beneath it dissolved, the overlying limestones collapsed, and the broken rock later hardened again as the Mackinac Breccia. That rubble-built stone is what stands up as Arch Rock, about 45 m above the ground, and as Sugar Loaf, Skull Cave and Devil’s Kitchen.",
+     "As the glaciers melted, higher lakes cut the island’s cliffs: Algonquin shorelines date to about 13,000 years ago and Nipissing shorelines to 4,000–6,000 years ago, both above today’s shore. The soil left on these benches is thin. The St. Ignace soil series, described from the island’s south side, is a shallow, well-drained loam over fractured breccia that begins at roughly 38–64 cm, so gardens and forest alike root into very little earth."
+    ]
+   },
+   {
+    "id": "when-the-ferries-stop",
+    "title": "When the ferries stop",
+    "paragraphs": [
+     "Between May and October tens of thousands of visitors arrive by ferry from St. Ignace and Mackinaw City, and hotels, restaurants and shops hire hundreds of seasonal workers, many of them from Jamaica. The 2020 census counted 583 year-round residents, so the summer island and the winter island are almost different places, as the fur-trade island once was when its summer population swelled to 4,000.",
+     "Ferry service runs only as long as the ice allows and usually stops in January or February. After that, air taxis fly from St. Ignace to the island’s paved runway, about 1,070 m long, weather permitting, and residents may use snowmobiles from 15 November to 15 April. In some winters ice forms between the island and St. Ignace, but it is not an official route and crossing it is strongly discouraged; one medical centre serves the island year-round."
+    ]
+   },
+   {
+    "id": "shore-road-and-lake",
+    "title": "The shore road and the lake",
+    "paragraphs": [
+     "M-185, the state highway that circles the island for about 13 km, carries no cars; walkers, cyclists and horse-drawn vehicles use it, and in town it is Main Street. The road closely hugs the shoreline, and about half of the shoreline and nearby waters lie within a state underwater preserve.",
+     "On 21 October 2019, with lake levels already high, southeasterly winds gusting to 72 km/h on the island drove waves that washed out M-185 between mile markers 1.5 and 4.5, the National Weather Service recorded. A mild winter with little ice let the waves keep working; the state repaired the armour stone, mostly along the east and north shores, in 2021."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "The Anishinaabe peoples of the Straits likened the island’s shape to a turtle and named it Mishimikinaak, “Big Turtle”; the Odawa form, Michilimackinac, was taken up by the French and shortened by the British to Mackinac. Archaeologists have excavated fishing camps with fishhooks and pottery from around AD 900, and in Anishinaabe tradition the island is a home of Gitche Manitou and a burial place of chiefs. The Odawa historian Andrew Blackbird wrote in 1887 of a small tribe, the Mi-shi-ne-macki naw-go, who once lived there.",
+   "The Jesuit Claude Dablon founded a mission on the island in 1670 and wintered there, and the Straits became a French fur-trading centre. The British built Fort Mackinac on the bluffs in 1780; it changed hands in the War of 1812 and returned to the United States under the Treaty of Ghent. John Jacob Astor’s American Fur Company was centred on the island for about 30 years, and by the mid-nineteenth century commercial fishing for whitefish and lake trout had replaced furs. In 1875 federal land became Mackinac National Park, the second national park; in 1895 it passed to Michigan as the state’s first state park.",
+   "In the early 1800s about 250 people lived on the island year-round, most of French-Canadian and Métis ancestry; French was the main language, Ojibwe and Odawa were also spoken, and the summer trading season could swell the population to 4,000. Métis traders such as Agatha Biddle, of Odawa and French descent, were community leaders. The summer surge continues: the 2020 census counted 583 residents, about 13% of them Native American, while seasonal workers and tens of thousands of visitors arrive between May and October."
+  ],
+  "deepTitle": "The Great Turtle",
+  "deep": [
+   "When the federal government left in 1895, the Mackinac Island State Park Commission took charge of the park, which covers 82% of the island; it restricts private building, and leaseholders must keep the Victorian architecture. The city governs only the remaining 18%, and the whole island is a National Historic Landmark.",
+   "Motor vehicles were restricted after carriage drivers complained that early automobiles startled their horses. The ban still holds, with exceptions only for emergency and service vehicles, state park vehicles and winter snowmobiles; the city relaxed it in 1979 for the filming of Somewhere in Time (released in 1980), and a vice-presidential motorcade in 2019 caused controversy.",
+   "After the 1836 Treaty of Washington, the Indian agent Henry Rowe Schoolcraft had the Indian Dormitory built as a school and a lodging for Native people coming to the island for their yearly annuities. Restored in 1966 as a museum, it closed in 2003 and reopened in 2010 as the Richard and Jane Manoogian Mackinac Art Museum. Jane Johnston Schoolcraft, his wife, of Ojibwe and Scots-Irish parentage, was a poet and translator.",
+   "Year-round residents, led by Stella King and Evangeline “Ling” Horn, founded the Lilac Festival in 1949. It runs for ten days from the second Friday of June and ends with a parade of floats drawn by draft horses such as Clydesdales and Percherons, one of the few horse-drawn parades left in the United States; the Library of Congress lists it as a Local Legacy."
+  ],
+  "why": "Mackinac Island is set apart by water and by rule. Lake water on every side is credited with holding the lilacs back into June, and the 2023 USDA map shades most of the island a zone or more milder than the mainland forest to the north. Steep limestone cliffs were one of the main reasons the British chose it for a fort in 1780, and since 1895 much of it has been state park, now 82% of the island. A ban on motor vehicles since the end of the nineteenth century keeps the pace of horses and bicycles. How strongly the lake shapes the island’s weather has not been measured directly; the station record comes from the mainland shore."
+ },
+ "hero": {
+  "file": "Aerial_view_of_Mackinac_Island_2020-09-04.jpg",
+  "alt": "An aerial view of Mackinac Island from off the main harbor, September 2020"
+ },
+ "verification": {
+  "checkedOn": "2026-12-07",
+  "claims": [
+   {
+    "field": "place.climate",
+    "claim": "July mean high 24.3 °C, low 15.0 °C; Dec–Feb mean high −1.7 °C, low −8.6 °C; Jun–Aug 23.1/13.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC −1.7, meanLowC −8.6; summer meanHighC 23.1, meanLowC 13.8; July highC 24.3, lowC 15",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: warmest month mean about 19.7 °C, coldest about −6.3 °C, five months at or above 10 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC and lowC from the station-corrected sheet; annual precipitation 854.3 mm spread over every month",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Snow on the ground on about 140 days; coldest night of an average year about −25 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "snowpackDays 140.4; coldestNightOfAnAverageYearC −24.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 161 frost-free days and about 1,080 growing degree days (base 10 °C); October wettest at about 106 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 161, growingDegreeDaysBase10C 1078, October precipMm 106.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Most of the island shaded 6a on the 2023 USDA map, with a small 5b patch on the north; inland Mackinac County 5a and 4b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Michigan; island pixels match the 6a swatch (71,186,71), north tip 5b, inland county 5a/4b",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Population 583 in the 2020 census",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island,_Michigan",
+    "quote": "Mackinac Island is a city in Mackinac County … The population was 583 in the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "City includes Round Island; state park is 82% of the island; city governs 18%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island,_Michigan",
+    "quote": "today 82 percent of the island's landmass is owned by the State of Michigan … The city has direct jurisdiction over only 18 percent of the island.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2010 census: 1,002 housing units and 240 households",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island,_Michigan",
+    "quote": "As of the census of 2010, there were 492 people, 240 households … There were 1,002 housing units",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Harrisonville, known as “the village”, just past the Grand Hotel and up a hill",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island,_Michigan",
+    "quote": "Harrisonville, also referred to as “the village”, is a neighborhood of the city just past the Grand Hotel and up a hill.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Car ban exceptions; 1980 Somewhere in Time exception",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island,_Michigan",
+    "quote": "When the 1980 movie Somewhere in Time was filmed here, the city made an exception to the law",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "About 250 permanent residents in early 1800s, French the main language, summer up to 4,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island,_Michigan",
+    "quote": "In the early 1800s Mackinac Island had a permanent population of about 250 … In the summer trading season, the population could reach 4,000",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Fort Holmes is the highest point, 98 m above lake level and 271 m above sea level",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "Fort Holmes … which is 320 feet (98 m) above lake level and 890 feet (271 m) above sea level.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 13 km around; 4.8 km of water from the mainland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "It is about 8 miles (13 km) in circumference … separated from the mainland by 3 miles (4.8 km) of water",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Motor vehicles restricted at the end of the nineteenth century after carriage drivers complained",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "Motor vehicles were restricted at the end of the nineteenth century … after local carriage drivers complained that automobiles startled their horses.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Fields, marshes, bogs, boreal forest; maple, birch, elm, cedar, pine and spruce",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "fields, marshes, bogs, coastline, boreal forest, and limestone formations … maple, birch, elm, cedar, pine, and spruce.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Late Silurian–Early Devonian bedrock; halite dissolution formed Mackinac Breccia; Algonquin and Nipissing shorelines",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "Subsurface deposits of halite (rock salt) dissolved, allowing the collapse of overlying limestones … Algonquin-level lakeshores dating to about 13,000 years ago",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Arch Rock 45 m above the ground; Devil’s Kitchen, Skull Cave, Sugar Loaf",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "Arch Rock, a natural limestone arch, 146 feet (45 m) above the ground. Other popular geologic formations include Devil's Kitchen, Skull Cave, and Sugar Loaf.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Fort Mackinac built by the British in 1780, restored from the 1930s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "Built by the British in 1780, Fort Mackinac … has been restored to its late 19th-century state through efforts beginning in the 1930s.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Fort Holmes was Fort George, built by the British in the War of 1812",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "The victorious British attempted to protect their prize by building Fort George on the high ground behind Fort Mackinac.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Indian Dormitory after 1836 Treaty of Washington; museum 1966, closed 2003, reopened 2010 as Manoogian museum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "constructed under direction of U.S. Indian agent Henry Rowe Schoolcraft after the US and area tribes signed the 1836 Treaty of Washington",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Eagles and hawks in April and May; yellow warblers, American redstart, indigo bunting in early summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "Eagles and hawks are abundant in April and May, while smaller birds such as yellow warblers, American redstart, and indigo bunting are more common in early summer.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "3,500-foot (1,070 m) paved runway; winter access by snowmobile over an ice bridge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "in the winter, by snowmobile over an ice bridge. The airport has a 3,500-foot (1,070 m) paved runway",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Seasonal workers, many from Jamaica; tens of thousands of visitors May–October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "many citizens from Jamaica providing vital services … tens of thousands of visitors that visit the island between May 1st and October 31.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Half the shoreline and adjacent waters in the Straits of Mackinac Shipwreck Preserve; M-185 hugs the shoreline",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "About half of the shoreline and adjacent waters off Mackinac Island, including the harbor (Haldimand Bay) … is protected as part of the Straits of Mackinac Shipwreck Preserve",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Mishimikinaak “Big Turtle”; fishing camps around AD 900; Gitche Manitou; burial place of chiefs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "they named it “Mitchimakinak” (Ojibwe: mishimikinaak) “Big Turtle” … around AD 900 … It became the burial place of tribal chiefs.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Dablon mission 1670; Mackinac National Park 1875; first state park 1895",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "quote": "Claude Dablon founded a mission for the Native Americans on Mackinac Island in 1670 … designated as Michigan's first state park.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Lilac Festival since 1949, ten days from the second Friday of June, horse-drawn parade, founded by Stella King and Ling Horn, Local Legacy",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lilac_Festival_(Mackinac_Island)",
+    "quote": "The festival, which has been held since 1949, begins on the second Friday of June and concludes, on the third Sunday of June, with the horse-drawn Lilac Parade.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Some lilacs are Victorian plantings more than 150 years old; microclimate lets them grow larger and live longer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lilac_Festival_(Mackinac_Island)",
+    "quote": "Some Mackinac Island lilac trees are original Victorian plantings, dated at more than 150 years old.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Lilacs generally bloom the second week of June, weeks later than downstate because of cool weather and lake conditions",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mackinacisland.org/blog/visiting-in-june-mackinac-island/",
+    "quote": "the lilacs generally bloom the second week of June … weeks later than our downstate friends because of the cool weather and lake conditions",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Lake Michigan–Huron is hydrologically a single lake; surface 176 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Michigan%E2%80%93Huron",
+    "quote": "Huron and Michigan are hydrologically a single lake because the flow of water through the straits keeps their water levels in overall equilibrium. Surface elevation 577 ft (176 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "St. Ignace 2,306 (2020), county seat, north end of Mackinac Bridge, ferry companies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Ignace,_Michigan",
+    "quote": "county seat of Mackinac County. The city had a population of 2,306 at the 2020 census … at the north end of the Mackinac Bridge",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Mackinaw City 846 (2020); French built Fort Michilimackinac in 1715; ferry port",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackinaw_City,_Michigan",
+    "quote": "It had a population of 846 at the 2020 census … first European settlement came in 1715 when the French built Fort Michilimackinac.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Bois Blanc Township 100 (2020); Pointe Aux Pins platted 1888",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bois_Blanc_Township,_Michigan",
+    "quote": "The population was 100 at the 2020 census … The plat of this resort community was recorded in 1888",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Traverse City 15,678 (2020); Cherry Capital; lake moderation allows orchards",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan",
+    "quote": "The city's population was 15,678 at the 2020 census … nicknamed “the Cherry Capital of the World”",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "45 mph (72 km/h) gust at Mackinac Island on 21 October 2019 in southeasterly winds; M-185 washed out mile markers 1.5–4.5",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/apx/Oct212019StrongWindWavesLakeshoreImpacts",
+    "quote": "MACKINAC ISLAND 45 MPH 0419 PM 10/21 … MDOT reports M-185 on Mackinac Island (mile marker 1.5 to 4.5) washed out",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Rain on four wettest days up about 35%; ice cover down 63% since early 1970s; lakes 3–7 °F warmer in 70 years; boreal trees may decline",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf",
+    "quote": "rainfall during the four wettest days of the year has increased about 35 percent … winter ice coverage in the Great Lakes has decreased by 63 percent",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Northern Michigan has warmed more than southern Michigan",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf",
+    "quote": "Rising temperatures in the last century. Northern Michigan has warmed more than southern Michigan.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Aerial view of Mackinac Island from off the main harbor, 4 September 2020, CC BY 4.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Mackinac_Island_2020-09-04.jpg",
+    "quote": "English: An aerial view of Mackinac Island from off the main harbor. Date 4 September 2020 … Creative Commons Attribution 4.0",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "St. Ignace series: shallow, well drained, loamy drift over fractured limestone or breccia; type location south side of Mackinac Island; breccia at 38–64 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/ST._IGNACE.html",
+    "quote": "shallow, well drained soils formed in loamy drift underlain by fractured limestone or breccia on glacial lake beaches, lake terraces, and lake benches",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "2023 smoke brought Michigan’s first statewide air quality alert and the first for the Upper Peninsula",
+    "verdict": "supported",
+    "sourceUrl": "https://www.michigan.gov/egle/newsroom/mi-environment/2023/08/28/wildfire-smoke-and-pollution-a-primer-on-michigans-attainment-status",
+    "quote": "high particulate levels in the smoke led to Michigan's first statewide alert, which was also the first alert covering the U.P.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Chimney Rock is the island’s only known geological feature to collapse naturally",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mackinacparks.com/blog/chimney-rock-revisited",
+    "quote": "Mackinac Island's only known geological wonder to suffer natural collapse",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Armour stone along M-185 repaired, mainly on the eastern and northern shore, in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://americastransportationawards.org/michigan-department-of-transportation-m-185-shoreline-repair-and-pavement-restoration/",
+    "quote": "repaired armor stone along M-185, primarily along the eastern and northern shore of the island",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Mild winter kept Lake Huron largely ice-free, so waves kept eroding the road",
+    "verdict": "supported",
+    "sourceUrl": "https://www.bridgemi.com/michigan-environment-watch/mackinac-island-lake-hurons-waves-are-destroying-iconic-highway",
+    "quote": "the mild winter kept Lake Huron largely ice-free, so water crashed ashore for months on end",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Ferry runs until the ice is too thick, usually January or February; air taxis from St. Ignace; one medical center",
+    "verdict": "supported",
+    "sourceUrl": "https://www.worldatlas.com/places/what-happens-to-mackinac-island-when-the-ferries-stop-for-winter.html",
+    "quote": "The ferry runs as long as it can before the ice becomes too thick, usually in January or February.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Snowmobile permits for residents and commuters between 15 November and 15 April",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mackinacparks.com/wp-content/uploads/2025/10/Snowmobiles15-2.pdf",
+    "quote": "use of snowmobiles for residents and commuters on Mackinac Island between November 15 through April 15",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Crossing the ice bridge is strongly discouraged and not an official route",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mackinacisland.org/blog/post/mackinac-island-in-the-winter/",
+    "quote": "crossing over the ice is strongly discouraged … a ride at your own risk mode of transportation",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "at an elevation of about 177 m, the mean level of Lake Michigan–Huron.",
+    "now": "at an elevation of about 177 m, just above Lake Michigan–Huron, whose surface lies at an elevation of about 176 m.",
+    "why": "Wikipedia’s Lake Michigan–Huron infobox gives the surface elevation as 577 ft (176 m), not 177 m; the town figure stays at place.elevationM."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "ringed by lake water that is credited with late lilacs, cool summers and milder winter nights than the inland mainland.",
+    "now": "where cool weather and lake water are credited with late lilacs; milder winter nights than the mainland are inferred, not measured.",
+    "why": "Only the late lilacs are credited to the lake by a source (tourism bureau); milder winter nights come from the hardiness map and must read as inference."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "the ferries stop once the ice thickens",
+    "now": "the ferries usually stop once the ice thickens",
+    "why": "Ferry service ends ‘usually in January or February’; some winters it runs longer."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Mackinac Island is a small block of limestone, 11.3 km² of land, at the eastern end",
+    "now": "Mackinac Island is a small block of limestone, about 13 km around, at the eastern end",
+    "why": "11.3 km² is the land area of the city, which also takes in Round Island; Wikipedia gives the island itself as about 8 miles (13 km) in circumference and 3.8 sq mi in total area."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "so the surrounding lake sets its temperature: cold spring water holds back warmth, and heat stored over summer lingers into autumn.",
+    "now": "so the surrounding lake should set its temperature: cold spring water holding back warmth, and heat stored over summer lingering into autumn.",
+    "why": "The mechanism is not measured on the island; worded as expectation to match the closing sentence."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Shallow silt loam and loam over fractured limestone breccia",
+    "now": "Shallow loam over fractured limestone breccia",
+    "why": "The St. Ignace series description read (as a search result) says loamy drift; no silt loam texture was confirmed."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The pH range is an editor’s estimate for soils over limestone; no published range was read.",
+    "now": "The pH range is an editor’s estimate for soils over limestone, and low water holding is judged from the shallow depth to rock; no published figures were read.",
+    "why": "Water holding capacity was not read from a source; stated as a judgement."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Northern white cedar",
+    "now": "Cedars",
+    "why": "Wikipedia names cedar among the island’s trees; the species was not confirmed."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The island’s show gardens are built on lilacs, white cedar and maples, with hostas, ferns, hydrangeas and lilies; most ground is thin soil over limestone.",
+    "now": "The island’s gardens feature lilacs, hostas, ferns, hydrangeas and lilies, its forests maple, birch, cedar, pine and spruce; much of the ground is thin soil over limestone.",
+    "why": "No source confirmed show gardens ‘built on’ white cedar and maples; trees come from Wikipedia’s forest list."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Chimney Rock, which partly fell in the 1920s, as the only formation known to have collapsed naturally.",
+    "now": "Chimney Rock, whose middle section slumped towards the road, as the only formation known to have collapsed naturally.",
+    "why": "No source gave a 1920s date for the collapse."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "In October 2019, with Lake Michigan–Huron near its 1986 record high, waves washed out M-185 between mile markers 1.5 and 4.5; the state rebuilt its armour stone, mostly on the east and north shores, in 2021.",
+    "now": "In October 2019, with lake levels already high, waves washed out M-185 between mile markers 1.5 and 4.5; the state repaired its armour stone, mostly on the east and north shores, in 2021.",
+    "why": "The 1986 record comparison was not found in any source; NWS says ‘already high lakes levels’."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "where the bay supports orchards the island’s thin soil does not.",
+    "now": "where Lake Michigan and the bay temper the peninsulas enough for cherry orchards and vineyards.",
+    "why": "Wikipedia credits the lake and bay for the orchards; the comparison with the island’s soil was unsourced."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "Year-round neighbourhood of the city known as “the village”",
+    "now": "Neighbourhood of the city known as “the village”",
+    "why": "Wikipedia does not say it is year-round."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "the other ferry port, beside the reconstructed French Fort Michilimackinac of 1715.",
+    "now": "the other ferry port and the site of Fort Michilimackinac, built by the French in 1715.",
+    "why": "The fort lies within the village, so ‘beside’ is wrong; reconstruction not checked."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "so much of the island’s housing is seasonal; access is by ferry from St. Ignace and Mackinaw City, by air taxi to a paved runway about 1,070 m long, and in mid-winter, once ice stops the ferries, by air alone in most years.",
+    "now": "four units for every household, which suggests much of the housing is seasonal; access is by ferry from St. Ignace and Mackinaw City and by air taxi to a paved runway about 1,070 m long, and in mid-winter, once ice stops the ferries, by air or, at the rider’s own risk, by snowmobile over an ice bridge.",
+    "why": "Wikipedia lists snowmobile over the ice bridge as a winter route, so ‘by air alone’ is wrong; seasonality is an inference from the census counts."
+   },
+   {
+    "field": "experience.feel",
+    "was": "afternoons hover around freezing",
+    "now": "afternoons stay just below freezing",
+    "why": "Dec–Feb mean high is −1.7 °C."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Much of the housing is seasonal, and waves",
+    "now": "The 2010 census found about four housing units for every household, and waves",
+    "why": "Seasonality is not stated by a source; the census counts are."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Mackinac Island has 11.3 km² of land, and the city limits take in more than three times as much water.",
+    "now": "The city of Mackinac Island, which also takes in uninhabited Round Island, has 11.3 km² of land and more than three times as much water.",
+    "why": "11.3 km² is the city’s land area including Round Island, not the island’s."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "in June 2015 its mean surface lay at an elevation of about 177 m.",
+    "now": "its surface lies at an elevation of about 176 m.",
+    "why": "Wikipedia gives 577 ft (176 m)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "The climate record used here comes from the mainland station at the Mackinac Bridge, 8.5 km away,",
+    "now": "The climate figures used here are a 1 km grid estimate corrected to the mainland station at the Mackinac Bridge, 8.5 km away,",
+    "why": "The record is Daymet corrected to the station, not the station itself."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "is a shallow silt loam over fractured breccia, well drained and quick to dry, so gardens and forest alike root into very little earth.",
+    "now": "is a shallow, well-drained loam over fractured breccia that begins at roughly 38–64 cm, so gardens and forest alike root into very little earth.",
+    "why": "Silt loam and ‘quick to dry’ were not confirmed; depth to breccia is."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "the Mackinac Island Medical Center provides care year-round.",
+    "now": "one medical centre serves the island year-round.",
+    "why": "Only ‘one medical center’ was confirmed, not its name."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "Because limestone bluffs reach nearly to the water in places, the road cannot simply be moved inland when the lake rises, and about half",
+    "now": "The road closely hugs the shoreline, and about half",
+    "why": "The claim that bluffs prevent moving the road was not confirmed; Wikipedia says the loop closely hugs the shoreline."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "with Lake Michigan–Huron near its 1986 record high,",
+    "now": "with lake levels already high,",
+    "why": "1986 record comparison not found; NWS says levels were already high."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "emergency repairs followed in 2020 and a rebuild of the armour stone, mostly along the east and north shores, in 2021.",
+    "now": "the state repaired the armour stone, mostly along the east and north shores, in 2021.",
+    "why": "2020 emergency repairs were not confirmed."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": " Less ice also leaves more open water for autumn and winter storms.",
+    "now": " EPA adds that declining ice cover and more severe storms bring erosion and flooding.",
+    "why": "EPA ties declining ice and severe storms to erosion and flooding; the open-water sentence was unsourced."
+   },
+   {
+    "field": "history.why",
+    "was": "Cold lake water on every side is credited with holding spring back and stretching autumn … the same bluffs and thin soils kept much of it wooded; more than 80% is now state park.",
+    "now": "Lake water … credited with holding the lilacs back into June … since 1895 most of it has been state park, now 82% of the island.",
+    "why": "The ‘bluffs and thin soils kept it wooded’ cause was unsourced; only the late lilacs are credited to the lake by a source."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "The town lines the harbour (Haldimand Bay) on the island’s south shore at an elevation of about 177 m, just above Lake Michigan–Huron, whose surface lies at an elevation of about 176 m. Limestone bluffs rise behind it to Fort Holmes, the island’s highest point, which stands 98 m above the lake at an elevation of about 271 m.",
+    "now": "The town lines the harbor (Haldimand Bay) on the island’s south shore at an elevation of about 177 m, just above Lake Michigan–Huron, whose surface lies at an elevation of about 176 m. Limestone bluffs rise behind it to Fort Holmes, the island’s highest point, which stands 98 m above the lake at an elevation of about 271 m.",
+    "why": "2026-12-07: US spelling for a US place (the British spelling also made search for “bar harbour” rank this place above Bar Harbor)."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Horses, bicycles and feet set the pace on Mackinac Island. Motor vehicles have been barred since the end of the nineteenth century, and the only state highway is a shore road about 13 km around. Behind the harbour town, limestone bluffs rise about 98 m above the lake to Fort Holmes. Water surrounds everything: the island sits where Lake Michigan and Lake Huron meet, about 4.8 km from the mainland, and July afternoons average about 24 °C with nights near 15 °C. Lilacs, some planted more than 150 years ago, bloom in June, later than downstate, which the island’s tourism bureau credits to cool weather and lake conditions. Winter is a different island: snow lies on the ground on about 140 days, the ferries usually stop once the ice thickens, and the 2020 census counted 583 year-round residents.",
+    "now": "Horses, bicycles and feet set the pace on Mackinac Island. Motor vehicles have been barred since the end of the nineteenth century, and the only state highway is a shore road about 13 km around. Behind the harbor town, limestone bluffs rise about 98 m above the lake to Fort Holmes. Water surrounds everything: the island sits where Lake Michigan and Lake Huron meet, about 4.8 km from the mainland, and July afternoons average about 24 °C with nights near 15 °C. Lilacs, some planted more than 150 years ago, bloom in June, later than downstate, which the island’s tourism bureau credits to cool weather and lake conditions. Winter is a different island: snow lies on the ground on about 140 days, the ferries usually stop once the ice thickens, and the 2020 census counted 583 year-round residents.",
+    "why": "2026-12-07: US spelling for a US place (the British spelling also made search for “bar harbour” rank this place above Bar Harbor)."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "Car-free city on the island’s harbour; its limits also take in uninhabited Round Island, and 82% of Mackinac Island is state park.",
+    "now": "Car-free city on the island’s harbor; its limits also take in uninhabited Round Island, and 82% of Mackinac Island is state park.",
+    "why": "2026-12-07: US spelling for a US place (the British spelling also made search for “bar harbour” rank this place above Bar Harbor)."
+   },
+   {
+    "field": "hero.alt",
+    "was": "An aerial view of Mackinac Island from off the main harbour, September 2020",
+    "now": "An aerial view of Mackinac Island from off the main harbor, September 2020",
+    "why": "2026-12-07: US spelling for a US place (the British spelling also made search for “bar harbour” rank this place above Bar Harbor)."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Motor vehicles were restricted after carriage drivers complained that early automobiles startled their horses. The ban still holds, with exceptions only for emergency and service vehicles, state park vehicles and winter snowmobiles; the city relaxed it for the filming of Somewhere in Time in 1980, and a vice-presidential motorcade in 2019 caused controversy.",
+    "now": "Motor vehicles were restricted after carriage drivers complained that early automobiles startled their horses. The ban still holds, with exceptions only for emergency and service vehicles, state park vehicles and winter snowmobiles; the city relaxed it in 1979 for the filming of Somewhere in Time (released in 1980), and a vice-presidential motorcade in 2019 caused controversy.",
+    "why": "2026-12-07 third-pass re-check: filming on the island was in 1979 (Wikipedia, M-185; New York Times, 6 July 1979)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "Limestone bluffs reach nearly to the water so the road cannot be moved inland",
+    "why": "Not confirmed in any page or search result read by the checker."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "Emergency repairs to M-185 in 2020",
+    "why": "Not confirmed; sources give damage escalating through winter 2020 and the repair starting May 2021."
+   },
+   {
+    "field": "history.why",
+    "claim": "Bluffs and thin soils kept much of the island wooded",
+    "why": "Unsourced causal claim."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Chimney Rock collapsed in the 1920s",
+    "why": "Date not found; Mackinac State Historic Parks gives no date in the snippet read."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Less ice leaves more open water for autumn and winter storms",
+    "why": "Not stated by EPA."
+   }
+  ]
+ }
+}
