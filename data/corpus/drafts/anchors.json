@@ -49,22 +49,6 @@
    }
   },
   {
-   "id": "paso-robles-ca",
-   "name": "Paso Robles",
-   "country": "USA",
-   "tier": "A",
-   "lat": 35.6285,
-   "lon": -120.6504,
-   "elevationM": 284,
-   "region": "California",
-   "climateAnchor": {
-    "lat": 35.6285,
-    "lon": -120.6504,
-    "elevationM": 284,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
    "id": "mount-shasta-ca",
    "name": "Mount Shasta",
    "country": "USA",
@@ -257,22 +241,6 @@
    }
   },
   {
-   "id": "hanalei-hi",
-   "name": "Hanalei",
-   "country": "USA",
-   "tier": "A",
-   "lat": 22.2,
-   "lon": -159.5,
-   "elevationM": 13,
-   "region": "Hawaii",
-   "climateAnchor": {
-    "lat": 22.2,
-    "lon": -159.5,
-    "elevationM": 13,
-    "note": "Moved about 1 km from the Wikipedia article coordinates onto the nearest Daymet land pixel; elevation is that pixel's"
-   }
-  },
-  {
    "id": "kula-hi",
    "name": "Kula (Upcountry Maui)",
    "country": "USA",
@@ -337,38 +305,6 @@
    }
   },
   {
-   "id": "mackinac-island-mi",
-   "name": "Mackinac Island",
-   "country": "USA",
-   "tier": "A",
-   "lat": 45.8806,
-   "lon": -84.6231,
-   "elevationM": 177,
-   "region": "Michigan",
-   "climateAnchor": {
-    "lat": 45.8806,
-    "lon": -84.6231,
-    "elevationM": 177,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "medora-nd",
-   "name": "Medora (Badlands)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 46.9113,
-   "lon": -103.5265,
-   "elevationM": 690,
-   "region": "North Dakota",
-   "climateAnchor": {
-    "lat": 46.9113,
-    "lon": -103.5265,
-    "elevationM": 690,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
    "id": "hermann-mo",
    "name": "Hermann",
    "country": "USA",
@@ -429,38 +365,6 @@
     "lat": 30.7206,
     "lon": -81.5486,
     "elevationM": 2,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "dauphin-island-al",
-   "name": "Dauphin Island",
-   "country": "USA",
-   "tier": "A",
-   "lat": 30.253,
-   "lon": -88.11,
-   "elevationM": 8,
-   "region": "Alabama",
-   "climateAnchor": {
-    "lat": 30.253,
-    "lon": -88.11,
-    "elevationM": 8,
-    "note": "Moved about 1 km from the Wikipedia article coordinates onto the nearest Daymet land pixel; elevation is that pixel's"
-   }
-  },
-  {
-   "id": "eastport-me",
-   "name": "Eastport",
-   "country": "USA",
-   "tier": "A",
-   "lat": 44.9033,
-   "lon": -67.0033,
-   "elevationM": 3,
-   "region": "Maine",
-   "climateAnchor": {
-    "lat": 44.9033,
-    "lon": -67.0033,
-    "elevationM": 3,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },

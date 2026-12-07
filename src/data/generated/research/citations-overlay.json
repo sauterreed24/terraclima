@@ -3175,6 +3175,159 @@
         "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
       }
     ],
+    "dauphin-island-al": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=30.2530 lon=−88.1100 placeId=dauphin-island-al · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Dauphin Island, Alabama",
+        "kind": "usgs",
+        "note": "Dauphin Island · Alabama · 30.2530,−88.1100",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 30.2530,−88.1100",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Alabama National Risk Index context for dauphin-island-al",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00012172 (Dauphin Is #2)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Dauphin Is #2, AL (USC00012172), as tabulated on Wikipedia",
+        "kind": "noaa",
+        "note": "July mean high 31.2 °C, January mean low 7.8 °C; record low −13 °C (extremes since 1948).",
+        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+      },
+      {
+        "label": "NWS Mobile — Hurricane Frederic, 12–13 September 1979",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/mob/frederic"
+      },
+      {
+        "label": "NWS Mobile — Hurricane Katrina, August 2005",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/mob/katrina"
+      },
+      {
+        "label": "NWS Mobile — Hurricane Sally, September 2020",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/mob/sally"
+      },
+      {
+        "label": "NWS Mobile — Historic January 21, 2025 snowstorm, snowfall reports",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/mob/2025_January_Snow"
+      },
+      {
+        "label": "USGS — Barrier island vulnerability to breaching: a case study on Dauphin Island, Alabama (Hansen and Sallenger, 2007)",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/barrier-island-vulnerability-breaching-case-study-dauphin-island-alabama"
+      },
+      {
+        "label": "USGS — Extreme changes to barrier islands along the central Gulf of Mexico coast during Hurricane Katrina (Sallenger and others, 2007)",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/extreme-changes-barrier-islands-along-central-gulf-mexico-coast-during-hurricane"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alabama",
+        "kind": "usda",
+        "note": "Island’s east end shaded zone 9b; adjacent mainland Mobile County 9a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/AL300_HS.png"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for Alabama (EPA 430-F-16-003, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-al.pdf"
+      },
+      {
+        "label": "Wikipedia — Dauphin Island, Alabama",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama"
+      },
+      {
+        "label": "Wikipedia — Indian Mound Park (Dauphin Island, Alabama)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Indian_Mound_Park_(Dauphin_Island,_Alabama)"
+      },
+      {
+        "label": "Wikipedia — Mobile, Alabama (NOAA 1991–2020 normals, Mobile Downtown Airport)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mobile,_Alabama"
+      },
+      {
+        "label": "Wikipedia — Fort Gaines (Alabama)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Gaines_(Alabama)"
+      },
+      {
+        "label": "Wikipedia — Dauphin Island Sea Lab",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dauphin_Island_Sea_Lab"
+      },
+      {
+        "label": "Wikipedia — Dauphin Island Bridge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dauphin_Island_Bridge"
+      },
+      {
+        "label": "Wikipedia — Bayou La Batre, Alabama",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bayou_La_Batre,_Alabama"
+      },
+      {
+        "label": "Wikipedia — Fort Morgan, Alabama",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Morgan,_Alabama"
+      },
+      {
+        "label": "USGS — Dauphin Island during Hurricane Katrina (2005)",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/media/images/dauphin-island-during-hurricane-katrina-2005"
+      },
+      {
+        "label": "USGS — Hydrogeology and water-supply potential of the water-table aquifer on Dauphin Island, Alabama (Kidd, 1988)",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/hydrogeology-and-water-supply-potential-water-table-aquifer-dauphin-island-alabama"
+      },
+      {
+        "label": "UF/IFAS Gardening Solutions — Salt-tolerant plants",
+        "kind": "other",
+        "url": "https://gardeningsolutions.ifas.ufl.edu/design/landscaping-for-specific-sites/salt-tolerant-plants/"
+      },
+      {
+        "label": "UGA Extension — Citrus fruit for southern and coastal Georgia (B804)",
+        "kind": "other",
+        "url": "https://fieldreport.caes.uga.edu/publications/B804/citrus-fruit-for-southern-and-coastal-georgia/"
+      },
+      {
+        "label": "Alabama Cooperative Extension — Peel into Alabama citrus production",
+        "kind": "other",
+        "url": "https://www.aces.edu/blog/topics/farming/peel-into-alabama-citrus-production/"
+      },
+      {
+        "label": "Alabama Department of Agriculture and Industries — Citrus canker",
+        "kind": "other",
+        "url": "https://agi.alabama.gov/plantprotection/?p=5339"
+      },
+      {
+        "label": "Farm Progress — HLB citrus greening disease confirmed in Alabama",
+        "kind": "other",
+        "url": "https://www.farmprogress.com/fruit/hlb-citrus-greening-disease-confirmed-in-alabama"
+      }
+    ],
     "dawson-city-yt": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -3692,6 +3845,195 @@
         "label": "INEGI — Victoria de Durango municipal context",
         "kind": "other",
         "url": "https://www.inegi.org.mx/"
+      }
+    ],
+    "eastport-me": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=44.9033 lon=−67.0033 placeId=eastport-me · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Eastport, Maine",
+        "kind": "usgs",
+        "note": "Eastport · Maine · 44.9033,−67.0033",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 44.9033,−67.0033",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Maine National Risk Index context for eastport-me",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Eastport station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Eastport, ME (USC00172426), annual normals",
+        "kind": "noaa",
+        "note": "Annual snowfall normal 61.8 in (about 157 cm); annual precipitation 47.65 in.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00172426&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-PRCP-NORMAL"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Maine",
+        "kind": "usda",
+        "note": "Moose Island and the coastal strip in zone 6a; zone 5b inland.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/ME150_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Maine (EPA 430-F-16-021, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-me.pdf"
+      },
+      {
+        "label": "NWS Caribou — Coastal flooding reports, 13 January 2024",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/car/Jan13CoastalFlood"
+      },
+      {
+        "label": "NOAA Tides and Currents — U.S. station linear relative sea level trends (Eastport 8410140), read in search results",
+        "kind": "noaa",
+        "note": "2.31 ± 0.16 mm/yr, 1929–2024.",
+        "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Creasey series (read in search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CREASEY.html"
+      },
+      {
+        "label": "NPS — Roosevelt Campobello International Park",
+        "kind": "other",
+        "url": "https://www.nps.gov/roca/index.htm"
+      },
+      {
+        "label": "Wikipedia — Eastport, Maine",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Eastport,_Maine"
+      },
+      {
+        "label": "Wikipedia — Old Sow whirlpool",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Old_Sow_whirlpool"
+      },
+      {
+        "label": "Wikipedia — Bay of Fundy",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bay_of_Fundy"
+      },
+      {
+        "label": "Wikipedia — Gulf of Maine",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Gulf_of_Maine"
+      },
+      {
+        "label": "Wikipedia — Passamaquoddy",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Passamaquoddy"
+      },
+      {
+        "label": "Wikipedia — 1976 Groundhog Day gale",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/1976_Groundhog_Day_gale"
+      },
+      {
+        "label": "Wikipedia — New England–Acadian forests",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/New_England-Acadian_forests"
+      },
+      {
+        "label": "Wikipedia — Shackford Head State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Shackford_Head_State_Park"
+      },
+      {
+        "label": "Wikipedia — Pleasant Point, Maine",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pleasant_Point,_Maine"
+      },
+      {
+        "label": "Wikipedia — Lubec, Maine",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lubec,_Maine"
+      },
+      {
+        "label": "Wikipedia — Perry, Maine",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Perry,_Maine"
+      },
+      {
+        "label": "Wikipedia — Campobello Island",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Campobello_Island"
+      },
+      {
+        "label": "Wikipedia — Cobscook Bay State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cobscook_Bay_State_Park"
+      },
+      {
+        "label": "Wikipedia — Passamaquoddy Bay",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Passamaquoddy_Bay"
+      },
+      {
+        "label": "NWS Gray — Near-shore water temperature normals (Eastport)",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/gyx/water_temperature_normals.html"
+      },
+      {
+        "label": "Island Institute, The Working Waterfront — Maine coast fog (read in search results)",
+        "kind": "other",
+        "url": "https://www.islandinstitute.org/?p=35575"
+      },
+      {
+        "label": "NWS Gray 2009 technical attachment on Gulf of Maine fog, NOAA repository (read in search results)",
+        "kind": "noaa",
+        "url": "https://repository.library.noaa.gov/view/noaa/6628"
+      },
+      {
+        "label": "The Canadian Encyclopedia — Bay of Fundy and Gulf of Maine (read in search results)",
+        "kind": "other",
+        "url": "https://thecanadianencyclopedia.ca/en/article/bay-of-fundy-and-gulf-of-maine"
+      },
+      {
+        "label": "USGS Geologic Folio 192, Eastport quadrangle (read in search results)",
+        "kind": "usgs",
+        "url": "https://pubs.usgs.gov/gf/192/illustration.pdf"
+      },
+      {
+        "label": "UMaine Extension — Wild blueberry harvested acres by county (read in search results)",
+        "kind": "usda",
+        "url": "https://extension.umaine.edu/blueberries/?p=1568"
+      },
+      {
+        "label": "UMaine — Cold frames for early crops (read in search results)",
+        "kind": "other",
+        "url": "https://umaine.edu/news/?p=96339"
+      },
+      {
+        "label": "UMaine Extension Bulletin #2752, Extending the Gardening Season (read in search results)",
+        "kind": "other",
+        "url": "https://extension.umaine.edu/publications/?p=5546"
+      },
+      {
+        "label": "Cruising Club of America — Safety priorities for cruising Maine (read in search results)",
+        "kind": "other",
+        "url": "https://guides.cruisingclub.org/safety-priorities-for-cruising-maine/"
+      },
+      {
+        "label": "Wikimedia Commons — File:CobscookBay.jpg (hero photo, CC BY-SA 3.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:CobscookBay.jpg"
       }
     ],
     "ellensburg-wa": [
@@ -4802,6 +5144,157 @@
         "label": "Halifax Regional Municipality - planning and services",
         "kind": "other",
         "url": "https://www.halifax.ca/"
+      }
+    ],
+    "hanalei-hi": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=22.2000 lon=−159.5000 placeId=hanalei-hi · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Hanalei (census-designated place), Kauaʻi County, Hawaii",
+        "kind": "usgs",
+        "note": "Hanalei · Hawaii · 22.2000,−159.5000",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 22.2000,−159.5000",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Hawaii National Risk Index context for hanalei-hi",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Princeville station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA National Weather Service Honolulu — Climate of Hawaii",
+        "kind": "noaa",
+        "note": "Orographic trade-wind rain on windward slopes; winter storms October–April.",
+        "url": "https://www.weather.gov/hfo/climate_summary"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Hawaii",
+        "kind": "usda",
+        "note": "Kauaʻi’s north-shore coast at Hanalei Bay shaded zone 12b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png"
+      },
+      {
+        "label": "U.S. Fish & Wildlife Service — Hanalei National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://www.fws.gov/refuge/hanalei"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Hawaii (August 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf"
+      },
+      {
+        "label": "Wikipedia — 2018 Hawaii floods",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2018_Hawaii_floods"
+      },
+      {
+        "label": "Wikipedia — Hanalei River",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hanalei_River"
+      },
+      {
+        "label": "Wikipedia — Hanalei, Hawaii",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii"
+      },
+      {
+        "label": "Wikipedia — Mount Waiʻaleʻale",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Wai%CA%BBale%CA%BBale"
+      },
+      {
+        "label": "Wikipedia — Hurricane Iniki",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hurricane_Iniki"
+      },
+      {
+        "label": "Wikipedia — Hanalei National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hanalei_National_Wildlife_Refuge"
+      },
+      {
+        "label": "Wikipedia — Hanalei Pier",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hanalei_Pier"
+      },
+      {
+        "label": "Wikipedia — Waiʻoli Mission District",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wai%CA%BBoli_Mission_House"
+      },
+      {
+        "label": "Wikipedia — Hāʻena State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/H%C4%81%CA%BBena_State_Park"
+      },
+      {
+        "label": "Wikipedia — Princeville, Hawaii",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Princeville,_Hawaii"
+      },
+      {
+        "label": "Wikipedia — Hanalei Bay",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hanalei_Bay"
+      },
+      {
+        "label": "Wikipedia — Wainiha, Hawaii",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Wainiha,_Hawaii"
+      },
+      {
+        "label": "Wikipedia — Hāʻena, Kauai County, Hawaii",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/H%C4%81%CA%BBena,_Kauai_County,_Hawaii"
+      },
+      {
+        "label": "Wikipedia — Kauai",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kauai"
+      },
+      {
+        "label": "NOAA National Weather Service / ITIC — Kauaʻi tsunami runup map",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/media/itic-car/hawaii_runup_observations/Kauai_2013_11x17.pdf"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Hanalei series",
+        "kind": "usda",
+        "note": "Read through search results.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HANALEI.html"
+      },
+      {
+        "label": "University of Hawaiʻi CTAHR — Mango anthracnose",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www.ctahr.hawaii.edu/nelsons/mango/Mango%20anthracnose.htm"
+      },
+      {
+        "label": "University of Hawaiʻi CTAHR — Growing lychee in Hawaii",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/f_n-2.pdf"
+      },
+      {
+        "label": "Wikimedia Commons — File:Hanalei, Kauai HI.JPG",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Hanalei,_Kauai_HI.JPG"
       }
     ],
     "hermosillo-mx": [
@@ -6534,6 +7027,166 @@
         "url": "https://prism.oregonstate.edu/"
       }
     ],
+    "mackinac-island-mi": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=45.8806 lon=−84.6231 placeId=mackinac-island-mi · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — City of Mackinac Island, Michigan",
+        "kind": "usgs",
+        "note": "Mackinac Island · Michigan · 45.8806,−84.6231",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 45.8806,−84.6231",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Michigan National Risk Index context for mackinac-island-mi",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Temperature corrected to GHCN-Daily USC00207274 (St. Ignace Mackinac Bridge, 8.5 km, 18 overlapping years).",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Michigan",
+        "kind": "usda",
+        "note": "Most of Mackinac Island shaded 6a, with a small 5b patch inland on the north; inland Mackinac County north of St. Ignace 5a and 4b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/MI300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Michigan (EPA 430-F-16-024, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mi.pdf"
+      },
+      {
+        "label": "NWS Gaylord — 21 October 2019 strong winds, waves and lakeshore impacts",
+        "kind": "noaa",
+        "note": "Gust of 45 mph (72 km/h) at Mackinac Island; M-185 washed out between mile markers 1.5 and 4.5.",
+        "url": "https://www.weather.gov/apx/Oct212019StrongWindWavesLakeshoreImpacts"
+      },
+      {
+        "label": "Wikipedia — Mackinac Island, Michigan (city: 2020 census, history, car ban, neighbourhoods)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mackinac_Island,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Mackinac Island (geology, Fort Holmes elevation, wildlife, transport, history)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mackinac_Island"
+      },
+      {
+        "label": "Wikipedia — Lake Michigan–Huron (Straits of Mackinac, mean lake level)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Michigan%E2%80%93Huron"
+      },
+      {
+        "label": "Wikipedia — Lilac Festival (Mackinac Island)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lilac_Festival_(Mackinac_Island)"
+      },
+      {
+        "label": "Wikipedia — St. Ignace, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/St._Ignace,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Mackinaw City, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mackinaw_City,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Bois Blanc Township, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bois_Blanc_Township,_Michigan"
+      },
+      {
+        "label": "Wikipedia — Traverse City, Michigan",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Traverse_City,_Michigan"
+      },
+      {
+        "label": "Wikimedia Commons — Aerial view of Mackinac Island 2020-09-04.jpg (CC BY 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Mackinac_Island_2020-09-04.jpg"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: St. Ignace",
+        "kind": "usda",
+        "note": "Read as a search result; the site could not be opened from here.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/ST._IGNACE.html"
+      },
+      {
+        "label": "Michigan EGLE — Wildfire smoke and pollution: a primer on Michigan’s attainment status (2023)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.michigan.gov/egle/newsroom/mi-environment/2023/08/28/wildfire-smoke-and-pollution-a-primer-on-michigans-attainment-status"
+      },
+      {
+        "label": "Bridge Michigan — Lake Huron’s waves are destroying Mackinac Island’s iconic highway",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.bridgemi.com/michigan-environment-watch/mackinac-island-lake-hurons-waves-are-destroying-iconic-highway"
+      },
+      {
+        "label": "America’s Transportation Awards — MDOT M-185 shoreline repair and pavement restoration",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://americastransportationawards.org/michigan-department-of-transportation-m-185-shoreline-repair-and-pavement-restoration/"
+      },
+      {
+        "label": "Mackinac State Historic Parks — Chimney Rock revisited",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.mackinacparks.com/blog/chimney-rock-revisited"
+      },
+      {
+        "label": "Mackinac Island Tourism Bureau — Visiting in June",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.mackinacisland.org/blog/visiting-in-june-mackinac-island/"
+      },
+      {
+        "label": "WorldAtlas — What happens to Mackinac Island when the ferries stop for winter",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.worldatlas.com/places/what-happens-to-mackinac-island-when-the-ferries-stop-for-winter.html"
+      },
+      {
+        "label": "Mackinac Island Tourism Bureau — What to know about snowmobiles on Mackinac Island",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.mackinacisland.org/blog/post/what-to-know-about-snowmobiles-on-mackinac-island/"
+      },
+      {
+        "label": "Mackinac State Historic Parks — Snowmobile permits policy (2025)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.mackinacparks.com/wp-content/uploads/2025/10/Snowmobiles15-2.pdf"
+      },
+      {
+        "label": "Mackinac Island Tourism Bureau — Mackinac Island in the winter",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.mackinacisland.org/blog/post/mackinac-island-in-the-winter/"
+      },
+      {
+        "label": "Mackinac Island Tourism Bureau — Where to see flower gardens on Mackinac Island",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://mackinacisland.org/blog/post/where-to-see-flower-gardens-on-mackinac-island"
+      }
+    ],
     "madison-in": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -7276,6 +7929,227 @@
         "label": "ECCC — Canadian Climate Normals",
         "kind": "other",
         "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+      }
+    ],
+    "medora-nd": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=46.9113 lon=−103.5265 placeId=medora-nd · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Medora, North Dakota",
+        "kind": "usgs",
+        "note": "Medora (Badlands) · North Dakota · 46.9113,−103.5265",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 46.9113,−103.5265",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "North Dakota National Risk Index context for medora-nd",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Medora station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "Wikipedia — Medora, North Dakota (NOAA 1991–2020 normals for station USC00325813, 2020 census, history)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Medora,_North_Dakota"
+      },
+      {
+        "label": "Wikipedia — Theodore Roosevelt National Park (geology, vegetation, wildlife, history)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Dakota",
+        "kind": "usda",
+        "note": "The Little Missouri valley at Medora is shaded zone 4a, with 4b on much of the surrounding upland.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/ND300_HS.png"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for North Dakota (EPA 430-F-16-036, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nd.pdf"
+      },
+      {
+        "label": "National Park Service — Theodore Roosevelt NP, Weather",
+        "kind": "other",
+        "url": "https://www.nps.gov/thro/planyourvisit/weather.htm"
+      },
+      {
+        "label": "National Park Service — Theodore Roosevelt NP, Directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/thro/planyourvisit/directions.htm"
+      },
+      {
+        "label": "National Park Service — Theodore Roosevelt NP, Cultural History",
+        "kind": "other",
+        "url": "https://www.nps.gov/thro/learn/historyculture/cultural-history.htm"
+      },
+      {
+        "label": "National Park Service — Theodore Roosevelt NP, Hydrologic Activity",
+        "kind": "other",
+        "url": "https://www.nps.gov/thro/learn/nature/hydrologicactivity.htm"
+      },
+      {
+        "label": "National Park Service — Section of South Unit Scenic Loop Drive closed indefinitely (2019)",
+        "kind": "other",
+        "url": "https://www.nps.gov/thro/learn/news/section-of-south-unit-scenic-loop-drive-closed-indefinitely.htm"
+      },
+      {
+        "label": "National Park Service — South Unit Scenic Road repair project completed (2025)",
+        "kind": "other",
+        "url": "https://www.nps.gov/thro/learn/news/theodore-roosevelt-national-park-celebrates-completion-of-south-unit-scenic-road-repair-project.htm"
+      },
+      {
+        "label": "NWS Bismarck — Storm Data, March 2009",
+        "kind": "noaa",
+        "url": "https://www.weather.gov/media/bis/sd2009March.pdf"
+      },
+      {
+        "label": "North Dakota Department of Water Resources — historic flood crests",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.dwr.nd.gov/pdfs/historic_crest_flood.pdf"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Littlemo series",
+        "kind": "usda",
+        "note": "Read through search results.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/Littlemo.html"
+      },
+      {
+        "label": "Wikipedia — Billings County, North Dakota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Billings_County,_North_Dakota"
+      },
+      {
+        "label": "Wikipedia — Little Missouri National Grassland",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Little_Missouri_National_Grassland"
+      },
+      {
+        "label": "Wikipedia — Little Missouri River (North Dakota)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Little_Missouri_River_(North_Dakota)"
+      },
+      {
+        "label": "Wikipedia — Dickinson, North Dakota (NOAA 1991–2020 normals for the airport)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dickinson,_North_Dakota"
+      },
+      {
+        "label": "Wikipedia — Marquis de Morès",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Marquis_de_Mor%C3%A8s"
+      },
+      {
+        "label": "Wikipedia — Maah Daah Hey Trail",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Maah_Daah_Hey_Trail"
+      },
+      {
+        "label": "Wikimedia Commons — Medora, North Dakota 01.jpg (CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Medora,_North_Dakota_01.jpg"
+      },
+      {
+        "label": "Wikipedia — Sentinel Butte, North Dakota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sentinel_Butte,_North_Dakota"
+      },
+      {
+        "label": "Wikipedia — Beach, North Dakota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Beach,_North_Dakota"
+      },
+      {
+        "label": "Wikipedia — Belfield, North Dakota",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Belfield,_North_Dakota"
+      },
+      {
+        "label": "NBC News — North Dakota tourist town evacuated because of wildfire (2021)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.nbcnews.com/news/us-news/north-dakota-tourist-town-evacuated-because-wildfire-n1262893"
+      },
+      {
+        "label": "FreightWaves — Grass fire smoke shuts down North Dakota highway (2021)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.freightwaves.com/news/grass-fire-smoke-shuts-down-north-dakota-highway"
+      },
+      {
+        "label": "Office of the Governor of North Dakota — statewide fire emergency declared (April 2021)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.governor.nd.gov/news/burgum-declares-statewide-fire-emergency-national-guard-helicopters-deployed-help-fight"
+      },
+      {
+        "label": "North Dakota Department of Environmental Quality — smoke advisory (August 2023)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://deq.nd.gov/PressReleases/2023-08-29-638289156311535698.pdf"
+      },
+      {
+        "label": "North Dakota Department of Environmental Quality — smoke advisory (July 2025)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://deq.nd.gov/PressReleases/2025-07-30-638894746097277316.pdf"
+      },
+      {
+        "label": "Office of the Governor of North Dakota — Theodore Roosevelt Presidential Library grand opening (2026)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.governor.nd.gov/news/armstrong-strinden-celebrate-grand-opening-theodore-roosevelt-presidential-library-medora"
+      },
+      {
+        "label": "NDSU Carrington Research Extension Center — fruit recommendations",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www.ag.ndsu.edu/carringtonrec/archive/northern-hardy-fruit-evaluation-project/fruit-project-results/crec-fruit-recommendations"
+      },
+      {
+        "label": "NDSU Carrington Research Extension Center — apple update",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www.ag.ndsu.edu/carringtonrec/archive/northern-hardy-fruit-evaluation-project/fruit-index/apple"
+      },
+      {
+        "label": "NDSU North Dakota Tree Selector — Juneberry",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www.ag.ndsu.edu/trees/treeinfo/juneberry"
+      },
+      {
+        "label": "NDSU Dakota Gardener — The best new fruit for the Dakotas",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www.ag.ndsu.edu/news/columns/dakota-gardener/dakota-gardener-the-best-new-fruit-for-the-dakotas"
+      },
+      {
+        "label": "NDSU Extension — Best cherry plum cultivars for the north",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www.ndsu.edu/agriculture/extension/extension-topics/gardening-and-horticulture/fruits/best-cherry-plum-cultivars-north"
+      },
+      {
+        "label": "NDSU Extension — Iron chlorosis in trees",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www.ag.ndsu.edu/publications/lawns-gardens-trees/iron-chlorosis-in-trees/"
       }
     ],
     "mentone-al": [
@@ -8777,6 +9651,154 @@
         "label": "SMN/Conagua — normales climatológicas por estado",
         "kind": "other",
         "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+      }
+    ],
+    "paso-robles-ca": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=35.6285 lon=−120.6504 placeId=paso-robles-ca · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Paso Robles (City of El Paso de Robles), California",
+        "kind": "usgs",
+        "note": "Paso Robles · California · 35.6285,−120.6504",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 35.6285,−120.6504",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "California National Risk Index context for paso-robles-ca",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Paso Robles Municipal Airport station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California (state map)",
+        "kind": "usda",
+        "note": "North San Luis Obispo County around Paso Robles is shaded zone 9a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for California (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "NPS — Mission San Miguel Arcàngel: Home of Indigenous Salinan Art",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/000/mission-san-miguel-arc%C3%A0ngel-ca.htm"
+      },
+      {
+        "label": "Wikipedia — Paso Robles, California (history, NOAA 1991–2020 normals for USC00046730, water, transport)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Paso_Robles,_California"
+      },
+      {
+        "label": "Wikipedia — Templeton Gap District AVA (gap topography, marine-layer heights, soils, from the 2014 TTB ruling)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Templeton_Gap_District_AVA"
+      },
+      {
+        "label": "Wikipedia — Paso Robles AVA (establishment, varieties, wineries)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Paso_Robles_AVA"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description, Linne",
+        "kind": "usda",
+        "note": "Read through search results; the page itself could not be opened.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LINNE.html"
+      },
+      {
+        "label": "Wikipedia — Templeton, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Templeton,_California"
+      },
+      {
+        "label": "Wikipedia — Atascadero, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Atascadero,_California"
+      },
+      {
+        "label": "Wikipedia — San Miguel, San Luis Obispo County, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/San_Miguel,_San_Luis_Obispo_County,_California"
+      },
+      {
+        "label": "Wikipedia — Morro Bay, California (NOAA 1991–2020 normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Morro_Bay,_California"
+      },
+      {
+        "label": "CAL FIRE — Estrella Fire, July 2026 (read through search results)",
+        "kind": "other",
+        "url": "https://www.fire.ca.gov/incidents/2026/7/29/estrella-fire/"
+      },
+      {
+        "label": "CAL FIRE — Chimney Fire, August 2016 (read through search results)",
+        "kind": "other",
+        "url": "https://www.fire.ca.gov/incidents/2016/8/13/chimney-fire"
+      },
+      {
+        "label": "Paso Robles Daily News — 13th Street Bridge reopens as Salinas River recedes (read through search results)",
+        "kind": "other",
+        "url": "https://pasoroblesdailynews.com/?p=168684"
+      },
+      {
+        "label": "Paso Robles Press — Three rescued from Salinas River (read through search results)",
+        "kind": "other",
+        "url": "https://pasoroblespress.com/three-rescued-from-salinas-river-in-paso-robles-monday"
+      },
+      {
+        "label": "Paso Robles Wine Country Alliance — Geography & Climate (read through search results)",
+        "kind": "other",
+        "url": "https://pasowine.com/paso-robles/geography-climate/"
+      },
+      {
+        "label": "Third-party lookup of the 2023 USDA hardiness map for El Paso de Robles (read through search results)",
+        "kind": "other",
+        "url": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/zones/CA/693"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description, Arbuckle (read through search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ARBUCKLE.html"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description, Positas (read through search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/POSITAS.html"
+      },
+      {
+        "label": "Colony Magazine — almonds and nut orchards of the north county (read through search results)",
+        "kind": "other",
+        "url": "https://issuu.com/colonymagazine/docs/pm262-feb23/s/18185053"
+      },
+      {
+        "label": "Growing Produce — Saving young pistachios from dieback (read through search results)",
+        "kind": "other",
+        "url": "https://www.growingproduce.com/?p=29020"
+      },
+      {
+        "label": "West Coast Nut — Preventing frost damage in young walnut trees (read through search results)",
+        "kind": "other",
+        "url": "https://www.wcngg.com/2020/08/27/preventing-frost-damage-in-young-walnut-trees/"
+      },
+      {
+        "label": "Wikimedia Commons — Open Spaces in Paso Robles (NARA 7721442), hero photograph",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Route_1_-_San_Luis_Obispo_North_Coast_Byway_-_Open_Spaces_in_Paso_-_NARA_-_7721442.jpg"
       }
     ],
     "patzcuaro-mx": [

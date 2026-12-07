@@ -1,0 +1,1275 @@
+{
+ "id": "hanalei-hi",
+ "group": "usa-8",
+ "place": {
+  "id": "hanalei-hi",
+  "tier": "A",
+  "country": "USA",
+  "region": "Hawaii",
+  "municipality": "Hanalei (census-designated place), Kauaʻi County",
+  "name": "Hanalei",
+  "lat": 22.2,
+  "lon": -159.5,
+  "elevationM": 0,
+  "reliefContext": "Hanalei lies on the flat floor of the Hanalei River valley where it meets Hanalei Bay. Upstream the valley floor sits at an elevation of 6–12 m, walled by steep wooded hillsides up to 300 m high, and the river rises at an elevation of about 1,100 m on Mount Waiʻaleʻale, whose 1,569 m summit lies about 15 km south.",
+  "biome": "Lowland tropical wet coast: wetland taro patches and refuge impoundments on the river floodplain, a sand beach along the bay, and steep forested ridges behind.",
+  "koppen": "Af",
+  "archetypes": [
+   "tropical-isothermal",
+   "hyper-maritime"
+  ],
+  "drivers": [
+   "trade-wind",
+   "orographic-lift",
+   "tropical-convection"
+  ],
+  "summaryShort": "A small river town on Kauaʻi’s north shore, where about 1,940 mm of rain, spread through every month, keeps flooded taro patches green below steep wooded ridges.",
+  "summaryImmersive": "Taro grows in flooded patches on the floor of the Hanalei valley, and the way into town crosses the river on a one-lane bridge. Hanalei sits at the midpoint of the largest bay on Kauaʻi’s north shore, at the mouth of a river that rises on Mount Waiʻaleʻale, one of the rainiest summits on Earth, about 15 km south. Northeasterly trade winds carry moist ocean air onto the island, and the National Weather Service explains that where such air rises over windward coasts and slopes, cloud and rain build far beyond what falls over the open sea. At the shore the result is warm and wet rather than extreme: February afternoons near 26 °C, August afternoons near 30 °C, winter nights near 18–19 °C, and about 1,940 mm of rain a year, with no month averaging much below 110 mm. In April 2018 a gauge just west of town set a national 24-hour rainfall record.",
+  "whyDistinct": "Hanalei faces the northeasterly trade winds on Kauaʻi’s windward north shore, with the island’s wettest mountains behind it. The National Weather Service attributes most Hawaiian rain to moist trade-wind air lifted over steep terrain, while leeward areas, where the air descends, tend to be sunny and dry. Hanalei’s own rain is measured by the gridded record and the Princeville station, but how much of it the mountains add is inferred from terrain, not measured locally. What sets the town apart from Princeville, its neighbour to the east, is the river: the Hanalei carries the second-largest flow of any river in the state onto a broad, flat floodplain, which is why the valley holds wetland taro, endangered waterbirds and a recurring flood problem.",
+  "climate": {
+   "tempHighC": [
+    26.2,
+    25.9,
+    26.1,
+    26.9,
+    27.9,
+    28.9,
+    29.3,
+    29.9,
+    29.9,
+    29.1,
+    27.5,
+    26.4
+   ],
+   "tempLowC": [
+    18.3,
+    18.3,
+    18.8,
+    19.8,
+    20.6,
+    21.8,
+    22.4,
+    22.6,
+    22.4,
+    21.8,
+    20.8,
+    19.5
+   ],
+   "precipMm": [
+    161.6,
+    186.6,
+    235.1,
+    163.3,
+    149.9,
+    111.2,
+    136.7,
+    132.8,
+    120.6,
+    145.3,
+    201.6,
+    197.4
+   ],
+   "annualPrecipMm": 1942.1,
+   "frostFreeDays": 365,
+   "gdd10": 5189,
+   "hardinessZone": "12b",
+   "diurnalSummerC": 7.1,
+   "diurnalWinterC": 7.5
+  },
+  "soil": {
+   "texture": "Very fine silty clay alluvium (Hanalei series) on the river bottomlands",
+   "drainage": "imperfect",
+   "phRange": [
+    5.5,
+    7
+   ],
+   "waterHolding": "high",
+   "notes": "The NRCS official series description, read in search results, describes Hanalei soils as somewhat poorly to poorly drained silty clays formed in alluvium from basic igneous rock, on bottomlands and low terraces along streams with slopes of 0–6%, used mostly for taro, pasture and vegetables. The series is classed nonacid; the pH range given here is an editor’s estimate, not a published figure. Sandy beach soils along the bay were not checked."
+  },
+  "growability": {
+   "score": 86,
+   "hardinessZone": "12b",
+   "growsWell": [
+    "Kalo (taro) in flooded patches, farmed in the valley for more than 1,000 years",
+    "Bananas",
+    "Breadfruit",
+    "Sweet potatoes and yams",
+    "Coconuts"
+   ],
+   "tricky": [
+    "Mango, where anthracnose, spread by splashing rain, is the main disease in high-rainfall areas",
+    "Lychee, whose flowering excessively wet weather from October to December can upset",
+    "Coffee on the wet lowlands",
+    "Mulberry, coffee and rice as long-term field crops, which the refuge says had little lasting success"
+   ],
+   "orchard": "Hawaiians grew bananas, breadfruit and coconuts here before contact, and those wet-tolerant trees remain the safe choice. Mango is the cautionary case: University of Hawaiʻi extension material calls anthracnose, spread by splashing rain, the predominant mango disease in high-rainfall areas and advises avoiding places with rain during flowering; excessively wet weather from October to December can also upset lychee flowering.",
+   "homeGarden": "The 2023 USDA map shades the Hanalei coast zone 12b, so frost is not a concern; water is. Heavy clay bottomland soils stay wet, so raised beds help on the valley floor, while kalo thrives where water can be held. The 2018 floods showed how quickly river water can cover low ground."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No wildfire history was found for the wet valley; in the editor’s reading, rain in every month keeps fuels damp."
+   },
+   "flood": {
+    "level": "high",
+    "trend": "mixed",
+    "note": "In April 2018 a gauge at Waipā, just west of Hanalei, recorded 1,262 mm of rain in 24 hours, a national record; floodwaters reached 2.4 m deep near Hanalei and the US Geological Survey estimated that the Hanalei River rose by about 4.6 m."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Rain averages at least 110 mm in every month, but the National Weather Service notes that a lack of trade winds mostly affects windward areas, and EPA says Hawaiian rainfall decreased over the last century."
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "The gridded record shows no days above 35 °C in an average year, though about 230 nights stay above 20 °C; EPA reports Hawaiian air temperatures rising."
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Frost-free all year; the coldest night of an average year is about 14 °C in the gridded record."
+   },
+   "smoke": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "No recurring smoke source was found for Kauaʻi’s wet north shore."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Hurricane Iniki, a Category 4 storm, crossed Kauaʻi in September 1992, damaging 14,350 homes on the island and heavily damaging Hanalei Pier; the Weather Service calls hurricanes infrequent but not unknown in Hawaii."
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "The April 2018 storm set off landslides at 15 places along Kuhio Highway, cutting Wainiha and Hāʻena off by road; three damaged bridges kept the highway closed into November 2018."
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The National Weather Service’s Kauaʻi runup map shows Pacific-wide tsunamis since 1946 running several metres above sea level around Hanalei Bay, and EPA reports sea level up 5–20 cm on Hawaiian shores since 1960, with chronic erosion on more than 70% of Kauaʻi and Maui beaches."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Mount Waiʻaleʻale summit",
+    "note": "About 15 km south, at an elevation of 1,569 m, where the river begins: averages of more than 9,500 mm of rain a year have been reported since 1912, roughly five times what falls on Hanalei’s shore."
+   },
+   {
+    "placeId": "honolulu-hi",
+    "label": "Honolulu, HI",
+    "note": "About 195 km east-southeast on Oʻahu’s south shore: the atlas record gives about 500 mm of rain a year against about 1,940 mm at Hanalei, with August afternoons near 31 °C."
+   },
+   {
+    "placeId": "hilo-hi",
+    "label": "Hilo, HI",
+    "note": "Another bay town, about 535 km east-southeast on Hawaiʻi Island: the atlas record gives about 3,375 mm of rain a year, well above Hanalei’s total."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 28,
+   "microclimateUniqueness": 82,
+   "comfort": 70,
+   "resilience": 42,
+   "growability": 86,
+   "tradeoff": 56
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Hanalei",
+    "role": "hub",
+    "population": "444 (2020)",
+    "note": "Census-designated place at the mouth of the Hanalei River, midway along the bay; Hanalei Elementary is a K–6 public school, and older students travel to Kapaʻa."
+   },
+   {
+    "name": "Princeville",
+    "role": "resort",
+    "population": "2,157 (2020)",
+    "note": "Master-planned homes, golf, a hotel and condominiums on the former Princeville plantation, bordering Hanalei to the east; 61.3% of its housing units were vacant in 2020."
+   },
+   {
+    "name": "Wainiha",
+    "role": "village",
+    "population": "419 (2020)",
+    "note": "West of Hanalei along Route 560, around a bay, river and valley; cut off by landslides in April 2018."
+   },
+   {
+    "name": "Hāʻena",
+    "role": "village",
+    "population": "550 (2020)",
+    "note": "About 6 km west-northwest along Route 560, near the state park at the end of the road."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Look over the valley from the Hanalei Valley viewpoint",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A U.S. Fish & Wildlife Service overlook along Kūhiō Highway just southwest of Princeville town centre, with signs on the refuge’s waterbirds; the refuge itself is closed to the public. Open 8:30 a.m.–4:30 p.m., Tuesday to Saturday."
+   },
+   {
+    "label": "Walk out on Hanalei Pier",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Built before 1892 to help farmers ship their crops and lengthened to about 100 m in 1912, the pier stands at Black Pot Beach next to the river mouth and has been on the National Register since 1979."
+   },
+   {
+    "label": "Swim or paddle in Hanalei Bay",
+    "kind": "water",
+    "season": "summer",
+    "note": "About 3.2 km of beach ringed by mountains; summer brings good mooring, stand-up paddling and swimming, while very strong currents are reported off nearby Hāʻena in winter."
+   },
+   {
+    "label": "Visit the Waiʻoli Mission District",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A mission house begun in the 1830s, the 1841 mission hall and the 1912 church; the house is a small museum and the district has been on the National Register since 1973."
+   },
+   {
+    "label": "Reach the end of the road at Hāʻena State Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "About 8 km west of Hanalei at the end of Route 560, with a parking reservation and entry fee and a limit of 900 people a day; the 18 km Kalalau Trail, the only land access to Nā Pali Coast State Park, starts here."
+   },
+   {
+    "label": "Hike from the Okolehao trailhead",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Reached by driving slowly through the refuge on Ohiki Road; parking is limited and stopping along the refuge road is not allowed."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 85,
+   "accessFriction": 62,
+   "note": "Next-door Princeville had 61.3% of its housing units vacant at the 2020 census, a sign of second homes and holiday rentals, the highway into town crosses the river on a one-lane bridge, and the road beyond town was closed for months after the 2018 floods; Līhuʻe Airport is the island’s only commercial airport.",
+   "sources": [
+    {
+     "label": "Wikipedia — Princeville, Hawaii (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Princeville,_Hawaii"
+    },
+    {
+     "label": "Wikipedia — 2018 Hawaii floods (Kuhio Highway closure)",
+     "url": "https://en.wikipedia.org/wiki/2018_Hawaii_floods"
+    },
+    {
+     "label": "Wikipedia — Kauai (transport)",
+     "url": "https://en.wikipedia.org/wiki/Kauai"
+    }
+   ]
+  },
+  "relocationFit": [
+   "tropical gardening",
+   "small-town north shore",
+   "year-round growing",
+   "remote island living"
+  ],
+  "travelFit": [
+   "beaches",
+   "summer swimming",
+   "taro valley views",
+   "hiking",
+   "mission history"
+  ],
+  "whoWouldLove": "People who want warm days all year, rain that keeps everything green, a small bay town with taro fields and a pier, and the north shore’s beaches and trails close by.",
+  "whoMightNot": "Anyone who needs dry weather, easy road access or flood-safe flat land: the valley floor floods, the highway crosses the river on a one-lane bridge and was cut by landslides in 2018, and housing is shared with second homes and holiday rentals.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Warm, wet and green. Afternoons sit between about 26 °C and 30 °C all year, nights between about 18 °C and 23 °C, and about 1,940 mm of rain is spread through every month, so showers, mud and very fast growth are part of ordinary days.",
+  "seasons": {
+   "winter": "Afternoons near 26 °C and nights near 19 °C, with about 545 mm of rain from December to February, nearly as much as spring; the Weather Service notes that winter brings more clouds and rainstorms, and very strong winter currents are reported off nearby Hāʻena.",
+   "spring": "Afternoons rise from about 26 °C in March to 28 °C in May and nights from 19 °C to 21 °C. March is the wettest month, at about 235 mm, and the April 2018 record storm came in this season.",
+   "summer": "Afternoons near 29 °C and nights near 22 °C, with the least rain, about 380 mm from June to August; the Weather Service notes that the Pacific High, source of the trade winds, is stronger and steadier in summer, while the heaviest rains come from winter storms between October and April. The bay is calm enough in summer for swimming and paddling.",
+   "autumn": "Barely any cooling: afternoons go from about 30 °C in September to 28 °C in November and nights from 22 °C to 21 °C, with the ocean at its warmest; rain builds again into November, about 200 mm, as winter storms return."
+  },
+  "travelerFit": "Visitors come for Hanalei Bay’s beach and summer water, the taro valley seen from the refuge overlook, the pier and mission buildings, and the road west to Hāʻena State Park, which needs a parking reservation, and the Kalalau Trail.",
+  "residentFit": "It suits people who like warmth without heat waves, grow food year-round and accept wet weather, a small school, Līhuʻe and the island’s only commercial airport about 28 km south-southeast, and real flood exposure on the valley floor.",
+  "texture": "The rain that makes the valley so fertile also floods it. In April 2018 water stood 2.4 m deep near Hanalei, landslides closed the highway to Wainiha and Hāʻena for months, and Hurricane Lane flooded the same area again that August."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Princeville station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA National Weather Service Honolulu — Climate of Hawaii",
+    "kind": "noaa",
+    "note": "Orographic trade-wind rain on windward slopes; winter storms October–April.",
+    "url": "https://www.weather.gov/hfo/climate_summary"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Hawaii",
+    "kind": "usda",
+    "note": "Kauaʻi’s north-shore coast at Hanalei Bay shaded zone 12b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png"
+   },
+   {
+    "label": "U.S. Fish & Wildlife Service — Hanalei National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/hanalei"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Hawaii (August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf"
+   },
+   {
+    "label": "Wikipedia — 2018 Hawaii floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2018_Hawaii_floods"
+   },
+   {
+    "label": "Wikipedia — Hanalei River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hanalei_River"
+   },
+   {
+    "label": "Wikipedia — Hanalei, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Mount Waiʻaleʻale",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Wai%CA%BBale%CA%BBale"
+   },
+   {
+    "label": "Wikipedia — Hurricane Iniki",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Iniki"
+   },
+   {
+    "label": "Wikipedia — Hanalei National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hanalei_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Hanalei Pier",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hanalei_Pier"
+   },
+   {
+    "label": "Wikipedia — Waiʻoli Mission District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wai%CA%BBoli_Mission_House"
+   },
+   {
+    "label": "Wikipedia — Hāʻena State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/H%C4%81%CA%BBena_State_Park"
+   },
+   {
+    "label": "Wikipedia — Princeville, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Princeville,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Hanalei Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hanalei_Bay"
+   },
+   {
+    "label": "Wikipedia — Wainiha, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wainiha,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Hāʻena, Kauai County, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/H%C4%81%CA%BBena,_Kauai_County,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Kauai",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kauai"
+   },
+   {
+    "label": "NOAA National Weather Service / ITIC — Kauaʻi tsunami runup map",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/itic-car/hawaii_runup_observations/Kauai_2013_11x17.pdf"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Hanalei series",
+    "kind": "usda",
+    "note": "Read through search results.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HANALEI.html"
+   },
+   {
+    "label": "University of Hawaiʻi CTAHR — Mango anthracnose",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://www.ctahr.hawaii.edu/nelsons/mango/Mango%20anthracnose.htm"
+   },
+   {
+    "label": "University of Hawaiʻi CTAHR — Growing lychee in Hawaii",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/f_n-2.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:Hanalei, Kauai HI.JPG",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Hanalei,_Kauai_HI.JPG"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, checked against GHCN-Daily USC00518165 (Princeville Ranch, 2.7 km away, 15 overlapping years): monthly temperatures agree within 1.0 °C on average and precipitation within 2%, so grid values are shown uncorrected. The role of the mountains in Hanalei’s rain is an inference from the Weather Service’s general account, not a local measurement. Soil pH is an editor’s estimate; risk levels, scores and fit tags are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that Hawaiian air temperatures rose by about 0.3–0.6 °C over the last century and that rainfall decreased, though scientists do not know whether the drying will continue. Against 1991–2020, the gridded record for Hanalei shows summer afternoons about 0.2 °C warmer, January nights about 0.4 °C warmer and annual rain about 2% higher.",
+   "outlook2100": "EPA warns that rising seas can worsen waves, hurricanes, tsunamis and extreme tides along Hawaiian shores, and ocean acidity to rise another 40–50% by 2100. For a town on a low bay shore and river floodplain, in the editor’s reading, the sea is the clearest long-term pressure.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up",
+     "note": "Up 5–20 cm on Hawaiian shores since 1960, per EPA, with accelerated coastal erosion."
+    },
+    {
+     "variable": "Air temperature",
+     "direction": "up",
+     "note": "EPA: about 0.3–0.6 °C warmer over the last century across Hawaii."
+    },
+    {
+     "variable": "Rainfall",
+     "direction": "mixed",
+     "note": "Hawaiian rainfall and stream flow fell over the last century, but EPA calls future rainfall uncertain and El Niño-driven swings likely to grow."
+    },
+    {
+     "variable": "Ocean acidity",
+     "direction": "up",
+     "note": "EPA expects a further 40–50% rise by 2100, stressing coral reefs that buffer shorelines."
+    }
+   ],
+   "resilienceNote": "Rain falls in every month and the valley holds water, so outright drought is less likely here than on leeward coasts; EPA notes that more drought could threaten taro. In the editor’s reading the bigger exposures are flood, landslide on the only road, and a rising sea."
+  },
+  "deepSections": [
+   {
+    "id": "rain-off-the-trade-winds",
+    "title": "Rain off the trade winds",
+    "paragraphs": [
+     "Over the ocean near Hawaii, the National Weather Service puts average rainfall at about 635–760 mm a year. The islands get as much as 15 times that in places and less than a third of it in others, mainly because moist trade-wind air is forced up steep terrain and its moisture condenses into cloud and showers over windward slopes.",
+     "Hanalei sits low on Kauaʻi’s windward north shore, below the island’s central mountains. Its own record shows about 1,940 mm a year, with every month averaging at least 110 mm; the Weather Service explains that wetter places, fed by both trade-wind showers and winter storms, show smaller seasonal swings than leeward coasts that rely on a few winter storms. Hanalei’s share of mountain-made rain is inferred, not measured."
+    ]
+   },
+   {
+    "id": "april-2018-flood",
+    "title": "April 2018: a national rainfall record",
+    "paragraphs": [
+     "In mid-April 2018 an upper-level low drew deep tropical moisture over the islands, and a series of thunderstorms moved over northern Kauaʻi. A gauge at Waipā, just west of Hanalei, caught 1,262 mm in the 24 hours to 12:45 p.m. on 15 April, beating the national record set near Alvin, Texas, in 1979, and 1,381 mm over 48 hours. Unusually, the heaviest rain fell at low elevations near the coast.",
+     "The US Geological Survey estimated that the Hanalei River rose by about 4.6 m, and floodwater stood 2.4 m deep near Hanalei. Landslides at 15 places cut Kuhio Highway, leaving Wainiha and Hāʻena without regional road access; 475 people were lifted out by helicopter, more than 40% of them visitors. Hurricane Lane brought more flooding that August, and Hāʻena State Park reopened only later, with a reservation system."
+    ]
+   },
+   {
+    "id": "kalo-and-waterbirds",
+    "title": "Kalo patches and waterbirds",
+    "paragraphs": [
+     "Hanalei National Wildlife Refuge, set up in 1972, covers about 370 ha of the valley floor. Water diverted from the river runs through supply ditches to about 75 ha of taro and 34 ha of wildlife impoundments before returning to the stream. Kalo takes about nine months to mature in its flooded patches, and the farms work under permits renewed each year.",
+     "The flooded patches shelter endangered koloa maoli, aeʻo, ʻalae ʻula and ʻalae keʻokeʻo, along with nēnē. The same warm, wet and stagnant water also suits avian botulism: since 2011 the disease has killed or sickened more than 1,300 waterbirds on the refuge, and trained dogs now help find carcasses quickly. The wetlands are closed to the public; a viewpoint near Princeville looks over them."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "Polynesian voyagers reached the Hawaiian Islands perhaps between about 900 and 1200 AD by later analyses, and Hanalei was densely populated before contact, its people raising taro, bananas, breadfruit, sweet potatoes, yams and coconuts and drawing food from the sea. Kalo has been farmed in the valley for more than 1,000 years. From 1815 Kaumualiʻi, chief of Kauaʻi, sought Russian help through Georg Anton Schäffer, an agent of the Russian-American Company, and in 1817 two short-lived Russian forts stood near Hanalei.",
+   "In the first half of the nineteenth century the valley supplied coffee, tobacco, cotton, citrus and many other crops, most without lasting success. The Princeville plantation planted coffee, which did not suit the wet lowlands, then sugarcane, and was sold in 1867 and later became a cattle ranch. Rice took over the coastal plain from the 1860s, shipped to Honolulu as the islands’ second-largest export crop, until competition from California after annexation in 1898 cut shipments. The pier was abandoned for shipping in 1933.",
+   "Native Hawaiians were joined by missionaries at Waiʻoli in 1834 and by Chinese rice farmers, many of them former sugar plantation workers, followed by Japanese, Filipino and Portuguese families. They built homes, schools, stores, rice mills, churches and temples, and many of their descendants still live here. Hawaiian royalty visited often in the nineteenth century. Hanalei counted 444 people in 2020."
+  ],
+  "deepTitle": "Kalo, rice, river",
+  "deep": [
+   "On 5 April 1824 Kamehameha II’s royal yacht, Haʻaheo o Hawaiʻi, sank near the mouth of the Waiʻoli River after striking a reef in the southwest corner of the bay. Most of the wreck lies buried in silt; between 1995 and 2000 archaeologists from the Smithsonian’s National Museum of American History recovered more than 1,200 artifacts and documented a 12 m section of the stern before reburying it.",
+   "The Hanalei River was designated an American Heritage River on 30 July 1998. It runs 26.5 km from Waiʻaleʻale to the bay and shelters native gobies, two native crustaceans, the edible hīhīwai snail and, in its upper reaches, the threatened Newcomb’s snail. The Hoʻopulapula Haraguchi Rice Mill inside the refuge is on the National Register.",
+   "Hollywood found the bay early: the pier was the main filming area for Beachhead in 1954 and for South Pacific, and scenes for The Descendants were filmed on the beach and in Princeville. Haruki Murakami set his short story “Hanalei Bay” here. In 2009 coastal scientist Stephen Leatherman ranked Hanalei Bay first on his list of top beaches.",
+   "Hurricane Iniki heavily damaged the pier in 1992, and in 2012–13 the Hanalei Rotary Club raised more than $170,000 to restore its canopy. After the 2018 floods the Hanalei post office reopened on 30 July, and Hāʻena State Park, which now requires parking reservations under an agreement negotiated during its long closure, is cited as an example of managing visitors at unique state parks."
+  ],
+  "why": "Hanalei’s story follows its water. Trade-wind rain and a river with one of the largest flows in Hawaii spread silt across a flat valley floor, and that wet ground suited kalo for more than a thousand years, then rice once Chinese and later Japanese, Filipino and Portuguese farmers arrived. The same water explains why coffee failed on the wet lowlands, why waterbirds gather in the taro patches today, and why the town keeps rebuilding after floods such as April 2018’s. Climate here is not a backdrop to the history; it is the reason the valley was farmed at all."
+ },
+ "hero": {
+  "file": "Hanalei, Kauai HI.JPG",
+  "alt": "Hanalei Town, Kauaʻi, with a view of Mount Namolokama and Mount Māmalahoa"
+ },
+ "verification": {
+  "checkedOn": "2026-12-07",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Hanalei is a census-designated place in Kauaʻi County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+    "quote": "Hanalei is a census-designated place (CDP) in Kauaʻi County, Hawaii",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 0 m (published)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+    "quote": "Elevation 0 ft (0 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Coordinates 22.2, −159.5 match the town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+    "quote": "Hanalei is located at 22°12′24″N 159°30′3″W, near the mouth of the Hanalei River",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 444 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+    "quote": "As of the 2020 census, Hanalei had a population of 444.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "claim": "Hanalei Elementary K–6; middle and high school in Kapaʻa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+    "quote": "Hanalei Elementary School ... is a public K-6 school ... Middle school and high school are in Kapa'a",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "One-lane bridge into town over the river",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+    "quote": "The Hanalei Bridge, a one lane bridge located on Kuhio Highway, crosses the Hanalei River",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Densely populated before contact; taro, bananas, breadfruit, sweet potatoes, yams, coconuts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+    "quote": "The earliest inhabitants of Hanalei cultivated substantial quantities of taro, bananas, breadfruit, sweet potatoes, yams, and coconuts.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Russian forts near Hanalei in 1817; Schäffer agent of Russian-American Company from 1815",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+    "quote": "In 1817, Fort Elizabeth ... and two other Russian forts near Hanalei were briefly part of tsarist Russian America.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Coffee, tobacco, cotton, citrus and other crops in first half of 19th century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+    "quote": "During the first half of the 19th century, Hanalei became a significant supplier of various crops, including mulberry leaves, coffee, tobacco, cotton, rice",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Chinese, then Japanese, Filipino, Portuguese rice farmers; descendants remain; royal visits",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+    "quote": "The initial rice farmers were predominantly Chinese, later followed by Japanese, Filipino, Portuguese ... many descendants ... continue to reside in Hanalei",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Descendants filmed in Hanalei; Leatherman 2009 No. 1",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+    "quote": "The beach at Hanalei Bay was selected No. 1 on “Dr. Beach” Stephen Leatherman's 2009 list of top 10 beaches.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "River rises at about 1,100 m on Waiʻaleʻale; second-largest flow; 26.5 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_River",
+    "quote": "plunges precipitously from its headwaters at 3,500 feet (1,100 m) above sea level",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Second-largest river in the state by flow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_River",
+    "quote": "in terms of water flow it is the second-largest river in the state",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "American Heritage River 30 July 1998; gobies, crustaceans, hīhīwai, Newcomb’s snail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_River",
+    "quote": "The Hanalei was designated an American Heritage River by US President Bill Clinton on July 30, 1998.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Valley floor 6–12 m, hillsides up to 300 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_National_Wildlife_Refuge",
+    "quote": "relatively flat river valley ranging from 20 to 40 ft (6.1 to 12.2 m) above sea level ... hillsides up to 1,000 ft (300 m) high",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Refuge 1972; 371 ha; 75 ha taro; 34 ha impoundments",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_National_Wildlife_Refuge",
+    "quote": "irrigates approximately 186 acres (75 ha) of taro and 84 acres (34 ha) of wildlife impoundments ... approximately 917 acres (371 ha)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Hoʻopulapula Haraguchi Rice Mill on the National Register",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_National_Wildlife_Refuge",
+    "quote": "includes the Hoʻopulapula Haraguchi Rice Mill, which is on the National Register of Historic Places",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / nearbyContrasts[0]",
+    "claim": "Waiʻaleʻale 1,569 m; more than 9,500 mm a year since 1912; one of rainiest spots",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Wai%CA%BBale%CA%BBale",
+    "quote": "at an elevation of 5,148 feet (1,569 m), averages more than 373 inches (9,500 mm) of rain a year since 1912",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Waiʻaleʻale summit about 15 km south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Wai%CA%BBale%CA%BBale",
+    "quote": "22.07389°N 159.49861°W (14.8 km at 179° from Hanalei’s coordinates)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Waipā gauge 1,262 mm in 24 h, national record; floodwater 2.4 m near Hanalei; USGS 4.6 m rise",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2018_Hawaii_floods",
+    "quote": "recorded 49.69 in (1,262 mm) of rainfall in the 24 hours ending at 12:45 p.m. ... floodwaters reached 8 ft (2.4 m) deep near Hanalei",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Upper-level low, deep tropical moisture, 1,381 mm in 48 h, Alvin 1979, low elevations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2018_Hawaii_floods",
+    "quote": "The low moved toward Hawaii and drew deep tropical moisture from the south.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Landslides at 15 places; Wainiha and Hāʻena cut off; highway closed into November 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2018_Hawaii_floods",
+    "quote": "Landslides occurred at 15 locations along the highway, leaving residents in Wainiha and Haena without regional road access",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "475 rescued by helicopter, over 40% tourists",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2018_Hawaii_floods",
+    "quote": "including 475 by helicopter; more than 40% of those rescued by helicopter were tourists",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Hurricane Lane flooded the same area in August 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2018_Hawaii_floods",
+    "quote": "In August 2018, Hurricane Lane dropped heavy rainfall in the same area, causing further flooding",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Hanalei post office reopened 30 July after the floods",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2018_Hawaii_floods",
+    "quote": "The Hanalei post office, damaged by the floods, reopened on July 30.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Pier built before 1892, 100 m in 1912, NRHP 1979, Black Pot Beach, river mouth adjacent",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_Pier",
+    "quote": "The pier was originally built of wood before 1892 ... lengthened to 340 feet (100 m) in 1912",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Rice from the 1860s, second-largest export crop; decline after 1898; pier abandoned for shipping 1933",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_Pier",
+    "quote": "The new crop was rice, which was shipped to Honolulu to become the second largest export crop of the islands.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Beachhead (1954) and South Pacific filmed at the pier",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_Pier",
+    "quote": "main filming area for the 1954 film Beachhead and the 1957 film South Pacific",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Iniki damage 1992; Rotary raised over $170,000 in 2012–13",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_Pier",
+    "quote": "The Hanalei Rotary Club raised over $170,000 to restore the neglected canopy",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Largest bay on the north shore; town at midpoint",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_Bay",
+    "quote": "Hanalei Bay is the largest bay on the north shore of Kauaʻi island in Hawaii. The town of Hanalei is at the midpoint of the bay.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "About 3.2 km of beach; summer mooring, paddle boarding, swimming",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_Bay",
+    "quote": "nearly 2 miles (3.2 km) of beach, surrounded by mountains. In the summer, the bay offers excellent mooring",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Royal yacht sank 5 April 1824; Smithsonian 1995–2000; 1,200 artifacts; 12 m stern",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_Bay",
+    "quote": "In 1995–2000, archaeologists from the Smithsonian Institution's National Museum of American History excavated the wreck and recovered more than 1,200 artifacts.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Murakami short story “Hanalei Bay”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei_Bay",
+    "quote": "Japanese author Haruki Murakami wrote a short story entitled “Hanalei Bay” set in the area.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Missionaries 1834; 1841 hall; 1912 church; museum; NRHP 1973",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wai%CA%BBoli_Mission_House",
+    "quote": "The first permanent missionaries to the area arrived in 1834, and the district was added to the National Register of Historic Places in 1973.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Hāʻena State Park 8 km west, end of Route 560, reservation, 900 a day, Kalalau Trail 18 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/H%C4%81%CA%BBena_State_Park",
+    "quote": "5 miles (8.0 km) west of Hanalei ... A parking reservation with an entry fee is required. The daily limit is 900 people.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Very strong winter currents reported at Hāʻena",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/H%C4%81%CA%BBena_State_Park",
+    "quote": "very strong currents have been reported at the bay, especially in the winter",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Hāʻena State Park parking agreement during 2018 closure; destination-management example",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/H%C4%81%CA%BBena_State_Park",
+    "quote": "During the park's extended closure because of the 2018 flood damage to Kuhio Highway, a parking and concession agreement was negotiated",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Princeville 2,157 (2020); master-planned homes, golf, hotel, condos; 61.3% vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Princeville,_Hawaii",
+    "quote": "There were 2,502 housing units, of which 61.3% were vacant.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Princeville coffee unsuited to wet lowlands, then sugarcane; 1867 sale; cattle ranch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Princeville,_Hawaii",
+    "quote": "Originally the land was planted with coffee, which was not suited to the wet lowlands. It was then planted with sugarcane.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Af (neighbouring Princeville described as Af)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Princeville,_Hawaii",
+    "quote": "The climate of Princeville is a tropical rainforest climate (Köppen: Af.)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Princeville borders Hanalei to the east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hanalei,_Hawaii",
+    "quote": "It is bordered to the east by Princeville.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Wainiha 419 (2020); bay, river, valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wainiha,_Hawaii",
+    "quote": "It had a total population of 419 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Hāʻena 550 (2020); about 6 km west-northwest along Route 560",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/H%C4%81%CA%BBena,_Kauai_County,_Hawaii",
+    "quote": "Its population was 550 as of the 2020 census. Hāʻena is on the island's north side, along Hawaii Route 560.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Iniki Category 4; 14,350 homes damaged on Kauaʻi",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Iniki",
+    "quote": "Iniki's passage left extensive damage throughout Kauaʻi, with 14,350 homes damaged to some degree.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Līhuʻe Airport the island’s only commercial airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kauai",
+    "quote": "Lihue Airport is the island's only commercial airport.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "First settlers about 900–1200 AD by later analyses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kauai",
+    "quote": "Later analyses suggest that the first settlers arrived around 900–1200 AD",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Viewpoint southwest of Princeville town centre; open 8:30–4:30 Tue–Sat; refuge closed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/hanalei",
+    "quote": "a viewpoint for the refuge is located just southwest of the Princeville town center ... open ... 8:30 a.m. to 4:30 p.m., Tuesday through Saturday",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Okolehao trailhead via Ohiki Road; no stopping",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/hanalei",
+    "quote": "Hikers may drive through the refuge on Ohiki Road to access Okolehao trailhead. Parking is limited.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Kalo farmed in the valley for more than 1,000 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/hanalei",
+    "quote": "Kalo (taro) has been farmed in the Hanalei River Valley for over 1000 years.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Rice, coffee, mulberry with little long-term success",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/hanalei",
+    "quote": "various other agriculture crops (rice, coffee, mulberry and more) were attempted but resulted in little long-term success",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Kalo takes about 9 months; permits renewed annually",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/hanalei",
+    "quote": "The crop takes about 9 months to mature ... managed through a special use permit and renewed annually.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Botulism killed or sickened >1,300 waterbirds since 2011; detector dogs; endangered waterbirds and nēnē",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/hanalei",
+    "quote": "Since 2011, more than 1,300 waterbirds have been killed or sickened by the disease at Hanalei NWR",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Windward rain much greater than over the sea; leeward sunny and dry",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/climate_summary",
+    "quote": "When warm, moist air rises over windward coasts and slopes, clouds and rainfall are much greater than over the open sea.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Ocean rainfall 25–30 in; islands up to 15 times; mainly orographic",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/climate_summary",
+    "quote": "Over the ocean near Hawaii, rainfall averages between 25 and 30 inches a year. The islands receive as much as 15 times that amount",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Pacific High stronger in summer; heaviest rains from winter storms Oct–Apr",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/climate_summary",
+    "quote": "The high tends to be stronger and more persistent in summer than in winter.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter is the season of more clouds and rainstorms",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/climate_summary",
+    "quote": "winter in Hawaii is the season of more frequent clouds and rainstorms",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Absence of trade winds affects mostly windward regions",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/climate_summary",
+    "quote": "The absence of trade winds affects mostly the windward and upland regions",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Hurricanes not unknown but less frequent",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/climate_summary",
+    "quote": "hurricanes, tornadoes, and droughts are not unknown. However, these phenomena are usually less frequent",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Ocean warmest in late September or early October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hfo/climate_summary",
+    "quote": "to a high near 80 degrees in late September or early October",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Air temperatures up 0.5–1 °F; rainfall decreasing, future uncertain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf",
+    "quote": "In the last century, air temperatures have increased between one-half and one degree (F).",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Sea level up 2–8 in since 1960; chronic erosion >70% of Kauai and Maui beaches",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf",
+    "quote": "Since 1960, sea level has risen between two and eight inches ... Chronic erosion has affected more than 70 percent of Kauai and Maui's beaches",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Acidity up another 40–50% by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf",
+    "quote": "it is likely to increase another 40 to 50 percent by 2100",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Drought may threaten taro",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf",
+    "quote": "increased drought may threaten taro and breadfruit",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Tsunamis since 1946 ran several metres above sea level around Hanalei Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/itic-car/hawaii_runup_observations/Kauai_2013_11x17.pdf",
+    "quote": "Runups given are estimated maximum heights in feet of water levels on land relative to sea level",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 12b on the Hanalei coast (map colour); consistent with coldest night 13.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png",
+    "quote": "12b: 55 to 60 °F, 12.8 to 15.6 °C (north-coast band at Hanalei Bay)",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Hanalei series: somewhat poorly to poorly drained, alluvium from basic igneous rock, slopes 0–6%, nonacid, taro use",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HANALEI.html",
+    "quote": "somewhat poorly drained to poorly drained soils that formed in alluvium derived from basic igneous rock",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Anthracnose predominant mango disease in high-rainfall areas, spread by splashing rain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ctahr.hawaii.edu/nelsons/mango/Mango%20anthracnose.htm",
+    "quote": "predominant disease of mangos in high-rainfall areas ... Spores ... dispersed mainly by splashing rain",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Wet October–December weather can interfere with lychee flowering",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/f_n-2.pdf",
+    "quote": "excessively wet weather from October through December can interfere with flowering",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file shows Hanalei town with Namolokama and Māmalahoa; CC BY-SA 2.5",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanalei,_Kauai_HI.JPG",
+    "quote": "Hanalei Town, Kauai with a view of Mt. Namolokama* and Mt. Mamalahoa. ... CC BY-SA 2.5",
+    "via": "page"
+   },
+   {
+    "field": "place.climate",
+    "claim": "Monthly highs, lows, rain, annual 1,942 mm, frost-free, GDD, swings",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1942.1; frostFreeDays 365; growingDegreeDaysBase10C 5189",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Af: coldest month mean ≥18 °C, driest month ≥60 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan/Feb highC 26.2/25.9, lowC 18.3; June precipMm 111.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 26 °C, nights near 19 °C, about 545 mm Dec–Feb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 26.2, meanLowC 18.7, precipMm 545.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 29 °C, nights near 22 °C, about 380 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 29.4, meanLowC 22.3, precipMm 380.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring/autumn",
+    "claim": "Monthly highs and lows; March wettest 235 mm; November about 200 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Mar 235.1, Nov 201.6; highC Sep 29.9, Nov 27.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "February afternoons near 26 °C, August near 30 °C, winter nights near 18–19 °C, no month much below 110 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Feb 25.9, Aug 29.9; winter meanLowC 18.7; June precipMm 111.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat/extremeCold",
+    "claim": "No days above 35 °C; about 230 nights above 20 °C; coldest night about 14 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0; nightsAbove20C 231.8; coldestNightOfAnAverageYearC 13.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons +0.2 °C, January nights +0.4 °C, rain +2% vs 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; janLowDeltaC 0.4; annualPrecipDeltaPct 2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Checked against Princeville Ranch station 2.7 km, 15 years, within 1.0 °C and 2%",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "PRINCEVILLE RCH 1117, 2.7 km, 15 overlapping years ... within 1.0 °C ... precipitation within 2 %",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Honolulu about 195 km east-southeast; 500 mm; August afternoons near 31 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "atlas record honolulu-hi: annualPrecipMm 500, Aug high 31; 196.9 km at 120° from coordinates",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Hilo about 535 km east-southeast; 3,375 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "atlas record hilo-hi: annualPrecipMm 3375; 535 km at 120° from coordinates",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Līhuʻe about 28 km south-southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kauai",
+    "quote": "Lihue 21.9811, −159.3711: 28.4 km at 152° from Hanalei",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "What sets the town apart from Princeville, on the higher ground that overlooks the valley, is the river",
+    "now": "What sets the town apart from Princeville, its neighbour to the east, is the river",
+    "why": "No source found saying Princeville stands on higher ground; Wikipedia says only that Princeville borders Hanalei to the east."
+   },
+   {
+    "field": "place.biome",
+    "was": "beach strand with ironwood and coconut palms, and steep",
+    "now": "a sand beach along the bay, and steep",
+    "why": "The ironwood and coconut palm description is from the Hāʻena State Park article, about 8 km west, not Hanalei."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Silty clay to clay loam alluvium (Hanalei series) on the river bottomlands",
+    "now": "Very fine silty clay alluvium (Hanalei series) on the river bottomlands",
+    "why": "The official series description classes the series very-fine with a silty clay typical pedon; ‘clay loam’ was not found."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "on bottomlands and low stream terraces with slopes under 2%",
+    "now": "on bottomlands and low terraces along streams with slopes of 0–6%",
+    "why": "The official series description gives slopes of 0 to 6 percent."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Mango, where rain during flowering spreads anthracnose; Lychee and longan, whose flowering high rainfall affects",
+    "now": "Mango, where anthracnose, spread by splashing rain, is the main disease in high-rainfall areas; Lychee, whose flowering excessively wet weather from October to December can upset",
+    "why": "University of Hawaiʻi sources (search results) call anthracnose the predominant mango disease in high-rainfall areas and name wet October–December weather for lychee; no statement on longan was found."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Hawaiians grew bananas, breadfruit and coconuts here before contact, and those wet-tolerant trees remain the safe choice. Mango is the cautionary case: University of Hawaiʻi extension material calls anthracnose, spread by rain during flowering, the limiting factor for mango in wet areas, and high rainfall also affects lychee and longan flowering.",
+    "now": "Hawaiians grew bananas, breadfruit and coconuts here before contact, and those wet-tolerant trees remain the safe choice. Mango is the cautionary case: University of Hawaiʻi extension material calls anthracnose, spread by splashing rain, the predominant mango disease in high-rainfall areas and advises avoiding places with rain during flowering; excessively wet weather from October to December can also upset lychee flowering.",
+    "why": "‘Limiting factor’ and the longan claim were not found in the extension sources; reworded to what they say."
+   },
+   {
+    "field": "place.risks.flood",
+    "was": "and the river rose an estimated 4.6 m before its gauge failed",
+    "now": "and the US Geological Survey estimated that the Hanalei River rose 4.6 m",
+    "why": "The page says a Hanalei rain gauge failed and river gauges washed out; the 4.6 m rise is a USGS estimate, not a reading before a gauge failed."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "The 1946 tsunami ran up about 6 m in Hanalei Bay",
+    "now": "The National Weather Service’s Kauaʻi runup map shows Pacific-wide tsunamis since 1946 running several metres above sea level around Hanalei Bay",
+    "why": "The 19 ft (6 m) figure came from an unopened USGS search result and could not be confirmed; the NWS runup map shows several values of roughly 12–30 ft around the bay, but they cannot be tied to one site with certainty."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "on Oʻahu’s leeward south shore",
+    "now": "on Oʻahu’s south shore",
+    "why": "‘Leeward’ not checked against a source; dropped."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "Another windward bay town,",
+    "now": "Another bay town,",
+    "why": "Hilo’s windward setting was not checked against a source; dropped."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "About 6–7 km west-northwest",
+    "now": "About 6 km west-northwest",
+    "why": "Straight-line distance from Wikipedia coordinates is 6.4 km at a bearing of 285°."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "and strong currents run along the north shore",
+    "now": "and very strong winter currents are reported off nearby Hāʻena",
+    "why": "The only source on currents (Hāʻena State Park article) reports them at Hāʻena, not along the whole north shore."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 29 °C and nights near 22 °C, with the least rain, about 380 mm from June to August, because the Pacific High and its trade winds are steadier in summer and winter storms are absent; the bay is calm enough for swimming and paddling.",
+    "now": "Afternoons near 29 °C and nights near 22 °C, with the least rain, about 380 mm from June to August; the Weather Service notes that the Pacific High, source of the trade winds, is stronger and steadier in summer, while the heaviest rains come from winter storms between October and April. The bay is calm enough in summer for swimming and paddling.",
+    "why": "The causal sentence was stated as fact; reworded to what the Weather Service actually says."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "the road west to Hāʻena State Park and the Kalalau Trail, which need a reservation",
+    "now": "the road west to Hāʻena State Park, which needs a parking reservation, and the Kalalau Trail",
+    "why": "The source gives the reservation requirement for the park, not separately for the trail."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "EPA expects rising seas to worsen waves",
+    "now": "EPA warns that rising seas can worsen waves",
+    "why": "EPA says sea level rise ‘can make’ these hazards worse."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The river rose an estimated 4.6 m before its gauge failed",
+    "now": "The US Geological Survey estimated that the Hanalei River rose 4.6 m",
+    "why": "Same conflation as the flood note: the failed gauge was a rain gauge."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "In 1817 Kaumualiʻi, chief of Kauaʻi, briefly allied with an agent of the Russian-American Company, and two short-lived Russian forts stood near Hanalei.",
+    "now": "From 1815 Kaumualiʻi, chief of Kauaʻi, sought Russian help through Georg Anton Schäffer, an agent of the Russian-American Company, and in 1817 two short-lived Russian forts stood near Hanalei.",
+    "why": "Schäffer arrived in 1815 and Kaumualiʻi’s dealings with him predate 1817; 1817 is the date the source gives for the forts."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "In April 2018 a gauge at Waipā, just west of Hanalei, recorded 1,262 mm of rain in 24 hours, a national record; floodwaters reached 2.4 m deep near Hanalei and the US Geological Survey estimated that the Hanalei River rose 4.6 m.",
+    "now": "In April 2018 a gauge at Waipā, just west of Hanalei, recorded 1,262 mm of rain in 24 hours, a national record; floodwaters reached 2.4 m deep near Hanalei and the US Geological Survey estimated that the Hanalei River rose by about 4.6 m.",
+    "why": "2026-12-07 unit check: reworded so the height converts for US-unit readers; figure unchanged."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The US Geological Survey estimated that the Hanalei River rose 4.6 m, and floodwater stood 2.4 m deep near Hanalei. Landslides at 15 places cut Kuhio Highway, leaving Wainiha and Hāʻena without regional road access; 475 people were lifted out by helicopter, more than 40% of them visitors. Hurricane Lane brought more flooding that August, and Hāʻena State Park reopened only later, with a reservation system.",
+    "now": "The US Geological Survey estimated that the Hanalei River rose by about 4.6 m, and floodwater stood 2.4 m deep near Hanalei. Landslides at 15 places cut Kuhio Highway, leaving Wainiha and Hāʻena without regional road access; 475 people were lifted out by helicopter, more than 40% of them visitors. Hurricane Lane brought more flooding that August, and Hāʻena State Park reopened only later, with a reservation system.",
+    "why": "2026-12-07 unit check: reworded so the figure converts for US-unit readers; figure unchanged."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons ease from about 30 °C in September to 28 °C in November and nights from 22 °C to 21 °C, with the ocean at its warmest; rain builds again into November, about 200 mm, as winter storms return.",
+    "now": "Barely any cooling: afternoons go from about 30 °C in September to 28 °C in November and nights from 22 °C to 21 °C, with the ocean at its warmest; rain builds again into November, about 200 mm, as winter storms return.",
+    "why": "2026-12-07 voice check: sentence pattern repeated across nine places; figures unchanged."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Citrus such as limes and tangerines",
+    "why": "Supported only by a search snippet of a general Hawaii master-gardener presentation, nothing specific to a wet windward site."
+   }
+  ]
+ }
+}

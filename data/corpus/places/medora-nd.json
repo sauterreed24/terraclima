@@ -1,0 +1,1162 @@
+{
+ "id": "medora-nd",
+ "group": "usa-8",
+ "place": {
+  "id": "medora-nd",
+  "tier": "A",
+  "country": "USA",
+  "region": "North Dakota",
+  "municipality": "Medora",
+  "name": "Medora (Badlands)",
+  "lat": 46.9113,
+  "lon": -103.5265,
+  "elevationM": 692,
+  "reliefContext": "Medora lies at an elevation of 692 m on the floor of the Little Missouri River valley, inside a belt of badlands 15–40 km wide that the river has cut along about 300 km of its lower course. West of the valley the upland climbs toward Sentinel Butte, whose summit stands at an elevation of 1,045 m, and Beach, near the Montana line, sits at an elevation of 845 m.",
+  "biome": "Northern mixed-grass prairie (wheatgrass–needlegrass) on the badlands slopes and tablelands, with floodplain forest along the Little Missouri River",
+  "koppen": "BSk",
+  "archetypes": [
+   "badland-steppe",
+   "cold-air-pool"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "inversion",
+   "continentality"
+  ],
+  "summaryShort": "A tiny badlands town on the Little Missouri River at the gate of Theodore Roosevelt National Park, where still, clear nights are thought to pool cold air in the valley.",
+  "summaryImmersive": "Medora sits low, on the floor of the Little Missouri valley, with banded clay buttes rising on every side and the South Unit of Theodore Roosevelt National Park beginning at the edge of town. The river cut this badlands belt into soft Paleocene siltstone, claystone and lignite, and the same soft rock slumps after heavy rain: slides closed part of the park’s Scenic Loop Drive from 2019 until late 2025. The climate is semi-arid and sharply continental. The grid record gives July afternoons near 30 °C, January nights near −13 °C and about 400 mm of precipitation a year, most of it in late spring and summer storms. On still nights the valley floor is expected to collect cold air draining off the surrounding slopes; the 2023 hardiness map shades the valley a half zone colder than much of the upland. Only 121 people lived here in 2020, but summer brings park visitors, the Medora Musical and, since 2026, a presidential library.",
+  "whyDistinct": "The mechanism here is inferred from terrain and from station comparisons, not from a local slope-and-valley study. Medora sits in a trench cut below the surrounding plain. On clear, calm nights air cooled against the badlands slopes grows dense and drains toward the river, so the valley floor should cool further than the open upland. The 2023 USDA map shades the Little Missouri valley at Medora zone 4a while much of the upland around it is 4b, and NOAA’s 1991–2020 normals give the Medora station an average yearly lowest reading of −33.6 °C against −31.2 °C at Dickinson’s airport on the plain, about 56 km east, though Dickinson’s older town station, whose record ends in 2012, gave a colder −34.3 °C, so the station evidence is suggestive rather than conclusive. By day the sheltered trench runs slightly warmer: the same normals give July afternoons of 29.8 °C at Medora and 28.8 °C at Dickinson.",
+  "climate": {
+   "tempHighC": [
+    -1.8,
+    -0.4,
+    6.4,
+    13.4,
+    19.6,
+    25.4,
+    30.4,
+    29.6,
+    24.1,
+    14.5,
+    6.2,
+    -0.6
+   ],
+   "tempLowC": [
+    -13.4,
+    -12.6,
+    -6.9,
+    -1,
+    5.2,
+    10.6,
+    14.1,
+    12.8,
+    7.7,
+    0.5,
+    -6.3,
+    -11.9
+   ],
+   "precipMm": [
+    7.9,
+    11.2,
+    16,
+    35.2,
+    71.7,
+    66.6,
+    55.5,
+    40.4,
+    39.2,
+    31,
+    13.3,
+    12
+   ],
+   "annualPrecipMm": 400,
+   "frostFreeDays": 140,
+   "gdd10": 1310,
+   "hardinessZone": "4a",
+   "diurnalSummerC": 16,
+   "diurnalWinterC": 11.7
+  },
+  "soil": {
+   "texture": "Silt loam on the Little Missouri River’s fans and high terraces (Littlemo series), over clayey, bentonitic badlands bedrock on the slopes",
+   "drainage": "good",
+   "phRange": [
+    7.4,
+    9.0
+   ],
+   "waterHolding": "moderate",
+   "notes": "The official Littlemo series description, established in Billings County and read here through search results, describes very deep, well-drained soils formed in alluvium on fans and high terraces of the Little Missouri, slightly to strongly alkaline, with carbonates within about 28–61 cm of the surface; no measured pH range is published there, so the 7.4–9.0 range is an editor’s estimate spanning those USDA reaction classes. Water holding is an editor’s estimate, and floodplain lots should be checked against the county soil survey."
+  },
+  "growability": {
+   "score": 44,
+   "hardinessZone": "4a",
+   "growsWell": [
+    "Apples such as Hazen and Zestar, which NDSU’s Carrington fruit trials recommend",
+    "Juneberry (saskatoon), with Thiessen rated sweetest in NDSU testing",
+    "Haskap (blue honeysuckle), which NDSU suggests in place of blueberries",
+    "Cherry plums, planted as two cultivars for cross-pollination"
+   ],
+   "tricky": [
+    "Silver maple, which NDSU lists among the trees most prone to iron chlorosis on high-pH soils",
+    "River birch and red oak, also chlorosis-sensitive in NDSU’s guidance",
+    "Unirrigated vegetables and lawns, with about 400 mm of precipitation a year and a longest dry spell of about 40 days in an average year",
+    "Plants rated only for zone 4b or warmer, on a valley floor the 2023 map shades 4a"
+   ],
+   "orchard": "NDSU’s Carrington fruit trials favour apples such as Hazen and Zestar, juneberries, haskaps and cherry plums, and NDSU warns that juneberry flowers are susceptible to late freezes, so a slow-warming site is best. In the editor’s reading, on Medora’s valley floor, where cold air is expected to settle, a site a little up the slope should give blossoms more protection from late frost.",
+   "homeGarden": "About 140 frost-free days and 1,310 growing degree days support a short vegetable season, but only about 400 mm of precipitation falls in a year and the longest dry spell of an average year lasts about 40 days, so watering is needed. Alkaline soils above pH 7.5 invite iron chlorosis, so choose tolerant trees and shrubs."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "On 1 April 2021, amid extreme drought, a fire reportedly sparked by an arcing power line forced Medora’s evacuation and burned about 920 ha around the town, but spared it."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The Little Missouri at Medora crested 6.25 m in March 1947 and 6.21 m in May 2011, against a flood stage of 4.57 m, and ice jams flooded two homes near town in March 2009; EPA expects heavier rainstorms."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "About 400 mm of precipitation falls in a year and the record’s longest dry spell averages about 41 days; in April 2021, 47% of North Dakota, Billings County included, was in extreme drought."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The grid record averages about 9 days a year above 35 °C and the Medora station’s record high is 46 °C; EPA expects days above 38 °C in North Dakota to double within about 70 years."
+   },
+   "extremeCold": {
+    "level": "high",
+    "trend": "improving",
+    "note": "The Medora station’s 1991–2020 normals put the lowest reading of an average year at −33.6 °C, and its record low is −47 °C; EPA reports North Dakota warmed by about 1 °C over the past century."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "North Dakota’s environmental agency issued smoke advisories as Canadian wildfire smoke crossed the state in 2023 and 2025, and smoke from the 2021 Medora fire closed Interstate 94 in the far west of the state."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The National Park Service warns of violent summer thunderstorms, winter blizzards and considerable wind year-round; tornadoes struck nearby Belfield in 1883 and 1884, and Dickinson in 1924 and 2009."
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Slides caused by severe rain in 2019 closed part of the South Unit Scenic Loop Drive until November 2025; the park’s clayey, bentonitic bedrock promotes active landslides, and roads frequently need repair."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Far inland; no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Dickinson, ND",
+    "note": "On the open plain about 56 km east, at an elevation of 750 m: NOAA 1991–2020 normals give its airport an average yearly lowest reading of −31.2 °C against Medora’s −33.6 °C, and July afternoons about 1 °C cooler, a slightly smaller day–night range than the sheltered valley’s."
+   },
+   {
+    "label": "Sentinel Butte, ND",
+    "note": "A small city of 61 people (2020) about 24 km west, at an elevation of 829 m on the upland; it takes its name from the butte to its south, whose summit stands at an elevation of 1,045 m."
+   },
+   {
+    "placeId": "bismarck-nd",
+    "label": "Bismarck, ND",
+    "note": "On the Missouri River about 209 km east: the atlas record gives about 475 mm of precipitation a year and 145 frost-free days, against about 400 mm and 140 days at Medora."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 66,
+   "comfort": 48,
+   "resilience": 50,
+   "growability": 44,
+   "tradeoff": 44
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Medora",
+    "role": "hub",
+    "population": "121 (2020)",
+    "note": "Billings County’s seat and only incorporated place, founded in 1883 on the Northern Pacific Railway; the South Unit entrance is in town."
+   },
+   {
+    "name": "South Billings",
+    "role": "ranching",
+    "population": "258 (2020)",
+    "note": "The census’s unorganized territory covering the county south of Interstate 94 outside Medora, much of it within the Little Missouri National Grassland, where much of the land is leased by cattle ranchers for grazing."
+   },
+   {
+    "name": "Belfield",
+    "role": "town",
+    "population": "996 (2020)",
+    "note": "About 25 km east at the junction of Interstate 94 and US 85, the road north to the park’s North Unit."
+   },
+   {
+    "name": "Sentinel Butte",
+    "role": "village",
+    "population": "61 (2020)",
+    "note": "A small city about 24 km west on the upland, founded in 1902 on the Northern Pacific line."
+   },
+   {
+    "name": "Beach",
+    "role": "town",
+    "population": "981 (2020)",
+    "note": "Golden Valley County seat about 36 km west, close to the Montana line."
+   },
+   {
+    "name": "Dickinson",
+    "role": "hub",
+    "population": "25,679 (2020)",
+    "note": "About 56 km east; principal city of the Dickinson micropolitan area, which includes Billings County, with Dickinson State University and an airport with flights to Denver."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Drive the South Unit Scenic Loop",
+    "kind": "vista",
+    "season": "summer",
+    "note": "Reopened in November 2025 after a rebuild of about $51 million that repaired more than 9.5 km of slide-damaged road; about 100,000 vehicles a year make the drive."
+   },
+   {
+    "label": "Look over Painted Canyon",
+    "kind": "vista",
+    "season": "shoulder seasons",
+    "note": "The South Unit’s second visitor centre sits at Interstate 94 exit 32, which the park places about 11 km east of Medora."
+   },
+   {
+    "label": "See Roosevelt’s Maltese Cross Cabin",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Built in the winter of 1883–84 for Roosevelt’s first ranch and now displayed at the South Unit Visitor Center, whose museum covers his ranching years."
+   },
+   {
+    "label": "Watch wildlife in the South Unit",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Bison, free-roaming horses, elk, pronghorn and prairie dogs live in the park; bison were reintroduced in 1956."
+   },
+   {
+    "label": "Ride or hike the Maah Daah Hey Trail",
+    "kind": "trail",
+    "season": "shoulder seasons",
+    "note": "A 232 km single-track through the Little Missouri National Grassland, linking the park’s units; bicycles must use bypass routes around the park."
+   },
+   {
+    "label": "See the Medora Musical",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Nightly productions at the Burning Hills Amphitheater from early June to early September."
+   },
+   {
+    "label": "Tour the Chateau de Morès",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The two-storey, 26-room house the town’s founder built in Medora, preserved as a historic house and museum."
+   },
+   {
+    "label": "Visit the Theodore Roosevelt Presidential Library",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A privately operated museum of Roosevelt’s life, opened in July 2026 west of town near the South Unit entrance."
+   },
+   {
+    "label": "Stargaze in the badlands",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "The park’s units are mostly surrounded by grassland, with very dark skies and occasional northern lights."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 42,
+   "accessFriction": 62,
+   "note": "Medora had 108 housing units for 121 residents in 2020, and 28.4% of Billings County’s housing stood vacant; the nearest scheduled flights leave Dickinson for Denver, and the park gives the South Unit as about 214 km from Bismarck.",
+   "sources": [
+    {
+     "label": "Wikipedia — Medora, North Dakota (2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Medora,_North_Dakota"
+    },
+    {
+     "label": "Wikipedia — Billings County, North Dakota (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Billings_County,_North_Dakota"
+    },
+    {
+     "label": "National Park Service — Theodore Roosevelt National Park directions",
+     "url": "https://www.nps.gov/thro/planyourvisit/directions.htm"
+    }
+   ]
+  },
+  "relocationFit": [
+   "outdoor work and ranching",
+   "small-town quiet",
+   "national park access",
+   "hardy gardeners"
+  ],
+  "travelFit": [
+   "national park",
+   "wildlife viewing",
+   "mountain biking",
+   "dark skies",
+   "western history"
+  ],
+  "whoWouldLove": "People who want a national park, bison and a long single-track trail at the edge of town, open grassland and dark skies, and the quiet of a county with fewer than a thousand residents outside the summer season.",
+  "whoMightNot": "Anyone who needs mild winters, big-town services close by, or a lot free of hazards: an average winter brings a night below −30 °C, the 2021 fire forced an evacuation, and both the river and the clay slopes can move.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Dry, bright and continental. July afternoons reach about 30 °C and summer nights drop about 16 °C below the daytime high, January nights fall near −13 °C, and only about 400 mm of precipitation a year keeps the buttes in mixed-grass prairie, with trees mostly along the river.",
+  "seasons": {
+   "winter": "Afternoons near −1 °C and nights near −13 °C, with snow on the ground on about 112 days; the Medora station’s normal snowfall is about 76 cm. On still, clear nights the valley floor is expected to run colder than the upland, and blizzards can close roads.",
+   "spring": "April afternoons near 13 °C, May near 20 °C, and nights climb from about −1 °C to 5 °C. May is the wettest month, at about 70 mm, and snowmelt usually brings the Little Missouri to its highest in May and June.",
+   "summer": "Afternoons near 29 °C and nights near 13 °C, a swing of about 16 °C, with about 9 days a year above 35 °C. Rain comes in short, heavy thunderstorms that can flash-flood the gullies; the prairie greens early, then fades to brown by late summer.",
+   "autumn": "Afternoons fall from about 24 °C in September to 6 °C in November, and the first frosts arrive as the frost-free season of about 140 days ends. In the editor’s reading, dormant brown grass, dry air and wind make this, with spring, a season to watch for fire; the 2021 fire came in early April."
+  },
+  "travelerFit": "Visitors come for the South Unit’s scenic loop and Painted Canyon, bison and wild horses, the Maah Daah Hey Trail, the Medora Musical in summer, the Chateau de Morès, the new presidential library, and very dark skies.",
+  "residentFit": "It suits ranchers, park and tourism workers, and people at ease with isolation who want grassland and badlands at the door, accept deep cold, a short garden season and a drive to Dickinson for most services.",
+  "texture": "The valley that shelters the town from the wind also gathers cold air and floodwater, and its clay slopes slump after heavy rain. Summers bring park visitors and the musical; winters are long, cold and quiet in a town of 121 people."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Medora station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "Wikipedia — Medora, North Dakota (NOAA 1991–2020 normals for station USC00325813, 2020 census, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Medora,_North_Dakota"
+   },
+   {
+    "label": "Wikipedia — Theodore Roosevelt National Park (geology, vegetation, wildlife, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Dakota",
+    "kind": "usda",
+    "note": "The Little Missouri valley at Medora is shaded zone 4a, with 4b on much of the surrounding upland.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/ND300_HS.png"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for North Dakota (EPA 430-F-16-036, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nd.pdf"
+   },
+   {
+    "label": "National Park Service — Theodore Roosevelt NP, Weather",
+    "kind": "other",
+    "url": "https://www.nps.gov/thro/planyourvisit/weather.htm"
+   },
+   {
+    "label": "National Park Service — Theodore Roosevelt NP, Directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/thro/planyourvisit/directions.htm"
+   },
+   {
+    "label": "National Park Service — Theodore Roosevelt NP, Cultural History",
+    "kind": "other",
+    "url": "https://www.nps.gov/thro/learn/historyculture/cultural-history.htm"
+   },
+   {
+    "label": "National Park Service — Theodore Roosevelt NP, Hydrologic Activity",
+    "kind": "other",
+    "url": "https://www.nps.gov/thro/learn/nature/hydrologicactivity.htm"
+   },
+   {
+    "label": "National Park Service — Section of South Unit Scenic Loop Drive closed indefinitely (2019)",
+    "kind": "other",
+    "url": "https://www.nps.gov/thro/learn/news/section-of-south-unit-scenic-loop-drive-closed-indefinitely.htm"
+   },
+   {
+    "label": "National Park Service — South Unit Scenic Road repair project completed (2025)",
+    "kind": "other",
+    "url": "https://www.nps.gov/thro/learn/news/theodore-roosevelt-national-park-celebrates-completion-of-south-unit-scenic-road-repair-project.htm"
+   },
+   {
+    "label": "NWS Bismarck — Storm Data, March 2009",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/bis/sd2009March.pdf"
+   },
+   {
+    "label": "North Dakota Department of Water Resources — historic flood crests",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.dwr.nd.gov/pdfs/historic_crest_flood.pdf"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Littlemo series",
+    "kind": "usda",
+    "note": "Read through search results.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/Littlemo.html"
+   },
+   {
+    "label": "Wikipedia — Billings County, North Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Billings_County,_North_Dakota"
+   },
+   {
+    "label": "Wikipedia — Little Missouri National Grassland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Little_Missouri_National_Grassland"
+   },
+   {
+    "label": "Wikipedia — Little Missouri River (North Dakota)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Little_Missouri_River_(North_Dakota)"
+   },
+   {
+    "label": "Wikipedia — Dickinson, North Dakota (NOAA 1991–2020 normals for the airport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dickinson,_North_Dakota"
+   },
+   {
+    "label": "Wikipedia — Marquis de Morès",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marquis_de_Mor%C3%A8s"
+   },
+   {
+    "label": "Wikipedia — Maah Daah Hey Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Maah_Daah_Hey_Trail"
+   },
+   {
+    "label": "Wikimedia Commons — Medora, North Dakota 01.jpg (CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Medora,_North_Dakota_01.jpg"
+   },
+   {
+    "label": "Wikipedia — Sentinel Butte, North Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sentinel_Butte,_North_Dakota"
+   },
+   {
+    "label": "Wikipedia — Beach, North Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beach,_North_Dakota"
+   },
+   {
+    "label": "Wikipedia — Belfield, North Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Belfield,_North_Dakota"
+   },
+   {
+    "label": "NBC News — North Dakota tourist town evacuated because of wildfire (2021)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.nbcnews.com/news/us-news/north-dakota-tourist-town-evacuated-because-wildfire-n1262893"
+   },
+   {
+    "label": "FreightWaves — Grass fire smoke shuts down North Dakota highway (2021)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.freightwaves.com/news/grass-fire-smoke-shuts-down-north-dakota-highway"
+   },
+   {
+    "label": "Office of the Governor of North Dakota — statewide fire emergency declared (April 2021)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.governor.nd.gov/news/burgum-declares-statewide-fire-emergency-national-guard-helicopters-deployed-help-fight"
+   },
+   {
+    "label": "North Dakota Department of Environmental Quality — smoke advisory (August 2023)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://deq.nd.gov/PressReleases/2023-08-29-638289156311535698.pdf"
+   },
+   {
+    "label": "North Dakota Department of Environmental Quality — smoke advisory (July 2025)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://deq.nd.gov/PressReleases/2025-07-30-638894746097277316.pdf"
+   },
+   {
+    "label": "Office of the Governor of North Dakota — Theodore Roosevelt Presidential Library grand opening (2026)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.governor.nd.gov/news/armstrong-strinden-celebrate-grand-opening-theodore-roosevelt-presidential-library-medora"
+   },
+   {
+    "label": "NDSU Carrington Research Extension Center — fruit recommendations",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://www.ag.ndsu.edu/carringtonrec/archive/northern-hardy-fruit-evaluation-project/fruit-project-results/crec-fruit-recommendations"
+   },
+   {
+    "label": "NDSU Carrington Research Extension Center — apple update",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://www.ag.ndsu.edu/carringtonrec/archive/northern-hardy-fruit-evaluation-project/fruit-index/apple"
+   },
+   {
+    "label": "NDSU North Dakota Tree Selector — Juneberry",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://www.ag.ndsu.edu/trees/treeinfo/juneberry"
+   },
+   {
+    "label": "NDSU Dakota Gardener — The best new fruit for the Dakotas",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://www.ag.ndsu.edu/news/columns/dakota-gardener/dakota-gardener-the-best-new-fruit-for-the-dakotas"
+   },
+   {
+    "label": "NDSU Extension — Best cherry plum cultivars for the north",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://www.ndsu.edu/agriculture/extension/extension-topics/gardening-and-horticulture/fruits/best-cherry-plum-cultivars-north"
+   },
+   {
+    "label": "NDSU Extension — Iron chlorosis in trees",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://www.ag.ndsu.edu/publications/lawns-gardens-trees/iron-chlorosis-in-trees/"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, checked against GHCN-Daily USC00325813 (MEDORA, 0.5 km, 24 overlapping years): monthly temperatures agree within 0.6 °C on average and precipitation within 8%, so no correction was applied. Snowfall, record temperatures and the Dickinson comparison come from NOAA 1991–2020 station normals. The cold-air pooling is inferred from terrain, the 2023 hardiness map and station comparisons; no local valley-and-upland study was found. Hazard levels, scores and soil water holding are editorial estimates.",
+  "climateChange": {
+   "outlook2050": "EPA reports that most of North Dakota warmed about 1 °C over the past century, more than most of the United States, that rainstorms are becoming more intense and annual rainfall is increasing, and that the growing season has lengthened by about 30 days since the early 1900s. Over the coming decades it expects heavy downpours to make up a growing share of precipitation and the growing season to keep lengthening.",
+   "outlook2100": "Over the next 70 years EPA expects the number of days above 38 °C to roughly double. Because rainfall is also likely to increase, it expects soil moisture to stay about the same or rise slightly, but hotter summers would dry soils further in drought years, which, in the editor’s reading, matters on the badlands’ sparse grass.",
+   "keyShifts": [
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "EPA: rain on the wettest four days of the year rose about 15% in the Great Plains over 50 years."
+    },
+    {
+     "variable": "Days above 38 °C",
+     "direction": "up",
+     "note": "EPA expects them to roughly double in North Dakota within about 70 years."
+    },
+    {
+     "variable": "Growing season",
+     "direction": "up",
+     "note": "About 30 days longer since the early 20th century, according to EPA."
+    },
+    {
+     "variable": "Drought stress",
+     "direction": "mixed",
+     "note": "More rain is expected, but hotter summers dry soils further during droughts."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, the valley’s night-time cold pooling depends on terrain and calm, clear weather, so it should persist as winters warm; the risks likely to grow are heavier downpours on slide-prone clay slopes, fire in dry springs and smoke from distant fires."
+  },
+  "deepSections": [
+   {
+    "id": "a-valley-that-holds-the-cold",
+    "title": "A valley that holds the cold",
+    "paragraphs": [
+     "Medora sits in a trench. The Little Missouri has cut a badlands belt 15–40 km wide below the surrounding plain, and the town lies on the valley floor at an elevation of 692 m, below Dickinson’s 750 m and well below the upland to the west. On clear, still nights the ground loses heat fast, the air touching it cools and grows dense, and it should drain down the gullies toward the river, where it collects.",
+     "No local study measuring the valley against the upland was found, so this is inference, and the records that exist mostly point the same way. The 2023 USDA hardiness map, modelled from 1991–2020 data, shades the Little Missouri valley at Medora zone 4a while much of the upland around it is 4b. NOAA’s station normals give Medora an average yearly lowest reading of −33.6 °C against −31.2 °C at Dickinson’s airport, and the Medora station’s record low is −47 °C. The comparison is not clean, though: Dickinson’s older town station, with a record ending in 2012, gave a colder −34.3 °C, so the station figures support the idea without proving it.",
+     "By day the effect reverses. Sheltered from the wind and lower, the valley floor heats slightly more: July afternoons average 29.8 °C at the Medora station against 28.8 °C at Dickinson. The grid record gives summer days about 16 °C warmer than summer nights. For a gardener this means a wide day–night swing and, in the editor’s reading, earlier frost on the lowest ground."
+    ]
+   },
+   {
+    "id": "clay-that-moves",
+    "title": "Clay that moves",
+    "paragraphs": [
+     "The buttes around Medora are Paleocene sediments of the Fort Union Group, the Bullion Creek and Sentinel Butte formations: siltstone, claystone, sandstone, lignite and beds of bentonite. They are weakly cemented, and in a semi-arid climate with sparse grass and short, violent storms they erode quickly into rills, pipes, gullies and hoodoos. In the South Unit, underground coal fires burned much of one lignite seam into clinker, a continuous, erosion-resistant layer of rock; the last, at Buck Hill, burned from 1951 to 1977.",
+     "The same clay makes the ground unstable. Rainstorms, steep slopes and smectitic, bentonitic clay bedrock promote active landslides, and the park says its roads frequently need repair. In 2019 severe rain set off slides that closed part of the South Unit Scenic Loop Drive; the road stayed shut until a rebuild of about $51 million reopened it in November 2025. Anyone building on a slope here should treat the clay with respect."
+    ]
+   },
+   {
+    "id": "a-river-that-rises-fast",
+    "title": "A river that rises fast",
+    "paragraphs": [
+     "The Little Missouri rises in northeastern Wyoming and flows north through the badlands to Lake Sakakawea. For much of the year it is shallow and meandering, but it usually peaks in May and June with snowmelt, and sudden summer thunderstorms can send flash floods down it. Roosevelt described it as either a slender thread of water or a muddy torrent that rose and fell with extraordinary suddenness.",
+     "Medora’s highest recorded crests came in March 1947, at 6.25 m, and in May 2011, at 6.21 m, against a flood stage of 4.57 m; a March 1972 crest reached about 5.69 m. Ice jams add a second risk in late winter: in March 2009 jams on the Little Missouri flooded two homes near Medora. Highly seasonal runoff from the badlands and other treeless country also carries heavy loads of eroded sediment downstream."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Medora lies low on the Little Missouri, in a valley the river carved through soft clay and lignite. That position shapes both its weather and its story. The trench shelters the town from the plains wind by day, but on clear, calm nights cold air is expected to drain off the buttes and settle on the valley floor, and the Medora station’s record low is −47 °C. The same soft ground slumps after heavy rain, and the river rises fast with snowmelt and storms. A railroad, a French aristocrat’s packing plant, Roosevelt’s ranches and a national park have all depended on this valley.",
+  "history": [
+   "The badlands were long a place for hunting, gathering and ceremony rather than year-round settlement. Artifacts in the park reach back to the Archaic period, including a spear point of Knife River flint. The National Park Service names the Mandan and Hidatsa as the most significant historic users: the Little Missouri basin lay within their bison hunting grounds, and timbered lodges used for eagle trapping still stand in the park. The Crow used the badlands at the eastern edge of their territory, and the Arikara and bands of the Lakota moved into western North Dakota in the 19th century. Buttes served as waypoints and vision quest sites.",
+   "The Northern Pacific Railway brought the town. In 1883 the Marquis de Morès, a French aristocrat, founded Medora beside the line and named it for his wife, Medora von Hoffman, and built a meat-packing plant to ship refrigerated beef to Chicago. The venture failed, and the couple left in 1886. That same year Theodore Roosevelt, who first came to hunt bison in 1883, was ranching nearby; the hard winter of 1886–87 killed much of his cattle. Civilian Conservation Corps crews built park roads in the 1930s, the South Unit was established as a national memorial park in 1947, and it became Theodore Roosevelt National Park in 1978.",
+   "Medora remained tiny: 121 people lived here at the 2020 census, and Billings County, which has no other incorporated place, had 945. Ranching continues on the Little Missouri National Grassland, the country’s largest, and oil and gas development has reached the region. Tourism drives the town: the park drew 733,000 visitors in 2024, the Medora Musical runs each summer, and in April 2021 residents were evacuated as a wildfire burned around the town. The Theodore Roosevelt Presidential Library opened west of Medora in July 2026."
+  ],
+  "deepTitle": "Rail, ranch, park",
+  "deep": [
+   "The Marquis de Morès bought about 180 km² of land for ranching and ran a stagecoach line as well as the packing plant. His plan was to bypass the Chicago stockyards, but the railroads denied him the freight rebates they gave his competitors, and grass-fed beef proved less popular than corn-fattened beef. His two-storey, 26-room house, the Chateau de Morès, survives as a historic site.",
+   "Roosevelt invested in the Maltese Cross Ranch in 1883, after his first bison hunt, and returned in 1884 after his wife and mother died on the same day. He later built the Elkhorn Ranch farther north on the river. On 7 April 1903, as president, he stopped in Medora on a western tour and most of the badlands’ residents turned out to greet him. On his last trip, in April 1911, his visit to Medora passed without incident.",
+   "The park restored animals the ranching era had lost. Twenty-nine bison were released in the South Unit in 1956, and today’s herds are culled and shared with tribal herds. Horses that escaped a 1954 round-up stayed on, and in 1970 the park recognised them as part of the historic scene. In 1978 Congress set aside the Theodore Roosevelt Wilderness, more than a third of the park."
+  ]
+ },
+ "hero": {
+  "file": "Medora, North Dakota 01.jpg",
+  "alt": "Medora, North Dakota, seen from Theodore Roosevelt National Park in June 2022"
+ },
+ "verification": {
+  "checkedOn": "2026-12-07",
+  "claims": [
+   {
+    "field": "place.elevationM / reliefContext",
+    "claim": "Medora at an elevation of 692 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medora,_North_Dakota",
+    "quote": "Elevation 2,270 ft (692 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "46.9113, −103.5265",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medora,_North_Dakota",
+    "quote": "Coordinates: 46°54′41″N 103°31′35″W, 46.911261°N 103.526517°W",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Medora is a city, county seat and only incorporated place of Billings County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medora,_North_Dakota",
+    "quote": "The only incorporated place in Billings County, it is also the county seat.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medora,_North_Dakota",
+    "quote": "Medora has a cold semi-arid climate (BSk).",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Sheet supports B: 400 mm against a dry threshold near 418 mm (mean 6.9 °C, 77 % of precipitation Apr–Sep)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 400; monthly highs/lows give mean ≈6.9 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Badlands belt 15–40 km wide along about 300 km of the lower Little Missouri",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+    "quote": "occupies a belt that is 15–40 km (9.3–24.9 mi) wide and extends along a 300 km (190 mi) stretch of the lower Little Missouri River",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / nearbyContrasts[1]",
+    "claim": "Sentinel Butte summit 1,045 m, south of the city at 829 m; 61 people (2020); founded 1902 on the Northern Pacific",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sentinel_Butte,_North_Dakota",
+    "quote": "prominent butte (3,428 ft [1,045 m]) three miles (5 km) to the south; Elevation 2,720 ft (829 m); population was 61 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / settlements",
+    "claim": "Beach at 845 m, 981 (2020), Golden Valley County seat, about 1 mile from Montana",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beach,_North_Dakota",
+    "quote": "Elevation 2,772 ft (845 m); county seat of Golden Valley County; population was 981 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Wheatgrass–needlegrass northern mixed-grass prairie and floodplain forest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+    "quote": "Wheatgrass/Needlegrass (66) vegetation type with a North Mixed grass prairie (18) vegetation form, and a Northern Floodplain (98)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / deepSections[1]",
+    "claim": "Paleocene Fort Union Group, Bullion Creek and Sentinel Butte formations: siltstone, claystone, sandstone, lignite, bentonite; weakly cemented; rills, pipes, gullies, hoodoos",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+    "quote": "Paleocene Fort Union Group … sandstone, mudstone, shale, bentonite, lignite, and clinker … weakly cemented, poorly indurated, readily eroded bedrock",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Clinker from burned lignite; last burn at Buck Hill 1951–1977",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+    "quote": "Underground coal fires have sporadically burned, the last in Buck Hill burn of 1951 to 1977",
+    "via": "page"
+   },
+   {
+    "field": "risks.landslide / deepSections[1]",
+    "claim": "Rainstorms, steep slopes and smectitic, bentonitic clay promote active landslides",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+    "quote": "The rainstorms, steep hillslopes and smectitic and bentonitic, clayey bedrock also promote active landslides.",
+    "via": "page"
+   },
+   {
+    "field": "risks.landslide",
+    "claim": "Roads frequently need repair; 2019 closure",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/thro/learn/news/section-of-south-unit-scenic-loop-drive-closed-indefinitely.htm",
+    "quote": "Roads in the park are frequently in need of repair, as the Badlands erode easily.",
+    "via": "page"
+   },
+   {
+    "field": "summaryImmersive / thingsToDo / risks.landslide",
+    "claim": "Slides from severe 2019 rain; about $51 million project; more than six miles; reopened November 2025; about 100,000 vehicles a year; 733,000 visitors in 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/thro/learn/news/theodore-roosevelt-national-park-celebrates-completion-of-south-unit-scenic-road-repair-project.htm",
+    "quote": "approximately $51 million … more than six miles of road which suffered significance damage from slides caused by severe rain in 2019 … approximately 100,000 vehicles … 733,000 visitors",
+    "via": "page"
+   },
+   {
+    "field": "summaryImmersive / history / settlements",
+    "claim": "Population 121 (2020); 108 housing units",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medora,_North_Dakota",
+    "quote": "As of the 2020 census, there were 121 people … There were 108 housing units",
+    "via": "page"
+   },
+   {
+    "field": "summaryImmersive / thingsToDo",
+    "claim": "Presidential library, privately operated, opened 2026 about 2.4 km west of Medora near the South Unit entrance",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+    "quote": "a privately operated museum about Roosevelt's life, opened in 2026 about 1.5 miles (2.4 km) west of Medora, near the South Unit entrance",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo / history[2]",
+    "claim": "Library opened in July 2026 (grand opening 4 July 2026)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.governor.nd.gov/news/armstrong-strinden-celebrate-grand-opening-theodore-roosevelt-presidential-library-medora",
+    "quote": "The Theodore Roosevelt Presidential Library in Medora, North Dakota, held its grand opening on July 4, 2026",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct / climate.hardinessZone / growability",
+    "claim": "2023 map shades the Little Missouri valley at Medora 4a and much of the surrounding upland 4b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/ND300_HS.png",
+    "quote": "Map image: purple 4a band follows the Little Missouri through Billings County at I-94; blue 4b on uplands. Legend: 4a −34.4 to −31.7 °C",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Second source: South Unit Visitor Center zone 4a (2012 map)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+    "quote": "4a with an average annual extreme minimum temperature of -29.3 °F (-34.1 °C) at the South Unit Visitor Center",
+    "via": "page"
+   },
+   {
+    "field": "whyDistinct / deepSections[0] / risks.extremeCold",
+    "claim": "Medora station mean yearly minimum −33.6 °C, record low −47 °C, July mean max 29.8 °C, record high 46 °C, snowfall 76 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medora,_North_Dakota",
+    "quote": "Mean minimum −28.4 (−33.6); Record low −52 (−47); July mean daily maximum 85.6 (29.8); Record high 114 (46); snowfall 30.1 (76)",
+    "via": "page"
+   },
+   {
+    "field": "whyDistinct / nearbyContrasts[0]",
+    "claim": "Dickinson airport mean yearly minimum −31.2 °C, July max 28.8 °C, July range 16.0 °C vs Medora 16.5 °C; Dickinson at 750 m; town station −34.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dickinson,_North_Dakota",
+    "quote": "Mean minimum … −24.2 (−31.2); July 83.9 (28.8), 55.0 (12.8); Elevation 2,460 ft (750 m); town station −29.7 (−34.3)",
+    "via": "page"
+   },
+   {
+    "field": "settlements[Dickinson]",
+    "claim": "25,679 (2020), Dickinson State University, flights to Denver, micropolitan area includes Billings County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dickinson,_North_Dakota",
+    "quote": "population was 25,679 at the 2020 census … Dickinson State University … flights to Denver via United Airlines … covers Billings and Stark counties",
+    "via": "page"
+   },
+   {
+    "field": "risks.storm",
+    "claim": "Dickinson tornadoes 1924 and 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dickinson,_North_Dakota",
+    "quote": "In 1924, Dickinson was the site of a tornado that killed nine people … an EF3 tornado in 2009",
+    "via": "page"
+   },
+   {
+    "field": "risks.storm / settlements[Belfield]",
+    "claim": "Belfield tornadoes 1883 and 1884; 996 (2020); at I-94 and US 85",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Belfield,_North_Dakota",
+    "quote": "In 1883 Belfield was struck by a tornado … Exactly one year later the area was hit by another tornado; population was 996 at the 2020 census; junction …",
+    "via": "page"
+   },
+   {
+    "field": "settlements[Belfield]",
+    "claim": "US 85 north from Belfield to the North Unit; Painted Canyon at exit 32, 7 miles east; South Unit 133 miles from Bismarck",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/thro/planyourvisit/directions.htm",
+    "quote": "From I-94, take U.S. Highway 85 north at Exit 42 in Belfield … Painted Canyon Visitor Center is located 7 miles east of Medora at exit 32 … …",
+    "via": "page"
+   },
+   {
+    "field": "settlements[South Billings] / history[2]",
+    "claim": "South Billings 258 (2020); Billings County 945 (2020); 28.4 % of housing vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Billings_County,_North_Dakota",
+    "quote": "South Billings, which consists of all of the county south of I-94 outside Medora, had a population of 258 … population was 945 … 28.4% were vacant",
+    "via": "page"
+   },
+   {
+    "field": "settlements[South Billings] / history[2]",
+    "claim": "Largest grassland in the country; land leased for grazing; oil and gas in region",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Little_Missouri_National_Grassland",
+    "quote": "it is the largest grassland in the country … much of it leased by cattle ranchers for grazing … Oil and gas exploration",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[Maah Daah Hey]",
+    "claim": "232 km single-track through the grassland, linking park units, bikes bypass the park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Maah_Daah_Hey_Trail",
+    "quote": "144-mile (232 km) non-motorized single track … connects both the North Unit and South Unit … Alternate bike trails have been constructed to bypass the parks",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo / history.deep[2]",
+    "claim": "Maltese Cross Cabin built winter 1883–84 and at South Unit Visitor Center with museum; bison, horses, elk, pronghorn, prairie dogs; 29 bison 1956; 1954 round-up; 1970 policy; wilderness 1978 over a third",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+    "quote": "Twenty-nine bison were introduced to a South Unit in 1956 … In 1970, a change of park policy recognized the horse … comprises over a third",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo",
+    "claim": "Medora Musical at Burning Hills Amphitheater early June to early September; dark skies and occasional northern lights",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+    "quote": "nightly productions of the Medora Musical from early June to early September … very dark night skies with excellent star gazing and occasional northern lights",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo / history.deep[0]",
+    "claim": "Chateau de Morès two-storey, 26 rooms; 44,500 acres (180 km²); stagecoach; rebates denied; grass-fed beef less popular; left 1886",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marquis_de_Mor%C3%A8s",
+    "quote": "purchasing 44,500 acres (180 km2) … two-story 26-room wood-frame house … refused to grant him the same rebates … left Medora for good",
+    "via": "page"
+   },
+   {
+    "field": "history[1]",
+    "claim": "Founded 1883 on the Northern Pacific by the Marquis de Morès, named for his wife Medora von Hoffman; meat-packing plant to ship to Chicago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medora,_North_Dakota",
+    "quote": "Medora was founded in 1883 along the transcontinental rail line of the Northern Pacific Railway by French nobleman Marquis de Mores, who named the city after his wife",
+    "via": "page"
+   },
+   {
+    "field": "history[1] / deep[1]",
+    "claim": "Roosevelt first came 1883; Maltese Cross; returned 1884; Elkhorn; 1886–87 winter losses; CCC 1934–41; memorial park 1947; national park 1978",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+    "quote": "Roosevelt first came to the North Dakota badlands to hunt bison in September 1883 … starvation winter in 1886–1887 … April 25, 1947 … In 1978 … changed …",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "7 April 1903 whistle stop, most badlands residents turned out",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medora,_North_Dakota",
+    "quote": "In the evening of April 7, 1903, President Theodore Roosevelt … Most of the Badlands' residents turned out to greet him",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "April 1911 last trip; Medora visit passed without incident",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beach,_North_Dakota",
+    "quote": "In April 1911 … made his last trip to the area … His visit to Medora passed without incident",
+    "via": "page"
+   },
+   {
+    "field": "history[0]",
+    "claim": "Archaic artifacts incl. Knife River flint spear point; Mandan and Hidatsa; eagle-trapping lodges still standing; Crow; Arikara and Lakota; waypoints and vision quests",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/thro/learn/historyculture/cultural-history.htm",
+    "quote": "Artifacts from the Archaic Tradition … a spear point made of Knife River flint … The most significant groups were the Mandan and Hidatsa",
+    "via": "page"
+   },
+   {
+    "field": "deepSections[2] / seasons.spring / seasons.summer",
+    "claim": "Roosevelt quote; river peaks May–June with snowmelt; summer flash floods",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/thro/learn/nature/hydrologicactivity.htm",
+    "quote": "It usually reaches its peak depth in May and June with the run-off from the spring snow melt … Sudden severe summer thunderstorms also cause occasional rises due …",
+    "via": "page"
+   },
+   {
+    "field": "deepSections[2]",
+    "claim": "Rises in northeastern Wyoming, flows to Lake Sakakawea, heavy sediment loads",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Little_Missouri_River_(North_Dakota)",
+    "quote": "Rising in northeastern Wyoming … flows into the Missouri … at Lake Sakakawea … carries heavy loads of eroded sediment downstream",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood / deepSections[2]",
+    "claim": "Crests 20.50 ft (1947), 20.39 ft (May 2011), 18.68 ft (1972); flood stage 15 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.dwr.nd.gov/pdfs/historic_crest_flood.pdf",
+    "quote": "Little Missouri River at Medora with 20.50 ft on 3/23/47, 20.39 ft on 5/25/11, and 18.68 ft* on 3/11/72, with an NWS flood stage of 15 ft",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.flood / deepSections[2]",
+    "claim": "Ice jams flooded two homes near Medora, March 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/bis/sd2009March.pdf",
+    "quote": "Ice jams on the Little Missouri River led to flooding near Medora which inundated two homes.",
+    "via": "page"
+   },
+   {
+    "field": "risks.wildfire / history[2]",
+    "claim": "April 2021 fire forced evacuation; 2,276 acres around Medora; spared the town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medora,_North_Dakota",
+    "quote": "In April 2021, a wildfire threatened Medora and caused the town to evacuate … burned 2,276 acres around Medora but spared the town",
+    "via": "page"
+   },
+   {
+    "field": "risks.wildfire",
+    "claim": "Fire began 1 April 2021 from a sagging, arcing electrical line",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nbcnews.com/news/us-news/north-dakota-tourist-town-evacuated-because-wildfire-n1262893",
+    "quote": "It was an electrical line that sagged and arced and started the fire",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.smoke",
+    "claim": "Smoke closed Interstate 94 between Belfield and Beach",
+    "verdict": "supported",
+    "sourceUrl": "https://www.freightwaves.com/news/grass-fire-smoke-shuts-down-north-dakota-highway",
+    "quote": "a 45-mile stretch of Interstate 94, from Belfield to Beach, was temporarily closed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.drought",
+    "claim": "47 % of North Dakota in extreme drought; Billings County in extreme drought",
+    "verdict": "supported",
+    "sourceUrl": "https://www.governor.nd.gov/news/burgum-declares-statewide-fire-emergency-national-guard-helicopters-deployed-help-fight",
+    "quote": "47% of North Dakota in extreme drought – up from 27% last week",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.smoke",
+    "claim": "ND DEQ smoke notices for Canadian wildfire smoke in 2023 and 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://deq.nd.gov/PressReleases/2025-07-30-638894746097277316.pdf",
+    "quote": "NDDEQ issued several 2025 smoke notices tied to Canadian wildfires … July 30 notice again warned of smoky conditions from Canadian fires",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.storm",
+    "claim": "Violent summer thunderstorms, winter blizzards, considerable wind year-round; 30 inches of snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/thro/planyourvisit/weather.htm",
+    "quote": "Wind is considerable year-round … potential for violent thunderstorms in the summer and blizzard conditions in the winter",
+    "via": "page"
+   },
+   {
+    "field": "climateChange / risks",
+    "claim": "ND warmed about 2 °F; wettest-four-days rain +15 %; growing season +30 days; days above 100 °F double in 70 years; soil moisture same or slightly higher",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nd.pdf",
+    "quote": "most of the state has warmed about two degrees (F) … increased about 15 percent in the Great Plains … Over the next 70 years, the number of …",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Littlemo: very deep, well drained, alluvium on fans and high terraces of the Little Missouri, slightly to strongly alkaline, carbonates 11–24 in, established Billings County",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/Littlemo.html",
+    "quote": "Littlemo soils are on level to moderately sloping fans and high terraces of the Little Missouri River … slightly alkaline to strongly alkaline",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.growsWell[0]",
+    "claim": "Hazen and Zestar on CREC recommendation list",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ag.ndsu.edu/carringtonrec/archive/northern-hardy-fruit-evaluation-project/fruit-project-results/crec-fruit-recommendations",
+    "quote": "A later recommendations list names Hazen, Honeycrisp, and Zestar as the varieties to grow",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.growsWell[1] / orchard",
+    "claim": "Thiessen sweetest juneberry tested at Carrington; flowers susceptible to late freezes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ag.ndsu.edu/trees/treeinfo/juneberry",
+    "quote": "'Thiessen'- The sweetest variety tested at Carrington REC.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.growsWell[2]",
+    "claim": "Haskaps instead of blueberries",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ag.ndsu.edu/news/columns/dakota-gardener/dakota-gardener-the-best-new-fruit-for-the-dakotas",
+    "quote": "forget about growing blueberries in North Dakota. Grow haskaps instead.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.growsWell[3]",
+    "claim": "Cherry plums need two cultivars",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ndsu.edu/agriculture/extension/extension-topics/gardening-and-horticulture/fruits/best-cherry-plum-cultivars-north",
+    "quote": "plant at least two cultivars for fruit set",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.tricky / homeGarden",
+    "claim": "Silver maple, river birch, northern red oak sensitive to iron chlorosis; most chlorosis soils above pH 7.5",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ag.ndsu.edu/publications/lawns-gardens-trees/iron-chlorosis-in-trees/",
+    "quote": "most soils giving rise to iron chlorosis will have a pH above 7.5 … silver maple … river birch",
+    "via": "search-snippet"
+   },
+   {
+    "field": "seasons.winter",
+    "claim": "Afternoons near −1 °C, nights near −13 °C, snow on the ground about 112 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC −0.9, meanLowC −12.6; snowpackDays 111.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "seasons.spring",
+    "claim": "April 13 °C, May 20 °C; nights −1 to 5 °C; May wettest about 70 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Apr 13.4, May 19.6; lowC −1, 5.2; precip May 71.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "seasons.summer / feel",
+    "claim": "Afternoons near 29 °C, nights near 13 °C, swing about 16 °C, about 9 days above 35 °C; July 30 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 28.5, meanLowC 12.5; summerDayNightSwingC 16; daysAbove35C 8.9; Jul high 30.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "seasons.autumn",
+    "claim": "September 24 °C to November 6 °C; frost-free about 140 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 24.1, Nov 6.2; frostFreeDays 140",
+    "via": "datasheet"
+   },
+   {
+    "field": "feel / summaryImmersive / growability / drought",
+    "claim": "January nights −13 °C; about 400 mm; GDD 1,310; longest dry spell about 41 days; coldest night of an average year −31.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lowC Jan −13.4; annual precipMm 400; gdd10 1310; longestDrySpellDays 40.9; coldestNightOfAnAverageYearC −31.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "nearbyContrasts[2]",
+    "claim": "Bismarck about 475 mm and 145 frost-free days in the atlas record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "bismarck-nd climate annualPrecipMm 474, frostFreeDays 145",
+    "via": "datasheet"
+   },
+   {
+    "field": "hero",
+    "claim": "Medora, North Dakota from Theodore Roosevelt National Park, 10 June 2022, CC BY-SA 4.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medora,_North_Dakota_01.jpg",
+    "quote": "Medora, North Dakota from Theodore Roosevelt National Park. Taken on 10 June 2022 … Creative Commons Attribution-Share Alike 4.0",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "and NOAA’s 1991–2020 normals give the Medora station an average yearly lowest reading of −33.6 °C against −31.2 °C at Dickinson’s airport on the plain, about 56 km east.",
+    "now": "and NOAA’s 1991–2020 normals give the Medora station an average yearly lowest reading of −33.6 °C against −31.2 °C at Dickinson’s airport on the plain, about 56 km east, though Dickinson’s older town station, whose record ends in 2012, gave a colder −34.3 °C, so the station evidence is suggestive rather than conclusive.",
+    "why": "The same Wikipedia Dickinson page carries a second NOAA table (town station, extremes 1893–2012) with a mean annual minimum of −34.3 °C, colder than Medora; the comparison was one-sided."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "NOAA’s station normals give Medora an average yearly lowest reading of −33.6 °C against −31.2 °C at Dickinson’s airport, even though Dickinson lies higher, and the Medora station’s record low is −47 °C.",
+    "now": "NOAA’s station normals give Medora an average yearly lowest reading of −33.6 °C against −31.2 °C at Dickinson’s airport, and the Medora station’s record low is −47 °C. The comparison is not clean, though: Dickinson’s older town station, with a record ending in 2012, gave a colder −34.3 °C, so the station figures support the idea without proving it.",
+    "why": "Dickinson’s older town station (Wikipedia, NOAA table, extremes 1893–2012) gives −34.3 °C, colder than Medora; the draft presented only the airport and called the records independent confirmation."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "so this is inference, but two independent records point the same way.",
+    "now": "so this is inference, and the records that exist mostly point the same way.",
+    "why": "Softened: one of the two station comparisons cuts the other way."
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "Zone 3-hardy apples such as Haralred and Hazen, grown in NDSU’s northern hardy fruit trials",
+    "now": "Apples such as Hazen and Zestar, which NDSU’s Carrington fruit trials recommend",
+    "why": "NDSU’s Carrington apple update calls Haralred late-ripening and bland and recommends better choices; its recommendation list names Hazen, Honeycrisp and Zestar."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "NDSU notes that most apples in North Dakota take five or more years to give decent crops, and its fruit trials favour zone 3-hardy apples…",
+    "now": "NDSU’s Carrington fruit trials favour apples such as Hazen and Zestar… NDSU warns that juneberry flowers are susceptible to late freezes…",
+    "why": "The “five or more years” claim could not be found in any NDSU source; replaced with a sourced frost warning."
+   },
+   {
+    "field": "place.thingsToDo[Painted Canyon]",
+    "was": "The South Unit’s second visitor centre sits at Interstate 94 exit 32, about 11 km by road east of Medora.",
+    "now": "The South Unit’s second visitor centre sits at Interstate 94 exit 32, which the park places about 11 km east of Medora.",
+    "why": "NPS gives “7 miles east of Medora” without calling it a road distance; it also matches the straight-line distance, so “by road” was not supported."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and Bismarck is about 214 km by road from the park entrance.",
+    "now": "and the park gives the South Unit as about 214 km from Bismarck.",
+    "why": "NPS says the South Unit is “133 miles west of Bismarck” without stating it is a road distance."
+   },
+   {
+    "field": "place.settlementsWithinZone[South Billings]",
+    "was": "The census’s unorganized territory covering the county south of Interstate 94 outside Medora, much of it Little Missouri National Grassland leased for grazing.",
+    "now": "The census’s unorganized territory covering the county south of Interstate 94 outside Medora, much of it within the Little Missouri National Grassland, where much of the land is leased by cattle ranchers for grazing.",
+    "why": "Wikipedia says land within the grassland’s boundaries is much of it leased by cattle ranchers; it does not say the unorganized territory is mostly grassland leased for grazing."
+   },
+   {
+    "field": "experience.feel",
+    "was": "keeps the buttes in short grass, with green only along the river.",
+    "now": "keeps the buttes in mixed-grass prairie, with trees mostly along the river.",
+    "why": "Wikipedia (Kuchler types; Little Missouri National Grassland) describes mixed-grass prairie with floodplain forest, not short grass."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Dormant brown grass, dry air and wind make this, with spring, a season to watch for fire.",
+    "now": "In the editor’s reading, dormant brown grass, dry air and wind make this, with spring, a season to watch for fire; the 2021 fire came in early April.",
+    "why": "Fire-season judgement is editorial; labelled as such and tied to the dated 2021 fire."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "which matters on thin badlands grass.",
+    "now": "which, in the editor’s reading, matters on the badlands’ sparse grass.",
+    "why": "The consequence for badlands grass is not in the EPA source; marked as editorial."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "the pH range of 7.4–9.0 is the span of those USDA reaction classes.",
+    "now": "no measured pH range is published there, so the 7.4–9.0 range is an editor’s estimate spanning those USDA reaction classes.",
+    "why": "House rule: a range not published as such must be labelled an editor’s estimate."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.orchard",
+    "claim": "NDSU notes that most apples in North Dakota take five or more years to give decent crops",
+    "why": "No NDSU source found stating this after searching."
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "claim": "Haralred as an apple that grows well",
+    "why": "NDSU’s Carrington apple update describes Haralred as late-ripening with weak flavour and recommends better choices."
+   }
+  ]
+ }
+}

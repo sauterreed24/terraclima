@@ -125,6 +125,42 @@
    "expect": [
     "homestead-fl"
    ]
+  },
+  {
+   "q": "eastport",
+   "expect": [
+    "eastport-me"
+   ]
+  },
+  {
+   "q": "mackinac island",
+   "expect": [
+    "mackinac-island-mi"
+   ]
+  },
+  {
+   "q": "medora",
+   "expect": [
+    "medora-nd"
+   ]
+  },
+  {
+   "q": "dauphin island",
+   "expect": [
+    "dauphin-island-al"
+   ]
+  },
+  {
+   "q": "paso robles",
+   "expect": [
+    "paso-robles-ca"
+   ]
+  },
+  {
+   "q": "hanalei",
+   "expect": [
+    "hanalei-hi"
+   ]
   }
  ],
  "note": "Search set 3, tuning half: places added in round 9, by name, town and landscape name."

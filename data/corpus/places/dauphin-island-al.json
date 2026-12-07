@@ -1,0 +1,1079 @@
+{
+ "id": "dauphin-island-al",
+ "group": "usa-9",
+ "place": {
+  "id": "dauphin-island-al",
+  "tier": "A",
+  "country": "USA",
+  "region": "Alabama",
+  "municipality": "Dauphin Island",
+  "name": "Dauphin Island",
+  "lat": 30.253,
+  "lon": -88.11,
+  "elevationM": 0,
+  "reliefContext": "A sand barrier island about 24 km long, mostly no more than about 0.4 km wide but over 1.6 km wide at its pine-covered eastern end, between the Gulf of Mexico and Mississippi Sound and Mobile Bay. The town’s published elevation is 0 m; the largest shell midden at Indian Mound Park rises as much as 6.7 m above its base.",
+  "biome": "Gulf barrier-island beach, dune and maritime woodland: thick pine and saw palmetto on the wider east end, live oaks on the north shore, scrub and few trees on the narrow west end",
+  "koppen": "Cfa",
+  "archetypes": [
+   "hurricane-coast",
+   "hyper-maritime"
+  ],
+  "drivers": [
+   "sea-breeze",
+   "hurricane-track"
+  ],
+  "summaryShort": "A Gulf barrier-island town where summer afternoons stay near 32 °C and nights near 26 °C, milder by day and warmer by night than Mobile, on sand that hurricanes reshape.",
+  "summaryImmersive": "At the east end of Dauphin Island the pines and saw palmettos grow thick, Fort Gaines’ brick walls stand a few metres from the Gulf, and the ferry crosses the mouth of Mobile Bay toward Fort Morgan. Westward the island thins to scrub, dune and elevated houses on a strip mostly no more than about 0.4 km wide. Water lies on every side, and it sets the climate: in the station-corrected record summer afternoons average about 32 °C and nights stay near 26 °C; NOAA normals put the island’s July afternoons two degrees cooler and its July nights warmer than at Mobile’s downtown airport, and frost comes on only about four nights a year. In spring, birds that have just crossed the Gulf drop into the island’s woods to rest. The same exposure is the danger. Frederic destroyed the bridge in 1979, Katrina put the west end under water in 2005, and the island itself has moved landward beneath the storms.",
+  "whyDistinct": "Dauphin Island is mostly no more than about 0.4 km wide, with the Gulf of Mexico to the south and Mississippi Sound and Mobile Bay to the north, so almost no ground is far from water that warms and cools slowly. The measurements fit: the island’s summer day–night swing is only about 6 °C and it sees about three days a year above 35 °C, and in NOAA’s 1991–2020 normals its July afternoons average 31.2 °C against 33.2 °C at Mobile’s downtown airport while its July nights average 25.7 °C against 24.1 °C. In the editor’s reading, the mainland, with more land around it, loses part of that buffer.",
+  "climate": {
+   "tempHighC": [
+    15.5,
+    16.9,
+    20.3,
+    23.7,
+    27.8,
+    30.8,
+    31.8,
+    31.9,
+    30.2,
+    26,
+    20.8,
+    17.1
+   ],
+   "tempLowC": [
+    7.9,
+    9.9,
+    13.7,
+    17.5,
+    22.1,
+    25,
+    25.8,
+    25.9,
+    24.3,
+    19.4,
+    13.8,
+    9.9
+   ],
+   "precipMm": [
+    105.2,
+    112.8,
+    132.8,
+    136.4,
+    124.8,
+    167.9,
+    191,
+    182.4,
+    165.1,
+    102.4,
+    101,
+    122.1
+   ],
+   "annualPrecipMm": 1643.9,
+   "frostFreeDays": 344,
+   "gdd10": 4175,
+   "hardinessZone": "9b",
+   "diurnalSummerC": 5.9,
+   "diurnalWinterC": 7.3
+  },
+  "soil": {
+   "texture": "Loose quartz sand: a thin veneer of Holocene beach, dune and overwash sand over an older Pleistocene sand unit; soil series not confirmed from the county soil survey",
+   "drainage": "excessive",
+   "phRange": [
+    5,
+    7.5
+   ],
+   "waterHolding": "low",
+   "notes": "A USGS water-resources report describes the island’s water-table aquifer as a thin veneer of Holocene sand over a Pleistocene unit known locally as the Gulfport Formation. No published pH range for the island’s soils was found; the range given is an editor’s estimate for sandy coastal ground that storms overwash with salt water."
+  },
+  "growability": {
+   "score": 56,
+   "hardinessZone": "9b",
+   "growsWell": [
+    "Satsuma mandarins, mostly ‘Owari’, which Alabama growers favor for their natural hardiness",
+    "Kumquats, which UGA Extension says tolerate about −9 to −8 °C",
+    "Sea oats, muhly grass and saltmeadow cordgrass, rated at least moderately salt tolerant by UF/IFAS",
+    "Saw palmetto and cabbage palm, the palms UF/IFAS rates most salt tolerant; saw palmetto already grows thick on the island’s east end"
+   ],
+   "tricky": [
+    "Navel and blood oranges, which UGA Extension notes are less cold hardy than satsumas",
+    "Citrus moved into or out of Mobile County, which is under a citrus greening quarantine (Alabama’s first greening detection was on Dauphin Island) and had citrus canker detected in 2025",
+    "Plants without some salt tolerance: UF/IFAS advises salt-tolerant choices within about 0.2 km of a saltwater coast, which takes in most of this narrow island"
+   ],
+   "orchard": "Satsumas are the region’s orchard crop. UF/IFAS says mature, dormant satsuma trees are hardy to about −10 to −8 °C but young trees need protection when temperatures dip to about −2 °C, and the January 2025 snowstorm severely damaged citrus in Mobile and Baldwin counties. On loose sand with salt spray, fruit trees here are a dooryard matter.",
+   "homeGarden": "The 2023 USDA map shades the island’s east end zone 9b, a step warmer than most of mainland Mobile County’s 9a. Frost comes on about four nights a year, but the sand drains fast and holds little water or nutrient, so beds need organic matter and watering through dry spells of three to four weeks."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Pine and saw palmetto stands cover the wider east end, but no damaging island wildfire was found in the sources read; editor’s rating."
+   },
+   "flood": {
+    "level": "very-high",
+    "trend": "worsening",
+    "note": "Frederic’s 1979 surge reached 3.7–4.6 m on the Gulf beaches, and in Katrina (2005) the island’s west end was completely under water, with most of the homes there washed away (NWS Mobile)."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Rain averages about 100–190 mm in every month, and the longest dry spell of an average year is about 26 days; EPA expects longer rainless periods to make Alabama droughts more severe."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The water keeps days above 35 °C to about three a year, but about 175 nights a year stay above 20 °C; EPA expects 30–60 days a year above 35 °C across Alabama within seventy years."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Frost comes on about four nights a year and the coldest night of an average year is about −2 °C, but the station’s record low is −13 °C and a public report gave 20 cm of snow on 21 January 2025 (NWS Mobile)."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No recurring smoke source was found for the island; editor’s rating."
+   },
+   "storm": {
+    "level": "very-high",
+    "trend": "worsening",
+    "note": "Frederic’s eye crossed the island’s west end in 1979 with a 233 km/h gust recorded atop the bridge, and Sally’s western eyewall sat over the island for hours in 2020, with gusts over 160 km/h (NWS Mobile)."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "A low sand island with no slopes to fail."
+   },
+   "coastal": {
+    "level": "very-high",
+    "trend": "worsening",
+    "note": "Katrina moved the island landward and stranded its oceanfront homes in the sea (USGS); a 2007 USGS study rated most of the island west of the wide east end at moderate to high breach risk, and EPA expects sea level on the Alabama coast to rise by between about 45 cm and 1.2 m in the next century."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "mobile-al",
+    "label": "Mobile, AL",
+    "note": "About 50 km north at the head of the bay. NOAA 1991–2020 normals put July afternoons at Mobile’s downtown airport at 33.2 °C and July nights at 24.1 °C, against 31.2 °C and 25.7 °C on the island; in the app’s grid-only Daymet record for Mobile, frost comes on about 18 nights a year instead of four."
+   },
+   {
+    "placeId": "ocean-springs-ms",
+    "label": "Ocean Springs, MS",
+    "note": "About 71 km west-northwest on the Mississippi coast. In the app’s grid-only Daymet record it has about eight days a year above 35 °C and 137 nights above 20 °C, against about three and 175 in the island’s station-corrected record."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 62,
+   "comfort": 64,
+   "resilience": 22,
+   "growability": 56,
+   "tradeoff": 74
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Dauphin Island",
+    "role": "hub",
+    "population": "1,778 (2020)",
+    "note": "Incorporated in 1988; the town covers the whole island and the surrounding water, home to Fort Gaines and the Dauphin Island Sea Lab."
+   },
+   {
+    "name": "Bayou La Batre",
+    "role": "town",
+    "population": "2,204 (2020)",
+    "note": "A fishing and shipbuilding city on the mainland about 22 km northwest, with a seafood-processing harbor on the bayou that leads to Portersville Bay, an arm of Mississippi Sound."
+   },
+   {
+    "name": "Fort Morgan",
+    "role": "hamlet",
+    "note": "Unincorporated community on Mobile Point in Baldwin County, about 9 km east-southeast across the mouth of Mobile Bay; a ferry links it with Dauphin Island."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Fort Gaines",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Masonry fort established in 1821 on the island’s east end, about 3 km east; exhibits include the anchor of USS Hartford, Farragut’s flagship at the Battle of Mobile Bay, a working blacksmith shop and tunnels to the bastions."
+   },
+   {
+    "label": "Audubon Bird Sanctuary",
+    "kind": "wildlife",
+    "season": "spring and autumn migration",
+    "note": "The main one of the island’s several bird sanctuaries, 66 ha, where many migrants rest after their northward flight across the Gulf."
+   },
+   {
+    "label": "Indian Mound Park (Shell Mound Park)",
+    "kind": "historic",
+    "season": "spring",
+    "note": "Six oyster-shell middens of the Mississippian period under old live oaks on the north shore, a stop on the Alabama Coastal Birding Trail; managed by the Alabama Department of Conservation and Natural Resources."
+   },
+   {
+    "label": "George F. Crozier Estuarium at the Dauphin Island Sea Lab",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Exhibits on the Mobile–Tensaw Delta, Mobile Bay, the barrier islands and the northern Gulf, a living marsh boardwalk and a ray touch tank."
+   },
+   {
+    "label": "Mobile Bay Ferry to Fort Morgan",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A ferry from Fort Morgan carries vehicles and pedestrians across the mouth of Mobile Bay to the island; check its schedule before relying on it."
+   },
+   {
+    "label": "Sunset over Mississippi Sound",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The town’s motto is “Sunset Capital of Alabama”."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 45,
+   "accessFriction": 60,
+   "note": "The Gordon Persons Bridge on State Route 193 is the island’s only road link to the mainland, with the ferry to Fort Morgan as the other way off, and EPA expects rising seas to push up flood-insurance rates.",
+   "sources": [
+    {
+     "label": "Wikipedia — Dauphin Island, Alabama (geography and bridge)",
+     "url": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama"
+    },
+    {
+     "label": "US EPA — What Climate Change Means for Alabama (EPA 430-F-16-003, 2016)",
+     "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-al.pdf"
+    }
+   ]
+  },
+  "relocationFit": [
+   "mild winters",
+   "small island town",
+   "marine science",
+   "birding",
+   "hurricane preparedness"
+  ],
+  "travelFit": [
+   "spring bird migration",
+   "beaches and fishing",
+   "Civil War fort",
+   "estuarium",
+   "sunsets"
+  ],
+  "whoWouldLove": "Birders, anglers, marine-science people and anyone who wants mild winters, warm water and a small town at the end of the road, and who can live with hurricane season.",
+  "whoMightNot": "Anyone who needs cool summer nights, low insurance costs, a city’s services close at hand, or confidence that the shoreline will look the same after the next major hurricane.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Soft, salty and seldom cold. Summer afternoons sit near 32 °C, nights stay near 26 °C, and frost visits only a few nights a year. The trade is a town on bare sand facing the Gulf’s hurricanes.",
+  "seasons": {
+   "winter": "Afternoons near 16 °C and nights near 9 °C, with frost on about four nights a year. The surrounding water holds its warmth, so hard freezes are rare, though January 2025 brought a public report of 20 cm of snow.",
+   "spring": "Afternoons climb from about 20 °C in March to 28 °C in May and nights from about 14 °C to 22 °C. Songbirds that have crossed the Gulf drop into the island’s pines and oaks, and rain runs about 125–135 mm a month.",
+   "summer": "Hot, humid and remarkably even: afternoons near 32 °C, nights near 26 °C, a day–night swing of about 6 °C. The surrounding water probably caps the heat by day and keeps the nights warm; July and August are the wettest months, about 180–190 mm each.",
+   "autumn": "The heat lets go slowly: about 30 °C on September afternoons, 21 °C by November, with nights falling from 24 °C to 14 °C. Mid-September is still hurricane season, when Frederic (1979) and Sally (2020) struck; October and November are the driest months, about 100 mm each."
+  },
+  "travelerFit": "Good for birders in spring and autumn migration, beach and fishing trips, Civil War history at Fort Gaines and the Sea Lab’s Estuarium; plan around hurricane season and check the ferry before relying on it.",
+  "residentFit": "Suits people who want a small island town with mild winters, water on every side and a marine-science community, and who accept evacuations, insurance costs and a single bridge to the mainland.",
+  "texture": "The water that softens every season is the same water that threatens the island. Life here means elevated houses, evacuation plans, insurance that tracks the sea, and a shoreline that may not be in the same place after the next big storm."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00012172 (Dauphin Is #2)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Dauphin Is #2, AL (USC00012172), as tabulated on Wikipedia",
+    "kind": "noaa",
+    "note": "July mean high 31.2 °C, January mean low 7.8 °C; record low −13 °C (extremes since 1948).",
+    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+   },
+   {
+    "label": "NWS Mobile — Hurricane Frederic, 12–13 September 1979",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mob/frederic"
+   },
+   {
+    "label": "NWS Mobile — Hurricane Katrina, August 2005",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mob/katrina"
+   },
+   {
+    "label": "NWS Mobile — Hurricane Sally, September 2020",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mob/sally"
+   },
+   {
+    "label": "NWS Mobile — Historic January 21, 2025 snowstorm, snowfall reports",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mob/2025_January_Snow"
+   },
+   {
+    "label": "USGS — Barrier island vulnerability to breaching: a case study on Dauphin Island, Alabama (Hansen and Sallenger, 2007)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/barrier-island-vulnerability-breaching-case-study-dauphin-island-alabama"
+   },
+   {
+    "label": "USGS — Extreme changes to barrier islands along the central Gulf of Mexico coast during Hurricane Katrina (Sallenger and others, 2007)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/extreme-changes-barrier-islands-along-central-gulf-mexico-coast-during-hurricane"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alabama",
+    "kind": "usda",
+    "note": "Island’s east end shaded zone 9b; adjacent mainland Mobile County 9a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AL300_HS.png"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for Alabama (EPA 430-F-16-003, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-al.pdf"
+   },
+   {
+    "label": "Wikipedia — Dauphin Island, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Indian Mound Park (Dauphin Island, Alabama)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Indian_Mound_Park_(Dauphin_Island,_Alabama)"
+   },
+   {
+    "label": "Wikipedia — Mobile, Alabama (NOAA 1991–2020 normals, Mobile Downtown Airport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mobile,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Fort Gaines (Alabama)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Gaines_(Alabama)"
+   },
+   {
+    "label": "Wikipedia — Dauphin Island Sea Lab",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dauphin_Island_Sea_Lab"
+   },
+   {
+    "label": "Wikipedia — Dauphin Island Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dauphin_Island_Bridge"
+   },
+   {
+    "label": "Wikipedia — Bayou La Batre, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bayou_La_Batre,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Fort Morgan, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Morgan,_Alabama"
+   },
+   {
+    "label": "USGS — Dauphin Island during Hurricane Katrina (2005)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/media/images/dauphin-island-during-hurricane-katrina-2005"
+   },
+   {
+    "label": "USGS — Hydrogeology and water-supply potential of the water-table aquifer on Dauphin Island, Alabama (Kidd, 1988)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/hydrogeology-and-water-supply-potential-water-table-aquifer-dauphin-island-alabama"
+   },
+   {
+    "label": "UF/IFAS Gardening Solutions — Salt-tolerant plants",
+    "kind": "other",
+    "url": "https://gardeningsolutions.ifas.ufl.edu/design/landscaping-for-specific-sites/salt-tolerant-plants/"
+   },
+   {
+    "label": "UGA Extension — Citrus fruit for southern and coastal Georgia (B804)",
+    "kind": "other",
+    "url": "https://fieldreport.caes.uga.edu/publications/B804/citrus-fruit-for-southern-and-coastal-georgia/"
+   },
+   {
+    "label": "Alabama Cooperative Extension — Peel into Alabama citrus production",
+    "kind": "other",
+    "url": "https://www.aces.edu/blog/topics/farming/peel-into-alabama-citrus-production/"
+   },
+   {
+    "label": "Alabama Department of Agriculture and Industries — Citrus canker",
+    "kind": "other",
+    "url": "https://agi.alabama.gov/plantprotection/?p=5339"
+   },
+   {
+    "label": "Farm Progress — HLB citrus greening disease confirmed in Alabama",
+    "kind": "other",
+    "url": "https://www.farmprogress.com/fruit/hlb-citrus-greening-disease-confirmed-in-alabama"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to GHCN-Daily USC00012172 (Dauphin Is #2, 3.1 km away, 33 overlapping years), the nearest long-record station inside the standard tolerance; the uncorrected grid differed from it by a material margin. The station’s own 1991–2020 normals agree closely. The water-moderation explanation is the editor’s inference from standard meteorology, supported by the station-to-station contrast with Mobile in NOAA normals; no dedicated island study was found. Mobile and Ocean Springs datasheets are grid-only. The hardiness zone is read from the 2023 USDA state map; the soil pH range, risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA expects Alabama to grow warmer, with heavier downpours, more severe droughts and more unpleasantly hot days. On the coast the sea is rising about 2.5 cm every eight years, faster than on most coasts because the land is sinking, so storm surges will reach higher and coastal homes will flood more often.",
+   "outlook2100": "If warming continues, EPA puts likely sea-level rise on the Alabama coast in the next century at between about 45 cm and 1.2 m, and expects 30–60 days a year above 35 °C statewide within seventy years. For an island town with a published elevation of 0 m, that implies more overwash, more breaching and costlier insurance.",
+   "keyShifts": [
+    {
+     "variable": "Sea level",
+     "direction": "up",
+     "note": "About 2.5 cm every eight years now; EPA expects a further 45 cm to 1.2 m on the Alabama coast in the next century."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "EPA: 30–60 a year across Alabama within seventy years, against about 15 today; the island itself averages about three."
+    },
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Southeastern heavy-rainstorm totals rose 27% from 1958, and EPA expects the trend to continue."
+    },
+    {
+     "variable": "Hurricane wind and rain",
+     "direction": "up",
+     "note": "EPA says hurricane wind speeds and rainfall rates are likely to increase as the climate warms."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, the warm-night, mild-winter climate will persist and warm further, but the ground under it is the weak point. USGS found the wide eastern section least likely to breach, so the town’s long-term footing lies there; the narrow western end is the part most exposed to rising seas and storms."
+  },
+  "deepSections": [
+   {
+    "id": "warm-nights-capped-afternoons",
+    "title": "Warm nights, capped afternoons",
+    "paragraphs": [
+     "Compare the island with Mobile, about 50 km north. In NOAA’s 1991–2020 normals, July afternoons average 31.2 °C at the Dauphin Island station and 33.2 °C at Mobile’s downtown airport, while July nights run the other way, 25.7 °C on the island against 24.1 °C in the city. The island’s own station-corrected record shows about three days a year above 35 °C and about 175 nights above 20 °C.",
+     "The likely explanation, in the editor’s reading, is the water around it. The Gulf, Mississippi Sound and Mobile Bay surround a strip of sand mostly no more than about 0.4 km wide, so the air over it is probably marine air most of the time, warmed and cooled slowly by the water. No dedicated island study was found: the contrast is measured, the mechanism is inferred from standard meteorology."
+    ]
+   },
+   {
+    "id": "an-island-that-moves",
+    "title": "An island that moves",
+    "paragraphs": [
+     "Barrier islands do not stay put. During Hurricane Katrina in 2005, the U.S. Geological Survey reported, Dauphin Island migrated landward and stranded the remains of its oceanfront row homes in the sea, and large overwash deposits spread across it in what USGS calls classic barrier-island rollover. Katrina also opened a channel, the Katrina Cut, that split off the island’s western part.",
+     "A 2007 USGS study scored the island’s vulnerability to breaching every 50 m along its length, using its geology, breach history and topography. The wide eastern section, where the pines, Fort Gaines and the Sea Lab stand, scored lowest; the rest of the island scored moderate to high, and two narrow western reaches stood out as especially vulnerable. Even on the east end, Fort Gaines loses up to 3 m of dune and beach a year."
+    ]
+   },
+   {
+    "id": "first-landfall-for-migrants",
+    "title": "First landfall for spring migrants",
+    "paragraphs": [
+     "For many birds flying north across the Gulf in spring, the island is the first land they reach, and they rest here before continuing. The 66 ha Audubon Bird Sanctuary is the largest of several sanctuaries, and Indian Mound Park on the north shore sits on the Dauphin Island–Bayou La Batre loop of the Alabama Coastal Birding Trail.",
+     "Up to 384 bird species have been recorded on the island, among them shorebirds, long-legged waders and warblers, and the town was named America’s “birdiest” small coastal city in 2005 and 2006. The shelter they find is old: the live oaks at Indian Mound Park may be more than 800 years old, and the park holds a wider range of subtropical plants than other Gulf barrier islands, possibly brought by Native people for food or medicine."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Dauphin Island is a strip of sand about 24 km long and mostly no more than about 0.4 km wide, with the Gulf of Mexico on one side and Mississippi Sound and Mobile Bay on the other. That much water so close on every side shapes its climate: in NOAA’s 1991–2020 normals, July afternoons on the island average about two degrees cooler than at Mobile’s downtown airport and July nights are warmer, and frost comes on only a few nights a year. The same exposure brings the hazards. Hurricanes have crossed the island, overwashed it and cut it through, and the island has moved landward beneath the storms.",
+  "history": [
+   "Oyster-shell middens on the north shore, dating to the Mississippian period (about 1100–1550), record centuries of seasonal visits by people of the Pensacola culture, who harvested oysters and fished in Little Dauphin Island Sound; archaeologist Gregory Waselkov has suggested they came from Bottle Creek, the largest Mississippian settlement in the area. The Spanish explorer Alonso Álvarez de Pineda mapped the island in 1519. In January 1699 Pierre Le Moyne d’Iberville anchored nearby and named it Massacre Island for a pile of human bones, in fact a Mississippian burial mound that a hurricane had broken open; around 1707 it was renamed for the dauphin, heir to the French throne.",
+   "The French used the island as a port and trading depot, landing goods from Saint-Domingue, Mexico, Cuba and France for smaller boats to carry up the shallow bay, and in 1719 the first enslaved Africans brought to Alabama arrived here. The island passed to Britain in 1763 and later to Spain. Fort Gaines, built between 1821 and 1848 on the east end, was held by Confederate forces from 1861 and captured by Union forces during the Battle of Mobile Bay in 1864. A road bridge opened in 1955; Hurricane Frederic destroyed it in 1979, and its fixed concrete replacement opened in 1982.",
+   "On the mainland, the Chickasaw, Cherokee and Choctaw were forced to cede their lands between 1805 and 1831, and the Creek, who fought to hold theirs, were forced to cede as well. The island’s modern community is small and recent: the town incorporated in 1988 and counted 1,778 people (2020), up from 824 in 1990. The Dauphin Island Sea Lab, founded by the Alabama legislature in 1971 on grounds once used by an Air Force radar squadron, is the state’s main marine education and research center, and beaches and fishing draw visitors."
+  ],
+  "deepTitle": "Storms and sand",
+  "deep": [
+   "On the night of 12 September 1979 Hurricane Frederic came ashore as a Category 4 storm. Its northern eyewall reached the island shortly before 10 pm, an automated recorder at the top of the bridge logged a 233 km/h gust around 9:40, and the centre crossed the west end at 10. The Sea Lab’s barograph bottomed at 943 hPa. Frederic was the first hurricane to strike Mobile directly since 1932.",
+   "Katrina, in 2005, put the island’s west end completely under water and washed away most of the homes there. Sally, in September 2020, made landfall at Gulf Shores across the bay, but its western eyewall sat over Dauphin Island for a long time; north winds hit the bay and sound side hardest, two Sea Lab buildings lost roofing and siding, and about 245 mm of rain fell on the island.",
+   "Fort Gaines has absorbed masonry damage from many storms, and with dune and beach eroding by up to 3 m a year a few metres from its walls, the Civil War Preservation Trust listed it among the ten most endangered Civil War battlefields in 2009; the National Trust for Historic Preservation named it one of America’s 11 Most Endangered Historic Places in 2011.",
+   "Cold is rarer but not absent. On 21 January 2025, in a snowstorm NWS Mobile calls historic, a public report gave 20 cm of snow at Dauphin Island, and Mobile Regional Airport measured 19 cm, a new two-day record that beat the 15 cm of the February 1895 snowstorm."
+  ]
+ },
+ "hero": {
+  "file": "Alabama's Coastal Connection - Shoreline on Dauphin Island - NARA - 7716836.jpg",
+  "alt": "White sand flanked by blue water and beach grasses curving into the distance on the north side of Dauphin Island, Alabama"
+ },
+ "verification": {
+  "checkedOn": "2026-12-07",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Town of Dauphin Island, Mobile County, incorporated 1988",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+    "quote": "is an island town in Mobile County, Alabama ... It was incorporated in 1988.",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Published town elevation 0 m (GNIS 2406357)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+    "quote": "Elevation 0 ft (0 m) ... GNIS feature ID 2406357",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "24 km long, under 0.4 km wide for most of its length, eastern quarter over 1.6 km wide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+    "quote": "15 miles (24 km) long ... less than 0.25 miles (0.40 km) wide for most of its length, except for the eastern quarter ... over 1 mile (1.6 km) wide",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Largest midden rises as much as 6.7 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Mound_Park_(Dauphin_Island,_Alabama)",
+    "quote": "This midden measures 180 by 165 feet (55 by 50 m) with a height of 3 to 22 feet (0.91 to 6.71 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Thick pine and saw palmetto on the wider east end; scrub and few trees on the narrow west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+    "quote": "The eastern, wider portion of the island is shaded by thick stands of pine trees and saw palmettos ... the narrow, western part ... scrub growth and few trees.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: coldest month mean 11.7 °C, warmest 28.9 °C, wettest summer month 191 mm vs driest winter month 105 mm, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 15.5 low 7.9; Aug high 31.9 low 25.9; precip 101–191 mm every month",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map shades the island’s east end 9b; coldest night of an average year −2.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AL300_HS.png",
+    "quote": "map legend 9b 25 to 30 °F −3.9 to −1.1 °C; east end of island shaded 9b",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Second source: ZIP 36528 in zone 9b on the 2023 map",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/36528",
+    "quote": "2023 Hardiness Zone: Zone 9b: 25°F to 30°F",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Thin veneer of Holocene sand over the Pleistocene Gulfport Formation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/hydrogeology-and-water-supply-potential-water-table-aquifer-dauphin-island-alabama",
+    "quote": "consists of a thin veneer of Holocene sand and an underlying Pleistocene unit locally known as the Gulfport Formation",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Summer afternoons near 32 °C, nights near 26 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 31.5, meanLowC 25.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 16 °C, nights near 9 °C, frost about four nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 16.5, meanLowC 9.2; frostDays 3.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Spring, summer and autumn monthly highs, lows and rainfall; summer swing 5.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar 20.3/13.7, May 27.8/22.1, Sep 30.2/24.3, Nov 20.8/13.8; Jul 191 mm, Aug 182.4 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Days above 35 °C 3.1, nights above 20 °C 175.5, longest dry spell 26.2 days, coldest night −2.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 3.1, nightsAbove20C 175.5, longestDrySpellDays 26.2, coldestNightOfAnAverageYearC −2.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "NOAA normals: July mean high 31.2 °C, mean low 25.7 °C, record low −13 °C at Dauphin Island #2",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+    "quote": "Climate data for Dauphin Island #2, Alabama (1991–2020 normals ... Record low 9 (−13)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Mobile Downtown Airport July mean high 33.2 °C, mean low 24.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mobile,_Alabama",
+    "quote": "Mobile Downtown Airport, 1991–2020 normals ... 91.7 ... 75.3",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Frederic surge 3.7–4.6 m on Gulf beaches",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/frederic",
+    "quote": "A storm surge of 12-15 feet on the Gulf beaches and 8-10 feet in northern Mobile Bay",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Katrina put the west end completely under water",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/katrina",
+    "quote": "The west end of Dauphin Island was completely under water with most of the homes on the west end washed away.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Frederic centre crossed the west end; 233 km/h gust atop the bridge",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/frederic",
+    "quote": "The storm center crossed over the western end of Dauphin Island at 10pm ... recorded a peak wind gust of 145mph around 940pm",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Category 4 at landfall; 943 hPa at the Sea Lab; first direct Mobile strike since 1932",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/frederic",
+    "quote": "Dauphin Island Sea Lab reported a minimum pressure of 943mb ... Frederic was the first hurricane to directly strike Mobile since 1932.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Sally’s western eyewall over the island for a long duration with gusts over 160 km/h; Sea Lab damage",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/sally",
+    "quote": "IMPACTED BY THE WESTERN EYEWALL OF SALLY FOR A LONG DURATION. HURRICANE FORCE WINDS WITH GUSTS OVER 100 MPH",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Sally rain on the island about 245 mm; landfall Gulf Shores",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/sally",
+    "quote": "DAUPHIN ISLAND MOBILE DAUA1 9.66",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Public report of 20 cm of snow on 21 January 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/2025_January_Snow",
+    "quote": "Dauphin Island 8.0 in 0800 PM 01/21 Public",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Mobile Regional Airport 19 cm, new two-day record beating 1895",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/2025_January_Snow",
+    "quote": "Mobile Regional Airport set a new 2-day snowfall record with an impressive 7.5 inches ... previous 2-day snowfall record of 6.0 inches",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Katrina moved the island landward and stranded oceanfront homes in the sea",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/extreme-changes-barrier-islands-along-central-gulf-mexico-coast-during-hurricane",
+    "quote": "Dauphin Island, Ala., migrated landward and stranded the remains of its oceanfront row homes in the sea.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "2007 USGS breach study: 50 m bins; east lowest risk, rest moderate to high; two western reaches vulnerable",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/barrier-island-vulnerability-breaching-case-study-dauphin-island-alabama",
+    "quote": "the eastern section of Dauphin Island has the lowest risk of breaching with the remaining portion of the island having a moderate to high risk",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Katrina overwash showed classic barrier-island rollover",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/media/images/dauphin-island-during-hurricane-katrina-2005",
+    "quote": "large overwash deposits along Dauphin Island during Hurricane Katrina (2005) demonstrate classic barrier island rollover",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Katrina Cut formed by Katrina",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+    "quote": "the Katrina Cut was formed as a channel splitting off the western part",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Sea level rising about 2.5 cm every eight years; 45 cm to 1.2 m next century; land sinking",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-al.pdf",
+    "quote": "sea level along the Alabama coast is likely to rise eighteen inches to four feet in the next century",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "30–60 days a year above 35 °C within seventy years vs about 15 today",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-al.pdf",
+    "quote": "Seventy years from now, Alabama is likely to have 30 to 60 days per year with temperatures above 95°F, compared with about 15 days today.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Heavy rainstorm precipitation up 27% since 1958; hurricane winds and rain likely to increase",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-al.pdf",
+    "quote": "Since 1958, the amount of precipitation during heavy rainstorms has increased by 27 percent in the Southeast",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Rising sea level likely to increase flood insurance rates",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-al.pdf",
+    "quote": "Rising sea level is likely to increase flood insurance rates",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Gordon Persons Bridge on SR 193 is the sole road link",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+    "quote": "officially the Gordon Persons Bridge, is the island's sole road connection to the Alabama mainland, carrying State Route 193",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 1,778 (2020); 824 in 1990",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+    "quote": "The population was 1,778 at the 2020 census ... 1990 824",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Bayou La Batre 2,204 (2020); seafood harbor; shipbuilding; bayou to Portersville Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bayou_La_Batre,_Alabama",
+    "quote": "As of the 2020 census, the population was 2,204 ... a fishing village with a seafood-processing harbor",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Fort Morgan unincorporated, on Mobile Point, across the bay from Dauphin Island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Morgan,_Alabama",
+    "quote": "is an unincorporated community in Baldwin County ... west of Gulf Shores on Mobile Point",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Fort Gaines established 1821; USS Hartford anchor; blacksmith shop; tunnels",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Gaines_(Alabama)",
+    "quote": "Exhibits include the huge anchor from USS Hartford ... operational blacksmith shop and kitchens, tunnel systems to the fortified corner bastions",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Fort Gaines dune and beach losses up to 3 m a year; 2009 and 2011 endangered listings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Gaines_(Alabama)",
+    "quote": "Ongoing erosional losses of sand dunes and beach total up to 10 feet per year.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Audubon Bird Sanctuary 66 ha; first land for many northbound migrants",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+    "quote": "the main one is the 164-acre (66 ha) Audubon Bird Sanctuary. Because Dauphin Island is the first land encountered by many birds",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Six Mississippian oyster-shell middens; administered by ADCNR; on the birding trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Mound_Park_(Dauphin_Island,_Alabama)",
+    "quote": "Indian Mound Park contains six oyster shell middens of varying sizes.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "384 species; birdiest 2005 and 2006; live oaks over 800 years; subtropical plants",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Mound_Park_(Dauphin_Island,_Alabama)",
+    "quote": "Up to 384 species of birds have been spotted on the island ... named America's “birdiest” small coastal city in both 2005 and 2006",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Pensacola culture 1100–1550; Little Dauphin Island Sound; Waselkov and Bottle Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Mound_Park_(Dauphin_Island,_Alabama)",
+    "quote": "date to the Mississippian period (1100 to 1550). The mounds were visited throughout this period by Native Americans of the Pensacola culture",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Pineda 1519; d’Iberville January 1699; Massacre Island; renamed around 1707",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+    "quote": "On January 31, 1699, the French explorer Pierre Le Moyne, sieur d'Iberville ... named it “Île du Massacre”",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Trading depot; first enslaved Africans 1719; British 1763; Fort Gaines 1821–1848",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+    "quote": "In 1719 the first African slaves of Alabama arrived at Dauphin Island.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Bridge opened 1955, destroyed by Frederic 1979, replaced 1982",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island_Bridge",
+    "quote": "The original bridge opened on July 2, 1955. It was destroyed by Hurricane Frederic in 1979 and was replaced",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Sea Lab founded by legislature in 1971 on former Air Force radar squadron grounds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island_Sea_Lab",
+    "quote": "founded by an act of the Alabama State Legislature in 1971",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Estuarium exhibits: delta, bay, barrier islands, northern Gulf; marsh boardwalk; ray touch tank",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island_Sea_Lab",
+    "quote": "four exhibits highlighting aquatic life that could be found in the Mobile-Tensaw River Delta, Mobile Bay, the Barrier Islands and the Northern Gulf of Mexico",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Motto “Sunset Capital of Alabama”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama",
+    "quote": "Motto: “Sunset Capital of Alabama”",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "claim": "Alabama growers favor satsumas for hardiness, mostly Owari",
+    "verdict": "supported",
+    "sourceUrl": "https://www.aces.edu/blog/topics/farming/peel-into-alabama-citrus-production/",
+    "quote": "most Alabama satsuma producers mainly stick to one single variety of satsumas: Owari",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "claim": "Kumquats tolerate about 15–17 °F",
+    "verdict": "supported",
+    "sourceUrl": "https://fieldreport.caes.uga.edu/publications/B804/citrus-fruit-for-southern-and-coastal-georgia/",
+    "quote": "tolerate temperatures as low as 15 to 17 °F",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell[2]",
+    "claim": "Sea oats, muhly grass, saltmeadow cordgrass at least moderately salt tolerant; cabbage palms and saw palmettos highest",
+    "verdict": "supported",
+    "sourceUrl": "https://gardeningsolutions.ifas.ufl.edu/design/landscaping-for-specific-sites/salt-tolerant-plants/",
+    "quote": "the highest tolerance is found in our native cabbage palms and saw palmettos",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "claim": "Plants within about one-eighth mile of saltwater should be somewhat salt tolerant",
+    "verdict": "supported",
+    "sourceUrl": "https://gardeningsolutions.ifas.ufl.edu/design/landscaping-for-specific-sites/salt-tolerant-plants/",
+    "quote": "plants installed within about one-eighth of a mile of saltwater coasts should be at least somewhat salt-tolerant",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "claim": "Citrus canker detected in Baldwin and Mobile counties, 2025; first Alabama greening detection on Dauphin Island",
+    "verdict": "supported",
+    "sourceUrl": "https://agi.alabama.gov/plantprotection/?p=5339",
+    "quote": "citrus canker ... has been detected in Baldwin and Mobile Counties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Mature dormant satsumas hardy to 14–18 °F; young trees need protection in upper 20s °F",
+    "verdict": "supported",
+    "sourceUrl": "https://nwdistrict.ifas.ufl.edu/phag/?p=3579",
+    "quote": "mature, dormant Satsuma trees are cold hardy down to 14° – 18 °F, young trees need protection",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "NARA public-domain photo; description names the north side of Dauphin Island",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alabama%27s_Coastal_Connection_-_Shoreline_on_Dauphin_Island_-_NARA_-_7716836.jpg",
+    "quote": "White sands flanked by blue waters and beach grasses curve into the distance ... on the north side of Dauphin Island.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "At the east end of Dauphin Island the pines and saw palmettos grow thick, Fort Gaines’ brick walls stand a few metres from the Gulf, and the ferry crosses the mouth of Mobile Bay toward Fort Morgan. Westward the island thins to scrub, dune and elevated houses on a strip mostly no more than about 0.4 km wide. Water lies on every side, and it sets the climate: in the station-corrected record summer afternoons average about 32 °C, a degree cooler than in Mobile, while nights stay near 26 °C and frost comes on only about four nights a year. In spring, birds that have just crossed the Gulf drop into the island’s woods to rest. The same exposure is the danger. Frederic destroyed the bridge in 1979, Katrina put the west end under water in 2005, and the island itself has moved landward beneath the storms.",
+    "now": "At the east end of Dauphin Island the pines and saw palmettos grow thick, Fort Gaines’ brick walls stand a few metres from the Gulf, and the ferry crosses the mouth of Mobile Bay toward Fort Morgan. Westward the island thins to scrub, dune and elevated houses on a strip mostly no more than about 0.4 km wide. Water lies on every side, and it sets the climate: in the station-corrected record summer afternoons average about 32 °C and nights stay near 26 °C; NOAA normals put the island’s July afternoons two degrees cooler and its July nights warmer than at Mobile’s downtown airport, and frost comes on only about four nights a year. In spring, birds that have just crossed the Gulf drop into the island’s woods to rest. The same exposure is the danger. Frederic destroyed the bridge in 1979, Katrina put the west end under water in 2005, and the island itself has moved landward beneath the storms.",
+    "why": "The Mobile comparison was attributed to the same station-corrected record, but Mobile’s datasheet is grid-only; restated from NOAA 1991–2020 normals for both stations (Wikipedia tables)."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Dauphin Island is mostly no more than about 0.4 km wide, with the Gulf of Mexico to the south and Mississippi Sound and Mobile Bay to the north, so almost no ground is far from water that warms and cools slowly. The station-corrected record shows the result: a summer day–night swing of about 6 °C, about three days a year above 35 °C against ten in Mobile, and about 175 nights above 20 °C against 121. In the editor’s reading, the mainland, with more land around it, loses part of that buffer.",
+    "now": "Dauphin Island is mostly no more than about 0.4 km wide, with the Gulf of Mexico to the south and Mississippi Sound and Mobile Bay to the north, so almost no ground is far from water that warms and cools slowly. The measurements fit: the island’s summer day–night swing is only about 6 °C and it sees about three days a year above 35 °C, and in NOAA’s 1991–2020 normals its July afternoons average 31.2 °C against 33.2 °C at Mobile’s downtown airport while its July nights average 25.7 °C against 24.1 °C. In the editor’s reading, the mainland, with more land around it, loses part of that buffer.",
+    "why": "Mobile figures (10 days above 35 °C, 121 warm nights) came from Mobile’s grid-only datasheet but were presented as the same station-corrected record; replaced with station-to-station NOAA normals, which show a smaller night-time gap."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Satsuma mandarins such as ‘Owari’, the variety most Alabama citrus growers use for its cold hardiness | Kumquats, which Alabama Extension lists among the most cold-hardy citrus | Sea oats, muhly grass and saltmeadow cordgrass, rated at least moderately salt tolerant by UF/IFAS | Live oak, a salt-handling coastal tree in UF/IFAS guidance | Southern redcedar (Juniperus silicicola), rated highly salt tolerant by UGA Extension",
+    "now": "Satsuma mandarins, mostly ‘Owari’, which Alabama growers favor for their natural hardiness | Kumquats, which UGA Extension says tolerate about −9 to −8 °C | Sea oats, muhly grass and saltmeadow cordgrass, rated at least moderately salt tolerant by UF/IFAS | Saw palmetto and cabbage palm, the palms UF/IFAS rates most salt tolerant; saw palmetto already grows thick on the island’s east end",
+    "why": "Kumquat claim restated to the UGA figure found; live oak and southern redcedar salt ratings could not be confirmed and were replaced with the UF/IFAS palm rating."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Blood and navel oranges, which Alabama Extension calls susceptible to freeze damage | High-chill peach varieties; Extension advises matching varieties to the chill hours a site reliably gets, and winters here are mild | Citrus moved in or out of Mobile County, which has citrus greening quarantines and confirmed citrus canker in 2025 | Plants without high salt tolerance on the Gulf-facing side, where Clemson Extension’s ratings expect direct salt spray",
+    "now": "Navel and blood oranges, which UGA Extension notes are less cold hardy than satsumas | Citrus moved into or out of Mobile County, which is under a citrus greening quarantine (Alabama’s first greening detection was on Dauphin Island) and had citrus canker detected in 2025 | Plants without some salt tolerance: UF/IFAS advises salt-tolerant choices within about 200 m of a saltwater coast, which takes in most of this narrow island",
+    "why": "Orange hardiness reattributed to the UGA source found; greening detail added from the state reports; Clemson rating replaced by the UF/IFAS distance guidance found; peach chill-hour item removed."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Satsumas are the region’s orchard crop. Alabama Extension notes acclimated satsumas can survive about −9 °C but may be damaged at −5 to −4 °C if not hardened, and the January 2025 freeze and snow hit coastal citrus hard. On loose sand with salt spray, fruit trees here are a dooryard matter.",
+    "now": "Satsumas are the region’s orchard crop. UF/IFAS says mature, dormant satsuma trees are hardy to about −10 to −8 °C but young trees need protection when temperatures dip to about −2 °C, and the January 2025 snowstorm severely damaged citrus in Mobile and Baldwin counties. On loose sand with salt spray, fruit trees here are a dooryard matter.",
+    "why": "Alabama Extension acclimation figures (−9 °C; −5 to −4 °C) could not be confirmed; replaced with the UF/IFAS figures found (14–18 °F mature, upper 20s °F young)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map shades the island’s east end zone 9b, a step warmer than the mainland’s 9a. Frost comes on about four nights a year, but the sand drains fast and holds little water or nutrient, so beds need organic matter and watering through dry spells of three to four weeks.",
+    "now": "The 2023 USDA map shades the island’s east end zone 9b, a step warmer than most of mainland Mobile County’s 9a. Frost comes on about four nights a year, but the sand drains fast and holds little water or nutrient, so beds need organic matter and watering through dry spells of three to four weeks.",
+    "why": "The 2023 map also shades the mainland’s southern tip 9b, so not all of the mainland is 9a."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 50 km north at the head of the bay. In the same station-corrected record Mobile’s summer afternoons run about a degree hotter, its summer lows average about 22 °C rather than 26 °C, and frost comes on about 18 nights a year instead of four.",
+    "now": "About 50 km north at the head of the bay. NOAA 1991–2020 normals put July afternoons at Mobile’s downtown airport at 33.2 °C and July nights at 24.1 °C, against 31.2 °C and 25.7 °C on the island; in the app’s grid-only Daymet record for Mobile, frost comes on about 18 nights a year instead of four.",
+    "why": "Mobile’s datasheet is grid-only, not station-corrected; temperature contrast restated from station normals, which show a smaller night gap (1.6 °C) than the grid (about 3 °C)."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "About 71 km west-northwest on the mainland shore of Mississippi Sound: about eight days a year above 35 °C and 137 nights above 20 °C, against about three and 175 on the island.",
+    "now": "About 71 km west-northwest on the Mississippi coast. In the app’s grid-only Daymet record it has about eight days a year above 35 °C and 137 nights above 20 °C, against about three and 175 in the island’s station-corrected record.",
+    "why": "Made clear that Ocean Springs figures are grid-only while the island’s are station-corrected."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "A fishing and shipbuilding city on the mainland about 22 km northwest, with a seafood-processing harbor on Portersville Bay, an arm of Mississippi Sound.",
+    "now": "A fishing and shipbuilding city on the mainland about 22 km northwest, with a seafood-processing harbor on the bayou that leads to Portersville Bay, an arm of Mississippi Sound.",
+    "why": "Wikipedia: the bayou passes through the city and leads 3 km to Portersville Bay; the harbor is not on the bay itself."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "Unincorporated community at the tip of Mobile Point, about 9 km east-southeast across the mouth of Mobile Bay; the ferry from Dauphin Island lands there.",
+    "now": "Unincorporated community on Mobile Point in Baldwin County, about 9 km east-southeast across the mouth of Mobile Bay; a ferry links it with Dauphin Island.",
+    "why": "Community is ‘on Mobile Point’ (the fort is at the tip); ferry wording matched to the source."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "The largest of the island’s bird sanctuaries, 66 ha of woods and shore where migrants rest after crossing the Gulf.",
+    "now": "The main one of the island’s several bird sanctuaries, 66 ha, where many migrants rest after their northward flight across the Gulf.",
+    "why": "‘Largest’ and ‘woods and shore’ were not in the source; Wikipedia calls it the main sanctuary."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "Crosses the mouth of Mobile Bay between Dauphin Island and Fort Morgan; it runs according to the weather, so check before relying on it.",
+    "now": "A ferry from Fort Morgan carries vehicles and pedestrians across the mouth of Mobile Bay to the island; check its schedule before relying on it.",
+    "why": "Weather-dependence came only from a tourism search snippet not reached; restated from Wikipedia."
+   },
+   {
+    "field": "place.thingsToDo[4].season",
+    "was": "year-round, weather permitting",
+    "now": "year-round",
+    "why": "‘weather permitting’ not confirmed from a page read."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "The town calls itself the “Sunset Capital of Alabama”; the island’s north shore faces open water to the west.",
+    "now": "The town’s motto is “Sunset Capital of Alabama”.",
+    "why": "‘North shore faces open water to the west’ was unsupported."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The Gordon Persons Bridge on State Route 193 is the island’s only road link to the mainland, with the weather-dependent ferry to Fort Morgan as the other way off, and EPA expects rising seas to push up flood-insurance rates on the Gulf Coast.",
+    "now": "The Gordon Persons Bridge on State Route 193 is the island’s only road link to the mainland, with the ferry to Fort Morgan as the other way off, and EPA expects rising seas to push up flood-insurance rates.",
+    "why": "Weather-dependence of the ferry and ‘on the Gulf Coast’ not in the sources read."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Hot, humid and remarkably even: afternoons near 32 °C, nights near 26 °C, a day–night swing of about 6 °C. The water caps the heat by day and keeps the nights warm; July and August are the wettest months, about 180–190 mm each.",
+    "now": "Hot, humid and remarkably even: afternoons near 32 °C, nights near 26 °C, a day–night swing of about 6 °C. The surrounding water probably caps the heat by day and keeps the nights warm; July and August are the wettest months, about 180–190 mm each.",
+    "why": "Mechanism is an inference, now stated as one."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Soft, salty and seldom cold. Summer afternoons near 32 °C come with a breeze off the water, nights stay near 26 °C, and frost visits only a few nights a year. The trade is a town on bare sand facing the Gulf’s hurricanes.",
+    "now": "Soft, salty and seldom cold. Summer afternoons sit near 32 °C, nights stay near 26 °C, and frost visits only a few nights a year. The trade is a town on bare sand facing the Gulf’s hurricanes.",
+    "why": "‘come with a breeze off the water’ had no local measurement."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs",
+    "was": "Compare the island with Mobile, about 50 km north, in the same station-corrected record. Summer afternoons here average about 32 °C against 33 °C in the city, and days above 35 °C number about three a year against ten. Nights run the other way: summer lows average about 26 °C on the island and about 22 °C in Mobile, and the island stays above 20 °C on about 175 nights a year to Mobile’s 121. | The likely explanation is the water around it. The Gulf, Mississippi Sound and Mobile Bay surround a strip of sand mostly no more than about 0.4 km wide, so the air over it is marine air most of the time. NWS Mobile forecasters describe a sea breeze forming along the coast on summer days, with highs cooler toward the shore and lows warmer along it. No dedicated island study was found: the contrast is measured, the mechanism is standard meteorology.",
+    "now": "Compare the island with Mobile, about 50 km north. In NOAA’s 1991–2020 normals, July afternoons average 31.2 °C at the Dauphin Island station and 33.2 °C at Mobile’s downtown airport, while July nights run the other way, 25.7 °C on the island against 24.1 °C in the city. The island’s own station-corrected record shows about three days a year above 35 °C and about 175 nights above 20 °C. | The likely explanation, in the editor’s reading, is the water around it. The Gulf, Mississippi Sound and Mobile Bay surround a strip of sand mostly no more than about 0.4 km wide, so the air over it is probably marine air most of the time, warmed and cooled slowly by the water. No dedicated island study was found: the contrast is measured, the mechanism is inferred from standard meteorology.",
+    "why": "Mobile figures were from a grid-only record presented as station-corrected; NWS forecaster sea-breeze attribution came from a discussion not reached; restated with station normals and the mechanism as inference."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "Barrier islands do not stay put. During Hurricane Katrina in 2005, the U.S. Geological Survey reported, Dauphin Island migrated landward and stranded the remains of its oceanfront row homes in the sea, and large overwash deposits spread across it in what USGS calls classic barrier-island rollover. Hurricanes Ivan and Katrina also cut a breach through the undeveloped western end, known as Katrina Cut. | A 2007 USGS study scored the island’s vulnerability to breaching every 50 m along its length, using its geology, breach history and topography. The wide eastern section, where the pines, Fort Gaines and the Sea Lab stand, scored lowest; the rest of the island scored moderate to high, and two narrow western reaches stood out as especially vulnerable. Even on the east end, Fort Gaines loses up to 3 m of dune and beach a year.",
+    "now": "Barrier islands do not stay put. During Hurricane Katrina in 2005, the U.S. Geological Survey reported, Dauphin Island migrated landward and stranded the remains of its oceanfront row homes in the sea, and large overwash deposits spread across it in what USGS calls classic barrier-island rollover. Katrina also opened a channel, the Katrina Cut, that split off the island’s western part. | A 2007 USGS study scored the island’s vulnerability to breaching every 50 m along its length, using its geology, breach history and topography. The wide eastern section, where the pines, Fort Gaines and the Sea Lab stand, scored lowest; the rest of the island scored moderate to high, and two narrow western reaches stood out as especially vulnerable. Even on the east end, Fort Gaines loses up to 3 m of dune and beach a year.",
+    "why": "Wikipedia attributes the Katrina Cut to Katrina; the Ivan role and ‘undeveloped’ came from an unreached snippet."
+   },
+   {
+    "field": "history.why",
+    "was": "Dauphin Island is a strip of sand about 24 km long and mostly no more than about 0.4 km wide, with the Gulf of Mexico on one side and Mississippi Sound and Mobile Bay on the other. That much water so close on every side shapes its climate: in the station-corrected record summer afternoons average about 32 °C, a degree cooler than Mobile’s, while summer nights average about 26 °C, some three degrees warmer, and frost comes on only a few nights a year. The same exposure brings the hazards. Hurricanes have crossed the island, overwashed it and cut it through, and the island has moved landward beneath the town.",
+    "now": "Dauphin Island is a strip of sand about 24 km long and mostly no more than about 0.4 km wide, with the Gulf of Mexico on one side and Mississippi Sound and Mobile Bay on the other. That much water so close on every side shapes its climate: in NOAA’s 1991–2020 normals, July afternoons on the island average about two degrees cooler than at Mobile’s downtown airport and July nights are warmer, and frost comes on only a few nights a year. The same exposure brings the hazards. Hurricanes have crossed the island, overwashed it and cut it through, and the island has moved landward beneath the storms.",
+    "why": "Mobile contrast was from a grid-only record; the ‘three degrees warmer’ nights shrink to about 1.6 °C in station normals."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Katrina, in 2005, put the island’s west end completely under water and washed away most of its homes. Sally, in September 2020, made landfall at Gulf Shores across the bay, but its western eyewall sat over Dauphin Island for a long time; north winds hit the bay and sound side hardest, two Sea Lab buildings lost roofing and siding, and about 245 mm of rain fell on the island.",
+    "now": "Katrina, in 2005, put the island’s west end completely under water and washed away most of the homes there. Sally, in September 2020, made landfall at Gulf Shores across the bay, but its western eyewall sat over Dauphin Island for a long time; north winds hit the bay and sound side hardest, two Sea Lab buildings lost roofing and siding, and about 245 mm of rain fell on the island.",
+    "why": "NWS: most of the homes on the west end, not on the island, were washed away."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "Cold is rarer but not absent. On 21 January 2025, in a snowstorm NWS Mobile calls historic, a public report gave 20 cm of snow at Dauphin Island, and Mobile Regional Airport measured 19 cm, the most there since records began in 1881.",
+    "now": "Cold is rarer but not absent. On 21 January 2025, in a snowstorm NWS Mobile calls historic, a public report gave 20 cm of snow at Dauphin Island, and Mobile Regional Airport measured 19 cm, a new two-day record that beat the 15 cm of the February 1895 snowstorm.",
+    "why": "‘Most since records began in 1881’ came from an unreached page; NWS Mobile gives the 1895 two-day record of 6.0 in."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Frederic’s 1979 surge reached 3.7–4.6 m on the Gulf beaches, and in Katrina (2005) the island’s west end was completely under water, with most of its homes washed away (NWS Mobile).",
+    "now": "Frederic’s 1979 surge reached 3.7–4.6 m on the Gulf beaches, and in Katrina (2005) the island’s west end was completely under water, with most of the homes there washed away (NWS Mobile).",
+    "why": "Clarified that most west-end homes, not most island homes, were washed away."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "Plants without some salt tolerance: UF/IFAS advises salt-tolerant choices within about 200 m of a saltwater coast, which takes in most of this narrow island",
+    "now": "Plants without some salt tolerance: UF/IFAS advises salt-tolerant choices within about 0.2 km of a saltwater coast, which takes in most of this narrow island",
+    "why": "2026-12-07 unit check: reworded so the figure converts for US-unit readers; figure unchanged."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons ease from about 30 °C in September to 21 °C in November, and nights from 24 °C to 14 °C. Mid-September is still hurricane season, when Frederic (1979) and Sally (2020) struck; October and November are the driest months, about 100 mm each.",
+    "now": "The heat lets go slowly: about 30 °C on September afternoons, 21 °C by November, with nights falling from 24 °C to 14 °C. Mid-September is still hurricane season, when Frederic (1979) and Sally (2020) struck; October and November are the driest months, about 100 mm each.",
+    "why": "2026-12-07 voice check: sentence pattern repeated across nine places; figures unchanged."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Live oak, a salt-handling coastal tree in UF/IFAS guidance; Southern redcedar rated highly salt tolerant by UGA Extension",
+    "why": "No source reached or search result confirmed either rating."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "claim": "High-chill peach varieties; Extension advises matching varieties to chill hours",
+    "why": "Alabama Extension page not reachable and no chill-hour figure for the island found."
+   }
+  ]
+ }
+}

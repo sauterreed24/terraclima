@@ -21,9 +21,9 @@ export const COLLECTIONS: Collection[] = [
     id: "new-in-the-atlas",
     title: "New in the Atlas",
     subtitle: "Places added most recently, each checked line by line",
-    description: "The newest places in the atlas: Nantucket out in the Atlantic, St. Michaels on the Chesapeake, the Shawnee Hills of southern Illinois, the Wichita Mountains rising from the Oklahoma plains, Alamosa in the cold San Luis Valley and Homestead at the Everglades edge; before them Bend, St. George, Big Sur, Door County, Tryon and Lake Placid; and before those Brown County, South Bend, Madison, Mammoth Cave, the Red River Gorge and Middlesboro under Cumberland Gap. Each was written from its climate record and then checked statement by statement against its sources by a second pass.",
+    description: "The newest places in the atlas: Eastport on the Bay of Fundy, car-free Mackinac Island in Lake Huron, Medora in the North Dakota badlands, Dauphin Island on the Gulf, Paso Robles in the Salinas River wine country and Hanalei on Kauaʻi’s wet north shore; before them Nantucket, St. Michaels, the Shawnee Hills, the Wichita Mountains, Alamosa and Homestead; then Bend, St. George, Big Sur, Door County, Tryon and Lake Placid; and the first six in Indiana and Kentucky. Each was written from its climate record and then checked statement by statement against its sources by a second pass.",
     tone: "glacier",
-    placeIds: ["nantucket-ma", "st-michaels-md", "shawnee-hills-il", "wichita-mountains-ok", "alamosa-co", "homestead-fl", "bend-or", "st-george-ut", "big-sur-ca", "door-county-wi", "tryon-nc", "lake-placid-ny", "brown-county-in", "south-bend-in", "madison-in", "mammoth-cave-ky", "red-river-gorge-ky", "cumberland-gap-ky"],
+    placeIds: ["eastport-me", "mackinac-island-mi", "medora-nd", "dauphin-island-al", "paso-robles-ca", "hanalei-hi", "nantucket-ma", "st-michaels-md", "shawnee-hills-il", "wichita-mountains-ok", "alamosa-co", "homestead-fl", "bend-or", "st-george-ut", "big-sur-ca", "door-county-wi", "tryon-nc", "lake-placid-ny", "brown-county-in", "south-bend-in", "madison-in", "mammoth-cave-ky", "red-river-gorge-ky", "cumberland-gap-ky"],
   },
   {
     id: "rain-shadows",

@@ -1,0 +1,1088 @@
+{
+ "id": "paso-robles-ca",
+ "group": "usa-7",
+ "place": {
+  "id": "paso-robles-ca",
+  "tier": "A",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Paso Robles (City of El Paso de Robles)",
+  "name": "Paso Robles",
+  "lat": 35.6285,
+  "lon": -120.6504,
+  "elevationM": 223,
+  "reliefContext": "Paso Robles lies at an elevation of 223 m on the Salinas River, which runs north between the Santa Lucia Range to the west and, near Templeton, a line of hills east of the river at elevations of 396–436 m. West of Templeton, streams have cut low passes through the range’s crest, together called the Templeton Gap, through which marine air spills when the marine layer over Estero Bay builds to altitudes of 430–550 m.",
+  "biome": "Oak woodland and annual grassland of the inner Coast Ranges, now widely planted to vineyards and grazed as ranchland",
+  "koppen": "Csa",
+  "archetypes": [
+   "gap-wind-corridor",
+   "mediterranean-pocket"
+  ],
+  "drivers": [
+   "gap-winds",
+   "marine-layer"
+  ],
+  "summaryShort": "A Salinas River wine town where summer afternoons near 33 °C fall to nights near 12 °C; growers credit marine air through the Templeton Gap for part of that swing.",
+  "summaryImmersive": "By mid-afternoon in July the oak-dotted hills around Paso Robles are bleached gold and the air is hot and dry, with afternoons near 33 °C. Then the wind turns. West of town the Santa Lucia Range stands between the Salinas River valley and the sea, but its crest dips into low passes west of Templeton, and when the marine layer over Estero Bay builds high enough, cool air pours through them and spreads east across the lowlands. Nights in the station-corrected record fall to near 12 °C, a summer day–night swing of about 21 °C. Winter is short, green and mild, with afternoons near 17 °C, nights near 1 °C and almost all of the year’s roughly 375 mm of rain. The town grew around hot springs and a railroad, and now serves a wine region of more than 200 wineries; water, heat and housing costs are its honest constraints.",
+  "whyDistinct": "Hot inland air over the Salinas River valley and cool marine air over Estero Bay are separated only by the Santa Lucia Range, whose crest is lower west of Templeton. As the valley heats, the pressure difference pulls the deepening marine layer through those passes and east across the lowlands, so evenings cool quickly; dry air and clear skies probably help nights cool further. Coastal towns such as Morro Bay stay cool all day, while the 2014 federal AVA ruling describes the Adelaida District, north of a ridge along Peachy Canyon, as warmer and more sheltered from the gap’s air. The 21 °C summer swing is in the record matched to the downtown station; how much of it the gap supplies, rather than dry-air cooling, has not been measured for the town itself.",
+  "climate": {
+   "tempHighC": [
+    16.5,
+    17.5,
+    20,
+    23.3,
+    27.8,
+    32,
+    34.8,
+    34.9,
+    32.6,
+    27.4,
+    20.6,
+    16.1
+   ],
+   "tempLowC": [
+    2.2,
+    3,
+    4.4,
+    5.4,
+    8.1,
+    10.7,
+    12.7,
+    12.5,
+    10.9,
+    7,
+    3.5,
+    1.6
+   ],
+   "precipMm": [
+    66,
+    60.4,
+    45.3,
+    17.1,
+    6.8,
+    0.5,
+    1.2,
+    0.2,
+    0.7,
+    14.7,
+    27.3,
+    58
+   ],
+   "annualPrecipMm": 298.2,
+   "frostFreeDays": 257,
+   "gdd10": 2376,
+   "hardinessZone": "9a",
+   "diurnalSummerC": 21.9,
+   "diurnalWinterC": 14.4
+  },
+  "soil": {
+   "texture": "Loams and clay loams over soft shale and sandstone on the hills, with deep alluvium and clayey terrace soils near the river",
+   "drainage": "good",
+   "phRange": [
+    6.1,
+    8.4
+   ],
+   "waterHolding": "moderate",
+   "notes": "Soil series mapped around Paso Robles include Linne, moderately deep and well drained over soft shale and sandstone; Arbuckle, very deep and well drained on alluvium; and Positas, clayey, moderately well drained on stream terraces. The pH range is the one the Templeton Gap District petition gives for its soils just south of town, slightly acidic to neutral at the surface and alkaline at depth; no figure for the city itself was found."
+  },
+  "growability": {
+   "score": 82,
+   "hardinessZone": "9a",
+   "growsWell": [
+    "Zinfandel, the region’s heritage grape",
+    "Cabernet Sauvignon and other Bordeaux varieties",
+    "Syrah, Grenache and Mourvèdre",
+    "Viognier and Roussanne",
+    "Olives",
+    "Almonds and other nut trees, still grown in orchards around Paso Robles and Templeton"
+   ],
+   "tricky": [
+    "Large-scale almond orchards, an early twentieth-century industry that declined in the 1930s with growing and moisture problems",
+    "Young walnut and pistachio trees, which California orchard advisers describe as vulnerable to early autumn frosts",
+    "Fruit trees that need long winter chill, which EPA expects to become insufficient in much of California",
+    "Thirsty lawns and water-hungry crops over a groundwater basin with recurring well failures"
+   ],
+   "orchard": "Almonds were once the town’s orchard crop, but the industry declined in the 1930s; today olives and grapes define the district, with nut orchards still around Paso Robles, Templeton and San Miguel. In the editor’s reading, about 41 frost nights a year and a dry summer make irrigation and frost planning the two decisions that matter.",
+   "homeGarden": "Third-party lookups of the 2023 USDA map put Paso Robles in zone 9a, and the Templeton Gap District to the south spans 8b–9a; the record’s coldest night of an average year, about −5 °C, fits 9a; frost comes on about 41 nights a year, and low-lying lots may run colder. Plants that tolerate dry heat do best; summer rain is close to nil, so anything leafy needs water from wells or the city’s supply."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Grass and oak woodland burn around town most summers: in July 2026 the Estrella Fire burned about 14 ha in the Estrella River bed near town, and the Chimney Fire of August 2016 forced evacuations south of Lake Nacimiento; EPA expects more frequent, larger California wildfires."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "On 9 January 2023 the Salinas River rose above flood stage through Paso Robles; the city ordered evacuations along the river, closed the 13th Street Bridge, and crews rescued three people from the water."
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "About 375 mm of rain falls a year, almost none from May to September, and groundwater depletion in the Paso Robles basin has caused continuing rural well failures; EPA expects California droughts to become more severe."
+   },
+   "extremeHeat": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The station-corrected record averages about 36 days a year above 35 °C, and the city station averaged about 21 days at or above 38 °C in 1991–2020; EPA notes heat waves are becoming more common in California."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable",
+    "note": "About 41 frost nights a year in the record, with the coldest night of an average year near −5 °C; hard freezes are short."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "No recurring local smoke source was documented in the pages read, but EPA warns that wildfire smoke reduces air quality and expects more California fire."
+   },
+   "storm": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Winter storms bring the main weather hazard, as on 9 January 2023, when the rising Salinas River closed the 13th Street Bridge for almost a day."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The town sits on gentle valley ground; steeper canyon roads to the west can close in heavy storms."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland, about 33 km from the ocean at Cayucos, with no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Morro Bay, CA",
+    "note": "On Estero Bay about 34 km southwest of Paso Robles, at an elevation of 19 m; NOAA’s 1991–2020 normals there give an average August maximum of about 21 °C, against about 34 °C in Paso Robles’ record, because the ocean moderates the coast all day, while Paso Robles gets its marine air only through the gap."
+   },
+   {
+    "label": "Templeton, CA",
+    "note": "About 10 km south-southwest of Paso Robles, in the Templeton Gap District, which the 2014 federal ruling calls the most maritime part of the Paso Robles AVA: more fog, steadier sea breezes, and grape harvests about 10–14 days later."
+   },
+   {
+    "placeId": "big-sur-ca",
+    "label": "Big Sur, CA",
+    "note": "On the ocean side of the Santa Lucia Range, about 125 km northwest; the atlas record there gives an August average high of 25 °C and about 960 mm of rain a year, about two and a half times Paso Robles’ total."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 34,
+   "microclimateUniqueness": 74,
+   "comfort": 64,
+   "resilience": 42,
+   "growability": 82,
+   "tradeoff": 54
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Paso Robles",
+    "role": "hub",
+    "population": "31,490 (2020)",
+    "note": "Officially El Paso de Robles, “Pass of the Oaks”; incorporated in 1889 around hot springs and the railroad, and now a centre of the Paso Robles wine region."
+   },
+   {
+    "name": "Templeton",
+    "role": "town",
+    "population": "8,386 (2020)",
+    "note": "Census-designated place about 10 km south-southwest of Paso Robles, where State Route 46 meets US 101; it gives the Templeton Gap its name."
+   },
+   {
+    "name": "Atascadero",
+    "role": "town",
+    "population": "29,773 (2020)",
+    "note": "City about 16 km south of Paso Robles, founded in 1913 by Edward Gardner Lewis as a planned agricultural colony."
+   },
+   {
+    "name": "San Miguel",
+    "role": "village",
+    "population": "3,172 (2020)",
+    "note": "Unincorporated community about 14 km north-northwest of Paso Robles; the settlement was founded with Mission San Miguel Arcángel in 1797."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit Mission San Miguel Arcángel",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "In San Miguel, north of Paso Robles. Salinan people made nearly 36,000 tiles and adobe blocks for the church finished in 1818, and its interior murals, completed with Salinan artists under Esteban Munras by 1821, have never been retouched."
+   },
+   {
+    "label": "California Mid-State Fair",
+    "kind": "culture",
+    "season": "July",
+    "note": "Held over 12 days each July since 1946, with livestock exhibitions, agricultural displays, competitions and concerts."
+   },
+   {
+    "label": "Paso Wine Fest",
+    "kind": "food-drink",
+    "season": "May",
+    "note": "The region’s spring wine festival, held in May; the Paso Robles wine festival dates from 1983, the year the AVA was established."
+   },
+   {
+    "label": "Harvest Wine Month",
+    "kind": "food-drink",
+    "season": "October",
+    "note": "Harvest events across the wine region in October, when the 2014 federal ruling notes the cooler Templeton Gap vineyards pick about 10–14 days later than others."
+   },
+   {
+    "label": "Paso Robles History Museum, Downtown City Park",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "In the former Carnegie library in the 1.9 ha Downtown City Park; exhibits cover local history, Salinan culture, with materials provided by the tribe, and Camp Roberts."
+   },
+   {
+    "label": "Lake Nacimiento",
+    "kind": "water",
+    "season": "summer",
+    "note": "A lake outside the city used for boating, fishing and water skiing, and also a source of the city’s water supply."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 66,
+   "accessFriction": 40,
+   "note": "US 101 and State Route 46 serve the city and Amtrak’s Coast Starlight stops daily, but the municipal airport has no scheduled airline service; KCBX reported in 2022 that agricultural and hospitality workers struggled to afford local housing.",
+   "sources": [
+    {
+     "label": "Wikipedia — Paso Robles, California (transport, housing reporting, water)",
+     "url": "https://en.wikipedia.org/wiki/Paso_Robles,_California"
+    },
+    {
+     "label": "Wikipedia — Paso Robles AVA (wine region size and history)",
+     "url": "https://en.wikipedia.org/wiki/Paso_Robles_AVA"
+    }
+   ]
+  },
+  "relocationFit": [
+   "wine work",
+   "dry-heat lovers",
+   "gardeners with water",
+   "retirees",
+   "small-city services"
+  ],
+  "travelFit": [
+   "wine tasting",
+   "mission history",
+   "county fair",
+   "spring hills"
+  ],
+  "whoWouldLove": "People who want hot, dry, sunny summer days with cool evenings, a working wine and ranch economy around them, mild green winters, and a train and highway link along the Central Coast.",
+  "whoMightNot": "Anyone who wilts in dry heat above 35 °C, needs reliable groundwater on a rural lot, wants coastal fog all day, or is looking for low housing costs in a busy wine-tourism town.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Dry heat by day and a sweater by night. Summer afternoons near 33 °C give way to evenings cooled by marine air spilling through the Santa Lucia passes, and winter is short, mild and green.",
+  "seasons": {
+   "winter": "Afternoons near 17 °C and nights near 1 °C, with frost on about 41 nights a year. About 230 mm of rain falls from December to February, most of the year’s total, and the bleached hills turn green.",
+   "spring": "Afternoons climb from about 20 °C in March to 27 °C in May and nights from 4 °C to 8 °C. Rain tapers to almost nothing by May, and the hills hold their green briefly before drying.",
+   "summer": "Hot and dry: afternoons near 33 °C, with about 36 days a year above 35 °C, and nights near 12 °C as marine air spills inland through the Templeton Gap. Barely any rain falls from June to August.",
+   "autumn": "September is still summer, near 32 °C in the afternoon; November afternoons are about 21 °C, and nights drop from 10 °C to 3 °C. Harvest runs through the vineyards, and the first rains usually return in October and November."
+  },
+  "travelerFit": "Visitors come for wine tasting across more than 200 wineries, Paso Wine Fest in May and harvest events in October, the Mid-State Fair in July, and Mission San Miguel to the north.",
+  "residentFit": "It suits people who work in wine, agriculture, tourism or remote jobs and like dry heat, provided they accept high summer temperatures, water limits and wine-country housing prices.",
+  "texture": "The same dry heat that ripens grapes also dries wells and grassland. The groundwater basin under the vineyards is depleted, summer fires start in dry grass and riverbeds, and a winter storm can still push the Salinas River over its banks."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Paso Robles Municipal Airport station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California (state map)",
+    "kind": "usda",
+    "note": "North San Luis Obispo County around Paso Robles is shaded zone 9a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for California (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "NPS — Mission San Miguel Arcàngel: Home of Indigenous Salinan Art",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/000/mission-san-miguel-arc%C3%A0ngel-ca.htm"
+   },
+   {
+    "label": "Wikipedia — Paso Robles, California (history, NOAA 1991–2020 normals for USC00046730, water, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Paso_Robles,_California"
+   },
+   {
+    "label": "Wikipedia — Templeton Gap District AVA (gap topography, marine-layer heights, soils, from the 2014 TTB ruling)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Templeton_Gap_District_AVA"
+   },
+   {
+    "label": "Wikipedia — Paso Robles AVA (establishment, varieties, wineries)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Paso_Robles_AVA"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description, Linne",
+    "kind": "usda",
+    "note": "Read through search results; the page itself could not be opened.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LINNE.html"
+   },
+   {
+    "label": "Wikipedia — Templeton, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Templeton,_California"
+   },
+   {
+    "label": "Wikipedia — Atascadero, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atascadero,_California"
+   },
+   {
+    "label": "Wikipedia — San Miguel, San Luis Obispo County, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Miguel,_San_Luis_Obispo_County,_California"
+   },
+   {
+    "label": "Wikipedia — Morro Bay, California (NOAA 1991–2020 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morro_Bay,_California"
+   },
+   {
+    "label": "CAL FIRE — Estrella Fire, July 2026 (read through search results)",
+    "kind": "other",
+    "url": "https://www.fire.ca.gov/incidents/2026/7/29/estrella-fire/"
+   },
+   {
+    "label": "CAL FIRE — Chimney Fire, August 2016 (read through search results)",
+    "kind": "other",
+    "url": "https://www.fire.ca.gov/incidents/2016/8/13/chimney-fire"
+   },
+   {
+    "label": "Paso Robles Daily News — 13th Street Bridge reopens as Salinas River recedes (read through search results)",
+    "kind": "other",
+    "url": "https://pasoroblesdailynews.com/?p=168684"
+   },
+   {
+    "label": "Paso Robles Press — Three rescued from Salinas River (read through search results)",
+    "kind": "other",
+    "url": "https://pasoroblespress.com/three-rescued-from-salinas-river-in-paso-robles-monday"
+   },
+   {
+    "label": "Paso Robles Wine Country Alliance — Geography & Climate (read through search results)",
+    "kind": "other",
+    "url": "https://pasowine.com/paso-robles/geography-climate/"
+   },
+   {
+    "label": "Third-party lookup of the 2023 USDA hardiness map for El Paso de Robles (read through search results)",
+    "kind": "other",
+    "url": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/zones/CA/693"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description, Arbuckle (read through search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/A/ARBUCKLE.html"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description, Positas (read through search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/POSITAS.html"
+   },
+   {
+    "label": "Colony Magazine — almonds and nut orchards of the north county (read through search results)",
+    "kind": "other",
+    "url": "https://issuu.com/colonymagazine/docs/pm262-feb23/s/18185053"
+   },
+   {
+    "label": "Growing Produce — Saving young pistachios from dieback (read through search results)",
+    "kind": "other",
+    "url": "https://www.growingproduce.com/?p=29020"
+   },
+   {
+    "label": "West Coast Nut — Preventing frost damage in young walnut trees (read through search results)",
+    "kind": "other",
+    "url": "https://www.wcngg.com/2020/08/27/preventing-frost-damage-in-young-walnut-trees/"
+   },
+   {
+    "label": "Wikimedia Commons — Open Spaces in Paso Robles (NARA 7721442), hero photograph",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Route_1_-_San_Luis_Obispo_North_Coast_Byway_-_Open_Spaces_in_Paso_-_NARA_-_7721442.jpg"
+   }
+  ],
+  "confidenceNotes": "Daymet temperature and precipitation corrected to the downtown NOAA station (GHCN-Daily USC00046730, record since 1894, 3.2 km, 35 overlapping years). The airport station about 5 km northeast, on higher ground, is drier (about 294 mm a year) with fewer frost nights, so it is not used; a lot’s frost and rain still depend on where it sits. At about 375 mm a year the record is above the Köppen aridity threshold for its temperature (about 311 mm), so the class is Csa. The Templeton Gap mechanism comes from the 2014 federal AVA ruling; its effect on the town itself is inferred, not measured. Risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that all of California is warming and heat waves are becoming more common; it expects higher demand for water, a smaller supply and more severe droughts. Paso Robles’ record already shows summer highs about 0.5 °C above the 1991–2020 average.",
+   "outlook2100": "EPA expects the area of California able to grow grapes consistently for the highest-quality wines to shrink by more than half within 75 years, with wine grapes shifting north and winter chill becoming insufficient for many fruit trees.",
+   "keyShifts": [
+    {
+     "variable": "Extreme heat",
+     "direction": "up",
+     "note": "EPA: heat waves are becoming more common across California."
+    },
+    {
+     "variable": "Water supply",
+     "direction": "down",
+     "note": "EPA expects precipitation to rise less than evaporation, leaving drier soils and longer dry spells."
+    },
+    {
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the frequency, severity and extent of wildfires."
+    },
+    {
+     "variable": "Winter chill",
+     "direction": "down",
+     "note": "EPA: chilling will be insufficient in much of California for the fruit trees grown today."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, the afternoon marine air depends on the contrast between a hot valley and a cool ocean, which a warmer climate does not remove, so cool evenings should persist; water, not temperature, is the tighter limit."
+  },
+  "deepSections": [
+   {
+    "id": "a-gap-in-the-santa-lucias",
+    "title": "A gap in the Santa Lucia Range",
+    "paragraphs": [
+     "The Santa Lucia Range separates the upper Salinas River valley from the Pacific, and the ocean is only about 33 km from Paso Robles at Cayucos. West of Templeton the crest is lower and broken by several passes, cut by streams into the soft rocks of the Monterey Formation. The 2014 federal ruling that created the Templeton Gap District describes these passes collectively as the Templeton Gap.",
+     "When the marine layer over Estero Bay builds to about 430–550 m, the ruling says, the cooler, denser air spills over the crest and flows east through the Highway 46 West corridor toward lower ground, reaching the El Pomar, Creston and Paso Robles Estrella districts to the east. The hotter the inland valley, the stronger the pull; the petition says the sea breeze arrives reliably by mid-afternoon, around 3 p.m.",
+     "The name is a winemaker’s coinage. Ken Volk, who planted a vineyard southeast of Templeton in 1982, said he used it to describe onshore marine airflows funnelled from Estero Bay. A ridge along Summit, Kiler and Peachy canyons limits the marine influence to the north, and hills east of the Salinas River temper it further east, where fog often settles."
+    ]
+   },
+   {
+    "id": "hot-days-cool-nights",
+    "title": "Hot days, cool nights",
+    "paragraphs": [
+     "The station-corrected record for Paso Robles gives a summer day–night swing of about 21 °C: July and August afternoons average about 33–34 °C and nights about 12 °C. Winter’s swing is smaller, about 16 °C. The region’s wine alliance claims a larger day-to-night swing than any other California appellation, but no comparison across all appellations was found, so that remains a promotional claim.",
+     "Two processes likely work together. Marine air drawn through the gap cools evenings, and the dry valley air, with humidity near 20% in the summer months of the record, lets heat radiate away quickly under clear skies. Which matters more on a given night in town has not been measured; the cooling is measured, but the split between causes is inference."
+    ]
+   },
+   {
+    "id": "water-under-the-vines",
+    "title": "Water under the vines",
+    "paragraphs": [
+     "Rain is scarce and seasonal: about 375 mm a year in the record, nearly all from November to April, and the longest dry spell of an average year runs about 160 days. The city draws water from seven shallow wells along the Salinas River, groundwater from the Paso Robles basin, and an entitlement of 6,488 acre-feet a year from Lake Nacimiento.",
+     "The wider basin is overdrawn. In December 2025 KCBX reported continuing rural well failures and plans by the Paso Robles Area Groundwater Authority to expand monitoring, and in 2023 the city approved funding for a recycled-water pipeline to vineyards and parks east of town to reduce pumping. Anyone buying rural land should check well records before anything else.",
+     "The river that carries the city’s shallow wells can also flood. On 9 January 2023 a winter storm pushed the Salinas River above flood stage through town; evacuations were ordered along the river and the 13th Street Bridge closed until the water fell the next day."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Paso Robles lies where the Salinas River runs north through the inner Coast Ranges, about 33 km from the sea at Cayucos but walled off from it by the Santa Lucia Range. Summer air over the valley heats quickly in dry sunshine, and in the afternoon cooler marine air spills through low passes west of Templeton and flows east across the lowlands. The result is hot days and cool nights, a summer swing of about 21 °C in the station-corrected record. Hot springs drew the first resort and the railroad a town; almond orchards came and went, and vineyards now define the place.",
+  "history": [
+   "Anthropologists Randall Milliken and John R. Johnson place Northern Chumash communities around Paso Robles at Spanish contact, with Salinan speakers later living along the San Miguel–Santa Margarita corridor. The yak tityu tityu yak tiłhini Northern Chumash Tribe identifies the place with elewexe, a village name referring to swordfish. Spanish missions drew people from the villages; by the end of 1805 those of the Paso Robles region had been emptied.",
+   "Mexican governor Manuel Micheltorena granted Rancho Paso de Robles to Pedro Narváez in 1844. James and Daniel Blackburn and Lazarus Godchaux bought the rancho in 1857, and a hotel and baths opened at the hot springs in 1864; the first train arrived on 31 October 1886, 228 town lots were auctioned the next month, and the city incorporated in 1889. Almonds followed, with a growers’ cooperative warehouse in 1922, before the industry declined in the 1930s. Ignacy Jan Paderewski bought ranch land in 1914 and planted Zinfandel.",
+   "Camp Roberts opened in 1941, and the population rose from 3,045 in 1940 to 6,677 in 1960 and 31,490 in 2020. The Paso Robles AVA was established in 1983, and wine and tourism reshaped the economy as wineries grew from fewer than 20 in 1990 to more than 200. About 37% of residents are Hispanic or Latino, and a 2023 survey through the Mixteco/Indígena Community Organizing Project found Indigenous migrants from Latin America among the town’s vineyard workers. Northern Chumash and Salinan tribes continue language and cultural work in the region."
+  ],
+  "deepTitle": "Springs and vines",
+  "deep": [
+   "Mission San Miguel Arcángel, founded on 25 July 1797 north of town on the Salinas River, stood on El Camino Real, which ran right next to a large Salinan village. After a fire in 1806, Salinan people at the mission made nearly 36,000 roof tiles and adobe blocks over ten years, and the new church was finished in 1818. Its murals, completed with Salinan artists under Esteban Munras by 1821, have never been retouched.",
+   "The Templeton Gap vineyards are among the oldest in the area: Adolph Siot planted grapes along today’s Vineyard Drive in 1856, the Rotta family bought his winery in 1908, and the Pesentis planted in 1923. Italian families farmed small Zinfandel vineyards through Prohibition, when growing grapes and making limited wine at home stayed legal, and sold much of it as jug wine until the 1970s.",
+   "On 22 December 2003 the magnitude 6.5 San Simeon earthquake damaged downtown. Two people died when an unreinforced masonry building collapsed, the flow of local hot springs changed, and the state’s Seismic Safety Commission stressed the need to retrofit unreinforced masonry. The quake also badly damaged the sanctuary at Mission San Miguel, which has since been repaired and reopened."
+  ]
+ },
+ "hero": {
+  "file": "Route 1 - San Luis Obispo North Coast Byway - Open Spaces in Paso - NARA - 7721442.jpg",
+  "alt": "A field of flowers extends to a hillside in Paso Robles, California"
+ },
+ "verification": {
+  "checkedOn": "2026-12-07",
+  "claims": [
+   {
+    "field": "place.climate",
+    "claim": "Monthly highs, lows, precipitation, frost-free days, GDD, diurnal swings",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC/lowC/precipMm match the sheet; frostFreeDays 257; gdd 2376; summer swing 21.9, winter 14.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort / summaryImmersive / experience.feel",
+    "claim": "Summer afternoons near 34 °C, nights near 12 °C, swing about 22 °C; winter afternoons near 17 °C, nights near 2 °C; roughly 300 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 33.9, meanLowC 12; winter 16.7 / 2.3; summerDayNightSwingC 21.9; annual precipMm 298.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter frost on about 29 nights, about 185 mm Dec–Feb; spring 20→28 °C highs, 4→8 °C lows; summer about 51 days above 35 °C; autumn 33→21 °C highs, 11→4 °C lows",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 29.4; winter precipMm 184.4; Mar 20/4.4, May 27.8/8.1; daysAbove35C 51.2; Sep 32.6/10.9, Nov 20.6/3.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold / homeGarden",
+    "claim": "About 29 frost nights; coldest night of an average year near −5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 29.4; coldestNightOfAnAverageYearC −4.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]–[2]",
+    "claim": "Summer humidity near 20%; longest dry spell about 165 days; nearly all rain Nov–Apr",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "humidityPct Jul 19.5, Aug 19; longestDrySpellDays 165.2; Nov–Apr 274 of 298 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer highs about 0.5 °C above the 1991–2020 average",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC 0.5 (summer highs)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk / Csa margin: record just below the aridity line (about 322 mm for a 16 °C mean with winter rain); city station at 388 mm is Csa",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 298.2; mean of monthly highs and lows ≈ 16 °C; Oct–Mar holds about 91% of rain",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.lat / lon / elevationM / municipality",
+    "claim": "Coordinates 35.6285, −120.6504; USGS elevation 223 m; officially El Paso de Robles",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paso_Robles,_California",
+    "quote": "35.628513; -120.650356 … Elevation 732 ft (223 m) … Paso Robles, officially El Paso de Robles, is a city in San Luis Obispo County",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[0] / history",
+    "claim": "Population 31,490 (2020); 3,045 in 1940, 6,677 in 1960; Pass of the Oaks; incorporated 1889 around mineral springs and the railroad",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paso_Robles,_California",
+    "quote": "The modern town developed around mineral springs and the railroad and incorporated in 1889 … population rose from 3,045 in 1940 to 6,677 in 1960",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Milliken and Johnson: Northern Chumash at contact; Salinan later along San Miguel–Santa Margarita corridor; elewexe; villages emptied by end of 1805",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paso_Robles,_California",
+    "quote": "by the end of 1805 the villages of the Paso Robles and Santa Margarita regions had been emptied",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Micheltorena grant to Narváez 1844; Blackburns and Godchaux 1857; hotel and baths 1864; first train 31 Oct 1886; 228 lots; almond warehouse 1922, decline 1930s; Paderewski 1914",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paso_Robles,_California",
+    "quote": "The first train arrived on October 31, 1886, and an auction the following month sold 228 town lots.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Paderewski established a vineyard where Zinfandel was introduced",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paso_Robles_AVA",
+    "quote": "In 1914, Ignacy Jan Paderewski … established a vineyard on his ranch. The Zinfandel grape was introduced to the area in this vineyard.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Camp Roberts 1941; AVA 1983; 36.7% Hispanic or Latino; 2023 MICOP survey found Indigenous residents in viticulture",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paso_Robles,_California",
+    "quote": "Initial findings included participants living in Paso Robles and working in viticulture",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2] / travelerFit / summaryImmersive",
+    "claim": "Fewer than 20 wineries in 1990, more than 200 today",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paso_Robles_AVA",
+    "quote": "Since 1990, when there were fewer than 20 wineries in Paso Robles … the number rise to more than 200 wineries today",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "San Simeon earthquake 22 Dec 2003, M6.5, two deaths, hot springs flow altered; Seismic Safety Commission stressed retrofitting",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paso_Robles,_California",
+    "quote": "Two people died when an unreinforced masonry building collapsed. The earthquake also altered the flow of local hot springs.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Quake badly damaged the Mission San Miguel sanctuary, since repaired and reopened",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Miguel,_San_Luis_Obispo_County,_California",
+    "quote": "The 2003 San Simeon earthquake caused severe damage to the sanctuary at Mission San Miguel … the mission has since reopened.",
+    "via": "page"
+   },
+   {
+    "field": "profile.confidenceNotes / risks.extremeHeat",
+    "claim": "City station USC00046730: 388 mm, about 21 days ≥100 °F, 54 freezing nights; airport about 6.4 km northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paso_Robles,_California",
+    "quote": "Annual precipitation averaged 15.26 inches (388 mm) … about 21 days … at least 100 °F (38 °C) and 54 nights … at or below freezing",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2] / risks.drought",
+    "claim": "Seven shallow river wells, Nacimiento entitlement 6,488 acre-feet; KCBX Dec 2025 well failures; 2023 recycled-water funding approved",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paso_Robles,_California",
+    "quote": "its seven shallow river wells normally provide more than half of its supply. Its Nacimiento entitlement is 6,488 acre-feet",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo / liveSignals",
+    "claim": "Mid-State Fair since 1946, 12 days in July; Paso Wine Fest in May; harvest events in October; museum in former Carnegie library in 1.9 ha Downtown City Park; Lake Nacimiento boating, fishing, water skiing; US 101, SR 46, Coast Starlight, airport with no scheduled service; KCBX 2022 housing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paso_Robles,_California",
+    "quote": "The California Mid-State Fair, first held in 1946, takes place over 12 days in July … Paso Wine Fest in May and harvest events in October",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / deepSections[0] / whyDistinct",
+    "claim": "Templeton Gap: passes in Santa Lucia crest west of Templeton in Monterey Formation; marine layer 430–550 m; flows along Hwy 46 West to El Pomar, Creston, Estrella; breeze by 3 p.m.; ocean 33 km at Cayucos",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Templeton_Gap_District_AVA",
+    "quote": "as the marine layer builds across Estero Bay to altitudes of 1,400 to 1,800 ft (430–550 m), the heavier marine air spills across the range crest",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / deepSections[0]",
+    "claim": "Hills east of the Salinas River at 396–436 m temper the cooling; ridge along Summit, Kiler, Peachy canyons separates warmer Adelaida District",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Templeton_Gap_District_AVA",
+    "quote": "A line of hills at elevations of 1,300 to 1,432 ft (396–436 m) … separating the Templeton Gap area from the warmer Adelaida District area to the north",
+    "via": "page"
+   },
+   {
+    "field": "deepSections[0]",
+    "claim": "Ken Volk coined ‘Templeton Gap’, vineyard southeast of Templeton in 1982",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Templeton_Gap_District_AVA",
+    "quote": "The term “Templeton Gap” was coined by Ken Volk … who established a vineyard along Templeton Road, southeast of Templeton in 1982",
+    "via": "page"
+   },
+   {
+    "field": "nearbyContrasts[1] / thingsToDo[3]",
+    "claim": "Most maritime part of the AVA, more fog, persistent sea breezes, harvest 10–14 days later",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Templeton_Gap_District_AVA",
+    "quote": "the most maritime climate within the Paso Robles viticultural area … harvest dates of approximately 10 to 14 days later",
+    "via": "page"
+   },
+   {
+    "field": "soil.phRange / soil.notes",
+    "claim": "Templeton Gap District soils pH 6.1–6.8 or 7.0–7.8 at surface, 7.9–8.4 at depth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Templeton_Gap_District_AVA",
+    "quote": "A horizons with pH values of 6.1 to 6.8 … almost all soils are alkaline at depth, with common pH values of 7.9–8.4",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Siot 1856 on Vineyard Drive; Rotta 1908; Pesenti 1923; Prohibition rules; jug wine until 1970s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Templeton_Gap_District_AVA",
+    "quote": "Grape growing in the region began in 1856, when a Frenchman named Adolph Siot planted the first vineyard along a road now known as Vineyard Drive.",
+    "via": "page"
+   },
+   {
+    "field": "growability.growsWell",
+    "claim": "Zinfandel heritage grape; Cabernet Sauvignon; Syrah, Viognier, Roussanne; Grenache and Mourvèdre among 40+ varieties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paso_Robles_AVA",
+    "quote": "still acknowledged for its heritage grape, Zinfandel … Rhône varieties, including the first Syrah … as well as Viognier and Roussanne",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[1]",
+    "claim": "Templeton CDP, 8,386 (2020); SR 46 meets US 101 at the town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Templeton,_California",
+    "quote": "As of the 2020 census, Templeton had a population of 8,386 … State Route 46 intersects U.S. 101 on the northern edge of the town.",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[2]",
+    "claim": "Atascadero 29,773 (2020); founded 1913 by Edward Gardner Lewis as a planned agricultural colony",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atascadero,_California",
+    "quote": "Edward Gardner Lewis founded the Atascadero Colony in 1913 as a planned agricultural community. … Its population was 29,773 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone[3]",
+    "claim": "San Miguel unincorporated, 3,172 (2020), founded with the mission in 1797",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Miguel,_San_Luis_Obispo_County,_California",
+    "quote": "As of the 2020 census, the population was 3,172. San Miguel was founded by the Spanish in 1797",
+    "via": "page"
+   },
+   {
+    "field": "nearbyContrasts[0]",
+    "claim": "Morro Bay at 19 m; 1991–2020 August mean maximum about 21 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morro_Bay,_California",
+    "quote": "Elevation 62 ft (19 m) … Climate data for Morro Bay, CA (1991–2020 normals) … Aug 69.7 (20.9)",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[0] / history.deep[0]",
+    "claim": "Mission founded 25 July 1797 on El Camino Real next to a large Salinan village; fire 1806; nearly 36,000 tiles and adobe blocks; church 1818; murals with Salinan help under Munras by 1821, never retouched",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/mission-san-miguel-arc%C3%A0ngel-ca.htm",
+    "quote": "For the next 10 years, Salinan neophytes made nearly 36,000 roof tiles and adobe blocks … by 1818, the new church … was finished.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange / risks",
+    "claim": "EPA: state warming, heat waves more common; more need for water, less supply, more severe droughts; more wildfire; smoke; insufficient chill; top-quality grape area may shrink by more than 50% in 75 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "The changing climate is likely to increase the need for water but reduce the supply. … Heat waves are becoming more common",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Public-domain NARA photo; caption: a field of flowers extends to the hillside in Paso Robles",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Route_1_-_San_Luis_Obispo_North_Coast_Byway_-_Open_Spaces_in_Paso_-_NARA_-_7721442.jpg",
+    "quote": "Original Caption: A field of flowers extends to the hillside in Paso Robles … Status: Public domain.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Estrella Fire, July 2026, about 35 acres (14 ha) in the Estrella Riverbed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fire.ca.gov/incidents/2026/7/29/estrella-fire/",
+    "quote": "The July 2026 Estrella Fire burned about 35 acres in the Estrella Riverbed near Paso Robles",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Chimney Fire, August 2016, evacuations on the south side of Lake Nacimiento",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fire.ca.gov/incidents/2016/8/13/chimney-fire",
+    "quote": "The Chimney Fire started on August 13, 2016, south of Lake Nacimiento … evacuations centered on the lake's south-side communities",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood / storm / deepSections[2]",
+    "claim": "9 Jan 2023: Salinas River above flood stage, evacuations, 13th Street Bridge closed almost 20 hours and reopened 10 Jan",
+    "verdict": "supported",
+    "sourceUrl": "https://pasoroblesdailynews.com/?p=168684",
+    "quote": "The bridge had been closed for almost 20 hours as floodwaters … caused the Salinas River to rise within three feet of the bridge.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Three people rescued from the Salinas River on 9 January 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://pasoroblespress.com/three-rescued-from-salinas-river-in-paso-robles-monday",
+    "quote": "on Monday, Jan. 9, Paso Robles Fire & Emergency Services … rescue three individuals from the Salinas River",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Wine alliance claims a greater day-to-night swing than any other California appellation",
+    "verdict": "supported",
+    "sourceUrl": "https://pasowine.com/paso-robles/geography-climate/",
+    "quote": "Paso Robles has a greater day-to-night temperature swing than any other appellation in California",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA zone 9a for El Paso de Robles (third-party lookup; state map colour consistent, Daymet coldest night −4.6 °C fits 9a)",
+    "verdict": "supported",
+    "sourceUrl": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/zones/CA/693",
+    "quote": "the United States Department of Agriculture has given El Paso de Robles a growing zone designation of 9a … based on the latest 2023 USDA map",
+    "via": "search-snippet"
+   },
+   {
+    "field": "soil.notes",
+    "claim": "Linne: moderately deep, well drained, from soft shale and sandstone; listed in Paso Robles map units",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LINNE.html",
+    "quote": "Linne soils are moderately deep and well drained, formed from weathered fairly soft shale and sandstone",
+    "via": "search-snippet"
+   },
+   {
+    "field": "soil.notes",
+    "claim": "Arbuckle very deep, well drained on alluvium; Positas deep, moderately well drained on stream terraces; both in Paso Robles Area survey",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/POSITAS.html",
+    "quote": "Positas as deep to very deep, moderately well drained soils on stream terraces … Arbuckle soils are very deep and well drained, formed in alluvium",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.orchard / growsWell",
+    "claim": "Nut orchards in Atascadero, Paso Robles, San Miguel, Templeton; district known more for olives and grapes than almonds",
+    "verdict": "supported",
+    "sourceUrl": "https://issuu.com/colonymagazine/docs/pm262-feb23/s/18185053",
+    "quote": "nut orchards in Atascadero, Paso Robles, San Miguel, Santa Margarita/Pozo, and Templeton … known today more for its olives and grapes",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.tricky",
+    "claim": "Young walnut and pistachio trees vulnerable to early autumn frosts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.growingproduce.com/?p=29020",
+    "quote": "very young trees can be killed outright by frost … unhardened and vigorous young walnut trees are especially vulnerable to sudden autumn freeze events",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "between the Santa Lucia Range to the west and lower hills to the east, which rise to 396–436 m near Templeton. West of Templeton, streams have cut low passes through the range’s crest, the Templeton Gap, through which marine air spills when the coastal marine layer builds to 430–550 m.",
+    "now": "between the Santa Lucia Range to the west and, near Templeton, a line of hills east of the river at elevations of 396–436 m. West of Templeton, streams have cut low passes through the range’s crest, together called the Templeton Gap, through which marine air spills when the marine layer over Estero Bay builds to altitudes of 430–550 m.",
+    "why": "The 396–436 m hills are the eastern boundary of the Templeton Gap District, east of the Salinas River, not generic hills east of Paso Robles; marine-layer height is given for Estero Bay."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "in July 2026 a fire burned about 14 ha in a riverbed near town",
+    "now": "in July 2026 the Estrella Fire burned about 14 ha in the Estrella River bed near town",
+    "why": "CAL FIRE names the fire and the riverbed (Estrella River)."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Winter atmospheric-river storms bring the main weather hazard, as in January 2023, when flooding closed roads west of the city.",
+    "now": "Winter storms bring the main weather hazard, as on 9 January 2023, when the rising Salinas River closed the 13th Street Bridge for almost a day.",
+    "why": "Road closures west of the city (Peachy Canyon) and the ‘atmospheric-river’ label could not be confirmed; the bridge closure is reported by Paso Robles Daily News."
+   },
+   {
+    "field": "place.growability.growsWell[5]",
+    "was": "still grown in small orchards",
+    "now": "still grown in orchards",
+    "why": "Source names nut orchards in these towns but not their size."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "which growers note are vulnerable to early frosts",
+    "now": "which California orchard advisers describe as vulnerable to early autumn frosts",
+    "why": "Sources are general California orchard guidance, not Paso Robles growers."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "with small nut orchards still around",
+    "now": "with nut orchards still around",
+    "why": "Orchard size not in source."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map shades the Paso Robles area as zone 9a, and the record’s coldest night of an average year is about −5 °C. Plants that tolerate dry heat do best; summer rain is close to nil, so anything leafy needs water from wells or the city’s supply.",
+    "now": "Third-party lookups of the 2023 USDA map put Paso Robles in zone 9a, and the Templeton Gap District to the south spans 8b–9a; the record’s coldest night of an average year, about −5 °C, fits 9a, though the city’s own station logs more frost, so low-lying lots may behave like 8b. Plants that tolerate dry heat do best; summer rain is close to nil, so anything leafy needs water from wells or the city’s supply.",
+    "why": "The zone was read by colour from the USDA state map and a third-party lookup; the colour read is ambiguous at that scale and Wikipedia gives 8b–9a for the adjacent Templeton Gap District."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "a train and highway link along the coast",
+    "now": "a train and highway link along the Central Coast",
+    "why": "US 101 and the Coast Starlight run inland here, through the Central Coast region, not along the shore."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].population",
+    "was": "8,368 (2020)",
+    "now": "8,386 (2020)",
+    "why": "Templeton’s Wikipedia infobox and 2020-census section give 8,386; the 8,368 in its lead is a transposition."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "with Salinan speakers later living along the upper Salinas corridor",
+    "now": "with Salinan speakers later living along the San Miguel–Santa Margarita corridor",
+    "why": "Source names the San Miguel–Santa Margarita corridor."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "and the city incorporated on 11 March 1889",
+    "now": "and the city incorporated in 1889",
+    "why": "Sources disagree on the day (11 March per the city via Wikipedia; 25 February per the 1983 AVA ruling); year only."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "pressed for retrofitting of unreinforced masonry",
+    "now": "stressed the need to retrofit unreinforced masonry",
+    "why": "Source: the investigation ‘emphasized … the need for seismic retrofitting’."
+   },
+   {
+    "field": "history.why",
+    "was": "That pairing, with hot springs underground and terraces of alluvial soil, drew a spa resort, then almond growers, then the vineyards that now define the town.",
+    "now": "Hot springs drew the first resort and the railroad a town; almond orchards came and went, and vineyards now define the place.",
+    "why": "The spa grew from the hot springs, not the day–night climate; vineyards (1856) predate the almond era, so the sequence was wrong."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "in 2023 the city funded a recycled-water pipeline",
+    "now": "in 2023 the city approved funding for a recycled-water pipeline",
+    "why": "Source says the council approved funding, not that the pipeline was funded or built."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "an atmospheric-river storm pushed",
+    "now": "a winter storm pushed",
+    "why": "Storm type not stated in the sources read."
+   },
+   {
+    "field": "hero.alt",
+    "was": "A field of flowers extending to the hillside in Paso Robles, California (National Scenic Byways Program photograph, public domain)",
+    "now": "A field of flowers extends to a hillside in Paso Robles, California",
+    "why": "Matches the NARA caption on the Commons file page; licence note removed from alt text."
+   },
+   {
+    "field": "place.koppen",
+    "was": "BSk / Csa margin",
+    "now": "Csa",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "A Salinas River wine town where summer afternoons near 34 °C fall to nights near 12 °C; growers credit marine air through the Templeton Gap for part of that swing.",
+    "now": "A Salinas River wine town where summer afternoons near 33 °C fall to nights near 12 °C; growers credit marine air through the Templeton Gap for part of that swing.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "By mid-afternoon in July the oak-dotted hills around Paso Robles are bleached gold and the air is hot and dry, with afternoons near 34 °C. Then the wind turns. West of town the Santa Lucia Range stands between the Salinas River valley and the sea, but its crest dips into low passes west of Templeton, and when the marine layer over Estero Bay builds high enough, cool air pours through them and spreads east across the lowlands. Nights in the station-corrected record fall to near 12 °C, a summer day–night swing of about 22 °C. Winter is short, green and mild, with afternoons near 17 °C, nights near 2 °C and almost all of the year’s roughly 300 mm of rain. The town grew around hot springs and a railroad, and now serves a wine region of more than 200 wineries; water, heat and housing costs are its honest constraints.",
+    "now": "By mid-afternoon in July the oak-dotted hills around Paso Robles are bleached gold and the air is hot and dry, with afternoons near 33 °C. Then the wind turns. West of town the Santa Lucia Range stands between the Salinas River valley and the sea, but its crest dips into low passes west of Templeton, and when the marine layer over Estero Bay builds high enough, cool air pours through them and spreads east across the lowlands. Nights in the station-corrected record fall to near 12 °C, a summer day–night swing of about 22 °C. Winter is short, green and mild, with afternoons near 17 °C, nights near 2 °C and almost all of the year’s roughly 300 mm of rain. The town grew around hot springs and a railroad, and now serves a wine region of more than 200 wineries; water, heat and housing costs are its honest constraints.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "By mid-afternoon in July the oak-dotted hills around Paso Robles are bleached gold and the air is hot and dry, with afternoons near 33 °C. Then the wind turns. West of town the Santa Lucia Range stands between the Salinas River valley and the sea, but its crest dips into low passes west of Templeton, and when the marine layer over Estero Bay builds high enough, cool air pours through them and spreads east across the lowlands. Nights in the station-corrected record fall to near 12 °C, a summer day–night swing of about 22 °C. Winter is short, green and mild, with afternoons near 17 °C, nights near 2 °C and almost all of the year’s roughly 300 mm of rain. The town grew around hot springs and a railroad, and now serves a wine region of more than 200 wineries; water, heat and housing costs are its honest constraints.",
+    "now": "By mid-afternoon in July the oak-dotted hills around Paso Robles are bleached gold and the air is hot and dry, with afternoons near 33 °C. Then the wind turns. West of town the Santa Lucia Range stands between the Salinas River valley and the sea, but its crest dips into low passes west of Templeton, and when the marine layer over Estero Bay builds high enough, cool air pours through them and spreads east across the lowlands. Nights in the station-corrected record fall to near 12 °C, a summer day–night swing of about 21 °C. Winter is short, green and mild, with afternoons near 17 °C, nights near 2 °C and almost all of the year’s roughly 300 mm of rain. The town grew around hot springs and a railroad, and now serves a wine region of more than 200 wineries; water, heat and housing costs are its honest constraints.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "By mid-afternoon in July the oak-dotted hills around Paso Robles are bleached gold and the air is hot and dry, with afternoons near 33 °C. Then the wind turns. West of town the Santa Lucia Range stands between the Salinas River valley and the sea, but its crest dips into low passes west of Templeton, and when the marine layer over Estero Bay builds high enough, cool air pours through them and spreads east across the lowlands. Nights in the station-corrected record fall to near 12 °C, a summer day–night swing of about 21 °C. Winter is short, green and mild, with afternoons near 17 °C, nights near 2 °C and almost all of the year’s roughly 300 mm of rain. The town grew around hot springs and a railroad, and now serves a wine region of more than 200 wineries; water, heat and housing costs are its honest constraints.",
+    "now": "By mid-afternoon in July the oak-dotted hills around Paso Robles are bleached gold and the air is hot and dry, with afternoons near 33 °C. Then the wind turns. West of town the Santa Lucia Range stands between the Salinas River valley and the sea, but its crest dips into low passes west of Templeton, and when the marine layer over Estero Bay builds high enough, cool air pours through them and spreads east across the lowlands. Nights in the station-corrected record fall to near 12 °C, a summer day–night swing of about 21 °C. Winter is short, green and mild, with afternoons near 17 °C, nights near 1 °C and almost all of the year’s roughly 375 mm of rain. The town grew around hot springs and a railroad, and now serves a wine region of more than 200 wineries; water, heat and housing costs are its honest constraints.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Hot inland air over the Salinas River valley and cool marine air over Estero Bay are separated only by the Santa Lucia Range, whose crest is lower west of Templeton. As the valley heats, the pressure difference pulls the deepening marine layer through those passes and east across the lowlands, so evenings cool quickly; dry air and clear skies probably help nights cool further. Coastal towns such as Morro Bay stay cool all day, while the 2014 federal AVA ruling describes the Adelaida District, north of a ridge along Peachy Canyon, as warmer and more sheltered from the gap’s air. The 22 °C summer swing is measured at the airport; how much of it the gap supplies, rather than dry-air cooling, has not been measured for the town itself.",
+    "now": "Hot inland air over the Salinas River valley and cool marine air over Estero Bay are separated only by the Santa Lucia Range, whose crest is lower west of Templeton. As the valley heats, the pressure difference pulls the deepening marine layer through those passes and east across the lowlands, so evenings cool quickly; dry air and clear skies probably help nights cool further. Coastal towns such as Morro Bay stay cool all day, while the 2014 federal AVA ruling describes the Adelaida District, north of a ridge along Peachy Canyon, as warmer and more sheltered from the gap’s air. The 21 °C summer swing is in the record matched to the downtown station; how much of it the gap supplies, rather than dry-air cooling, has not been measured for the town itself.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Almonds were once the town’s orchard crop, but the industry declined in the 1930s; today olives and grapes define the district, with nut orchards still around Paso Robles, Templeton and San Miguel. In the editor’s reading, about 29 frost nights a year and a dry summer make irrigation and frost planning the two decisions that matter.",
+    "now": "Almonds were once the town’s orchard crop, but the industry declined in the 1930s; today olives and grapes define the district, with nut orchards still around Paso Robles, Templeton and San Miguel. In the editor’s reading, about 41 frost nights a year and a dry summer make irrigation and frost planning the two decisions that matter.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Third-party lookups of the 2023 USDA map put Paso Robles in zone 9a, and the Templeton Gap District to the south spans 8b–9a; the record’s coldest night of an average year, about −5 °C, fits 9a, though the city’s own station logs more frost, so low-lying lots may behave like 8b. Plants that tolerate dry heat do best; summer rain is close to nil, so anything leafy needs water from wells or the city’s supply.",
+    "now": "Third-party lookups of the 2023 USDA map put Paso Robles in zone 9a, and the Templeton Gap District to the south spans 8b–9a; the record’s coldest night of an average year, about −5 °C, fits 9a; frost comes on about 41 nights a year, and low-lying lots may run colder. Plants that tolerate dry heat do best; summer rain is close to nil, so anything leafy needs water from wells or the city’s supply.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "About 300 mm of rain falls a year, almost none from May to September, and groundwater depletion in the Paso Robles basin has caused continuing rural well failures; EPA expects California droughts to become more severe.",
+    "now": "About 375 mm of rain falls a year, almost none from May to September, and groundwater depletion in the Paso Robles basin has caused continuing rural well failures; EPA expects California droughts to become more severe.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The station-corrected record averages about 51 days a year above 35 °C, and the city station averaged about 21 days at or above 38 °C in 1991–2020; EPA notes heat waves are becoming more common in California.",
+    "now": "The station-corrected record averages about 36 days a year above 35 °C, and the city station averaged about 21 days at or above 38 °C in 1991–2020; EPA notes heat waves are becoming more common in California.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "About 29 frost nights a year in the record, with the coldest night of an average year near −5 °C; hard freezes are short.",
+    "now": "About 41 frost nights a year in the record, with the coldest night of an average year near −5 °C; hard freezes are short.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "On Estero Bay about 34 km southwest of Paso Robles, at an elevation of 19 m; NOAA’s 1991–2020 normals there give an average August maximum of about 21 °C, against about 35 °C in Paso Robles’ record, because the ocean moderates the coast all day, while Paso Robles gets its marine air only through the gap.",
+    "now": "On Estero Bay about 34 km southwest of Paso Robles, at an elevation of 19 m; NOAA’s 1991–2020 normals there give an average August maximum of about 21 °C, against about 34 °C in Paso Robles’ record, because the ocean moderates the coast all day, while Paso Robles gets its marine air only through the gap.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "On the ocean side of the Santa Lucia Range, about 125 km northwest; the atlas record there gives an August average high of 25 °C and about 960 mm of rain a year, more than three times Paso Robles’ total.",
+    "now": "On the ocean side of the Santa Lucia Range, about 125 km northwest; the atlas record there gives an August average high of 25 °C and about 960 mm of rain a year, about two and a half times Paso Robles’ total.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Dry heat by day and a sweater by night. Summer afternoons near 34 °C give way to evenings cooled by marine air spilling through the Santa Lucia passes, and winter is short, mild and green.",
+    "now": "Dry heat by day and a sweater by night. Summer afternoons near 33 °C give way to evenings cooled by marine air spilling through the Santa Lucia passes, and winter is short, mild and green.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 17 °C and nights near 2 °C, with frost on about 29 nights a year. About 185 mm of rain falls from December to February, most of the year’s total, and the bleached hills turn green.",
+    "now": "Afternoons near 17 °C and nights near 1 °C, with frost on about 41 nights a year. About 230 mm of rain falls from December to February, most of the year’s total, and the bleached hills turn green.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 20 °C in March to 28 °C in May and nights from 4 °C to 8 °C. Rain tapers to almost nothing by May, and the hills hold their green briefly before drying.",
+    "now": "Afternoons climb from about 20 °C in March to 27 °C in May and nights from 4 °C to 8 °C. Rain tapers to almost nothing by May, and the hills hold their green briefly before drying.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Hot and dry: afternoons near 34 °C, with about 51 days a year above 35 °C, and nights near 12 °C as marine air spills inland through the Templeton Gap. Barely any rain falls from June to August.",
+    "now": "Hot and dry: afternoons near 33 °C, with about 36 days a year above 35 °C, and nights near 12 °C as marine air spills inland through the Templeton Gap. Barely any rain falls from June to August.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons ease from about 33 °C in September to 21 °C in November, and nights from 11 °C to 4 °C. Harvest runs through the vineyards, and the first rains usually return in October and November.",
+    "now": "Afternoons ease from about 32 °C in September to 21 °C in November, and nights from 10 °C to 3 °C. Harvest runs through the vineyards, and the first rains usually return in October and November.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Daymet temperature and precipitation corrected to GHCN-Daily USW00093209 (PASO ROBLES MUNI AP, 4.9 km, 35 overlapping years): Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin. That airport station is about 6 km northeast of downtown. The city’s own NOAA station (USC00046730) recorded wetter and frostier 1991–2020 normals, about 388 mm of rain and 54 nights at or below freezing, so a lot’s frost and rain depend on where it sits. At about 300 mm a year the record falls just below the Köppen aridity line, hence the BSk / Csa margin; the city station’s total puts it in Csa. The Templeton Gap mechanism comes from the 2014 federal AVA ruling; its effect on the town itself is inferred, not measured. Risk levels and scores are editorial.",
+    "now": "Daymet temperature and precipitation corrected to the downtown NOAA station (GHCN-Daily USC00046730, record since 1894, 3.2 km, 35 overlapping years). The airport station about 5 km northeast, on higher ground, is drier (about 294 mm a year) with fewer frost nights, so it is not used; a lot’s frost and rain still depend on where it sits. At about 375 mm a year the record is above the Köppen aridity threshold for its temperature (about 311 mm), so the class is Csa. The Templeton Gap mechanism comes from the 2014 federal AVA ruling; its effect on the town itself is inferred, not measured. Risk levels and scores are editorial.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The station-corrected record for Paso Robles gives a summer day–night swing of about 22 °C: July and August afternoons average about 35 °C and nights about 12–13 °C. Winter’s swing is smaller, about 14 °C. The region’s wine alliance claims a larger day-to-night swing than any other California appellation, but no comparison across all appellations was found, so that remains a promotional claim.",
+    "now": "The station-corrected record for Paso Robles gives a summer day–night swing of about 21 °C: July and August afternoons average about 33–34 °C and nights about 12 °C. Winter’s swing is smaller, about 16 °C. The region’s wine alliance claims a larger day-to-night swing than any other California appellation, but no comparison across all appellations was found, so that remains a promotional claim.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "Rain is scarce and seasonal: about 300 mm a year in the record, nearly all from November to April, and the longest dry spell of an average year runs about 165 days. The city draws water from seven shallow wells along the Salinas River, groundwater from the Paso Robles basin, and an entitlement of 6,488 acre-feet a year from Lake Nacimiento.",
+    "now": "Rain is scarce and seasonal: about 375 mm a year in the record, nearly all from November to April, and the longest dry spell of an average year runs about 160 days. The city draws water from seven shallow wells along the Salinas River, groundwater from the Paso Robles basin, and an entitlement of 6,488 acre-feet a year from Lake Nacimiento.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "history.why",
+    "was": "Paso Robles lies where the Salinas River runs north through the inner Coast Ranges, about 33 km from the sea at Cayucos but walled off from it by the Santa Lucia Range. Summer air over the valley heats quickly in dry sunshine, and in the afternoon cooler marine air spills through low passes west of Templeton and flows east across the lowlands. The result is hot days and cool nights, a summer swing of about 22 °C in the station-corrected record. Hot springs drew the first resort and the railroad a town; almond orchards came and went, and vineyards now define the place.",
+    "now": "Paso Robles lies where the Salinas River runs north through the inner Coast Ranges, about 33 km from the sea at Cayucos but walled off from it by the Santa Lucia Range. Summer air over the valley heats quickly in dry sunshine, and in the afternoon cooler marine air spills through low passes west of Templeton and flows east across the lowlands. The result is hot days and cool nights, a summer swing of about 21 °C in the station-corrected record. Hot springs drew the first resort and the railroad a town; almond orchards came and went, and vineyards now define the place.",
+    "why": "2026-12-07 climate record re-based on the downtown station USC00046730 (was the airport, USW00093209); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons ease from about 32 °C in September to 21 °C in November, and nights from 10 °C to 3 °C. Harvest runs through the vineyards, and the first rains usually return in October and November.",
+    "now": "September is still summer, near 32 °C in the afternoon; November afternoons are about 21 °C, and nights drop from 10 °C to 3 °C. Harvest runs through the vineyards, and the first rains usually return in October and November.",
+    "why": "2026-12-07 voice check: sentence pattern repeated across nine places; figures unchanged."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.storm.note",
+    "claim": "January 2023 flooding closed roads west of the city",
+    "why": "Peachy Canyon Road closure seen only as a URL in the writer’s list; not confirmed in sources read. Replaced with the confirmed 13th Street Bridge closure."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "the 9 January 2023 storm was an atmospheric river",
+    "why": "Storm type not stated in the sources read."
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "incorporated on 11 March 1889 (exact day)",
+    "why": "Wikipedia’s two pages disagree (11 March vs 25 February); year kept."
+   }
+  ]
+ }
+}

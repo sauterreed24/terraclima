@@ -257,6 +257,69 @@
         "annualTempMaeC": 0.8
       },
       "notes": "Daymet grid checked against GHCN-Daily USC00084095 (HOMESTEAD GEN AVIATION AP, 11.1 km, 31 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+    },
+    "eastport-me": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00172426",
+          "name": "EASTPORT",
+          "lat": 44.9067,
+          "lon": -66.9919,
+          "elevationM": 25.9,
+          "distanceKm": 1,
+          "elevationDeltaM": 23,
+          "usableYears": 15,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00172426 (EASTPORT, 1 km, 15 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 8 %. No correction needed; grid values shown."
+    },
+    "medora-nd": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00325813",
+          "name": "MEDORA",
+          "lat": 46.9161,
+          "lon": -103.5264,
+          "elevationM": 691.3,
+          "distanceKm": 0.5,
+          "elevationDeltaM": 1,
+          "usableYears": 24,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00325813 (MEDORA, 0.5 km, 24 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 8 %. No correction needed; grid values shown."
+    },
+    "hanalei-hi": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00518165",
+          "name": "PRINCEVILLE RCH 1117",
+          "lat": 22.2181,
+          "lon": -159.4828,
+          "elevationM": 66.1,
+          "distanceKm": 2.7,
+          "elevationDeltaM": 53,
+          "usableYears": 15,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 1
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00518165 (PRINCEVILLE RCH 1117, 2.7 km, 15 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown."
     }
   }
 }

@@ -15,49 +15,6 @@
    "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
    "precipRatio": 1.4
   },
-  "paso-robles-ca": {
-   "station": {
-    "network": "GHCNd",
-    "stationId": "USW00093209",
-    "name": "PASO ROBLES MUNI AP",
-    "lat": 35.6694,
-    "lon": -120.6292,
-    "elevationM": 249.9,
-    "distanceKm": 4.9,
-    "elevationDeltaM": -34,
-    "usableYears": 35
-   },
-   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
-   "tmaxDeltaC": [
-    -0.3,
-    0,
-    0.4,
-    1.2,
-    2.1,
-    2.4,
-    2.7,
-    2.7,
-    2.1,
-    1.1,
-    0.1,
-    -0.4
-   ],
-   "tminDeltaC": [
-    -0.8,
-    -0.6,
-    -0.4,
-    -0.5,
-    -0.2,
-    -0.2,
-    -0.4,
-    -0.4,
-    -0.6,
-    -1.2,
-    -1.3,
-    -1.1
-   ],
-   "precipRatio": 0.7
-  },
   "alta-ut": {
    "station": {
     "network": "GHCNd",
@@ -228,90 +185,6 @@
    },
    "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
    "precipRatio": 0.77
-  },
-  "mackinac-island-mi": {
-   "station": {
-    "network": "GHCNd",
-    "stationId": "USC00207274",
-    "name": "ST IGNACE MACKINAC BR",
-    "lat": 45.8489,
-    "lon": -84.7228,
-    "elevationM": 181.4,
-    "distanceKm": 8.5,
-    "elevationDeltaM": 4,
-    "usableYears": 18
-   },
-   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
-   "tmaxDeltaC": [
-    0.1,
-    -0.2,
-    -0.8,
-    -1.3,
-    -1.9,
-    -1.5,
-    -1,
-    -0.6,
-    -0.3,
-    -0.3,
-    0.1,
-    0.1
-   ],
-   "tminDeltaC": [
-    1.6,
-    1.6,
-    1.2,
-    0.8,
-    0.6,
-    1,
-    1.6,
-    2,
-    2.1,
-    1.5,
-    1.2,
-    1.4
-   ]
-  },
-  "dauphin-island-al": {
-   "station": {
-    "network": "GHCNd",
-    "stationId": "USC00012172",
-    "name": "DAUPHIN IS #2",
-    "lat": 30.2506,
-    "lon": -88.0775,
-    "elevationM": 2.4,
-    "distanceKm": 3.1,
-    "elevationDeltaM": -6,
-    "usableYears": 33
-   },
-   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
-   "tmaxDeltaC": [
-    -0.8,
-    -1.2,
-    -1.1,
-    -0.9,
-    -0.8,
-    -0.6,
-    -0.5,
-    -0.5,
-    -0.5,
-    -0.6,
-    -0.7,
-    -0.7
-   ],
-   "tminDeltaC": [
-    1,
-    0.9,
-    1.4,
-    1.6,
-    1.8,
-    1.4,
-    1.2,
-    1.4,
-    1.7,
-    2,
-    1.8,
-    1.2
-   ]
   }
  },
  "station-map": {
@@ -441,48 +314,6 @@
    },
    "notes": "Daymet grid checked against GHCN-Daily USR0000MWEG (WEST GLACIER MONTANA, 2.3 km, 24 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation not compared (no gauge record). No correction needed; grid values shown."
   },
-  "hanalei-hi": {
-   "status": "validated",
-   "stations": [
-    {
-     "network": "GHCNd",
-     "stationId": "USC00518165",
-     "name": "PRINCEVILLE RCH 1117",
-     "lat": 22.2181,
-     "lon": -159.4828,
-     "elevationM": 66.1,
-     "distanceKm": 2.7,
-     "elevationDeltaM": 53,
-     "usableYears": 15,
-     "monthCompletenessMin": 0.8
-    }
-   ],
-   "bias": {
-    "annualTempMaeC": 1
-   },
-   "notes": "Daymet grid checked against GHCN-Daily USC00518165 (PRINCEVILLE RCH 1117, 2.7 km, 15 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown."
-  },
-  "medora-nd": {
-   "status": "validated",
-   "stations": [
-    {
-     "network": "GHCNd",
-     "stationId": "USC00325813",
-     "name": "MEDORA",
-     "lat": 46.9161,
-     "lon": -103.5264,
-     "elevationM": 691.3,
-     "distanceKm": 0.5,
-     "elevationDeltaM": 1,
-     "usableYears": 24,
-     "monthCompletenessMin": 0.8
-    }
-   ],
-   "bias": {
-    "annualTempMaeC": 0.6
-   },
-   "notes": "Daymet grid checked against GHCN-Daily USC00325813 (MEDORA, 0.5 km, 24 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 8 %. No correction needed; grid values shown."
-  },
   "cumberland-island-ga": {
    "status": "validated",
    "stations": [
@@ -503,27 +334,6 @@
     "annualTempMaeC": 0.5
    },
    "notes": "Daymet grid checked against GHCN-Daily USC00082944 (FERNANDINA BEACH, 11 km, 22 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 1 %. No correction needed; grid values shown."
-  },
-  "eastport-me": {
-   "status": "validated",
-   "stations": [
-    {
-     "network": "GHCNd",
-     "stationId": "USC00172426",
-     "name": "EASTPORT",
-     "lat": 44.9067,
-     "lon": -66.9919,
-     "elevationM": 25.9,
-     "distanceKm": 1,
-     "elevationDeltaM": 23,
-     "usableYears": 15,
-     "monthCompletenessMin": 0.8
-    }
-   ],
-   "bias": {
-    "annualTempMaeC": 0.5
-   },
-   "notes": "Daymet grid checked against GHCN-Daily USC00172426 (EASTPORT, 1 km, 15 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 8 %. No correction needed; grid values shown."
   }
  },
  "reviewed-exceptions": {

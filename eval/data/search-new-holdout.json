@@ -149,6 +149,48 @@
    "expect": [
     "st-michaels-md"
    ]
+  },
+  {
+   "q": "eastport maine",
+   "expect": [
+    "eastport-me"
+   ]
+  },
+  {
+   "q": "mackinac",
+   "expect": [
+    "mackinac-island-mi"
+   ]
+  },
+  {
+   "q": "theodore roosevelt national park",
+   "expect": [
+    "medora-nd"
+   ]
+  },
+  {
+   "q": "dauphin island al",
+   "expect": [
+    "dauphin-island-al"
+   ]
+  },
+  {
+   "q": "el paso de robles",
+   "expect": [
+    "paso-robles-ca"
+   ]
+  },
+  {
+   "q": "kauai north shore",
+   "expect": [
+    "hanalei-hi"
+   ]
+  },
+  {
+   "q": "bay of fundy",
+   "expect": [
+    "eastport-me"
+   ]
   }
  ],
  "note": "Search set 3, HELD-OUT half: never tune against these."

@@ -1,0 +1,1289 @@
+{
+ "id": "eastport-me",
+ "group": "usa-9",
+ "place": {
+  "id": "eastport-me",
+  "tier": "A",
+  "country": "USA",
+  "region": "Maine",
+  "municipality": "Eastport",
+  "name": "Eastport",
+  "lat": 44.9033,
+  "lon": -67.0033,
+  "elevationM": 16,
+  "reliefContext": "Eastport covers Moose Island and smaller islands between Cobscook Bay to the west and Passamaquoddy Bay to the east, joined to the mainland by a causeway. The land is low and rocky: the town lies at an elevation of 16 m, and Shackford Head, a peninsula between Cobscook Bay and Broad Cove, reaches an elevation of 46 m.",
+  "biome": "New England–Acadian forest; on the cool-summer Fundy coast of Maine it runs to coniferous forest of balsam fir, red spruce and paper birch.",
+  "koppen": "Dfb",
+  "archetypes": [
+   "cool-summer-maritime",
+   "fog-belt-coast"
+  ],
+  "drivers": [
+   "marine-layer",
+   "upwelling"
+  ],
+  "summaryShort": "The easternmost city in the contiguous US, an island between Passamaquoddy and Cobscook bays with 7.6 m tides, July afternoons near 24°C and water near 11°C in August.",
+  "summaryImmersive": "Twice a day the sea at Eastport’s piers fills and drains again, with tides of about 7.6 m. The city sits on Moose Island between Cobscook Bay and Passamaquoddy Bay, and about 3 km north-northeast of downtown the tide spins up Old Sow, described as the largest tidal whirlpool in the Western Hemisphere. That churn matters for the air. Strong tidal currents keep much of the Bay of Fundy mixed from top to bottom, so its surface stays cold, and warm, moist summer air moving over cold water off Maine condenses into the advection fog the coast is known for. The record here shows July afternoons near 24°C and nights near 13°C, about 164 frost-free days and about 1,350 mm of precipitation spread through every month. Winters are long: January nights near −10°C, frost on about 146 nights and snow on the ground on about 147 days. Across the water lie the Canadian islands of Deer Island and Campobello.",
+  "whyDistinct": "Fundy-region tides are among the largest anywhere, and their currents stir the water column so thoroughly that the sea surface stays cold through summer; on the Maine coast, tides also bring colder water up and hasten fog when warm, moist air arrives from the south. Eastport sits in that churned water, an island ringed by tidal passages. National Weather Service near-shore normals put Eastport’s water at about 11°C even in July and August, but no fog count for the town was found, so its fog is inferred from the regional mechanism. The water also tempers winter: on the 2023 USDA map, Moose Island and the shore are zone 6a, while land a short distance inland is 5b.",
+  "climate": {
+   "tempHighC": [
+    -0.6,
+    0.6,
+    4.5,
+    10.2,
+    15.9,
+    20.5,
+    23.8,
+    23.8,
+    20.2,
+    14.1,
+    8,
+    2.6
+   ],
+   "tempLowC": [
+    -10.3,
+    -9.5,
+    -5,
+    0.3,
+    5.1,
+    9.6,
+    13,
+    12.8,
+    9.5,
+    4.5,
+    -0.4,
+    -6
+   ],
+   "precipMm": [
+    111.1,
+    100.5,
+    119.1,
+    111.4,
+    106.5,
+    110.7,
+    89.8,
+    87,
+    112.9,
+    136.7,
+    124.2,
+    144.5
+   ],
+   "annualPrecipMm": 1354.4,
+   "frostFreeDays": 164,
+   "gdd10": 901,
+   "hardinessZone": "6a",
+   "diurnalSummerC": 10.9,
+   "diurnalWinterC": 9.5
+  },
+  "soil": {
+   "texture": "Thin glacial till over bedrock, with gravels resting on marine clay in places on Moose Island; soil map units for the island itself not confirmed",
+   "drainage": "moderate",
+   "phRange": [
+    4.5,
+    6
+   ],
+   "waterHolding": "moderate",
+   "notes": "The Creasey series, a shallow, somewhat excessively drained soil formed in a thin mantle of glacial till over reddish sandstone or conglomerate, has its type location in neighbouring Perry; USGS mapping of the Eastport quadrangle describes gravels resting on marine clays on Moose Island. No published pH range was confirmed, so the pH range is an editor’s estimate for acid Maine till soils, and drainage and water holding are editor’s estimates for that mix. The series description was read only in search results."
+  },
+  "growability": {
+   "score": 50,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Wild lowbush blueberries, grown on a large scale in eastern coastal Maine",
+    "Potatoes, a crop of Eastport’s 19th-century farms",
+    "Hay, the other staple of those farms",
+    "Lettuce and other greens, started early in cold frames",
+    "Radishes, started early in cold frames",
+    "Scallions, started early in cold frames"
+   ],
+   "tricky": [
+    "Tomatoes without season-extension cover",
+    "Peppers without season-extension cover",
+    "Melons without season-extension cover",
+    "Cucumbers and squash set out before conditions are right",
+    "Eastern hemlock, threatened by the hemlock woolly adelgid, which EPA expects to spread up the Maine coast",
+    "Plants rated only for zone 6b or warmer"
+   ],
+   "orchard": "No orchard tradition turned up in the sources for Eastport, whose 19th-century farms grew hay and potatoes. In the editor’s reading, about 900 growing degree-days above 10°C and about 164 frost-free days favour hardy, early-ripening fruit on sheltered ground.",
+   "homeGarden": "The 2023 USDA map puts Moose Island in zone 6a, with 5b a short way inland. UMaine Extension’s bulletin on extending the gardening season notes that many vegetable crops are very sensitive to cold and grow only in the frost-free months; its advice to start lettuce, other greens, radishes and scallions in cold frames gets them going early, and row covers help tomatoes and melons."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No large fires near Eastport were found in the sources; the island is small and surrounded by water."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Flood exposure here is mainly coastal (see coastal); EPA reports Northeast precipitation from extremely heavy storms has risen 70% since 1958."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "About 85–145 mm falls in every month, though EPA expects Maine’s droughts to worsen in summer and autumn as warming dries the soil."
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening",
+    "note": "The grid record averages no days above 35°C; the Eastport station’s record high is 37°C."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −22°C in the grid record and the Eastport station’s record low is −31°C; EPA reports Maine has warmed about 1.7°C since 1900."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No recurring smoke source near Eastport was found in the sources consulted."
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The 1976 Groundhog Day Gale destroyed many waterfront structures, and on 13 January 2024 the National Weather Service logged Eastport’s Chowderhouse Pier and several wooden docks destroyed."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Ground is low and rocky and no landslides were found in the sources, though marine clays occur near the coast in the Eastport quadrangle."
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "NOAA’s Eastport tide gauge shows relative sea level rising about 2.3 mm a year since 1929, and in January 2024 storm water reached building steps on the waterfront (NWS)."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "grand-manan-nb",
+    "label": "Grand Manan, NB",
+    "note": "About 30 km south-southeast, an island in the Bay of Fundy: the atlas record gives July highs about 2°C lower than Eastport’s and January lows about 3°C milder."
+   },
+   {
+    "placeId": "bar-harbor-me",
+    "label": "Bar Harbor, ME",
+    "note": "About 111 km southwest on Mount Desert Island: the atlas record gives July highs about 2°C lower than Eastport’s and January lows about 1°C milder."
+   },
+   {
+    "label": "Inland Washington County, ME",
+    "note": "On the 2023 USDA hardiness map the zone 6a strip along the shore gives way to zone 5b a short distance inland, where the moderating sea is farther away."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 76,
+   "microclimateUniqueness": 74,
+   "comfort": 56,
+   "resilience": 50,
+   "growability": 50,
+   "tradeoff": 50
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Eastport",
+    "role": "hub",
+    "population": "1,288 (2020)",
+    "note": "Maine’s least-populous city, on Moose Island; incorporated as a town in 1798 and as a city in 1893."
+   },
+   {
+    "name": "Sipayik (Pleasant Point)",
+    "role": "tribal",
+    "population": "692 (2020)",
+    "note": "One of the two reservations of the Passamaquoddy Tribe, on a peninsula between Passamaquoddy Bay and Cobscook Bay; it borders Eastport and Perry."
+   },
+   {
+    "name": "Lubec",
+    "role": "town",
+    "population": "1,237 (2020)",
+    "note": "The easternmost town in the contiguous United States, about 9 km south across the water; home to Quoddy Head State Park."
+   },
+   {
+    "name": "Perry",
+    "role": "town",
+    "population": "802 (2020)",
+    "note": "Mainland town on Passamaquoddy Bay, about 15 km northwest; part of it lies within the Pleasant Point reservation."
+   },
+   {
+    "name": "Campobello Island, NB",
+    "role": "village",
+    "note": "Canadian island about 6 km east-southeast across Friar Roads; site of Roosevelt Campobello International Park and Head Harbour Lighthouse."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk Shackford Head State Park",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A 35 ha park on a Moose Island peninsula between Cobscook Bay and Broad Cove, with the Shackford Head, Schooner and Cony Beach trails; a plaque on Cony Beach marks where five Civil War–era ships were burned for salvage."
+   },
+   {
+    "label": "Watch for Old Sow on a running tide",
+    "kind": "water",
+    "season": "summer",
+    "note": "A tidal whirlpool on the international boundary between Eastport and Deer Island, ringed by smaller ‘piglets’, standing waves and upwellings; small craft are warned to keep clear when the tide is running."
+   },
+   {
+    "label": "Take the ferry to Deer Island",
+    "kind": "water",
+    "season": "summer",
+    "note": "An international ferry crosses from Eastport to Deer Island, New Brunswick, during the summer months."
+   },
+   {
+    "label": "Fourth of July and Old Home Week",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Maine’s largest Fourth of July celebration begins on Canada Day, with a parade, fireworks over the bay and, since 1905, port calls by US Navy and Coast Guard ships."
+   },
+   {
+    "label": "Maine Salmon Festival and the Pirate Festival",
+    "kind": "culture",
+    "season": "autumn",
+    "note": "Both fill the historic downtown in September; the Pirate Festival falls the weekend after Labor Day."
+   },
+   {
+    "label": "West Quoddy Head Lighthouse",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "In Lubec’s Quoddy Head State Park, about 11 km south-southeast, at the easternmost point of the contiguous United States; the striped tower dates from 1858."
+   },
+   {
+    "label": "Roosevelt Campobello International Park",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Franklin D. Roosevelt’s summer home on Campobello Island, now a memorial to him and to US–Canada cooperation, reached by the bridge from Lubec."
+   },
+   {
+    "label": "Cobscook Bay State Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "About 14 km west-southwest across the bay, 359 ha on Whiting Bay with tides of about 7.3 m on average and more than 200 bird species recorded, including bald eagles."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 32,
+   "accessFriction": 68,
+   "note": "Moose Island is joined to the mainland by a causeway, and the international ferry to Deer Island runs only in the summer months; the city has shrunk from 5,311 people in 1900 to 1,288 in 2020, and its median age in 2010 was 54.5.",
+   "sources": [
+    {
+     "label": "Wikipedia — Eastport, Maine (causeway, ferry, census history)",
+     "url": "https://en.wikipedia.org/wiki/Eastport,_Maine"
+    },
+    {
+     "label": "Wikipedia — Bay of Fundy (Eastport–Deer Island ferry)",
+     "url": "https://en.wikipedia.org/wiki/Bay_of_Fundy"
+    }
+   ]
+  },
+  "relocationFit": [
+   "cool summers",
+   "island waterfront town",
+   "cross-border life",
+   "long winters"
+  ],
+  "travelFit": [
+   "tides and whirlpools",
+   "coastal trails",
+   "Fourth of July",
+   "lighthouses",
+   "ferry hopping"
+  ],
+  "whoWouldLove": "People who want cool summers, a small island city with a working harbour and very large tides, and a cross-border life with New Brunswick a short summer ferry ride away.",
+  "whoMightNot": "Anyone who needs warm swimming water, dependable summer sun or a large town’s services close at hand; winters bring January nights near −10°C and snow on the ground for about five months.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Cool, damp and bright by turns. July afternoons reach about 24°C and nights about 13°C, fog can come in off the cold water on summer days, and winters are long, with January nights near −10°C.",
+  "seasons": {
+   "winter": "Afternoons near 1°C and nights near −9°C, with frost on about 146 nights a year and snow on the ground on about 147 days; the Eastport station’s 1991–2020 normal snowfall is about 157 cm. With tides of about 7.6 m, the spacious harbour has historically stayed free of ice.",
+   "spring": "Slow to warm: afternoons climb from about 5°C in March to 16°C in May, and nights stay near or below freezing until April. In the editor’s reading the sea, still cold from winter, holds the season back; about 335 mm falls over the three months.",
+   "summer": "Afternoons near 23°C and nights near 12°C, with no days above 35°C in an average year of the grid record. July and August are the driest months, at about 85–90 mm each. Fog off the cold water is possible all summer; the near-shore sea stays near 11°C even in August.",
+   "autumn": "September afternoons still reach about 20°C, but by November they are down near 8°C, and October to December is the wettest stretch, about 125–145 mm a month. September brings the Maine Salmon Festival and the Pirate Festival to the downtown waterfront."
+  },
+  "travelerFit": "Visitors come for the tides and Old Sow, the summer ferry to Deer Island, Shackford Head’s trails and the Fourth of July, with day trips to West Quoddy Head Lighthouse and Roosevelt Campobello International Park.",
+  "residentFit": "It suits people who want cool summers, a small working waterfront and the sea on every side, and who can live with long winters, fog, a shrinking population and distance from large cities.",
+  "texture": "The water that keeps summer cool is also the town’s exposure. Storms arriving near high tide have wrecked Eastport’s waterfront, in the Groundhog Day Gale of 1976 and again in January 2024, and sea level at the town’s tide gauge keeps rising."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Eastport station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Eastport, ME (USC00172426), annual normals",
+    "kind": "noaa",
+    "note": "Annual snowfall normal 61.8 in (about 157 cm); annual precipitation 47.65 in.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00172426&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-PRCP-NORMAL"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Maine",
+    "kind": "usda",
+    "note": "Moose Island and the coastal strip in zone 6a; zone 5b inland.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/ME150_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Maine (EPA 430-F-16-021, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-me.pdf"
+   },
+   {
+    "label": "NWS Caribou — Coastal flooding reports, 13 January 2024",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/car/Jan13CoastalFlood"
+   },
+   {
+    "label": "NOAA Tides and Currents — U.S. station linear relative sea level trends (Eastport 8410140), read in search results",
+    "kind": "noaa",
+    "note": "2.31 ± 0.16 mm/yr, 1929–2024.",
+    "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Creasey series (read in search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CREASEY.html"
+   },
+   {
+    "label": "NPS — Roosevelt Campobello International Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/roca/index.htm"
+   },
+   {
+    "label": "Wikipedia — Eastport, Maine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eastport,_Maine"
+   },
+   {
+    "label": "Wikipedia — Old Sow whirlpool",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Old_Sow_whirlpool"
+   },
+   {
+    "label": "Wikipedia — Bay of Fundy",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bay_of_Fundy"
+   },
+   {
+    "label": "Wikipedia — Gulf of Maine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gulf_of_Maine"
+   },
+   {
+    "label": "Wikipedia — Passamaquoddy",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Passamaquoddy"
+   },
+   {
+    "label": "Wikipedia — 1976 Groundhog Day gale",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1976_Groundhog_Day_gale"
+   },
+   {
+    "label": "Wikipedia — New England–Acadian forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_England-Acadian_forests"
+   },
+   {
+    "label": "Wikipedia — Shackford Head State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shackford_Head_State_Park"
+   },
+   {
+    "label": "Wikipedia — Pleasant Point, Maine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pleasant_Point,_Maine"
+   },
+   {
+    "label": "Wikipedia — Lubec, Maine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lubec,_Maine"
+   },
+   {
+    "label": "Wikipedia — Perry, Maine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Perry,_Maine"
+   },
+   {
+    "label": "Wikipedia — Campobello Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Campobello_Island"
+   },
+   {
+    "label": "Wikipedia — Cobscook Bay State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cobscook_Bay_State_Park"
+   },
+   {
+    "label": "Wikipedia — Passamaquoddy Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Passamaquoddy_Bay"
+   },
+   {
+    "label": "NWS Gray — Near-shore water temperature normals (Eastport)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/gyx/water_temperature_normals.html"
+   },
+   {
+    "label": "Island Institute, The Working Waterfront — Maine coast fog (read in search results)",
+    "kind": "other",
+    "url": "https://www.islandinstitute.org/?p=35575"
+   },
+   {
+    "label": "NWS Gray 2009 technical attachment on Gulf of Maine fog, NOAA repository (read in search results)",
+    "kind": "noaa",
+    "url": "https://repository.library.noaa.gov/view/noaa/6628"
+   },
+   {
+    "label": "The Canadian Encyclopedia — Bay of Fundy and Gulf of Maine (read in search results)",
+    "kind": "other",
+    "url": "https://thecanadianencyclopedia.ca/en/article/bay-of-fundy-and-gulf-of-maine"
+   },
+   {
+    "label": "USGS Geologic Folio 192, Eastport quadrangle (read in search results)",
+    "kind": "usgs",
+    "url": "https://pubs.usgs.gov/gf/192/illustration.pdf"
+   },
+   {
+    "label": "UMaine Extension — Wild blueberry harvested acres by county (read in search results)",
+    "kind": "usda",
+    "url": "https://extension.umaine.edu/blueberries/?p=1568"
+   },
+   {
+    "label": "UMaine — Cold frames for early crops (read in search results)",
+    "kind": "other",
+    "url": "https://umaine.edu/news/?p=96339"
+   },
+   {
+    "label": "UMaine Extension Bulletin #2752, Extending the Gardening Season (read in search results)",
+    "kind": "other",
+    "url": "https://extension.umaine.edu/publications/?p=5546"
+   },
+   {
+    "label": "Cruising Club of America — Safety priorities for cruising Maine (read in search results)",
+    "kind": "other",
+    "url": "https://guides.cruisingclub.org/safety-priorities-for-cruising-maine/"
+   },
+   {
+    "label": "Wikimedia Commons — File:CobscookBay.jpg (hero photo, CC BY-SA 3.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:CobscookBay.jpg"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, checked against GHCN-Daily USC00172426 (Eastport, 1 km away, 15 overlapping years): monthly temperatures agree within 0.5 °C on average and precipitation within 8 %, so no correction was applied. Snowfall is the NOAA station normal. No fog frequency or sea-temperature record for Eastport was found, so the fog and cold-water effect is inferred from regional sources. Risk levels, scores and soil drainage are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that Maine has warmed about 1.7°C since 1900, twice as much as the rest of the contiguous 48 states, and expects heavier downpours, wetter winters and springs, and drier soils in summer and autumn. Against the 1991–2020 normals, this grid cell’s January nights are already about 0.5°C warmer and summer afternoons about 0.2°C warmer.",
+   "outlook2100": "EPA expects coastal towns to grow more vulnerable this century as sea level rises and storm surges grow higher. At the 1929–2024 rate, the Eastport gauge adds about 23 cm of relative sea level per century. The Gulf of Maine is also warming quickly, which in the editor’s reading could slowly erode the cold-water margin that keeps summers here cool.",
+   "keyShifts": [
+    {
+     "variable": "Relative sea level at Eastport",
+     "direction": "up",
+     "note": "About 2.3 mm a year at the NOAA tide gauge, 1929–2024."
+    },
+    {
+     "variable": "Gulf of Maine water temperature",
+     "direction": "up",
+     "note": "More than 0.22°C a year after 2004, peaking in the 2012–13 northwest Atlantic ocean heat wave."
+    },
+    {
+     "variable": "Heavy precipitation",
+     "direction": "up",
+     "note": "Northeast precipitation from extremely heavy storms up 70% since 1958 (EPA)."
+    },
+    {
+     "variable": "Winter cold",
+     "direction": "down",
+     "note": "Grid January lows about 0.5°C warmer than the 1991–2020 normal."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, the tidal mixing that keeps the water cold is driven by the tides rather than by temperature, so Eastport should keep its cool summers relative to inland Maine; a warming Gulf of Maine narrows that margin, and the low waterfront faces higher seas."
+  },
+  "deepSections": [
+   {
+    "id": "tides-that-mix-the-sea",
+    "title": "Tides that mix the sea",
+    "paragraphs": [
+     "The Bay of Fundy has the highest tidal range in the world, averaging about 16 m, the result of tidal resonance in a long, funnel-shaped basin. In each half-day cycle around 100 billion tonnes of water flow in and out, with about six hours between high and low water. Eastport sits where the bay reaches Maine, and tides with a range of about 7.6 m run through the passages around Moose Island. The name of neighbouring Cobscook Bay is a Peskotomuhkati-Wolastoqey word for boiling tides.",
+     "Such currents do more than move water sideways. Large areas of the Bay of Fundy are kept well mixed from top to bottom by the tides, so cold water from depth reaches the surface instead of a warm summer layer forming. The wider Gulf of Maine is already cold, fed by the Labrador Current and sheltered from the Gulf Stream by Georges Bank. National Weather Service near-shore normals put Eastport’s water at about 11°C in July and August, when the grid’s average air temperature is about 18°C.",
+     "Old Sow shows the force at work. It sits on the international boundary between Eastport and Deer Island, surrounded by smaller whirlpools known as piglets, standing waves, upwellings and trench-shaped depressions in the water of about 3–5 m depth. Small craft, especially sailboats and paddled boats, are warned to avoid it while the tide runs, and the area has a long record of drownings, from three brothers in a schooner in 1830 to an Eastport sailor in 1943."
+    ]
+   },
+   {
+    "id": "fog-and-a-cool-summer",
+    "title": "Fog and a cool summer",
+    "paragraphs": [
+     "A National Weather Service meteorologist has called the Maine coast one of three fog hot spots in the United States, and most of its fog is advection fog: moist air from warmer waters to the south moves over the cooler Gulf of Maine and condenses. Maine’s large tides, which bring colder water to the surface, are said to hasten that condensation. Fog can come at any time in summer.",
+     "No fog count for Eastport itself turned up; a 2009 National Weather Service report notes that no comprehensive fog climatology exists for the Gulf of Maine. What the record does show is a cool summer by most US standards. July afternoons average about 24°C and nights about 13°C, the grid has no days above 35°C or nights above 20°C, and the 1991–2020 station normals agree almost exactly. Warm spells still happen: the station’s record high is 37°C."
+    ]
+   },
+   {
+    "id": "a-harbour-that-stays-open",
+    "title": "A harbour that stays open in winter",
+    "paragraphs": [
+     "Winter is the trade-off for a cool summer. Daytime highs stay near freezing from December to February, January nights average about −10°C, and the station’s normal snowfall is about 157 cm, with snow on the ground on about 147 days a year in the grid record. Even so, the 2023 USDA hardiness map draws a narrow strip of zone 6a along this shore, Moose Island included, with zone 5b a short distance inland.",
+     "The tides kept the port working through it. With tides of about 7.6 m, Eastport’s spacious harbour remained free of ice through the year; in the editor’s reading, that helped the town grow as a trading port. The larger Passamaquoddy Bay only occasionally freezes over; in the winter of 1922 men were able to walk across the ice from Deer Island to St. Andrews, an event remembered because it was rare."
+    ]
+   },
+   {
+    "id": "storms-at-high-water",
+    "title": "Storms at high water",
+    "paragraphs": [
+     "Where tides are this large, the timing of a storm matters as much as its strength. The Groundhog Day Gale of 2 February 1976 deepened to 957 hPa over New England, with gusts of about 185 km/h at Southwest Harbor, and its surge arrived when several monthly tidal cycles peaked together. Southern New Brunswick and southwest Nova Scotia saw coastal flooding up to 1.6 m deep, and in Eastport many waterfront structures were destroyed.",
+     "The storms of January 2024 repeated the lesson. On 13 January the National Weather Service received reports from Eastport of the Chowderhouse Pier destroyed, wooden docks and stairs destroyed and water at building steps, and of water over Toll Bridge Road about 4 km northwest of the city. Behind such events is a steady rise in the sea: NOAA’s Eastport gauge, running since 1929, shows relative sea level climbing about 2.3 mm a year."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Eastport grew where the water works hardest. Moose Island lies between Cobscook and Passamaquoddy bays on the Fundy edge, where tides of about 7.6 m kept a spacious harbour free of ice and made the island a port: by 1833 the second-largest trading port in the country after New York, later a sardine town with 13 factories. The same tidal churn keeps the surrounding sea cold, so summers stay cool and, by the regional pattern, often foggy, while the water softens winter enough for the 2023 hardiness map to draw a strip of zone 6a along the shore. The sea that made the town also exposes its low waterfront to storms.",
+  "history": [
+   "The Passamaquoddy, who call themselves Peskotomuhkatiyik, have lived around these bays for at least 10,000 years. Their name refers to spearing pollock, and traditionally they gathered on the coast and islands in summer to harvest seafood and dispersed inland to hunt in winter. European contact came with Samuel de Champlain’s colony on St. Croix Island in 1604, upriver near present-day Calais, where 36 of 80 settlers died of scurvy over the winter. Moose Island was first settled in 1772 by James Cochrane of Newburyport, Massachusetts, and Eastport was incorporated in 1798, named as the easternmost port in the United States.",
+   "The border shaped the economy. Smuggling flourished during Jefferson’s embargo of 1807–1809, and a British fleet captured Fort Sullivan in July 1814, holding the island until 1818; the boundary stayed disputed until the Webster–Ashburton Treaty of 1842. By 1833 Eastport was the second-largest trading port in the country after New York. Farms grew hay and potatoes, but the sea ruled: the first sardine factory opened around 1875, and by 1886 thirteen factories employed about 800 men, women and children.",
+   "The population peaked at 5,311 in 1900 and has fallen almost steadily since, to 1,288 in 2020. As the fishery declined the city went bankrupt in 1937, and in the 1930s the Quoddy Dam tidal power project built dikes joining Moose Island to Carlow Island and Pleasant Point. Today fishing remains the main industry, with tourism now important too, and the Passamaquoddy community of Sipayik, one of the tribe’s two reservations in Maine, borders the city."
+  ],
+  "deepTitle": "Sardines and borders",
+  "deep": [
+   "The sardine plants used children. In August 1911 the National Child Labor Committee photographed cutters at the Seacoast Canning Company’s factories in Eastport; one caption records a 14-year-old earning a dollar a day. The plants worked day and night in season, and in 1886 turned out about 5,000 cases a week.",
+   "The island’s border life is still celebrated. Old Home Week runs from Canada Day to the Fourth of July, with Canadian neighbours in the parade and fireworks over the bay, and US Navy and Coast Guard ships have called for the holiday since 1905. Since 2004 the new year has been greeted by lowering a sardine and a maple leaf.",
+   "Across Friar Roads, Campobello Island has its own American chapter. In 1881 American businessmen, James Roosevelt among them, bought land there for a summer resort, and from 1883 the Roosevelts summered on the island. Franklin D. Roosevelt fell ill with polio there in August 1921. The National Park Service now presents Roosevelt Campobello International Park as a memorial to him and a symbol of cooperation between the two countries.",
+   "Where the islands belonged took a century to settle. In 1817 the United States gave up its claims to Campobello, Deer Island and Grand Manan in exchange for islands in Cobscook Bay, and the line through Passamaquoddy Bay itself was fixed only by a treaty in 1910, running from between Treat Island, part of Eastport, and Friar Head through the bay to the middle of Grand Manan Channel."
+  ]
+ },
+ "hero": {
+  "file": "CobscookBay.jpg",
+  "alt": "View of Cobscook Bay from Shackford Head in the city of Eastport"
+ },
+ "verification": {
+  "checkedOn": "2026-12-07",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Eastport is a city in Washington County, Maine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "Eastport is a city and archipelago in Washington County, Maine, United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Coordinates 44.9033, −67.0033",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "Coordinates: 44°54′12″N 67°00′12″W / 44.90333°N 67.00333°W",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 16 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "Elevation 52 ft (16 m) … GNIS feature ID 582460",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Moose Island between Cobscook and Passamaquoddy bays, causeway to mainland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "The principal island is Moose Island, which is connected to the mainland by a causeway … between Cobscook Bay to the west and Passamaquoddy Bay to the east.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Shackford Head peninsula between Cobscook Bay and Broad Cove, 46 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shackford_Head_State_Park",
+    "quote": "Elevation 151 ft (46 m) … The 87-acre (35 ha) state park occupies a peninsula that separates Cobscook Bay and Broad Cove.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Coniferous forest on the cool-summer Fundy coast of Maine; balsam fir, red spruce, paper birch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/New_England-Acadian_forests",
+    "quote": "It is also found on parts of the Fundy coast in Maine and the Maritimes … where the summers are cool … balsam fir, paper birch, red spruce",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "According to the Köppen Climate Classification system, Eastport has a humid continental climate, abbreviated “Dfb” on climate maps.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Datasheet supports Dfb: coldest month mean about −5.5°C, warmest about 18.4°C, four months above 10°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Jan −0.6, lowC Jan −10.3; highC Jul 23.8, lowC Jul 13",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Easternmost city in the contiguous United States",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "Eastport is the easternmost city in the continental United States (although the nearby town of Lubec is the easternmost municipality).",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Tides of about 7.6 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "With tides of about 25 feet (7.6 m), Eastport's spacious harbor remained ice-free year round.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Near-shore water about 11°C in July and August",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gyx/water_temperature_normals.html",
+    "quote": "Eastport, ME 40 37 38 41 44 46 51 51 52 50 49 45 (monthly near-shore water temperature normals, °F)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate / seasons",
+    "claim": "July high 23.8°C, low 13°C; winter mean high 0.9, low −8.6; summer 22.7/11.8",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 23.8; winter meanHighC 0.9 meanLowC −8.6; summer meanHighC 22.7 meanLowC 11.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Frost-free 164 days, 1,354 mm precipitation, frost on 146 nights, snow on the ground 147 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 164; precipMm 1354.4; frostDays 145.6; snowpackDays 146.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Old Sow, largest tidal whirlpool in the Western Hemisphere, about 3 km NNE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Old_Sow_whirlpool",
+    "quote": "Old Sow is the largest tidal whirlpool in the Western Hemisphere … Coordinates 44.923852°N 66.986561°W",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Strong tidal currents keep much of the Bay of Fundy vertically mixed",
+    "verdict": "supported",
+    "sourceUrl": "https://thecanadianencyclopedia.ca/en/article/bay-of-fundy-and-gulf-of-maine",
+    "quote": "Large areas, such as Georges Bank, much of the Bay of Fundy, and the area off southwest Nova Scotia, are kept well mixed vertically by the strong tidal currents.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Advection fog over the cooler Gulf of Maine; tides bring colder water to the surface, hastening condensation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.islandinstitute.org/?p=35575",
+    "quote": "Tides in Maine … also bring colder water to the surface, hastening that condensation.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA zone 6a on the Eastport shore, 5b inland",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/ME150_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map, Maine: Eastport marker on the 6a (−10 to −5 °F) coastal strip, 5b (−15 to −10 °F) inland",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Second source: coldest night of an average year −22.2°C, within 6a (−23.3 to −20.6°C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC: −22.2 (°C, 1996–2025 grid mean)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Creasey: shallow, somewhat excessively drained, thin glacial till over reddish sandstone or conglomerate; type location Perry",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CREASEY.html",
+    "quote": "The Creasey series consists of shallow, somewhat excessively drained soils … formed in a thin mantle of glacial till over reddish sandstone or conglomerate.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Gravels on marine clays on Moose Island",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.usgs.gov/gf/192/illustration.pdf",
+    "quote": "plate captions also describe gravels resting on marine clays on Moose Island",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Majority of Maine wild blueberries in eastern coastal counties",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.umaine.edu/blueberries/?p=1568",
+    "quote": "eastern coastal counties, Lincoln to Washington, where a majority of Maine's wild blueberries are grown",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Eastport farms produced hay and potatoes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "Farms produced hay and potatoes.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Start lettuce, greens, radishes, scallions in a cold frame",
+    "verdict": "supported",
+    "sourceUrl": "https://umaine.edu/news/?p=96339",
+    "quote": "starting lettuce, other greens, radishes or scallions now could have you harvesting them before the start of the regular planting season",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Many vegetables sensitive to cold, grow only in frost-free months",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.umaine.edu/publications/?p=5546",
+    "quote": "many vegetable crops are very sensitive to cold weather, and the majority of them grow only during the frost-free months of the year",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Hemlock woolly adelgid likely to expand up the Maine coast",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-me.pdf",
+    "quote": "the hemlock woolly adelgid has recently infested hemlock trees near the coast in southern Maine … likely to enable the woolly adelgid to expand inland and up the coast",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Northeast extreme-storm precipitation up 70% since 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-me.pdf",
+    "quote": "precipitation from extremely heavy storms has increased 70 percent since 1958",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Droughts worse in summer and fall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-me.pdf",
+    "quote": "So flooding is likely to be worse during winter and spring, and droughts worse during summer and fall.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat/extremeCold",
+    "claim": "Station record high 98°F (37°C), record low −23°F (−31°C)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "Record high °F (°C) … 98 (37) … Record low °F (°C) … −23 (−31)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Maine warmed about 3°F (1.7°C) since 1900, twice the rest of the contiguous states",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-me.pdf",
+    "quote": "The state has warmed about three degrees (F) since the year 1900 … Maine has warmed twice as much as the rest of the contiguous 48 states.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "1976 Groundhog Day Gale destroyed many waterfront structures",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "In 1976, the Groundhog Day Gale destroyed many structures along the waterfront.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm/coastal",
+    "claim": "13 Jan 2024: Chowderhouse Pier destroyed; docks and stairs destroyed; water at building steps; water over Toll Bridge Rd 3 NW Eastport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/car/Jan13CoastalFlood",
+    "quote": "Eastport … Chowderhouse Pier destroyed … Wooden docks and stairs destroyed. Water at building steps … 3 NW Eastport … Water over Toll Bridge rd.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal / climateChange",
+    "claim": "Eastport relative sea level +2.31 mm/yr (0.76 ft/century), 1929–2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf",
+    "quote": "8410140 Eastport, ME 1929 2024 96 97 2.31 0.16 0.76 0.05",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 1,288 (2020); least-populous city in Maine; town 1798, city 1893",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "The population was 1,288 at the 2020 census, making Eastport the least-populous city in Maine … Incorporated (town) February 24, 1798 Incorporated (city) March 18, 1893",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Sipayik 692 (2020), one of two Passamaquoddy reservations, peninsula between the bays, borders Eastport and Perry",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pleasant_Point,_Maine",
+    "quote": "one of two reservations of the federally recognized Passamaquoddy tribe … The population was 692 … It borders Eastport and Perry",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Lubec 1,237 (2020), easternmost town, Quoddy Head State Park, about 9 km south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lubec,_Maine",
+    "quote": "The town, with a population of 1,237 at the 2020 census, is home to Quoddy Head State Park.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Perry 802 (2020), on Passamaquoddy Bay, part within Pleasant Point reservation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Perry,_Maine",
+    "quote": "At the 2020 census, the town had a population of 802 … Part of the community lies within the Pleasant Point Passamaquoddy Indian Reservation.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Campobello: Roosevelt Campobello International Park, Head Harbour Lighthouse; Friar Roads",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Passamaquoddy_Bay",
+    "quote": "The passage between Eastport, Maine, and Friar Bay, Campobello Island, is known as Friar Roads.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Shackford Head: 35 ha; three trails; plaque for five Civil War–era ships burned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shackford_Head_State_Park",
+    "quote": "Cony Beach Trail, Shackford Head Trail, and Schooner Trail. A plaque on Cony Beach marks the spot where five Civil War–era ships were burned for salvage",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Old Sow piglets, standing waves, upwellings; small craft warned off",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Old_Sow_whirlpool",
+    "quote": "small craft—especially vessels with keels (sailboats) and human-powered vessels—are warned to avoid these waters when the tide is running",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "International ferry to Deer Island in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "An international ferry crosses to Deer Island, New Brunswick, during the summer months.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Largest Fourth of July in Maine; Old Home Week from Canada Day; ships since 1905",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "Eastport hosts the largest Fourth of July celebration in Maine … Since 1905, U.S. Navy and U.S. Coast Guard ships have made a port call over the 4th",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Salmon Festival in September; Pirate Festival weekend after Labor Day",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "Each September, the city hosts the annual Maine Salmon Festival … There is also a Pirate Festival the weekend after Labor Day",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "West Quoddy Head: easternmost point; striped lighthouse 1858",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lubec,_Maine",
+    "quote": "West Quoddy Head in Lubec is the easternmost point in the contiguous United States … The present lighthouse with its distinctive red-and-white stripes was built in 1858.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Roosevelt Campobello International Park memorial and symbol of cooperation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/roca/index.htm",
+    "quote": "Today Roosevelt Campobello International Park serves as a memorial to FDR and a symbol of cooperation between the U.S. and Canada.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Cobscook Bay State Park 359 ha on Whiting Bay; tides average 7.3 m; 200+ birds incl. bald eagle",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cobscook_Bay_State_Park",
+    "quote": "888 acres (359 ha) … tides that on average can rise to 24 feet (7.3 m) … Over 200 species of birds have been noted, including the American bald eagle.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Population 5,311 in 1900; median age 54.5 in 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "The population peaked at 5,311 in 1900 … The median age in the city was 54.5 years.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Station 1991–2020 annual snowfall 61.8 in (157 cm)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00172426&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-PRCP-NORMAL",
+    "quote": "\"USC00172426\",\"   47.65\",\"    61.8\",\"    53.1\" (ANN-PRCP, ANN-SNOW, ANN-TMAX normals)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Fog possible throughout the summer months",
+    "verdict": "supported",
+    "sourceUrl": "https://guides.cruisingclub.org/safety-priorities-for-cruising-maine/",
+    "quote": "fog is possible throughout the summer months",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Coastal towns more vulnerable as sea level rises and surges grow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-me.pdf",
+    "quote": "Coastal cities and towns will become more vulnerable to storms in the coming century as sea level rises, shorelines erode, and storm surges become higher.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "Gulf of Maine +0.22°C/yr from 2004; 2012–13 heat wave",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_of_Maine",
+    "quote": "From 2004, temperatures rose by more than 0.4 °F (0.22 °C) per year, culminating in an ocean heat wave in the northwest Atlantic in 2012–13.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Grid Jan lows 0.5°C and summer highs 0.2°C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; janLowDeltaC 0.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Fundy range about 16 m from resonance in a funnel-shaped basin; 100 billion tonnes per half-day; ~6 h 13 min",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bay_of_Fundy",
+    "quote": "averaging about 16 metres (52 ft) due to tidal resonance in its funnel-shaped basin. In one half-day tidal cycle, around 100 billion tonnes",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Cobscook is a Peskotomuhkati-Wolastoqey word for boiling tides",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cobscook_Bay_State_Park",
+    "quote": "The name Cobscook is a Peskotomuhkati-Wolastoqey word for boiling tides.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Gulf of Maine cooled by Labrador Current, sheltered by Georges Bank",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_of_Maine",
+    "quote": "Georges Bank in particular … shelters the gulf from the Gulf Stream. Gulf of Maine waters are more strongly influenced by the Labrador Current",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Old Sow depressions 3–5 m; drownings 1830 and 1943",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Old_Sow_whirlpool",
+    "quote": "10–17 feet (3.0–5.2 m) deep … drowning brothers Robert, James and William Stover … In 1943 Eastport resident James Roland Mitchell Sr. drowned",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Maine coast one of three US fog hot spots (NWS meteorologist)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.islandinstitute.org/?p=35575",
+    "quote": "described the state as one of three “hot spots” in the U.S.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "No comprehensive Gulf of Maine fog climatology",
+    "verdict": "supported",
+    "sourceUrl": "https://repository.library.noaa.gov/view/noaa/6628",
+    "quote": "no comprehensive climatology of fog for the Gulf of Maine exists",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Station July mean max 74.9°F (23.8°C)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "Mean daily maximum °F (°C) … 74.9 (23.8)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Passamaquoddy Bay occasionally freezes; 1922 crossing on ice",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Passamaquoddy_Bay",
+    "quote": "Although it is rare, the Passamaquoddy Bay does occasionally freeze over - including in the winter of 1922 when men were able to cross from Deer Island to St. Andrews",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Groundhog Day gale 957 hPa, 100 kt gusts at Southwest Harbor, flooding up to 1.6 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1976_Groundhog_Day_gale",
+    "quote": "100 knots (115 mph) at Southwest Harbor … coastal flooding of up to 1.6 meters (5 feet 3 inches) deep",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Passamaquoddy: pollock-spearer; summer on coast, winter inland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Passamaquoddy",
+    "quote": "Peskotomuhkat literally means “pollock-spearer” … In the winter, they dispersed and hunted inland. In the summer, they gathered more closely together on the coast and islands",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "10,000 years; St. Croix 1604, 36 of 80 died; Cochrane 1772; incorporated 1798",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "36 of the 80 settlers died of scurvy … Moose Island was first settled in 1772 by James Cochrane of Newburyport, Massachusetts",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Embargo smuggling; Fort Sullivan captured 11 July 1814; returned 1818; 1842 treaty; 1833 port; sardines",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "captured by a British fleet under command of Sir Thomas Hardy on July 11, 1814 … returned to the control of the United States in 1818",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "13 sardine factories and ~800 workers in 1886",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "By 1886, the town contained 13 sardine factories … About 800 men, women and children worked in the plants.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Bankrupt 1937; Quoddy Dam dikes Moose–Carlow–Pleasant Point",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Old_Sow_whirlpool",
+    "quote": "tidal dikes constructed during the 1930s to connect Moose Island (Eastport, Maine) to Carlow Island (in Eastport), Carlow Island to Pleasant Point",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "1911 NCLC photographs; 14-year-old $1 a day; 5,000 cases a week",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "Makes $1.00 a day. Location: Eastport, Maine. Date Created/Published: 1911 August.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Sardine and maple leaf drop since 2004",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastport,_Maine",
+    "quote": "Beginning in 2004, Eastport began the new year with the drop of a sardine and maple leaf.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "1881 sale incl. James Roosevelt; Roosevelts from 1883; FDR polio August 1921",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Campobello_Island",
+    "quote": "From 1883 onward, the Roosevelt family made Campobello Island their summer home … in August 1921, that the future president fell ill and was diagnosed with polio",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "1817 US gave up claims to Campobello, Deer, Grand Manan for Cobscook Bay islands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Campobello_Island",
+    "quote": "In 1817, the United States relinquished its claim to Campobello, Deer, and Grand Manan islands, in exchange for islands in Cobscook Bay.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "1910 treaty line between Treat Island and Friar Head",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Passamaquoddy_Bay",
+    "quote": "lying between Treat Island and Friar Head, and extending thence through Passamaquoddy Bay and to, the middle of Grand Manan Channel",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "CobscookBay.jpg, CC BY-SA 3.0, view of Cobscook Bay from Shackford Head in Eastport",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CobscookBay.jpg",
+    "quote": "English: View of Cobscook Bay from Shackford Head in city of Eastport. … Creative Commons Attribution-Share Alike 3.0 Unported",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "The easternmost city in the contiguous US, an island town between Passamaquoddy and Cobscook bays with tides of about 7.6 m, July afternoons near 24°C and cold, fog-prone water.",
+    "now": "The easternmost city in the contiguous US, an island between Passamaquoddy and Cobscook bays with 7.6 m tides, July afternoons near 24°C and water near 11°C in August.",
+    "why": "“Fog-prone” rests on regional sources with no local fog count, so summaryShort now states the measured cold water instead (NWS Gray near-shore normals: Eastport 51 °F in July and August)."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Fundy-region tides are among the largest anywhere, and their currents stir the water column so thoroughly that the sea surface stays cold through summer; on the Maine coast, tides also bring colder water up and hasten fog when warm, moist air arrives from the south. Eastport sits in that churned water, an island ringed by tidal passages. No fog count or sea-temperature series for the town itself was found, so its fog and cool summers are inferred from the regional mechanism. The water also tempers winter: on the 2023 USDA map, Moose Island and the shore are zone 6a, while land a short distance inland is 5b.",
+    "now": "Fundy-region tides are among the largest anywhere, and their currents stir the water column so thoroughly that the sea surface stays cold through summer; on the Maine coast, tides also bring colder water up and hasten fog when warm, moist air arrives from the south. Eastport sits in that churned water, an island ringed by tidal passages. National Weather Service near-shore normals put Eastport’s water at about 11°C even in July and August, but no fog count for the town was found, so its fog is inferred from the regional mechanism. The water also tempers winter: on the 2023 USDA map, Moose Island and the shore are zone 6a, while land a short distance inland is 5b.",
+    "why": "A sea-temperature normal for Eastport does exist (NWS Gray near-shore water temperature normals); the sentence claimed none had been found."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Glacial till over bedrock on the uplands, with marine and lake sediments on lower ground; map units for Moose Island itself not confirmed",
+    "now": "Thin glacial till over bedrock, with gravels resting on marine clay in places on Moose Island; soil map units for the island itself not confirmed",
+    "why": "Associated-soil claim (marine and lake sediments on lower ground) not confirmed; USGS Eastport folio describes gravels on marine clays on Moose Island."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The Creasey series, a shallow soil on glacial till over reddish sandstone or conglomerate with its type location in neighbouring Perry, is described by NRCS as somewhat excessively drained and very strongly to medium acid (about pH 4.5–6.0) unless limed. Its associated soils Buxton, Lamoine and Scantic formed in marine and lake sediments on lower ground. Drainage and water holding are editor’s estimates for that mix, and the series descriptions were read only in search results.",
+    "now": "The Creasey series, a shallow, somewhat excessively drained soil formed in a thin mantle of glacial till over reddish sandstone or conglomerate, has its type location in neighbouring Perry; USGS mapping of the Eastport quadrangle describes gravels resting on marine clays on Moose Island. No published pH range was confirmed, so the pH range is an editor’s estimate for acid Maine till soils, and drainage and water holding are editor’s estimates for that mix. The series description was read only in search results.",
+    "why": "The “very strongly to medium acid (pH 4.5–6.0)” wording and the Buxton/Lamoine/Scantic association could not be confirmed in any source read; pH range relabelled as an editor’s estimate."
+   },
+   {
+    "field": "place.growability.tricky[4]",
+    "was": "threatened by the hemlock woolly adelgid moving up the Maine coast",
+    "now": "threatened by the hemlock woolly adelgid, which EPA expects to spread up the Maine coast",
+    "why": "EPA says the adelgid has infested hemlocks near the coast in southern Maine and is likely to expand up the coast, not that it is already moving up it."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map puts Moose Island in zone 6a, with 5b a short way inland. UMaine Extension’s Washington County office stresses protecting plants from cold to stretch the short season; cold frames start greens early, and row covers help tomatoes and melons.",
+    "now": "The 2023 USDA map puts Moose Island in zone 6a, with 5b a short way inland. UMaine Extension’s bulletin on extending the gardening season notes that many vegetable crops are very sensitive to cold and grow only in the frost-free months; its advice to start lettuce, other greens, radishes and scallions in cold frames gets them going early, and row covers help tomatoes and melons.",
+    "why": "No Washington County Extension page on protecting plants from cold was found; replaced with the statewide UMaine bulletin #2752 and UMaine cold-frame advice."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "Maine’s largest Fourth of July celebration begins on Canada Day, with a parade, fireworks over the bay and US Navy and Coast Guard ship visits, a tradition since 1905.",
+    "now": "Maine’s largest Fourth of July celebration begins on Canada Day, with a parade, fireworks over the bay and, since 1905, port calls by US Navy and Coast Guard ships.",
+    "why": "“A tradition since 1905” applied to the whole celebration; the source dates only the Navy and Coast Guard ship visits to 1905."
+   },
+   {
+    "field": "place.thingsToDo[7].note",
+    "was": "About 14 km southwest across the bay, 359 ha on Whiting Bay with tides of about 7.3 m on average and more than 200 bird species recorded, including bald eagles.",
+    "now": "About 14 km west-southwest across the bay, 359 ha on Whiting Bay with tides of about 7.3 m on average and more than 200 bird species recorded, including bald eagles.",
+    "why": "Straight-line bearing from Eastport to the park’s Wikipedia coordinates is 241°, west-southwest."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Eastport is reached by a causeway and its only water link to Canada, the Deer Island ferry, runs in summer; the city has shrunk from 5,311 people in 1900 to 1,288 in 2020, and its median age in 2010 was 54.5.",
+    "now": "Moose Island is joined to the mainland by a causeway, and the international ferry to Deer Island runs only in the summer months; the city has shrunk from 5,311 people in 1900 to 1,288 in 2020, and its median age in 2010 was 54.5.",
+    "why": "“Its only water link to Canada” is unsupported (the source says only that a ferry to Deer Island runs in summer)."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 1°C and nights near −9°C, with frost on about 146 nights a year and snow on the ground on about 147 days; the Eastport station’s 1991–2020 normal snowfall is about 157 cm. The big tides have historically kept the deep harbour free of ice.",
+    "now": "Afternoons near 1°C and nights near −9°C, with frost on about 146 nights a year and snow on the ground on about 147 days; the Eastport station’s 1991–2020 normal snowfall is about 157 cm. With tides of about 7.6 m, the spacious harbour has historically stayed free of ice.",
+    "why": "Source calls the harbour “spacious”, not deep."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 23°C and nights near 12°C, with no days above 35°C in the record. July and August are the driest months, at about 85–90 mm each. Fog off the cold water is most common early in summer; a cruising guide notes it thins by August and September.",
+    "now": "Afternoons near 23°C and nights near 12°C, with no days above 35°C in an average year of the grid record. July and August are the driest months, at about 85–90 mm each. Fog off the cold water is possible all summer; the near-shore sea stays near 11°C even in August.",
+    "why": "“No days above 35°C in the record” conflicted with the station’s 37°C record high; the claim that fog thins by August rests on a general Maine cruising guide and conflicts with an Eastport port document reporting a July–August fog peak, so the timing was removed and the NWS sea-temperature normal added."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Eastport sits near the bay’s southwestern corner, where tides…",
+    "now": "Eastport sits where the bay reaches Maine, and tides…",
+    "why": "Bay of Fundy page says only that a small portion of the bay touches Maine."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "A cruising guide gives Eastport an August sea temperature of about 10°C, against air of about 18°C.",
+    "now": "National Weather Service near-shore normals put Eastport’s water at about 11°C in July and August, when the grid’s average air temperature is about 18°C.",
+    "why": "NWS Gray normal is 51 °F (10.6 °C, about 11 °C); the cruising-guide figure was only a search snippet; air figure now from the datasheet (Aug mean 18.3 °C)."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The Maine coast is one of three high-incidence fog regions in the United States… far-eastern towns near Canada have some of the largest ranges. Fog can come at any time in summer, though cruisers find it less common by August and September.",
+    "now": "A National Weather Service meteorologist has called the Maine coast one of three fog hot spots in the United States, and most of its fog is advection fog: moist air from warmer waters to the south moves over the cooler Gulf of Maine and condenses. Maine’s large tides, which bring colder water to the surface, are said to hasten that condensation. Fog can come at any time in summer.",
+    "why": "The ‘one of three’ ranking is an NWS meteorologist’s remark reported by the Island Institute, not a published classification; the far-eastern-ranges clause was not found; the August–September decline conflicts with an Eastport port document reporting a July–August fog peak."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "a NOAA report notes that the Gulf of Maine lacks a comprehensive fog climatology",
+    "now": "a 2009 National Weather Service report notes that no comprehensive fog climatology exists for the Gulf of Maine",
+    "why": "The source is a 2009 NWS Gray technical attachment; dated so readers know its age."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "Eastport’s deep harbour remained free of ice through the year, one reason the town grew as a trading port.",
+    "now": "Eastport’s spacious harbour remained free of ice through the year; in the editor’s reading, that helped the town grow as a trading port.",
+    "why": "Source says “spacious”, not deep, and does not link the ice-free harbour to the port’s growth."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "EPA reports that Maine has warmed about 1.7°C since 1900, twice as much as the contiguous states as a whole, and expects heavier downpours, wetter winters and springs, and drier soils in summer and autumn. Against the 1991–2020 normals, this grid cell’s January nights are already about 0.5°C warmer and summer afternoons about 0.2°C warmer.",
+    "now": "EPA reports that Maine has warmed about 1.7°C since 1900, twice as much as the rest of the contiguous 48 states, and expects heavier downpours, wetter winters and springs, and drier soils in summer and autumn. Against the 1991–2020 normals, this grid cell’s January nights are already about 0.5°C warmer and summer afternoons about 0.2°C warmer.",
+    "why": "Matches EPA wording (“twice as much as the rest of the contiguous 48 states”)."
+   },
+   {
+    "field": "history.why",
+    "was": "Eastport grew where the water works hardest. Moose Island lies between Cobscook and Passamaquoddy bays on the Fundy edge, where tides of about 7.6 m kept a deep harbour open through winter and made the island a port: by 1833 the second-largest trading port in the country after New York, later a sardine town with 13 factories. The same tidal churn keeps the surrounding sea cold, so summers stay cool and often foggy, while the water softens winter enough for the 2023 hardiness map to draw a strip of zone 6a along the shore. The sea that made the town also exposes its low waterfront to storms.",
+    "now": "Eastport grew where the water works hardest. Moose Island lies between Cobscook and Passamaquoddy bays on the Fundy edge, where tides of about 7.6 m kept a spacious harbour free of ice and made the island a port: by 1833 the second-largest trading port in the country after New York, later a sardine town with 13 factories. The same tidal churn keeps the surrounding sea cold, so summers stay cool and, by the regional pattern, often foggy, while the water softens winter enough for the 2023 hardiness map to draw a strip of zone 6a along the shore. The sea that made the town also exposes its low waterfront to storms.",
+    "why": "“Deep harbour” changed to the source’s “spacious”; fog marked as regional inference."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "with tourism growing",
+    "now": "with tourism now important too",
+    "why": "Source says tourism “has become important as well”; no growth trend given."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "running south from between Treat Island, part of Eastport, and Friar Head.",
+    "now": "running from between Treat Island, part of Eastport, and Friar Head through the bay to the middle of Grand Manan Channel.",
+    "why": "Matches the treaty text quoted on the Passamaquoddy Bay page."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The Bay of Fundy has the highest tidal range in the world, averaging about 16 m, the result of tidal resonance in a long, funnel-shaped basin. In each half-day cycle around 100 billion tonnes of water flow in and out, with about six hours between high and low water. Eastport sits where the bay reaches Maine, and tides of about 7.6 m run through the passages around Moose Island. The name of neighbouring Cobscook Bay is a Peskotomuhkati-Wolastoqey word for boiling tides.",
+    "now": "The Bay of Fundy has the highest tidal range in the world, averaging about 16 m, the result of tidal resonance in a long, funnel-shaped basin. In each half-day cycle around 100 billion tonnes of water flow in and out, with about six hours between high and low water. Eastport sits where the bay reaches Maine, and tides with a range of about 7.6 m run through the passages around Moose Island. The name of neighbouring Cobscook Bay is a Peskotomuhkati-Wolastoqey word for boiling tides.",
+    "why": "2026-12-07 unit check: reworded so the figure converts for US-unit readers; figure unchanged."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons ease from about 20°C in September to 8°C in November, and October to December is the wettest stretch, about 125–145 mm a month. September brings the Maine Salmon Festival and the Pirate Festival to the downtown waterfront.",
+    "now": "September afternoons still reach about 20°C, but by November they are down near 8°C, and October to December is the wettest stretch, about 125–145 mm a month. September brings the Maine Salmon Festival and the Pirate Festival to the downtown waterfront.",
+    "why": "2026-12-07 voice check: sentence pattern repeated across nine places; figures unchanged."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Cruising guide: Eastport August sea about 10°C, air about 18°C",
+    "why": "Read only in a search snippet; replaced by the NWS near-shore normal."
+   },
+   {
+    "field": "experience.seasons.summer / profile.deepSections[1]",
+    "claim": "Fog is most common early in summer and thins by August and September",
+    "why": "General Maine cruising advice, contradicted by an Eastport port document reporting a July–August fog peak; neither is a climatology."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Associated soils Buxton, Lamoine and Scantic formed in marine and lake sediments; Creasey very strongly to medium acid",
+    "why": "Not found in any source read; search results gave Scantic as a nonacid series."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "The far-eastern towns near Canada have some of the largest tidal ranges",
+    "why": "Not in the Island Institute snippet or any other source read."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "UMaine Extension’s Washington County office stresses protecting plants from cold",
+    "why": "No Washington County page found; replaced with the statewide bulletin."
+   }
+  ]
+ }
+}
