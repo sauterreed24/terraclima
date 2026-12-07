@@ -143,32 +143,16 @@ export function profileExtrasThenable(place: Place): Promise<boolean> {
   return pending;
 }
 
-let everyGroup: Thenable | null = null;
 /**
- * One stable promise for every group's file, for React's `use` in Climate Trips (which shows risk and
- * soil notes for every place). Fulfilled at once when all files are cached (the idle warm-up usually
- * has them). A failed group leaves the answer false and settled: those places show without notes
- * rather than suspending again (opening such a place's profile retries its own file).
+ * Every group's file, for Climate Trips (which shows risk and soil notes for every place). Resolves
+ * true when all are in, false if any failed; never rejects. Cached files resolve at once; a group whose
+ * download failed is asked for again on the next call (a later visit to Trips).
  */
-export function allProfileExtrasThenable(): Promise<boolean> {
-  if (ALL_GROUPS.every(group => loaded.has(group))) {
-    const done = Promise.resolve(true) as Thenable;
-    done.status = "fulfilled";
-    done.value = true;
-    return done;
-  }
-  if (everyGroup) return everyGroup;
-  const pending = Promise.all(ALL_GROUPS.map(group => {
-    const ids = Object.keys(SITE_HISTORY_GROUP_BY_ID).filter(id => SITE_HISTORY_GROUP_BY_ID[id] === group);
-    return ids.length ? loadProfileExtras({ id: ids[0]! }) : Promise.resolve(true);
-  })).then(results => results.every(Boolean)) as Thenable;
-  pending.status = "pending";
-  void pending.then(ok => {
-    pending.status = "fulfilled";
-    pending.value = ok;
-  });
-  everyGroup = pending;
-  return pending;
+export function loadAllProfileExtras(): Promise<boolean> {
+  return Promise.all(ALL_GROUPS.map(group => {
+    const id = Object.keys(SITE_HISTORY_GROUP_BY_ID).find(placeId => SITE_HISTORY_GROUP_BY_ID[placeId] === group);
+    return id ? loadProfileExtras({ id }) : Promise.resolve(true);
+  })).then(results => results.every(Boolean));
 }
 
 /** For a view that rendered without the fields because the download failed: try once more. */

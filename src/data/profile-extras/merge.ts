@@ -26,13 +26,7 @@ export function applyPlaceNotes(place: Place, notes: PlaceNotes | undefined): Pl
     out.risks = risks;
   }
   if (notes.soil !== undefined) out.soil = { ...place.soil, notes: notes.soil };
-  if (notes.orchard !== undefined || notes.homeGarden !== undefined) {
-    out.growability = {
-      ...place.growability,
-      ...(notes.orchard !== undefined ? { orchard: notes.orchard } : {}),
-      ...(notes.homeGarden !== undefined ? { homeGarden: notes.homeGarden } : {}),
-    };
-  }
+  if (notes.homeGarden !== undefined) out.growability = { ...place.growability, homeGarden: notes.homeGarden };
   if (notes.liveSources !== undefined && place.liveSignals) out.liveSignals = { ...place.liveSignals, sources: notes.liveSources };
   return out;
 }

@@ -8,7 +8,6 @@ import type { AuthoredExperience, Citation, ClimateChangeOutlook, LivedSignals, 
 export interface PlaceNotes {
   risks?: Partial<Record<keyof Place["risks"], string>>;
   soil?: string;
-  orchard?: string;
   homeGarden?: string;
   liveSources?: NonNullable<LivedSignals["sources"]>;
 }

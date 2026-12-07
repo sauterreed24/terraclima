@@ -146,7 +146,7 @@ describe("long notes load with the profile, not on first load (round 12)", () =>
     PLACES.forEach((p, i) => {
       const sources = PLACES_FULL[i]!.liveSignals?.sources;
       if (!sources) return;
-      expect(p.liveSignals?.sourceCount, p.id).toBe(sources.length);
+      expect(p.livedSourceCount, p.id).toBe(sources.length);
       expect(countLivedSourceEvidence(sources), p.id).toBe(sources.length);
     });
   });
@@ -160,6 +160,6 @@ describe("long notes load with the profile, not on first load (round 12)", () =>
     const us = PLACES.find(p => p.liveSignals?.housingBasis === "census-acs")!;
     const usMerged = withProfileExtras(us);
     expect(usMerged.liveSignals?.medianHomeValueUsd).toBe(us.liveSignals?.medianHomeValueUsd);
-    expect(usMerged.liveSignals?.sources?.length).toBe(us.liveSignals?.sourceCount);
+    expect(usMerged.liveSignals?.sources?.length).toBe(us.livedSourceCount);
   });
 });

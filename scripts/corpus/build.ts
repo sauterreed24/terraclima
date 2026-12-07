@@ -18,6 +18,7 @@
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { countLivedSourceEvidence } from "../../src/lib/lived-sources";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 const SRC = `${ROOT}data/corpus/places/`;
@@ -114,7 +115,9 @@ function splitPlaceNotes(place: AnyJson): { atlas: AnyJson; notes: AnyJson | und
   }
   if (place.liveSignals?.sources !== undefined) {
     const { sources, ...liveSignals } = place.liveSignals;
-    atlas.liveSignals = { ...liveSignals, sourceCount: (sources as unknown[]).length };
+    atlas.liveSignals = liveSignals;
+    // Counted as the livability score counts them (entries with neither a label nor a safe link drop out).
+    atlas.livedSourceCount = countLivedSourceEvidence(sources);
     notes.liveSources = sources;
   }
   return { atlas, notes: Object.keys(notes).length ? notes : undefined };
