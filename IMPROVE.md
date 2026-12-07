@@ -104,6 +104,7 @@ Next bar: S1a is at 77/77 — write held-out search set 3 (landscape names: "big
 - A phone-size screenshot walk found a defect no scripted job had (S2l). Do one per session before choosing candidates. (provisional)
 
 ## Playbook
+- A station correction is only as good as its station's match to the town: ranking stations by elevation difference from a tile reading picked Paso Robles' airport over the downtown station. Rank against the published town elevation, and look at what the chosen station represents (plateau airport vs. valley town) before trusting it: after setting a wave's published elevations, run `python3 -I scripts/climate-data/check-station-choice.py --drafts`. (round 13)
 - Read the gate's own result, not the wrapper's: `cmd > log; echo "exit $?" >> log` makes the background task exit 0 even when the gate fails. Keep `code=$?` and `exit $code`. (round 12)
 - Set a new place's elevation to the town's published figure (GNIS, as in the Wikipedia infobox) before writing; the climate anchor keeps the ground reading at the grid point. (round 11, owner's decision)
 - Third-pass errors cluster in relational wording, not figures: "beside" for a town 5 km away, an institution's later name for an earlier date, a road distance nobody checked against the agency's own figure. Brief writers on these; the sample check catches them. (round 11)
