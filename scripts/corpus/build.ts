@@ -18,6 +18,7 @@
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { countLivedSourceEvidence } from "../../src/lib/lived-sources";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 const SRC = `${ROOT}data/corpus/places/`;
@@ -84,8 +85,47 @@ if (existsSync(OUT)) rmSync(OUT, { recursive: true });
 mkdirSync(OUT, { recursive: true });
 const write = (name: string, value: unknown) => writeFileSync(OUT + name, `${JSON.stringify(value)}\n`);
 
+/**
+ * Risk notes, soil notes, the home-garden note and the housing source list are read only by the profile, Climate Trips
+ * and exports, so they travel with the profile fields (`PlaceNotes`), not in the first-load atlas
+ * file. The source count stays, for the livability and place-feel scores.
+ */
+type AnyJson = Record<string, any>;
+function splitPlaceNotes(place: AnyJson): { atlas: AnyJson; notes: AnyJson | undefined } {
+  const atlas: AnyJson = { ...place };
+  const notes: AnyJson = {};
+  const risks: AnyJson = {};
+  atlas.risks = Object.fromEntries(Object.entries(place.risks as AnyJson).map(([key, risk]) => {
+    const { note, ...rest } = risk as AnyJson;
+    if (note !== undefined) risks[key] = note;
+    return [key, rest];
+  }));
+  if (Object.keys(risks).length) notes.risks = risks;
+  if (place.soil?.notes !== undefined) {
+    const { notes: soilNotes, ...soil } = place.soil;
+    atlas.soil = soil;
+    notes.soil = soilNotes;
+  }
+  // The orchard note stays: "Follow the local food and orchard clues" (practical-read) reads it,
+  // and that activity count feeds the Climate Trips score.
+  if (place.growability?.homeGarden !== undefined) {
+    const { homeGarden, ...growability } = place.growability;
+    atlas.growability = growability;
+    notes.homeGarden = homeGarden;
+  }
+  if (place.liveSignals?.sources !== undefined) {
+    const { sources, ...liveSignals } = place.liveSignals;
+    atlas.liveSignals = liveSignals;
+    // Counted as the livability score counts them (entries with neither a label nor a safe link drop out).
+    atlas.livedSourceCount = countLivedSourceEvidence(sources);
+    notes.liveSources = sources;
+  }
+  return { atlas, notes: Object.keys(notes).length ? notes : undefined };
+}
+const split = new Map([...byId.keys()].map(id => [id, splitPlaceNotes(byId.get(id)!.place as AnyJson)]));
+
 for (const country of ["usa", "canada", "mexico"] as const) {
-  write(`atlas-${country}.json`, order[country].map(id => byId.get(id)!.place));
+  write(`atlas-${country}.json`, order[country].map(id => split.get(id)!.atlas));
 }
 
 const profileAuthored: Record<string, Json> = {};
@@ -93,7 +133,12 @@ const hero: Record<string, Json> = {};
 for (const country of ["usa", "canada", "mexico"] as const) {
   for (const id of order[country]) {
     const entry = byId.get(id)!;
-    profileAuthored[id] = entry.experience ? { ...entry.profile, experience: entry.experience } : entry.profile;
+    const notes = split.get(id)!.notes;
+    profileAuthored[id] = {
+      ...(entry.profile as AnyJson),
+      ...(entry.experience ? { experience: entry.experience } : {}),
+      ...(notes ? { placeNotes: notes } : {}),
+    };
     hero[id] = entry.hero;
   }
 }

@@ -3,6 +3,8 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { CLIMATE_TRIP_THEMES } from "../../data/climate-trip-themes";
 import { PLACES_BY_ID } from "../../data/places";
+// The view waits for every profile file (risk and soil notes); prime them as the idle warm-up does.
+import "../../data/places.full";
 import { getClimateTourismProfile } from "../../lib/climate-tourism";
 import { UnitProvider } from "../../lib/units";
 import type { Place } from "../../types";

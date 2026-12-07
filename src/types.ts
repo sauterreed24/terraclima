@@ -276,7 +276,7 @@ export interface LivedSignals {
   medianGrossRentMoeUsd?: number;
   /** Short clause naming the dominant dated driver. */
   note?: string;
-  /** Citations for the indicators above. */
+  /** Citations for the indicators above. Profile-only: they arrive with the place's profile fields. */
   sources?: { label: string; url?: string }[];
 
   /**
@@ -497,6 +497,12 @@ export interface Place {
    * see `livedFrictionScore` in `src/lib/livability-score.ts`.
    */
   liveSignals?: LivedSignals;
+  /**
+   * How many lived-signal sources the entry lists (counted at build time the way the livability score
+   * counts them), so scores never wait for the list, which loads with the profile. Kept outside
+   * liveSignals so it is never read as a cost or access figure.
+   */
+  livedSourceCount?: number;
 
   /**
    * Optional hand-authored overrides for the overview spotlight. Layered over

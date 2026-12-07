@@ -19,6 +19,7 @@ import { PROFILE_FIELD_LOADERS } from "../generated/corpus/groups";
 import { SITE_HISTORY_GROUP_BY_ID } from "../site-history/group-index";
 import type { SiteHistoryGroup } from "../site-history/registry";
 import type { ProfileFields } from "../../lib/profile-stats-compute";
+import { applyPlaceNotes } from "./merge";
 
 type Group = SiteHistoryGroup;
 type GroupData = Record<string, ProfileFields>;
@@ -71,7 +72,8 @@ export function withProfileExtras(place: Place): Place {
   if (!fields) return place;
   let out = merged.get(place);
   if (!out) {
-    out = { ...place, ...fields };
+    const { placeNotes, ...rest } = fields;
+    out = applyPlaceNotes({ ...place, ...rest }, placeNotes);
     merged.set(place, out);
   }
   return out;
@@ -139,6 +141,18 @@ export function profileExtrasThenable(place: Place): Promise<boolean> {
   });
   thenables.set(group, pending);
   return pending;
+}
+
+/**
+ * Every group's file, for Climate Trips (which shows risk and soil notes for every place). Resolves
+ * true when all are in, false if any failed; never rejects. Cached files resolve at once; a group whose
+ * download failed is asked for again on the next call (a later visit to Trips).
+ */
+export function loadAllProfileExtras(): Promise<boolean> {
+  return Promise.all(ALL_GROUPS.map(group => {
+    const id = Object.keys(SITE_HISTORY_GROUP_BY_ID).find(placeId => SITE_HISTORY_GROUP_BY_ID[placeId] === group);
+    return id ? loadProfileExtras({ id }) : Promise.resolve(true);
+  })).then(results => results.every(Boolean));
 }
 
 /** For a view that rendered without the fields because the download failed: try once more. */

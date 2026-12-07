@@ -1,4 +1,6 @@
 import type { Place } from "../types";
+import type { PlaceNotes } from "../data/profile-extras/types";
+import { placeNotesOf } from "../data/profile-extras/merge";
 
 /** [citations, https citations, In depth chapters, 2050 outlook, research review date] per place id. */
 export type ProfileStatsRow = [number, number, number, string, string];
@@ -23,7 +25,10 @@ export function computeProfileStats(
 import { SITE_HISTORY_GROUP_BY_ID } from "../data/site-history/group-index";
 
 /** A place's finished profile-only fields, keys present only when the place has them. */
-export type ProfileFields = Pick<Place, "citations" | "confidenceNotes" | "climateChange" | "deepSections" | "experience">;
+export type ProfileFields = Pick<Place, "citations" | "confidenceNotes" | "climateChange" | "deepSections" | "experience"> & {
+  /** Risk, soil and garden notes and housing sources (see `PlaceNotes`). */
+  placeNotes?: PlaceNotes;
+};
 
 export function profileFieldsOf(place: Place): ProfileFields {
   const out: ProfileFields = {};
@@ -32,6 +37,8 @@ export function profileFieldsOf(place: Place): ProfileFields {
   if (place.climateChange !== undefined) out.climateChange = place.climateChange;
   if (place.deepSections !== undefined) out.deepSections = place.deepSections;
   if (place.experience !== undefined) out.experience = place.experience;
+  const notes = placeNotesOf(place);
+  if (notes) out.placeNotes = notes;
   return out;
 }
 

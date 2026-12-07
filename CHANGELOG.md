@@ -4,6 +4,11 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Room for more places
+
+- **The app loads about 40 KB less at start-up** (591 KB of JavaScript instead of 631, compressed), which leaves room for about twenty more places within the laptop budget. Risk notes, soil and home-garden notes and the housing source list now load with a place’s profile, or a few seconds after start-up, instead of with the first screen. Rankings, scores, search, Compare and exports are unchanged (a test compares them with and without these notes). Climate Trips shows its stops at once and adds each stop’s risk note as it arrives.
+- **Paducah** shows its published elevation, 104 m (was 113). **Block Island’s** climate figures were checked against the island airport’s own measurements: its July afternoons, about 26 °C, match.
+
 ### Six more places: Nantucket, St. Michaels, Shawnee Hills, Wichita Mountains, Alamosa, Homestead
 
 - **Nantucket, Massachusetts** (an island across Nantucket Sound from Cape Cod, with the Atlantic on every side), **St. Michaels, Maryland** (a Chesapeake Bay town at 3 m above sea level), **the Shawnee Hills of southern Illinois** (unglaciated ridges where vineyards keep to the high ground, above hollows thought to collect frost), **the Wichita Mountains, Oklahoma** (granite peaks rising out of the plains, at Medicine Park), **Alamosa, Colorado** (a high valley floor in the San Luis Valley where January nights average near −16 °C) and **Homestead, Florida** (frost-free farmland at the Everglades edge). Chosen for the regions the atlas covered least. Each was checked statement by statement by a second, independent pass (546 statements examined; 98 corrected, 11 removed), and every one has its climate figures confirmed by a nearby weather station.

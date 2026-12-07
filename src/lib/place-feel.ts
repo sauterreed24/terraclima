@@ -78,7 +78,7 @@ function compact(text: string, max = 128): string {
 }
 
 function sourceCount(place: Place): number {
-  const liveSources = place.liveSignals?.sources?.length ?? 0;
+  const liveSources = place.liveSignals?.sources?.length ?? place.livedSourceCount ?? 0;
   return citationCount(place) + liveSources;
 }
 
