@@ -173,7 +173,11 @@ function literalTokenTier(fields: PlaceSearchFields, token: SearchToken): number
   if (!short && !token.phrase && fields.name.includes(token.text)) return SEARCH_TIER.namePart;
   // A one- or two-letter token is a code here ("mi", "bc"): whole words only,
   // so "grand marais mi" does not take "mi" as the start of "Minnesota".
-  if (fieldHas(fields.locality, token, short)) return SEARCH_TIER.locality;
+  if (fieldHas(fields.locality, token, short)) {
+    // A code-length token in a town or municipality name ("Mt." in "Mt. Washington Summit") is a weaker
+    // hit than the place's own state or country code.
+    return short && !fieldHas(fields.codes, token, true) ? SEARCH_TIER.headline : SEARCH_TIER.locality;
+  }
   if (fieldHas(fields.classification, token, false)) return SEARCH_TIER.classification;
   if (fieldHas(fields.headline, token, short)) return SEARCH_TIER.headline;
   if (fieldHas(fields.summary, token, short)) return SEARCH_TIER.summary;

@@ -134,6 +134,12 @@ export interface PlaceSearchFields {
   nameCore: string;
   /** Municipality, region (state / province), country and its aliases, and the towns inside the zone. */
   locality: string;
+  /**
+   * The region's postal code, the country's codes and the id's two-letter suffix. A one- or two-letter
+   * query token ("mt", "bc") is a full locality match only here: "mt" means Montana, not the "Mt." in a
+   * municipality like "Mt. Washington Summit".
+   */
+  codes: string;
   /** Archetype labels, topographic drivers, biome and Köppen class. */
   classification: string;
   /** The one-sentence summary and the why-distinct mechanism: what the place is about. */
@@ -276,6 +282,11 @@ export function getPlaceSearchFields(place: Place): PlaceSearchFields {
       PLACE_SEARCH_ALIASES[place.id] ?? "",
       idSuffix,
       ...settlements.map(s => s.name),
+    ]),
+    codes: searchField([
+      REGION_SEARCH_ALIASES[place.region] ?? "",
+      COUNTRY_SEARCH_ALIASES[place.country] ?? place.country,
+      idSuffix,
     ]),
     classification: searchField([
       ...place.archetypes.flatMap(a => [a, ARCHETYPE_LABELS[a] ?? ""]),
