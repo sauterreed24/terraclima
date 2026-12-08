@@ -1,0 +1,1216 @@
+{
+ "id": "idyllwild-ca",
+ "group": "usa-7",
+ "place": {
+  "id": "idyllwild-ca",
+  "tier": "A",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Idyllwild–Pine Cove (unincorporated, Riverside County)",
+  "name": "Idyllwild",
+  "lat": 33.7444,
+  "lon": -116.7258,
+  "elevationM": 1650,
+  "reliefContext": "Idyllwild lies at an elevation of 1,650 m in a high valley on the western slope of the San Jacinto Mountains, below Tahquitz Peak (2,696 m) and, about 9 km north-northeast, San Jacinto Peak (3,302 m). Across the crest the range falls to Palm Springs on the Coachella Valley floor, at an elevation of 146 m, about 19 km east-northeast.",
+  "biome": "Montane conifer forest of Jeffrey and ponderosa pine, incense cedar and white fir with California black oak and manzanita; dense chaparral covers the range’s Desert Divide to the south",
+  "koppen": "Csa / Csb margin",
+  "archetypes": [
+   "sky-island-refuge",
+   "mediterranean-pocket"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "orographic-lift"
+  ],
+  "summaryShort": "A pine-forest village at an elevation of 1,650 m on the San Jacinto Mountains’ western slope, where July afternoons run about 13 °C cooler than in Palm Springs below.",
+  "summaryImmersive": "Granite crags, Tahquitz Rock and Suicide Rock, stand above a village of cabins and pines. Idyllwild sits in a forest valley on the western slope of the San Jacinto Mountains, while on the far side of the crest the same range drops to Palm Springs and the Coachella Valley. Height does the work here: July afternoons reach about 31 °C instead of the desert’s 44 °C, and summer nights fall to about 13 °C. Pacific winter storms drop more on this side of the range, so about 560 mm of rain and snow falls in an average year, most of it from December to February, while Palm Springs gets about 120 mm. Summers are long and nearly rainless, and the forest that makes the place is also what burns: the Mountain Fire of 2013 and the Cranston Fire of 2018 both forced the town to evacuate. Two state highways, a few thousand residents and an arts school complete the picture.",
+  "whyDistinct": "Idyllwild’s climate is a matter of height and exposure. At an elevation of 1,650 m it stands about 1,500 m above the desert floor, and air cools as it rises, so July afternoons are roughly 13 °C milder than in Palm Springs. It also faces west: the range’s coastal side catches more of the winter storms than its desert side, and with the cooler air that lets pine forest grow here while desert lies below. Hemet, about 23 km west at an elevation of 486 m, sits below the forest in the San Jacinto Valley; Pine Cove, nearly 300 m higher on its ridge, is probably colder still. No local study of the town’s own air has been found; the mechanism is inferred from the station record and the terrain.",
+  "climate": {
+   "tempHighC": [
+    12.8,
+    12.5,
+    15,
+    17.7,
+    21.9,
+    27.3,
+    30.6,
+    30.5,
+    27.5,
+    22.1,
+    16.7,
+    12.7
+   ],
+   "tempLowC": [
+    0.4,
+    0,
+    1.2,
+    2.8,
+    6.1,
+    10.3,
+    14.4,
+    14.3,
+    11.5,
+    6.8,
+    2.9,
+    0.5
+   ],
+   "precipMm": [
+    112,
+    132.5,
+    71.9,
+    31.5,
+    12.3,
+    0.3,
+    9.4,
+    9,
+    16.5,
+    22.9,
+    46.1,
+    96.9
+   ],
+   "annualPrecipMm": 561.3,
+   "frostFreeDays": 179,
+   "gdd10": 1782,
+   "hardinessZone": "8a",
+   "diurnalSummerC": 16.5,
+   "diurnalWinterC": 12.4
+  },
+  "soil": {
+   "texture": "Sandy loam and loam weathered from granitic rock, often shallow and rocky; the map units at Idyllwild itself were not confirmed",
+   "drainage": "good",
+   "phRange": [
+    5.6,
+    6.8
+   ],
+   "waterHolding": "low",
+   "notes": "The NRCS Bluejay series, described for the inland mountains of San Bernardino, Riverside and San Diego counties, is a deep, well-drained soil formed from granitic rock under Jeffrey pine, black oak and manzanita; it was read in search summaries, not on the page, and the map units at Idyllwild itself were not confirmed. The pH range is an editor’s estimate, not a published figure."
+  },
+  "growability": {
+   "score": 50,
+   "hardinessZone": "8a",
+   "growsWell": [
+    "Incense cedar, part of the native mountain forest",
+    "California black oak, common in the range’s lower forests",
+    "Manzanita, native in the forest understorey",
+    "Wild strawberries, which gave the valley its first name, Strawberry Valley"
+   ],
+   "tricky": [
+    "Avocado: UC advice puts damage from about −4 to −1 °C, and nights fall below freezing on about 68 nights a year here",
+    "Citrus and other frost-tender subtropicals",
+    "Ponderosa and Jeffrey pines in long droughts, when bark beetles kill weakened trees",
+    "Thirsty lawns, since the town’s water comes from wells"
+   ],
+   "orchard": "No commercial orchard was found in the sources read. In the editor’s reading, about 68 frost nights and 179 frost-free days give temperate fruit trees a real winter and a long enough season, but granitic soil and well water limit planting.",
+   "homeGarden": "The 2023 USDA map puts Idyllwild in zone 8a. Gardens get about 1,780 growing degree-days, but almost no rain falls from May to October, so anything outside the native forest needs irrigation from groundwater; the neighbouring Fern Valley Water District imposed Stage 3 restrictions in September 2021."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "The Mountain Fire of July 2013 burned about 111 km² and forced nearly 6,000 residents of Idyllwild and Fern Valley to evacuate; the Cranston Fire, set by an arsonist in July 2018, burned about 53 km², destroyed 12 structures and forced more than 7,000 people to evacuate."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "On 14 February 2019 a powerful storm sent mud and rock slides down saturated slopes; State Route 243 lost a large section near Lake Fulmor and Route 74 failed in several places between Hemet and Mountain Center."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "All of the Idyllwild Water District’s supply is groundwater from wells, the neighbouring Fern Valley Water District went to Stage 3 restrictions in September 2021, and the 1999–2003 drought set off a bark beetle outbreak that killed many pines."
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "The station-corrected record averages about 3 days a year above 35 °C; the Idyllwild station’s record high is 40 °C, reached on 6 September 2020 and 16 June 2021."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −9 °C; the Idyllwild station’s record low is −17 °C, on 5 January 1971."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "During the 2013 Mountain Fire the Palm Springs Aerial Tramway and Mount San Jacinto State Park closed because of unhealthful air, and nearby communities were warned about smoke."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Pacific winter storms bring heavy rain and snow; the station’s snowiest day left 56 cm on 24 March 1964, and the February 2019 storm cut both highways for months."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The February 2019 storm set off mudslides and rockslides on saturated slopes, and Wikipedia notes that major earthquakes on the San Jacinto–San Andreas fault complex could set off rock slides, a risk it names for communities beside the steep desert-side escarpment."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland mountain town; no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "palm-springs-ca",
+    "label": "Palm Springs, CA",
+    "note": "On the Coachella Valley floor at an elevation of 146 m, about 19 km east-northeast across the crest: the atlas record gives July afternoons near 44 °C and about 120 mm of rain a year, against about 31 °C and 560 mm here."
+   },
+   {
+    "placeId": "borrego-springs-ca",
+    "label": "Borrego Springs, CA",
+    "note": "A desert village about 63 km south-southeast, with July afternoons near 42 °C and about 125 mm of rain a year in the atlas record."
+   },
+   {
+    "label": "Hemet, CA",
+    "note": "About 23 km west in the San Jacinto Valley, at an elevation of 486 m, below the forest; most Idyllwild high-school students ride a school bus some 56 km by road to school in Hemet."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 55,
+   "microclimateUniqueness": 82,
+   "comfort": 72,
+   "resilience": 40,
+   "growability": 50,
+   "tradeoff": 52
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Idyllwild",
+    "role": "hub",
+    "population": "4,163 (2020)",
+    "note": "Figure is for the Idyllwild–Pine Cove census-designated place, which includes Pine Cove and Fern Valley; the town lies along Strawberry Creek."
+   },
+   {
+    "name": "Pine Cove",
+    "role": "village",
+    "note": "A ridgetop community nearly 300 m higher than Idyllwild, with its own county water district."
+   },
+   {
+    "name": "Fern Valley",
+    "role": "village",
+    "note": "One of the three adjacent communities, with its own water agency, the Fern Valley Water District."
+   },
+   {
+    "name": "Mountain Center",
+    "role": "hamlet",
+    "population": "66 (2020)",
+    "note": "About 4.5 km south of Idyllwild at an elevation of 1,377 m, on the junction of State Routes 74 and 243; burn scars from the 2013 and 2018 fires remain visible."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Ernie Maxwell Scenic Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A 4.2 km Forest Service trail from Humber Park, starting at an elevation of about 1,950 m, with views of Suicide and Lily rocks and many tree species; an Adventure Pass is needed to park."
+   },
+   {
+    "label": "Climb Devil’s Slide Trail toward Tahquitz Peak",
+    "kind": "trail",
+    "season": "late spring to autumn",
+    "note": "Starts at Humber Park and enters the San Jacinto Wilderness, which needs a free permit, self-issued at the San Jacinto Ranger District office in Idyllwild; the peak carries a fire lookout used from late spring to mid-autumn."
+   },
+   {
+    "label": "Rock climbing on Tahquitz (Lily) Rock and Suicide Rock",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "Granite climbs on Lily (Tahquitz) Rock, where routes rise up to about 300 m, and on Suicide Rock, where they rise up to about 120 m; the modern Yosemite Decimal System of grading was developed at Tahquitz in the 1950s."
+   },
+   {
+    "label": "Ride the Palm Springs Aerial Tramway",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "From the desert side of the range, rotating cars climb from the Valley Station at an elevation of 806 m to the Mountain Station at an elevation of 2,596 m in about ten minutes, into Mount San Jacinto State Park; the air at the top can be as much as 22 °C cooler than in the desert."
+   },
+   {
+    "label": "Idyllwild Park and Nature Center",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A regional park and nature centre in Idyllwild, operated by the Riverside County Regional Park and Open-Space District."
+   },
+   {
+    "label": "Summer workshops at Idyllwild Arts",
+    "kind": "culture",
+    "season": "summer",
+    "note": "The arts school founded in 1946 runs summer programs including Jazz in the Pines and Native American Arts."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 60,
+   "accessFriction": 58,
+   "note": "At the 2020 census only 47.9% of the 3,958 homes in Idyllwild–Pine Cove were occupied, and the town depends on two winding mountain highways, both cut for months after the February 2019 storm.",
+   "sources": [
+    {
+     "label": "Wikipedia — Idyllwild, Pine Cove, and Fern Valley (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley"
+    },
+    {
+     "label": "Caltrans Mile Marker, Fall 2020 — Washed-out roads isolate town (search summary)",
+     "url": "https://dot.ca.gov/programs/public-affairs/mile-marker/fall-2020/project-spotlight"
+    }
+   ]
+  },
+  "relocationFit": [
+   "retirees",
+   "artists and musicians",
+   "climbers and hikers",
+   "second homes"
+  ],
+  "travelFit": [
+   "summer heat escape",
+   "rock climbing",
+   "wilderness hiking",
+   "small-town arts",
+   "winter snow visits"
+  ],
+  "whoWouldLove": "People who want four real seasons in Southern California, pine forest and granite outside the door, cool summer nights, a climbing and hiking culture, and a small arts town within reach of the desert.",
+  "whoMightNot": "Anyone who needs year-round easy road access, a high school in town, a lawn or a thirsty garden, or a house with little wildfire exposure: fires in 2013 and 2018 both forced evacuations.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Dry mountain air with a wide daily swing: summer afternoons warm to about 30 °C and nights drop to about 13 °C, while winter afternoons near 13 °C give way to frosty nights. Most of the year’s 560 mm falls between November and March.",
+  "seasons": {
+   "winter": "Mild sunny afternoons near 13 °C give way to nights around freezing, and frost comes on about 68 nights a year. About 340 mm of rain and snow falls from December to February, and the Idyllwild station’s normal snowfall is about 78 cm a year.",
+   "spring": "March is still cool, about 15 °C in the afternoon and 1 °C at night; by May it is 22 °C and 6 °C. Rain falls away from about 70 mm in March to about 12 mm in May.",
+   "summer": "Afternoons near 30 °C and nights near 13 °C; June is almost rainless, and only about three days a year pass 35 °C. Late summer brings occasional monsoon thunderstorms, and both recent large fires, in 2013 and 2018, broke out in July.",
+   "autumn": "September stays warm at about 28 °C, and the cooling is steady: 17 °C by November, with nights going from 12 °C to 3 °C. The first freezes come by October and rain returns in November, about 45 mm, ending the long dry spell."
+  },
+  "travelerFit": "Visitors come for hiking from the trailheads at Humber Park, climbing on Tahquitz and Suicide rocks, the Pacific Crest Trail, which passes close to town, summer arts programs and a forest escape from desert or valley heat.",
+  "residentFit": "It suits retirees, artists, climbers and people working from home who accept a long bus ride to high school in Hemet, wildfire evacuations, well water and winter road hazards.",
+  "texture": "The pine forest that keeps Idyllwild cool and green is also its main hazard. Two fires forced evacuations within five years, the 2019 storm cut its highways, and its water comes from wells, which a neighbouring district had to ration in the 2021 drought."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Idyllwild Fire Dept station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NCEI — 1991–2020 annual and seasonal normals, Idyllwild Fire Dept (USC00044211)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00044211&format=json&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,DJF-TMIN-NORMAL,ANN-TMAX-NORMAL"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California (state map)",
+    "kind": "usda",
+    "note": "The western slope of the San Jacinto Mountains around Idyllwild is shaded zone 8a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Idyllwild, Pine Cove, and Fern Valley (history, station climate table, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley"
+   },
+   {
+    "label": "Wikipedia — San Jacinto Mountains (geography, geology, climate, flora)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Jacinto_Mountains"
+   },
+   {
+    "label": "Wikipedia — San Jacinto Peak",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Jacinto_Peak"
+   },
+   {
+    "label": "Wikipedia — Tahquitz Peak",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tahquitz_Peak"
+   },
+   {
+    "label": "USDA Forest Service — San Jacinto Wilderness",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/san-jacinto-wilderness"
+   },
+   {
+    "label": "USDA Forest Service — Ernie Maxwell Scenic Trail 3E07",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/trails/ernie-maxwell-scenic-trail-3e07"
+   },
+   {
+    "label": "Wikipedia — Mountain Fire (2013)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mountain_Fire_(2013)"
+   },
+   {
+    "label": "Wikipedia — Cranston Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cranston_Fire"
+   },
+   {
+    "label": "Caltrans Mile Marker, Fall 2020 — Washed-out roads isolate town (read in search summary)",
+    "kind": "other",
+    "url": "https://dot.ca.gov/programs/public-affairs/mile-marker/fall-2020/project-spotlight"
+   },
+   {
+    "label": "Idyllwild Water District — Water supply (read in search summary)",
+    "kind": "other",
+    "url": "https://idyllwildwater.specialdistrict.org/water"
+   },
+   {
+    "label": "USDA Forest Service research — bark beetle outbreak in the San Bernardino and San Jacinto Mountains (read in search summary)",
+    "kind": "usda",
+    "url": "https://research.fs.usda.gov/treesearch/24304"
+   },
+   {
+    "label": "EPA — What Climate Change Means for California (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "Wikipedia — Palm Springs Aerial Tramway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palm_Springs_Aerial_Tramway"
+   },
+   {
+    "label": "Wikipedia — Cahuilla",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cahuilla"
+   },
+   {
+    "label": "Wikipedia — Mountain Center, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mountain_Center,_California"
+   },
+   {
+    "label": "Wikipedia — Hemet, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hemet,_California"
+   },
+   {
+    "label": "Wikipedia — Palm Springs, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palm_Springs,_California"
+   },
+   {
+    "label": "Wikipedia — Borrego Springs, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Borrego_Springs,_California"
+   },
+   {
+    "label": "Wikipedia — Mount San Jacinto State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_San_Jacinto_State_Park"
+   },
+   {
+    "label": "Wikipedia — Idyllwild Arts Academy",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Idyllwild_Arts_Academy"
+   },
+   {
+    "label": "Caltrans District 8 — SR 243 reopening notice, 1 November 2019 (read in search summary)",
+    "kind": "other",
+    "url": "https://d8data.dot.ca.gov/memos/files/comalert/110119.pdf"
+   },
+   {
+    "label": "Idyllwild Town Crier — Fern Valley jumps from Stage 1 to Stage 3, September 2021 (read in search summary)",
+    "kind": "other",
+    "url": "https://idyllwildtowncrier.com/2021/09/21/fern-valley-jumps-from-stage-1-to-stage-3/"
+   },
+   {
+    "label": "NRCS Official Series Description — Bluejay series (read in search summary)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLUEJAY.html"
+   },
+   {
+    "label": "UC Cooperative Extension Ventura County — Protecting avocados from frost (read in search summary)",
+    "kind": "academic",
+    "url": "https://ucanr.edu/county/cooperative-extension-ventura-county/protecting-avocados-frost"
+   },
+   {
+    "label": "Wikimedia Commons — hero photo file page",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Idyllwild,_CA_and_Tahquitz_Rock_12-13_(25843030534).jpg"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with precipitation corrected to GHCN-Daily USC00044211 (Idyllwild Fire Dept, 2.3 km away, 33 overlapping years); the 1 km grid differs from the station by a material margin. Snowfall and record temperatures are station figures from NCEI normals and the station table quoted on Wikipedia. The hardiness zone is read from the USDA 2023 state map. Soil texture comes from series descriptions read in search summaries and the pH range is an editor’s estimate. The cooling and wetting mechanism is inferred from terrain and records, not from a local study. Risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that Southern California has warmed about 1.7 °C over the last century, with more heat waves, earlier snowmelt and less rain. Idyllwild’s 1996–2025 record runs about 0.3 °C warmer on summer afternoons and about 9% drier than 1991–2020.",
+   "outlook2100": "EPA expects hotter, drier conditions to make California droughts more severe and wildfires more frequent and extensive, and warns that some forests may turn to grassland or desert; on this slope that would mean more fire and less water.",
+   "keyShifts": [
+    {
+     "variable": "Wildfire frequency and severity",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of California wildfires."
+    },
+    {
+     "variable": "Mountain snowpack",
+     "direction": "down",
+     "note": "EPA reports California snowpack declining since the 1950s as more precipitation falls as rain and more snow melts in winter."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects drier soils and longer rainless periods; the town’s supply is groundwater from wells."
+    },
+    {
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "Heat waves are becoming more common across Southern California, which EPA says has warmed more than the rest of the state."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, elevation will keep Idyllwild far cooler than the desert floor whatever the warming, but its forest, groundwater supply and two mountain highways make fire, drought and isolation the risks that grow."
+  },
+  "deepSections": [
+   {
+    "id": "desert-below-pines-above",
+    "title": "Desert below, pines above",
+    "paragraphs": [
+     "The San Jacinto Mountains are a fault block of granitic rock pushed up between the San Jacinto and San Andreas faults. The north face of San Jacinto Peak climbs more than 3,000 m in about 11 km, one of the steepest rises in the contiguous United States, and San Jacinto Peak, at 3,302 m, towers over Palm Springs.",
+     "That height makes the range a sky island. Species that cannot stand the triple-digit heat of the valleys live on the upper slopes, in forests of ponderosa and Jeffrey pine, incense cedar and white fir, while the hot valley floor holds only drought-adapted plants. The Palm Springs Aerial Tramway shows the gradient in ten minutes: riders leave the Valley Station at an elevation of 806 m and step out at the Mountain Station, at an elevation of 2,596 m, where the air can be as much as 22 °C cooler."
+    ]
+   },
+   {
+    "id": "the-wet-side-of-the-range",
+    "title": "The wet side of the range",
+    "paragraphs": [
+     "Winter storms come from the Pacific, and the western, coastal side of the San Jacinto Mountains receives more precipitation than the desert side. Idyllwild’s corrected record gives about 560 mm a year, most of it from November to March, while Palm Springs, on the far side of the crest, gets about 120 mm.",
+     "The rain comes in bursts. The wettest five days of an average year bring about 150 mm, and the station’s wettest single day, on 5 December 1966, brought about 170 mm. Between storms the dry season is long: the longest dry spell of an average year lasts more than four months, and June is almost completely dry."
+    ]
+   },
+   {
+    "id": "fire-water-and-two-roads",
+    "title": "Fire, water and two roads",
+    "paragraphs": [
+     "In July 2013 the Mountain Fire started near the junction of Routes 243 and 74 and burned for 16 days on steep slopes of timber and chaparral; nearly 6,000 residents of Idyllwild and Fern Valley were evacuated. Five years later the Cranston Fire, set by an arsonist, forced more than 7,000 evacuations and left the area without power for 11 days.",
+     "Water and access are the other constraints. The Idyllwild Water District draws all of its water from wells, and drought between 1999 and 2003 let bark beetles kill many weakened pines across the range. In February 2019 a storm collapsed parts of both highways that serve the town; Caltrans scheduled Route 243 between Interstate 10 and Idyllwild to reopen only on 1 November 2019."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Idyllwild feels different because it sits high on the side of the range that faces the ocean. At an elevation of 1,650 m the air is far cooler than on the desert floor on the other side of the crest, and winter storms rising from the Pacific drop much more rain and snow here than reach Palm Springs. The result is a pine forest with cool nights and real winters, set above the Coachella Valley desert. The same forest burns in dry summers, so the cool air comes with a wildfire risk.",
+  "history": [
+   "Bands of the Cahuilla (’Ivilluwenetem) spent summers in the valley to escape the heat of the deserts below, and their grinding slabs can still be seen in Idyllwild. Later settlers called the place Strawberry Valley for the wild strawberries along Strawberry Creek. In 1889 George and Sarah Hannahs built a summer camp beside their sawmill and named it Camp Idyllwilde; a post office opened in 1893 under the name Rayneta, and the town took the name Idyllwild in 1901.",
+   "Shepherds brought flocks to the valley, and a toll road from Hemet built by the 1890s opened it to settlement, logging and tourism. A tuberculosis sanatorium built in 1901 was soon remodelled as a resort. From the 1930s to the 1950s workshops in town made knotty-pine furniture, and protected land grew around the town: Mount San Jacinto State Park was established in 1933 and Congress designated the San Jacinto Wilderness in 1964.",
+   "Cars made Idyllwild a weekend retreat for Southern Californians. The Idyllwild School of Music and the Arts, now Idyllwild Arts Academy, was founded in 1946, and in the 1950s climbers from the Sierra Club’s Rock Climbing Section developed the Yosemite Decimal System of route grading at Tahquitz. At the 2020 census Idyllwild–Pine Cove had 4,163 residents, with a median age of 52.7."
+  ],
+  "deepTitle": "Pines, rock and art",
+  "deep": [
+   "Tahquitz Peak takes its name from Tahquitz, a luminous spirit of legend known to several Southern California tribes, among them the Agua Caliente Band of Cahuilla Indians, the Morongo Band and Kumeyaay communities in San Diego County. The name first appeared in print on a 1901 USGS topographic map of the area.",
+   "Before the Palm Springs Aerial Tramway opened in September 1963, the only way to the top of the mountain was a hike of several hours from Idyllwild. The tramway, proposed in 1935 and once mocked as “Crocker’s Folly”, now lifts riders from the edge of the desert in about ten minutes.",
+   "The town has long drawn filmmakers and architects. Westerns were shot at the Garner Ranch in nearby Garner Valley from the 1930s, the 1966 film The Wild Angels filmed its biker funeral procession in Idyllwild, and in 1957 Frank Gehry designed and built his first private residence, the David Cabin, on Middle Ridge Drive.",
+   "Idyllwild has no local government of its own. In 2012 a fundraiser for the Idyllwild Animal Rescue Friends elected a golden retriever named Max as honorary mayor, and the post has since passed to Mayor Max II and Mayor Max III."
+  ]
+ },
+ "hero": {
+  "file": "Idyllwild, CA and Tahquitz Rock 12-13 (25843030534).jpg",
+  "alt": "Small shops along a main street in Idyllwild in the San Jacinto Mountains, with Tahquitz Rock in the background, photographed in December 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-07",
+  "claims": [
+   {
+    "field": "place.climate",
+    "claim": "Monthly highs, lows and precipitation; 561 mm a year; 179 frost-free days; 1,782 GDD",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 561.3; frostFreeDays 179; growingDegreeDaysBase10C 1782",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons about 31 °C, summer nights about 13 °C, about 560 mm a year, most in December–February",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 30.6; summer meanLowC 13; annual 561.3; winter precipMm 341.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 13 °C, nights near 0 °C, frost on about 68 nights, about 340 mm Dec–Feb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 12.7, meanLowC 0.3, precipMm 341.4; frostDays 68.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Highs 15 °C March to 22 °C May; lows 1–6 °C; rain about 70 mm March to 12 mm May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 15, May 21.9; lowC 1.2, 6.1; precipMm Mar 71.9, May 12.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 30 °C, nights near 13 °C, June almost rainless, about three days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 29.5, meanLowC 13; June precipMm 0.3; daysAbove35C 3.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Highs 28 °C Sept to 17 °C Nov; lows 12 to 3 °C; about 45 mm in November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 27.5, Nov 16.7; lowC 11.5, 2.9; Nov precipMm 46.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC -8.6; frostDays 68.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Wettest five days about 150 mm; longest dry spell more than four months",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest5DayMm 153.2; longestDrySpellDays 137.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "1996–2025 about 0.3 °C warmer summer afternoons and about 9% drier than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.3; annualPrecipDeltaPct -9.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csa / Csb margin: warmest month mean about 22.5 °C, at the 22 °C line; Wikipedia gives Csb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 30.6, lowC 14.4; June precipMm 0.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Idyllwild station normal snowfall about 78 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00044211&format=json&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,DJF-TMIN-NORMAL,ANN-TMAX-NORMAL",
+    "quote": "\"ANN-SNOW-NORMAL\":\"30.7\" (inches), station USC00044211",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 1,650 m; coordinates 33.744, −116.726; CDP population 4,163 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "Elevation 5,413 ft (1,650 m) … The CDP's population was 4,163 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Three adjacent unincorporated communities; Idyllwild–Pine Cove census-designated place, Riverside County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "three adjacent unincorporated communities … the United States Census Bureau has defined Idyllwild–Pine Cove as a census-designated place",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Pine Cove on a ridgetop nearly 300 m higher than Idyllwild",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "Pine Cove occupies a ridgetop location nearly 1,000 feet (300 m) higher than Idyllwild.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Record high 40 °C on 6 Sept 2020 and 16 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "The record high is 104 °F (40 °C) on September 6, 2020, and June 16, 2021",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Record low −17 °C on 5 January 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "the record low is 1 °F (−17 °C) on January 5, 1971",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Snowiest day 56 cm on 24 March 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "the snowiest day ever was March 24, 1964, when 22.0 inches (56 cm) of snow fell",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Wettest day about 170 mm on 5 December 1966",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "the wettest day had 6.66 inches (17 cm) of rainfall on December 5, 1966",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Late-summer monsoon thunderstorms; first freezes by October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "Late summer brings occasional thunderstorms from the North American Monsoon. Fall is warm and dry, with the first freezes by October",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 8a (Wikipedia, average lowest winter temperature)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "the lowest winter temperature is 14 °F (−10 °C), putting the area in hardiness zone 8A",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA 2023 map shades Idyllwild’s location zone 8a (pixel colour matches the shaded 8a legend swatch)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Southern California; 8a: 10 to 15 °F, −12.2 to −9.4 °C",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "3,958 housing units, 47.9% occupied (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "There were 3,958 housing units … of which 1,894 (47.9%) were occupied.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Cahuilla summer home, grinding slabs; Strawberry Valley; 1889 Camp Idyllwilde; 1893 post office as Rayneta",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "In 1889, George and Sarah Hannahs built a summer camp next to their sawmill … named it Camp Idyllwilde … post office was established in 1893 … called Rayneta",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Shepherds, toll road from Hemet by the 1890s, 1901 sanatorium remodelled as resort, knotty-pine furniture 1930s–1950s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "By the 1890s a toll road had been built from Hemet … In 1901, the Idyllwild Sanatorium was built to treat tuberculosis patients. It was soon remodeled as a resort",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "YDS developed at Tahquitz in the 1950s by Sierra Club Rock Climbing Section; median age 52.7",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "In the 1950s, the Yosemite Decimal System … was developed at Tahquitz by members of the Rock Climbing Section … The median age was 52.7 years.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Garner Ranch westerns from 1936; Wild Angels funeral procession; Gehry’s David Cabin 1957 on Middle Ridge Drive",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "The biker funeral procession from the 1966 film The Wild Angels was filmed in Idyllwild … In 1957 architect Frank Gehry designed and constructed his first private residence",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Max the golden retriever elected mayor in 2012 for Idyllwild Animal Rescue Friends; Max II and Max III",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "In 2012, a Golden Retriever named Max was elected as the \"Mayor\" of Idyllwild … succeeded by Mayor Max III.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "High-school students bused some 56 km to school in Hemet",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "Most high school-age students in Idyllwild attend school in Hemet, which requires them to travel by school bus some 35 miles (56 km)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "County park district operates Idyllwild Park and Nature Center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "The Riverside County Regional Park and Open-Space District operates the Idyllwild Park and Idyllwild Nature Center.",
+    "via": "page"
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "Idyllwild is beside the Pacific Crest Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "Idyllwild is adjacent to the Pacific Crest Trail.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Pine Cove County Water District and Fern Valley water district as local agencies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+    "quote": "Idyllwild County Water District, Pine Cove County Water District, Fern Valley State Water District",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "San Jacinto Peak 3,302 m towers over Palm Springs (146 m); borders Idyllwild",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Jacinto_Peak",
+    "quote": "the 10,834 ft (3,302 m) peak towers over the city of Palm Springs (elevation 479 ft; 146 m); to the west, it borders … Idyllwild",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Tahquitz Peak 2,696 m on the high western slope above Idyllwild",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tahquitz_Peak",
+    "quote": "a granite, 8,846-foot-tall (2,696 m) rock formation located on the high western slope … above the mountain town of Idyllwild",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "San Jacinto Peak about 9 km NNE and Palm Springs about 19 km ENE (coordinates; check-bearings 0 disagreements)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palm_Springs,_California",
+    "quote": "Coordinates: 33.83028°N 116.54528°W; Elevation 479 ft (146 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Hemet at an elevation of 486 m, about 23 km west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hemet,_California",
+    "quote": "Coordinates 33.74750°N 116.97194°W … elevation_m 486",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Borrego Springs about 63 km south-southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+    "quote": "Borrego Springs infobox coordinates: 33°14′50″N 116°22′19″W (atlas record 33.2559, −116.3748)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Ponderosa, Jeffrey pine, incense cedar, white fir, manzanita; black oak at lower elevations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Jacinto_Mountains",
+    "quote": "At higher elevations, forests include Ponderosa pine, Jeffrey pine, Lodgepole pine, Incense cedar, White fir, Red fir, Manzanita, and deciduous oak.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Coastal (western) side gets more precipitation than the desert side; most falls November–March",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Jacinto_Mountains",
+    "quote": "The coastal (western) side of the range receives more precipitation than the eastern (desert) side. Most of the precipitation falls between November and March",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Fault block of granitic rock between San Jacinto and San Andreas faults; north escarpment over 3,000 m in under 11 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Jacinto_Mountains",
+    "quote": "a fault block of mesozoic granitic rocks squeezed between the San Jacinto Fault … and the San Andreas Fault … steepest escarpment in the contiguous 48 US states",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Sky island; species that cannot tolerate valley heat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Jacinto_Mountains",
+    "quote": "The range can be thought of as a sky island, as it contains numerous species … that cannot tolerate the triple-digit-Fahrenheit heat of the surrounding valleys.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Rock slides possible in major earthquakes, affecting desert-side communities",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Jacinto_Mountains",
+    "quote": "Rock slides from the range are possible during major earthquakes in the future … may potentially impact the communities built directly adjacent to the steep escarpment on the desert side",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Mountain Fire July 2013, 111 km², nearly 6,000 Idyllwild and Fern Valley residents evacuated; started near 243/74 junction, 16 days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mountain_Fire_(2013)",
+    "quote": "Burned area 27,531 acres (111 km2) … Nearly 6,000 residents of the Idyllwild and Fern Valley areas were ordered to evacuate",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Tramway and state park closed for unhealthful air during the Mountain Fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mountain_Fire_(2013)",
+    "quote": "The Palm Springs Aerial Tramway and Mount San Jacinto State Park were closed due to unhealthful air quality",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Cranston Fire July 2018 arson, 53 km², 12 structures, over 7,000 evacuated, 11 days without power",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cranston_Fire",
+    "quote": "Burned area 13,139 acres (53 km2); Structures destroyed 12; Cause Arson … Over 7,000 people were evacuated … without power for 11 days",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Tram 806 m to 2,596 m, about 10 minutes, rotating cars, up to 22 °C cooler; opened Sept 1963; proposed 1935, ‘Crocker’s Folly’",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palm_Springs_Aerial_Tramway",
+    "quote": "begins at the Valley Station at 2,643 feet (806 m) … Mountain Station … 8,516 feet (2,596 m) … as much as 40 °F (22 °C) cooler at the top",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Before the tram, the only way to the top was hours of hiking from Idyllwild",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palm_Springs_Aerial_Tramway",
+    "quote": "Before its construction, the only way to the top of the mountain was to hike hours from Idyllwild.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Cahuilla also called ’Ivilluwenetem",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cahuilla",
+    "quote": "The Cahuilla, also known as ’Ivilluwenetem, are a Native American people",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Tahquitz named for a luminous spirit recognised by Agua Caliente, Morongo and Kumeyaay; name first printed on 1901 USGS map",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tahquitz_Peak",
+    "quote": "named after the legendary luminous spirit, Tahquitz … The name first appeared in print on a 1901 USGS San Jacinto topographical map.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Tahquitz Peak lookout used late spring to mid fall; reachable by Devil’s Slide Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tahquitz_Peak",
+    "quote": "Tahquitz Peak is used as a fire lookout in the late spring to mid fall … can also be achieved via Devil's Slide Trail in Idyllwild",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Mountain Center: 66 (2020), 1,377 m, junction of SR 74 and 243, just south of Idyllwild, burn scars visible",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mountain_Center,_California",
+    "quote": "centered on the junction of State Route 74 and State Route 243 … just south of the town of Idyllwild … The Mountain Fire and the Cranston Fire burn scars remain visible",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Idyllwild Arts founded 1946 as Idyllwild School of Music and the Arts; summer Jazz in the Pines and Native American Arts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Idyllwild_Arts_Academy",
+    "quote": "The school was founded in 1946. It was previously known as Idyllwild School of Music and the Arts … Jazz in the Pines, ESL, Native American Arts",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Mount San Jacinto State Park established 1933",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_San_Jacinto_State_Park",
+    "quote": "Mount San Jacinto State Park infobox: Established | 1933 | governing body California Department of Parks and Recreation",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Congress designated the San Jacinto Wilderness in 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/sanbernardino/recreation/san-jacinto-wilderness",
+    "quote": "The United States Congress designated the San Jacinto Wilderness in 1964",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Lily (Tahquitz) Rock routes up to 1,000 ft, Suicide Rock up to 400 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/sanbernardino/recreation/san-jacinto-wilderness",
+    "quote": "Lily (Tahquitz) Rock, with sustained routes of up to 1,000 feet, and Suicide Rock, with routes up to 400 feet.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Free wilderness permit, self-issued at the San Jacinto Ranger District in Idyllwild; Devil’s Slide trailhead at Humber Park",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/sanbernardino/recreation/san-jacinto-wilderness",
+    "quote": "A free wilderness permit is required … San Jacinto Ranger District, 54270 Pine Crest, Idyllwild … Devils Slide Trailhead at Humber Park",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Dense chaparral on the Desert Divide",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/sanbernardino/recreation/san-jacinto-wilderness",
+    "quote": "In the south, a section known as the Desert Divide lies densely covered with stands of chaparral.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Ernie Maxwell trail 4.2 km from Humber Park, starts about 1,950 m, views of Suicide and Lily rocks, Adventure Pass",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/sanbernardino/recreation/trails/ernie-maxwell-scenic-trail-3e07",
+    "quote": "This easy, scenic, 2.6 mile hike begins at 6400 ft … good views of Suicide and Lily Rocks … Adventure Pass Required",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Southern California warmed about 1.7 °C last century; heat waves, earlier snowmelt, less rain; snowpack declining since 1950s; worse droughts and wildfires; forests may become desert or grassland",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Southern California has warmed about three degrees (F) in the last century … some forests may change to desert or grassland.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "14 Feb 2019 storm eroded a huge section of SR 243 near Lake Fulmor; Route 74 damaged between Hemet and Mountain Center",
+    "verdict": "supported",
+    "sourceUrl": "https://dot.ca.gov/programs/public-affairs/mile-marker/fall-2020/project-spotlight",
+    "quote": "Valentine’s Day 2019 storm damage that cut off Idyllwild … Highway 74 between Hemet and Mountain Center",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "SR 243 to reopen from I-10 to Idyllwild on 1 November 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://d8data.dot.ca.gov/memos/files/comalert/110119.pdf",
+    "quote": "will reopen to the public from Interstate 10 (I-10) to Idyllwild on Friday, November 1 by 6 p.m.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "All Idyllwild Water District water is groundwater from wells",
+    "verdict": "supported",
+    "sourceUrl": "https://idyllwildwater.specialdistrict.org/water",
+    "quote": "All the water produced by Idyllwild Water District (IWD) is groundwater drawn from an aquifer via well.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Fern Valley Water District to Stage 3 in September 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://idyllwildtowncrier.com/2021/09/21/fern-valley-jumps-from-stage-1-to-stage-3/",
+    "quote": "Fern Valley Water District General Manager Victor Jimenez made the decision to go into Stage 3 mandatory water restrictions effective Monday, Sept. 20.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "1999–2003 drought drove bark beetle activity in ponderosa and Jeffrey pine in the San Bernardino and San Jacinto ranges",
+    "verdict": "supported",
+    "sourceUrl": "https://research.fs.usda.gov/treesearch/24304",
+    "quote": "four years of severe drought from 1999 through 2003 … unusually high bark beetle activity in ponderosa and Jeffrey pines",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Bluejay series: deep, well drained, from granitic sources under Jeffrey pine, black oak, manzanita; inland mountains of San Bernardino, Riverside and San Diego counties",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLUEJAY.html",
+    "quote": "DISTRIBUTION AND EXTENT: Inland mountain ranges of San Bernardino, Riverside and San Diego counties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "claim": "Avocado damage from about −4 to −1 °C depending on race",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/county/cooperative-extension-ventura-county/protecting-avocados-frost",
+    "quote": "Critical temperature … 25°F for this group [Mexican] … Guatemalan (very tender) … about 30°F",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: shops along Idyllwild main streets with Tahquitz Rock behind; CC BY-SA 2.0; December 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Idyllwild,_CA_and_Tahquitz_Rock_12-13_(25843030534).jpg",
+    "quote": "Little shops line the main streets with Tahquitz Rock, a favorite for climbers, in the background … CC BY-SA 2.0",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "Idyllwild lies at an elevation of 1,650 m in a high valley on the western slope of the San Jacinto Mountains, below Tahquitz Peak (2,696 m) and San Jacinto Peak (3,302 m), about 9 km north-northeast. Across the crest the range falls to Palm Springs on the Coachella Valley floor, at an elevation of 146 m, about 19 km east-northeast.",
+    "now": "Idyllwild lies at an elevation of 1,650 m in a high valley on the western slope of the San Jacinto Mountains, below Tahquitz Peak (2,696 m) and, about 9 km north-northeast, San Jacinto Peak (3,302 m). Across the crest the range falls to Palm Springs on the Coachella Valley floor, at an elevation of 146 m, about 19 km east-northeast.",
+    "why": "The 9 km bearing read as if it applied to both peaks; it is San Jacinto Peak’s distance (Tahquitz Peak is much closer)."
+   },
+   {
+    "field": "place.biome",
+    "was": "Montane conifer forest of Jeffrey and ponderosa pine, incense cedar and white fir with California black oak and manzanita, giving way to chaparral on drier slopes",
+    "now": "Montane conifer forest of Jeffrey and ponderosa pine, incense cedar and white fir with California black oak and manzanita; dense chaparral covers the range’s Desert Divide to the south",
+    "why": "Forest Service page places the dense chaparral on the Desert Divide, not generally on ‘drier slopes’."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Granite domes, Tahquitz Rock and Suicide Rock, stand above a village of cabins and pines. Idyllwild sits in a forest valley on the western slope of the San Jacinto Mountains, while on the far side of the crest the same range drops to Palm Springs and the Coachella Valley. Height does the work here: July afternoons reach about 31 °C instead of the desert’s 44 °C, and summer nights fall to about 13 °C. Pacific winter storms drop more on this side of the range, so about 560 mm of rain and snow falls in an average year, most of it from December to February, while Palm Springs gets about 120 mm. Summers are long and nearly rainless, and the forest that makes the place is also what burns: the Mountain Fire of 2013 and the Cranston Fire of 2018 both forced the town to evacuate. Two state highways, a few thousand residents and an arts school complete the picture.",
+    "now": "Granite crags, Tahquitz Rock and Suicide Rock, stand above a village of cabins and pines. Idyllwild sits in a forest valley on the western slope of the San Jacinto Mountains, while on the far side of the crest the same range drops to Palm Springs and the Coachella Valley. Height does the work here: July afternoons reach about 31 °C instead of the desert’s 44 °C, and summer nights fall to about 13 °C. Pacific winter storms drop more on this side of the range, so about 560 mm of rain and snow falls in an average year, most of it from December to February, while Palm Springs gets about 120 mm. Summers are long and nearly rainless, and the forest that makes the place is also what burns: the Mountain Fire of 2013 and the Cranston Fire of 2018 both forced the town to evacuate. Two state highways, a few thousand residents and an arts school complete the picture.",
+    "why": "Sources call Tahquitz and Suicide Rock granite rock formations, not domes."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Idyllwild’s climate is a matter of height and exposure. At an elevation of 1,650 m it stands about 1,500 m above the desert floor, and air cools as it rises, so July afternoons are roughly 13 °C milder than in Palm Springs. It also faces west: the range’s coastal side catches more of the winter storms than its desert side, and with the cooler air that lets pine forest grow here while desert lies below. Hemet, about 23 km west at an elevation of 486 m, sits below the forest in the hot inland valley; Pine Cove, nearly 300 m higher on its ridge, is colder still. No local study of the town’s own air has been found; the mechanism is inferred from the station record and the terrain.",
+    "now": "Idyllwild’s climate is a matter of height and exposure. At an elevation of 1,650 m it stands about 1,500 m above the desert floor, and air cools as it rises, so July afternoons are roughly 13 °C milder than in Palm Springs. It also faces west: the range’s coastal side catches more of the winter storms than its desert side, and with the cooler air that lets pine forest grow here while desert lies below. Hemet, about 23 km west at an elevation of 486 m, sits below the forest in the San Jacinto Valley; Pine Cove, nearly 300 m higher on its ridge, is probably colder still. No local study of the town’s own air has been found; the mechanism is inferred from the station record and the terrain.",
+    "why": "No source gives Hemet’s heat or Pine Cove’s temperatures; Pine Cove being colder is an inference from height."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The Mountain Fire of July 2013 burned about 111 km² and forced nearly 6,000 residents of Idyllwild and Fern Valley to evacuate; the Cranston Fire, set by an arsonist in July 2018, burned about 53 km², destroyed 12 structures and led to more than 7,000 evacuations.",
+    "now": "The Mountain Fire of July 2013 burned about 111 km² and forced nearly 6,000 residents of Idyllwild and Fern Valley to evacuate; the Cranston Fire, set by an arsonist in July 2018, burned about 53 km², destroyed 12 structures and forced more than 7,000 people to evacuate.",
+    "why": "Source counts people evacuated (‘over 7,000 people were evacuated’), not evacuations."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "On 14 February 2019 torrential rain on snow sent mud and rock slides down the slopes; State Route 243 collapsed near Lake Fulmor and Route 74 failed in several places between Hemet and Mountain Center.",
+    "now": "On 14 February 2019 a powerful storm sent mud and rock slides down saturated slopes; State Route 243 lost a large section near Lake Fulmor and Route 74 failed in several places between Hemet and Mountain Center.",
+    "why": "‘Rain on snow’ was not confirmed; the sources describe a powerful storm that eroded the roadway."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "The February 2019 storm set off mudslides and rockslides on saturated slopes, and major earthquakes on the San Jacinto and San Andreas faults could set off rock slides, chiefly on the steep desert side of the range.",
+    "now": "The February 2019 storm set off mudslides and rockslides on saturated slopes, and Wikipedia notes that major earthquakes on the San Jacinto–San Andreas fault complex could set off rock slides, a risk it names for communities beside the steep desert-side escarpment.",
+    "why": "Source does not say ‘chiefly’ on the desert side; it names the communities built against that escarpment."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 23 km west in the San Jacinto Valley, at an elevation of 486 m, below the forest; most Idyllwild teenagers ride a school bus some 56 km by road down to its high schools.",
+    "now": "About 23 km west in the San Jacinto Valley, at an elevation of 486 m, below the forest; most Idyllwild high-school students ride a school bus some 56 km by road to school in Hemet.",
+    "why": "Source says students travel to school in Hemet; it does not mention ‘its high schools’ (plural)."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "Enters the San Jacinto Wilderness, which needs a free permit from the ranger station in Idyllwild; the peak carries a fire lookout staffed from late spring to mid-autumn.",
+    "now": "Starts at Humber Park and enters the San Jacinto Wilderness, which needs a free permit, self-issued at the San Jacinto Ranger District office in Idyllwild; the peak carries a fire lookout used from late spring to mid-autumn.",
+    "why": "Permits are self-issued at the ranger district office; Wikipedia says the lookout is ‘used’, not ‘staffed’."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "Granite routes up to about 300 m long on Tahquitz and 120 m on Suicide Rock; the modern Yosemite Decimal System was developed at Tahquitz in the 1950s.",
+    "now": "Granite climbs on Lily (Tahquitz) Rock, where routes rise up to about 300 m, and on Suicide Rock, where they rise up to about 120 m; the modern Yosemite Decimal System of grading was developed at Tahquitz in the 1950s.",
+    "why": "Units phrasing: lengths restated with an elevation cue (‘rise’) so they convert."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "From the desert side of the range, rotating cars climb from 806 m to 2,596 m in about ten minutes, into Mount San Jacinto State Park; the air at the top can be as much as 22 °C cooler.",
+    "now": "From the desert side of the range, rotating cars climb from the Valley Station at an elevation of 806 m to the Mountain Station at an elevation of 2,596 m in about ten minutes, into Mount San Jacinto State Park; the air at the top can be as much as 22 °C cooler than in the desert.",
+    "why": "Units phrasing: bare metre range needed an elevation cue word."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "No commercial orchard was found in the sources read. In the editor’s reading, about 68 frost nights and 179 frost-free days give temperate fruit trees a real winter and a long enough season, but granitic soil, deer and well water limit planting.",
+    "now": "No commercial orchard was found in the sources read. In the editor’s reading, about 68 frost nights and 179 frost-free days give temperate fruit trees a real winter and a long enough season, but granitic soil and well water limit planting.",
+    "why": "Deer pressure was not supported by any source read."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map puts Idyllwild in zone 8a. Gardens get about 1,780 growing degree-days, but almost no rain falls from May to October, so anything outside the native forest needs irrigation from a groundwater supply that tightens in drought.",
+    "now": "The 2023 USDA map puts Idyllwild in zone 8a. Gardens get about 1,780 growing degree-days, but almost no rain falls from May to October, so anything outside the native forest needs irrigation from groundwater; the neighbouring Fern Valley Water District imposed Stage 3 restrictions in September 2021.",
+    "why": "Idyllwild Water District said in the same drought it had plenty of water; the ‘tightens in drought’ claim is replaced by the documented neighbouring restriction."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "Citrus and other frost-tender subtropicals grown in the valleys below",
+    "now": "Citrus and other frost-tender subtropicals",
+    "why": "No source read says they are grown in the valleys below."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The NRCS Bluejay series, described for the inland mountains of Riverside, San Bernardino and San Diego counties, is a deep, well-drained soil formed in residuum from granitoid rock under Jeffrey pine, black oak and manzanita. An NRCS ecological site description notes that Jeffrey pine typically grows on shallow, rocky, infertile soils. Both were read in search summaries, not on the pages. The pH range is an editor’s estimate, not a published figure.",
+    "now": "The NRCS Bluejay series, described for the inland mountains of San Bernardino, Riverside and San Diego counties, is a deep, well-drained soil formed from granitic rock under Jeffrey pine, black oak and manzanita; it was read in search summaries, not on the page, and the map units at Idyllwild itself were not confirmed. The pH range is an editor’s estimate, not a published figure.",
+    "why": "The Jeffrey pine ecological-site sentence could not be confirmed and was removed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "At the 2020 census only 47.9% of the 3,958 homes in Idyllwild–Pine Cove were occupied, and the town depends on two winding mountain highways, both closed for months after the February 2019 storm.",
+    "now": "At the 2020 census only 47.9% of the 3,958 homes in Idyllwild–Pine Cove were occupied, and the town depends on two winding mountain highways, both cut for months after the February 2019 storm.",
+    "why": "Route 74 was partly reopened under escort, so ‘closed’ overstated it; ‘cut’ covers both."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 15 °C in March to 22 °C in May and nights from about 1 °C to 6 °C. Rain falls away from about 70 mm in March to about 10 mm in May, as Pacific storms retreat north.",
+    "now": "Afternoons climb from about 15 °C in March to 22 °C in May and nights from about 1 °C to 6 °C. Rain falls away from about 70 mm in March to about 12 mm in May.",
+    "why": "May rain is 12.3 mm on the sheet; the storm-track cause was unsourced and removed."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 30 °C and nights near 13 °C; June is almost rainless, and only about three days a year pass 35 °C. Late summer brings occasional monsoon thunderstorms, and dry forest makes this the fire season.",
+    "now": "Afternoons near 30 °C and nights near 13 °C; June is almost rainless, and only about three days a year pass 35 °C. Late summer brings occasional monsoon thunderstorms, and both recent large fires, in 2013 and 2018, broke out in July.",
+    "why": "‘Fire season’ restated as the documented July dates of the two fires."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "Visitors come for hiking and wilderness permits at Humber Park, climbing on Tahquitz and Suicide rocks, the Pacific Crest Trail, which passes along the range near town, summer arts programs and a forest escape from desert or valley heat.",
+    "now": "Visitors come for hiking from the trailheads at Humber Park, climbing on Tahquitz and Suicide rocks, the Pacific Crest Trail, which passes close to town, summer arts programs and a forest escape from desert or valley heat.",
+    "why": "Wilderness permits are issued at the ranger district office in Idyllwild, not at Humber Park."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The pine forest that keeps Idyllwild cool and green is also its main hazard. Two fires forced evacuations within five years, the 2019 storm cut its highways, and its water comes from wells that yield less in drought.",
+    "now": "The pine forest that keeps Idyllwild cool and green is also its main hazard. Two fires forced evacuations within five years, the 2019 storm cut its highways, and its water comes from wells, which a neighbouring district had to ration in the 2021 drought.",
+    "why": "Idyllwild Water District reported ample water in 2021; the drought pressure documented is Fern Valley’s Stage 3."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "That height makes the range a sky island. Species that cannot stand the valley heat live on the upper slopes, where forests of ponderosa and Jeffrey pine, incense cedar and white fir replace desert scrub. The Palm Springs Aerial Tramway shows the gradient in ten minutes: riders leave the desert at 806 m and step out at 2,596 m, where the air can be as much as 22 °C cooler.",
+    "now": "That height makes the range a sky island. Species that cannot stand the triple-digit heat of the valleys live on the upper slopes, in forests of ponderosa and Jeffrey pine, incense cedar and white fir, while the hot valley floor holds only drought-adapted plants. The Palm Springs Aerial Tramway shows the gradient in ten minutes: riders leave the Valley Station at an elevation of 806 m and step out at the Mountain Station, at an elevation of 2,596 m, where the air can be as much as 22 °C cooler.",
+    "why": "‘Replace desert scrub’ was not in the source; tram elevations needed an elevation cue word."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The rain comes in bursts. The wettest five days of an average year bring about 150 mm, and the station’s wettest single day, on 5 December 1966, brought about 170 mm. Between storms the dry season is long: the record’s longest rainless spell averages more than four months, and June is almost completely dry.",
+    "now": "The rain comes in bursts. The wettest five days of an average year bring about 150 mm, and the station’s wettest single day, on 5 December 1966, brought about 170 mm. Between storms the dry season is long: the longest dry spell of an average year lasts more than four months, and June is almost completely dry.",
+    "why": "The sheet’s figure is the longest dry spell of an average year, not a strictly rainless one."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "In the editor’s reading, elevation will keep Idyllwild far cooler than the desert floor whatever the warming, but its forest, single water source and two mountain highways make fire, drought and isolation the risks that grow.",
+    "now": "In the editor’s reading, elevation will keep Idyllwild far cooler than the desert floor whatever the warming, but its forest, groundwater supply and two mountain highways make fire, drought and isolation the risks that grow.",
+    "why": "‘Single water source’ reworded to what is documented: the supply is groundwater."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The town has long drawn filmmakers and architects. Westerns were shot at the Garner Ranch in nearby Garner Valley from the 1930s, the 1966 film The Wild Angels staged its biker funeral in Idyllwild, and in 1957 Frank Gehry designed and built his first private residence, the David Cabin, on Middle Ridge Drive.",
+    "now": "The town has long drawn filmmakers and architects. Westerns were shot at the Garner Ranch in nearby Garner Valley from the 1930s, the 1966 film The Wild Angels filmed its biker funeral procession in Idyllwild, and in 1957 Frank Gehry designed and built his first private residence, the David Cabin, on Middle Ridge Drive.",
+    "why": "Source: ‘the biker funeral procession … was filmed in Idyllwild’."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Shops along a main street in Idyllwild in the San Jacinto Mountains, with Tahquitz Rock in the background, photographed on 28 December 2013",
+    "now": "Small shops along a main street in Idyllwild in the San Jacinto Mountains, with Tahquitz Rock in the background, photographed in December 2013",
+    "why": "The date comes from the file’s metadata, not the description; month given only."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 13 °C and nights near 0 °C, with frost on about 68 nights a year. About 340 mm of rain and snow falls from December to February, and the Idyllwild station’s normal snowfall is about 78 cm a year.",
+    "now": "Mild sunny afternoons near 13 °C give way to nights around freezing, and frost comes on about 68 nights a year. About 340 mm of rain and snow falls from December to February, and the Idyllwild station’s normal snowfall is about 78 cm a year.",
+    "why": "2026-12-08 voice check: sentence pattern repeated across places; figures unchanged."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 15 °C in March to 22 °C in May and nights from about 1 °C to 6 °C. Rain falls away from about 70 mm in March to about 12 mm in May.",
+    "now": "March is still cool, about 15 °C in the afternoon and 1 °C at night; by May it is 22 °C and 6 °C. Rain falls away from about 70 mm in March to about 12 mm in May.",
+    "why": "2026-12-08 voice check: sentence pattern repeated across places; figures unchanged."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons ease from about 28 °C in September to 17 °C in November and nights from 12 °C to 3 °C. The first freezes come by October and rain returns in November, about 45 mm, ending the long dry spell.",
+    "now": "September stays warm at about 28 °C, and the cooling is steady: 17 °C by November, with nights going from 12 °C to 3 °C. The first freezes come by October and rain returns in November, about 45 mm, ending the long dry spell.",
+    "why": "2026-12-08 voice check: sentence pattern repeated across places; figures unchanged."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "An NRCS ecological site description notes that Jeffrey pine typically grows on shallow, rocky, infertile soils.",
+    "why": "NRCS ESD page unreachable and no search result confirmed the wording."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "as Pacific storms retreat north",
+    "why": "No source read states the mechanism."
+   }
+  ]
+ }
+}

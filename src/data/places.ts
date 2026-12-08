@@ -112,7 +112,14 @@ export function normalizeSearchText(input: string): string {
   const folded = foldDiacritics(input)
     .replace(/['’ʼ]/g, "")
     .replace(/[^a-z0-9]+/g, " ")
-    .trim();
+    .trim()
+    // British and US spellings match each other: "bar harbour" finds Bar Harbor, and a US place whose
+    // prose says "harbour" no longer outranks the place that is named for it.
+    .replace(/\bharbour/g, "harbor")
+    .replace(/\bcentre/g, "center")
+    .replace(/\bneighbour/g, "neighbor")
+    .replace(/\bcolour/g, "color")
+    .replace(/\bgrey\b/g, "gray");
   return folded ? ` ${folded} ` : " ";
 }
 

@@ -1,0 +1,1433 @@
+{
+ "id": "west-glacier-mt",
+ "group": "usa-7",
+ "place": {
+  "id": "west-glacier-mt",
+  "tier": "A",
+  "country": "USA",
+  "region": "Montana",
+  "municipality": "Unincorporated Flathead County",
+  "name": "West Glacier",
+  "lat": 48.4931,
+  "lon": -113.9786,
+  "elevationM": 976,
+  "reliefContext": "West Glacier lies at an elevation of 976 m on the Middle Fork of the Flathead River, which forms the southwestern boundary of Glacier National Park. Lake McDonald, at an elevation of 961 m, fills a valley shaped by erosion and glacial activity whose southern end at Apgar is about 4 km north-northwest, and the Going-to-the-Sun Road climbs to the Continental Divide at Logan Pass, at an elevation of 2,026 m, about 30 km northeast.",
+  "biome": "Northern Rocky Mountain mixed conifer forest: lodgepole pine on west-side ground where cedar and hemlock stood before the 1929 fire, with western red cedar and western hemlock at their eastern limit in the United States in the park’s southwest corner",
+  "koppen": "Dsb / Dfb margin",
+  "archetypes": [
+   "canyon-sheltered",
+   "river-valley-moderation"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "polar-jet-exposure",
+   "continentality"
+  ],
+  "summaryShort": "A railway village at Glacier National Park’s west entrance, on the wetter Pacific side of the Continental Divide, where July and August run dry and snow covers winter.",
+  "summaryImmersive": "The Amtrak depot still carries the old name, Belton, and the Middle Fork of the Flathead, which forms the park boundary, runs past the edge of town. This is the west side of the Continental Divide, where, as the Park Service puts it, warm, wet Pacific air arrives from the west and meets cold Arctic air along the Divide. The result is a valley that is wetter and less windy than the plains side of the park. Winter is long and white: the West Glacier station averages about 293 cm of snowfall a year. Summer turns the other way, with July afternoons near 28 °C and July and August the driest months of the year. In the park’s southwest corner, western red cedar and western hemlock reach their eastern limit in the United States, though lodgepole pine now covers west-side ground where cedar and hemlock stood before the 1929 fire.",
+  "whyDistinct": "The Continental Divide splits Glacier National Park into two climates. Pacific air reaches the west side first, and NPS describes the western valleys as getting the most rain, while the east side is drier, windier and swept by chinook winds. West Glacier sits low on that wet side, below the park’s southwest corner, where NPS says the range of western red cedar and western hemlock fits within the eastern finger of the Pacific Northwest’s maritime climate. St. Mary, across the Divide, sits higher and in the wind. No local study measures how much the Divide shelters this valley from Arctic air; that part is inferred from the terrain and the Park Service’s description.",
+  "climate": {
+   "tempHighC": [
+    -0.3,
+    1.4,
+    6.3,
+    11.2,
+    16.9,
+    20.9,
+    27.2,
+    26.3,
+    20.1,
+    11.4,
+    3.6,
+    -0.7
+   ],
+   "tempLowC": [
+    -8.2,
+    -8.6,
+    -4.9,
+    -1.6,
+    2.8,
+    6.4,
+    9.1,
+    8.3,
+    4.5,
+    -0.3,
+    -4,
+    -7.6
+   ],
+   "precipMm": [
+    95.3,
+    72.9,
+    84.5,
+    64.2,
+    76.3,
+    105.3,
+    30.3,
+    35.4,
+    54.6,
+    81.3,
+    102.1,
+    104.7
+   ],
+   "annualPrecipMm": 906.9,
+   "frostFreeDays": 124,
+   "gdd10": 734,
+   "hardinessZone": "5a",
+   "diurnalSummerC": 16.9,
+   "diurnalWinterC": 8.3
+  },
+  "soil": {
+   "texture": "Silty volcanic ash mantle over gravelly glacial till, outwash and alluvium",
+   "drainage": "good",
+   "phRange": [
+    5.6,
+    7.0
+   ],
+   "waterHolding": "moderate",
+   "notes": "Soil series described from northwestern Montana include Risingwolf (very deep and well drained, with a volcanic ash mantle 18–36 cm thick over colluvium, till or outwash) and Cosely (excessively drained, on outwash terraces and alluvial fans, ash over alluvium, outwash or till). The ash came from the eruption of Mount Mazama about 7,000 years ago; in Glacier it is 15–60 cm thick where it occurs and generally thicker west of the Divide, and its porous, silt-sized glass holds more water than the coarse till beneath it. The pH range is an editor’s estimate set around the Cosely description’s pH 6.0–7.0; the Risingwolf description gives no pH, and no range is published for the town site."
+  },
+  "growability": {
+   "score": 40,
+   "hardinessZone": "5a",
+   "growsWell": [
+    "Peas",
+    "Potatoes",
+    "Carrots",
+    "Haskap (honeyberry)",
+    "Saskatoon",
+    "Aronia",
+    "Wild huckleberry"
+   ],
+   "tricky": [
+    "Tomatoes",
+    "Peppers",
+    "Eggplant",
+    "Cantaloupe"
+   ],
+   "orchard": "Montana’s sweet cherry orchards sit mostly on the east shore of Flathead Lake, which the 2023 USDA map shades zone 6a, a full zone milder than West Glacier. Cold-hardy fruit such as haskap, saskatoon and aronia, tested in Montana State University trials that include a Kalispell site, are safer bets here than tree fruit.",
+   "homeGarden": "About 138 frost-free days and roughly 860 growing degree days (base 10 °C) suit peas, potatoes, carrots and greens. MSU Extension says Montana’s season is too short to sow tomatoes directly, so gardeners start them as transplants and cover them with water walls or row covers."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "In 1929 the Half Moon Fire burned through Belton, now West Glacier, to Apgar; in 2003 the Robert Fire ran toward Apgar, West Glacier and park headquarters until a burnout on Apgar Mountain saved them. NPS expects more frequent fires as the climate warms."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The town sits on the Middle Fork of the Flathead. In 1964 a heavy snowpack and warm spring rains caused catastrophic flooding over large areas of the park and parts of the Flathead Valley, and a November 2006 flood forced extensive rebuilding of the Going-to-the-Sun Road and park bridges."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "July and August are the driest months, about 25–30 mm each in the record, and the longest dry spell of an average year is about 26 days; NPS warns that less water may be available in the hottest, driest part of summer as glaciers melt."
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "The record shows one or two days a year above 35 °C; the West Glacier station’s record is 38 °C, set in August."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The West Glacier station’s record low is −39 °C, in January, and the coldest night of an average year is about −26 °C in the record."
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "NPS describes a background haze of wildfire smoke, from local or distant fires, as a natural summer condition here; in 2003 the Robert Fire burned toward the town in hot, smoky weather."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Heavy snow is the main storm hazard: the West Glacier station averages about 293 cm of snowfall a year, and NPS records a blizzard in the park that dropped 1.1 m of snow in one day."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The town sits on the valley floor; NPS describes the west side’s gentler slopes as formed from stable till, and no landslide record for the town was found."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "An inland mountain valley with no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "St. Mary",
+    "note": "About 49 km northeast, across the Continental Divide at an elevation of 1,412 m. NPS describes the east side as drier and prone to high winds and chinooks; by the Going-to-the-Sun Road it is 80 km by road, about two hours."
+   },
+   {
+    "label": "Kalispell and the Flathead Valley",
+    "note": "About 39 km southwest, at an elevation of 940 m, in the broad Flathead Valley. The 2023 USDA map shades Kalispell zone 5b, half a zone milder than West Glacier’s 5a."
+   },
+   {
+    "label": "Polebridge",
+    "note": "About 38 km northwest, at an elevation of 1,075 m, in the North Fork valley; NPS puts it 45 km by road, about an hour. The 1988 Red Bench Fire burned several structures around it."
+   },
+   {
+    "placeId": "missoula-mt",
+    "label": "Missoula",
+    "note": "Missoula lies about 180 km south; NPS puts its international airport about 240 km from the West Entrance."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 72,
+   "comfort": 56,
+   "resilience": 44,
+   "growability": 40,
+   "tradeoff": 60
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "West Glacier",
+    "role": "waypoint",
+    "population": "221 (2020)",
+    "note": "Unincorporated gateway at the park’s west entrance on U.S. Route 2 and the BNSF main line; most businesses are seasonal."
+   },
+   {
+    "name": "Apgar",
+    "role": "village",
+    "note": "Park village at the southern end of Lake McDonald with a visitor center, campground and boat dock; the Kootenai knew the site as Ya Kit Haqwitnamki, “the place where they dance”."
+   },
+   {
+    "name": "Coram",
+    "role": "village",
+    "population": "572 (2020)",
+    "note": "About 8.5 km southwest; it began as a logging town on the South Fork in 1905 and boomed during construction of Hungry Horse Dam."
+   },
+   {
+    "name": "Hungry Horse",
+    "role": "town",
+    "note": "About 14 km south-southwest on U.S. Route 2, where a road runs 6 km up the South Fork valley to Hungry Horse Dam; it began as housing for the dam’s workers and was named in 1948."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Drive the Going-to-the-Sun Road over Logan Pass",
+    "kind": "vista",
+    "season": "summer",
+    "note": "About 80 km long, crossing the Continental Divide at an elevation of 2,026 m; completed in 1932 and dedicated in 1933. Snow clearing each spring takes months."
+   },
+   {
+    "label": "Walk the Trail of the Cedars along Avalanche Creek",
+    "kind": "trail",
+    "season": "summer to autumn",
+    "note": "Western red cedars, hemlocks and cottonwoods shade the path; NPS says some trees in the lower Avalanche Creek area are over 500 years old."
+   },
+   {
+    "label": "Spend a day at Apgar and Lake McDonald",
+    "kind": "water",
+    "season": "summer",
+    "note": "The park’s largest lake, about 16 km long, with a visitor center, campground and boat rental dock at Apgar."
+   },
+   {
+    "label": "Ski or snowshoe the unplowed Sun Road beyond Lake McDonald Lodge",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "The road is plowed from West Glacier to Lake McDonald Lodge, weather permitting; NPS calls the unplowed section beyond it a popular winter ski and snowshoe route."
+   },
+   {
+    "label": "Arrive on Amtrak’s Empire Builder at the Belton depot",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The train stops at West Glacier year-round; in summer a paid shuttle links the depot with Apgar and Lake McDonald Lodge."
+   },
+   {
+    "label": "Visit the historic Belton Chalet",
+    "kind": "historic",
+    "note": "Built in 1910 as the Great Northern Railway’s first hotel at the park, it housed Going-to-the-Sun Road crews during the Depression."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 60,
+   "accessFriction": 50,
+   "note": "West Glacier is a small unincorporated town whose population swells in summer and whose businesses are mostly seasonal; Kalispell, about 53 km by road, holds the nearest city services, Glacier Park International Airport is about 48 km from the West Entrance, and Amtrak stops year-round.",
+   "sources": [
+    {
+     "label": "Wikipedia — West Glacier, Montana (2020 population; seasonal economy)",
+     "url": "https://en.wikipedia.org/wiki/West_Glacier,_Montana"
+    },
+    {
+     "label": "NPS — Glacier National Park directions and transportation",
+     "url": "https://www.nps.gov/glac/planyourvisit/directions.htm"
+    }
+   ]
+  },
+  "relocationFit": [
+   "park and tourism workers",
+   "outdoor households",
+   "snow-tolerant residents",
+   "rail-linked remote workers"
+  ],
+  "travelFit": [
+   "Going-to-the-Sun Road",
+   "old-growth cedar walks",
+   "lake paddling",
+   "winter ski touring",
+   "rail travel"
+  ],
+  "whoWouldLove": "People who want a national park at the end of the road, cedar and hemlock forest, a lake and a wild river close by, and a real snowy winter with a dry, warm July.",
+  "whoMightNot": "Anyone who needs year-round shops, jobs or medical care nearby, worries about wildfire and summer smoke, or dislikes long winters and summer traffic at the park gate.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Two seasons with strong characters. July afternoons reach about 28 °C under mostly dry skies, with nights near 10 °C, while from December to February afternoons hover around 0 °C and snow lies on the ground on about 138 days a year.",
+  "seasons": {
+   "winter": "Afternoons near 0 °C and nights near −7 °C. Snow lies on the ground on about 138 days a year in the record, and the West Glacier station averages about 293 cm of snowfall; November to January are among the wettest months, as Pacific storms reach the west side of the Divide.",
+   "spring": "Slow and damp. April afternoons average about 12 °C with nights just below freezing, NPS notes that rainy, cool days are common even through June, and June is the wettest month in the record, at about 90 mm. Snow clearing on the Going-to-the-Sun Road takes months.",
+   "summer": "July afternoons near 28 °C and nights near 10 °C, and the summer day-night swing averages about 17 °C. July and August are the driest months, at about 25–30 mm each, and in a fire year smoke can haze the valley.",
+   "autumn": "September afternoons still average about 21 °C with nights near 5 °C. Then the wet season returns: October brings about 70 mm and November about 90 mm, average nights reach freezing in October, and November afternoons are near 4 °C."
+  },
+  "travelerFit": "Visitors come for the Going-to-the-Sun Road, Lake McDonald and Apgar, the old cedars on Avalanche Creek, winter skiing along the closed road, and the train to the Belton depot.",
+  "residentFit": "It suits people who work in the park or its seasonal businesses, or who want the park on their doorstep, and who accept a long snowy winter, a small year-round population and a drive to Kalispell for city services.",
+  "texture": "The gate to a famous park is not a quiet place in summer, and most of its businesses close for the winter. Fire has twice threatened or burned through the town in a century, summer smoke can haze the valley, and the river beside it has flooded hard."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USR0000MWEG (West Glacier); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, West Glacier, MT (USC00248809), annual normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 959.5 m; annual snowfall normal 115.2 in (about 293 cm); annual precipitation 30.87 in (about 784 mm).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00248809&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "Wikipedia — West Glacier, Montana (history, 2020 population, NOAA climate table)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/West_Glacier,_Montana"
+   },
+   {
+    "label": "NPS — Glacier National Park weather (east and west of the Continental Divide)",
+    "kind": "other",
+    "url": "https://www.nps.gov/glac/planyourvisit/weather.htm"
+   },
+   {
+    "label": "NPS — Glacier National Park trees and shrubs (cedar-hemlock forests)",
+    "kind": "other",
+    "url": "https://www.nps.gov/glac/learn/nature/treesandshrubs.htm"
+   },
+   {
+    "label": "NPS — Glacier National Park forests (succession; the 1929 fire)",
+    "kind": "other",
+    "url": "https://www.nps.gov/glac/learn/nature/forests.htm"
+   },
+   {
+    "label": "NPS — Glacier National Park fire history",
+    "kind": "other",
+    "url": "https://www.nps.gov/glac/learn/nature/fire-history.htm"
+   },
+   {
+    "label": "NPS — Glacier National Park flooding narrative",
+    "kind": "other",
+    "url": "https://www.nps.gov/glac/learn/education/flooding-narrative.htm"
+   },
+   {
+    "label": "NPS — Glacier National Park history and culture",
+    "kind": "other",
+    "url": "https://www.nps.gov/glac/learn/historyculture/index.htm"
+   },
+   {
+    "label": "NPS — Glacier National Park soils (Mazama ash)",
+    "kind": "other",
+    "url": "https://www.nps.gov/glac/learn/nature/soils.htm"
+   },
+   {
+    "label": "NPS — Directions, transportation and road conditions",
+    "kind": "other",
+    "url": "https://www.nps.gov/glac/planyourvisit/directions.htm"
+   },
+   {
+    "label": "USGS — Retreat of glaciers in Glacier National Park",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/centers/norock/science/retreat-glaciers-glacier-national-park"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Montana",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MT300_HS.png"
+   },
+   {
+    "label": "USDA NRCS — Official series description, Risingwolf (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RISINGWOLF.html"
+   },
+   {
+    "label": "USDA NRCS — Official series description, Cosely (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/COSELY.html"
+   },
+   {
+    "label": "EPA — What climate change means for Montana, 2016 (search result)",
+    "kind": "epa",
+    "url": "https://archive.epa.gov/epa/production/files/2016-08/documents/climate-change-mt.pdf"
+   },
+   {
+    "label": "Wikipedia — Lake McDonald",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_McDonald"
+   },
+   {
+    "label": "Wikipedia — Going-to-the-Sun Road",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Going-to-the-Sun_Road"
+   },
+   {
+    "label": "Wikipedia — Apgar, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Apgar,_Montana"
+   },
+   {
+    "label": "NPS — Glacier National Park air quality",
+    "kind": "other",
+    "url": "https://www.nps.gov/glac/learn/nature/airquality.htm"
+   },
+   {
+    "label": "NPS — Glacier National Park winter activities",
+    "kind": "other",
+    "url": "https://www.nps.gov/glac/planyourvisit/winter.htm"
+   },
+   {
+    "label": "NPS Park Science — soil moisture and Mazama ash in Glacier (search result)",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/parkscience32_2_60-63_skovlin_thoma_3837.htm"
+   },
+   {
+    "label": "Wikipedia — Logan Pass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Logan_Pass"
+   },
+   {
+    "label": "Wikipedia — Middle Fork Flathead River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Middle_Fork_Flathead_River"
+   },
+   {
+    "label": "Wikipedia — Coram, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coram,_Montana"
+   },
+   {
+    "label": "Wikipedia — Hungry Horse, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hungry_Horse,_Montana"
+   },
+   {
+    "label": "Wikipedia — St. Mary, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._Mary,_Montana"
+   },
+   {
+    "label": "Wikipedia — Kalispell, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kalispell,_Montana"
+   },
+   {
+    "label": "Wikipedia — Polebridge, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Polebridge,_Montana"
+   },
+   {
+    "label": "Wikipedia — Missoula, Montana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Missoula,_Montana"
+   },
+   {
+    "label": "Plantmaps — West Glacier climate data, hardiness zone (search result)",
+    "kind": "other",
+    "url": "https://plantmaps.com/en/clim/f/us/montana/west-glacier/climate-data"
+   },
+   {
+    "label": "MSU Extension — MontGuide on growing tomatoes (search result)",
+    "kind": "other",
+    "url": "https://www.montana.edu/extension/powderriver/documents/vegetablegarden/MT199217AG.pdf"
+   },
+   {
+    "label": "MSU Western Agricultural Research Center — cold-hardy berries (search result)",
+    "kind": "other",
+    "url": "https://agresearch.montana.edu/warc/research_current/berries/"
+   },
+   {
+    "label": "University of Montana — Flathead Lake sweet cherries (search result)",
+    "kind": "other",
+    "url": "https://umt.edu/this-is-montana/short-notes/stories/flathead-lake-cherries.php"
+   },
+   {
+    "label": "Wikimedia Commons — Looking across Middle Fork (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Looking_across_Middle_Fork_-_panoramio.jpg"
+   }
+  ],
+  "confidenceNotes": "Daymet temperature and precipitation corrected to the town’s cooperative station (GHCN-Daily USC00248809, W GLACIER, 0.9 km, 35 overlapping years): the grid cell, about 130 m above town, read about 1 °C cold at night and about 13% wet. The corrected record gives about 790 mm a year, close to the station’s 1991–2020 NOAA normal of about 784 mm; snowfall comes from that station’s normals and records from its NOAA climate table. The Köppen class is on the Dsb/Dfb boundary because the driest summer month falls close to the dry-summer threshold. That the Divide shelters the west side is the Park Service’s general description, not a local measurement. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (about −26 °C); the soil pH range is an editor’s estimate; risk levels and scores are editorial. Soil series, Montana State University extension and berry-trial details, the Flathead Lake cherry location and the EPA snowpack summary rest on search results rather than opened pages. The Daymet grid cell sits at an elevation of about 1,110 m, some 130 m above the town. The archetype “river-valley-moderation” is editorial; no source measures moderation by the Middle Fork.",
+  "climateChange": {
+   "outlook2050": "NPS expects more of the park’s precipitation to fall as rain rather than snow, so alpine snowpack keeps shrinking, and EPA has reported declining snowpack at most Montana monitoring sites and earlier spring melt. Summer afternoons in the record are already about 0.5 °C warmer than the 1991–2020 normal.",
+   "outlook2100": "USGS cites modelling that predicts near-total loss of the park’s glaciers by 2100, and NPS warns that less water may then be available in the hottest, driest part of summer; NPS also expects warming to bring more frequent fires to many parts of Glacier. Whether a cedar-hemlock forest would grow back in today’s climate is, in the Park Service’s words, not known.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack",
+     "direction": "down",
+     "note": "NPS expects more precipitation as rain than snow; EPA reports declines at most Montana sites."
+    },
+    {
+     "variable": "Glaciers",
+     "direction": "down",
+     "note": "USGS counts 80 glaciers larger than 0.1 km² at the mid-19th-century maximum and 32 by 2005."
+    },
+    {
+     "variable": "Wildfire frequency",
+     "direction": "up",
+     "note": "NPS expects more frequent fires as the climate warms."
+    },
+    {
+     "variable": "Late-summer streamflow",
+     "direction": "down",
+     "note": "NPS says less water may be available in the hottest, driest part of summer as glaciers melt."
+    }
+   ],
+   "resilienceNote": "The wet side of the Divide and a deep winter snowpack buffer the valley better than drier parts of Montana, but the town sits in a fire-adapted forest that has burned before, beside a river that floods when snow and rain combine."
+  },
+  "deepSections": [
+   {
+    "id": "eastern-edge-of-the-cedars",
+    "title": "The eastern edge of the inland cedars",
+    "paragraphs": [
+     "In the southwest corner of Glacier National Park, NPS writes, western hemlock and western red cedar reach their eastern limit in the United States, in a range that fits within the eastern finger of the Pacific Northwest’s maritime climate. Some trees in the lower Avalanche Creek area are over 500 years old, and on the Trail of the Cedars their canopies take in nearly all the direct sunlight.",
+     "The town itself sits in a younger forest. Before the fire of 1929, NPS says, the lodgepole pine forests along the park’s west side held large stands of cedar and hemlock; old stumps remain, and a few small cedar and hemlock seedlings are growing up. The Park Service is candid that it does not know whether a new cedar-hemlock forest would develop in the present climate."
+    ]
+   },
+   {
+    "id": "fire-at-the-gate",
+    "title": "Fire at the park gate",
+    "paragraphs": [
+     "Fire has reached West Glacier more than once. In 1929 the Half Moon Fire burned from Columbia Falls up into the park, through Belton, as the town was then called, and on to Apgar. An NPS photograph caption says it burned over 100,000 acres, more than 40,000 ha, just under half of it inside the park.",
+     "In 2003, a year in which fires burned almost 15% of the park, the Robert Fire moved fast toward Apgar Village, West Glacier and park headquarters. Fire crews lit a burnout on Apgar Mountain from helicopters to consume the fuel ahead of it, and the villages and headquarters were saved. In 2018 the Howe Ridge Fire burned nearly 15,000 acres, about 6,000 ha, along the north shore of Lake McDonald, with significant overlap with the Robert Fire’s 2003 footprint."
+    ]
+   },
+   {
+    "id": "two-sides-of-the-divide",
+    "title": "Two sides of the Divide",
+    "paragraphs": [
+     "The park straddles the Continental Divide, and the Park Service describes two different climates meeting there: warm, wet Pacific air from the west and cold, dry Arctic air from the northeast. The western valleys get the most rain and can pass 32 °C on summer days, while the east side is drier and windier, with downslope gusts often of 80 km/h or more.",
+     "Chinook winds on the east side can raise temperatures by more than 16 °C in minutes, NPS says, and when Arctic air pools deep enough to spill over the Divide into Pacific moisture, blizzards follow; one dropped 1.1 m of snow in a single day. West Glacier lies low on the western side, which NPS describes as wetter and less windy than the east; how much the Divide shelters the town itself has not been measured."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "People have used this country for more than 10,000 years. When European explorers arrived, NPS writes, the Blackfeet held the prairies east of the mountains, while the Salish and Kootenai lived in the western valleys and crossed the mountains to hunt buffalo on the plains. The Kootenai knew the site of today’s Apgar campground as Ya Kit Haqwitnamki, “the place where they dance”, where bands met for ceremonies.",
+   "Settlement came with the Great Northern Railway, whose main line reached the northern Rockies in 1890. The railway named its station here Belton, and a post office opened in 1900, but rugged, heavily forested terrain kept homesteaders few. In the 1890s Milo Apgar and others built homes at the foot of Lake McDonald to farm; farming proved impractical, and they turned to serving visitors. Glacier National Park was established in 1910, and its headquarters was set up at Belton.",
+   "Roads brought the cars. U.S. Highway 2 was completed east from Belton over Marias Pass in 1930, and in 1938 tourist businesses were built at the western end of the Going-to-the-Sun Road, owned by the Lundgren family since 1946. In 1949 the town took the name West Glacier. It counted 221 people in 2020, a population that grows sharply each summer."
+  ],
+  "deepTitle": "The Belton gateway",
+  "deep": [
+   "The Belton Chalet, built in Swiss style in 1910, was the Great Northern Railway’s first hotel at the park; guests came off the train there before heading to the back-country chalets and tent camps. During the Great Depression it housed the crews building the Going-to-the-Sun Road. The depot and chalet kept the Belton name after the town was renamed.",
+   "The Sun Road was first conceived in 1917 by superintendent George Goodwin. Construction began in 1921, and the landscape architect Thomas Chalmers Vint’s alignment along the Garden Wall, with fewer switchbacks, was chosen over Goodwin’s. The road opened end to end in 1933 at a cost of $2.5 million, and it was the first road listed in all three registers of National Historic Place, National Historic Landmark and Historic Civil Engineering Landmark.",
+   "Lake McDonald takes its name from Duncan McDonald, a Hudson’s Bay Company trader in the Flathead Valley who carved his name on a tree near the lake in 1878. The western artist Charles M. Russell kept a summer home, Bull Head Lodge, at Apgar.",
+   "Downriver, the dam era reshaped the valley. Coram, a logging town on the South Fork from 1905, boomed between 1948 and 1953 while Hungry Horse Dam was built, and Hungry Horse itself began as more than a hundred prefabricated buildings placed by the Bureau of Reclamation to house the dam workers."
+  ],
+  "why": "West Glacier sits on the side of the Continental Divide that Pacific air reaches first. The Park Service describes warm, wet air arriving from the west and meeting cold Arctic air at the Divide, which leaves the western valleys wetter and calmer than the windy east side. Here that means long, snowy winters, a wet June and a dry, warm July and August. In the park’s southwest corner above the town, western red cedar and western hemlock reach their eastern limit in the United States, a forest that fits within the inland reach of the Pacific Northwest’s maritime climate."
+ },
+ "hero": {
+  "file": "Looking across Middle Fork - panoramio.jpg",
+  "alt": "Looking across the Middle Fork of the Flathead River near West Glacier, Montana"
+ },
+ "verification": {
+  "checkedOn": "2026-12-07",
+  "claims": [
+   {
+    "field": "place.lat/lon",
+    "claim": "48.4931, −113.9786",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "Coordinates: 48°29′35″N 113°58′43″W / 48.49306°N 113.97861°W",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "976 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "Elevation [2] 3,202 ft (976 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Unincorporated, Flathead County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "West Glacier is an unincorporated community and census-designated place (CDP) in eastern Flathead County, Montana",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[West Glacier]",
+    "claim": "221 (2020); US 2 and BNSF; seasonal businesses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "As of the 2020 census it had a population of 221 … located on U.S. Route 2 and a main line of the BNSF Railway",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Station and chalet kept the Belton name",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "although the railroad station and chalet complex retained the Belton name",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "GNR main line reached northern Rockies 1890; Belton station; post office 1900; few settlers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "until the main line of the Great Northern Railway (GNR) reached the northern Rocky Mountains in 1890 … A post office was established at Belton in 1900.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Park established 1910; headquarters at Belton",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "in 1910 that area was set aside as Glacier National Park … the park headquarters was established there",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "US 2 over Marias Pass 1930; 1938 businesses; Lundgren family since 1946",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "U.S. Highway 2 was completed eastward from Belton over Marias Pass in 1930 … owned by the Lundgren family since 1946",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Renamed West Glacier in 1949; population expands in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "In 1949 the town changed its name from Belton to West Glacier … small permanent population that expands significantly during the summer",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0] / thingsToDo[Belton Chalet]",
+    "claim": "Belton Chalet 1910, first GNR hotel; housed Sun Road crews in the Depression",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "originally built in 1910, was the first Great Northern Railway hotel at Glacier … During the Great Depression, the Belton Chalet housed the crews",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb bordering Dsb (station); grid July 30.3 mm below one third of December 104.7 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "it is a warm summer continental climate (Dfb), bordering a continental warm summer Mediterranean climate (Dsb)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / risks.storm",
+    "claim": "Station snowfall about 293 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00248809&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "\"USC00248809\",\"W GLACIER, MT US\" … \" 959.5\",\"   30.87\",\"   115.2\"",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Station record 38 °C in August",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "Record high °F (°C) … Aug 100 (38)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Station record −39 °C in January",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+    "quote": "Record low °F (°C) −39 (−39) [Jan]",
+    "via": "page"
+   },
+   {
+    "field": "place.climate / experience.seasons.winter",
+    "claim": "Winter afternoons near 0 °C, nights near −8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet for west-glacier-mt (Daymet 1996–2025 means): winter meanHighC 0.1, meanLowC −8.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer / feel",
+    "claim": "July afternoons near 27 °C, nights near 9 °C; summer swing about 17 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet for west-glacier-mt (Daymet 1996–2025 means): July highC 27.2, lowC 9.1; summerDayNightSwingC 16.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer / risks.drought",
+    "claim": "July and August driest, about 30–35 mm; June wettest 105 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet for west-glacier-mt (Daymet 1996–2025 means): precipMm Jun 105.3, Jul 30.3, Aug 35.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April afternoons about 11 °C, nights just below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet for west-glacier-mt (Daymet 1996–2025 means): April highC 11.2, lowC −1.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Sept ~20/5 °C; Oct ~80 mm, Nov ~100 mm; Oct nights at freezing; Nov afternoons ~4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet for west-glacier-mt (Daymet 1996–2025 means): Sep 20.1/4.5; Oct 81.3 mm, low −0.3; Nov 102.1 mm, high 3.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Snow on the ground on about 138 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet for west-glacier-mt (Daymet 1996–2025 means): snowpackDays 137.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 124 frost-free days, about 730 GDD",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet for west-glacier-mt (Daymet 1996–2025 means): frostFreeDays 124; growingDegreeDaysBase10C 734",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell about 26 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet for west-glacier-mt (Daymet 1996–2025 means): longestDrySpellDays 25.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Day above 35 °C about once every two years",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet for west-glacier-mt (Daymet 1996–2025 means): daysAbove35C 0.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold / climate.hardinessZone",
+    "claim": "Coldest night of an average year about −27 °C, consistent with zone 5a",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet for west-glacier-mt (Daymet 1996–2025 means): coldestNightOfAnAverageYearC −27.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer afternoons about 0.5 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet for west-glacier-mt (Daymet 1996–2025 means): jjaHighDeltaC 0.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA zone 5a at West Glacier; Kalispell 5b; east shore of Flathead Lake 6a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MT300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map, Montana: 5a −28.9 to −26.1 °C; 5b −26.1 to −23.3; 6a −23.3 to −20.6 (map read at each site)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Second source: West Glacier in zone 5a",
+    "verdict": "supported",
+    "sourceUrl": "https://plantmaps.com/en/clim/f/us/montana/west-glacier/climate-data",
+    "quote": "West Glacier … Zone 5a … -28.9°C to -26.1°C",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Lake McDonald at 961 m; valley of erosion and glacial activity",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_McDonald",
+    "quote": "filling a valley formed by a combination of erosion and glacial activity. Lake McDonald lies at an elevation of 3,153 feet (961 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Lake McDonald]",
+    "claim": "Largest lake in the park, about 16 km long",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_McDonald",
+    "quote": "Lake McDonalds is the largest lake in Glacier National Park … approximately 10 miles (16 km) long",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Named for Duncan McDonald, HBC trader, carved name on a tree 1878",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_McDonald",
+    "quote": "named after Duncan McDonald, a Hudson's Bay Company trader who worked in the Flathead Valley area and carved his name on a tree near the lake in 1878",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Apgar at southern end of Lake McDonald, 4.0 km NNW (computed from coordinates)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apgar,_Montana",
+    "quote": "located at the southern end of Lake McDonald … 48.52778°N 113.99306°W",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Apgar] / history.history[0]",
+    "claim": "Visitor center, campground, boat rental dock; Kootenai name Ya Kit Haqwitnamki",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apgar,_Montana",
+    "quote": "The Kootenai knew Apgar as Ya Kit Haqwitnamki (\"the place where they dance\"), as tribal bands used to meet and perform ceremonies",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Milo Apgar and others built homes in the 1890s to farm; turned to serving tourists",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apgar,_Montana",
+    "quote": "In the 1890s, Apgar, along with Frank Geduhn and Charlie Howe, built homes at the lower end of the lake with the intention of farming",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Charles M. Russell’s summer home, Bull Head Lodge, at Apgar",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apgar,_Montana",
+    "quote": "The summer home of western artist Charles M. Russell, Bull Head Lodge, was formerly located in Apgar.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Logan Pass 2,026 m on the Divide, 29.6 km NE (computed)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan_Pass",
+    "quote": "Logan Pass (elevation 6,646 ft (2,026 m)) is located along the Continental Divide",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Middle Fork forms the southwestern boundary of the park; West Glacier on it",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Middle_Fork_Flathead_River",
+    "quote": "forming the southwestern boundary of Glacier National Park … Towns along the river include West Glacier",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Sun Road]",
+    "claim": "About 80 km; Logan Pass 2,026 m; completed 1932, dedicated 1933",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Going-to-the-Sun_Road",
+    "quote": "Construction began in 1921 and was completed in 1932 with formal dedication in the following summer on July 15, 1933 … approximately 50 miles (80 km) long",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Goodwin 1917; Vint alignment; opened 1933 at $2.5 million; first in three registers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Going-to-the-Sun_Road",
+    "quote": "first conceived by superintendent George Goodwin in 1917 … opened from end to end in 1933, at a cost of $2.5 million",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Coram]",
+    "claim": "572 (2020); logging town 1905; boomed 1948–1953 with the dam; 8.5 km SW (computed)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coram,_Montana",
+    "quote": "Coram had a population of 572 … began as a logging town on the South Fork … in 1905. Coram boomed between 1948 and 1953",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Hungry Horse] / history.deep[3]",
+    "claim": "Dam worker housing; over 100 prefabricated buildings; named 1948; road 6 km to dam; 13.9 km SSW (computed)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hungry_Horse,_Montana",
+    "quote": "the U.S. Bureau of Reclamation placed more than one hundred prefabricated buildings at the site to house workers. In 1948, Flathead County commissioners changed the name",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[St. Mary]",
+    "claim": "St. Mary at 1,412 m; 49.1 km NE (computed)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Mary,_Montana",
+    "quote": "Elevation 4,633 ft (1,412 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Kalispell]",
+    "claim": "Kalispell at 940 m; 39.2 km SW (computed)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kalispell,_Montana",
+    "quote": "Elevation 3,084 ft (940 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Polebridge]",
+    "claim": "Polebridge at 1,075 m in the North Fork; 37.7 km NW (computed)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Polebridge,_Montana",
+    "quote": "Elevation 3,527 ft (1,075 m) … log bridge … over the North Fork Flathead River",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Missoula]",
+    "claim": "Missoula about 180 km south (computed from coordinates)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+    "quote": "46.874359°N 114.026136°W (180.0 km at 181° from West Glacier)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[St. Mary]",
+    "claim": "80 km by road via the Sun Road, about two hours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/planyourvisit/directions.htm",
+    "quote": "West Glacier to St. Mary (Going-to-the-Sun Road): 50 miles, 2 hours",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Polebridge]",
+    "claim": "45 km by road, about an hour",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/planyourvisit/directions.htm",
+    "quote": "West Glacier to Polebridge: 28 miles, 1 hour",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Missoula]",
+    "claim": "Missoula airport about 240 km from the West Entrance",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/planyourvisit/directions.htm",
+    "quote": "Missoula International Airport is located approximately 150 miles south of the West Entrance.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Kalispell about 53 km by road; airport about 48 km",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/planyourvisit/directions.htm",
+    "quote": "the town of West Glacier (approximately 33 miles from Kalispell) … Glacier Park International Airport … approximately 30 miles west of the West Entrance",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Amtrak]",
+    "claim": "Empire Builder stops year-round at West Glacier (Belton); paid summer shuttle",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/planyourvisit/directions.htm",
+    "quote": "Amtrak's historic Empire Builder train line stops year-round at West Glacier (Belton) … provides a shuttle (for a fee)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / history.why / deepSections[2]",
+    "claim": "Pacific air from the west, Arctic air from the northeast meet at the Divide; western valleys most rain; east side windy",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/planyourvisit/weather.htm",
+    "quote": "Warm, wet Pacific air moves in from the west, with cold, dry Arctic air from the northeast … Western valleys generally receive the most rainfall",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "West valleys can exceed 32 °C; gusts often 80 km/h; chinook over 16 °C in minutes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/planyourvisit/weather.htm",
+    "quote": "daytime temperatures can easily exceed 90 ºF … Downslope gusts are often 50 mph or more … raising temperatures over 30 ºF in just minutes",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm / deepSections[2]",
+    "claim": "Blizzard dropped 1.1 m in a day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/planyourvisit/weather.htm",
+    "quote": "One dumped 44 inches (1.1 m) of snow in a single day.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Rainy, cool days common even through June",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/planyourvisit/weather.htm",
+    "quote": "In spring, rainy days and cooler temperatures are common, even throughout the month of June.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Sun Road] / seasons.spring",
+    "claim": "Snow clearing on the Sun Road takes months",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/planyourvisit/weather.htm",
+    "quote": "Early summer snow removal on Going-to-the-Sun Road takes months to complete",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "More precipitation as rain; alpine snowpack decreasing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/planyourvisit/weather.htm",
+    "quote": "scientists expect to see increasingly more precipitation fall here as rain (rather than as snow). This means alpine snowpack will continue to decrease",
+    "via": "page"
+   },
+   {
+    "field": "place.biome / deepSections[0] / history.why",
+    "claim": "Cedar and hemlock reach eastern US limit in the southwest of the park; eastern finger of maritime climate",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/treesandshrubs.htm",
+    "quote": "In the southwest region … western hemlock and western red cedar reach their extreme eastern limits in the U. S. … the eastern finger of the maritime climate",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Trail of the Cedars] / deepSections[0]",
+    "claim": "Some lower Avalanche Creek trees over 500 years old",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/treesandshrubs.htm",
+    "quote": "some trees of the lower Avalanche Creek area are over 500 years old",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Huckleberry the star berry bush of Glacier",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/treesandshrubs.htm",
+    "quote": "the star berry bush of Glacier is the huckleberry",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Trail of the Cedars] / deepSections[0]",
+    "claim": "Cedars, hemlocks and cottonwoods absorb nearly all direct sunlight",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/forests.htm",
+    "quote": "On the Trail of the Cedars along Avalanche Creek … Huge western red cedars, hemlocks and cottonwoods absorb nearly all the direct sunlight",
+    "via": "page"
+   },
+   {
+    "field": "place.biome / summaryImmersive / deepSections[0]",
+    "claim": "Before 1929, west-side lodgepole forests held cedar and hemlock; stumps remain; future unknown",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/forests.htm",
+    "quote": "Prior to the large fire of 1929 the lodgepole pine forests along the park's west side contained large stands of cedars and hemlocks. Old stumps of those trees remain",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire / deepSections[1]",
+    "claim": "1929 Half Moon Fire from Columbia Falls through Belton to Apgar; over 100,000 acres, just under half in park",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/fire-history.htm",
+    "quote": "the Half Moon Fire, which burned dramatically from Columbia Falls up into the park, burning through West Glacier (then called Belton) all the way to Apgar",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire / smoke / deepSections[1]",
+    "claim": "2003 Robert Fire toward Apgar, West Glacier, HQ in hot smoky weather; burnout on Apgar Mountain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/fire-history.htm",
+    "quote": "moving fast—toward Apgar Village, West Glacier, and park headquarters—with no end to the hot and smoky weather in sight",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "2003 almost 15% of park burned; Howe Ridge 2018 nearly 15,000 acres overlapping 2003 footprint",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/fire-history.htm",
+    "quote": "136,000 acres burned, which is almost 15% of the park … the Howe Ridge Fire burned nearly 15,000 acres along the north shore of Lake McDonald",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Polebridge]",
+    "claim": "1988 Red Bench Fire burned structures around Polebridge",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/fire-history.htm",
+    "quote": "the Red Bench Fire is memorable for burning several structures around the historic Polebridge area",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire / climateChange",
+    "claim": "More frequent fires as the climate warms",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/fire-history.htm",
+    "quote": "As the climate warms, more frequent fires will affect many areas of Glacier",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "1964 snowpack and warm rains, catastrophic flooding; November 2006 flood",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/education/flooding-narrative.htm",
+    "quote": "In 1964 a heavy winter snowpack combined with warm spring rains to produce catastrophic flooding … In November 2006, the park experienced severe flooding",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought / climateChange",
+    "claim": "Less water may be available in hottest driest part of summer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/education/flooding-narrative.htm",
+    "quote": "As climate warms and glaciers melt, less water may be available during the hottest and dryest part of the summer.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Background haze of wildfire smoke natural in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/airquality.htm",
+    "quote": "the background haze of smoke from wildfires is a natural occurrence during summer. This may occur as a result of local or distant fires",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[ski]",
+    "claim": "Sun Road plowed to Lake McDonald Lodge; unplowed section a popular ski route",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/planyourvisit/winter.htm",
+    "quote": "The Going-to-the-Sun Road from West Glacier to Lake McDonald Lodge is plowed and open year-round, weather permitting … a popular winter ski and snowshoe route",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Over 10,000 years; Blackfeet east; Salish and Kootenai western valleys, hunting buffalo",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/historyculture/index.htm",
+    "quote": "Evidence of human use in this area dates back to over 10,000 years … the Salish and Kootenai Indians lived in the western valleys",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Mazama ash about 7,000 years ago in park soils",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/soils.htm",
+    "quote": "Seven thousand years ago, Mt. Mazama … In Glacier … layers of the bright brown ash are common in the soil profile",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "West side gentler slopes formed from stable till",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glac/learn/nature/soils.htm",
+    "quote": "The gentler slopes of the west side are formed from stable till",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Ash 15–60 cm, thicker west of Divide; porous, holds more water",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/parkscience32_2_60-63_skovlin_thoma_3837.htm",
+    "quote": "Mazama ash varies in thickness from 15 to 60 cm … generally thicker west of the Continental Divide",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Risingwolf very deep, well drained, ash mantle 18–36 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RISINGWOLF.html",
+    "quote": "very deep, well drained soils that formed in volcanic ash over colluvium, till, outwash … ash mantle 18 to 36 cm thick",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes / phRange",
+    "claim": "Cosely excessively drained on outwash terraces; pH 6.0–7.0",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/COSELY.html",
+    "quote": "very deep and excessively drained … on alluvial fans, outwash terraces … reaction pH 6.0 to 7.0",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[Glaciers]",
+    "claim": "80 glaciers >0.1 km² at LIA maximum; 32 in 2005; near-total loss by 2100 modelled",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/centers/norock/science/retreat-glaciers-glacier-national-park",
+    "quote": "there were 80 glaciers (>0.1 km2) at the peak of the Little Ice Age … in 2005, the number … had decreased to 32",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Season too short to direct-seed tomatoes; use transplants, water walls or row covers",
+    "verdict": "supported",
+    "sourceUrl": "https://www.montana.edu/extension/powderriver/documents/vegetablegarden/MT199217AG.pdf",
+    "quote": "Our season is too short to direct-seed tomatoes into the garden, so start with transplants.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "MSU cold-hardy fruit trial (haskap, aronia, saskatoon) includes Kalispell",
+    "verdict": "supported",
+    "sourceUrl": "https://agresearch.montana.edu/warc/research_current/berries/",
+    "quote": "haskap, aronia, dwarf sour cherry, elderberry, saskatoons … sites … Corvallis, Kalispell, Bozeman",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Most Flathead cherry orchards on the east shore",
+    "verdict": "supported",
+    "sourceUrl": "https://umt.edu/this-is-montana/short-notes/stories/flathead-lake-cherries.php",
+    "quote": "the majority are on the east side between Bigfork and Polson",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "EPA: snowpack declined at most Montana sites; earlier spring snowmelt",
+    "verdict": "supported",
+    "sourceUrl": "https://archive.epa.gov/epa/production/files/2016-08/documents/climate-change-mt.pdf",
+    "quote": "snowpack has declined at most monitoring sites in Montana",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file, CC BY 3.0, described as near West Glacier looking across the Middle Fork",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Looking_across_Middle_Fork_-_panoramio.jpg",
+    "quote": "Near West Glacier, Montana. Looking across Middle Fork. … Creative Commons Attribution 3.0 Unported",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "fills a glacial valley",
+    "now": "fills a valley shaped by erosion and glacial activity",
+    "why": "Wikipedia (Lake McDonald) says the valley was formed by a combination of erosion and glacial activity."
+   },
+   {
+    "field": "place.biome",
+    "was": "lodgepole pine regrowth around the town after the 1929 fire, with western red cedar and western hemlock at their eastern limit in the United States in the Lake McDonald valley",
+    "now": "lodgepole pine on west-side ground where cedar and hemlock stood before the 1929 fire, with western red cedar and western hemlock at their eastern limit in the United States in the park’s southwest corner",
+    "why": "NPS places the cedar-hemlock eastern limit in the park’s southwest region, not specifically the Lake McDonald valley; NPS says the west-side lodgepole forests held cedar and hemlock before the 1929 fire, not that lodgepole regrew around the town."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Up the Lake McDonald valley, western red cedar and western hemlock reach their eastern limit in the United States, though the 1929 fire left lodgepole pine around the town itself.",
+    "now": "In the park’s southwest corner, western red cedar and western hemlock reach their eastern limit in the United States, though lodgepole pine now covers west-side ground where cedar and hemlock stood before the 1929 fire.",
+    "why": "Same NPS wording as the biome correction."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "West Glacier sits low on that wet side, at the mouth of the Lake McDonald valley, where NPS says",
+    "now": "West Glacier sits low on that wet side, below the park’s southwest corner, where NPS says",
+    "why": "NPS places the cedar-hemlock limit in the park’s southwest region."
+   },
+   {
+    "field": "place.drivers",
+    "was": "river-moderation",
+    "now": "continentality",
+    "why": "No source shows the Middle Fork moderating local temperature; the sheet’s continental climate (coldest month mean below −3 °C, coldest night of an average year −27.2 °C) supports continentality."
+   },
+   {
+    "field": "place.soil.phRange",
+    "was": "[5.4, 6.5]",
+    "now": "[5.6, 7.0]",
+    "why": "The Risingwolf description gives no pH (the 5.4 was unsupported) and Wolftail is a very poorly drained alluvial soil; the Cosely description gives pH 6.0–7.0. Range kept as an editor’s estimate around that figure."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Soil series described from the Glacier National Park area, such as Risingwolf (well drained) and Cosely (excessively drained, on outwash terraces), have a mantle of volcanic ash 18–36 cm thick over till, outwash or alluvium. The ash, from the eruption of Mount Mazama about 7,000 years ago, is silt-sized and holds more water than the coarse material beneath it. The pH range is an editor’s estimate: the Risingwolf typical pedon reads 5.4 and the related Wolftail series 5.4–6.5; no range is published for the town site.",
+    "now": "Soil series described from northwestern Montana include Risingwolf (very deep and well drained, with a volcanic ash mantle 18–36 cm thick over colluvium, till or outwash) and Cosely (excessively drained, on outwash terraces and alluvial fans, ash over alluvium, outwash or till). The ash came from the eruption of Mount Mazama about 7,000 years ago; in Glacier it is 15–60 cm thick where it occurs and generally thicker west of the Divide, and its porous, silt-sized glass holds more water than the coarse till beneath it. The pH range is an editor’s estimate set around the Cosely description’s pH 6.0–7.0; the Risingwolf description gives no pH, and no range is published for the town site.",
+    "why": "Risingwolf pH 5.4 and the Cosely 18–36 cm ash depth were not in the series descriptions; Wolftail is not representative. NPS Park Science gives ash 15–60 cm, thicker west of the Divide."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "No commercial orchards are documented near West Glacier; Montana’s cherries grow on the east side of Flathead Lake…",
+    "now": "Montana’s sweet cherry orchards sit mostly on the east shore of Flathead Lake…",
+    "why": "An absence claim with no source was removed; the cherry location is supported by the University of Montana note."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "gardeners start them as transplants and protect warm-season crops with row covers or water walls",
+    "now": "gardeners start them as transplants and cover them with water walls or row covers",
+    "why": "MSU MontGuide gives the cover advice for tomatoes specifically."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "NPS expects less water in the hottest, driest part of summer as glaciers melt",
+    "now": "NPS warns that less water may be available in the hottest, driest part of summer as glaciers melt",
+    "why": "NPS says “may be available”, not an expectation."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "caused catastrophic flooding in the park and the Flathead Valley",
+    "now": "caused catastrophic flooding over large areas of the park and parts of the Flathead Valley",
+    "why": "NPS: “over large areas of the Park as well as portions of the Flathead Valley”."
+   },
+   {
+    "field": "place.settlementsWithinZone[Coram].note",
+    "was": "Former logging town about 8.5 km southwest, founded in 1905, that boomed during construction of Hungry Horse Dam.",
+    "now": "About 8.5 km southwest; it began as a logging town on the South Fork in 1905 and boomed during construction of Hungry Horse Dam.",
+    "why": "Wikipedia says it began as a logging town in 1905; “former” and “founded” were not stated."
+   },
+   {
+    "field": "place.settlementsWithinZone[Hungry Horse].note",
+    "was": "at the mouth of the South Fork",
+    "now": "on U.S. Route 2, where a road runs 6 km up the South Fork valley to Hungry Horse Dam",
+    "why": "Wikipedia does not place the town at the South Fork’s mouth; it gives West Side Road 4 miles (6 km) up the South Fork valley to the dam."
+   },
+   {
+    "field": "place.thingsToDo[ski].note",
+    "was": "NPS calls the section beyond it the park’s most popular skiing area",
+    "now": "NPS calls the unplowed section beyond it a popular winter ski and snowshoe route",
+    "why": "NPS winter page says “a popular winter ski and snowshoe route”, not the most popular."
+   },
+   {
+    "field": "experience.texture",
+    "was": "smoke can fill August",
+    "now": "summer smoke can haze the valley",
+    "why": "No source names August; NPS describes a background haze of wildfire smoke in summer."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "The remaining glaciers are expected to keep melting, leaving less meltwater in the hottest, driest part of summer, and NPS expects warming to bring more frequent fires to many parts of Glacier. Whether a cedar-hemlock forest would grow back in today’s climate is, in the Park Service’s words, not known.",
+    "now": "USGS cites modelling that predicts near-total loss of the park’s glaciers by 2100, and NPS warns that less water may then be available in the hottest, driest part of summer; NPS also expects warming to bring more frequent fires to many parts of Glacier. Whether a cedar-hemlock forest would grow back in today’s climate is, in the Park Service’s words, not known.",
+    "why": "NPS says less water “may be available”; the USGS page gives the 2100 glacier projection."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[streamflow]",
+    "was": "NPS expects less water…",
+    "now": "NPS says less water may be available in the hottest, driest part of summer as glaciers melt.",
+    "why": "NPS wording is “may be available”."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "a few seedlings are growing up under the pines",
+    "now": "a few small cedar and hemlock seedlings are growing up",
+    "why": "NPS does not say the seedlings grow under the pines."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "much of it inside the 2003 footprint",
+    "now": "with significant overlap with the Robert Fire’s 2003 footprint",
+    "why": "NPS: “including significant overlap with the 2003 Robert Fire footprint”."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "West Glacier lies low on the sheltered western side, which is why its winters are snowy but its wind is mild.",
+    "now": "…which NPS describes as wetter and less windy than the east; how much the Divide shelters the town itself has not been measured.",
+    "why": "The sheltering is inferred from terrain, not measured; stated as inference."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "the first road to be listed as a National Historic Place, a National Historic Landmark and a Historic Civil Engineering Landmark",
+    "now": "the first road listed in all three registers",
+    "why": "Wikipedia says it was the first registered in all three categories, not first in each."
+   },
+   {
+    "field": "history.why",
+    "was": "In the Lake McDonald valley above the town",
+    "now": "In the park’s southwest corner above the town",
+    "why": "NPS places the cedar-hemlock limit in the park’s southwest region."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The Amtrak depot still carries the old name, Belton, and the Middle Fork of the Flathead, which forms the park boundary, runs past the edge of town. This is the west side of the Continental Divide, where, as the Park Service puts it, warm, wet Pacific air arrives from the west and meets cold Arctic air along the Divide. The result is a valley that is wetter and less windy than the plains side of the park. Winter is long and white: the West Glacier station averages about 293 cm of snowfall a year. Summer turns the other way, with July afternoons near 27 °C and July and August the driest months of the year. In the park’s southwest corner, western red cedar and western hemlock reach their eastern limit in the United States, though lodgepole pine now covers west-side ground where cedar and hemlock stood before the 1929 fire.",
+    "now": "The Amtrak depot still carries the old name, Belton, and the Middle Fork of the Flathead, which forms the park boundary, runs past the edge of town. This is the west side of the Continental Divide, where, as the Park Service puts it, warm, wet Pacific air arrives from the west and meets cold Arctic air along the Divide. The result is a valley that is wetter and less windy than the plains side of the park. Winter is long and white: the West Glacier station averages about 293 cm of snowfall a year. Summer turns the other way, with July afternoons near 28 °C and July and August the driest months of the year. In the park’s southwest corner, western red cedar and western hemlock reach their eastern limit in the United States, though lodgepole pine now covers west-side ground where cedar and hemlock stood before the 1929 fire.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "About 124 frost-free days and roughly 730 growing degree days (base 10 °C) suit peas, potatoes, carrots and greens. MSU Extension says Montana’s season is too short to sow tomatoes directly, so gardeners start them as transplants and cover them with water walls or row covers.",
+    "now": "About 138 frost-free days and roughly 860 growing degree days (base 10 °C) suit peas, potatoes, carrots and greens. MSU Extension says Montana’s season is too short to sow tomatoes directly, so gardeners start them as transplants and cover them with water walls or row covers.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "July and August are the driest months, about 30–35 mm each in the grid, and the longest dry spell of an average year is about 26 days; NPS warns that less water may be available in the hottest, driest part of summer as glaciers melt.",
+    "now": "July and August are the driest months, about 25–30 mm each in the record, and the longest dry spell of an average year is about 26 days; NPS warns that less water may be available in the hottest, driest part of summer as glaciers melt.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid shows a day above 35 °C only about once every two years; the West Glacier station’s record is 38 °C, set in August.",
+    "now": "The record shows one or two days a year above 35 °C; the West Glacier station’s record is 38 °C, set in August.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The West Glacier station’s record low is −39 °C, in January, and the coldest night of an average year is about −27 °C in the grid estimate.",
+    "now": "The West Glacier station’s record low is −39 °C, in January, and the coldest night of an average year is about −26 °C in the record.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Two seasons with strong characters. July afternoons reach about 27 °C under mostly dry skies, with nights near 9 °C, while from December to February afternoons hover around 0 °C and snow lies on the ground on about 138 days a year.",
+    "now": "Two seasons with strong characters. July afternoons reach about 28 °C under mostly dry skies, with nights near 10 °C, while from December to February afternoons hover around 0 °C and snow lies on the ground on about 138 days a year.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 0 °C and nights near −8 °C. Snow lies on the ground on about 138 days a year in the grid estimate, and the West Glacier station averages about 293 cm of snowfall; November to January are among the wettest months, as Pacific storms reach the west side of the Divide.",
+    "now": "Afternoons near 0 °C and nights near −7 °C. Snow lies on the ground on about 138 days a year in the record, and the West Glacier station averages about 293 cm of snowfall; November to January are among the wettest months, as Pacific storms reach the west side of the Divide.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Slow and damp. April afternoons average about 11 °C with nights just below freezing, NPS notes that rainy, cool days are common even through June, and June is the wettest month in the grid, at about 105 mm. Snow clearing on the Going-to-the-Sun Road takes months.",
+    "now": "Slow and damp. April afternoons average about 12 °C with nights just below freezing, NPS notes that rainy, cool days are common even through June, and June is the wettest month in the grid, at about 105 mm. Snow clearing on the Going-to-the-Sun Road takes months.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Slow and damp. April afternoons average about 12 °C with nights just below freezing, NPS notes that rainy, cool days are common even through June, and June is the wettest month in the grid, at about 105 mm. Snow clearing on the Going-to-the-Sun Road takes months.",
+    "now": "Slow and damp. April afternoons average about 12 °C with nights just below freezing, NPS notes that rainy, cool days are common even through June, and June is the wettest month in the record, at about 90 mm. Snow clearing on the Going-to-the-Sun Road takes months.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July afternoons near 27 °C and nights near 9 °C, and the summer day-night swing averages about 17 °C. July and August are the driest months, at about 30–35 mm each, and in a fire year smoke can haze the valley.",
+    "now": "July afternoons near 28 °C and nights near 10 °C, and the summer day-night swing averages about 17 °C. July and August are the driest months, at about 30–35 mm each, and in a fire year smoke can haze the valley.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July afternoons near 28 °C and nights near 10 °C, and the summer day-night swing averages about 17 °C. July and August are the driest months, at about 30–35 mm each, and in a fire year smoke can haze the valley.",
+    "now": "July afternoons near 28 °C and nights near 10 °C, and the summer day-night swing averages about 17 °C. July and August are the driest months, at about 25–30 mm each, and in a fire year smoke can haze the valley.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September afternoons still average about 20 °C with nights near 5 °C. Then the wet season returns: October brings about 80 mm and November about 100 mm, average nights reach freezing in October, and November afternoons are near 4 °C.",
+    "now": "September afternoons still average about 21 °C with nights near 5 °C. Then the wet season returns: October brings about 80 mm and November about 100 mm, average nights reach freezing in October, and November afternoons are near 4 °C.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September afternoons still average about 21 °C with nights near 5 °C. Then the wet season returns: October brings about 80 mm and November about 100 mm, average nights reach freezing in October, and November afternoons are near 4 °C.",
+    "now": "September afternoons still average about 21 °C with nights near 5 °C. Then the wet season returns: October brings about 70 mm and November about 90 mm, average nights reach freezing in October, and November afternoons are near 4 °C.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Daymet grid checked against GHCN-Daily USR0000MWEG (WEST GLACIER MONTANA, 2.3 km, 24 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation not compared (no gauge record). No correction needed; grid values shown. The grid’s annual precipitation, about 905 mm, runs above the 1991–2020 NOAA normal of about 784 mm at the West Glacier cooperative station; snowfall comes from that station’s normals and records from its NOAA climate table. The Köppen class is on the Dsb/Dfb boundary because the driest summer month falls close to the dry-summer threshold. That the Divide shelters the west side is the Park Service’s general description, not a local measurement. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (−27.2 °C); the soil pH range is an editor’s estimate; risk levels and scores are editorial. Soil series, Montana State University extension and berry-trial details, the Flathead Lake cherry location and the EPA snowpack summary rest on search results rather than opened pages. The Daymet grid cell sits at an elevation of about 1,110 m, some 130 m above the town. The archetype “river-valley-moderation” is editorial; no source measures moderation by the Middle Fork.",
+    "now": "Daymet temperature and precipitation corrected to the town’s cooperative station (GHCN-Daily USC00248809, W GLACIER, 0.9 km, 35 overlapping years): the grid cell, about 130 m above town, read about 1 °C cold at night and about 13% wet. The corrected record gives about 790 mm a year, close to the station’s 1991–2020 NOAA normal of about 784 mm; snowfall comes from that station’s normals and records from its NOAA climate table. The Köppen class is on the Dsb/Dfb boundary because the driest summer month falls close to the dry-summer threshold. That the Divide shelters the west side is the Park Service’s general description, not a local measurement. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (−27.2 °C); the soil pH range is an editor’s estimate; risk levels and scores are editorial. Soil series, Montana State University extension and berry-trial details, the Flathead Lake cherry location and the EPA snowpack summary rest on search results rather than opened pages. The Daymet grid cell sits at an elevation of about 1,110 m, some 130 m above the town. The archetype “river-valley-moderation” is editorial; no source measures moderation by the Middle Fork.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Daymet temperature and precipitation corrected to the town’s cooperative station (GHCN-Daily USC00248809, W GLACIER, 0.9 km, 35 overlapping years): the grid cell, about 130 m above town, read about 1 °C cold at night and about 13% wet. The corrected record gives about 790 mm a year, close to the station’s 1991–2020 NOAA normal of about 784 mm; snowfall comes from that station’s normals and records from its NOAA climate table. The Köppen class is on the Dsb/Dfb boundary because the driest summer month falls close to the dry-summer threshold. That the Divide shelters the west side is the Park Service’s general description, not a local measurement. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (−27.2 °C); the soil pH range is an editor’s estimate; risk levels and scores are editorial. Soil series, Montana State University extension and berry-trial details, the Flathead Lake cherry location and the EPA snowpack summary rest on search results rather than opened pages. The Daymet grid cell sits at an elevation of about 1,110 m, some 130 m above the town. The archetype “river-valley-moderation” is editorial; no source measures moderation by the Middle Fork.",
+    "now": "Daymet temperature and precipitation corrected to the town’s cooperative station (GHCN-Daily USC00248809, W GLACIER, 0.9 km, 35 overlapping years): the grid cell, about 130 m above town, read about 1 °C cold at night and about 13% wet. The corrected record gives about 790 mm a year, close to the station’s 1991–2020 NOAA normal of about 784 mm; snowfall comes from that station’s normals and records from its NOAA climate table. The Köppen class is on the Dsb/Dfb boundary because the driest summer month falls close to the dry-summer threshold. That the Divide shelters the west side is the Park Service’s general description, not a local measurement. The hardiness zone is read from the 2023 USDA map and agrees with the grid’s coldest night of an average year (about −26 °C); the soil pH range is an editor’s estimate; risk levels and scores are editorial. Soil series, Montana State University extension and berry-trial details, the Flathead Lake cherry location and the EPA snowpack summary rest on search results rather than opened pages. The Daymet grid cell sits at an elevation of about 1,110 m, some 130 m above the town. The archetype “river-valley-moderation” is editorial; no source measures moderation by the Middle Fork.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "NPS expects more of the park’s precipitation to fall as rain rather than snow, so alpine snowpack keeps shrinking, and EPA has reported declining snowpack at most Montana monitoring sites and earlier spring melt. Summer afternoons in the grid are already about 0.5 °C warmer than the 1991–2020 normal.",
+    "now": "NPS expects more of the park’s precipitation to fall as rain rather than snow, so alpine snowpack keeps shrinking, and EPA has reported declining snowpack at most Montana monitoring sites and earlier spring melt. Summer afternoons in the record are already about 0.5 °C warmer than the 1991–2020 normal.",
+    "why": "2026-12-08 climate record corrected to the town's cooperative station USC00248809 (was grid only); figure taken from the corrected data sheet."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.nearbyContrasts[Missoula]",
+    "claim": "also west of the Divide",
+    "why": "Not stated on any page opened; dropped rather than left unsourced."
+   }
+  ]
+ }
+}

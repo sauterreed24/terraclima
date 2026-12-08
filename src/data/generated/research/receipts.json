@@ -18587,6 +18587,651 @@
       "unresolved": []
     },
     {
+      "placeId": "chelan-wa",
+      "reviewedOn": "2026-12-08",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "chelan-wa-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=47.8344 lon=-120.0214 placeId=chelan-wa",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "chelan-wa-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for chelan-wa",
+          "geography": "point"
+        },
+        {
+          "id": "chelan-wa-src-gnis-or-census",
+          "title": "U.S. place identity — Chelan, Washington",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Chelan · Washington · 47.8344,-120.0214",
+          "geography": "municipality"
+        },
+        {
+          "id": "chelan-wa-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "locator": "SSURGO context near 47.8344,-120.0214",
+          "geography": "point"
+        },
+        {
+          "id": "chelan-wa-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "locator": "Washington National Risk Index context for chelan-wa",
+          "geography": "county"
+        },
+        {
+          "id": "chelan-wa-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Chelan station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-1",
+          "title": "NOAA 1991–2020 normals and extremes for Chelan (USC00451350), as tabulated on Wikipedia — Chelan, Washington",
+          "publisher": "NOAA",
+          "url": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Annual snowfall normal 20.5 in (about 52 cm); record high 111 °F (44 °C); record low −18 °F (−28 °C).",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-2",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-3",
+          "title": "USDA NRCS — Chelan official soil series description (via search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//C/CHELAN.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-4",
+          "title": "Wikipedia — Lake Chelan AVA (TTB petition: lake effect, frost days, soils)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-5",
+          "title": "Wikipedia — Lake Chelan (morphometry, geology, settlements)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Chelan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-6",
+          "title": "National Park Service — North Cascades directions (no road to Stehekin; ferry from Chelan)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/lach/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-7",
+          "title": "USDA Forest Service — Echo Ridge Recreation Area trailheads",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/echo-ridge-recreation-area-trailheads",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-8",
+          "title": "EPA — What Climate Change Means for Washington (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-9",
+          "title": "Wikipedia — 2015 Washington wildfires (Chelan Complex)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2015_Washington_wildfires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-10",
+          "title": "Wikipedia — Little Giant Fire (2026)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Little_Giant_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-11",
+          "title": "Wikipedia — Chelan people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chelan_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-12",
+          "title": "WDFW — Chelan Wildlife Area (via search result)",
+          "publisher": "OTHER",
+          "url": "https://wdfw.wa.gov/places-to-go/wildlife-areas/chelan-wildlife-area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-13",
+          "title": "Wikipedia — Manson, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Manson,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-14",
+          "title": "Wikipedia — Chelan Falls, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chelan_Falls,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-15",
+          "title": "Wikipedia — Lake Chelan State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Chelan_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-16",
+          "title": "Wikipedia — Lake Chelan National Recreation Area",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Chelan_National_Recreation_Area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-17",
+          "title": "Wikipedia — Chelan Hills Fire (2026)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chelan_Hills_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-18",
+          "title": "Wikimedia Commons — Chelan, Washington aerial 01.jpg (hero photo)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Chelan,_Washington_aerial_01.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-19",
+          "title": "WDFW — 2024 hunting prospects, District 7 (Chelan Butte bighorn; via search result)",
+          "publisher": "OTHER",
+          "url": "https://wdfw.wa.gov/sites/default/files/publications/02522/Prospects_2024_Region%202_District%207.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-20",
+          "title": "USDA NRCS — Mansonia official soil series description (via search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//M/MANSONIA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-21",
+          "title": "USDA SCS — Soil Survey of the Chelan Area, Washington (1975; via search result)",
+          "publisher": "USDA",
+          "url": "https://corpora.tika.apache.org/base/docs/govdocs1/138/138362.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-22",
+          "title": "TopoZone — Chelan Butte (GNIS summit elevation; via search result)",
+          "publisher": "OTHER",
+          "url": "https://www.topozone.com/?p=650435",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-23",
+          "title": "Plant hardiness lookup for Chelan, WA (2023 USDA zone; via search result)",
+          "publisher": "OTHER",
+          "url": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/zones/WA/7244",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "chelan-wa-src-cite-24",
+          "title": "WSU Extension Chelan–Douglas — hardiness zones note (via search result)",
+          "publisher": "OTHER",
+          "url": "https://extension.wsu.edu/chelan-douglas/?p=11210",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "chelan-wa-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "chelan-wa-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "chelan-wa-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "chelan-wa-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "chelan-wa-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "chelan-wa-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "chelan-wa-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "chelan-wa-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-daymet-v4r1",
+            "chelan-wa-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "chelan-wa-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chelan-wa-claim-deep-a-lake-that-stores-heat",
+          "fieldPaths": [
+            "deepSections.a-lake-that-stores-heat"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "chelan-wa-claim-deep-ash-over-glacial-gravel",
+          "fieldPaths": [
+            "deepSections.ash-over-glacial-gravel"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "chelan-wa-claim-deep-fire-at-the-edge-of-town",
+          "fieldPaths": [
+            "deepSections.fire-at-the-edge-of-town"
+          ],
+          "sourceIds": [
+            "chelan-wa-src-gnis-or-census",
+            "chelan-wa-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "churchill-mb",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -44158,6 +44803,727 @@
       "unresolved": []
     },
     {
+      "placeId": "homer-ak",
+      "reviewedOn": "2026-12-08",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "homer-ak-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=59.6431 lon=-151.5258 placeId=homer-ak",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "homer-ak-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for homer-ak",
+          "geography": "point"
+        },
+        {
+          "id": "homer-ak-src-gnis-or-census",
+          "title": "U.S. place identity — Homer, Alaska",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Homer · Alaska · 59.6431,-151.5258",
+          "geography": "municipality"
+        },
+        {
+          "id": "homer-ak-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "locator": "SSURGO context near 59.6431,-151.5258",
+          "geography": "point"
+        },
+        {
+          "id": "homer-ak-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "locator": "Alaska National Risk Index context for homer-ak",
+          "geography": "county"
+        },
+        {
+          "id": "homer-ak-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to Homer Airport (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-1",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Read by the checker from the map image: the Homer shore of Kachemak Bay is shaded 6a, with 5b on the higher ground behind it.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-2",
+          "title": "US EPA — What Climate Change Means for Alaska (EPA 430-F-16-004, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-3",
+          "title": "U.S. Fish and Wildlife Service — Alaska Maritime National Wildlife Refuge",
+          "publisher": "OTHER",
+          "url": "https://www.fws.gov/refuge/alaska-maritime",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-4",
+          "title": "Wikipedia — Homer, Alaska (history, census, climate table from NOAA Homer Airport normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-5",
+          "title": "Wikipedia — Homer Spit",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Homer_Spit",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-6",
+          "title": "Wikipedia — Kachemak Bay",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kachemak_Bay",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-7",
+          "title": "Wikipedia — Kenai Mountains",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kenai_Mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-8",
+          "title": "Wikipedia — Kachemak Bay State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kachemak_Bay_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-9",
+          "title": "Wikipedia — Diamond Ridge, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Diamond_Ridge,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-10",
+          "title": "Wikipedia — Mile 17 Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mile_17_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-11",
+          "title": "Wikipedia — 2007 Caribou Hills Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2007_Caribou_Hills_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-12",
+          "title": "Wikipedia — Pratt Museum",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pratt_Museum",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-13",
+          "title": "Wikipedia — Seldovia, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Seldovia,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-14",
+          "title": "Wikipedia — Halibut Cove, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Halibut_Cove,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-15",
+          "title": "Wikipedia — Anchor Point, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Anchor_Point,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-16",
+          "title": "Wikipedia — Kachemak, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kachemak,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-17",
+          "title": "Wikipedia — Fritz Creek, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fritz_Creek,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-18",
+          "title": "USDA NRCS — Official Series Description, Kachemak series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KACHEMAK.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results (revised 05/2022); the page itself could not be opened from this environment.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-19",
+          "title": "Wikimedia Commons — Overhead view of Homer and Kachemak Bay.jpg (CC BY 2.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Overhead_view_of_Homer_and_Kachemak_Bay.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-20",
+          "title": "Western SARE — FW12-046 final report: Monitoring Impacts of High Tunnels on Growing Conditions and Season Extension in Southcentral Alaska",
+          "publisher": "ACADEMIC",
+          "url": "https://projects.sare.org/?p=479247",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-21",
+          "title": "Western SARE — FW12-046 project overview (NRCS high tunnels in the Homer district; growers rely on zone 4 plants)",
+          "publisher": "ACADEMIC",
+          "url": "https://projects.sare.org/?p=479245",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-22",
+          "title": "UAF Cooperative Extension — Recommended Variety List for Southcentral Alaska",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uaf.edu/ces/publications/database/gardening/recommended-variety-southcentral.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-23",
+          "title": "USDA NRCS Alaska — Planting in a High Tunnel",
+          "publisher": "USDA",
+          "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/Planting%20in%20a%20High%20Tunnel.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results; the file could not be opened from this environment.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-24",
+          "title": "NCAT — Alaska Beauty Peony Co-op",
+          "publisher": "OTHER",
+          "url": "https://www.ncat.org/es/blog/internship/alaska-beauty-peony-co-op/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-25",
+          "title": "City of Homer — Memo 22-101, coastal bluff ordinance attachment (55 parcels, more than 40 ft in 30 years)",
+          "publisher": "OTHER",
+          "url": "https://www.cityofhomer-ak.gov/sites/default/files/fileattachments/memo/76089/memo_22-101_coastal_bluff_ord_attch.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-26",
+          "title": "City of Homer — Homer Spit storm surge emergency response (November 2024)",
+          "publisher": "OTHER",
+          "url": "https://www.cityofhomer-ak.gov/citymanager/homer-spit-storm-surge-emergency-response",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-27",
+          "title": "Peninsula Clarion — Governor declares state disaster emergency following storm damage",
+          "publisher": "OTHER",
+          "url": "https://www.peninsulaclarion.com/news/governor-declares-state-disaster-emergency-following-storm-damage/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-28",
+          "title": "Alaska DCRA — City of Homer Risk MAP study (FIRMs effective 6 November 2013)",
+          "publisher": "FEMA",
+          "url": "https://www.commerce.alaska.gov/web/dcra/PlanningLandManagement/RiskMAP/CityofHomerRiskMAPStudy.aspx",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-29",
+          "title": "Alaska DGGS — Buzard and Overbeck, Coastal bluff stability assessment for Homer, Alaska (RI 2022-5)",
+          "publisher": "OTHER",
+          "url": "https://www.cityofhomer-ak.gov/sites/default/files/fileattachments/planning/page/76900/ri2022_005.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-30",
+          "title": "GBIF — Occurrences from a study of a changing Lutz spruce (Picea × lutzii) hybrid zone on the Kenai Peninsula",
+          "publisher": "ACADEMIC",
+          "url": "https://www.gbif.org/dataset/6b4d1874-734a-4907-b21f-57cf9b99c148",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "homer-ak-src-cite-31",
+          "title": "Berg et al. 2006, Forest Ecology and Management 227: spruce beetle outbreaks on the Kenai Peninsula",
+          "publisher": "ACADEMIC",
+          "url": "https://www7.nau.edu/mpcer/direnet/publications/publications_b/files/Berg-2006-Spruce.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results.",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "homer-ak-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "homer-ak-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "homer-ak-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "homer-ak-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "homer-ak-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "homer-ak-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "homer-ak-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "homer-ak-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "homer-ak-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "homer-ak-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "homer-ak-src-daymet-v4r1",
+            "homer-ak-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "homer-ak-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "homer-ak-claim-deep-the-bay-and-the-mountains",
+          "fieldPaths": [
+            "deepSections.the-bay-and-the-mountains"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "homer-ak-claim-deep-spit-bluffs-and-1964",
+          "fieldPaths": [
+            "deepSections.spit-bluffs-and-1964"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "homer-ak-claim-deep-tunnels-and-peonies",
+          "fieldPaths": [
+            "deepSections.tunnels-and-peonies"
+          ],
+          "sourceIds": [
+            "homer-ak-src-gnis-or-census",
+            "homer-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "homestead-fl",
       "reviewedOn": "2026-12-05",
       "status": "needs-review",
@@ -47068,6 +48434,678 @@
           "method": "editorial-synthesis",
           "verification": "primary-only",
           "checkedOn": "2026-08-10"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "idyllwild-ca",
+      "reviewedOn": "2026-12-08",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "idyllwild-ca-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=33.7444 lon=-116.7258 placeId=idyllwild-ca",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "idyllwild-ca-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for idyllwild-ca",
+          "geography": "point"
+        },
+        {
+          "id": "idyllwild-ca-src-gnis-or-census",
+          "title": "U.S. place identity — Idyllwild–Pine Cove (unincorporated, Riverside County), California",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Idyllwild · California · 33.7444,-116.7258",
+          "geography": "municipality"
+        },
+        {
+          "id": "idyllwild-ca-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "locator": "SSURGO context near 33.7444,-116.7258",
+          "geography": "point"
+        },
+        {
+          "id": "idyllwild-ca-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "locator": "California National Risk Index context for idyllwild-ca",
+          "geography": "county"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Idyllwild Fire Dept station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-1",
+          "title": "NCEI — 1991–2020 annual and seasonal normals, Idyllwild Fire Dept (USC00044211)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00044211&format=json&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,DJF-TMIN-NORMAL,ANN-TMAX-NORMAL",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-2",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California (state map)",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "The western slope of the San Jacinto Mountains around Idyllwild is shaded zone 8a.",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-3",
+          "title": "Wikipedia — Idyllwild, Pine Cove, and Fern Valley (history, station climate table, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-4",
+          "title": "Wikipedia — San Jacinto Mountains (geography, geology, climate, flora)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/San_Jacinto_Mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-5",
+          "title": "Wikipedia — San Jacinto Peak",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/San_Jacinto_Peak",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-6",
+          "title": "Wikipedia — Tahquitz Peak",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tahquitz_Peak",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-7",
+          "title": "USDA Forest Service — San Jacinto Wilderness",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/san-jacinto-wilderness",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-8",
+          "title": "USDA Forest Service — Ernie Maxwell Scenic Trail 3E07",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/trails/ernie-maxwell-scenic-trail-3e07",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-9",
+          "title": "Wikipedia — Mountain Fire (2013)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mountain_Fire_(2013)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-10",
+          "title": "Wikipedia — Cranston Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cranston_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-11",
+          "title": "Caltrans Mile Marker, Fall 2020 — Washed-out roads isolate town (read in search summary)",
+          "publisher": "OTHER",
+          "url": "https://dot.ca.gov/programs/public-affairs/mile-marker/fall-2020/project-spotlight",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-12",
+          "title": "Idyllwild Water District — Water supply (read in search summary)",
+          "publisher": "OTHER",
+          "url": "https://idyllwildwater.specialdistrict.org/water",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-13",
+          "title": "USDA Forest Service research — bark beetle outbreak in the San Bernardino and San Jacinto Mountains (read in search summary)",
+          "publisher": "USDA",
+          "url": "https://research.fs.usda.gov/treesearch/24304",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-14",
+          "title": "EPA — What Climate Change Means for California (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-15",
+          "title": "Wikipedia — Palm Springs Aerial Tramway",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Palm_Springs_Aerial_Tramway",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-16",
+          "title": "Wikipedia — Cahuilla",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cahuilla",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-17",
+          "title": "Wikipedia — Mountain Center, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mountain_Center,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-18",
+          "title": "Wikipedia — Hemet, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hemet,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-19",
+          "title": "Wikipedia — Palm Springs, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Palm_Springs,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-20",
+          "title": "Wikipedia — Borrego Springs, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-21",
+          "title": "Wikipedia — Mount San Jacinto State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_San_Jacinto_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-22",
+          "title": "Wikipedia — Idyllwild Arts Academy",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Idyllwild_Arts_Academy",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-23",
+          "title": "Caltrans District 8 — SR 243 reopening notice, 1 November 2019 (read in search summary)",
+          "publisher": "OTHER",
+          "url": "https://d8data.dot.ca.gov/memos/files/comalert/110119.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-24",
+          "title": "Idyllwild Town Crier — Fern Valley jumps from Stage 1 to Stage 3, September 2021 (read in search summary)",
+          "publisher": "OTHER",
+          "url": "https://idyllwildtowncrier.com/2021/09/21/fern-valley-jumps-from-stage-1-to-stage-3/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-25",
+          "title": "NRCS Official Series Description — Bluejay series (read in search summary)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLUEJAY.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-26",
+          "title": "UC Cooperative Extension Ventura County — Protecting avocados from frost (read in search summary)",
+          "publisher": "ACADEMIC",
+          "url": "https://ucanr.edu/county/cooperative-extension-ventura-county/protecting-avocados-frost",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "idyllwild-ca-src-cite-27",
+          "title": "Wikimedia Commons — hero photo file page",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Idyllwild,_CA_and_Tahquitz_Rock_12-13_(25843030534).jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "idyllwild-ca-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "idyllwild-ca-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "idyllwild-ca-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "idyllwild-ca-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "idyllwild-ca-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "idyllwild-ca-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "idyllwild-ca-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "idyllwild-ca-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-daymet-v4r1",
+            "idyllwild-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "idyllwild-ca-claim-deep-desert-below-pines-above",
+          "fieldPaths": [
+            "deepSections.desert-below-pines-above"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "idyllwild-ca-claim-deep-the-wet-side-of-the-range",
+          "fieldPaths": [
+            "deepSections.the-wet-side-of-the-range"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "idyllwild-ca-claim-deep-fire-water-and-two-roads",
+          "fieldPaths": [
+            "deepSections.fire-water-and-two-roads"
+          ],
+          "sourceIds": [
+            "idyllwild-ca-src-gnis-or-census",
+            "idyllwild-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
         }
       ],
       "unresolved": []
@@ -69321,6 +71359,645 @@
       "unresolved": []
     },
     {
+      "placeId": "mount-shasta-ca",
+      "reviewedOn": "2026-12-08",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "mount-shasta-ca-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=41.3144 lon=-122.3114 placeId=mount-shasta-ca",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "mount-shasta-ca-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for mount-shasta-ca",
+          "geography": "point"
+        },
+        {
+          "id": "mount-shasta-ca-src-gnis-or-census",
+          "title": "U.S. place identity — Mount Shasta, California",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Mount Shasta · California · 41.3144,-122.3114",
+          "geography": "municipality"
+        },
+        {
+          "id": "mount-shasta-ca-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "locator": "SSURGO context near 41.3144,-122.3114",
+          "geography": "point"
+        },
+        {
+          "id": "mount-shasta-ca-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "locator": "California National Risk Index context for mount-shasta-ca",
+          "geography": "county"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Mount Shasta station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Mt Shasta, CA (USC00045983), annual and winter normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00045983&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,DJF-SNOW-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Station at an elevation of 1,101 m; annual precipitation 42.63 in (about 1,083 mm), annual snowfall 89.3 in (about 227 cm), December–February snowfall 64.6 in (about 164 cm).",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-2",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Read by the editor: the town on Interstate 5 is shaded 8a, with 7b beginning on the slopes just above it.",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-3",
+          "title": "USGS Volcano Hazards Program — Mount Shasta",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/volcanoes/mount-shasta",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-4",
+          "title": "USDA Forest Service — Mt. Shasta Wilderness",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/mt-shasta-wilderness",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-5",
+          "title": "USDA Forest Service — Bunny Flat trail",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/bunny-flat",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-6",
+          "title": "USDA Forest Service — Panther Meadow trail",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/panther-meadow",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-7",
+          "title": "US EPA — What Climate Change Means for California (EPA 430-F-16-007, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-8",
+          "title": "USDA NRCS — Official Series Description, Deetz series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DEETZ.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results only; the page could not be opened.",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-9",
+          "title": "UC Master Gardeners of Shasta County — Planting a Vegetable Garden",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/sites/Shasta_College_Master_Gardener/Gardening_Question_Answered/LetsPlantAVegetableGarden",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Read through search results only.",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-10",
+          "title": "Wikipedia — Mount Shasta, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-11",
+          "title": "Wikipedia — Mount Shasta (volcano)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Shasta",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-12",
+          "title": "Wikipedia — Okwanuchu",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Okwanuchu",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-13",
+          "title": "Wikipedia — Mount Shasta City Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Shasta_City_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-14",
+          "title": "Wikipedia — Lava Fire (2021)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lava_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-15",
+          "title": "Wikipedia — Mill Fire (2022)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mill_Fire_(2022)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-16",
+          "title": "Wikipedia — Weed, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Weed,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-17",
+          "title": "Wikipedia — Dunsmuir, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Dunsmuir,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-18",
+          "title": "Wikipedia — McCloud, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/McCloud,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-19",
+          "title": "Wikipedia — Mount Shasta Ski Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Shasta_Ski_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-20",
+          "title": "Wikipedia — Lake Siskiyou",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Siskiyou",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-21",
+          "title": "Wikipedia — Castle Crags",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Castle_Crags",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-22",
+          "title": "Wikipedia — Shasta Abbey",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Shasta_Abbey",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "mount-shasta-ca-src-cite-23",
+          "title": "Wikimedia Commons — MtShastaFromMtShastaCity.JPG (CC BY 3.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:MtShastaFromMtShastaCity.JPG",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "mount-shasta-ca-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "mount-shasta-ca-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "mount-shasta-ca-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "mount-shasta-ca-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "mount-shasta-ca-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "mount-shasta-ca-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "mount-shasta-ca-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "mount-shasta-ca-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-daymet-v4r1",
+            "mount-shasta-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "mount-shasta-ca-claim-deep-snow-at-a-modest-elevation",
+          "fieldPaths": [
+            "deepSections.snow-at-a-modest-elevation"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "mount-shasta-ca-claim-deep-a-river-from-volcanic-rock",
+          "fieldPaths": [
+            "deepSections.a-river-from-volcanic-rock"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "mount-shasta-ca-claim-deep-fire-smoke-and-the-volcano",
+          "fieldPaths": [
+            "deepSections.fire-smoke-and-the-volcano"
+          ],
+          "sourceIds": [
+            "mount-shasta-ca-src-gnis-or-census",
+            "mount-shasta-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "mount-washington-nh",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -78338,6 +81015,697 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "palisade-co",
+      "reviewedOn": "2026-12-08",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "palisade-co-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=39.1083 lon=-108.3572 placeId=palisade-co",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "palisade-co-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for palisade-co",
+          "geography": "point"
+        },
+        {
+          "id": "palisade-co-src-gnis-or-census",
+          "title": "U.S. place identity — Palisade, Colorado",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Palisade · Colorado · 39.1083,-108.3572",
+          "geography": "municipality"
+        },
+        {
+          "id": "palisade-co-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "locator": "SSURGO context near 39.1083,-108.3572",
+          "geography": "point"
+        },
+        {
+          "id": "palisade-co-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "locator": "Colorado National Risk Index context for palisade-co",
+          "geography": "county"
+        },
+        {
+          "id": "palisade-co-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Palisade station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-1",
+          "title": "NWS Grand Junction — April 2020 hard freeze and the Palisade microclimate",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/gjt/April2020HardFreeze",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Describes air draining from De Beque Canyon that inhibits a strong night inversion at Palisade; 14 April 2020 freeze losses.",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-2",
+          "title": "Wikipedia — Palisade, Colorado (geography, NOAA 1991–2020 station normals, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-3",
+          "title": "Wikipedia — Grand Valley AVA (1991 ATF rule: air drainage, soils, wine history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-4",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Palisade area in the eastern Grand Valley shaded 7a; search results for Palisade also give 7a.",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-5",
+          "title": "EPA — What Climate Change Means for Colorado (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-6",
+          "title": "Wikipedia — Grand Valley (Colorado) (Ute history, Government Highline Canal)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Valley_(Colorado)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-7",
+          "title": "Wikipedia — De Beque Canyon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/De_Beque_Canyon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-8",
+          "title": "Wikipedia — Pine Gulch Fire (2020)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pine_Gulch_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-9",
+          "title": "Wikipedia — Grand Mesa",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Mesa",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-10",
+          "title": "BLM Grand Junction Field Office — Palisade Plunge trail map",
+          "publisher": "OTHER",
+          "url": "https://www.blm.gov/grand-junction-fo/public-room/map/palisade-plunge-trail-map",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-11",
+          "title": "BLM — Palisade Rim Special Recreation Management Area map",
+          "publisher": "OTHER",
+          "url": "https://www.blm.gov/grand-junction-fo/public-room/map/palisade-rim-special-recreation-management-area-map",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-12",
+          "title": "BLM — Little Book Cliffs Wild Horse Range",
+          "publisher": "OTHER",
+          "url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/colorado/little-book",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-13",
+          "title": "Wikipedia — Grand Junction, Colorado (Ute removal 1881, freeze dates, transport)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Grand_Junction,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-14",
+          "title": "Wikipedia — Mount Garfield (Mesa County, Colorado)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Garfield_(Mesa_County,_Colorado)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-15",
+          "title": "Wikipedia — Clifton, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Clifton,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-16",
+          "title": "Wikipedia — De Beque, Colorado",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/De_Beque,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-17",
+          "title": "Wikipedia — Fruita, Colorado (coordinates)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fruita,_Colorado",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-18",
+          "title": "BLM — Grand Junction Field Office Travel Management Map 11: Palisade",
+          "publisher": "OTHER",
+          "url": "https://www.blm.gov/sites/default/files/docs/2022-09/GJFO%20Travel%20Management%20Map%2011%20Palisade.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-19",
+          "title": "Colorado State University — History of the Fruit Industry in Mesa County",
+          "publisher": "OTHER",
+          "url": "https://aes.colostate.edu/wcrc/orchard-mesa/about/history",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-20",
+          "title": "CSU PlantTalk — Iron chlorosis",
+          "publisher": "OTHER",
+          "url": "https://planttalk.colostate.edu/topics/weeds-cultural-problems/2115-iron-chlorosis/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-21",
+          "title": "Names and Numbers — The History of Palisade Peaches",
+          "publisher": "OTHER",
+          "url": "https://namesandnumbers.com/articles/178/the-history-of-palisade-peaches",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-22",
+          "title": "CDOT — I-70 through De Beque Canyon closed by rockslide (2023)",
+          "publisher": "OTHER",
+          "url": "https://www.codot.gov/news/2023/august/i70-through-debeque-canyon-closed-due-to-rockslide",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-23",
+          "title": "CDOT — Rockfall mitigation closures of I-70 in De Beque Canyon (2018)",
+          "publisher": "OTHER",
+          "url": "https://codot.gov/news/2018/july/safety-critical-rockfall-work-will-require-full-closures-of-i-70-in-de-beque-canyon-for-mitigation",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-24",
+          "title": "Colorado Sun — April 2026 freeze at Talbott Farms",
+          "publisher": "OTHER",
+          "url": "https://coloradosun.com/2026/04/23/palisade-peaches-colorado-talbott-farms-cold-april-freeze/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-25",
+          "title": "Ontario — Wind machines for minimizing cold injury to horticultural crops",
+          "publisher": "OTHER",
+          "url": "https://www.ontario.ca/page/wind-machines-minimizing-cold-injury-horticultural-crops",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-26",
+          "title": "Plantmaps — Palisade, Colorado climate data (hardiness zone)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/colorado/palisade/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-27",
+          "title": "USDA NRCS — Ravola official soil series description",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RAVOLA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-28",
+          "title": "Hiking Project — Palisade Plunge lower section",
+          "publisher": "OTHER",
+          "url": "https://hikingproject.com/trail/7104684/palisade-plunge-lower-section",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "palisade-co-src-cite-29",
+          "title": "Wikimedia Commons — Vineyards below Mt Garfield, Palisade (hero photo)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Vineyards_below_Mt_Garfield,_Palisade,_CO_9-13_(22576399959).jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "palisade-co-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "palisade-co-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "palisade-co-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "palisade-co-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "palisade-co-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "palisade-co-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "palisade-co-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "palisade-co-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "palisade-co-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "palisade-co-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "palisade-co-src-daymet-v4r1",
+            "palisade-co-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "palisade-co-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "palisade-co-claim-deep-a-wind-out-of-the-canyon",
+          "fieldPaths": [
+            "deepSections.a-wind-out-of-the-canyon"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "palisade-co-claim-deep-when-the-wind-is-not-enough",
+          "fieldPaths": [
+            "deepSections.when-the-wind-is-not-enough"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "palisade-co-claim-deep-river-water-in-a-dry-valley",
+          "fieldPaths": [
+            "deepSections.river-water-in-a-dry-valley"
+          ],
+          "sourceIds": [
+            "palisade-co-src-gnis-or-census",
+            "palisade-co-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
         }
       ],
       "unresolved": []
@@ -113930,6 +117298,742 @@
           "method": "editorial-synthesis",
           "verification": "primary-only",
           "checkedOn": "2026-08-10"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "west-glacier-mt",
+      "reviewedOn": "2026-12-08",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "west-glacier-mt-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=48.4931 lon=-113.9786 placeId=west-glacier-mt",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "west-glacier-mt-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for west-glacier-mt",
+          "geography": "point"
+        },
+        {
+          "id": "west-glacier-mt-src-gnis-or-census",
+          "title": "U.S. place identity — Unincorporated Flathead County, Montana",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "West Glacier · Montana · 48.4931,-113.9786",
+          "geography": "municipality"
+        },
+        {
+          "id": "west-glacier-mt-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "locator": "SSURGO context near 48.4931,-113.9786",
+          "geography": "point"
+        },
+        {
+          "id": "west-glacier-mt-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-08",
+          "locator": "Montana National Risk Index context for west-glacier-mt",
+          "geography": "county"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Checked against GHCN-Daily USR0000MWEG (West Glacier); no correction needed.",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, West Glacier, MT (USC00248809), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00248809&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "locator": "Station at an elevation of 959.5 m; annual snowfall normal 115.2 in (about 293 cm); annual precipitation 30.87 in (about 784 mm).",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-2",
+          "title": "Wikipedia — West Glacier, Montana (history, 2020 population, NOAA climate table)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-3",
+          "title": "NPS — Glacier National Park weather (east and west of the Continental Divide)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/glac/planyourvisit/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-4",
+          "title": "NPS — Glacier National Park trees and shrubs (cedar-hemlock forests)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/glac/learn/nature/treesandshrubs.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-5",
+          "title": "NPS — Glacier National Park forests (succession; the 1929 fire)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/glac/learn/nature/forests.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-6",
+          "title": "NPS — Glacier National Park fire history",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/glac/learn/nature/fire-history.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-7",
+          "title": "NPS — Glacier National Park flooding narrative",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/glac/learn/education/flooding-narrative.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-8",
+          "title": "NPS — Glacier National Park history and culture",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/glac/learn/historyculture/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-9",
+          "title": "NPS — Glacier National Park soils (Mazama ash)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/glac/learn/nature/soils.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-10",
+          "title": "NPS — Directions, transportation and road conditions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/glac/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-11",
+          "title": "USGS — Retreat of glaciers in Glacier National Park",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/centers/norock/science/retreat-glaciers-glacier-national-park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-12",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Montana",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/MT300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-13",
+          "title": "USDA NRCS — Official series description, Risingwolf (search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RISINGWOLF.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-14",
+          "title": "USDA NRCS — Official series description, Cosely (search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/COSELY.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-15",
+          "title": "EPA — What climate change means for Montana, 2016 (search result)",
+          "publisher": "EPA",
+          "url": "https://archive.epa.gov/epa/production/files/2016-08/documents/climate-change-mt.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-16",
+          "title": "Wikipedia — Lake McDonald",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_McDonald",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-17",
+          "title": "Wikipedia — Going-to-the-Sun Road",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Going-to-the-Sun_Road",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-18",
+          "title": "Wikipedia — Apgar, Montana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Apgar,_Montana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-19",
+          "title": "NPS — Glacier National Park air quality",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/glac/learn/nature/airquality.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-20",
+          "title": "NPS — Glacier National Park winter activities",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/glac/planyourvisit/winter.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-21",
+          "title": "NPS Park Science — soil moisture and Mazama ash in Glacier (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/parkscience32_2_60-63_skovlin_thoma_3837.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-22",
+          "title": "Wikipedia — Logan Pass",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Logan_Pass",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-23",
+          "title": "Wikipedia — Middle Fork Flathead River",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Middle_Fork_Flathead_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-24",
+          "title": "Wikipedia — Coram, Montana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Coram,_Montana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-25",
+          "title": "Wikipedia — Hungry Horse, Montana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hungry_Horse,_Montana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-26",
+          "title": "Wikipedia — St. Mary, Montana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/St._Mary,_Montana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-27",
+          "title": "Wikipedia — Kalispell, Montana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kalispell,_Montana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-28",
+          "title": "Wikipedia — Polebridge, Montana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Polebridge,_Montana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-29",
+          "title": "Wikipedia — Missoula, Montana",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Missoula,_Montana",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-30",
+          "title": "Plantmaps — West Glacier climate data, hardiness zone (search result)",
+          "publisher": "OTHER",
+          "url": "https://plantmaps.com/en/clim/f/us/montana/west-glacier/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-31",
+          "title": "MSU Extension — MontGuide on growing tomatoes (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.montana.edu/extension/powderriver/documents/vegetablegarden/MT199217AG.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-32",
+          "title": "MSU Western Agricultural Research Center — cold-hardy berries (search result)",
+          "publisher": "OTHER",
+          "url": "https://agresearch.montana.edu/warc/research_current/berries/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-33",
+          "title": "University of Montana — Flathead Lake sweet cherries (search result)",
+          "publisher": "OTHER",
+          "url": "https://umt.edu/this-is-montana/short-notes/stories/flathead-lake-cherries.php",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        },
+        {
+          "id": "west-glacier-mt-src-cite-34",
+          "title": "Wikimedia Commons — Looking across Middle Fork (hero photo)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Looking_across_Middle_Fork_-_panoramio.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-08",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "west-glacier-mt-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "west-glacier-mt-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "west-glacier-mt-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "west-glacier-mt-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "west-glacier-mt-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "west-glacier-mt-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "west-glacier-mt-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "west-glacier-mt-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-daymet-v4r1",
+            "west-glacier-mt-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-08",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "west-glacier-mt-claim-deep-eastern-edge-of-the-cedars",
+          "fieldPaths": [
+            "deepSections.eastern-edge-of-the-cedars"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "west-glacier-mt-claim-deep-fire-at-the-gate",
+          "fieldPaths": [
+            "deepSections.fire-at-the-gate"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "id": "west-glacier-mt-claim-deep-two-sides-of-the-divide",
+          "fieldPaths": [
+            "deepSections.two-sides-of-the-divide"
+          ],
+          "sourceIds": [
+            "west-glacier-mt-src-gnis-or-census",
+            "west-glacier-mt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-08"
         }
       ],
       "unresolved": []

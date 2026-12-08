@@ -2351,6 +2351,158 @@
         "url": "https://prism.oregonstate.edu/"
       }
     ],
+    "chelan-wa": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=47.8344 lon=−120.0214 placeId=chelan-wa · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Chelan, Washington",
+        "kind": "usgs",
+        "note": "Chelan · Washington · 47.8344,−120.0214",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 47.8344,−120.0214",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Washington National Risk Index context for chelan-wa",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Chelan station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA 1991–2020 normals and extremes for Chelan (USC00451350), as tabulated on Wikipedia — Chelan, Washington",
+        "kind": "noaa",
+        "note": "Annual snowfall normal 20.5 in (about 52 cm); record high 111 °F (44 °C); record low −18 °F (−28 °C).",
+        "url": "https://en.wikipedia.org/wiki/Chelan,_Washington"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+      },
+      {
+        "label": "USDA NRCS — Chelan official soil series description (via search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//C/CHELAN.html"
+      },
+      {
+        "label": "Wikipedia — Lake Chelan AVA (TTB petition: lake effect, frost days, soils)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA"
+      },
+      {
+        "label": "Wikipedia — Lake Chelan (morphometry, geology, settlements)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Chelan"
+      },
+      {
+        "label": "National Park Service — North Cascades directions (no road to Stehekin; ferry from Chelan)",
+        "kind": "other",
+        "url": "https://www.nps.gov/lach/planyourvisit/directions.htm"
+      },
+      {
+        "label": "USDA Forest Service — Echo Ridge Recreation Area trailheads",
+        "kind": "usda",
+        "url": "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/echo-ridge-recreation-area-trailheads"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Washington (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+      },
+      {
+        "label": "Wikipedia — 2015 Washington wildfires (Chelan Complex)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2015_Washington_wildfires"
+      },
+      {
+        "label": "Wikipedia — Little Giant Fire (2026)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Little_Giant_Fire"
+      },
+      {
+        "label": "Wikipedia — Chelan people",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chelan_people"
+      },
+      {
+        "label": "WDFW — Chelan Wildlife Area (via search result)",
+        "kind": "other",
+        "url": "https://wdfw.wa.gov/places-to-go/wildlife-areas/chelan-wildlife-area"
+      },
+      {
+        "label": "Wikipedia — Manson, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Manson,_Washington"
+      },
+      {
+        "label": "Wikipedia — Chelan Falls, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chelan_Falls,_Washington"
+      },
+      {
+        "label": "Wikipedia — Lake Chelan State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Chelan_State_Park"
+      },
+      {
+        "label": "Wikipedia — Lake Chelan National Recreation Area",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Chelan_National_Recreation_Area"
+      },
+      {
+        "label": "Wikipedia — Chelan Hills Fire (2026)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Chelan_Hills_Fire"
+      },
+      {
+        "label": "Wikimedia Commons — Chelan, Washington aerial 01.jpg (hero photo)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Chelan,_Washington_aerial_01.jpg"
+      },
+      {
+        "label": "WDFW — 2024 hunting prospects, District 7 (Chelan Butte bighorn; via search result)",
+        "kind": "other",
+        "url": "https://wdfw.wa.gov/sites/default/files/publications/02522/Prospects_2024_Region%202_District%207.pdf"
+      },
+      {
+        "label": "USDA NRCS — Mansonia official soil series description (via search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//M/MANSONIA.html"
+      },
+      {
+        "label": "USDA SCS — Soil Survey of the Chelan Area, Washington (1975; via search result)",
+        "kind": "usda",
+        "url": "https://corpora.tika.apache.org/base/docs/govdocs1/138/138362.pdf"
+      },
+      {
+        "label": "TopoZone — Chelan Butte (GNIS summit elevation; via search result)",
+        "kind": "other",
+        "url": "https://www.topozone.com/?p=650435"
+      },
+      {
+        "label": "Plant hardiness lookup for Chelan, WA (2023 USDA zone; via search result)",
+        "kind": "other",
+        "url": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/zones/WA/7244"
+      },
+      {
+        "label": "WSU Extension Chelan–Douglas — hardiness zones note (via search result)",
+        "kind": "other",
+        "url": "https://extension.wsu.edu/chelan-douglas/?p=11210"
+      }
+    ],
     "churchill-mb": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -5430,6 +5582,206 @@
         "url": "https://www.hawaiicounty.gov/departments/civil-defense"
       }
     ],
+    "homer-ak": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=59.6431 lon=−151.5258 placeId=homer-ak · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Homer, Alaska",
+        "kind": "usgs",
+        "note": "Homer · Alaska · 59.6431,−151.5258",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 59.6431,−151.5258",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Alaska National Risk Index context for homer-ak",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to Homer Airport (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+        "kind": "usda",
+        "note": "Read by the checker from the map image: the Homer shore of Kachemak Bay is shaded 6a, with 5b on the higher ground behind it.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for Alaska (EPA 430-F-16-004, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Alaska Maritime National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://www.fws.gov/refuge/alaska-maritime"
+      },
+      {
+        "label": "Wikipedia — Homer, Alaska (history, census, climate table from NOAA Homer Airport normals)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Homer,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Homer Spit",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Homer_Spit"
+      },
+      {
+        "label": "Wikipedia — Kachemak Bay",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kachemak_Bay"
+      },
+      {
+        "label": "Wikipedia — Kenai Mountains",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kenai_Mountains"
+      },
+      {
+        "label": "Wikipedia — Kachemak Bay State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kachemak_Bay_State_Park"
+      },
+      {
+        "label": "Wikipedia — Diamond Ridge, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Diamond_Ridge,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Mile 17 Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mile_17_Fire"
+      },
+      {
+        "label": "Wikipedia — 2007 Caribou Hills Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2007_Caribou_Hills_Fire"
+      },
+      {
+        "label": "Wikipedia — Pratt Museum",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pratt_Museum"
+      },
+      {
+        "label": "Wikipedia — Seldovia, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Seldovia,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Halibut Cove, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Halibut_Cove,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Anchor Point, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Anchor_Point,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Kachemak, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kachemak,_Alaska"
+      },
+      {
+        "label": "Wikipedia — Fritz Creek, Alaska",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fritz_Creek,_Alaska"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Kachemak series",
+        "kind": "usda",
+        "note": "Read through search results (revised 05/2022); the page itself could not be opened from this environment.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KACHEMAK.html"
+      },
+      {
+        "label": "Wikimedia Commons — Overhead view of Homer and Kachemak Bay.jpg (CC BY 2.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Overhead_view_of_Homer_and_Kachemak_Bay.jpg"
+      },
+      {
+        "label": "Western SARE — FW12-046 final report: Monitoring Impacts of High Tunnels on Growing Conditions and Season Extension in Southcentral Alaska",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://projects.sare.org/?p=479247"
+      },
+      {
+        "label": "Western SARE — FW12-046 project overview (NRCS high tunnels in the Homer district; growers rely on zone 4 plants)",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://projects.sare.org/?p=479245"
+      },
+      {
+        "label": "UAF Cooperative Extension — Recommended Variety List for Southcentral Alaska",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www.uaf.edu/ces/publications/database/gardening/recommended-variety-southcentral.php"
+      },
+      {
+        "label": "USDA NRCS Alaska — Planting in a High Tunnel",
+        "kind": "usda",
+        "note": "Read through search results; the file could not be opened from this environment.",
+        "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/Planting%20in%20a%20High%20Tunnel.pdf"
+      },
+      {
+        "label": "NCAT — Alaska Beauty Peony Co-op",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.ncat.org/es/blog/internship/alaska-beauty-peony-co-op/"
+      },
+      {
+        "label": "City of Homer — Memo 22-101, coastal bluff ordinance attachment (55 parcels, more than 40 ft in 30 years)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.cityofhomer-ak.gov/sites/default/files/fileattachments/memo/76089/memo_22-101_coastal_bluff_ord_attch.pdf"
+      },
+      {
+        "label": "City of Homer — Homer Spit storm surge emergency response (November 2024)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.cityofhomer-ak.gov/citymanager/homer-spit-storm-surge-emergency-response"
+      },
+      {
+        "label": "Peninsula Clarion — Governor declares state disaster emergency following storm damage",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.peninsulaclarion.com/news/governor-declares-state-disaster-emergency-following-storm-damage/"
+      },
+      {
+        "label": "Alaska DCRA — City of Homer Risk MAP study (FIRMs effective 6 November 2013)",
+        "kind": "fema",
+        "note": "Read through search results.",
+        "url": "https://www.commerce.alaska.gov/web/dcra/PlanningLandManagement/RiskMAP/CityofHomerRiskMAPStudy.aspx"
+      },
+      {
+        "label": "Alaska DGGS — Buzard and Overbeck, Coastal bluff stability assessment for Homer, Alaska (RI 2022-5)",
+        "kind": "other",
+        "note": "Read through search results.",
+        "url": "https://www.cityofhomer-ak.gov/sites/default/files/fileattachments/planning/page/76900/ri2022_005.pdf"
+      },
+      {
+        "label": "GBIF — Occurrences from a study of a changing Lutz spruce (Picea × lutzii) hybrid zone on the Kenai Peninsula",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www.gbif.org/dataset/6b4d1874-734a-4907-b21f-57cf9b99c148"
+      },
+      {
+        "label": "Berg et al. 2006, Forest Ecology and Management 227: spruce beetle outbreaks on the Kenai Peninsula",
+        "kind": "academic",
+        "note": "Read through search results.",
+        "url": "https://www7.nau.edu/mpcer/direnet/publications/publications_b/files/Berg-2006-Spruce.pdf"
+      }
+    ],
     "homestead-fl": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -5789,6 +6141,173 @@
         "label": "Cochise County - Community Wildfire Protection Plan update",
         "kind": "other",
         "url": "https://www.cochise.az.gov/m/newsflash/Home/Detail/412"
+      }
+    ],
+    "idyllwild-ca": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=33.7444 lon=−116.7258 placeId=idyllwild-ca · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Idyllwild–Pine Cove (unincorporated, Riverside County), California",
+        "kind": "usgs",
+        "note": "Idyllwild · California · 33.7444,−116.7258",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 33.7444,−116.7258",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "California National Risk Index context for idyllwild-ca",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Idyllwild Fire Dept station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NCEI — 1991–2020 annual and seasonal normals, Idyllwild Fire Dept (USC00044211)",
+        "kind": "noaa",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00044211&format=json&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,DJF-TMIN-NORMAL,ANN-TMAX-NORMAL"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California (state map)",
+        "kind": "usda",
+        "note": "The western slope of the San Jacinto Mountains around Idyllwild is shaded zone 8a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+      },
+      {
+        "label": "Wikipedia — Idyllwild, Pine Cove, and Fern Valley (history, station climate table, 2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Idyllwild,_Pine_Cove,_and_Fern_Valley"
+      },
+      {
+        "label": "Wikipedia — San Jacinto Mountains (geography, geology, climate, flora)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/San_Jacinto_Mountains"
+      },
+      {
+        "label": "Wikipedia — San Jacinto Peak",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/San_Jacinto_Peak"
+      },
+      {
+        "label": "Wikipedia — Tahquitz Peak",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tahquitz_Peak"
+      },
+      {
+        "label": "USDA Forest Service — San Jacinto Wilderness",
+        "kind": "usda",
+        "url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/san-jacinto-wilderness"
+      },
+      {
+        "label": "USDA Forest Service — Ernie Maxwell Scenic Trail 3E07",
+        "kind": "usda",
+        "url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/trails/ernie-maxwell-scenic-trail-3e07"
+      },
+      {
+        "label": "Wikipedia — Mountain Fire (2013)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mountain_Fire_(2013)"
+      },
+      {
+        "label": "Wikipedia — Cranston Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cranston_Fire"
+      },
+      {
+        "label": "Caltrans Mile Marker, Fall 2020 — Washed-out roads isolate town (read in search summary)",
+        "kind": "other",
+        "url": "https://dot.ca.gov/programs/public-affairs/mile-marker/fall-2020/project-spotlight"
+      },
+      {
+        "label": "Idyllwild Water District — Water supply (read in search summary)",
+        "kind": "other",
+        "url": "https://idyllwildwater.specialdistrict.org/water"
+      },
+      {
+        "label": "USDA Forest Service research — bark beetle outbreak in the San Bernardino and San Jacinto Mountains (read in search summary)",
+        "kind": "usda",
+        "url": "https://research.fs.usda.gov/treesearch/24304"
+      },
+      {
+        "label": "EPA — What Climate Change Means for California (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "Wikipedia — Palm Springs Aerial Tramway",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Palm_Springs_Aerial_Tramway"
+      },
+      {
+        "label": "Wikipedia — Cahuilla",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Cahuilla"
+      },
+      {
+        "label": "Wikipedia — Mountain Center, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mountain_Center,_California"
+      },
+      {
+        "label": "Wikipedia — Hemet, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hemet,_California"
+      },
+      {
+        "label": "Wikipedia — Palm Springs, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Palm_Springs,_California"
+      },
+      {
+        "label": "Wikipedia — Borrego Springs, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Borrego_Springs,_California"
+      },
+      {
+        "label": "Wikipedia — Mount San Jacinto State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_San_Jacinto_State_Park"
+      },
+      {
+        "label": "Wikipedia — Idyllwild Arts Academy",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Idyllwild_Arts_Academy"
+      },
+      {
+        "label": "Caltrans District 8 — SR 243 reopening notice, 1 November 2019 (read in search summary)",
+        "kind": "other",
+        "url": "https://d8data.dot.ca.gov/memos/files/comalert/110119.pdf"
+      },
+      {
+        "label": "Idyllwild Town Crier — Fern Valley jumps from Stage 1 to Stage 3, September 2021 (read in search summary)",
+        "kind": "other",
+        "url": "https://idyllwildtowncrier.com/2021/09/21/fern-valley-jumps-from-stage-1-to-stage-3/"
+      },
+      {
+        "label": "NRCS Official Series Description — Bluejay series (read in search summary)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLUEJAY.html"
+      },
+      {
+        "label": "UC Cooperative Extension Ventura County — Protecting avocados from frost (read in search summary)",
+        "kind": "academic",
+        "url": "https://ucanr.edu/county/cooperative-extension-ventura-county/protecting-avocados-frost"
+      },
+      {
+        "label": "Wikimedia Commons — hero photo file page",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Idyllwild,_CA_and_Tahquitz_Rock_12-13_(25843030534).jpg"
       }
     ],
     "international-falls-mn": [
@@ -8633,6 +9152,156 @@
         "url": "https://www.weather.gov/vef/"
       }
     ],
+    "mount-shasta-ca": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=41.3144 lon=−122.3114 placeId=mount-shasta-ca · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Mount Shasta, California",
+        "kind": "usgs",
+        "note": "Mount Shasta · California · 41.3144,−122.3114",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 41.3144,−122.3114",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "California National Risk Index context for mount-shasta-ca",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Mount Shasta station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Mt Shasta, CA (USC00045983), annual and winter normals",
+        "kind": "noaa",
+        "note": "Station at an elevation of 1,101 m; annual precipitation 42.63 in (about 1,083 mm), annual snowfall 89.3 in (about 227 cm), December–February snowfall 64.6 in (about 164 cm).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00045983&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,DJF-SNOW-NORMAL&includeStationName=true&includeStationLocation=1"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+        "kind": "usda",
+        "note": "Read by the editor: the town on Interstate 5 is shaded 8a, with 7b beginning on the slopes just above it.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
+      },
+      {
+        "label": "USGS Volcano Hazards Program — Mount Shasta",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/volcanoes/mount-shasta"
+      },
+      {
+        "label": "USDA Forest Service — Mt. Shasta Wilderness",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/mt-shasta-wilderness"
+      },
+      {
+        "label": "USDA Forest Service — Bunny Flat trail",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/bunny-flat"
+      },
+      {
+        "label": "USDA Forest Service — Panther Meadow trail",
+        "kind": "other",
+        "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/panther-meadow"
+      },
+      {
+        "label": "US EPA — What Climate Change Means for California (EPA 430-F-16-007, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Deetz series",
+        "kind": "usda",
+        "note": "Read through search results only; the page could not be opened.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DEETZ.html"
+      },
+      {
+        "label": "UC Master Gardeners of Shasta County — Planting a Vegetable Garden",
+        "kind": "other",
+        "note": "Read through search results only.",
+        "url": "https://ucanr.edu/sites/Shasta_College_Master_Gardener/Gardening_Question_Answered/LetsPlantAVegetableGarden"
+      },
+      {
+        "label": "Wikipedia — Mount Shasta, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Shasta,_California"
+      },
+      {
+        "label": "Wikipedia — Mount Shasta (volcano)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Shasta"
+      },
+      {
+        "label": "Wikipedia — Okwanuchu",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Okwanuchu"
+      },
+      {
+        "label": "Wikipedia — Mount Shasta City Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Shasta_City_Park"
+      },
+      {
+        "label": "Wikipedia — Lava Fire (2021)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lava_Fire"
+      },
+      {
+        "label": "Wikipedia — Mill Fire (2022)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mill_Fire_(2022)"
+      },
+      {
+        "label": "Wikipedia — Weed, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Weed,_California"
+      },
+      {
+        "label": "Wikipedia — Dunsmuir, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dunsmuir,_California"
+      },
+      {
+        "label": "Wikipedia — McCloud, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/McCloud,_California"
+      },
+      {
+        "label": "Wikipedia — Mount Shasta Ski Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Shasta_Ski_Park"
+      },
+      {
+        "label": "Wikipedia — Lake Siskiyou",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_Siskiyou"
+      },
+      {
+        "label": "Wikipedia — Castle Crags",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Castle_Crags"
+      },
+      {
+        "label": "Wikipedia — Shasta Abbey",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Shasta_Abbey"
+      },
+      {
+        "label": "Wikimedia Commons — MtShastaFromMtShastaCity.JPG (CC BY 3.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:MtShastaFromMtShastaCity.JPG"
+      }
+    ],
     "mount-washington-nh": [
       {
         "label": "Daymet V4 R1 daily surface weather — climatology overlay",
@@ -9569,6 +10238,184 @@
         "label": "SMN/Conagua — normales climatológicas por estado",
         "kind": "other",
         "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+      }
+    ],
+    "palisade-co": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=39.1083 lon=−108.3572 placeId=palisade-co · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Palisade, Colorado",
+        "kind": "usgs",
+        "note": "Palisade · Colorado · 39.1083,−108.3572",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 39.1083,−108.3572",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Colorado National Risk Index context for palisade-co",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Palisade station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NWS Grand Junction — April 2020 hard freeze and the Palisade microclimate",
+        "kind": "noaa",
+        "note": "Describes air draining from De Beque Canyon that inhibits a strong night inversion at Palisade; 14 April 2020 freeze losses.",
+        "url": "https://www.weather.gov/gjt/April2020HardFreeze"
+      },
+      {
+        "label": "Wikipedia — Palisade, Colorado (geography, NOAA 1991–2020 station normals, 2020 census)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Palisade,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Grand Valley AVA (1991 ATF rule: air drainage, soils, wine history)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grand_Valley_AVA"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+        "kind": "usda",
+        "note": "Palisade area in the eastern Grand Valley shaded 7a; search results for Palisade also give 7a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Colorado (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+      },
+      {
+        "label": "Wikipedia — Grand Valley (Colorado) (Ute history, Government Highline Canal)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grand_Valley_(Colorado)"
+      },
+      {
+        "label": "Wikipedia — De Beque Canyon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/De_Beque_Canyon"
+      },
+      {
+        "label": "Wikipedia — Pine Gulch Fire (2020)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pine_Gulch_Fire"
+      },
+      {
+        "label": "Wikipedia — Grand Mesa",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grand_Mesa"
+      },
+      {
+        "label": "BLM Grand Junction Field Office — Palisade Plunge trail map",
+        "kind": "other",
+        "url": "https://www.blm.gov/grand-junction-fo/public-room/map/palisade-plunge-trail-map"
+      },
+      {
+        "label": "BLM — Palisade Rim Special Recreation Management Area map",
+        "kind": "other",
+        "url": "https://www.blm.gov/grand-junction-fo/public-room/map/palisade-rim-special-recreation-management-area-map"
+      },
+      {
+        "label": "BLM — Little Book Cliffs Wild Horse Range",
+        "kind": "other",
+        "url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/colorado/little-book"
+      },
+      {
+        "label": "Wikipedia — Grand Junction, Colorado (Ute removal 1881, freeze dates, transport)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Grand_Junction,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Mount Garfield (Mesa County, Colorado)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Garfield_(Mesa_County,_Colorado)"
+      },
+      {
+        "label": "Wikipedia — Clifton, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Clifton,_Colorado"
+      },
+      {
+        "label": "Wikipedia — De Beque, Colorado",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/De_Beque,_Colorado"
+      },
+      {
+        "label": "Wikipedia — Fruita, Colorado (coordinates)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fruita,_Colorado"
+      },
+      {
+        "label": "BLM — Grand Junction Field Office Travel Management Map 11: Palisade",
+        "kind": "other",
+        "url": "https://www.blm.gov/sites/default/files/docs/2022-09/GJFO%20Travel%20Management%20Map%2011%20Palisade.pdf"
+      },
+      {
+        "label": "Colorado State University — History of the Fruit Industry in Mesa County",
+        "kind": "other",
+        "url": "https://aes.colostate.edu/wcrc/orchard-mesa/about/history"
+      },
+      {
+        "label": "CSU PlantTalk — Iron chlorosis",
+        "kind": "other",
+        "url": "https://planttalk.colostate.edu/topics/weeds-cultural-problems/2115-iron-chlorosis/"
+      },
+      {
+        "label": "Names and Numbers — The History of Palisade Peaches",
+        "kind": "other",
+        "url": "https://namesandnumbers.com/articles/178/the-history-of-palisade-peaches"
+      },
+      {
+        "label": "CDOT — I-70 through De Beque Canyon closed by rockslide (2023)",
+        "kind": "other",
+        "url": "https://www.codot.gov/news/2023/august/i70-through-debeque-canyon-closed-due-to-rockslide"
+      },
+      {
+        "label": "CDOT — Rockfall mitigation closures of I-70 in De Beque Canyon (2018)",
+        "kind": "other",
+        "url": "https://codot.gov/news/2018/july/safety-critical-rockfall-work-will-require-full-closures-of-i-70-in-de-beque-canyon-for-mitigation"
+      },
+      {
+        "label": "Colorado Sun — April 2026 freeze at Talbott Farms",
+        "kind": "other",
+        "url": "https://coloradosun.com/2026/04/23/palisade-peaches-colorado-talbott-farms-cold-april-freeze/"
+      },
+      {
+        "label": "Ontario — Wind machines for minimizing cold injury to horticultural crops",
+        "kind": "other",
+        "url": "https://www.ontario.ca/page/wind-machines-minimizing-cold-injury-horticultural-crops"
+      },
+      {
+        "label": "Plantmaps — Palisade, Colorado climate data (hardiness zone)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/colorado/palisade/climate-data"
+      },
+      {
+        "label": "USDA NRCS — Ravola official soil series description",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RAVOLA.html"
+      },
+      {
+        "label": "Hiking Project — Palisade Plunge lower section",
+        "kind": "other",
+        "url": "https://hikingproject.com/trail/7104684/palisade-plunge-lower-section"
+      },
+      {
+        "label": "Wikimedia Commons — Vineyards below Mt Garfield, Palisade (hero photo)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Vineyards_below_Mt_Garfield,_Palisade,_CO_9-13_(22576399959).jpg"
       }
     ],
     "palm-springs-ca": [
@@ -13865,6 +14712,209 @@
         "label": "Wenatchee Valley College — community profile",
         "kind": "other",
         "url": "https://www.wvc.edu/"
+      }
+    ],
+    "west-glacier-mt": [
+      {
+        "label": "Daymet V4 R1 daily surface weather — climatology overlay",
+        "kind": "daymet",
+        "note": "pixel lat=48.4931 lon=−113.9786 placeId=west-glacier-mt · 1996-01-01/2025-12-31 · V4 R1",
+        "url": "https://daymet.ornl.gov/"
+      },
+      {
+        "label": "U.S. place identity — Unincorporated Flathead County, Montana",
+        "kind": "usgs",
+        "note": "West Glacier · Montana · 48.4931,−113.9786",
+        "url": "https://www.census.gov/quickfacts/"
+      },
+      {
+        "label": "USDA SSURGO / Web Soil Survey",
+        "kind": "usda",
+        "note": "SSURGO context near 48.4931,−113.9786",
+        "url": "https://websoilsurvey.nrcs.usda.gov/"
+      },
+      {
+        "label": "U.S. hazard context — FEMA / NOAA / USGS products",
+        "kind": "fema",
+        "note": "Montana National Risk Index context for west-glacier-mt",
+        "url": "https://hazards.fema.gov/nri/"
+      },
+      {
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Checked against GHCN-Daily USR0000MWEG (West Glacier); no correction needed.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, West Glacier, MT (USC00248809), annual normals",
+        "kind": "noaa",
+        "note": "Station at an elevation of 959.5 m; annual snowfall normal 115.2 in (about 293 cm); annual precipitation 30.87 in (about 784 mm).",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00248809&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+      },
+      {
+        "label": "Wikipedia — West Glacier, Montana (history, 2020 population, NOAA climate table)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/West_Glacier,_Montana"
+      },
+      {
+        "label": "NPS — Glacier National Park weather (east and west of the Continental Divide)",
+        "kind": "other",
+        "url": "https://www.nps.gov/glac/planyourvisit/weather.htm"
+      },
+      {
+        "label": "NPS — Glacier National Park trees and shrubs (cedar-hemlock forests)",
+        "kind": "other",
+        "url": "https://www.nps.gov/glac/learn/nature/treesandshrubs.htm"
+      },
+      {
+        "label": "NPS — Glacier National Park forests (succession; the 1929 fire)",
+        "kind": "other",
+        "url": "https://www.nps.gov/glac/learn/nature/forests.htm"
+      },
+      {
+        "label": "NPS — Glacier National Park fire history",
+        "kind": "other",
+        "url": "https://www.nps.gov/glac/learn/nature/fire-history.htm"
+      },
+      {
+        "label": "NPS — Glacier National Park flooding narrative",
+        "kind": "other",
+        "url": "https://www.nps.gov/glac/learn/education/flooding-narrative.htm"
+      },
+      {
+        "label": "NPS — Glacier National Park history and culture",
+        "kind": "other",
+        "url": "https://www.nps.gov/glac/learn/historyculture/index.htm"
+      },
+      {
+        "label": "NPS — Glacier National Park soils (Mazama ash)",
+        "kind": "other",
+        "url": "https://www.nps.gov/glac/learn/nature/soils.htm"
+      },
+      {
+        "label": "NPS — Directions, transportation and road conditions",
+        "kind": "other",
+        "url": "https://www.nps.gov/glac/planyourvisit/directions.htm"
+      },
+      {
+        "label": "USGS — Retreat of glaciers in Glacier National Park",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/centers/norock/science/retreat-glaciers-glacier-national-park"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Montana",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/MT300_HS.png"
+      },
+      {
+        "label": "USDA NRCS — Official series description, Risingwolf (search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RISINGWOLF.html"
+      },
+      {
+        "label": "USDA NRCS — Official series description, Cosely (search result)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/COSELY.html"
+      },
+      {
+        "label": "EPA — What climate change means for Montana, 2016 (search result)",
+        "kind": "epa",
+        "url": "https://archive.epa.gov/epa/production/files/2016-08/documents/climate-change-mt.pdf"
+      },
+      {
+        "label": "Wikipedia — Lake McDonald",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lake_McDonald"
+      },
+      {
+        "label": "Wikipedia — Going-to-the-Sun Road",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Going-to-the-Sun_Road"
+      },
+      {
+        "label": "Wikipedia — Apgar, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Apgar,_Montana"
+      },
+      {
+        "label": "NPS — Glacier National Park air quality",
+        "kind": "other",
+        "url": "https://www.nps.gov/glac/learn/nature/airquality.htm"
+      },
+      {
+        "label": "NPS — Glacier National Park winter activities",
+        "kind": "other",
+        "url": "https://www.nps.gov/glac/planyourvisit/winter.htm"
+      },
+      {
+        "label": "NPS Park Science — soil moisture and Mazama ash in Glacier (search result)",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/parkscience32_2_60-63_skovlin_thoma_3837.htm"
+      },
+      {
+        "label": "Wikipedia — Logan Pass",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Logan_Pass"
+      },
+      {
+        "label": "Wikipedia — Middle Fork Flathead River",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Middle_Fork_Flathead_River"
+      },
+      {
+        "label": "Wikipedia — Coram, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Coram,_Montana"
+      },
+      {
+        "label": "Wikipedia — Hungry Horse, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hungry_Horse,_Montana"
+      },
+      {
+        "label": "Wikipedia — St. Mary, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/St._Mary,_Montana"
+      },
+      {
+        "label": "Wikipedia — Kalispell, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kalispell,_Montana"
+      },
+      {
+        "label": "Wikipedia — Polebridge, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Polebridge,_Montana"
+      },
+      {
+        "label": "Wikipedia — Missoula, Montana",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Missoula,_Montana"
+      },
+      {
+        "label": "Plantmaps — West Glacier climate data, hardiness zone (search result)",
+        "kind": "other",
+        "url": "https://plantmaps.com/en/clim/f/us/montana/west-glacier/climate-data"
+      },
+      {
+        "label": "MSU Extension — MontGuide on growing tomatoes (search result)",
+        "kind": "other",
+        "url": "https://www.montana.edu/extension/powderriver/documents/vegetablegarden/MT199217AG.pdf"
+      },
+      {
+        "label": "MSU Western Agricultural Research Center — cold-hardy berries (search result)",
+        "kind": "other",
+        "url": "https://agresearch.montana.edu/warc/research_current/berries/"
+      },
+      {
+        "label": "University of Montana — Flathead Lake sweet cherries (search result)",
+        "kind": "other",
+        "url": "https://umt.edu/this-is-montana/short-notes/stories/flathead-lake-cherries.php"
+      },
+      {
+        "label": "Wikimedia Commons — Looking across Middle Fork (hero photo)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Looking_across_Middle_Fork_-_panoramio.jpg"
       }
     ],
     "whitehorse-yt": [

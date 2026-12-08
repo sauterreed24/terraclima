@@ -64,3 +64,20 @@ describe("getPlaceSearchText live-here fields", () => {
     expect(getPlaceSearchFields(PLACES_BY_ID["forks-wa"]).nameCore).toBe(" forks ");
   });
 });
+
+describe("British and US spellings match each other (round 14)", () => {
+  it("folds harbour, centre, neighbour, colour and grey in index and query alike", () => {
+    expect(normalizeSearchText("Coal Harbour")).toBe(" coal harbor ");
+    expect(normalizeSearchText("town centre")).toBe(" town center ");
+    expect(normalizeSearchText("Grey Lady")).toBe(" gray lady ");
+    // Words that merely start the same are untouched.
+    expect(normalizeSearchText("greyhound tour")).toBe(" greyhound tour ");
+  });
+
+  it("finds Bar Harbor for “bar harbour”, even when other places’ prose says harbour", async () => {
+    const { searchPlaces } = await import("../place-search");
+    const { PLACES } = await import("../../data/places");
+    const ranked = [...searchPlaces(PLACES, "bar harbour").rankByPlace.entries()].sort((a, b) => a[1] - b[1]);
+    expect(ranked[0]?.[0].id).toBe("bar-harbor-me");
+  });
+});

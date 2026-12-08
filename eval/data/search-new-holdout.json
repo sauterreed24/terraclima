@@ -191,6 +191,48 @@
    "expect": [
     "eastport-me"
    ]
+  },
+  {
+   "q": "kachemak bay",
+   "expect": [
+    "homer-ak"
+   ]
+  },
+  {
+   "q": "mt shasta city",
+   "expect": [
+    "mount-shasta-ca"
+   ]
+  },
+  {
+   "q": "san jacinto mountains",
+   "expect": [
+    "idyllwild-ca"
+   ]
+  },
+  {
+   "q": "grand junction peaches",
+   "expect": [
+    "palisade-co"
+   ]
+  },
+  {
+   "q": "lake chelan",
+   "expect": [
+    "chelan-wa"
+   ]
+  },
+  {
+   "q": "glacier national park west entrance",
+   "expect": [
+    "west-glacier-mt"
+   ]
+  },
+  {
+   "q": "homer alaska",
+   "expect": [
+    "homer-ak"
+   ]
   }
  ],
  "note": "Search set 3, HELD-OUT half: never tune against these."

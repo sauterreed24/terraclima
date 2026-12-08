@@ -1,0 +1,1387 @@
+{
+ "id": "palisade-co",
+ "group": "usa-7",
+ "place": {
+  "id": "palisade-co",
+  "tier": "A",
+  "country": "USA",
+  "region": "Colorado",
+  "municipality": "Palisade",
+  "name": "Palisade",
+  "lat": 39.1083,
+  "lon": -108.3572,
+  "elevationM": 1438,
+  "reliefContext": "Palisade lies at an elevation of 1,438 m on the north bank of the Colorado River, where the river leaves De Beque Canyon, about 24 km long, and the Grand Valley opens westward. The Book Cliffs rise behind town, with Mount Garfield at an elevation of 2,062 m about 5 km west-northwest, and to the southeast the Grand Mesa rises about 1,800 m above the surrounding river valleys.",
+  "biome": "Irrigated peach orchards and vineyards on Colorado River terraces, set in Colorado Plateau desert shrubland of sagebrush, rabbitbrush and fourwing saltbush, with pinyon–juniper on the benches and cliffs",
+  "koppen": "BSk",
+  "archetypes": [
+   "orchard-valley",
+   "gap-wind-corridor"
+  ],
+  "drivers": [
+   "katabatic-flow",
+   "cold-air-drainage",
+   "gap-winds"
+  ],
+  "summaryShort": "A peach and wine town at the mouth of De Beque Canyon, where, the National Weather Service says, air draining down the canyon keeps nights warmer than farther west.",
+  "summaryImmersive": "Interstate 70 squeezes out of De Beque Canyon, the Colorado River widens, and the Grand Valley opens in rows of peach trees and vines. Behind them the Book Cliffs climb in bare sandstone ledges, and Mount Garfield rises about 620 m above the town; to the southeast the Grand Mesa reaches an elevation of about 3,400 m. Palisade itself gets only about 275 mm of precipitation in a year, so the orchards depend on irrigation canals fed by the Colorado River. Summer afternoons reach about 33 °C and fall to about 16 °C by dawn, a wide day–night swing credited with ideal fruit-growing conditions. In the late evening, the National Weather Service explains, air cooling on the high ground flows downhill and rushes out of the canyon into the open valley, stirring the orchards and keeping a strong frost-trapping inversion from forming. It does not always save the crop: a hard freeze in April 2020 cost some orchards half or all of their peaches.",
+  "whyDistinct": "Palisade sits exactly where the Colorado River leaves De Beque Canyon. As air on the higher ground cools in the evening it flows downhill, and at Palisade it rushes out into the open valley. The National Weather Service says this moving air near the surface keeps a strong night inversion from forming, so nights stay much warmer than at Fruita, about 33 km west, where the flow slows and inversions build. The 1991 federal rule creating the Grand Valley appellation describes the same air drainage and singles out the eastern end of the valley, for 5 or 6 km downstream of Palisade, as best suited to orchard fruit and grapes. The atlas record, a 1 km grid, is probably too coarse to show the effect, and no local measurement of it is given here.",
+  "climate": {
+   "tempHighC": [
+    4.7,
+    8.6,
+    14.8,
+    19.4,
+    25.3,
+    32.1,
+    35.1,
+    33,
+    28.2,
+    20,
+    11.9,
+    4.9
+   ],
+   "tempLowC": [
+    -7,
+    -4,
+    0.4,
+    3.9,
+    9,
+    14.2,
+    17.9,
+    16.5,
+    11.9,
+    4.8,
+    -1.4,
+    -6.4
+   ],
+   "precipMm": [
+    15.8,
+    16.9,
+    22.9,
+    27.3,
+    24.6,
+    13.4,
+    20.3,
+    22.9,
+    34.7,
+    37.2,
+    21,
+    17.6
+   ],
+   "annualPrecipMm": 274.6,
+   "frostFreeDays": 188,
+   "gdd10": 2102,
+   "hardinessZone": "7a",
+   "diurnalSummerC": 17.2,
+   "diurnalWinterC": 11.9
+  },
+  "soil": {
+   "texture": "Medium-textured to sandy alluvial soils in the orchard and vineyard district (the 1991 appellation rule names Genola, Hinman, Mayfield, Mesa, Ravola and Thoroughfare), with heavier Billings, Chipeta, Fruita and Mack soils farther west",
+   "drainage": "good",
+   "phRange": [
+    7.4,
+    8.4
+   ],
+   "waterHolding": "moderate",
+   "notes": "The 1991 appellation rule ties grapes and peaches to medium-textured to sandy soils such as Ravola and Mesa, and calls the Billings, Chipeta, Fruita and Mack soils west of the district mostly unsuited to grapes. The official Ravola series description gives very deep, well-drained soils formed in alluvium from calcareous shale, siltstone and sandstone. No published pH range for Palisade’s soils was found; the range shown is an editor’s estimate."
+  },
+  "growability": {
+   "score": 84,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Peaches, the town’s signature crop",
+    "Wine grapes; Cabernet Sauvignon, Merlot, Chardonnay and Syrah are the valley’s most popular and most easily grown",
+    "Plums",
+    "Pears",
+    "Cherries",
+    "Apples"
+   ],
+   "tricky": [
+    "Peach blossoms and young fruit in a hard April freeze; damage begins near −2 °C",
+    "Blueberries, which need acid soil",
+    "Rhododendrons and flowering dogwood in alkaline soil",
+    "Pin oak, which CSU lists among trees hard to grow in Colorado’s high-pH soils",
+    "Grape varieties that are not cold-hardy; the continental climate limits which ones yield well"
+   ],
+   "orchard": "Peaches lead; plums, pears, cherries and apples are also grown. The 1991 appellation rule singles out the valley’s eastern end near Palisade as best for orchard fruit and grapes because night air drainage lowers the danger of frost. Plant on the medium-textured soils that suit peaches, irrigate, and expect occasional hard spring freezes like that of April 2020; NWS says the last comparable crop losses came in 1997 and 1999.",
+   "homeGarden": "The 2023 USDA map puts Palisade in zone 7a. About 188 frost-free days and summer afternoons near 33 °C favour heat-loving crops, but every bed needs irrigation, and CSU Extension warns that alkaline soils lock up iron, so it advises choosing plants tolerant of high pH rather than fighting the soil."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The lightning-caused Pine Gulch Fire burned 56,254 ha of Mesa and Garfield counties in 2020 after starting in remote BLM country north of Grand Junction, and EPA expects heat and drought to make Colorado wildfires larger and more frequent."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The Colorado River runs along the south side of town, but no damaging flood at Palisade turned up in the sources reviewed; check FEMA flood maps for lots near the river."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "With about 275 mm of precipitation a year, orchards depend on Colorado River canal water; EPA reports less water flowing in the river and expects longer dry spells and more severe droughts in Colorado."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "About 36 days a year top 35 °C in the atlas record, and the Palisade station reached 43.9 °C on 5 July 1937; EPA says heat waves are becoming more common across the West."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Hard spring freezes are the costly cold: on 14 April 2020 several orchards fell to about −4 to −7 °C, some lost 50–100% of their crop, and Mesa County damage was estimated at about $20 million."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "During the 2020 Pine Gulch Fire an air quality health advisory covered northern Mesa County and smoke reached De Beque and the I-70 corridor; EPA links wildfire smoke to respiratory and heart problems."
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Summer thunderstorms bring lightning, which started the Pine Gulch Fire, but the 1991 appellation rule calls high winds unusual and hail damage localized and usually slight."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Rockfall threatens the cliff-lined route east of town: a rockslide closed eastbound I-70 in De Beque Canyon in August 2023, and CDOT closed the interstate there in 2018 for rockfall mitigation."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland; no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Grand Junction, CO",
+    "note": "About 18 km west, at the valley’s midpoint. Its airport station averages a last spring freeze on 25 April and a first autumn freeze on 11 October, against about 19 April and 22 October at Palisade’s station."
+   },
+   {
+    "label": "Fruita, CO",
+    "note": "About 33 km west, near the western end of the valley, where the National Weather Service says the air slows and strong night inversions develop, so spring nights run colder than at Palisade."
+   },
+   {
+    "placeId": "moab-ut",
+    "label": "Moab, UT",
+    "note": "About 119 km west-southwest, in a lower red-rock valley on the same river; the atlas record puts Moab’s July average high about 3 °C above Palisade’s, with a similar frost-free season of about 190 days."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 46,
+   "microclimateUniqueness": 78,
+   "comfort": 64,
+   "resilience": 48,
+   "growability": 84,
+   "tradeoff": 46
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Palisade",
+    "role": "hub",
+    "population": "2,565 (2020)",
+    "note": "Incorporated in 1904 and named for the cliffs near the town site; Interstate 70 runs along its northern edge, with access from Exit 42."
+   },
+   {
+    "name": "Clifton",
+    "role": "town",
+    "population": "20,413 (2020)",
+    "note": "Unincorporated community about 10 km west-southwest, on US 6 between Palisade and Grand Junction, with the Colorado River along its southern edge."
+   },
+   {
+    "name": "Grand Junction",
+    "role": "hub",
+    "population": "65,560 (2020)",
+    "note": "Mesa County seat about 18 km west, with the regional airport, an Amtrak station on the California Zephyr and St. Mary’s and Community hospitals."
+   },
+   {
+    "name": "De Beque",
+    "role": "town",
+    "population": "493 (2020)",
+    "note": "Small town about 26 km north-northeast, upstream of De Beque Canyon; settlers arrived in 1880 and it was incorporated in 1890."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ride the Palisade Plunge",
+    "kind": "trail",
+    "season": "May–November",
+    "note": "Starts on top of the Grand Mesa at an elevation of almost 3,350 m and runs about 51 km to Palisade, descending about 1,800 m; open to non-motorized users, with horses allowed on the Forest Service portion."
+   },
+   {
+    "label": "Hike or ride the Palisade Rim trails",
+    "kind": "trail",
+    "season": "late spring and autumn",
+    "note": "BLM rim and bench lands east of town with views of the Grand Valley, the Colorado River, the Little Book Cliffs and the Grand Mesa; the BLM travel map marks seasonal route closures from 1 December to 1 May."
+   },
+   {
+    "label": "Taste wine in the Grand Valley AVA",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Colorado’s first wine appellation, created in 1991, with around thirty wineries and vineyards plus cideries and meaderies; Colorado Cellars in Palisade grew out of Colorado Mountain Vineyards, opened in 1978."
+   },
+   {
+    "label": "Buy fruit at Palisade farm stands",
+    "kind": "food-drink",
+    "season": "summer",
+    "note": "The self-styled Peach Capital of Colorado also grows plums, pears, cherries and apples."
+   },
+   {
+    "label": "Look for wild horses in the Little Book Cliffs",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "A BLM range of about 14,600 ha between Grand Junction and De Beque, designated in 1971 and one of only three in the United States set aside for wild horses; trailheads at Tellerico and Coal Canyon."
+   },
+   {
+    "label": "Climb Mount Garfield",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "The high point of the Book Cliffs over town, at an elevation of 2,062 m about 5 km west-northwest of Palisade; two classic hiking trails ascend it."
+   },
+   {
+    "label": "Drive the Grand Mesa Scenic and Historic Byway",
+    "kind": "vista",
+    "season": "summer",
+    "note": "SH 65 crosses the mesa between Mesa and Cedaredge; the top stays snowbound later than the valleys and is usually snow-free from late June to early October."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 50,
+   "accessFriction": 30,
+   "note": "A small town: the 2020 census counted 1,254 housing units, with homeowner vacancy at 0.5% and rental vacancy at 6.8%; Interstate 70 runs along its northern edge, and Grand Junction, about 18 km west, has the region’s airport and an Amtrak station.",
+   "sources": [
+    {
+     "label": "Wikipedia — Palisade, Colorado (2020 census housing, Interstate 70)",
+     "url": "https://en.wikipedia.org/wiki/Palisade,_Colorado"
+    },
+    {
+     "label": "Wikipedia — Grand Junction, Colorado (airport, Amtrak, hospitals)",
+     "url": "https://en.wikipedia.org/wiki/Grand_Junction,_Colorado"
+    }
+   ]
+  },
+  "relocationFit": [
+   "orchard and vineyard country",
+   "small town near a regional city",
+   "irrigated gardening",
+   "hot, dry summers"
+  ],
+  "travelFit": [
+   "wine tasting",
+   "farm stands",
+   "mountain biking",
+   "desert hiking",
+   "wild horses"
+  ],
+  "whoWouldLove": "Fruit growers, gardeners and wine lovers who want a long frost-free season, hot dry summers, trails and mountain biking from town, and a regional city with an airport about 18 km west.",
+  "whoMightNot": "Anyone who dislikes heat, with about 36 days a year above 35 °C, or who wants green hills and steady rain: only about 275 mm falls in a year, and gardens live on Colorado River water that EPA says is already declining.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Dry, bright and wide open. Summer afternoons near 33 °C cool by about 17 °C before dawn under bare cliffs, and winter brings crisp afternoons near 6 °C, nights near −6 °C and only patchy snow, with the Grand Mesa white on the skyline.",
+  "seasons": {
+   "winter": "Winter is short and fairly dry: about 6 °C in the afternoon and −6 °C at night, and snow covers the ground on only about 32 days; the Palisade station’s normal snowfall is about 33 cm a year. Frosty mornings typically warm by about 12 °C by afternoon.",
+   "spring": "Blossom time is a race with frost: March afternoons reach about 15 °C but nights sit near 0 °C, and by May it is 25 °C by day and 9 °C at night. This is the anxious season: peach blossoms and young fruit are damaged near −2 °C, so on clear cold nights growers count on the canyon wind or their wind machines.",
+   "summer": "Hot and very dry: afternoons near 33 °C, about 35 °C in July, with about 36 days a year above 35 °C, but nights near 16 °C. Low humidity lets the heat drain away after sunset, and that wide swing is what the valley’s orchards and vineyards are built around.",
+   "autumn": "Harvest heat lingers into September at about 28 °C before afternoons fall to about 12 °C in November. September and October are the wettest months, at about 35–37 mm each, and the Palisade station’s average first freeze comes around 22 October, about 11 days later than at Grand Junction’s airport."
+  },
+  "travelerFit": "Visitors come for the wineries of the Grand Valley appellation, farm stands in fruit season, the Palisade Rim trails, the Palisade Plunge mountain-bike descent from the Grand Mesa, and wild horses in the Little Book Cliffs.",
+  "residentFit": "It suits growers, retirees and outdoor people who want a small town with Grand Junction’s airport, hospitals and Amtrak station close by, and who can accept summer heat, scarce rain and dependence on river water.",
+  "texture": "The canyon that sends the night air also carries the water, the interstate and the rockfall. Orchards here live on Colorado River irrigation that EPA expects drought to strain, one hard April freeze can erase a year’s peaches, and rockslides periodically close I-70 in De Beque Canyon."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Palisade station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NWS Grand Junction — April 2020 hard freeze and the Palisade microclimate",
+    "kind": "noaa",
+    "note": "Describes air draining from De Beque Canyon that inhibits a strong night inversion at Palisade; 14 April 2020 freeze losses.",
+    "url": "https://www.weather.gov/gjt/April2020HardFreeze"
+   },
+   {
+    "label": "Wikipedia — Palisade, Colorado (geography, NOAA 1991–2020 station normals, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palisade,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Grand Valley AVA (1991 ATF rule: air drainage, soils, wine history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Valley_AVA"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Colorado",
+    "kind": "usda",
+    "note": "Palisade area in the eastern Grand Valley shaded 7a; search results for Palisade also give 7a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Colorado (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf"
+   },
+   {
+    "label": "Wikipedia — Grand Valley (Colorado) (Ute history, Government Highline Canal)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Valley_(Colorado)"
+   },
+   {
+    "label": "Wikipedia — De Beque Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/De_Beque_Canyon"
+   },
+   {
+    "label": "Wikipedia — Pine Gulch Fire (2020)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pine_Gulch_Fire"
+   },
+   {
+    "label": "Wikipedia — Grand Mesa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Mesa"
+   },
+   {
+    "label": "BLM Grand Junction Field Office — Palisade Plunge trail map",
+    "kind": "other",
+    "url": "https://www.blm.gov/grand-junction-fo/public-room/map/palisade-plunge-trail-map"
+   },
+   {
+    "label": "BLM — Palisade Rim Special Recreation Management Area map",
+    "kind": "other",
+    "url": "https://www.blm.gov/grand-junction-fo/public-room/map/palisade-rim-special-recreation-management-area-map"
+   },
+   {
+    "label": "BLM — Little Book Cliffs Wild Horse Range",
+    "kind": "other",
+    "url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/colorado/little-book"
+   },
+   {
+    "label": "Wikipedia — Grand Junction, Colorado (Ute removal 1881, freeze dates, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Junction,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Mount Garfield (Mesa County, Colorado)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Garfield_(Mesa_County,_Colorado)"
+   },
+   {
+    "label": "Wikipedia — Clifton, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clifton,_Colorado"
+   },
+   {
+    "label": "Wikipedia — De Beque, Colorado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/De_Beque,_Colorado"
+   },
+   {
+    "label": "Wikipedia — Fruita, Colorado (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fruita,_Colorado"
+   },
+   {
+    "label": "BLM — Grand Junction Field Office Travel Management Map 11: Palisade",
+    "kind": "other",
+    "url": "https://www.blm.gov/sites/default/files/docs/2022-09/GJFO%20Travel%20Management%20Map%2011%20Palisade.pdf"
+   },
+   {
+    "label": "Colorado State University — History of the Fruit Industry in Mesa County",
+    "kind": "other",
+    "url": "https://aes.colostate.edu/wcrc/orchard-mesa/about/history"
+   },
+   {
+    "label": "CSU PlantTalk — Iron chlorosis",
+    "kind": "other",
+    "url": "https://planttalk.colostate.edu/topics/weeds-cultural-problems/2115-iron-chlorosis/"
+   },
+   {
+    "label": "Names and Numbers — The History of Palisade Peaches",
+    "kind": "other",
+    "url": "https://namesandnumbers.com/articles/178/the-history-of-palisade-peaches"
+   },
+   {
+    "label": "CDOT — I-70 through De Beque Canyon closed by rockslide (2023)",
+    "kind": "other",
+    "url": "https://www.codot.gov/news/2023/august/i70-through-debeque-canyon-closed-due-to-rockslide"
+   },
+   {
+    "label": "CDOT — Rockfall mitigation closures of I-70 in De Beque Canyon (2018)",
+    "kind": "other",
+    "url": "https://codot.gov/news/2018/july/safety-critical-rockfall-work-will-require-full-closures-of-i-70-in-de-beque-canyon-for-mitigation"
+   },
+   {
+    "label": "Colorado Sun — April 2026 freeze at Talbott Farms",
+    "kind": "other",
+    "url": "https://coloradosun.com/2026/04/23/palisade-peaches-colorado-talbott-farms-cold-april-freeze/"
+   },
+   {
+    "label": "Ontario — Wind machines for minimizing cold injury to horticultural crops",
+    "kind": "other",
+    "url": "https://www.ontario.ca/page/wind-machines-minimizing-cold-injury-horticultural-crops"
+   },
+   {
+    "label": "Plantmaps — Palisade, Colorado climate data (hardiness zone)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/colorado/palisade/climate-data"
+   },
+   {
+    "label": "USDA NRCS — Ravola official soil series description",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RAVOLA.html"
+   },
+   {
+    "label": "Hiking Project — Palisade Plunge lower section",
+    "kind": "other",
+    "url": "https://hikingproject.com/trail/7104684/palisade-plunge-lower-section"
+   },
+   {
+    "label": "Wikimedia Commons — Vineyards below Mt Garfield, Palisade (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Vineyards_below_Mt_Garfield,_Palisade,_CO_9-13_(22576399959).jpg"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, checked against GHCN-Daily USC00056266 (Palisade, 0.8 km away, 33 overlapping years): monthly temperatures agree within 0.7 °C on average and precipitation within 7%, so no correction was applied. Snowfall and freeze dates are the station’s published normals. The canyon-wind effect is described by the National Weather Service and the 1991 appellation rule, not measured in this record. Soil pH, risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA expects Colorado’s changing climate to reduce water availability and agricultural yields in coming decades and to raise wildfire risk. Most of the state warmed by about 0.5–1 °C over the last century; in the atlas record Palisade’s summer highs already run about 0.3 °C above the 1991–2020 average.",
+   "outlook2100": "EPA notes that soils have already grown drier in most of Colorado and expects summer rain to be more likely to decrease than increase in the decades to come, with longer dry spells, all of which would make droughts more severe. In the editor’s reading the decisive question for Palisade is river water rather than frost; no source reviewed quantifies how bloom dates or freeze risk will change in the valley.",
+   "keyShifts": [
+    {
+     "variable": "Heat waves",
+     "direction": "up",
+     "note": "EPA: heat waves are becoming more common across the western United States."
+    },
+    {
+     "variable": "Colorado River flow and snowpack",
+     "direction": "down",
+     "note": "EPA: less water flows through the Colorado River, and April snowpack has fallen 20–60% at most Colorado monitoring sites."
+    },
+    {
+     "variable": "Summer rainfall",
+     "direction": "down",
+     "note": "EPA: summer rain in Colorado is more likely to decrease than increase, with longer periods without rain."
+    },
+    {
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of Colorado wildfires."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, the canyon’s night drainage depends on terrain rather than on a particular temperature, so it should persist as the climate warms; what it cannot protect is the supply of Colorado River water on which the orchards and gardens here depend."
+  },
+  "deepSections": [
+   {
+    "id": "a-wind-out-of-the-canyon",
+    "title": "A wind out of De Beque Canyon",
+    "paragraphs": [
+     "De Beque Canyon is a narrow passage about 24 km long, where the Colorado River slips along the western end of the Grand Mesa before opening onto the Grand Valley at Palisade. The National Weather Service office in Grand Junction describes what happens there in the evening: as air cools at higher elevations it begins to flow downhill, and on reaching Palisade it rushes out into the open valley.",
+     "That surface wind keeps stirring the lowest layer of air, which on a calm night would grow colder and colder against the ground. The agency says it inhibits a strong nocturnal inversion, so Palisade’s nights run much warmer than those at Fruita, farther west, where the wind slows and strong inversions develop. In its words, this typically lets the area avoid freezes early in the growing season.",
+     "The federal rule that created the Grand Valley appellation in 1991 describes the same air drainage: air moves up the slopes by day and back down at night, giving a smaller daily temperature range and less danger of frost at the eastern end of the valley, for 5 or 6 km downstream of Palisade. Neither account gives a measured temperature difference, and the atlas record, a 1 km grid checked against the Palisade station, is probably too coarse to show it."
+    ]
+   },
+   {
+    "id": "when-the-wind-is-not-enough",
+    "title": "When the wind is not enough",
+    "paragraphs": [
+     "On 13 April 2020 an Arctic cold front crossed western Colorado, and the next morning Grand Junction’s airport fell to about −7 °C, a daily record about 9 °C below the normal low for the date. Peaches begin to be damaged near −2 °C; several orchards dropped to about −4 to −7 °C and spent hours below that threshold. Some lost half to all of that season’s crop.",
+     "The weather service put the damage in Mesa County at about $20 million and wrote that the air mass was so cold nothing could have stopped it; the last comparable losses came in 1997 and 1999. When the canyon wind fails, growers start wind machines, propellers on towers that mix warmer air from above down into the orchard, and reports from April 2026 describe crews running them through another hard freeze."
+    ]
+   },
+   {
+    "id": "river-water-in-a-dry-valley",
+    "title": "River water in a dry valley",
+    "paragraphs": [
+     "Only about 275 mm of precipitation falls in an average year, and September and October, the wettest months, bring about 35–37 mm each. Orchards and vineyards therefore live on canal water from the Colorado River. The Government Highline Canal, completed in 1918 to irrigate about 20,000 ha of the valley, is fed by a roller dam in De Beque Canyon, described as the largest of three such dams in the nation.",
+     "That dependence is the long-term exposure. EPA notes that less water now flows through the Colorado River, that snow melts earlier in spring and that April snowpack has fallen by 20–60% at most Colorado monitoring sites; it expects summer rain to be more likely to decrease than increase and dry spells to lengthen. In the atlas record the longest dry spell of an average year already runs about 41 days."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "The Grand Valley was long the homeland of the Ute people; accounts of the valley name the Parianuche band. In September 1881 the former Ute territory was abolished and the Utes were forced onto a reservation so the United States could open the land to settlers. Farmers arrived through the 1880s; local histories credit John Harlow with planting some of the area’s first peach trees in 1882, and the town, named for the cliffs above the site, was incorporated on 4 April 1904.",
+   "Irrigation made the desert valley farmable. Colorado State University’s history of the fruit industry dates Grand Valley irrigation to 1882, with gravity canals taken from the river near the mouth of the canyon, and in 1918 the Government Highline Canal was completed to water about 20,000 ha. Settlers planted grapes as well as fruit, but Mesa County’s ban on alcohol in 1909 and statewide prohibition in 1916 cut the wine trade, and after national Prohibition began in 1919 farmers pulled out vines in favour of peaches.",
+   "Palisade stayed at about 850–900 people from 1910 through 1970, then grew to 1,551 in 1980 and 2,692 in 2010; the 2020 census counted 2,565. The 2020 census gave a median age of 45.1, with almost a quarter of residents 65 or older, and 11.9% of residents are Hispanic or Latino. Children attend Taylor Elementary and Palisade High School, with Mount Garfield Middle School on the Clifton border."
+  ],
+  "deepTitle": "Vines, coal, horses",
+  "deep": [
+   "George Addison Crawford, who incorporated Grand Junction in 1882, is credited with planting Colorado’s first vineyard near Palisade, and in 1890 he planted about 24 ha of vines in the valley; by 1900 more than 1,000 Grand Valley farms grew wine grapes. After Prohibition the Depression left farmers without money to restart, and Colorado’s first modern winery opened in Denver only in 1968.",
+   "The state’s 1977 Limited Winery Act allowed small farm wineries, and a year later Colorado Mountain Vineyards opened in Palisade; as Colorado Cellars it is the state’s oldest operating winery. On 25 November 1991 the Grand Valley became Colorado’s first American Viticultural Area, stretching about 39 km between Palisade and Fruita, with the Vinelands district southeast of Palisade.",
+   "The cliffs above town and the walls of De Beque Canyon are Mesaverde Group rock, shoreline sands laid down in the Cretaceous. Their coal seams thicken to as much as 15 m at the Cameo Mine near Mile 46 of I-70 in De Beque Canyon, and Mount Garfield, named for President James Garfield a year after his death, caps the Book Cliffs above town with Mesaverde rock over Mancos Shale.",
+   "Behind the cliffs, the Little Book Cliffs Wild Horse Range was designated in 1971 under the Wild Free-Roaming Horses and Burros Act, one of only three ranges in the United States set aside specifically for wild horses. The Bureau of Land Management sets its target herd at 90–150 horses, with palominos, paints, roans and a few appaloosas among them."
+  ],
+  "why": "Palisade lies where the Colorado River leaves the narrow De Beque Canyon and spreads into the Grand Valley. In the late evening, air chilled on the high ground drains downhill and pours out across the orchards. The National Weather Service says that moving air keeps a strong night inversion from forming, so Palisade’s nights stay warmer than those farther west, where the air goes still and cold pools near the ground. Colorado State University’s history of the fruit industry credits that canyon breeze with protecting trees and blossoms, which is why peaches took hold here."
+ },
+ "hero": {
+  "file": "Vineyards below Mt Garfield, Palisade, CO 9-13 (22576399959).jpg",
+  "alt": "Vineyards below Mount Garfield in the Book Cliffs, in the town of Palisade just east of Grand Junction, Colorado"
+ },
+ "verification": {
+  "checkedOn": "2026-12-07",
+  "claims": [
+   {
+    "field": "place.koppen",
+    "claim": "BSk: annual precipitation 274.6 mm against an arid threshold near 388 mm (mean about 12.4 °C, no strong seasonal concentration); above half that threshold, so steppe not desert; mean below 18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 274.6; monthly highs average 19.8 °C, lows 5.0 °C; Apr–Sep share 52%",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Palisade is cool semi-arid (BSk)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+    "quote": "Palisade has a cool semi-arid climate (Köppen BSk), relatively mild by Colorado standards.",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 7a: coldest night of an average year about −16.4 °C, inside 7a (−17.8 to −15 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −16.4 (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map shades the eastern Grand Valley near Palisade 7a (yellow-green), next to 6b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CO150_HS_1.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map, Colorado; legend 7a = 0 to 5 °F (−17.8 to −15 °C)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Palisade listed in zone 7a",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/colorado/palisade/climate-data",
+    "quote": "Zone 7a : 0°F to 5°F",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 1,438 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+    "quote": "Elevation 4,718 ft (1,438 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Statutory town in Mesa County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+    "quote": "Palisade is a statutory town in Mesa County, Colorado, United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "North side of the Colorado River; I-70 along the northern border at the foot of the cliffs, Exit 42",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+    "quote": "Palisade lies on the north side of the Colorado River… Interstate 70 runs along the northern border of the town at the foot of the cliffs",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "De Beque Canyon about 24 km long, opening onto the eastern Grand Valley at Palisade; I-70 follows it",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/De_Beque_Canyon",
+    "quote": "approximately 15 miles (24 km) long… At its lower end, the canyon opens out on the eastern end of the Grand Valley at the town of Palisade",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Garfield, 2,062 m, high point of the Book Cliffs overlooking Palisade, about 5 km west-northwest (4.9 km at 292°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Garfield_(Mesa_County,_Colorado)",
+    "quote": "Elevation 6,765 ft (2,062 m)… Mt. Garfield is the high point of the Book Cliffs… overlooking the town of Palisade.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Grand Mesa rises about 1,800 m above surrounding valleys, reaching about 3,400 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Mesa",
+    "quote": "The mesa rises about 6,000 feet (1,800 m) above the surrounding river valleys… about 11,000 feet (3,400 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Grand Mesa along the southeast side of the valley; valley begins at the mouth of De Beque Canyon east of Palisade",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_(Colorado)",
+    "quote": "Grand Valley begins where the Colorado River widens at the mouth of De Beque Canyon to the east of Palisade… the Grand Mesa along the southeast side",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Sagebrush, rabbitbrush, fourwing saltbush and pinyon–juniper",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/colorado/little-book",
+    "quote": "Flora consists mainly of sagebrush, rabbitbrush, fourwing saltbrush, and pinyon-juniper.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Fruit-growing valley of orchards and vineyards on the Colorado Plateau",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_(Colorado)",
+    "quote": "The valley is a major fruit-growing region that contains many orchards and vineyards… part of the larger Colorado Plateau desert lands.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "NWS: air draining down from the canyon inhibits a strong inversion, nights much warmer than farther west (Fruita)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/April2020HardFreeze",
+    "quote": "Once it reaches Palisade it rushes into the open valley… inhibits a strong nocturnal temperature inversion… nighttime temperatures are much warmer",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Annual precipitation about 275 mm; summer afternoons about 33 °C, dawn about 16 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 274.6; summer meanHighC 33.4, meanLowC 16.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Wide diurnal swing makes for ideal fruit-growing conditions",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+    "quote": "wide diurnal variation of up to 30 °F (17 °C)… This makes for ideal fruit-growing conditions.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "April 2020 freeze: some orchards lost 50–100% of crop",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/April2020HardFreeze",
+    "quote": "Some orchards lost between 50-100% of their crop for that season.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "1991 rule: air drainage, less danger from frost at the eastern end, best suited 3–4 miles west of Palisade",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+    "quote": "the eastern section of the Valley, to a distance of about 3 or 4 miles (4.8 or 6.4 km) west of Palisade, has a climate particularly suitable",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Fruita about 33 km west (32.6 km at 279°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fruita,_Colorado",
+    "quote": "Fruita coordinates: 39°09′17″N 108°43′50″W (39.15472, −108.73056)",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Medium-textured to sandy Genola, Hinman, Mayfield, Mesa, Ravola, Thoroughfare; Billings, Chipeta, Fruita, Mack to the west mostly unsuited",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+    "quote": "adapted to the medium textured to sandy Genola, Hinman, Mayfield, Mesa, Ravola, and Thoroughfare soils… predominantly Billings, Chipeta. Fruita. Mack",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Ravola: very deep, well drained, alluvium from calcareous shale, siltstone and sandstone",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RAVOLA.html",
+    "quote": "very deep, well drained soils that formed in alluvium derived from calcareous shale, siltstone, and sandstone",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Peaches plus plums, pears, cherries and apples; Cabernet Sauvignon, Merlot, Chardonnay, Syrah most popular and easily grown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+    "quote": "Palisade is known for its peaches as well as plums, pears, cherries and apples… Cabernet Sauvignon, Merlot, Chardonnay and Syrah are the most popular and easily grown",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Peaches damaged near −2 °C (28 °F)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/April2020HardFreeze",
+    "quote": "Like most crops peaches start to sustain damage around temperatures of 28 F and colder.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Dogwood, rhododendron, blueberries and pin oak difficult in Colorado alkaline soil",
+    "verdict": "supported",
+    "sourceUrl": "https://planttalk.colostate.edu/topics/weeds-cultural-problems/2115-iron-chlorosis/",
+    "quote": "Colorado’s alkaline soil pH makes certain plants valued in the East, such as flowering dogwood, rhododendron, blueberries and pin oak, difficult to grow",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Continental climate limits grape varieties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+    "quote": "the continental climate somewhat limits the grape varieties and not all varieties produce substantial yields",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Avoid plants sensitive to iron chlorosis in high-pH soils",
+    "verdict": "supported",
+    "sourceUrl": "https://planttalk.colostate.edu/topics/weeds-cultural-problems/2115-iron-chlorosis/",
+    "quote": "when soil pH is above 7.5 the best control for iron chlorosis is to avoid trees that will be sensitive",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Similar crop losses in 1997 and 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/April2020HardFreeze",
+    "quote": "The last time this area saw similar crop damage was in 1997 and 1999.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Pine Gulch Fire: lightning, remote BLM land north of Grand Junction, 56,254 ha in Mesa and Garfield counties, 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Gulch_Fire",
+    "quote": "started by a lightning strike and first reported on July 31, 2020… burned 139,007 acres (56,254 ha)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "EPA: heat and drought likely to increase severity, frequency and extent of Colorado wildfires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires in Colorado",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "EPA: less water in the Colorado River; longer dry periods, more severe droughts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "less water flows through the Colorado River… periods without rain are likely to become longer… make droughts more severe",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 36 days a year above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual daysAbove35C 35.8 (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Station record 43.9 °C on 5 July 1937",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+    "quote": "the hottest recorded temperature is 111 °F or 43.9 °C on July 5, 1937",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "EPA: heat waves becoming more common across the West",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "Throughout the western United States, heat waves are becoming more common",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "14 April 2020: orchards in lower to mid 20s °F, about $20 million damage in Mesa County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/April2020HardFreeze",
+    "quote": "several orchards dropped into the lower to mid 20's… The damages in Mesa County were estimated to be around $ 20 million.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Air quality health advisory for northern Mesa County; smoke reached De Beque and I-70",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Gulch_Fire",
+    "quote": "an Air Quality Health Advisory was put in place for northern Mesa County… Smoke began to impact De Beque, Colorado and areas along Interstate 70.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "EPA: wildfire smoke increases visits for respiratory and heart problems",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "Wildfire smoke can reduce air quality and increase medical visits for chest pains, respiratory problems, and heart problems.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "High winds unusual; hail localized and usually slight",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+    "quote": "High winds are unusual, and cyclones are unknown. Light thundershowers are common during summer. Hail damage is localized and usually slight.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Rockslide closed eastbound I-70 in De Beque Canyon, August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.codot.gov/news/2023/august/i70-through-debeque-canyon-closed-due-to-rockslide",
+    "quote": "I-70 eastbound had been closed since last night (Friday, Aug. 18) due to a rockslide",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "2018 full closures of I-70 in De Beque Canyon for rockfall mitigation",
+    "verdict": "supported",
+    "sourceUrl": "https://codot.gov/news/2018/july/safety-critical-rockfall-work-will-require-full-closures-of-i-70-in-de-beque-canyon-for-mitigation",
+    "quote": "Safety-Critical Rockfall to Require Full Closures of I-70 in De Beque Canyon for Mitigation",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Grand Junction about 18 km west (18.3 km at 263°), near valley midpoint; last freeze 25 April, first 11 October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Junction,_Colorado",
+    "quote": "the average last freeze date is April 25… the average first freeze date being October 11",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Palisade station freeze window 22 October to 19 April",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+    "quote": "The average window for freezing temperatures is October 22 to April 19",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Strong inversions develop at Fruita as the winds slow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/April2020HardFreeze",
+    "quote": "locations further west like in Fruita where strong inversions develop as the winds slow down",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Moab about 119 km west-southwest (119.2 km at 240°); July high 37.9 vs 35.1 °C; frost-free 190 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Palisade Jul high 35.1; atlas moab-ut Jul high 37.9, frostFreeDays 190",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 2,565 (2020); incorporated 4 April 1904; named for cliffs near the town site",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+    "quote": "The population was 2,565 at the 2020 census… The community was named for the cliffs near the town site.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Clifton 20,413 (2020), unincorporated; US 6 to Palisade; river on southern edge; about 10 km WSW (9.6 km at 248°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clifton,_Colorado",
+    "quote": "Clifton is an unincorporated community… population of the Clifton CDP was 20,413… The Colorado River forms the southern edge",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Grand Junction 65,560 (2020), county seat; Amtrak California Zephyr; St. Mary’s and Community hospitals",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Junction,_Colorado",
+    "quote": "Grand Junction's population was 65,560 at the 2020… the Amtrak California Zephyr, which stops at the Grand Junction Station",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "De Beque 493 (2020); settlers 1880; incorporated 1890; about 26 km NNE (26.0 km at 30°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/De_Beque,_Colorado",
+    "quote": "White settlers arrived in the region in 1880… the Town of De Beque was incorporated on January 18, 1890.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Plunge: top of Grand Mesa near 11,000 ft, 32 miles, 6,000 ft descent; non-motorized; equestrians on USFS portion",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/grand-junction-fo/public-room/map/palisade-plunge-trail-map",
+    "quote": "begins on top of the Grand Mesa, at almost 11,000 feet elevation, and traverses 32 miles… with a 6,000 foot descent",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0].season",
+    "claim": "Seasonal closure December–April, so open roughly May–November",
+    "verdict": "supported",
+    "sourceUrl": "https://hikingproject.com/trail/7104684/palisade-plunge-lower-section",
+    "quote": "closed from December 1st - May 1st every year",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Rim and bench lands east of town; views of Grand Valley, river, Little Book Cliffs, Grand Mesa",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/grand-junction-fo/public-room/map/palisade-rim-special-recreation-management-area-map",
+    "quote": "encompasses the rim and bench lands east of the Town of Palisade… views of the Grand Valley, the Colorado River, the Little Book Cliffs and the Grand Mesa",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Seasonal route closures 1 December – 1 May",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/sites/default/files/docs/2022-09/GJFO%20Travel%20Management%20Map%2011%20Palisade.pdf",
+    "quote": "Seasonal route closures: December 1 - May 1",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "Colorado’s first AVA, 1991; around thirty wineries plus cideries and meaderies; Colorado Mountain Vineyards 1978, now Colorado Cellars",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+    "quote": "There are around thirty wineries/vineyards in addition to an abundance of cideries, meaderies and orchards.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Peach Capital of Colorado",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+    "quote": "Nickname: Peach Capital of Colorado",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Little Book Cliffs: 36,113 acres, 1971, one of three ranges, between Grand Junction and De Beque; Tellerico and Coal Canyon trailheads",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/colorado/little-book",
+    "quote": "The range is one of only three ranges in the United States designated specifically to protect wild horses",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "Two classic hiking trails ascend Mount Garfield",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Garfield_(Mesa_County,_Colorado)",
+    "quote": "Two classic hiking trails ascend the mountain.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "claim": "Byway SH 65 between Mesa and Cedaredge; top snowbound later; snow-free late June to early October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Mesa",
+    "quote": "The top of the mesa is usually snow-free from late June through early October",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "1,254 housing units; homeowner vacancy 0.5%, rental 6.8%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+    "quote": "There were 1,254 housing units, of which 5.5% were vacant. The homeowner vacancy rate was 0.5% and the rental vacancy rate was 6.8%.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 6 °C, nights near −6 °C; snow on the ground about 32 days; day–night swing about 12 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 6.1, meanLowC −5.8; snowpackDays 31.7; winterDayNightSwingC 11.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Station snowfall about 33 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+    "quote": "On average each year the town sees 13 inches (0.33 m) of snow",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March high 14.8, May 25.3; March low 0.4, May 9.0",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 14.8, May 25.3; lowC Mar 0.4, May 9.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 33 °C, July about 35 °C, nights near 16 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 33.4, meanLowC 16.2; Jul highC 35.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Average humidity is low",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+    "quote": "The average humidity is low",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Sept high 28.2, Nov 11.9; Sept 34.7 mm, Oct 37.2 mm wettest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 28.2, Nov 11.9; precipMm Sep 34.7, Oct 37.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "13 April 2020 Arctic front; airport 19 °F (−7 °C) daily record, about 17 °F (9 °C) below normal low",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/April2020HardFreeze",
+    "quote": "On the morning of the 14th the Grand Junction airport had a low temperature of 19 F, which set a new daily record. This was about 17 degrees below",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Air mass so cold nothing could stop it",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/gjt/April2020HardFreeze",
+    "quote": "the air mass on April 14th was so cold nothing could stop it from harming the crops",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "April 2026: crews ran wind machines through a hard freeze",
+    "verdict": "supported",
+    "sourceUrl": "https://coloradosun.com/2026/04/23/palisade-peaches-colorado-talbott-farms-cold-april-freeze/",
+    "quote": "Talbott Farms crews drive between rows of peach trees to turn on wind machines during the hard freeze",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Wind machines: propellers on towers mix warmer air down",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ontario.ca/page/wind-machines-minimizing-cold-injury-horticultural-crops",
+    "quote": "The propeller thrusts large amounts of warm air downward",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Government Highline Canal 1918, 50,000 acres (about 20,000 ha), roller dam in De Beque Canyon largest of three",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_(Colorado)",
+    "quote": "In 1918, the Government Highline Canal was completed to provide water to cultivate 50,000 acres… the largest of three such dams of this type in the nation.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "April snowpack down 20–60% at most Colorado sites; snow melting earlier",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "The amount of snowpack measured in April has declined by 20 to 60 percent at most monitoring sites in Colorado.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Longest dry spell about 41 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 40.7 (Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Most of Colorado warmed 1–2 °F (0.5–1 °C); water availability and yields likely to fall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "Most of the state has warmed one or two degrees (F) in the last century… likely to decrease water availability and agricultural yields",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer highs 0.3 °C above 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 jjaHighDeltaC 0.3 (summer highs)",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Soils drier; summer rain more likely to decrease",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-co.pdf",
+    "quote": "soils have become drier in most of the state… rainfall during summer is more likely to decrease than increase in Colorado",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Ute homeland, Parianuche band",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_(Colorado)",
+    "quote": "The valley was an area historically occupied by the Ute people (Parianuche band).",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "September 1881 Ute territory abolished, Utes forced onto a reservation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Junction,_Colorado",
+    "quote": "In September 1881, the former Ute Indian Territory was abolished and the Utes were forced into a reservation",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "John Harlow planted early peach trees in 1882",
+    "verdict": "supported",
+    "sourceUrl": "https://namesandnumbers.com/articles/178/the-history-of-palisade-peaches",
+    "quote": "John Harlow… first planted fruit trees in 1882 at his farm at Rapid Creek, a few miles from what is now Palisade",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Incorporated 4 April 1904",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+    "quote": "Incorporated (town) April 4, 1904",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Irrigation from 1882 with gravity canals near the canyon mouth",
+    "verdict": "supported",
+    "sourceUrl": "https://aes.colostate.edu/wcrc/orchard-mesa/about/history",
+    "quote": "irrigation in the Grand Valley began in 1882 and consisted of inexpensive gravity canals taken from the Colorado River near the mouth",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1909 county ban, 1916 state prohibition, 1919 18th Amendment, vines replaced by peaches",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+    "quote": "ratification of the 18th Amendment in 1919 and federal enforcement of Prohibition caused farmers to rip out their grape vines in favor of peaches",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Census series 1910–2020; median age 45.1; 24.4% 65+; 11.9% Hispanic; schools",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palisade,_Colorado",
+    "quote": "The median age was 45.1 years… 24.4% of residents were 65 years of age or older",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Crawford incorporated Grand Junction 1882 and planted Colorado’s first vineyard near Palisade",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Junction,_Colorado",
+    "quote": "On July 22, 1882, he incorporated the town of Grand Junction and planted Colorado's first vineyard near Palisade",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "1890 60-acre vineyard; 1,000+ farms by 1900; first modern winery Denver 1968",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+    "quote": "In 1890… planted a 60-acre (24 ha) vineyard… By 1900, there were over 1,000 farms growing wine grapes",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "1977 Limited Winery Act; 1978 Colorado Mountain Vineyards, now Colorado Cellars; AVA 25 Nov 1991, 39 km; Vinelands SE of Palisade",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+    "quote": "In 1977, the General Assembly enacted the Colorado Limited Winery Act… A year later, Colorado Mountain Vineyards opened in Palisade",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Mesaverde Group shoreline sands; coal to 15 m at Cameo Mine near Mile 46",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/De_Beque_Canyon",
+    "quote": "canyon walls are stairstep cliffs of Mesaverde Group, shoreline sands deposited during the Cretaceous… 50 feet (15 m) at the Cameo Mine",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Garfield named a year after his death; Mesaverde over Mancos Shale",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Garfield_(Mesa_County,_Colorado)",
+    "quote": "named after President James Garfield a year after Garfield's death. The mountain is composed of Mesaverde Group overlaying Mancos Shale.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "1971 designation; AML 90–150; palominos, paints, roans, a few appaloosas",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/colorado/little-book",
+    "quote": "The appropriate management level for the range is 90-150 wild horses.",
+    "via": "page"
+   },
+   {
+    "field": "history.why",
+    "claim": "CSU history: canyon breeze from east of town protected trees and blossoms",
+    "verdict": "supported",
+    "sourceUrl": "https://aes.colostate.edu/wcrc/orchard-mesa/about/history",
+    "quote": "the peach business next appeared some years later near Palisade, where the canyon breeze from east of town protected the trees and blossoms",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY-SA 2.0 photo; description names Palisade and Mt. Garfield",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vineyards_below_Mt_Garfield,_Palisade,_CO_9-13_(22576399959).jpg",
+    "quote": "This shot is taken in the little town of Palisade just east of Grand Junction.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "Palisade lies at an elevation of 1,438 m on the north bank of the Colorado River, where the river leaves De Beque Canyon, about 24 km long, and the Grand Valley opens westward. The Book Cliffs rise behind town, with Mount Garfield at an elevation of 2,062 m about 5 km west-northwest, and the Grand Mesa rises about 1,800 m above the valleys to the southeast.",
+    "now": "Palisade lies at an elevation of 1,438 m on the north bank of the Colorado River, where the river leaves De Beque Canyon, about 24 km long, and the Grand Valley opens westward. The Book Cliffs rise behind town, with Mount Garfield at an elevation of 2,062 m about 5 km west-northwest, and to the southeast the Grand Mesa rises about 1,800 m above the surrounding river valleys.",
+    "why": "Grand Mesa article: the mesa rises about 1,800 m above the surrounding river valleys; it lies on the southeast side of the Grand Valley."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Interstate 70 squeezes out of De Beque Canyon, the Colorado River widens, and the Grand Valley opens in rows of peach trees and vines. Behind them the Book Cliffs climb in bare sandstone ledges, and Mount Garfield rises about 620 m above the town; to the southeast the Grand Mesa reaches an elevation of about 3,400 m. Palisade itself gets only about 275 mm of precipitation in a year, so every orchard runs on canal water taken from the river. Summer afternoons reach about 33 °C and fall to about 16 °C by dawn, the wide day–night swing the valley’s wine appellation calls ideal for fruit. On spring evenings, the National Weather Service explains, air cooling on the high ground flows downhill and rushes out of the canyon into the open valley, stirring the orchards and keeping a strong frost-trapping inversion from forming. It does not always save the crop: a hard freeze in April 2020 cost some orchards half or all of their peaches.",
+    "now": "Interstate 70 squeezes out of De Beque Canyon, the Colorado River widens, and the Grand Valley opens in rows of peach trees and vines. Behind them the Book Cliffs climb in bare sandstone ledges, and Mount Garfield rises about 620 m above the town; to the southeast the Grand Mesa reaches an elevation of about 3,400 m. Palisade itself gets only about 275 mm of precipitation in a year, so the orchards depend on irrigation canals fed by the Colorado River. Summer afternoons reach about 33 °C and fall to about 16 °C by dawn, the wide day–night swing the valley’s wine appellation calls ideal for fru",
+    "why": "“Every orchard” is not in any source; the appellation rule describes an irrigated area served by Colorado River canals."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Interstate 70 squeezes out of De Beque Canyon, the Colorado River widens, and the Grand Valley opens in rows of peach trees and vines. Behind them the Book Cliffs climb in bare sandstone ledges, and Mount Garfield rises about 620 m above the town; to the southeast the Grand Mesa reaches an elevation of about 3,400 m. Palisade itself gets only about 275 mm of precipitation in a year, so the orchards depend on irrigation canals fed by the Colorado River. Summer afternoons reach about 33 °C and fall to about 16 °C by dawn, the wide day–night swing the valley’s wine appellation calls ideal for fruit. On spring evenings, the National Weather Service explains, air cooling on the high ground flows downhill and rushes out of the canyon into the open valley, stirring the orchards and keeping a strong frost-trapping inversion from forming. It does not always save the crop: a hard freeze in April 2020 cost some orchards half or all of their peaches.",
+    "now": "Interstate 70 squeezes out of De Beque Canyon, the Colorado River widens, and the Grand Valley opens in rows of peach trees and vines. Behind them the Book Cliffs climb in bare sandstone ledges, and Mount Garfield rises about 620 m above the town; to the southeast the Grand Mesa reaches an elevation of about 3,400 m. Palisade itself gets only about 275 mm of precipitation in a year, so the orchards depend on irrigation canals fed by the Colorado River. Summer afternoons reach about 33 °C and fall to about 16 °C by dawn, a wide day–night swing credited with ideal fruit-growing conditions. In th",
+    "why": "The “ideal fruit-growing” line is the Wikipedia AVA article’s, not the appellation rule’s (the rule says air drainage narrows the daily range); NWS says “late evening”, not specifically spring."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Palisade sits exactly where the Colorado River leaves De Beque Canyon. As air on the higher ground cools in the evening it flows downhill, and at Palisade it rushes out into the open valley. The National Weather Service says this moving air near the surface keeps a strong night inversion from forming, so nights stay much warmer than at Fruita, about 33 km west, where the flow slows and inversions build. The 1991 federal rule creating the Grand Valley appellation describes the same air drainage and singles out the eastern end of the valley, for 5 or 6 km downstream of Palisade, as best suited to orchard fruit and grapes. The atlas record’s 1 km grid cannot resolve the effect, and no local measurement of it is given here.",
+    "now": "Palisade sits exactly where the Colorado River leaves De Beque Canyon. As air on the higher ground cools in the evening it flows downhill, and at Palisade it rushes out into the open valley. The National Weather Service says this moving air near the surface keeps a strong night inversion from forming, so nights stay much warmer than at Fruita, about 33 km west, where the flow slows and inversions build. The 1991 federal rule creating the Grand Valley appellation describes the same air drainage and singles out the eastern end of the valley, for 5 or 6 km downstream of Palisade, as best suited to orchard fruit and grapes. The atlas record, a 1 km grid, is probably too coarse to show the effect, and no local measurement of it is given here.",
+    "why": "Whether the grid resolves the effect is an inference; stated as one."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Peaches lead, followed by plums, pears, cherries and apples. The 1991 appellation rule singles out the valley’s eastern end near Palisade as best for orchard fruit and grapes because night air drainage lowers the danger of frost. Plant on the medium-textured soils that suit peaches, irrigate, and expect occasional hard April freezes like those of 1997, 1999 and 2020.",
+    "now": "Peaches lead; plums, pears, cherries and apples are also grown. The 1991 appellation rule singles out the valley’s eastern end near Palisade as best for orchard fruit and grapes because night air drainage lowers the danger of frost. Plant on the medium-textured soils that suit peaches, irrigate, and expect occasional hard April freezes like those of 1997, 1999 and 2020.",
+    "why": "The source lists these fruits without ranking them."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Peaches lead; plums, pears, cherries and apples are also grown. The 1991 appellation rule singles out the valley’s eastern end near Palisade as best for orchard fruit and grapes because night air drainage lowers the danger of frost. Plant on the medium-textured soils that suit peaches, irrigate, and expect occasional hard April freezes like those of 1997, 1999 and 2020.",
+    "now": "Peaches lead; plums, pears, cherries and apples are also grown. The 1991 appellation rule singles out the valley’s eastern end near Palisade as best for orchard fruit and grapes because night air drainage lowers the danger of frost. Plant on the medium-textured soils that suit peaches, irrigate, and expect occasional hard spring freezes like that of April 2020; NWS says the last comparable crop losses came in 1997 and 1999.",
+    "why": "NWS gives 1997 and 1999 as years of similar crop damage, not as April freezes."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Summer thunderstorms bring lightning, which started the Pine Gulch Fire, but no damaging windstorm or hail event at Palisade was found in the sources reviewed.",
+    "now": "Summer thunderstorms bring lightning, which started the Pine Gulch Fire, but the 1991 appellation rule calls high winds unusual and hail damage localized and usually slight.",
+    "why": "Added the ATF rule’s own statement on wind and hail, which supports the low level."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "A small town with a tight housing stock: the 2020 census counted 1,254 housing units, with homeowner vacancy at 0.5% and rental vacancy at 6.8%; Interstate 70 runs along its northern edge, and Grand Junction, about 18 km west, has the region’s airport and an Amtrak station.",
+    "now": "A small town: the 2020 census counted 1,254 housing units, with homeowner vacancy at 0.5% and rental vacancy at 6.8%; Interstate 70 runs along its northern edge, and Grand Junction, about 18 km west, has the region’s airport and an Amtrak station.",
+    "why": "“Tight housing stock” is not stated by the source and a 6.8% rental vacancy does not show it."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "Mesa County seat about 18 km west, with the regional airport, an Amtrak station on the California Zephyr and the valley’s main hospitals.",
+    "now": "Mesa County seat about 18 km west, with the regional airport, an Amtrak station on the California Zephyr and St. Mary’s and Community hospitals.",
+    "why": "The source names St. Mary’s Regional Hospital and Community Hospital; “the valley’s main hospitals” was not stated."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "BLM rim and bench lands east of town with views of the Grand Valley, the Colorado River, the Little Book Cliffs and the Grand Mesa; BLM maps show a seasonal closure beginning 1 December.",
+    "now": "BLM rim and bench lands east of town with views of the Grand Valley, the Colorado River, the Little Book Cliffs and the Grand Mesa; the BLM travel map marks seasonal route closures from 1 December to 1 May.",
+    "why": "BLM Travel Management Map 11 (Palisade) gives the full window: closed December 1 – May 1."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 6 °C and nights near −6 °C, with snow on the ground on only about 32 days; the Palisade station’s normal snowfall is about 33 cm a year. Dry air lets frosty mornings warm by about 12 °C by afternoon.",
+    "now": "Afternoons near 6 °C and nights near −6 °C, with snow on the ground on only about 32 days; the Palisade station’s normal snowfall is about 33 cm a year. Frosty mornings typically warm by about 12 °C by afternoon.",
+    "why": "Winter relative humidity in the sheet is about 60–64%; “dry air” as the cause is unsupported."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Further out, EPA expects drier soils, summer rain more likely to decrease than increase, and longer dry spells, all of which would make droughts more severe. In the editor’s reading the decisive question for Palisade is river water rather than frost; no source reviewed quantifies how bloom dates or freeze risk will change in the valley.",
+    "now": "EPA notes that soils have already grown drier in most of Colorado and expects summer rain to be more likely to decrease than increase in the decades to come, with longer dry spells, all of which would make droughts more severe. In the editor’s reading the decisive question for Palisade is river water rather than frost; no source reviewed quantifies how bloom dates or freeze risk will change in the valley.",
+    "why": "EPA reports drier soils as an observed change, not a projection, and gives no date horizon."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "In the editor’s reading, the canyon’s night drainage depends on terrain rather than on a particular temperature, so it should persist as the climate warms; what it cannot protect is the supply of Colorado River water on which every orchard and garden here depends.",
+    "now": "In the editor’s reading, the canyon’s night drainage depends on terrain rather than on a particular temperature, so it should persist as the climate warms; what it cannot protect is the supply of Colorado River water on which the orchards and gardens here depend.",
+    "why": "“Every” is not supported by a source."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "and the atlas record, a 1 km grid checked against the Palisade station, is too coarse to show it.",
+    "now": "…is probably too coarse to show it.",
+    "why": "Grid resolution is an inference; stated as one."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "tall towers with propellers that pull warmer air down into the orchard",
+    "now": "propellers on towers that mix warmer air from above down into the orchard",
+    "why": "Wind machines mix warmer air from the top of the inversion with the cold air near the ground (Ontario guidance)."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "but Mesa County’s ban on alcohol in 1909 and statewide prohibition in 1916 led farmers to replace vines with peaches.",
+    "now": "…cut the wine trade, and after national Prohibition began in 1919 farmers pulled out vines in favour of peaches.",
+    "why": "The AVA article ties the vine removal to the 18th Amendment (1919) and federal Prohibition, not to the 1909 and 1916 bans."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "The town is older than average",
+    "now": "The 2020 census gave a median age of 45.1",
+    "why": "No source gives the comparison “older than average”."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The cliffs that named the town are Mesaverde Group sandstones, shoreline sands laid down in the Cretaceous.",
+    "now": "The cliffs above town and the walls of De Beque Canyon are Mesaverde Group rock, shoreline sands laid down in the Cretaceous.",
+    "why": "The geology source describes De Beque Canyon’s walls and Mount Garfield; it does not say which cliffs the town was named for."
+   },
+   {
+    "field": "history.why",
+    "was": "On spring evenings, air chilled on the high ground drains down through the canyon … and growers still watch the wind on every frosty April night.",
+    "now": "In the late evening, air chilled on the high ground drains downhill … (closing clause removed)",
+    "why": "NWS says late evening, not spring specifically; the closing clause had no source."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 15 °C in March to 25 °C in May, and nights from near 0 °C to 9 °C. This is the anxious season: peach blossoms and young fruit are damaged near −2 °C, so on clear cold nights growers count on the canyon wind or their wind machines.",
+    "now": "Blossom time is a race with frost: March afternoons reach about 15 °C but nights sit near 0 °C, and by May it is 25 °C by day and 9 °C at night. This is the anxious season: peach blossoms and young fruit are damaged near −2 °C, so on clear cold nights growers count on the canyon wind or their wind machines.",
+    "why": "2026-12-08 voice check: sentence pattern repeated across places; figures unchanged."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons ease from about 28 °C in September to 12 °C in November. September and October are the wettest months, at about 35–37 mm each, and the Palisade station’s average first freeze comes around 22 October, about 11 days later than at Grand Junction’s airport.",
+    "now": "Harvest heat lingers into September at about 28 °C before afternoons fall to about 12 °C in November. September and October are the wettest months, at about 35–37 mm each, and the Palisade station’s average first freeze comes around 22 October, about 11 days later than at Grand Junction’s airport.",
+    "why": "2026-12-08 voice check: sentence pattern repeated across places; figures unchanged."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 6 °C and nights near −6 °C, with snow on the ground on only about 32 days; the Palisade station’s normal snowfall is about 33 cm a year. Frosty mornings typically warm by about 12 °C by afternoon.",
+    "now": "Winter is short and fairly dry: about 6 °C in the afternoon and −6 °C at night, and snow covers the ground on only about 32 days; the Palisade station’s normal snowfall is about 33 cm a year. Frosty mornings typically warm by about 12 °C by afternoon.",
+    "why": "2026-12-08 voice check: sentence pattern repeated across places; figures unchanged."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.why",
+    "claim": "growers still watch the wind on every frosty April night",
+    "why": "No source found."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Ravola typical profile slightly alkaline at pH 7.7",
+    "why": "Could not confirm the pH figure; the series page host is unreachable and search results did not show it."
+   }
+  ]
+ }
+}

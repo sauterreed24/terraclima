@@ -423,6 +423,20 @@
    "homeValueToIncome": 4.4,
    "rentersPaying30PctOrMore": 46.4
   },
+  "chelan-wa": {
+   "geoId": "1600000US5311615",
+   "geography": "Chelan city, Washington",
+   "level": "place",
+   "population": 4350,
+   "medianHomeValueUsd": 518000,
+   "medianHomeValueMoeUsd": 121227,
+   "medianHouseholdIncomeUsd": 82637,
+   "medianHouseholdIncomeMoeUsd": 25071,
+   "medianGrossRentUsd": 1368,
+   "medianGrossRentMoeUsd": 134,
+   "homeValueToIncome": 6.3,
+   "rentersPaying30PctOrMore": 35.2
+  },
   "clayton-ga": {
    "geoId": "1600000US1316656",
    "geography": "Clayton city, Georgia",
@@ -927,6 +941,20 @@
    "homeValueToIncome": 5.9,
    "rentersPaying30PctOrMore": 54.1
   },
+  "homer-ak": {
+   "geoId": "1600000US0233140",
+   "geography": "Homer city, Alaska",
+   "level": "place",
+   "population": 5877,
+   "medianHomeValueUsd": 388400,
+   "medianHomeValueMoeUsd": 20629,
+   "medianHouseholdIncomeUsd": 74449,
+   "medianHouseholdIncomeMoeUsd": 1854,
+   "medianGrossRentUsd": 1238,
+   "medianGrossRentMoeUsd": 58,
+   "homeValueToIncome": 5.2,
+   "rentersPaying30PctOrMore": 53.3
+  },
   "homestead-fl": {
    "geoId": "1600000US1232275",
    "geography": "Homestead city, Florida",
@@ -1010,6 +1038,20 @@
    "medianGrossRentMoeUsd": 55,
    "homeValueToIncome": 3.6,
    "rentersPaying30PctOrMore": 46.8
+  },
+  "idyllwild-ca": {
+   "geoId": "1600000US0636203",
+   "geography": "Idyllwild-Pine Cove CDP, California",
+   "level": "place",
+   "population": 3957,
+   "medianHomeValueUsd": 532400,
+   "medianHomeValueMoeUsd": 59301,
+   "medianHouseholdIncomeUsd": 73678,
+   "medianHouseholdIncomeMoeUsd": 15524,
+   "medianGrossRentUsd": 1554,
+   "medianGrossRentMoeUsd": 411,
+   "homeValueToIncome": 7.2,
+   "rentersPaying30PctOrMore": 62.8
   },
   "international-falls-mn": {
    "geoId": "1600000US2731040",
@@ -1445,6 +1487,20 @@
    "homeValueToIncome": 6.3,
    "rentersPaying30PctOrMore": null
   },
+  "mount-shasta-ca": {
+   "geoId": "1600000US0649852",
+   "geography": "Mount Shasta city, California",
+   "level": "place",
+   "population": 3182,
+   "medianHomeValueUsd": 330200,
+   "medianHomeValueMoeUsd": 65796,
+   "medianHouseholdIncomeUsd": 47917,
+   "medianHouseholdIncomeMoeUsd": 19961,
+   "medianGrossRentUsd": 1406,
+   "medianGrossRentMoeUsd": 231,
+   "homeValueToIncome": 6.9,
+   "rentersPaying30PctOrMore": 79.4
+  },
   "mount-washington-nh": {
    "geoId": "0500000US33007",
    "geography": "Coos County, New Hampshire",
@@ -1640,6 +1696,20 @@
    "medianGrossRentMoeUsd": 417,
    "homeValueToIncome": 3.4,
    "rentersPaying30PctOrMore": 31.9
+  },
+  "palisade-co": {
+   "geoId": "1600000US0856970",
+   "geography": "Palisade town, Colorado",
+   "level": "place",
+   "population": 2584,
+   "medianHomeValueUsd": 404600,
+   "medianHomeValueMoeUsd": 122545,
+   "medianHouseholdIncomeUsd": 80587,
+   "medianHouseholdIncomeMoeUsd": 29239,
+   "medianGrossRentUsd": 1203,
+   "medianGrossRentMoeUsd": 197,
+   "homeValueToIncome": 5,
+   "rentersPaying30PctOrMore": 60
   },
   "palm-springs-ca": {
    "geoId": "1600000US0655254",
@@ -2214,6 +2284,20 @@
    "medianGrossRentMoeUsd": 81,
    "homeValueToIncome": 5.9,
    "rentersPaying30PctOrMore": 43.2
+  },
+  "west-glacier-mt": {
+   "geoId": "1600000US3079075",
+   "geography": "West Glacier CDP, Montana",
+   "level": "place",
+   "population": 263,
+   "medianHomeValueUsd": 497600,
+   "medianHomeValueMoeUsd": 122666,
+   "medianHouseholdIncomeUsd": 90000,
+   "medianHouseholdIncomeMoeUsd": 21317,
+   "medianGrossRentUsd": 1008,
+   "medianGrossRentMoeUsd": 344,
+   "homeValueToIncome": 5.5,
+   "rentersPaying30PctOrMore": null
   },
   "wichita-mountains-ok": {
    "geoId": "1600000US4047350",

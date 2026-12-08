@@ -199,7 +199,9 @@ const SUMMER_CUE = /\b(?:july|august|june|summer|summertime|jul|aug|jun|hottest|
 
 function checkConsistency(p: Place, where: string, text: string) {
   const elev = p.elevationM;
-  if (elev > 0) {
+  // Nearby-contrast and settlement notes describe another place, so their elevations are that place's.
+  const aboutAnotherPlace = /^(?:[a-z-]+:)?(?:nearbyContrast|settlement)\[/.test(where.replace(/^[a-z0-9-]+:/, ""));
+  if (elev > 0 && !aboutAnotherPlace) {
     const elevRE = /(\b(?:at|elevation(?:\s+of)?|sits\s+at|rises\s+to|perched\s+at|up\s+to)\s+)(\d{3,}(?:,\d{3})?)\s*m\b/gi;
     for (const m of text.matchAll(elevRE)) {
       const before = text.substring(Math.max(0, (m.index ?? 0) - 70), m.index ?? 0);
@@ -216,7 +218,7 @@ function checkConsistency(p: Place, where: string, text: string) {
       // at N m". Skip if a capitalized multi-word phrase (not at start of
       // sentence) appears in the 60 chars just before the claim.
       const priorClause = before.replace(/[.!?]\s+/g, " | ").split("|").pop() || before;
-      if (/\b[A-Z][a-zA-Z]+(?:\s+(?:de\s+)?[A-Z][a-zA-Z]+){0,3}\s+(?:inland|above|at|below|south\s+of|north\s+of|east\s+of|west\s+of)\b/.test(priorClause)) continue;
+      if (/\b[A-Z][a-zA-Z]+(?:\s+(?:de\s+)?[A-Z][a-zA-Z]+){0,3},?\s+(?:inland|above|at|below|south\s+of|north\s+of|east\s+of|west\s+of)\b/.test(priorClause)) continue;
       const claimed = parseFloat(m[2].replace(/,/g, ""));
       if (!isFinite(claimed)) continue;
       const drift = Math.abs(claimed - elev);
