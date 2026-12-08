@@ -166,7 +166,7 @@
    },
    {
     "label": "Stehekin, WA",
-    "note": "At the head of Lake Chelan, reachable only by boat, floatplane or trail; NOAA’s 1991–2020 normals give it about 940 mm of precipitation and about 330 cm of snowfall a year, against Chelan’s rain-shadow dryness at the foot of the lake."
+    "note": "At the head of Lake Chelan, reachable only by boat, floatplane, trail or, in summer, a small grass airstrip; NOAA’s 1991–2020 normals give it about 940 mm of precipitation and about 330 cm of snowfall a year, against Chelan’s rain-shadow dryness at the foot of the lake."
    }
   ],
   "scores": {
@@ -274,7 +274,7 @@
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "Hot and very dry from June to September, with afternoons near 30 °C, rain on only two or three days a month in July and August at the Chelan station, and nights that fall about 16 °C below the afternoon; winter is short, grey and close to freezing at midday.",
+  "feel": "Hot and very dry in high summer, with July and August afternoons near 31 °C, rain on only two or three days a month in July and August at the Chelan station, and nights that fall about 16 °C below the afternoon; winter is short, grey and close to freezing at midday.",
   "seasons": {
    "winter": "Winter days barely clear freezing, at about 2 °C, and nights fall to about −5 °C; snow covers the ground on about 41 days in the grid record; the Chelan station’s normal snowfall is about 52 cm. December is the wettest month, about 65 mm, and winter brings almost half the year’s precipitation.",
    "spring": "April afternoons reach about 17 °C and May about 22 °C, and spring rain is light. A winemaker quoted in the wine-region petition ties the area’s later spring bud break to the mountains close above the lake.",
@@ -1187,6 +1187,18 @@
     "was": "Afternoons near 2 °C and nights near −5 °C, with snow on the ground on about 41 days in the grid record; the Chelan station’s normal snowfall is about 52 cm. December is the wettest month, about 65 mm, and winter brings almost half the year’s precipitation.",
     "now": "Winter days barely clear freezing, at about 2 °C, and nights fall to about −5 °C; snow covers the ground on about 41 days in the grid record; the Chelan station’s normal snowfall is about 52 cm. December is the wettest month, about 65 mm, and winter brings almost half the year’s precipitation.",
     "why": "2026-12-08 voice check: sentence pattern repeated across places; figures unchanged."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "At the head of Lake Chelan, reachable only by boat, floatplane or trail; NOAA’s 1991–2020 normals give it about 940 mm of precipitation and about 330 cm of snowfall a year, against Chelan’s rain-shadow dryness at the foot of the lake.",
+    "now": "At the head of Lake Chelan, reachable only by boat, floatplane, trail or, in summer, a small grass airstrip; NOAA’s 1991–2020 normals give it about 940 mm of precipitation and about 330 cm of snowfall a year, against Chelan’s rain-shadow dryness at the foot of the lake.",
+    "why": "2026-12-08 third-pass re-check: Stehekin also has a seasonal airstrip (June–September)."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Hot and very dry from June to September, with afternoons near 30 °C, rain on only two or three days a month in July and August at the Chelan station, and nights that fall about 16 °C below the afternoon; winter is short, grey and close to freezing at midday.",
+    "now": "Hot and very dry in high summer, with July and August afternoons near 31 °C, rain on only two or three days a month in July and August at the Chelan station, and nights that fall about 16 °C below the afternoon; winter is short, grey and close to freezing at midday.",
+    "why": "2026-12-08 third-pass re-check: in the record June and September afternoons average about 25–26 °C; July and August about 31 °C."
    }
   ],
   "removed": [

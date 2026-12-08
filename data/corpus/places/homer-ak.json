@@ -123,7 +123,7 @@
    "extremeHeat": {
     "level": "very-low",
     "trend": "worsening",
-    "note": "The station-corrected record has no days above 35 °C; Homer’s highest reading on record is 27 °C, on 10 July 1993."
+    "note": "The station-corrected record has no days above 35 °C; Homer’s highest quality-checked reading is 27 °C, on 10 July 1993."
    },
    "extremeCold": {
     "level": "moderate",
@@ -1328,6 +1328,12 @@
     "was": "Visitors come for halibut and salmon fishing, the spit and harbour, seabirds and the May shorebird migration, the refuge visitor centre and Pratt Museum, and water taxis to Kachemak Bay State Park and Halibut Cove.",
     "now": "Visitors come for halibut and salmon fishing, the spit and harbor, seabirds and the May shorebird migration, the refuge visitor centre and Pratt Museum, and water taxis to Kachemak Bay State Park and Halibut Cove.",
     "why": "2026-12-08: US spelling for a US place."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The station-corrected record has no days above 35 °C; Homer’s highest reading on record is 27 °C, on 10 July 1993.",
+    "now": "The station-corrected record has no days above 35 °C; Homer’s highest quality-checked reading is 27 °C, on 10 July 1993.",
+    "why": "2026-12-08 third-pass re-check: a raw 29 °C reading in July 2011 failed NOAA's consistency check."
    }
   ],
   "removed": [

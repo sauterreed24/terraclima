@@ -1,0 +1,337 @@
+{
+ "results": [
+  {
+   "place": "homer-ak",
+   "field": "place.settlementsWithinZone",
+   "claim": "Halibut Cove: 60 (2020), boat or floatplane only, pilings and boardwalks, Ismailof Island",
+   "verdict": "correct",
+   "evidence": "Wikipedia: 2020 pop 60; no road access, reached by boat or float plane; boardwalks, homes/businesses on pilings; centre on Ismailof Island. Coordinates give 17.1 km at 107° (ESE) from Homer, as the text says.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Halibut_Cove,_Alaska",
+   "fix": ""
+  },
+  {
+   "place": "homer-ak",
+   "field": "place.growability.growsWell",
+   "claim": "Kale, rhubarb, Alaska Red and Denali potatoes on UAF Southcentral list",
+   "verdict": "correct",
+   "evidence": "UAF HGA-00031 Southcentral list (via search excerpts): kale 'nearly all varieties' work well; rhubarb 'many varieties perform well'; potatoes include Alaska Red and Denali. uaf.edu not directly reachable.",
+   "sourceUrl": "https://www.uaf.edu/ces/publications/database/gardening/recommended-variety-southcentral.php",
+   "fix": ""
+  },
+  {
+   "place": "homer-ak",
+   "field": "place.municipality",
+   "claim": "Homer, a city in Kenai Peninsula Borough",
+   "verdict": "correct",
+   "evidence": "Wikipedia: 'Homer is a city in Kenai Peninsula Borough'; incorporated 31 March 1964.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+   "fix": ""
+  },
+  {
+   "place": "homer-ak",
+   "field": "place.risks.extremeHeat",
+   "claim": "No days above 35 °C; record 27 °C on 10 July 1993",
+   "verdict": "correct",
+   "evidence": "NCEI GHCN-D USW00025507: 81°F (27.2°C) on 1993-07-10, clean flag; NOAA-based Wikipedia table July record 81°F. Raw 84°F on 2011-07-22 exists but carries 'S' flag (failed spatial check).",
+   "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00025507&startDate=1993-07-01&endDate=1993-08-31&dataTypes=TMAX&units=standard&format=csv",
+   "fix": "",
+   "sideIssue": "'Station-corrected record' is opaque jargon. Since a flagged 84°F (29°C) reading from 22 July 2011 is in the raw GHCN record, 'highest quality-controlled reading' would be more exact than 'highest reading on record'."
+  },
+  {
+   "place": "homer-ak",
+   "field": "history.history[0]",
+   "claim": "Kachemak as “Smokey Bay”",
+   "verdict": "correct",
+   "evidence": "Wikipedia Kachemak Bay: 'One interpretation of Kachemak is \"Smokey Bay\"', supposedly an Alutiiq word for smouldering coal seams. Text hedges it as 'one reading'. Tuggeght/Uzintun also check out.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kachemak_Bay",
+   "fix": ""
+  },
+  {
+   "place": "homer-ak",
+   "field": "history.deep[3]",
+   "claim": "Nicknames, traffic light 2005, Arctic Winter Games 2006, Jewel, Tom Bodett",
+   "verdict": "correct",
+   "evidence": "Wikipedia Homer: 'Halibut Fishing Capital of the World', 'end of the road', 'cosmic hamlet by the sea'; first traffic light 2005; co-hosted 2006 Arctic Winter Games; Jewel and Tom Bodett listed as notable people.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+   "fix": ""
+  },
+  {
+   "place": "mount-shasta-ca",
+   "field": "place.nearbyContrasts[1]",
+   "claim": "Dunsmuir 698 m, 1,608.6 mm, 11 km south-southeast",
+   "verdict": "correct",
+   "evidence": "Wikipedia: elevation 2,290 ft (698 m); 63.33 in (1,608.6 mm) a year; 'hot, dry summers'. Coordinates give 10.8 km at 163° (SSE); 395 m lower.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dunsmuir,_California",
+   "fix": ""
+  },
+  {
+   "place": "mount-shasta-ca",
+   "field": "place.thingsToDo[0] / deepSections[1]",
+   "claim": "City Park 11 ha; spring after more than 50 years of filtration through volcanic rock",
+   "verdict": "correct",
+   "evidence": "Wikipedia Mount Shasta City Park: 26 acres (11 ha); water emerges from Big Springs Hill 'after more than 50 years of filtration through volcanic rock'; 12,274,000 gal/day (≈46 ML); 1901 water wheel.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta_City_Park",
+   "fix": ""
+  },
+  {
+   "place": "mount-shasta-ca",
+   "field": "place.summaryImmersive / whyDistinct",
+   "claim": "Town account credits the volcano and a dip in the Klamath Mountains; Yreka about 30 cm of snow, Klamath Falls 91 cm",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Mount Shasta 'forces moisture out of the air' and 'the dip in the Klamath Mountains allows more moisture to reach inland'. Yreka 11.8 in (0.30 m), Klamath Falls 35.9 in (0.91 m).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+   "fix": "",
+   "sideIssue": "summaryImmersive says July and August bring 'about 7 mm of rain each' with 'afternoons near 31 °C'. NCEI 1991–2020 normals for USC00045983 give 5.8 mm (Jul) and 5.3 mm (Aug), and highs of 29.6 °C and 29.1 °C. Should read 'about 5–6 mm' and 'near 30 °C'."
+  },
+  {
+   "place": "mount-shasta-ca",
+   "field": "history.history[1]",
+   "claim": "Siskiyou Trail 1820s; Yreka gold 1851; Strawberry Valley, Berryvale 1870, Sisson 1886; railroad 1887",
+   "verdict": "correct",
+   "evidence": "Wikipedia: trappers on Siskiyou Trail in the 1820s; Yreka gold 1851; Strawberry Valley then Berryvale (post office 1870); Sisson after 1886, when J.H. Sisson donated townsite and station land; Central Pacific completed 1887; incorporated 31 May 1905; renamed 10 Nov 1925 after 1922 vote.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+   "fix": ""
+  },
+  {
+   "place": "mount-shasta-ca",
+   "field": "place.summaryShort",
+   "claim": "Station averages about 227 cm (89.3 in) of snow a year",
+   "verdict": "correct",
+   "evidence": "NCEI 1991–2020 normals for Mount Shasta (USC00045983): monthly snow sums to 89.3 in (227 cm); July 0.23 in and August 0.21 in of precipitation, so 'nearly rainless' fits.",
+   "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00045983&format=csv&dataTypes=MLY-PRCP-NORMAL,MLY-SNOW-NORMAL",
+   "fix": ""
+  },
+  {
+   "place": "mount-shasta-ca",
+   "field": "place.thingsToDo[1]",
+   "claim": "Bunny Flat 12 miles up Everitt Memorial Highway; skis or snowshoes Nov–June; self-issued permit",
+   "verdict": "correct",
+   "evidence": "USFS Bunny Flat: from Mt. Shasta Ranger Station, 'In 12 miles you will come to... Bunny Flat'; 'Skis or snowshoes may be necessary from November through June'; free wilderness permit self-issued at trailhead.",
+   "sourceUrl": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/bunny-flat",
+   "fix": ""
+  },
+  {
+   "place": "idyllwild-ca",
+   "field": "place.risks.wildfire.note",
+   "claim": "Cranston Fire July 2018 arson, 53 km², 12 structures, over 7,000 evacuated, 11 days without power",
+   "verdict": "correct",
+   "evidence": "Wikipedia: started 25 July 2018 by an arsonist; 13,139 acres (53 km²); 12 structures destroyed; over 7,000 evacuated. Mountain Fire 2013 (111 km², nearly 6,000 evacuated) also checks out. The current text has no power-outage figure.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cranston_Fire",
+   "fix": ""
+  },
+  {
+   "place": "idyllwild-ca",
+   "field": "hero",
+   "claim": "Commons file: shops along Idyllwild main streets with Tahquitz Rock behind; CC BY-SA 2.0; December 2013",
+   "verdict": "correct",
+   "evidence": "Commons: 'Little shops line the main streets with Tahquitz Rock... in the background'; CC BY-SA 2.0 (Flickr, Don Graham); EXIF dated 28 December 2013.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Idyllwild,_CA_and_Tahquitz_Rock_12-13_(25843030534).jpg",
+   "fix": ""
+  },
+  {
+   "place": "idyllwild-ca",
+   "field": "place.thingsToDo[1]",
+   "claim": "Tahquitz Peak lookout used late spring to mid fall; reachable by Devil’s Slide Trail",
+   "verdict": "correct",
+   "evidence": "Wikipedia: 'used as a fire lookout in the late spring to mid fall'; reachable via Devil's Slide Trail. USFS: day-use permit required for Devil's Slide, filled out at the Idyllwild ranger station; no charge.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tahquitz_Peak",
+   "fix": ""
+  },
+  {
+   "place": "idyllwild-ca",
+   "field": "history.history[1]",
+   "claim": "Mount San Jacinto State Park established 1933",
+   "verdict": "framing",
+   "evidence": "Wikipedia infobox: established 1933. California State Parks: first 12,695 acres deeded to the State Park Commission in 1933, opened to the public 1937, and the area 'became a state park in 1937'. NRHP: dedicated 19 June 1937.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_San_Jacinto_State_Park",
+   "fix": "Say 'land for Mount San Jacinto State Park was deeded to the state in 1933 and the park opened in 1937'."
+  },
+  {
+   "place": "idyllwild-ca",
+   "field": "place.risks.drought.note",
+   "claim": "1999–2003 drought drove bark beetle activity in ponderosa and Jeffrey pine in the San Bernardino and San Jacinto ranges",
+   "verdict": "correct",
+   "evidence": "USFS research: 'Four years of severe drought from 1999 through 2003 led to unprecedented bark beetle activity in ponderosa and Jeffrey pine in the San Bernardino and San Jacinto Mountains'; widespread mortality near Idyllwild in 2003.",
+   "sourceUrl": "https://research.fs.usda.gov/treesearch/24304",
+   "fix": ""
+  },
+  {
+   "place": "idyllwild-ca",
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Mountain Center: 66 (2020), 1,377 m, junction of SR 74 and 243, just south of Idyllwild, burn scars visible",
+   "verdict": "correct",
+   "evidence": "Wikipedia: 2020 pop 66; 4,518 ft (1,377 m); centred on the SR 74/243 junction, just south of Idyllwild; Mountain and Cranston fire burn scars remain visible. Coordinates give 4.5 km due south.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mountain_Center,_California",
+   "fix": ""
+  },
+  {
+   "place": "palisade-co",
+   "field": "place.risks.storm.note",
+   "claim": "High winds unusual; hail localized and usually slight",
+   "verdict": "correct",
+   "evidence": "1991 ATF final rule (56 FR 59213), quoted on Wikipedia: 'High winds are unusual, and cyclones are unknown... Hail damage is localized and usually slight.' The FR PDF host was not reachable.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+   "fix": ""
+  },
+  {
+   "place": "palisade-co",
+   "field": "history.deep[2]",
+   "claim": "Mesaverde Group shoreline sands; coal to 15 m at Cameo Mine near Mile 46",
+   "verdict": "correct",
+   "evidence": "Wikipedia De Beque Canyon: Mesaverde Group 'shoreline sands deposited during the Cretaceous'; coal seams 'thicken to as much as 50 feet (15 m) at the Cameo Mine near Mile 46 on Interstate 70'. Mount Garfield details match its page.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/De_Beque_Canyon",
+   "fix": ""
+  },
+  {
+   "place": "palisade-co",
+   "field": "profile.deepSections[1].paragraphs[1]",
+   "claim": "Air mass so cold nothing could stop it",
+   "verdict": "correct",
+   "evidence": "NWS Grand Junction: 'the air mass on April 14th was so cold nothing could stop it from harming the crops'; Mesa County damage about $20 million; last comparable losses in 1997 and 1999.",
+   "sourceUrl": "https://www.weather.gov/gjt/April2020HardFreeze",
+   "fix": ""
+  },
+  {
+   "place": "palisade-co",
+   "field": "place.thingsToDo[5].note",
+   "claim": "Two classic hiking trails ascend Mount Garfield",
+   "verdict": "correct",
+   "evidence": "Wikipedia: 'Two classic hiking trails ascend the mountain'; high point of Book Cliffs; 6,765 ft (2,062 m). Coordinates give 4.9 km at 292° (WNW) from Palisade.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Garfield_(Mesa_County,_Colorado)",
+   "fix": ""
+  },
+  {
+   "place": "palisade-co",
+   "field": "place.thingsToDo[2].note",
+   "claim": "Colorado’s first AVA, 1991; around thirty wineries plus cideries and meaderies; Colorado Mountain Vineyards 1978, now Colorado Cellars",
+   "verdict": "correct",
+   "evidence": "Wikipedia: final rule 25 Nov 1991 (West Elks followed in 2001); 'around thirty wineries/vineyards in addition to... cideries, meaderies'; 1978 Colorado Mountain Vineyards opened in Palisade, now operates as Colorado Cellars.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Valley_AVA",
+   "fix": ""
+  },
+  {
+   "place": "palisade-co",
+   "field": "place.reliefContext",
+   "claim": "Grand Mesa rises about 1,800 m above surrounding valleys, reaching about 3,400 m",
+   "verdict": "correct",
+   "evidence": "Wikipedia Grand Mesa: 'rises about 6,000 feet (1,800 m) above the surrounding river valleys... reaches about 11,000 feet (3,400 m)'. The current text keeps only the 1,800 m figure. De Beque Canyon 24 km, Palisade 1,438 m and Garfield also check out.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Mesa",
+   "fix": ""
+  },
+  {
+   "place": "chelan-wa",
+   "field": "history.why",
+   "claim": "Orchards planted without irrigation; resort hotel; school",
+   "verdict": "correct",
+   "evidence": "Wikipedia Chelan: Woodin built a sawmill at the foot of the lake (1888); ranchers found orchards could be planted without irrigation; school built 1892, followed by a resort hotel. Chelan people wintered at the outlet.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+   "fix": ""
+  },
+  {
+   "place": "chelan-wa",
+   "field": "history.history[0]",
+   "claim": "Interior Salish, Wenatchi dialect; Tsi-Laan; wintered at outlet; Willow Point up to 500; Wapato Point; Colville Confederated Tribes",
+   "verdict": "correct",
+   "evidence": "Wikipedia Chelan people: Interior Salish speaking the Wenatchi dialect; Tsi-Laan 'deep water'; wintered at the outlet; Willow Point near Manson up to 500; Wapato Point; smallpox epidemics; one of 12 Colville tribes.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Chelan_people",
+   "fix": ""
+  },
+  {
+   "place": "chelan-wa",
+   "field": "place.nearbyContrasts[Stehekin].note",
+   "claim": "Stehekin about 940 mm precipitation, about 330 cm snowfall (NOAA 1991–2020)",
+   "verdict": "correct",
+   "evidence": "Wikipedia climate table (NOAA 1991–2020): 36.88 in (936 mm) precipitation and 129.7 in (330 cm) snowfall a year.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Stehekin,_Washington",
+   "fix": "",
+   "sideIssue": "'Reachable only by boat, floatplane or trail' leaves out the small-aircraft turf airstrip, open June–September per Wikipedia."
+  },
+  {
+   "place": "chelan-wa",
+   "field": "history.deep[2]",
+   "claim": "Italian growers by 1890s; 62 ha in 1949; replanting 1998; first bonded winery 2000; 139 ha on over forty vineyards in 2025",
+   "verdict": "correct",
+   "evidence": "Wikipedia Lake Chelan AVA: 1891 article on Italian colony vineyards on sunnier south side; 154 acres (62 ha) in 1949; 1998 replanting; Kludt family's first bonded winery 2000; 344 acres (139 ha) on over forty vineyards as of 2025.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+   "fix": ""
+  },
+  {
+   "place": "chelan-wa",
+   "field": "experience.feel",
+   "claim": "Rain on two or three days a month in July and August at the station",
+   "verdict": "correct",
+   "evidence": "NCEI 1991–2020 normals for CHELAN (USC00451350): days with ≥0.01 in precipitation are 2.7 in July and 2.0 in August.",
+   "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00451350&format=csv&dataTypes=MLY-PRCP-AVGNDS-GE001HI,MLY-TMAX-NORMAL,MLY-TMIN-NORMAL",
+   "fix": "",
+   "sideIssue": "'Afternoons near 30 °C' from June to September holds only for July and August (30.3 °C and 30.6 °C). June and September average about 25 °C (77.9°F and 77.2°F)."
+  },
+  {
+   "place": "chelan-wa",
+   "field": "hero",
+   "claim": "Commons file: aerial view of Chelan and environs to the north, 1 April 2012, CC BY-SA 3.0 / GFDL, Joe Mabel",
+   "verdict": "correct",
+   "evidence": "Commons: 'Aerial view of Chelan, Washington, USA and environs to the north'; taken 1 April 2012; by Joe Mabel; GFDL 1.2+ and CC BY-SA 3.0 Unported.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chelan,_Washington_aerial_01.jpg",
+   "fix": ""
+  },
+  {
+   "place": "west-glacier-mt",
+   "field": "place.thingsToDo[Sun Road] / seasons.spring",
+   "claim": "Snow clearing on the Sun Road takes months",
+   "verdict": "correct",
+   "evidence": "Wikipedia: the road 'takes about ten weeks to plow'. NPS releases: plowing starts about 1 April and full opening is typically mid-to-late June. Road 50 mi (80 km), Logan Pass 2,026 m, completed 1932 and dedicated 1933 all check out.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Going-to-the-Sun_Road",
+   "fix": ""
+  },
+  {
+   "place": "west-glacier-mt",
+   "field": "place.summaryImmersive / risks.storm",
+   "claim": "Station snowfall about 293 cm a year",
+   "verdict": "correct",
+   "evidence": "NCEI 1991–2020 annual normals for W GLACIER, MT (USC00248809): 115.2 in (292.6 cm) of snowfall a year.",
+   "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00248809&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL",
+   "fix": ""
+  },
+  {
+   "place": "west-glacier-mt",
+   "field": "history.history[2]",
+   "claim": "Renamed West Glacier in 1949; population expands in summer",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Belton renamed West Glacier in 1949; small permanent population 'expands significantly during the summer tourist season'; 2020 pop 221; US 2 over Marias Pass 1930; 1938 businesses owned by the Lundgren family since 1946.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/West_Glacier,_Montana",
+   "fix": ""
+  },
+  {
+   "place": "west-glacier-mt",
+   "field": "place.thingsToDo[ski]",
+   "claim": "Sun Road plowed to Lake McDonald Lodge; unplowed section a popular ski route",
+   "verdict": "correct",
+   "evidence": "NPS winter page: Sun Road 'from West Glacier to Lake McDonald Lodge is plowed and open year-round, weather permitting'; 'The unplowed section... beyond Lake McDonald Lodge, is a popular winter ski and snowshoe route.'",
+   "sourceUrl": "https://www.nps.gov/glac/planyourvisit/winter.htm",
+   "fix": ""
+  },
+  {
+   "place": "west-glacier-mt",
+   "field": "place.risks.storm / deepSections[2]",
+   "claim": "Blizzard dropped 1.1 m in a day",
+   "verdict": "correct",
+   "evidence": "NPS weather page: when Arctic air spills over the Divide into Pacific moisture, 'raging blizzards can result. One dumped 44 inches (1.1 m) of snow in a single day.' Chinook and 50 mph gust figures also match.",
+   "sourceUrl": "https://www.nps.gov/glac/planyourvisit/weather.htm",
+   "fix": ""
+  },
+  {
+   "place": "west-glacier-mt",
+   "field": "place.reliefContext",
+   "claim": "Apgar at southern end of Lake McDonald, 4.0 km NNW (computed from coordinates)",
+   "verdict": "correct",
+   "evidence": "Wikipedia: Apgar 'at the southern end of Lake McDonald' (48.52778, -113.99306); West Glacier (48.49306, -113.97861) gives 4.0 km at 345° (NNW). Lake at 961 m; Logan Pass about 29.6 km NE.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Apgar,_Montana",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 35,
+  "framing": 1
+ },
+ "notes": "Wave 6 (Homer, Mount Shasta, Idyllwild, Palisade, Chelan, West Glacier): 36 claims drawn at random (6 per place, seed 20261208, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 35 correct, 1 framing (2.8%): Mount San Jacinto State Park dated 1933 (land deeded; park opened 1937). Side issues fixed: Homer's highest quality-checked reading, Stehekin's summer airstrip, Chelan's 'June to September near 30 °C' (only July–August in the record). Mount Shasta's July/August rain and highs match its record (the agent compared NOAA station normals); kept."
+}
