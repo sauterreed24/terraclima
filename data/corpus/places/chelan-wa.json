@@ -1,0 +1,1222 @@
+{
+ "id": "chelan-wa",
+ "group": "usa-7",
+ "place": {
+  "id": "chelan-wa",
+  "tier": "A",
+  "country": "USA",
+  "region": "Washington",
+  "municipality": "Chelan",
+  "name": "Chelan",
+  "lat": 47.8344,
+  "lon": -120.0214,
+  "elevationM": 354,
+  "reliefContext": "Chelan sits at the southeast foot of Lake Chelan, an 81 km glacial trough whose surface lies at an elevation of 340 m and whose floor reaches a depth of 453 m. Chelan Butte, above the town, reaches an elevation of about 1,160 m, and the Chelan River drops to the Columbia at Chelan Falls, at an elevation of 237 m.",
+  "biome": "Shrub-steppe on the butte and lower slopes, giving way to open ponderosa pine and mixed conifer forest higher up, with irrigated orchards and vineyards along the lakeshore",
+  "koppen": "Dsa",
+  "archetypes": [
+   "lake-moderated",
+   "orchard-valley",
+   "rain-shadow-sanctuary"
+  ],
+  "drivers": [
+   "lake-effect",
+   "rain-shadow",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "A lake resort and orchard town at the dry foot of Lake Chelan, a glacial trough 453 m deep that local growers credit with softening frost and summer heat.",
+  "summaryImmersive": "Lake Chelan runs 81 km northwest from the town into the Cascades, a fjord-like trough that glaciers cut so deep its floor lies below sea level. Up-lake, at Stehekin, about 940 mm of precipitation falls in a year; at the foot of the lake the grid record gives about 330 mm, because Chelan sits in the Cascade rain shadow. Summers are hot and nearly rainless, with afternoons near 30 °C, and winters hover near freezing by day. Growers have long argued that the lake itself, a store of 19 km³ of water, takes the edge off both extremes; the petition behind the wine region recognised in 2009 backed that with station comparisons, though no modern lakeside-versus-upland study was found. Orchards and about forty wineries share the shore with second homes, and the town is the ferry port for road-less Stehekin. Fire is the hard part: the 2015 Chelan Complex destroyed homes and businesses around the town.",
+  "whyDistinct": "A deep lake heats and cools far more slowly than the land around it, so in autumn and winter it gives back stored summer heat to the air above the shore. The Lake Chelan wine-region petition reported about 90 days a year at or below 0 °C at Chelan against 102 in the Wenatchee Valley and 148 in the Methow, and a vine-killing freeze about once in 17 years rather than every 6–8. The atlas grid itself does not show Chelan’s January nights milder than Wenatchee’s, so the effect is best read as a sheltered strip along the lower shore, not a town-wide warmth; north-west of it, the petition says, cold air draining from the Cascades and mountain shade end the vineyard belt.",
+  "climate": {
+   "tempHighC": [
+    1.1,
+    4.9,
+    11.4,
+    16.9,
+    22.2,
+    26.2,
+    31.8,
+    31.2,
+    25.4,
+    16.4,
+    6.9,
+    1.1
+   ],
+   "tempLowC": [
+    -5.1,
+    -3.9,
+    -0.1,
+    3.2,
+    7.7,
+    11.3,
+    15.1,
+    14.7,
+    10.1,
+    4.2,
+    -0.8,
+    -4.7
+   ],
+   "precipMm": [
+    48.9,
+    31.9,
+    30,
+    14.6,
+    24.8,
+    17.4,
+    7.7,
+    7.6,
+    9.9,
+    27.8,
+    45.4,
+    65.6
+   ],
+   "annualPrecipMm": 331.6,
+   "frostFreeDays": 188,
+   "gdd10": 1562,
+   "hardinessZone": "7a",
+   "diurnalSummerC": 16,
+   "diurnalWinterC": 6.9
+  },
+  "soil": {
+   "texture": "Fine sandy loam formed in volcanic ash, pumice and loess over glacial till (Chelan series), with pumice-rich ash soils on the foothill slopes",
+   "drainage": "good",
+   "phRange": [
+    6.1,
+    7.3
+   ],
+   "waterHolding": "moderate",
+   "notes": "NRCS describes the Chelan series as deep, well-drained soils formed in loess, volcanic ash and pumice over a duripan and dense till, and the Mansonia series, mapped on the east slopes of the Cascades, as neutral (pH 7.2) near the surface and pH 7.0 lower down; the wine-region petition credits Glacier Peak pumice with unusually high water-holding capacity. No published pH range was found, so 6.1–7.3 is an editor’s estimate; the series descriptions were read through search results."
+  },
+  "growability": {
+   "score": 82,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Apples on irrigated lakeside orchard slopes",
+    "Cherries, among the fruit John and Peter Wapato began planting in the valley in 1881",
+    "Riesling and Gewürztraminer, grown in the Lake Chelan wine region",
+    "Pinot Noir and Syrah, also grown in the Lake Chelan wine region",
+    "Black Muscat (“Black Hamburg”) grapes, photographed at Lake Chelan in 1905"
+   ],
+   "tricky": [
+    "Vines and fruit trees north-west of the wine region, where cold air drains from the Cascades and mountains shade the shore",
+    "Anything left unirrigated through July and August, which each average under 10 mm of rain",
+    "Plants rated only for zone 7b or warmer",
+    "Deep-rooted plants where a weakly cemented duripan and dense till lie under the Chelan series soils"
+   ],
+   "orchard": "Orchards here need irrigation and fertilizer, as the 1975 soil survey of the Chelan Area notes, and it found little land left for new orchards. Sites on the gentle lower slopes near the water are the ones growers favour; the petition reports a vine-killing freeze only about once in 17 years.",
+   "homeGarden": "Chelan reads as zone 7a on the 2023 USDA map, though some readings of that map give 7b; the grid’s coldest night of an average year, about −16 °C, fits 7a, and the grid gives about 188 frost-free days and about 1,560 growing degree-days, enough for warm-season crops in the editor’s reading. Summer rain is negligible and the longest dry spell of an average year runs about 60 days, so a garden here means irrigation from May to September."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "In August 2015 three fires merged into the Chelan Complex, forced the evacuation of more than 1,000 residents and destroyed about 85 homes, businesses and other buildings; in August 2026 the lightning-caused Little Giant Fire jumped Lake Chelan and Chelan County declared a state of emergency."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Lake Chelan Dam has regulated the lake since 1927, and no damaging recent flood in town was found for this check; burned slopes can still shed debris in a cloudburst."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The grid gives about 330 mm of precipitation a year and a longest dry spell of about 60 days in an average year; EPA expects declining summer streamflow to reduce the water available for irrigation, on which eastern Washington’s apples depend."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The grid averages about 15 days a year above 35 °C, and the Chelan station’s record high is 44 °C in NOAA’s 1991–2020 normals table; grid summer highs run about 0.5 °C above the 1991–2020 mean."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Frost comes on about 119 nights a year and the coldest night of an average year reaches about −16 °C; the station record is −28 °C, and the wine-region petition reports a vine-killing freeze about once in 17 years."
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Smoke from the 2015 Chelan Complex drifted as far as Seattle, and in August 2026 the Little Giant Fire, after it jumped Lake Chelan, pushed Leavenworth’s air quality index above seven times the traditional maximum."
+   },
+   "storm": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Summer thunderstorms bring lightning, which started the 2026 Little Giant Fire, but no damaging wind or hail event in town was found for this check."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The lake’s walls are steep and burned slopes can shed debris, but no damaging slide near town was found for this check (editor’s judgement)."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland, far from the sea."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "wenatchee-wa",
+    "label": "Wenatchee, WA",
+    "note": "About 51 km south-southwest on the Columbia, without a lake beside it: the wine-region petition counted about 102 days a year at or below 0 °C there against about 90 at Chelan, and twice as many days above 35 °C."
+   },
+   {
+    "placeId": "winthrop-wa",
+    "label": "Winthrop, WA",
+    "note": "About 72 km north in the glacial Methow Valley, which has no lake: the petition counted about 148 days a year at or below 0 °C, and the atlas record gives January nights near −9 °C against about −5 °C at Chelan."
+   },
+   {
+    "label": "Stehekin, WA",
+    "note": "At the head of Lake Chelan, reachable only by boat, floatplane, trail or, in summer, a small grass airstrip; NOAA’s 1991–2020 normals give it about 940 mm of precipitation and about 330 cm of snowfall a year, against Chelan’s rain-shadow dryness at the foot of the lake."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 78,
+   "comfort": 70,
+   "resilience": 46,
+   "growability": 82,
+   "tradeoff": 46
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Chelan",
+    "role": "hub",
+    "population": "4,222 (2020)",
+    "note": "The only incorporated city on the lakeshore, at the outlet beside Lake Chelan Dam; incorporated in 1902."
+   },
+   {
+    "name": "Manson",
+    "role": "town",
+    "population": "1,523 (2020)",
+    "note": "Orchard and resort community on the north shore, about 11 km west-northwest of Chelan, named in 1912 for Manson F. Backus of the Lake Chelan Land Company."
+   },
+   {
+    "name": "Chelan Falls",
+    "role": "village",
+    "population": "340 (2020)",
+    "note": "At the mouth of the Chelan River on the Columbia, about 5 km south-southeast of Chelan; nearly two-thirds of residents reported Hispanic or Latino ancestry in 2020."
+   },
+   {
+    "name": "Stehekin",
+    "role": "waypoint",
+    "note": "Roadless community at the head of the lake inside Lake Chelan National Recreation Area, reached from Chelan by passenger ferry; far wetter and snowier than the foot of the lake."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Take the passenger ferry up-lake to Stehekin",
+    "kind": "water",
+    "season": "summer",
+    "note": "No road reaches Stehekin or Lake Chelan National Recreation Area; the National Park Service lists passenger ferry service from Chelan on US 97, and the Golden West Visitor Center stands near the Stehekin ferry landing."
+   },
+   {
+    "label": "Camp and swim at Lake Chelan State Park",
+    "kind": "water",
+    "season": "summer",
+    "note": "A 56 ha park on the southwest shore, about 14 km west-northwest of Chelan, bought by the state in 1942 and opened in 1943, with camping, picnicking and boating."
+   },
+   {
+    "label": "Ski or ride the Echo Ridge trails",
+    "kind": "trail",
+    "season": "winter",
+    "note": "The Forest Service lists about 40 km of groomed cross-country ski trails in winter and more than 48 km of mountain-bike trails in summer, about 17 km by road from Chelan; the Lake Chelan Nordic Club grooms them."
+   },
+   {
+    "label": "Taste wine in the Lake Chelan AVA",
+    "kind": "food-drink",
+    "season": "autumn",
+    "note": "An appellation recognised in 2009 around the southern and eastern lakeshore, with more than forty vineyards and about forty wineries and tasting rooms as of 2025."
+   },
+   {
+    "label": "Hike Chelan Butte",
+    "kind": "vista",
+    "season": "spring",
+    "note": "The butte reaches an elevation of about 1,160 m above the town; WDFW manages it for shrub-steppe wildlife, and its California bighorn herd is known for quality rams."
+   },
+   {
+    "label": "Visit St. Andrew’s Episcopal Church",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "An 1890s log church on Woodin Avenue in downtown Chelan, listed on the National Register of Historic Places."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 64,
+   "accessFriction": 40,
+   "note": "Two state highways serve the city, US 97 Alternate south to Wenatchee and SR 150 west to Manson, and at the 2020 census 30.4% of Chelan’s housing units stood vacant, which, with a homeowner vacancy rate of only 1.7%, suggests much of it is seasonal or second homes (an inference; the census counts all vacant units together).",
+   "sources": [
+    {
+     "label": "Wikipedia — Chelan, Washington (transportation, 2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Chelan,_Washington"
+    },
+    {
+     "label": "Wikipedia — Manson, Washington (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Manson,_Washington"
+    }
+   ]
+  },
+  "relocationFit": [
+   "lake life",
+   "orchard and vineyard land",
+   "dry summers",
+   "second homes",
+   "small-town services"
+  ],
+  "travelFit": [
+   "boating and swimming",
+   "wine tasting",
+   "ferry to Stehekin",
+   "Nordic skiing",
+   "lake views"
+  ],
+  "whoWouldLove": "People who want hot, dry summers with a large, clean lake at the end of the street, a working orchard and wine country, and a ferry into roadless mountains.",
+  "whoMightNot": "Anyone wary of wildfire and smoke seasons, which reached the town in 2015 and the lake in 2026, or who wants year-round crowds, city services or a winter without freezing nights.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Hot and very dry in high summer, with July and August afternoons near 31 °C, rain on only two or three days a month in July and August at the Chelan station, and nights that fall about 16 °C below the afternoon; winter is short, grey and close to freezing at midday.",
+  "seasons": {
+   "winter": "Winter days barely clear freezing, at about 2 °C, and nights fall to about −5 °C; snow covers the ground on about 41 days in the grid record; the Chelan station’s normal snowfall is about 52 cm. December is the wettest month, about 65 mm, and winter brings almost half the year’s precipitation.",
+   "spring": "April afternoons reach about 17 °C and May about 22 °C, and spring rain is light. A winemaker quoted in the wine-region petition ties the area’s later spring bud break to the mountains close above the lake.",
+   "summer": "Afternoons near 30 °C and nights near 14 °C, with July and August each bringing under 10 mm of rain and the grid counting about 15 days a year above 35 °C. Dry air lets evenings cool quickly, and the lake is the refuge.",
+   "autumn": "September afternoons near 25 °C drop to about 16 °C in October and 7 °C in November. A winemaker quoted in the petition reports that fall cools more quickly and rains arrive about a week earlier than in areas to the south."
+  },
+  "travelerFit": "Best from June to September for swimming, boating and the ferry to Stehekin, and in autumn for harvest and tasting rooms; winter brings Nordic skiing at Echo Ridge, but much of the resort trade is seasonal.",
+  "residentFit": "Suits people who want a small lakeside city with orchards and wine country around it, about 51 km north-northeast of Wenatchee, and who accept a seasonal economy, irrigation-dependent gardens and summers that can carry wildfire smoke.",
+  "texture": "The lake that makes Chelan pleasant also makes it busy in summer, and nearly a third of its housing sat vacant at the 2020 census, probably much of it seasonal. Behind the shore the hills are dry grass and pine: the 2015 fires destroyed homes around the town, and in 2026 fire crossed the lake itself."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Chelan station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA 1991–2020 normals and extremes for Chelan (USC00451350), as tabulated on Wikipedia — Chelan, Washington",
+    "kind": "noaa",
+    "note": "Annual snowfall normal 20.5 in (about 52 cm); record high 111 °F (44 °C); record low −18 °F (−28 °C).",
+    "url": "https://en.wikipedia.org/wiki/Chelan,_Washington"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+   },
+   {
+    "label": "USDA NRCS — Chelan official soil series description (via search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//C/CHELAN.html"
+   },
+   {
+    "label": "Wikipedia — Lake Chelan AVA (TTB petition: lake effect, frost days, soils)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA"
+   },
+   {
+    "label": "Wikipedia — Lake Chelan (morphometry, geology, settlements)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Chelan"
+   },
+   {
+    "label": "National Park Service — North Cascades directions (no road to Stehekin; ferry from Chelan)",
+    "kind": "other",
+    "url": "https://www.nps.gov/lach/planyourvisit/directions.htm"
+   },
+   {
+    "label": "USDA Forest Service — Echo Ridge Recreation Area trailheads",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/echo-ridge-recreation-area-trailheads"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Washington (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+   },
+   {
+    "label": "Wikipedia — 2015 Washington wildfires (Chelan Complex)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2015_Washington_wildfires"
+   },
+   {
+    "label": "Wikipedia — Little Giant Fire (2026)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Little_Giant_Fire"
+   },
+   {
+    "label": "Wikipedia — Chelan people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chelan_people"
+   },
+   {
+    "label": "WDFW — Chelan Wildlife Area (via search result)",
+    "kind": "other",
+    "url": "https://wdfw.wa.gov/places-to-go/wildlife-areas/chelan-wildlife-area"
+   },
+   {
+    "label": "Wikipedia — Manson, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manson,_Washington"
+   },
+   {
+    "label": "Wikipedia — Chelan Falls, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chelan_Falls,_Washington"
+   },
+   {
+    "label": "Wikipedia — Lake Chelan State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Chelan_State_Park"
+   },
+   {
+    "label": "Wikipedia — Lake Chelan National Recreation Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Chelan_National_Recreation_Area"
+   },
+   {
+    "label": "Wikipedia — Chelan Hills Fire (2026)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chelan_Hills_Fire"
+   },
+   {
+    "label": "Wikimedia Commons — Chelan, Washington aerial 01.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Chelan,_Washington_aerial_01.jpg"
+   },
+   {
+    "label": "WDFW — 2024 hunting prospects, District 7 (Chelan Butte bighorn; via search result)",
+    "kind": "other",
+    "url": "https://wdfw.wa.gov/sites/default/files/publications/02522/Prospects_2024_Region%202_District%207.pdf"
+   },
+   {
+    "label": "USDA NRCS — Mansonia official soil series description (via search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//M/MANSONIA.html"
+   },
+   {
+    "label": "USDA SCS — Soil Survey of the Chelan Area, Washington (1975; via search result)",
+    "kind": "usda",
+    "url": "https://corpora.tika.apache.org/base/docs/govdocs1/138/138362.pdf"
+   },
+   {
+    "label": "TopoZone — Chelan Butte (GNIS summit elevation; via search result)",
+    "kind": "other",
+    "url": "https://www.topozone.com/?p=650435"
+   },
+   {
+    "label": "Plant hardiness lookup for Chelan, WA (2023 USDA zone; via search result)",
+    "kind": "other",
+    "url": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/zones/WA/7244"
+   },
+   {
+    "label": "WSU Extension Chelan–Douglas — hardiness zones note (via search result)",
+    "kind": "other",
+    "url": "https://extension.wsu.edu/chelan-douglas/?p=11210"
+   }
+  ],
+  "confidenceNotes": "Climate figures are measured-derived: Daymet grid checked against GHCN-Daily USC00451350 (CHELAN, 1.6 km, 33 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 6 %. No correction needed; grid values shown. Snowfall and record temperatures come from the NOAA station table. The lake’s moderating effect rests on the 2009 wine-region petition’s station comparisons and grower evidence, not on a modern local study, and the grid does not show it in January means. Hardiness zone is read from the 2023 USDA state map; soil pH, risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that warmer winters have cut Washington’s average snowpack by about 20% since 1950 and expects it to melt three to four weeks earlier by 2050, leaving less water in summer streams; the grid already shows Chelan’s summer highs about 0.5 °C above the 1991–2020 mean.",
+   "outlook2100": "By the end of the century EPA expects the area burned by Northwest forest fires in an average year likely to more than double, with eastern Cascade forests more vulnerable than western ones. For a town ringed by dry grass and pine, that is the change that matters most.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack and snowmelt timing",
+     "direction": "down",
+     "note": "Washington snowpack down about 20% since 1950; melt likely three to four weeks earlier by 2050 (EPA)."
+    },
+    {
+     "variable": "Area burned by wildfire",
+     "direction": "up",
+     "note": "EPA: likely to more than double across the Northwest in an average year by the end of the century."
+    },
+    {
+     "variable": "Summer streamflow and irrigation water",
+     "direction": "down",
+     "note": "EPA expects lower summer streamflow to reduce irrigation water for eastern Washington fruit."
+    },
+    {
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "Grid summer highs for 1996–2025 run about 0.5 °C above the 1991–2020 mean."
+    }
+   ],
+   "resilienceNote": "The lake holds about 19.4 km³ of water with a residence time of about 10.6 years, a large buffer compared with creek-fed valleys in the editor’s reading; fire and smoke, not water, are the main exposure."
+  },
+  "deepSections": [
+   {
+    "id": "a-lake-that-stores-heat",
+    "title": "A lake that stores summer heat",
+    "paragraphs": [
+     "Lake Chelan holds about 19.4 km³ of water in a trough averaging 144 m deep. Water that size warms slowly through summer and gives heat back slowly through autumn and winter, and the petition behind the Lake Chelan wine region, recognised in 2009, argued that this lake effect moderates both summer highs and winter lows along the planted shore, acting as a heat reservoir.",
+     "Its evidence was comparative. Using federal climate data, it counted about 90 days a year at or below 0 °C at Chelan against 102 in the Wenatchee Valley and 148 in the Methow, and about seven days above 35 °C against fourteen in each. A winemaker’s study of 1934–84 records found a vine-killing freeze about once in 17 years, against every 6–8 years elsewhere in eastern Washington.",
+     "The atlas grid is more cautious. Its 1996–2025 means give Chelan January nights near −5 °C, much the same as Wenatchee’s, and about 15 days a year above 35 °C. Read together, the sources suggest a narrow benefit felt on the gentle slopes next to the water rather than across the whole valley; no modern study comparing lakeside and upland sites was found."
+    ]
+   },
+   {
+    "id": "ash-over-glacial-gravel",
+    "title": "Ash over glacial gravel",
+    "paragraphs": [
+     "The soils around the lower lake are layered history. Glaciers crushed the granitic and metamorphic bedrock of the Cascades into till and outwash rich in mica and quartz, and about 12,000 years ago a large eruption of Glacier Peak dusted the valley with pumice and ash, which makes up about 3–40% of the soil by volume according to the wine-region petition.",
+     "NRCS describes the Chelan series as deep, well-drained fine sandy loam formed in loess, ash and pumice over a duripan and dense till. The petition notes that soils rich in volcanic ash hold unusually large amounts of plant-available water, unlike the basalt-derived silt loams of the Columbia Plateau to the south, and credits them with a century of successful fruit growing."
+    ]
+   },
+   {
+    "id": "fire-at-the-edge-of-town",
+    "title": "Fire at the edge of town",
+    "paragraphs": [
+     "In mid-August 2015 three fires on the south end of the lake merged into the Chelan Complex and forced more than 1,000 residents to evacuate on 14 August. By the end of the month a fire spokesman counted about 85 homes, businesses and other buildings destroyed, and upper-level winds carried its smoke west over Seattle.",
+     "The 2026 season brought fire from two directions. On 4 July the Chelan Hills Fire, which prosecutors allege was started by fireworks fired from a moving truck, burned about 3,990 ha north of Orondo across the Columbia in Douglas County, destroying at least 100 structures and killing one person. Weeks later the lightning-caused Little Giant Fire jumped Lake Chelan, and the county declared a state of emergency on 4 August."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Chelan exists where a long, deep lake drains into the Columbia. The Chelan people wintered at the outlet and fished it during the salmon runs, and the same spot later drew settlers, a sawmill and a resort hotel. What made the place prosper was the shore itself: in the rain shadow of the Cascades the land is dry, yet the lake offers water, a route deep into the mountains, and, growers have long argued, some shelter from the hardest frosts. Orchards came first, then tourists, and since the late 1990s vineyards replanted on old apple ground.",
+  "history": [
+   "The Chelan, an Interior Salish people speaking the Wenatchi dialect, wintered at the outlet of the lake and fished where it meets the river; their name comes from Tsi-Laan, “deep water”. Villages stood at Willow Point near Manson, with up to 500 people, and on Wapato Point. Epidemics killed most of the people before settlers arrived, and the Chelan are today one of the twelve tribes of the Confederated Tribes of the Colville Reservation.",
+   "John and Peter Wapato, Native men of the Chelan Valley taught farming by a Jesuit priest, began planting fruit in 1881, eventually including grapes and cherries. William Sanders and Henry Dumpke reached the foot of the lake in 1886, and in 1888 L. H. Woodin built a sawmill there as ranchers found that orchards could be planted without irrigation. The town gained a post office in 1890 and incorporated in 1902, and in 1927 Lake Chelan Dam raised the lake by about 6.4 m.",
+   "Chelan had 4,222 residents at the 2020 census, a quarter of them Hispanic or Latino, with a median age of 45.4. It remains a farm and resort town: orchards share the shore with vineyards, which spread after 1998 when growers began replanting apple ground to grapes, and the Lake Chelan wine region was recognised in 2009."
+  ],
+  "deepTitle": "Ice, ash and vines",
+  "deep": [
+   "The trough the town looks up is the work of ice. During the last glacial maximum, about 21,000 years ago, the Skagit Lobe of the Cordilleran ice sheet crossed the Cascades and flowed down the Lake Chelan valley, more than 1.6 km thick, until it met the Okanogan Lobe pushing up from the Columbia near Manson; that lobe left large basalt erratics behind.",
+   "The lake has two basins. The lower Wapato basin, at the town’s end of the lake, is about 19 km long and no deeper than about 120 m; past a sill at the narrows the Lucerne basin plunges to the lake’s maximum depth and holds 92% of its water. Before the 1927 dam Lake Chelan was the largest natural lake in Washington by area and volume.",
+   "Italian immigrants grew grapes on the sunnier south side of the lake by the 1890s, and a 1949 newspaper count found 62 ha of producing vineyards around Chelan and Manson. The modern revival began in 1998, when growers replanted apple orchards to grapes, and in 2000 the Kludt family opened the area’s first bonded winery; by 2025 about 139 ha of vines were planted across some forty vineyards.",
+   "Up-lake, Lake Chelan National Recreation Area was established in 1968 around Stehekin and the Stehekin River, and Holden Village, a Lutheran retreat reached from the boat landing at Lucerne, keeps one of the few remaining two-room public K–12 schools in the contiguous United States."
+  ]
+ },
+ "hero": {
+  "file": "Chelan, Washington aerial 01.jpg",
+  "alt": "Aerial view of Chelan, Washington, and its surroundings to the north, taken on 1 April 2012"
+ },
+ "verification": {
+  "checkedOn": "2026-12-07",
+  "claims": [
+   {
+    "field": "place.climate",
+    "claim": "Monthly highs/lows/precip, 331.6 mm a year, 188 frost-free days, 1,562 GDD, swings 16/6.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 331.6; frostFreeDays 188; growingDegreeDaysBase10C 1562; summerDayNightSwingC 16; winterDayNightSwingC 6.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 2 °C, nights near −5 °C, snow on the ground about 41 days, December about 65 mm, winter almost half the year’s precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 2.4, meanLowC −4.6, precipMm 146.4; snowpackDays 41.3; Dec precip 65.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 30 °C, nights near 14 °C, July and August under 10 mm, about 15 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 29.7, meanLowC 13.7; Jul 7.7, Aug 7.6 mm; daysAbove35C 15.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April afternoons about 17 °C, May about 22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Apr 16.9, May 22.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September near 25 °C, October about 16 °C, November 7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 25.4, Oct 16.4, Nov 6.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Nights fall about 16 °C below the afternoon in summer; winter near freezing at midday",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summerDayNightSwingC 16; winter meanHighC 2.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Frost on about 119 nights; coldest night of an average year about −16 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 119.4; coldestNightOfAnAverageYearC −15.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 15 days above 35 °C; summer highs about 0.5 °C above 1991–2020 mean",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 15.4; jjaHighDeltaC 0.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell of an average year about 60 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 59.5 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Grid does not show Chelan January nights milder than Wenatchee’s (−5.1 vs −4.8 °C); Winthrop −9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Chelan lowC Jan −5.1; atlas wenatchee-wa Jan low −4.8; winthrop-wa Jan low −9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dsa (coldest month −2.0 °C mean, July mean 23.5 °C, dry summer, precipitation above the arid threshold)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "koppenAudit computed Dsa: tcoldC −2, thotC 23.45, mapMm 331.6, aridityThresholdMm 206",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Chelan is a city in Chelan County, on the southeast tip of Lake Chelan",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+    "quote": "Chelan is a city in Chelan County, Washington… It lies on the southeast tip of Lake Chelan, where the lake flows into the Chelan River.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Chelan]",
+    "claim": "4,222 (2020); incorporated 1902",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+    "quote": "The estimated population was 4,222 at the 2020 census… Chelan was officially incorporated on May 7, 1902.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Sanders and Dumpke 1886; Woodin sawmill 1888; post office 1890",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+    "quote": "William Sanders… and Henry Dumpke, who arrived in 1886… In 1888… L.H. Woodin… constructed a sawmill… A post office was established in 1890.",
+    "via": "page"
+   },
+   {
+    "field": "history.why",
+    "claim": "Orchards planted without irrigation; resort hotel; school",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+    "quote": "local ranchers were beginning to discover that orchards could be planted without the need of irrigation… followed by a resort hotel",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Median age 45.4; 25.4% Hispanic or Latino",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+    "quote": "The median age was 45.4 years… Hispanic or Latino (of any race) 1,073 25.4%",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "US 97 Alternate and SR 150; 30.4% of 2,570 housing units vacant; homeowner vacancy 1.7%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+    "quote": "There were 2,570 housing units, of which 30.4% were vacant. The homeowner vacancy rate was 1.7%",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Station record high 111 °F (44 °C), record low −18 °F (−28 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+    "quote": "Record high °F (°C) … 111 (44) … Record low … −18 (−28)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Station normal snowfall 20.5 in (about 52 cm)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+    "quote": "Average snowfall inches (cm) … 20.5 (52)",
+    "via": "page"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Rain on two or three days a month in July and August at the station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+    "quote": "Average precipitation days (≥ 0.01 inch) … 2.7 | 2.0",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[St. Andrew’s]",
+    "claim": "1890s log church on Woodin Avenue, NRHP",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+    "quote": "St. Andrews Episcopal Church, an 1890s log church on Woodin Avenue in downtown Chelan, is listed on the National Register of Historic Places",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Epidemics killed most of the people before settlers arrived",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan,_Washington",
+    "quote": "Infectious diseases… had killed an estimated 90% of the Natives by the time explorer David Thompson arrived",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Lake 81.3 km long, surface 340 m, max depth 453 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan",
+    "quote": "50.5 mi (81.3 km) long lake… Max. depth 1,486 ft (453 m)… Surface elevation 1,100 ft (340 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Floor below sea level; volume 19.4 km³",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan",
+    "quote": "The deepest part of Lake Chelan lies as much as 436 ft (133 m) below sea level… Water volume 4.66 cu mi (19.4 km3)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[Stehekin].note",
+    "claim": "Stehekin about 940 mm precipitation, about 330 cm snowfall (NOAA 1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan",
+    "quote": "Climate data for Stehekin… Average precipitation… 36.88 (936)… Average snowfall… 129.7 (330.02)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Chelan the only incorporated city on the shore, adjacent to the dam; Manson 1,523 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan",
+    "quote": "currently the only incorporated city situated along the lake shore… adjacent to the Lake Chelan Dam… Manson, which had 1,523 residents in 2020",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1927 dam raised the lake 6.4 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan",
+    "quote": "Upon the completion of Lake Chelan Dam in 1927, the elevation of the lake was increased by 21 ft (6.4 m)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Skagit Lobe over 1.6 km thick met Okanogan Lobe near Manson; basalt erratics; LGM about 21,000 years ago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan",
+    "quote": "Last Glacial Maximum about 21,000 years ago… until meeting… the main Okanogan Lobe… near Manson… large, basalt glacial erratics… over 1 mi (1.6 km)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Wapato basin 19 km long, max 120 m; Lucerne holds 92%; largest natural lake before 1927",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan",
+    "quote": "The lower basin, Wapato, reaches a maximum depth of only 400 feet (120 m)… 12 miles (19 km) long… Lucerne basin contains 92% of the water",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Holden Village, Lutheran retreat via Lucerne, two-room K–12 school",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan",
+    "quote": "Lucerne is also the primary gateway to… Holden Village, a Lutheran retreat center… one of the few remaining public K-12 two-room schools",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Volume 19.4 km³, residence time 10.6 years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan",
+    "quote": "Water volume 4.66 cu mi (19.4 km3) Residence time 10.6 years",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Average depth 144 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan",
+    "quote": "Average depth 474 ft (144 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "90 days at or below freezing vs 102 Wenatchee, 148 Methow; killing freeze once in 17 years vs 6–8",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+    "quote": "The Lake Chelan Valley averages only 90 days a year colder than 32 degrees… Methow Valley averages 148 days and the Wenatchee Valley averages 102 days",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Cold air drainage and shading end viticulture north-west of the AVA",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+    "quote": "Northwest of the viticultural area, temperatures are too low for viticulture because of cold air drainage from the high Cascades and severe shading",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Lake acts as heat reservoir moderating summer and winter; 7 days above 35 °C vs 14",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+    "quote": "the waters of Lake Chelan create a heat reservoir… Lake Chelan Valley averages 7 days a year above 95 degrees… Methow Valley and Wenatchee Valley average 14 days",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Sandidge study of 1934–84 records",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+    "quote": "he conducted a study of weather data in the period 1934–84… the Lake Chelan area averaged a killing freeze once in 17 years",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Later spring bud break tied to the mountains (Sandidge)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+    "quote": "Mr. Sandidge theorizes that… the later spring bud break relates to the close proximity of the viticultural area to the surrounding mountains",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Fall cools more rapidly; rains a week earlier than to the south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+    "quote": "fall temperatures cool more rapidly and rains arrive about a week earlier than in areas to the south",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Glacier Peak ash 3–40% by volume about 12,000 years ago; granitic and metamorphic bedrock; mica, quartz",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+    "quote": "about 3 to 40 percent by volume, in volcanic pumice and ash from a massive eruption of the Glacier Peak volcano about 12,000 years ago",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Ash and pumice soils have unusually high available water capacity",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+    "quote": "Soils that have significant amounts of volcanic ash and pumice… have an unusually high available water capacity",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Wapato brothers 1881; Black Hamburg (Black Muscat) photo 1905; Riesling, Gewurztraminer, Pinot Noir, Syrah grown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+    "quote": "in 1881, John and Peter Wapato… started planting fruit eventually including grapes and cherries… labeled “Black Hamburg Grapes—Lake Chelan.”",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Italian growers by 1890s; 62 ha in 1949; replanting 1998; first bonded winery 2000; 139 ha on over forty vineyards in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+    "quote": "in 1998, Steve Kludt and Bob Christopher replanted apple orchards to grapes… in 2000 the Kludt family opened the first bonded winery",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[wine]",
+    "claim": "AVA established 2009, southern and eastern lakeshore, over forty vineyards, about forty wineries and tasting rooms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+    "quote": "As of 2025, 344 acres (139 ha) are being cultivated on over forty vineyards sourcing about forty wineries and tasting rooms.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Lower lakeside slopes known for fruit growing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_AVA",
+    "quote": "The lower lakeside elevations are known for successful fruit growing.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Interior Salish, Wenatchi dialect; Tsi-Laan; wintered at outlet; Willow Point up to 500; Wapato Point; Colville Confederated Tribes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan_people",
+    "quote": "The Chelan… are an Interior Salish people speaking the Wenatchi dialect… One at Willow Point, near Manson, had up to 500 occupants.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Manson]",
+    "claim": "Named 1912 for Manson F. Backus; on the north shore",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manson,_Washington",
+    "quote": "It was named in 1912 for Manson F. Backus, president of the Lake Chelan Land Company.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[Chelan Falls]",
+    "claim": "340 (2020); mouth of Chelan River on the Columbia; 63.2% Hispanic or Latino",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan_Falls,_Washington",
+    "quote": "The population was 340 at the 2020 census… located on the Columbia River at the mouth of the Chelan River… 63.2% of the population had Hispanic or Latino ancestry.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Chelan Falls elevation 237 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan_Falls,_Washington",
+    "quote": "Elevation 778 ft (237 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[state park]",
+    "claim": "56 ha on southwest shore, purchase 1942, opened 1943",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_State_Park",
+    "quote": "covering 139 acres (56 ha) on the southwest shore of Lake Chelan… initial purchase of land in 1942; it opened in 1943.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Lake Chelan NRA established 1968",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_National_Recreation_Area",
+    "quote": "Lake Chelan National Recreation Area… Established October 2, 1968",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[ferry]",
+    "claim": "Golden West Visitor Center near the ferry landing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Chelan_National_Recreation_Area",
+    "quote": "Golden West Visitor Center located near the ferry landing.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Chelan Complex: three fires merged; over 1,000 evacuated 14 August; about 85 homes, businesses and residences destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2015_Washington_wildfires",
+    "quote": "Three fires on the south end of Lake Chelan… merged into a complex fire and forced the immediate evacuation of over 1,000 residents on August 14.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Chelan Complex smoke pushed over Seattle 22 August 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2015_Washington_wildfires",
+    "quote": "Smoke from the Chelan Complex fire was pushed westward over Seattle… by upper-level winds on August 22",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Little Giant Fire lightning-caused, jumped Lake Chelan; county emergency 4 August 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Little_Giant_Fire",
+    "quote": "In early August it jumped nearly a mile across Lake Chelan… On August 4, Chelan County declared a state of emergency.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Leavenworth AQI more than seven times the traditional maximum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Little_Giant_Fire",
+    "quote": "air quality index (AQI) in Leavenworth was recorded at more than seven times the “past traditional index maximum” of 500",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Chelan Hills Fire 4 July 2026, 3,991 ha north of Orondo, Douglas County, >100 structures, one death, fireworks from a truck alleged",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chelan_Hills_Fire",
+    "quote": "The fire ignited on July 4, 2026 and rapidly spread one mile (1.6 km) north of Orondo. The fire destroyed at least 100 structures and killed one person.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: aerial view of Chelan and environs to the north, 1 April 2012, CC BY-SA 3.0 / GFDL, Joe Mabel",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chelan,_Washington_aerial_01.jpg",
+    "quote": "Aerial view of Chelan, Washington, USA and environs to the north.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[ferry]",
+    "claim": "No car access to Stehekin; passenger ferry from Chelan on US 97",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/lach/planyourvisit/directions.htm",
+    "quote": "There is no car access to Stehekin and Lake Chelan National Recreation Area… Passenger ferry service is available from Chelan on U.S. Route 97.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[Echo Ridge]",
+    "claim": "25 mi groomed ski trails, over 30 mi bike trails; 1.5 + 7 + 2 mi by road; Nordic club grooms",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/echo-ridge-recreation-area-trailheads",
+    "quote": "Nordic skiing and snowshoeing occurs on 25 miles of groomed cross-country ski trails… over 30 miles of mountain biking trails.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Snowpack down 20% since 1950; melt 3–4 weeks earlier by 2050; NW burned area likely to more than double; Eastern Cascades more vulnerable",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "Warmer winters have reduced average snowpack in Washington by 20 percent since 1950… by 2050, it is likely to melt three to four weeks earlier.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Declining streamflow would reduce irrigation water; apples east of the Cascades need irrigation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "the expected decline in streamflow would reduce the water available for irrigation… most are grown east of the Cascade Mountains where the dry climate requires irrigation.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Shrub-steppe predominant; open ponderosa pine and mixed conifer higher",
+    "verdict": "supported",
+    "sourceUrl": "https://wdfw.wa.gov/places-to-go/wildlife-areas/chelan-wildlife-area",
+    "quote": "Shrubsteppe is the predominant habitat type… open ponderosa pine habitat and denser mixed coniferous forest occur at higher elevations",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[Chelan Butte]",
+    "claim": "Chelan Butte herd known for quality California bighorn rams",
+    "verdict": "supported",
+    "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02522/Prospects_2024_Region%202_District%207.pdf",
+    "quote": "the Chelan Butte herd has become known for producing quality California bighorn rams",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Chelan Butte summit about 1,160 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.topozone.com/?p=650435",
+    "quote": "approximate elevation of 3,812 feet (1,162 meters)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Chelan series: deep, well drained, loess, ash and pumice over weakly cemented duripan and dense till; fine sandy loam",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs//C/CHELAN.html",
+    "quote": "formed in mixed loess, volcanic ash and pumice primarily over weakly cemented duripan and dense granitic glacial till",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Mansonia neutral pH 7.2 near surface, east slopes of the Cascades",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs//M/MANSONIA.html",
+    "quote": "neutral (pH 7.2)… found on the east slopes of the Cascade Mountains in Washington",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "1975 Chelan Area survey: little acreage left for orchards; fertilizer and irrigation needed",
+    "verdict": "supported",
+    "sourceUrl": "https://corpora.tika.apache.org/base/docs/govdocs1/138/138362.pdf",
+    "quote": "Only a very small acreage is left in the survey area for expansion of orchards. Applications of fertilizer and irrigation water are needed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 7a (2023 USDA) at Chelan",
+    "verdict": "supported",
+    "sourceUrl": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/zones/WA/7244",
+    "quote": "the USDA's 2023 maps give Chelan zone 7a",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "reaches an elevation of about 1,170 m",
+    "now": "reaches an elevation of about 1,160 m",
+    "why": "GNIS-based topographic listing gives 3,812 ft (1,162 m); 1,170 m came from a hiking site's 3,835 ft."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 900 mm of rain falls in a year",
+    "now": "about 940 mm of precipitation falls in a year",
+    "why": "NOAA 1991–2020 normals table for Stehekin gives 36.88 in (936 mm); the 900 mm figure is an older uncited prose line."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "the 2009 wine-region petition backed that with station comparisons",
+    "now": "the petition behind the wine region recognised in 2009 backed that with station comparisons",
+    "why": "The petition was submitted in 2006; 2009 is the date the appellation was established."
+   },
+   {
+    "field": "place.nearbyContrasts[Stehekin].note",
+    "was": "it receives about 900 mm of rain and about 311 cm of snow a year",
+    "now": "NOAA’s 1991–2020 normals give it about 940 mm of precipitation and about 330 cm of snowfall a year",
+    "why": "Corrected to the NOAA 1991–2020 normals table on the Lake Chelan page (36.88 in precipitation, 129.7 in snowfall)."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Sweet cherries, planted in the valley by John and Peter Wapato from 1881",
+    "now": "Cherries, among the fruit John and Peter Wapato began planting in the valley in 1881",
+    "why": "Source says they started planting fruit in 1881, eventually including cherries; it does not say sweet cherries or that cherries came first."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Deep-rooted plants where a duripan lies under the Chelan series soils",
+    "now": "Deep-rooted plants where a weakly cemented duripan and dense till lie under the Chelan series soils",
+    "why": "Matched to the NRCS series wording (weakly cemented duripan and dense granitic till)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map puts Chelan in zone 7a, and the grid",
+    "now": "Chelan reads as zone 7a on the 2023 USDA map, though some readings of that map give 7b; the grid’s coldest night of an average year, about −16 °C, fits 7a, and the grid",
+    "why": "Second sources disagree (WSU Extension: Chelan tends to 7a–6b; a third-party site: 7b on the 2023 map); stated with the uncertainty."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "dry spells average about 60 days",
+    "now": "the longest dry spell of an average year runs about 60 days",
+    "why": "Datasheet figure is the longest dry spell of an average year (59.5 days), not an average dry spell."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "and the nearby Mansonia series as neutral (pH 7.2) at the surface",
+    "now": "and the Mansonia series, mapped on the east slopes of the Cascades, as neutral (pH 7.2) near the surface and pH 7.0 lower down",
+    "why": "Mansonia description is for the east Cascade slopes generally (typical pedon at about 760 m), not shown to be near the town; added the lower-horizon value."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "the Little Giant Fire, burning on both sides of the lake, pushed",
+    "now": "the Little Giant Fire, after it jumped Lake Chelan, pushed",
+    "why": "Source says the fire jumped nearly a mile across the lake; it does not describe it burning on both sides at the time of the AQI reading."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Summer thunderstorms bring dry lightning, which started the 2026 Little Giant Fire",
+    "now": "Summer thunderstorms bring lightning, which started the 2026 Little Giant Fire",
+    "why": "Source says the fire was sparked by lightning; “dry lightning” is not stated."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "summer dry spells averaging about 60 days; EPA expects declining summer streamflow to reduce the water available for irrigating eastern Washington’s fruit.",
+    "now": "a longest dry spell of about 60 days in an average year; EPA expects declining summer streamflow to reduce the water available for irrigation, on which eastern Washington’s apples depend.",
+    "why": "Datasheet gives longest dry spell of an average year; EPA wording is about irrigation water generally and apples east of the Cascades."
+   },
+   {
+    "field": "place.thingsToDo[ferry].note",
+    "was": "stands near the landing",
+    "now": "stands near the Stehekin ferry landing",
+    "why": "Clarified which landing the visitor center is near."
+   },
+   {
+    "field": "place.thingsToDo[wine].note",
+    "was": "with about forty vineyards",
+    "now": "with more than forty vineyards",
+    "why": "Source says over forty vineyards."
+   },
+   {
+    "field": "place.thingsToDo[Chelan Butte].label",
+    "was": "Climb or drive Chelan Butte",
+    "now": "Hike Chelan Butte",
+    "why": "No source checked confirms public driving access to the summit; hiking routes are documented."
+   },
+   {
+    "field": "place.thingsToDo[Chelan Butte].note",
+    "was": "The butte rises to an elevation of about 1,170 m, with views up the lake;",
+    "now": "The butte reaches an elevation of about 1,160 m above the town;",
+    "why": "Summit 3,812 ft (1,162 m) per GNIS-based listing; the view claim was unsourced."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "a sign of how much of the town is seasonal or second homes.",
+    "now": "which, with a homeowner vacancy rate of only 1.7%, suggests much of it is seasonal or second homes (an inference; the census counts all vacant units together).",
+    "why": "Census vacancy does not by itself say units are seasonal; stated as inference with the supporting rate."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "December is the wettest month, about 65 mm, when Pacific storms spill over the Cascades.",
+    "now": "December is the wettest month, about 65 mm, and winter brings almost half the year’s precipitation.",
+    "why": "Mechanism about Pacific storms was unsourced; replaced with the datasheet share (146 of 332 mm)."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "The petition notes that bud break comes later here than farther south, a lag it ties to the mountains close above the lake.",
+    "now": "A winemaker quoted in the wine-region petition ties the area’s later spring bud break to the mountains close above the lake.",
+    "why": "Source attributes this to winemaker Charles Ray Sandidge and does not compare bud break with areas farther south."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "The petition reports that fall cools quickly and rains arrive about a week earlier than in areas to the south, while grapes hang on the vine.",
+    "now": "A winemaker quoted in the petition reports that fall cools more quickly and rains arrive about a week earlier than in areas to the south.",
+    "why": "Attributed to its actual source (Sandidge); “while grapes hang on the vine” was unsourced."
+   },
+   {
+    "field": "experience.texture",
+    "was": "much of it seasonal.",
+    "now": "probably much of it seasonal.",
+    "why": "Seasonal use is an inference from the vacancy figures."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "and the 2009 petition for the Lake Chelan wine region argued",
+    "now": "and the petition behind the Lake Chelan wine region, recognised in 2009, argued",
+    "why": "Petition submitted in 2006; 2009 is the appellation's establishment."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "began planting fruit, including grapes and cherries, in 1881",
+    "now": "began planting fruit in 1881, eventually including grapes and cherries",
+    "why": "Source: started planting fruit in 1881, eventually including grapes and cherries."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The modern revival began in 2000, when the Kludt family opened the area’s first bonded winery;",
+    "now": "The modern revival began in 1998, when growers replanted apple orchards to grapes, and in 2000 the Kludt family opened the area’s first bonded winery;",
+    "why": "Source dates the replanting to 1998 and the first bonded winery to 2000; the draft contradicted its own history.why."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 2 °C and nights near −5 °C, with snow on the ground on about 41 days in the grid record; the Chelan station’s normal snowfall is about 52 cm. December is the wettest month, about 65 mm, and winter brings almost half the year’s precipitation.",
+    "now": "Winter days barely clear freezing, at about 2 °C, and nights fall to about −5 °C; snow covers the ground on about 41 days in the grid record; the Chelan station’s normal snowfall is about 52 cm. December is the wettest month, about 65 mm, and winter brings almost half the year’s precipitation.",
+    "why": "2026-12-08 voice check: sentence pattern repeated across places; figures unchanged."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "At the head of Lake Chelan, reachable only by boat, floatplane or trail; NOAA’s 1991–2020 normals give it about 940 mm of precipitation and about 330 cm of snowfall a year, against Chelan’s rain-shadow dryness at the foot of the lake.",
+    "now": "At the head of Lake Chelan, reachable only by boat, floatplane, trail or, in summer, a small grass airstrip; NOAA’s 1991–2020 normals give it about 940 mm of precipitation and about 330 cm of snowfall a year, against Chelan’s rain-shadow dryness at the foot of the lake.",
+    "why": "2026-12-08 third-pass re-check: Stehekin also has a seasonal airstrip (June–September)."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Hot and very dry from June to September, with afternoons near 30 °C, rain on only two or three days a month in July and August at the Chelan station, and nights that fall about 16 °C below the afternoon; winter is short, grey and close to freezing at midday.",
+    "now": "Hot and very dry in high summer, with July and August afternoons near 31 °C, rain on only two or three days a month in July and August at the Chelan station, and nights that fall about 16 °C below the afternoon; winter is short, grey and close to freezing at midday.",
+    "why": "2026-12-08 third-pass re-check: in the record June and September afternoons average about 25–26 °C; July and August about 31 °C."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.thingsToDo[Chelan Butte].note",
+    "claim": "with views up the lake",
+    "why": "No source checked describes the summit view; dropped with the corrected height."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Pacific storms spill over the Cascades in December",
+    "why": "Mechanism not stated by any source checked."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "while grapes hang on the vine",
+    "why": "Unsourced embellishment."
+   }
+  ]
+ }
+}

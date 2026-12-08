@@ -1,0 +1,1309 @@
+{
+ "id": "mount-shasta-ca",
+ "group": "usa-7",
+ "place": {
+  "id": "mount-shasta-ca",
+  "tier": "A",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Mount Shasta",
+  "name": "Mount Shasta",
+  "lat": 41.3144,
+  "lon": -122.3114,
+  "elevationM": 1093,
+  "reliefContext": "The town lies at an elevation of 1,093 m on the gently sloping southwest flank of Mount Shasta, whose summit rises to 4,322 m about 14 km northeast and stands nearly 3,000 m above its surroundings. Springs in the town’s City Park are the headwaters of the Upper Sacramento River, which drops south into its canyon past Dunsmuir, while the Klamath Mountains rise to the west and Castle Crags reaches about 2,000 m to the south.",
+  "biome": "Volcanic outwash flats and lower mountain forest with incense cedar, manzanita and bitterbrush, between the Cascade volcano and the Klamath Mountains",
+  "koppen": "Csa / Csb margin",
+  "archetypes": [
+   "volcanic-upland",
+   "mediterranean-pocket"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "A railroad and climbing town on Mount Shasta’s southwest flank whose weather station averages about 227 cm of snow a year, yet July and August are nearly rainless.",
+  "summaryImmersive": "From the town’s streets the volcano fills the northeastern sky: the summit stands at 4,322 m, about 14 km away, and the town itself sits at an elevation of 1,093 m on the mountain’s gentle southwest apron. Winter storms off the Pacific arrive here wetter than in the towns to the north; the town’s Wikipedia account credits a dip in the Klamath Mountains that lets moisture through and the volcano that lifts it. The NOAA station in town averages about 227 cm of snow a year, against about 30 cm at Yreka. Then the tap shuts: July and August bring about 7 mm of rain each, with afternoons near 31 °C and nights near 11 °C. Spring water from the mountain emerges in City Park as the Upper Sacramento River. The same dry summers carry fire: the Lava Fire burned on the mountain’s slopes in 2021, and the Mill Fire tore through Weed in 2022.",
+  "whyDistinct": "Pacific storms that cross the Klamath Mountains meet Mount Shasta, a volcano standing nearly 3,000 m above its surroundings, and the town lies on its southwest foot. The NOAA station here averages about 1,083 mm of precipitation and 227 cm of snow a year; Weed, about 14 km north-northwest at a similar elevation, is credited with about 600 mm, and Yreka with about 30 cm of snow. The town’s Wikipedia account explains the difference by the volcano forcing moisture out of rising air and a dip in the Klamath Mountains letting storms reach inland; no study measuring that lift at the town was found.",
+  "climate": {
+   "tempHighC": [
+    8.2,
+    9.8,
+    12.5,
+    16.4,
+    21.8,
+    27,
+    32.2,
+    31.4,
+    27.5,
+    19.9,
+    11.7,
+    7.4
+   ],
+   "tempLowC": [
+    -2,
+    -1.8,
+    -0.4,
+    1.5,
+    5.1,
+    8.7,
+    12,
+    11.1,
+    7.9,
+    3.5,
+    0,
+    -2.2
+   ],
+   "precipMm": [
+    190.7,
+    202.8,
+    154.6,
+    84.5,
+    58.9,
+    25.5,
+    7,
+    7.4,
+    19.6,
+    68.6,
+    140.8,
+    218.6
+   ],
+   "annualPrecipMm": 1179,
+   "frostFreeDays": 162,
+   "gdd10": 1444,
+   "hardinessZone": "8a",
+   "diurnalSummerC": 19.6,
+   "diurnalWinterC": 10.5
+  },
+  "soil": {
+   "texture": "Gravelly loamy sand and sandy alluvium from volcanic outwash; locally black peat over stream sands and gravels where groundwater is shallow",
+   "drainage": "good",
+   "phRange": [
+    4.5,
+    6.0
+   ],
+   "waterHolding": "low",
+   "notes": "The Deetz series, typed just north of Black Butte, south of Weed, is a deep, somewhat excessively drained gravelly loamy sand formed in glacial outwash from volcanic rock and ash, under manzanita, bitterbrush and some incense cedar; its official description gives a reaction of very strongly to medium acid (about pH 4.5–6.0) and a typical pedon near pH 6.0. The town itself sits on Quaternary alluvium with shallow groundwater and patches of black peat about 60 cm thick. The series description was read only through search results, and low water holding is an editor’s estimate from the sandy texture; test before planting."
+  },
+  "growability": {
+   "score": 45,
+   "hardinessZone": "8a",
+   "growsWell": [
+    "Tomatoes and other summer vegetables covered on frosty nights, as Shasta County Master Gardeners suggest, with planting shifted later for a colder garden",
+    "Cool-season vegetables timed around late spring and early autumn frost, the adjustment the same guide asks of higher gardens",
+    "Native manzanita, bitterbrush and incense cedar, the cover recorded on the area’s volcanic outwash soils",
+    "Fruit trees that need winter chilling, which EPA expects to be insufficient in much of California for today’s fruit trees (editor’s reading for this colder town)"
+   ],
+   "tricky": [
+    "Warm-season crops planted on a valley-floor schedule, before late spring frost has passed",
+    "Thirsty beds and lawns on sandy outwash soil through July and August, which average about 7 mm of rain each",
+    "Plants rated only for zone 8b or warmer",
+    "Tender plants on the slopes just above town, where the 2023 USDA map shades zone 7b"
+   ],
+   "orchard": "No local orchard guide was found. In the editor’s reading, about 113 frost nights a year should give fruit trees ample winter chilling, which EPA expects to become insufficient in much of California, but late spring frost and a frost-free season of about 162 days favour hardy, late-flowering trees on sites where cold air does not settle.",
+   "homeGarden": "The 2023 USDA map puts the town in zone 8a, with 7b on the slopes just above it. Shasta County Master Gardeners advise higher, colder gardens to shift planting for late spring and early autumn frost and to cover tomatoes on cold nights; sandy volcanic soil and nearly rainless summers mean beds need compost and steady watering."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "The Lava Fire burned about 10,700 ha on Mount Shasta’s slopes in 2021, destroying 23 buildings, and the Mill Fire destroyed 118 structures in and around Weed in 2022; EPA expects fires to grow more severe and frequent."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Winter rain can be extreme, with 698 mm in January 1995, but the town sits on gently sloping, porous volcanic ground; no major town flood was found."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "July and August average about 7 mm of rain each and the longest dry spell about 67 days; the Lava Fire grew amid drought, and EPA expects droughts to become more severe."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The 1 km record averages about 14 days a year above 35 °C, and the station set its record of 41.1 °C on 29 July 2022; EPA reports that heat waves are becoming more common in California."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −11 °C on the grid; the station’s record low is −25 °C, set on 22 December 1990."
+   },
+   "smoke": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The Lava and Mill fires burned within about 16 km of town in 2021 and 2022, and EPA notes that wildfire smoke reduces air quality and harms health."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The Forest Service warns that major Pacific storms can bring high winds and snow to the mountain at any time of year; a storm in February 1959 dropped 480 cm of snow on the old Ski Bowl."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "USGS rates Mount Shasta a very high threat volcano; at least 70 lahars are recorded in the last 1,000 years, and a 2019 report put the chance of eruption by 2049 at 3.5%."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland; no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Weed, CA",
+    "note": "About 14 km north-northwest, at an elevation of 1,044 m on the volcano’s western foot, credited with about 600 mm of precipitation a year against Mount Shasta’s station average of about 1,083 mm; its founder valued its strong winds for drying lumber."
+   },
+   {
+    "label": "Dunsmuir, CA",
+    "note": "About 11 km south-southeast and about 400 m lower, at an elevation of 698 m in the Sacramento River canyon, with about 1,610 mm of precipitation a year and summers its own page counts as hot."
+   },
+   {
+    "placeId": "klamath-falls-upper-klamath-basin-or",
+    "label": "Klamath Falls, OR",
+    "note": "About 110 km north-northeast, across the Oregon line at an elevation of 1,248 m: the atlas record gives about 315 mm of precipitation a year and a January low averaging about −6 °C, and its station averages about 91 cm of snow."
+   },
+   {
+    "placeId": "ashland-or",
+    "label": "Ashland, OR",
+    "note": "About 103 km north-northwest in the Rogue Valley, at an elevation of 595 m: July afternoons are as hot, near 32 °C, but the atlas record gives about 700 mm of precipitation a year and about 195 frost-free days."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 52,
+   "microclimateUniqueness": 80,
+   "comfort": 62,
+   "resilience": 44,
+   "growability": 45,
+   "tradeoff": 56
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Mount Shasta",
+    "role": "hub",
+    "population": "3,223 (2020)",
+    "note": "Incorporated in 1905 as Sisson and renamed in 1925; the last town up the Sacramento River, on Interstate 5."
+   },
+   {
+    "name": "Weed",
+    "role": "town",
+    "population": "2,862 (2020)",
+    "note": "Lumber town on the volcano’s western foot where US 97 leaves Interstate 5 for Klamath Falls; burned by the Boles Fire in 2014 and the Mill Fire in 2022."
+   },
+   {
+    "name": "Dunsmuir",
+    "role": "town",
+    "population": "1,707 (2020)",
+    "note": "Railroad town in the Sacramento River canyon with Siskiyou County’s only Amtrak stop, on the Coast Starlight."
+   },
+   {
+    "name": "McCloud",
+    "role": "village",
+    "population": "945 (2020)",
+    "note": "Former company lumber town on the mountain’s southern slope, built around the McCloud River Lumber Company mill."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Drink from the Sacramento River headwaters in City Park",
+    "kind": "water",
+    "season": "year-round",
+    "note": "Spring water emerges from Big Springs Hill in a park of about 11 ha on the northwest side of town, after filtering for decades through volcanic rock."
+   },
+   {
+    "label": "Drive the Everitt Memorial Highway to Bunny Flat",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The main trailhead on the mountain, about 19 km by road from the ranger station in town, by the Forest Service’s directions; skis or snowshoes may be needed from November to June, and wilderness permits are self-issued there."
+   },
+   {
+    "label": "Walk Panther Meadow",
+    "kind": "trail",
+    "season": "summer",
+    "note": "A 1.6 km round trip from a trailhead at an elevation of about 2,355 m, through meadows known for summer wildflowers; stay on the trail."
+   },
+   {
+    "label": "Climb Mount Shasta by Avalanche Gulch",
+    "kind": "trail",
+    "season": "summer",
+    "note": "The easiest route is about 10 km with more than 2,100 m of climbing and takes 8–12 hours round trip; a summit pass and wilderness permit are required, and rockfall grows after midsummer."
+   },
+   {
+    "label": "Walk the trail around Lake Siskiyou",
+    "kind": "water",
+    "season": "summer",
+    "note": "A reservoir behind Box Canyon Dam about 4 km southwest of town; a footbridge completed in 2010 closed the loop around the lake."
+   },
+   {
+    "label": "Ski or ride the lifts at Mount Shasta Ski Park",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "East of Interstate 5 on State Route 89, about 9 km east of town; in summer it offers scenic chairlift rides, mountain biking and disc golf."
+   },
+   {
+    "label": "See Castle Crags",
+    "kind": "nature",
+    "season": "shoulder seasons",
+    "note": "Granite spires about 16 km south of town, rising from about 610 m by the Sacramento River to about 2,000 m, protected by a state park and a wilderness area."
+   },
+   {
+    "label": "Walk behind Hedge Creek Falls in Dunsmuir",
+    "kind": "trail",
+    "season": "spring",
+    "note": "A short trail leads to a waterfall with a small cave behind it and a platform over the river with a view of Mount Shasta; nearby Mossbrae Falls has no open access."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 50,
+   "accessFriction": 52,
+   "note": "The nearest commercial airports are at Medford and Redding, and the only Amtrak stop in the county is at Dunsmuir; at the 2020 census 12.8% of the city’s 1,906 housing units stood vacant and half of occupied homes were rented.",
+   "sources": [
+    {
+     "label": "Wikipedia — Mount Shasta, California (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Mount_Shasta,_California"
+    },
+    {
+     "label": "Wikipedia — Weed, California (airports)",
+     "url": "https://en.wikipedia.org/wiki/Weed,_California"
+    },
+    {
+     "label": "Wikipedia — Dunsmuir, California (Amtrak station)",
+     "url": "https://en.wikipedia.org/wiki/Dunsmuir,_California"
+    }
+   ]
+  },
+  "relocationFit": [
+   "mountain recreation",
+   "snowy winters",
+   "retirees",
+   "spiritual communities"
+  ],
+  "travelFit": [
+   "mountaineering",
+   "skiing",
+   "wildflower walks",
+   "springs and waterfalls",
+   "lake trails"
+  ],
+  "whoWouldLove": "People who want a glaciated volcano above the rooftops, real snow winters at a modest elevation, cool nights after hot summer afternoons, spring water in the town park, and a small town shaped by climbers and spiritual seekers.",
+  "whoMightNot": "Anyone unwilling to live with wildfire evacuations and smoke, heavy snow to clear, a frost-free season of only about 162 days, a volcano USGS rates a very high threat, or a drive to Redding or Medford for commercial flights.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Two climates in one year at the foot of a volcano. July afternoons reach about 32 °C, yet nights fall near 12 °C, a daily swing of almost 20 °C in the dry summer air; from November to March Pacific storms bring most of the year’s 1,180 mm, some of it as heavy snow.",
+  "seasons": {
+   "winter": "Afternoons near 8 °C and nights near −2 °C, with about 610 mm of precipitation from December to February, the wettest stretch of the year. The town’s NOAA station averages about 164 cm of snow in those three months, which the town’s own account credits to the mountain lifting Pacific storms.",
+   "spring": "Spring runs from about 12 °C on March afternoons to 22 °C by May, while April nights average about 2 °C and frost lingers: the frost-free season averages only about 162 days. Up at Bunny Flat skis or snowshoes may still be needed into June.",
+   "summer": "Hot, dry afternoons near 30 °C and nights near 11 °C, with about 14 days a year above 35 °C and only about 7 mm of rain in each of July and August. The brush and forest around town dry out, and this is fire season.",
+   "autumn": "Afternoons fall from about 28 °C in September to 12 °C in November, and nights from 8 °C to about 0 °C. October brings the first real rain, about 70 mm, and November about 140 mm; until then fire weather lingers, and the Mill Fire ignited at Weed on 2 September 2022."
+  },
+  "travelerFit": "Visitors come to climb or ski Mount Shasta, walk Panther Meadow’s summer wildflowers, drink from the Sacramento River’s headwaters spring in City Park, circle Lake Siskiyou, and see the waterfalls and crags of the canyon toward Dunsmuir.",
+  "residentFit": "It suits retirees, outdoor workers and people drawn to the mountain’s spiritual communities who accept snow clearing, fire evacuations, smoke, and a small town where 29.2% of residents were 65 or older in 2020.",
+  "texture": "The mountain that gives the town its snow and spring water also sets its hazards: dry summers have carried fire onto the volcano’s flanks and through Weed, and USGS rates Shasta itself a very high threat volcano."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against the Mount Shasta station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Mt Shasta, CA (USC00045983), annual and winter normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 1,101 m; annual precipitation 42.63 in (about 1,083 mm), annual snowfall 89.3 in (about 227 cm), December–February snowfall 64.6 in (about 164 cm).",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00045983&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,DJF-SNOW-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Northern California",
+    "kind": "usda",
+    "note": "Read by the editor: the town on Interstate 5 is shaded 8a, with 7b beginning on the slopes just above it.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png"
+   },
+   {
+    "label": "USGS Volcano Hazards Program — Mount Shasta",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/volcanoes/mount-shasta"
+   },
+   {
+    "label": "USDA Forest Service — Mt. Shasta Wilderness",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/mt-shasta-wilderness"
+   },
+   {
+    "label": "USDA Forest Service — Bunny Flat trail",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/bunny-flat"
+   },
+   {
+    "label": "USDA Forest Service — Panther Meadow trail",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/panther-meadow"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for California (EPA 430-F-16-007, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Deetz series",
+    "kind": "usda",
+    "note": "Read through search results only; the page could not be opened.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DEETZ.html"
+   },
+   {
+    "label": "UC Master Gardeners of Shasta County — Planting a Vegetable Garden",
+    "kind": "other",
+    "note": "Read through search results only.",
+    "url": "https://ucanr.edu/sites/Shasta_College_Master_Gardener/Gardening_Question_Answered/LetsPlantAVegetableGarden"
+   },
+   {
+    "label": "Wikipedia — Mount Shasta, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Shasta,_California"
+   },
+   {
+    "label": "Wikipedia — Mount Shasta (volcano)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Shasta"
+   },
+   {
+    "label": "Wikipedia — Okwanuchu",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okwanuchu"
+   },
+   {
+    "label": "Wikipedia — Mount Shasta City Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Shasta_City_Park"
+   },
+   {
+    "label": "Wikipedia — Lava Fire (2021)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lava_Fire"
+   },
+   {
+    "label": "Wikipedia — Mill Fire (2022)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mill_Fire_(2022)"
+   },
+   {
+    "label": "Wikipedia — Weed, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Weed,_California"
+   },
+   {
+    "label": "Wikipedia — Dunsmuir, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dunsmuir,_California"
+   },
+   {
+    "label": "Wikipedia — McCloud, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/McCloud,_California"
+   },
+   {
+    "label": "Wikipedia — Mount Shasta Ski Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Shasta_Ski_Park"
+   },
+   {
+    "label": "Wikipedia — Lake Siskiyou",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Siskiyou"
+   },
+   {
+    "label": "Wikipedia — Castle Crags",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Castle_Crags"
+   },
+   {
+    "label": "Wikipedia — Shasta Abbey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shasta_Abbey"
+   },
+   {
+    "label": "Wikimedia Commons — MtShastaFromMtShastaCity.JPG (CC BY 3.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:MtShastaFromMtShastaCity.JPG"
+   }
+  ],
+  "confidenceNotes": "Daymet grid checked against GHCN-Daily USW00024215 (MT SHASTA, 0.5 km, 29 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 18 %. No correction needed; grid values shown. Snowfall and the station precipitation figure are the Mt Shasta station’s 1991–2020 NOAA normals. The orographic explanation for the town’s heavy snow comes from its Wikipedia article and is not backed by a measured study; the Weed precipitation figure is from Wikipedia without a stated period. The hardiness zone is the checker’s reading of the 2023 USDA state map, georeferenced to Yreka, Redding, Alturas and Susanville: the town falls in 8a beside 7b patches, consistent with the grid’s coldest night of about −11 °C; the town’s Wikipedia article and PlantMaps still say 7b, apparently from the 2012 map. Soil water holding, hazard levels, scores and the plant lists are editorial estimates.",
+  "climateChange": {
+   "outlook2050": "EPA reports that all of California is warming, heat waves are becoming more common and snow is melting earlier in spring; it expects less precipitation to fall as snow and longer rainless periods to make droughts more severe. The 1996–2025 record here already runs about 0.6 °C warmer in summer afternoons than the 1991–2020 normals.",
+   "outlook2100": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfires, and notes that California’s snowpack has declined since the 1950s. In the editor’s reading, for a town whose winters are defined by snow at a modest elevation, more of each storm is likely to fall as rain as warming continues.",
+   "keyShifts": [
+    {
+     "variable": "Share of precipitation falling as snow",
+     "direction": "down",
+     "note": "EPA: as the climate warms, less precipitation falls as snow and more snow melts during winter."
+    },
+    {
+     "variable": "Wildfire severity and extent",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfires."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects drier soils and longer rainless periods to make droughts more severe."
+    },
+    {
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "EPA reports that heat waves are becoming more common in California; summer afternoons here are already about 0.6 °C warmer than the 1991–2020 normals."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, the lift that wrings precipitation from Pacific storms depends on the mountain, not on temperature, so winters should stay wet; what is likely to change is how much of it falls as snow and how long the dry, fire-prone summer lasts."
+  },
+  "deepSections": [
+   {
+    "id": "snow-at-a-modest-elevation",
+    "title": "Snow where it should be scarce",
+    "paragraphs": [
+     "Mount Shasta’s NOAA station, at an elevation of 1,101 m, averages about 227 cm of snow a year in its 1991–2020 normals, about 164 cm of it from December to February. Yreka, on drier ground to the north-northwest, averages about 30 cm, and Klamath Falls, higher and much colder across the Oregon line, about 91 cm.",
+     "The town’s Wikipedia account explains the contrast with two pieces of terrain: a dip in the Klamath Mountains that lets Pacific moisture reach farther inland, and the volcano itself, which forces that moisture out as the air rises and cools. The mountain’s own article adds a twist, placing the volcano partly in the rain shadow of Klamath peaks to its west and southwest, which it says is why the mountain usually gets less snow than Rainier, Baker or Lassen. No study measuring the lift at the town was found.",
+     "The records are large. The station’s wettest month was January 1995, with 698 mm; its snowiest year was 1952, with about 8.9 m; and the deepest snow on the ground, about 1.3 m, was measured on 31 December 1992. Higher up, the old Mount Shasta Ski Bowl recorded 480 cm in a single storm from 13 to 19 February 1959, cited as the most snow from one storm in the United States."
+    ]
+   },
+   {
+    "id": "a-river-from-volcanic-rock",
+    "title": "A river from volcanic rock",
+    "paragraphs": [
+     "On the northwest side of town, water pours from the side of Big Springs Hill in City Park. It began as glacial melt on the mountain and, by the park’s account, spends more than 50 years filtering through porous volcanic rock before it emerges; the Big Springs aquifer yields about 46 million litres a day into the Upper Sacramento River. In 1901 a water wheel here gave the town its first electricity.",
+     "From the spring the water runs down Spring Creek and through the Mount Shasta Fish Hatchery, joins Wagon Creek and enters Lake Siskiyou, the reservoir behind Box Canyon Dam about 4 km southwest of town, before continuing as the Sacramento. The Upper Sacramento supplies about 15% of the inflow to Shasta Lake. Beneath town the groundwater lies shallow in the alluvium, and patches of black peat about 60 cm thick sit over stream sands and gravels."
+    ]
+   },
+   {
+    "id": "fire-smoke-and-the-volcano",
+    "title": "Fire, smoke and a watched volcano",
+    "paragraphs": [
+     "Dry summers make fire the most frequent hazard. In September 2014 the wind-driven Boles Fire destroyed 158 structures in Weed in a single day. In June 2021 the Lava Fire started on the mountain’s slopes north of town and burned about 10,700 ha, destroying 23 buildings and forcing a few thousand people near the mountain’s foot to flee while firefighters worked to protect Weed and Mt. Shasta. In September 2022 the Mill Fire burned Weed’s Lincoln Heights neighbourhood and destroyed 118 structures in and around the town, killing two people.",
+     "The mountain itself is watched. USGS rates Shasta a very high threat volcano; its youngest dated eruption, about 3,200 years ago, sent block-and-ash flows down the north flank, while the Forest Service cites a last documented eruption in 1786. USGS expects future eruptions to resemble those of the last 10,000 years, with ash, lava flows, domes and pyroclastic flows that could endanger infrastructure within several tens of kilometres; at least 70 lahars have been recorded in the last 1,000 years, and a 2019 report put the chance of an eruption by 2049 at 3.5%."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "The country south, southwest and southeast of Mount Shasta, including the sites of the town, McCloud and Dunsmuir, was the territory of the Okwanuchu, a small Shastan-speaking people closely related to the Shasta; archaeological sites in their range are more than 5,000 years old. The mountain has religious significance for the Wintu, and a Wintu group from the McCloud River area still practises rituals on it. Klamath lore tells of Skell, Spirit of the Above-World, descending to its summit. In Shasta the peak is Waka-nunee-Tuki-wuki; in Karuk, Úytaahkoo.",
+   "Trappers followed the Siskiyou Trail, itself laid on Native footpaths, through the valley from the 1820s, and the 1851 gold discovery at Yreka multiplied the traffic. The place was called Strawberry Valley, then Berryvale when its post office opened in 1870, then Sisson, after Justin Hinckley Sisson, an innkeeper who in 1886 donated land for the townsite and the Central Pacific station. The railroad was completed in 1887, bringing tourism and lumbering, and Italian immigrants came in the early 1900s to work in timber. The town incorporated on 31 May 1905 and became the City of Mount Shasta on 10 November 1925, after a 1922 vote.",
+   "Writer Anita Loos was born in Sisson in 1888. Sisson’s Hotel, built after a stage road reached the area in the late 1850s, became a staging ground for climbers; the first recorded ascent had been made in 1854, and women reached the summit in 1856. The mountain also drew spiritual seekers, and Shasta Abbey, a Buddhist training monastery, was established near town in 1970. The 2020 census counted 3,223 residents, with a median age of 50.3 and 29.2% aged 65 or older."
+  ],
+  "deepTitle": "Climbers, seekers",
+  "deep": [
+   "Scientists and writers came early. Clarence King explored the Whitney Glacier in 1870, and John Muir, Josiah Whitney, King and John Wesley Powell all reached or nearly reached the summit. In 1877 Muir published a dramatic account of surviving an overnight blizzard on the mountain.",
+   "The mountain’s first ski area, the Mount Shasta Ski Bowl, was built in 1958 high in an open cirque on the southern flank, with its lodge at an elevation of about 2,400 m. A massive avalanche in January 1978 destroyed its main chairlift and it closed for good; today’s Mount Shasta Ski Park lies lower, east of Interstate 5 on State Route 89.",
+   "From 1920 to 1943 the grounds of today’s City Park served as a summer campus for the teachers college at Chico, today California State University, Chico, and buildings from that time are still in use; the college deeded the land to the city in 1947.",
+   "The legend of hidden Lemurians inside the mountain grew from an offhand mention in the 1880s to a described village in 1925, and was cemented by a 1931 book that Harvey Spencer Lewis published under a pseudonym through AMORC. Robert A. Heinlein drew on the legends for his 1941 novella Lost Legacy."
+  ],
+  "why": "Mount Shasta sits at an elevation of 1,093 m on the southwest foot of a volcano that rises nearly 3,000 m above the country around it. Pacific storms that slip through a dip in the Klamath Mountains are, by the town’s Wikipedia account, forced up the mountain and wrung out, so the town’s station averages about 227 cm of snow a year while Yreka, to the north-northwest, gets about 30 cm. No study measuring that lift here was found. In summer the storms stop: July and August bring about 7 mm of rain each, and the same mountain that feeds the town’s snow and spring water stands over a long, dry fire season."
+ },
+ "hero": {
+  "file": "MtShastaFromMtShastaCity.JPG",
+  "alt": "Mount Shasta in July, seen from the City of Mount Shasta, Siskiyou County, California"
+ },
+ "verification": {
+  "checkedOn": "2026-12-07",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 1,093 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "Elevation 3,586 ft (1,093 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Town coordinates 41.3144, −122.3114",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "Coordinates: 41°18′52″N 122°18′41″W / 41.31444°N 122.31139°W",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Mount Shasta is a city in Siskiyou County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "Mount Shasta (also known as Mount Shasta City) is a city in Siskiyou County, California",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "On the gently sloping southwest flank of Mount Shasta",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "The settlement is on the distal gently sloping southwest flanks of Mount Shasta",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Summit 4,322 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta",
+    "quote": "At an elevation of 14,179 ft (4,322 m), it is the second-highest peak in the Cascades",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Summit about 14 km northeast of town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "The city is less than 9 miles (14 km) southwest of the summit of its namesake volcano.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Volcano stands nearly 3,000 m above its surroundings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta",
+    "quote": "Shasta rises abruptly to tower nearly 9,761 feet (3,000 m) above its surroundings.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Springs in City Park are the headwaters of the Upper Sacramento River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta_City_Park",
+    "quote": "The park is also home to the headwaters of the Upper Sacramento River.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Klamath Mountains rise to the west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta",
+    "quote": "the Klamath Mountains, which reach over 9000 ft and are directly to the west and southwest",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / thingsToDo[6]",
+    "claim": "Castle Crags from about 610 m to over 2,000 m, protected by a state park and wilderness",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Castle_Crags",
+    "quote": "Elevations range from 2,000 feet (610 m) along the Sacramento River near the base of the crags, to over 6,500 feet (2,000 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome / soil.notes",
+    "claim": "Deetz series: deep, somewhat excessively drained, glacial outwash from volcanic rock and ash; manzanita, bitterbrush, some incense cedar",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DEETZ.html",
+    "quote": "deep, somewhat excessively drained soils that formed in glacial outwash from volcanic rock and ash sources; vegetation manzanita, bitterbrush, and some incense cedar",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.phRange",
+    "claim": "Deetz reaction very strongly acid to medium acid; typical pedon pH 6.0",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DEETZ.html",
+    "quote": "Reaction ranges from very strongly acid to medium acid. The typical pedon is moderately acid, around pH 6.0.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Quaternary alluvium, shallow groundwater, black peat about 60 cm thick",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "Where it occurs this peat, of approximately two feet thickness, is underlain by stream deposit sands and gravels.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "July mean 22.1 °C (32.2/12.0) is at the Csa line; dry summer, mild winter",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July high 32.2, low 12.0; Jul precip 7.0 mm vs Dec 218.6 mm; coldest month low −2.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map shades the town 8a with 7b nearby",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CA_N300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Northern California; 8a 10 to 15 °F; town pixel colour matches 8a",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Coldest night of an average year about −11.1 °C, within zone 8a (−12.2 to −9.4 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldest night of an average year −11.1 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Station averages about 227 cm (89.3 in) of snow a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00045983&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,DJF-SNOW-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "MT SHASTA, CA US, 1101.2, ANN-PRCP-NORMAL 42.63, ANN-SNOW-NORMAL 89.3, DJF-SNOW-NORMAL 64.6",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July and August about 7 mm of rain each; afternoons near 31 °C, nights near 11 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precip Jul 7.0, Aug 7.4; highs 32.2, 31.4; lows 12.0, 11.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive / whyDistinct",
+    "claim": "Town account credits the volcano and a dip in the Klamath Mountains; Yreka about 30 cm of snow, Klamath Falls 91 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "the dip in the Klamath Mountains allows more moisture to reach inland ... Yreka averages only 11.8 inches or 0.30 meters, and much cooler Klamath Falls only 35.9 inches",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Weed precipitation about 600 mm; elevation 1,044 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Weed,_California",
+    "quote": "Its average annual precipitation is 23.64 in (600 mm).",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Weed about 14 km north-northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Weed,_California",
+    "quote": "41.42417°N 122.38444°W (13.6 km at 333° from the town point)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 8 °C, nights near −2 °C, about 610 mm Dec–Feb",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 8.5, meanLowC −2, precipMm 612.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 30 °C, nights near 11 °C, about 14 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 30.2, meanLowC 10.6; daysAbove35C 14.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March 12 °C to May 22 °C highs, April nights 2 °C, frost-free about 162 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 12.5, May 21.8; lowC Apr 1.5; frostFreeDays 162",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Sep 28 °C to Nov 12 °C highs; nights 8 to 0 °C; Oct about 70 mm, Nov about 140 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 27.5, Nov 11.7; lowC 7.9, 0; precip Oct 68.6, Nov 140.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "Annual precipitation about 1,180 mm; summer day–night swing near 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1179; summerDayNightSwingC 19.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "December–February station snowfall about 164 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00045983&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,DJF-SNOW-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "MT SHASTA, CA US DJF-SNOW-NORMAL 64.6 inches",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −11 °C; record low −25 °C on 22 December 1990",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "the record low temperature was −13 °F (−25 °C) on December 22, 1990",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record high 41.1 °C on 29 July 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "The record high temperature was 106 °F (41.1 °C) on July 29, 2022",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood / deepSections[0]",
+    "claim": "Wettest month 698 mm in January 1995; snowiest year 8.9 m in 1952; 1.3 m on the ground 31 December 1992",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "The most rainfall in one month was 27.48 inches (698.0 mm) in January 1995",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell about 67 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longest dry spell 67.1 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Lava Fire about 10,700 ha, 23 buildings destroyed, 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lava_Fire",
+    "quote": "The Lava Fire was a wildfire that burned 26,409 acres (10,687 ha) along the slopes of Mount Shasta near Weed",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Lava Fire grew amid drought",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lava_Fire",
+    "quote": "fueled by strong winds and dry vegetation amid an ongoing drought and a heat wave",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Lava Fire evacuations of a few thousand people; protection of Weed and Mt. Shasta",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lava_Fire",
+    "quote": "At least a few thousand people living near the foot of Mount Shasta were forced to flee their homes",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire / deepSections[2]",
+    "claim": "Mill Fire 2 September 2022, 118 structures destroyed, 2 deaths; Boles Fire 158 structures in 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mill_Fire_(2022)",
+    "quote": "The Mill Fire burned 3,935 acres (1,592 hectares), destroyed 118 structures, and damaged 26 more. The fire also caused 2 fatalities",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Lava and Mill fires within about 16 km of town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lava_Fire",
+    "quote": "41.459°N 122.329°W (16.1 km north of the town point; Mill Fire 41.4303°N 122.3852°W, 14.3 km)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire / climateChange",
+    "claim": "Higher temperatures and drought to increase severity, frequency and extent of wildfires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "EPA: wildfire smoke reduces air quality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Wildfire smoke can reduce air quality and increase medical visits for chest pains",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Less precipitation as snow; snowpack declined since the 1950s; droughts more severe; heat waves more common",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "As the climate warms, less precipitation falls as snow, and more snow melts during the winter.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell[3] / orchard",
+    "claim": "Chilling insufficient in much of California",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "Chilling will be insufficient in much of California for the types of fruit trees found in the state today.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Pacific storms bring high winds and snow any time of year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/mt-shasta-wilderness",
+    "quote": "Major storms off the Pacific Ocean can send high winds and snow across the mountain any time of year.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm / deepSections[0]",
+    "claim": "Ski Bowl 480 cm in one storm, 13–19 February 1959",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta",
+    "quote": "From February 13–19, 1959, the Mount Shasta Ski Bowl obtained the record for the most snowfall during one storm in the U.S., with a total of 15.75 feet (480 cm)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "USGS threat potential very high",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/volcanoes/mount-shasta",
+    "quote": "Most recent eruption: ~3,200 years ago Threat Potential: Very High",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide / deepSections[2]",
+    "claim": "At least 70 lahars in 1,000 years; 3.5% chance of eruption by 2049 (2019 report)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta",
+    "quote": "At least 70 lahars have been recorded in the last 1,000 years. The volcano has a 3.5% chance of erupting by 2049.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Youngest dated eruption about 3,200 years ago, north flank; infrastructure within several tens of km",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/volcanoes/mount-shasta",
+    "quote": "The youngest dated eruption occurred about 3,200 years ago, producing block and ash flows on the volcano's north flank.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Forest Service cites last documented eruption 1786",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/mt-shasta-wilderness",
+    "quote": "Although the last documented eruption occurred in 1786, geologists classify Shasta as an active volcano.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Avalanche Gulch six miles, over 7,000 ft gain, 8–12 hours; summit pass above 10,000 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/mt-shasta-wilderness",
+    "quote": "The Avalanche Gulch Route (six miles) is considered the easiest, but the elevation gain is over 7,000 feet",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Bunny Flat 12 miles up Everitt Memorial Highway; skis or snowshoes Nov–June; self-issued permit",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/bunny-flat",
+    "quote": "In 12 miles you will come to a parking area with a restroom on the left. This is Bunny Flat.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Panther Meadow 1.0 mile round trip, trailhead 7,725 ft, summer wildflowers",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/panther-meadow",
+    "quote": "Distance / Time required: 1.0 miles roundtrip / 1 hour Elevation at trailhead: 7725 feet",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0] / deepSections[1]",
+    "claim": "City Park 11 ha; spring after more than 50 years of filtration through volcanic rock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta_City_Park",
+    "quote": "emerges directly from the porous rocks in the side of Big Springs Hill after more than 50 years of filtration through volcanic rock",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Aquifer about 46,000 m³ a day; Spring Creek, hatchery, Wagon Creek, Lake Siskiyou; 15% of Shasta Lake inflow; 1901 water wheel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta_City_Park",
+    "quote": "The Big Springs Aquifer produces about 38 acre-feet of water per day or 12,274,000 gallons per day into the Upper Sacramento River.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Lake Siskiyou behind Box Canyon Dam; footbridge completed 2010 closed the loop; about 4 km southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Siskiyou",
+    "quote": "In late 2010 a walking bridge over the wagon creek inlet was completed, finishing a trail that wraps around the entire lake.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Ski Park east of I-5 on SR 89; summer chairlift rides, mountain biking, disc golf; about 9 km east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta_Ski_Park",
+    "quote": "In the summer they offer Scenic Chairlift Rides, Mountain Biking, and Disc Golf. They are located east of Interstate 5 along SR 89",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Ski Bowl built 1958, lodge 2,400 m, January 1978 avalanche, closed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta_Ski_Park",
+    "quote": "a massive avalanche in January 1978 which destroyed the main chairlift was the finishing blow",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Hedge Creek Falls cave and viewing platform; Mossbrae access closed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dunsmuir,_California",
+    "quote": "There is a small cave located behind the waterfall, allowing visitors to walk behind the cascading water.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Dunsmuir 698 m, 1,608.6 mm, 11 km south-southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dunsmuir,_California",
+    "quote": "The average annual precipitation is 63.33 inches (1,608.6 mm)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2] / liveSignals",
+    "claim": "Dunsmuir 1,707 (2020); only Amtrak stop in Siskiyou County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dunsmuir,_California",
+    "quote": "This is the only stop in Siskiyou County, and the northernmost Amtrak station in California",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Weed 2,862 (2020); US 97 to Klamath Falls; Boles and Mill fires",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Weed,_California",
+    "quote": "As of the 2020 Census, the city had a total population of 2,862",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Abner Weed valued the strong winds for drying lumber",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Weed,_California",
+    "quote": "Abner Weed, who discovered that the area's strong winds were helpful in drying lumber",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Nearest commercial airports Medford and Redding",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Weed,_California",
+    "quote": "The closest airports for commercial air travel are Rogue Valley International-Medford Airport and Redding Municipal Airport.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "McCloud 945 (2020), southern slope, McCloud River Lumber Company mill",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McCloud,_California",
+    "quote": "McCloud is located on the southern slope of Mount Shasta.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Mount Shasta 3,223 (2020); incorporated 1905; final community up the Sacramento River on I-5",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "Mount Shasta is the final community up the Sacramento River, located along Interstate Highway 5",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "1,906 housing units, 12.8% vacant; 49.8% renter-occupied",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "There were 1,906 housing units ... of which 12.8% were vacant. Of occupied housing units, 50.2% were owner-occupied and 49.8% were occupied by renters.",
+    "via": "page"
+   },
+   {
+    "field": "experience.residentFit / history[2]",
+    "claim": "29.2% aged 65 or older; median age 50.3 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "29.2% age 65 or older. The median age was 50.3 years.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Okwanuchu territory incl. Mount Shasta, McCloud, Dunsmuir; Shastan-speaking; sites over 5,000 years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okwanuchu",
+    "quote": "The Okwanuchu occupied territory south, southwest, and southeast of Mount Shasta in California, including the present-day cities of Mount Shasta",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Wintu religious significance; Wintu group practises rituals; Klamath Skell lore; Shasta and Karuk names",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta",
+    "quote": "A group of Wintu Native Americans from the McCloud River area practice rituals on the mountain.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Siskiyou Trail 1820s; Yreka gold 1851; Strawberry Valley, Berryvale 1870, Sisson 1886; railroad 1887",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "The post office opened in 1870 as Berryvale. After 1886 it was known as Sisson after a local businessman, Justin Hinckley Sisson",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Incorporated 31 May 1905; named City of Mount Shasta 10 November 1925 after a 1922 vote",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "The name of the city was finalized “City of Mount Shasta” on November 10, 1925, after a popular vote in 1922.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Anita Loos born in Sisson in 1888; Sisson’s Hotel staging ground for climbers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta,_California",
+    "quote": "Anita Loos – writer and author of the screenplay Gentlemen Prefer Blondes was born in Sisson (now Mount Shasta) in 1888",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "First recorded ascent 1854; first women 1856",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta",
+    "quote": "The first recorded ascent of Mount Shasta occurred in 1854 (by Elias Pearce) ... In 1856, the first women",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Shasta Abbey established 1970",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shasta_Abbey",
+    "quote": "It was established in 1970 by Reverend Master P.T.N.H. Jiyu-Kennett",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "King at Whitney Glacier 1870; Muir, Whitney, King, Powell; Muir 1877 blizzard article",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta",
+    "quote": "In 1877, Muir wrote a dramatic popular article about his surviving an overnight blizzard on Mount Shasta",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Summer campus 1920–1943; deeded to the city 1947",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta_City_Park",
+    "quote": "From 1920-1943 the park property was used by California State University, Chico, as the summer campus for the Teacher's College.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Lemuria legend 1880s to 1925; 1931 book by Lewis via AMORC; Heinlein 1941 Lost Legacy",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Shasta",
+    "quote": "The legend grew from an offhand mention of Lemuria in the 1880s to a description of a hidden Lemurian village in 1925.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Master Gardeners: higher or colder gardens adjust for late spring and early fall frost; cover tomatoes against frost",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/sites/Shasta_College_Master_Gardener/Gardening_Question_Answered/LetsPlantAVegetableGarden",
+    "quote": "Gardens at higher elevations or in colder microclimates should adjust their schedule to allow for late spring and early fall frost",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: Mount Shasta in July seen from the City of Mount Shasta; CC BY 3.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MtShastaFromMtShastaCity.JPG",
+    "quote": "Mount Shasta in July — seen from the City of Mount Shasta, Siskiyou County, California. Creative Commons Attribution 3.0 Unported",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Klamath Falls atlas record about 316 mm, January low −5.7 °C; 110 km north-northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "klamath-falls-upper-klamath-basin-or climate: annualPrecipMm 316, January low −5.7 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Ashland atlas record about 697 mm, July high 32.2 °C, 195 frost-free days; 103 km north-northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "ashland-or climate: annualPrecipMm 697, July high 32.2 °C, frostFreeDays 195",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "1996–2025 summer afternoons 0.6 °C warmer than 1991–2020 normals",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "change since 1991–2020: June–August high +0.6 °C",
+    "via": "datasheet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "The Sacramento River begins at springs in town and drops south",
+    "now": "Springs in the town’s City Park are the headwaters of the Upper Sacramento River, which drops south",
+    "why": "Wikipedia (City Park) calls the springs the headwaters of the Upper Sacramento River; the town page puts the river’s start at the Sacramento River Forks just upstream, so “begins in town” overstated it."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "about 1,085 mm of precipitation",
+    "now": "about 1,083 mm of precipitation",
+    "why": "NOAA 1991–2020 normal is 42.63 in = 1,083 mm."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 1,085 mm",
+    "now": "about 1,083 mm",
+    "why": "NOAA normal 42.63 in = 1,083 mm."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "east of the Cascades at an elevation",
+    "now": "across the Oregon line at an elevation",
+    "why": "No source read placed Klamath Falls “east of the Cascades”; the Oregon location is confirmed by coordinates."
+   },
+   {
+    "field": "place.soil.phRange",
+    "was": "5.6–6.8 (editor’s estimate)",
+    "now": "4.5–6.0",
+    "why": "The Deetz official series description gives reaction “very strongly acid to medium acid” (pH 4.5–6.0 by USDA class limits); a published range replaces the estimate."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "5.6–6.8 range … are an editor’s estimate",
+    "now": "published Deetz reaction range 4.5–6.0; water holding still an editor’s estimate; type location given as just north of Black Butte, south of Weed",
+    "why": "Deetz OSD reaction class found via search results."
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "Tomatoes and other summer vegetables set out late and covered on cold nights, as Shasta County Master Gardeners advise for colder gardens",
+    "now": "Tomatoes and other summer vegetables covered on frosty nights, as Shasta County Master Gardeners suggest, with planting shifted later for a colder garden",
+    "why": "The Master Gardener column suggests covering early-set tomatoes against frost; it does not say “set out late”."
+   },
+   {
+    "field": "place.growability.growsWell[3]",
+    "was": "Fruit trees that need winter chilling, which EPA expects to become scarce in much of warmer California (editor’s reading)",
+    "now": "Fruit trees that need winter chilling, which EPA expects to be insufficient in much of California for today’s fruit trees (editor’s reading for this colder town)",
+    "why": "Matched EPA’s wording (“chilling will be insufficient in much of California”); “warmer California” was not in the source."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "destroyed 118 structures in Weed in 2022",
+    "now": "destroyed 118 structures in and around Weed in 2022",
+    "why": "The Mill Fire’s 118 structures were across Weed, Lake Shastina and Edgewood."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "EPA expects heat waves to become more common",
+    "now": "EPA reports that heat waves are becoming more common in California",
+    "why": "EPA states this as an observed trend, not a projection."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "a 1959 storm left 480 cm on the old Ski Bowl",
+    "now": "a storm in February 1959 dropped 480 cm of snow on the old Ski Bowl",
+    "why": "480 cm is snowfall in one storm, not depth left on the ground."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "about 19 km by road from town (12 miles by the Forest Service’s directions)",
+    "now": "about 19 km by road from the ranger station in town, by the Forest Service’s directions",
+    "why": "House rule: metric only; the Forest Service gives the 12-mile figure from the Mt. Shasta Ranger Station."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "about 10 km one way",
+    "now": "about 10 km",
+    "why": "The Forest Service gives “six miles” without saying one way."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 165 cm of snow",
+    "now": "about 164 cm of snow",
+    "why": "NOAA DJF snowfall normal 64.6 in = 164 cm."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "EPA expects all of California to keep warming, with heat waves more common, less precipitation falling as snow, snow melting earlier in spring and droughts becoming more severe. The 1996–2025 record here already runs about 0.6 °C warmer in summer afternoons than the 1991–2020 normals.",
+    "now": "EPA reports that all of California is warming, heat waves are becoming more common and snow is melting earlier in spring; it expects less precipitation to fall as snow and longer rainless periods to make droughts more severe. The 1996–2025 record here already runs about 0.6 °C warmer in summer afternoons than the 1991–2020 normals.",
+    "why": "EPA states warming and heat waves as observed trends; wording aligned to the source."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Later in the century EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfires, and California’s snowpack, which has declined since the 1950s, to keep shrinking. For a town whose winters are defined by snow at a modest elevation, more of each storm is likely to fall as rain.",
+    "now": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfires, and notes that California’s snowpack has declined since the 1950s. In the editor’s reading, for a town whose winters are defined by snow at a modest elevation, more of each storm is likely to fall as rain as warming continues.",
+    "why": "EPA gives no “later in the century” timing; the rain-for-snow point is an inference and is now labelled as one."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "EPA expects heat waves to become more common",
+    "now": "EPA reports that heat waves are becoming more common in California",
+    "why": "EPA states this as an observed trend."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "at an elevation of 1,101 m on the edge of town",
+    "now": "at an elevation of 1,101 m",
+    "why": "NOAA gives the station’s elevation, not its place in town; DJF normal 64.6 in = 164 cm."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "about 165 cm of it",
+    "now": "about 164 cm of it",
+    "why": "NOAA gives the station’s elevation, not its place in town; DJF normal 64.6 in = 164 cm."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "which it says is why the upper slopes see less snow than Rainier or Lassen",
+    "now": "which it says is why the mountain usually gets less snow than Rainier, Baker or Lassen",
+    "why": "The volcano article speaks of the mountain as a whole, not its upper slopes."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "It began as snow and glacial melt on the mountain",
+    "now": "It began as glacial melt on the mountain",
+    "why": "The City Park article says “originally glacial melt”."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "In September 2022 the Mill Fire tore through Weed’s Lincoln Heights neighbourhood, destroying 118 structures and killing two people.",
+    "now": "In September 2022 the Mill Fire burned Weed’s Lincoln Heights neighbourhood and destroyed 118 structures in and around the town, killing two people.",
+    "why": "The 118 structures span Weed, Lake Shastina and Edgewood."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "The Wintu hold the mountain sacred, and",
+    "now": "The mountain has religious significance for the Wintu, and",
+    "why": "Matched the volcano article’s wording."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Lift-served skiing arrived in 1958 with the Mount Shasta Ski Bowl,",
+    "now": "The mountain’s first ski area, the Mount Shasta Ski Bowl, was built in 1958",
+    "why": "The Ski Park article says the Ski Bowl was built in 1958 and the Ski Park was the second ski area; it does not say lift skiing first arrived then."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "the summer campus of the state teachers college at Chico",
+    "now": "a summer campus for the teachers college at Chico, today California State University, Chico",
+    "why": "The source names the institution only by its present name; avoids asserting a 1920 title not checked."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "On the northwest side of town, water pours from the side of Big Springs Hill in City Park. It began as glacial melt on the mountain and, by the park’s account, spends more than 50 years filtering through porous volcanic rock before it emerges; the Big Springs aquifer yields about 46,000 m³ a day into the Upper Sacramento River. In 1901 a water wheel here gave the town its first electricity.",
+    "now": "On the northwest side of town, water pours from the side of Big Springs Hill in City Park. It began as glacial melt on the mountain and, by the park’s account, spends more than 50 years filtering through porous volcanic rock before it emerges; the Big Springs aquifer yields about 46 million litres a day into the Upper Sacramento River. In 1901 a water wheel here gave the town its first electricity.",
+    "why": "2026-12-08 unit check: reworded so the figure converts for US-unit readers; value unchanged."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 12 °C in March to 22 °C in May, while April nights average about 2 °C and frost lingers: the frost-free season averages only about 162 days. Up at Bunny Flat skis or snowshoes may still be needed into June.",
+    "now": "Spring runs from about 12 °C on March afternoons to 22 °C by May, while April nights average about 2 °C and frost lingers: the frost-free season averages only about 162 days. Up at Bunny Flat skis or snowshoes may still be needed into June.",
+    "why": "2026-12-08 voice check: sentence pattern repeated across places; figures unchanged."
+   }
+  ],
+  "removed": []
+ }
+}

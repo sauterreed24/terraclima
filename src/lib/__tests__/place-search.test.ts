@@ -322,6 +322,11 @@ describe("abbreviations", () => {
     // On its own an abbreviation is just itself: "mt" is Montana.
     expect(parseSearchQuery("mt").tokens[0]).toEqual({ text: "mt", phrase: false });
     expect(rankedIds("mt").slice(0, 3)).toEqual(expect.arrayContaining(["bozeman-mt", "missoula-mt"]));
+    // "Mt." inside a municipality ("Mt. Washington Summit") is a weaker hit than the state code (round 14).
+    const mt = rankedIds("mt");
+    const montana = mt.filter(id => id.endsWith("-mt"));
+    expect(montana.length).toBeGreaterThanOrEqual(3);
+    expect(mt.indexOf("mount-washington-nh")).toBeGreaterThan(Math.max(...montana.map(id => mt.indexOf(id))));
     // Whole word only: "mt" must not reach a name that merely contains "mount…".
     const fixture = [makePlace({ id: "mountainview-xx", name: "Mountainview" })];
     expect(searchPlaces(fixture, "mt view").rankByPlace.size).toBe(0);

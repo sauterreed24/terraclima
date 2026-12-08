@@ -112,7 +112,14 @@ export function normalizeSearchText(input: string): string {
   const folded = foldDiacritics(input)
     .replace(/['’ʼ]/g, "")
     .replace(/[^a-z0-9]+/g, " ")
-    .trim();
+    .trim()
+    // British and US spellings match each other: "bar harbour" finds Bar Harbor, and a US place whose
+    // prose says "harbour" no longer outranks the place that is named for it.
+    .replace(/\bharbour/g, "harbor")
+    .replace(/\bcentre/g, "center")
+    .replace(/\bneighbour/g, "neighbor")
+    .replace(/\bcolour/g, "color")
+    .replace(/\bgrey\b/g, "gray");
   return folded ? ` ${folded} ` : " ";
 }
 
@@ -127,6 +134,12 @@ export interface PlaceSearchFields {
   nameCore: string;
   /** Municipality, region (state / province), country and its aliases, and the towns inside the zone. */
   locality: string;
+  /**
+   * The region's postal code, the country's codes and the id's two-letter suffix. A one- or two-letter
+   * query token ("mt", "bc") is a full locality match only here: "mt" means Montana, not the "Mt." in a
+   * municipality like "Mt. Washington Summit".
+   */
+  codes: string;
   /** Archetype labels, topographic drivers, biome and Köppen class. */
   classification: string;
   /** The one-sentence summary and the why-distinct mechanism: what the place is about. */
@@ -269,6 +282,11 @@ export function getPlaceSearchFields(place: Place): PlaceSearchFields {
       PLACE_SEARCH_ALIASES[place.id] ?? "",
       idSuffix,
       ...settlements.map(s => s.name),
+    ]),
+    codes: searchField([
+      REGION_SEARCH_ALIASES[place.region] ?? "",
+      COUNTRY_SEARCH_ALIASES[place.country] ?? place.country,
+      idSuffix,
     ]),
     classification: searchField([
       ...place.archetypes.flatMap(a => [a, ARCHETYPE_LABELS[a] ?? ""]),

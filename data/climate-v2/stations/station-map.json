@@ -320,6 +320,90 @@
         "annualTempMaeC": 1
       },
       "notes": "Daymet grid checked against GHCN-Daily USC00518165 (PRINCEVILLE RCH 1117, 2.7 km, 15 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "mount-shasta-ca": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00024215",
+          "name": "MT SHASTA",
+          "lat": 41.315,
+          "lon": -122.3172,
+          "elevationM": 1083,
+          "distanceKm": 0.5,
+          "elevationDeltaM": -10,
+          "usableYears": 29,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00024215 (MT SHASTA, 0.5 km, 29 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 18 %. No correction needed; grid values shown."
+    },
+    "palisade-co": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00056266",
+          "name": "PALISADE",
+          "lat": 39.1136,
+          "lon": -108.3506,
+          "elevationM": 1446.3,
+          "distanceKm": 0.8,
+          "elevationDeltaM": 8,
+          "usableYears": 33,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.7
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00056266 (PALISADE, 0.8 km, 33 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 7 %. No correction needed; grid values shown."
+    },
+    "chelan-wa": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00451350",
+          "name": "CHELAN",
+          "lat": 47.8342,
+          "lon": -120.0003,
+          "elevationM": 363.9,
+          "distanceKm": 1.6,
+          "elevationDeltaM": 10,
+          "usableYears": 33,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.8
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00451350 (CHELAN, 1.6 km, 33 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+    },
+    "west-glacier-mt": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USR0000MWEG",
+          "name": "WEST GLACIER MONTANA",
+          "lat": 48.5106,
+          "lon": -113.9942,
+          "elevationM": 975.4,
+          "distanceKm": 2.3,
+          "elevationDeltaM": -45,
+          "usableYears": 24,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USR0000MWEG (WEST GLACIER MONTANA, 2.3 km, 24 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation not compared (no gauge record). No correction needed; grid values shown."
     }
   }
 }

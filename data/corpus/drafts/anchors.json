@@ -17,22 +17,6 @@
    }
   },
   {
-   "id": "idyllwild-ca",
-   "name": "Idyllwild",
-   "country": "USA",
-   "tier": "A",
-   "lat": 33.7444,
-   "lon": -116.7258,
-   "elevationM": 1654,
-   "region": "California",
-   "climateAnchor": {
-    "lat": 33.7444,
-    "lon": -116.7258,
-    "elevationM": 1654,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
    "id": "yosemite-valley-ca",
    "name": "Yosemite Valley",
    "country": "USA",
@@ -45,22 +29,6 @@
     "lat": 37.7433,
     "lon": -119.5758,
     "elevationM": 1214,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "mount-shasta-ca",
-   "name": "Mount Shasta",
-   "country": "USA",
-   "tier": "A",
-   "lat": 41.3144,
-   "lon": -122.3114,
-   "elevationM": 1093,
-   "region": "California",
-   "climateAnchor": {
-    "lat": 41.3144,
-    "lon": -122.3114,
-    "elevationM": 1093,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },
@@ -93,38 +61,6 @@
     "lat": 46.7858,
     "lon": -121.7376,
     "elevationM": 1654,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "chelan-wa",
-   "name": "Chelan",
-   "country": "USA",
-   "tier": "A",
-   "lat": 47.8344,
-   "lon": -120.0214,
-   "elevationM": 354,
-   "region": "Washington",
-   "climateAnchor": {
-    "lat": 47.8344,
-    "lon": -120.0214,
-    "elevationM": 354,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "palisade-co",
-   "name": "Palisade",
-   "country": "USA",
-   "tier": "A",
-   "lat": 39.1083,
-   "lon": -108.3572,
-   "elevationM": 1438,
-   "region": "Colorado",
-   "climateAnchor": {
-    "lat": 39.1083,
-    "lon": -108.3572,
-    "elevationM": 1438,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },
@@ -173,22 +109,6 @@
     "lat": 46.41,
     "lon": -117.02,
     "elevationM": 266,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "west-glacier-mt",
-   "name": "West Glacier",
-   "country": "USA",
-   "tier": "A",
-   "lat": 48.4931,
-   "lon": -113.9786,
-   "elevationM": 1020,
-   "region": "Montana",
-   "climateAnchor": {
-    "lat": 48.4931,
-    "lon": -113.9786,
-    "elevationM": 1020,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },
@@ -253,22 +173,6 @@
     "lat": 20.7922,
     "lon": -156.3269,
     "elevationM": 696,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "homer-ak",
-   "name": "Homer",
-   "country": "USA",
-   "tier": "A",
-   "lat": 59.6431,
-   "lon": -151.5258,
-   "elevationM": 13,
-   "region": "Alaska",
-   "climateAnchor": {
-    "lat": 59.6431,
-    "lon": -151.5258,
-    "elevationM": 13,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },

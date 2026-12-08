@@ -1,0 +1,1357 @@
+{
+ "id": "homer-ak",
+ "group": "usa-8",
+ "place": {
+  "id": "homer-ak",
+  "tier": "A",
+  "country": "USA",
+  "region": "Alaska",
+  "municipality": "Homer",
+  "name": "Homer",
+  "lat": 59.6431,
+  "lon": -151.5258,
+  "elevationM": 29,
+  "reliefContext": "Homer lies on the north shore of Kachemak Bay, where the Homer Spit, a gravel bar about 7.2 km long, juts into the bay. Behind town the land climbs from the beach bluffs to Diamond Ridge, at an elevation of 366 m, and to Lookout Mountain, at an elevation of 494 m; across the bay the Kenai Mountains, whose average elevation is about 900–1,500 m, carry icefields and glaciers.",
+  "biome": "Coastal spruce forest of white, Sitka and hybrid Lutz spruce, heavily thinned by the spruce beetle outbreak of the 1990s, with bluejoint grass spreading into the openings",
+  "koppen": "Dsc",
+  "archetypes": [
+   "cool-summer-maritime",
+   "rain-shadow-sanctuary"
+  ],
+  "drivers": [
+   "marine-layer",
+   "rain-shadow"
+  ],
+  "summaryShort": "A fishing and arts town at the end of the Sterling Highway on Kachemak Bay, with winters mild for Alaska and July afternoons near 18 °C.",
+  "summaryImmersive": "The road ends on a gravel bar. The Homer Spit runs about 7.2 km into Kachemak Bay, crowded in summer with fishing boats, campers and the Salty Dawg Saloon, and across the water the Kenai Mountains hold glaciers above dark spruce. The bay sets the tone of the climate: in the station-corrected record January nights sit near −7 °C and July afternoons near 18 °C, with about 625 mm of precipitation a year, most of it from August to January, and snow on the ground on about 100 days. Wikipedia’s climate summary credits mountains to the southeast with sheltering the town from Gulf of Alaska storms, though no measurement here isolates that effect. Homer, called Tuggeght in Dena’ina, has 5,522 people (2020), a harbor, a natural history museum and a refuge visitor centre, and it lives with bluff erosion, storm surge on the spit and fire in beetle-killed spruce.",
+  "whyDistinct": "Homer sits on Kachemak Bay, an arm of Cook Inlet where seabirds, sea otters and seals stay through the winter, and Wikipedia’s climate summary credits marine influence for its cool summers. In the station-corrected record winter nights are about 4 °C milder than Anchorage’s, roughly 200 km to the north-northeast, and summer afternoons a couple of degrees cooler. The town also gets less rain and snow than its maritime setting suggests, about 625 mm a year; Wikipedia’s climate summary attributes this to shelter from mountains to the southeast, an inference from terrain rather than a measured contrast across the bay.",
+  "climate": {
+   "tempHighC": [
+    -0.9,
+    1.2,
+    2.6,
+    7.1,
+    12,
+    15.6,
+    17.5,
+    17,
+    13.3,
+    7.6,
+    1.9,
+    -0.2
+   ],
+   "tempLowC": [
+    -7.2,
+    -5.6,
+    -5.3,
+    -1.1,
+    2.7,
+    6.4,
+    9.1,
+    8.6,
+    5.4,
+    0.7,
+    -4.2,
+    -6.3
+   ],
+   "precipMm": [
+    60.6,
+    47.6,
+    32.5,
+    33.7,
+    20.8,
+    22.1,
+    32.3,
+    55.4,
+    82.5,
+    81.4,
+    75,
+    81
+   ],
+   "annualPrecipMm": 624.9,
+   "frostFreeDays": 140,
+   "gdd10": 253,
+   "hardinessZone": "6a",
+   "diurnalSummerC": 8.7,
+   "diurnalWinterC": 6.4
+  },
+  "soil": {
+   "texture": "Silt loam from ash-influenced loess over glacial drift on the rolling hills behind town (Kachemak series); gravel and sand on the spit",
+   "drainage": "good",
+   "phRange": [
+    4.5,
+    5.5
+   ],
+   "waterHolding": "moderate",
+   "notes": "The official Kachemak series description, read through search results, gives a very deep, well-drained silt loam of ash-influenced loess over glacial drift, with typical-pedon readings of about pH 4.8–5.3. No published pH range was read, so 4.5–5.5 and moderate water holding are an editor’s estimate; test and lime before planting."
+  },
+  "growability": {
+   "score": 46,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Peonies for cut flowers, grown by about a dozen farms in the hills around Homer",
+    "Kale and rhubarb, which UAF Extension’s Southcentral list rates as doing well",
+    "Potatoes of varieties on UAF Extension’s Southcentral list, such as Alaska Red and Denali",
+    "Cool-season vegetables and perennials given a head start in a high tunnel",
+    "Plants hardy to zone 4, which local growers generally rely on outdoors"
+   ],
+   "tricky": [
+    "Tomatoes, which NRCS advises transplanting into high tunnels or greenhouses in Alaska",
+    "Heat-loving crops such as corn, peppers and cucumbers in open ground, given only about 250 growing degree days above 10 °C",
+    "Plants rated only for zone 6 or warmer, despite the 2023 map’s zone 6a",
+    "Tender plants on the higher ground behind town, where the 2023 USDA map shows zone 5b"
+   ],
+   "orchard": "Open-ground orchard fruit is a gamble with summers this cool, and local growers lean on high tunnels. A study of ten Homer-area tunnels found they raised growing degree days far above open-field conditions, though not enough on their own to add weeks to the season.",
+   "homeGarden": "About 140 frost-free days and summer afternoons near 17 °C favour cool-season crops, potatoes, rhubarb and flowers over heat lovers. Since 2010 NRCS has funded high tunnels for more than 150 producers in the Homer district, more than anywhere else in the United States, and they are the usual answer to the short warmth."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The Mile 17 Fire of May 2009 on East End Road burned through beetle-killed spruce and destroyed eight structures, among them three homes; EPA expects the area burned in Alaska each year to double by 2050."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Flooding here is mainly coastal storm surge, mapped in FEMA rate maps effective in 2013 and covered under coastal; no major river flood record was found for the town."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "May and June are the driest months, at about 20 mm each, and EPA links nine years of drought stress in south-central Alaska to the spruce beetle outbreak of the 1990s."
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening",
+    "note": "The station-corrected record has no days above 35 °C; Homer’s highest quality-checked reading is 27 °C, on 10 July 1993."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −19 °C in the station-corrected record and the airport’s record low is −31 °C, set in January 1989; EPA reports Alaska winters about 3 °C warmer over 60 years."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Smoke from the 2007 Caribou Hills Fire near Ninilchik brought air quality and health advisories to Homer, Kenai, Soldotna and Anchorage; EPA expects more burned area in Alaska."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "A storm surge on 16 November 2024 breached about 1.3 km of armour rock along the Homer Spit road and scoured out the roadbed beneath it, and the state declared a disaster emergency covering Homer and Ninilchik."
+   },
+   "landslide": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The state’s 2022 coastal bluff assessment for Homer found the bluffs retreating about 0.3 m a year on average since 1951, and in the editor’s reading the lots along the bluff top are the most exposed."
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The spit stands only about 5.8 m above sea level, exposed to storm surge, waves and tsunamis, and it sank during the 1964 earthquake; city bluff studies expect 55 parcels to lose more than 12 m in 30 years."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "anchorage-ak",
+    "label": "Anchorage, AK",
+    "note": "About 200 km north-northeast, at the head of Cook Inlet: in the atlas record its winter nights average about −11 °C against Homer’s −6 °C, July afternoons about 20 °C, and snow lies on the ground on about 145 days against Homer’s 100."
+   },
+   {
+    "label": "Diamond Ridge and the bench above town",
+    "note": "Diamond Ridge, in the area bordering Homer on the north, reaches an elevation of 366 m. The 2023 USDA map shades much of this higher ground zone 5b rather than the 6a of the shore."
+   },
+   {
+    "label": "Seldovia, AK",
+    "note": "About 25 km south-southwest, across Kachemak Bay, with 235 people (2020) and no road connection; travel is by plane or boat, and a Russian fur-trade post was set up there in 1787 or 1788."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 48,
+   "microclimateUniqueness": 70,
+   "comfort": 54,
+   "resilience": 52,
+   "growability": 46,
+   "tradeoff": 62
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Homer",
+    "role": "hub",
+    "population": "5,522 (2020)",
+    "note": "Incorporated on 31 March 1964; the Sterling Highway is its only road, and the spit holds the harbor."
+   },
+   {
+    "name": "Kachemak (Kachemak City)",
+    "role": "village",
+    "population": "576 (2020)",
+    "note": "Small city of subdivisions along about 3.2 km of East End Road, adjoining Homer’s northeast corner."
+   },
+   {
+    "name": "Diamond Ridge",
+    "role": "village",
+    "population": "1,330 (2020)",
+    "note": "Census-designated place on the ridge bordering Homer to the north, home to the Homer Demonstration Forest and the Homestead Trail."
+   },
+   {
+    "name": "Fritz Creek",
+    "role": "village",
+    "population": "2,248 (2020)",
+    "note": "Rural census-designated place on the north side of Kachemak Bay, northeast of Kachemak City."
+   },
+   {
+    "name": "Anchor Point",
+    "role": "town",
+    "population": "2,105 (2020)",
+    "note": "About 20 km northwest on Cook Inlet; the westernmost point on the North American highway system."
+   },
+   {
+    "name": "Halibut Cove",
+    "role": "hamlet",
+    "population": "60 (2020)",
+    "note": "About 17 km east-southeast across the bay, reached only by boat or floatplane; many homes and businesses stand on pilings, linked by boardwalks."
+   },
+   {
+    "name": "Seldovia",
+    "role": "village",
+    "population": "235 (2020)",
+    "note": "About 25 km south-southwest across the bay, without road access; about a quarter of residents are Alaska Native, of Alutiiq (Sugpiaq), Aleut and Dena’ina descent."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Homer Spit and its harbor",
+    "kind": "water",
+    "season": "summer",
+    "note": "The 7.2 km gravel bar holds a harbor serving up to 1,500 boats at the summer peak, the Nick Dudiak Fishing Lagoon and the Salty Dawg Saloon."
+   },
+   {
+    "label": "Visit the Alaska Maritime National Wildlife Refuge Visitor Center",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "At 95 Sterling Highway, the refuge’s exhibits bring its remote seabird islands to town; the refuge shelters some 40 million seabirds."
+   },
+   {
+    "label": "See the Pratt Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Regional natural history museum, opened in 1968, with exhibits on Kachemak Bay’s peoples and homesteaders, a live seabird camera on Gull Island and a botanical garden of native plants."
+   },
+   {
+    "label": "Kachemak Bay Shorebird Festival",
+    "kind": "seasonal",
+    "season": "early May",
+    "note": "Held each year since 1993 as more than 13,000 shorebirds of 25 species pass through the bay on spring migration."
+   },
+   {
+    "label": "Cross to Kachemak Bay State Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Alaska’s first state park, joined by the state’s only wilderness park, together about 1,600 km² of forest, beaches and glaciers; no road reaches most of it, so visitors go by boat or plane from Homer."
+   },
+   {
+    "label": "Hike or ski the Homestead Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Starts in the Homer Demonstration Forest on Diamond Ridge and runs to the Homer Reservoir; groomed for cross-country skiing in winter."
+   },
+   {
+    "label": "Take a boat to Halibut Cove",
+    "kind": "water",
+    "season": "summer",
+    "note": "A boardwalk community of artists and lodges on Ismailof Island, reached by private boat, the local ferry or floatplane."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 55,
+   "accessFriction": 70,
+   "note": "The Sterling Highway is the only road into Homer, with scheduled flights to Anchorage and Alaska Marine Highway ferries; the 2020 census counted 2,851 housing units, 16.4 % of them vacant, for 2,384 households.",
+   "sources": [
+    {
+     "label": "Wikipedia — Homer, Alaska (transport, 2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Homer,_Alaska"
+    },
+    {
+     "label": "U.S. Fish and Wildlife Service — Alaska Maritime National Wildlife Refuge (road access)",
+     "url": "https://www.fws.gov/refuge/alaska-maritime"
+    }
+   ]
+  },
+  "relocationFit": [
+   "cool summers",
+   "mild Alaska winters",
+   "fishing economy",
+   "arts community",
+   "end-of-road town"
+  ],
+  "travelFit": [
+   "halibut and salmon fishing",
+   "birding",
+   "water taxis and wilderness",
+   "glacier views",
+   "small museums"
+  ],
+  "whoWouldLove": "People who want a maritime Alaska town with winters milder than the interior, cool summers, a working harbor, birding and boat access to roadless wilderness across the bay.",
+  "whoMightNot": "Anyone who needs summer warmth for gardens or swimming, short travel to a large city, or a building lot free of erosion: the bluffs retreat, storm surge batters the spit, and beetle-killed spruce has burned.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Cool, damp and bright with water. Winter afternoons hover about freezing and summer afternoons sit near 17 °C, so the air rarely bites and rarely turns warm; the light shifts with the tides, the cloud and the long summer days.",
+  "seasons": {
+   "winter": "Winter hovers around freezing: about 0 °C in the afternoon and −6 °C at night, and snow covers the ground on about 100 days a year. December is among the wettest months, at about 80 mm, and the town stays milder than Anchorage or the interior.",
+   "spring": "Spring is slow: March afternoons are about 3 °C and May's about 12 °C, and May is the driest month, at about 20 mm. More than 13,000 shorebirds stop in the bay on migration, celebrated by the festival in early May.",
+   "summer": "Afternoons near 17 °C and nights near 8 °C; the station-corrected record has no days above 35 °C. June is dry, about 22 mm, before August rain sets in. The spit fills with boats, campers and anglers.",
+   "autumn": "Afternoons fall from about 13 °C in September to 2 °C in November, and September and October bring about 80 mm each as the wet season sets in; the November 2024 surge tore at the spit road."
+  },
+  "travelerFit": "Visitors come for halibut and salmon fishing, the spit and harbor, seabirds and the May shorebird migration, the refuge visitor centre and Pratt Museum, and water taxis to Kachemak Bay State Park and Halibut Cove.",
+  "residentFit": "It suits people who fish, make art or work outdoors, gardeners willing to build a high tunnel, and anyone at ease with one road out and Anchorage a long drive away.",
+  "texture": "The water that tempers winter also shapes the risks. The bluffs give way about 30 cm a year, the spit sits barely 6 m above the sea, and summers too cool for tomatoes outdoors push serious growing under plastic."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to Homer Airport (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+    "kind": "usda",
+    "note": "Read by the checker from the map image: the Homer shore of Kachemak Bay is shaded 6a, with 5b on the higher ground behind it.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for Alaska (EPA 430-F-16-004, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Alaska Maritime National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/alaska-maritime"
+   },
+   {
+    "label": "Wikipedia — Homer, Alaska (history, census, climate table from NOAA Homer Airport normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Homer,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Homer Spit",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Homer_Spit"
+   },
+   {
+    "label": "Wikipedia — Kachemak Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kachemak_Bay"
+   },
+   {
+    "label": "Wikipedia — Kenai Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kenai_Mountains"
+   },
+   {
+    "label": "Wikipedia — Kachemak Bay State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kachemak_Bay_State_Park"
+   },
+   {
+    "label": "Wikipedia — Diamond Ridge, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diamond_Ridge,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Mile 17 Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mile_17_Fire"
+   },
+   {
+    "label": "Wikipedia — 2007 Caribou Hills Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2007_Caribou_Hills_Fire"
+   },
+   {
+    "label": "Wikipedia — Pratt Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pratt_Museum"
+   },
+   {
+    "label": "Wikipedia — Seldovia, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Seldovia,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Halibut Cove, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Halibut_Cove,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Anchor Point, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Anchor_Point,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Kachemak, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kachemak,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Fritz Creek, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fritz_Creek,_Alaska"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Kachemak series",
+    "kind": "usda",
+    "note": "Read through search results (revised 05/2022); the page itself could not be opened from this environment.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KACHEMAK.html"
+   },
+   {
+    "label": "Wikimedia Commons — Overhead view of Homer and Kachemak Bay.jpg (CC BY 2.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Overhead_view_of_Homer_and_Kachemak_Bay.jpg"
+   },
+   {
+    "label": "Western SARE — FW12-046 final report: Monitoring Impacts of High Tunnels on Growing Conditions and Season Extension in Southcentral Alaska",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://projects.sare.org/?p=479247"
+   },
+   {
+    "label": "Western SARE — FW12-046 project overview (NRCS high tunnels in the Homer district; growers rely on zone 4 plants)",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://projects.sare.org/?p=479245"
+   },
+   {
+    "label": "UAF Cooperative Extension — Recommended Variety List for Southcentral Alaska",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://www.uaf.edu/ces/publications/database/gardening/recommended-variety-southcentral.php"
+   },
+   {
+    "label": "USDA NRCS Alaska — Planting in a High Tunnel",
+    "kind": "usda",
+    "note": "Read through search results; the file could not be opened from this environment.",
+    "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/Planting%20in%20a%20High%20Tunnel.pdf"
+   },
+   {
+    "label": "NCAT — Alaska Beauty Peony Co-op",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.ncat.org/es/blog/internship/alaska-beauty-peony-co-op/"
+   },
+   {
+    "label": "City of Homer — Memo 22-101, coastal bluff ordinance attachment (55 parcels, more than 40 ft in 30 years)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.cityofhomer-ak.gov/sites/default/files/fileattachments/memo/76089/memo_22-101_coastal_bluff_ord_attch.pdf"
+   },
+   {
+    "label": "City of Homer — Homer Spit storm surge emergency response (November 2024)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.cityofhomer-ak.gov/citymanager/homer-spit-storm-surge-emergency-response"
+   },
+   {
+    "label": "Peninsula Clarion — Governor declares state disaster emergency following storm damage",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.peninsulaclarion.com/news/governor-declares-state-disaster-emergency-following-storm-damage/"
+   },
+   {
+    "label": "Alaska DCRA — City of Homer Risk MAP study (FIRMs effective 6 November 2013)",
+    "kind": "fema",
+    "note": "Read through search results.",
+    "url": "https://www.commerce.alaska.gov/web/dcra/PlanningLandManagement/RiskMAP/CityofHomerRiskMAPStudy.aspx"
+   },
+   {
+    "label": "Alaska DGGS — Buzard and Overbeck, Coastal bluff stability assessment for Homer, Alaska (RI 2022-5)",
+    "kind": "other",
+    "note": "Read through search results.",
+    "url": "https://www.cityofhomer-ak.gov/sites/default/files/fileattachments/planning/page/76900/ri2022_005.pdf"
+   },
+   {
+    "label": "GBIF — Occurrences from a study of a changing Lutz spruce (Picea × lutzii) hybrid zone on the Kenai Peninsula",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://www.gbif.org/dataset/6b4d1874-734a-4907-b21f-57cf9b99c148"
+   },
+   {
+    "label": "Berg et al. 2006, Forest Ecology and Management 227: spruce beetle outbreaks on the Kenai Peninsula",
+    "kind": "academic",
+    "note": "Read through search results.",
+    "url": "https://www7.nau.edu/mpcer/direnet/publications/publications_b/files/Berg-2006-Spruce.pdf"
+   }
+  ],
+  "confidenceNotes": "Daymet precipitation corrected to GHCN-Daily USW00025507 (HOMER AP, 2 km, 35 overlapping years): Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin. Temperatures are the Daymet grid; snow on the ground is Daymet snow water, not snowfall. The hardiness zone is read from the 2023 USDA map image, which shades the Homer shore 6a; Wikipedia says 6b, and the airport’s 1991–2020 mean annual minimum (−20.2 °C) and this record’s coldest night of an average year (−19.4 °C) both fall in the 6b range, so the town may sit on the 6a–6b line. The dry-lee explanation is an inference from terrain, and the risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that most of Alaska has warmed about 1.7 °C over 60 years, and about 3.3 °C in winter, and expects shrinking glaciers, eroding shores and more insect outbreaks and wildfires, with the area burned each year likely to double by 2050. Homer’s own record shows little change yet against 1991–2020.",
+   "outlook2100": "By 2100 EPA expects the area burned in Alaska each year to triple, and it warns that more acidic seas harm shellfish and the plankton that feed salmon. For Homer that points to more fire in beetle-damaged spruce, a harder life for the fisheries, and a spit and bluff line under growing pressure.",
+   "keyShifts": [
+    {
+     "variable": "Winter temperature",
+     "direction": "up",
+     "note": "EPA: Alaska winters have warmed about 3.3 °C over 60 years; in the editor’s reading that means fewer hard freezes."
+    },
+    {
+     "variable": "Area burned by wildfire",
+     "direction": "up",
+     "note": "EPA expects Alaska’s annual burned area to double by 2050 and triple by 2100."
+    },
+    {
+     "variable": "Ocean acidity",
+     "direction": "up",
+     "note": "EPA warns rising acidity harms shellfish and plankton, threatening the fisheries Homer depends on."
+    },
+    {
+     "variable": "Coastal erosion",
+     "direction": "up",
+     "note": "EPA reports eroding shores across Alaska; Homer’s bluffs already retreat about 30 cm a year."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading the bay’s moderating effect depends on open water and should persist as the climate warms, so the mild winters are secure; what is less secure is the ground at the water’s edge and the spruce on the hills."
+  },
+  "deepSections": [
+   {
+    "id": "the-bay-and-the-mountains",
+    "title": "The bay and the mountains",
+    "paragraphs": [
+     "Kachemak Bay is a 64 km arm of Cook Inlet, winter home to most of Lower Cook Inlet’s seabirds and waterfowl, and Wikipedia’s climate summary credits marine influence for the town’s cool summers. In the station-corrected record, winter afternoons hover around freezing and the coldest night of an average year reaches about −19 °C, against about −26 °C in Anchorage. Summer runs the other way: July afternoons near 18 °C and only about 250 growing degree days above 10 °C.",
+     "Precipitation is the surprise. Homer’s record gives about 625 mm a year, modest for a coastal town on the Gulf of Alaska side of the continent, with a dry May and June and a wet season from August to January. Wikipedia’s climate summary credits mountains to the southeast with sheltering the town from Gulf of Alaska storms. That is plausible given the Kenai Mountains across the bay, but no station comparison across the water was found, so the dry lee remains an inference rather than a measurement."
+    ]
+   },
+   {
+    "id": "spit-bluffs-and-1964",
+    "title": "A spit, eroding bluffs and the 1964 earthquake",
+    "paragraphs": [
+     "The Homer Spit is the town’s front door and its most exposed ground. Geologists still debate whether currents built it or glaciers pushed it into place. The Good Friday earthquake of 27 March 1964 dropped it and much of the coastline, killing most of its vegetation and shrinking it to about 206 ha. Today it stands only about 5.8 m above sea level, open to storm surge, heavy waves and tsunamis.",
+     "That exposure is not theoretical. On 16 November 2024 a storm surge breached about 1.3 km of the armour rock protecting the spit road, scouring out the material beneath the asphalt, and the state declared a disaster emergency. Behind town, the state’s 2022 study found the coastal bluffs retreating about 30 cm a year since 1951, and a city analysis expects 55 parcels to lose more than 12 m within 30 years. Anyone buying a view lot here should read those maps first."
+    ]
+   },
+   {
+    "id": "tunnels-and-peonies",
+    "title": "Gardens under plastic, peonies on the hills",
+    "paragraphs": [
+     "Cool summers make Homer a hard place for heat-loving crops, and the answer has been plastic. Since 2010 the USDA’s Natural Resources Conservation Service has funded high tunnels for more than 150 producers in the Homer district, a concentration the project describes as greater than anywhere else in the country. A Western SARE study logged temperatures in ten Homer-area tunnels, from sea level to an elevation of about 460 m, and found the tunnels alone raised growing degree days far above open-field levels, though its data did not support the common claim that they add two to four weeks to the season.",
+     "The other answer has been flowers. Peonies have become a Homer crop: the Alaska Beauty Peony Co-op works with about a dozen cut-flower farms in the hills around Homer. UAF Extension rates kale and rhubarb as doing well in Southcentral Alaska; tomatoes, by NRCS advice, belong in a tunnel or greenhouse."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "Alutiiq (Sugpiaq) people probably camped in the Homer area, including on the spit, though their villages lay on the far side of Kachemak Bay; the area has been inhabited for about 8,000 years. The Dena’ina named the place Tuggeght and the spit Uzintun, “extends out into the distance.” One reading of “Kachemak” is an Alutiiq term for a smoky bay, after coal seams that once smouldered along the shore.",
+   "Coal drew the first town. After coal was found in the 1890s, the Cook Inlet Coal Fields Company built a town, dock, mine and railroad, and in 1899 laid track along the spit to connect its docks to the coal fields; coal was the economy’s main pillar until the Second World War. Homer Pennock, a gold-mining promoter, landed on the spit in 1896 with a crew of about 50, and the townsite was surveyed that year, though gold never paid. Commercial fishing grew from the early 1900s, and homesteaders arrived in the 1930s and 1940s.",
+   "Homer appeared in the 1940 census as a village and incorporated on 31 March 1964, four days after the earthquake that sank its coastline. In the 1960s hippies known as “spit rats” camped on the spit, many becoming commercial fishermen. Old Believer villages grew in the Fox River area, and the Exxon Valdez spill of 1989 reached the Homer coastline. Sport fishing for halibut and salmon, tourism and commercial fishing now lead the economy."
+  ],
+  "deepTitle": "Coal, fish and art",
+  "deep": [
+   "Miller’s Landing, named for Charles Miller, who homesteaded around 1915 and wintered Alaska Railroad horses on the spit’s beach grass, built a landing where barges from Seldovia could unload. It was counted separately from Homer until annexed in 2002. Seldovia itself is far older as a trading place: a Russian fur-trade post was founded there in 1787 or 1788.",
+   "The Pratt Museum grew from the Homer Society of Natural History, incorporated in 1965, and opened in 1968 on land given by the artist Sam Pratt and his wife Vega. Hazel Heath, the society’s treasurer and Homer’s mayor from 1968 to 1976, is credited with founding it. Its main gallery traces the bay’s cultures from early Alaska Natives through the homesteaders to today’s fisheries.",
+   "Eagles became part of the town’s image through Jean Keene (1923–2009), the “Eagle Lady”: hundreds of bald eagles once gathered on the spit in winter to be fed by her. Since 1993 the Kachemak Bay Shorebird Festival has drawn birders each May, and the refuge’s visitor centre in town presents islands that most visitors will never reach.",
+   "Homer has long been called the “Halibut Fishing Capital of the World” and “the end of the road,” and more recently “the cosmic hamlet by the sea.” It installed its first traffic light in 2005 and co-hosted the Arctic Winter Games in 2006; the singer Jewel and the writer Tom Bodett are among those linked to the town."
+  ],
+  "why": "Homer’s character comes from the water in front of it. Kachemak Bay holds seabirds and sea otters through the winter, and in the station-corrected record winter afternoons hover around freezing while July afternoons reach only about 18 °C, cool summers that Wikipedia credits to marine influence. The town also receives about 625 mm of precipitation a year, little for a Gulf of Alaska coast; Wikipedia’s climate summary credits mountains to the southeast with sheltering it, an inference from terrain that no cross-bay measurement confirms. The result is a mild, damp, cool-summer climate where winter rarely grips hard and summer never really warms."
+ },
+ "hero": {
+  "file": "Overhead view of Homer and Kachemak Bay.jpg",
+  "alt": "View from the hills above Homer, Alaska, over Kachemak Bay, with residential areas along East End Road in the foreground"
+ },
+ "verification": {
+  "checkedOn": "2026-12-07",
+  "claims": [
+   {
+    "field": "place.lat/lon",
+    "claim": "59.6431, −151.5258",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "Homer is located at 59°38'35\" North, 151°31'33\" West (59.643059, −151.525900)",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "29 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "Elevation 95 ft (29 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Homer, a city in Kenai Peninsula Borough",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "Homer (Dena'ina: Tuggeght) is a city in Kenai Peninsula Borough",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dsc",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan mean −4.1 °C; three months ≥10 °C; May 20.8 mm < 30 and < 1/3 of Oct 81.4 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dsc (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "Homer has a moderate subarctic mediterranean climate (Köppen: Dsc)",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 map: Homer shore 6a, higher ground 5b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png",
+    "quote": "Checker viewed the map: the north shore of Kachemak Bay is the 6a green; the hills behind are the 5b cyan",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Homer Spit, a 7.2 km gravel bar into Kachemak Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer_Spit",
+    "quote": "The spit is a 4.5-mile (7.2 km) long piece of land jutting out into Kachemak Bay",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Diamond Ridge 366 m; Lookout Mountain 494 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diamond_Ridge,_Alaska",
+    "quote": "The ridge reaches an elevation of 1,202 feet (366 m) … 1,622-foot (494 m) Lookout Mountain",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Kenai Mountains average 900–1,500 m, with icefields and glaciers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kenai_Mountains",
+    "quote": "average elevation of 3,000 to 5,000 feet. The Harding and Sargent Icefields … originate in the Kenai Mountains",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Spruce beetle outbreak of the 1990s in south-central Alaska",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf",
+    "quote": "In south-central Alaska, during the 1990s … led to the largest reported outbreak of spruce bark beetles in the world",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Lutz spruce, a white × Sitka hybrid, with a hybrid zone north from Kachemak Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://www.gbif.org/dataset/6b4d1874-734a-4907-b21f-57cf9b99c148",
+    "quote": "a changing Lutz spruce (Picea x Lutzii) hybrid zone on the Kenai Peninsula",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Bluejoint increases after beetle kill",
+    "verdict": "supported",
+    "sourceUrl": "https://www7.nau.edu/mpcer/direnet/publications/publications_b/files/Berg-2006-Spruce.pdf",
+    "quote": "significant increase, and competitive advantage, of bluejoint grass in heavily beetle-affected plots",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January nights near −7 °C, July afternoons near 18 °C, about 625 mm, snow on the ground about 100 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan lowC −7.2; Jul highC 17.5; annual precipMm 624.9; snowpackDays 100.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Most precipitation falls August–January",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Aug–Jan precipMm 55.4+82.5+81.4+75+81+60.6 = 436 of 625",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Salty Dawg Saloon and harbour on the spit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer_Spit",
+    "quote": "the Homer Boat Harbor … and the Salty Dawg Saloon, which is constructed out of several historic buildings from Homer",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Dena’ina name Tuggeght; 5,522 people (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "Homer (Dena'ina: Tuggeght) … According to the 2020 census, the population was 5,522",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Low precipitation attributed to shelter from mountains to the southeast; cool summers to marine influence",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "Homer receives only about 25 inches of rainfall annually due to the influence of the Chugach Mountains to the southeast",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Seabirds, otters and seals winter in the bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kachemak_Bay",
+    "quote": "water birds and marine mammals including otters, seals … remain in the bay all year. The bay provides winter homes for 90% of the seabird",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Anchorage winter nights about −11 °C, July afternoons about 20 °C, snow on the ground about 145 days, coldest night about −26 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "anchorage-ak: winter meanLowC −10.8; Jul highC 20.1; snowpackDays 143.5; coldest night −25.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Anchorage about 200 km north-northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anchorage,_Alaska",
+    "quote": "check-bearings: straight-line distance about 197 km at bearing 26° from Wikipedia coordinates",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Seldovia: 235 (2020), no road, Russian post 1787 or 1788",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Seldovia,_Alaska",
+    "quote": "There is no road system connecting the town … In 1787 or 1788 a Russian fur trade post named Aleksandrovskaia was established",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Kachemak: 576 (2020), about 2 miles of East End Road adjoining Homer’s northeast corner",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kachemak,_Alaska",
+    "quote": "along an approximately 2-mile (3.2 km) stretch of East End Road, adjoining the northeast corner … 576 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Diamond Ridge: 1,330 (2020), bordered to the south by Homer; Demonstration Forest, Homestead Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diamond_Ridge,_Alaska",
+    "quote": "bordered to the south by the city of Homer … Homer Demonstration Forest … the Homestead Trail",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Fritz Creek: 2,248 (2020), north side of Kachemak Bay, northeast of Kachemak",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fritz_Creek,_Alaska",
+    "quote": "At the 2020 census the population was 2,248 … north side of Kachemak Bay and is bordered to the southwest by the city of Kachemak",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Anchor Point: 2,105 (2020), westernmost point of the North American highway system",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anchor_Point,_Alaska",
+    "quote": "Anchor Point had a population of 2,105. … Anchor Point is the westernmost point in the North American highway system",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Halibut Cove: 60 (2020), boat or floatplane only, pilings and boardwalks, Ismailof Island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Halibut_Cove,_Alaska",
+    "quote": "There is no road access … many homes and businesses are fully or partially constructed on pilings over the water",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Seldovia: about a quarter Alaska Native, Aleut, Alutiiq and Dena’ina",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Seldovia,_Alaska",
+    "quote": "Alaska Native people of Seldovia make up approximately one quarter of the population … Aleut and Alutiiq (Sugpiaq) descent, as well as some Dena'ina",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Harbour serves up to 1,500 boats; Nick Dudiak Fishing Lagoon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer_Spit",
+    "quote": "serves up to 1500 commercial and pleasure boats at its summer peak … The Nick Dudiak Fishing Lagoon",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Refuge visitor center at 95 Sterling Highway; some 40 million seabirds",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/alaska-maritime",
+    "quote": "Our visitor center is at 95 Sterling Highway in Homer … habitat for marine mammals and some 40 million seabirds",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Pratt Museum opened 1968; Gull Island seabird camera; native-plant garden",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pratt_Museum",
+    "quote": "The museum opened in 1968 … live-feed wildlife camera set up to view seabirds … on Gull Island",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Shorebird festival since 1993; 13,000 shorebirds of 25 species in early May",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "established in 1993 … held annually in early May, when more than 13,000 shorebirds from 25 different species visit",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Kachemak Bay State Park: first state park, only wilderness park, 1,600 km², boat or plane",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kachemak_Bay_State_Park",
+    "quote": "400,000-acre (1,600 km2) park … first legislatively designated state park … only legislatively designated wilderness park",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Homestead Trail from the Demonstration Forest to the Homer Reservoir; groomed ski trails",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diamond_Ridge,_Alaska",
+    "quote": "one end of the Homestead Trail … eventually ending at the Homer Reservoir. In winter months there are extensive groomed trails",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Halibut Cove centre on Ismailof Island; boat, ferry or floatplane",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Halibut_Cove,_Alaska",
+    "quote": "The town center is on Ismailof Island … by private boat from Homer; by the locally operated ferry … or by float plane",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Only road is the Sterling Highway; flights to Anchorage; Alaska Marine Highway; 2020: 2,851 housing units, 16.4% vacant, 2,384 households",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "There were 2,851 housing units, of which 16.4% were vacant … The only road into Homer is the Sterling Highway",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Mile 17 Fire, May 2009, East End Road; eight structures, three homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mile_17_Fire",
+    "quote": "began around mile 17 of East End Road … May 12, 2009 … Three homes and two other buildings … eight structures destroyed",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "EPA: burned area to double by 2050, triple by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf",
+    "quote": "The number of acres burned each year is likely to double by 2050 and triple by 2100.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "FEMA flood insurance rate maps effective in 2013 with storm-surge analysis",
+    "verdict": "supported",
+    "sourceUrl": "https://www.commerce.alaska.gov/web/dcra/PlanningLandManagement/RiskMAP/CityofHomerRiskMAPStudy.aspx",
+    "quote": "new Flood Insurance Rate Maps (FIRMs) became effective November 6, 2013",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "May and June driest; EPA nine years of drought stress",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm May 20.8, Jun 22.1; EPA: Nine years of drought stress weakened spruce trees’ normal defense mechanisms",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "No days above 35 °C; record 27 °C on 10 July 1993",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "Extreme temperatures have ranged from −24 °F (−31 °C) on January 28 – 29, 1989, up to 81 °F (27 °C) on July 10, 1993",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −19 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −19.4 °C in the station-corrected sheet",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "EPA: winters about 3.3 °C (6 °F) warmer over 60 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf",
+    "quote": "most of the state has warmed three degrees (F) on average and six degrees during winter",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Caribou Hills Fire smoke brought advisories to Homer, Kenai, Soldotna, Anchorage",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2007_Caribou_Hills_Fire",
+    "quote": "smoke from this fire began rolling into Anchorage and other populated areas, including Homer, Kenai, and Soldotna, leading to air quality and health advisories",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "16 Nov 2024 surge breached 0.8 mile of armour rock on the spit road; state disaster emergency for Homer and Ninilchik",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cityofhomer-ak.gov/citymanager/homer-spit-storm-surge-emergency-response",
+    "quote": "temporary repairs to the 0.8-mile stretch of armor rock that was breached by the storm surge … state disaster emergency … covering Homer and Ninilchik",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Bluffs eroded about 0.29 m a year since 1951 (DGGS 2022)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cityofhomer-ak.gov/sites/default/files/fileattachments/planning/page/76900/ri2022_005.pdf",
+    "quote": "since 1951 … eroded at an average rate of -1.0 ft/yr (-0.29 m/yr)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "55 parcels expected to erode more than 40 ft in 30 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cityofhomer-ak.gov/sites/default/files/fileattachments/memo/76089/memo_22-101_coastal_bluff_ord_attch.pdf",
+    "quote": "55 parcels (29%) are expected to undergo greater than 40 ft of erosion over a 30-year period",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Spit about 5.8 m above sea level; exposed to surge, waves, tsunamis",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer_Spit",
+    "quote": "the spit sits only about 19 feet (5.8 m) above sea level, it is susceptible to threats such as storm surge, tsunamis",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Kachemak series: very deep, well drained, ash-influenced loess over glacial drift; typical pedon pH 4.8–5.3",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KACHEMAK.html",
+    "quote": "very deep, well-drained soils … ash-influenced loess over glacial drift … A2 horizon … pH 4.8 … 30 to 60 inches … pH 5.3",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Peony co-op with about a dozen farms in the hills around Homer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncat.org/es/blog/internship/alaska-beauty-peony-co-op/",
+    "quote": "works with a dozen cut flower farms in the hills surrounding Homer, Alaska",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Kale, rhubarb, Alaska Red and Denali potatoes on UAF Southcentral list",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uaf.edu/ces/publications/database/gardening/recommended-variety-southcentral.php",
+    "quote": "Kale | Nearly all varieties | All | Good … Alaska Red … Denali",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Local growers rely on zone 4-hardy plants outside",
+    "verdict": "supported",
+    "sourceUrl": "https://projects.sare.org/?p=479245",
+    "quote": "local growers know better, however, and generally rely on plants hardy up to zone 4 outside",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "NRCS funded more than 150 producers with high tunnels in the Homer district since 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://projects.sare.org/?p=479245",
+    "quote": "since 2010 … funded more than 150 producers with high tunnels in the Homer District through the Natural Resources Conservation Service",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "NRCS: tomatoes into high tunnels or greenhouses in Alaska",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nrcs.usda.gov/sites/default/files/2022-10/Planting%20in%20a%20High%20Tunnel.pdf",
+    "quote": "In Alaska, tomatoes should be transplanted into high tunnels or green houses for optimal production",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability / profile.deepSections[2]",
+    "claim": "Ten tunnels from sea level to 1,500 ft; GDD raised far above field; no support for 2–4 weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://projects.sare.org/?p=479247",
+    "quote": "10 high tunnels, at elevations from sea level to 1,500 feet … increasing the growing degree days an average of 2,000 over field conditions",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate / experience.seasons",
+    "claim": "Winter afternoons near 0 °C, nights near −6 °C; summer afternoons near 17 °C, nights near 8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 0, meanLowC −6.4; summer meanHighC 16.7, meanLowC 8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Dec ~80 mm; Mar 3 °C→May 12 °C; May ~20 mm; Jun ~22 mm; Sep 13 °C→Nov 2 °C; Sep and Oct ~80 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precip Dec 81, May 20.8, Jun 22.1, Sep 82.5, Oct 81.4; highC Mar 2.6, May 12, Sep 13.3, Nov 1.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 140 frost-free days; about 250 GDD above 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 140; growingDegreeDaysBase10C 253",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Kachemak Bay a 64 km arm of Cook Inlet",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kachemak_Bay",
+    "quote": "Kachemak Bay … is a 40-mi-long (64 km) arm of Cook Inlet",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Two theories of spit origin; 1964 quake shrank it to 508 acres and killed vegetation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer_Spit",
+    "quote": "pushed into place by now-retreated glaciers … The 1964 Alaska earthquake shrank it to 508 acres (2.06 km2), and killed most of the vegetation",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "EPA: 3 °F average, 6 °F winter over 60 years; acidity harms shellfish and plankton",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf",
+    "quote": "Higher acidity harms shellfish and certain types of plankton … Less plankton means less food available to support populations of salmon",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Little change against 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0; janLowDeltaC 0.1; annualPrecipDeltaPct 3.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Alutiiq camps, villages across the bay; 8,000 years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "early Alutiiq people probably camped in the Homer area, including on the Homer Spit … inhabited by humans for around 8,000 years",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Spit called Uzintun",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer_Spit",
+    "quote": "The Dena'ina called the spit Uzintun, meaning \"extends out into the distance\"",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Kachemak as “Smokey Bay”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kachemak_Bay",
+    "quote": "One interpretation of the word \"Kachemak\" is \"Smokey Bay\" … smoldering coal seams",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Coal 1890s; Cook Inlet Coal Fields Company; coal until WWII; Pennock 1896 with crew of 50; townsite surveyed 1896",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "Coal was discovered in the area in the 1890s … Homer Pennock … arrived in 1896 … crew of 50 men and one woman",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1899 railroad along the spit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer_Spit",
+    "quote": "In 1899, the Cook Inlet Coal Fields Company laid a railroad track along the spit, connecting the docks to the coal fields",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "1940 census village; incorporated 1964; spit rats; Exxon Valdez",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "Homer first appeared on the 1940 U.S. Census as an unincorporated village … Exxon Valdez oil spill in 1989",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Spit rats were hippies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer_Spit",
+    "quote": "In the 1960s, several hippies, known as \"spit rats\", traveled from all around to camp on the Homer Spit",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Old Believer settlements in the Fox River area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kachemak_Bay",
+    "quote": "three Old Believer settlements in the Fox River area, Voznesenka, Kachemak Selo, and Razdolna",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Miller’s Landing, about 1915, annexed 2002",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "Charles Miller, who homesteaded in the area around 1915 … until it was annexed in 2002",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Pratt Museum: society 1965, opened 1968, Sam and Vega Pratt, Hazel Heath",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pratt_Museum",
+    "quote": "Homer Society of Natural History, which had incorporated in 1965 … opened in 1968 … Hazel Heath … mayor of Homer from 1968 to 1976",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Jean Keene fed hundreds of eagles on the spit in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer_Spit",
+    "quote": "Hundreds of eagles formerly gathered there in winter to be fed by Jean Keene, the \"Eagle Lady\"",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Nicknames, traffic light 2005, Arctic Winter Games 2006, Jewel, Tom Bodett",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Homer,_Alaska",
+    "quote": "Homer erected its first traffic light in 2005 … co-hosted the 2006 Arctic Winter Games",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Overhead view of Homer and Kachemak Bay.jpg, CC BY 2.0, description names Homer",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overhead_view_of_Homer_and_Kachemak_Bay.jpg",
+    "quote": "View from the hills of the area of Homer, Alaska and Kachemak Bay … residential areas adjacent to East End Road",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.biome",
+    "was": "spruce beetle outbreak of the late 1980s and 1990s",
+    "now": "spruce beetle outbreak of the 1990s",
+    "why": "EPA and Wikipedia (Mile 17 Fire) date the outbreak to the 1990s; the late-1980s start is only in a search snippet"
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "A fishing and arts town at the end of the Sterling Highway, where Kachemak Bay keeps winters mild for Alaska and July afternoons near 18 °C.",
+    "now": "A fishing and arts town at the end of the Sterling Highway on Kachemak Bay, with winters mild for Alaska and July afternoons near 18 °C.",
+    "why": "The bay’s role in keeping winters mild is an inference; Wikipedia says only that the weather is moderate compared with interior Alaska"
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "a sheltered arm of Cook Inlet … so much of the air reaching town has crossed sea water rather than frozen ground",
+    "now": "an arm of Cook Inlet … Wikipedia’s climate summary credits marine influence for its cool summers",
+    "why": "“Sheltered” and the air-path mechanism had no source; Wikipedia names marine influence"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "destroyed three homes and two other buildings",
+    "now": "destroyed eight structures, among them three homes",
+    "why": "Wikipedia’s final tally for the fire is eight structures; three homes and two buildings was a mid-fire count"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "eroded nearly 1.6 km of the Homer Spit road … disaster emergency for the borough",
+    "now": "breached about 1.3 km (0.8 mile) of armour rock … disaster emergency covering Homer and Ninilchik",
+    "why": "Sources found give a 0.8-mile breach of armour rock and a state declaration covering Homer and Ninilchik; the 1.6 km road figure was not found"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "The ridge directly north of Homer",
+    "now": "Diamond Ridge, in the area bordering Homer on the north",
+    "why": "The Diamond Ridge CDP lies northwest of the city centre; Wikipedia says it borders Homer on the south side of the CDP"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "it began as a Russian fur-trade post in 1787 or 1788",
+    "now": "a Russian fur-trade post was set up there in 1787 or 1788",
+    "why": "Wikipedia describes the post as established at today’s Seldovia among Native residents, not as the town’s beginning"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Kale and rhubarb, reported by Homer-area gardeners to do very well",
+    "now": "Kale and rhubarb, which UAF Extension’s Southcentral list rates as doing well",
+    "why": "The only source found is UAF’s regional variety list, not Homer gardeners"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "because the same water that warms January cools July",
+    "now": "Wikipedia’s climate summary credits marine influence for the town’s cool summers",
+    "why": "The winter-warming mechanism was stated as fact without a source; the summer effect is attributed to Wikipedia"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "eroded nearly 1.6 km of the spit road’s southbound lane and breached its armour rock",
+    "now": "breached about 1.3 km of the armour rock protecting the spit road, scouring out the material beneath the asphalt",
+    "why": "Sources give a 0.8-mile armour-rock breach; the 1.6 km lane figure was not found"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs",
+    "was": "Gardeners report that kale and rhubarb do very well",
+    "now": "UAF Extension rates kale and rhubarb as doing well in Southcentral Alaska",
+    "why": "Source is UAF’s regional variety list"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "rising, more acidic seas threaten",
+    "now": "it warns that more acidic seas harm",
+    "why": "EPA’s fact sheet speaks of acidity, not sea-level rise, in that passage"
+   },
+   {
+    "field": "experience.feel",
+    "was": "The bay keeps winter afternoons … fog banks",
+    "now": "Winter afternoons hover … the light shifts with the tides, the cloud",
+    "why": "Mechanism stated as fact and fog banks unsourced"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "June is dry, about 20 mm",
+    "now": "June is dry, about 22 mm",
+    "why": "Datasheet June precipitation is 22.1 mm"
+   },
+   {
+    "field": "history.history[2]",
+    "was": "young drifters, the “spit rats,”",
+    "now": "hippies known as “spit rats”",
+    "why": "Wikipedia (Homer Spit) calls them hippies"
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "the society’s treasurer and mayor from 1968 to 1976",
+    "now": "the society’s treasurer and Homer’s mayor from 1968 to 1976",
+    "why": "She was treasurer 1968–1983 and mayor 1968–1976; the old wording gave both offices the mayor’s dates"
+   },
+   {
+    "field": "history.why",
+    "was": "much of the air that reaches town has crossed its water",
+    "now": "cool summers that Wikipedia credits to marine influence",
+    "why": "Air-path mechanism unsourced"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the 2010 census counted 2,692 housing units for 2,235 households",
+    "now": "the 2020 census counted 2,851 housing units, 16.4 % of them vacant, for 2,384 households",
+    "why": "Updated to the 2020 census figures on the same page"
+   },
+   {
+    "field": "experience.texture",
+    "was": "The water that tempers winter also shapes the risks. The bluffs give way about 0.3 m a year, the spit sits barely 6 m above the sea, and summers too cool for tomatoes outdoors push serious growing under plastic.",
+    "now": "The water that tempers winter also shapes the risks. The bluffs give way about 30 cm a year, the spit sits barely 6 m above the sea, and summers too cool for tomatoes outdoors push serious growing under plastic.",
+    "why": "2026-12-08 unit check: reworded so the figure converts for US-unit readers; value unchanged."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "EPA reports eroding shores across Alaska; Homer’s bluffs already retreat about 0.3 m a year.",
+    "now": "EPA reports eroding shores across Alaska; Homer’s bluffs already retreat about 30 cm a year.",
+    "why": "2026-12-08 unit check: reworded so the figure converts for US-unit readers; value unchanged."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "That exposure is not theoretical. On 16 November 2024 a storm surge breached about 1.3 km of the armour rock protecting the spit road, scouring out the material beneath the asphalt, and the state declared a disaster emergency. Behind town, the state’s 2022 study found the coastal bluffs retreating about 0.3 m a year since 1951, and a city analysis expects 55 parcels to lose more than 12 m within 30 years. Anyone buying a view lot here should read those maps first.",
+    "now": "That exposure is not theoretical. On 16 November 2024 a storm surge breached about 1.3 km of the armour rock protecting the spit road, scouring out the material beneath the asphalt, and the state declared a disaster emergency. Behind town, the state’s 2022 study found the coastal bluffs retreating about 30 cm a year since 1951, and a city analysis expects 55 parcels to lose more than 12 m within 30 years. Anyone buying a view lot here should read those maps first.",
+    "why": "2026-12-08 unit check: reworded so the figure converts for US-unit readers; value unchanged."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 0 °C and nights near −6 °C, with snow on the ground on about 100 days a year. December is among the wettest months, at about 80 mm, and the town stays milder than Anchorage or the interior.",
+    "now": "Winter hovers around freezing: about 0 °C in the afternoon and −6 °C at night, and snow covers the ground on about 100 days a year. December is among the wettest months, at about 80 mm, and the town stays milder than Anchorage or the interior.",
+    "why": "2026-12-08 voice check: sentence pattern repeated across places; figures unchanged."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 3 °C in March to 12 °C in May, and May is the driest month, at about 20 mm. More than 13,000 shorebirds stop in the bay on migration, celebrated by the festival in early May.",
+    "now": "Spring is slow: March afternoons are about 3 °C and May's about 12 °C, and May is the driest month, at about 20 mm. More than 13,000 shorebirds stop in the bay on migration, celebrated by the festival in early May.",
+    "why": "2026-12-08 voice check: sentence pattern repeated across places; figures unchanged."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The road ends on a gravel bar. The Homer Spit runs about 7.2 km into Kachemak Bay, crowded in summer with fishing boats, campers and the Salty Dawg Saloon, and across the water the Kenai Mountains hold glaciers above dark spruce. The bay sets the tone of the climate: in the station-corrected record January nights sit near −7 °C and July afternoons near 18 °C, with about 625 mm of precipitation a year, most of it from August to January, and snow on the ground on about 100 days. Wikipedia’s climate summary credits mountains to the southeast with sheltering the town from Gulf of Alaska storms, though no measurement here isolates that effect. Homer, called Tuggeght in Dena’ina, has 5,522 people (2020), a harbour, a natural history museum and a refuge visitor centre, and it lives with bluff erosion, storm surge on the spit and fire in beetle-killed spruce.",
+    "now": "The road ends on a gravel bar. The Homer Spit runs about 7.2 km into Kachemak Bay, crowded in summer with fishing boats, campers and the Salty Dawg Saloon, and across the water the Kenai Mountains hold glaciers above dark spruce. The bay sets the tone of the climate: in the station-corrected record January nights sit near −7 °C and July afternoons near 18 °C, with about 625 mm of precipitation a year, most of it from August to January, and snow on the ground on about 100 days. Wikipedia’s climate summary credits mountains to the southeast with sheltering the town from Gulf of Alaska storms, though no measurement here isolates that effect. Homer, called Tuggeght in Dena’ina, has 5,522 people (2020), a harbor, a natural history museum and a refuge visitor centre, and it lives with bluff erosion, storm surge on the spit and fire in beetle-killed spruce.",
+    "why": "2026-12-08: US spelling for a US place."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "Incorporated on 31 March 1964; the Sterling Highway is its only road, and the spit holds the harbour.",
+    "now": "Incorporated on 31 March 1964; the Sterling Highway is its only road, and the spit holds the harbor.",
+    "why": "2026-12-08: US spelling for a US place."
+   },
+   {
+    "field": "place.thingsToDo[0].label",
+    "was": "Walk the Homer Spit and its harbour",
+    "now": "Walk the Homer Spit and its harbor",
+    "why": "2026-12-08: US spelling for a US place."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "The 7.2 km gravel bar holds a harbour serving up to 1,500 boats at the summer peak, the Nick Dudiak Fishing Lagoon and the Salty Dawg Saloon.",
+    "now": "The 7.2 km gravel bar holds a harbor serving up to 1,500 boats at the summer peak, the Nick Dudiak Fishing Lagoon and the Salty Dawg Saloon.",
+    "why": "2026-12-08: US spelling for a US place."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "People who want a maritime Alaska town with winters milder than the interior, cool summers, a working harbour, birding and boat access to roadless wilderness across the bay.",
+    "now": "People who want a maritime Alaska town with winters milder than the interior, cool summers, a working harbor, birding and boat access to roadless wilderness across the bay.",
+    "why": "2026-12-08: US spelling for a US place."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "Visitors come for halibut and salmon fishing, the spit and harbour, seabirds and the May shorebird migration, the refuge visitor centre and Pratt Museum, and water taxis to Kachemak Bay State Park and Halibut Cove.",
+    "now": "Visitors come for halibut and salmon fishing, the spit and harbor, seabirds and the May shorebird migration, the refuge visitor centre and Pratt Museum, and water taxis to Kachemak Bay State Park and Halibut Cove.",
+    "why": "2026-12-08: US spelling for a US place."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The station-corrected record has no days above 35 °C; Homer’s highest reading on record is 27 °C, on 10 July 1993.",
+    "now": "The station-corrected record has no days above 35 °C; Homer’s highest quality-checked reading is 27 °C, on 10 July 1993.",
+    "why": "2026-12-08 third-pass re-check: a raw 29 °C reading in July 2011 failed NOAA's consistency check."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "a grower on higher ground near Homer describes a microclimate cooler than Homer proper",
+    "why": "Only a search snippet from a UAF blog category page was cited; not confirmed"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Raspberries, gooseberries and cherries inside high tunnels (a Homer farm)",
+    "why": "No source found naming these crops in Homer tunnels"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "one Homer farm grows raspberries, gooseberries and cherries under plastic",
+    "why": "No source found"
+   }
+  ]
+ }
+}

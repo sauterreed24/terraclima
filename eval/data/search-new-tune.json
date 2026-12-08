@@ -161,6 +161,42 @@
    "expect": [
     "hanalei-hi"
    ]
+  },
+  {
+   "q": "homer",
+   "expect": [
+    "homer-ak"
+   ]
+  },
+  {
+   "q": "mount shasta",
+   "expect": [
+    "mount-shasta-ca"
+   ]
+  },
+  {
+   "q": "idyllwild",
+   "expect": [
+    "idyllwild-ca"
+   ]
+  },
+  {
+   "q": "palisade",
+   "expect": [
+    "palisade-co"
+   ]
+  },
+  {
+   "q": "chelan",
+   "expect": [
+    "chelan-wa"
+   ]
+  },
+  {
+   "q": "west glacier",
+   "expect": [
+    "west-glacier-mt"
+   ]
   }
  ],
  "note": "Search set 3, tuning half: places added in round 9, by name, town and landscape name."
