@@ -14,6 +14,7 @@ const COLD_HTML_PRELOAD_CHUNK_STEMS = [
   "site-history",
   "profile-fields",
   "terrain-sections",
+  "data-glossary",
 ];
 
 // Country corpus chunks are the app's reality payload; suffix deploy builds so
@@ -179,10 +180,11 @@ export default defineConfig({
           // Curated / reference data — smaller, but still belongs out of
           // the main entry so the entry compiles fast and these can be
           // cached independently as the rest of the UI evolves.
+          // The glossary (~14 KB gzip) is read only by the profile and Learn, both lazy: its own chunk.
+          if (id.includes("/data/glossary")) return "data-glossary";
           if (
             id.includes("/data/collections") ||
             id.includes("/data/archetypes") ||
-            id.includes("/data/glossary") ||
             id.includes("/data/climate-trip-themes")
           ) return "data-curated";
 
