@@ -4,7 +4,7 @@
  "draft": {
   "mechanism": "Summer fog headlands; redwood fog drip",
   "wikipedia": "https://en.wikipedia.org/wiki/Mendocino,_California",
-  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 0 m from the site elevation.",
+  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 0 m from the site elevation. Owner check (round 16): the CoCoRaHS gauge at Caspar (US1CAMD0026, 6 km, 99 m) averaged about 1,130 mm over 9 complete years (2016–2024), matching the grid's 1,132 mm. No long-record temperature station within 15 km.",
   "todo": "Writer fills every TODO; delete this draft block when done."
  },
  "place": {
@@ -16,7 +16,7 @@
   "name": "Mendocino",
   "lat": 39.3078,
   "lon": -123.7994,
-  "elevationM": 46,
+  "elevationM": 47,
   "reliefContext": "TODO",
   "biome": "TODO",
   "koppen": "TODO (computed class is checked by npm run sanity)",
