@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { aggregateDaymetPeriod } from "../lib/aggregate";
 import type { DaymetDailyRow } from "../lib/daymet-parse";
@@ -96,7 +96,16 @@ describe("station correction", () => {
       expect(() => validateStationCorrection(id, c)).not.toThrow();
       // A regional stand-in (precipitation only) may sit up to 30 km away.
       expect(c.station.distanceKm, id).toBeLessThanOrEqual(c.regionalStandIn ? 30 : 15);
-      expect(Math.abs(c.station.elevationDeltaM ?? 0), id).toBeLessThanOrEqual(100);
+      // Within 100 m of the climate anchor, or of the place's published elevation when the
+      // anchor's terrain sample sits off the town (Alta: Wikipedia's point samples 2,840 m on the
+      // hillside; the town is published at 2,600 m and its station stands at 2,655 m).
+      const placeFile = new URL(`../../../data/corpus/places/${id}.json`, import.meta.url);
+      const publishedM = existsSync(placeFile)
+        ? (JSON.parse(readFileSync(placeFile, "utf8")) as { place: { elevationM: number } }).place.elevationM
+        : null;
+      const nearAnchor = Math.abs(c.station.elevationDeltaM ?? 0) <= 100;
+      const nearTown = publishedM != null && c.station.elevationM != null && Math.abs(c.station.elevationM - publishedM) <= 100;
+      expect(nearAnchor || nearTown, `${id}: station ${c.station.elevationM} m, anchor Δ ${c.station.elevationDeltaM} m, town ${publishedM} m`).toBe(true);
     }
   });
 });

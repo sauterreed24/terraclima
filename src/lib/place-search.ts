@@ -167,6 +167,24 @@ function tokenTier(fields: PlaceSearchFields, token: SearchToken): number {
   return best;
 }
 
+let DESCRIPTIVE_WORDS: Set<string> | null = null;
+
+/**
+ * Whole words of four or more letters used to describe any atlas place in its classification or
+ * headline (built once): "snow", "pine", "forest" — not "but" or an unfinished name like "dougla".
+ */
+function isDescriptiveWord(word: string): boolean {
+  if (word.length < 4) return false;
+  if (!DESCRIPTIVE_WORDS) {
+    DESCRIPTIVE_WORDS = new Set();
+    for (const place of PLACES) {
+      const f = getPlaceSearchFields(place);
+      for (const w of `${f.classification}${f.headline}`.split(" ")) if (w) DESCRIPTIVE_WORDS.add(w);
+    }
+  }
+  return DESCRIPTIVE_WORDS.has(word);
+}
+
 function literalTokenTier(fields: PlaceSearchFields, token: SearchToken): number {
   const short = token.text.length < 3;
   if (fieldHas(fields.name, token, false)) return SEARCH_TIER.nameWord;
@@ -176,7 +194,16 @@ function literalTokenTier(fields: PlaceSearchFields, token: SearchToken): number
   if (fieldHas(fields.locality, token, short)) {
     // A code-length token in a town or municipality name ("Mt." in "Mt. Washington Summit") is a weaker
     // hit than the place's own state or country code.
-    return short && !fieldHas(fields.codes, token, true) ? SEARCH_TIER.headline : SEARCH_TIER.locality;
+    if (short && !fieldHas(fields.codes, token, true)) return SEARCH_TIER.headline;
+    // A descriptive word that is only the start of a nearby town's name ("snow" → "Snowbird" near
+    // Alta) says little about the place itself: it ranks no higher than the headline, below places
+    // classified by the word. An unfinished town name ("dougla", "templ") is not such a word and
+    // keeps the locality tier, so partial typing still finds the town's place.
+    const nearbyTownPrefixOnly =
+      !token.phrase && !fieldHas(fields.locality, token, true) && !fieldHas(fields.ownLocality, token, false);
+    if (!nearbyTownPrefixOnly || !isDescriptiveWord(token.text)) return SEARCH_TIER.locality;
+    if (fieldHas(fields.classification, token, false)) return SEARCH_TIER.classification;
+    return SEARCH_TIER.headline;
   }
   if (fieldHas(fields.classification, token, false)) return SEARCH_TIER.classification;
   if (fieldHas(fields.headline, token, short)) return SEARCH_TIER.headline;

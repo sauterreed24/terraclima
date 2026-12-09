@@ -1,0 +1,1375 @@
+{
+ "id": "yosemite-valley-ca",
+ "group": "usa-7",
+ "place": {
+  "id": "yosemite-valley-ca",
+  "tier": "A",
+  "country": "USA",
+  "region": "California",
+  "municipality": "Yosemite Valley CDP (Yosemite Village), Mariposa County",
+  "name": "Yosemite Valley",
+  "lat": 37.7433,
+  "lon": -119.5758,
+  "elevationM": 1208,
+  "reliefContext": "A flat, glacier-carved floor about 12 km long and 3 km wide at an elevation of about 1,210 m, drained westward by the Merced River. Granite cliffs rise 910–1,070 m above the floor; Glacier Point stands at an elevation of 2,199 m on the south rim, and Clouds Rest reaches 3,025 m to the northeast.",
+  "biome": "Sierra Nevada lower montane forest of ponderosa pine, incense cedar and California black oak, with open meadows on the valley floor and white alder, bigleaf maple and Scouler’s willow among the other trees",
+  "koppen": "Csa / Csb margin",
+  "archetypes": [
+   "canyon-sheltered",
+   "cold-air-pool"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "aspect-slope"
+  ],
+  "summaryShort": "A glacier-carved granite trough where waterfalls peak on spring snowmelt, summers are hot and dry, and cold air is thought to pool on clear winter nights.",
+  "summaryImmersive": "The valley floor is flat because a lake once filled it. Glaciers deepened the trough, sediment levelled it, and now meadows and black oak lie between granite walls that rise 910–1,070 m: El Capitan to the north, Cathedral Rocks and Bridalveil Fall to the south, Half Dome at the eastern end. Almost all of the year’s water arrives between October and May, so the waterfalls run hardest in late spring, when snow melts in the high country. The station-validated record gives July afternoons near 31°C, January nights near −2°C and about 900 mm of precipitation, almost none of it in summer. The park says the cliffs shade half the valley under the low winter sun and funnel cold air down the Merced and Tenaya canyons; no modern rim-to-floor temperature record was found, so how cold the floor runs on still nights is inference. Fewer than 350 people live here, park and concession staff among them, beneath cliffs that shed rock every year.",
+  "whyDistinct": "The valley is a deep, narrow trough. The park says its cliffs shade half the floor under the low winter sun, trap warm air in summer and funnel cold air down the Merced and Tenaya canyons in winter, so summers run warmer and winters colder than at similar heights elsewhere in the Sierra Nevada. Settler James Hutchings moved his family to the sunnier north side in 1865. The park station records freezing on about 105 nights a year, yet two or three days a year pass 35°C. No modern floor-to-rim temperature network was found, so how deep and cold the winter pool runs is inference.",
+  "climate": {
+   "tempHighC": [
+    9.2,
+    10.1,
+    13.1,
+    16.2,
+    21,
+    26.7,
+    30.9,
+    30.3,
+    26.8,
+    20.5,
+    13.4,
+    8.9
+   ],
+   "tempLowC": [
+    -2.1,
+    -1.9,
+    -0.2,
+    2.1,
+    6,
+    10.1,
+    13.7,
+    13,
+    10,
+    5.1,
+    0.7,
+    -1.9
+   ],
+   "precipMm": [
+    168.7,
+    157.3,
+    134.3,
+    68,
+    41.4,
+    10.5,
+    4.6,
+    3.5,
+    11.2,
+    50.4,
+    95.5,
+    157.1
+   ],
+   "annualPrecipMm": 902.5,
+   "frostFreeDays": 181,
+   "gdd10": 1542,
+   "hardinessZone": "8a",
+   "diurnalSummerC": 17,
+   "diurnalWinterC": 11.4
+  },
+  "soil": {
+   "texture": "Fine sandy loam and other sandy alluvium from granitic rock, with reworked lake sediment in the meadows",
+   "drainage": "good",
+   "phRange": [
+    5.6,
+    6.5
+   ],
+   "waterHolding": "low",
+   "notes": "Official series descriptions for the Yosemite Valley Part soil survey, read only through search results, describe the Happyisles series as very deep, well drained or somewhat poorly drained soil in alluvium from granitoid rock on fans, flood plains and terraces, and the Elcapitan series of the meadows as very deep and somewhat poorly drained, in stream alluvium and reworked lake sediments. No published pH range was confirmed: the 5.6–6.5 range is an editor’s estimate, and low water holding is inferred from the sandy texture."
+  },
+  "growability": {
+   "score": 38,
+   "hardinessZone": "8a",
+   "growsWell": [
+    "Apples: 26 apple trees from the 19th-century Hutchings Orchard still stand near the base of Yosemite Falls",
+    "Pears: one pear tree survives in Hutchings Orchard",
+    "Strawberries, which Hutchings set out on more than 0.2 ha in the 1860s",
+    "Raspberries, Lawton blackberries, gooseberries and currants, all reported productive by Hutchings in 1867",
+    "Grape vines, also on Hutchings’s 1867 list",
+    "California black oak, which Ahwahneechee burning favoured on the valley floor"
+   ],
+   "tricky": [
+    "Frost-tender crops: freezing temperatures have been recorded at the park station in every month",
+    "Anything that needs summer rain: June to August brings only about 20 mm",
+    "Plants rated only for zone 8b or warmer",
+    "Beds on the shaded south side of the floor, which the Hutchings family left for the sunnier north side in 1865"
+   ],
+   "orchard": "Apples did well here in the 19th century: Hutchings reported about 150 trees bearing many tons of fruit, and a 2016–2017 inventory found 26 apple trees and one pear still standing, some matched to cultivars such as Northern Spy and Rhode Island Greening. They now grow as historic features of a national park, not as a working orchard.",
+   "homeGarden": "The valley sits inside Yosemite National Park, and in 2020 renters occupied 139 of its 163 occupied homes, and park and concession staff are among the residents, so a private garden plot is unusual. Where one is, about 181 frost-free days and dry summers call for irrigation and late planting of tender crops."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "The 2018 Ferguson Fire, started by a faulty catalytic converter, burned about 39,200 ha in and around the park and closed Yosemite Valley in late July; the park projects 19% more fires a year in 2020–2049 than in 1984–2005."
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In the flood of 1–3 January 1997, warm rain on a heavy snowpack put much of the valley under water, damaged about half its campsites and flooded over 350 lodging units; large floods also struck in 1937, 1950 and 1955."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Summers are almost rainless, and the park expects snowpack in the Merced River basin to fall by about half by 2100 without major emission cuts, with spring streamflow down by about 16%."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The record has two or three days a year above 35°C; the park projects days above 32°C to rise from about 12 a year in 2016 to 48 by 2100."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −10°C; the station’s record low is −22°C, on 1 January 2009, and night minimums in the valley rose about 4°C from 1915 to 2012."
+   },
+   "smoke": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "Smoke from the Creek Fire, burning south of the park, and other Sierra fires closed the whole park to visitors on 17 September 2020; the park says one to three weeks of unhealthy or worse air are common from August through September, and haze or smoke can occur even in winter."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Warm, wet winter storms bring the valley’s floods; the park expects storms that once set 20-year precipitation records in central California to return every five or six years."
+   },
+   "landslide": {
+    "level": "elevated",
+    "trend": "stable",
+    "note": "More than 1,000 rockfalls are recorded in the park over 150 years, and a 1996 rockfall above Happy Isles killed one person; the park cut rockfall risk in the valley by 95% by removing or repurposing buildings in hazard zones."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland, about 250 km east of San Francisco; no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Glacier Point",
+    "note": "On the south rim, about 1.4 km south of the village, at an elevation of 2,199 m and 980 m above Curry Village. Its road closes for winter, usually in November, while the valley floor stays open all year."
+   },
+   {
+    "label": "El Portal",
+    "note": "About 20 km west-southwest, down the Merced canyon at an elevation of about 580 m on Highway 140, the lower entrance road that needs tire chains less often than other routes into the park."
+   },
+   {
+    "label": "Tuolumne Meadows",
+    "note": "About 25 km northeast in the high country, at an elevation of 2,627 m; mean daily temperatures run from about −4°C to 12°C, and the Tioga Road there is usually closed from November until late May or June."
+   },
+   {
+    "placeId": "mammoth-lakes-ca",
+    "label": "Mammoth Lakes, CA",
+    "note": "About 54 km east, across the Sierra crest at an elevation of about 2,400 m: the atlas record gives January nights near −11°C and July afternoons near 25°C, against about −2°C and 31°C on the valley floor."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 8,
+   "microclimateUniqueness": 82,
+   "comfort": 60,
+   "resilience": 38,
+   "growability": 38,
+   "tradeoff": 72
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Yosemite Village",
+    "role": "hub",
+    "population": "337 (2020)",
+    "note": "Core of the Yosemite Valley census-designated place, with the park headquarters, main visitor centre, post office, clinic, store and a kindergarten-to-eighth-grade school; its residents include park staff and concession workers."
+   },
+   {
+    "name": "Curry Village",
+    "role": "resort",
+    "note": "Tent cabins and other lodging at the east end of the valley, run under a park concession contract, with a winter ice rink."
+   },
+   {
+    "name": "El Portal",
+    "role": "town",
+    "population": "372 (2020)",
+    "note": "Gateway community on Highway 140 by the Merced River, about 20 km west-southwest; the Yosemite Valley Railroad reached it in 1907."
+   },
+   {
+    "name": "Foresta",
+    "role": "hamlet",
+    "note": "Small community inside the park, about 16 km west-southwest; private homes were built mostly after electricity arrived in 1951."
+   },
+   {
+    "name": "Wawona",
+    "role": "village",
+    "population": "111 (2020)",
+    "note": "About 24 km south-southwest on the South Fork of the Merced, around Wawona Meadow and the Wawona Hotel; reached by State Route 41."
+   },
+   {
+    "name": "Mariposa",
+    "role": "town",
+    "population": "1,526 (2020)",
+    "note": "County seat, about 45 km southwest, where State Routes 49 and 140 meet; a Gold Rush town with a courthouse completed in 1854."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Climb the Mist Trail to Vernal and Nevada Falls",
+    "kind": "trail",
+    "season": "spring",
+    "note": "Views of Vernal Fall, 97 m high, and Nevada Fall, 181 m, the drops of the Merced River’s “Giant Staircase”; best when snowmelt peaks in late spring."
+   },
+   {
+    "label": "Walk to the base of Lower Yosemite Fall",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A short valley-floor walk to the lowest leap of Yosemite Falls, which drops 739 m in three stages and runs strongest in spring."
+   },
+   {
+    "label": "Look up the valley from Tunnel View",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The classic first view for visitors arriving from the west: looking east, El Capitan stands on the left, Bridalveil Fall and Cathedral Rocks on the right, and Half Dome beyond."
+   },
+   {
+    "label": "Visit the Indian Village of Ahwahnee and Yosemite Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A reconstructed Southern Sierra Miwok village behind the museum, on the site of the valley’s largest Indian village; still used for ceremonies and gatherings."
+   },
+   {
+    "label": "Hike the Four Mile Trail to Glacier Point",
+    "kind": "trail",
+    "season": "summer",
+    "note": "Climbs from the valley floor to the south-rim viewpoint, 980 m above Curry Village; expect snow and ice on it in winter."
+   },
+   {
+    "label": "Skate the Curry Village ice rink",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "An ice rink at the east end of the valley, suggested by the park as a winter activity."
+   },
+   {
+    "label": "Ski at Badger Pass",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Downhill and cross-country skiing, usually open from about mid-December through March, reached by the Glacier Point Road, which is plowed to the ski area in winter."
+   },
+   {
+    "label": "See Camp 4",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The campground where big-wall climbers gathered after the Second World War, listed on the National Register of Historic Places in 2003."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 85,
+   "accessFriction": 70,
+   "note": "There is almost no housing market: the valley’s 2020 census counted 217 housing units, 85% of occupied ones rented, with park and concession staff among the residents, and an entry reservation system has come and gone since 2020.",
+   "sources": [
+    {
+     "label": "Wikipedia — Yosemite Valley, California (2020 census housing and residents)",
+     "url": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California"
+    },
+    {
+     "label": "Wikipedia — Yosemite Valley (visitation and reservation system)",
+     "url": "https://en.wikipedia.org/wiki/Yosemite_Valley"
+    },
+    {
+     "label": "NPS — Frequently Asked Questions about Visiting in Winter (roads, chains, buses)",
+     "url": "https://www.nps.gov/yose/planyourvisit/winterfaq.htm"
+    }
+   ]
+  },
+  "relocationFit": [
+   "park and concession jobs",
+   "seasonal work",
+   "climbing life",
+   "not for buying a home"
+  ],
+  "travelFit": [
+   "waterfalls",
+   "rock climbing",
+   "hiking",
+   "winter quiet",
+   "photography"
+  ],
+  "whoWouldLove": "Hikers, climbers and photographers who want granite walls and waterfalls at the door, warm dry summer days with cool nights, and a valley that stays reachable all year when the high country is snowed in.",
+  "whoMightNot": "Anyone hoping to buy a home or garden freely, avoid crowds and summer traffic, or live free of hazards: fire, smoke, floods and falling rock have all closed or struck the valley, and larger services lie outside the park.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Dry heat by day and a cool drop at night in summer, when afternoons near 30°C fall away by about 17°C toward dawn; in winter, damp, shaded cold on the floor, frost on about 105 nights a year, and sun that reaches the north side more readily than the south.",
+  "seasons": {
+   "winter": "Afternoons near 9°C and nights near −2°C from December to February, with about 480 mm of rain and snow. There is snow on the ground on about 18 days a year, and the park says the cliffs leave half the valley in shade under the low winter sun.",
+   "spring": "Afternoons climb from about 13°C in March to 21°C in May, nights from 0°C to 6°C, and about 245 mm falls. Waterfalls swell to their yearly peak in late spring, because they are fed almost entirely by snowmelt.",
+   "summer": "Afternoons near 29–31°C and nights near 12–14°C: the dry air sheds heat fast once the sun leaves the floor. Only about 20 mm falls from June to August, and the longest dry spell averages about 83 days, and the park says smaller creeks may run completely dry late in summer.",
+   "autumn": "Afternoons ease from about 27°C in September to 13°C in November and nights from 10°C to 1°C. Rain returns in October and November, about 145 mm together, but smoke can come first: the park says one to three weeks of unhealthy air are common from August through September."
+  },
+  "travelerFit": "Visitors come for the granite walls and waterfalls, the Mist Trail and Four Mile Trail, Tunnel View, big-wall climbing, and in winter a quieter valley with an ice rink and skiing at Badger Pass.",
+  "residentFit": "It suits park and concession workers and their families who accept rented staff housing, seasonal crowds, closures for fire, smoke or flood, and trips to Mariposa, about 45 km southwest, for a county seat’s services.",
+  "texture": "The cliffs that make the valley also shed rock, the river that carved it floods, and the forest that shades it burns. Summer brings heat, smoke and gridlock; winter brings quiet, ice and long shade on the floor."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, validated against the Yosemite Park Headquarters station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "Wikipedia — Yosemite Valley, California (2020 census; NOAA station table for Yosemite Park Headquarters)",
+    "kind": "other",
+    "note": "Station normals 1991–2020; snowfall normal 35.5 in (about 90 cm), 1981–2010; record low −22°C on 1 January 2009.",
+    "url": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California"
+   },
+   {
+    "label": "Wikipedia — Yosemite Valley (dimensions, geology, history, visitation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yosemite_Valley"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+    "kind": "usda",
+    "note": "Merced canyon floor at Yosemite Valley shaded 8a, with 7b and 7a on the walls above; read from the state map image.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
+   },
+   {
+    "label": "NPS — Rockfall, Yosemite National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/yose/learn/nature/rockfall.htm"
+   },
+   {
+    "label": "NPS — Climate Change, Yosemite National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/yose/learn/nature/climate-change.htm"
+   },
+   {
+    "label": "NPS — Climate Change: Snowpack and Waterfalls",
+    "kind": "other",
+    "url": "https://www.nps.gov/yose/learn/nature/ccsnowpack.htm"
+   },
+   {
+    "label": "NPS — Climate Change: Fire",
+    "kind": "other",
+    "url": "https://www.nps.gov/yose/learn/nature/ccfire.htm"
+   },
+   {
+    "label": "NPS — Yosemite National Park to close due to significant smoke impacts and hazardous air quality (17 September 2020)",
+    "kind": "other",
+    "url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-to-close-due-to-significant-smoke-impacts-and-hazardous-air-quality.htm"
+   },
+   {
+    "label": "NPS — Planning Update, Volume 3 (January 1997 flood)",
+    "kind": "other",
+    "url": "https://www.nps.gov/yose/learn/management/pu3.htm"
+   },
+   {
+    "label": "NPS — Hutchings Orchard",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/000/hutchings-orchard.htm"
+   },
+   {
+    "label": "NPS — Yosemite Indians (Indian Village of Ahwahnee)",
+    "kind": "other",
+    "url": "https://www.nps.gov/yose/learn/historyculture/yosemite-indians.htm"
+   },
+   {
+    "label": "NPS — People (Yosemite history and culture)",
+    "kind": "other",
+    "url": "https://www.nps.gov/yose/learn/historyculture/people.htm"
+   },
+   {
+    "label": "NPS — Weather, Yosemite National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/yose/planyourvisit/weather.htm"
+   },
+   {
+    "label": "NPS — Frequently Asked Questions about Visiting in Winter",
+    "kind": "other",
+    "url": "https://www.nps.gov/yose/planyourvisit/winterfaq.htm"
+   },
+   {
+    "label": "NPS — Visiting in Winter",
+    "kind": "other",
+    "url": "https://www.nps.gov/yose/planyourvisit/winter.htm"
+   },
+   {
+    "label": "USGS — Lundquist and Cayan (2007), Surface temperature patterns in complex terrain, central Sierra Nevada",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/surface-temperature-patterns-complex-terrain-daily-variations-and-long-term-change"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Happyisles series",
+    "kind": "usda",
+    "note": "Read through search results only; the page itself could not be opened.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HAPPYISLES.html"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Elcapitan series",
+    "kind": "usda",
+    "note": "Read through search results only; the page itself could not be opened.",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/E/ELCAPITAN.html"
+   },
+   {
+    "label": "Wikipedia — History of the Yosemite area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/History_of_the_Yosemite_area"
+   },
+   {
+    "label": "Wikipedia — Ferguson Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ferguson_Fire"
+   },
+   {
+    "label": "Wikipedia — El Portal, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/El_Portal,_California"
+   },
+   {
+    "label": "Wikipedia — Wawona, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wawona,_California"
+   },
+   {
+    "label": "Wikipedia — Mariposa, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mariposa,_California"
+   },
+   {
+    "label": "Wikipedia — Foresta, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Foresta,_California"
+   },
+   {
+    "label": "Wikipedia — Tuolumne Meadows",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tuolumne_Meadows"
+   },
+   {
+    "label": "Wikipedia — Glacier Point",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Glacier_Point"
+   },
+   {
+    "label": "Wikimedia Commons — Tunnel View, Yosemite Valley, Yosemite NP - Diliff.jpg (CC BY-SA 3.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg"
+   },
+   {
+    "label": "NPS — Cook’s Meadow Tour: The Passage of Seasons",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/000/cooks-meadow-tour-change-the-passage-of-seasons-stop-6.htm"
+   },
+   {
+    "label": "NPS — Seasons, Yosemite National Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/yose/planyourvisit/seasons.htm"
+   },
+   {
+    "label": "ABC30 — Yosemite reopens after Creek Fire smoke closure (read through search results)",
+    "kind": "other",
+    "url": "https://abc30.com/yosemite-reopen-open-creek-fire/6523334/"
+   },
+   {
+    "label": "Wikipedia — Mammoth Lakes, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
+   }
+  ],
+  "confidenceNotes": "Daymet grid checked against GHCN-Daily USC00049855 (YOSEMITE PARK HQ, 1.4 km, 19 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown. The winter shade and cold-air funnelling are the park’s own interpretive statements; the depth of any cold pool is inference from terrain, and no modern floor-to-rim temperature network was found. The hardiness zone was read from the 2023 state map image and agrees with the grid’s coldest night of an average year, about −10.5°C. Soil is described from search results only, and its pH range is an editor’s estimate. Hazard levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "The park reports that it warmed at about 0.9°C per century from 1895 to 2016 and about 1.9°C per century from 1950 to 2010, and that valley night minimums rose about 4°C from 1915 to 2012. It projects 19% more fires a year in 2020–2049 than in 1984–2005, while April snowpack below about 2,600 m is already declining across the Sierra Nevada.",
+   "outlook2100": "Without a major cut in emissions, the park projects average temperatures 3.7–5.7°C higher between 2000 and 2100, days above 32°C rising from about 12 a year to 48, Merced basin snowpack down by about half, and snowmelt arriving about a month earlier, so the waterfalls would peak sooner and dry earlier.",
+   "keyShifts": [
+    {
+     "variable": "Snowpack and spring waterfalls",
+     "direction": "down",
+     "note": "Merced basin snowpack may fall 49% by 2100 and April–July flow 16%, with melt about a month earlier."
+    },
+    {
+     "variable": "Hot days",
+     "direction": "up",
+     "note": "Days above 32°C projected to rise from about 12 a year in 2016 to 48 by 2100."
+    },
+    {
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "Park models project 19% more fires a year in 2020–2049; low-snow years see over six times as many lightning fires."
+    },
+    {
+     "variable": "Winter flooding",
+     "direction": "up",
+     "note": "Days with the Merced above a stage of about 2.6 m at Happy Isles may become more than twice as common; flood stage is about 2.4 m."
+    },
+    {
+     "variable": "Frost nights",
+     "direction": "down",
+     "note": "By 2012 the valley had about 88 more frost-free days than in 1907, and its night minimums rose about 4°C from 1915 to 2012."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, the shade and night-time drainage come from the valley’s shape and should persist; what changes is the water. Less snow means earlier, smaller waterfalls, a longer dry season and more fire and smoke, while warm winter storms keep the flood risk alive."
+  },
+  "deepSections": [
+   {
+    "id": "shade-and-cold-floor",
+    "title": "A shaded floor between sunny walls",
+    "paragraphs": [
+     "The first European American family to winter in Yosemite Valley learned the light quickly. James and Elvira Hutchings ran a hotel in the central valley from 1864, and in 1865 they moved across the Merced River to what the park’s history calls a sunnier location on the north side, where they built a cabin and planted an orchard. The park says the cliffs shade half the valley under the low winter sun; in the editor’s reading of the geometry, the south side, beneath walls that rise 910–1,070 m, lies longest in that shadow.",
+     "Shade is one part of the winter chill; the other is drainage. The park says the cliffs funnel cold air down the Merced and Tenaya canyons in winter, and that the valley’s winters run colder and its summers warmer than at similar heights elsewhere in the Sierra Nevada. On clear, calm nights air cooled against the granite should also slide down the walls and collect on the flat floor. The park station records freezing on about 105 nights a year and has recorded freezing temperatures in every month.",
+     "What is missing is a modern measurement of the pool. A study listed by the USGS, using a 37-sensor network across both slopes of the Sierra Nevada near Yosemite, found that a simple lapse rate is often a poor description of mountain temperatures, but no published floor-to-rim record for this valley was found. How much colder the meadows run than the talus slopes, and how deep the cold layer reaches, remains inference from terrain."
+    ]
+   },
+   {
+    "id": "snowmelt-calendar",
+    "title": "A river timed by snow",
+    "paragraphs": [
+     "Yosemite receives 95% of its precipitation between October and May, and in the valley a winter storm can fall as rain or snow. The station-validated record gives about 480 mm from December to February and only about 20 mm from June to August. That split sets the valley’s calendar: the water that matters in summer is the snow stored in the high country, released slowly through spring.",
+     "The falls run on that release. Yosemite Falls, which drops 739 m in three stages, is like many of the park’s waterfalls fed almost entirely by snowmelt, and it usually peaks in late spring. The park measures snowpack on surveys dating back to 1930 at some sites and finds that the heaviest low-elevation snow years are shrinking, while April–July flow on the Merced is falling relative to the rest of the year.",
+     "Its projections for 2100, without major emission cuts, are blunt: Merced basin snowpack down about half, melt about a month earlier, spring flow down 16% and winter high water more frequent. In the park’s words, future visitors may find the waterfalls at their peak in winter, with cliffs bare and meadows dry by midsummer."
+    ]
+   },
+   {
+    "id": "fire-flood-and-rock",
+    "title": "Fire, flood and falling rock",
+    "paragraphs": [
+     "The valley closes when its surroundings burn. The Ferguson Fire, reported on 13 July 2018 near the Savage Trading Post, burned about 39,200 ha, killed two firefighters and shut Yosemite Valley and Wawona in late July. On 17 September 2020 smoke from the Creek Fire, burning south of the park, and other Sierra fires closed the entire park to visitors, and the park notes that haze can appear even in winter, when it may set prescribed fires.",
+     "Water is the other hazard. As 1996 ended a heavy snowpack lay on the mountains; warm tropical rain then melted it, and from 1 to 3 January 1997 much of the valley was under water. About half the valley’s campsites were damaged, over 350 lodging units flooded at Yosemite Lodge and 439 concession employees were displaced; the park planned to replace damaged campsites outside the floodplain.",
+     "Rock falls every year. The park has records of more than 1,000 rockfalls over 150 years, most in winter and early spring with rain, snowmelt or freezing, though many large ones came in warm, stable weather. One person died in the 1996 Happy Isles rockfall. After a 2014 hazard assessment, the park removed or repurposed high-risk buildings, cutting rockfall risk in the valley by 95%."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "People have lived in the valley for about 3,000 years. In the 19th century it was home to the Ahwahneechee, a band of Southern Sierra Miwok who called it Ah-wah-nee and had trading and family ties to the Mono Lake Paiute across the crest; the Southern Sierra Miwok are one of seven tribes the park associates with Yosemite. They burned the valley floor each year, favouring the black oaks whose acorns were their main food. In 1851 the Mariposa Battalion entered the valley to force the Ahwahneechee and their leader, Tenaya, onto a reservation.",
+   "Tourism followed within four years. James Mason Hutchings led the first tourist party in 1855, Gustavus Hite built a hotel in 1858, and settlers fenced meadows and planted orchards. On 30 June 1864 Abraham Lincoln signed the Yosemite Grant, ceding the valley and the Mariposa Grove to California as a public park; settlers’ claims were bought out in 1874. The surrounding high country became a national park in 1890, and the valley was returned to federal control in 1906. The Yosemite Valley Railroad reached El Portal in 1907, and the All-Weather Highway, now State Route 140, opened in 1926.",
+   "The valley’s residents have long been the people who run it. The Army ran the park until 1914 and the National Park Service took over in 1916; concession companies merged in 1925 into the Yosemite Park and Curry Company, which built the Ahwahnee Hotel. Ansel Adams first came in 1916, and after the Second World War climbers made Camp 4 a centre of big-wall climbing. In 2020 the valley’s census-designated place counted 337 residents, among them park staff and concession workers."
+  ],
+  "deepTitle": "Lake, grant, park",
+  "deep": [
+   "The flat floor is the bed of a vanished lake. Earlier and larger glaciers excavated the bedrock valley; when the last, smaller glacier retreated from a terminal moraine near the base of El Capitan, Lake Yosemite filled the trough to a length of about 8.9 km. Sediment slowly filled it in, and near Glacier Point the floor lies on about 610 m of mostly glacial sediment.",
+   "The name came from the outsiders. Camping on the valley floor in March 1851, the battalion adopted Lafayette Bunnell’s suggestion of “Yo-sem-i-ty”, believing it the people’s own name; it comes from a Southern Sierra Miwok word meaning “those who kill”, used by neighbouring tribes for the valley’s inhabitants. The Ahwahneechee name, Ah-wah-nee, survives in the hotel and in the Indian Village of Ahwahnee, rebuilt on the site of the valley’s largest village and still used for ceremonies.",
+   "The valley was also a stage. From Glacier Point, red-hot embers were dropped over the cliff for the Firefall, watched from Curry Village, until the Park Service ended it in the late 1960s to de-emphasise artificial attractions. Early visitors stayed for weeks or months; the railroad, cars and the 1933 Wawona Tunnel shortened the trip, and the railway went out of business in 1945.",
+   "Planning now turns on the river. Congress named the Merced a Wild and Scenic River in 1987, with about 13 km of it in the valley, and the 2014 river management plan set out to restore meadows and banks while allowing a peak of 20,100 visitors a day, a balance critics said still favoured visitors and cars over the river."
+  ],
+  "why": "Yosemite Valley is a glacier-cut trough with a lake-flattened floor at an elevation of about 1,210 m and granite walls 910–1,070 m high. Those walls shape its weather. The park says they shade half the floor under the low winter sun and funnel cold air down the side canyons; on clear, calm nights that air is expected to settle on the meadows, though no modern measurement of that pool was found. In summer the same floor bakes under dry air, with July afternoons near 31°C and nights about 17°C cooler. Nearly all the water falls from October to May, so the waterfalls follow the melting snow above."
+ },
+ "hero": {
+  "file": "Tunnel View, Yosemite Valley, Yosemite NP - Diliff.jpg",
+  "alt": "View of Yosemite Valley from Tunnel View in Yosemite National Park, California, with El Capitan on the left, Half Dome in the centre and Bridalveil Fall on the right"
+ },
+ "verification": {
+  "checkedOn": "2026-12-09",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Yosemite Valley CDP in Mariposa County, comprising Yosemite Village and adjacent areas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+    "quote": "a census-designated place (CDP) in Mariposa County, California… It consists of Yosemite Village, the main developed area, together with adjacent areas",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Valley about 12 km long and 3 km wide, drained by the Merced",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "It stretches for 7.5 miles (12.1 km) in a roughly east–west direction, with a breadth of 2 miles (3.2 km).",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Cliffs rise 910–1,070 m above the floor",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "granite cliffs that can rise 3,000–3,500 feet (910–1,070 m) above the valley floor",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Clouds Rest 3,025 m to the northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "Above and to the northeast of Half Dome is Clouds Rest, at 9,924 feet (3,025 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Glacier Point at 2,199 m on the south wall, 980 m above Curry Village",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Glacier_Point",
+    "quote": "located on the south wall of Yosemite Valley at an elevation of 7,214 feet (2,199 m), 3,200 feet (980 m) above Curry Village",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Black oak, ponderosa pine, incense cedar common; white alder, bigleaf maple, Scouler’s willow present; forest and open meadows",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "Common trees in the area include the California Black Oak, Ponderosa Pine, Incense Cedar… bigleaf maple, Scouler's willow, Pacific dogwood, white alder",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csa: warmest-month mean (30.9+13.7)/2 = 22.3 °C, just above the 22 °C line; also given by Wikipedia",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+    "quote": "Yosemite has a Mediterranean climate (Köppen climate classification Csa)",
+    "via": "page"
+   },
+   {
+    "field": "place.archetypes / place.drivers",
+    "claim": "Cliffs shade the floor in winter and funnel cold air down canyons; winters colder than similar elevations",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/000/cooks-meadow-tour-change-the-passage-of-seasons-stop-6.htm",
+    "quote": "the 3,000-foot-high cliffs trap warm air in the summer and funnel cold air down Merced and Tenaya canyons in the winter. The cliffs also shade half of the Valley",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Glacial excavation then lake sediment flattened the floor",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "The valley floor owes its flatness to sediment deposited by these stands",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "El Capitan left (north), Cathedral Rocks and Bridalveil Fall right (south) from Tunnel View; Half Dome at eastern end",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "El Capitan on the left, and Cathedral Rocks on the right with Bridalveil Fall… at the eastern end of the valley, is Half Dome",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / deepSections[1]",
+    "claim": "95% of precipitation October–May; valley storms rain or snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/planyourvisit/weather.htm",
+    "quote": "Yosemite receives 95% of its precipitation between October and May… (Yosemite Valley can be rainy or snowy in any given winter storm.)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / seasons.spring",
+    "claim": "Waterfalls fed almost entirely by snowmelt, peak in late spring",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/learn/nature/ccsnowpack.htm",
+    "quote": "usually reaching peak flow in late spring… Yosemite Falls, like many streams and waterfalls in the park, is fed almost entirely by snowmelt.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / history",
+    "claim": "Population 337 (2020); residents include NPS staff and concession workers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+    "quote": "The population was 337 at the 2020 census… its permanent population includes staff of the National Park Service… and some concession workers",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / risks.landslide",
+    "claim": "Many rockfalls each year; over 1,000 in 150 years; risk cut 95% by removing or repurposing buildings",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/learn/nature/rockfall.htm",
+    "quote": "Yosemite Valley experiences many rockfalls each year… more than 1,000 rockfalls… These actions reduced rockfall-related risk by 95%.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / deepSections[0] / growability",
+    "claim": "Hutchings family moved in 1865 to a sunnier location on the north side; first European American family to winter in the valley",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/hutchings-orchard.htm",
+    "quote": "In 1865, the Hutchings family moved across the river to a sunnier location on the north side of the valley",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Valley summers warmer and winters colder than other Sierra places at similar elevation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/000/cooks-meadow-tour-change-the-passage-of-seasons-stop-6.htm",
+    "quote": "summers are warmer and winters are colder",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / feel / deepSections[0]",
+    "claim": "About 105 nights a year below freezing at park HQ; freezing recorded in every month",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+    "quote": "an average of 105.6 nights with freezing temperatures. Freezing temperatures have been recorded in every month of the year.",
+    "via": "page"
+   },
+   {
+    "field": "climate (all seasonal and annual figures)",
+    "claim": "Highs, lows, precipitation, 105 frost days, 2.5 days above 35°C, coldest night −10.5°C, 18 snowpack days, 83-day dry spell, 181 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter 9.4/−2.0 °C, 483 mm; summer 29.3/12.3 °C, 18.6 mm; frostDays 105.3; snowpackDays 18.4; longestDrySpellDays 83.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 8a consistent with grid coldest night of an average year −10.5°C (8a = −12.2 to −9.4°C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldest night of an average year: −10.5 °C, within the 8a band of −12.2 to −9.4 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Elcapitan: very deep, somewhat poorly drained, stream alluvium from granitoid rock and reworked lake sediments; fine sandy loam in Sentinel Meadow",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/E/ELCAPITAN.html",
+    "quote": "very deep, somewhat poorly drained soils formed in stream alluvium weathered from granitoid rock and reworked lake sediments",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Happyisles: very deep, well drained or somewhat poorly drained, alluvium from granitoid rock on fans, flood plains, terraces",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HAPPYISLES.html",
+    "quote": "very deep and well drained or somewhat poorly drained, formed in alluvium from granitoid rock… fans, flood plains, and terraces",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "26 apple trees and one pear remain; cultivars include Northern Spy and Rhode Island Greening; about 150 trees bearing many tons",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/hutchings-orchard.htm",
+    "quote": "26 apple trees and one pear tree remain in Hutchings Orchard… a thrifty orchard, of about one hundred and fifty trees… now bears many tons",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "1867: over half an acre of strawberries; raspberry, Lawton blackberry, gooseberry, currant, grape vines very productive",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/hutchings-orchard.htm",
+    "quote": "over half an acre of strawberry plants set out, besides raspberry, Lawton blackberry, gooseberry, currant and grape vines, all of which for the most part are very productive",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell / history[0]",
+    "claim": "Ahwahneechee burned the floor annually, promoting black oak; acorns principal food; ties to Mono Lake Paiutes; about 3,000 years of habitation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "They annually burned the vegetation on the Valley floor, which promoted the black oak… This protected the supply of their principal food, acorns",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden / liveSignals",
+    "claim": "217 housing units, 163 occupied, 139 (85.3%) renter-occupied in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+    "quote": "There were 217 housing units… of which 163 (75.1%) were occupied… 139 (85.3%) were occupied by renters.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire / deepSections[2]",
+    "claim": "Ferguson Fire reported 13 July 2018 near Savage Trading Post, 39,214 ha, catalytic converter, two firefighters killed, Valley closed 25 July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ferguson_Fire",
+    "quote": "first reported on July 13, 2018… in the Savage Trading Post area… 96,901 acres (39,214 ha)… Yosemite Valley was closed on July 25",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire / climateChange",
+    "claim": "19% more annual fires 2020–2049 vs 1984–2005; over six times as many lightning fires in low-snow years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/learn/nature/ccfire.htm",
+    "quote": "models project a 19% increase in the number of annual fires… Low-snowpack years in Yosemite can see over six times as many lightning-ignited fires",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood / deepSections[2]",
+    "claim": "1–3 January 1997 flood: warm tropical moisture on heavy snowpack, half of campsites damaged, 350+ Lodge units, 439 employees displaced, campsites rebuilt out of floodplain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/learn/management/pu3.htm",
+    "quote": "For the first three days of 1997, much of Yosemite Valley was under water… Approximately half of the campsites… Over 350 lodging units flooded at Yosemite Lodge",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Large floods 1937, 1950, 1955 and 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/History_of_the_Yosemite_area",
+    "quote": "Large floods covered Yosemite Valley in 1937, 1950, 1955, and 1997.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought / climateChange",
+    "claim": "Merced basin snowpack −49% by 2100; April–July flow −16%; melt a month earlier; Happy Isles above 8.5 ft twice as common, flood stage 8 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/learn/nature/ccsnowpack.htm",
+    "quote": "may decline by 49%… around one month earlier… may drop by 16%… over 8.5 feet at Happy Isles may be more than twice as common",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat / climateChange",
+    "claim": "Days above 90°F from about 12 in 2016 to 48 by 2100; +6.7–10.3°F 2000–2100; 1.6 and 3.4°F per century; minimums +7.6°F 1915–2012; 88 more frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/learn/nature/climate-change.htm",
+    "quote": "Days per year with temperatures above 90°F may quadruple from around 12 in 2016 to 48 by 2100",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −22°C on 1 January 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+    "quote": "the record low temperature was −7 °F (−22 °C) on January 1, 2009",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Park closed to all visitors at 5 pm on 17 September 2020 for smoke",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/learn/news/yosemite-national-park-to-close-due-to-significant-smoke-impacts-and-hazardous-air-quality.htm",
+    "quote": "All park entrance stations and roads will close beginning at 5:00 pm tonight, Thursday, September 17, 2020.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Smoke from the Creek Fire, south of the park, drove the closure",
+    "verdict": "supported",
+    "sourceUrl": "https://abc30.com/yosemite-reopen-open-creek-fire/6523334/",
+    "quote": "The Creek Fire burning south of Yosemite had sent smoke into the park for days before the closure.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke / seasons.autumn / seasons.summer",
+    "claim": "One to three weeks of unhealthy air common August–September; smaller creeks may be dry late in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/planyourvisit/seasons.htm",
+    "quote": "one to three weeks of unhealthy or worse air quality common from August through September… Late in summer, smaller creeks may be completely dry.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke / deepSections[2]",
+    "claim": "Haze or smoke can occur in winter; park may set prescribed fires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/planyourvisit/winter.htm",
+    "quote": "Hazy or smoky conditions may occur even during winter. In some areas, the park may have prescribed fires",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "20-year record storms may recur every five–six years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/learn/nature/climate-change.htm",
+    "quote": "storms that historically broke 20-year precipitation records may occur every five–six years",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide / deepSections[2]",
+    "claim": "1996 rockfall at Happy Isles from Glacier Point killed one person",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "a massive rock slide… crashed 1,800 feet (550 m) into the valley from the east side of Glacier Point… One person was killed in the slide.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "About 240–250 km east of San Francisco",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "150 miles (240 km) east of San Francisco",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Glacier Point road closes usually in November; valley open by car all year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/planyourvisit/winter.htm",
+    "quote": "While Yosemite Valley and Wawona remain accessible by car all year… The road to Glacier Point is also closed (usually sometime in November).",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1] / settlements",
+    "claim": "El Portal at 578 m on SR 140 by the Merced, 19 km WSW, population 372 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/El_Portal,_California",
+    "quote": "located 11.5 miles (19 km) west-southwest of Yosemite Village… The population was 372 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "El Portal Road (Highway 140) has chain requirements less often",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/planyourvisit/winterfaq.htm",
+    "quote": "The El Portal Road (Highway 140) is lower in elevation and therefore has chain requirements less frequently",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Tuolumne Meadows at 2,627 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tuolumne_Meadows",
+    "quote": "Its approximate elevation is 8,619 feet (2,627 m).",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Tuolumne Meadows mean daily temperatures −4°C to 12°C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+    "quote": "Mean daily temperatures range from 25 °F (−4 °C) to 53 °F (12 °C) at Tuolumne Meadows",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Tioga Road usually closed November until late May or June",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/planyourvisit/winterfaq.htm",
+    "quote": "usually closed due to snow from sometime in November until late May or June",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Mammoth Lakes at about 2,400 m, east of the Sierra crest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+    "quote": "at an elevation of 7,880 feet (2,400 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Atlas record for Mammoth Lakes: January low −11.2°C, July high 25.1°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "mammoth-lakes-ca tempLowC[0] −11.2, tempHighC[6] 25.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Village has post office, clinic, store, K–8 school, park HQ and main visitor center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+    "quote": "a post office… a medical clinic, a convenience store… a school (kindergarten through eighth grade). The park's headquarters facilities and its main visitor center",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Curry Village tent cabins at east end, concessionaire-run",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+    "quote": "Curry Village provides tent cabins and other lodging at the east end of the valley… operated by concessionaires",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2] / history[1]",
+    "claim": "Yosemite Valley Railroad reached El Portal in 1907; All-Weather Highway (SR 140) 1926",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/History_of_the_Yosemite_area",
+    "quote": "Yosemite Valley Railroad… arrived at nearby El Portal, California in 1907",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Foresta inside the park; homes mostly built after electricity arrived in 1951",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Foresta,_California",
+    "quote": "little construction at the site took place until electricity was extended to Foresta in 1951. Building of private residences mostly began at that time",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Wawona population 111 (2020), South Fork of the Merced, Wawona Meadow, SR 41, Wawona Hotel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wawona,_California",
+    "quote": "The population was 111 at the 2020 census… along the South Fork of the Merced River… accessible via State Route 41",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[5]",
+    "claim": "Mariposa county seat, population 1,526 (2020), SR 49 and 140, courthouse completed 1854",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mariposa,_California",
+    "quote": "The population was 1,526 at the 2020 census… State Route 49 and California State Route 140 merge… The historic courthouse, completed in 1854",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Mist Trail views of Vernal Fall 97 m and Nevada Fall 181 m on the Giant Staircase",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "Nevada Fall, which drops 594 feet (181 m)… Vernal Fall, 317 feet (97 m) high",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1] / deepSections[1]",
+    "claim": "Yosemite Falls 739 m in three parts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "Yosemite Falls 2,425 feet (739 m) Upper Yosemite Fall… the middle cascades… and Lower Yosemite Fall",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1] / [5]",
+    "claim": "Short walk to base of Lower Yosemite Fall; ice rink at Curry Village",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/planyourvisit/winterfaq.htm",
+    "quote": "Take a spin around the ice rink at Curry Village… take a short walk to the base of Lower Yosemite Fall",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3] / history.deep[1]",
+    "claim": "Reconstructed Indian Village of Ahwahnee behind Yosemite Museum on site of largest village; still used for ceremonies",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/learn/historyculture/yosemite-indians.htm",
+    "quote": "located on the former site of the largest Indian village in Yosemite Valley… still actively used… for ceremonies and special gatherings",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Four Mile Trail leads to Glacier Point",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "The Four Mile Trail – leading to Glacier Point.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Badger Pass open mid-December through March; road plowed to the ski area",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/planyourvisit/winterfaq.htm",
+    "quote": "the Badger Pass Ski Area is open from about mid-December through March",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[7]",
+    "claim": "Camp 4 notable after WWII; National Register 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "became notable after World War II as “a birthplace of rock climbing’s modern age” and was introduced into the National Register of Historic Places in 2003",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Reservation system since 2020, periodically lifted and reimposed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "A reservation system was implemented in 2020… periodically lifted and reimplemented since 2021.",
+    "via": "page"
+   },
+   {
+    "field": "place.whoMightNot / experience.texture",
+    "claim": "Traffic gridlock on busy summer days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "On busy summer days, there can be long delays and traffic gridlock at the entrance to Yosemite.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Ahwahneechee, a band of the Southern Sierra Miwok",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+    "quote": "The Ahwahneechee, a band of the Southern Sierra Miwok, inhabited the valley",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Southern Sierra Miwok one of seven tribes; Mariposa Battalion formed to drive Ahwahneechee onto reservations",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/learn/historyculture/people.htm",
+    "quote": "the Southern Sierra Miwok, one of seven tribes traditionally associated with Yosemite",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Hutchings first tourist party 1855; Hite hotel 1858",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+    "quote": "In 1855, James Mason Hutchings organized the first recreational visit… the following year he built a two-story hotel",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Yosemite Grant signed 30 June 1864 ceding valley and Mariposa Grove; national park 1890; valley to federal government 1906",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "signed the Yosemite Grant Act… on June 30, 1864… In 1906, the state ceded the Valley and Mariposa Grove to the federal government.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Settlers compensated in 1874",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/History_of_the_Yosemite_area",
+    "quote": "not settled until 1874 when the land holdings of Hutchings and three others were invalidated and the state legislature appropriated $60,000",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Army until 1914; NPS 1916; Yosemite Park and Curry Company 1925 built the Ahwahnee Hotel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "In 1925 the two family-run companies became the Yosemite Park and Curry Company and went on to build and run the Ahwahnee Hotel",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Ansel Adams first trip 1916",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/History_of_the_Yosemite_area",
+    "quote": "Photographer Ansel Adams made his first trip to Yosemite in 1916",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Last Lake Yosemite 8.9 km long behind moraine near El Capitan; 610 m of mostly glacial sediment near Glacier Point",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "The last stand of Lake Yosemite was about 5.5 miles (8.9 km) long and was impounded by a terminal moraine near the base of El Capitan.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Battalion camped on the valley floor and adopted Bunnell’s “Yo-sem-i-ty”; from Southern Sierra Miwok for “those who kill”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "Camping that night on the Valley floor, the group agreed with the suggestion of Dr. Bunnell to call it “Yo-sem-i-ty”",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Firefall from Glacier Point watched from Curry Village, ended 1968/1969",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "Curry Village was the site from where villagers and visitors watched the Yosemite Firefall… The Park Service stopped this practice in 1969",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Wawona Tunnel 1933; railway out of business 1945; early visitors stayed weeks to months",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/History_of_the_Yosemite_area",
+    "quote": "Completion of the 0.8-mile (1.3 km)-long Wawona Tunnel in 1933… forced the Yosemite Valley Railway out of business in 1945.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Merced Wild and Scenic 1987, eight miles in the valley; 2014 plan peak 20,100 visitors a day; criticism",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+    "quote": "In 1987, Congress designated 122 miles of the Merced… the valley contains eight of those miles… a peak of 20,100 visitors per day.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "USGS-listed study: 37-sensor Yosemite network; simple lapse rate often a poor description",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/surface-temperature-patterns-complex-terrain-daily-variations-and-long-term-change",
+    "quote": "an array of 37 sensors, called the Yosemite network… a simple lapse rate is often a poor description",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Snow surveys back to 1930; low-elevation heavy snow years declining; April–July Merced flow decreasing; April 1 snowpack declining below 8,500 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/yose/learn/nature/ccsnowpack.htm",
+    "quote": "This data record stretches back to 1930 for some survey sites… April–July streamflow in the Merced River is decreasing relative to the rest of the year.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Tunnel View photo of Yosemite Valley, CC BY-SA 3.0; El Capitan left, Half Dome centre, Bridalveil Fall right",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg",
+    "quote": "View of the valley of Yosemite (from Tunnel View)… Links befindet sich der El Capitan, in der Mitte der Half Dome und rechts ist der Bridalveil Fall",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.biome",
+    "was": "and white alder, bigleaf maple and willows along the Merced River",
+    "now": "and white alder, bigleaf maple and Scouler’s willow among the other trees",
+    "why": "The source lists these species in the valley but does not place them along the river; the willow is Scouler’s willow."
+   },
+   {
+    "field": "place.drivers",
+    "was": "cold-air-drainage, inversion, aspect-slope",
+    "now": "cold-air-drainage, aspect-slope",
+    "why": "The only support for an inversion was a 1976 nature note that, per search results, describes an August cold spell at a campground on the Merced’s South Fork, not winter inversions in Yosemite Valley; the park’s own page supports cold-air funnelling and cliff shade."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "when snow melts on the rim",
+    "now": "when snow melts in the high country",
+    "why": "The NPS source says the falls are fed by snowmelt; it does not place the snow on the rim."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Walls this high keep low winter sun off much of the floor, and on still nights chilled air is expected to settle here; no modern rim-to-floor record was found.",
+    "now": "The park says the cliffs shade half the valley under the low winter sun and funnel cold air down the Merced and Tenaya canyons; no modern rim-to-floor temperature record was found, so how cold the floor runs on still nights is inference.",
+    "why": "Shade was stated as fact without a source; the NPS Cook’s Meadow page states it, and the cold-pool depth remains inference."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The valley is a deep, narrow trough. In winter its walls hold the low sun off much of the floor, and settler James Hutchings moved his family to the sunnier north side in 1865. On clear, calm nights air cooled on the slopes should drain down and settle on the flat floor; a 1976 park nature note, read through search results, described winter inversions there. The park station records freezing on about 105 nights a year, yet days are hot: about 20 km west-southwest, El Portal sits at an elevation of about 580 m in the open canyon, while Glacier Point, on the rim, stands 980 m above Curry Village. No modern floor-to-rim temperature network was found, so the size of the cold pool is inference.",
+    "now": "The valley is a deep, narrow trough. The park says its 900 m cliffs shade half the floor under the low winter sun, trap warm air in summer and funnel cold air down the Merced and Tenaya canyons in winter, so summers run warmer and winters colder than at similar heights elsewhere in the Sierra Nevada. Settler James Hutchings moved his family to the sunnier north side in 1865. The park station records freezing on about 105 nights a year, yet two or three days a year pass 35°C. No modern floor-to-rim temperature network was found, so how deep and cold the winter pool runs is inference.",
+    "why": "The 1976 nature note does not describe winter inversions in the valley (search results: an August 1976 cold spell at a South Fork campground); the El Portal and Glacier Point clause did not follow from “days are hot”. Rewritten from the NPS Cook’s Meadow page and the datasheet."
+   },
+   {
+    "field": "place.growability.tricky[3]",
+    "was": "Beds near the south wall, where winter sun is scarce and ice lingers on shaded trails",
+    "now": "Beds on the shaded south side of the floor, which the Hutchings family left for the sunnier north side in 1865",
+    "why": "No source says ice lingers by the south wall; reworded to what the NPS orchard page supports."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "in 2020 renters occupied 139 of its 163 occupied homes, mostly park and concession housing, so a private garden plot is rarely possible",
+    "now": "in 2020 renters occupied 139 of its 163 occupied homes, and park and concession staff are among the residents, so a private garden plot is unusual",
+    "why": "No source says the homes are mostly park and concession housing."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Stratified sand to fine sandy loam in granitic alluvium and old lake sediment",
+    "now": "Fine sandy loam and other sandy alluvium from granitic rock, with reworked lake sediment in the meadows",
+    "why": "Search results confirm fine sandy loam (Elcapitan type pedon) and granitoid alluvium; the Happyisles texture class could not be confirmed."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "pH range given as the span of moderately to slightly acid reaction classes",
+    "now": "pH range stated as an editor’s estimate",
+    "why": "Search results for the Happyisles description show no reaction class or pH; the official page could not be opened."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "the park projects days above 32°C, parkwide, to rise",
+    "now": "the park projects days above 32°C to rise",
+    "why": "The NPS page does not say “parkwide”."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke from the Creek Fire and other blazes closed the whole park to visitors on 17 September 2020, and the park warns that haze or smoke can occur even in winter, partly from prescribed fires.",
+    "now": "Smoke from the Creek Fire, burning south of the park, closed the whole park to visitors on 17 September 2020; the park says one to three weeks of unhealthy or worse air are common from August through September, and haze or smoke can occur even in winter.",
+    "why": "Added the park’s own smoke-season figure; “partly from prescribed fires” overstated the winter page."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "The classic first view west of the valley: El Capitan on the left, Bridalveil Fall and Cathedral Rocks on the right, Half Dome beyond.",
+    "now": "The classic first view for visitors arriving from the west: looking east, El Capitan stands on the left, Bridalveil Fall and Cathedral Rocks on the right, and Half Dome beyond.",
+    "why": "“first view west of the valley” read as a westward view; Tunnel View looks east up the valley."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "Downhill and cross-country skiing, usually open from about mid-December through March, on the plowed Glacier Point Road above the valley.",
+    "now": "Downhill and cross-country skiing, usually open from about mid-December through March, reached by the Glacier Point Road, which is plowed to the ski area in winter.",
+    "why": "The park says the road is plowed only as far as Badger Pass; “above the valley” was vague."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 9°C and nights near −2°C from December to February, with about 480 mm of rain and snow. Snow lies on the ground on only about 18 days a year, and ice lingers on shaded trails, because the walls hold the low sun off much of the floor.",
+    "now": "Afternoons near 9°C and nights near −2°C from December to February, with about 480 mm of rain and snow. There is snow on the ground on about 18 days a year, and the park says the cliffs leave half the valley in shade under the low winter sun.",
+    "why": "“Ice lingers on shaded trails” was unsourced; shade is now attributed to the NPS page; snow phrasing follows the Daymet rule."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "because they are fed almost entirely by snow melting on the rim",
+    "now": "because they are fed almost entirely by snowmelt",
+    "why": "The source does not place the snow on the rim."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "so meadows brown and smaller falls fade",
+    "now": "and the park says smaller creeks may run completely dry late in summer",
+    "why": "Meadow browning and fading falls were unsourced; the NPS seasons page supports dry creeks."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons ease from about 27°C in September to 13°C in November and nights from 10°C to 1°C. Rain returns in October and November, about 145 mm together, ending the fire and smoke season that can still close roads into early autumn.",
+    "now": "Afternoons ease from about 27°C in September to 13°C in November and nights from 10°C to 1°C. Rain returns in October and November, about 145 mm together, but smoke can come first: the park says one to three weeks of unhealthy air are common from August through September.",
+    "why": "The park says fire season runs through summer and fall; autumn rain “ending” it and road closures were unsourced."
+   },
+   {
+    "field": "experience.texture",
+    "was": "winter brings quiet, ice and short days on the floor",
+    "now": "winter brings quiet, ice and long shade on the floor",
+    "why": "Ties the line to the NPS statement on winter shade rather than day length."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "days above 32°C rising parkwide from about 12 a year to 48",
+    "now": "days above 32°C rising from about 12 a year to 48",
+    "why": "The NPS page does not say “parkwide”."
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "was": "“parkwide”; frost-free days rose “as night minimums rose”",
+    "now": "no “parkwide”; the two trends stated side by side",
+    "why": "The NPS page gives these separately and does not link them causally."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Shade is one part of the winter chill; the other is drainage. On clear, calm nights air cooled against the granite should slide down the walls and collect on the flat floor, and a 1976 Yosemite Nature Notes article, read here only through search results, described winter inversions in the valley and cold air stagnating near the river campgrounds. The park station records freezing on about 105 nights a year and has recorded freezing temperatures in every month.",
+    "now": "Shade is one part of the winter chill; the other is drainage. The park says the cliffs funnel cold air down the Merced and Tenaya canyons in winter, and that the valley’s winters run colder and its summers warmer than at similar heights elsewhere in the Sierra Nevada. On clear, calm nights air cooled against the granite should also slide down the walls and collect on the flat floor. The park station records freezing on about 105 nights a year and has recorded freezing temperatures in every month.",
+    "why": "Search results show the 1976 nature note concerns an August cold spell at a South Fork campground, not winter inversions in the valley; replaced with the NPS Cook’s Meadow statement."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "On 17 September 2020 smoke from the Creek Fire and others closed the entire park to visitors, and the park notes that haze can appear even in winter, when it sets prescribed fires.",
+    "now": "On 17 September 2020 smoke from the Creek Fire, burning south of the park, closed the entire park to visitors, and the park notes that haze can appear even in winter, when it may set prescribed fires.",
+    "why": "Search results name the Creek Fire alone; the park says it “may” set prescribed fires."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Daymet grid checked against GHCN-Daily USC00049855 (YOSEMITE PARK HQ, 1.4 km, 19 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown. Snowfall is the station’s 1981–2010 normal as tabulated by Wikipedia from NOAA. The cold-air pool and the winter shade are inference from terrain, supported by an 1865 settler’s move to the sunnier north side and a 1976 park nature note read only through search results; no modern floor-to-rim temperature network was found. The hardiness zone was read from the 2023 state map image at about 0.3 km per pixel. Hazard levels, scores, soil water holding and the pH span are editorial.",
+    "now": "Daymet grid checked against GHCN-Daily USC00049855 (YOSEMITE PARK HQ, 1.4 km, 19 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown. The winter shade and cold-air funnelling are the park’s own interpretive statements; the depth of any cold pool is inference from terrain, and no modern floor-to-rim temperature network was found. The hardiness zone was read from the 2023 state map image and agrees with the grid’s coldest night of an average year, about −10.5°C. Soil is described from search results only, and its pH range is an editor’s estimate. Hazard levels and scores are editorial.",
+    "why": "Dropped the misattributed 1976 nature note; stated soil and zone basis."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Camped at Bridalveil Meadow in March 1851, the battalion",
+    "now": "Camping on the valley floor in March 1851, the battalion",
+    "why": "Sources say the battalion camped on the valley floor; Bridalveil Meadow could not be confirmed."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "red-hot embers were dropped over the cliff for the evening Firefall",
+    "now": "red-hot embers were dropped over the cliff for the Firefall",
+    "why": "“Evening” was not in the sources read."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "a balance critics said still favoured cars over the river",
+    "now": "a balance critics said still favoured visitors and cars over the river",
+    "why": "Matches the criticism as the source states it."
+   },
+   {
+    "field": "history.why",
+    "was": "In winter they keep the low sun off much of the floor, especially the south side, and on clear, calm nights cold air is expected to drain down",
+    "now": "The park says they shade half the floor under the low winter sun and funnel cold air down the side canyons",
+    "why": "Attributes the shade to the NPS source instead of stating it as fact."
+   },
+   {
+    "field": "place.elevationM",
+    "was": "1214",
+    "now": "1208",
+    "why": "Published figure: GNIS via the Yosemite Valley CDP infobox gives 3,963 ft (1,208 m). Prose already says about 1,210 m."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke from the Creek Fire, burning south of the park, closed the whole park",
+    "now": "Smoke from the Creek Fire, burning south of the park, and other Sierra fires closed the whole park",
+    "why": "Third pass (round 15): the NPS closure release names no fire, and ABC30 reported smoke from both the Creek Fire and the SQF Complex, so the closure is not credited to the Creek Fire alone."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "smoke from the Creek Fire, burning south of the park, closed the entire park",
+    "now": "smoke from the Creek Fire, burning south of the park, and other Sierra fires closed the entire park",
+    "why": "Third pass (round 15): the NPS closure release names no fire, and ABC30 reported smoke from both the Creek Fire and the SQF Complex, so the closure is not credited to the Creek Fire alone."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.citations / place.whyDistinct / profile.deepSections[0]",
+    "claim": "A 1976 Yosemite Nature Notes article described winter inversions in the valley and cold air stagnating near the river campgrounds",
+    "why": "Search results show the article reflects on a cool first week of August 1976 at a campground on the Merced’s South Fork; it does not describe winter inversions in Yosemite Valley."
+   }
+  ]
+ }
+}

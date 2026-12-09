@@ -1,0 +1,1292 @@
+{
+ "id": "chisos-basin-tx",
+ "group": "usa-8",
+ "place": {
+  "id": "chisos-basin-tx",
+  "tier": "A",
+  "country": "USA",
+  "region": "Texas",
+  "municipality": "Big Bend National Park, Brewster County",
+  "name": "Chisos Basin (Big Bend)",
+  "lat": 29.2667,
+  "lon": -103.3,
+  "elevationM": 1646,
+  "reliefContext": "The basin is a bowl at an elevation of 1,646 m inside the Chisos Mountains, a volcanic range of about 104 km² wholly within Big Bend National Park. Emory Peak, about 2 km south, rises to 2,387 m; the Basin Road crosses Panther Pass at an elevation of 1,731 m, and the desert falls away to an elevation of 564 m at Rio Grande Village, the park’s lowest point.",
+  "biome": "Sky-island woodland of Mexican pine, oak and juniper in the basin, with Arizona cypress in Boot Canyon above, ringed by Chihuahuan Desert scrub",
+  "koppen": "BSk",
+  "archetypes": [
+   "sky-island-refuge",
+   "monsoon-edge",
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "orographic-lift",
+   "monsoon-lift"
+  ],
+  "summaryShort": "A bowl of oak, juniper and Mexican pine in the Chisos Mountains, Big Bend’s sky island, where park readings put summer afternoons about 10 °C below the Rio Grande’s.",
+  "summaryImmersive": "Peaks ring the basin, and through a single notch, the Window, the desert shows far below. The Chisos Mountains rise out of the Chihuahuan Desert to an elevation of 2,387 m on Emory Peak, and the extra height is what makes the basin livable in May and June: the park’s own five-year averages put June’s high near 31 °C here against about 42 °C at Rio Grande Village on the river. Mexican pine, oak and juniper shade the trails, Colima warblers nest in the high canyons from mid-April, and black bears and mountain lions leave tracks in the arroyos. Summer brings the rain, about 200 mm from June to August in the station-corrected record. The trade-offs are stark: one spring supplies all the water, a fire closed the basin for two weeks in 2021, and the regional hospital is in Alpine, about 128 km north-northwest.",
+  "whyDistinct": "Height does the work. Air cools as it rises, so the basin, about 1,100 m above the river, sits in a cooler band than the desert around it: NPS says the Chisos average about 5–6 °C cooler than park headquarters at Panther Junction, which is itself cooler than the river corridor. The mountains also seem to wring more rain from summer storms, an inference from terrain rather than a local study; the park’s readings give the basin about 440 mm a year against about 235 mm at Rio Grande Village. No other range in the park reaches this height, so neither the woodland nor the shade extends to the gateway towns to the west.",
+  "climate": {
+   "tempHighC": [
+    15,
+    17.7,
+    21,
+    25.1,
+    29,
+    30.9,
+    29.8,
+    29.2,
+    26.7,
+    23.8,
+    18.9,
+    15.8
+   ],
+   "tempLowC": [
+    3.9,
+    5.9,
+    8.5,
+    12.5,
+    16.2,
+    18.7,
+    18.7,
+    18.5,
+    16,
+    12.7,
+    7.9,
+    4.8
+   ],
+   "precipMm": [
+    13.6,
+    11.3,
+    12.6,
+    11.5,
+    33.7,
+    46.6,
+    57.4,
+    57.4,
+    42.7,
+    30.8,
+    18.1,
+    10.6
+   ],
+   "annualPrecipMm": 346.3,
+   "frostFreeDays": 257,
+   "gdd10": 3043,
+   "hardinessZone": "8b",
+   "diurnalSummerC": 11.3,
+   "diurnalWinterC": 11.3
+  },
+  "soil": {
+   "texture": "Gravelly to cobbly loams formed in alluvium from igneous rock on foothill slopes and fans, with clay soils under parts of the developed area",
+   "drainage": "good",
+   "phRange": [
+    6.5,
+    8
+   ],
+   "waterHolding": "low",
+   "notes": "An NRCS ecological site description for mountain-valley foothill slopes, whose climate data come from the Chisos Basin station, describes shallow to very deep, well-drained, gravelly to cobbly soils with a loamy surface, formed in alluvium from igneous rock, read here from a search result rather than the survey itself. NPS says the 1964 lodge was built on clay soils that settled and cracked its foundation. No published pH range for the basin was found; the 6.5–8.0 range is an editor’s estimate."
+  },
+  "growability": {
+   "score": 40,
+   "hardinessZone": "8b",
+   "growsWell": [
+    "Agarita, on the Big Bend chapter of the Native Plant Society of Texas’s 2026 sale list in Alpine",
+    "Big Bend penstemon, on the same 2026 sale list",
+    "Cenizo, a drought-tolerant shrub in the chapter’s native-plant database",
+    "Texas lantana, also in the chapter’s database",
+    "Ocotillo, in the chapter’s database, for the warmest, best-drained ground"
+   ],
+   "tricky": [
+    "Lawns and thirsty vegetable beds: Oak Spring is the basin’s only water source",
+    "Frost-tender plants such as citrus: frost comes on about 20 nights a year and the station’s record low is −19 °C",
+    "Any private planting at all: the basin is national-park land, with no private lots",
+    "Fruit trees that need long, cold winters: January nights average about 3 °C"
+   ],
+   "orchard": "There are no orchards or private lots in the basin, which is national-park land served by a single spring. In the editor’s reading, the climate itself would suit hardy fruit poorly: winters are short on chill, and late-spring heat and long dry spells would stress trees without irrigation.",
+   "homeGarden": "Gardening is possible only in the gateway communities outside the park, lower and hotter than the basin. There, the Big Bend chapter of the Native Plant Society of Texas has offered drought-adapted natives such as agarita and Big Bend penstemon at its spring sale in Alpine, which suit thin, gravelly soil and scarce water."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The 2021 South Rim Fire burned about 543 ha (1,341 acres) and closed the basin from 10 to 23 April; in 2006 a wind-broken power pole started the Telephone Canyon Fire near the basin campground. EPA expects fires in Texas to grow more frequent and severe."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "NPS warns that the July–September rainy season brings locally heavy thunderstorms and some flash flooding; Oak Creek, which the Window Trail crosses several times, can run after rain."
+   },
+   "drought": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Oak Spring is the basin’s only water source; when its pumps failed on 23 December 2025 the park imposed water restrictions. The average year has a dry spell of about 75 days, and EPA expects drier soils in Texas."
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "The basin averages only about three days a year above 35 °C, but NPS says the desert floor is usually above 38 °C by late morning in summer, and EPA expects three to four times as many 38 °C days statewide within seventy years."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Frost comes on about 20 nights a year and the coldest night of an average year is about −7 °C; the Chisos Basin station’s record low, in the Western Regional Climate Center summary, is −19 °C."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The NPS BRAVO study found Big Bend’s haze peaks in April–June, when sulfate and carbonaceous particles (partly from fires) dominate, and again in August–October, and that haze had been increasing since the late 1980s."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "High winds broke a power pole and started the 2006 Telephone Canyon Fire on the basin’s north slope, and NPS warns of locally heavy summer thunderstorms."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Slopes are steep, but no landslide event in the basin was found; the documented ground problem is clay soil settling under the lodge."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Far inland; no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Panther Junction (park headquarters)",
+    "note": "About 12 km northeast, at an elevation of about 1,140 m. In the park’s five-year averages June’s mean maximum is about 35 °C against about 31 °C in the basin, and the year brings about 315 mm of rain against about 440 mm."
+   },
+   {
+    "label": "Rio Grande Village",
+    "note": "The park’s lowest point, at an elevation of 564 m on the river. The park’s five-year averages give it a June mean maximum of about 42 °C and only about 235 mm of rain a year; NPS calls it typical of the park’s desert and river corridor."
+   },
+   {
+    "placeId": "fort-davis-tx",
+    "label": "Fort Davis, TX",
+    "note": "About 158 km north-northwest, below the Davis Mountains, another West Texas sky island. The atlas record gives Fort Davis similar summer afternoons but colder winters: its January mean minimum is about −1 °C, against about 3 °C in the basin."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 70,
+   "microclimateUniqueness": 90,
+   "comfort": 74,
+   "resilience": 46,
+   "growability": 40,
+   "tradeoff": 60
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Chisos Basin",
+    "role": "resort",
+    "note": "The park’s only lodging, the Chisos Mountains Lodge, with 72 motel rooms and four historic cottages, plus a campground, store and visitor centre."
+   },
+   {
+    "name": "Panther Junction",
+    "role": "waypoint",
+    "note": "Park headquarters, about 12 km northeast, with a gas station; the San Vicente school district moved its school here around 1951 so park employees had a local school for their children."
+   },
+   {
+    "name": "Study Butte",
+    "role": "village",
+    "population": "200 (2020)",
+    "note": "Census-designated place about 25 km west-northwest; the Study Butte quicksilver mine worked cinnabar from 1905."
+   },
+   {
+    "name": "Terlingua",
+    "role": "village",
+    "population": "78 (2020)",
+    "note": "Former quicksilver-mining town about 27 km west, with a cemetery whose earliest grave dates to 1903; Día de los Muertos is still observed there."
+   },
+   {
+    "name": "Lajitas",
+    "role": "hamlet",
+    "note": "Unincorporated community about 46 km west; the Handbook of Texas gave it 75 people in 2010."
+   },
+   {
+    "name": "Alpine",
+    "role": "hub",
+    "population": "6,035 (2020)",
+    "note": "About 128 km north-northwest; home of Sul Ross State University and Big Bend Regional Medical Center, a 25-bed hospital."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Hike the Window Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "About 9 km round trip from the Chisos Basin Trailhead, down Oak Creek Canyon to the Window pour-off; the slickrock at the top has no railings, and the return is uphill."
+   },
+   {
+    "label": "Watch sunset from the Window View Trail",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A paved, wheelchair-accessible loop of about 0.5 km round trip with benches and a view through the Window."
+   },
+   {
+    "label": "Hike the Lost Mine Trail",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "About 7.7 km round trip, starting from the Basin Road with limited parking; built by the second Civilian Conservation Corps camp, established in 1940, it climbs through juniper, oak and pine to a ridge facing the Sierra del Carmen in Mexico."
+   },
+   {
+    "label": "Climb Emory Peak",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "About 16 km round trip to the park’s highest point; the last few metres are a scramble up exposed rock."
+   },
+   {
+    "label": "Look for Colima warblers in Boot Canyon",
+    "kind": "wildlife",
+    "season": "mid-April to mid-September",
+    "note": "The Chisos are the only place in the United States within this warbler’s breeding range; it nests in the oak–maple canyons from Laguna Meadow to Boot Canyon."
+   },
+   {
+    "label": "Walk the South Rim",
+    "kind": "vista",
+    "season": "summer and autumn",
+    "note": "About 19–23 km round trip with about 610 m of climbing; the Northeast and Southeast Rim sections close from 1 February to 31 May for nesting peregrine falcons."
+   },
+   {
+    "label": "Stargaze in an International Dark Sky Park",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "Big Bend was designated an International Dark Sky Park in 2012, and NPS credits its remoteness for some of the best night-sky viewing in the United States."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 40,
+   "accessFriction": 86,
+   "note": "There is no private housing in the basin: lodging is a park concession, and NPS points visitors to Terlingua, Study Butte, Lajitas, Alpine and Marathon; the regional hospital is in Alpine, about 128 km north-northwest.",
+   "sources": [
+    {
+     "label": "NPS — Chisos Basin construction projects FAQ (gateway lodging)",
+     "url": "https://www.nps.gov/bibe/planyourvisit/chisos-basin-construction-projects-faq.htm"
+    },
+    {
+     "label": "NPS — Big Bend National Park statistics (lodge and concessions)",
+     "url": "https://www.nps.gov/bibe/learn/management/statistics.htm"
+    },
+    {
+     "label": "Wikipedia — Alpine, Texas (Big Bend Regional Medical Center)",
+     "url": "https://en.wikipedia.org/wiki/Alpine,_Texas"
+    }
+   ]
+  },
+  "relocationFit": [
+   "park and concession jobs",
+   "no private land",
+   "gateway-town living",
+   "remote services"
+  ],
+  "travelFit": [
+   "summer hiking refuge",
+   "birding",
+   "dark-sky nights",
+   "desert-and-mountain base"
+  ],
+  "whoWouldLove": "Hikers who want shade and cooler air in a desert park, birders chasing the Colima warbler, and anyone who wants pine woods and dark skies a day’s drive from any city.",
+  "whoMightNot": "Anyone hoping to buy a home or garden here, people who need a hospital within an hour, and travellers who dislike narrow mountain roads, fire closures and water restrictions.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Dry, bright and mild for a desert. January afternoons reach about 14 °C and most nights stay above freezing, while June, the hottest month, peaks near 31 °C. Air in spring is very dry; thunderstorms from June to September bring most of the year’s rain and green the woodland.",
+  "seasons": {
+   "winter": "Afternoons near 15 °C and nights near 4 °C, with frost on about 20 nights a year and snow on the ground on only a day or two; the station’s long-term snowfall averages about 5 cm. It is the driest, least hazy season.",
+   "spring": "Afternoons climb from about 21 °C in March to 28 °C in May while humidity falls under 30%, so the air is parched and the trails dusty. NPS says spring is the park’s busiest season, and haze peaks from April.",
+   "summer": "Afternoons near 30 °C and nights near 18 °C, while the desert below is usually above 38 °C by late morning. About 200 mm of rain falls from June to August as storms build over the peaks; July and August are wettest.",
+   "autumn": "Afternoons ease from about 26 °C in September to 18 °C in November. September still carries the late rains, about 50 mm, so the woodland stays green; then the air dries and clears toward winter."
+  },
+  "travelerFit": "The cool base for a desert park: the Window, Lost Mine and Emory Peak trails start here, and NPS says the Chisos hold some of the park’s most rewarding day hikes, especially in summer, when it is too hot to hike lower down.",
+  "residentFit": "There is no private land to buy in the basin. The San Vicente school was moved to Panther Junction around 1951 so park employees had a local school for their children; anyone not working in the park would live in a gateway town such as Terlingua, Study Butte or Alpine and drive in.",
+  "texture": "The basin trades isolation for its cool air. Water comes from a single spring, fire can close the road, and in December 2026 the restaurant was closed, with a food truck in its place. The regional hospital is in Alpine, about 128 km north-northwest."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Chisos Basin cooperative station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "Wikipedia — Chisos Mountains (Western Regional Climate Center summary for Chisos Basin, 1943–2013)",
+    "kind": "other",
+    "note": "Station snowfall about 5.3 cm a year; record low −19 °C; record high 39 °C; Emory Peak and range area.",
+    "url": "https://en.wikipedia.org/wiki/Chisos_Mountains"
+   },
+   {
+    "label": "NPS Big Bend — Weather (five-year averages for Chisos Basin, Panther Junction and Rio Grande Village)",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/planyourvisit/weather.htm"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, West Texas",
+    "kind": "usda",
+    "note": "Chisos Basin shaded zone 8b, with 8a only on the highest summits and 9a on the lower slopes around the range.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/TX_W300_HS.png"
+   },
+   {
+    "label": "NPS Big Bend — Critical water shortage in Chisos Basin (January 2026)",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/learn/news/2026-01-03-critical-water-shortage.htm"
+   },
+   {
+    "label": "NPS Big Bend — Chisos Basin to reopen (South Rim Fire, April 2021)",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/learn/news/chisos-basin-set-to-reopen.htm"
+   },
+   {
+    "label": "NPS Big Bend — Telephone Canyon Fire (2006)",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/learn/nature/tc-fire.htm"
+   },
+   {
+    "label": "NPS Big Bend — The BRAVO Study (haze sources)",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/learn/nature/aq_bravo.htm"
+   },
+   {
+    "label": "NPS Big Bend — Civilian Conservation Corps at Big Bend",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/learn/historyculture/ccc.htm"
+   },
+   {
+    "label": "NPS Big Bend — Human history of Big Bend",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/learn/historyculture/human-history-of-big-bend.htm"
+   },
+   {
+    "label": "NPS Big Bend — Mountain hikes",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for Texas (EPA 430-F-16-045, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf"
+   },
+   {
+    "label": "Wikipedia — Big Bend National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_Bend_National_Park"
+   },
+   {
+    "label": "NPS Big Bend — Park fact sheet (elevations, lodge, gas stations, night skies)",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/learn/management/statistics.htm"
+   },
+   {
+    "label": "NPS Big Bend — Texas’ Gift to the Nation: establishment of the park",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/learn/historyculture/tgttn.htm"
+   },
+   {
+    "label": "NPS Big Bend — Chisos Basin construction projects FAQ",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/planyourvisit/chisos-basin-construction-projects-faq.htm"
+   },
+   {
+    "label": "NPS Big Bend — Chisos Basin construction update (project not proceeding)",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/planyourvisit/construction-cancelled.htm"
+   },
+   {
+    "label": "NPS Big Bend — Alerts and conditions (read 9 December 2026)",
+    "kind": "other",
+    "url": "https://www.nps.gov/bibe/planyourvisit/conditions.htm"
+   },
+   {
+    "label": "Wikipedia — Alpine, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alpine,_Texas"
+   },
+   {
+    "label": "Wikipedia — Study Butte, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Study_Butte,_Texas"
+   },
+   {
+    "label": "Wikipedia — Terlingua, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Terlingua,_Texas"
+   },
+   {
+    "label": "Wikipedia — Lajitas, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lajitas,_Texas"
+   },
+   {
+    "label": "Wikipedia — Panther Junction, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Panther_Junction,_Texas"
+   },
+   {
+    "label": "Wikipedia — San Vicente Independent School District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Vicente_Independent_School_District"
+   },
+   {
+    "label": "NRCS — Ecological site R042AE274TX, Mountain Valley Foothill Slope (read in search results)",
+    "kind": "usda",
+    "url": "https://edit.sc.egov.usda.gov/catalogs/esd/042A/R042AE274TX"
+   },
+   {
+    "label": "Native Plant Society of Texas, Big Bend chapter — plant sales (read in search results)",
+    "kind": "other",
+    "url": "https://www.npsot.org/chapters/big-bend/plant-sales/"
+   },
+   {
+    "label": "Wikimedia Commons — Chisos Basin from Emory Peak (hero photo, CC BY-SA 3.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Chisos_Basin_from_Emory_Peak_DSC03826_ed_ad.jpg"
+   }
+  ],
+  "confidenceNotes": "Temperatures and rainfall come from the Daymet 1 km grid (1996–2025) corrected to the Chisos Basin cooperative station, 0.4 km away with 35 overlapping years; an earlier basis was a fire-weather station without a rain gauge. Snowfall and record temperatures are the station’s Western Regional Climate Center summary for 1943–2013. Comparisons with Panther Junction and Rio Grande Village use NPS five-year averages, a short record. The hardiness zone is read from a small-scale state map. The soil description comes from an NRCS site description read in search results. Hazard levels, scores, pH and water holding are editorial estimates.",
+  "climateChange": {
+   "outlook2050": "EPA notes that western Texas has warmed about twice as much as the east over the last century and expects Texas summers to grow hotter and drier, with soils drying as evaporation rises. In the station-corrected record, summer afternoons in 1996–2025 average about 0.3 °C warmer than in 1991–2020.",
+   "outlook2100": "EPA expects three or four times as many days above 38 °C in Texas within seventy years, a longest dry spell at least three days longer, and a Chihuahuan Desert that extends to higher elevations. For a sky island, in the editor’s reading, that means the desert edge creeping up the slopes below the basin.",
+   "keyShifts": [
+    {
+     "variable": "Chihuahuan Desert upslope",
+     "direction": "up",
+     "note": "EPA: a warmer, drier climate would generally extend the desert to higher elevations."
+    },
+    {
+     "variable": "Days above 38 °C",
+     "direction": "up",
+     "note": "EPA: three or four times as many such days a year in Texas within seventy years."
+    },
+    {
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and drought to raise wildfire severity, frequency and extent."
+    },
+    {
+     "variable": "Rainfall",
+     "direction": "mixed",
+     "note": "EPA expects less rain in winter, spring and summer but more on the wettest days."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, height keeps working as the climate warms, so the basin should stay cooler than the desert below; the vulnerable parts are water from one spring, fire in the high woodland, and plants already near their limits."
+  },
+  "deepSections": [
+   {
+    "id": "woodland-above-the-desert",
+    "title": "Woodland above the desert",
+    "paragraphs": [
+     "The Chisos are the only mountain range in the United States contained entirely within a national park, and the southernmost range in the mainland United States. They rise from hot desert: at Rio Grande Village, at an elevation of 564 m, the park’s five-year averages give a June mean maximum of about 42 °C.",
+     "The basin sits about 1,100 m higher, and the park’s averages give June’s mean maximum there as about 31 °C. NPS tells visitors that temperatures in the Chisos average about 5–6 °C cooler than at Panther Junction, and that most of the desert floor runs about 5–6 °C hotter. That gradient is why the park sends summer hikers uphill.",
+     "The cooler, wetter band supports woodland the desert cannot: Mexican pine, oak and juniper around the basin, and Arizona cypress in Boot Canyon, which NPS says grows nowhere else in the park. The Chisos oak is found nowhere else in the United States, and a Chisos Mountains oak thought extinct was rediscovered in the Chisos in May 2022."
+    ]
+   },
+   {
+    "id": "rain-that-comes-with-summer",
+    "title": "Rain that comes with summer",
+    "paragraphs": [
+     "Almost half the basin’s rain falls from June to August. In the station-corrected record July and August each bring about 70 mm and the year about 425 mm, while December to April together bring only about 75 mm. NPS describes July to September as the rainy season, with locally heavy thunderstorms and some flash flooding.",
+     "The dry half of the year is long: in an average year the longest run without meaningful rain lasts about 75 days, and relative humidity falls below 30% from March to May. Then the storms arrive, and the wettest five-day spell of an average year delivers about 78 mm. Oak Creek, which drains the basin through the Window, may then be running.",
+     "The storms favour the mountain. NPS five-year averages give the basin about 440 mm a year, Panther Junction about 315 mm and Rio Grande Village about 235 mm. The rise from desert to peaks forces moist summer air upward, which in the editor’s reading explains much of that gap, though no study of it here was found."
+    ]
+   },
+   {
+    "id": "one-spring-one-road",
+    "title": "One spring, one road",
+    "paragraphs": [
+     "Everything in the basin depends on Oak Spring, its only water source. On 23 December 2025 the pumps that carry water from the spring failed completely while the backup pump was away for repair, and the park imposed water restrictions, warning that the area might close if the storage tanks fell to the level kept for firefighting.",
+     "A planned overhaul of the water system and a new lodge, approved and funded in 2019, was due to close the basin for about two years from May 2026. NPS later said it would not proceed as planned because costs had risen sharply, and that it would seek a contract for the water system alone. The lodge, built in 1964 on clay soils, has a settling foundation.",
+     "Access is a single paved road. The Basin Road, about 10 km long, climbs to Panther Pass at an elevation of 1,731 m before dropping into the bowl. When the South Rim Fire burned in April 2021, the road, lodge, campground and trails closed for two weeks; when the Telephone Canyon Fire started in 2006, road access was closed too."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "Spanish mission priests travelling through the region reported small bands of nomadic people they called the Chizo living in the high mountains, and NPS says the Chisos Mountains are named for them. By the 1700s the Chizo had been absorbed or driven out by the Mescalero Apache, who were in turn displaced by the Comanche, whose trail toward Mexico crossed the Big Bend through the 1800s.",
+   "Ranchers arrived from the 1880s and stocked the land so heavily that it was soon overgrazed; mercury mining then drew settlers to Terlingua and nearby camps, and the Chisos woodland was cut and grazed before it became parkland in the 1930s. Texas created Texas Canyons State Park in 1933, soon renamed Big Bend State Park, and the national park was established on 12 June 1944.",
+   "The basin as visitors know it was built by the Civilian Conservation Corps. In 1934 about 200 young men, 80 percent of them Hispanic, arrived to develop a water supply and build the road into the basin, living first in tents and then in barracks where the campground is now. A second camp, from 1940 to 1942, built the Lost Mine Trail, a store and four stone-and-adobe cottages still used as lodging."
+  ],
+  "deepTitle": "Built by hand",
+  "deep": [
+   "The CCC crews built the road into the basin with picks, shovels, rakes and a single dump truck loaded by hand. NPS counts 10,000 truckloads of earth and rock scraped, dug and blasted, and 17 stone culverts that still carry the road. In 1937 the first camp moved to Balmorhea, where its crews built a spring-fed swimming pool.",
+   "Camp life left names on the map. Legend has it that men who complained about the food had to climb a steep hill before the next meal, and the hill directly north of the basin visitor centre is still called Appetite Peak. The camp also had a museum, a woodworking shop and a photo darkroom, and from 1935 one barracks served as a classroom.",
+   "Bigger plans never came. Park planners imagined a resort hacienda and a hospital in the basin, and even a cog railroad from the basin to the South Rim; the war ended the hacienda and hospital. Two NPS men who had endorsed the park, Roger Toll and George Wright, died in a car accident on the way home, and Toll and Wright mountains are named for them.",
+   "Within weeks of the park’s establishment its headquarters moved into the CCC barracks in the basin, and the first year brought 1,409 visitors. From 2009 to 2019 the park averaged about 377,000 visitors a year, and in 2012 it was designated an International Dark Sky Park."
+  ],
+  "why": "The basin is a high bowl in a desert range, and that is the whole story of its climate. Air thins and cools with height, so at an elevation of 1,646 m the basin runs far cooler than the river corridor below, where the park’s averages put June’s mean maximum near 42 °C. Summer storms build over the peaks and drop more rain here than on the surrounding desert, enough for pine, oak and juniper woodland. The result is a refuge that is comfortable much of the year, tied to one spring and one road, and surrounded by country the Spanish called El Despoblado."
+ },
+ "hero": {
+  "file": "Chisos Basin from Emory Peak DSC03826 ed ad.jpg",
+  "alt": "Chisos Basin from the summit of Emory Peak, Chisos Mountains, Big Bend National Park, Texas"
+ },
+ "verification": {
+  "checkedOn": "2026-12-09",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Big Bend National Park, Brewster County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Bend_National_Park",
+    "quote": "The park encompasses 801,163 acres ... entirely within Brewster County.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Chisos Mountains cover about 104 km², volcanic, wholly within the park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chisos_Mountains",
+    "quote": "The mountain system covers 40 square miles (104 square km) and is contained entirely within the boundaries of Big Bend National Park",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Emory Peak 2,387 m; Rio Grande Village 564 m, the lowest point",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/management/statistics.htm",
+    "quote": "Highest point: Emory Peak; 7,832 feet (2,387 m) Lowest point: Rio Grande Village; 1,850 feet (564 m).",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Basin Road about 10 km, Panther Pass 1,731 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Bend_National_Park",
+    "quote": "Chisos Basin Road is 6 miles (10 km) long and climbs to 5,679 feet (1,731 m) above sea level at Panther Pass",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Emory Peak about 2 km south (coordinates 29.24583, −103.30389)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chisos_Mountains",
+    "quote": "Emory Peak ... Coordinates 29°14′45″N 103°18′14″W 29.24583°N 103.30389°W",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Mexican pine, oak and juniper in the basin; Arizona cypress in Boot Canyon only",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+    "quote": "Arizona Cypress and other trees may be found here, and no where else in Big Bend National Park.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Chisos Mountains are sky islands surrounded by desert",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Bend_National_Park",
+    "quote": "The park's Chisos Mountains are sky islands surrounded by desert.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June high about 31 °C in the basin vs about 42 °C at Rio Grande Village (five-year averages)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/weather.htm",
+    "quote": "Chisos Basin Elevation 5,401' ... June ... Avg High °F 88; Rio Grande Village ... June 107",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Colima warbler arrives mid-April and stays in the high canyons; only US breeding range",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Bend_National_Park",
+    "quote": "The colima warbler arrives in the Chisos Mountains in mid-April and stays through summer in the high canyons",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Black bear and mountain lion tracks along Chisos trails",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+    "quote": "Dense vegetation in the arroyos provides good habitat for bears and mountain lions; you may see tracks",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 200 mm of rain June–August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal.summer.precipMm 198.6 (station-corrected Daymet 1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Chisos about 10 °F cooler than Panther Junction; desert about 10 °F hotter",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/weather.htm",
+    "quote": "Temps in the higher elevation Chisos Mountains average approximately 10 degrees cooler.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Annual rain about 440 mm basin, 315 mm Panther Junction, 235 mm Rio Grande Village",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/weather.htm",
+    "quote": "Avg Cumulative Precip (inches) ... 17.24 [Chisos Basin]; 12.47 [Panther Junction]; 9.24 [Rio Grande Village]",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk: mean annual about 17.3 °C (<18), 426 mm with 72% in Apr–Sep, below the 626 mm dry threshold but above half of it",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual.precipMm 425.9; monthly highs/lows give an annual mean near 17.3 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA zone 8b (15–20 °F) in the Chisos; coldest night of an average year about −7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/TX_W300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map West Texas ... 15 to 20 8b -9.4 to -6.7",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Shallow to very deep, well-drained, gravelly to cobbly soils with loamy surface, from igneous alluvium",
+    "verdict": "supported",
+    "sourceUrl": "https://edit.sc.egov.usda.gov/catalogs/esd/042A/R042AE274TX",
+    "quote": "shallow to very deep, well drained, gravelly to cobbly soils with a loamy surface texture ... formed in alluvium derived from igneous rock",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Lodge built 1964 on clay soils that settled",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/chisos-basin-construction-projects-faq.htm",
+    "quote": "Constructed in 1964 ... the Lodge was built on clay soils and soon suffered as the foundation moved and settled.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Agarita and Big Bend penstemon on the Big Bend chapter’s 2026 sale list",
+    "verdict": "supported",
+    "sourceUrl": "https://www.npsot.org/chapters/big-bend/plant-sales/",
+    "quote": "It names Big Bend Penstemon, Penstemon havardii and Agarita, Berberis trifoliolata.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Record low −19 °C at the Chisos Basin station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chisos_Mountains",
+    "quote": "Record low °F (°C) −3 (−19) ... Source: Western Regional Climate Center",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "South Rim Fire 1,341 acres; basin closed 10–23 April 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/news/chisos-basin-set-to-reopen.htm",
+    "quote": "With the 1341 acre South Rim Fire at 80% containment ... closed to entry since Saturday, April 10th",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Telephone Canyon Fire 2006 started by a wind-broken power pole near the campground",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/nature/tc-fire.htm",
+    "quote": "high winds caused an electric power poll to break ... The fire began on a northern slope of the Chisos Basin nearby to the Campground",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "EPA: higher temperatures and drought likely to increase wildfire severity, frequency and extent",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "Higher temperatures and drought are likely to increase the severity, frequency, and extent of wildfires",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "July–September rainy season with locally heavy thunderstorms and some flash flooding",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/weather.htm",
+    "quote": "The rainy season runs from July through September, with locally heavy thunderstorms and some flash flooding possible.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Oak Creek may flow and is crossed several times on the Window Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+    "quote": "During wetter periods Oak Creek may be flowing, and must be crossed several times.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Oak Spring is the only water source; pumps failed 23 December 2025; restrictions",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/news/2026-01-03-critical-water-shortage.htm",
+    "quote": "On December 23, 2025, the water pumps at Oak Spring failed completely ... Oak Spring, the only water source for the Chisos Basin.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell about 75 days in an average year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longest dry spell of an average year: 74.6 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Desert floor usually above 38 °C by late morning in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/weather.htm",
+    "quote": "the desert floor, which is usually well above 100 degrees Fahrenheit by late morning",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "EPA: three or four times as many days above 100 °F within seventy years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "Seventy years from now, Texas is likely to have three or four times as many days per year above 100°F",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Frost about 20 nights; coldest night of an average year about −7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual.frostDays 20.1; coldestNightOfAnAverageYearC −7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Haze peaks April–June and August–October; increasing since the late 1980s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/nature/aq_bravo.htm",
+    "quote": "The haze in Big Bend NP peaks in the spring months (April–June), when both sulfate and carbonaceous particles are the dominant contributors",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Panther Junction 3,750 ft; June high 95 °F; 12.47 in a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/weather.htm",
+    "quote": "Panther Junction Elevation 3,750' ... June ... Avg High °F 95",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Fort Davis January mean minimum about −1 °C in the atlas record vs 3.0 °C in the basin",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "basin monthly.lowC January 3.0; fort-davis-tx atlas record tempLowC January −1.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Lodge with 72 motel rooms and four historic cottages",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/management/statistics.htm",
+    "quote": "Aramark operates the Chisos Mountains Lodge (72 rooms in motel units and four historic cottages)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Chisos Mountains Lodge is the only lodging in the park",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/news/chisos-basin-set-to-reopen.htm",
+    "quote": "The full-service Chisos Mountains Lodge is the only lodging within Big Bend National Park.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "San Vicente school moved to Panther Junction about 1951 for park employees’ children",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Vicente_Independent_School_District",
+    "quote": "Circa 1951, the school was relocated to the Panther Junction area so employees of Big Bend National Park had a local school for their children.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Study Butte population 200 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Study_Butte,_Texas",
+    "quote": "The population was 200 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Study Butte Mine: cinnabar mined from 1905",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Terlingua,_Texas",
+    "quote": "Cinnabar was discovered here in 1902 and mined from 1905.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Terlingua 78 (2020); earliest grave 1903; Día de los Muertos",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Terlingua,_Texas",
+    "quote": "Terlingua Cemetery, with the earliest grave dating to 1903 ... Dia de los Muertos is celebrated every year.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Lajitas 75 people in 2010 per Handbook of Texas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lajitas,_Texas",
+    "quote": "According to the Handbook of Texas , the community had a population of 75 in 2010.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[5]",
+    "claim": "Alpine 6,035 (2020); Big Bend Regional Medical Center 25 beds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alpine,_Texas",
+    "quote": "Population ( 2020 ) Total 6,035 ... Big Bend Regional Medical Center is a 25-bed facility.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Window Trail 5.6 miles (about 9 km) round trip; slickrock with no railings",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+    "quote": "Distance:, 5.6 miles round trip ... the top of the Window pour-off is slickrock with no railings, and the return hike is uphill.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Window View Trail 0.3 mile, paved, wheelchair accessible, benches",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+    "quote": "0.3 mile round trip ... This easy, paved wheelchair accessible trail circles a low hill",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Lost Mine Trail 4.8 miles round trip; ridge views of the Sierra del Carmen",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+    "quote": "Distance: 4.8 miles round trip Begin at mile 5.1 on the Basin Road, limited parking",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Emory Peak 10.0 miles round trip; last 25 feet a scramble",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+    "quote": "Distance: 10.0 miles round trip ... the last 25 feet require a scramble up an exposed rock face",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Colima warbler oak–maple habitat from Laguna Meadow to Boot Canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Bend_National_Park",
+    "quote": "prefers the oak-maple habitat found in Boot Canyon and similar high, cool areas from Laguna Meadow to Boot Canyon",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "South Rim 12–14.5 miles round trip, 2,000 ft gain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+    "quote": "Distance 12-14.5 miles round trip ... well worth the 2,000 foot gain",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Northeast and Southeast Rim closed 1 February–31 May for peregrine falcons",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chisos_Mountains",
+    "quote": "The Northeast Rim and Southeast Rim trails are closed from February 1 through May 31",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "International Dark Sky Park in 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Bend_National_Park",
+    "quote": "In 2012, the park was designated an international dark-sky park by the International Dark-Sky Association.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Remoteness gives the best night-sky viewing in the US",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/management/statistics.htm",
+    "quote": "Big Bend’s remoteness has created conditions for the best night sky viewing in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Gateway lodging in Terlingua, Study Butte, Lajitas, Alpine and Marathon",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/chisos-basin-construction-projects-faq.htm",
+    "quote": "Lodging is available in nearby gateway communities such as Terlingua, Study Butte, Lajitas, Alpine and Marathon.",
+    "via": "page"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "January high about 14 °C; June high near 31 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly.highC January 14.3, June 30.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 15 °C, nights near 4 °C; snow on the ground about 1.4 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal.winter meanHighC 15.5, meanLowC 3.9; annual.snowpackDays 1.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Station snowfall about 5.3 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chisos_Mountains",
+    "quote": "Average snowfall inches (cm) ... 2.1 (5.3)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Least hazy conditions in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/nature/aq_bravo.htm",
+    "quote": "The least hazy conditions occur during the winter months.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Spring is the park’s busiest season",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/weather.htm",
+    "quote": "Spring is typically warm and pleasant and is the park's busiest season.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 30 °C, nights near 18 °C; 199 mm June–August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal.summer meanHighC 29.6, meanLowC 18.5, precipMm 198.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "Chisos day hikes rewarding in summer when too hot lower down",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+    "quote": "some of the most rewarding day hikes in Big Bend, especially during the summer months when it is too hot to hike at lower elevations",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Restaurant closed; food truck outside the lodge",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/conditions.htm",
+    "quote": "The Restaurant is CLOSED . A Food Truck is available outside the main Lodge building.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Western Texas warmed twice as much as the east",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "The western part of Texas has warmed twice as much as the eastern part.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Chihuahuan desert extends to higher elevations",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "A warmer and drier climate would generally extend the Chihuahuan desert to higher elevations and expand its geographic range.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Less rain in winter, spring, summer; longest dry period ≥3 days longer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "Average rainfall is likely to decrease during winter, spring, and summer. Seventy years from now, the longest period without rain",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Summer highs 0.3 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "June–August high change since 1991–2020: +0.3 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Only US range wholly in a national park; southernmost in mainland US",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chisos_Mountains",
+    "quote": "making it the only mountain range in the United States fully contained within a national park ... the southernmost mountain range in the mainland United States",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Chisos oak found nowhere else in the US",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Bend_National_Park",
+    "quote": "Some species in the park, such as the Chisos oak ( Quercus graciliformis ), are found nowhere else in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Chisos Mountains oak thought extinct, rediscovered May 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chisos_Mountains",
+    "quote": "This species was thought to be extinct when in May 2022, a specimen was found.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "July and August about 70 mm each; year 426 mm; Dec–Apr 73 mm; wettest 5 days 78 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly.precipMm Jul 70.6, Aug 70.7; annual 425.9; wettest5DayMm 78.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Backup pump out for repair; closure possible at firefighting minimum",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/news/2026-01-03-critical-water-shortage.htm",
+    "quote": "The back-up water pump was previously out of the park for repair ... When water levels in the storage tanks drop to the minimum needed for firefighting, closure",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Closure planned from 1 May 2026 for about two years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/chisos-basin-construction-projects-faq.htm",
+    "quote": "Work is scheduled to begin May 1, 2026 and continue for approximately 2 years.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Project approved 2019, not proceeding; water system re-solicited alone",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/construction-cancelled.htm",
+    "quote": "The National Park Service plans to reissue a contract soliciation focusing exclusively on the Chisos Basin water system rehabilitation",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Telephone Canyon Fire closed road access",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/nature/tc-fire.htm",
+    "quote": "Road access to the Chisos Basin was also closed",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Chizo named by Spanish priests; Mescalero Apache then Comanche; Comanche Trail",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/historyculture/human-history-of-big-bend.htm",
+    "quote": "Spanish mission priests traveling through the area reported small bands of nomadic peoples they called the Chizo living in the high mountains",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Ranchers from the 1880s overgrazed; mercury mining; Texas Canyons State Park 1933; national park 12 June 1944",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/historyculture/human-history-of-big-bend.htm",
+    "quote": "In the 1880s, ranchers migrated into Big Bend to raise livestock in such numbers that the land was soon overgrazed.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Chisos woodland recovering from logging and overgrazing before 1930s park inclusion",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chisos_Mountains",
+    "quote": "partly forested (recovering from logging and overgrazing prior to the area's inclusion in the National Park System in the 1930s)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "200 young men, 80 percent Hispanic; tents then barracks at today’s campground; second camp 1940–1942",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/historyculture/ccc.htm",
+    "quote": "A year after the park was established, 200 young men, 80 percent of whom were Hispanic, arrived to work in the Chisos Mountains.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Picks, shovels, rakes, a dump truck; 10,000 truckloads; 17 culverts; 1937 move to Balmorhea",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/historyculture/ccc.htm",
+    "quote": "They scraped, dug, and blasted 10,000 truck loads of earth and rock and constructed 17 stone culverts, still in use today",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Appetite Peak; museum, woodworking shop, darkroom; classroom 1935",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/historyculture/ccc.htm",
+    "quote": "Located directly north of the Chisos Basin Visitor Center, the hill is still known as “Appetite Peak.”",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Hacienda, hospital and cog railroad plans; Toll and Wright killed in car accident",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/historyculture/tgttn.htm",
+    "quote": "The construction of a cog railroad from the Chisos Basin to the South Rim was also considered.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Headquarters in CCC barracks; 1,409 visitors first year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/historyculture/tgttn.htm",
+    "quote": "Within a few weeks, the park located its headquarters in the CCC barracks in the Basin. In its first year, Big Bend recorded 1,409 visitors.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Average 377,154 visitors a year 2009–2019",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Bend_National_Park",
+    "quote": "Over the 10 years from 2009 to 2019, an average of 377,154 visitors entered the park each year.",
+    "via": "page"
+   },
+   {
+    "field": "history.why",
+    "claim": "Spaniards called the area El Despoblado",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/bibe/learn/historyculture/tgttn.htm",
+    "quote": "The Spaniards had dubbed the area “El Despoblado,” the uninhabited land.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: Chisos Basin from the summit of Emory Peak, CC BY-SA 3.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chisos_Basin_from_Emory_Peak_DSC03826_ed_ad.jpg",
+    "quote": "English: Chisos Basin from the summit of Emory Peak, Chisos Mountains, Big Bend National Park, Texas, USA",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "the basin, more than 1,100 m above the river,",
+    "now": "the basin, about 1,100 m above the river,",
+    "why": "The 1,706 m figure gives 1,142 m above Rio Grande Village, but NPS lists the basin at 5,401 ft (about 1,646 m), only about 1,080 m above; “about” covers both."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The mountains also wring more rain from summer storms; the park’s readings give",
+    "now": "The mountains also seem to wring more rain from summer storms, an inference from terrain rather than a local study; the park’s readings give",
+    "why": "No source measures orographic enhancement here; the writer stated the mechanism as fact."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Gravelly to cobbly loams weathered from volcanic rock on slopes and fans",
+    "now": "Gravelly to cobbly loams formed in alluvium from igneous rock on foothill slopes and fans",
+    "why": "The NRCS site description says the soils formed in alluvium derived from igneous rock on fan remnants."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "An NRCS ecological site description for the park’s igneous hills describes gravelly to cobbly, well-drained loamy soils formed in alluvium from igneous rock",
+    "now": "An NRCS ecological site description for mountain-valley foothill slopes, whose climate data come from the Chisos Basin station, describes shallow to very deep, well-drained, gravelly to cobbly soils with a loamy surface, formed in alluvium from igneous rock",
+    "why": "Site R042AE274TX is “Mountain Valley Foothill Slope”, not an igneous-hills site."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Cenizo, offered at the same chapter’s native plant sale; Texas lantana, another Big Bend native-sale shrub; Big Bend penstemon, a regional wildflower sold locally",
+    "now": "Big Bend penstemon, on the same 2026 sale list; Cenizo, a drought-tolerant shrub in the chapter’s native-plant database; Texas lantana, also in the chapter’s database",
+    "why": "Search results confirm only agarita and Big Bend penstemon on the chapter’s 2026 sale list; cenizo, Texas lantana and ocotillo appear in its plant database, not confirmed as sold."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "offers drought-adapted natives such as agarita, cenizo and Big Bend penstemon",
+    "now": "has offered drought-adapted natives such as agarita and Big Bend penstemon at its spring sale in Alpine",
+    "why": "Cenizo not confirmed on the sale list."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "found Big Bend’s haze peaks in April–June, when sulfate and carbonaceous particles, partly from fires, dominate,",
+    "now": "found Big Bend’s haze peaks in April–June, when sulfate and carbonaceous particles (partly from fires) dominate, and again in August–October,",
+    "why": "BRAVO names a second, late-summer peak; the writer gave only the spring one."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "built by the Civilian Conservation Corps after 1940",
+    "now": "built by the second Civilian Conservation Corps camp, established in 1940",
+    "why": "NPS: “A second CCC camp was established in Big Bend in 1940. This group built the Lost Mine Trail.”"
+   },
+   {
+    "field": "experience.feel",
+    "was": "summer thunderstorms bring most of the year’s rain",
+    "now": "thunderstorms from June to September bring most of the year’s rain",
+    "why": "June–August bring 47% of the year’s rain on the sheet, not most; June–September bring 59%."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "NPS calls the Chisos day hikes most rewarding in summer, when lower trails are too hot.",
+    "now": "NPS says the Chisos hold some of the park’s most rewarding day hikes, especially in summer, when it is too hot to hike lower down.",
+    "why": "NPS wording is “some of the most rewarding day hikes … especially during the summer months”."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "Park employees’ children attend the San Vicente school at Panther Junction; anyone else lives in Terlingua, Study Butte or Alpine and drives up the Basin Road.",
+    "now": "The San Vicente school was moved to Panther Junction around 1951 so park employees had a local school for their children; anyone not working in the park would live in a gateway town such as Terlingua, Study Butte or Alpine and drive in.",
+    "why": "Source gives the 1951 move and its purpose; “anyone else lives in” overstated where outsiders live."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "moved its school here around 1951 for park employees’ children",
+    "now": "moved its school here around 1951 so park employees had a local school for their children",
+    "why": "Matched to the San Vicente ISD source wording."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the writer’s earlier basis was a fire-weather station",
+    "now": "an earlier basis was a fire-weather station",
+    "why": "Wording only."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hazard levels, scores, soil texture, pH and water holding are editorial estimates.",
+    "now": "The soil description comes from an NRCS site description read in search results. Hazard levels, scores, pH and water holding are editorial estimates.",
+    "why": "Soil texture now has a (search-snippet) source."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "The basin sits more than 1,100 m higher",
+    "now": "The basin sits about 1,100 m higher",
+    "why": "NPS basin elevation (5,401 ft) is about 1,080 m above Rio Grande Village."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "A bowl of oak, juniper and Mexican pine high in the Chisos Mountains, Big Bend’s sky island, where summer afternoons average about 10 °C cooler than at the Rio Grande.",
+    "now": "A bowl of oak, juniper and Mexican pine in the Chisos Mountains, Big Bend’s sky island, where park readings put summer afternoons about 10 °C below the Rio Grande’s.",
+    "why": "Attributes the figure to NPS five-year averages (June–August highs 87.3 °F vs 106.3 °F)."
+   },
+   {
+    "field": "place.elevationM",
+    "was": "1706",
+    "now": "1646",
+    "why": "Published figure: the NPS fact sheet lists the Chisos Basin at 5,401 ft (1,646 m). 1,706 m had no published source and would put the basin only 25 m below Panther Pass."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "1,706 m",
+    "now": "1,646 m",
+    "why": "Published figure: the NPS fact sheet lists the Chisos Basin at 5,401 ft (1,646 m). 1,706 m had no published source and would put the basin only 25 m below Panther Pass."
+   },
+   {
+    "field": "history.why",
+    "was": "1,706 m",
+    "now": "1,646 m",
+    "why": "Published figure: the NPS fact sheet lists the Chisos Basin at 5,401 ft (1,646 m). 1,706 m had no published source and would put the basin only 25 m below Panther Pass."
+   }
+  ],
+  "removed": []
+ }
+}

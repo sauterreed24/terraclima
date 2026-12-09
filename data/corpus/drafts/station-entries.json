@@ -1,62 +1,5 @@
 {
  "station-bias": {
-  "alta-ut": {
-   "station": {
-    "network": "GHCNd",
-    "stationId": "USS0011J56S",
-    "name": "Thaynes Canyon",
-    "lat": 40.62,
-    "lon": -111.53,
-    "elevationM": 2813.3,
-    "distanceKm": 10,
-    "elevationDeltaM": -27,
-    "usableYears": 22
-   },
-   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
-   "precipRatio": 0.72
-  },
-  "chisos-basin-tx": {
-   "station": {
-    "network": "GHCNd",
-    "stationId": "USR0000TCHI",
-    "name": "CHISOS BASIN TEXAS",
-    "lat": 29.2667,
-    "lon": -103.3,
-    "elevationM": 1645.9,
-    "distanceKm": 0,
-    "elevationDeltaM": -60,
-    "usableYears": 25
-   },
-   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
-   "tmaxDeltaC": [
-    0.8,
-    0.8,
-    0.7,
-    0.7,
-    0.7,
-    0.6,
-    0.7,
-    0.6,
-    0.7,
-    0.7,
-    0.7,
-    0.7
-   ],
-   "tminDeltaC": [
-    1.9,
-    1.9,
-    1.4,
-    1.3,
-    0.8,
-    0.8,
-    0.7,
-    0.7,
-    0.8,
-    1,
-    1.4,
-    2
-   ]
-  },
   "phantom-ranch-az": {
    "station": {
     "network": "GHCNd",
@@ -99,86 +42,51 @@
     2.4
    ]
   },
-  "kailua-kona-hi": {
+  "big-meadows-va": {
    "station": {
     "network": "GHCNd",
-    "stationId": "USW00021510",
-    "name": "KAILUA KONA KE-AHOLE AP",
-    "lat": 19.7378,
-    "lon": -156.0481,
-    "elevationM": 11.3,
-    "distanceKm": 11.3,
-    "elevationDeltaM": -52,
-    "usableYears": 28
+    "stationId": "USC00440720",
+    "name": "BIG MEADOWS",
+    "lat": 38.5217,
+    "lon": -78.4356,
+    "elevationM": 1079,
+    "distanceKm": 0.1,
+    "elevationDeltaM": 3,
+    "usableYears": 11
    },
-   "reason": "Kona airport station on the Keahole lava headland, 11 km north of the town: temperatures corrected to it; precipitation NOT scaled, because the airport (251 mm a year, NOAA 1991–2020) sits on the dry end of Kona's steep coastal rain gradient and is not representative of Kailua village.",
+   "reason": "The Big Meadows cooperative station at the anchor (0.1 km, same elevation), with 11 overlapping years, below the usual 15 (recorded exception): summer afternoons there run about 1 °C cooler than the grid; rain agrees within 3% (round 15 station audit).",
    "tmaxDeltaC": [
-    0.8,
-    0.8,
-    0.9,
-    1.1,
-    1.1,
-    1.3,
-    1.1,
-    1,
-    1.1,
-    1,
-    0.8,
-    0.7
+    -0.3,
+    -0.8,
+    -0.6,
+    -1,
+    -1,
+    -1.1,
+    -0.9,
+    -0.5,
+    -0.4,
+    -0.4,
+    -0.2,
+    0
    ],
    "tminDeltaC": [
-    2.4,
-    2.4,
-    2.4,
-    2.5,
-    2.5,
-    2.5,
-    2.4,
-    2.4,
-    2.5,
-    2.5,
-    2.3,
-    2.3
-   ]
-  },
-  "juneau-ak": {
-   "station": {
-    "network": "GHCNd",
-    "stationId": "USW00025309",
-    "name": "JUNEAU AP",
-    "lat": 58.3539,
-    "lon": -134.5561,
-    "elevationM": 5.8,
-    "distanceKm": 10.1,
-    "elevationDeltaM": -2,
-    "usableYears": 35
-   },
-   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
-   "precipRatio": 0.77
+    0.2,
+    0.1,
+    -0.1,
+    0,
+    -0.1,
+    0,
+    0,
+    0,
+    0,
+    0.2,
+    0.4,
+    0.4
+   ],
+   "precipRatio": 0.97
   }
  },
  "station-map": {
-  "yosemite-valley-ca": {
-   "status": "validated",
-   "stations": [
-    {
-     "network": "GHCNd",
-     "stationId": "USC00049855",
-     "name": "YOSEMITE PARK HQ",
-     "lat": 37.7503,
-     "lon": -119.5897,
-     "elevationM": 1224.7,
-     "distanceKm": 1.4,
-     "elevationDeltaM": 11,
-     "usableYears": 19,
-     "monthCompletenessMin": 0.8
-    }
-   ],
-   "bias": {
-    "annualTempMaeC": 1
-   },
-   "notes": "Daymet grid checked against GHCN-Daily USC00049855 (YOSEMITE PARK HQ, 1.4 km, 19 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown."
-  },
   "paradise-wa": {
    "status": "validated",
    "stations": [
@@ -199,27 +107,6 @@
     "annualTempMaeC": 0.3
    },
    "notes": "Daymet grid checked against GHCN-Daily USC00456898 (RAINIER PARADISE RS, 0.4 km, 27 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 7 %. No correction needed; grid values shown."
-  },
-  "cumberland-island-ga": {
-   "status": "validated",
-   "stations": [
-    {
-     "network": "GHCNd",
-     "stationId": "USC00082944",
-     "name": "FERNANDINA BEACH",
-     "lat": 30.6669,
-     "lon": -81.4525,
-     "elevationM": 14.9,
-     "distanceKm": 11,
-     "elevationDeltaM": 13,
-     "usableYears": 22,
-     "monthCompletenessMin": 0.8
-    }
-   ],
-   "bias": {
-    "annualTempMaeC": 0.5
-   },
-   "notes": "Daymet grid checked against GHCN-Daily USC00082944 (FERNANDINA BEACH, 11 km, 22 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 1 %. No correction needed; grid values shown."
   }
  },
  "reviewed-exceptions": {
@@ -262,11 +149,6 @@
    "status": "grid-only",
    "stations": [],
    "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 73 m below the site elevation."
-  },
-  "big-meadows-va": {
-   "status": "grid-only",
-   "stations": [],
-   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 7 m above the site elevation."
   },
   "stowe-vt": {
    "status": "grid-only",

@@ -1620,6 +1620,682 @@
       "unresolved": []
     },
     {
+      "placeId": "alta-ut",
+      "reviewedOn": "2026-12-09",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "alta-ut-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=40.5808 lon=-111.6372 placeId=alta-ut",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "alta-ut-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for alta-ut",
+          "geography": "point"
+        },
+        {
+          "id": "alta-ut-src-gnis-or-census",
+          "title": "U.S. place identity — Alta, Utah",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Alta · Utah · 40.5808,-111.6372",
+          "geography": "municipality"
+        },
+        {
+          "id": "alta-ut-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "locator": "SSURGO context near 40.5808,-111.6372",
+          "geography": "point"
+        },
+        {
+          "id": "alta-ut-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "locator": "Utah National Risk Index context for alta-ut",
+          "geography": "county"
+        },
+        {
+          "id": "alta-ut-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Alta cooperative station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Alta, UT (USC00420072), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00420072&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Station at an elevation of 2,654.8 m; annual snowfall normal 458.3 in (about 1,164 cm).",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-2",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Utah",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/UT300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "The head of Little Cottonwood Canyon around Alta is shaded zone 6a, with patches of 5b nearby.",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-3",
+          "title": "US EPA — What Climate Change Means for Utah (EPA 430-F-16-046, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ut.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-4",
+          "title": "USDA Forest Service — Albion Basin wildflower viewing area",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/wildflowers/regions/intermountain/AlbionBasin/index.shtml",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-5",
+          "title": "USDA Forest Service — Uinta-Wasatch-Cache National Forest, Discover History",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/r04/uinta-wasatch-cache/recreation/discover-history",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-6",
+          "title": "Wikipedia — Alta, Utah",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Alta,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-7",
+          "title": "Wikipedia — Little Cottonwood Canyon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Little_Cottonwood_Canyon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-8",
+          "title": "Wikipedia — Alta Ski Area",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Alta_Ski_Area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-9",
+          "title": "Wikipedia — Great Salt Lake effect",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Great_Salt_Lake_effect",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-10",
+          "title": "Wikipedia — Snowbird, Utah",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Snowbird,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-11",
+          "title": "Wikipedia — Brighton, Utah",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Brighton,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-12",
+          "title": "Wikipedia — Granite, Utah",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Granite,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-13",
+          "title": "Wikipedia — Sandy, Utah",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sandy,_Utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-14",
+          "title": "Salt Lake Tribune — Will Utah’s snow shrink? (Jim Steenburgh, 2021)",
+          "publisher": "ACADEMIC",
+          "url": "https://sltrib.com/sports/2021/08/04/will-utahs-snow-shrink",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results: about 30–40 inches of Alta’s annual snowfall attributed to the Great Salt Lake.",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-15",
+          "title": "University of Utah — Where does the central Wasatch’s extreme snowfall come from? (2024)",
+          "publisher": "ACADEMIC",
+          "url": "https://attheu.utah.edu/research/where-does-the-central-wasatchs-extreme-snowfall-come-from/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-16",
+          "title": "Axios Salt Lake City — the 1885 Alta avalanche (2025)",
+          "publisher": "OTHER",
+          "url": "https://www.axios.com/local/salt-lake-city/2025/02/10/alta-avalanche-1885-fatalities",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-17",
+          "title": "Alta Ski Area — 60-hour interlodge (2021)",
+          "publisher": "OTHER",
+          "url": "https://alta.com/stories/60-hour-interlodge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-18",
+          "title": "Wikimedia Commons — Mt. Superior Alta UT.JPG (CC BY 3.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Mt._Superior_Alta_UT.JPG",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-19",
+          "title": "Uinta-Wasatch-Cache NF — Albion Basin Campground",
+          "publisher": "USDA",
+          "url": "https://www.fs.usda.gov/r04/uinta-wasatch-cache/recreation/albion-basin-campground",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-20",
+          "title": "Deseret News — How Alta was Utah’s most dangerous town, 1872–1927 (Lynn Arave, 2019)",
+          "publisher": "OTHER",
+          "url": "https://www.deseret.com/2019/2/18/20666036/lynn-arave-how-alta-was-utah-s-most-dangerous-town-from-1872-1927-plus-humor-from-many-decades-ago",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-21",
+          "title": "KSL — April 2023 road closure kept guests and employees at Alta and Snowbird nearly five days",
+          "publisher": "OTHER",
+          "url": "https://www.ksl.com/article/50617295/safety-restrictions-road-closure-kept-guests-employees-stuck-at-alta-and-snowbird-nearly-5-days",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-22",
+          "title": "Seven Canyons Trust — Little Cottonwood Creek",
+          "publisher": "OTHER",
+          "url": "https://sevencanyonstrust.org/blog/little-cottonwood-creek",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-23",
+          "title": "Colorado State University Extension — Vegetable gardening in the mountains",
+          "publisher": "OTHER",
+          "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-24",
+          "title": "Utah State University Extension — Fruit FAQ",
+          "publisher": "OTHER",
+          "url": "https://extension.usu.edu/productionhort/small-acreage/fruit/faq",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-25",
+          "title": "Utah State University Extension — Backyard fruit production in Utah’s high mountain valleys",
+          "publisher": "OTHER",
+          "url": "https://extension.usu.edu/yardandgarden/research/backyard-fruit-production-in-utah",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "alta-ut-src-cite-26",
+          "title": "Plantmaps — Alta, Utah climate data (2023 zone 6a)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/utah/alta/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results.",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "alta-ut-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "alta-ut-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "alta-ut-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "alta-ut-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "alta-ut-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "alta-ut-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "alta-ut-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "alta-ut-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "alta-ut-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "alta-ut-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "alta-ut-src-daymet-v4r1",
+            "alta-ut-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "alta-ut-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "alta-ut-claim-deep-where-the-snow-comes-from",
+          "fieldPaths": [
+            "deepSections.where-the-snow-comes-from"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "alta-ut-claim-deep-living-in-slide-paths",
+          "fieldPaths": [
+            "deepSections.living-in-slide-paths"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "alta-ut-claim-deep-the-valleys-water-tower",
+          "fieldPaths": [
+            "deepSections.the-valleys-water-tower"
+          ],
+          "sourceIds": [
+            "alta-ut-src-gnis-or-census",
+            "alta-ut-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "anchorage-ak",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -19232,6 +19908,670 @@
       "unresolved": []
     },
     {
+      "placeId": "chisos-basin-tx",
+      "reviewedOn": "2026-12-09",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "chisos-basin-tx-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=29.2667 lon=-103.3000 placeId=chisos-basin-tx",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "chisos-basin-tx-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for chisos-basin-tx",
+          "geography": "point"
+        },
+        {
+          "id": "chisos-basin-tx-src-gnis-or-census",
+          "title": "U.S. place identity — Big Bend National Park, Brewster County, Texas",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Chisos Basin (Big Bend) · Texas · 29.2667,-103.3000",
+          "geography": "municipality"
+        },
+        {
+          "id": "chisos-basin-tx-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "locator": "SSURGO context near 29.2667,-103.3000",
+          "geography": "point"
+        },
+        {
+          "id": "chisos-basin-tx-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "locator": "Texas National Risk Index context for chisos-basin-tx",
+          "geography": "county"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Chisos Basin cooperative station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-1",
+          "title": "Wikipedia — Chisos Mountains (Western Regional Climate Center summary for Chisos Basin, 1943–2013)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chisos_Mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Station snowfall about 5.3 cm a year; record low −19 °C; record high 39 °C; Emory Peak and range area.",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-2",
+          "title": "NPS Big Bend — Weather (five-year averages for Chisos Basin, Panther Junction and Rio Grande Village)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/planyourvisit/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, West Texas",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/TX_W300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Chisos Basin shaded zone 8b, with 8a only on the highest summits and 9a on the lower slopes around the range.",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-4",
+          "title": "NPS Big Bend — Critical water shortage in Chisos Basin (January 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/learn/news/2026-01-03-critical-water-shortage.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-5",
+          "title": "NPS Big Bend — Chisos Basin to reopen (South Rim Fire, April 2021)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/learn/news/chisos-basin-set-to-reopen.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-6",
+          "title": "NPS Big Bend — Telephone Canyon Fire (2006)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/learn/nature/tc-fire.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-7",
+          "title": "NPS Big Bend — The BRAVO Study (haze sources)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/learn/nature/aq_bravo.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-8",
+          "title": "NPS Big Bend — Civilian Conservation Corps at Big Bend",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/learn/historyculture/ccc.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-9",
+          "title": "NPS Big Bend — Human history of Big Bend",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/learn/historyculture/human-history-of-big-bend.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-10",
+          "title": "NPS Big Bend — Mountain hikes",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-11",
+          "title": "US EPA — What Climate Change Means for Texas (EPA 430-F-16-045, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-12",
+          "title": "Wikipedia — Big Bend National Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Big_Bend_National_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-13",
+          "title": "NPS Big Bend — Park fact sheet (elevations, lodge, gas stations, night skies)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/learn/management/statistics.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-14",
+          "title": "NPS Big Bend — Texas’ Gift to the Nation: establishment of the park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/learn/historyculture/tgttn.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-15",
+          "title": "NPS Big Bend — Chisos Basin construction projects FAQ",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/planyourvisit/chisos-basin-construction-projects-faq.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-16",
+          "title": "NPS Big Bend — Chisos Basin construction update (project not proceeding)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/planyourvisit/construction-cancelled.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-17",
+          "title": "NPS Big Bend — Alerts and conditions (read 9 December 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/planyourvisit/conditions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-18",
+          "title": "Wikipedia — Alpine, Texas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Alpine,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-19",
+          "title": "Wikipedia — Study Butte, Texas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Study_Butte,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-20",
+          "title": "Wikipedia — Terlingua, Texas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Terlingua,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-21",
+          "title": "Wikipedia — Lajitas, Texas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lajitas,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-22",
+          "title": "Wikipedia — Panther Junction, Texas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Panther_Junction,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-23",
+          "title": "Wikipedia — San Vicente Independent School District",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/San_Vicente_Independent_School_District",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-24",
+          "title": "NRCS — Ecological site R042AE274TX, Mountain Valley Foothill Slope (read in search results)",
+          "publisher": "USDA",
+          "url": "https://edit.sc.egov.usda.gov/catalogs/esd/042A/R042AE274TX",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-25",
+          "title": "Native Plant Society of Texas, Big Bend chapter — plant sales (read in search results)",
+          "publisher": "OTHER",
+          "url": "https://www.npsot.org/chapters/big-bend/plant-sales/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "chisos-basin-tx-src-cite-26",
+          "title": "Wikimedia Commons — Chisos Basin from Emory Peak (hero photo, CC BY-SA 3.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Chisos_Basin_from_Emory_Peak_DSC03826_ed_ad.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "chisos-basin-tx-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "chisos-basin-tx-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "chisos-basin-tx-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "chisos-basin-tx-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "chisos-basin-tx-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "chisos-basin-tx-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "chisos-basin-tx-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "chisos-basin-tx-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-daymet-v4r1",
+            "chisos-basin-tx-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "chisos-basin-tx-claim-deep-woodland-above-the-desert",
+          "fieldPaths": [
+            "deepSections.woodland-above-the-desert"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "chisos-basin-tx-claim-deep-rain-that-comes-with-summer",
+          "fieldPaths": [
+            "deepSections.rain-that-comes-with-summer"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "chisos-basin-tx-claim-deep-one-spring-one-road",
+          "fieldPaths": [
+            "deepSections.one-spring-one-road"
+          ],
+          "sourceIds": [
+            "chisos-basin-tx-src-gnis-or-census",
+            "chisos-basin-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "churchill-mb",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -25775,6 +27115,794 @@
           "method": "editorial-synthesis",
           "verification": "primary-only",
           "checkedOn": "2026-12-03"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "cumberland-island-ga",
+      "reviewedOn": "2026-12-09",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "cumberland-island-ga-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=30.7206 lon=-81.5486 placeId=cumberland-island-ga",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "cumberland-island-ga-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for cumberland-island-ga",
+          "geography": "point"
+        },
+        {
+          "id": "cumberland-island-ga-src-gnis-or-census",
+          "title": "U.S. place identity — St. Marys, Georgia",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Cumberland Island (St. Marys) · Georgia · 30.7206,-81.5486",
+          "geography": "municipality"
+        },
+        {
+          "id": "cumberland-island-ga-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "locator": "SSURGO context near 30.7206,-81.5486",
+          "geography": "point"
+        },
+        {
+          "id": "cumberland-island-ga-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "locator": "Georgia National Risk Index context for cumberland-island-ga",
+          "geography": "county"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USC00082944 (Fernandina Beach) (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-1",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Georgia",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/GA300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-2",
+          "title": "NWS Jacksonville — Post Tropical Cyclone Report, Hurricane Irma (September 2017)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/jax/TropicalEventSummary/Irma_PSH.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-3",
+          "title": "National Park Service — Cumberland Island basic information",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuis/planyourvisit/basicinfo.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-4",
+          "title": "National Park Service — Cumberland Island frequently asked questions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuis/faqs.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-5",
+          "title": "National Park Service — Maritime forest, Cumberland Island",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuis/learn/nature/forests.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-6",
+          "title": "National Park Service — Beaches, Cumberland Island",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuis/learn/nature/beaches.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-7",
+          "title": "National Park Service — Salt marsh, Cumberland Island",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuis/learn/nature/saltmarsh.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-8",
+          "title": "National Park Service — Wildland fire, Cumberland Island",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuis/learn/nature/wildlandfire.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-9",
+          "title": "National Park Service — Whitney Fire contained (news release)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuis/learn/news/whitney-fire-contained.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-10",
+          "title": "National Park Service Southeast Coast Network — Monitoring at Cumberland Island",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/im/secn/cuis.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-11",
+          "title": "National Park Service — Geodiversity Atlas, Cumberland Island National Seashore",
+          "publisher": "USGS",
+          "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-cumberland-island-national-seashore-georgia.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-12",
+          "title": "National Park Service — Places to go, Cumberland Island",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuis/planyourvisit/placestogo.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-13",
+          "title": "Wikipedia — St. Marys, Georgia",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-14",
+          "title": "Wikipedia — Cumberland Island",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cumberland_Island",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-15",
+          "title": "Wikipedia — 1898 Georgia hurricane",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/1898_Georgia_hurricane",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-16",
+          "title": "Wikipedia — Climate change in Georgia (U.S. state) (EPA 2016 summary)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-17",
+          "title": "Wikipedia — South Atlantic Bight",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/South_Atlantic_Bight",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-18",
+          "title": "Wikipedia — Okefenokee Swamp",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Okefenokee_Swamp",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-19",
+          "title": "Wikipedia — Naval Submarine Base Kings Bay",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Naval_Submarine_Base_Kings_Bay",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-20",
+          "title": "Wikipedia — Plum Orchard",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Plum_Orchard",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-21",
+          "title": "Wikipedia — Crooked River State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Crooked_River_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-22",
+          "title": "USDA NRCS — Official series description: Fripp (via search results)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FRIPP.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-23",
+          "title": "University of Georgia Extension — Citrus Fruit for Southern and Coastal Georgia, B 804 (via search results)",
+          "publisher": "OTHER",
+          "url": "https://fieldreport.caes.uga.edu/publications/B804/citrus-fruit-for-southern-and-coastal-georgia/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-24",
+          "title": "NWS Jacksonville — area forecast discussion on sea-breeze storms (via search results)",
+          "publisher": "NOAA",
+          "url": "https://forecast.weather.gov/product.php?site=NWS&issuedby=JAX&product=AFD",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-25",
+          "title": "USDA NRCS — Official series description: Mandarin (via search results)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MANDARIN.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-26",
+          "title": "USDA NRCS — Official series description: Sapelo (via search results)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SAPELO.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-27",
+          "title": "UGA Extension — Commercial Tomato Production Handbook, B 1312 (via search results)",
+          "publisher": "OTHER",
+          "url": "https://extension.uga.edu/publications/detail.html?number=B1312",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-28",
+          "title": "UGA Extension — Home Garden Muscadines, C 949 (via search results)",
+          "publisher": "OTHER",
+          "url": "https://fieldreport.caes.uga.edu/publications/C949/home-garden-muscadines/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-29",
+          "title": "UGA Extension — Home Garden Blueberries, C 946 (via search results)",
+          "publisher": "OTHER",
+          "url": "https://extension.uga.edu/publications/detail.html?number=C946&title=Home+Garden+Blueberries",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-30",
+          "title": "UGA Extension — Home Garden Peaches, C 1063 (via search results)",
+          "publisher": "OTHER",
+          "url": "https://extension.uga.edu/publications/detail.html?number=C1063",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-31",
+          "title": "UGA Extension — Growing Fruits, C 1027-10 (via search results)",
+          "publisher": "OTHER",
+          "url": "https://extension.uga.edu/publications/detail.html?amp=&number=C1027-10&title=growing-fruits",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-32",
+          "title": "News4Jax — Lightning starts fire in Cumberland Island wilderness, 30 June 2019 (via search results)",
+          "publisher": "OTHER",
+          "url": "https://www.news4jax.com/news/2019/06/30/lightning-starts-fire-in-cumberland-island-wilderness",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-33",
+          "title": "National Park Service — Things to do, Cumberland Island",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuis/planyourvisit/things2do.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-34",
+          "title": "National Park Service — Directions, Cumberland Island",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/cuis/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-35",
+          "title": "Wikipedia — Kingsland, Georgia",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kingsland,_Georgia",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-36",
+          "title": "Wikipedia — Fernandina Beach, Florida",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fernandina_Beach,_Florida",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-37",
+          "title": "Wikipedia — Savannah, Georgia",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-38",
+          "title": "Wikipedia — Sea breeze",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sea_breeze",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-39",
+          "title": "Wikimedia Commons — Inland forests at Cumberland Island National Seashore (NPS photo)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Inland_forests_at_Cumberland_Island_National_Seashore,_Georgia_(02035e11-a95d-4317-b748-2edfe96b6f4a).jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "cumberland-island-ga-src-cite-40",
+          "title": "Wikimedia Commons — The Dungeness dock, damaged in Matthew and Irma (NPS photo)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Dungeness_dock_-_already_damaged_during_Hurricane_Matthew_in_2016_-_sustained_additional_damage_during_Hurricane_Irma._(ae0685ce-1dd8-b71b-0bab-ff47aaee0a9b).JPG",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cumberland-island-ga-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "cumberland-island-ga-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "cumberland-island-ga-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "cumberland-island-ga-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "cumberland-island-ga-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "cumberland-island-ga-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "cumberland-island-ga-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "cumberland-island-ga-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-daymet-v4r1",
+            "cumberland-island-ga-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cumberland-island-ga-claim-deep-between-sound-and-sea",
+          "fieldPaths": [
+            "deepSections.between-sound-and-sea"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "cumberland-island-ga-claim-deep-a-ledger-of-storms",
+          "fieldPaths": [
+            "deepSections.a-ledger-of-storms"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "cumberland-island-ga-claim-deep-fire-on-a-wet-coast",
+          "fieldPaths": [
+            "deepSections.fire-on-a-wet-coast"
+          ],
+          "sourceIds": [
+            "cumberland-island-ga-src-gnis-or-census",
+            "cumberland-island-ga-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
         }
       ],
       "unresolved": []
@@ -51779,6 +53907,1427 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "juneau-ak",
+      "reviewedOn": "2026-12-09",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "juneau-ak-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=58.3000 lon=-134.4161 placeId=juneau-ak",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "juneau-ak-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for juneau-ak",
+          "geography": "point"
+        },
+        {
+          "id": "juneau-ak-src-gnis-or-census",
+          "title": "U.S. place identity — City and Borough of Juneau, Alaska",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Juneau · Alaska · 58.3000,-134.4161",
+          "geography": "municipality"
+        },
+        {
+          "id": "juneau-ak-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "locator": "SSURGO context near 58.3000,-134.4161",
+          "geography": "point"
+        },
+        {
+          "id": "juneau-ak-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "locator": "Alaska National Risk Index context for juneau-ak",
+          "geography": "county"
+        },
+        {
+          "id": "juneau-ak-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Juneau downtown station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-1",
+          "title": "Wikipedia — Juneau, Alaska (geography, climate records, history, transportation)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-2",
+          "title": "NWS Juneau — Taku Winds brochure",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/ajk/brochures/Taku_Winds.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Weak mountain waves give gusts of 35–50 mph, strong ones 60–100 mph; notable events since 2007.",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-3",
+          "title": "NWS Juneau — Mendenhall River flooding, Suicide Basin glacier-dammed lake release, August 2025",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/ajk/suicideBasin/20250810_MendenhallFloodReport.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Record crest of 16.65 ft; storm totals from about 140 mm in the valley to just under 200 mm at Suicide Basin; 35 homes affected.",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-4",
+          "title": "EPA — What Climate Change Means for Alaska (EPA 430-F-16-004, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-5",
+          "title": "Wikipedia — Mendenhall Glacier",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mendenhall_Glacier",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-6",
+          "title": "Wikipedia — Juneau Icefield",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Juneau_Icefield",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-7",
+          "title": "Wikipedia — Mount Juneau (1962 avalanche)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Juneau",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-8",
+          "title": "NPR — Plant hardiness zone map app (2023 USDA zones), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://apps.npr.org/plant-hardiness-garden-map",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-9",
+          "title": "Wikipedia — Mount Roberts (Juneau, Alaska)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Roberts_(Alaska)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-10",
+          "title": "Wikipedia — Douglas, Alaska",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Douglas,_Alaska",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-11",
+          "title": "Wikipedia — Juneau International Airport (coordinates)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Juneau_International_Airport",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-12",
+          "title": "Alaska Public Media — Juneau’s deadliest landslide (1920 and 1936), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://alaskapublic.org/news/2024-01-16/juneaus-deadliest-landslide-tore-through-downtown-like-a-mighty-grinder-now-its-a-fading-memory",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-13",
+          "title": "KTOO — Gastineau Avenue reopened after 2022 landslide, read as a search result",
+          "publisher": "OTHER",
+          "url": "https://ktoo.org/?p=278163",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-14",
+          "title": "City and Borough of Juneau — Landslide and Avalanche Assessment, read as a search result",
+          "publisher": "OTHER",
+          "url": "https://juneau.org/community-development/special-projects/landslide-avalanche-assessment",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-15",
+          "title": "KTOO — Near-miss landslide on Gastineau Avenue, September 2025, read as a search result",
+          "publisher": "OTHER",
+          "url": "https://www.ktoo.org/2025/09/18/near-miss-landslide-in-downtown-juneau-prompts-apartment-complex-evacuation/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-16",
+          "title": "Alaska Coastal Rainforest Center — Juneau Climate Report, climate chapter, read as a search result",
+          "publisher": "ACADEMIC",
+          "url": "https://acrc.alaska.edu/juneau-climate-report/climate.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-17",
+          "title": "Juneau Empire — report details local climate chaos and solutions (summary of the ACRC report), read as a search result",
+          "publisher": "OTHER",
+          "url": "https://juneauempire.com/news/report-details-local-climate-chaos-and-solutions",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-18",
+          "title": "USDA Northwest Climate Hub — Southeast Alaska’s changing climate, read as a search result",
+          "publisher": "USDA",
+          "url": "https://www.climatehubs.usda.gov/hubs/northwest/topic/southeast-alaska-changing-climate",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-19",
+          "title": "NOAA Tides and Currents — US station linear sea level trends (Juneau 1936–2023), read as a search result",
+          "publisher": "NOAA",
+          "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-20",
+          "title": "City and Borough of Juneau — Grow and harvest, read as a search result",
+          "publisher": "OTHER",
+          "url": "https://juneau.org/community-development/grow-and-harvest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-21",
+          "title": "KTOO Gardentalk — How to sweeten your soil, read as a search result",
+          "publisher": "OTHER",
+          "url": "https://www.ktoo.org/?p=150541",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-22",
+          "title": "KTOO Garden Talk — What grows well in Juneau greenhouses, read as a search result",
+          "publisher": "OTHER",
+          "url": "https://ktoo.org/?p=276570",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-23",
+          "title": "Alaska Public Media — Bringing basil to the masses, read as a search result",
+          "publisher": "OTHER",
+          "url": "https://alaskapublic.org/news/2014-08-22/bringing-basil-to-the-masses",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-24",
+          "title": "UAF Extension — Gardening in Southeast Alaska, read as a search result",
+          "publisher": "ACADEMIC",
+          "url": "https://uaf.edu/ces/publications/database/gardening/gardening-in-southeast-alaska.php",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-25",
+          "title": "NRCS — Ecological site descriptions, MLRA 220X, read as search results",
+          "publisher": "USDA",
+          "url": "https://edit.jornada.nmsu.edu/catalogs/esd/220X",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-cite-26",
+          "title": "Wikimedia Commons — Downtown Juneau with Mount Juneau rising in the background (Alan Wu, CC BY-SA 2.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Downtown_Juneau_with_Mount_Juneau_rising_in_the_background.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "juneau-ak-src-lived-1",
+          "title": "Wikipedia — Juneau, Alaska: Juneau Access Project, no-build decision of 2018",
+          "publisher": "Lived indicator source",
+          "url": "https://en.wikipedia.org/wiki/Juneau,_Alaska#Juneau_Access_Project",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "municipality"
+        }
+      ],
+      "claims": [
+        {
+          "id": "juneau-ak-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "juneau-ak-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "juneau-ak-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "juneau-ak-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "juneau-ak-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "juneau-ak-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "juneau-ak-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "juneau-ak-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "juneau-ak-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "juneau-ak-claim-deep-taku-winds",
+          "fieldPaths": [
+            "deepSections.taku-winds"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "juneau-ak-claim-deep-rain-against-the-wall",
+          "fieldPaths": [
+            "deepSections.rain-against-the-wall"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "juneau-ak-claim-deep-slopes-that-move",
+          "fieldPaths": [
+            "deepSections.slopes-that-move"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "juneau-ak-claim-deep-glacier-floods",
+          "fieldPaths": [
+            "deepSections.glacier-floods"
+          ],
+          "sourceIds": [
+            "juneau-ak-src-gnis-or-census",
+            "juneau-ak-src-daymet-v4r1",
+            "juneau-ak-src-lived-1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "kailua-kona-hi",
+      "reviewedOn": "2026-12-09",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "kailua-kona-hi-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=19.6500 lon=-155.9942 placeId=kailua-kona-hi",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "kailua-kona-hi-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for kailua-kona-hi",
+          "geography": "point"
+        },
+        {
+          "id": "kailua-kona-hi-src-gnis-or-census",
+          "title": "U.S. place identity — Kailua (census-designated place), North Kona District, Hawaiʻi County, Hawaii",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Kailua-Kona · Hawaii · 19.6500,-155.9942",
+          "geography": "municipality"
+        },
+        {
+          "id": "kailua-kona-hi-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "locator": "SSURGO context near 19.6500,-155.9942",
+          "geography": "point"
+        },
+        {
+          "id": "kailua-kona-hi-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "locator": "Hawaii National Risk Index context for kailua-kona-hi",
+          "geography": "county"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Kona airport station USW00021510, precipitation unscaled (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Kailua Kona Ke-ahole AP (USW00021510)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00021510&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,JJA-PRCP-NORMAL,DJF-PRCP-NORMAL&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Annual precipitation normal 9.87 in (about 251 mm); December–February 3.58 in, June–August 1.79 in; station elevation 13.1 m.",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-2",
+          "title": "National Weather Service PEAC — Kona district rainfall, quoting the Atlas of Hawaii on Kona’s summer rainfall maximum",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/peac/kona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Hawaii",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-4",
+          "title": "Wikipedia — Kailua-Kona, Hawaii",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-5",
+          "title": "Wikipedia — Hualālai (eruptions, hazard, 1801 flows)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-6",
+          "title": "Wikipedia — Kona coffee (coffee belt elevations, history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kona_coffee",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-7",
+          "title": "NPS — Kaloko-Honokōhau National Historical Park, history and culture",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/kaho/learn/historyculture/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-8",
+          "title": "NPS — Kaloko-Honokōhau National Historical Park, groundwater",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/kaho/learn/nature/groundwater.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-9",
+          "title": "Wikipedia — Hurricane Iselle (2014)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Iselle_(2014)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-10",
+          "title": "NPS — Kaloko-Honokōhau National Historical Park, home page",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/kaho/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-11",
+          "title": "NPS — Kaloko-Honokōhau directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/kaho/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-12",
+          "title": "NPS — Hawaiʻi: Kaloko-Honokōhau National Historical Park (article)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/kaloko.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-13",
+          "title": "NPS — Hawaiʻi Volcanoes invasive plants (fountain grass)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/havo/learn/nature/invasive-plants.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-14",
+          "title": "Hawaiʻi Invasive Species Council — fountain grass",
+          "publisher": "OTHER",
+          "url": "https://dlnr.hawaii.gov/hisc/?p=260",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-15",
+          "title": "DLNR — North Kona Community Wildfire Protection Plan, December 2024",
+          "publisher": "OTHER",
+          "url": "https://dlnr.hawaii.gov/forestry/files/2025/02/FINAL-HI-North-Kona_CWPP_Dec2024.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-16",
+          "title": "Hawaiʻi State Hazard Mitigation Plan 2023, section 4.2 climate change and sea-level rise",
+          "publisher": "OTHER",
+          "url": "https://dod.hawaii.gov/hiema/files/2023/01/2023_Hawaii_SHMP_4.2_RA-ClimateSeaLevel.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-17",
+          "title": "Hawaiʻi Department of Health — elevated volcanic gas emissions, December 2025",
+          "publisher": "OTHER",
+          "url": "https://health.hawaii.gov/news/?p=10099",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-18",
+          "title": "State of Hawaiʻi climate portal — rising sea level",
+          "publisher": "OTHER",
+          "url": "https://climate.hawaii.gov/hi-facts/sea-level-rise/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-19",
+          "title": "NOAA NCEI State Climate Summary — Hawaiʻi",
+          "publisher": "NOAA",
+          "url": "https://statesummaries.ncics.org/chapter/hi/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-20",
+          "title": "USGS Pacific Islands Water Science Center — West Hawaii (archived 2008)",
+          "publisher": "USGS",
+          "url": "https://webarchive.library.unt.edu/eot2008/20081108034023/http://hi.water.usgs.gov/west_hawaii/west_hawaii_tab.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-21",
+          "title": "USDA NRCS official series description — Kaimu",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KAIMU.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-22",
+          "title": "USDA NRCS official series description — Punaluu",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//P/PUNALUU.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-23",
+          "title": "West Hawaii Today — Fresh fruits from the backyard",
+          "publisher": "OTHER",
+          "url": "https://westhawaiitoday.com/2015/06/28/features/fresh-fruits-from-the-backyard/amp/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-24",
+          "title": "UH CTAHR — Avocado (HC-4)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/hc-4.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-25",
+          "title": "UH CTAHR — West Hawaiʻi Master Gardener Program",
+          "publisher": "ACADEMIC",
+          "url": "https://cms.ctahr.hawaii.edu/uhmgprogram/HOME/West-Hawaii",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-26",
+          "title": "Big Island Video News — Huliheʻe Palace basement flooded, 2011",
+          "publisher": "OTHER",
+          "url": "https://www.bigislandvideonews.com/2011/03/11/basement-flooded-in-hulihee-palace-no-damage-in-tsunami",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-27",
+          "title": "Big Island Video News — Huliheʻe Palace recovers from tsunami surge",
+          "publisher": "OTHER",
+          "url": "https://www.bigislandvideonews.com/2011/03/14/video-kona-hulihee-palace-recovers-from-tsunami-surge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-28",
+          "title": "Big Island Video News — Huliheʻe Palace reopens March 23",
+          "publisher": "OTHER",
+          "url": "https://www.bigislandvideonews.com/2011/03/22/hulihee-palace-re-opens-tomorrow-march-23",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-29",
+          "title": "Wikipedia — Hōlualoa, Hawaii",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Holualoa,_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-30",
+          "title": "Wikipedia — Kahaluʻu-Keauhou, Hawaii",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kahaluu-Keauhou,_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-31",
+          "title": "Wikipedia — Kalaoa, Hawaii",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kalaoa,_Hawaii",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "kailua-kona-hi-src-cite-32",
+          "title": "Wikimedia Commons — Kona Mauka.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Kona_Mauka.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "kailua-kona-hi-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "kailua-kona-hi-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "kailua-kona-hi-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "kailua-kona-hi-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "kailua-kona-hi-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "kailua-kona-hi-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "kailua-kona-hi-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "kailua-kona-hi-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-daymet-v4r1",
+            "kailua-kona-hi-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "kailua-kona-hi-claim-deep-rain-that-climbs-the-mountain",
+          "fieldPaths": [
+            "deepSections.rain-that-climbs-the-mountain"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "kailua-kona-hi-claim-deep-a-volcano-overhead",
+          "fieldPaths": [
+            "deepSections.a-volcano-overhead"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "kailua-kona-hi-claim-deep-water-under-the-lava",
+          "fieldPaths": [
+            "deepSections.water-under-the-lava"
+          ],
+          "sourceIds": [
+            "kailua-kona-hi-src-gnis-or-census",
+            "kailua-kona-hi-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
         }
       ],
       "unresolved": []
@@ -121887,6 +125436,717 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "yosemite-valley-ca",
+      "reviewedOn": "2026-12-09",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "yosemite-valley-ca-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=37.7433 lon=-119.5758 placeId=yosemite-valley-ca",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "yosemite-valley-ca-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for yosemite-valley-ca",
+          "geography": "point"
+        },
+        {
+          "id": "yosemite-valley-ca-src-gnis-or-census",
+          "title": "U.S. place identity — Yosemite Valley CDP (Yosemite Village), Mariposa County, California",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Yosemite Valley · California · 37.7433,-119.5758",
+          "geography": "municipality"
+        },
+        {
+          "id": "yosemite-valley-ca-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "locator": "SSURGO context near 37.7433,-119.5758",
+          "geography": "point"
+        },
+        {
+          "id": "yosemite-valley-ca-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-09",
+          "locator": "California National Risk Index context for yosemite-valley-ca",
+          "geography": "county"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, validated against the Yosemite Park Headquarters station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-1",
+          "title": "Wikipedia — Yosemite Valley, California (2020 census; NOAA station table for Yosemite Park Headquarters)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Station normals 1991–2020; snowfall normal 35.5 in (about 90 cm), 1981–2010; record low −22°C on 1 January 2009.",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-2",
+          "title": "Wikipedia — Yosemite Valley (dimensions, geology, history, visitation)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Yosemite_Valley",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Merced canyon floor at Yosemite Valley shaded 8a, with 7b and 7a on the walls above; read from the state map image.",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-4",
+          "title": "NPS — Rockfall, Yosemite National Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yose/learn/nature/rockfall.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-5",
+          "title": "NPS — Climate Change, Yosemite National Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yose/learn/nature/climate-change.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-6",
+          "title": "NPS — Climate Change: Snowpack and Waterfalls",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yose/learn/nature/ccsnowpack.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-7",
+          "title": "NPS — Climate Change: Fire",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yose/learn/nature/ccfire.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-8",
+          "title": "NPS — Yosemite National Park to close due to significant smoke impacts and hazardous air quality (17 September 2020)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-to-close-due-to-significant-smoke-impacts-and-hazardous-air-quality.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-9",
+          "title": "NPS — Planning Update, Volume 3 (January 1997 flood)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yose/learn/management/pu3.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-10",
+          "title": "NPS — Hutchings Orchard",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/000/hutchings-orchard.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-11",
+          "title": "NPS — Yosemite Indians (Indian Village of Ahwahnee)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yose/learn/historyculture/yosemite-indians.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-12",
+          "title": "NPS — People (Yosemite history and culture)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yose/learn/historyculture/people.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-13",
+          "title": "NPS — Weather, Yosemite National Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yose/planyourvisit/weather.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-14",
+          "title": "NPS — Frequently Asked Questions about Visiting in Winter",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yose/planyourvisit/winterfaq.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-15",
+          "title": "NPS — Visiting in Winter",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yose/planyourvisit/winter.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-16",
+          "title": "USGS — Lundquist and Cayan (2007), Surface temperature patterns in complex terrain, central Sierra Nevada",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/surface-temperature-patterns-complex-terrain-daily-variations-and-long-term-change",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-17",
+          "title": "USDA NRCS — Official Series Description, Happyisles series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HAPPYISLES.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results only; the page itself could not be opened.",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-18",
+          "title": "USDA NRCS — Official Series Description, Elcapitan series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/E/ELCAPITAN.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "locator": "Read through search results only; the page itself could not be opened.",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-19",
+          "title": "Wikipedia — History of the Yosemite area",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/History_of_the_Yosemite_area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-20",
+          "title": "Wikipedia — Ferguson Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ferguson_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-21",
+          "title": "Wikipedia — El Portal, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/El_Portal,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-22",
+          "title": "Wikipedia — Wawona, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Wawona,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-23",
+          "title": "Wikipedia — Mariposa, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mariposa,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-24",
+          "title": "Wikipedia — Foresta, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Foresta,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-25",
+          "title": "Wikipedia — Tuolumne Meadows",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tuolumne_Meadows",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-26",
+          "title": "Wikipedia — Glacier Point",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Glacier_Point",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-27",
+          "title": "Wikimedia Commons — Tunnel View, Yosemite Valley, Yosemite NP - Diliff.jpg (CC BY-SA 3.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-28",
+          "title": "NPS — Cook’s Meadow Tour: The Passage of Seasons",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/places/000/cooks-meadow-tour-change-the-passage-of-seasons-stop-6.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-29",
+          "title": "NPS — Seasons, Yosemite National Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/yose/planyourvisit/seasons.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-30",
+          "title": "ABC30 — Yosemite reopens after Creek Fire smoke closure (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://abc30.com/yosemite-reopen-open-creek-fire/6523334/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        },
+        {
+          "id": "yosemite-valley-ca-src-cite-31",
+          "title": "Wikipedia — Mammoth Lakes, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-09",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "yosemite-valley-ca-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "yosemite-valley-ca-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "yosemite-valley-ca-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-daymet-v4r1",
+            "yosemite-valley-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-09",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "yosemite-valley-ca-claim-deep-shade-and-cold-floor",
+          "fieldPaths": [
+            "deepSections.shade-and-cold-floor"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "yosemite-valley-ca-claim-deep-snowmelt-calendar",
+          "fieldPaths": [
+            "deepSections.snowmelt-calendar"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "id": "yosemite-valley-ca-claim-deep-fire-flood-and-rock",
+          "fieldPaths": [
+            "deepSections.fire-flood-and-rock"
+          ],
+          "sourceIds": [
+            "yosemite-valley-ca-src-gnis-or-census",
+            "yosemite-valley-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-09"
         }
       ],
       "unresolved": []

@@ -17,6 +17,20 @@
    "homeValueToIncome": 4.5,
    "rentersPaying30PctOrMore": 35.8
   },
+  "alta-ut": {
+   "geoId": "1600000US4900650",
+   "geography": "Alta town, Utah",
+   "level": "place",
+   "population": 284,
+   "medianHomeValueUsd": null,
+   "medianHomeValueMoeUsd": null,
+   "medianHouseholdIncomeUsd": null,
+   "medianHouseholdIncomeMoeUsd": null,
+   "medianGrossRentUsd": null,
+   "medianGrossRentMoeUsd": null,
+   "homeValueToIncome": null,
+   "rentersPaying30PctOrMore": null
+  },
   "anchorage-ak": {
    "geoId": "1600000US0203000",
    "geography": "Anchorage municipality, Alaska",
@@ -437,6 +451,20 @@
    "homeValueToIncome": 6.3,
    "rentersPaying30PctOrMore": 35.2
   },
+  "chisos-basin-tx": {
+   "geoId": "0500000US48043",
+   "geography": "Brewster County, Texas",
+   "level": "county",
+   "population": 9503,
+   "medianHomeValueUsd": 227000,
+   "medianHomeValueMoeUsd": 14339,
+   "medianHouseholdIncomeUsd": 56212,
+   "medianHouseholdIncomeMoeUsd": 9462,
+   "medianGrossRentUsd": 839,
+   "medianGrossRentMoeUsd": 51,
+   "homeValueToIncome": 4,
+   "rentersPaying30PctOrMore": 37.6
+  },
   "clayton-ga": {
    "geoId": "1600000US1316656",
    "geography": "Clayton city, Georgia",
@@ -534,6 +562,20 @@
    "medianGrossRentMoeUsd": 112,
    "homeValueToIncome": 3.2,
    "rentersPaying30PctOrMore": 61.1
+  },
+  "cumberland-island-ga": {
+   "geoId": "1600000US1367984",
+   "geography": "St. Marys city, Georgia",
+   "level": "place",
+   "population": 19166,
+   "medianHomeValueUsd": 312300,
+   "medianHomeValueMoeUsd": 21570,
+   "medianHouseholdIncomeUsd": 74288,
+   "medianHouseholdIncomeMoeUsd": 7419,
+   "medianGrossRentUsd": 1183,
+   "medianGrossRentMoeUsd": 85,
+   "homeValueToIncome": 4.2,
+   "rentersPaying30PctOrMore": 47.8
   },
   "dauphin-island-al": {
    "geoId": "1600000US0119744",
@@ -1108,6 +1150,34 @@
    "medianGrossRentMoeUsd": 369,
    "homeValueToIncome": 6.2,
    "rentersPaying30PctOrMore": 42.7
+  },
+  "juneau-ak": {
+   "geoId": "1600000US0236400",
+   "geography": "Juneau city and borough, Alaska",
+   "level": "place",
+   "population": 31794,
+   "medianHomeValueUsd": 449300,
+   "medianHomeValueMoeUsd": 16255,
+   "medianHouseholdIncomeUsd": 101661,
+   "medianHouseholdIncomeMoeUsd": 7108,
+   "medianGrossRentUsd": 1444,
+   "medianGrossRentMoeUsd": 58,
+   "homeValueToIncome": 4.4,
+   "rentersPaying30PctOrMore": 36.1
+  },
+  "kailua-kona-hi": {
+   "geoId": "1600000US1523000",
+   "geography": "Kailua CDP (Hawaii County), Hawaii",
+   "level": "place",
+   "population": 21818,
+   "medianHomeValueUsd": 667400,
+   "medianHomeValueMoeUsd": 43323,
+   "medianHouseholdIncomeUsd": 88211,
+   "medianHouseholdIncomeMoeUsd": 5715,
+   "medianGrossRentUsd": 1754,
+   "medianGrossRentMoeUsd": 93,
+   "homeValueToIncome": 7.6,
+   "rentersPaying30PctOrMore": 39.1
   },
   "key-west-fl": {
    "geoId": "1600000US1236550",
@@ -2340,6 +2410,20 @@
    "medianGrossRentMoeUsd": 111,
    "homeValueToIncome": 7.1,
    "rentersPaying30PctOrMore": null
+  },
+  "yosemite-valley-ca": {
+   "geoId": "1600000US0686912",
+   "geography": "Yosemite Valley CDP, California",
+   "level": "place",
+   "population": 1991,
+   "medianHomeValueUsd": null,
+   "medianHomeValueMoeUsd": null,
+   "medianHouseholdIncomeUsd": 34282,
+   "medianHouseholdIncomeMoeUsd": 30551,
+   "medianGrossRentUsd": 2150,
+   "medianGrossRentMoeUsd": 1497,
+   "homeValueToIncome": null,
+   "rentersPaying30PctOrMore": 58.6
   },
   "yuma-az": {
    "geoId": "1600000US0485540",

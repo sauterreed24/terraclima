@@ -18,10 +18,18 @@ import type {
   ResearchLedgerEntry,
 } from "../../src/lib/research/contracts";
 import { housingPressurePercentile } from "../../src/lib/research/lived-indicators";
+import profileAuthoredJson from "../../src/data/generated/corpus/profile-authored.json";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 const TODAY = new Date().toISOString().slice(0, 10);
 const BASE_SHA = "4ac96e6654c4b9bc3f3654844c7c147538bca7c3";
+
+// With `--add`, a place's citations come from its own corpus file (via the built
+// profile-authored.json), not from PLACES_FULL: that list leads with the citations
+// overlay, which was built from the previous receipts, so a corrected citation note
+// would otherwise never reach the new receipt.
+const ADD_IDS = new Set(process.argv.find(a => a.startsWith("--add="))?.slice(6).split(",").filter(Boolean) ?? []);
+const AUTHORED_CITATIONS = profileAuthoredJson as unknown as Record<string, { citations?: (typeof PLACES)[number]["citations"] }>;
 
 function daymetSource(placeId: string, lat: number, lon: number): CorpusSource {
   return {
@@ -169,7 +177,8 @@ function soilSource(place: (typeof PLACES)[number]): CorpusSource {
 function httpsCitations(place: (typeof PLACES)[number]): CorpusSource[] {
   const out: CorpusSource[] = [];
   const seen = new Set<string>();
-  for (const [i, c] of place.citations.entries()) {
+  const citations = (ADD_IDS.has(place.id) ? AUTHORED_CITATIONS[place.id]?.citations : undefined) ?? place.citations;
+  for (const [i, c] of citations.entries()) {
     const url = c.url?.trim();
     if (!url?.startsWith("https://")) continue;
     const key = url.toLowerCase();

@@ -1,0 +1,1273 @@
+{
+ "id": "kailua-kona-hi",
+ "group": "usa-8",
+ "place": {
+  "id": "kailua-kona-hi",
+  "tier": "A",
+  "country": "USA",
+  "region": "Hawaii",
+  "municipality": "Kailua (census-designated place), North Kona District, Hawaiʻi County",
+  "name": "Kailua-Kona",
+  "lat": 19.65,
+  "lon": -155.9942,
+  "elevationM": 2,
+  "reliefContext": "Kailua-Kona runs from the shore of Kailua Bay, at an elevation of 2 m, up the southern slope of Hualālai, whose summit stands at an elevation of 2,521 m about 14 km east-northeast of town. There are no major rivers or streams on this side of the island; the Kona coffee belt climbs the slopes of Hualālai and Mauna Loa between elevations of about 150 m and 975 m.",
+  "biome": "Leeward lowland dry shrubland and grassland on young ʻaʻā and pāhoehoe lava, where introduced fountain grass has spread widely, with remnant native dry forest protected at Pālamanui",
+  "koppen": "BSh",
+  "archetypes": [
+   "tropical-dry",
+   "rain-shadow-sanctuary",
+   "tropical-isothermal"
+  ],
+  "drivers": [
+   "rain-shadow",
+   "sea-breeze",
+   "tropical-convection",
+   "orographic-lift"
+  ],
+  "summaryShort": "A warm, dry harbor town on Hualālai’s lee shore, below the Kona coffee belt, where Hawaiʻi’s only summer rainfall maximum builds as afternoon cloud on the slopes.",
+  "summaryImmersive": "Mornings on Aliʻi Drive usually begin clear, with Hualālai standing above town and Kailua Bay. By early afternoon cloud often gathers over the slopes, where sea breezes push warm air uphill into the Kona coffee belt; the showers mostly stay up there. The town itself lives in the mountain’s lee: winter afternoons near 28°C, summer afternoons near 30°C, nights that rarely fall far below 20°C, and about 600 mm of rain a year in the 1 km grid record, against roughly 250 mm at the airport gauge on the lava point to the north. Black ʻaʻā fields, fountain grass and old fishponds frame a royal town that Kamehameha I made his seat, now crowded with resorts, coffee farms and boat traffic. The trade-offs are real: thin soil over lava, drought and brush fire on the dry slopes, vog when Kīlauea’s plume swings west, and a volcano overhead that has not erupted since 1801 but is expected to again.",
+  "whyDistinct": "Mauna Loa and Hualālai block the trade winds that soak Hilo, so the Kona coast sits in calm air. Without strong trades, daytime heating draws an upslope breeze that lifts moist air against Hualālai, and convective cloud and rain form at middle elevations in the afternoon; summer heating strengthens this, giving the only summer rainfall maximum in the state, according to the Atlas of Hawaiʻi as quoted by the National Weather Service. That effect is measured on the slopes, not in the village: no published rainfall record for Kailua village was found, the airport gauge on the lava point 11 km north-northwest averages about 250 mm with a winter peak, and the 1 km grid for town gives about 600 mm with a modest summer peak. The town’s own rain is therefore an estimate between the two.",
+  "climate": {
+   "tempHighC": [
+    27.6,
+    27.6,
+    28,
+    28.6,
+    29,
+    29.6,
+    30.2,
+    30.5,
+    30.5,
+    30.2,
+    29.2,
+    28
+   ],
+   "tempLowC": [
+    20.3,
+    20.3,
+    21,
+    21.8,
+    22.5,
+    23.2,
+    23.7,
+    24,
+    23.8,
+    23.4,
+    22.3,
+    21
+   ],
+   "precipMm": [
+    20.7,
+    15.5,
+    20.7,
+    20.6,
+    25,
+    25.9,
+    21,
+    27,
+    25.3,
+    22,
+    17.9,
+    22.7
+   ],
+   "annualPrecipMm": 264.3,
+   "frostFreeDays": 365,
+   "gdd10": 5725,
+   "hardinessZone": "12b",
+   "diurnalSummerC": 6.5,
+   "diurnalWinterC": 7.2
+  },
+  "soil": {
+   "texture": "Moderately deep to very shallow organic soil over lava; the Kaimu soils lie over loose ʻaʻā fragments",
+   "drainage": "excessive",
+   "phRange": [
+    6.1,
+    7.8
+   ],
+   "waterHolding": "low",
+   "notes": "USDA official series descriptions, read through search results because the pages could not be opened, place the Kaimu series (somewhat excessively drained organic soil over ʻaʻā, pH 6.1–7.3) on low leeward slopes of Hualālai and Mauna Loa from sea level to an elevation of 305 m, with the associated, very shallow, well-drained Punaluu organic soils on the same slopes (surface pH 6.6–7.8). Which series lies under any given lot was not checked against the county soil map; test before planting."
+  },
+  "growability": {
+   "score": 72,
+   "hardinessZone": "12b",
+   "growsWell": [
+    "Mango, a long-standing backyard fruit tree in West Hawaiʻi",
+    "Breadfruit (ʻulu) and coconut, both on West Hawaiʻi’s list of traditional backyard trees",
+    "Papaya and banana, given irrigation",
+    "Citrus: limes, lemons, tangerines, oranges and pumelo",
+    "West Indian (‘summer pear’) avocados, which CTAHR says give marginal fruit above about 300 m but suit low ground",
+    "Arabica coffee upslope in the Kona coffee belt, not on the dry coast"
+   ],
+   "tricky": [
+    "Arabica coffee at the shoreline: the Kona belt lies between about 150 m and 975 m, with more than 1,500 mm of rain a year",
+    "Thirsty plants on very shallow organic soil over lava, which holds little water through dry spells of about six weeks",
+    "Coffee on its own roots where the root-knot nematode is present; grafted ‘Fukunaga’ rootstock resists it",
+    "Coffee crops exposed to coffee berry borer, found in Kona in 2010"
+   ],
+   "orchard": "Kona’s orchards are its coffee farms, about 800 of them averaging less than 2 ha, in the belt above town where afternoon cloud and rain arrive; on the coast, fruit trees are backyard trees that need water.",
+   "homeGarden": "Frost never comes, but coastal lots sit on thin organic soil over ʻaʻā or pāhoehoe that holds little water, so expect to add soil and irrigate; the West Hawaiʻi Master Gardener helpline at the extension office in Kainaliu answers local questions."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "North Kona’s 2024 community wildfire protection plan, published by the state Department of Land and Natural Resources, treats the leeward side of Hawaiʻi Island as a wildland–urban interface at risk, and introduced fountain grass, highly flammable, infests more than 81,000 ha on the Kona side of the island."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable",
+    "note": "There are no major rivers or streams in Kailua-Kona or on the Kona side of the island, and porous lava takes most rain underground."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The coast is dry (the airport gauge averages about 250 mm a year), the grid record’s longest dry spell averages about 45 days, and the state hazard plan reports declining total rainfall over three or more decades."
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Afternoons stay near 28–31°C all year and the grid record shows no days above 35°C, but nights stay above 20°C on about 320 nights a year."
+   },
+   "extremeCold": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "No frost; the coldest night of an average year is about 17°C in the grid record."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Vog from Kīlauea covers parts of the Kona coast depending on eruptions and winds; it eased after 2018, and the state health department warned of elevated volcanic gas again in December 2025."
+   },
+   "storm": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "The leeward coast is sheltered, but tropical storms do reach the island: Iselle made landfall as a moderate tropical storm in August 2014."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The slopes above town are young lava under an ash cover of 10–100 cm, with no major streams cutting them, and no landslide history was found; earthquake shaking, as in 2006, is the larger ground hazard."
+   },
+   "coastal": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The March 2011 tsunami flooded Aliʻi Drive, damaging many businesses along it, and flooded Huliheʻe Palace’s basement; the state expects about 20 cm of sea-level rise by 2050 under an intermediate scenario."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "hilo-hi",
+    "label": "Hilo, HI",
+    "note": "About 95 km east, on the windward side where the trade winds strike the mountain flank: the atlas record gives Hilo about 3,375 mm of rain a year, more than five times the grid figure for Kailua-Kona."
+   },
+   {
+    "label": "Kona coffee belt (Hōlualoa and Route 180)",
+    "note": "Upslope between elevations of about 150 m and 975 m, where afternoon cloud and showers from the summer sea-breeze regime water about 800 small coffee farms; rainfall there averages more than 1,500 mm a year."
+   },
+   {
+    "label": "Kona International Airport at Keahole Point",
+    "note": "About 11 km north-northwest, on the 1801 Hualālai lava flow; its gauge averages about 250 mm a year (NOAA 1991–2020), wettest in winter rather than summer."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 24,
+   "microclimateUniqueness": 80,
+   "comfort": 70,
+   "resilience": 44,
+   "growability": 72,
+   "tradeoff": 54
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Kailua-Kona",
+    "role": "hub",
+    "population": "19,713 (2020)",
+    "note": "Census-designated place (as Kailua) and the largest settlement on the island’s west side, centre of its commerce and tourism; the Census Bureau redrew its boundaries for 2020."
+   },
+   {
+    "name": "Kahaluʻu-Keauhou",
+    "role": "town",
+    "population": "4,778 (2020)",
+    "note": "About 9 km south-southeast along the coast, with Kahaluʻu Bay’s snorkelling and Keauhou harbour."
+   },
+   {
+    "name": "Hōlualoa",
+    "role": "village",
+    "population": "2,994 (2020)",
+    "note": "Census-designated place bordering Kailua to the south, at an elevation of about 98 m, its name Hawaiian for ‘long sled course’; Route 11 is its main highway, with Route 180 running parallel farther inland through coffee country."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk Aliʻi Drive to Huliheʻe Palace and Mokuaikaua Church",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The oceanfront street, a state scenic byway, passes Huliheʻe Palace, used by the royal family until 1914 and a museum since 1927, and Mokuaikaua Church, built in 1837 of lava rock and crushed coral."
+   },
+   {
+    "label": "Kaloko-Honokōhau National Historical Park",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Fishponds, the ʻAiʻopio fishtrap, petroglyphs and house sites on the ʻaʻā just north of town, on the ocean side of Highway 19; green sea turtles (honu) frequent the coast."
+   },
+   {
+    "label": "Snorkel Kahaluʻu Bay",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A popular snorkelling bay south of town along Aliʻi Drive; check surf conditions first."
+   },
+   {
+    "label": "Boat trips for dolphins, whales and manta rays",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Tours leave from Kailua-Kona pier or Honokōhau and Keauhou harbours, including swims with manta rays."
+   },
+   {
+    "label": "Kona Coffee Living History Farm and H. N. Greenwell Store Museum",
+    "kind": "food-drink",
+    "season": "autumn",
+    "note": "Two Kona Historical Society sites just south of Kailua-Kona; coffee cherry is picked by hand from late August into January."
+   },
+   {
+    "label": "ʻAhuʻena Heiau at Kamakahonu",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The royal residence site and temple north of the pier, a favoured retreat of Kamehameha I."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 74,
+   "accessFriction": 42,
+   "note": "Kona International Airport lies about 11 km north-northwest of town, and the CDP’s 2020 count of 19,713, up from 11,975 in 2010, partly reflects redrawn census boundaries, so read growth and housing figures with care.",
+   "sources": [
+    {
+     "label": "Wikipedia — Kailua-Kona, Hawaii (2020 census, boundary change, airport)",
+     "url": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii"
+    },
+    {
+     "label": "Wikipedia — Hōlualoa, Hawaii (2020 boundary change)",
+     "url": "https://en.wikipedia.org/wiki/Holualoa,_Hawaii"
+    },
+    {
+     "label": "Wikipedia — Kalaoa, Hawaii (Keahole airport location)",
+     "url": "https://en.wikipedia.org/wiki/Kalaoa,_Hawaii"
+    }
+   ]
+  },
+  "relocationFit": [
+   "warm all year",
+   "ocean life",
+   "remote workers",
+   "retirees",
+   "coffee farming"
+  ],
+  "travelFit": [
+   "snorkelling",
+   "Hawaiian history",
+   "manta ray swims",
+   "coffee farms",
+   "winter sun"
+  ],
+  "whoWouldLove": "Swimmers, snorkellers and boaters who want a warm, mostly dry coast all year, and anyone drawn to Hawaiian royal history and the coffee country a short climb above town.",
+  "whoMightNot": "People who want green lawns, deep garden soil or cool nights, anyone sensitive to vog, and those uneasy living below an active volcano on an island far from the mainland.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Warm, still and bright at sea level, with the day’s weather visible as a line of cloud on Hualālai by afternoon; the air rarely cools much after dark.",
+  "seasons": {
+   "winter": "Winter afternoons near 28°C and nights near 21°C; February is the grid’s driest month at about 35 mm, though at the airport gauge winter is the wetter season, with about twice its summer total.",
+   "spring": "Coffee blooms in February and March, the white “Kona snow” on the slopes above town; afternoons climb from about 28°C to 29°C and grid rainfall rises toward 55 mm a month by May.",
+   "summer": "Summer afternoons near 30°C and nights near 24°C; heating drives the sea breeze upslope, so cloud and showers build over the coffee belt in the afternoon while the shore below gets far less.",
+   "autumn": "Afternoons near 30°C linger into October before easing; coffee cherry ripens from late August and is picked by hand into January, and grid rainfall eases from about 60 mm in September to 40 mm in November."
+  },
+  "travelerFit": "Travellers come for reef snorkelling, manta ray night swims, royal sites along Aliʻi Drive and the fishponds of Kaloko-Honokōhau, with coffee farms a short drive upslope.",
+  "residentFit": "Residents get warmth without frost, an airport close by and the west side’s main shopping and services, but live with drought, vog and volcanic risk on an island far from the mainland.",
+  "texture": "The dry lee that makes the beaches reliable also means brown fountain grass, fire season, scarce soil and fresh water that must travel underground through the lava; when Kīlauea’s plume turns west the clear mornings go hazy, and Hualālai, quiet since 1801, is expected to erupt again."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Kona airport station USW00021510, precipitation unscaled (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Kailua Kona Ke-ahole AP (USW00021510)",
+    "kind": "noaa",
+    "note": "Annual precipitation normal 9.87 in (about 251 mm); December–February 3.58 in, June–August 1.79 in; station elevation 13.1 m.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00021510&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,JJA-PRCP-NORMAL,DJF-PRCP-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "National Weather Service PEAC — Kona district rainfall, quoting the Atlas of Hawaii on Kona’s summer rainfall maximum",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/peac/kona"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Hawaii",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Kailua-Kona, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Hualālai (eruptions, hazard, 1801 flows)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hual%C4%81lai"
+   },
+   {
+    "label": "Wikipedia — Kona coffee (coffee belt elevations, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kona_coffee"
+   },
+   {
+    "label": "NPS — Kaloko-Honokōhau National Historical Park, history and culture",
+    "kind": "other",
+    "url": "https://www.nps.gov/kaho/learn/historyculture/index.htm"
+   },
+   {
+    "label": "NPS — Kaloko-Honokōhau National Historical Park, groundwater",
+    "kind": "other",
+    "url": "https://www.nps.gov/kaho/learn/nature/groundwater.htm"
+   },
+   {
+    "label": "Wikipedia — Hurricane Iselle (2014)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Iselle_(2014)"
+   },
+   {
+    "label": "NPS — Kaloko-Honokōhau National Historical Park, home page",
+    "kind": "other",
+    "url": "https://www.nps.gov/kaho/index.htm"
+   },
+   {
+    "label": "NPS — Kaloko-Honokōhau directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/kaho/planyourvisit/directions.htm"
+   },
+   {
+    "label": "NPS — Hawaiʻi: Kaloko-Honokōhau National Historical Park (article)",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/kaloko.htm"
+   },
+   {
+    "label": "NPS — Hawaiʻi Volcanoes invasive plants (fountain grass)",
+    "kind": "other",
+    "url": "https://www.nps.gov/havo/learn/nature/invasive-plants.htm"
+   },
+   {
+    "label": "Hawaiʻi Invasive Species Council — fountain grass",
+    "kind": "other",
+    "url": "https://dlnr.hawaii.gov/hisc/?p=260"
+   },
+   {
+    "label": "DLNR — North Kona Community Wildfire Protection Plan, December 2024",
+    "kind": "other",
+    "url": "https://dlnr.hawaii.gov/forestry/files/2025/02/FINAL-HI-North-Kona_CWPP_Dec2024.pdf"
+   },
+   {
+    "label": "Hawaiʻi State Hazard Mitigation Plan 2023, section 4.2 climate change and sea-level rise",
+    "kind": "other",
+    "url": "https://dod.hawaii.gov/hiema/files/2023/01/2023_Hawaii_SHMP_4.2_RA-ClimateSeaLevel.pdf"
+   },
+   {
+    "label": "Hawaiʻi Department of Health — elevated volcanic gas emissions, December 2025",
+    "kind": "other",
+    "url": "https://health.hawaii.gov/news/?p=10099"
+   },
+   {
+    "label": "State of Hawaiʻi climate portal — rising sea level",
+    "kind": "other",
+    "url": "https://climate.hawaii.gov/hi-facts/sea-level-rise/"
+   },
+   {
+    "label": "NOAA NCEI State Climate Summary — Hawaiʻi",
+    "kind": "noaa",
+    "url": "https://statesummaries.ncics.org/chapter/hi/"
+   },
+   {
+    "label": "USGS Pacific Islands Water Science Center — West Hawaii (archived 2008)",
+    "kind": "usgs",
+    "url": "https://webarchive.library.unt.edu/eot2008/20081108034023/http://hi.water.usgs.gov/west_hawaii/west_hawaii_tab.htm"
+   },
+   {
+    "label": "USDA NRCS official series description — Kaimu",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KAIMU.html"
+   },
+   {
+    "label": "USDA NRCS official series description — Punaluu",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//P/PUNALUU.html"
+   },
+   {
+    "label": "West Hawaii Today — Fresh fruits from the backyard",
+    "kind": "other",
+    "url": "https://westhawaiitoday.com/2015/06/28/features/fresh-fruits-from-the-backyard/amp/"
+   },
+   {
+    "label": "UH CTAHR — Avocado (HC-4)",
+    "kind": "academic",
+    "url": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/hc-4.pdf"
+   },
+   {
+    "label": "UH CTAHR — West Hawaiʻi Master Gardener Program",
+    "kind": "academic",
+    "url": "https://cms.ctahr.hawaii.edu/uhmgprogram/HOME/West-Hawaii"
+   },
+   {
+    "label": "Big Island Video News — Huliheʻe Palace basement flooded, 2011",
+    "kind": "other",
+    "url": "https://www.bigislandvideonews.com/2011/03/11/basement-flooded-in-hulihee-palace-no-damage-in-tsunami"
+   },
+   {
+    "label": "Big Island Video News — Huliheʻe Palace recovers from tsunami surge",
+    "kind": "other",
+    "url": "https://www.bigislandvideonews.com/2011/03/14/video-kona-hulihee-palace-recovers-from-tsunami-surge"
+   },
+   {
+    "label": "Big Island Video News — Huliheʻe Palace reopens March 23",
+    "kind": "other",
+    "url": "https://www.bigislandvideonews.com/2011/03/22/hulihee-palace-re-opens-tomorrow-march-23"
+   },
+   {
+    "label": "Wikipedia — Hōlualoa, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Holualoa,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Kahaluʻu-Keauhou, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kahaluu-Keauhou,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Kalaoa, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kalaoa,_Hawaii"
+   },
+   {
+    "label": "Wikimedia Commons — Kona Mauka.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Kona_Mauka.jpg"
+   }
+  ],
+  "confidenceNotes": "Temperatures are measured: the Daymet V4 R1 1 km grid, 1996–2025, corrected to GHCN-Daily USW00021510 (Kona airport, 11.3 km away, 28 overlapping years). Rainfall is an estimate: the grid is unscaled because the airport, about 250 mm a year, sits on the dry end of Kona’s steep coastal rain gradient, and no published gauge for Kailua village was found, so the town’s roughly 600 mm carries real uncertainty. The summer-rain mechanism is documented for the slopes, not measured in town. The hardiness zone is read from the 2023 USDA map; soils come from series descriptions seen in search results; risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "NOAA’s state climate summary reports that Hawaiʻi has warmed by about 1.1°C (2°F) since 1950, with recent acceleration, and links severe dry spells to water shortages and fire risk. The state expects about 20 cm of sea-level rise by 2050 under an intermediate scenario, which matters along Aliʻi Drive, where the 2011 tsunami already flooded the street and Huliheʻe Palace’s basement.",
+   "outlook2100": "The state’s climate portal gives seas about 1.1 m higher by 2100 under an intermediate scenario. Local rainfall projections remain uncertain; the state hazard plan reports that total rainfall has already declined over recent decades.",
+   "keyShifts": [
+    {
+     "variable": "Sea level along Kailua Bay",
+     "direction": "up",
+     "note": "About 20 cm by 2050 and about 1.1 m by 2100 under the state’s intermediate scenario."
+    },
+    {
+     "variable": "Temperature",
+     "direction": "up",
+     "note": "About 1.1°C of warming statewide since 1950, per NOAA’s state climate summary."
+    },
+    {
+     "variable": "Rainfall",
+     "direction": "mixed",
+     "note": "Statewide totals have declined over three or more decades, but local projections are uncertain; the grid record here was wetter in 1996–2025 than in 1991–2020."
+    },
+    {
+     "variable": "Wildfire fuel and dry spells",
+     "direction": "up",
+     "note": "Dry spells raise fire risk in leeward fountain-grass country, per NOAA and the North Kona wildfire plan."
+    }
+   ],
+   "resilienceNote": "The town never freezes and rarely overheats, but it sits on a volcano the USGS ranks a high threat, faces the open sea along Aliʻi Drive and lies far from the mainland; climate change adds sea-level rise and drought to hazards that already exist."
+  },
+  "deepSections": [
+   {
+    "id": "rain-that-climbs-the-mountain",
+    "title": "Hawaiʻi’s only summer rain maximum",
+    "paragraphs": [
+     "Elsewhere in Hawaiʻi more rain falls in winter than in summer; Kona is the exception. The Atlas of Hawaiʻi, quoted by the National Weather Service’s Pacific ENSO Applications Center, explains that Mauna Loa and Hualālai effectively block the prevailing winds, so local land and sea breezes take over when the trades are weak. Daytime heating draws air upslope, and convective rain falls at middle elevations, the coffee belt, in the afternoon.",
+     "Summer heating strengthens the cycle, which is why Kona has the state’s only summer rainfall maximum. At night the flow reverses and cooled mountain air drains back toward the sea. A former USGS water centre summary puts West Hawaiʻi’s wettest band about 8 km inland, on the western slope of Mauna Loa and the southwestern slope of Hualālai, between elevations of about 610 m and 915 m, at about 2,030 mm a year.",
+     "The shoreline sits below all this and catches little. The airport gauge on the 1801 lava flow at Keahole Point averages about 250 mm a year, and its wettest months are in winter, not summer. The 1 km grid for Kailua-Kona gives about 600 mm with a gentle summer peak, August the wettest month at about 60 mm. No published village gauge was found to settle the difference, so the town’s figure should be read as an estimate on a steep gradient."
+    ]
+   },
+   {
+    "id": "a-volcano-overhead",
+    "title": "Living below Hualālai",
+    "paragraphs": [
+     "Hualālai is the westernmost and third most active of the island’s five volcanoes. As much as 80% of its surface has been covered by lava in the last 5,000 years, and its 1800–1801 eruption sent flows to the sea; the Huʻehuʻe flow built Keahole Point, where Kona International Airport now sits about 11 km north-northwest of town. The volcano has been quiet since, apart from an intense earthquake swarm in 1929.",
+     "Eruptions here have recurred every 200 to 300 years, and the volcano is expected to erupt again within the next century. The USGS lava-flow hazard map rates all of Hualālai zone 4 on a scale of 1 to 9, and its 2018 national threat assessment ranked Hualālai 23rd among US volcanoes most likely to threaten lives and infrastructure. Because the flanks are short and steep, the Hawaiian Center for Volcanology warns that an eruption like 1801’s could cover Kailua-Kona within hours.",
+     "The ground also moves for other reasons. The 2006 Kīholo Bay earthquake, centred off the coast to the north, caused much damage in the area, and Kailua-Kona was the nearest large settlement to its epicentre. The Hawaiian Volcano Observatory has kept a seismic station near the summit since 1971 and has recorded no swarm or tremor suggesting magma on the move."
+    ]
+   },
+   {
+    "id": "water-under-the-lava",
+    "title": "Water that travels under the lava",
+    "paragraphs": [
+     "With no major streams on the Kona side, the rain that falls on Hualālai’s slopes sinks into porous lava and flows underground to the coast. Beneath Kaloko-Honokōhau, just north of town, that fresh water floats on denser seawater as a brackish lens, feeding the ʻAimakapā and Kaloko fishponds and more than 180 anchialine pools, rare brackish ponds found only in volcanic island settings like Hawaiʻi.",
+     "Those pools shelter native species such as the tiny red ʻōpaeʻula shrimp and the orangeblack Hawaiian damselfly, and the park’s wetlands give nesting ground to the endangered ʻalae keʻokeʻo, the Hawaiian coot. The National Park Service and the USGS monitor water levels, salinity and temperature in wells across the park, because rising seas, declining rainfall and growing demand for water from surrounding development all threaten the balance.",
+     "That makes the fishponds a gauge of the wider system. The park points readers to the state Commission on Water Resource Management’s report to the 2026 Hawaiʻi Legislature on groundwater conditions in the Keauhou Aquifer System, the aquifer beneath this coast. A dry decade on the slopes, more pumping for new homes or a higher sea would each show up, sooner or later, in the brackish water at the shore."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Kailua-Kona sits in the lee of Mauna Loa and Hualālai, which shelter it from the trade winds that drench Hilo. With the trades blocked, the day is run by a local breeze: the sun heats the slopes, air rises uphill, and afternoon clouds and showers form over the coffee belt above town, most strongly in summer. The coast itself stays sunny and dry, with about 600 mm of rain a year in the grid record and far less at the airport. The result is a warm, still shore with winter afternoons near 28°C and a wetter, greener band of farms a short drive up the mountain.",
+  "history": [
+   "Long before written history Kānaka Maoli, Native Hawaiians, built a thriving settlement on the ʻaʻā lava north of town, raising fish in walled ponds and drawing water from coastal pools. Kailua became the seat of Kamehameha I while he was chief of Kona, before he consolidated rule of the archipelago in 1795, and it later served as capital of the unified Kingdom of Hawaiʻi until the capital moved to Lāhainā and then Honolulu. Into the late 1800s it remained mainly a small fishing village and a retreat for the royal family.",
+   "Christian missionaries arrived in 1820, and in 1828 the Reverend Samuel Ruggles brought coffee to Kona from Brazilian cuttings. Coffee and ranching took the slopes above town; Henry Nicholas Greenwell’s family owned a large ranch on the volcano’s western side, he built Kona coffee into a recognised brand, and the road up Hualālai is named for Frank “Palani” Greenwell. The coast changed from the 1960s: Kona Village, the first resort on the shore west of Hualālai, was built in 1961, and a tourism and real-estate boom followed in the late 20th and early 21st centuries.",
+   "Today Kailua-Kona is the second-largest settlement on the island, with 19,713 people in its census-designated place in 2020. Japanese-origin farming families, joined by Filipino, mainland American and European growers, work the coffee country above. The town hosts the Ironman World Championship, the Kona Coffee Festival and the Hawaiian International Billfish Tournament; the University of the Nations, a Youth With A Mission training centre, is here, and Hawaiʻi Community College’s Pālamanui campus held its first classes in 2015."
+  ],
+  "deepTitle": "The lee of Hualālai",
+  "deep": [
+   "Visitors left early pictures of the royal town. In 1816 the Russian navigator Otto von Kotzebue was received at Kamehameha’s court at Kailua, and Kamakahonu, north of today’s pier, held a royal residence and ʻAhuʻena Heiau. Kamehameha rested there after his eight-year campaign to unite the islands; his death in 1819 set off upheaval across the kingdom, and in 1837 Mokuaikaua Church was built of lava rock and crushed coral on the shore road.",
+   "Kaloko-Honokōhau, north of town, preserves the coastal parts of five ahupuaʻa, the land divisions that ran from the mountain to the sea, with fishponds, house platforms, petroglyphs, heiau and trails. Ancestral Hawaiians called this rugged coast Kekaha Waiʻole, the lands without water. On 18 May 1974 the Honokōhau Study Advisory Commission, a group of concerned Hawaiians, submitted to the Department of the Interior “The Spirit of Kaloko-Honokōhau”, and Congress designated the park in 1978, directing that it be managed generally in line with that report.",
+   "Kona’s coffee became a family affair after 1899, when the world market crashed and plantation owners leased land to workers in parcels of about 2–5 ha. Today about 800 farms average less than 2 ha. Pests have tested them: the Kona coffee root-knot nematode damaged many trees in the 1990s, answered by the grafted ‘Fukunaga’ rootstock named for a superintendent of the University of Hawaiʻi’s Kona Research Station, and the coffee berry borer was found in 2010.",
+   "Huliheʻe Palace, used by members of the royal family until 1914, has been a museum since 1927. On 11 March 2011 the tsunami from the Tōhoku earthquake in Japan flooded its basement and Aliʻi Drive, damaging many businesses along the street; the palace reopened twelve days later."
+  ]
+ },
+ "hero": {
+  "file": "Kona Mauka.jpg",
+  "alt": "Kona Bay, Hawaii, seen from mauka (upslope) near Holualoa"
+ },
+ "verification": {
+  "checkedOn": "2026-12-09",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons near 28°C, summer near 30°C, about 600 mm a year in the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 27.7; summer meanHighC 30.1; annual precipMm 600.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 28°C, nights near 21°C; February driest at about 35 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 27.7, meanLowC 20.5; Feb precipMm 35.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 30°C, nights near 24°C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 30.1, meanLowC 23.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Afternoons from about 28°C to 29°C; rain toward 55 mm by May",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 28, May 29; May precipMm 56.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Afternoons near 30°C into October; rain about 60 mm in September to 40 mm in November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Oct highC 30.2; Sep precipMm 57.6; Nov 40.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "No days above 35°C; nights above 20°C on about 320 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0; nightsAbove20C 322.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about 17°C; no frost",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC 17.1; frostDays 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell about 45 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual longestDrySpellDays 44.7 (days)",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "August wettest month at about 60 mm in the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Aug precipMm 61.4 (highest month)",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Grid record wetter in 1996–2025 than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 annualPrecipDeltaPct 13.7 (percent)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSh: about 600 mm, below the dry threshold (~650 mm for a 25.7°C mean) and above half of it",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 600.8; mean of highs 29.1 and lows 22.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Wikipedia also gives tropical semi-arid BSh",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "Kailua-Kona has a tropical, semi-arid climate (Köppen BSh)",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 2 m (7 ft)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "Elevation7 ft (2.1 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Kailua CDP in Hawaii County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "under the name Kailua, a census-designated place (CDP) in Hawaii County, Hawaii",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "North Kona District",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "It lies in the North Kona District of the Island of Hawaiʻi.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Along Kailua Bay and up the southern slope of Hualālai; no major rivers or streams",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "along the shoreline of Kailua Bay and up the southern slope of Hualālai volcano. There are no major rivers or streams",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Hualālai summit 2,521 m at 19.692 N, 155.867 W (14 km ENE by coordinates)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+    "quote": "Its peak stands 8,271 feet (2,521 m) above sea level.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Kona coffee belt 500–3,200 ft (150–975 m) on Hualālai and Mauna Loa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kona_coffee",
+    "quote": "located on Hualalai Mountain and Mauna Loa, ranging from 500 to 3200 feet above sea level",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Mountains block prevailing winds; upslope daytime winds give afternoon convective rain in the coffee belt; only summer rainfall maximum in the state",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/peac/kona",
+    "quote": "prevailing winds are effectively blocked by two large mountains, Mauna Loa and Hualalai ... resulting in the only summer rainfall maximum in the state",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport normal about 250 mm; DJF 3.58 in vs JJA 1.79 in (winter peak)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00021510&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,JJA-PRCP-NORMAL,DJF-PRCP-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "ANN-PRCP-NORMAL 9.87; DJF-PRCP-NORMAL 3.58; JJA-PRCP-NORMAL 1.79",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport on Keahole Point 11 km north of Kailua-Kona, on the 1801 Huʻehuʻe flow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+    "quote": "formed Keahole Point where Kona International Airport is now located, 11 km (6.8 mi) north of Kailua-Kona",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Kailua-Kona coast in zone 12b (13a band ends near Keahole Point)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png",
+    "quote": "Map legend: 12b 55 to 60 °F; Kailua-Kona coast shaded 12b, 13a strip to the north",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Pālamanui Community Forest preserve created 2014 for native trees",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "the Pālamanui Community Forest preserve was created in Kailua-Kona with a goal of preserving and protecting the native trees",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Fountain grass introduced, found in dry areas such as fresh lava flows and Kona roadsides; highly flammable",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/havo/learn/nature/invasive-plants.htm",
+    "quote": "mostly found in dry areas such as fresh lava flows, rangelands, and the roadsides of Kona. Fountain grass is highly flammable",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Fountain grass infests over 200,000 acres on the Kona side",
+    "verdict": "supported",
+    "sourceUrl": "https://dlnr.hawaii.gov/hisc/?p=260",
+    "quote": "over 200,000 acres are infested on the Kona side of the island",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2024 North Kona CWPP treats the leeward side as a wildland–urban interface at risk",
+    "verdict": "supported",
+    "sourceUrl": "https://dlnr.hawaii.gov/forestry/files/2025/02/FINAL-HI-North-Kona_CWPP_Dec2024.pdf",
+    "quote": "comprehensively defining the leeward side of Hawaiʻi Island as a wildland-urban interface (WUI) at-risk area",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "State hazard plan reports declining total rainfall over the last three decades",
+    "verdict": "supported",
+    "sourceUrl": "https://dod.hawaii.gov/hiema/files/2023/01/2023_Hawaii_SHMP_4.2_RA-ClimateSeaLevel.pdf",
+    "quote": "decline in total rainfall ... over the last three decades",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Vog covers parts of the Kona coast depending on Kīlauea and winds; air clearer since May 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "Vog can cover parts of the Kona coast from time to time depending on the activity of the Kilauea volcano",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "DOH urged caution with elevated volcanic gas emissions in December 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://health.hawaii.gov/news/?p=10099",
+    "quote": "DOH URGES CAUTION WITH ELEVATED VOLCANIC GAS EMISSIONS (news release, December 22, 2025)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Iselle made landfall on the Big Island in August 2014 as a moderate tropical storm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Iselle_(2014)",
+    "quote": "making landfall on the Big Island on August 8 as a moderate tropical storm",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Southern slope above town is lava covered by ash 10–100 cm thick",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+    "quote": "covered by a layer of volcanic ash from 10 to 100 cm (4 to 39 in) thick",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "2006 Kīholo Bay earthquake; Kailua-Kona closest major settlement",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "Kailua-Kona was the closest major settlement to the epicenter of the 2006 Kiholo Bay earthquake.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "2011 tsunami flooded Aliʻi Drive and Huliheʻe Palace basement",
+    "verdict": "supported",
+    "sourceUrl": "https://www.bigislandvideonews.com/2011/03/11/basement-flooded-in-hulihee-palace-no-damage-in-tsunami",
+    "quote": "the tsunami, which flooded Ali’i Drive ... only the basement took water",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Surge damaged many businesses along Aliʻi Drive",
+    "verdict": "supported",
+    "sourceUrl": "https://www.bigislandvideonews.com/2011/03/14/video-kona-hulihee-palace-recovers-from-tsunami-surge",
+    "quote": "the tsunami surge that damaged many of the businesses along Alii Drive in Kailua Village",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Huliheʻe Palace reopened 23 March 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.bigislandvideonews.com/2011/03/22/hulihee-palace-re-opens-tomorrow-march-23",
+    "quote": "Hulihe‘e Palace re-opens tomorrow, March 23",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "About 20 cm (8 in) of sea-level rise by 2050 and 3.5 ft by 2100, intermediate scenario",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.hawaii.gov/hi-facts/sea-level-rise/",
+    "quote": "under an intermediate scenario, Hawaiʻi can expect 8 inches of sea level rise by 2050 and 3.5 feet by 2100",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Hawaiʻi warmed about 2°F since 1950; drought raises lack of usable water and fire risk",
+    "verdict": "supported",
+    "sourceUrl": "https://statesummaries.ncics.org/chapter/hi/",
+    "quote": "Temperatures in Hawai‘i have risen by about 2°F since 1950 ... lead to a lack of usable water and an increased risk of fire",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Hilo about 95 km east, about 3,375 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "hilo-hi annualPrecipMm 3375 at 19.7241, −155.0869; bearing 86°, 95 km",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Coffee belt rainfall 60+ inches (>1,500 mm); about 800 farms averaging under 2 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kona_coffee",
+    "quote": "average rainfall (60+ inches per year average) ... approximately 800 Kona coffee farms, with an average size of less than 5 acres (2 ha)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 19,713 (2020), up from 11,975; largest on the west side; boundaries altered",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "201011,975 ... 202019,713 ... the largest on the island's west side ... significantly altered Kailua CDP's boundaries for the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Kahaluʻu-Keauhou 4,778 (2020); 9 km SSE by coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kahaluu-Keauhou,_Hawaii",
+    "quote": "The population was 4,778 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Hōlualoa 2,994 (2020), elevation 98 m, ‘long sled course’, bordered by Kailua to the north, Route 11 and Route 180",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Holualoa,_Hawaii",
+    "quote": "Hōlualoa (Hawaiian for 'long sled course') ... bordered by Kailua to the north ... This reduced Holualoa's population to 2,994.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Aliʻi Drive a Hawaii Scenic Byway; Huliheʻe used by royal family until 1914",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "designation as a Hawaii Scenic Byway ... Huliheʻe Palace, used by members of the Hawaiian royal family until 1914",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Huliheʻe museum since 1927; Mokuaikaua built 1837 of lava rock and crushed coral",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+    "quote": "Mokuaikaua Church, built for missionaries in 1837 of lava rock and crushed coral ... maintained as a museum since 1927",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Kaloko-Honokōhau north of Kailua-Kona on the ocean side of Highway 19; ʻAiʻopio fishtrap",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/kaho/planyourvisit/directions.htm",
+    "quote": "3 miles north of the town of Kailua-Kona, on the ocean side of Highway 19 ... ‘Ai’opio Fishtrap",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Park has house platforms, heiau, fishponds, petroglyphs",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/kaloko.htm",
+    "quote": "kahua (ancient house site platforms), heiaus (religious sites), fishponds, a holua ... kii pohaku (petroglyphs)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Green sea turtles frequent the coast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+    "quote": "the coast in particular attracts many fish and sea-dependent animals, such as the green sea turtle",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Kahaluʻu Bay a popular snorkeling location",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "Kahaluʻu Bay, a popular snorkeling location",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Boat tours for dolphins, whales, manta rays from Kailua pier, Honokōhau and Keauhou harbors",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "watch dolphins and whales, swim with manta rays ... depart from the Kailua-Kona pier or nearby Honokohau and Keauhou harbors",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Kona Historical Society coffee farm and Greenwell Store just south of town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "the Kona Coffee Living History Farm and the H.N. Greenwell Store Museum just south of Kailua-Kona",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Kamakahonu royal residence and Ahuʻena Heiau north of the pier",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "North of the pier is the Kamakahonu royal residence and Ahuʻena Heiau",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Coffee blooms February–March, “Kona snow”; cherry ripens late August, picked to January",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kona_coffee",
+    "quote": "Kona coffee blooms in February and March. Small white flowers known as “Kona snow” ... hand-picked several times between August and January",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Root-knot nematode in 1990s; Fukunaga rootstock; coffee berry borer September 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kona_coffee",
+    "quote": "root-knot nematode damaged many trees ... in the 1990s ... named after Edward T. Fukunaga ... discovered in Kona coast plantations in September 2010",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Long-standing West Hawaiʻi backyard fruit: avocado, citrus, banana, mango, papaya, breadfruit, coconut",
+    "verdict": "supported",
+    "sourceUrl": "https://westhawaiitoday.com/2015/06/28/features/fresh-fruits-from-the-backyard/amp/",
+    "quote": "names avocado, several citrus types, banana, lychee, longan, mango, papaya, pineapple, breadfruit, coconut",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "West Indian “summer pears” give marginal fruit above 1,000 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/hc-4.pdf",
+    "quote": "locally known as “summer pears,” usually produce fruit of marginal quality when grown above 1000 ft.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "West Hawaiʻi Master Gardener helpline at the Kona Extension office in Kainaliu",
+    "verdict": "supported",
+    "sourceUrl": "https://cms.ctahr.hawaii.edu/uhmgprogram/HOME/West-Hawaii",
+    "quote": "at the Kona Extension office on Mamalahoa Highway, across from Aloha Theater in Kainaliu",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Kaimu: somewhat excessively drained organic soils, pH 6.1–7.3, leeward Hualālai and Mauna Loa, sea level to 305 m",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KAIMU.html",
+    "quote": "slightly acid or neutral (pH 6.1 to 7.3) ... low elevation, leeward slopes of Hualalai and Mauna Loa ... sea level to 305 meters",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Punaluu: very shallow, well-drained organic soils, pH 6.6–7.8",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs//P/PUNALUU.html",
+    "quote": "very shallow, well drained organic soils ... pH 6.6 to 7.8",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Wettest band about 5 mi inland, 2,000–3,000 ft, about 80 in",
+    "verdict": "supported",
+    "sourceUrl": "https://webarchive.library.unt.edu/eot2008/20081108034023/http://hi.water.usgs.gov/west_hawaii/west_hawaii_tab.htm",
+    "quote": "about five miles inland, on the western slope of Mauna Loa and the southwestern slope of Hualalai ... 2,000 to 3,000 feet ... about 80 inches",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Westernmost, third most active; 80% resurfaced in 5,000 years; 1929 swarm; 200–300 year recurrence",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+    "quote": "as much as 80% of its surface has been topped by lava flows during the last 5,000 years ... recur at the volcano every 200 to 300 years",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Hazard zone 4; 2018 assessment ranked 23rd; could cover Kailua-Kona within hours; HVO station since 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+    "quote": "all of Hualālai is listed as threat level 4 ... ranked it 23rd ... could be covered completely in a matter of hours",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Freshwater lens, ʻAimakapā and Kaloko fishponds, over 180 anchialine pools, ʻōpaeʻula, damselfly, coot, USGS–NPS wells, threats",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/kaho/learn/nature/groundwater.htm",
+    "quote": "creating a “lens” of brackish water ... ʻAimakapā and Kaloko fishponds, as well as over 180 smaller anchialine pools",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Park links the 2026 report on groundwater in the Keauhou Aquifer System",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/kaho/learn/nature/groundwater.htm",
+    "quote": "Report to the 2026 Hawaii Legislature, Groundwater Conditions in the Keauhou Aquifer System of Hawaii",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Seat of Kamehameha I as chief of Kona before 1795; capital later moved to Lāhainā then Honolulu; fishing village until late 1800s; missionaries 1820",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "established by King Kamehameha I to be his seat of government when he was chief of Kona before he consolidated rule of the archipelago in 1795",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Settlement on ʻaʻā lava with fishponds and coastal pools",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/kaho/index.htm",
+    "quote": "long before written history, the Hawaiian people built a thriving settlement upon this ʻaʻā lava",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Coffee brought 1828 by Rev. Samuel Ruggles; Greenwell brand",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kona_coffee",
+    "quote": "brought to the Kona district in 1828 by Reverend Samuel Ruggles from Brazilian cuttings",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Greenwell ranch; Palani road; Kona Village 1961",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+    "quote": "The first, Kona Village resort, was built in 1961.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Ironman, Kona Coffee Festival, Billfish Tournament; University of the Nations; Pālamanui first classes 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "host of the annual Ironman World Championship triathlon, the annual Kona Coffee Festival, and the Hawaiian International Billfish Tournament",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Kotzebue received at Kamehameha’s court in 1816",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kailua-Kona,_Hawaii",
+    "quote": "King Kamehameha's court at Kailua-Kona, receiving Otto von Kotzebue in 1816",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Kamehameha rested at Kamakahonu after eight-year campaign; death 1819",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+    "quote": "Kamehameha I rested after his eight-year campaign to unite the Hawaiian isles. His death in 1819 triggered social chaos.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Five ahupuaʻa; Spirit Report 18 May 1974 by advisory commission of concerned Hawaiians; park designated 1978",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/kaho/learn/historyculture/index.htm",
+    "quote": "On May 18th, 1974, The Honokōhau Study Advisory Commission, a group of concerned Hawaiians, submitted a study",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Kekaha Waiʻole, lands without water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+    "quote": "it is called kekaha ʻaʻole wai (lands without water)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "1899 crash; leased parcels 2–5 ha; about 800 farms under 2 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kona_coffee",
+    "quote": "leased parcels of 5–12 acres (2–5 hectares) ... approximately 800 Kona coffee farms",
+    "via": "page"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "Airport in former Kalaoa CDP at Keahole",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kalaoa,_Hawaii",
+    "quote": "Keahole at Kona International Airport is located in the former area of the Kalaoa CDP",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Kona Mauka.jpg: “Kona Bay, Hawaii from Mauka. Near Holualoa.” CC BY-SA 3.0 / GFDL",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kona_Mauka.jpg",
+    "quote": "English: Kona Bay, Hawaii from Mauka. Near Holualoa.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "There are no rivers or streams on this side of the island",
+    "now": "There are no major rivers or streams on this side of the island",
+    "why": "Source says “no major rivers or streams”, not none."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "There are no rivers or streams in Kailua-Kona",
+    "now": "There are no major rivers or streams in Kailua-Kona",
+    "why": "Source says “no major rivers or streams”."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "with no streams cutting them",
+    "now": "with no major streams cutting them",
+    "why": "Source says “no major rivers or streams”."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "DLNR describes the leeward west side as a wildland–urban interface of arid grassland among housing; fountain grass covers an estimated 81,000 ha of Hawaiʻi Island",
+    "now": "2024 North Kona plan treats the leeward side as a wildland–urban interface at risk; fountain grass infests more than 81,000 ha on the Kona side",
+    "why": "The wording found in the plan’s description and the invasive-species sources; the 200,000-acre figure is given for the Kona side."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "The March 2011 tsunami strewed debris along Aliʻi Drive",
+    "now": "The March 2011 tsunami flooded Aliʻi Drive, damaging many businesses along it",
+    "why": "Sources describe flooding and damaged businesses; debris wording not found."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Moderately deep to very shallow organic (peaty) soil over fragmental ʻaʻā and pāhoehoe lava, with much bare rock",
+    "now": "Moderately deep to very shallow organic soil over lava; the Kaimu soils lie over loose ʻaʻā fragments",
+    "why": "The Punaluu description does not name pāhoehoe; “much bare rock” unsourced."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "very shallow Punaluu organic soils over pāhoehoe (surface pH 6.6–7.8)",
+    "now": "very shallow, well-drained Punaluu organic soils on the same slopes (surface pH 6.6–7.8)",
+    "why": "Punaluu description gives the same leeward slopes but does not name pāhoehoe."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "Kona coffee root-knot nematode",
+    "now": "root-knot nematode",
+    "why": "Source names the root-knot nematode only."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "; honu feed in the shallows.",
+    "now": "; green sea turtles (honu) frequent the coast.",
+    "why": "No source found for turtles feeding in the shallows; the Hualālai article says the coast attracts green sea turtles."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "where the 2011 tsunami already damaged the seawall at Huliheʻe Palace.",
+    "now": "where the 2011 tsunami already flooded the street and Huliheʻe Palace’s basement.",
+    "why": "No source for seawall damage; sources report flooding of Aliʻi Drive and the palace basement."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": " and up to about 2.4 m in a worst case",
+    "now": "",
+    "why": "Worst-case figure not confirmed on the state page."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "faces the open sea along Aliʻi Drive and relies on one airport;",
+    "now": "faces the open sea along Aliʻi Drive and lies far from the mainland;",
+    "why": "“Relies on one airport” unsupported (the island has a second airport at Hilo)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "on the slopes of Mauna Loa and Hualālai",
+    "now": "on the western slope of Mauna Loa and the southwestern slope of Hualālai",
+    "why": "Matches the USGS summary wording."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "a USGS account warns that an eruption like 1801’s could cover Kailua-Kona within hours",
+    "now": "the Hawaiian Center for Volcanology warns ...",
+    "why": "The statement is cited to Ken Rubin’s Hawaiian Center for Volcanology page, not USGS."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "With no streams on the Kona side",
+    "now": "With no major streams on the Kona side",
+    "why": "Source says no major rivers or streams."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "ʻAimakapā gives nesting ground to the endangered ʻalae keʻokeʻo",
+    "now": "the park’s wetlands give nesting ground to the endangered ʻalae keʻokeʻo",
+    "why": "NPS says the park’s wetlands, not ʻAimakapā by name."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "In 1974 an advisory commission that included many respected kūpuna, Hawaiian elders, sent the Department of the Interior",
+    "now": "On 18 May 1974 the Honokōhau Study Advisory Commission, a group of concerned Hawaiians, submitted to the Department of the Interior",
+    "why": "NPS describes the commission as “a group of concerned Hawaiians”; kūpuna membership not stated."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "flooded its basement and threw debris across Aliʻi Drive, damaging hotels, restaurants and shops;",
+    "now": "flooded its basement and Aliʻi Drive, damaging many businesses along the street;",
+    "why": "Sources describe flooding and damaged businesses; debris and business types not confirmed."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "about 1.1 m (3.5 ft) of",
+    "now": "about 1.1 m of",
+    "why": "Metric only (unit check)."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "gives about 1.1 m of sea-level rise by 2100",
+    "now": "gives seas about 1.1 m higher by 2100",
+    "why": "Reworded so imperial display converts the figure (unit check)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "up to about 2.4 m of sea-level rise by 2100 in a worst case",
+    "why": "Not confirmed by the state climate portal page or search results."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Kaimu series description says most rain falls from April through October",
+    "why": "Soil series page unreachable and the search results seen did not state the rainfall season."
+   }
+  ]
+ }
+}

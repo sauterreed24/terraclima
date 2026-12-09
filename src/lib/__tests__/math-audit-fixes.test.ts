@@ -43,7 +43,10 @@ describe("saturated rankings", () => {
     for (let i = 1; i < ranked.length; i += 1) {
       expect(meanJanLow(ranked[i - 1]!.place)).toBeGreaterThanOrEqual(meanJanLow(ranked[i]!.place));
     }
-    expect(ranked[0]!.place.id).toBe("key-west-fl");
+    // Kailua-Kona leads since round 15: January nights 20.3 °C, the Kona airport station's own
+    // 1996–2025 mean, against Key West's 18.2 °C.
+    expect(ranked[0]!.place.id).toBe("kailua-kona-hi");
+    expect(ranked.slice(0, 5).map(r => r.place.id)).toContain("key-west-fl");
     expect(ranked.filter(r => r.score === 100).length).toBeLessThan(15);
   });
 

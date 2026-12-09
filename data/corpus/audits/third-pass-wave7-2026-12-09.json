@@ -1,0 +1,333 @@
+{
+ "results": [
+  {
+   "place": "juneau-ak",
+   "field": "place.settlementsWithinZone[0]",
+   "claim": "32,255 (2020); least densely populated state capital",
+   "verdict": "correct",
+   "evidence": "Wikipedia infobox and text: 2020 population 32,255; on 1 July 1970 the City of Juneau merged with Douglas and the Greater Juneau Borough; density 11.9/sq mi 'making it the least densely populated state capital'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+   "fix": ""
+  },
+  {
+   "place": "juneau-ak",
+   "field": "profile.climateChange.outlook2050",
+   "claim": "Alaska warmed 3 °F over 60 years, 6 °F in winter; glaciers shrinking",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Alaska' (EPA 430-F-16-003, Aug 2016): 'Over the past 60 years, most of the state has warmed three degrees (F) on average and six degrees during winter... glaciers are shrinking'. 3 °F = 1.7 °C, 6 °F = 3.3 °C. (ACRC/USDA sentences not part of this claim.)",
+   "sourceUrl": "https://archive.epa.gov/epa/production/files/2016-09/documents/climate-change-ak.pdf",
+   "fix": ""
+  },
+  {
+   "place": "juneau-ak",
+   "field": "profile.deepSections[2]",
+   "claim": "April 2008 avalanches damaged power lines; diesel",
+   "verdict": "correct",
+   "evidence": "Wikipedia: 'In April 2008, a series of massive avalanches outside Juneau heavily damaged the electrical lines providing Juneau with power, knocking the hydroelectric system offline and forcing the utility to switch to a much more expensive diesel system.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+   "fix": ""
+  },
+  {
+   "place": "juneau-ak",
+   "field": "place.nearbyContrasts[0]",
+   "claim": "Airport 11 km WNW of downtown",
+   "verdict": "correct",
+   "evidence": "Juneau International Airport 58.35500 N, 134.57639 W (Wikipedia). From place coords 58.3, -134.4161: great-circle 11.2 km, bearing 303° = WNW (16-point WNW sector 281.25-303.75°, at its northern edge).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Juneau_International_Airport",
+   "fix": ""
+  },
+  {
+   "place": "juneau-ak",
+   "field": "place.thingsToDo[2]",
+   "claim": "Mount Juneau trail leaves Perseverance Trail about 1.6 km in",
+   "verdict": "correct",
+   "evidence": "Wikipedia Mount Juneau: summit 3,576 ft (1,090 m); 'The trail to Mount Juneau's summit can be accessed via the Perseverance Trail about one mile (1.6 km) in from the trailhead... traverses many steep slopes and caution is prudent in wet or snowy weather.'",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Juneau",
+   "fix": ""
+  },
+  {
+   "place": "juneau-ak",
+   "field": "place.thingsToDo[3]",
+   "claim": "St. Nicholas completed 1894; six panels from Russia",
+   "verdict": "correct",
+   "evidence": "Wikipedia: built 1893, consecrated June 1894; 'The six large panels on the iconostasis are the original icons received from Russia'; Tlingit converts and Serbian gold miners built it. Juneau Historic Structures Database gives 1893-1894 and the parish history says it was completed in 1894. So 'completed in 1894' is supported. Minor note: Wikipedia's headline date is 1893 (built).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/St._Nicholas_Russian_Orthodox_Church_(Juneau,_Alaska)",
+   "fix": ""
+  },
+  {
+   "place": "kailua-kona-hi",
+   "field": "profile.deepSections[2]",
+   "claim": "Park links the 2026 report on groundwater in the Keauhou Aquifer System",
+   "verdict": "correct",
+   "evidence": "NPS Kaloko-Honokohau Groundwater page (updated 9 Mar 2026) links 'Report to the 2026 Hawaii Legislature, Groundwater Conditions in the Keauhou Aquifer System of Hawaii, Prepared by the Commission on Water Resource Management' (files.hawaii.gov/dlnr/cwrm/legislature/CW2026_Act-189-Rpt-FY25.pdf).",
+   "sourceUrl": "https://www.nps.gov/kaho/learn/nature/groundwater.htm",
+   "fix": ""
+  },
+  {
+   "place": "kailua-kona-hi",
+   "field": "place.elevationM",
+   "claim": "Town elevation 2 m (7 ft)",
+   "verdict": "correct",
+   "evidence": "Wikipedia infobox for Kailua (Kailua-Kona) gives elevation 7 ft (= 2.1 m).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kailua,_Hawaii_County,_Hawaii",
+   "fix": ""
+  },
+  {
+   "place": "kailua-kona-hi",
+   "field": "profile.deepSections[2]",
+   "claim": "Freshwater lens, ʻAimakapā and Kaloko fishponds, over 180 anchialine pools, ʻōpaeʻula, damselfly, coot, USGS–NPS wells, threats",
+   "verdict": "correct",
+   "evidence": "NPS Groundwater page: freshwater floats on denser saltwater as a brackish 'lens' feeding 'Aimakapa and Kaloko fishponds, as well as over 180 smaller anchialine pools'; 'rare brackish-water ponds exist only in volcanic island settings like Hawai'i'; orangeblack Hawaiian damselfly and 'opae'ula; endangered Hawaiian coot nesting in wetlands; 'USGS and NPS monitor water levels, salinity, and temperature at several wells and sites throughout the park'; threats are rising seas, declining rainfall and development demand. Text matches closely.",
+   "sourceUrl": "https://www.nps.gov/kaho/learn/nature/groundwater.htm",
+   "fix": ""
+  },
+  {
+   "place": "kailua-kona-hi",
+   "field": "place.risks.drought.note",
+   "claim": "State hazard plan reports declining total rainfall over the last three decades",
+   "verdict": "correct",
+   "evidence": "2023 Hawai'i State Hazard Mitigation Plan (Sec. 4.2 climate/SLR): 'The State has seen a decline in total rainfall... over the last three or more decades' (draft wording 'last three decades'). The text's 'over three or more decades' matches the final plan. PDF host dod.hawaii.gov not reachable from this session; checked via search-indexed text.",
+   "sourceUrl": "https://dod.hawaii.gov/hiema/files/2023/01/2023_Hawaii_SHMP_4.2_RA-ClimateSeaLevel.pdf",
+   "fix": ""
+  },
+  {
+   "place": "kailua-kona-hi",
+   "field": "history.history[1]",
+   "claim": "Greenwell ranch; Palani road; Kona Village 1961",
+   "verdict": "correct",
+   "evidence": "Kona coffee (Wikipedia): coffee brought to Kona in 1828 by Rev. Samuel Ruggles from Brazilian cuttings; H. N. Greenwell established Kona coffee as a recognized brand. Hualalai (Wikipedia): Greenwell family owned a large ranch on the west side; road up Hualalai named for Frank 'Palani' Greenwell; 'The first, Kona Village resort, was built in 1961.' Kailua article: missionaries 1820; late-20th/early-21st-century tourism and real-estate boom. Keola Magazine (via search) says Jackson arrived 1961 and had 25 hales by 1962; Rosewood's own fact sheet says 1965, so the date is disputed, but 1961 has good support.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+   "fix": ""
+  },
+  {
+   "place": "kailua-kona-hi",
+   "field": "profile.deepSections[1]",
+   "claim": "Westernmost, third most active; 80% resurfaced in 5,000 years; 1929 swarm; 200–300 year recurrence",
+   "verdict": "correct",
+   "evidence": "Wikipedia Hualalai (citing USGS/HVO): 'westernmost, third-youngest and the third-most active of the five volcanoes'; 'as much as 80% of its surface has been topped by lava flows during the last 5,000 years'; 1929 intense earthquake swarm; 'Activity seems to recur at the volcano every 200 to 300 years'; expected to erupt within 100 years. Airport cross-check: Kona airport 19.7388, -156.0456 is 11.3 km at 331° (NNW) from place coords, matching the text.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hual%C4%81lai",
+   "fix": ""
+  },
+  {
+   "place": "yosemite-valley-ca",
+   "field": "place.risks.wildfire / climateChange",
+   "claim": "19% more annual fires 2020–2049 vs 1984–2005; over six times as many lightning fires in low-snow years",
+   "verdict": "correct",
+   "evidence": "NPS Yosemite 'Fire' climate page: 'models project a 19% increase in the number of annual fires in Yosemite between the periods 1984-2005 and 2020-2049'; 'Low-snowpack years in Yosemite can see over six times as many lightning-ignited fires as years with high snowpack.'",
+   "sourceUrl": "https://www.nps.gov/yose/learn/nature/ccfire.htm",
+   "fix": ""
+  },
+  {
+   "place": "yosemite-valley-ca",
+   "field": "hero",
+   "claim": "Tunnel View photo of Yosemite Valley, CC BY-SA 3.0; El Capitan left, Half Dome centre, Bridalveil Fall right",
+   "verdict": "correct",
+   "evidence": "Commons file page: licensed CC BY-SA 3.0 Unported (dual with GFDL), author Diliff (David Iliff); description: view of Yosemite Valley from Tunnel View; German caption: 'Links befindet sich der El Capitan, in der Mitte der Half Dome und rechts ist der Bridalveil Fall'.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg",
+   "fix": ""
+  },
+  {
+   "place": "yosemite-valley-ca",
+   "field": "place.risks.extremeCold",
+   "claim": "Record low −22°C on 1 January 2009",
+   "verdict": "correct",
+   "evidence": "Wikipedia Yosemite NP climate (Yosemite Park Headquarters, NOAA): 'the record low temperature was -7 °F (-22 °C) on January 1, 2009.' Climate table Jan record low -7 °F. NPS: valley night minimums rose 7.6 °F (4.2 °C) 1915-2012.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Yosemite_National_Park",
+   "fix": ""
+  },
+  {
+   "place": "yosemite-valley-ca",
+   "field": "place.risks.smoke",
+   "claim": "Smoke from the Creek Fire, south of the park, drove the closure",
+   "verdict": "framing",
+   "evidence": "Creek Fire did burn south of the park, and the park closed at 5 pm on 17 Sep 2020 (NPS release). But NPS cited 'significant smoke impacts and hazardous air quality throughout the park' without naming one fire, and the closure aligned with Sequoia/Kings Canyon closures. ABC30 reported smoke 'blowing north into the park from the Creek Fire in Fresno and Madera Counties and the SQF Complex Fire in Tulare County'. Crediting the closure to the Creek Fire alone overstates it.",
+   "sourceUrl": "https://www.nps.gov/yose/learn/news/yosemite-national-park-to-close-due-to-significant-smoke-impacts-and-hazardous-air-quality.htm",
+   "fix": "risks.smoke.note: \"Smoke from the Creek Fire, burning south of the park, and other Sierra fires closed the whole park to visitors on 17 September 2020; the park says one to three weeks of unhealthy or worse air are common from August through September, and haze or smoke can occur even in winter.\" Make the same change in deepSections[2] paragraph 1: \"On 17 September 2020 smoke from the Creek Fire, burning south of the park, and other Sierra fires closed the entire park to visitors, ...\""
+  },
+  {
+   "place": "yosemite-valley-ca",
+   "field": "place.growability.growsWell",
+   "claim": "1867: over half an acre of strawberries; raspberry, Lawton blackberry, gooseberry, currant, grape vines very productive",
+   "verdict": "correct",
+   "evidence": "NPS 'Hutchings Orchard' quotes Hutchings's 1867 appeal to Congress: 'over half an acre of strawberry plants set out, besides raspberry, Lawton blackberry, gooseberry, currant and grape vines, all of which for the most part are very productive.' Half an acre = 0.20 ha, so 'more than 0.2 ha' is right. 2016-17 inventory: 26 apple trees and one pear remain.",
+   "sourceUrl": "https://www.nps.gov/articles/000/hutchings-orchard.htm",
+   "fix": ""
+  },
+  {
+   "place": "yosemite-valley-ca",
+   "field": "place.risks.smoke / deepSections[2]",
+   "claim": "Haze or smoke can occur in winter; park may set prescribed fires",
+   "verdict": "correct",
+   "evidence": "NPS Yosemite Smoke Overview: 'Smoke can be present in the park during any month... Fire and smoke may also occur in the park during cooler, wetter months when fire managers can safely use fire on a small scale... may prescribe burns on small tracts of land, or burn consolidated piles.' Smoke Management page: pile burning fall through early spring.",
+   "sourceUrl": "https://www.nps.gov/yose/learn/nature/smoke-overview.htm",
+   "fix": ""
+  },
+  {
+   "place": "alta-ut",
+   "field": "place.whyDistinct",
+   "claim": "Many of Alta’s biggest storms are low-IVT yet efficient",
+   "verdict": "correct",
+   "evidence": "U of Utah (Wasserstein & Steenburgh, Monthly Weather Review): 'At Alta, some of their biggest snowfall events are relatively low IVT events. They are incredibly efficient at producing snowfall.' The text's 'relatively weak flows of water vapour yet produce snow very efficiently' matches.",
+   "sourceUrl": "https://attheu.utah.edu/research/where-does-the-central-wasatchs-extreme-snowfall-come-from/",
+   "fix": ""
+  },
+  {
+   "place": "alta-ut",
+   "field": "place.growability.growsWell",
+   "claim": "Little sunflower, splitleaf Indian paintbrush and Wasatch penstemon pictured in Albion Basin",
+   "verdict": "correct",
+   "evidence": "USFS Celebrating Wildflowers, Albion Basin page: photo captions 'Little sunflower (Helianthella uniflora) in the mid-portion of the Albion Basin at Alta Ski Area', 'Splitleaf Indian Paintbrush (Castilleja rhexifolia)', 'Wasatch penstemon (Penstemon cyananthus) and Nuttall's linanthus in an Albion Basin meadow'; 'over 120 species'.",
+   "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/intermountain/AlbionBasin/index.shtml",
+   "fix": ""
+  },
+  {
+   "place": "alta-ut",
+   "field": "place.nearbyContrasts[2]",
+   "claim": "Brighton at top of Big Cottonwood Canyon, 2,654 m, 432 (2020), settled 1871, incorporated 1 January 2020",
+   "verdict": "framing",
+   "evidence": "Wikipedia Brighton: top of Big Cottonwood Canyon; elevation 8,707 ft (2,654 m); incorporated January 1, 2020 (also pop. 432 in 2020, settled 1871, both absent from the text). Brighton is at 40.60389, -111.58222. From Alta 40.5808, -111.6372: 5.3 km at bearing 61°, which is east-northeast on the 16-point compass the file uses elsewhere (WNW, NNW), not northeast (33.75-56.25°).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Brighton,_Utah",
+   "fix": "\"About 5 km east-northeast at the head of the next canyon north, Big Cottonwood, at an elevation of 2,654 m; a separate small ski town, incorporated on 1 January 2020.\""
+  },
+  {
+   "place": "alta-ut",
+   "field": "place.growability.tricky",
+   "claim": "USU: Granny Smith and some Fuji will not ripen in many areas",
+   "verdict": "correct",
+   "evidence": "USU Extension small-acreage fruit FAQ: 'late-season apples, including Granny Smith and some strains of Fuji, will not ripen in many areas, as the growing season is too short.'",
+   "sourceUrl": "https://extension.usu.edu/productionhort/small-acreage/fruit/faq",
+   "fix": ""
+  },
+  {
+   "place": "alta-ut",
+   "field": "history.history[0-1]",
+   "claim": "Founded 1865 for Emma and Flagstaff mines; 1871 sale; ambassador recall; 1878 fire, 1885 avalanche; George Watson; Engen 1935",
+   "verdict": "correct",
+   "evidence": "Wikipedia Alta: founded 1865 to house miners from the Emma, Flagstaff and other mines; Emma sold at an inflated price to British investors in 1871; recall of the US ambassador to Britain, a company director, and congressional hearings; 1878 fire and 1885 avalanche; George Watson the only resident by the 1930s, who gave land to the Forest Service for a ski area; Alf Engen hired 1935. Opening date 15 Jan 1939, Collins chair built from a surplus mining ore tramway, and 25-cent ride per Wikipedia 'Alta Ski Area', the Engen Museum and Alta's timeline. (The Alta town article says the 'first ski lift' opened in 1938, but the ski-area sources give 15 Jan 1939.)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Alta,_Utah",
+   "fix": ""
+  },
+  {
+   "place": "alta-ut",
+   "field": "place.lat/lon",
+   "claim": "Coordinates 40.5808, −111.6372",
+   "verdict": "correct",
+   "evidence": "Wikipedia Alta coordinates 40°34'51\"N 111°38'14\"W = 40.58083, -111.63722; elevation 8,530 ft = 2,600 m.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Alta,_Utah",
+   "fix": ""
+  },
+  {
+   "place": "chisos-basin-tx",
+   "field": "place.thingsToDo[0]",
+   "claim": "Window Trail 5.6 miles (about 9 km) round trip; slickrock with no railings",
+   "verdict": "correct",
+   "evidence": "NPS Big Bend 'Mountain Hikes': 'Window Trail... Distance: 5.6 miles round trip. Begin at the Chisos Basin Trailhead. This trail descends through Oak Creek Canyon to the Window pour-off... the top of the Window pour-off is slickrock with no railings, and the return hike is uphill.' 5.6 mi = 9.0 km. (The NPS places page says 5.5 mi.)",
+   "sourceUrl": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+   "fix": ""
+  },
+  {
+   "place": "chisos-basin-tx",
+   "field": "profile.climateChange.outlook2050",
+   "claim": "Western Texas warmed twice as much as the east",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Texas' (EPA 430-F-16-045, Aug 2016), map caption: 'The western part of Texas has warmed twice as much as the eastern part.' Also 'summers are likely to become increasingly hot and dry'.",
+   "sourceUrl": "https://archive.epa.gov/epa/production/files/2016-09/documents/climate-change-tx.pdf",
+   "fix": ""
+  },
+  {
+   "place": "chisos-basin-tx",
+   "field": "profile.deepSections[0]",
+   "claim": "Chisos Mountains oak thought extinct, rediscovered May 2022",
+   "verdict": "correct",
+   "evidence": "Wikipedia Quercus tardifolia: 'the Chisos Mountains oak or lateleaf oak'; 'thought to be extinct, however on May 25, 2022, a remaining specimen was found' (Morton Arboretum). Quercus graciliformis (Chisos oak) 'found only in the Chisos Mountains' in the US (possibly Coahuila).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Quercus_tardifolia",
+   "fix": ""
+  },
+  {
+   "place": "chisos-basin-tx",
+   "field": "place.settlementsWithinZone[3]",
+   "claim": "Terlingua 78 (2020); earliest grave 1903; Día de los Muertos",
+   "verdict": "correct",
+   "evidence": "Wikipedia Terlingua: population 78 (2020); cinnabar/quicksilver mining district; 'Terlingua Cemetery, with the earliest grave dating to 1903... Dia de los Muertos is celebrated every year.' Distance: Terlingua 29.29917, -103.57944 is 27.3 km at 278° (W) from place coords.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Terlingua,_Texas",
+   "fix": ""
+  },
+  {
+   "place": "chisos-basin-tx",
+   "field": "profile.climateChange.keyShifts",
+   "claim": "Less rain in winter, spring, summer; longest dry period ≥3 days longer",
+   "verdict": "correct",
+   "evidence": "EPA Texas fact sheet: 'Average rainfall is likely to decrease during winter, spring, and summer. Seventy years from now, the longest period without rain each year is likely to be at least three days longer than it is today.'",
+   "sourceUrl": "https://archive.epa.gov/epa/production/files/2016-09/documents/climate-change-tx.pdf",
+   "fix": ""
+  },
+  {
+   "place": "chisos-basin-tx",
+   "field": "place.settlementsWithinZone[5]",
+   "claim": "Alpine 6,035 (2020); Big Bend Regional Medical Center 25 beds",
+   "verdict": "correct",
+   "evidence": "Wikipedia Alpine: population 6,035 at the 2020 census; Sul Ross State University; 'Big Bend Regional Medical Center is a 25-bed facility.' Distance: Alpine 30.37222, -103.66667 is 127.9 km at 344° (NNW) from place coords.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Alpine,_Texas",
+   "fix": ""
+  },
+  {
+   "place": "cumberland-island-ga",
+   "field": "profile.climateChange.outlook2050",
+   "claim": "EPA: higher temperatures, more severe floods, droughts, heavy rainstorms; heat illness",
+   "verdict": "correct",
+   "evidence": "EPA 2016 Georgia fact sheet (EPA 430-F-16-012), as summarised on Wikipedia: 'climate change will cause higher temperatures, and more severe flooding and droughts'; 'Climate change will also cause more severe flooding, droughts, and heavy rainstorms in Georgia'; heat-related illness risk. Could not open the EPA PDF (archive.epa.gov blocked for this session), so checked via Wikipedia's citation.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)",
+   "fix": ""
+  },
+  {
+   "place": "cumberland-island-ga",
+   "field": "place.thingsToDo[0]",
+   "claim": "Ferry from downtown St. Marys after check-in at the visitor center",
+   "verdict": "correct",
+   "evidence": "NPS Directions: the visitor center and ferry dock are on St. Marys Street in historic downtown St. Marys; the concessionaire ferry is the only public access. NPS FAQ/recreation.gov: passengers must check in at the Mainland Visitor Center before departure (NPS says one hour prior). Wikipedia Cumberland Island: Dungeness mansion burned in 1959.",
+   "sourceUrl": "https://www.nps.gov/cuis/planyourvisit/directions.htm",
+   "fix": ""
+  },
+  {
+   "place": "cumberland-island-ga",
+   "field": "place.growability.growsWell",
+   "claim": "Rabbiteye blueberries from the coastal flatwoods to the mountains",
+   "verdict": "correct",
+   "evidence": "UGA Extension Circular 946 'Home Garden Blueberries': rabbiteye is the best home-garden choice, native to Georgia, with varieties for the whole state 'from the coastal flatwoods to the mountain regions'; needs acid soil (pH 4.5-5.2) and very good drainage. The text's 'in acid sandy soil' fits.",
+   "sourceUrl": "https://fieldreport.caes.uga.edu/publications/C946/home-garden-blueberries/",
+   "fix": ""
+  },
+  {
+   "place": "cumberland-island-ga",
+   "field": "profile.deepSections[1]",
+   "claim": "Category 4 estimate; 4.9 m surge in Brunswick; Fernandina “nearly destroyed”",
+   "verdict": "correct",
+   "evidence": "Wikipedia 1898 Georgia hurricane: landfall on Cumberland Island 2 Oct; first thought Category 2, now Category 4 (135 mph); '16 ft (4.9 m)' surge in Brunswick; Oct 1898 Monthly Weather Review described Fernandina as 'nearly destroyed'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/1898_Georgia_hurricane",
+   "fix": ""
+  },
+  {
+   "place": "cumberland-island-ga",
+   "field": "place.thingsToDo[2]",
+   "claim": "No lifeguards; turtle nesting May–October",
+   "verdict": "correct",
+   "evidence": "NPS FAQ: swimming 'at your own risk because there are no lifeguards on the island'. NPS Sea Turtles page: interns patrol the beach for nests 'from May through October each year' (that window covers nesting and hatching). Wikipedia: beach 'over 17 miles (27 km)'. NPS gives 18 miles, so 27 km is on the low side but fine.",
+   "sourceUrl": "https://www.nps.gov/cuis/faqs.htm",
+   "fix": ""
+  },
+  {
+   "place": "cumberland-island-ga",
+   "field": "place.soil.notes",
+   "claim": "Forest soil sandy, well drained, leaches nutrients; shallow roots",
+   "verdict": "correct",
+   "evidence": "NPS Cumberland 'Maritime Forest': 'The sandy soil of the maritime forest does not hold nutrients well. Water leaches nutrients from the well-drained soil... the shallow layer of nutrients leads to many plants having shallow, spreading root systems.'",
+   "sourceUrl": "https://www.nps.gov/cuis/learn/nature/forests.htm",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 34,
+  "framing": 2
+ },
+ "notes": "Wave 7 (Juneau, Kailua-Kona, Yosemite Valley, Alta, Chisos Basin, Cumberland Island): 36 claims drawn at random (6 per place, seed 20261209, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 34 correct, 2 framing (5.6%): Yosemite's 2020 park closure credited to the Creek Fire alone (the NPS release names no fire; reports cite the Creek Fire and the SQF Complex), and Brighton given as northeast of Alta (61°, east-northeast). Both corrected. Kona Village's 1961 opening is disputed (the owner's fact sheet says 1965); kept with Wikipedia."
+}

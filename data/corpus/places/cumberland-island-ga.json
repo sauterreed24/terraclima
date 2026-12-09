@@ -1,0 +1,1559 @@
+{
+ "id": "cumberland-island-ga",
+ "group": "usa-9",
+ "place": {
+  "id": "cumberland-island-ga",
+  "tier": "A",
+  "country": "USA",
+  "region": "Georgia",
+  "municipality": "St. Marys",
+  "name": "Cumberland Island (St. Marys)",
+  "lat": 30.7206,
+  "lon": -81.5486,
+  "elevationM": 3,
+  "reliefContext": "St. Marys sits at an elevation of 3 m on the north bank of the St. Marys River near its mouth, on the flat Coastal Plain. Across Cumberland Sound, Cumberland Island rises from sea level to over 15 m at Terrapin Point and about 12 m in its centre, with dunes on the ocean side and salt marsh on the west.",
+  "biome": "Sea Island coast: live oak maritime forest, dunes and salt marsh on Cumberland Island, with longleaf pine flatwoods and maritime forest on the mainland",
+  "koppen": "Cfa",
+  "archetypes": [
+   "hurricane-coast"
+  ],
+  "drivers": [
+   "sea-breeze",
+   "hurricane-track",
+   "tropical-convection"
+  ],
+  "summaryShort": "The mainland ferry town for Cumberland Island, Georgia’s largest and southernmost barrier island: short mild winters, long humid summers with afternoon storms, and real hurricane exposure.",
+  "summaryImmersive": "The ferry leaves from the waterfront in downtown St. Marys, and day visitors land to walk under live oaks on Cumberland Island, where salt-laden wind keeps the canopy low and spreading and the branches carry Spanish moss and resurrection fern. The island has no bridge, no shops and 27 km of undeveloped beach; feral horses graze by the ruins of the Carnegie mansion at Dungeness. Back on the mainland, St. Marys is a small historic river town that has grown about fivefold since 1980, with the Navy’s submarine base next door. Winters are short and soft, with afternoons near 19 °C and frost on only about seven nights a year. Summers are long, near 32 °C by day and 23 °C at night, and wet from June to September, when afternoon storms build along the sea breeze. The water that makes it beautiful also brings the risk: the 1898 hurricane came ashore on this island, and in 2017 Irma’s surge and winds damaged docks and boats along the river.",
+  "whyDistinct": "St. Marys sits where the St. Marys River meets Cumberland Sound, sheltered behind Cumberland Island rather than on the open beach. In the editor’s reading the tidal river, sound and marsh around the town keep the air humid and soften the coldest nights, though no local measurement isolates that effect. The grid record, checked against the Fernandina Beach station, gives winter nights near 8 °C and about 320 frost-free days, against about 300 at Savannah. Summer heat is not cooled much: July afternoons reach about 33 °C, and the sea breeze mainly sets where afternoon storms form. Behind the island the town is probably spared the salt spray that prunes the beachfront forest, but not storm surge, which arrives through the sound and river.",
+  "climate": {
+   "tempHighC": [
+    17.8,
+    19.8,
+    22.7,
+    25.8,
+    29.3,
+    31.7,
+    32.9,
+    32.3,
+    30.2,
+    26.8,
+    22.5,
+    19.2
+   ],
+   "tempLowC": [
+    6.3,
+    8.2,
+    10.9,
+    14.3,
+    18.6,
+    22.1,
+    23.3,
+    23.4,
+    21.8,
+    17,
+    11.5,
+    8.3
+   ],
+   "precipMm": [
+    76.7,
+    83.8,
+    87.7,
+    78.4,
+    87.2,
+    160,
+    164.2,
+    187.3,
+    175.3,
+    99.7,
+    52.8,
+    79.9
+   ],
+   "annualPrecipMm": 1333,
+   "frostFreeDays": 320,
+   "gdd10": 3988,
+   "hardinessZone": "9a",
+   "diurnalSummerC": 9.4,
+   "diurnalWinterC": 11.3
+  },
+  "soil": {
+   "texture": "Deep, acid sands: excessively drained dune sands on the island’s ocean side, and fine sands with seasonally wet subsoils on the mainland flats",
+   "drainage": "good",
+   "phRange": [
+    4.5,
+    6.0
+   ],
+   "waterHolding": "low",
+   "notes": "The Park Service describes the island’s forest soil as sandy and well drained, leaching nutrients so that many plants root shallowly. Official series descriptions (seen through search results) class the coastal dune sand Fripp as excessively drained and Mandarin fine sand as somewhat poorly drained; Sapelo, a series first described in Camden County, is extremely to strongly acid unless limed. No published pH range for St. Marys was found; the range shown is an editor’s estimate."
+  },
+  "growability": {
+   "score": 74,
+   "hardinessZone": "9a",
+   "growsWell": [
+    "Satsuma mandarin (UGA says citrus is best adapted to the south and coastal zone of Georgia)",
+    "Figs",
+    "Muscadine grapes",
+    "Rabbiteye blueberries in acid sandy soil",
+    "Low-chill peaches such as Flordaprince-type varieties",
+    "Live oak, wax myrtle and beautyberry, native to the island’s forest and dunes"
+   ],
+   "tricky": [
+    "Sweet oranges and grapefruit, which UGA says need cold protection on the lower coast",
+    "Tomatoes in midsummer, when nights near 23 °C are above the 21 °C at which UGA says blossoms drop",
+    "Peach varieties with high winter-chill needs",
+    "Plants without salt tolerance near the open shore"
+   ],
+   "orchard": "Citrus, figs, muscadines and rabbiteye blueberries suit the long season and acid sand; UGA says satsumas, which need no pollinator, give the greatest success with citrus in Georgia. Choose low-chill peach varieties and give tender citrus cold protection in winter.",
+   "homeGarden": "The 2023 USDA map puts St. Marys in zone 9a, close to a 9b fringe along the river mouth. Sandy soil needs organic matter and steady watering; plant tomatoes early so they set fruit before midsummer nights turn too warm."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Lightning started the Whitney Fire in the island’s wilderness on 29 June 2019; it was contained at about 180 ha after rain. NPS treats fire as part of the island’s natural cycle and uses prescribed burns."
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "During Irma in September 2017 dozens of people in Camden County were rescued by boat from storm-surge and rainfall flooding, and docks and boats along the St. Marys River were heavily damaged."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "About 1,330 mm of rain falls in an average year and the longest dry spell is about 23 days; EPA expects more severe droughts in Georgia as warmer temperatures evaporate water faster."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The record averages about 10 days a year above 35 °C and about 137 nights above 20 °C, in humid air; EPA expects higher temperatures and more heat illness in Georgia."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Frost on about seven nights a year; the coldest night of an average year is about −4 °C."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The Bugaboo Fire, which began in the Okefenokee Swamp inland to the west, burned more than 240,000 ha in 2007; the West Mims Fire there burned about 62,000 ha in 2017, when news reports said ash reached Jacksonville."
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The 1898 hurricane, Georgia’s strongest on record, made landfall on Cumberland Island with winds estimated at 217 km/h; storms often recurve before reaching this coast, and Irma’s winds in 2017 damaged trees and power lines near St. Marys."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Flat Coastal Plain; no slopes to fail beyond eroding river and marsh banks."
+   },
+   "coastal": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "EPA expects the Georgia coast’s sea level to rise 0.3–1.2 m within a century; the gauge at Sea Camp Dock on Cumberland Island recorded a surge about 1 m high during Irma in 2017."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "savannah-ga",
+    "label": "Savannah, Georgia (up the coast)",
+    "note": "About 157 km north-northeast on the Savannah River: its record gives January nights near 5 °C and about 300 frost-free days, against about 6 °C and 320 days at St. Marys, with July afternoons near 33 °C in both."
+   },
+   {
+    "label": "Cumberland Island’s ocean side",
+    "note": "On the beach the primary dunes take the wind and waves and the trees nearest the shore grow short and squat in salt spray; St. Marys, behind the island, has no such exposure. No separate climate record exists for the island."
+   },
+   {
+    "label": "Okefenokee Swamp (inland)",
+    "note": "A peat-filled wetland of about 177,000 ha inland to the west, where the region’s largest fires have burned, including the Bugaboo Fire of 2007, the largest in Georgia and Florida history."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 48,
+   "microclimateUniqueness": 50,
+   "comfort": 64,
+   "resilience": 34,
+   "growability": 74,
+   "tradeoff": 58
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "St. Marys",
+    "role": "hub",
+    "population": "18,256 (2020)",
+    "note": "Chartered in 1787 on the St. Marys River; departure point for the Cumberland Island ferry, bordered by Naval Submarine Base Kings Bay."
+   },
+   {
+    "name": "Kingsland",
+    "role": "town",
+    "population": "18,337 (2020)",
+    "note": "About 14 km northwest on Interstate 95; State Route 40 links it to St. Marys."
+   },
+   {
+    "name": "Fernandina Beach",
+    "role": "town",
+    "population": "13,052 (2020)",
+    "note": "About 13 km southeast across the river on Amelia Island, Florida; the Fernandina Beach station is the check on this climate record."
+   },
+   {
+    "name": "Cumberland Island",
+    "role": "hamlet",
+    "note": "No town: a few private homes, the Greyfield Inn, built in 1900 as a Carnegie family home, and rangers who live on the island."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ferry to Cumberland Island and walk to the Dungeness ruins",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The concession ferry leaves downtown St. Marys after check-in at the visitor center; most day visitors see the feral horses near the ruins of the Carnegie mansion, which burned in 1959."
+   },
+   {
+    "label": "Tour Plum Orchard",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A Carnegie mansion dedicated in 1898 with about 2,000 m² of floor space; free ranger tours run daily."
+   },
+   {
+    "label": "Walk the undeveloped beach",
+    "kind": "water",
+    "season": "spring",
+    "note": "About 27 km of beach backed by mature dunes, with no lifeguards; sea turtles nest from May through October."
+   },
+   {
+    "label": "Visit the First African Baptist Church at the north end",
+    "kind": "culture",
+    "season": "shoulder seasons",
+    "note": "A one-room church founded in 1893 in the Settlement and rebuilt in the 1930s, at the island’s north end; plan a long day, since the Park Service gives distances one way and the sand road is slow."
+   },
+   {
+    "label": "Hike or bike the island’s trails and roads",
+    "kind": "trail",
+    "season": "winter",
+    "note": "More than 80 km of trails and roads; the sand Main Road can be soft for bikes, and repellent is advised for mosquitoes, gnats and ticks."
+   },
+   {
+    "label": "Camp at Sea Camp or in the wilderness",
+    "kind": "stargazing",
+    "season": "autumn",
+    "note": "Reservations through recreation.gov; NPS suggests the beach or open fields at night for the stars."
+   },
+   {
+    "label": "Crooked River State Park",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "About 14 km north of downtown: trails through longleaf pine flatwoods and old live oak maritime forest, and salt marsh along the river, with the tabby ruins of the McIntosh Sugarworks, built around 1825, nearby."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 50,
+   "accessFriction": 52,
+   "note": "At the 2020 census St. Marys had 7,787 housing units with a homeowner vacancy rate of 1.4%; the town is reached by State Route 40 from Interstate 95, its airport closed in 2017, and the island is reached only by passenger ferry or private boat.",
+   "sources": [
+    {
+     "label": "Wikipedia — St. Marys, Georgia (2020 census housing and transportation)",
+     "url": "https://en.wikipedia.org/wiki/St._Marys,_Georgia"
+    },
+    {
+     "label": "National Park Service — Cumberland Island basic information",
+     "url": "https://www.nps.gov/cuis/planyourvisit/basicinfo.htm"
+    }
+   ]
+  },
+  "relocationFit": [
+   "Navy and base families",
+   "retirees seeking mild winters",
+   "boaters and anglers",
+   "historic small-town living"
+  ],
+  "travelFit": [
+   "undeveloped beaches",
+   "wild horses",
+   "maritime forest",
+   "ruins and mansions",
+   "backcountry camping"
+  ],
+  "whoWouldLove": "People who want short, mild winters, a small historic river town, and a protected barrier island with empty beach, wild horses and old live oaks a ferry ride away.",
+  "whoMightNot": "Anyone who dislikes humid summer nights, biting insects and hurricane season, or who wants a big city, varied jobs beyond the base, or a home well above the reach of storm surge.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Soft, damp and green most of the year: winter afternoons near 19 °C with frost on only about seven nights, then long summers near 32 °C with warm, sticky nights and afternoon thunderstorms, and about 1,330 mm of rain, about half of it from June to September.",
+  "seasons": {
+   "winter": "Afternoons near 19 °C and nights near 8 °C, with frost on only about seven nights a year and no days with snow on the ground in the record. The water all around probably rounds off the coldest nights, though that softening is inferred rather than measured.",
+   "spring": "Afternoons climb from about 23 °C in March to 29 °C in May, and the three months bring only about 255 mm of rain. Warmth brings out mosquitoes, gnats and ticks, and the Park Service advises repellent on the island.",
+   "summer": "Afternoons near 32 °C, nights near 23 °C and about 10 days a year above 35 °C. June to September is the wet season, 160–185 mm a month, much of it in afternoon storms that build along sea-breeze boundaries. Sea turtles nest on the beach from May through October.",
+   "autumn": "September stays hot and wet, about 175 mm, in the heart of the season when tropical storms such as Irma in 2017 strike. By November afternoons ease to about 22 °C and nights to about 12 °C, and it is the driest month, at about 55 mm."
+  },
+  "travelerFit": "Most visitors come for a day on Cumberland Island: the passenger ferry from downtown St. Marys, the Dungeness ruins and horses, Plum Orchard tours and 27 km of undeveloped beach. There are no restaurants or shops on the island, so bring food and water.",
+  "residentFit": "It suits families tied to Kings Bay, retirees who want mild winters and a small historic downtown, and boaters, provided they plan for hurricanes, flood insurance and summer heat.",
+  "texture": "The low, watery setting that keeps winters easy brings the trade-offs: humid summer nights, biting insects, and a town at an elevation of 3 m on a tidal river, in a county where Irma’s surge and rain in 2017 forced dozens of boat rescues. The island’s quiet is protected wilderness, which also means no shops and a ferry timetable."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against GHCN-Daily USC00082944 (Fernandina Beach) (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Georgia",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/GA300_HS.png"
+   },
+   {
+    "label": "NWS Jacksonville — Post Tropical Cyclone Report, Hurricane Irma (September 2017)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/jax/TropicalEventSummary/Irma_PSH.pdf"
+   },
+   {
+    "label": "National Park Service — Cumberland Island basic information",
+    "kind": "other",
+    "url": "https://www.nps.gov/cuis/planyourvisit/basicinfo.htm"
+   },
+   {
+    "label": "National Park Service — Cumberland Island frequently asked questions",
+    "kind": "other",
+    "url": "https://www.nps.gov/cuis/faqs.htm"
+   },
+   {
+    "label": "National Park Service — Maritime forest, Cumberland Island",
+    "kind": "other",
+    "url": "https://www.nps.gov/cuis/learn/nature/forests.htm"
+   },
+   {
+    "label": "National Park Service — Beaches, Cumberland Island",
+    "kind": "other",
+    "url": "https://www.nps.gov/cuis/learn/nature/beaches.htm"
+   },
+   {
+    "label": "National Park Service — Salt marsh, Cumberland Island",
+    "kind": "other",
+    "url": "https://www.nps.gov/cuis/learn/nature/saltmarsh.htm"
+   },
+   {
+    "label": "National Park Service — Wildland fire, Cumberland Island",
+    "kind": "other",
+    "url": "https://www.nps.gov/cuis/learn/nature/wildlandfire.htm"
+   },
+   {
+    "label": "National Park Service — Whitney Fire contained (news release)",
+    "kind": "other",
+    "url": "https://www.nps.gov/cuis/learn/news/whitney-fire-contained.htm"
+   },
+   {
+    "label": "National Park Service Southeast Coast Network — Monitoring at Cumberland Island",
+    "kind": "other",
+    "url": "https://www.nps.gov/im/secn/cuis.htm"
+   },
+   {
+    "label": "National Park Service — Geodiversity Atlas, Cumberland Island National Seashore",
+    "kind": "usgs",
+    "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-cumberland-island-national-seashore-georgia.htm"
+   },
+   {
+    "label": "National Park Service — Places to go, Cumberland Island",
+    "kind": "other",
+    "url": "https://www.nps.gov/cuis/planyourvisit/placestogo.htm"
+   },
+   {
+    "label": "Wikipedia — St. Marys, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._Marys,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Cumberland Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cumberland_Island"
+   },
+   {
+    "label": "Wikipedia — 1898 Georgia hurricane",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1898_Georgia_hurricane"
+   },
+   {
+    "label": "Wikipedia — Climate change in Georgia (U.S. state) (EPA 2016 summary)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)"
+   },
+   {
+    "label": "Wikipedia — South Atlantic Bight",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Atlantic_Bight"
+   },
+   {
+    "label": "Wikipedia — Okefenokee Swamp",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okefenokee_Swamp"
+   },
+   {
+    "label": "Wikipedia — Naval Submarine Base Kings Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Naval_Submarine_Base_Kings_Bay"
+   },
+   {
+    "label": "Wikipedia — Plum Orchard",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Plum_Orchard"
+   },
+   {
+    "label": "Wikipedia — Crooked River State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crooked_River_State_Park"
+   },
+   {
+    "label": "USDA NRCS — Official series description: Fripp (via search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FRIPP.html"
+   },
+   {
+    "label": "University of Georgia Extension — Citrus Fruit for Southern and Coastal Georgia, B 804 (via search results)",
+    "kind": "other",
+    "url": "https://fieldreport.caes.uga.edu/publications/B804/citrus-fruit-for-southern-and-coastal-georgia/"
+   },
+   {
+    "label": "NWS Jacksonville — area forecast discussion on sea-breeze storms (via search results)",
+    "kind": "noaa",
+    "url": "https://forecast.weather.gov/product.php?site=NWS&issuedby=JAX&product=AFD"
+   },
+   {
+    "label": "USDA NRCS — Official series description: Mandarin (via search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MANDARIN.html"
+   },
+   {
+    "label": "USDA NRCS — Official series description: Sapelo (via search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SAPELO.html"
+   },
+   {
+    "label": "UGA Extension — Commercial Tomato Production Handbook, B 1312 (via search results)",
+    "kind": "other",
+    "url": "https://extension.uga.edu/publications/detail.html?number=B1312"
+   },
+   {
+    "label": "UGA Extension — Home Garden Muscadines, C 949 (via search results)",
+    "kind": "other",
+    "url": "https://fieldreport.caes.uga.edu/publications/C949/home-garden-muscadines/"
+   },
+   {
+    "label": "UGA Extension — Home Garden Blueberries, C 946 (via search results)",
+    "kind": "other",
+    "url": "https://extension.uga.edu/publications/detail.html?number=C946&title=Home+Garden+Blueberries"
+   },
+   {
+    "label": "UGA Extension — Home Garden Peaches, C 1063 (via search results)",
+    "kind": "other",
+    "url": "https://extension.uga.edu/publications/detail.html?number=C1063"
+   },
+   {
+    "label": "UGA Extension — Growing Fruits, C 1027-10 (via search results)",
+    "kind": "other",
+    "url": "https://extension.uga.edu/publications/detail.html?amp=&number=C1027-10&title=growing-fruits"
+   },
+   {
+    "label": "News4Jax — Lightning starts fire in Cumberland Island wilderness, 30 June 2019 (via search results)",
+    "kind": "other",
+    "url": "https://www.news4jax.com/news/2019/06/30/lightning-starts-fire-in-cumberland-island-wilderness"
+   },
+   {
+    "label": "National Park Service — Things to do, Cumberland Island",
+    "kind": "other",
+    "url": "https://www.nps.gov/cuis/planyourvisit/things2do.htm"
+   },
+   {
+    "label": "National Park Service — Directions, Cumberland Island",
+    "kind": "other",
+    "url": "https://www.nps.gov/cuis/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Wikipedia — Kingsland, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kingsland,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Fernandina Beach, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fernandina_Beach,_Florida"
+   },
+   {
+    "label": "Wikipedia — Savannah, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Savannah,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Sea breeze",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sea_breeze"
+   },
+   {
+    "label": "Wikimedia Commons — Inland forests at Cumberland Island National Seashore (NPS photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Inland_forests_at_Cumberland_Island_National_Seashore,_Georgia_(02035e11-a95d-4317-b748-2edfe96b6f4a).jpg"
+   },
+   {
+    "label": "Wikimedia Commons — The Dungeness dock, damaged in Matthew and Irma (NPS photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Dungeness_dock_-_already_damaged_during_Hurricane_Matthew_in_2016_-_sustained_additional_damage_during_Hurricane_Irma._(ae0685ce-1dd8-b71b-0bab-ff47aaee0a9b).JPG"
+   }
+  ],
+  "confidenceNotes": "Daymet grid checked against GHCN-Daily USC00082944 (FERNANDINA BEACH, 11 km, 22 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 1 %. No correction needed; grid values shown. Temperatures, rain, frost and heat-day counts are measured grid means. The hardiness zone is read from the 2023 USDA map. The ocean’s softening of winter nights is the editor’s inference from the setting, not a local measurement; risk levels, scores and the soil pH range are editorial estimates. The coldest night of an average year on the sheet (−3.7 °C) sits right at the 9a/9b boundary (−3.9 °C), and the USDA map shows a 9b fringe at the river mouth, so the zone is near its edge.",
+  "climateChange": {
+   "outlook2050": "EPA expects Georgia to see higher temperatures and more severe floods, droughts and heavy rainstorms. On this coast the larger change is the sea itself, raising every tide and surge. The local record shows little warming yet: the 1996–2025 means run 0.2 °C above the 1991–2020 normal for summer highs and 0.2 °C below it for January lows.",
+   "outlook2100": "EPA expects sea level one to four feet (0.3–1.2 m) higher within a century, submerging low land in south-eastern Georgia, with hurricane wind speeds and rainfall rates likely to increase. EPA expects coastal homes and infrastructure to flood more often as rising seas lift storm surges, which would include Irma-type surges along the St. Marys River.",
+   "keyShifts": [
+    {
+     "variable": "Sea level and storm surge",
+     "direction": "up",
+     "note": "EPA: 0.3–1.2 m of rise within a century, so storm surges ride higher."
+    },
+    {
+     "variable": "Hot days and warm nights",
+     "direction": "up",
+     "note": "EPA expects higher temperatures and more heat illness across Georgia."
+    },
+    {
+     "variable": "Hurricane wind and rainfall",
+     "direction": "up",
+     "note": "Likely to increase as the climate warms; whether recent intensification is a long-term trend is less certain."
+    },
+    {
+     "variable": "Drought and heavy rain",
+     "direction": "mixed",
+     "note": "EPA expects both more severe droughts and heavier rainstorms in Georgia."
+    }
+   ],
+   "resilienceNote": "Cumberland Island’s mature dune ridges block storms from the island interior and its salt marsh reduces flooding, but those marshes survive only if they build up as fast as the sea rises, and St. Marys itself sits at an elevation of 3 m on a tidal river."
+  },
+  "deepSections": [
+   {
+    "id": "between-sound-and-sea",
+    "title": "Between the sound and the sea",
+    "paragraphs": [
+     "The Georgia coast sits in the middle of a broad curve of shoreline, the Georgia Bight, where tides reach 1.8–3.0 m, far more than at either end of the curve. That range, with the low coast, is why salt marsh covers so much ground here: Cumberland Island National Seashore alone holds about 3,780 ha of it, on the island’s sheltered west side, flooded at high tide by water that brings nutrients in and flushes wastes out.",
+     "The ocean side works differently. Mature dunes stand in several ridges parallel to the beach, covered in sea oats, and the Park Service describes them as a barrier that keeps storms from flooding the interior. Behind them, salt spray stunts the trees nearest the beach and prunes the live oak canopy into low, spreading shapes. St. Marys, across the sound, has the tidal water and humidity of this setting without the spray."
+    ]
+   },
+   {
+    "id": "a-ledger-of-storms",
+    "title": "A ledger of storms",
+    "paragraphs": [
+     "Hurricanes often recurve before reaching north Florida and Georgia, so landfalls here are rarer than elsewhere on this curve of coast, from the Carolinas to central Florida. When one does arrive it can be severe. The 1898 hurricane made landfall on Cumberland Island, later estimated at Category 4 strength; it pushed a 4.9 m surge into Brunswick and was described as having nearly destroyed Fernandina, across the river mouth from St. Marys.",
+     "In 1964 nearly 100 residents sheltered at the Army terminal at Kings Bay as Hurricane Dora struck. Matthew in 2016 damaged the Dungeness dock on the island, and Irma in September 2017 damaged it again. During Irma, surge and rain flooded parts of Camden County, dozens of people were rescued by boat, and a marina in St. Marys was heavily damaged along with docks and boats on the river."
+    ]
+   },
+   {
+    "id": "fire-on-a-wet-coast",
+    "title": "Fire on a wet coast",
+    "paragraphs": [
+     "Rain falls generously, but this is fire country. Longleaf pines on Cumberland Island need fire to clear the ground for their seeds, and without fire broadleaf trees such as oaks and hickories take their place. After a prescribed burn in Stafford Woods in February 2016, researchers counted 15 new gopher tortoise burrows where they had found only five before; as many as 300 other kinds of animals use those burrows.",
+     "Lightning started the Whitney Fire in the island’s wilderness on 29 June 2019. It burned about 180 ha and was declared fully contained after about 45 mm of rain, and a fuel break the park had cleared along North Cut Road protected historic buildings and homes to the north. Inland, the Okefenokee Swamp has burned on a far larger scale, in 2007, 2011 and 2017, and in the editor’s reading its smoke is the larger airborne risk for the coast."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "St. Marys lies on a tidal river behind Georgia’s largest barrier island, and much of its weather follows from that water. The town is ringed by river, sound and marsh, and the record shows frost on only about seven nights a year; the editor reads the water as softening the coldest nights, though no local study measures it. In summer the land heats faster than the sea, the sea breeze pushes inland, and afternoon storms form along its front. The same low ground and open water leave the town exposed to storm surge when a hurricane comes ashore on this coast.",
+  "history": [
+   "People have lived on Cumberland Island for about 4,000 years. In the 16th and 17th centuries it was home to the Mocama, a Timucua-speaking people; the Tacatacuru chiefdom had its main village toward the island’s south end. Spain founded the mission of San Pedro de Mocama there in 1603, but pirate raids in 1683 and 1684 ended the missions. The island’s English name was suggested by Toonahowi, a young Yamacraw, in honour of the Duke of Cumberland.",
+   "The island’s live oak was prized for shipbuilding, and by 1802 an estimated 80% of it had been cut. Planters grew Sea Island cotton, indigo and rice with enslaved labour; the Millers held 210 people in slavery on their plantation. On the mainland, St. Marys was chartered in 1787, and the Treaty of Colerain with the Creek Nation was signed just upriver in 1796. In the 20th century the Gilman paper mill dominated the town from 1941 until it closed in 2002.",
+   "Freed people, many of them farmers, lived at Brick Hill on the island from 1862 to 1891, and in the 1880s a community of Black workers formed at the Settlement, where the First African Baptist Church was founded in 1893. Black residents of the north end staffed the island’s hotel at High Point as waiters, cooks, laundresses and drivers. Today St. Marys has 18,256 people (2020), about five times its 1980 population, and the submarine base next door is its largest employer."
+  ],
+  "deepTitle": "Seashore and base",
+  "deep": [
+   "In the 1880s Thomas and Lucy Carnegie bought land on Cumberland for a winter retreat and built a new Dungeness, a 59-room mansion served by about 200 workers. The family came to own 90% of the island and built further houses for their children, among them Plum Orchard, dedicated in 1898, and Greyfield, built in 1900. Dungeness stood empty after the Depression and burned in 1959.",
+   "In 1968 Carnegie heirs sold about 1,200 ha to the developer Charles Fraser, who had built on Hilton Head Island. His meetings with the Sierra Club’s David Brower on the island became part of John McPhee’s book Encounters with the Archdruid. A coalition of island families and conservation groups pushed Fraser to sell, and on 23 October 1972 President Nixon signed the bill creating Cumberland Island National Seashore.",
+   "The seashore now covers about 14,709 ha, including about 3,577 ha of designated wilderness, the largest on any east coast barrier island. It was made part of the Carolinian–South Atlantic Biosphere Reserve in 1986, and two archaeological districts, Table Point and Rayfield, are on the National Register of Historic Places.",
+   "Across the sound the Army built an ammunition terminal at Kings Bay between 1955 and 1958, though it never served its main purpose. The Navy chose the site in 1976 and established a submarine support base there in 1978; it is now home port for the Atlantic fleet’s ballistic-missile submarines. Security concerns about the base closed the St. Marys airport in 2017."
+  ]
+ },
+ "hero": {
+  "file": "Inland forests at Cumberland Island National Seashore, Georgia (02035e11-a95d-4317-b748-2edfe96b6f4a).jpg",
+  "alt": "Inland forest on Cumberland Island National Seashore, Georgia"
+ },
+ "verification": {
+  "checkedOn": "2026-12-09",
+  "claims": [
+   {
+    "field": "place.climate",
+    "claim": "Monthly highs, lows, precipitation, 1,333 mm annual, 320 frost-free days, GDD 3,988, diurnal 9.4/11.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sheet values match place.climate exactly.",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 19 °C, nights near 8 °C, frost on about seven nights, no snow-on-ground days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 18.9, meanLowC 7.6; frostDays 7.3; snowpackDays 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 32 °C, nights near 23 °C, about 10 days above 35 °C, 160–185 mm a month June–September",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 32.3, meanLowC 22.9; daysAbove35C 10.1; Jun 160, Jul 164.2, Aug 187.3, Sep 175.3 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "23 °C in March to 29 °C in May; about 255 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar high 22.7, May 29.3; spring precipMm 253.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September about 175 mm; November about 22 °C / 12 °C and about 55 mm, the driest month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep 175.3 mm; Nov high 22.5, low 11.5, 52.8 mm (lowest month)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "About 1,330 mm, about half June–September",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1333; Jun–Sep total 686.8 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 10 days above 35 °C and about 137 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 10.1, nightsAbove20C 137.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet: coldest night of an average year −3.7 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Longest dry spell about 23 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet: longest dry spell 23.2 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Winter nights near 8 °C, about 320 frost-free days, July afternoons about 33 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanLowC 7.6; frostFreeDays 320; Jul high 32.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "+0.2 °C summer highs and −0.2 °C January lows against 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2, janLowDeltaC −0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Coldest month mean about 12 °C, warmest about 28 °C, no dry season (driest month 52.8 mm)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+    "quote": "St. Marys has a humid subtropical climate (Cfa) with long, hot summers and short, mild winters.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Savannah record: January nights near 5 °C, about 300 frost-free days, July afternoons near 33 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "savannah-ga atlas record: Jan low 5, Jul high 33, frostFreeDays 300",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "30.7206, −81.5486",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+    "quote": "Coordinates: 30°43′14″N 81°32′55″W / 30.72056°N 81.54861°W",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "3 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+    "quote": "elevation_m 3, elevation_ft 10",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "St. Marys, Camden County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+    "quote": "St. Marys is a city in Camden County, Georgia ... located on the southern border of Camden County on the St. Marys River.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "North bank of the St. Marys River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+    "quote": "St. Marys is located along the southern border of Camden County on the north bank of the St. Marys River.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "18,256 (2020); ferry departure point; bordered by Kings Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+    "quote": "It had a population of 18,256 at the 2020 census ... St. Marys is the ferry departure point ... It is bordered by Kings Bay Naval Submarine Base",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Chartered in 1787",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+    "quote": "signed a charter for \"a town on the St. Marys\" on November 20, 1787",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Grown about fivefold since 1980",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+    "quote": "1980 3,596 ... 2020 18,256",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Submarine base is the largest employer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+    "quote": "The city's largest current employer is the nearby Naval Submarine Base Kings Bay",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Treaty of Colerain 1796 just upriver; Gilman mill 1941–2002",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+    "quote": "On June 29, 1796, the Treaty of Colerain was signed just up the river ... opened a kraft paper mill in the city in 1941 ... closed in 2002",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "7,787 housing units, homeowner vacancy 1.4 %; SR 40 to I-95; airport closed 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Marys,_Georgia",
+    "quote": "There were 7,787 housing units ... The homeowner vacancy rate was 1.4% ... St. Marys Airport, was permanently closed on July 14, 2017, due to security concerns",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Largest and southernmost barrier island of Georgia",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-cumberland-island-national-seashore-georgia.htm",
+    "quote": "CUIS is the largest and southernmost of Georgia’s Golden Isles",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Largest barrier island (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/im/secn/cuis.htm",
+    "quote": "Cumberland Island is the largest barrier island along Georgia’s coast",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Sea level to over 15 m at Terrapin Point, 12 m in the centre",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/im/secn/cuis.htm",
+    "quote": "Elevation ranges ... from sea level to over 15 meters (50 feet) on the northwestern corner of the island (Terrapin Point) and 12 meters (40 feet) within the central portion",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "No bridge; 27 km of beach",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cumberland_Island",
+    "quote": "There is no bridge to the island ... its beach, which stretches over 17 miles (27 km)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Live oaks salt-pruned low and spreading, with Spanish moss and resurrection fern",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/learn/nature/forests.htm",
+    "quote": "Their branches are often covered with Spanish moss, resurrection ferns ... growth of the trees is stunted, causing branches to grow outward rather than upward",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Feral horses by the Dungeness ruins; no shops",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/faqs.htm",
+    "quote": "most day visitors see horses by the Dungeness Ruins ... There are no restaurants or shops on the island",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "1898 hurricane came ashore on the island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1898_Georgia_hurricane",
+    "quote": "it made landfall on Cumberland Island in Camden County, Georgia, causing record storm surge flooding",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Strongest on record in Georgia; landfall winds estimated 217 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1898_Georgia_hurricane",
+    "quote": "the strongest on record in the state ... The hurricane made landfall on Cumberland Island with winds estimated at 135 mph (217 km/h).",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Category 4 estimate; 4.9 m surge in Brunswick; Fernandina “nearly destroyed”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1898_Georgia_hurricane",
+    "quote": "A storm surge of 16 ft (4.9 m) was observed in Brunswick ... described Fernandina as \"nearly destroyed\"",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Storms usually recurve before reaching north Florida and Georgia",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Atlantic_Bight",
+    "quote": "except in Northern Florida and Georgia where seasonal steering patterns usually cause storms to recurve before encountering land",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Georgia Bight tides 1.8–3.0 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Atlantic_Bight",
+    "quote": "Tidal ranges are only 2 feet (0.61 m) at the extremes of the bight ... but reach 6 to 10 feet (1.8 to 3.0 m) along the Georgia coast",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "High tidal range and low coast explain extensive marsh; 3,780 ha of marsh on the west side",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/learn/nature/saltmarsh.htm",
+    "quote": "This is because Georgia has a high tidal range ... and a low elevation along the coast ... Cumberland Island National Seashore has 9,341 acres of salt marsh.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Mature dune ridges with sea oats act as a storm barrier; salt spray stunts nearest trees",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/learn/nature/beaches.htm",
+    "quote": "These dunes form a high ridge that serves as a barrier to storms, preventing the interior of the island from flooding ... trees nearest the beach grow short and squat",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Dunes take wind and waves; trees nearest the shore short in salt spray",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/learn/nature/beaches.htm",
+    "quote": "The large dunes of Cumberland island block wind and waves ... The trees nearest the beach grow short and squat due to the effect of salt spray.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Salt marsh reduces floods; marshes must grow as fast as the sea rises",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/im/secn/cuis.htm",
+    "quote": "The marshes must grow at a rate equal to or greater than the rate of sea level rise, or they will eventually disappear.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Irma: dozens rescued by boat in Camden County; Langs Marine in St. Marys heavily damaged",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/jax/TropicalEventSummary/Irma_PSH.pdf",
+    "quote": "DOZENS OF PEOPLE WERE RESCUED BY BOATS DUE TO STORM SURGE AND RAINFALL FLOODING. LANGS MARINE IN ST. MARYS WAS HEAVILY DAMAGED",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Irma damaged trees and power lines near St. Marys",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/jax/TropicalEventSummary/Irma_PSH.pdf",
+    "quote": "TREES AND POWER LINES WERE DAMAGED NEAR SAINT MARYS DUE TO TROPICAL STORM FORCE WINDS",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Sea Camp Dock gauge about 1 m of surge in Irma",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/jax/TropicalEventSummary/Irma_PSH.pdf",
+    "quote": "CAMDEN G SEA CAMP DOCK O 3.13 3.13 11/0600",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "EPA: 0.3–1.2 m of sea-level rise within a century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)",
+    "quote": "Sea levels are expected to rise one to four feet in the next century ... causing coastal areas in southeastern Georgia to be submerged.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "EPA: higher temperatures, more severe floods, droughts, heavy rainstorms; heat illness",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)",
+    "quote": "climate change will cause higher temperatures, and more severe flooding and droughts ... increase the risk of heat stroke",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Hurricane wind speeds and rainfall rates likely to increase; trend uncertain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)",
+    "quote": "scientists are not sure whether the recent intensification reflects a long-term trend. Nevertheless, hurricane wind speeds and rainfall rates are likely to increase",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Coastal homes flood more often as surges rise with the sea",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)",
+    "quote": "coastal homes and infrastructure will flood more often as sea level rises, because storm surges will become higher as well",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "EPA: more severe droughts as warmer temperatures evaporate water faster",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Georgia_(U.S._state)",
+    "quote": "Warmer temperatures will evaporate water faster, leading to dryer conditions",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Bugaboo Fire >240,000 ha in 2007; West Mims about 62,000 ha in 2017; ash reached Jacksonville (headline)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okefenokee_Swamp",
+    "quote": "Bugaboo Fire, the fire burned more than 600,000 acres (240,000 ha) ... West Mims Fire, which burned about 152,000 acres (62,000 ha) ... ash reaches Jacksonville",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Okefenokee 177,000 ha peat wetland; Bugaboo largest fire in Georgia and Florida history",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okefenokee_Swamp",
+    "quote": "a shallow, 438,000-acre (177,000 ha), peat-filled wetland ... remains the largest wildfire in both Georgia and Florida history",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Okefenokee fires in 2007, 2011 and 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okefenokee_Swamp",
+    "quote": "In 2011, the Honey Prairie Fire consumed 309,200 acres ... In April 2017 a lightning strike started the West Mims Fire",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Whitney Fire: lightning, 29 June, wilderness, contained at 441 acres (about 180 ha) after 1.77 in rain; fuel break on North Cut Road",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/learn/news/whitney-fire-contained.htm",
+    "quote": "100 percent containment status at 441 acres ... approximately 1.77 inches ... ignited by a lightning strike the early morning of June 29th within the Cumberland Island Wilderness",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Whitney Fire year 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.news4jax.com/news/2019/06/30/lightning-starts-fire-in-cumberland-island-wilderness",
+    "quote": "Lightning starts fire in Cumberland Island wilderness (news4jax, 30 June 2019)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Fire is part of the natural cycle; prescribed burns used",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/learn/news/whitney-fire-contained.htm",
+    "quote": "Fire is a part of Cumberland Island’s ecosystem and occurs at regular intervals as part of the natural fire cycle.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Longleaf needs bare soil cleared by fire; broadleaf succession; Stafford Woods burn Feb 2016, burrows 5 to 15; 300 species use burrows",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/learn/nature/wildlandfire.htm",
+    "quote": "first burn in February of 2016 ... only found five burrows ... recruitment of 15 burrows ... as many as 300 other animals use their burrows",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "4,000 years; Mocama, Timucua; Tacatacuru village to the south; San Pedro de Mocama 1603; pirate attacks 1683, 1684",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cumberland_Island",
+    "quote": "settled there as early as 4,000 years ago ... San Pedro de Mocama, in 1603 ... In 1683, French pirates attacked ... An attack in 1684",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Name suggested by Toonahowi for the Duke of Cumberland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cumberland_Island",
+    "quote": "given by a young Yamacraw named Toonahowi ... named for William Augustus, the 13-year-old Prince William, Duke of Cumberland",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "By 1802 an estimated 80 % of live oaks harvested",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/learn/nature/forests.htm",
+    "quote": "By 1802, an estimated 80% of live oaks on the island had been harvested.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Millers held 210 enslaved people; Sea Island cotton, indigo, rice",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cumberland_Island",
+    "quote": "They held a total of 210 slaves to work the plantation ... indigo, rice, and food crops were also grown",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Brick Hill 1862–1891; the Settlement 1880s; First African Baptist Church 1893, rebuilt 1930s; hotel staff",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cumberland_Island",
+    "quote": "Brick Hill area of the island between 1862 and 1891 ... The First African Baptist Church, established in The Settlement in 1893, was rebuilt in the 1930s",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Carnegies 1880s; 59-room Dungeness; 200 servants; 90 % ownership; Greyfield 1900; burned 1959",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cumberland_Island",
+    "quote": "Dungeness was designed as a 59-room castle ... 200 servants ... It burned in a 1959 fire ... The Carnegie family owned 90% of the island.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "1968 sale of 3,000 acres to Charles Fraser; Brower; McPhee; Nixon signed 23 October 1972",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cumberland_Island",
+    "quote": "in October 1968, Carnegie descendants sold three thousand acres ... to ... Charles Fraser ... signed by President Richard Nixon on October 23, 1972",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "14,709 ha; 3,577 ha wilderness, largest on any east coast barrier island; biosphere reserve 1986",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-cumberland-island-national-seashore-georgia.htm",
+    "quote": "about 14,709 hectares ... approximately 3,577 hectares (8,840 acres) of designated wilderness, the largest of any east coast barrier island",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Table Point and Rayfield archaeological districts on the National Register",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/nps-geodiversity-atlas-cumberland-island-national-seashore-georgia.htm",
+    "quote": "Two archeological districts in CUIS (Table Point and Rayfield) are in the National Register",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Plum Orchard dedicated 1898",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Plum_Orchard",
+    "quote": "it was formally dedicated on October 6, 1898",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Army terminal 1955–1958 never used for its purpose; Navy selected 1976; base established 1978; Atlantic ballistic-missile home port",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Naval_Submarine_Base_Kings_Bay",
+    "quote": "Construction began in 1955 and was completed in 1958 ... Kings Bay was selected in November 1976 ... established in a developmental status 1 July 1978",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "1964 Dora: nearly 100 residents sheltered at Kings Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Naval_Submarine_Base_Kings_Bay",
+    "quote": "In 1964, as Hurricane Dora hammered the area, nearly 100 area residents were sheltered aboard base.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Dungeness dock damaged by Matthew 2016 and again by Irma",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Dungeness_dock_-_already_damaged_during_Hurricane_Matthew_in_2016_-_sustained_additional_damage_during_Hurricane_Irma._(ae0685ce-1dd8-b71b-0bab-ff47aaee0a9b).JPG",
+    "quote": "The Dungeness dock - already damaged during Hurricane Matthew in 2016 - sustained additional damage during Hurricane Irma.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Ferry from downtown St. Marys after check-in at the visitor center",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/planyourvisit/basicinfo.htm",
+    "quote": "A concession operated passenger ferry departs from downtown St. Marys ... Check in begins at the Visitor Center 1 hour before departure time.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "22,000 sq ft (about 2,000 m²) Plum Orchard; free daily tours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/planyourvisit/placestogo.htm",
+    "quote": "Take a tour of the 22,000 square foot Plum Orchard Mansion",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Daily free ranger tours of Plum Orchard",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/faqs.htm",
+    "quote": "Plum Orchard tours are offered daily at 11 am, 1 pm, and 2 pm ... All ranger-led tours and programs are free",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "No lifeguards; turtle nesting May–October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/faqs.htm",
+    "quote": "there are no lifeguards on the island ... Sea turtle nesting season occurs from May through October each year.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "One-room church; distances one way; sand road soft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/planyourvisit/placestogo.htm",
+    "quote": "A one room church that embodies the story of island residents",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "More than 80 km of trails and roads; sand main road soft for bikes; repellent advised",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/faqs.htm",
+    "quote": "mileages below are one-way. The main road is graded with sand and can become bumpy and soft ... Bug repellent is recommended",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Over 50 miles of trails and roads",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/planyourvisit/basicinfo.htm",
+    "quote": "There are over 50 miles of trails and roads as well as 18 miles of beach.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Camping via recreation.gov; beach or fields at night for stars",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/planyourvisit/things2do.htm",
+    "quote": "make your reservation online through Recreation.gov ... Visit the beach or fields at night to catch a starry display",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Crooked River State Park: longleaf pine flatwoods, live oak maritime forest, salt marsh; McIntosh Sugarworks c. 1825 nearby",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crooked_River_State_Park",
+    "quote": "Nearby are the ruins of the McIntosh Sugarworks, a tabby mill built around 1825 ... longleaf pine flatwoods ... old-growth live oak maritime forest",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Greyfield built 1900, now an inn; some rangers live on the island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cumberland_Island",
+    "quote": "Greyfield, built in 1900, now a private inn owned by the Carnegie family.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Some rangers live on the island",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/faqs.htm",
+    "quote": "Some rangers live on the island and some go back and forth from the mainland.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Kingsland 18,337 (2020), on I-95, about 14 km northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kingsland,_Georgia",
+    "quote": "The population was 18,337 at the 2020 census ... Interstate 95 runs through the eastern part of the city",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Fernandina Beach 13,052 (2020) on Amelia Island, about 13 km southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fernandina_Beach,_Florida",
+    "quote": "situated on Amelia Island ... As of the 2020 census, Fernandina Beach had a population of 13,052.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Island reached only by passenger ferry or private boat",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/planyourvisit/directions.htm",
+    "quote": "The only way to get to the island is by passenger ferry (not a car ferry) or private boat.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Savannah on the Savannah River, about 157 km north-northeast (computed from coordinates)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "quote": "Established in 1733 on the Savannah River, it is the oldest city in the state",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Live oak maritime forest, saw palmetto, salt marsh on west side",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/learn/nature/forests.htm",
+    "quote": "Maritime forests are surrounded by dunes on one side, and salt marsh on the other",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Afternoon storms develop along inland-moving sea breezes in NE Florida and SE Georgia",
+    "verdict": "supported",
+    "sourceUrl": "https://forecast.weather.gov/product.php?site=NWS&issuedby=JAX&product=AFD",
+    "quote": "isolated to scattered showers and storms develop along the inland-moving sea breezes in the late morning into afternoon",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.why",
+    "claim": "Land heats faster than the sea; sea-breeze front can trigger thunderstorms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sea_breeze",
+    "quote": "Since land heats up much faster than water ... if the air is humid and unstable, the front can sometimes trigger thunderstorms",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "9a, near a 9b fringe at the river mouth",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/GA300_HS.png",
+    "quote": "2023 USDA map: Camden County shaded 9a (20 to 25 °F); lighter 9b patches at the St. Marys River mouth and south tip of Cumberland Island",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Forest soil sandy, well drained, leaches nutrients; shallow roots",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/learn/nature/forests.htm",
+    "quote": "the sandy soil of the maritime forest does not hold nutrients well. Water leaches nutrients from the well-drained soil.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Fripp: very deep, excessively drained dune sands",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FRIPP.html",
+    "quote": "very deep, excessively drained soils, formed in coastal sands near beaches, on undulating to steep dunes",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Mandarin: somewhat poorly drained",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MANDARIN.html",
+    "quote": "The official series sheet lists drainage as somewhat poorly drained.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Sapelo first described in Camden County; extremely to strongly acid unless limed",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SAPELO.html",
+    "quote": "The series was established in Camden County, Georgia ... soil reaction is extremely acid to strongly acid, except where limed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Citrus best adapted to south and coastal Georgia; satsumas most successful, no pollinator; oranges and grapefruit need cold protection",
+    "verdict": "supported",
+    "sourceUrl": "https://fieldreport.caes.uga.edu/publications/B804/citrus-fruit-for-southern-and-coastal-georgia/",
+    "quote": "Citrus is best adapted to Zone A, which covers the south and coastal parts ... the highest degree of success ... will be with satsumas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Tomato blossom drop above 70 °F (21 °C) at night",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.uga.edu/publications/detail.html?number=B1312",
+    "quote": "Nighttime temperatures above 70 degrees F. will cause blossom drop, which in turn will reduce yields.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Muscadines best suited to the Piedmont and Coastal Plain",
+    "verdict": "supported",
+    "sourceUrl": "https://fieldreport.caes.uga.edu/publications/C949/home-garden-muscadines/",
+    "quote": "muscadines are best suited to the Piedmont and Coastal Plain",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Rabbiteye blueberries from the coastal flatwoods to the mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.uga.edu/publications/detail.html?number=C946&title=Home+Garden+Blueberries",
+    "quote": "varieties that can be produced across the state from the coastal flatwoods to the mountain regions",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Figs hardy over most of Georgia",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.uga.edu/publications/detail.html?amp=&number=C1027-10&title=growing-fruits",
+    "quote": "figs ... cold hardiness rated \"Most of Georgia\"",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Low-chill Flordaprince-type peaches",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.uga.edu/publications/detail.html?number=C1063",
+    "quote": "Flordaprince-type varieties ... Low chill, < 600 hr",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Wax myrtle and beautyberry in the interdune meadows",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cuis/learn/nature/beaches.htm",
+    "quote": "Berry producing plants such as wax myrtle and beauty berry abound in the interdune meadows",
+    "via": "page"
+   },
+   {
+    "field": "hero.file",
+    "claim": "Public-domain NPS photo; description names Cumberland Island",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inland_forests_at_Cumberland_Island_National_Seashore,_Georgia_(02035e11-a95d-4317-b748-2edfe96b6f4a).jpg",
+    "quote": "Inland forests at Cumberland Island National Seashore, Georgia ... Forests on Cumberland Island. ... Public domain",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "The ferry leaves from the foot of St. Marys Street,",
+    "now": "The ferry leaves from the waterfront in downtown St. Marys,",
+    "why": "NPS places the visitor center and ferry dock on St. Marys Street downtown; “foot of the street” is not stated."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and Irma’s surge flooded the waterfront in 2017.",
+    "now": "and in 2017 Irma’s surge and winds damaged docks and boats along the river.",
+    "why": "The NWS Irma report describes damage to docks, piers and boats along the river, not waterfront flooding in the town."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Behind the island the town escapes the salt spray",
+    "now": "Behind the island the town is probably spared the salt spray",
+    "why": "Inference from the NPS description of beachfront salt spray; no source addresses the town."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "excessively drained dune and ridge sands on the island and higher ground",
+    "now": "excessively drained dune sands on the island’s ocean side",
+    "why": "The Cainhoy (ridge sand) description could not be confirmed; Fripp confirms dune sands."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Fripp and Cainhoy as excessively drained … Sapelo are very strongly acid",
+    "now": "Fripp as excessively drained … Sapelo … extremely to strongly acid unless limed",
+    "why": "Cainhoy not confirmed; the Sapelo series summary gives a range, extremely acid to strongly acid."
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "UGA names the coastal zone the best adapted in Georgia for citrus",
+    "now": "UGA says citrus is best adapted to the south and coastal zone of Georgia",
+    "why": "UGA B 804 names a south-and-coastal zone, not the coast alone."
+   },
+   {
+    "field": "place.growability.growsWell[4]",
+    "was": "Peaches and nectarines bred for south Georgia’s mild winters",
+    "now": "Low-chill peaches such as Flordaprince-type varieties",
+    "why": "The UGA new-varieties article could not be confirmed; UGA’s home peach guide lists low-chill Flordaprince types."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "nights near 23 °C approach the level at which UGA says fruit set stops",
+    "now": "nights near 23 °C are above the 21 °C at which UGA says blossoms drop",
+    "why": "UGA’s tomato handbook puts blossom drop at night temperatures above 70 °F (21 °C), not 75 °F."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "satsumas need no pollinator and are the usual citrus choice in UGA’s coastal advice",
+    "now": "UGA says satsumas, which need no pollinator, give the greatest success with citrus in Georgia",
+    "why": "Matched to UGA B 804 wording."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "at the edge of a 9b fringe",
+    "now": "close to a 9b fringe",
+    "why": "Map reading at this scale cannot place the town exactly on the boundary."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "as warmer air dries soils",
+    "now": "in Georgia as warmer temperatures evaporate water faster",
+    "why": "EPA’s soil-drying statement is for non-coastal areas."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "when ash reached Jacksonville",
+    "now": "when news reports said ash reached Jacksonville",
+    "why": "Only a cited newspaper headline supports the ash claim."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "on a river bluff",
+    "now": "on the Savannah River",
+    "why": "Wikipedia states Savannah was established on the Savannah River; bluff not checked."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "free ranger tours run daily, staff permitting",
+    "now": "free ranger tours run daily",
+    "why": "NPS gives a daily Plum Orchard schedule; “staff permitting” applies to Dungeness tours."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "and the tabby ruins of the McIntosh Sugarworks",
+    "now": "with the tabby ruins of the McIntosh Sugarworks … nearby",
+    "why": "Wikipedia places the sugarworks near the park, not in it."
+   },
+   {
+    "field": "experience.feel",
+    "was": "most of it from June to September",
+    "now": "about half of it from June to September",
+    "why": "June–September is 687 of 1,333 mm on the sheet (52 %)."
+   },
+   {
+    "field": "experience.texture",
+    "was": "a town … on a tidal river, where Irma’s surge and rain in 2017 forced dozens of boat rescues",
+    "now": "… in a county where Irma’s surge and rain …",
+    "why": "The NWS report places the rescues in Camden County, not specifically in St. Marys."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Higher seas would make Irma-type flooding of the St. Marys waterfront more frequent.",
+    "now": "EPA expects coastal homes and infrastructure to flood more often …",
+    "why": "Tied to EPA’s statement; Irma damage was along the river, not documented waterfront flooding."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "flooded twice a day",
+    "now": "flooded at high tide",
+    "why": "NPS says the low marsh floods 6–8 hours a day and the high marsh only at the highest tides."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "rarer than in the Carolinas or peninsular Florida",
+    "now": "rarer than elsewhere on this curve of coast, from the Carolinas to central Florida",
+    "why": "The source compares northern Florida and Georgia with the rest of the bight (Cape Fear to Cape Canaveral)."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "when fire was suppressed broadleaf trees crowded in",
+    "now": "without fire broadleaf trees such as oaks and hickories take their place",
+    "why": "NPS states this as the general succession principle, not as an observed island event."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "It spread to about 180 ha before about 45 mm of rain helped crews contain it",
+    "now": "It burned about 180 ha and was declared fully contained after about 45 mm of rain",
+    "why": "NPS says growth had already stopped for several days before the rain."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "its smoke is the bigger airborne risk for the coast",
+    "now": "in the editor’s reading its smoke is the larger airborne risk",
+    "why": "Editorial judgement, not a sourced statement."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "210 people in slavery at Dungeness",
+    "now": "210 people in slavery on their plantation",
+    "why": "Wikipedia gives 210 for the Millers’ plantation, not specifically Dungeness."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "After the Civil War freed people farmed at Brick Hill … from 1862",
+    "now": "Freed people, many of them farmers, lived at Brick Hill … from 1862",
+    "why": "1862 is during the Civil War, so “after the Civil War” contradicted the date."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "staffed its hotel",
+    "now": "staffed the island’s hotel at High Point",
+    "why": "“its” referred to the Settlement; Wikipedia places the hotel at High Point."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Forests on Cumberland Island, Georgia (National Park Service photograph, public domain)",
+    "now": "Inland forest on Cumberland Island National Seashore, Georgia",
+    "why": "Alt text limited to the Commons title and description."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "recorded about 1 m of surge during Irma",
+    "now": "recorded a surge about 1 m high during Irma",
+    "why": "Reworded so imperial display converts the figure (unit check)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.tricky",
+    "claim": "Vegetables in sandy beds with root-knot nematodes",
+    "why": "No source opened or read for nematode problems at this place."
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Apples and other fruit that need long winter chilling",
+    "why": "Apples not addressed by any source read; replaced by high-chill peach varieties, which UGA’s peach guide covers."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Cold fronts bring the sharp days",
+    "why": "No source read addresses winter cold fronts here."
+   },
+   {
+    "field": "history.why",
+    "claim": "Winter cold air comes from the land to the north-west",
+    "why": "No source read states the direction of winter cold-air arrival."
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The base needs frequent dredging of the river opposite the seashore",
+    "why": "The Kings Bay article mentions only the original 1950s channel dredging."
+   }
+  ]
+ }
+}

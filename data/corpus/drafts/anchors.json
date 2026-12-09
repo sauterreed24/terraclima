@@ -17,22 +17,6 @@
    }
   },
   {
-   "id": "yosemite-valley-ca",
-   "name": "Yosemite Valley",
-   "country": "USA",
-   "tier": "A",
-   "lat": 37.7433,
-   "lon": -119.5758,
-   "elevationM": 1214,
-   "region": "California",
-   "climateAnchor": {
-    "lat": 37.7433,
-    "lon": -119.5758,
-    "elevationM": 1214,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
    "id": "avalon-ca",
    "name": "Avalon (Santa Catalina Island)",
    "country": "USA",
@@ -61,22 +45,6 @@
     "lat": 46.7858,
     "lon": -121.7376,
     "elevationM": 1654,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "alta-ut",
-   "name": "Alta",
-   "country": "USA",
-   "tier": "A",
-   "lat": 40.5808,
-   "lon": -111.6372,
-   "elevationM": 2840,
-   "region": "Utah",
-   "climateAnchor": {
-    "lat": 40.5808,
-    "lon": -111.6372,
-    "elevationM": 2840,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },
@@ -113,22 +81,6 @@
    }
   },
   {
-   "id": "chisos-basin-tx",
-   "name": "Chisos Basin (Big Bend)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 29.2667,
-   "lon": -103.3,
-   "elevationM": 1706,
-   "region": "Texas",
-   "climateAnchor": {
-    "lat": 29.2667,
-    "lon": -103.3,
-    "elevationM": 1706,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
    "id": "phantom-ranch-az",
    "name": "Phantom Ranch (Grand Canyon)",
    "country": "USA",
@@ -145,22 +97,6 @@
    }
   },
   {
-   "id": "kailua-kona-hi",
-   "name": "Kailua-Kona",
-   "country": "USA",
-   "tier": "A",
-   "lat": 19.65,
-   "lon": -155.9942,
-   "elevationM": 63,
-   "region": "Hawaii",
-   "climateAnchor": {
-    "lat": 19.65,
-    "lon": -155.9942,
-    "elevationM": 63,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
    "id": "kula-hi",
    "name": "Kula (Upcountry Maui)",
    "country": "USA",
@@ -173,22 +109,6 @@
     "lat": 20.7922,
     "lon": -156.3269,
     "elevationM": 696,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "juneau-ak",
-   "name": "Juneau",
-   "country": "USA",
-   "tier": "A",
-   "lat": 58.3,
-   "lon": -134.4161,
-   "elevationM": 8,
-   "region": "Alaska",
-   "climateAnchor": {
-    "lat": 58.3,
-    "lon": -134.4161,
-    "elevationM": 8,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },
@@ -253,22 +173,6 @@
     "lat": 38.5222,
     "lon": -78.4369,
     "elevationM": 1076,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "cumberland-island-ga",
-   "name": "Cumberland Island (St. Marys)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 30.7206,
-   "lon": -81.5486,
-   "elevationM": 2,
-   "region": "Georgia",
-   "climateAnchor": {
-    "lat": 30.7206,
-    "lon": -81.5486,
-    "elevationM": 2,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },

@@ -135,6 +135,11 @@ export interface PlaceSearchFields {
   /** Municipality, region (state / province), country and its aliases, and the towns inside the zone. */
   locality: string;
   /**
+   * `locality` without the towns inside the zone. A word prefix that matches only those towns ("snow"
+   * in "Snowbird") is a weaker hit than a whole word or the place's own municipality or state.
+   */
+  ownLocality: string;
+  /**
    * The region's postal code, the country's codes and the id's two-letter suffix. A one- or two-letter
    * query token ("mt", "bc") is a full locality match only here: "mt" means Montana, not the "Mt." in a
    * municipality like "Mt. Washington Summit".
@@ -271,18 +276,19 @@ export function getPlaceSearchFields(place: Place): PlaceSearchFields {
   const settlements = place.settlementsWithinZone ?? [];
   const activities = place.thingsToDo ?? [];
   const deferred = DEFERRED_SEARCH_PROSE.get(place.id);
+  const ownLocality = [
+    place.municipality ?? "",
+    place.region,
+    COUNTRY_SEARCH_ALIASES[place.country] ?? place.country,
+    REGION_SEARCH_ALIASES[place.region] ?? "",
+    PLACE_SEARCH_ALIASES[place.id] ?? "",
+    idSuffix,
+  ];
   const fields: PlaceSearchFields = {
     name: normalizeSearchText(place.name),
     nameCore: normalizeSearchText(place.name.split(/\s*[(&—]|\s+and the\s+/i)[0] ?? place.name),
-    locality: searchField([
-      place.municipality ?? "",
-      place.region,
-      COUNTRY_SEARCH_ALIASES[place.country] ?? place.country,
-      REGION_SEARCH_ALIASES[place.region] ?? "",
-      PLACE_SEARCH_ALIASES[place.id] ?? "",
-      idSuffix,
-      ...settlements.map(s => s.name),
-    ]),
+    locality: searchField([...ownLocality, ...settlements.map(s => s.name)]),
+    ownLocality: searchField(ownLocality),
     codes: searchField([
       REGION_SEARCH_ALIASES[place.region] ?? "",
       COUNTRY_SEARCH_ALIASES[place.country] ?? place.country,
