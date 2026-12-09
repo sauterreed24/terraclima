@@ -161,7 +161,7 @@
    },
    {
     "label": "Brighton, UT",
-    "note": "About 5 km northeast at the head of the next canyon north, Big Cottonwood, at an elevation of 2,654 m; a separate small ski town, incorporated on 1 January 2020."
+    "note": "About 5 km east-northeast at the head of the next canyon north, Big Cottonwood, at an elevation of 2,654 m; a separate small ski town, incorporated on 1 January 2020."
    }
   ],
   "scores": {
@@ -1123,6 +1123,12 @@
     "was": "lake-effect-snowbelt, sky-island-refuge",
     "now": "alpine-tundra",
     "why": "Owner review of the checker's flag: Steenburgh credits the Great Salt Lake with only about 75–100 cm of roughly 1,165 cm a year, so 'lake-effect snowbelt' (a lakeshore belt) overstates it, and Alta is part of a continuous range rather than a sky island above desert. At 2,600 m with about 97 frost-free days it fits the near-treeline 'alpine tundra' tag, as Crested Butte does at a similar height. Lake effect stays as a minor driver."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 5 km northeast",
+    "now": "About 5 km east-northeast",
+    "why": "Third pass (round 15): Brighton (40.60389, −111.58222) is 5.3 km from Alta's coordinates at a bearing of 61°, east-northeast on the 16-point compass."
    }
   ],
   "removed": [

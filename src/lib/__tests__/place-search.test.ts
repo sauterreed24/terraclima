@@ -141,6 +141,18 @@ describe("searchPlaces — regions", () => {
   });
 });
 
+describe("searchPlaces — nearby towns", () => {
+  it("counts a nearby town's whole name as locality, but not a word prefix of it", () => {
+    const alta = PLACES_BY_ID["alta-ut"]!;
+    // Snowbird is a town inside Alta's zone.
+    expect(tierOf(alta, "snowbird")).toBe(SEARCH_TIER.locality);
+    expect(tierOf(alta, "snow")).toBeGreaterThan(SEARCH_TIER.classification);
+    // The place's own municipality and state still match as prefixes.
+    expect(tierOf(alta, "utah")).toBe(SEARCH_TIER.locality);
+    expect(tierOf(PLACES_BY_ID["cumberland-island-ga"]!, "georg")).toBe(SEARCH_TIER.locality);
+  });
+});
+
 describe("searchPlaces — concept words stay characteristic", () => {
   it.each([
     ["snow", ["lake-effect-snowbelt", "alpine-tundra", "subarctic-continental"]],

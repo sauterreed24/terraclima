@@ -176,7 +176,13 @@ function literalTokenTier(fields: PlaceSearchFields, token: SearchToken): number
   if (fieldHas(fields.locality, token, short)) {
     // A code-length token in a town or municipality name ("Mt." in "Mt. Washington Summit") is a weaker
     // hit than the place's own state or country code.
-    return short && !fieldHas(fields.codes, token, true) ? SEARCH_TIER.headline : SEARCH_TIER.locality;
+    if (short && !fieldHas(fields.codes, token, true)) return SEARCH_TIER.headline;
+    // A word prefix found only in a nearby town's name ("snow" → "Snowbird" near Alta) says little
+    // about the place itself: it ranks with the headline, below places classified by the word.
+    if (!token.phrase && !fieldHas(fields.locality, token, true) && !fieldHas(fields.ownLocality, token, false)) {
+      return SEARCH_TIER.headline;
+    }
+    return SEARCH_TIER.locality;
   }
   if (fieldHas(fields.classification, token, false)) return SEARCH_TIER.classification;
   if (fieldHas(fields.headline, token, short)) return SEARCH_TIER.headline;

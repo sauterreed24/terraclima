@@ -134,7 +134,7 @@
    "smoke": {
     "level": "high",
     "trend": "worsening",
-    "note": "Smoke from the Creek Fire, burning south of the park, closed the whole park to visitors on 17 September 2020; the park says one to three weeks of unhealthy or worse air are common from August through September, and haze or smoke can occur even in winter."
+    "note": "Smoke from the Creek Fire, burning south of the park, and other Sierra fires closed the whole park to visitors on 17 September 2020; the park says one to three weeks of unhealthy or worse air are common from August through September, and haze or smoke can occur even in winter."
    },
    "storm": {
     "level": "moderate",
@@ -536,7 +536,7 @@
     "id": "fire-flood-and-rock",
     "title": "Fire, flood and falling rock",
     "paragraphs": [
-     "The valley closes when its surroundings burn. The Ferguson Fire, reported on 13 July 2018 near the Savage Trading Post, burned about 39,200 ha, killed two firefighters and shut Yosemite Valley and Wawona in late July. On 17 September 2020 smoke from the Creek Fire, burning south of the park, closed the entire park to visitors, and the park notes that haze can appear even in winter, when it may set prescribed fires.",
+     "The valley closes when its surroundings burn. The Ferguson Fire, reported on 13 July 2018 near the Savage Trading Post, burned about 39,200 ha, killed two firefighters and shut Yosemite Valley and Wawona in late July. On 17 September 2020 smoke from the Creek Fire, burning south of the park, and other Sierra fires closed the entire park to visitors, and the park notes that haze can appear even in winter, when it may set prescribed fires.",
      "Water is the other hazard. As 1996 ended a heavy snowpack lay on the mountains; warm tropical rain then melted it, and from 1 to 3 January 1997 much of the valley was under water. About half the valley’s campsites were damaged, over 350 lodging units flooded at Yosemite Lodge and 439 concession employees were displaced; the park planned to replace damaged campsites outside the floodplain.",
      "Rock falls every year. The park has records of more than 1,000 rockfalls over 150 years, most in winter and early spring with rain, snowmelt or freezing, though many large ones came in warm, stable weather. One person died in the 1996 Happy Isles rockfall. After a 2014 hazard assessment, the park removed or repurposed high-risk buildings, cutting rockfall risk in the valley by 95%."
     ]
@@ -1350,6 +1350,18 @@
     "was": "1214",
     "now": "1208",
     "why": "Published figure: GNIS via the Yosemite Valley CDP infobox gives 3,963 ft (1,208 m). Prose already says about 1,210 m."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke from the Creek Fire, burning south of the park, closed the whole park",
+    "now": "Smoke from the Creek Fire, burning south of the park, and other Sierra fires closed the whole park",
+    "why": "Third pass (round 15): the NPS closure release names no fire, and ABC30 reported smoke from both the Creek Fire and the SQF Complex, so the closure is not credited to the Creek Fire alone."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "smoke from the Creek Fire, burning south of the park, closed the entire park",
+    "now": "smoke from the Creek Fire, burning south of the park, and other Sierra fires closed the entire park",
+    "why": "Third pass (round 15): the NPS closure release names no fire, and ABC30 reported smoke from both the Creek Fire and the SQF Complex, so the closure is not credited to the Creek Fire alone."
    }
   ],
   "removed": [
