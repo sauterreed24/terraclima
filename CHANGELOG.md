@@ -4,6 +4,18 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Six more places: Juneau, Kailua-Kona, Yosemite Valley, Alta, Chisos Basin, Cumberland Island
+
+- **Juneau, Alaska** (downtown, between Gastineau Channel and a wall of mountains), **Kailua-Kona, Hawaii** (a dry harbor town on Hualālai’s lee shore), **Yosemite Valley, California** (the granite trough and its village), **Alta, Utah** (the old silver camp at the head of Little Cottonwood Canyon), **the Chisos Basin in Big Bend, Texas** (an oak and pine bowl above the desert) and **St. Marys, Georgia** (the ferry town for Cumberland Island). Each was checked statement by statement by a second, independent pass (499 statements examined; 148 corrected, 15 removed).
+- **Juneau now uses downtown’s own weather station,** not the airport 11 km away in the Mendenhall Valley, which is about a quarter drier (NOAA normals: 1,702 mm against 2,276 downtown). Downtown gets about 2,570 mm of rain a year. That is 13% above NOAA’s 1991–2020 downtown normal; the profile explains why (the station’s overlap with the climate grid is 1980–1993, and the airport gauge shows 1996–2025 about 14% wetter than those years).
+- **Kailua-Kona’s rainfall** is no longer scaled to the airport on its dry headland: about 600 mm a year, not 264. Its January nights, 20.3 °C, are the mildest in the atlas (the Kona airport station measures the same), so it now leads “Mildest winters” ahead of Key West.
+- **Alta’s and the Chisos Basin’s figures** follow each place’s own nearby station after a check of every waiting place’s station choice. Alta’s rain and snow are no longer scaled to a station 10 km away on the far side of the ridge (1,280 mm a year, not about 940).
+- **Published elevations:** the Chisos Basin is 1,646 m (the park’s 5,401 ft; 1,706 m had no source) and Yosemite Valley 1,208 m. Alta is no longer tagged as a lake-effect snowbelt or a sky island: the Great Salt Lake supplies under a tenth of its snow.
+- **Housing** for all six comes from the Census survey (the Chisos Basin uses Brewster County; Alta’s and Yosemite Valley’s samples are too small for a home value).
+- **Checked a third time:** a separate pass re-verified 36 randomly chosen statements from scratch and found 2 worded wrongly (Yosemite’s 2020 closure was caused by smoke from several fires, not the Creek Fire alone; Brighton is east-northeast of Alta, not northeast). Both are corrected.
+- **Search:** a word that is only the start of a nearby town’s name no longer lifts a place above those the word describes (“snow” found Alta through Snowbird ahead of the snowbelt towns); typing part of a town’s name still finds its place.
+- **Start-up:** the glossary loads with Learn and the place profile instead of at start-up (about 12 KB less).
+
 ### Six more places: Homer, Mount Shasta, Idyllwild, Palisade, Chelan, West Glacier
 
 - **Homer, Alaska** (on Kachemak Bay at the end of the road), **Mount Shasta, California** (a town under the volcano), **Idyllwild, California** (pine forest above the desert), **Palisade, Colorado** (peach orchards at the mouth of De Beque Canyon), **Chelan, Washington** (an orchard and wine town on its long lake) and **West Glacier, Montana** (at Glacier National Park’s west entrance). Each was checked statement by statement by a second, independent pass (460 statements examined; 133 corrected, 11 removed), and each has its climate figures confirmed by a nearby weather station.
