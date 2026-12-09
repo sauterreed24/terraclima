@@ -3,59 +3,88 @@
   "alta-ut": {
    "station": {
     "network": "GHCNd",
-    "stationId": "USS0011J56S",
-    "name": "Thaynes Canyon",
-    "lat": 40.62,
-    "lon": -111.53,
-    "elevationM": 2813.3,
-    "distanceKm": 10,
-    "elevationDeltaM": -27,
-    "usableYears": 22
+    "stationId": "USC00420072",
+    "name": "ALTA",
+    "lat": 40.5906,
+    "lon": -111.6369,
+    "elevationM": 2654.8,
+    "distanceKm": 1.1,
+    "elevationDeltaM": -185,
+    "usableYears": 34
    },
-   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
-   "precipRatio": 0.72
+   "reason": "Alta's own cooperative station in Little Cottonwood Canyon, 1.1 km away at the town's published elevation; replaces Thaynes Canyon, 10 km away on the Park City side of the ridge, whose ×0.72 precipitation scaling the local stations do not support (Alta ×0.98, Snowbird ×1.07) (round 15 station audit).",
+   "tmaxDeltaC": [
+    0,
+    -0.1,
+    0.1,
+    0.6,
+    1.4,
+    2,
+    2.2,
+    2.2,
+    2.2,
+    1.8,
+    0.7,
+    0.2
+   ],
+   "tminDeltaC": [
+    -0.1,
+    -0.1,
+    -0.1,
+    0,
+    -0.1,
+    -0.5,
+    -0.7,
+    -0.5,
+    -0.6,
+    -0.4,
+    -0.3,
+    -0.1
+   ],
+   "precipRatio": 0.98
   },
   "chisos-basin-tx": {
    "station": {
     "network": "GHCNd",
-    "stationId": "USR0000TCHI",
-    "name": "CHISOS BASIN TEXAS",
-    "lat": 29.2667,
-    "lon": -103.3,
-    "elevationM": 1645.9,
-    "distanceKm": 0,
-    "elevationDeltaM": -60,
-    "usableYears": 25
+    "stationId": "USC00411715",
+    "name": "CHISOS BASIN",
+    "lat": 29.2703,
+    "lon": -103.3003,
+    "elevationM": 1615.4,
+    "distanceKm": 0.4,
+    "elevationDeltaM": -91,
+    "usableYears": 35
    },
-   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "reason": "The Chisos Basin cooperative station, 0.4 km away with 35 overlapping years and a rain gauge; replaces the fire-weather station, which has none, so the grid's rainfall (about 23% low) had not been checked (round 15 station audit).",
    "tmaxDeltaC": [
-    0.8,
-    0.8,
-    0.7,
-    0.7,
-    0.7,
-    0.6,
-    0.7,
-    0.6,
-    0.7,
-    0.7,
-    0.7,
-    0.7
+    0.1,
+    0.1,
+    0.2,
+    0.2,
+    0.2,
+    0.3,
+    0.2,
+    0.3,
+    0.2,
+    0.2,
+    0.1,
+    0.1
    ],
    "tminDeltaC": [
-    1.9,
-    1.9,
-    1.4,
-    1.3,
-    0.8,
-    0.8,
-    0.7,
-    0.7,
-    0.8,
     1,
-    1.4,
-    2
-   ]
+    0.8,
+    0.4,
+    0.3,
+    0.5,
+    0.7,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.7,
+    1.2
+   ],
+   "precipRatio": 1.23
   },
   "phantom-ranch-az": {
    "station": {
@@ -183,6 +212,49 @@
     1.4
    ],
    "precipRatio": 1.1
+  },
+  "big-meadows-va": {
+   "station": {
+    "network": "GHCNd",
+    "stationId": "USC00440720",
+    "name": "BIG MEADOWS",
+    "lat": 38.5217,
+    "lon": -78.4356,
+    "elevationM": 1079.0,
+    "distanceKm": 0.1,
+    "elevationDeltaM": 3,
+    "usableYears": 11
+   },
+   "reason": "The Big Meadows cooperative station at the anchor (0.1 km, same elevation), with 11 overlapping years, below the usual 15 (recorded exception): summer afternoons there run about 1 °C cooler than the grid; rain agrees within 3% (round 15 station audit).",
+   "tmaxDeltaC": [
+    -0.3,
+    -0.8,
+    -0.6,
+    -1,
+    -1,
+    -1.1,
+    -0.9,
+    -0.5,
+    -0.4,
+    -0.4,
+    -0.2,
+    0
+   ],
+   "tminDeltaC": [
+    0.2,
+    0.1,
+    -0.1,
+    0,
+    -0.1,
+    0,
+    0,
+    0,
+    0,
+    0.2,
+    0.4,
+    0.4
+   ],
+   "precipRatio": 0.97
   }
  },
  "station-map": {
@@ -290,11 +362,6 @@
    "status": "grid-only",
    "stations": [],
    "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 73 m below the site elevation."
-  },
-  "big-meadows-va": {
-   "status": "grid-only",
-   "stations": [],
-   "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 7 m above the site elevation."
   },
   "stowe-vt": {
    "status": "grid-only",
