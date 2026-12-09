@@ -122,7 +122,32 @@ function splitPlaceNotes(place: AnyJson): { atlas: AnyJson; notes: AnyJson | und
   }
   return { atlas, notes: Object.keys(notes).length ? notes : undefined };
 }
-const split = new Map([...byId.keys()].map(id => [id, splitPlaceNotes(byId.get(id)!.place as AnyJson)]));
+/**
+ * Climate fields the generated Climate V2 overlay replaces at run time (`applyClimateV2Overlay` in
+ * src/lib/climate-v2/overlay.ts) are left out of the first-load atlas file when the place has an overlay
+ * record: every monthly series, the annual total, frost-free days, degree-days and the diurnal ranges.
+ * Authored snow and chill hours stay unless the record has its own; the hardiness zone and sunshine
+ * always stay. The source files keep everything. Run the climate generator before this build.
+ */
+const REPLACED_CLIMATE = ["tempHighC", "tempLowC", "precipMm", "annualPrecipMm", "humidity", "solarEnergyMjM2Day",
+  "frostFreeDays", "gdd10", "diurnalSummerC", "diurnalWinterC"] as const;
+const overlayRecords = new Map(
+  (JSON.parse(readFileSync(`${ROOT}src/data/generated/climate-v2/overlay.json`, "utf8")) as Array<{ placeId: string; climate: AnyJson }>)
+    .map(r => [r.placeId, r.climate]),
+);
+function withoutReplacedClimate(atlas: AnyJson): AnyJson {
+  const generated = overlayRecords.get(atlas.id);
+  if (!generated || !atlas.climate) return atlas;
+  const climate: AnyJson = { ...atlas.climate };
+  for (const key of REPLACED_CLIMATE) delete climate[key];
+  if (Array.isArray(generated.snowCm) && generated.snowCm.length === 12) delete climate.snowCm;
+  if (generated.chillHours != null) delete climate.chillHours;
+  return { ...atlas, climate };
+}
+const split = new Map([...byId.keys()].map(id => {
+  const { atlas, notes } = splitPlaceNotes(byId.get(id)!.place as AnyJson);
+  return [id, { atlas: withoutReplacedClimate(atlas), notes }];
+}));
 
 for (const country of ["usa", "canada", "mexico"] as const) {
   write(`atlas-${country}.json`, order[country].map(id => split.get(id)!.atlas));
