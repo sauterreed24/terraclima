@@ -151,6 +151,26 @@ describe("searchPlaces — nearby towns", () => {
     expect(tierOf(alta, "utah")).toBe(SEARCH_TIER.locality);
     expect(tierOf(PLACES_BY_ID["cumberland-island-ga"]!, "georg")).toBe(SEARCH_TIER.locality);
   });
+
+  it("still finds a place from part of a nearby town's name", () => {
+    // Unfinished town names are not descriptive words: Douglas (Juneau), Hurricane (St. George),
+    // Templeton (Paso Robles), Strong City (Flint Hills), Study Butte (Chisos Basin).
+    const leader = (q: string) => {
+      const ranks = searchPlaces(PLACES, q).rankByPlace;
+      const best = Math.min(...ranks.values());
+      return PLACES.filter(p => ranks.get(p) === best).map(p => p.id);
+    };
+    expect(leader("dougla")).toEqual(["juneau-ak"]);
+    expect(leader("hurrican")).toContain("st-george-ut");
+    expect(leader("templ")).toContain("paso-robles-ca");
+    expect(leader("stron cit")).toContain("flint-hills-ks");
+    expect(leader("stud but")).toContain("chisos-basin-tx");
+  });
+
+  it("keeps a place's classification tier when the word also starts a nearby town's name", () => {
+    // Yosemite Valley's biome is montane forest; Foresta is a settlement in its zone.
+    expect(tierOf(PLACES_BY_ID["yosemite-valley-ca"]!, "forest")).toBe(SEARCH_TIER.classification);
+  });
 });
 
 describe("searchPlaces — concept words stay characteristic", () => {
