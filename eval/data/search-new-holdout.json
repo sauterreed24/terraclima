@@ -233,6 +233,42 @@
    "expect": [
     "homer-ak"
    ]
+  },
+  {
+   "q": "alaska capital",
+   "expect": [
+    "juneau-ak"
+   ]
+  },
+  {
+   "q": "kona coffee coast",
+   "expect": [
+    "kailua-kona-hi"
+   ]
+  },
+  {
+   "q": "half dome",
+   "expect": [
+    "yosemite-valley-ca"
+   ]
+  },
+  {
+   "q": "little cottonwood canyon",
+   "expect": [
+    "alta-ut"
+   ]
+  },
+  {
+   "q": "big bend national park mountains",
+   "expect": [
+    "chisos-basin-tx"
+   ]
+  },
+  {
+   "q": "wild horses georgia island",
+   "expect": [
+    "cumberland-island-ga"
+   ]
   }
  ],
  "note": "Search set 3, HELD-OUT half: never tune against these."

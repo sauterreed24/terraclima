@@ -1,0 +1,1430 @@
+{
+ "id": "juneau-ak",
+ "group": "usa-8",
+ "place": {
+  "id": "juneau-ak",
+  "tier": "A",
+  "country": "USA",
+  "region": "Alaska",
+  "municipality": "City and Borough of Juneau",
+  "name": "Juneau",
+  "lat": 58.3,
+  "lon": -134.4161,
+  "elevationM": 10,
+  "reliefContext": "Downtown Juneau sits on the Gastineau Channel at an elevation of about 10 m, where tides average about 5 m, beneath Mount Juneau (1,090 m) and Mount Roberts (1,164 m). Behind them the Juneau Icefield covers about 3,900 km² of the Coast Mountains and holds 272 peaks of 2,000 m or more.",
+  "biome": "Coastal temperate rainforest of the Tongass National Forest, climbing from tidewater to the glaciers of the Juneau Icefield",
+  "koppen": "Dfb / Cfb margin",
+  "archetypes": [
+   "fjord-inlet",
+   "hyper-maritime",
+   "cool-summer-maritime"
+  ],
+  "drivers": [
+   "orographic-lift",
+   "elevation-lapse-rate"
+  ],
+  "summaryShort": "Alaska’s roadless capital, squeezed between a tidal channel and mountains 1,100 m high, where the downtown station records about a third more rain than the airport.",
+  "summaryImmersive": "Rain runs down Franklin Street toward the Gastineau Channel, and above the roofs Mount Juneau climbs to 1,090 m within about 2 km. The Coast Mountains form a barrier that lifts moist Pacific air toward the Juneau Icefield, and the rain falls unevenly: NOAA’s 1991–2020 normals give the downtown station about 2,280 mm a year, against about 1,700 mm at the airport in the Mendenhall Valley. Winters hover at the freezing line, with January nights near −3 °C, and July afternoons reach only about 17 °C. When a tight offshore pressure gradient sets up, air can pour off the icefield as the Taku wind, gusting past 100 km/h downtown. No road reaches the rest of the continent; people and freight arrive by air or sea. The same steep, saturated slopes that make the setting dramatic have sent deadly landslides into downtown, and a glacier-dammed lake beside the Mendenhall Glacier now floods the valley most years.",
+  "whyDistinct": "Juneau is built on the narrow strip where the Coast Mountains meet tidewater. Moist air drawn north by the Aleutian Low meets mountains 1,100–1,200 m high almost at the waterline, and the National Weather Service named strong orographic lift among the causes of the record rains of August 2025. NOAA’s 1991–2020 normals give the downtown station about 2,280 mm a year against about 1,700 mm at the airport in the broad Mendenhall Valley, where January nights also average about 1.5 °C colder; that downtown is wetter because it sits tight against the slopes is an inference from terrain and a few stations, not a measured gradient. The icefield behind adds a second effect: in a strong offshore pressure gradient, northeasterly air spills over the ridges and forms mountain waves that the Weather Service calls Taku winds, concentrated on downtown Juneau and Douglas.",
+  "climate": {
+   "tempHighC": [
+    0.3,
+    1.8,
+    4.1,
+    9.1,
+    14.1,
+    17,
+    17.6,
+    17.1,
+    13.3,
+    8.4,
+    3.2,
+    0.8
+   ],
+   "tempLowC": [
+    -4.2,
+    -3.8,
+    -2.6,
+    0.8,
+    4.9,
+    8.5,
+    10.2,
+    9.8,
+    7.2,
+    3.4,
+    -1.1,
+    -3.5
+   ],
+   "precipMm": [
+    171.3,
+    116.2,
+    102.2,
+    94.8,
+    93.9,
+    91.6,
+    128.9,
+    172.5,
+    246.8,
+    240.2,
+    171.9,
+    170.3
+   ],
+   "annualPrecipMm": 1800.6,
+   "frostFreeDays": 178,
+   "gdd10": 366,
+   "hardinessZone": "7a",
+   "diurnalSummerC": 7.7,
+   "diurnalWinterC": 4.8
+  },
+  "soil": {
+   "texture": "Young, coarse mineral soils (gravelly or cobbly) in glacial till and colluvium on slopes and moraines, with peaty organic soils in wet hollows and on valley floors",
+   "drainage": "moderate",
+   "phRange": [
+    4.5,
+    5.5
+   ],
+   "waterHolding": "moderate",
+   "notes": "NRCS ecological site descriptions for this coast (MLRA 220X, read as search results) describe well-drained Spodosols on moraines and mountain slopes and poorly drained Histosols on footslopes and valley floors. UAF Extension calls Southeast mineral soils young, coarse and low in pH and advises liming by soil test. No published native pH range was found; 4.5–5.5 is an editor’s estimate, so test before planting."
+  },
+  "growability": {
+   "score": 50,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Potatoes, which the city’s sustainability commission calls almost a guaranteed crop and which like the acid soil",
+    "Kale, which grows easily in Juneau’s climate",
+    "Garlic, planted in autumn",
+    "Raspberries and strawberries, which like acid soil",
+    "Cabbage-family crops, once protected from root maggots"
+   ],
+   "tricky": [
+    "Tomatoes and cucumbers, which local gardeners grow in greenhouses",
+    "Basil, which wants more heat and sun than the rainforest gives",
+    "Lilacs and peonies, which want a higher soil pH than local soils give without lime",
+    "Brassicas left unprotected from root maggots",
+    "Heat-loving crops that need more summer warmth than about 17 °C afternoons provide"
+   ],
+   "orchard": "No commercial orchard tradition was found. With only about 425 growing degree-days above 10 °C, cool summers and acid soil, tree fruit is a hobby for sheltered gardens; expect modest, variable crops.",
+   "homeGarden": "Wikipedia, citing the 2023 USDA map, puts Juneau in zones 6b and 7a, and about 190 frost-free days allow a long but cool season. UAF Extension advises planting on ridges and mounds to drain and warm the soil, greenhouses carry the warm-season crops, and the city’s sustainability commission says lime may be needed each year except under potatoes."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Wet coastal rainforest with rain in every month; no recurring wildfire threat to the town was found."
+   },
+   "flood": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "A glacier-dammed lake in Suicide Basin beside the Mendenhall Glacier has drained about 48 times since 2011; on 13 August 2025 it sent the Mendenhall River to a record crest of 16.65 ft (about 5.1 m) on the gauge. Temporary barrier levees limited damage, but the city still counted 35 homes affected, six with major damage. Downtown lies off that river."
+   },
+   "drought": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "About 2,570 mm of rain a year downtown, and the longest dry spell in an average year lasts about two weeks."
+   },
+   "extremeHeat": {
+    "level": "very-low",
+    "trend": "worsening",
+    "note": "July afternoons average about 17 °C; the official record is 32.2 °C, set on 7 July 1975."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −15 °C in the station-corrected record; the official record is −30 °C, reached in 1968 and 1972."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No recurring smoke source was found; the surrounding rainforest rarely burns."
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "stable",
+    "note": "NWS Juneau reports Taku wind gusts of 97–160 km/h in strong events over downtown and Douglas; on 31 January 2015 a peak of about 129 km/h moved a 6,800 kg gangway in a Douglas harbor parking lot."
+   },
+   "landslide": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "A landslide on 22 November 1936 buried four buildings on South Franklin Street and killed 15 people, a 1962 avalanche off Mount Juneau damaged 34 houses, and a slide above Gastineau Avenue on 26 September 2022 destroyed one home and damaged at least two others."
+   },
+   "coastal": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Relative sea level at the Juneau tide gauge fell about 13 mm a year from 1936 to 2023 as land rises after glacier loss; a summary of the Alaska Coastal Rainforest Center report gives 2100 outcomes from a further fall of about 0.9 m to a rise of about 1.3 m, depending on emissions."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Mendenhall Valley and Juneau International Airport",
+    "note": "The airport station, about 11 km west-northwest of downtown in the broad valley, has a 1991–2020 normal of about 1,700 mm a year against about 2,280 mm at the downtown station, and its January nights average about −4.6 °C against −3.1 °C downtown."
+   },
+   {
+    "placeId": "sitka-ak",
+    "label": "Sitka, AK",
+    "note": "About 150 km south-southwest on the outer coast of Baranof Island, facing the open Pacific: the atlas record gives January nights near −1 °C and about 2,520 mm a year, with no icefield behind the town."
+   },
+   {
+    "placeId": "atlin-lake-bc",
+    "label": "Atlin, BC",
+    "note": "About 150 km north-northeast, beyond the Juneau Icefield, at an elevation of about 670 m: the atlas record gives January nights near −17 °C and about 405 mm a year, a dry interior climate on the far side of the Coast Mountains."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 40,
+   "microclimateUniqueness": 84,
+   "comfort": 50,
+   "resilience": 56,
+   "growability": 50,
+   "tradeoff": 66
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Juneau",
+    "role": "hub",
+    "population": "32,255 (2020)",
+    "note": "Population of the consolidated City and Borough, formed on 1 July 1970 when the city of Juneau merged with Douglas and the Greater Juneau Borough; the least densely populated state capital."
+   },
+   {
+    "name": "Douglas",
+    "role": "town",
+    "note": "Sayéik in Tlingit; directly across the Gastineau Channel on Douglas Island, reached by the Juneau–Douglas Bridge; it was founded in 1881 beside the Treadwell mining town."
+   },
+   {
+    "name": "Mendenhall Valley",
+    "role": "town",
+    "note": "The valley plain below the Mendenhall Glacier, home to the airport and the reach of the Mendenhall River flooded by Suicide Basin outbursts."
+   },
+   {
+    "name": "Auke Bay",
+    "role": "village",
+    "note": "Home to the University of Alaska Southeast on the shore of Auke Lake; in 1890 the Auke Bay chief Yees Gaanaalx and his wife joined the Orthodox Church."
+   },
+   {
+    "name": "Lemon Creek",
+    "role": "hamlet",
+    "note": "Neighbourhood named after the placer miner John Lemon; the Lemon Creek Glacier is one of two glaciers visible from the local road system."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit the Mendenhall Glacier Recreation Area",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A Tongass National Forest unit of about 2,353 ha protecting the glacier and the land around it; the glacier has retreated about 2.8 km since 1929, and in November 2025 its face withdrew from Mendenhall Lake for the first time in modern history."
+   },
+   {
+    "label": "Ride the Goldbelt Tram up Mount Roberts",
+    "kind": "vista",
+    "season": "summer",
+    "note": "Carries passengers from sea level to about 550 m; a trail with about 3 km of steep switchbacks also climbs from downtown to the top of the tram, and the summit rises to 1,164 m."
+   },
+   {
+    "label": "Hike the Perseverance Trail toward Mount Juneau",
+    "kind": "trail",
+    "season": "summer",
+    "note": "The route to Mount Juneau’s 1,090 m summit leaves the Perseverance Trail about 1.6 km from the trailhead and crosses many steep slopes; take care in wet or snowy weather."
+   },
+   {
+    "label": "See St. Nicholas Russian Orthodox Church",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Completed in 1894 for a largely Tlingit congregation, with Serbian parishioners; its iconostasis has six large panels sent from Russia."
+   },
+   {
+    "label": "Tour the Alaska State Capitol",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "An Art Deco building dedicated on 14 February 1931 as the Federal and Territorial Building; it became the capitol at statehood in 1959."
+   },
+   {
+    "label": "Ski at Eaglecrest on Douglas Island",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A ski area owned by the city, across the channel from downtown."
+   },
+   {
+    "label": "See a show at Perseverance Theatre",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Alaska’s largest professional theatre, part of a performing-arts scene that includes the Juneau Symphony and the Alaska Folk Festival."
+   },
+   {
+    "label": "Attend Celebration",
+    "kind": "culture",
+    "note": "A biennial Alaska Native cultural festival; Juneau is a social centre for the Tlingit, Haida and Tsimshian of Southeast Alaska."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 62,
+   "accessFriction": 82,
+   "note": "No road links Juneau to the rest of North America, so people, cars and freight arrive by air, barge or Alaska Marine Highway ferry; government is the main employer, and nearly 1.7 million cruise passengers came in 2025, mostly in summer.",
+   "sources": [
+    {
+     "label": "Wikipedia — Juneau, Alaska (transportation, economy, 2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Juneau,_Alaska"
+    },
+    {
+     "label": "Wikipedia — Juneau, Alaska: Juneau Access Project, no-build decision of 2018",
+     "url": "https://en.wikipedia.org/wiki/Juneau,_Alaska#Juneau_Access_Project"
+    }
+   ]
+  },
+  "relocationFit": [
+   "government careers",
+   "roadless small city",
+   "rainforest and glacier trails",
+   "cool summers"
+  ],
+  "travelFit": [
+   "glaciers",
+   "mountain tram",
+   "alpine hiking",
+   "Tlingit heritage",
+   "summer cruise port"
+  ],
+  "whoWouldLove": "People who want glaciers, alpine trails and a ski hill within a short drive of a capital city’s theatres and jobs, and who find steady rain, cool summers and ferry-and-plane travel a fair price.",
+  "whoMightNot": "Anyone who needs sun, summer warmth or a road out of town, or who would rather not weigh landslide and avalanche zones on steep downtown lots and glacier-flood reaches in the Mendenhall Valley when choosing where to live.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Cool, damp and close to freezing for much of the year. About 2,570 mm of rain falls downtown in the station-corrected record, afternoons in July reach only about 17 °C, and winter swings between wet snow, rain and the dry, gusty blast of a Taku wind.",
+  "seasons": {
+   "winter": "Afternoons near 2 °C and nights near −2 °C, so storms flip between rain and wet snow; snow lies on the ground on about 70 days. When northeasterly air spills off the icefield, Taku winds can gust past 100 km/h downtown.",
+   "spring": "Afternoons climb from about 4 °C in March to 14 °C in May, and April through June are the driest months, at about 130–135 mm each. Snow retreats up the mountain walls as the days lengthen quickly at this latitude.",
+   "summer": "Afternoons near 17 °C and nights near 10 °C, a day–night swing of only about 7 °C, small for summer. August turns wet again, at about 245 mm.",
+   "autumn": "The wettest season: September and October each bring about 340–355 mm downtown in the atlas record. Afternoons fall from about 14 °C in September to 5 °C in November."
+  },
+  "travelerFit": "Travelers come for glaciers visible from the city’s own roads, a tram and trails that climb from the cruise docks into alpine country, and Tlingit history in a working capital; rain gear is not optional.",
+  "residentFit": "Residents trade sun and road access for a small capital with steady government work, a university, theatre and music, and trailheads, salt water and a ski area within easy reach.",
+  "texture": "The honest trade-off is weather and isolation: frequent rain, short winter days, cars and freight that arrive by barge or ferry, summer crowds from cruise ships, and steep ground where landslides, avalanches and glacier floods are part of the hazard map."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Juneau downtown station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "Wikipedia — Juneau, Alaska (geography, climate records, history, transportation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Juneau,_Alaska"
+   },
+   {
+    "label": "NWS Juneau — Taku Winds brochure",
+    "kind": "noaa",
+    "note": "Weak mountain waves give gusts of 35–50 mph, strong ones 60–100 mph; notable events since 2007.",
+    "url": "https://www.weather.gov/media/ajk/brochures/Taku_Winds.pdf"
+   },
+   {
+    "label": "NWS Juneau — Mendenhall River flooding, Suicide Basin glacier-dammed lake release, August 2025",
+    "kind": "noaa",
+    "note": "Record crest of 16.65 ft; storm totals from about 140 mm in the valley to just under 200 mm at Suicide Basin; 35 homes affected.",
+    "url": "https://www.weather.gov/media/ajk/suicideBasin/20250810_MendenhallFloodReport.pdf"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Alaska (EPA 430-F-16-004, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf"
+   },
+   {
+    "label": "Wikipedia — Mendenhall Glacier",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mendenhall_Glacier"
+   },
+   {
+    "label": "Wikipedia — Juneau Icefield",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Juneau_Icefield"
+   },
+   {
+    "label": "Wikipedia — Mount Juneau (1962 avalanche)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Juneau"
+   },
+   {
+    "label": "NPR — Plant hardiness zone map app (2023 USDA zones), read as a search result",
+    "kind": "other",
+    "url": "https://apps.npr.org/plant-hardiness-garden-map"
+   },
+   {
+    "label": "Wikipedia — Mount Roberts (Juneau, Alaska)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Roberts_(Alaska)"
+   },
+   {
+    "label": "Wikipedia — Douglas, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Douglas,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Juneau International Airport (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Juneau_International_Airport"
+   },
+   {
+    "label": "Alaska Public Media — Juneau’s deadliest landslide (1920 and 1936), read as a search result",
+    "kind": "other",
+    "url": "https://alaskapublic.org/news/2024-01-16/juneaus-deadliest-landslide-tore-through-downtown-like-a-mighty-grinder-now-its-a-fading-memory"
+   },
+   {
+    "label": "KTOO — Gastineau Avenue reopened after 2022 landslide, read as a search result",
+    "kind": "other",
+    "url": "https://ktoo.org/?p=278163"
+   },
+   {
+    "label": "City and Borough of Juneau — Landslide and Avalanche Assessment, read as a search result",
+    "kind": "other",
+    "url": "https://juneau.org/community-development/special-projects/landslide-avalanche-assessment"
+   },
+   {
+    "label": "KTOO — Near-miss landslide on Gastineau Avenue, September 2025, read as a search result",
+    "kind": "other",
+    "url": "https://www.ktoo.org/2025/09/18/near-miss-landslide-in-downtown-juneau-prompts-apartment-complex-evacuation/"
+   },
+   {
+    "label": "Alaska Coastal Rainforest Center — Juneau Climate Report, climate chapter, read as a search result",
+    "kind": "academic",
+    "url": "https://acrc.alaska.edu/juneau-climate-report/climate.html"
+   },
+   {
+    "label": "Juneau Empire — report details local climate chaos and solutions (summary of the ACRC report), read as a search result",
+    "kind": "other",
+    "url": "https://juneauempire.com/news/report-details-local-climate-chaos-and-solutions"
+   },
+   {
+    "label": "USDA Northwest Climate Hub — Southeast Alaska’s changing climate, read as a search result",
+    "kind": "usda",
+    "url": "https://www.climatehubs.usda.gov/hubs/northwest/topic/southeast-alaska-changing-climate"
+   },
+   {
+    "label": "NOAA Tides and Currents — US station linear sea level trends (Juneau 1936–2023), read as a search result",
+    "kind": "noaa",
+    "url": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf"
+   },
+   {
+    "label": "City and Borough of Juneau — Grow and harvest, read as a search result",
+    "kind": "other",
+    "url": "https://juneau.org/community-development/grow-and-harvest"
+   },
+   {
+    "label": "KTOO Gardentalk — How to sweeten your soil, read as a search result",
+    "kind": "other",
+    "url": "https://www.ktoo.org/?p=150541"
+   },
+   {
+    "label": "KTOO Garden Talk — What grows well in Juneau greenhouses, read as a search result",
+    "kind": "other",
+    "url": "https://ktoo.org/?p=276570"
+   },
+   {
+    "label": "Alaska Public Media — Bringing basil to the masses, read as a search result",
+    "kind": "other",
+    "url": "https://alaskapublic.org/news/2014-08-22/bringing-basil-to-the-masses"
+   },
+   {
+    "label": "UAF Extension — Gardening in Southeast Alaska, read as a search result",
+    "kind": "academic",
+    "url": "https://uaf.edu/ces/publications/database/gardening/gardening-in-southeast-alaska.php"
+   },
+   {
+    "label": "NRCS — Ecological site descriptions, MLRA 220X, read as search results",
+    "kind": "usda",
+    "url": "https://edit.jornada.nmsu.edu/catalogs/esd/220X"
+   },
+   {
+    "label": "Wikimedia Commons — Downtown Juneau with Mount Juneau rising in the background (Alan Wu, CC BY-SA 2.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Downtown_Juneau_with_Mount_Juneau_rising_in_the_background.jpg"
+   }
+  ],
+  "confidenceNotes": "Temperatures and precipitation are measured: the Daymet 1 km grid for 1996–2025, corrected to the downtown Juneau station 0.3 km away with only 12 overlapping years, an exception recorded because the airport station 11 km away in the Mendenhall Valley is drier and colder in winter and made downtown far too dry. The atlas’s 2,570 mm sits about 13% above NOAA’s downtown normal of 2,276 mm. The downtown gauge’s complete years (1980–1993) are its overlap with the grid; the airport gauge was about 14% wetter in 1996–2025 than in 1980–1993 (1,727 against 1,520 mm, an editor’s calculation from NOAA daily records), and the same change applied to downtown’s 1980–1993 average of about 2,265 mm gives about 2,570 mm. Treat the downtown figure as good to about 10%. Station comparisons in the prose use NOAA’s 1991–2020 normals for both stations. The hardiness zone is read from the 2023 USDA map as reported by Wikipedia and NPR, soil pH is an editor’s estimate, and risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that most of Alaska warmed about 1.7 °C over the past 60 years and about 3.3 °C in winter, and that glaciers are shrinking. The Alaska Coastal Rainforest Center reports that winter snow accumulation at the Juneau airport has trended down since 1940 and expects continued warming to cut snowfall near sea level; a USDA Climate Hub page expects the Mendenhall Glacier to recede from view of its visitor center by 2050.",
+   "outlook2100": "Later in the century winter snowfall in Southeast Alaska and coastal British Columbia is projected to fall by 22–58%, depending on emissions. Because land is rising faster than the sea, a summary of the same report puts local sea level in 2100 anywhere from about 0.9 m lower to about 1.3 m higher than today, depending on global emissions.",
+   "keyShifts": [
+    {
+     "variable": "Share of winter precipitation falling as snow",
+     "direction": "down",
+     "note": "Regional winter snowfall is projected to fall by 22–58% by century’s end, per the Alaska Coastal Rainforest Center."
+    },
+    {
+     "variable": "Annual precipitation",
+     "direction": "up",
+     "note": "The Alaska Coastal Rainforest Center reports more precipitation in Juneau, and the atlas’s 1996–2025 record is about 9% wetter than 1991–2020."
+    },
+    {
+     "variable": "Glacier-lake outburst floods",
+     "direction": "up",
+     "note": "The Mendenhall Glacier keeps retreating, and Suicide Basin outbursts set successive record crests in 2023, 2024 and 2025."
+    },
+    {
+     "variable": "Relative sea level",
+     "direction": "mixed",
+     "note": "Fell about 13 mm a year at the tide gauge from 1936 to 2023 as land rebounds; 2100 outcomes range from a further fall to a rise."
+    }
+   ],
+   "resilienceNote": "Cool summers and abundant water insulate Juneau from heat and drought, and rising land offsets sea-level rise for now. Its exposures are the ones warming sharpens: rain-soaked slopes above downtown, a shrinking glacier beside an outburst-flood basin, and air, barge and ferry links as the only ways in and out."
+  },
+  "deepSections": [
+   {
+    "id": "taku-winds",
+    "title": "Taku winds: the icefield spills over the ridges",
+    "paragraphs": [
+     "Most of Juneau’s wet weather arrives on moist southerly air drawn north by the Aleutian Low, but some of its fiercest weather comes from the opposite direction. When a tight offshore pressure gradient sets up, northeasterly air crosses the Juneau Icefield and the ridgetops behind downtown. If the wind is strongest near ridge level and the air below the ridges is stable, a mountain wave forms over the Gastineau Channel and drives turbulent air down to the surface. In Juneau these events are called Taku winds.",
+     "The National Weather Service office in Juneau says weak mountain waves bring gusts of about 56–80 km/h and strong ones about 97–160 km/h, concentrated on downtown Juneau and Douglas rather than the whole borough. On 31 January 2015 the peak reached about 129 km/h, moving a 6,800 kg gangway in a Douglas harbor parking lot and breaking windows; on 2 May 2014 another event peaked near 116 km/h. Offshore winds from the interior are normally dry, though they can bring large swings in temperature."
+    ]
+   },
+   {
+    "id": "rain-against-the-wall",
+    "title": "Rain against the mountain wall",
+    "paragraphs": [
+     "Moist air off the Gulf of Alaska meets a wall of mountains about 1,100–1,200 m high almost at the waterline, and the Coast Mountains act as an orographic barrier. NOAA’s 1991–2020 normals give about 2,280 mm a year at the downtown station and about 1,700 mm at the airport in the broad Mendenhall Valley; Wikipedia’s climate summary gives a range of about 1,400–2,340 mm across the area depending on location. The atlas record for downtown, built from 1996–2025 and about 9% wetter than 1991–2020, gives about 2,570 mm, with September and October the wettest months at about 340–355 mm each.",
+     "The NWS account of August 2025 shows the mechanism at storm scale: an atmospheric river held for more than 72 hours, freezing levels rose above about 3,350 m, and strong orographic lift helped produce storm totals from about 140 mm in the Mendenhall Valley to nearly 200 mm at Suicide Basin, the highest seven-day total for that period on record at the Juneau forecast office. No dense network of gauges maps the gradient street by street, so the shape of the wet belt along the mountain foot is an inference from terrain and a few stations."
+    ]
+   },
+   {
+    "id": "slopes-that-move",
+    "title": "Slopes that move: landslides and avalanches",
+    "paragraphs": [
+     "Downtown Juneau climbs straight up the flanks of Mount Juneau and Mount Roberts, and those saturated slopes have repeatedly come down. A 1920 slide destroyed 16 buildings on Gastineau Avenue and South Franklin Street and killed four people. On 22 November 1936 a landslide buried four buildings on South Franklin Street and killed 15 people; it remains Juneau’s deadliest natural disaster.",
+     "Snow brings its own hazard. In March 1962 an avalanche down the south side of Mount Juneau damaged 34 houses, and the city responded by banning additions in avalanche zones and buying lots there. In April 2008 a series of avalanches outside town heavily damaged the lines carrying Juneau’s hydroelectric power, forcing a switch to costly diesel. On 26 September 2022 a slide above Gastineau Avenue destroyed one home and damaged at least two others. The city commissioned new hazard maps in 2022; the Assembly adopted their avalanche maps in December 2023 but not the landslide maps, which place Gastineau Avenue in a severe landslide zone."
+    ]
+   },
+   {
+    "id": "glacier-floods",
+    "title": "Glacier floods in the Mendenhall Valley",
+    "paragraphs": [
+     "Suicide Basin, also named Kʼóox Ḵaadí Basin, is a tributary basin of the Mendenhall Glacier, less than 1.6 km upstream of its terminus, where snowmelt, glacier melt and rain pool behind the ice. When the lake rises far enough, water pressure lifts the glacier dam and erodes a channel beneath it, draining the basin into Mendenhall Lake and the Mendenhall River. No such floods were recorded on the river before July 2011; since then the basin has drained about 48 times, and until August 2023 every release was partial.",
+     "The floods have grown. A 2023 release destroyed two buildings, the August 2024 flood was declared a state and federal disaster, and on 13 August 2025 the river reached a record crest of 16.65 ft, about 5.1 m on the gauge. Temporary barrier levees installed along the river with the Army Corps of Engineers before the 2025 event limited the damage, though the city counted 35 homes affected and six with major damage. The levee was extended before the 2026 season while the Corps seeks a longer-term fix."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Juneau’s weather is shaped by a wall and an icefield. The wall is the Coast Mountains, rising about 1,100–1,200 m almost straight from the Gastineau Channel; they lift moist Pacific air and wring out heavy rain, and the downtown station records about a third more than the airport in the broader Mendenhall Valley. The icefield lies behind those peaks. In a strong offshore pressure gradient, air from it spills across the ridges as the Taku wind, driving dry, gusty blasts down onto downtown and Douglas. Between the two, winters hover near freezing and summers stay cool, so winter storms often fall as wet snow or rain at sea level.",
+  "history": [
+   "The Gastineau Channel was a fishing place for the Aak’w Kwáan (Auke) and Taku Tlingit for thousands of years. The Aak’w Kwáan kept a village and burial ground at what is now called Indian Point, harvested herring during the spawning runs, and still gather clams, chitons, sea urchins and bark there. Douglas Island lay on the border between the two peoples’ territories.",
+   "In 1880, after a local Native brought gold-bearing ore to the Sitka mining engineer George Pilz, Pilz sent Joe Juneau and Richard Harris to the head of Gold Creek, where they found nuggets “as large as peas and beans” and on 18 October marked out a townsite. Miners named the camp Juneau at a meeting on 14 December 1881. The Treadwell, Alaska-Juneau and Alaska-Gastineau mines were the big operations before the Second World War, and the seat of government of the District of Alaska moved here from Sitka in 1906.",
+   "Today government is the main employer, from the state legislature to federal agencies, the city and the University of Alaska Southeast, and summer tourism is a large contributor. The City and Borough counted 32,255 people in 2020, the least densely settled of any state capital, and Juneau is a social centre for the Tlingit, Haida and Tsimshian of Southeast Alaska."
+  ],
+  "deepTitle": "Gold to capital",
+  "deep": [
+   "Tlingit Juneau did not disappear under the mining camp. In 1890 about 700 people joined the Russian Orthodox Church after the Auke Bay chief Yees Gaanaalx and his wife converted, and St. Nicholas Church, built by Tlingit and Serbians, was completed in 1894. Since the late 20th century the Aak’w Kwáan and the Sealaska Heritage Institute have resisted development of Indian Point; in August 2016 the 32 ha site became the first traditional cultural property in Southeast Alaska listed on the National Register of Historic Places.",
+   "Congress authorized a capitol for the District of Alaska in 1911, but war and land purchases delayed it; residents donated some of the funds, and the Art Deco Federal and Territorial Building was dedicated on 14 February 1931, becoming the state capitol in 1959. Southcentral Alaska has pressed repeatedly to move the capital: voters chose Willow in the 1970s but then refused to fund it, and moves failed again in 1984 and 1996.",
+   "During the Second World War more than 50 Japanese and Japanese American residents of Juneau were removed to inland internment camps under Executive Order 9066. The Empty Chair Memorial, dedicated in July 2014 in the Capital School Park neighbourhood, marks their absence.",
+   "Isolation has shaped modern Juneau as much as gold did. Cruise passengers rose from about 230,000 in 1990 to nearly 1.7 million in 2025, a summer boom with few year-round jobs. A road up the east side of Lynn Canal toward Haines and Skagway was planned from before 1972, with a first feasibility study funded in 1987, but the state withdrew support in 2016 and federal highway officials chose the no-build alternative in 2018, so the capital still depends on planes, barges and ferries."
+  ]
+ },
+ "hero": {
+  "file": "Downtown Juneau with Mount Juneau rising in the background.jpg",
+  "alt": "Downtown Juneau with Mount Juneau rising in the background, probably photographed from a cruise ship deck just before docking"
+ },
+ "verification": {
+  "checkedOn": "2026-12-09",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "City and Borough of Juneau, consolidated 1 July 1970",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "On July 1, 1970, the City of Juneau merged with the City of Douglas and the surrounding Greater Juneau Borough to form the current consolidated city-borough",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 10 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "elevation_m 10 … Geographic Names Information System",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Downtown at 58.3000, −134.4161",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "The central (downtown) area of Juneau is at 58°18′00″N 134°24′58″W",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Tides average about 5 m; mountains 1,100–1,200 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "Downtown Juneau sits at sea level with tides averaging 16 feet (5 m), below steep mountains about 3,500 to 4,000 feet (1,100 to 1,200 m) high",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Juneau 1,090 m, about 2 km from downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Juneau",
+    "quote": "a 3,576-foot (1,090 m) massif … just one and a half miles (2.4 km) east of downtown Juneau",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Roberts 1,164 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Roberts_(Alaska)",
+    "quote": "Mount Roberts … is a 3,819 foot (1,164 m) mountain just east of downtown Juneau",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Juneau Icefield about 3,900 km², 272 peaks of 2,000 m or more",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau_Icefield",
+    "quote": "extending through an area of 3,900 square kilometres … contains 272 high peaks (≥2000m)",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb / Cfb margin",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "transition zone between a humid continental climate (Köppen Dfb), a subarctic climate (Köppen Dfc), and an oceanic climate (Köppen Cfb/Cfc)",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Sheet supports b-subtype margin: coldest month mean −0.55 °C, four months ≥10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 1.7, low −2.8; Jun–Sep means 13.3, 14.3, 14.0, 10.9 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA zones 6b and 7a",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "As of 2023, Juneau falls within USDA Hardiness Zones 6B and 7A.",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Juneau in zone 7a (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://apps.npr.org/plant-hardiness-garden-map",
+    "quote": "parts of these three areas — Juneau, Alaska; Boston, Mass.; and Santa Fe, N.M. — are all in USDA's Zone 7a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Coldest night of an average year −15.4 °C fits 7a",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldest night of an average year −15.4 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Only mainland state capital without road access",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "the only U.S. state capital on the North American mainland without road access to the rest of the continent",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Downtown station about a third wetter than airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "Downtown 1991–2020 normals … 89.59 (2,276); Juneau Int'l … 66.99 (1,702)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Coast Mountains as orographic barrier",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "the Coast Mountains that form a natural orographic barrier for incoming air",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January nights near −3 °C, July afternoons about 17 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan lowC −2.8; Jul highC 17.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Taku wind gusts past 100 km/h downtown in offshore gradient",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ajk/brochures/Taku_Winds.pdf",
+    "quote": "a tight offshore oriented pressure gradient is necessary … strong mountain waves yield gusts from 60 to 100 mph",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Annual glacial outburst flooding from Suicide Basin",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "The community is impacted by annual glacial outburst flooding (jökulhlaup) from Suicide Basin/Kʼóox Ḵaadí Basin above the Mendenhall Glacier.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Strong orographic lift among causes of August 2025 record rain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ajk/suicideBasin/20250810_MendenhallFloodReport.pdf",
+    "quote": "The combination of very high freezing levels, strong orographic lift, and above-normal precipitable water",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Aleutian Low draws moist air from the south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "the Aleutian Low draws warm and moist air from the south, bringing ample snow- or rainfall",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January nights about 1.5 °C colder at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "Mean daily minimum Jan: downtown 26.5 (−3.1); Juneau Int'l 23.8 (−4.6)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Taku winds: northeasterly flow, mountain wave over downtown and Douglas",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ajk/brochures/Taku_Winds.pdf",
+    "quote": "northeasterly winds flow from the Juneau Ice Field across the ridge tops … descend to the surface over Downtown Juneau and Douglas",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Spodosols on moraines/slopes well drained; Histosols on footslopes and valley floors",
+    "verdict": "supported",
+    "sourceUrl": "https://edit.jornada.nmsu.edu/catalogs/esd/220X",
+    "quote": "Poorly to very poorly drained Histosols occur on footslopes, discharge slopes, and valley floors.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Southeast mineral soils young, coarse, low pH",
+    "verdict": "supported",
+    "sourceUrl": "https://uaf.edu/ces/publications/database/gardening/gardening-in-southeast-alaska.php",
+    "quote": "Southeast mineral soils are typically new in geological time … coarse-textured (sandy, gravelly) with a low pH (acidic)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Potatoes reliable, like acidity; lime yearly except potatoes; kale and garlic grow well",
+    "verdict": "supported",
+    "sourceUrl": "https://juneau.org/community-development/grow-and-harvest",
+    "quote": "You are almost guaranteed a crop, regardless of the weather … may need to add lime each year, except in potato beds",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Raspberries, strawberries, potatoes like acid soil; lilacs and peonies high pH",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ktoo.org/?p=150541",
+    "quote": "Raspberries, strawberries, potatoes and rhododendrons like low pH or acidic soil, while lilacs and peonies like a soil with a high pH",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Tomatoes and cucumbers grown in greenhouses",
+    "verdict": "supported",
+    "sourceUrl": "https://ktoo.org/?p=276570",
+    "quote": "Ed Buyarski grows tomatoes and cucumbers in a greenhouse",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Basil wants more heat and sun",
+    "verdict": "supported",
+    "sourceUrl": "https://alaskapublic.org/news/2014-08-22/bringing-basil-to-the-masses",
+    "quote": "basil needs more heat and sun, two things that are especially hard to find in the Southeast rainforest of Juneau",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 425 GDD, about 190 frost-free days, afternoons about 17 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 426; frostFreeDays 189; summer meanHighC 17.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 48 drainages since 2011; record crest 16.65 ft on 13 August 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ajk/suicideBasin/20250810_MendenhallFloodReport.pdf",
+    "quote": "Since 2011, Suicide Basin has drained approximately 48 times … Stage: 16.65 FT (gage datum; USGS provisional)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "35 homes affected, 6 with major damage",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ajk/suicideBasin/20250810_MendenhallFloodReport.pdf",
+    "quote": "CBJ identified 35 homes as affected: 11 with minor damage and 6 with major damage",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 2,570 mm a year; longest dry spell about two weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 2572.3; longestDrySpellDays 13.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record 32.2 °C on 7 July 1975",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "the hottest was 90 °F (32.2 °C) on July 7, 1975",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record −30 °C in 1968 and 1972; average-year coldest night −15 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "−22 °F (−30.0 °C) on February 2, 1968, and January 12, 1972",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Strong gusts 97–160 km/h; 31 Jan 2015 peak 80 mph moved 15,000 lb gangway",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ajk/brochures/Taku_Winds.pdf",
+    "quote": "January 31, 2015 80 mph 15,000 lb gangway in Douglas harbor parking lot moved, windows busted out",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "1936 slide buried four buildings on South Franklin Street, killed 15; 1920 slide 16 buildings, four killed",
+    "verdict": "supported",
+    "sourceUrl": "https://alaskapublic.org/news/2024-01-16/juneaus-deadliest-landslide-tore-through-downtown-like-a-mighty-grinder-now-its-a-fading-memory",
+    "quote": "buried four buildings on South Franklin Street and killed 15 people, making it the deadliest natural disaster in Juneau's history",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "1962 avalanche damaged 34 houses; city banned add-ons and bought lots",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Juneau",
+    "quote": "The avalanche caused damage to 34 houses … banning the construction of add-ons in avalanche zones and by buying lots",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "2022 Gastineau Avenue slide destroyed one home, damaged at least two",
+    "verdict": "supported",
+    "sourceUrl": "https://ktoo.org/?p=278163",
+    "quote": "the landslide that destroyed one home and damaged at least two others Monday night",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Juneau relative sea level −13.43 mm/yr, 1936–2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.tidesandcurrents.noaa.gov/sltrends/data/USStationsLinearSeaLevelTrends.pdf",
+    "quote": "Juneau, AK, for 1936 to 2023 at -13.43 mm/yr",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "2100 sea level from −2.9 ft to +4.3 ft",
+    "verdict": "supported",
+    "sourceUrl": "https://juneauempire.com/news/report-details-local-climate-chaos-and-solutions",
+    "quote": "sea level may drop up 2.9 feet or rise by as much as 4.3 feet by 2100 depending on the amount of global greenhouse gas emissions",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Airport 11 km WNW of downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau_International_Airport",
+    "quote": "58°21′18″N 134°34′35″W (11.2 km at 303° from 58.3000, −134.4161)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Sitka about 150 km SSW; atlas −1 °C January nights, 2,520 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sitka,_Alaska",
+    "quote": "atlas coordinates 57.0531, −135.33: 148.9 km at 202°; atlas record Jan low −1, annual 2520 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Atlin about 150 km NNE; 670 m; −17 °C; 405 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia",
+    "quote": "atlas coordinates 59.5786, −133.6896: 148.2 km at 16°; elevationM 670; Jan low −17; 404 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "32,255 (2020); least densely populated state capital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "population_total 32,255 … making it the least densely populated state capital",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Douglas, Sayéik, across Gastineau Channel; founded 1881 with Treadwell",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Douglas,_Alaska",
+    "quote": "Douglas (Tlingit: Sayéik) is a community on Douglas Island … In 1881 two towns sprouted up on Douglas Island: Treadwell and Douglas.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "UAS in Auke Bay on Auke Lake; chief Yees Gaanaalx of Auke Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "The University of Alaska Southeast is within the Auke Bay community along the shore of Auke Lake.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Lemon Creek named for John Lemon; Lemon Creek Glacier visible from roads",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "two of them, the Mendenhall Glacier and the Lemon Creek Glacier, are visible from the local road system",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "2,353 ha recreation area; 2.82 km retreat since 1929; face left lake November 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mendenhall_Glacier",
+    "quote": "5,815 acres (2,353 ha) Mendenhall Glacier Recreation Area … retreated 1.75 miles (2.82 km) since 1929",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Tram sea level to 550 m; nearly 2 miles of switchbacks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Roberts_(Alaska)",
+    "quote": "carries passengers and tourists from sea level to 1,800 feet (550 m) … nearly 2 miles of steep switchbacks",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Mount Juneau trail leaves Perseverance Trail about 1.6 km in",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Juneau",
+    "quote": "accessed via the Perseverance Trail about one mile (1.6 km) in from the trailhead … traverses many steep slopes",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "St. Nicholas completed 1894; six panels from Russia",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "The St. Nicholas Russian Orthodox Church was completed in 1894 … The iconostasis has six large panels which were sent from Russia.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Capitol dedicated 14 February 1931, Art Deco, capitol at statehood 1959",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "dedicated as the Federal and Territorial Building on February 14, 1931. It was designed … in the Art Deco architectural style",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5-7]",
+    "claim": "Eaglecrest city-owned on Douglas Island; Perseverance Theatre largest; Celebration biennial",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "Celebration, a biennial Alaska Native cultural festival. A city-owned ski resort, Eaglecrest is on Douglas Island.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Cars and freight by barge or AMH ferry; government primary employer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "Cars and trucks are transported to and from Juneau by barge or the Alaska Marine Highway ferry system.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Afternoons near 2 °C, nights near −2 °C, snow on ground about 70 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 2.3, meanLowC −2.4; snowpackDays 70.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March 4 °C to May 14 °C; Apr–Jun about 130–135 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 4.4, May 13.9; precip Apr 135.5, May 134.2, Jun 130.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Afternoons near 17 °C, nights near 10 °C, swing 7 °C, August 245 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 17.2, meanLowC 10.5; summerDayNightSwingC 6.7; Aug 246.4 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Sep–Oct 340–355 mm; afternoons 14 °C Sep to 5 °C Nov",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precip Sep 352.5, Oct 343.1; highC Sep 13.6, Nov 4.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Alaska warmed 3 °F over 60 years, 6 °F in winter; glaciers shrinking",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf",
+    "quote": "Over the past 60 years, most of the state has warmed three degrees (F) on average and six degrees during winter",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Mendenhall to recede from view of visitor center by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://www.climatehubs.usda.gov/hubs/northwest/topic/southeast-alaska-changing-climate",
+    "quote": "by 2050, the Mendenhall Glacier is expected to recede from the view of its namesake visitor center",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Winter snow accumulation at airport trending down since 1940",
+    "verdict": "supported",
+    "sourceUrl": "https://acrc.alaska.edu/juneau-climate-report/climate.html",
+    "quote": "From 1940 to 2020, average winter snow accumulation at the Juneau airport followed a downward trend.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Winter snowfall in SE Alaska and coastal BC down 22–58% by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://acrc.alaska.edu/juneau-climate-report/climate.html",
+    "quote": "winter snowfall in Southeast Alaska and coastal British Columbia is projected to decrease 22-58% by the end of the century",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "1996–2025 about 9% wetter than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020 annualPrecipDeltaPct 9.3 per cent",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "AR over 72 h; freezing level above 11,000 ft; 5.5 in to just under 8 in; highest 7-day total",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ajk/suicideBasin/20250810_MendenhallFloodReport.pdf",
+    "quote": "storm-total precipitation ranged from approximately 5.5 IN in the Mendenhall Valley to just under 8 IN at Suicide Basin",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Precipitation 1,400–2,340 mm depending on location",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "ranging from 55 to 92 inches (1,400 to 2,340 mm), depending on location",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "April 2008 avalanches damaged power lines; diesel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "In April 2008, a series of massive avalanches outside Juneau heavily damaged the electrical lines … switch to a much more expensive diesel system",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Avalanche maps adopted December 2023, landslide maps not",
+    "verdict": "supported",
+    "sourceUrl": "https://juneau.org/community-development/special-projects/landslide-avalanche-assessment",
+    "quote": "the Assembly voted to adopt the 2022 Downtown Juneau Landslide and Avalanche Assessment avalanche maps. The Assembly did not adopt the landslide maps",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Gastineau Avenue in severe landslide zone on 2022 maps",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ktoo.org/2025/09/18/near-miss-landslide-in-downtown-juneau-prompts-apartment-complex-evacuation/",
+    "quote": "the street is in a severe landslide hazard zone, according to maps the city commissioned in 2022 but didn't adopt",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Basin less than a mile upstream; hydrostatic lift; no GLOFs before July 2011; partial until 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/ajk/suicideBasin/20250810_MendenhallFloodReport.pdf",
+    "quote": "hydrostatic pressure lifts the glacier dam up and then erodes a subglacial channel",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "2023 release destroyed two buildings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mendenhall_Glacier",
+    "quote": "A major release in 2023 destroyed two buildings.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "2024 disaster; HESCO levee with Corps; expanded before 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "The 2024 event was declared a disaster … The levee was expanded prior to the 2026 event.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Auke and Taku fishing place; Indian Point; herring; clams, chitons, urchins, bark",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "The Gastineau Channel was a fishing place for the Auke (A'akw Kwáan) and Taku tribes, who had inhabited the surrounding area for thousands of years.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Douglas Island a border of Auke and Taku territory",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Douglas,_Alaska",
+    "quote": "Douglas Island was originally a border of the Auke people’s and Taku people’s territory.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Pilz; Juneau and Harris; peas and beans; 18 Oct 1880; named 14 Dec 1881; capital 1906",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "On December 14, 1881, it was decided at a miners' meeting of 72 persons to name the settlement Juneau",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Government primary employer; tourism large contributor",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "The primary employer in Juneau is government … A large contributor to the local economy is the tourism industry",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "700 converts 1890; Indian Point 32 ha NRHP August 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "In 1890, about 700 people converted after chief Yees Gaanaalx and his wife of Auke Bay joined the church.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Southcentral pressure; Willow; FRANK; 1984 and 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "In response to repeated pressure from Southcentral Alaska to move either the capital or the legislature",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "More than 50 removed under EO 9066; Empty Chair Memorial July 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "more than 50 Japanese citizens and Japanese Americans residing in Juneau were sent to the internment camps inland",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "230,000 to nearly 1.7 million cruise passengers; access project history",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "quote": "Governor Bill Walker announced on December 15, 2016, that the state is no longer backing … July 2018 … selecting the no-build alternative",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY-SA 2.0, Alan Wu; description names Downtown Juneau",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Juneau_with_Mount_Juneau_rising_in_the_background.jpg",
+    "quote": "Downtown Juneau with Mount Juneau rising in the background. Probably from a cruise ship deck just before docking",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "Downtown Juneau sits at sea level on the Gastineau Channel, where tides average about 5 m, beneath Mount Juneau (1,090 m) and Mount Roberts (1,164 m). Behind them the Juneau Icefield covers about 3,900 km² of the Coast Mountains and holds 272 peaks that rise above 2,000 m.",
+    "now": "Downtown Juneau sits on the Gastineau Channel at an elevation of about 10 m, where tides average about 5 m, beneath Mount Juneau (1,090 m) and Mount Roberts (1,164 m). Behind them the Juneau Icefield covers about 3,900 km² of the Coast Mountains and holds 272 peaks of 2,000 m or more.",
+    "why": "“Sits at sea level” replaced with the town’s published elevation (10 m, GNIS via the Wikipedia infobox), per house rule; peaks “≥2000m” per the Juneau Icefield page."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "Alaska’s roadless capital, squeezed between a tidal channel and mountains 1,100 m high under an icefield, where downtown records far more rain than the airport in the Mendenhall Valley.",
+    "now": "Alaska’s roadless capital, squeezed between a tidal channel and mountains 1,100 m high, where the downtown station records about a third more rain than the airport.",
+    "why": "Quantified with NOAA 1991–2020 normals quoted on Wikipedia: downtown 2,276 mm vs airport 1,702 mm. Shortened to the gate’s 30-word limit."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Rain runs down Franklin Street toward the Gastineau Channel, and above the roofs Mount Juneau climbs to 1,090 m within about 2 km. Moist Pacific air is forced up these slopes toward the Juneau Icefield, and the town’s rain falls unevenly: the downtown station-corrected record gives about 2,570 mm a year, against about 1,580 mm at the airport in the Mendenhall Valley. Winters hover at the freezing line, with January nights near −3 °C, and July afternoons reach only about 17 °C. When pressure builds over the interior, air can pour off the icefield as the Taku wind, gusting past 100 km/h downtown. No road reaches the rest of the continent; people and freight arrive by air or sea. The same steep, saturated slopes that make the setting dramatic have sent deadly landslides into downtown, and a glacier-dammed lake above the Mendenhall Glacier now floods the valley most years.",
+    "now": "Rain runs down Franklin Street toward the Gastineau Channel, and above the roofs Mount Juneau climbs to 1,090 m within about 2 km. The Coast Mountains form a barrier that lifts moist Pacific air toward the Juneau Icefield, and the rain falls unevenly: NOAA’s 1991–2020 normals give the downtown station about 2,280 mm a year, against about 1,700 mm at the airport in the Mendenhall Valley. Winters hover at the freezing line, with January nights near −3 °C, and July afternoons reach only about 17 °C. When a tight offshore pressure gradient sets up, air can pour off the icefield as the Taku wind, gusting past 100 km/h downtown. No road reaches the rest of the continent; people and freight arrive by air or sea. The same steep, saturated slopes that make the setting dramatic have sent deadly landslides into downtown, and a glacier-dammed lake beside the Mendenhall Glacier now floods the valley most years.",
+    "why": "The draft compared the atlas’s 1996–2025 downtown figure (2,570 mm) with the airport’s 1981–2010 normal (1,580 mm), two different periods and methods; replaced with the matched 1991–2020 station normals. NWS gives an offshore pressure gradient, not “pressure building over the interior”, as the Taku trigger."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Juneau is built on the narrow strip where the Coast Mountains meet tidewater. Storms off the Gulf of Alaska rise abruptly up mountains 1,100–1,200 m high, and the National Weather Service named strong orographic lift among the causes of the record rains of August 2025; downtown, tight against those slopes, is markedly wetter than the airport in the broad Mendenhall Valley, where the station record is about a third drier and colder in winter. The icefield behind adds a second effect: in offshore pressure patterns, northeasterly air spills over the ridges and forms mountain waves that the Weather Service calls Taku winds, concentrated on downtown Juneau and Douglas.",
+    "now": "Juneau is built on the narrow strip where the Coast Mountains meet tidewater. Moist air drawn north by the Aleutian Low meets mountains 1,100–1,200 m high almost at the waterline, and the National Weather Service named strong orographic lift among the causes of the record rains of August 2025. NOAA’s 1991–2020 normals give the downtown station about 2,280 mm a year against about 1,700 mm at the airport in the broad Mendenhall Valley, where January nights also average about 1.5 °C colder; that downtown is wetter because it sits tight against the slopes is an inference from terrain and a few stations, not a measured gradient. The icefield behind adds a second effect: in a strong offshore pressure gradient, northeasterly air spills over the ridges and forms mountain waves that the Weather Service calls Taku winds, concentrated on downtown Juneau and Douglas.",
+    "why": "“About a third drier” mixed periods; replaced with matched station normals (2,276 vs 1,702 mm; January lows −3.1 vs −4.6 °C) and the downtown-wetness mechanism marked as inference."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Young, coarse mineral soils (loamy- to sandy-skeletal) in glacial till and colluvium on slopes and moraines, with peaty organic soils in wet hollows and alluvium on the valley floors",
+    "now": "Young, coarse mineral soils (gravelly or cobbly) in glacial till and colluvium on slopes and moraines, with peaty organic soils in wet hollows and on valley floors",
+    "why": "NRCS ESD text found describes gravelly or cobbly colluvium and till; “loamy- to sandy-skeletal” and valley alluvium were not found."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "NRCS ecological site descriptions for this coast (MLRA 220X, read as search results) describe well-drained Spodosols on moraines and slopes and poorly drained Histosols on valley floors and footslopes. UAF Extension calls Southeast mineral soils young, coarse and low in pH and advises liming by soil test. No published native pH range was found; 4.5–5.5 is an editor’s estimate, so test before planting.",
+    "now": "NRCS ecological site descriptions for this coast (MLRA 220X, read as search results) describe well-drained Spodosols on moraines and mountain slopes and poorly drained Histosols on footslopes and valley floors. UAF Extension calls Southeast mineral soils young, coarse and low in pH and advises liming by soil test. No published native pH range was found; 4.5–5.5 is an editor’s estimate, so test before planting.",
+    "why": "Histosol landforms aligned with the ESD wording (footslopes, valley floors)."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Potatoes, which local growers call practically foolproof and which like the acid soil ¶ Kale, which thrives in the cool, wet weather ¶ Garlic, planted in autumn ¶ Root vegetables and lettuce ¶ Raspberries and strawberries, which tolerate acid soil ¶ Cabbage-family crops, once protected early from root maggots",
+    "now": "Potatoes, which the city’s sustainability commission calls almost a guaranteed crop and which like the acid soil ¶ Kale, which grows easily in Juneau’s climate ¶ Garlic, planted in autumn ¶ Raspberries and strawberries, which like acid soil ¶ Cabbage-family crops, once protected from root maggots",
+    "why": "“Practically foolproof” and “thrives in cool, wet weather” reworded to the sources; “root vegetables and lettuce” removed (no source found)."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Tomatoes, cucumbers and basil, which local gardeners grow in greenhouses ¶ Lilacs and peonies, which want a higher soil pH than local soils give without lime ¶ Brassicas left unprotected from root maggots ¶ Plants exposed to cold winds off the Gastineau Channel, which push growers into hoop houses ¶ Heat-loving crops that need more summer warmth than about 17 °C afternoons provide",
+    "now": "Tomatoes and cucumbers, which local gardeners grow in greenhouses ¶ Basil, which wants more heat and sun than the rainforest gives ¶ Lilacs and peonies, which want a higher soil pH than local soils give without lime ¶ Brassicas left unprotected from root maggots ¶ Heat-loving crops that need more summer warmth than about 17 °C afternoons provide",
+    "why": "Cold winds off the Gastineau Channel pushing growers into hoop houses: not found in any source; removed. Basil wording follows the Alaska Public/KTOO report."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "No commercial orchard tradition was found. With only about 425 growing degree-days above 10 °C, cool summers and acid soil, tree fruit is a hobby for sheltered gardens; local Master Gardeners advise on pruning, but expect modest, variable crops.",
+    "now": "No commercial orchard tradition was found. With only about 425 growing degree-days above 10 °C, cool summers and acid soil, tree fruit is a hobby for sheltered gardens; expect modest, variable crops.",
+    "why": "Removed unsourced claim that local Master Gardeners advise on pruning."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA map puts Juneau in zone 6b–7a, and about 190 frost-free days allow a long but cool season. Raised beds help with drainage and warmth, greenhouses extend the warm-season crops, and lime is often needed each year except under potatoes.",
+    "now": "Wikipedia, citing the 2023 USDA map, puts Juneau in zones 6b and 7a, and about 190 frost-free days allow a long but cool season. UAF Extension advises planting on ridges and mounds to drain and warm the soil, greenhouses carry the warm-season crops, and the city’s sustainability commission says lime may be needed each year except under potatoes.",
+    "why": "Raised-bed advice tied to UAF’s ridge-and-mound guidance; zone attributed to the page that states it."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "A glacier-dammed lake in Suicide Basin above the Mendenhall Glacier has drained about 48 times since 2011; on 13 August 2025 it sent the Mendenhall River to a record crest of 16.65 ft (about 5.1 m), and temporary levees limited damage. Downtown lies off that river.",
+    "now": "A glacier-dammed lake in Suicide Basin beside the Mendenhall Glacier has drained about 48 times since 2011; on 13 August 2025 it sent the Mendenhall River to a record crest of 16.65 ft (about 5.1 m) on the gauge. Temporary barrier levees limited damage, but the city still counted 35 homes affected, six with major damage. Downtown lies off that river.",
+    "why": "NWS flood report: CBJ identified 35 homes affected, 6 with major damage, some from water seeping under or through the HESCO barriers."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "A landslide on 22 November 1936 buried buildings on South Franklin Street and killed 15 people, and a slide above Gastineau Avenue on 26 September 2022 badly damaged three homes; a 1962 avalanche off Mount Juneau damaged 34 houses.",
+    "now": "A landslide on 22 November 1936 buried four buildings on South Franklin Street and killed 15 people, a 1962 avalanche off Mount Juneau damaged 34 houses, and a slide above Gastineau Avenue on 26 September 2022 destroyed one home and damaged at least two others.",
+    "why": "2022 slide: sources give one home destroyed and at least two damaged, not three “badly damaged”."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Land rebounding from glacier loss has lowered relative sea level at the Juneau tide gauge by about 13 mm a year since 1936; projections for 2100 range from further fall to a rise under high emissions.",
+    "now": "Relative sea level at the Juneau tide gauge fell about 13 mm a year from 1936 to 2023 as land rises after glacier loss; a summary of the Alaska Coastal Rainforest Center report gives 2100 outcomes from a further fall of about 0.9 m to a rise of about 1.3 m, depending on emissions.",
+    "why": "Trend and dates matched to NOAA’s 1936–2023 table; 2100 range given with its source."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "The airport station, about 10 km from downtown in the broad valley, is about a third drier than downtown and colder in winter; its 1981–2010 normal was about 1,580 mm a year, against about 2,570 mm in the downtown station-corrected record.",
+    "now": "The airport station, about 11 km west-northwest of downtown in the broad valley, has a 1991–2020 normal of about 1,700 mm a year against about 2,280 mm at the downtown station, and its January nights average about −4.6 °C against −3.1 °C downtown.",
+    "why": "Distance from coordinates is 11.2 km at 303° (not “about 10 km”); precipitation comparison changed to matched 1991–2020 normals."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 150 km north-northeast, beyond the Juneau Icefield, at an elevation of about 670 m: the atlas record gives January nights near −17 °C and about 405 mm a year, a dry interior climate in the icefield’s shadow.",
+    "now": "About 150 km north-northeast, beyond the Juneau Icefield, at an elevation of about 670 m: the atlas record gives January nights near −17 °C and about 405 mm a year, a dry interior climate on the far side of the Coast Mountains.",
+    "why": "“In the icefield’s shadow” is an unsourced rain-shadow mechanism; reworded to location only."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "Sayéik in Tlingit; directly across the Gastineau Channel on Douglas Island, reached by the Juneau–Douglas Bridge; it grew beside the Treadwell mining town after 1881.",
+    "now": "Sayéik in Tlingit; directly across the Gastineau Channel on Douglas Island, reached by the Juneau–Douglas Bridge; it was founded in 1881 beside the Treadwell mining town.",
+    "why": "Douglas page: in 1881 two towns sprouted on Douglas Island, Treadwell and Douglas."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "A Tongass National Forest unit of about 2,353 ha around Mendenhall Lake; the glacier has retreated about 2.8 km since 1929, and in November 2025 its face withdrew from the lake for the first time in modern history.",
+    "now": "A Tongass National Forest unit of about 2,353 ha protecting the glacier and the land around it; the glacier has retreated about 2.8 km since 1929, and in November 2025 its face withdrew from Mendenhall Lake for the first time in modern history.",
+    "why": "Wikipedia says the area protects “the glacier and surrounding landscape”, not an area “around Mendenhall Lake”."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "Carries passengers from sea level to about 550 m; a trail of nearly 3 km of steep switchbacks also climbs from downtown, and the summit rises to 1,164 m.",
+    "now": "Carries passengers from sea level to about 550 m; a trail with about 3 km of steep switchbacks also climbs from downtown to the top of the tram, and the summit rises to 1,164 m.",
+    "why": "Source says “nearly 2 miles” (just over 3 km) of switchbacks, to the top of the tram."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 1.7 million cruise passengers",
+    "now": "nearly 1.7 million cruise passengers",
+    "why": "Wikipedia: “nearly 1,700,000 in 2025”."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 2 °C and nights near −3 °C, so storms flip between rain and wet snow; snow lies on the ground on about 70 days. When cold air spills off the icefield, Taku winds can gust past 100 km/h downtown.",
+    "now": "Afternoons near 2 °C and nights near −2 °C, so storms flip between rain and wet snow; snow lies on the ground on about 70 days. When northeasterly air spills off the icefield, Taku winds can gust past 100 km/h downtown.",
+    "why": "Sheet winter mean low is −2.4 °C; the NWS brochure describes northeasterly flow, not “cold air”."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 17 °C and nights near 10 °C, with a day–night swing of only about 7 °C small for summer and consistent with a sea-moderated climate. August turns wet again, at about 245 mm, as Pacific storms return.",
+    "now": "Afternoons near 17 °C and nights near 10 °C, a day–night swing of only about 7 °C, small for summer. August turns wet again, at about 245 mm.",
+    "why": "Fixed a garbled clause and removed the unsourced cause (“as Pacific storms return”)."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "The wettest season: September and October each bring about 340–355 mm downtown, as stronger Gulf of Alaska storms run into the mountain wall. Afternoons fall from about 14 °C in September to 5 °C in November.",
+    "now": "The wettest season: September and October each bring about 340–355 mm downtown in the atlas record. Afternoons fall from about 14 °C in September to 5 °C in November.",
+    "why": "Removed unsourced claim that “stronger Gulf of Alaska storms” cause the autumn peak."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "EPA reports that most of Alaska warmed about 1.7 °C over the past 60 years and about 3.3 °C in winter, and that glaciers are shrinking. Juneau’s winters sit so close to freezing that, the Alaska Coastal Rainforest Center notes, small warming shifts a large share of precipitation from snow to rain; it expects the Mendenhall Glacier to recede out of view of its visitor center by about 2050.",
+    "now": "EPA reports that most of Alaska warmed about 1.7 °C over the past 60 years and about 3.3 °C in winter, and that glaciers are shrinking. The Alaska Coastal Rainforest Center reports that winter snow accumulation at the Juneau airport has trended down since 1940 and expects continued warming to cut snowfall near sea level; a USDA Climate Hub page expects the Mendenhall Glacier to recede from view of its visitor center by 2050.",
+    "why": "The 2050 visitor-center projection is stated on the USDA Climate Hub page, not the ACRC report; the “small warming shifts a large share of precipitation” claim was not found."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Later in the century the same report expects snowfall could fall by nearly 60%. Land is still rising as ice melts, perhaps about 1.2 m more by 2100, so local sea level could fall by about 0.9 m under low global rise or rise by about 1.3 m under high-end scenarios.",
+    "now": "Later in the century winter snowfall in Southeast Alaska and coastal British Columbia is projected to fall by 22–58%, depending on emissions. Because land is rising faster than the sea, a summary of the same report puts local sea level in 2100 anywhere from about 0.9 m lower to about 1.3 m higher than today, depending on global emissions.",
+    "why": "“Nearly 60%” is a newspaper’s rounding of the report’s regional 22–58% range; the 1.2 m further uplift figure was not found and is removed."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "Snowfall could decrease by nearly 60% by late century, per the Alaska Coastal Rainforest Center.",
+    "now": "Regional winter snowfall is projected to fall by 22–58% by century’s end, per the Alaska Coastal Rainforest Center.",
+    "why": "Report range is 22–58%, not “nearly 60%”."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "Juneau’s annual precipitation has risen by about 510 mm over the past 96 years; the 1996–2025 record is about 9% wetter than 1991–2020.",
+    "now": "The Alaska Coastal Rainforest Center reports more precipitation in Juneau, and the atlas’s 1996–2025 record is about 9% wetter than 1991–2020.",
+    "why": "“About 510 mm over 96 years” not found; removed. Heavy-rain direction not confirmed, so the variable is now annual precipitation only."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "Falling about 13 mm a year at the tide gauge as land rebounds; 2100 outcomes range from a further fall to a rise.",
+    "now": "Fell about 13 mm a year at the tide gauge from 1936 to 2023 as land rebounds; 2100 outcomes range from a further fall to a rise.",
+    "why": "Dated to the NOAA 1936–2023 trend."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Cool summers and abundant water insulate Juneau from heat and drought, and rising land offsets sea-level rise for now. Its exposures are the ones warming sharpens: rain-soaked slopes above downtown, a shrinking glacier that feeds outburst floods, and a single airport and ferry system as the only links outside.",
+    "now": "Cool summers and abundant water insulate Juneau from heat and drought, and rising land offsets sea-level rise for now. Its exposures are the ones warming sharpens: rain-soaked slopes above downtown, a shrinking glacier beside an outburst-flood basin, and air, barge and ferry links as the only ways in and out.",
+    "why": "Barges are also a link (Wikipedia transportation); “a shrinking glacier that feeds outburst floods” reworded to what the sources describe."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs",
+    "was": "Most of Juneau’s weather arrives from the south as wet Pacific storms, but some of its fiercest comes from the opposite direction. When high pressure builds over the interior and a tight offshore pressure gradient sets up, northeasterly air crosses the Juneau Icefield and the ridgetops behind downtown. If the wind is strongest near ridge level and the air below is stable, a mountain wave forms over the Gastineau Channel and drives turbulent air down to the surface. In Juneau these events are called Taku winds. ¶ The National Weather Service office in Juneau says weak mountain waves bring gusts of about 56–80 km/h and strong ones about 97–160 km/h, concentrated on downtown Juneau and Douglas rather than the whole borough. On 31 January 2015 the peak reached about 129 km/h, moving a 6,800 kg gangway in a Douglas harbor parking lot and breaking windows; in May 2014 another event peaked near 116 km/h. Offshore winds from the interior are normally dry, though they can bring large swings in temperature.",
+    "now": "Most of Juneau’s wet weather arrives on moist southerly air drawn north by the Aleutian Low, but some of its fiercest weather comes from the opposite direction. When a tight offshore pressure gradient sets up, northeasterly air crosses the Juneau Icefield and the ridgetops behind downtown. If the wind is strongest near ridge level and the air below the ridges is stable, a mountain wave forms over the Gastineau Channel and drives turbulent air down to the surface. In Juneau these events are called Taku winds. ¶ The National Weather Service office in Juneau says weak mountain waves bring gusts of about 56–80 km/h and strong ones about 97–160 km/h, concentrated on downtown Juneau and Douglas rather than the whole borough. On 31 January 2015 the peak reached about 129 km/h, moving a 6,800 kg gangway in a Douglas harbor parking lot and breaking windows; on 2 May 2014 another event peaked near 116 km/h. Offshore winds from the interior are normally dry, though they can bring large swings in temperature.",
+    "why": "NWS gives an offshore pressure gradient as the trigger, not high pressure building over the interior; date of the 2014 event given."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs",
+    "was": "Storms off the Gulf of Alaska meet a wall of mountains about 1,100–1,200 m high almost at the waterline, and the air is forced to rise and shed its moisture. The station-corrected downtown record gives about 2,570 mm a year, with September and October the wettest months at about 340–355 mm each. The airport in the broad Mendenhall Valley, by contrast, had a 1981–2010 normal of about 1,580 mm, and Wikipedia’s climate summary gives a range of about 1,400–2,340 mm across the area depending on location. ¶ The NWS account of August 2025 shows the mechanism at storm scale: an atmospheric river held for more than 72 hours, freezing levels rose above about 3,350 m, and strong orographic lift produced storm totals from about 140 mm in the Mendenhall Valley to about 200 mm at Suicide Basin, the highest seven-day total for that period on record at the Juneau forecast office. No dense network of gauges maps the gradient street by street, so the shape of the wet belt along the mountain foot is an inference from terrain and a few stations.",
+    "now": "Moist air off the Gulf of Alaska meets a wall of mountains about 1,100–1,200 m high almost at the waterline, and the Coast Mountains act as an orographic barrier. NOAA’s 1991–2020 normals give about 2,280 mm a year at the downtown station and about 1,700 mm at the airport in the broad Mendenhall Valley; Wikipedia’s climate summary gives a range of about 1,400–2,340 mm across the area depending on location. The atlas record for downtown, built from 1996–2025 and about 9% wetter than 1991–2020, gives about 2,570 mm, with September and October the wettest months at about 340–355 mm each. ¶ The NWS account of August 2025 shows the mechanism at storm scale: an atmospheric river held for more than 72 hours, freezing levels rose above about 3,350 m, and strong orographic lift helped produce storm totals from about 140 mm in the Mendenhall Valley to nearly 200 mm at Suicide Basin, the highest seven-day total for that period on record at the Juneau forecast office. No dense network of gauges maps the gradient street by street, so the shape of the wet belt along the mountain foot is an inference from terrain and a few stations.",
+    "why": "Station comparison changed to matched 1991–2020 normals; “just under 8 in” is nearly 200 mm."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs",
+    "was": "Downtown Juneau climbs straight up the flanks of Mount Juneau and Mount Roberts, and those saturated slopes have repeatedly come down. A 1920 slide destroyed 16 buildings on Gastineau Avenue and South Franklin Street and killed four people. On 22 November 1936, after weeks of rain, a landslide buried four buildings on South Franklin Street, killed 15 people and cut power to much of the city; it remains Juneau’s deadliest natural disaster. ¶ Snow brings its own hazard. In March 1962 an avalanche down the south side of Mount Juneau damaged 34 houses, and the city responded by restricting additions in avalanche zones and buying lots there. In April 2008 a series of avalanches outside town heavily damaged the lines carrying Juneau’s hydroelectric power, forcing a switch to costly diesel. On 26 September 2022 a slide above Gastineau Avenue badly damaged three homes, and hazard maps the city commissioned in 2022, but has not adopted, place the street in a severe landslide zone.",
+    "now": "Downtown Juneau climbs straight up the flanks of Mount Juneau and Mount Roberts, and those saturated slopes have repeatedly come down. A 1920 slide destroyed 16 buildings on Gastineau Avenue and South Franklin Street and killed four people. On 22 November 1936 a landslide buried four buildings on South Franklin Street and killed 15 people; it remains Juneau’s deadliest natural disaster. ¶ Snow brings its own hazard. In March 1962 an avalanche down the south side of Mount Juneau damaged 34 houses, and the city responded by banning additions in avalanche zones and buying lots there. In April 2008 a series of avalanches outside town heavily damaged the lines carrying Juneau’s hydroelectric power, forcing a switch to costly diesel. On 26 September 2022 a slide above Gastineau Avenue destroyed one home and damaged at least two others. The city commissioned new hazard maps in 2022; the Assembly adopted their avalanche maps in December 2023 but not the landslide maps, which place Gastineau Avenue in a severe landslide zone.",
+    "why": "1936 “after weeks of rain” and “cut power to much of the city” not found; 2022 damage count corrected; map adoption status from the city’s assessment page."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs",
+    "was": "Suicide Basin, also named Kʼóox Ḵaadí Basin, is a tributary basin of the Mendenhall Glacier, less than 1.6 km above its terminus, where meltwater and rain pool behind the ice. When the lake rises far enough, the water lifts the glacier and drains beneath it into Mendenhall Lake and the Mendenhall River. No such floods were recorded on the river before July 2011; since then the basin has drained about 48 times, and until August 2023 every release was partial. ¶ The floods have grown. A 2023 release destroyed two buildings, the August 2024 flood was declared a state and federal disaster, and on 13 August 2025 the river reached a record crest of 16.65 ft, about 5.1 m on the gauge. Temporary barrier levees installed along the river with the Army Corps of Engineers before the 2025 event kept damage minimal, and the levee was extended before the 2026 season while a longer-term fix is sought.",
+    "now": "Suicide Basin, also named Kʼóox Ḵaadí Basin, is a tributary basin of the Mendenhall Glacier, less than 1.6 km upstream of its terminus, where snowmelt, glacier melt and rain pool behind the ice. When the lake rises far enough, water pressure lifts the glacier dam and erodes a channel beneath it, draining the basin into Mendenhall Lake and the Mendenhall River. No such floods were recorded on the river before July 2011; since then the basin has drained about 48 times, and until August 2023 every release was partial. ¶ The floods have grown. A 2023 release destroyed two buildings, the August 2024 flood was declared a state and federal disaster, and on 13 August 2025 the river reached a record crest of 16.65 ft, about 5.1 m on the gauge. Temporary barrier levees installed along the river with the Army Corps of Engineers before the 2025 event limited the damage, though the city counted 35 homes affected and six with major damage. The levee was extended before the 2026 season while the Corps seeks a longer-term fix.",
+    "why": "Damage was not “minimal” in the NWS report (35 homes affected, 6 major); drainage mechanism worded as NWS describes it."
+   },
+   {
+    "field": "history.why",
+    "was": "Juneau’s weather is shaped by a wall and a freezer. The wall is the Coast Mountains, rising about 1,100–1,200 m straight from the Gastineau Channel, which lifts Pacific storms and wrings out heavy rain against downtown while the broader Mendenhall Valley stays noticeably drier. The freezer is the Juneau Icefield behind those peaks. Its cold air usually stays put, but when pressure rises over the interior it spills across the ridges as the Taku wind, driving dry, gusty air down onto downtown and Douglas. Between the two, winters hover near freezing and summers stay cool, so the same storm can fall as rain at the docks and snow a few hundred metres up.",
+    "now": "Juneau’s weather is shaped by a wall and an icefield. The wall is the Coast Mountains, rising about 1,100–1,200 m almost straight from the Gastineau Channel; they lift moist Pacific air and wring out heavy rain, and the downtown station records about a third more than the airport in the broader Mendenhall Valley. The icefield lies behind those peaks. In a strong offshore pressure gradient, air from it spills across the ridges as the Taku wind, driving dry, gusty blasts down onto downtown and Douglas. Between the two, winters hover near freezing and summers stay cool, so winter storms often fall as wet snow or rain at sea level.",
+    "why": "Removed unsourced “its cold air usually stays put” and “snow a few hundred metres up”; quantified the station contrast."
+   },
+   {
+    "field": "history.history",
+    "was": "The Gastineau Channel was a fishing place for the Aak’w Kwáan (Auke) and Taku Tlingit for thousands of years. The Aak’w Kwáan kept a village and burial ground at what is now called Indian Point, harvested herring during the spawning runs, and still gather clams, chitons, sea urchins and bark there. Douglas Island, Sayéik, lay on the border between the two peoples’ territories. ¶ In 1880, after a local Native man brought gold-bearing ore to the Sitka mining engineer George Pilz, Pilz sent Joe Juneau and Richard Harris to the head of Gold Creek, where they found nuggets “as large as peas and beans” and on 18 October marked out a townsite. Miners named the camp Juneau at a meeting on 14 December 1881. The Treadwell, Alaska-Juneau and Alaska-Gastineau mines drove the economy until the Second World War, and the territorial government moved here from Sitka in 1906. ¶ Today government is the main employer, from the state legislature to federal agencies, the city and the University of Alaska Southeast, and summer tourism is a large contributor. The City and Borough counted 32,255 people in 2020, the least densely settled of any state capital, and Juneau is a social centre for the Tlingit, Haida and Tsimshian of Southeast Alaska.",
+    "now": "The Gastineau Channel was a fishing place for the Aak’w Kwáan (Auke) and Taku Tlingit for thousands of years. The Aak’w Kwáan kept a village and burial ground at what is now called Indian Point, harvested herring during the spawning runs, and still gather clams, chitons, sea urchins and bark there. Douglas Island lay on the border between the two peoples’ territories. ¶ In 1880, after a local Native brought gold-bearing ore to the Sitka mining engineer George Pilz, Pilz sent Joe Juneau and Richard Harris to the head of Gold Creek, where they found nuggets “as large as peas and beans” and on 18 October marked out a townsite. Miners named the camp Juneau at a meeting on 14 December 1881. The Treadwell, Alaska-Juneau and Alaska-Gastineau mines were the big operations before the Second World War, and the seat of government of the District of Alaska moved here from Sitka in 1906. ¶ Today government is the main employer, from the state legislature to federal agencies, the city and the University of Alaska Southeast, and summer tourism is a large contributor. The City and Borough counted 32,255 people in 2020, the least densely settled of any state capital, and Juneau is a social centre for the Tlingit, Haida and Tsimshian of Southeast Alaska.",
+    "why": "Sayéik is the Tlingit name of the community of Douglas, not the island; Alaska was a district, not a territory, in 1906; “drove the economy” softened to the source."
+   },
+   {
+    "field": "history.deep",
+    "was": "Tlingit Juneau did not disappear under the mining camp. In 1890 about 700 people joined the Russian Orthodox Church after the Auke Bay chief Yees Gaanaalx and his wife converted, and the congregation, with Serbian miners, built St. Nicholas Church, completed in 1894. A century later the Aak’w Kwáan and the Sealaska Heritage Institute resisted development of Indian Point; in August 2016 the 32 ha site became the first traditional cultural property in Southeast Alaska listed on the National Register of Historic Places. ¶ Congress authorized a capitol for the District of Alaska in 1911, but war and land purchases delayed it; residents helped pay for the site, and the Art Deco Federal and Territorial Building was dedicated on 14 February 1931, becoming the state capitol in 1959. Southcentral Alaska has tried repeatedly to move the capital: voters chose Willow in the 1970s but then refused to fund it, and moves failed again in 1984 and 1996. ¶ During the Second World War more than 50 Japanese and Japanese American residents of Juneau were removed to inland internment camps under Executive Order 9066. The Empty Chair Memorial, dedicated in July 2014 in the Capital School Park neighbourhood, marks their absence. ¶ Isolation has shaped modern Juneau as much as gold did. Cruise passengers rose from about 230,000 in 1990 to nearly 1.7 million in 2025, a summer boom with few year-round jobs. A road up the east side of Lynn Canal toward Haines and Skagway was planned from before 1972 and studied from 1987, but the state withdrew support in 2016 and federal highway officials chose the no-build alternative in 2018, so the capital still depends on planes, barges and ferries.",
+    "now": "Tlingit Juneau did not disappear under the mining camp. In 1890 about 700 people joined the Russian Orthodox Church after the Auke Bay chief Yees Gaanaalx and his wife converted, and St. Nicholas Church, built by Tlingit and Serbians, was completed in 1894. Since the late 20th century the Aak’w Kwáan and the Sealaska Heritage Institute have resisted development of Indian Point; in August 2016 the 32 ha site became the first traditional cultural property in Southeast Alaska listed on the National Register of Historic Places. ¶ Congress authorized a capitol for the District of Alaska in 1911, but war and land purchases delayed it; residents donated some of the funds, and the Art Deco Federal and Territorial Building was dedicated on 14 February 1931, becoming the state capitol in 1959. Southcentral Alaska has pressed repeatedly to move the capital: voters chose Willow in the 1970s but then refused to fund it, and moves failed again in 1984 and 1996. ¶ During the Second World War more than 50 Japanese and Japanese American residents of Juneau were removed to inland internment camps under Executive Order 9066. The Empty Chair Memorial, dedicated in July 2014 in the Capital School Park neighbourhood, marks their absence. ¶ Isolation has shaped modern Juneau as much as gold did. Cruise passengers rose from about 230,000 in 1990 to nearly 1.7 million in 2025, a summer boom with few year-round jobs. A road up the east side of Lynn Canal toward Haines and Skagway was planned from before 1972, with a first feasibility study funded in 1987, but the state withdrew support in 2016 and federal highway officials chose the no-build alternative in 2018, so the capital still depends on planes, barges and ferries.",
+    "why": "“Serbian miners” → Serbians (source); “a century later” → since the late 20th century; residents donated funds, not specifically the site; 1987 was a funded feasibility study."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "airport station 10 km away ... about a third drier",
+    "now": "airport station 11 km away ... drier and colder in winter",
+    "why": "Distance from coordinates 11.2 km; NOAA 1991–2020 normals give the airport about 25% less precipitation."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "(no explanation of the gap between the atlas figure and NOAA’s downtown normal)",
+    "now": "Explains the 13% gap: the station’s grid overlap is 1980–1993, and the airport gauge shows the 1996–2025 period about 14% wetter than 1980–1993",
+    "why": "Owner check of the checker’s flag, from the GHCN-Daily records for USC00504094 and USW00025309: downtown 1980–1993 complete years average about 2,265 mm; airport 1,520 mm (1980–1993) against 1,727 mm (1996–2025, 29 complete years)."
+   },
+   {
+    "field": "profile.citations[3].note",
+    "was": "from about 5.5 in in the valley to just under 8 in at Suicide Basin",
+    "now": "from about 140 mm in the valley to just under 200 mm at Suicide Basin",
+    "why": "Metric, and clears the audit's repeated-word check: 5.5 in is about 140 mm, 8 in about 203 mm."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Root vegetables and lettuce",
+    "why": "No source found."
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Plants exposed to cold winds off the Gastineau Channel, which push growers into hoop houses",
+    "why": "Search found no source for this."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Land perhaps about 1.2 m more uplift by 2100",
+    "why": "Not found in any reachable source or search result."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "claim": "Annual precipitation has risen by about 510 mm over the past 96 years",
+    "why": "Not found in any reachable source or search result."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "1936 slide came after weeks of rain and cut power to much of the city",
+    "why": "Not in the search results for the KTOO article or other sources found."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "USDA ARS AK300_HS.png map image",
+    "why": "Image not read by the checker; zone confirmed instead through Wikipedia’s citation of the 2023 map and NPR’s zone app."
+   }
+  ]
+ }
+}

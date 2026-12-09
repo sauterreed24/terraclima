@@ -197,6 +197,42 @@
    "expect": [
     "west-glacier-mt"
    ]
+  },
+  {
+   "q": "juneau",
+   "expect": [
+    "juneau-ak"
+   ]
+  },
+  {
+   "q": "kailua kona",
+   "expect": [
+    "kailua-kona-hi"
+   ]
+  },
+  {
+   "q": "yosemite valley",
+   "expect": [
+    "yosemite-valley-ca"
+   ]
+  },
+  {
+   "q": "alta utah",
+   "expect": [
+    "alta-ut"
+   ]
+  },
+  {
+   "q": "chisos basin",
+   "expect": [
+    "chisos-basin-tx"
+   ]
+  },
+  {
+   "q": "cumberland island",
+   "expect": [
+    "cumberland-island-ga"
+   ]
   }
  ],
  "note": "Search set 3, tuning half: places added in round 9, by name, town and landscape name."

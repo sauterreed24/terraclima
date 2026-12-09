@@ -1,7 +1,7 @@
 {
   "version": 1,
   "baseSha": "4ac96e6654c4b9bc3f3654844c7c147538bca7c3",
-  "updatedOn": "2026-12-08",
+  "updatedOn": "2026-12-09",
   "batchSizeHint": [
     12,
     20
@@ -115,6 +115,37 @@
       "climateValidationStatus": "validated",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=37"
+    },
+    {
+      "placeId": "alta-ut",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 32,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=86"
     },
     {
       "placeId": "anchorage-ak",
@@ -1489,6 +1520,37 @@
       "notes": "housingPressureIndex percentile=63"
     },
     {
+      "placeId": "chisos-basin-tx",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 32,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=28"
+    },
+    {
       "placeId": "churchill-mb",
       "country": "Canada",
       "tier": "C",
@@ -2025,6 +2087,37 @@
       "climateValidationStatus": "validated",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=11"
+    },
+    {
+      "placeId": "cumberland-island-ga",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 46,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=31"
     },
     {
       "placeId": "cypress-hills-sk",
@@ -4075,6 +4168,68 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=18"
+    },
+    {
+      "placeId": "juneau-ak",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 33,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=34"
+    },
+    {
+      "placeId": "kailua-kona-hi",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 38,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=76"
     },
     {
       "placeId": "kamloops-bc",
@@ -9633,6 +9788,37 @@
       "climateValidationStatus": "grid-only",
       "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
       "notes": "housingPressureIndex percentile=98"
+    },
+    {
+      "placeId": "yosemite-valley-ca",
+      "country": "USA",
+      "tier": "A",
+      "status": "inventory",
+      "lastReviewed": null,
+      "factualFieldsCompleted": [
+        "identity",
+        "climate.monthly",
+        "climate.annualPrecipMm"
+      ],
+      "narrativeBlocksCompleted": [
+        "summaryShort",
+        "summaryImmersive",
+        "whyDistinct",
+        "experience.feel",
+        "experience.seasons.winter",
+        "experience.seasons.spring",
+        "experience.seasons.summer",
+        "experience.seasons.autumn",
+        "experience.travelerFit",
+        "experience.residentFit",
+        "experience.texture"
+      ],
+      "unresolvedConflicts": [],
+      "sourceCount": 37,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=85"
     },
     {
       "placeId": "yuma-az",

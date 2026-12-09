@@ -447,6 +447,31 @@
    "place": "kailua-kona-hi (draft)",
    "on": "2026-12-09",
    "decision": "Record regenerated with temperature corrected to the Kona airport and precipitation left unscaled (grid about 600 mm a year, was 264 when scaled to the airport). Unblocked."
+  },
+  {
+   "place": "juneau-ak",
+   "on": "2026-12-09",
+   "decision": "Downtown rainfall of about 2,570 mm kept. It is 13% above NOAA's 1991–2020 downtown normal, but the station's grid overlap is 1980–1993 and the airport gauge was about 14% wetter in 1996–2025 than in 1980–1993 (1,727 vs 1,520 mm); the same change on downtown's 1980–1993 mean (about 2,265 mm) gives about 2,570 mm. Explained in confidenceNotes."
+  },
+  {
+   "place": "chisos-basin-tx",
+   "on": "2026-12-09",
+   "decision": "Elevation 1,706 m (no published source) changed to the NPS fact sheet's 5,401 ft (1,646 m); prose updated."
+  },
+  {
+   "place": "yosemite-valley-ca",
+   "on": "2026-12-09",
+   "decision": "Elevation 1,214 m changed to GNIS 3,963 ft (1,208 m) from the CDP infobox; prose already said about 1,210 m."
+  },
+  {
+   "place": "alta-ut",
+   "on": "2026-12-09",
+   "decision": "Archetypes lake-effect-snowbelt and sky-island-refuge replaced with alpine-tundra: the lake supplies under a tenth of the snow and Alta is not an isolated range above desert. Coordinates match Wikipedia; the tile elevation (2,840 m) sits above the published 2,600 m, but temperatures are corrected to the Alta station at 2,655 m."
+  },
+  {
+   "place": "wave 7 (all six)",
+   "on": "2026-12-09",
+   "decision": "Checkers flagged the stored place.climate block as stale. The app overlays the regenerated climate-v2 record on every place, and the stored block is a legacy fallback that already differs on 225 of 256 places, so no change."
   }
  ]
 }

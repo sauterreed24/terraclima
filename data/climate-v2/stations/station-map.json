@@ -404,6 +404,48 @@
         "annualTempMaeC": 0.5
       },
       "notes": "Daymet grid checked against GHCN-Daily USR0000MWEG (WEST GLACIER MONTANA, 2.3 km, 24 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation not compared (no gauge record). No correction needed; grid values shown."
+    },
+    "yosemite-valley-ca": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00049855",
+          "name": "YOSEMITE PARK HQ",
+          "lat": 37.7503,
+          "lon": -119.5897,
+          "elevationM": 1224.7,
+          "distanceKm": 1.4,
+          "elevationDeltaM": 11,
+          "usableYears": 19,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 1
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00049855 (YOSEMITE PARK HQ, 1.4 km, 19 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "cumberland-island-ga": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00082944",
+          "name": "FERNANDINA BEACH",
+          "lat": 30.6669,
+          "lon": -81.4525,
+          "elevationM": 14.9,
+          "distanceKm": 11,
+          "elevationDeltaM": 13,
+          "usableYears": 22,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00082944 (FERNANDINA BEACH, 11 km, 22 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 1 %. No correction needed; grid values shown."
     }
   }
 }
