@@ -144,17 +144,45 @@
   "juneau-ak": {
    "station": {
     "network": "GHCNd",
-    "stationId": "USW00025309",
-    "name": "JUNEAU AP",
-    "lat": 58.3539,
-    "lon": -134.5561,
-    "elevationM": 5.8,
-    "distanceKm": 10.1,
-    "elevationDeltaM": -2,
-    "usableYears": 35
+    "stationId": "USC00504094",
+    "name": "JUNEAU DWTN",
+    "lat": 58.2989,
+    "lon": -134.4111,
+    "elevationM": 15.2,
+    "distanceKm": 0.3,
+    "elevationDeltaM": 7,
+    "usableYears": 12
    },
-   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
-   "precipRatio": 0.77
+   "reason": "Downtown Juneau's own station, 0.3 km from the anchor, with 12 overlapping years (below the usual 15, recorded as an exception): the airport station 10 km away in the Mendenhall Valley is about a third drier and colder in winter, so correcting downtown to it made the town far too dry (round 15 review).",
+   "tmaxDeltaC": [
+    1.4,
+    1.1,
+    0.3,
+    0,
+    -0.2,
+    -0.1,
+    -0.2,
+    0.1,
+    0.3,
+    0.7,
+    1.3,
+    1.6
+   ],
+   "tminDeltaC": [
+    1.4,
+    1.6,
+    1.2,
+    1.1,
+    1.1,
+    1.1,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    1.1,
+    1.4
+   ],
+   "precipRatio": 1.1
   }
  },
  "station-map": {
