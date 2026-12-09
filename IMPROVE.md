@@ -53,6 +53,8 @@ Read this first each session. Keep sections short; condense old rounds.
 
 Round 9 final (two runs, non-timing rows identical, 38/38 at target after one check fix): S5a 824–836 ms (was 654 at this round's start: about 180 ms slower on desktop, inside the 1,500 target; terrain images and six more places load at start-up; not A/B-isolated), S5b 5984–6341 ms, S5c 560 KiB (was 636), S5d 2295–2385 ms, S5e 190 KB (was 139: experience text now rides with the profile).
 
+Round 15 final (two runs, non-timing rows identical, 39/39 and 38/38 at target): S5a 900–918 ms, S5b 6443–6971 ms, S5c 622 KiB, S5d 2717–2752 ms, S5e 217 KB (was 203: the glossary now loads with the profile, not at start-up). Timings are slower on this round's machine: main itself measured 930 ms / 6650 ms / 2818 ms in an A/B on the same machine (branch 1002 / 7136 / 2733), so compare rounds only by A/B. Initial JS 636,849 / 670,000 B gzip.
+
 Round 14 final (two runs, non-timing rows identical, 39/39 and 38/38 at target): S5a 496–538 ms, S5b 5378–5489 ms, S5c 614 KiB, S5d 1957–2223 ms, S5e 203 KB. Initial JS 629,160 / 670,000 B gzip (about 13 more places fit at ~3.1 KB each; see backlog 0a for the next levers).
 
 Round 13 final (two runs, non-timing rows identical, 39/39 and 38/38 at target): S5a 510–610 ms, S5b 5473–5634 ms, S5c 596 KiB, S5d 2218–2316 ms, S5e 203 KB. Initial JS 610,406 / 670,000 B gzip (six places ≈ 3.2 KB each; about 18 more fit).
