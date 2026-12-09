@@ -4,7 +4,7 @@
  "draft": {
   "mechanism": "Deep canyon confluence at Idaho's lowest point: the state's banana belt",
   "wikipedia": "https://en.wikipedia.org/wiki/Lewiston,_Idaho",
-  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 8 m below the site elevation.",
+  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 8 m below the site elevation. Owner check (round 16): the only long-record station nearby is Lewiston airport (USW00024149), 4 km away but at 436 m on the plateau, about 210 m above the town (published 227 m); the town's own stations closed in the 1950s. So the grid is not checked against a station.",
   "todo": "Writer fills every TODO; delete this draft block when done."
  },
  "place": {
@@ -16,7 +16,7 @@
   "name": "Lewiston",
   "lat": 46.41,
   "lon": -117.02,
-  "elevationM": 266,
+  "elevationM": 227,
   "reliefContext": "TODO",
   "biome": "TODO",
   "koppen": "TODO (computed class is checked by npm run sanity)",

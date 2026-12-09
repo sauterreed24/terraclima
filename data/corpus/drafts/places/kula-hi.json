@@ -4,7 +4,7 @@
  "draft": {
   "mechanism": "Leeward Haleakalā slope: cool, dry upland farms above the trade-wind inversion's reach",
   "wikipedia": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
-  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 9 m below the site elevation.",
+  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 9 m below the site elevation. Owner check (round 16): the nearest long-record station, Kula Branch Station (USC00515000, 3.8 km), stands at 953 m, about 230 m above Kula's published 719 m, so it cannot check the grid. Rain on Haleakalā's slopes changes quickly with height and position; say so.",
   "todo": "Writer fills every TODO; delete this draft block when done."
  },
  "place": {
@@ -16,7 +16,7 @@
   "name": "Kula (Upcountry Maui)",
   "lat": 20.7922,
   "lon": -156.3269,
-  "elevationM": 696,
+  "elevationM": 719,
   "reliefContext": "TODO",
   "biome": "TODO",
   "koppen": "TODO (computed class is checked by npm run sanity)",

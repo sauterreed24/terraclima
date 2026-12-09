@@ -12,7 +12,7 @@
     "elevationDeltaM": -4,
     "usableYears": 33
    },
-   "reason": "Nearest long-record station inside the standard tolerance (15 km, 100 m, 15 years); the 1 km grid differs from it by a material margin.",
+   "reason": "Phantom Ranch's own cooperative station, 0.1 km away at the same elevation with 33 overlapping years. The grid cell averages about 195 m higher on the canyon walls, so the grid runs 1.5–3 °C cool and about 16% wet against the station; temperature and precipitation are both corrected (rain ×0.86 on matched days; the station's complete years since 1996 average about 225 mm) (round 16 owner check).",
    "tmaxDeltaC": [
     1.7,
     1.8,
@@ -40,7 +40,8 @@
     2.5,
     2.5,
     2.4
-   ]
+   ],
+   "precipRatio": 0.86
   },
   "big-meadows-va": {
    "station": {

@@ -4,7 +4,7 @@
  "draft": {
   "mechanism": "Green Mountain orographic snow; alpine tundra remnant on the summit ridge",
   "wikipedia": "https://en.wikipedia.org/wiki/Stowe,_Vermont",
-  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 7 m below the site elevation.",
+  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 7 m below the site elevation. Owner check (round 16): the published elevation is 272 m (GNIS 892 ft); the grid cell sits at about 381 m. Against Morrisville-Stowe State Airport (USW00054771, 8.9 km, 224 m, 1996–2025) grid afternoons run about 0.5–1 °C cooler and nights within about 0.5 °C, as expected for the higher cell. The village's own CoCoRaHS gauge (US1VTLM0001, Stowe 0.2 SW, 223 m) averaged about 1,245 mm a year over 2011–2025 (15 complete years) against the grid's 1,354 mm (about 9% wetter); the airport, about 950 mm, is drier than the village. Say the figures are a grid estimate checked against these two records, not station-corrected.",
   "todo": "Writer fills every TODO; delete this draft block when done."
  },
  "place": {
@@ -16,7 +16,7 @@
   "name": "Stowe (Mount Mansfield)",
   "lat": 44.5006,
   "lon": -72.7183,
-  "elevationM": 388,
+  "elevationM": 272,
   "reliefContext": "TODO",
   "biome": "TODO",
   "koppen": "TODO (computed class is checked by npm run sanity)",
