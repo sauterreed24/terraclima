@@ -148,7 +148,7 @@
    "coastal": {
     "level": "moderate",
     "trend": "mixed",
-    "note": "In May 2019 Lake Erie’s monthly average stood about 8 cm higher than its 1986 record, and storms that spring flooded the Perry memorial grounds and halted island ferries; east or northeast winds can pile water into the western basin."
+    "note": "In May 2019 Lake Erie’s monthly average stood about 8 cm higher than its 1986 record, and wind and high water disrupted island ferries that spring; on 28 May 2021 a wind-driven surge flooded the Perry memorial grounds and halted ferries. East or northeast winds can pile water into the western basin."
    }
   },
   "nearbyContrasts": [
@@ -288,7 +288,7 @@
  "experience": {
   "feel": "Mild and damp at the edges of the year, warm and humid in summer. July afternoons average about 28 °C and nights about 18 °C, about 22 nights a year stay above 20 °C, and winter afternoons average about 2 °C, just above freezing, while the lake stays open.",
   "seasons": {
-   "winter": "Afternoons near 2 °C and nights near −5 °C, with January the coldest month. Snow lies on the ground on about 50 days in the grid estimate, and the island station’s 1981–2010 normals gave about 51 cm of snowfall a year. Once the shallow western basin freezes, the lake stops softening the cold.",
+   "winter": "Afternoons near 2 °C and nights near −5 °C, with January the coldest month. Snow lies on the ground on about 50 days in the grid estimate, and the island station’s 1981–2010 normals gave about 51 cm of snowfall a year. Once the shallow western basin freezes, the lake does much less to soften the cold.",
    "spring": "Slow and cool by the water. April afternoons average about 14 °C and nights about 4 °C, May about 21 °C and 10 °C. The lake is still cold from winter, and the 1981 Isle St. George petition counted the delayed bud break among the islands’ advantages for grapes.",
    "summer": "Afternoons near 27 °C and nights near 17 °C, with July a degree warmer and about 22 nights a year above 20 °C as the warm lake holds the night air up. June is the wettest month, at about 100 mm.",
    "autumn": "The lake gives its heat back slowly: September afternoons still average about 24 °C and October about 17 °C. First frost comes late, which is why neighboring Isle St. George was credited with Ohio’s longest frost-free period."
@@ -1182,6 +1182,18 @@
     "was": "the 1981 petition for the Isle St. George vineyard area, on North Bass Island about 8 km north of the village, likened the lake to a giant radiator that delays the first frost.",
     "now": "the federal record of the Isle St. George vineyard area, on North Bass Island about 8 km north of the village, likens the lake to a giant radiator that delays the first frost.",
     "why": "Wikipedia attributes the “giant radiator” passage to both the 1981 petition and the 1982 ATF rule; not the petition alone"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Once the shallow western basin freezes, the lake stops softening the cold.",
+    "now": "Once the shallow western basin freezes, the lake does much less to soften the cold.",
+    "why": "Third pass (round 17): ice cover reduces the lake's heat exchange with the air but does not end it."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "In May 2019 Lake Erie’s monthly average stood about 8 cm higher than its 1986 record, and storms that spring flooded the Perry memorial grounds and halted island ferries; east or northeast winds can pile water into the western basin.",
+    "now": "In May 2019 Lake Erie’s monthly average stood about 8 cm higher than its 1986 record, and wind and high water disrupted island ferries that spring; on 28 May 2021 a wind-driven surge flooded the Perry memorial grounds and halted ferries. East or northeast winds can pile water into the western basin.",
+    "why": "Third pass (round 17): the memorial-grounds flooding with ferries halted is documented for the surge of 28 May 2021; for spring 2019 only ferry disruption is reported."
    }
   ],
   "removed": [

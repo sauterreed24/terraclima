@@ -195,7 +195,7 @@
     "name": "Morrisville",
     "role": "town",
     "population": "2,086 (2020)",
-    "note": "Village in Morristown, the county’s main commercial centre, about 13 km northeast, with a hospital and an airport."
+    "note": "Village in Morristown, the county’s main commercial centre, about 13 km north-northeast, with a hospital and an airport."
    },
    {
     "name": "Waterbury",
@@ -251,7 +251,7 @@
   "liveSignals": {
    "costPressure": 80,
    "accessFriction": 35,
-   "note": "At the 2020 census 20.8% of Lamoille County’s housing units stood vacant and its rental vacancy rate was 8.2%. VT 100 reaches Interstate 89 at Waterbury, about 16 km by road from the village, and Morrisville, which has a hospital, lies about 13 km northeast.",
+   "note": "At the 2020 census 20.8% of Lamoille County’s housing units stood vacant and its rental vacancy rate was 8.2%. VT 100 reaches Interstate 89 at Waterbury, about 16 km by road from the village, and Morrisville, which has a hospital, lies about 13 km north-northeast.",
    "sources": [
     {
      "label": "Wikipedia — Lamoille County, Vermont (2020 census housing)",
@@ -1310,6 +1310,18 @@
     "was": "The grid record gives the town about 1,350 mm of precipitation a year and snow on the ground on about 175 days",
     "now": "The grid record gives the village about 1,220 mm of precipitation a year and snow on the ground on about 165 days",
     "why": "Re-anchored at the village (round 17): datasheet precipMm 1222, snowpackDays 163.7."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "about 13 km northeast",
+    "now": "about 13 km north-northeast",
+    "why": "Third pass side issue (round 17): Morrisville is 12.7 km from the village at a bearing of 33°, north-northeast on the 16-point compass."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 13 km northeast",
+    "now": "about 13 km north-northeast",
+    "why": "Third pass side issue (round 17): Morrisville is 12.7 km from the village at a bearing of 33°, north-northeast on the 16-point compass."
    }
   ],
   "removed": [

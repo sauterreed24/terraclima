@@ -9,7 +9,7 @@ All notable changes to Terraclima are tracked here.
 - **Avalon, California** (the harbor town on Santa Catalina Island), **Hermann, Missouri** (a German-founded wine town on the Missouri River), **Put-in-Bay, Ohio** (a village on Lake Erie’s South Bass Island) and **Stowe, Vermont** (the ski village under Mount Mansfield). The first three were checked statement by statement by a second, independent pass (255 statements examined; 50 corrected, 5 removed).
 - **Stowe describes the village, where people live.** Its map point had been the town’s survey point, 4.5 km up the Mountain Road and about 160 m higher. The point now sits in the village (220 m), its climate figures were redone for it, and every distance, figure and the garden zone (4b, not 5a) were checked again. Rain now matches the village’s own rain gauge within 2% (about 1,220 mm a year), and afternoons match the Morrisville–Stowe airport within about 0.2 °C.
 - **Not added yet:** Mendocino, California. Its climate grid runs about 3 °C warmer on late-summer afternoons than the Fort Bragg weather station on the same foggy coast, which would misstate the town’s defining cool summers. It waits until its figures are corrected.
-- **THIRD_PASS_PLACEHOLDER**
+- **Checked a third time:** a separate pass re-verified 24 randomly chosen statements from scratch and found 1 wrong (the Missouri River alluvium under Hermann is about 18–37 m deep, not 9 m) and 2 worded too loosely (Lake Erie’s ice only weakens its warming effect; the flood that covered Put-in-Bay’s memorial grounds was in 2021, not 2019). All are corrected.
 
 ### Five more places: Paradise, Phantom Ranch, Big Meadows, Kula, Lewiston
 

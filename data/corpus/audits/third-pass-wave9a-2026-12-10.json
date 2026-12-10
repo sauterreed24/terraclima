@@ -1,0 +1,226 @@
+{
+ "results": [
+  {
+   "place": "avalon-ca",
+   "field": "place.thingsToDo[3]",
+   "claim": "Wrigley Memorial at far end of town; tile made 1927–1937",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Avalon, California): 'The Wrigley Memorial and Botanical Gardens are located at the farthest end of town away from the bay... The Memorial prominently features native Catalina Island building materials, including the famous pottery and tile that were made on the island from 1927 through 1937.' Text matches (far inland end, island materials, tile 1927–1937).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Avalon,_California",
+   "fix": ""
+  },
+  {
+   "place": "avalon-ca",
+   "field": "profile.deepSections[3]",
+   "claim": "Boats to San Pedro, Long Beach, Dana Point, Newport Beach; heliport at Pebbly Beach; airport 11 km northwest",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Avalon, California, Transportation): Catalina Express to San Pedro, Long Beach and Dana Point and Catalina Flyer to Newport Beach, 'daily services'; helicopters land at Pebbly Beach Heliport south of Avalon Bay; Catalina Airport '7 miles (11 km) northwest of Avalon'. Computed great-circle from 33.3408,-118.3278 to airport 33.4050,-118.4158 = 10.7 km at 310° (NW). Nuance only: the Newport Beach (Catalina Flyer) service is seasonal/limited in winter, but Wikipedia calls it daily.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Avalon,_California",
+   "fix": ""
+  },
+  {
+   "place": "avalon-ca",
+   "field": "place.summaryImmersive",
+   "claim": "Autoettes main transport; full-size permits very hard to get",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Avalon, California): 'The main method of transportation within the city is by small gasoline or electric powered motorcars referred to locally as autoettes... It is very difficult for a private citizen to get a permit to have a full-size vehicle in Avalon.' Population 3,460 (2020) also matches.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Avalon,_California",
+   "fix": ""
+  },
+  {
+   "place": "avalon-ca",
+   "field": "profile.deepSections[0]",
+   "claim": "Pleasure Pier 1909–1988: January 18.1/9.6 °C, August 24.1/17.8 °C, about 300 mm on 34 days",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Avalon, California, Climate): NWS cooperative station at Avalon Pleasure Pier 1909–1988; Jan max 64.6°F (18.1 °C), min 49.3°F (9.6 °C); Aug max 75.4°F (24.1 °C), min 64.1°F (17.8 °C); 11.88 in (302 mm) a year on 34 days; record low 29°F (−2 °C) on 2 Jan 1973. All figures match.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Avalon,_California",
+   "fix": ""
+  },
+  {
+   "place": "avalon-ca",
+   "field": "place.risks.coastal.note",
+   "claim": "Storm surge caused South Beach seawall to give way",
+   "verdict": "correct",
+   "evidence": "The Log (report on Avalon seawall): 'the aging seawall on South Beach finally gave way due to a storm surge, leaving a sinkhole'; city council met in special session on emergency repairs. City SLR vulnerability assessment (as summarised by The Log and Coastal Commission grant docs) models 4 ft (1.2 m) scenarios flooding the beaches above/below seawalls in Avalon Bay and Descanso Bay. Article text could only be read via search snippets (host blocked in this session).",
+   "sourceUrl": "https://www.thelog.com/local/avalon-city-council-releases-emergency-funds-to-stabilize-collapsed-seawall/",
+   "fix": ""
+  },
+  {
+   "place": "avalon-ca",
+   "field": "profile.climateChange.outlook2100",
+   "claim": "Sea level 0.3–1.2 m over the next century; longer dry periods; more wildfire",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for California' (EPA 430-F-16-007, Aug 2016): 'Sea level is likely to rise between one and four feet in the next century.' 1–4 ft = 0.3–1.2 m. The field itself only states the sea-level range, the town's 1.2 m beach finding and the unresolved marine-layer question; it does not claim drier periods or wildfire, so nothing extra to check.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+   "fix": ""
+  },
+  {
+   "place": "hermann-mo",
+   "field": "profile.climateChange.keyShifts",
+   "claim": "Pines more abundant, hickory less",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Missouri' (Aug 2016): 'Forests cover about one-third of the state, dominated by oak and hickory trees. As the climate changes, the abundance of pines in Missouri's forests is likely to increase, while the population of hickory trees is likely to decrease.' Other notes in the field (four wettest days +35%, >25 days above 95°F/35 °C vs 5–15, lower summer river flows) also match the fact sheet; NWS TA 21-02 gives the 0.6%/yr flow trend at Hermann.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+   "fix": ""
+  },
+  {
+   "place": "hermann-mo",
+   "field": "profile.climateChange.outlook2100",
+   "claim": "Greater river flows could increase threats to riverfront communities",
+   "verdict": "correct",
+   "evidence": "EPA Missouri fact sheet: 'Flooding occasionally threatens navigation and riverfront communities, and greater river flows could increase these threats.' 'Seventy years from now, Missouri is likely to have more than 25 days per year with temperatures above 95°F, compared with 5 to 15 today' (fact sheet dated Aug 2016).",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+   "fix": ""
+  },
+  {
+   "place": "hermann-mo",
+   "field": "place.soil.notes",
+   "claim": "Floodplain alluvium up to about 9 m deep",
+   "verdict": "wrong",
+   "evidence": "The only source for 'up to about 9 m' is Wikipedia's Hermann AVA article ('The area is a flood plain with alluvial soil deposits up to 30 feet (9.1 m) deep'), which is from a non-authoritative appellation-profile site and also mislabels the hill AVA as floodplain. USGS (Open-File Report 01-176, lower Missouri River) describes the Missouri valley between Glasgow and the confluence (Hermann is at river mile 97.9, inside that reach) as 'a bedrock trench filled with 60 to 120 feet of alluvium', i.e. about 18–37 m. Missouri DNR describes post-glacial alluvium up to 150 ft deep in places. So 'up to about 9 m' understates the depth by a factor of 2–4. (USGS PDF could only be read via search snippets; host blocked.)",
+   "sourceUrl": "https://pubs.usgs.gov/of/2001/0176/report.pdf",
+   "fix": "The floodplain below town is Missouri River alluvium, which USGS describes as filling a bedrock trench about 18–37 m deep along this reach of the valley."
+  },
+  {
+   "place": "hermann-mo",
+   "field": "place.risks.drought",
+   "claim": "Summer droughts likely more severe; 2012–2013 drought threatened water users",
+   "verdict": "correct",
+   "evidence": "EPA Missouri fact sheet: 'summer droughts are likely to be more severe. Higher evaporation and lower summer rainfall are likely to reduce river flows... The drought of 2012–2013 also threatened municipal and industrial water users along the Missouri River.'",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+   "fix": ""
+  },
+  {
+   "place": "hermann-mo",
+   "field": "profile.deepSections[1]",
+   "claim": "Hermann at river mile 97.9 (about 158 km); drainage about 99% of the basin",
+   "verdict": "correct",
+   "evidence": "NWS Central Region Technical Attachment 21-02 (Meyer, 'Comparison of Two Major Floods, 1993 and 2019, on the Missouri River at Hermann'): 'Hermann is at river mile 97.9' (=157.6 km); drainage above Hermann 522,500 sq mi, 'about 99% of the total basin'; record crest 36.97 ft (11.27 m) on 31 July 1993 with 750,000 cfs (≈21,240 m³/s) after record summer rain ('some states received 300 to 400% of normal'); 2019 from heavy rain on frozen ground plus snowmelt, '8th-highest crest for Hermann on June 7, 2019 at 33.52 feet' (10.22 m); annual flow increase 'about 0.6% per year'; 'there will be more record floods in the future.' All match.",
+   "sourceUrl": "https://www.weather.gov/media/crh/publications/TA/TA_2102.pdf",
+   "fix": ""
+  },
+  {
+   "place": "hermann-mo",
+   "field": "place.risks.flood",
+   "claim": "Floods becoming more frequent in Missouri",
+   "verdict": "correct",
+   "evidence": "EPA Missouri fact sheet: 'floods are becoming more frequent' and 'Changing the climate is likely to increase the frequency of floods in Missouri.' Crest figures in the same field (11.3 m on 31 July 1993; 10.2 m, eighth-highest, on 7 June 2019) match NWS TA 21-02.",
+   "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+   "fix": ""
+  },
+  {
+   "place": "put-in-bay-oh",
+   "field": "place.thingsToDo[1]",
+   "claim": "Heineman dug a well in 1897 and found a cavity 9 m down lined with celestine crystals up to 1 m wide; mined for fireworks; helped winery survive Prohibition",
+   "verdict": "correct",
+   "evidence": "Field text says only: celestine crystals up to about 1 m across line a cavity about 9 m below the winery, found in 1897 when a well was dug (no fireworks/Prohibition wording). Wikipedia (Crystal Cave (Ohio)): 'In 1897 he dug a well beneath his winery and discovered a large vug at a depth of 30 feet (9.1 m)... celestine crystals of up to 3 feet (1 m) in width.' ODNR GeoFacts 28 (via search snippet) also gives about 30 ft; some tourism sources say about 40 ft, but the cited figure is supported.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Crystal_Cave_(Ohio)",
+   "fix": ""
+  },
+  {
+   "place": "put-in-bay-oh",
+   "field": "experience.seasons.winter",
+   "claim": "Lake’s warming effect is reduced once it freezes",
+   "verdict": "framing",
+   "evidence": "Field text: 'Once the shallow western basin freezes, the lake stops softening the cold.' Ice cover does insulate the lake and cut heat and moisture exchange, but it reduces rather than ends the lake's influence: Great Lakes studies find that ice cover 'reduces but does not determine' evaporation and heat flux, and the western basin rarely stays fully closed. The other figures check out: island station 1981–2010 normals give 19.9 in (51 cm) of snowfall a year, and January is the coldest month.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+   "fix": "Once the shallow western basin freezes, the lake does much less to soften the cold."
+  },
+  {
+   "place": "put-in-bay-oh",
+   "field": "place.soil",
+   "claim": "Castalia: moderately deep, well drained, extremely channery loam, Lake Erie Islands, bedrock about 61 cm",
+   "verdict": "correct",
+   "evidence": "USDA NRCS Official Series Description, CASTALIA (via search snippets, host blocked): 'moderately deep, well drained soils formed in beach or eolian deposits mixed with glacially displaced limestone or dolostone fragments'; typical pedon 'Castalia extremely channery loam'; occurs in northern Ohio including the Lake Erie Islands; lithic contact 51–102 cm (Marblehead OSD: Castalia underlain by limestone or dolostone at 51–102 cm). The exact typical-pedon depth of 61 cm could not be read directly but lies within the published range. The 51–76 cm figure for North Bass vineyards matches the Isle St. George AVA rule (1979 SCS survey, 'only 20 to 30 inches').",
+   "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CASTALIA.html",
+   "fix": ""
+  },
+  {
+   "place": "put-in-bay-oh",
+   "field": "place.risks.coastal",
+   "claim": "May 2019 average Lake Erie level 3 in (about 8 cm) above the 1986 record; east/northeast winds cause seiches on the western lakeshore",
+   "verdict": "framing",
+   "evidence": "Field text: May 2019 monthly mean about 8 cm above the 1986 record (correct: NWS Cleveland, 'average May Lake Erie water level above the previous record from 1986 by 3 inches'; ECCC LEVELnews: 8 cm). East or northeast winds pile water into the western basin (correct: NWS Cleveland, 'sustained winds of an east or northeast direction can create a seiche' on the western lakeshore). But the flooding of the Perry memorial grounds, with ferries halted, is documented for Friday 28 May 2021 (Memorial Day weekend NE-wind surge: memorial grounds closed, about 40 in of water near the monument, Miller Ferry suspended), not spring 2019. In spring 2019, AP (14 May 2019) reported only that wind and high water disrupted island ferry service.",
+   "sourceUrl": "https://www.weather.gov/cle/event_20190511_Lake_HighWater",
+   "fix": "In May 2019 Lake Erie’s monthly average stood about 8 cm higher than its 1986 record, and wind and high water disrupted island ferries that spring; on 28 May 2021 a wind-driven surge flooded the Perry memorial grounds and halted ferries. East or northeast winds can pile water into the western basin."
+  },
+  {
+   "place": "put-in-bay-oh",
+   "field": "place.thingsToDo[2]",
+   "claim": "South Bass Island State Park 33 acres (about 13 ha) with campground; Hotel Victory remnants remain",
+   "verdict": "correct",
+   "evidence": "NPS Perry's Victory 'Nearby Attractions': South Bass Island State Park is 33 acres (13.4 ha) on the west side of the island, with a campground. Wikipedia (Hotel Victory): 'Today, only the ruins of The Hotel Victory remain. The Natatorium, can still be viewed from up on the hill where the hotel once stood in the camping grounds of the state park.'",
+   "sourceUrl": "https://www.nps.gov/pevi/planyourvisit/nearbyattractions.htm",
+   "fix": ""
+  },
+  {
+   "place": "put-in-bay-oh",
+   "field": "place.growability.growsWell",
+   "claim": "Catawba, Delaware, Pinot noir and Riesling most important on Isle St. George",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Isle St. George AVA, from the 1982 ATF rule): 'Cool climate varietals such as Catawba, Delaware, Gewürztraminer, Pinot noir, and Riesling are the most important in Isle St. George.' The growsWell list and orchard text ('North Bass has grown Catawba, Riesling and Pinot noir') are consistent. South Bass: Heineman's site and visitor guides say about 50 acres (≈20 ha) of island vines farmed by the Heinemans and other growers, mainly Concord and Catawba, with Ives, Delaware and Niagara.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Isle_St._George_AVA",
+   "fix": ""
+  },
+  {
+   "place": "stowe-vt",
+   "field": "deepSections[2]",
+   "claim": "December 2023: Little River and West Branch mostly stayed in their banks; village lowlands flooded",
+   "verdict": "correct",
+   "evidence": "VTDigger, 22 Dec 2023 ('Widespread flooding deja vu for Lamoille County'), via search snippet: 'Stowe was spared serious damage as the waters of the Little River and West Branch mostly stayed within their banks, although village lowlands saw some flooding.'",
+   "sourceUrl": "https://vtdigger.org/2023/12/22/widespread-flooding-deja-vu-for-lamoille-county",
+   "fix": ""
+  },
+  {
+   "place": "stowe-vt",
+   "field": "deepSections[0] / confidenceNotes",
+   "claim": "Morrisville–Stowe airport about 900 mm a year 2011–2025",
+   "verdict": "correct",
+   "evidence": "NCEI daily summaries, USW00054771 (Morrisville–Stowe State Airport), 2011–2025: annual totals 550–1235 mm, mean 902 mm, with every year at least 353/365 days reported. The CoCoRaHS gauge US1VTLM0001 averages 1,245 mm over the same years, matching the text.",
+   "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00054771&startDate=2011-01-01&endDate=2025-12-31&dataTypes=PRCP&units=metric&format=csv",
+   "fix": ""
+  },
+  {
+   "place": "stowe-vt",
+   "field": "deepSections[1]",
+   "claim": "Summit: more than 2,000 mm precipitation, about 6 m snowfall, snow every month, 197.7 nights at or below freezing",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Mount Mansfield): 'more than 80 inches of precipitation' (≥2,030 mm), snowfall averaging 235 in (6.0 m), snowfall recorded 'for every month of the year', '197.7 nights at or below 32°F'. NOAA 1991–2020 normals for USC00435416: 81.09 in (2,060 mm) precipitation, 234.9 in (5.97 m) snow, 197.5 nights ≤32°F. Text's 'about 198 nights' is consistent.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Mansfield",
+   "fix": ""
+  },
+  {
+   "place": "stowe-vt",
+   "field": "liveSignals.note",
+   "claim": "Lamoille County 2020: 20.8% of housing units vacant, rental vacancy 8.2%",
+   "verdict": "correct",
+   "evidence": "Wikipedia (Lamoille County, Vermont, 2020 census): 'There were 13,878 housing units, of which 20.8% were vacant... The homeowner vacancy rate was 1.3% and the rental vacancy rate was 8.2%.' Road distances in the same note also match the Stowe CDP article (VT 100 runs 10 mi (16 km) south to Waterbury and I-89).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lamoille_County,_Vermont",
+   "fix": ""
+  },
+  {
+   "place": "stowe-vt",
+   "field": "nearbyContrasts[0] / [2]",
+   "claim": "Burlington about 42 km west (41.8 km at 272°) and Mount Washington about 110 km east (111.9 km at 101°) of the village",
+   "verdict": "correct",
+   "evidence": "Computed from the village (44.4656, −72.6850): Burlington (Wikipedia 44.47611, −73.21306) is 41.9 km at 272° (W); Mount Washington (Wikipedia 44.2705, −71.30325) is 112.0 km at 101° (E, at the E/ESE boundary). 'About 42 km west' and 'about 110 km east' are acceptable.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+   "fix": ""
+  },
+  {
+   "place": "stowe-vt",
+   "field": "growability.homeGarden / tricky",
+   "claim": "Vermont outdoor tomato season mainly August and part of September",
+   "verdict": "correct",
+   "evidence": "UVM Food Systems blog (learn.uvm.edu, tomatoes tag): 'In Vermont, the window for this experience is pretty short, typically during August and part of September, until the first frost.' Text attributes this to UVM, which is accurate (a UVM blog, not an Extension fact sheet).",
+   "sourceUrl": "https://learn.uvm.edu/foodsystemsblog/tag/tomatoes",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 21,
+  "wrong": 1,
+  "framing": 2
+ },
+ "notes": "Wave 9a (Avalon, Hermann, Put-in-Bay, Stowe re-anchored at the village): 24 claims drawn at random (6 per place, seed 20261211, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 21 correct, 2 framing, 1 wrong (12.5%): Hermann's floodplain alluvium is about 18–37 m deep per USGS, not 9 m (wrong); Put-in-Bay's winter lake effect overstated and its memorial-grounds flood dated to 2019 instead of 2021 (framing). All corrected, plus two side issues (process wording in Hermann's soil note; Morrisville north-northeast of Stowe)."
+}

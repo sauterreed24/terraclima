@@ -84,7 +84,7 @@
     7.3
    ],
    "waterHolding": "high",
-   "notes": "The 1983 federal rule for the Hermann viticultural area names the Menfro, Crider and Minnith series inside its boundary and the Union, Marion and Bucklick series beyond it; those facts and the official Menfro description were read as search results, not opened. Menfro, Missouri’s state soil, is deep, well drained and moderately permeable, formed in loess about 1.8–6.1 m thick on ridgetops, backslopes and benches near the Missouri and Mississippi rivers. The pH range is the official description’s reaction class for the upper part, moderately acid to neutral (about 5.6–7.3), and some lower horizons reach slightly alkaline; the typical pedon also lists strongly acid subsurface layers, so the range is an upper-profile guide, not a parcel measurement. The high water-holding rating is an editor’s estimate from the deep silt loam texture, not a published figure. The floodplain below town is alluvium, described as up to about 9 m deep."
+   "notes": "The 1983 federal rule for the Hermann viticultural area names the Menfro, Crider and Minnith series inside its boundary and the Union, Marion and Bucklick series beyond it. Menfro, Missouri’s state soil, is deep, well drained and moderately permeable, formed in loess about 1.8–6.1 m thick on ridgetops, backslopes and benches near the Missouri and Mississippi rivers. The pH range is the official description’s reaction class for the upper part, moderately acid to neutral (about 5.6–7.3), and some lower horizons reach slightly alkaline; the typical pedon also lists strongly acid subsurface layers, so the range is an upper-profile guide, not a parcel measurement. The high water-holding rating is an editor’s estimate from the deep silt loam texture, not a published figure. The floodplain below town is Missouri River alluvium, which the USGS describes as filling a bedrock trench about 18–37 m deep along this reach of the valley."
   },
   "growability": {
    "score": 70,
@@ -1387,6 +1387,18 @@
     "was": "Measured: annual rainfall only … cooperative rain gauge (USC00233793 HERMANN) … ratio of 0.99 …",
     "now": "Nothing here is measured at the site. All climate figures are the Daymet 1 km grid (1996–2025), not checked against a station because no long-record station lies within 15 km and 100 m of elevation; the grid cell is 7 m above the climate anchor. Inferred, not measured: the slope-versus-bottom air drainage, which rests on the 1983 federal rule and the terrain. Estimated: soil water holding and the parcel-level soil. Editorial: all risk levels, scores and fit tags. The rule’s boundary and soil wording, the Menfro reaction class, the cold-damage figures, the grape and fruit guides and the gauge impact list were read as search results whose pages could not be opened.",
     "why": "No record of a Hermann gauge comparison exists in the repository’s station files; the datasheet marks the place grid-only. MoDOT closure removed."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The floodplain below town is alluvium, described as up to about 9 m deep.",
+    "now": "The floodplain below town is Missouri River alluvium, which the USGS describes as filling a bedrock trench about 18–37 m deep along this reach of the valley.",
+    "why": "Third pass (round 17): USGS Open-File Report 01-176 gives 60–120 ft (about 18–37 m) of alluvium between Glasgow and the mouth; the 9 m figure came from a wine-region profile via Wikipedia."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "; those facts and the official Menfro description were read as search results, not opened.",
+    "now": ".",
+    "why": "Process wording removed from user-facing text (third pass side issue); the evidence trail stays in the verification block."
    }
   ],
   "removed": [
