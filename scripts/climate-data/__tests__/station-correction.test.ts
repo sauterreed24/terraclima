@@ -85,6 +85,18 @@ describe("station correction", () => {
     expect(v.stations).toHaveLength(1);
   });
 
+  it("records a coastal stand-in as a reviewed exception that must correct temperature", () => {
+    const deltas = Array(12).fill(-1) as number[];
+    const coastal = { station: { ...correction.station, elevationDeltaM: -8 }, reason: "x", tmaxDeltaC: deltas, tminDeltaC: deltas, coastalStandIn: true };
+    const v = stationValidation(coastal);
+    expect(v.status).toBe("reviewed-exception");
+    expect(v.exceptionReason).toBe("coastal-stand-in");
+    expect(() => validateStationCorrection("x", coastal)).not.toThrow();
+    expect(() => validateStationCorrection("x", { station: correction.station, reason: "x", precipRatio: 0.9, coastalStandIn: true })).toThrow();
+    expect(() => validateStationCorrection("x", { ...coastal, station: { ...correction.station, elevationDeltaM: 120 } })).toThrow();
+    expect(() => validateStationCorrection("x", { ...coastal, regionalStandIn: true, precipRatio: 0.9 })).toThrow();
+  });
+
   it("keeps the reviewed corrections file well-formed", () => {
     const file = JSON.parse(
       readFileSync(new URL("../../../data/climate-v2/stations/station-bias.json", import.meta.url), "utf8"),
@@ -94,8 +106,8 @@ describe("station correction", () => {
     for (const id of ids) {
       const c = file.corrections[id]!;
       expect(() => validateStationCorrection(id, c)).not.toThrow();
-      // A regional stand-in (precipitation only) may sit up to 30 km away.
-      expect(c.station.distanceKm, id).toBeLessThanOrEqual(c.regionalStandIn ? 30 : 15);
+      // A regional stand-in (precipitation only) or a coastal stand-in may sit up to 30 km away.
+      expect(c.station.distanceKm, id).toBeLessThanOrEqual(c.regionalStandIn || c.coastalStandIn ? 30 : 15);
       // Within 100 m of the climate anchor, or of the place's published elevation when the
       // anchor's terrain sample sits off the town (Alta: Wikipedia's point samples 2,840 m on the
       // hillside; the town is published at 2,600 m and its station stands at 2,655 m).

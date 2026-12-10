@@ -4,6 +4,14 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The last four places: Mendocino, Baker, Mount Magazine, Pine Barrens
+
+- **Mendocino, California** (the village on its headland above the Pacific), **Baker, Nevada** (the small town at the gate of Great Basin National Park), **Mount Magazine, Arkansas** (the state’s highest summit, in its state park) and **the Pine Barrens, New Jersey** (at Chatsworth, in the middle of the Pinelands). Each was checked statement by statement by a second, independent pass (367 statements examined; 79 corrected, 7 removed). Every place waiting to be added is now in the atlas: 275 in all.
+- **Mendocino’s summers are as cool as they really are.** The climate grid cannot see the coastal fog and ran about 3 °C warm on late-summer afternoons. Its temperatures now follow the Fort Bragg weather station, 23 km up the same coast: afternoons near 19 °C from July to September. Because the station is farther away than usual, the profile marks the figures “checked, with caveats”. Its rain (about 1,130 mm a year) already matched the station and a gauge 6 km away.
+- **Honest gaps:** Mount Magazine’s rain is the grid’s estimate (about 1,890 mm a year), which may run high: the summit’s own gauge, last read in 1966, averaged about 1,370 mm. The profile says so. Mendocino’s summer humidity reads too dry, a known limit for fog coasts that cannot be corrected from here (Big Sur shares it).
+- **Housing** uses the county or township the Census reports where the town’s own sample is too small (Logan County for Mount Magazine, White Pine County for Baker, Woodland Township for Chatsworth).
+- **Checked a third time:** a separate pass re-verified 24 randomly chosen statements from scratch and found 1 wrong (the city of Magazine was not founded in 1900; it grew from a store of about 1870) and 1 that could not be confirmed (a same-day smoke reading for inland towns). Both are corrected. The Pine Barrens’ rainfall was also confirmed against a long-record gauge 21 km away (within 3%).
+
 ### Four more places: Avalon, Hermann, Put-in-Bay, Stowe
 
 - **Avalon, California** (the harbor town on Santa Catalina Island), **Hermann, Missouri** (a German-founded wine town on the Missouri River), **Put-in-Bay, Ohio** (a village on Lake Erie’s South Bass Island) and **Stowe, Vermont** (the ski village under Mount Mansfield). The first three were checked statement by statement by a second, independent pass (255 statements examined; 50 corrected, 5 removed).

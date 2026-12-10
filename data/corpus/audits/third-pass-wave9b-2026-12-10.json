@@ -1,0 +1,226 @@
+{
+ "results": [
+  {
+   "place": "mendocino-ca",
+   "field": "place.risks.extremeHeat / extremeCold",
+   "claim": "Fort Bragg record high 32.8 °C (5 Oct 1987), record low −7.8 °C (21 Dec 1990), freezing on 11.6 days",
+   "verdict": "correct",
+   "evidence": "Wikipedia Fort Bragg climate section (NWS/NOAA, extremes 1895–present): record maximum 91 °F (32.8 °C) on 5 Oct 1987; record minimum 18 °F (−7.8 °C) on 21 Dec 1990; freezing temperatures on an average of 11.6 days a year.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Bragg,_California",
+   "fix": ""
+  },
+  {
+   "place": "mendocino-ca",
+   "field": "place.risks.storm",
+   "claim": "January 2023 outages to more than 4,400 county customers",
+   "verdict": "correct",
+   "evidence": "Mendocino Voice live blog, 4 Jan 2023 10:26 a.m.: PG&E outages affecting more than 4,400 customers across the county (headline 'Approaching storm brings outages to more than 4400 customers in Mendocino County'). AP/Lincoln Daily News 6 Jan 2023: Caltrans said Highway 1 was closed in four places in Mendocino County because of fallen trees. Both events in January 2023.",
+   "sourceUrl": "https://mendovoice.com/2023/01/approaching-storm-brings-outages-to-more-than-4400-customers-in-mendocino-county-flooding-and-high-surf-in-the-forecast/ ; https://archives.lincolndailynews.com/2023/Jan/06/NEWS/news_h.shtml",
+   "fix": ""
+  },
+  {
+   "place": "mendocino-ca",
+   "field": "place.risks.smoke",
+   "claim": "Mid-September 2020: first decent air in nearly a month",
+   "verdict": "unverifiable",
+   "evidence": "Core confirmed: Mendocino Voice, 16 Sept 2020, 'Today is the first day in nearly a month that there is decent air quality in large parts of Mendocino.' The added contrast that inland Ukiah and Willits 'read unhealthy' that day could not be confirmed (article host blocked from this session; search snippets of the article give only Willits' AQI 456 peak on 9 Sept, and an 8 Sept piece gave Willits 442 hazardous, Ukiah 172 unhealthy). The clause may be in the article but is unverified here.",
+   "sourceUrl": "https://mendovoice.com/2020/09/wildfires-have-drastically-increased-air-pollution-in-mendocino-co-how-will-it-impact-health/",
+   "fix": "Smoke from the 2020 fires reached the county: on 16 September 2020 a local paper called it the first day in nearly a month with decent air quality in large parts of Mendocino, after inland Willits had reached a hazardous air quality index of 456 on 9 September."
+  },
+  {
+   "place": "mendocino-ca",
+   "field": "place.whyDistinct",
+   "claim": "Fort Bragg July normal maximum 18.3 °C (1991–2020)",
+   "verdict": "correct",
+   "evidence": "Fort Bragg 1991–2020 normals: July mean daily maximum 65.0 °F (18.3 °C). Same field's Ukiah figure also checks: Ukiah July mean daily maximum 91.1 °F (32.8 °C), 1991–2020.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Bragg,_California",
+   "fix": ""
+  },
+  {
+   "place": "mendocino-ca",
+   "field": "place.summaryImmersive / profile.deepSections[1]",
+   "claim": "Fog adds water to coast redwood forests in the May–September dry season",
+   "verdict": "correct",
+   "evidence": "Limm, Simonin & Dawson, USFS PSW-GTR-238 p.273: 'Fog inundates the coast redwood forests of northern California frequently during the summer months (May to September) when rainfall is largely absent'; fog increases humidity, lowers temperature, reduces radiation and contributes leaf wetness and fog drip; 'important water subsidy'. Results: 80 percent of species showed foliar uptake; P. munitum from most sites averaged ~5 percent LWC increase after overnight wetting. Fort Bragg Jun–Sep rainfall 1.8–19 mm/month supports the summaryImmersive wording.",
+   "sourceUrl": "https://www.fs.usda.gov/psw/publications/documents/psw_gtr238/psw_gtr238_273.pdf",
+   "fix": ""
+  },
+  {
+   "place": "mendocino-ca",
+   "field": "history.deep[0]",
+   "claim": "Presbyterian Church dedicated 5 July 1868, CHL 714; Temple of Kwan Tai CHL 927, may date from 1854",
+   "verdict": "correct",
+   "evidence": "Wikipedia Mendocino Presbyterian Church: built 1867–68, formally dedicated 5 July 1868, California Historical Landmark No. 714 (Carpenter Gothic, a Gothic Revival style). Temple of Kwan Tai: CHL #927; oral account dates it to 1854 (other sources 1852 or 1867); 'one of the oldest continuously used Chinese temples in California'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mendocino_Presbyterian_Church ; https://en.wikipedia.org/wiki/Temple_of_Kwan_Tai",
+   "fix": ""
+  },
+  {
+   "place": "baker-nv",
+   "field": "history.deep[0]",
+   "claim": "Steptoe 1854–1855 named it for Jefferson Davis; Simpson 1859 “Union”; Wheeler Survey 1869; Doso Doyabi 2019",
+   "verdict": "correct",
+   "evidence": "Wikipedia Wheeler Peak (Nevada), citing Wheeler's report and USGS 5th Annual Report: Steptoe named it for Jefferson Davis (Secretary of War) in 1854–1855; Simpson suggested 'Union' in 1859; 1869 Wheeler party proposed Wheeler's name, later used for the main peak; Jan 2019 Nevada board and later 2019 US BGN approved Doso Doyabi ('White Mountain' in Shoshone) for Jeff Davis Peak.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wheeler_Peak_(Nevada)",
+   "fix": ""
+  },
+  {
+   "place": "baker-nv",
+   "field": "history.history[1]",
+   "claim": "1885 tours; 1909 Forest Service; 1922 monument; 1933 NPS; 1986 park; 2005 Great Basin Visitor Center",
+   "verdict": "correct",
+   "evidence": "NPS Great Basin timeline: 1885 Lehman tours begin; 1909 Nevada (national) forest established around the cave; 1922 Harding proclaims Lehman Caves NM; 1933 transferred to NPS (10 June); 1986 national park established (27 Oct); 2005 Great Basin Visitor Center in Baker completed. NPS orchard article lists apricot, apple, pear and peach in the original planting.",
+   "sourceUrl": "https://www.nps.gov/grba/learn/historyculture/great-basin-timeline.htm",
+   "fix": ""
+  },
+  {
+   "place": "baker-nv",
+   "field": "history.deep[1]",
+   "claim": "Prometheus at least 4,862 years old",
+   "verdict": "correct",
+   "evidence": "Wikipedia Prometheus (tree): at least 4,862 years old (possibly >5,000); cut in 1964 by a graduate student and US Forest Service personnel; the world's oldest known non-clonal organism (at the time). Park designated 27 Oct 1986 'following the advocacy of Congressman Harry Reid'. Text's 'more than 4,800 years' is consistent.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Prometheus_(tree)",
+   "fix": ""
+  },
+  {
+   "place": "baker-nv",
+   "field": "place.thingsToDo[6]",
+   "claim": "Forgotten Winchester (1882), found 2014, displayed in the Great Basin Visitor Center on SR 487",
+   "verdict": "correct",
+   "evidence": "Wikipedia Forgotten Winchester: Model 1873 rifle manufactured 1882, discovered 2014 leaning against a juniper in Great Basin NP; on permanent display at the visitor center in Baker. NPS Visitor Centers page lists the Forgotten Winchester among the exhibits at the Great Basin Visitor Center, 'located outside the park north of Baker' (on NV 487).",
+   "sourceUrl": "https://www.nps.gov/grba/planyourvisit/visitor-centers.htm ; https://en.wikipedia.org/wiki/Forgotten_Winchester",
+   "fix": ""
+  },
+  {
+   "place": "baker-nv",
+   "field": "profile.climateChange.keyShifts[2]",
+   "claim": "About 5 percent of Nevada burned per decade since 1984; wildfires more severe, frequent and extensive",
+   "verdict": "correct",
+   "evidence": "EPA 'What Climate Change Means for Nevada' (EPA 430-F-16-030, Aug 2016): about 5 percent of Nevada's land has burned per decade since 1984; higher temperatures and drought are likely to increase the severity, frequency and extent of wildfires.",
+   "sourceUrl": "https://19january2021snapshot.epa.gov/sites/static/files/2016-08/documents/climate-change-nv.pdf",
+   "fix": ""
+  },
+  {
+   "place": "baker-nv",
+   "field": "place.municipality",
+   "claim": "Baker is a census-designated place in White Pine County",
+   "verdict": "correct",
+   "evidence": "Field value is 'Baker'. Wikipedia: Baker is a census-designated place in southeastern White Pine County, Nevada (pop. 41 in 2020).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Baker,_Nevada",
+   "fix": ""
+  },
+  {
+   "place": "mount-magazine-ar",
+   "field": "place.biome",
+   "claim": "Oak–hickory canopy; dogwood, pawpaw, spicebush, sassafras understory; spring wildflowers",
+   "verdict": "correct",
+   "evidence": "USFS Celebrating Wildflowers, Mount Magazine: 'Oak and hickory dominate the canopy. Understory trees include dogwood, pawpaw, spicebush, and sassafras.' Maple-leaf oak grows on xeric, high-elevation rocky woodland (Wikipedia Quercus acerifolia). Mount Magazine lies in the Arkansas Valley ecoregion.",
+   "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/southern/MountMagazine/index.shtml",
+   "fix": ""
+  },
+  {
+   "place": "mount-magazine-ar",
+   "field": "place.climate.hardinessZone",
+   "claim": "2023 USDA map shows the summit as a 7b patch in 8a valleys",
+   "verdict": "correct",
+   "evidence": "Field value '7b'. 2023 USDA PHZM Arkansas map (AR300_HS.png) shows a light-green (7b) patch on Mount Magazine at the Logan–Yell county line, surrounded by tan 8a lowland.",
+   "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AR300_HS.png",
+   "fix": ""
+  },
+  {
+   "place": "mount-magazine-ar",
+   "field": "profile.deepSections[2]",
+   "claim": "Diana fritillary is the Arkansas state butterfly",
+   "verdict": "correct",
+   "evidence": "Arkansas Act 156 of 28 Feb 2007 designated the Diana fritillary the official state butterfly. Other figures in the field also check: shagreen listed 1989, delisted May 2013, first invertebrate removed; maple-leaf oak described 1927 from E. J. Palmer's samples, range ~24 km² on four peaks incl. Magazine, fewer than 600 in the wild.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Diana_fritillary ; https://en.wikipedia.org/wiki/Quercus_acerifolia ; https://en.wikipedia.org/wiki/Inflectarius_magazinensis",
+   "fix": ""
+  },
+  {
+   "place": "mount-magazine-ar",
+   "field": "settlements[0] / thingsToDo[5]",
+   "claim": "Paris 3,176 (2020), northern-district seat, settled about 1820, coal mining; museum in restored jail",
+   "verdict": "correct",
+   "evidence": "Wikipedia Paris, Arkansas: pop. 3,176 (2020); county seat for the northern district of Logan County; pioneers settled about 1820; coal mining flourished; Logan County Museum is the restored jail and site of the last state-sanctioned hanging in Arkansas, with exhibits on local mining, railroads and Indian artifacts. Paris lies 15.5 km NNW of the summit in a straight line; ~27 km by road via AR 309 is consistent.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Paris,_Arkansas",
+   "fix": ""
+  },
+  {
+   "place": "mount-magazine-ar",
+   "field": "place.risks.wildfire",
+   "claim": "FY26 planned burn block “Mount Magazine”, 1,890 acres (about 765 ha)",
+   "verdict": "correct",
+   "evidence": "USFS 'FY26 Mt. Magazine Planned Burns' map (Ozark-St. Francis NF, Mt. Magazine Ranger District): burn block 'Mount Magazine', 1,890 acres (= 765 ha). USFS fire page: burns 're-establish fire's natural role... reduce the threat of catastrophic wildfires'.",
+   "sourceUrl": "https://www.fs.usda.gov/media/261952",
+   "fix": ""
+  },
+  {
+   "place": "mount-magazine-ar",
+   "field": "settlements[2]",
+   "claim": "Magazine 740 (2020), named for the mountain; 15 km at 264° (west)",
+   "verdict": "wrong",
+   "evidence": "Population 740 (2020) and 'named for nearby Mount Magazine' check (Wikipedia). Distance/direction check: Magazine (35.1533, −93.8078) is 14.9 km at 264° (W) from the summit point. But 'platted in 1900' is wrong for this city: the Encyclopedia of Arkansas Magazine (Logan County) entry says merchant Eli D. Hooper opened a store on the site about 1870 and by 1883 it was a town of about 200 with five stores and a school; the 1880 census already counted 478. The 1900 plat (400+ lots, hotel) was the resort town laid out on top of the mountain (EoA Mount Magazine State Park entry).",
+   "sourceUrl": "https://encyclopediaofarkansas.net/entries/magazine-logan-county-6149/ ; https://en.wikipedia.org/wiki/Magazine,_Arkansas",
+   "fix": "Small city named for the mountain, about 15 km west of the summit; it grew from a store opened on the site about 1870."
+  },
+  {
+   "place": "pine-barrens-nj",
+   "field": "place.thingsToDo[4]",
+   "claim": "Mullica watershed, canoeing; ten campgrounds from Atsion guarded beach to hike-in or canoe-in sites",
+   "verdict": "correct",
+   "evidence": "Wikipedia Wharton State Forest: in the forested watershed of the Mullica River; rivers including the Mullica are popular for canoeing; ten campgrounds from family camping at Atsion Recreation Area (showers, guarded beach) to wilderness sites reached only by hiking or canoe/kayak.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wharton_State_Forest",
+   "fix": ""
+  },
+  {
+   "place": "pine-barrens-nj",
+   "field": "history.history[1]",
+   "claim": "Formed 1866 from four townships; 389 inhabitants in 1870, largest in area, smallest in population",
+   "verdict": "correct",
+   "evidence": "Wikipedia Woodland Township: incorporated 7 March 1866 from parts of Pemberton, Shamong, Southampton and Washington townships; 1877 history: 'largest in the county as to territory... smallest in population, containing in 1870, 389 inhabitants'. Industrial dates in the field (shipbuilding 1688, mills ~1700, charcoal 1740, first furnace 1765, bog iron ended 1869, cranberry bogs 1830s) match Wikipedia Pine Barrens.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey ; https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+   "fix": ""
+  },
+  {
+   "place": "pine-barrens-nj",
+   "field": "place.summaryImmersive",
+   "claim": "Reserve occupies 22% of New Jersey’s land area",
+   "verdict": "correct",
+   "evidence": "Wikipedia Pine Barrens (NJ): the Pinelands National Reserve 'occupies 22% of New Jersey's land area' (~1.1 million acres).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+   "fix": ""
+  },
+  {
+   "place": "pine-barrens-nj",
+   "field": "experience.residentFit / history[2]",
+   "claim": "One school, Chatsworth Elementary, 120 pupils 2020–21; Seneca High School in Tabernacle",
+   "verdict": "correct",
+   "evidence": "Wikipedia Woodland Township: 1,544 (2020) vs 1,788 (2010); district of one school, Chatsworth Elementary, 120 students in 2020–21; grades 9–12 attend Seneca High School in Tabernacle Township; all of the township is in the state Pinelands Area. Chatsworth called 'Capital of the Pine Barrens'.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey",
+   "fix": ""
+  },
+  {
+   "place": "pine-barrens-nj",
+   "field": "history.history[0] / deepSections[1]",
+   "claim": "Lenape burned woods in spring and fall",
+   "verdict": "correct",
+   "evidence": "Wikipedia Pine Barrens (NJ): 'Scholars know that the Lenape tribes burned the woods in the spring and fall to reduce underbrush and improve plant yields and hunting conditions.' Rest of history[0] also checks (Brotherton 1758, first reservation, Brainerd moved 200 Munsee Lenape from Washington Valley, 1798 refusal, 1801 New Stockbridge); Indian Mills is 18.1 km at 262° (W) from Chatsworth.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey) ; https://en.wikipedia.org/wiki/Indian_Mills,_New_Jersey",
+   "fix": ""
+  },
+  {
+   "place": "pine-barrens-nj",
+   "field": "place.risks.drought",
+   "claim": "Year-to-year precipitation varies greatly; frequent warm-season thunderstorms",
+   "verdict": "correct",
+   "evidence": "Wikipedia Pine Barrens climate: 'year-to-year precipitation varies greatly. Thunderstorms are frequent in the warmer months' (thunderstorm part is not in the field text). EPA 'What Climate Change Means for New Jersey' (EPA 430-F-16-032): rising temperatures will dry the soil during summer and fall, so climate change is likely to intensify drought during summer and fall.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey) ; https://19january2017snapshot.epa.gov/sites/production/files/2016-09/documents/climate-change-nj.pdf",
+   "fix": ""
+  }
+ ],
+ "counts": {
+  "correct": 22,
+  "unverifiable": 1,
+  "wrong": 1
+ },
+ "notes": "Wave 9b (Mendocino, Baker, Mount Magazine, Pine Barrens): 24 claims drawn at random (6 per place, seed 20261212, datasheet claims excluded) and rechecked from scratch by a separate agent that did not see the verification block. 22 correct, 1 wrong, 1 unverifiable (8.3%): Magazine (city) was not platted in 1900 (the 1900 plat was the summit resort; the same claim was removed from Mount Magazine's history), and Mendocino's same-day Ukiah/Willits smoke readings could not be confirmed (reworded to Willits' 9 September AQI of 456). Pine Barrens' grid rain was checked against the Indian Mills 2 W gauge (within 3%)."
+}

@@ -33,6 +33,15 @@ export interface StationCorrection {
    * of its own: allowed out to 30 km, precipitation only.
    */
   regionalStandIn?: boolean;
+  /**
+   * The nearest long-record station on the same stretch of coast, for a
+   * fog-belt place with no station of its own within 15 km: a 1 km grid
+   * cannot resolve the marine layer, so its summer afternoons run warm.
+   * Allowed out to 30 km and within 50 m of elevation, for temperature (and
+   * precipitation if given). Recorded as a reviewed exception, not validated
+   * (Mendocino against Fort Bragg 5 N, round 18).
+   */
+  coastalStandIn?: boolean;
 }
 
 export interface StationCorrectionFile {
@@ -57,6 +66,19 @@ export function validateStationCorrection(placeId: string, c: StationCorrection)
   }
   if (c.regionalStandIn && (c.tmaxDeltaC !== undefined || c.precipRatio === undefined)) {
     throw new Error(`${placeId}: a regional stand-in corrects precipitation only`);
+  }
+  const maxKm = c.regionalStandIn || c.coastalStandIn ? 30 : 15;
+  if (!(c.station.distanceKm <= maxKm)) {
+    throw new Error(`${placeId}: station ${c.station.distanceKm} km away; at most ${maxKm} km`);
+  }
+  if (c.coastalStandIn && c.regionalStandIn) {
+    throw new Error(`${placeId}: a correction is either a regional or a coastal stand-in, not both`);
+  }
+  if (c.coastalStandIn && c.tmaxDeltaC === undefined) {
+    throw new Error(`${placeId}: a coastal stand-in corrects temperature`);
+  }
+  if (c.coastalStandIn && Math.abs(c.station.elevationDeltaM ?? Infinity) > 50) {
+    throw new Error(`${placeId}: a coastal stand-in must sit within 50 m of the place's elevation`);
   }
   if (c.precipRatio !== undefined && !(c.precipRatio >= 0.3 && c.precipRatio <= 3)) {
     throw new Error(`${placeId}: precipRatio ${c.precipRatio} outside 0.3–3`);
@@ -97,8 +119,9 @@ export function stationValidation(c: StationCorrection): ClimateValidation {
   return {
     // A stand-in is a neighbour's gauge, not the place's own record, so it
     // does not earn "validated" (and with it high data confidence).
-    status: c.regionalStandIn ? "reviewed-exception" : "validated",
+    status: c.regionalStandIn || c.coastalStandIn ? "reviewed-exception" : "validated",
     ...(c.regionalStandIn ? { exceptionReason: "regional-stand-in" } : {}),
+    ...(c.coastalStandIn ? { exceptionReason: "coastal-stand-in" } : {}),
     stations: [{ ...c.station, monthCompletenessMin: 0.8 }],
     bias: {
       ...(temps.length ? { annualTempMaeC: round1(temps.reduce((a, v) => a + Math.abs(v), 0) / temps.length) } : {}),

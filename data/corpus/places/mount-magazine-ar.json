@@ -1,0 +1,1069 @@
+{
+ "id": "mount-magazine-ar",
+ "group": "usa-9",
+ "place": {
+  "id": "mount-magazine-ar",
+  "tier": "A",
+  "country": "USA",
+  "region": "Arkansas",
+  "municipality": "Logan County, near Havana and Paris",
+  "name": "Mount Magazine",
+  "lat": 35.167,
+  "lon": -93.6447,
+  "elevationM": 839,
+  "reliefContext": "A flat-topped mesa capped by hard rock of the Savanna Formation and rimmed by cliffs, with two summits: Signal Hill at an elevation of 839 m and Mossback Ridge at 823 m. The mountain has about 653 m of prominence and rises about 720 m above Blue Mountain Lake, which lies about 9 km southwest at a normal elevation of 117 m in the Petit Jean River valley.",
+  "biome": "Oak–hickory forest with an understory of dogwood, pawpaw, spicebush and sassafras, in the Arkansas River Valley ecoregion; dry, rocky high woodland holds the rare maple-leaf oak.",
+  "koppen": "Cfa",
+  "archetypes": [],
+  "drivers": [
+   "elevation-lapse-rate",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "Arkansas’s highest point, a cliff-rimmed mesa at an elevation of 839 m whose grid record puts July afternoons about 5 °C cooler than the valley station below.",
+  "summaryImmersive": "Mount Magazine is a table of sandstone and shale lifted above the Arkansas River Valley, its rim a line of bluffs that look south over Blue Mountain Lake and the Petit Jean valley. The top is wooded with oak and hickory, and Signal Hill, at an elevation of 839 m, is the highest ground in Arkansas. Height is the whole story of its weather. In the 1996–2025 grid record July afternoons reach about 29 °C, against a 1991–2020 normal near 34 °C at the Blue Mountain Dam station about 6 km south and some 700 m lower. The nights are another matter: the summit’s summer lows sit close to the valley’s, a pattern the cooler, sinking night air of the lowlands would explain, though no paired record proves it. Ice, fog and wind come with the height. A state park lodge, cabins and campsites occupy the summit; the nearest towns sit in the valleys below.",
+  "whyDistinct": "Air cools as it rises, and Mount Magazine lifts a broad, flat top about 700 m above the valleys around it, high enough that the grid record’s July afternoons run near 29 °C while NOAA’s 1991–2020 normal at Blue Mountain Dam, at an elevation of about 130 m, is near 34 °C. No other ground in Arkansas stands higher. At night the contrast largely disappears. Summer lows on the summit, about 20 °C in July, are close to the dam’s 21 °C, and January lows are about 1 °C colder up top. That fits cold air draining off the slopes and pooling in the valleys on still nights, but it is an inference from two records of different periods, not a measured inversion.",
+  "climate": {
+   "tempHighC": [
+    7,
+    9,
+    13.8,
+    18,
+    21.9,
+    26.4,
+    28.7,
+    28.7,
+    25.1,
+    19,
+    12.9,
+    8.3
+   ],
+   "tempLowC": [
+    -3.3,
+    -1.4,
+    3,
+    7.6,
+    12.8,
+    17.4,
+    19.6,
+    19.3,
+    15.6,
+    9.3,
+    3.3,
+    -1.2
+   ],
+   "precipMm": [
+    128,
+    134.1,
+    178.6,
+    196.4,
+    213.5,
+    152.9,
+    135.1,
+    138.3,
+    131.1,
+    162.7,
+    165.8,
+    153.1
+   ],
+   "annualPrecipMm": 1889.6,
+   "frostFreeDays": 209,
+   "gdd10": 2116,
+   "hardinessZone": "7b",
+   "diurnalSummerC": 9.2,
+   "diurnalWinterC": 10.1
+  },
+  "soil": {
+   "texture": "Loamy upland soils over sandstone and shale of the Savanna Formation, likely shallow and stony on the rim; the summit’s mapped soil series were not confirmed from a soil survey",
+   "drainage": "good",
+   "phRange": [
+    4.5,
+    5.5
+   ],
+   "waterHolding": "low",
+   "notes": "Mount Magazine is capped by sandstone, siltstone and shale. Official series descriptions for the region’s uplands (Hector, shallow and well drained over sandstone; Linker, deeper, on broader ridgetops) were read only in search summaries, and the Logan County survey was not opened, so the series, the pH range of 4.5–5.5 and low water holding are an editor’s estimate; test before planting."
+  },
+  "growability": {
+   "score": 44,
+   "hardinessZone": "7b",
+   "growsWell": [
+    "Blackberries, which the state extension service recommends for home production in Arkansas, on well-drained ground at a soil pH of 5.5–6.5",
+    "Highbush blueberries, which the extension service says can be grown in all parts of Arkansas, with two or more cultivars planted for better fruit",
+    "Disease-resistant apples such as ‘Enterprise’ and ‘William’s Pride’, the two the extension service names for Arkansas",
+    "Muscadines and grapes, both on the extension service’s list of small fruits recommended for home production in Arkansas"
+   ],
+   "tricky": [
+    "Blackberries on poorly drained ground: the extension service calls good drainage essential",
+    "Apple varieties without disease resistance in a humid climate with about 1,890 mm of rain a year in the grid estimate",
+    "Plants rated only for zone 8a or warmer on the summit, which the 2023 USDA map puts in zone 7b",
+    "Deep-rooted crops on thin, stony soil over sandstone on the rim (an editor’s caution, not a survey finding)"
+   ],
+   "orchard": "The summit itself is state park and national forest land, not orchard ground. On private land in the valleys below, the extension service points home growers to disease-resistant apples such as ‘Enterprise’ and ‘William’s Pride’.",
+   "homeGarden": "With about 209 frost-free days in the grid record and rain in every month, berries do well where drainage is good; the extension service recommends blackberries and blueberries for home production in Arkansas, with soil pH of 5.5–6.5 for blackberries."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The summit is oak–hickory forest, and the Forest Service plans a prescribed burn block named Mount Magazine, about 765 ha, for fiscal 2026, burning to restore fire’s role and reduce the threat of catastrophic wildfire."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Water runs off the mesa quickly, but the Petit Jean valley below floods often enough that Blue Mountain Dam was built for flood control; EPA reports Southeastern heavy-rain totals up 27% since 1958."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "EPA expects Arkansas droughts to become more severe, with longer dry periods and more very hot days; the grid record’s longest dry spell averages about 25 days, and thin soils on the rim hold little water."
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "The grid record averages about one day a year above 35 °C, against 15–30 such days a year statewide today in EPA’s account, which expects 30–60 days within seventy years."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The coldest night of an average year is about −15 °C in the grid record, and on 22–23 January 2020 the National Weather Service reported more than about 13 mm of ice on Mount Magazine, with icing worst above an elevation of about 460 m."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No smoke episodes specific to the mountain were found; prescribed burns on the ranger district can bring short-lived smoke in the burning season."
+   },
+   "storm": {
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "On 10 January 2020 an EF2 tornado cut a path of about 22 km across Logan County, from southwest of Midway to northeast of Scranton. On 22–23 January 2020 the same Weather Service summary reported ice on Mount Magazine heavy enough, across the region’s high ground, to down numerous trees and cause hundreds of power outages."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The mesa is rimmed by precipitous cliffs, so rockfall near bluff edges is possible, but no slide events affecting the summit or Highway 309 were found."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland in western Arkansas, far from any coast, on a summit at an elevation of 839 m."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Blue Mountain Dam weather station",
+    "note": "NOAA’s station below the mountain’s south side, at an elevation of about 130 m. Its 1991–2020 normals give July afternoons near 34 °C, January nights near −2 °C and about 1,260 mm of rain a year, against about 29 °C, −3 °C and 1,890 mm in the summit grid record."
+   },
+   {
+    "placeId": "eureka-springs-ar",
+    "label": "Eureka Springs, AR",
+    "note": "About 140 km north in the Ozarks at an elevation of about 430 m; the atlas record gives July afternoons near 32 °C, about 3 °C warmer than Mount Magazine’s grid record."
+   },
+   {
+    "label": "Paris, AR",
+    "note": "About 15 km north-northwest of the summit, in a valley near the Arkansas River; the old coal town is the main service hub on the north side of the mountain."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 64,
+   "microclimateUniqueness": 72,
+   "comfort": 68,
+   "resilience": 58,
+   "growability": 44,
+   "tradeoff": 58
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Paris",
+    "role": "hub",
+    "population": "3,176 (2020)",
+    "note": "County seat for Logan County’s northern district, about 27 km by road north of the park on Highway 309; settled about 1820 and once a coal-mining town."
+   },
+   {
+    "name": "Booneville",
+    "role": "town",
+    "population": "3,809 (2020)",
+    "note": "County seat of the southern district, about 25 km west of the summit; its economy first grew around the railroad and the Arkansas State Tuberculosis Sanatorium."
+   },
+   {
+    "name": "Magazine",
+    "role": "town",
+    "population": "740 (2020)",
+    "note": "Small city named for the mountain, about 15 km west of the summit; it grew from a store opened on the site about 1870."
+   },
+   {
+    "name": "Havana",
+    "role": "village",
+    "population": "239 (2020)",
+    "note": "Yell County town on Highway 10 where the Mount Magazine Scenic Byway begins, about 16 km by road below the park."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Signal Hill Trail to Arkansas’s highest point",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "The 2026 park brochure lists the trail at about 2.3 km, from Cameron Bluff Campground to the Lodge; it is named for Signal Hill, the state’s high point at an elevation of 839 m."
+   },
+   {
+    "label": "Drive the Mount Magazine Scenic Byway (Highway 309)",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "About 16 km by road from Havana to the top, on a road the WPA and CCC first built; it climbs out of the Petit Jean valley to the bluffs."
+   },
+   {
+    "label": "Look for the Diana fritillary",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "The park records 94 of Arkansas’s 134 butterfly species, the rare Diana fritillary among them; a butterfly festival is now held each June in the Paris town square."
+   },
+   {
+    "label": "Hang gliding, rock climbing and rappelling",
+    "kind": "nature",
+    "season": "spring and autumn",
+    "note": "The park allows all three; hang-glider pilots register at the visitor center, which also gives approved sites."
+   },
+   {
+    "label": "Swim or fish at Blue Mountain Lake",
+    "kind": "water",
+    "season": "summer",
+    "note": "The Corps of Engineers reservoir below the mountain’s south side, about 1,170 ha, has a cypress-lined swimming beach at Waveland Park, and anglers fish for bass, crappie and catfish."
+   },
+   {
+    "label": "Logan County Museum in Paris",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The restored county jail, site of Arkansas’s last state-sanctioned hanging, with exhibits on coal mining, railroads and Native American artifacts."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 24,
+   "accessFriction": 68,
+   "note": "There is no town on the summit, only the park’s lodge, cabins and campsites: services are in Paris, about 27 km by road, or Havana, about 16 km by road, and at the 2020 census 13.3% of Logan County’s housing units stood vacant.",
+   "sources": [
+    {
+     "label": "USDA Forest Service — Mount Magazine wildflower viewing area (directions)",
+     "url": "https://www.fs.usda.gov/wildflowers/regions/southern/MountMagazine/index.shtml"
+    },
+    {
+     "label": "Wikipedia — Logan County, Arkansas (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Logan_County,_Arkansas"
+    },
+    {
+     "label": "Wikipedia — Paris, Arkansas",
+     "url": "https://en.wikipedia.org/wiki/Paris,_Arkansas"
+    }
+   ]
+  },
+  "relocationFit": [
+   "summer heat refuge",
+   "rural valley towns",
+   "remote but reachable",
+   "outdoor recreation"
+  ],
+  "travelFit": [
+   "state high point",
+   "butterflies",
+   "bluff views",
+   "hang gliding",
+   "scenic drives"
+  ],
+  "whoWouldLove": "Hikers, birders and butterfly watchers, and anyone in the Arkansas valley who wants summer afternoons several degrees cooler without leaving the state.",
+  "whoMightNot": "Anyone wanting a town on the mountain, short drives to services, or freedom from ice storms, fog and the thick humidity that height does not remove.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Damp oak woods and a cliff edge with the whole Petit Jean valley laid out below; summer air is warm but less fierce than the valley’s, and in winter the trees can carry rime, hoarfrost and ice.",
+  "seasons": {
+   "winter": "Afternoons near 8 °C and nights near −2 °C, with snow on the ground on about 27 days in the grid estimate. Ice is the real hazard: in January 2020 the Weather Service recorded more than about 13 mm of ice on Mount Magazine, when sleet and snow melted in warm air aloft and refroze in a cold layer near the ground.",
+   "spring": "Afternoons climb from about 14 °C in March to 22 °C in May, and spring is the wettest season, about 590 mm in the grid estimate. Bloodroot, trout lily, shooting star and purple trillium bloom under the oaks.",
+   "summer": "Afternoons near 28 °C and nights near 19 °C, about 5 °C cooler by day than the valley station at Blue Mountain Dam. Humidity stays high, and the butterfly festival that celebrates the mountain’s Diana fritillary is held each June in Paris.",
+   "autumn": "Afternoons ease from about 25 °C in September to 13 °C in November, nights from 16 °C to 3 °C. Oak and hickory turn, and the bluffs give long views south over Blue Mountain Lake."
+  },
+  "travelerFit": "A summit drive or a weekend at the lodge: short trails to the state high point, bluff-top views, butterflies and birds, hang gliding and climbing.",
+  "residentFit": "There is no town on top: living here means a valley home in Paris, Havana or Magazine, with the mountain as a cool escape up a winding scenic road.",
+  "texture": "The coolness is real by day but modest at night, the figures come from a grid estimate with no current summit station, and the price is ice storms, fog, winding roads and services in small valley towns."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record; grid only, not station-checked)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Blue Mountain Dam, AR (USC00030798), monthly normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of about 130 m, about 6 km south of the summit; annual precipitation normal about 1,260 mm, annual snowfall normal about 5 cm.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00030798&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "NWS Little Rock — January 2020 significant events (10 January tornadoes; 22–23 January ice storm)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/source/lzk/annual/2020event1.htm"
+   },
+   {
+    "label": "USDA Forest Service — Mount Magazine wildflower viewing area",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/wildflowers/regions/southern/MountMagazine/index.shtml"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Arkansas",
+    "kind": "usda",
+    "note": "The mountaintop shows as a light-green zone 7b patch, ringed by zone 8a in the valleys. The grid’s coldest night of an average year, about −15.5 °C, sits at the 7a/7b boundary (−15 °C), so the summit is a marginal 7b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AR300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Arkansas (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ar.pdf"
+   },
+   {
+    "label": "USDA Forest Service — Ozark-St. Francis National Forests, fire",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/r08/ozark-stfrancis/fire"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Magazine Mountain shagreen delisted (May 2013)",
+    "kind": "other",
+    "url": "https://www.fws.gov/press-release/2013-05/us-fish-and-wildlife-service-delists-magazine-mountain-shagreen"
+   },
+   {
+    "label": "Wikipedia — Mount Magazine (geology, climate, etymology)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Magazine"
+   },
+   {
+    "label": "Wikipedia — Mount Magazine State Park (history and facilities)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Magazine_State_Park"
+   },
+   {
+    "label": "USDA NRCS — Official soil series description, Hector series (read in search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/Hector.html"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Blue Mountain Dam, AR, annual normals",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00030798&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "USDA Forest Service — FY26 Mt. Magazine planned burns map (burn block acres)",
+    "kind": "usda",
+    "note": "Lists a “Mount Magazine” burn block of 1,890 acres, about 765 ha.",
+    "url": "https://www.fs.usda.gov/media/261952"
+   },
+   {
+    "label": "Wikipedia — Blue Mountain Lake (Arkansas)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blue_Mountain_Lake_(Arkansas)"
+   },
+   {
+    "label": "Wikipedia — Quercus acerifolia (maple-leaf oak)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quercus_acerifolia"
+   },
+   {
+    "label": "Wikipedia — Paris, Arkansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Paris,_Arkansas"
+   },
+   {
+    "label": "Wikipedia — Booneville, Arkansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Booneville,_Arkansas"
+   },
+   {
+    "label": "Wikipedia — Magazine, Arkansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Magazine,_Arkansas"
+   },
+   {
+    "label": "Wikipedia — Havana, Arkansas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Havana,_Arkansas"
+   },
+   {
+    "label": "Wikipedia — Logan County, Arkansas (2020 census housing)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Logan_County,_Arkansas"
+   },
+   {
+    "label": "Arkansas State Parks — Mount Magazine history: mountaintop settlers (read in search results)",
+    "kind": "other",
+    "url": "https://arkansasstateparks.com/parks/mount-magazine-state-park/history/mountaintop-settlers"
+   },
+   {
+    "label": "Arkansas State Parks — Mount Magazine hang gliding (read in search results)",
+    "kind": "other",
+    "url": "https://www.arkansasstateparks.com/parks/mount-magazine-state-park/things-to-do/hang-gliding"
+   },
+   {
+    "label": "Arkansas State Parks — Signal Hill Trail; 2026 park brochure gives 1.4 miles (read in search results)",
+    "kind": "other",
+    "url": "https://www.arkansas.com/state-parks/explore/trails/signal-hill-trail"
+   },
+   {
+    "label": "Federal Register — 2013 final rule removing the Magazine Mountain shagreen (read in search results; 1989 listing)",
+    "kind": "other",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2013-05-15/pdf/2013-11541.pdf"
+   },
+   {
+    "label": "University of Arkansas Cooperative Extension — fruit trees (read in search results)",
+    "kind": "other",
+    "url": "https://uaex.uada.edu/yard-garden/fruits-nuts/fruit-trees.aspx"
+   },
+   {
+    "label": "University of Arkansas Cooperative Extension — berries (read in search results)",
+    "kind": "other",
+    "url": "https://uaex.uada.edu/yard-garden/fruits-nuts/berries.aspx"
+   },
+   {
+    "label": "University of Arkansas Cooperative Extension — FSA6105 blackberries, home garden (read in search results)",
+    "kind": "other",
+    "url": "https://www.uaex.uada.edu/publications/PDF/FSA-6105.pdf"
+   },
+   {
+    "label": "University of Arkansas Cooperative Extension — FSA6104 blueberries, home garden (read in search results)",
+    "kind": "other",
+    "url": "https://www.uaex.uada.edu/publications/PDF/FSA-6104.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — Overlooking Blue Mountain Lake from Mount Magazine.jpg (CC BY-SA 4.0, Jason Ronza)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Overlooking_Blue_Mountain_Lake_from_Mount_Magazine.jpg"
+   }
+  ],
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate, not checked against a station: no long-record station lies within 15 km and 100 m of the summit’s elevation. A cooperative station on the summit, Mt Magazine (035010), reported in 1948–1966 and gave July afternoons near 30 °C, close to the grid. The grid cell averages an elevation of about 764 m, below the 839 m summit, so it may read slightly warm for the top itself. Valley comparisons use NOAA’s 1991–2020 normals for Blue Mountain Dam, at an elevation of about 130 m, a different period from the grid’s 1996–2025. The grid’s 1,890 mm of yearly rain is well above both the dam’s normal and the 1948–1966 summit record of about 1,370 mm, so rainfall is uncertain. The night-time cold-air pooling is an inference; soil details and all ratings are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA notes that Arkansas, unlike most of the country, did not warm over the last 50 to 100 years, partly because sulfate pollution reflected sunlight; with those emissions falling, it expects the state to warm, with heavier downpours and more severe droughts.",
+   "outlook2100": "Within about seventy years EPA expects Arkansas to see 30–60 days a year above 35 °C, against 15–30 now; the summit’s grid record averages about one such day, so the mountain should stay a relative refuge even as its own hot days rise.",
+   "keyShifts": [
+    {
+     "variable": "Very hot days",
+     "direction": "up",
+     "note": "EPA expects 30–60 days a year above 35 °C statewide within seventy years, against 15–30 today."
+    },
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Rain falling in the heaviest Southeastern storms rose 27% from 1958, and EPA expects the trend to continue."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects less rain, especially in spring and summer, longer periods without rain, and runoff down by 5% or more."
+    },
+    {
+     "variable": "Forest composition",
+     "direction": "mixed",
+     "note": "EPA expects forest cover to hold, but northern Arkansas forests are likely to have more pine and fewer hickory trees."
+    }
+   ],
+   "resilienceNote": "Height buys several degrees of daytime relief that warming will not erase soon, but species with tiny ranges, such as the maple-leaf oak, found wild on only a few Arkansas peaks, and the shagreen snail, have nowhere higher to go."
+  },
+  "deepSections": [
+   {
+    "id": "a-mountain-made-by-erosion",
+    "title": "A mountain made by erosion",
+    "paragraphs": [
+     "Mount Magazine began as sediment, not uplift. As South America collided with North America in the late Paleozoic, the Arkoma Basin formed north of the Ouachita Mountains, and its sands and muds hardened into rock. Streams draining toward the Arkansas River then went to work on it for millions of years.",
+     "The result is an inversion of the original folds. Where anticlines were breached, the soft shales wore away quickly; the synclines, protected by tough sandstone, were left standing. Mount Magazine is one of these, a broad mesa of Pennsylvanian rock capped by the Savanna Formation and rimmed by cliffs, with Signal Hill at an elevation of 839 m."
+    ]
+   },
+   {
+    "id": "cooler-days-similar-nights",
+    "title": "Cooler days, similar nights",
+    "paragraphs": [
+     "The 1996–2025 grid record for the summit gives July afternoons near 29 °C, and a cooperative station on the summit gave about 30 °C in 1948–1966. NOAA’s 1991–2020 normal for Blue Mountain Dam, about 6 km south at an elevation of about 130 m, is near 34 °C. That difference of about 5 °C matches the state park’s own description of a summit about 5.5 °C cooler than the valleys.",
+     "The nights tell a different story. July lows are about 20 °C on the summit and 21 °C at the dam, and January lows about −3 °C against −2 °C. On clear, calm nights cold air drains downslope and collects in valleys, which would explain the small gap, but no paired summit-and-valley record has been found. The grid cell also averages an elevation of about 764 m, below the summit, so the record may run slightly warm."
+    ]
+   },
+   {
+    "id": "species-of-one-mountain",
+    "title": "Species of one mountain",
+    "paragraphs": [
+     "The Magazine Mountain shagreen, a land snail found only here, was listed as threatened in 1989. In May 2013 the U.S. Fish and Wildlife Service removed it from the list, the first invertebrate delisted under the Endangered Species Act, crediting the Forest Service, state parks and the Arkansas Game and Fish Commission with protecting its habitat.",
+     "The maple-leaf oak was described in 1927 from samples E. J. Palmer collected, and its whole wild range covers about 24 square kilometres on four Arkansas peaks, Magazine among them. Fewer than 600 grow in the wild, on dry, rocky high ground. The park also records 94 of Arkansas’s 134 butterfly species, the Diana fritillary, the state butterfly, among them."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Mount Magazine is the place where Arkansas runs out of up. A broad mesa left standing by erosion lifts its top about 700 m above the Petit Jean valley, and that height trims summer afternoons by roughly 5 °C compared with the valley floor. The nights are less different, probably because cold air slides off the mountain and settles below. Height also brings ice, fog and wind, and the rocky rim shelters a snail and an oak found almost nowhere else. It is a summit for visiting; the towns lie in the valleys below.",
+  "history": [
+   "Native Americans used the mountain seasonally and settled more permanently in the Arkansas River Valley around it. The sources found do not name the nations involved. Settlers arrived from the 1850s, and the Homestead Act of 1862 opened the mountain to more. The mountain lies in Logan County, which the legislature created in 1871 as Sarber County and renamed in 1875 for James Logan, an early settler who had served in the territorial legislature.",
+   "Settlers farmed nearly all the flat ground on top, and a Summer Home School opened in the late 1800s. The Great Depression drove many off, and in 1934 the Resettlement Administration bought all private land on the mountain. In 1938 Franklin Roosevelt transferred it to the Forest Service, and in 1941 it became part of the Ozark National Forest.",
+   "Work crews of the Works Progress Administration (WPA) and the Civilian Conservation Corps (CCC) built a lodge, the road that became the scenic byway, trails, an amphitheater and the dams for Cove Lake and Spring Lake. The lodge burned in 1971. Arkansas Act 884 of 1983 began a conversion from Forest Service land that took about 22 years; the state park opened in 1998 in partnership with the Forest Service, and a new 60-room lodge followed in 2006. The park now covers about 904 ha and hosts the annual Mount Magazine International Butterfly Festival."
+  ],
+  "deepTitle": "Mountaintop farms",
+  "deep": [
+   "The name is older than the settlers. Thomas Nuttall wrote in 1819 that French hunters called a mountain here “Magazine”, from magasin, a barn or storehouse, for its shape. Some scholars now think he meant nearby Mount Nebo; his maps labelled what is now Mount Magazine as “Castete Mt”.",
+   "The Resettlement Administration began buying the mountain’s private land in 1934, and by the park’s account the last family on the top, the Greenfields, moved off in 1936. The land became public forest, first in the Ouachita National Forest in 1938 and then, from 1941, in the Ozark.",
+   "The WPA began a 27-room lodge in 1939. After it burned in 1971 tourism declined until plans for a state park took shape in the 1980s. The park now runs on Forest Service land under a special use permit, with a 60-room lodge and cliffside cabins opened in 2006.",
+   "The recovery of the Magazine Mountain shagreen is part of that shared management. The Fish and Wildlife Service credited the Forest Service, the state parks agency and the Game and Fish Commission when it delisted the snail in 2013."
+  ]
+ },
+ "hero": {
+  "file": "Overlooking Blue Mountain Lake from Mount Magazine.jpg",
+  "alt": "Overlooking Blue Mountain Lake from Mount Magazine, Mount Magazine State Park, Arkansas, photographed on 25 October 2014"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.lat/lon",
+    "claim": "Summit at 35.167, −93.6447",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine",
+    "quote": "Coordinates 35°10′01″N 93°38′41″W / 35.167016203°N 93.644725919°W",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Signal Hill 839 m, Mossback Ridge 823 m, prominence 653 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine",
+    "quote": "Signal Hill, which reaches 2,753 ft (839 m) and Mossback Ridge, which reaches 2,700 ft (823 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Flat-topped mesa rimmed by cliffs, capped by the Savanna Formation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine",
+    "quote": "flat-topped mountain or mesa capped by hard rock and rimmed by precipitous cliffs … capped by the Savanna Formation",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Blue Mountain Lake normal elevation 117 m on the Petit Jean River; dam about 8.9 km at bearing 215° (southwest) from the summit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blue_Mountain_Lake_(Arkansas)",
+    "quote": "Impounds Petit Jean River … Normal elevation 384 ft (117 m) … 35.101372; -93.70101",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Highest point in Arkansas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine",
+    "quote": "the highest point of the U.S. Interior Highlands and the U.S. state of Arkansas",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Oak–hickory canopy; dogwood, pawpaw, spicebush, sassafras understory; spring wildflowers",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/southern/MountMagazine/index.shtml",
+    "quote": "Oak and hickory dominate the canopy. Understory trees include dogwood, pawpaw, spicebush, and sassafras. … bloodroot … purple trillium, trout lily",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Arkansas River Valley ecoregion",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine",
+    "quote": "is part of the Arkansas River Valley ecoregion",
+    "via": "page"
+   },
+   {
+    "field": "place.biome / profile.deepSections[2]",
+    "claim": "Maple-leaf oak: described 1927 from Palmer’s samples, range 24 km² on four peaks incl. Magazine, dry rocky high woodland, fewer than 600 wild",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quercus_acerifolia",
+    "quote": "range covers just 24 square kilometers … Magazine Mountain … high elevation woodland habitats with dry and rocky soils",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: coldest month mean 1.9 °C, warmest month mean 24.2 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 7, low −3.3; Jul high 28.7, low 19.6; all months 128–214 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "2023 USDA map shows the summit as a 7b patch in 8a valleys",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AR300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Arkansas; 7b 5 to 10 °F; summit patch colour matches the 7b swatch",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort/whyDistinct",
+    "claim": "Grid July afternoons about 29 °C, lows about 20 °C; January lows about −3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly highC Jul 28.7; lowC Jul 19.6, Jan −3.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct/nearbyContrasts[0]",
+    "claim": "Blue Mountain Dam 1991–2020: July high about 34 °C, July low about 21 °C, January low about −2 °C, at 130 m, about 5.7 km south",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00030798&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "BLUE MTN DAM, AR US 35.1161 -93.6506 129.8 … 07 … 93.0 68.9; 01 … 50.4 27.6",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Dam annual precipitation about 1,260 mm, snowfall about 5 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00030798&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "BLUE MTN DAM … ANN-PRCP-NORMAL 49.65 ANN-SNOW-NORMAL 2.0",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Park says summit about 10 °F (5.5 °C) cooler than valleys; summit 1948–1966 record July max 29.6 °C, annual 1,370 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine",
+    "quote": "temperatures remain 10 degrees cooler than normal temperatures in the valleys … Mean daily maximum … 85.3 (29.6)",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter highs 8.1, lows −2.0; summer highs 27.9, lows 18.8; spring 588.5 mm; Mar 13.8, May 21.9; Sep 25.1/15.6, Nov 12.9/3.3",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC 8.1 meanLowC −2; summer 27.9 / 18.8; spring precipMm 588.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Snow on the ground about 27 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual snowpackDays 26.9 (snow on the ground, not snowfall)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks / growability",
+    "claim": "1.3 days above 35 °C; coldest night −15.5 °C; longest dry spell 24.9 days; 209 frost-free days; 1,889.6 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 1.3, coldestNightOfAnAverageYearC −15.5, longestDrySpellDays 24.9, frostFreeDays 209",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold / experience.seasons.winter",
+    "claim": "More than a half inch of ice on Mount Magazine 22–23 Jan 2020; worst above 1,500 ft; inversion aloft",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/source/lzk/annual/2020event1.htm",
+    "quote": "more than a half inch of ice accrued … Mount Magazine (Logan County) … Ice was the most significant at elevations above 1500 feet",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "EF2 tornado, Midway to Scranton, close to 14 miles, 10 Jan 2020; ice downed trees and caused hundreds of outages",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/source/lzk/annual/2020event1.htm",
+    "quote": "a tornado (rated EF2) was spawned southwest of Midway (Logan County). The tornado cut close to a fourteen mile path",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "FY26 planned burn block “Mount Magazine”, 1,890 acres (about 765 ha)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/media/261952",
+    "quote": "FY26 Mt. Magazine Planned Burns … Mount Magazine 1890",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Forest burns to restore fire’s role and reduce catastrophic wildfire",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r08/ozark-stfrancis/fire",
+    "quote": "re-establish fire’s natural role in the forest ecosystem, improve forest health, and reduce the threat of catastrophic wildfires",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Blue Mountain Dam primarily for flood control",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blue_Mountain_Lake_(Arkansas)",
+    "quote": "The project was primarily designed for flood control",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "27% heavy-rain increase since 1958; no warming 50–100 years, sulfates; 30–60 days above 95 °F vs 15–30; runoff −5%; more pine, fewer hickory",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ar.pdf",
+    "quote": "Since 1958, the amount of precipitation falling during heavy rainstorms has increased by 27 percent in the Southeast",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Days above 35 °C (95 °F) 30–60 within seventy years vs 15–30 today",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ar.pdf",
+    "quote": "Seventy years from now, Arkansas is likely to have 30 to 60 days per year with temperatures above 95°F, compared with 15 to 30 days today",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Arkoma Basin, breached anticlines, synclines as high ground, Pennsylvanian rocks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine",
+    "quote": "synclines like Mount Magazine have become the most positive topographic features",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Shagreen delisted May 2013, first invertebrate, partners named",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/press-release/2013-05/us-fish-and-wildlife-service-delists-magazine-mountain-shagreen",
+    "quote": "won the race to become the first invertebrate to be delisted under the Endangered Species Act",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Shagreen listed threatened in 1989",
+    "verdict": "supported",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2013-05-15/pdf/2013-11541.pdf",
+    "quote": "final rule on April 17, 1989, listing the snail as threatened",
+    "via": "search-snippet"
+   },
+   {
+    "field": "thingsToDo[2] / deepSections[2]",
+    "claim": "94 of 134 butterfly species; Diana fritillary; festival each June in Paris",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine",
+    "quote": "94 of the 134 butterfly species of Arkansas. The rarest butterfly species is the Diana fritillary",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Diana fritillary is the Arkansas state butterfly",
+    "verdict": "supported",
+    "sourceUrl": "https://encyclopediaofarkansas.net/entries/official-state-butterfly-5236/",
+    "quote": "Diana fritillary was made Arkansas's official state butterfly by Act 156 of 2007",
+    "via": "search-snippet"
+   },
+   {
+    "field": "thingsToDo[3]",
+    "claim": "Hang gliding, rappelling, rock climbing; register at visitor center, approved sites",
+    "verdict": "supported",
+    "sourceUrl": "https://www.arkansasstateparks.com/parks/mount-magazine-state-park/things-to-do/hang-gliding",
+    "quote": "register daily at the visitor center … permitted at approved sites only",
+    "via": "search-snippet"
+   },
+   {
+    "field": "thingsToDo[0]",
+    "claim": "Signal Hill Trail 1.4 miles (about 2.3 km), Cameron Bluff Campground to the Lodge",
+    "verdict": "supported",
+    "sourceUrl": "https://www.arkansas.com/state-parks/explore/trails/signal-hill-trail",
+    "quote": "Length: 1.4 miles; Trailhead: Cameron Bluff Campground; Trail End: The Lodge at Mount Magazine",
+    "via": "search-snippet"
+   },
+   {
+    "field": "thingsToDo[1] / settlements[3]",
+    "claim": "10 mi (16 km) drive on Highway 309 from Havana",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine",
+    "quote": "a 10 mi (16 km) drive along Highway 309 (also known as the Mount Magazine Scenic Byway) from Havana",
+    "via": "page"
+   },
+   {
+    "field": "settlements[0] / liveSignals",
+    "claim": "Park about 17 miles (27 km) by road south of Paris; special use permit; closest towns Havana and Paris",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/wildflowers/regions/southern/MountMagazine/index.shtml",
+    "quote": "approximately 17 miles south of Paris … through a special use permit from the USDA Forest Service",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo[4]",
+    "claim": "Lake 1,170 ha; Waveland cypress-lined beach; bass, crappie, catfish",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blue_Mountain_Lake_(Arkansas)",
+    "quote": "Surface area 2,890 acres (1,170 ha) … cypress tree-lined swimming beach … largemouth bass, white bass, crappie, bluegill, and catfish",
+    "via": "page"
+   },
+   {
+    "field": "settlements[0] / thingsToDo[5]",
+    "claim": "Paris 3,176 (2020), northern-district seat, settled about 1820, coal mining; museum in restored jail",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paris,_Arkansas",
+    "quote": "Its population was 3,176 as of the 2020 U.S. Census … Pioneers settled the area about 1820",
+    "via": "page"
+   },
+   {
+    "field": "settlements[1]",
+    "claim": "Booneville 3,809 (2020), southern-district seat, railroad and sanatorium; 25 km at 263° (west)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Booneville,_Arkansas",
+    "quote": "economy was first based upon the railroad and Arkansas State Tuberculosis Sanatorium … 3,809 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "settlements[2]",
+    "claim": "Magazine 740 (2020), named for the mountain; 15 km at 264° (west)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Magazine,_Arkansas",
+    "quote": "As of the 2020 census, Magazine had a population of 740. The city is named for nearby Mount Magazine",
+    "via": "page"
+   },
+   {
+    "field": "settlements[3]",
+    "claim": "Havana 239 (2020), Yell County, on Highway 10; Highway 309 leads to the top",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Havana,_Arkansas",
+    "quote": "Havana had a population of 239 … Highway 309 leads from Havana to the top of Mount Magazine",
+    "via": "page"
+   },
+   {
+    "field": "nearbyContrasts[2]",
+    "claim": "Paris about 15.4 km at 332° (north-northwest)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paris,_Arkansas",
+    "quote": "Coordinates : 35°17′22″N 93°43′30″W / 35.28944°N 93.72500°W",
+    "via": "page"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "13.3% of Logan County housing units vacant in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan_County,_Arkansas",
+    "quote": "There were 9,744 housing units, of which 13.3% were vacant",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Seasonal Native use; 1850s; Homestead Act; school; Magazine platted 1900; RA purchase 1934; FS 1938; Ozark NF 1941; WPA/CCC works; lodge burned 1971; Act 884 of 1983; park 1998; 60-room lodge 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine_State_Park",
+    "quote": "the Resettlement Administration eventually purchasing all private property on the mountain in 1934",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Settlers farmed nearly all the flat ground; last family left 1936",
+    "verdict": "supported",
+    "sourceUrl": "https://arkansasstateparks.com/parks/mount-magazine-state-park/history/mountaintop-settlers",
+    "quote": "Settlers farmed nearly all the flat ground … the Greenfields, was forced to move off the mountain … in 1936",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Nuttall 1819, magasin; may have meant Mount Nebo; “Castete Mt”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine",
+    "quote": "Nuttall may have been writing about nearby Mount Nebo … labeled “Castete Mt” on Nuttall's maps",
+    "via": "page"
+   },
+   {
+    "field": "growability.growsWell[2]",
+    "claim": "Enterprise and William’s Pride the two most disease-resistant apples for Arkansas",
+    "verdict": "supported",
+    "sourceUrl": "https://uaex.uada.edu/yard-garden/fruits-nuts/fruit-trees.aspx",
+    "quote": "the two most disease resistant varieties for apples for Arkansas William's Pride and Enterprise",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability",
+    "claim": "Blackberry pH 5.5–6.5, good drainage essential",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uaex.uada.edu/publications/PDF/FSA-6105.pdf",
+    "quote": "preferred pH of 5.5 to 6.5 and says good drainage is essential",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability",
+    "claim": "Blackberry, blueberry, grape, muscadine recommended for home production",
+    "verdict": "supported",
+    "sourceUrl": "https://uaex.uada.edu/yard-garden/fruits-nuts/berries.aspx",
+    "quote": "The small fruit crops recommended for home fruit production in Arkansas are blackberry, blueberry, grape, muscadine, raspberry, and strawberry",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.growsWell[1]",
+    "claim": "Blueberries grow in all parts of Arkansas; plant two or more cultivars",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uaex.uada.edu/publications/PDF/FSA-6104.pdf",
+    "quote": "blueberries can be successfully grown in all parts of Arkansas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "nearbyContrasts[1]",
+    "claim": "Eureka Springs atlas record: elevation 430 m, July high 31.5 °C; 137 km north",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "eureka-springs-ar datasheet monthly highC Jul 31.5; place elevationM 430",
+    "via": "datasheet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file CC BY-SA 4.0, Jason Ronza, 25 October 2014, described as Mount Magazine State Park",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overlooking_Blue_Mountain_Lake_from_Mount_Magazine.jpg",
+    "quote": "English: Overlooking Blue Mountain Lake from Mount Magazine Date 25 October 2014 … Mount Magazine State Park, Arkansas",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Act 884 of 1983; 22-year conversion; opened 1998 in partnership with the Forest Service; 2,234 acres; annual International Butterfly Festival",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Magazine_State_Park",
+    "quote": "The Arkansas Act 884 of 1983 allowed Arkansas State Parks to begin the process … open in 1998 … a 2,234-acre park … hosts the annual Mount Magazine International Butterfly Festival",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Logan County created 1871 as Sarber County, renamed 1875 for James Logan, early settler and territorial legislator",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Logan_County,_Arkansas",
+    "quote": "defined the state's 64th county on March 22, 1871 … named it Sarber County … renamed Sarber County for James Logan … who had served in the territorial legislature",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.archetypes",
+    "was": "humidity-refuge",
+    "now": "(none)",
+    "why": "“humidity-refuge” means dry air keeps summer dew points low (about 10–15 °C); the grid’s July humidity is about 76 % with nights near 20 °C, and the draft itself says height does not remove the humidity. No listed archetype fits a humid summit heat refuge."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "On 10 January 2020 an EF2 tornado cut a path of almost 22 km across Logan County near Midway and Scranton, and ice storms down trees on the high ground; the 2020 ice storm downed numerous trees and caused hundreds of power outages.",
+    "now": "On 10 January 2020 an EF2 tornado cut a path of about 22 km across Logan County, from southwest of Midway to northeast of Scranton. On 22–23 January 2020 the same Weather Service summary reported ice on Mount Magazine heavy enough, across the region’s high ground, to down numerous trees and cause hundreds of power outages.",
+    "why": "NWS gives a path of “close to a fourteen mile” (about 22.5 km), not “almost 22 km”; the outage figure is regional, not specific to the mountain."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The coldest night of an average year is about −15 °C in the grid record, and on 22–23 January 2020 the National Weather Service reported more than 13 mm of ice on Mount Magazine, with icing worst above an elevation of about 460 m.",
+    "now": "The coldest night of an average year is about −15 °C in the grid record, and on 22–23 January 2020 the National Weather Service reported more than about 13 mm of ice on Mount Magazine, with icing worst above an elevation of about 460 m.",
+    "why": "NWS says “more than a half inch” (12.7 mm); “more than 13 mm” overstated it slightly."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Blackberries from the University of Arkansas breeding program, which the state extension service recommends for Arkansas | Highbush blueberries, planted as two or more cultivars, with University of Arkansas varieties recommended for statewide adaptation | Disease-resistant apples such as ‘Enterprise’ and ‘William’s Pride’, the two the extension service names for Arkansas | Muscadines and table grapes, which the extension service lists for home fruit growing in Arkansas",
+    "now": "Blackberries, which the state extension service recommends for home production in Arkansas, on well-drained ground at a soil pH of 5.5–6.5 | Highbush blueberries, which the extension service says can be grown in all parts of Arkansas, with two or more cultivars planted for better fruit | Disease-resistant apples such as ‘Enterprise’ and ‘William’s Pride’, the two the extension service names for Arkansas | Muscadines and grapes, both on the extension service’s list of small fruits recommended for home production in Arkansas",
+    "why": "No source read confirms that the extension service names University of Arkansas blackberry or blueberry varieties, or “statewide adaptation”; reworded to what the extension pages state."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "With about 209 frost-free days in the grid record and rain in every month, berries do well where drainage is good; the extension service recommends University of Arkansas blackberries and blueberries, with soil pH of 5.5–6.5 for blackberries.",
+    "now": "With about 209 frost-free days in the grid record and rain in every month, berries do well where drainage is good; the extension service recommends blackberries and blueberries for home production in Arkansas, with soil pH of 5.5–6.5 for blackberries.",
+    "why": "Removed the unconfirmed claim that University of Arkansas varieties are the ones recommended."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Mount Magazine is capped by sandstone, siltstone and shale. Official series descriptions for the region’s uplands (Hector, shallow and well drained over sandstone; Linker on broader ridgetops; Enders, deep and very slowly permeable over shale) were read only in search summaries, and the Logan County survey was not opened, so the series, the pH range of 4.5–5.5 and low water holding are an editor’s estimate; test before planting.",
+    "now": "Mount Magazine is capped by sandstone, siltstone and shale. Official series descriptions for the region’s uplands (Hector, shallow and well drained over sandstone; Linker, deeper, on broader ridgetops) were read only in search summaries, and the Logan County survey was not opened, so the series, the pH range of 4.5–5.5 and low water holding are an editor’s estimate; test before planting.",
+    "why": "The Enders description was not confirmed by the checker; dropped."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 8 °C and nights near −2 °C, with snow on the ground on about 27 days in the grid estimate. Ice is the real hazard: the Weather Service has recorded heavy icing on Mount Magazine when cold air sits under warmer air aloft.",
+    "now": "Afternoons near 8 °C and nights near −2 °C, with snow on the ground on about 27 days in the grid estimate. Ice is the real hazard: in January 2020 the Weather Service recorded more than about 13 mm of ice on Mount Magazine, when sleet and snow melted in warm air aloft and refroze in a cold layer near the ground.",
+    "why": "Tied the icing claim to the dated NWS event rather than a general pattern."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 28 °C and nights near 19 °C, about 5 °C cooler by day than the valley station at Blue Mountain Dam. Humidity stays high, and the park’s butterflies, including the Diana fritillary, are on the wing.",
+    "now": "Afternoons near 28 °C and nights near 19 °C, about 5 °C cooler by day than the valley station at Blue Mountain Dam. Humidity stays high, and the butterfly festival that celebrates the mountain’s Diana fritillary is held each June in Paris.",
+    "why": "The butterflies’ flight season was unsourced; replaced with the sourced June festival."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The coolness is real by day but modest at night, the figures come from a grid estimate with no summit station, and the price is ice storms, fog, winding roads and services in small valley towns.",
+    "now": "The coolness is real by day but modest at night, the figures come from a grid estimate with no current summit station, and the price is ice storms, fog, winding roads and services in small valley towns.",
+    "why": "A cooperative station, Mt Magazine (035010), reported from the summit in 1948–1966 (Western Regional Climate Center, via Wikipedia); there is no current one."
+   },
+   {
+    "field": "profile.citations[USDA map].note",
+    "was": "The mountaintop shows as zone 7b, ringed by zone 8a in the valleys; the grid’s coldest night of an average year, about −15 °C, is a cross-check only.",
+    "now": "The mountaintop shows as a light-green zone 7b patch, ringed by zone 8a in the valleys. The grid’s coldest night of an average year, about −15.5 °C, sits at the 7a/7b boundary (−15 °C), so the summit is a marginal 7b.",
+    "why": "The grid figure is just inside zone 7a’s range; said so rather than calling it a cross-check."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are a Daymet 1 km grid estimate, not checked against a station: no long-record station lies within 15 km and 100 m of the summit’s elevation. The grid cell averages an elevation of about 764 m, below the 839 m summit, so it may read slightly warm for the top itself. Valley comparisons use NOAA’s 1991–2020 normals for Blue Mountain Dam, at an elevation of about 130 m, a different period from the grid’s 1996–2025. The grid’s 1,890 mm of yearly rain is well above both the dam’s normal and the state park’s quoted figure of about 1,370 mm, so rainfall is uncertain. The night-time cold-air pooling is an inference; soil details and all ratings are editorial.",
+    "now": "Climate figures are a Daymet 1 km grid estimate, not checked against a station: no long-record station lies within 15 km and 100 m of the summit’s elevation. A cooperative station on the summit, Mt Magazine (035010), reported in 1948–1966 and gave July afternoons near 30 °C, close to the grid. The grid cell averages an elevation of about 764 m, below the 839 m summit, so it may read slightly warm for the top itself. Valley comparisons use NOAA’s 1991–2020 normals for Blue Mountain Dam, at an elevation of about 130 m, a different period from the grid’s 1996–2025. The grid’s 1,890 mm of yearly rain is well above both the dam’s normal and the 1948–1966 summit record of about 1,370 mm, so rainfall is uncertain. The night-time cold-air pooling is an inference; soil details and all ratings are editorial.",
+    "why": "Added the historic summit station (WRCC 035010, 1948–1966: July mean maximum 29.6 °C, annual 1,370 mm) and attributed the 1,370 mm figure to it."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[Drought severity].note",
+    "was": "EPA expects longer rainless periods, especially in spring and summer, and runoff down by 5% or more.",
+    "now": "EPA expects less rain, especially in spring and summer, longer periods without rain, and runoff down by 5% or more.",
+    "why": "EPA ties “especially in spring and summer” to average rainfall, not to rainless periods."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Height buys several degrees of daytime relief that warming will not erase soon, but species found nowhere else, such as the maple-leaf oak, have nowhere higher to go.",
+    "now": "Height buys several degrees of daytime relief that warming will not erase soon, but species with tiny ranges, such as the maple-leaf oak, found wild on only a few Arkansas peaks, and the shagreen snail, have nowhere higher to go.",
+    "why": "The maple-leaf oak grows on four peaks (Sugarloaf, Magazine, Pryor, Porter), so it is not found only here."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "…matches the state park’s own description of a summit about 5–6 °C cooler than the valleys.",
+    "now": "Added the 1948–1966 summit station; the park figure is 10 °F, about 5.5 °C.",
+    "why": "The park’s figure is a single value (10 °F), and a historic summit record exists."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "The Resettlement Administration’s purchase of 1934 ended private farming on the summit. The land became public forest, first in the Ouachita National Forest in 1938 and then, from 1941, in the Ozark, and the families who had farmed the top moved down into the valleys or away.",
+    "now": "The Resettlement Administration began buying the mountain’s private land in 1934, and by the park’s account the last family on the top, the Greenfields, moved off in 1936. The land became public forest, first in the Ouachita National Forest in 1938 and then, from 1941, in the Ozark.",
+    "why": "Per the park’s timeline the last family left in 1936, not at the 1934 purchase; where the families went is unsourced."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "A 1983 state act began the shift to a state park, which opened in 1998, and a new 60-room lodge followed in 2006.",
+    "now": "Arkansas Act 884 of 1983 began a conversion from Forest Service land that took about 22 years; the state park opened in 1998 in partnership with the Forest Service, and a new 60-room lodge followed in 2006. The park now covers about 904 ha and hosts the annual Mount Magazine International Butterfly Festival.",
+    "why": "Owner addition (round 18): the history fell below the 200-word Overview floor after the checker removed unsourced lines; the added facts are from the Mount Magazine State Park article (2,234 acres ≈ 904 ha)."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "It passed to the Forest Service in 1938,",
+    "now": "In 1938 Franklin Roosevelt transferred it to the Forest Service,",
+    "why": "Owner addition (round 18) to reach the Overview's 200-word floor with sourced detail: the Mount Magazine State Park article says Franklin Roosevelt reallocated the land to the Forest Service in 1938 and names the WPA and the Conservation Corps."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Work crews of the WPA and CCC built",
+    "now": "Work crews of the Works Progress Administration (WPA) and the Civilian Conservation Corps (CCC) built",
+    "why": "Owner addition (round 18) to reach the Overview's 200-word floor with sourced detail: the Mount Magazine State Park article says Franklin Roosevelt reallocated the land to the Forest Service in 1938 and names the WPA and the Conservation Corps."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "and in 1941 became part of the Ozark National Forest.",
+    "now": "and in 1941 it became part of the Ozark National Forest.",
+    "why": "Grammar after the round 18 edit."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Native Americans used the mountain seasonally and settled more permanently in the Arkansas River Valley around it. The sources found do not name the nations involved. Settlers arrived from the 1850s, and the Homestead Act of 1862 opened the mountain to more.",
+    "now": "Native Americans used the mountain seasonally and settled more permanently in the Arkansas River Valley around it. The sources found do not name the nations involved. Settlers arrived from the 1850s, and the Homestead Act of 1862 opened the mountain to more. The mountain lies in Logan County, which the legislature created in 1871 as Sarber County and renamed in 1875 for James Logan, an early settler who had served in the territorial legislature.",
+    "why": "Owner addition (round 18) to reach the Overview's paragraph floor with sourced detail from the Logan County, Arkansas article."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "Small city named for the mountain, about 15 km west of the summit; platted in 1900.",
+    "now": "Small city named for the mountain, about 15 km west of the summit; it grew from a store opened on the site about 1870.",
+    "why": "Third pass (round 18): the 1900 plat was for the resort laid out on top of the mountain; the city grew from Eli D. Hooper's store of about 1870 (Encyclopedia of Arkansas, via search)."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "; the town of Magazine was platted below in 1900.",
+    "now": ".",
+    "why": "Third pass (round 18): sources conflict on what was platted in 1900 (Wikipedia: the town; Encyclopedia of Arkansas: the resort on the summit), so the claim is removed."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.history[0]",
+    "claim": "the Encyclopedia of Arkansas reports six Archaic-period sites on the mountain but no evidence of permanent villages",
+    "why": "Not found on any page or search result read by the checker."
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "an estimated 400,000 people visited in 2008; Paris has felt the boost; the lodge “made the mountain a destination”",
+    "why": "No source read gives the 2008 figure (the Paris article does not); the other two are unsourced."
+   }
+  ]
+ }
+}

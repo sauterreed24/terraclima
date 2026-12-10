@@ -1,0 +1,1223 @@
+{
+ "id": "pine-barrens-nj",
+ "group": "usa-9",
+ "place": {
+  "id": "pine-barrens-nj",
+  "tier": "A",
+  "country": "USA",
+  "region": "New Jersey",
+  "municipality": "Woodland Township",
+  "name": "Pine Barrens (Chatsworth)",
+  "lat": 39.8175,
+  "lon": -74.535,
+  "elevationM": 29,
+  "reliefContext": "Chatsworth lies at an elevation of 29 m on the flat, sandy coastal plain of New Jersey’s Pine Barrens, among pine–oak woods, cedar swamps and cranberry bogs. Apple Pie Hill, about 5 km west-southwest, stands at an elevation of 62 m and is one of the highest points in the Pine Barrens.",
+  "biome": "Atlantic coastal pine barrens: pitch pine and oak forest on deep acidic sand, with Atlantic white cedar swamps along streams and dwarf pine plains where fires are most frequent",
+  "koppen": "Cfa",
+  "archetypes": [
+   "frost-hollow"
+  ],
+  "drivers": [
+   "inversion"
+  ],
+  "summaryShort": "Called the “Capital of the Pine Barrens,” Chatsworth sits on deep sand in a region where a NOAA study found clear, calm nights commonly 3–4 °C colder than surrounding areas.",
+  "summaryImmersive": "The sand under the pitch pines around Chatsworth is pale and loose enough that people in the Pines call it sugar sand. The village lies at an elevation of 29 m in the middle of New Jersey’s Pine Barrens, a flat country of pine and oak woods, cedar swamps and cranberry bogs inside a national reserve that covers 22% of the state’s land. That sand shapes the nights. Because of the sandy soil and the scarcity of development, clear, calm nights here can turn much colder than in the surrounding areas: a 2011 NOAA paper on the Pine Barrens microclimate is cited for a usual difference of about 3–4 °C, with frost coming earlier in autumn and later in spring. Days are another matter. July afternoons reach about 30 °C, about 1,335 mm of rain falls through the year, and fire is never far away: in April 1963 wildfires burned about 74,000 ha of the region.",
+  "whyDistinct": "The Pine Barrens sit on deep, dry sand with little development, and that combination is what makes their nights different. A 2011 NOAA study of the Pine Barrens microclimate is cited for clear, calm nights commonly 3–4 °C colder than surrounding areas, and up to about 6 °C, with frost earlier in autumn and later in spring; the Rutgers state climate office notes that the state’s southwest, without sandy soils, keeps milder nights. In the usual physical explanation, which is the editor’s, dry sand holds little water and passes little stored heat to the surface, so the ground cools fast after sunset. The 1 km grid used here shows the effect only in part: about 93 frost nights a year at Chatsworth, against about 84 at Wilmington and 72 at Cape May.",
+  "climate": {
+   "tempHighC": [
+    5.5,
+    7.3,
+    11.5,
+    17.3,
+    22.3,
+    27.3,
+    30,
+    29,
+    25.5,
+    19.5,
+    13.4,
+    8.2
+   ],
+   "tempLowC": [
+    -4,
+    -3,
+    0.4,
+    5.4,
+    10.8,
+    16,
+    19.1,
+    18.2,
+    14.6,
+    8.2,
+    2.4,
+    -1.3
+   ],
+   "precipMm": [
+    101,
+    88.7,
+    125.8,
+    106,
+    105.5,
+    112.8,
+    123.9,
+    126.4,
+    112.7,
+    118.7,
+    88.8,
+    124.5
+   ],
+   "annualPrecipMm": 1334.8,
+   "frostFreeDays": 206,
+   "gdd10": 1983,
+   "hardinessZone": "7a",
+   "diurnalSummerC": 11,
+   "diurnalWinterC": 9.8
+  },
+  "soil": {
+   "texture": "Deep sand; Lakewood, Lakehurst, Woodmansie and Atsion are common soil series in this part of the Pine Barrens",
+   "drainage": "excessive",
+   "phRange": [
+    3.5,
+    5.0
+   ],
+   "waterHolding": "low",
+   "notes": "The official Lakewood series description calls these very deep, excessively drained, rapidly permeable soils formed in sandy marine sediments, with the seasonal water table deeper than about 1.5 m and a reaction from extremely acid to very strongly acid unless limed (about pH 3.5–5.0 by the USDA reaction classes). The pH range given here is the editor’s conversion of those official reaction classes, not a measured range. Taken from the official series description as shown in search results; the exact series under any one lot was not mapped here."
+  },
+  "growability": {
+   "score": 50,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Highbush blueberries, first cultivated at Whitesbog from wild Pine Barrens bushes, with a first crop in 1916",
+    "Cranberries in managed bogs, which New Jersey grows mostly in the area around Chatsworth",
+    "Pitch pine, which resprouts through its bark after fire on the dry sand",
+    "Sweet potatoes, which Rutgers says do best at a soil pH near 5.2",
+    "Native heaths such as huckleberry, teaberry and bearberry, which need little or no fertiliser"
+   ],
+   "tricky": [
+    "Most vegetables, which Rutgers rates best near pH 6.5, well above the native sand’s extremely to very strongly acid range",
+    "Thirsty plants on upland sand, which is excessively drained and rapidly permeable",
+    "Tender transplants and blossoms in spring, when frost lingers later in the Pine Barrens than in surrounding areas",
+    "The field crops European settlers knew, which the sandy, acidic, nutrient-poor soil would not support"
+   ],
+   "orchard": "No tree-fruit orchards around Chatsworth turned up in the sources; the local fruit is the blueberry and the cranberry. In the editor’s reading, the later spring frosts reported for the Pine Barrens make blossom loss the main risk for any fruit tree planted on open sand.",
+   "homeGarden": "The 2023 USDA map puts Chatsworth in zone 7a. Rutgers rates a pH near 6.5 best for most vegetables, far above the native sand, while the Pinelands Commission advises testing the soil, amending only targeted beds such as vegetable gardens with compost, and planting drought-tolerant natives elsewhere."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "high",
+    "trend": "mixed",
+    "note": "The Pinelands Commission reports that fires on 20–21 April 1963 burned about 74,000 ha, destroyed 186 homes and killed seven people; Coyle Field in Woodland Township is a New Jersey Forest Fire Service air attack base."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Upland sands are excessively drained, with the water table deeper than about 1.5 m; wet ground is confined to stream bottoms, swamps and bogs."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Upland sand holds little water, Pinelands rainfall varies greatly from year to year, and EPA expects summer and autumn drought to intensify in New Jersey as warming dries soils."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The grid record averages about two days a year above 35 °C and about 30 nights above 20 °C; EPA reports New Jersey warmed about 1.7 °C in the last century."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −15 °C in the grid record, though open sandy spots can run colder on calm nights."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Controlled burns are used as a conservation tool in the Pine Barrens, and wildfires such as the 2022 Mullica River Fire in Wharton State Forest burn nearby."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Thunderstorms with strong winds and heavy rain are frequent in the warm months, and EPA expects hurricane winds and rainfall to intensify as the climate warms."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Flat sandy plain with no steep slopes."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland, at an elevation of 29 m; no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "cape-may-nj",
+    "label": "Cape May, NJ",
+    "note": "About 103 km south-southwest, at the tip of the peninsula between the Atlantic and Delaware Bay: the atlas record gives about 72 frost nights and 224 frost-free days, against about 93 and 206 at Chatsworth."
+   },
+   {
+    "placeId": "wilmington-de",
+    "label": "Wilmington, DE",
+    "note": "About 87 km west, across the Delaware River, off the Pine Barrens sand and in a city: about 84 frost nights and 215 frost-free days in the atlas record, with a similar summer."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 62,
+   "microclimateUniqueness": 68,
+   "comfort": 60,
+   "resilience": 44,
+   "growability": 50,
+   "tradeoff": 50
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Chatsworth",
+    "role": "hub",
+    "note": "Unincorporated community whose ZIP code, 08019, is the postal address for most residents of Woodland Township; it has been called the “Capital of the Pine Barrens.”"
+   },
+   {
+    "name": "Woodland Township",
+    "role": "town",
+    "population": "1,544 (2020)",
+    "note": "Incorporated on 7 March 1866; at 244.6 km² it ranks 7th in area of New Jersey’s 565 municipalities and 563rd in population density."
+   },
+   {
+    "name": "Tabernacle Township",
+    "role": "town",
+    "population": "6,776 (2020)",
+    "note": "About 10 km west of Chatsworth; Apple Pie Hill and the site of Emilio Carranza’s 1928 crash lie within it."
+   },
+   {
+    "name": "Indian Mills",
+    "role": "village",
+    "note": "Formerly Brotherton, in Shamong Township about 18 km west of Chatsworth; site of the Brotherton Indian Reservation founded for Lenape people in 1758."
+   },
+   {
+    "name": "Whitesbog",
+    "role": "hamlet",
+    "note": "Cranberry and blueberry company town founded in the 1870s by Joseph J. White, now inside Brendan T. Byrne State Forest and leased to the Whitesbog Preservation Trust for restoration."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Apple Pie Hill fire tower",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "About 5 km west-southwest of Chatsworth on the Batona Trail; a fire tower 18 m high on a summit at an elevation of 62 m looks out to the skylines of Atlantic City and Philadelphia. Fenced since 2016, it opens when staff are present or by appointment."
+   },
+   {
+    "label": "Hike the Batona Trail",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "An 86.1 km pink-blazed trail from Brendan T. Byrne State Forest through Franklin Parker Preserve, Wharton and Bass River state forests; a 2012 reroute took the Chatsworth section through quieter ground in the Franklin Parker Preserve."
+   },
+   {
+    "label": "Whitesbog Village",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The company town where Elizabeth Coleman White and Frederick Coville bred the first cultivated blueberries, inside Brendan T. Byrne State Forest."
+   },
+   {
+    "label": "Pakim Pond and the Cedar Swamp Natural Area",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A 1.6 km loop at Pakim Pond and a 297 ha natural area of pine–oak forest and Atlantic white cedar swamp that protects swamp pink, in Brendan T. Byrne State Forest."
+   },
+   {
+    "label": "Paddle the Mullica River",
+    "kind": "water",
+    "season": "summer",
+    "note": "Wharton State Forest lies in the forested watershed of the Mullica, a popular canoeing river, with campgrounds from Atsion’s guarded beach to sites reached only on foot or by canoe."
+   },
+   {
+    "label": "Carranza Memorial ceremony",
+    "kind": "culture",
+    "season": "July",
+    "note": "Each year on the second Saturday in July, local residents and Mexican consular representatives honour aviator Emilio Carranza at the monument in Wharton State Forest where his plane crashed in 1928."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 46,
+   "accessFriction": 55,
+   "note": "All of Woodland Township lies in the state-designated Pinelands Area, where the Pinelands Commission strictly controls development, housing is limited (494 units at the 2010 census) and new building is tightly controlled; Routes 70 and 72 cross the township and county roads 532 and 563 meet in Chatsworth.",
+   "sources": [
+    {
+     "label": "Wikipedia — Woodland Township, New Jersey (Pinelands Area, census, roads)",
+     "url": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey"
+    },
+    {
+     "label": "Wikipedia — Pine Barrens (New Jersey) (Pinelands Commission)",
+     "url": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)"
+    },
+    {
+     "label": "National Park Service — New Jersey Pinelands National Reserve",
+     "url": "https://www.nps.gov/pine/index.htm"
+    }
+   ]
+  },
+  "relocationFit": [
+   "forest living",
+   "quiet rural",
+   "nature access",
+   "strict land protection"
+  ],
+  "travelFit": [
+   "hiking",
+   "paddling",
+   "fire-tower views",
+   "cranberry and blueberry history",
+   "camping"
+  ],
+  "whoWouldLove": "Hikers, paddlers and naturalists drawn to pitch pine, cedar swamps, orchids and carnivorous plants; people who want quiet woods on every side under strict protection; anyone curious about cranberry and blueberry history.",
+  "whoMightNot": "Anyone who needs fertile garden soil, city services close by or low wildfire exposure, or who wants to build or subdivide freely: the Pinelands Commission strictly controls development throughout the reserve.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Hot, humid summer days and nights that cool quickly over sand; winters of frequent frost rather than deep cold, with snow on the ground on about 41 days a year. The land is flat, wooded and quiet, broken by cedar swamps and cranberry bogs.",
+  "seasons": {
+   "winter": "Afternoons near 7 °C and nights near −3 °C, with January the coldest month at about −4 °C overnight. Frost comes on about 93 nights a year and snow lies on the ground on about 41 days; clear, still nights over the sand are when the Pine Barrens’ cold shows most.",
+   "spring": "Afternoons climb from about 12 °C in March to 22 °C in May and nights from about 0 °C to 11 °C, with about 335 mm of rain. Frost lingers later in spring here than in surrounding areas, a lag credited to the sandy soil, and in April 1963 fires burned about 74,000 ha of the region.",
+   "summer": "Humid, with afternoons near 29 °C and nights near 18 °C; about 30 nights a year stay above 20 °C, but only about two days pass 35 °C. About 365 mm of rain falls and thunderstorms are frequent, and blueberries come in during June and July.",
+   "autumn": "Afternoons ease from about 26 °C in September to 13 °C in November and nights from about 15 °C to 2 °C. Frost arrives earlier in autumn than in surrounding areas because of the sand, and the cranberry harvest comes in the fall on the bogs around Chatsworth."
+  },
+  "travelerFit": "Visitors come for the Batona Trail, the fire tower on Apple Pie Hill, paddling the Mullica River, Whitesbog’s blueberry history and the cranberry bogs, and for camping in the state forests, from Atsion’s guarded beach to sites reached only on foot or by canoe.",
+  "residentFit": "It suits people who want deep quiet, forest on every side and firm limits on new building, since all of Woodland Township lies in the Pinelands Area; it asks them to accept wildfire exposure, acidic sand for a garden and a township of about 1,500 people with one elementary school.",
+  "texture": "The sand that makes the nights cold also makes the land hard to farm and quick to burn. The forest is built for fire, the 1963 fires destroyed 186 homes across the region, and the rules that protect the Pinelands from sprawl also limit what anyone can build."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record; grid only, no station check)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Jersey",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NJ300_HS.png"
+   },
+   {
+    "label": "US EPA — What Climate Change Means for New Jersey (EPA 430-F-16-032, 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nj.pdf"
+   },
+   {
+    "label": "USDA Forest Service — Pine Barrens potential natural vegetation group model (R7PIBA)",
+    "kind": "usda",
+    "url": "https://www.fs.usda.gov/database/feis/pdfs/PNVGs/Northeast/R7PIBA.pdf",
+    "note": "Fire intervals and the pine plains; frost pockets as an associated pine barrens type."
+   },
+   {
+    "label": "USDA NRCS — Official Series Description, Lakewood series",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LAKEWOOD.html",
+    "note": "Read from search results; the soilseries host is not reachable from this session."
+   },
+   {
+    "label": "Wikipedia — Pine Barrens (New Jersey) (climate, ecology, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "note": "Climate section cites Heavener, Microclimate of the New Jersey Pine Barrens (NOAA, 2011): nights commonly 6–8 °F (about 3–4 °C) colder, up to 10 °F (about 6 °C)."
+   },
+   {
+    "label": "Wikipedia — Chatsworth, New Jersey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chatsworth,_New_Jersey"
+   },
+   {
+    "label": "Wikipedia — Woodland Township, New Jersey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey"
+   },
+   {
+    "label": "Wikipedia — Apple Pie Hill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Apple_Pie_Hill"
+   },
+   {
+    "label": "Wikipedia — Brendan T. Byrne State Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Brendan_T._Byrne_State_Forest"
+   },
+   {
+    "label": "Wikipedia — Wharton State Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wharton_State_Forest"
+   },
+   {
+    "label": "Wikipedia — Batona Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Batona_Trail"
+   },
+   {
+    "label": "Wikipedia — Elizabeth Coleman White",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elizabeth_Coleman_White"
+   },
+   {
+    "label": "Wikipedia — Indian Mills, New Jersey (Brotherton)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Indian_Mills,_New_Jersey"
+   },
+   {
+    "label": "National Park Service — New Jersey Pinelands National Reserve",
+    "kind": "other",
+    "url": "https://www.nps.gov/pine/index.htm"
+   },
+   {
+    "label": "Wikimedia Commons — Chatsworth Lake at Sunrise.jpg (CC BY-SA 2.0, Daniel D’Auria)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Chatsworth_Lake_at_Sunrise.jpg"
+   },
+   {
+    "label": "Wikipedia — Tabernacle Township, New Jersey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tabernacle_Township,_New_Jersey"
+   },
+   {
+    "label": "New Jersey Pinelands Commission — Pinelands Fire Facts",
+    "kind": "other",
+    "url": "https://www.nj.gov/pinelands/infor/educational/curriculum/pinecur/pff.htm",
+    "note": "1963 fires: 183,000 acres (about 74,000 ha), 186 homes, seven deaths; read from search results."
+   },
+   {
+    "label": "Rutgers Office of the New Jersey State Climatologist — NJ Climate Overview",
+    "kind": "other",
+    "url": "https://climate.rutgers.edu/stateclim_v1/njclimoverview.html",
+    "note": "Read from search results."
+   },
+   {
+    "label": "Rutgers NJAES — Fact Sheet FS626 (soil pH for vegetables)",
+    "kind": "other",
+    "url": "https://njaes.rutgers.edu/FS626/",
+    "note": "Read from search results."
+   },
+   {
+    "label": "Rutgers NJAES — Commercial Vegetable Production Recommendations, soil and nutrient management",
+    "kind": "other",
+    "url": "https://njaes.rutgers.edu/pubs/commercial-veg-rec/soil-nutrient-management.pdf",
+    "note": "Read from search results."
+   },
+   {
+    "label": "New Jersey Pinelands Commission — Pinelands-friendly yards",
+    "kind": "other",
+    "url": "https://www.nj.gov/pinelands/infor/yard",
+    "note": "Read from search results."
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation (the nearest usable record, Indian Mills 2 W, is about 21 km away), and the grid cell is 3 m above the site. Rain checks out against that gauge: Indian Mills 2 W averaged about 1,290 mm a year over 24 complete years since 1996, within about 3% of the grid’s 1,335 mm. The cold-night contrast comes from a published NOAA study as summarised in secondary sources, not from a measurement here, and the grid likely understates it. Soil, zone and risk evidence is from agency material; scores and risk levels are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that New Jersey warmed by about 1.7 °C in the last century and that precipitation from extremely heavy storms in the Northeast rose 70% from 1958. In the editor’s reading of EPA’s outlook, Chatsworth should expect hotter summers, more rain in winter and spring and more frequent heavy downpours, and drier soils in summer and autumn by mid-century.",
+   "outlook2100": "EPA expects annual precipitation and heavy downpours to keep rising through the century, while earlier snowmelt and greater evaporation intensify summer and autumn drought. On excessively drained sand that holds little water, the editor expects drier late-season fuels and more days when fire can spread.",
+   "keyShifts": [
+    {
+     "variable": "Temperature",
+     "direction": "up",
+     "note": "New Jersey warmed about 1.7 °C in the last century, more than twice as much as most of the nation (EPA)."
+    },
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Precipitation from extremely heavy storms in the Northeast rose 70% from 1958, and EPA expects downpours to become more frequent."
+    },
+    {
+     "variable": "Summer and autumn soil moisture",
+     "direction": "down",
+     "note": "EPA expects warming to dry soils and intensify drought in summer and autumn."
+    },
+    {
+     "variable": "Hurricane winds and rain",
+     "direction": "up",
+     "note": "EPA expects wind speeds and rainfall intensity in hurricanes and tropical storms to increase."
+    }
+   ],
+   "resilienceNote": "The cold-night effect depends on sand, clear skies and calm air rather than on a particular temperature, so in the editor’s reading it should persist as the climate warms, even as the nights it produces grow milder. Fire and water, not frost, are the long-run questions for Chatsworth."
+  },
+  "deepSections": [
+   {
+    "id": "why-the-sand-runs-cold",
+    "title": "Why the sand runs cold at night",
+    "paragraphs": [
+     "The Pine Barrens sit in the transition between New Jersey’s humid subtropical and humid continental climates, yet their nights behave differently from the rest of the state. Because of the sandy soil and the scarcity of development, clear and calm nights can turn much colder here than in the surrounding areas. A 2011 NOAA paper on the Pine Barrens microclimate is cited for a difference of about 3–4 °C on an average night and as much as about 6 °C, with frost arriving earlier in autumn and lingering later in spring.",
+     "The Rutgers state climate office makes the same contrast from the other side: the southwest of the state, without sandy soils, tends to have higher night-time minimum temperatures than the neighbouring Pine Barrens. In the usual physical explanation, which is the editor’s rather than a measurement, dry sand holds little water and passes little stored heat up to the surface, so the ground cools quickly once the sun sets and the air just above it follows.",
+     "No long-record thermometer stands near Chatsworth. The figures in this profile come from a 1 km grid, which gives the village about 93 frost nights and 206 frost-free days a year: colder than Wilmington or Cape May, but by less than the published night-time contrast. In the editor’s reading the grid averages over the coldest open spots, so a clearing on bare sand may be colder on a still night than these numbers show."
+    ]
+   },
+   {
+    "id": "a-forest-built-for-fire",
+    "title": "A forest built for fire",
+    "paragraphs": [
+     "Pitch pine dominates these woods because it is made to burn. It can resprout straight through its thick bark after a fire, an unusual trait among pines, and some of its cones are serotinous, opening only after they are heated. Where fires come often the forest shrinks to dwarf pine plains less than about 1.2 m tall; the Lakewood soil description notes that where wildfires have been severe the trees are dwarfed to under about 1.5 m, mostly pitch pine, scrub oak and blackjack oak.",
+     "The Forest Service’s model of pine barrens vegetation ties the mix of trees to fire. Severe wildfires every 40–100 years produce oak and pine over wide uplands, more frequent severe fires favour pitch pine with shrub oaks, and top-killing fires every 8–10 years foster the pine plains. Before European settlement, Lenape people burned the woods in spring and autumn to clear underbrush and improve plant yields and hunting.",
+     "The same fuels endanger people. On 20 and 21 April 1963, fires across the region burned about 74,000 ha, destroyed 186 homes and killed seven people, according to the Pinelands Commission. Today Coyle Field in Woodland Township serves as an air attack base for the New Jersey Forest Fire Service, and controlled burns are used to reduce fuel loads and keep open-canopy habitat for rare species."
+    ]
+   },
+   {
+    "id": "bogs-berries-and-the-aquifer",
+    "title": "Bogs, berries and the water under the sand",
+    "paragraphs": [
+     "Beneath the Pine Barrens lies the Kirkwood–Cohansey aquifer, estimated to hold about 64 cubic kilometres of some of the purest water in the United States. It feeds wetlands, Atlantic white cedar swamps and the cranberry bogs that cluster around Chatsworth, where most of New Jersey’s crop, the third largest in the country, is grown. The cranberry harvest comes in the fall, and the bogs depend on that aquifer.",
+     "Blueberries came later and were bred here. Elizabeth Coleman White, who helped supervise cranberry pickers on her father’s farm at Whitesbog, invited the USDA botanist Frederick Coville to experiment on its spare land. Local woodsmen were paid to find wild bushes with large berries; of 120 collected, only two met the pair’s standards, and from them came the hybrids behind the modern cultivated blueberry. The first crop was sold in 1916, and in 1927 White helped organise the New Jersey Blueberry Cooperative Association."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "history": [
+   "The land now in Woodland Township was home to the Lenape, who burned the woods in spring and autumn to reduce underbrush and improve plant yields and hunting. In 1758 Brotherton, at what is now Indian Mills about 18 km west of Chatsworth, became a reservation for Lenape people, described as the first in America; colonists led by the Reverend John Brainerd forcibly moved 200 Munsee Lenape there from the Washington Valley. In 1798 community leaders refused to leave “our fine place in Jersey,” but in 1801 many families moved to New Stockbridge, New York, to join the Oneidas.",
+   "The sandy, acidic ground discouraged farming, so the Pines were worked for their wood, water and iron. Shipbuilding began in 1688 and the first sawmills and gristmills about 1700; charcoal burning started in 1740 and the first iron furnace in 1765, fed by bog iron, until the industry ended in 1869. Cultivated cranberry bogs began in the 1830s, and the Lebanon Glassworks operated in the 1850s and 1860s. Woodland Township was carved from four neighbouring townships on 7 March 1866; in 1870 it had 389 inhabitants, the fewest in the county though the largest in area.",
+   "For years outsiders used “Pineys” as a slur for the backwoods families of the region; many Pinelands residents are now proud of the name. Chatsworth, the postal address for most of the township, has been called the “Capital of the Pine Barrens.” The township counted 1,544 people in 2020, down from 1,788 in 2010, and its one school, Chatsworth Elementary, had 120 pupils in 2020–21; older students travel to Seneca High School in Tabernacle Township."
+  ],
+  "deepTitle": "Rails, wings, trails",
+  "deep": [
+   "On 19 August 1939 the Central Railroad of New Jersey’s Blue Comet, its celebrated passenger train, derailed at Chatsworth, then a village in the middle of the Pine Barrens; it was the only derailment in the service’s history. Eleven years earlier, on 12 July 1928, the Mexican aviator Emilio Carranza crashed in a thunderstorm in the pines of Tabernacle while flying home from a goodwill tour of the United States. A monument paid for by Mexican schoolchildren, an Aztec-style falling eagle, marks the site, and a ceremony is held there each July.",
+   "Joseph Wharton, a Philadelphia industrialist, began buying land and abandoned towns in the Pine Barrens in 1873, eventually about 40,000 ha, intending to send its groundwater to Philadelphia. The New Jersey Legislature blocked the plan in 1884 by banning the export of water from the state. The state bought the tract from his heirs in the 1950s, and Wharton State Forest was designated on 30 December 1954; in the 1950s and 1960s the federal government also sought to build a 13,200 ha jetport in the Pine Barrens.",
+   "John McPhee’s The Pine Barrens (1968) contributed to a reappraisal of the ecological role of pine barrens, and in 1978 Congress created the Pinelands National Reserve, the nation’s first, covering about 450,000 ha. Governor Brendan Byrne signed the state Pinelands Protection Act in February 1979, and in 2004 Lebanon State Forest, north-northwest of Chatsworth, was renamed for him. UNESCO recognised the Pinelands as a biosphere reserve in 1983 and 1988.",
+   "In 1961 the Batona Hiking Club, whose name is a contraction of “back to nature,” built the Batona Trail to link Wharton and Lebanon state forests, painting its last pink blaze near Route 70 on 16 September that year. A 2012 reroute moved the Chatsworth section off paved roads and power lines and into the Franklin Parker Preserve."
+  ],
+  "why": "Chatsworth sits on the deep, acidic sand that gave the Pine Barrens their name. European settlers found that it would not grow their familiar crops, so the land went to iron, charcoal, glass, cranberries and, in time, protection. The same sand governs the climate: with little development around it, the Pine Barrens are documented as commonly 3–4 °C colder than surrounding areas on clear, calm nights, with frost earlier in autumn and later in spring. Fire completes the picture. Pitch pine and scrub oak are adapted to burn, and in April 1963 fires burned about 74,000 ha of the region."
+ },
+ "hero": {
+  "file": "Chatsworth Lake at Sunrise.jpg",
+  "alt": "Chatsworth Lake, a reservoir in Chatsworth, New Jersey, at sunrise"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Chatsworth is an unincorporated community in Woodland Township",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chatsworth,_New_Jersey",
+    "quote": "Chatsworth is an unincorporated community located within Woodland Township in Burlington County, New Jersey",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM / reliefContext",
+    "claim": "Chatsworth elevation 29 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chatsworth,_New_Jersey",
+    "quote": "Elevation [1] 95 ft (29 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Coordinates 39.8175, −74.535",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chatsworth,_New_Jersey",
+    "quote": "Coordinates: 39°49′03″N 74°32′06″W 39.81750; -74.53500",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Called the “Capital of the Pine Barrens”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chatsworth,_New_Jersey",
+    "quote": "Chatsworth has been called “Capital of the Pine Barrens.”",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: coldest month mean about 0.8 °C (Jan 5.5/−4.0), warmest about 24.6 °C (Jul 30.0/19.1), no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 5.5, low −4.0; Jul high 30.0, low 19.1; monthly precipitation 88.7–126.4 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Wikipedia also classifies Chatsworth as Cfa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chatsworth,_New_Jersey",
+    "quote": "Chatsworth has a humid subtropical climate, abbreviated “Cfa” on climate maps.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Apple Pie Hill, 62 m, one of the highest points, about 5 km west-southwest (4.8 km at 256°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apple_Pie_Hill",
+    "quote": "It is 205 feet (62 m) tall, making it one of the highest points of the New Jersey Pine Barrens.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "18 m fire tower; Atlantic City and Philadelphia skylines; fenced 2016, open with staff or by appointment",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apple_Pie_Hill",
+    "quote": "The skylines of Atlantic City and Philadelphia are visible from the top of the tower ... open to visitors when staff members are present and by appointment.",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Atsion, Lakehurst, Lakewood and Woodmansie are common soil series",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apple_Pie_Hill",
+    "quote": "Atsion, Lakehurst, Lakewood, and Woodmansie are common soil series.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Pitch pine, dwarf pine forests where fires frequent, Atlantic white cedar swamps along waterways",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "dwarf pine forests less than 4 feet (120 cm) tall where fires are frequent ... Dark swamps of Atlantic white cedar grow along the waterways.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort / whyDistinct",
+    "claim": "Clear, calm nights commonly 3–4 °C colder than surrounding areas, up to about 6 °C (Heavener, NOAA 2011)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "On an average night, a 6 to 8 °F (3.3 to 4.4 °C) difference is commonly seen, but the change can be as much as 10 °F (5.6 °C).",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Frost earlier in autumn and later in spring because of the sandy soil",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "frost occurs earlier in the fall and later in the spring than the surrounding areas due to the sandy soil.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Sugar sand; reserve covers 22% of the state’s land",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "The sand that composes much of the area's soil is referred to by the locals as sugar sand.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Reserve occupies 22% of New Jersey’s land area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "occupies 22% of New Jersey's land area, including territory of much of seven counties.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Rutgers: the southwest, without sandy soils, has higher night minimums than the Pine Barrens",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.rutgers.edu/stateclim_v1/njclimoverview.html",
+    "quote": "without sandy soils, tends to have higher nighttime minimum temperatures than the neighboring Pine Barrens",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.whyDistinct / deepSections[0]",
+    "claim": "About 93 frost nights and 206 frost-free days at Chatsworth",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 92.8; frostFreeDays 206",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Cape May about 72 frost nights and 224 frost-free days; Wilmington about 84 and 215",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "cape-may-nj frostDays 72.4, frostFreeDays 224; wilmington-de frostDays 84.1, frostFreeDays 215",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons about 30 °C; about 1,335 mm of rain a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 30.0; annual precipMm 1334.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 7 °C, nights near −3 °C, January about −4 °C; 93 frost nights; snow on the ground about 41 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 7, meanLowC −2.8; Jan lowC −4.0; snowpackDays 40.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 29 °C, nights near 18 °C; 30 nights above 20 °C; 2 days above 35 °C; about 365 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 28.8, meanLowC 17.8, precipMm 363.1; nightsAbove20C 30.5; daysAbove35C 2.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring/autumn",
+    "claim": "Spring and autumn monthly highs and lows; spring about 335 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar 11.5/0.4, May 22.3/10.8, Sep 25.5/14.6, Nov 13.4/2.4; spring precipMm 337.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −15 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldest night of an average year: −14.8 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 7a on the 2023 USDA map at Chatsworth",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NJ300_HS.png",
+    "quote": "Map legend: 7a, 0 to 5 °F, −17.8 to −15 °C; central Burlington County shaded 7a",
+    "via": "page"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Lakewood: very deep, excessively drained, rapidly permeable; sandy marine sediments; extremely to very strongly acid unless limed",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LAKEWOOD.html",
+    "quote": "Lakewood series consists of very deep, excessively drained, rapidly permeable soils on marine terraces. They are formed in sandy marine sediments.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood / soil.notes",
+    "claim": "Seasonal high water table deeper than about 1.5 m (60 in)",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LAKEWOOD.html",
+    "quote": "The seasonal high water table is deeper than 60 inches",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Where wildfires severe, trees dwarfed under about 1.5 m, mostly pitch pine, scrub oak, blackjack oak",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LAKEWOOD.html",
+    "quote": "Where wildfires have been severe the trees are dwarfed, growing less than 5 feet tall and consist primarily of pitch pine, scrub oak, and blackjack oak.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Cranberries mostly cultivated around Chatsworth; NJ third-highest producer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "New Jersey produces the third-highest number of cranberries in the country, mostly cultivated in the areas around Chatsworth, including Whitesbog.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell / deepSections[1]",
+    "claim": "Pitch pine resprouts through its bark; serotinous cones",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "They can resist and recover quickly from fire by resprouting directly through their bark, an unusual trait among pines.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Sweet potato best at soil pH 5.2",
+    "verdict": "supported",
+    "sourceUrl": "https://njaes.rutgers.edu/pubs/commercial-veg-rec/soil-nutrient-management.pdf",
+    "quote": "some (e.g., sweet potato and some white potato varieties) are best grown at soil pH of 5.2",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky / homeGarden",
+    "claim": "Most vegetables best near pH 6.5",
+    "verdict": "supported",
+    "sourceUrl": "https://njaes.rutgers.edu/FS626/",
+    "quote": "a slightly acid soil, with a pH near 6.5, is optimum for growing most vegetables",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Huckleberry, teaberry, bearberry wild edibles of the Pine Barrens",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Batona_Trail",
+    "quote": "wild edibles, such as berries from bearberry (Arctostaphylos uva-ursi), teaberry (Gaultheria procumbens), huckleberry (Gaylussacia spp.)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Pinelands Commission: amend only targeted areas such as vegetable gardens, with compost; natives drought-tolerant, little or no fertilization",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nj.gov/pinelands/infor/yard",
+    "quote": "add amendments only in specific areas like vegetable gardens and use organic compost",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "European settlers could not cultivate their familiar crops",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "Although European settlers could not cultivate their familiar crops there",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire / deepSections[1]",
+    "claim": "Fires of 20–21 April 1963 burned 183,000 acres (about 74,000 ha), destroyed 186 homes, killed seven",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nj.gov/pinelands/infor/educational/curriculum/pinecur/pff.htm",
+    "quote": "183,000 acres burned over the weekend of April 20–21, 1963; 186 homes destroyed; seven people killed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Coyle Field in Woodland Township is a NJ Forest Fire Service air attack base",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey",
+    "quote": "Coyle Field, a small airport used as an air attack base for firefighting planes by the New Jersey Forest Fire Service, is located within the township.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Year-to-year precipitation varies greatly; frequent warm-season thunderstorms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "year-to-year precipitation varies greatly. Thunderstorms are frequent in the warmer months, along with strong winds and heavy rains from these storms.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought / climateChange",
+    "claim": "EPA: drought likely to intensify in summer and fall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nj.pdf",
+    "quote": "Rising temperatures will melt snow earlier in spring and increase evaporation, ... and drought during summer and fall.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat / keyShifts",
+    "claim": "New Jersey warmed about three degrees F (1.7 °C) in the last century, more than twice most of the nation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nj.pdf",
+    "quote": "The state has warmed by about three degrees (F) in the last century ... New Jersey has warmed more than twice as much as most of the nation.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Extremely heavy storm precipitation up 70% in the Northeast since 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nj.pdf",
+    "quote": "precipitation from extremely heavy storms has increased 70 percent in the Northeast since 1958.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm / keyShifts",
+    "claim": "Hurricane wind speeds and rainfall intensity likely to increase",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nj.pdf",
+    "quote": "Wind speeds and rainfall intensity during hurricanes and tropical storms are likely to increase as the climate warms.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Controlled burns used as a conservation tool",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "Controlled burns are used as a conservation tool to maintain habitat diversity, reduce fuel loads, and support rare species",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Mullica River Fire, Wharton State Forest, June 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wharton_State_Forest",
+    "quote": "A large fire, dubbed the Mullica River Fire, broke out at the Wharton State Forest in June 2022.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Chatsworth is the postal address for most residents; ZIP 08019",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey",
+    "quote": "Chatsworth (the postal address for most of the residents of the township)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1] / history[2]",
+    "claim": "Woodland 1,544 (2020), 1,788 (2010)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey",
+    "quote": "As of the 2020 United States census, the township's population was 1,544, a decrease of 244 (−13.6%) from the 2010 census count of 1,788",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Incorporated 7 March 1866; 244.61 km²; 7th of 565 in area; 563rd in density",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey",
+    "quote": "Incorporated March 7, 1866 ... Total 94.44 sq mi (244.61 km2) Rank 7th of 565 in state ... Rank 563rd of 565 in state",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Formed 1866 from four townships; 389 inhabitants in 1870, largest in area, smallest in population",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey",
+    "quote": "although the largest in the county as to territory, it is the smallest in population, containing in 1870, 389 inhabitants.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Tabernacle Township 6,776 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tabernacle_Township,_New_Jersey",
+    "quote": "As of the 2020 United States census, the township's population was 6,776",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Apple Pie Hill and Carranza Memorial within Tabernacle; about 10 km west (272°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tabernacle_Township,_New_Jersey",
+    "quote": "place names located partially or completely within the township include Apple Pie Hill, Bozuretown, Carranza Memorial",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3] / history[0]",
+    "claim": "Indian Mills, formerly Brotherton, in Shamong Township; first reservation; about 18 km west (262°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Mills,_New_Jersey",
+    "quote": "Indian Mills, formerly known as Brotherton, is an unincorporated community located within Shamong Township ... the first in America, founded for the Lenape tribe",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Brainerd forcibly relocated 200 Munsee Lenape; 1798 refusal; 1801 move to New Stockbridge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Mills,_New_Jersey",
+    "quote": "in 1801, many of the Munsee Lenape families agreed to relocate to New Stockbridge, New York to join the Oneidas.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4] / thingsToDo[2]",
+    "claim": "Whitesbog founded 1870s by Joseph J. White; leased to Whitesbog Preservation Trust; blueberry developed by White and Coville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brendan_T._Byrne_State_Forest",
+    "quote": "Whitesbog Village, a historic company town, founded in the 1870s by Joseph J. White ... leased to the nonprofit Whitesbog Preservation Trust for restoration.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Pakim Pond 1.6 km loop; 297 ha Cedar Swamp Natural Area protecting swamp pink",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brendan_T._Byrne_State_Forest",
+    "quote": "the 735-acre (2.97 km2) Cedar Swamp Natural Area ... protects habitat of the threatened Swamp pink ... a 1 mile (1.6 km) loop at Pakim Pond",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1] / deep[2]",
+    "claim": "Lebanon Glassworks 1850s–1860s; renamed for Byrne 2004; Pinelands Protection Act February 1979",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brendan_T._Byrne_State_Forest",
+    "quote": "Originally named for the Lebanon Glassworks, which operated in the 1850s and 1860s, it was renamed for Brendan Byrne in 2004 ... signed the Pinelands Protection Act in February 1979",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Batona Trail 86.1 km, pink blazes, Byrne to Bass River through Franklin Parker Preserve and Wharton",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Batona_Trail",
+    "quote": "The Batona Trail is a 53.5-mile (86.1 km) hiking trail ... traverses Franklin Parker Preserve, Wharton State Forest and Bass River State Forest.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3] / thingsToDo[1]",
+    "claim": "Built 1961; last pink blaze near Route 70 on 16 September 1961; 2012 Chatsworth reroute through Franklin Parker Preserve",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Batona_Trail",
+    "quote": "the final pink blaze was painted on a tree near New Jersey Route 70 in Lebanon State Forest on September 16, 1961.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "2012 reroute around Chatsworth off paved roads and power lines",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Batona_Trail",
+    "quote": "The second area is around Chatsworth. Both of the rerouted sections go through quieter areas and bypass paved roads and power lines",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Mullica watershed, canoeing; ten campgrounds from Atsion guarded beach to hike-in or canoe-in sites",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wharton_State_Forest",
+    "quote": "ranging from family camping at Atsion Recreation Area, with showers and a guarded beach, to wilderness camping that can be reached only by hiking or canoe/kayak.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5] / history.deep[0]",
+    "claim": "Carranza crash 12 July 1928; monument funded by Mexican schoolchildren, Aztec falling eagle; ceremony second Saturday in July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wharton_State_Forest",
+    "quote": "crashed on July 12, 1928 ... funds donated by Mexican schoolchildren, depicts a falling eagle of Aztec design. Every July on the Saturday nearest the anniversary",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Wharton bought land from 1873, about 40,000 ha; blocked 1884; designated 30 December 1954; 13,200 ha jetport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wharton_State_Forest",
+    "quote": "In 1873, Philadelphia industrialist Joseph Wharton began purchasing property ... blocked by the New Jersey legislature in 1884 ... designated Wharton State Forest on December 30, 1954.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Blue Comet derailed 19 August 1939 at Chatsworth, the only derailment of the service",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chatsworth,_New_Jersey",
+    "quote": "the only derailment involving the Central Railroad of New Jersey's storied service that took place Aug. 19, 1939 in the then village of Chatsworth",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Carranza crashed in a thunderstorm in Tabernacle on a goodwill flight",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "Flying back from Long Island, he encountered a thunderstorm and crashed in Burlington County.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "All of the township in the Pinelands Area; 494 housing units in 2010; Routes 70 and 72; CR 532 and 563 meet in Chatsworth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey",
+    "quote": "There were 494 housing units ... CR 532 and CR 563 also pass through and intersect with each other in Chatsworth.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note / whoMightNot",
+    "claim": "Development strictly controlled by the Pinelands Commission",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "Development in the Pinelands National Reserve is strictly controlled by an independent state/federal agency, the New Jersey Pinelands Commission",
+    "via": "page"
+   },
+   {
+    "field": "experience.residentFit / history[2]",
+    "claim": "One school, Chatsworth Elementary, 120 pupils 2020–21; Seneca High School in Tabernacle",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Woodland_Township,_New_Jersey",
+    "quote": "As of the 2020–21 school year, the district, comprised of one school, had an enrollment of 120 students",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer/autumn",
+    "claim": "Blueberries grown in June and July to avoid the fall cranberry harvest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_Coleman_White",
+    "quote": "grow them in the land between the cranberry bogs in the summer months of June and July to avoid any conflict with the fall harvest of the cranberries.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "120 wild bushes, two met standards; first crop 1916; 1927 cooperative",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_Coleman_White",
+    "quote": "Of the 120 wild bushes they collected, only two met White and Coville's standards ... In 1916, White and Coville successfully cultivated the first blueberry crop",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "White supervised cranberry pickers on her father’s farm; worked with USDA botanist Frederick Coville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_Coleman_White",
+    "quote": "she worked in the bogs helping to supervise cranberry pickers at her father's farm.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Kirkwood–Cohansey aquifer about 64 km³, some of the purest water in the US",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "the 17-trillion-U.S.-gallon (64 × 10^9 m3) Kirkwood–Cohansey aquifer, containing some of the purest water in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Fire intervals: 40–100 years oak-pine, frequent severe fires pitch pine and shrub oak, 8–10 years pine plains",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/database/feis/pdfs/PNVGs/Northeast/R7PIBA.pdf",
+    "quote": "Periodic severe wildfires with 40-100 year intervals have produced oak-pine mixtures over extensive areas of uplands while more frequent severe fires have created mixtures of pitch pine and shrub oaks.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Top-killing fires every 8–10 years foster pine plains",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/database/feis/pdfs/PNVGs/Northeast/R7PIBA.pdf",
+    "quote": "return intervals of 8 - 10 years for high severity, top-killing fires foster the growth of “pine plains”",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0] / deepSections[1]",
+    "claim": "Lenape burned woods in spring and fall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "the Lenape tribes burned the woods in the spring and fall to reduce underbrush and improve plant yields and hunting conditions.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Shipbuilding 1688; sawmills and gristmills about 1700; charcoal 1740; furnace 1765; bog iron ended 1869; cranberry bogs 1830s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "In 1740, charcoal operations began in the Pine Barrens, and the first iron furnace opened in 1765. ... Cultivated cranberry bogs begin in the 1830s",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "“Pineys” a derogatory term; residents now proud",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "residents of the rural area were called “Pineys” by outsiders, as a derogatory term. Today many Pinelands residents are proud of both the name",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "McPhee 1968; reserve 1978, 1.1 million acres; biosphere 1983 and 1988",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pine_Barrens_(New_Jersey)",
+    "quote": "designated a U.S. Biosphere Reserve by UNESCO in 1983 and an International Biosphere Reserve in 1988.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Pinelands National Reserve created 1978, the nation’s first",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pine/index.htm",
+    "quote": "in 1978 was established by Congress as the country's first National Reserve.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file description names Chatsworth; CC BY-SA 2.0",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chatsworth_Lake_at_Sunrise.jpg",
+    "quote": "Chatsworth Lake is a reservoir located in Chatsworth, New Jersey. ... licensed under the Creative Commons Attribution-Share Alike 2.0 Generic license.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "flat, sandy outer coastal plain",
+    "now": "flat, sandy coastal plain",
+    "why": "“Outer coastal plain” is not in any source read; the soil descriptions say sandy marine sediments on the Coastal Plain."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "Called the “Capital of the Pine Barrens,” Chatsworth sits on deep sand where clear, calm nights commonly run 3–4 °C colder than in surrounding parts of New Jersey.",
+    "now": "Called the “Capital of the Pine Barrens,” Chatsworth sits on deep sand in a region where a NOAA study found clear, calm nights commonly 3–4 °C colder than surrounding areas.",
+    "why": "The 3–4 °C figure is a regional study result, not a measurement at Chatsworth; stated as the study’s finding for the region."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Lakehurst soils are likewise extremely to strongly acid. Taken from the official series descriptions as shown in search results; the exact series under any one lot was not mapped here.",
+    "now": "The pH range given here is the editor’s conversion of those official reaction classes, not a measured range. Taken from the official series description as shown in search results; the exact series under any one lot was not mapped here.",
+    "why": "The Lakehurst acidity wording could not be found in any source; the pH range is a conversion of reaction classes and is now labelled as such."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Rutgers advises testing soil and liming it for vegetables, while the Pinelands Commission advises amending only targeted beds such as vegetable gardens, with compost, and planting drought-tolerant natives elsewhere.",
+    "now": "Rutgers rates a pH near 6.5 best for most vegetables, far above the native sand, while the Pinelands Commission advises testing the soil, amending only targeted beds such as vegetable gardens with compost, and planting drought-tolerant natives elsewhere.",
+    "why": "No source read says Rutgers advises liming; the Rutgers pH figure and the Commission’s soil-test advice are what the sources state."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Controlled burns are a routine conservation tool",
+    "now": "Controlled burns are used as a conservation tool",
+    "why": "Source says controlled burns are used as a conservation tool; “routine” is not stated."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "across the Delaware River on finer soils and in a city",
+    "now": "across the Delaware River, off the Pine Barrens sand and in a city",
+    "why": "No source read describes Wilmington’s soils as finer."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "is the postal address for most of Woodland Township",
+    "now": "is the postal address for most residents of Woodland Township",
+    "why": "Woodland Township article: Chatsworth is “the postal address for most of the residents of the township”."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "Wharton State Forest covers the Mullica’s forested watershed, a popular canoeing river,",
+    "now": "Wharton State Forest lies in the forested watershed of the Mullica, a popular canoeing river,",
+    "why": "The Wharton State Forest article says the forest is located in the watershed, not that it covers it."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "so housing is scarce (494 units at the 2010 census) and new building is limited",
+    "now": "housing is limited (494 units at the 2010 census) and new building is tightly controlled",
+    "why": "The causal claim that the Commission makes housing scarce is not in the sources; both facts kept side by side."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "and April 1963 brought the region’s largest recorded fires.",
+    "now": "and in April 1963 fires burned about 74,000 ha of the region.",
+    "why": "“Largest recorded” is not stated in any source read; the burned area is."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "About 365 mm of rain falls, much of it in frequent thunderstorms,",
+    "now": "About 365 mm of rain falls and thunderstorms are frequent,",
+    "why": "Sources say thunderstorms are frequent in the warm months, not that they bring most of the rain."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": ", and controlled burns are used to reduce fuel and keep open habitat, and how far to fight fire or use it is still debated.",
+    "now": ", and controlled burns are used to reduce fuel loads and keep open-canopy habitat for rare species.",
+    "why": "No source read says the use of fire is still debated; removed that clause."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "who helped run her father’s cranberry farm at Whitesbog",
+    "now": "who helped supervise cranberry pickers on her father’s farm at Whitesbog",
+    "why": "Elizabeth Coleman White article: she worked “helping to supervise cranberry pickers at her father’s farm”, not running it."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "more heavy downpours in winter and spring",
+    "now": "more rain in winter and spring and more frequent heavy downpours",
+    "why": "EPA says precipitation is likely to increase in winter and spring and heavy downpours to become more frequent; it does not tie downpours to those seasons."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "no long-record station lies within 15 km and 100 m of elevation, a CoCoRaHS gauge 0.5 km away (Woodland Township) has no year complete enough to compare, and the grid cell is 3 m above the site.",
+    "now": "no long-record station lies within 15 km and 100 m of elevation (the nearest usable record, Indian Mills 2 W, is about 21 km away), and the grid cell is 3 m above the site.",
+    "why": "The CoCoRaHS gauge is not in the repository’s station records; the station diagnostics list Indian Mills 2 W at 21.1 km as the nearest usable record."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Lebanon State Forest, north of Chatsworth,",
+    "now": "Lebanon State Forest, north-northwest of Chatsworth,",
+    "why": "Bearing from Chatsworth to the forest’s coordinates on its Wikipedia article is about 335°, north-northwest."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "is about 21 km away), and the grid cell is 3 m above the site.",
+    "now": "is about 21 km away), and the grid cell is 3 m above the site. Rain checks out against that gauge: Indian Mills 2 W averaged about 1,290 mm a year over 24 complete years since 1996, within about 3% of the grid’s 1,335 mm.",
+    "why": "Third pass side issue (round 18): PRISM's 1981–2010 figure near Batsto (1,166 mm) covers an earlier period; the owner checked the grid against NOAA GHCN-Daily USC00284229 (Indian Mills 2 W) for 1996–2019 complete years."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "how far to fight fire or use it is still debated",
+    "why": "Not stated in any source read."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "a CoCoRaHS gauge 0.5 km away has no year complete enough to compare",
+    "why": "Not found in the station records or any source read."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Lakehurst soils are likewise extremely to strongly acid",
+    "why": "Search found no source with this wording for the Lakehurst series."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April 1963 brought the region’s largest recorded fires",
+    "why": "“Largest recorded” not stated in any source read."
+   }
+  ]
+ }
+}

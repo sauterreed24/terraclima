@@ -1,0 +1,1172 @@
+{
+ "id": "baker-nv",
+ "group": "usa-7",
+ "place": {
+  "id": "baker-nv",
+  "tier": "A",
+  "country": "USA",
+  "region": "Nevada",
+  "municipality": "Baker",
+  "name": "Baker (Great Basin)",
+  "lat": 39.0144,
+  "lon": -114.1264,
+  "elevationM": 1618,
+  "reliefContext": "Baker sits at an elevation of 1,618 m on the alluvial fan at the eastern foot of the South Snake Range, where it meets the floor of Snake Valley, which lies at about 1,520 m near Eskdale. Wheeler Peak, 3,982 m high and about 16 km west, stands about 2,360 m above the town; the NPS gives almost 2,400 m of relief between the peak and the valley floor.",
+  "biome": "Great Basin sagebrush and saltbush desert on the valley fans, rising through single-leaf pinyon and Utah juniper woodland, mountain mahogany, mixed conifer and aspen forest to bristlecone pine near treeline and low alpine plants above it on the South Snake Range.",
+  "koppen": "BSk",
+  "archetypes": [
+   "high-desert-escape"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "inversion",
+   "cold-air-drainage"
+  ],
+  "summaryShort": "A hamlet of 41 people on a sagebrush fan in Snake Valley, below Wheeler Peak, where bristlecone pines and Nevada’s only glacier survive high above the desert.",
+  "summaryImmersive": "Main Street in Baker is a short stretch of State Route 487 with a post office, an elementary school for grades 3 to 6 and the Great Basin Visitor Center. West of town the South Snake Range climbs out of the sagebrush: Wheeler Peak, about 16 km west, stands about 2,360 m above the town. The road to Lehman Caves crosses sagebrush flats, and the scenic drive beyond climbs through pinyon, juniper, mixed conifers and aspen to the trail for the bristlecone pines and a small glacier in a cirque below the summit. Down on the fan the air is dry: the 1996–2025 grid record gives about 240 mm of precipitation a year, July afternoons near 34 °C, January nights near −7 °C and frost on about 148 nights. Services are thin and cell coverage is little to none, but the national park to the west has some of the least polluted and clearest night skies in the contiguous United States.",
+  "whyDistinct": "Baker sits on the fan where the South Snake Range meets Snake Valley, and the climate changes quickly with height on either side. NOAA’s 1991–2020 normals give 163 mm of precipitation a year at Eskdale, on the valley floor, and about 360 mm at the Lehman Caves Visitor Center, about 460 m higher than Baker, where 169 cm of snow falls in an average year. Yet the January mean minimum is about −9 °C at Eskdale and about −7 °C at Lehman Caves: the lower station is colder, which suggests cold air settling into the basin on clear nights. The grid gives Baker about 240 mm, between the two, and January nights near −7 °C, much like the slope station’s; no station measures the town itself, so its place in that gradient is an estimate.",
+  "climate": {
+   "tempHighC": [
+    6,
+    7.9,
+    13.2,
+    17.4,
+    22.9,
+    29.9,
+    33.9,
+    32.4,
+    27.3,
+    19.4,
+    11.7,
+    6.2
+   ],
+   "tempLowC": [
+    -7,
+    -5.6,
+    -1.9,
+    1.1,
+    5.6,
+    11.1,
+    15.7,
+    14.3,
+    9.4,
+    2.6,
+    -2.8,
+    -6.8
+   ],
+   "precipMm": [
+    21.8,
+    23.9,
+    26.7,
+    25,
+    18,
+    10.8,
+    16.5,
+    21.1,
+    16.5,
+    20.8,
+    17.7,
+    20.4
+   ],
+   "annualPrecipMm": 239.2,
+   "frostFreeDays": 145,
+   "gdd10": 1715,
+   "hardinessZone": "6a",
+   "diurnalSummerC": 18.4,
+   "diurnalWinterC": 13.2
+  },
+  "soil": {
+   "texture": "Alluvium washed down from the South Snake Range onto the fan (general setting; the texture of the town’s own soil map unit was not confirmed)",
+   "drainage": "good",
+   "phRange": [
+    7.5,
+    8.5
+   ],
+   "waterHolding": "low",
+   "notes": "The pH range is an editor’s estimate, and so are the drainage and water-holding ratings: no published range or soil map unit for Baker’s own fan was read. Test the soil before planting or amending it."
+  },
+  "growability": {
+   "score": 46,
+   "hardinessZone": "6a",
+   "growsWell": [
+    "Apple trees, as in the historic Lehman Orchard above town",
+    "Pears, also part of the Lehman Orchard",
+    "Apricots and peaches, replanted in the Lehman Orchard restoration",
+    "Frost-tolerant cool-season vegetables such as peas, lettuce, spinach and kale, which Nevada extension guidance suggests starting and ending the season with",
+    "Short-season vegetable varieties",
+    "Sagebrush, saltbush, single-leaf pinyon and Utah juniper, the native plants around the Lehman Caves Visitor Center"
+   ],
+   "tricky": [
+    "Tomatoes, peppers, eggplant and squash set out before the last spring frost: UNR Extension notes that the frost-free period sets the window for crops that are not frost-tolerant",
+    "Anything that depends on summer rain: about 50 mm falls from June to August",
+    "Lawns and thirsty ornamentals on about 240 mm of precipitation a year",
+    "Plants rated only for zone 7 or warmer"
+   ],
+   "orchard": "Absalom Lehman’s orchard of apricot, pear, peach and apple trees, some more than 100 years old, still grows below the Lehman Caves Visitor Center, now on a water-wise irrigation system. In the editor’s reading, with about 145 frost-free days, apples are the safer bet on the fan and early-blooming apricots and peaches the gamble.",
+   "homeGarden": "The 2023 USDA map puts the valley around Baker in zone 6a, with 6b on the slopes just west. Expect about 145 frost-free days, plan to irrigate everything, and lean on short-season varieties, as Nevada extension guidance advises."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Lightning started the Strawberry Fire in August 2016, which burned about 1,900 ha, mostly inside the park west-northwest of Baker; the NPS says wildfire size and frequency are increasing as cheatgrass spreads and pinyon–juniper woodland expands into sagebrush."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The NPS notes that flash floods scour stream channels in the park; no damaging flood in Baker itself was found in the sources read."
+   },
+   "drought": {
+    "level": "high",
+    "trend": "worsening",
+    "note": "About 240 mm of precipitation a year in the grid record and an average longest dry spell of about 51 days; EPA expects Nevada’s droughts to become more severe as warming raises evaporation."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The grid record averages about 20 days a year above 35 °C, though nights rarely stay above 20 °C; EPA notes that heat waves are becoming more common across the Southwest."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −19 °C in the grid record; Eskdale, on the valley floor, has a record low of −35 °C in its record since 1966."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The Strawberry Fire of 2016 was photographed from the Great Basin Visitor Center in Baker, and EPA expects more frequent and intense wildfires in Nevada, whose smoke degrades air quality."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The NPS warns that fierce afternoon thunderstorms are common in summer and that snow, dust and lightning storms can arrive unexpectedly; thunderstorms on 17 July 2024 started at least two fires in the park."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "The NPS reports common small rockslides below the cliffs at the Wheeler Peak glacier; no landslide hazard on the gentle fan around Baker was found in the sources read."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland, in a basin with no outlet to the sea; no coastal exposure."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Lehman Caves Visitor Center",
+    "note": "About 8 km west and about 460 m higher, inside Great Basin National Park: NOAA 1991–2020 normals give about 360 mm of precipitation and 169 cm of snowfall a year, against about 240 mm in Baker’s grid record, and its January mean minimum, about −7 °C, matches Baker’s grid estimate."
+   },
+   {
+    "label": "Eskdale, Utah (Snake Valley floor)",
+    "note": "About 18 km northeast at an elevation of 1,519 m: NOAA 1991–2020 normals give 163 mm of precipitation and about 45 cm of snowfall a year, a January mean minimum of −9 °C and a record low of −35 °C."
+   },
+   {
+    "placeId": "mount-charleston-nv",
+    "label": "Mount Charleston, NV",
+    "note": "Mount Charleston village sits high on the Spring Mountains above Las Vegas, on the range itself, while Baker sits on the desert fan at the foot of its mountain."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 76,
+   "microclimateUniqueness": 84,
+   "comfort": 60,
+   "resilience": 42,
+   "growability": 46,
+   "tradeoff": 58
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Baker",
+    "role": "hub",
+    "population": "41 (2020)",
+    "note": "Census-designated place at the junction of State Routes 487 and 488, named for early settler George W. Baker; home of the Great Basin Visitor Center and a school for grades 3 to 6."
+   },
+   {
+    "name": "Garrison, Utah",
+    "role": "ranching",
+    "note": "Unincorporated community about 12 km southeast across the state line in Millard County; some of its farms and structures lie in Nevada, and it has a state road yard but no other services."
+   },
+   {
+    "name": "Eskdale, Utah",
+    "role": "village",
+    "note": "Farming community about 18 km northeast, founded in 1955 as a religious community of the House of Aaron; known for dairy production and home of Eskdale High School, which serves Baker."
+   },
+   {
+    "name": "Ely",
+    "role": "town",
+    "population": "3,924 (2020)",
+    "note": "White Pine County seat and its only city, about 70 km west-northwest; founded as a stagecoach station and later a copper-mining town."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Take a ranger-led tour of Lehman Caves",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "The longest cave system in Nevada, entered only on guided tours of up to 20 people; tours run all year except three holidays and often sell out, so reserve ahead."
+   },
+   {
+    "label": "Drive the Wheeler Peak Scenic Drive",
+    "kind": "vista",
+    "season": "summer–autumn",
+    "note": "A paved road of about 19 km that gains more than 1,200 m, from sagebrush through pinyon–juniper, mixed conifer and aspen to above 3,000 m; closed above Upper Lehman Creek Campground in winter and usually open by Memorial Day weekend."
+   },
+   {
+    "label": "Hike the Bristlecone/Glacier Trail",
+    "kind": "trail",
+    "season": "summer–autumn",
+    "note": "About 7.4 km round trip from the end of the scenic drive, climbing about 335 m past bristlecone pines to the foot of Nevada’s only glacier; late autumn shows the most bare ice."
+   },
+   {
+    "label": "Join a ranger astronomy program",
+    "kind": "stargazing",
+    "season": "summer",
+    "note": "Great Basin became a Gold Tier International Dark Sky Park in 2016; rangers run telescope programs Thursday to Sunday from about Memorial Day to Labor Day, then less often after the September Astronomy Festival until October."
+   },
+   {
+    "label": "Visit the Baker Archaeological Site",
+    "kind": "historic",
+    "season": "spring–autumn",
+    "note": "Remains of a Fremont village occupied from about 1220 to 1295 CE, run by the BLM on a cutoff road about 800 m north of the Great Basin Visitor Center; the walls on view are modern and there is no water."
+   },
+   {
+    "label": "Pick fruit in the Lehman Orchard",
+    "kind": "food-drink",
+    "season": "late summer–autumn",
+    "note": "Fruit trees begun by Absalom Lehman, some more than 100 years old, grow below the Lehman Caves Visitor Center; visitors may pick fruit for personal, non-commercial use."
+   },
+   {
+    "label": "See the Forgotten Winchester in Baker",
+    "kind": "culture",
+    "note": "An 1882 rifle found leaning against a juniper in the park in 2014 is on display in the Great Basin Visitor Center on State Route 487."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 32,
+   "accessFriction": 84,
+   "note": "Baker counted 41 residents in 2020, so the local housing market is tiny; there is no public transportation, and the NPS puts the nearest commercial airport, Cedar City, about 230 km by road from the park and Salt Lake City about 380 km.",
+   "sources": [
+    {
+     "label": "Wikipedia — Baker, Nevada (2020 census population)",
+     "url": "https://en.wikipedia.org/wiki/Baker,_Nevada"
+    },
+    {
+     "label": "NPS — Great Basin National Park, Directions (airports, no public transportation)",
+     "url": "https://www.nps.gov/grba/planyourvisit/directions.htm"
+    }
+   ]
+  },
+  "relocationFit": [
+   "remote rural living",
+   "dark skies",
+   "dry four-season climate",
+   "national park gateway",
+   "self-reliance"
+  ],
+  "travelFit": [
+   "cave tours",
+   "stargazing",
+   "alpine hiking",
+   "ancient trees",
+   "scenic drives"
+  ],
+  "whoWouldLove": "People who want open desert with an alpine range a short drive away, dark skies, dry air and very few neighbours, and who are content to drive to Ely or farther for most errands.",
+  "whoMightNot": "Anyone who needs medical care, an airport, steady work or a housing market close at hand, or who dislikes hot dry summers, frost on about 148 nights a year, wildfire smoke and long drives on two-lane roads.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Dry and open, with big daily swings. Summer afternoons reach about 32 °C and nights fall to about 14 °C, an 18 °C swing; in winter, afternoons near 7 °C give way to nights near −7 °C. Precipitation is about 240 mm a year, spread thinly across every month.",
+  "seasons": {
+   "winter": "Afternoons near 7 °C and nights near −7 °C, with snow on the ground on about 39 days and the coldest night of an average year near −19 °C. The Eskdale normals suggest the valley floor below is colder still at night, and the scenic drive closes above Upper Lehman Creek Campground.",
+   "spring": "Afternoons climb from about 13 °C in March to 23 °C in May and nights from about −2 °C to 6 °C; about 70 mm falls, the wettest season on the fan. Valley days can turn warm while snow still lies high on the range, and the scenic drive usually opens by Memorial Day weekend.",
+   "summer": "Hot, dry afternoons near 32 °C and nights near 14 °C, with about 20 days a year above 35 °C but hardly any nights above 20 °C. The NPS notes low humidity and sharp drops in temperature at night, and afternoon thunderstorms over the range bring lightning, which started the Strawberry Fire in August 2016.",
+   "autumn": "Afternoons ease from about 27 °C in September to 12 °C in November, and November nights fall below freezing, near −3 °C. Astronomy programs run until October, and late autumn, once the snow has melted off it, is the best time to see bare ice at the Wheeler Peak glacier."
+  },
+  "travelerFit": "Visitors come for ranger-led tours of Lehman Caves, the Wheeler Peak Scenic Drive, the bristlecone and glacier trail, and telescope programs under a Gold Tier dark sky; services are few and far apart, so arrive with fuel and food.",
+  "residentFit": "It suits self-reliant people, park and ranch workers and retirees who want quiet and space, provided they accept a community of 41, a small school, long drives for medical care and shopping, and scarce water.",
+  "texture": "The isolation that keeps the night sky dark also makes daily life work. Gas, groceries and cell coverage are limited, the nearest commercial airport is about 230 km by road from the park, and lightning fires, drought and the long fight over Snake Valley’s groundwater are part of living here."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA 1991–2020 normals, Great Basin National Park (Lehman Caves Visitor Center), as tabulated on Wikipedia",
+    "kind": "noaa",
+    "note": "About 360 mm of precipitation and 169 cm of snowfall a year; January mean daily minimum −6.8 °C.",
+    "url": "https://en.wikipedia.org/wiki/Great_Basin_National_Park"
+   },
+   {
+    "label": "NOAA 1991–2020 normals, Eskdale, Utah, as tabulated on Wikipedia",
+    "kind": "noaa",
+    "note": "163 mm of precipitation and about 45 cm of snowfall a year; January mean daily minimum −9.0 °C; record low −35 °C (extremes since 1966).",
+    "url": "https://en.wikipedia.org/wiki/Eskdale,_Utah"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Nevada",
+    "kind": "usda",
+    "note": "Editor’s reading of the state map: the Snake Valley floor around Baker in 6a, with 6b on the slopes just west.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NV300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Nevada (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nv.pdf"
+   },
+   {
+    "label": "NPS — Great Basin National Park, Glaciers and glacial features",
+    "kind": "other",
+    "note": "Wheeler Peak Glacier in a cirque at about 3,500 m; about 0.85 ha as of 2020.",
+    "url": "https://www.nps.gov/grba/learn/nature/glaciers.htm"
+   },
+   {
+    "label": "NPS — Great Basin National Park, Weather",
+    "kind": "other",
+    "url": "https://www.nps.gov/grba/planyourvisit/weather.htm"
+   },
+   {
+    "label": "NPS — Great Basin National Park, Fire",
+    "kind": "other",
+    "url": "https://www.nps.gov/grba/learn/nature/fire.htm"
+   },
+   {
+    "label": "Wikipedia — Strawberry Fire (2016)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Strawberry_Fire_(2016)"
+   },
+   {
+    "label": "NPS — Baker Archaeological Site",
+    "kind": "other",
+    "url": "https://www.nps.gov/grba/learn/historyculture/baker-archeological-site.htm"
+   },
+   {
+    "label": "Wikipedia — Baker, Nevada (GNIS elevation, 2020 census, school, routes)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baker,_Nevada"
+   },
+   {
+    "label": "Wikipedia — Wheeler Peak (Nevada) (elevation, coordinates, names, Prometheus)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wheeler_Peak_(Nevada)"
+   },
+   {
+    "label": "Wikipedia — Garrison, Utah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Garrison,_Utah"
+   },
+   {
+    "label": "Wikipedia — Ely, Nevada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ely,_Nevada"
+   },
+   {
+    "label": "Wikipedia — Snake Valley (Great Basin) (groundwater pipeline)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Snake_Valley_(Great_Basin)"
+   },
+   {
+    "label": "NPS — Great Basin National Park, Directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/grba/planyourvisit/directions.htm"
+   },
+   {
+    "label": "NPS — Astronomy Programs",
+    "kind": "other",
+    "url": "https://www.nps.gov/grba/planyourvisit/astronomy-programs.htm"
+   },
+   {
+    "label": "NPS — Wheeler Peak Scenic Drive",
+    "kind": "other",
+    "url": "https://www.nps.gov/grba/planyourvisit/wheeler-peak-scenic-drive.htm"
+   },
+   {
+    "label": "NPS — Lehman Caves Tours",
+    "kind": "other",
+    "url": "https://www.nps.gov/grba/planyourvisit/lehman-caves-tours.htm"
+   },
+   {
+    "label": "NPS — Lehman Orchard",
+    "kind": "other",
+    "url": "https://www.nps.gov/grba/learn/historyculture/lehman-orchard.htm"
+   },
+   {
+    "label": "NPS — Great Basin Timeline",
+    "kind": "other",
+    "url": "https://www.nps.gov/grba/learn/historyculture/great-basin-timeline.htm"
+   },
+   {
+    "label": "NPS — Historic Tribes of the Great Basin",
+    "kind": "other",
+    "url": "https://www.nps.gov/grba/learn/historyculture/historic-tribes-of-the-great-basin.htm"
+   },
+   {
+    "label": "NPS — Fact Sheet: July 17 lightning fires (2024)",
+    "kind": "other",
+    "url": "https://www.nps.gov/grba/learn/news/2024-07-18-lightning-fires.htm"
+   },
+   {
+    "label": "Center for Biological Diversity — pipeline press release, 21 May 2020 (read as a search result)",
+    "kind": "other",
+    "url": "https://biologicaldiversity.org/w/news/press-releases/decades-long-campaign-forces-nevada-board-kill-huge-las-vegas-groundwater-pipeline-2020-05-21/"
+   },
+   {
+    "label": "KSL — BLM spares Snake Valley in Nevada pipeline plan (read as a search result)",
+    "kind": "other",
+    "url": "https://www.ksl.com/article/21550278/blm-spares-snake-valley-in-nevada-pipeline-plan"
+   },
+   {
+    "label": "UNR Extension — Getting Started with a Vegetable Garden (read as a search result)",
+    "kind": "academic",
+    "url": "https://extension.unr.edu/publication.aspx?PubID=3168"
+   },
+   {
+    "label": "Plantmaps — Baker, Nevada (zone 6a; read as a search result)",
+    "kind": "other",
+    "url": "https://www.plantmaps.com/en/clim/c/us/nevada/baker/climate-data"
+   }
+  ],
+  "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025, not checked against a station (no long-record station within 15 km and 100 m of elevation); the grid cell, at about 1,633 m, lies about 15 m above the town’s published elevation. Station comparisons use NOAA 1991–2020 normals for Eskdale and the Lehman Caves Visitor Center as tabulated on Wikipedia, and the cold-air pooling on the valley floor is inferred from those two stations. The hardiness zone is a reading of the state map, the soil pH is an editor’s estimate, and risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA reports that Nevada has warmed over the last century, that heat waves are becoming more common in the Southwest and that snowpack has declined at most monitoring sites since the 1950s. Expect hotter summers on the fan, earlier melt on the Snake Range and more fire weather, with yearly precipitation more likely to fall than rise.",
+   "outlook2100": "The NPS has warned that the Wheeler Peak Glacier could disappear in as little as 20 years, so it is unlikely to last the century. EPA expects more severe droughts and more frequent, intense wildfires, and warns that where drought, grazing or fire destroy the natural cover, non-native grasses may replace native plants. In the editor’s reading, the range above town will remain the nearest refuge from summer heat.",
+   "keyShifts": [
+    {
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "EPA reports more frequent heat waves across the Southwest; the grid record already averages about 20 days a year above 35 °C."
+    },
+    {
+     "variable": "Snowpack",
+     "direction": "down",
+     "note": "EPA reports that April snowpack fell at most monitoring sites in Nevada and the Colorado River Basin from 1955 to 2013, and that snow is melting earlier."
+    },
+    {
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects more severe, frequent and extensive wildfires; about 5% of Nevada’s land has burned per decade since 1984."
+    },
+    {
+     "variable": "Drought",
+     "direction": "up",
+     "note": "Higher evaporation, with annual rainfall more likely to fall than rise, points to longer dry spells and more severe droughts (EPA)."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading, Baker’s advantage is vertical: within a short drive the land climbs from sagebrush to subalpine forest, so cooler air stays within reach even as the fan warms. Its weak points are water, fire and its distance from services."
+  },
+  "deepSections": [
+   {
+    "id": "colder-floor-warmer-slope",
+    "title": "A colder valley floor below a warmer slope",
+    "paragraphs": [
+     "Two long-record stations bracket Baker. Eskdale, about 18 km northeast on the floor of Snake Valley at an elevation of 1,519 m, and the Lehman Caves Visitor Center, about 8 km west and about 460 m higher than the town, both have NOAA normals for 1991–2020. Precipitation more than doubles up the slope, from 163 mm a year at Eskdale to about 360 mm at Lehman Caves, and average snowfall rises from about 45 cm to 169 cm.",
+     "January tells a different story. The mean daily minimum is about −9 °C at Eskdale and about −7 °C at Lehman Caves, so on an average winter night the valley floor is colder than a station roughly 560 m above it. That reversal is the usual mark of cold, dense air sliding off the slopes and pooling in the basin on clear, calm nights. The 1 km grid puts Baker’s January nights near −7 °C, closer to the slope than to the floor, but no station on the fan has checked that estimate."
+    ]
+   },
+   {
+    "id": "last-ice-on-wheeler-peak",
+    "title": "The last ice on Wheeler Peak",
+    "paragraphs": [
+     "The NPS describes the Wheeler Peak Glacier as the only glacier in Nevada and one of the southernmost in the United States. It lies in a sheltered cirque below the peak at an elevation of about 3,500 m, and the park estimated its area at about 0.85 ha in 2020. A crevasse that opens near its head each summer shows that the ice still moves. In the same cirque a rock glacier of angular boulders creeps downslope on ice hidden between the blocks.",
+     "During the last glacial period, the NPS notes, glaciers reached down to about 2,800 m in a markedly cooler climate, and warming since the start of the Holocene melted the rest. The park’s glacier page warns that with continued warming this last one could disappear in as little as 20 years. To see bare ice, rangers suggest late autumn, after the snow cover melts, by the Bristlecone/Glacier Trail from the end of the scenic drive."
+    ]
+   },
+   {
+    "id": "water-in-a-closed-basin",
+    "title": "Water in a closed basin",
+    "paragraphs": [
+     "No water leaves this country for the sea: precipitation in the Great Basin evaporates, sinks underground or collects in lakes. The fan around Baker receives only about 240 mm a year in the grid record, with a longest dry spell of about 51 days in an average year. The historic Lehman Orchard survives on irrigation, and in the editor’s reading any garden or hayfield on the fan depends on it too.",
+     "That groundwater has been fought over. The Southern Nevada Water Authority long pursued a pipeline to pump groundwater from Snake Valley and Spring Valley toward Las Vegas, and local ranchers and environmentalists objected, comparing the case to California’s Owens Valley. The Bureau of Land Management’s decision on the pipeline left Snake Valley out, and in May 2020 the authority’s board voted to end its pursuit of the project after a fight of about 30 years, as the Center for Biological Diversity reported. EPA expects droughts in Nevada to become more severe as warming raises evaporation."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Baker lies where the South Snake Range meets Snake Valley, and height decides much of its weather. The grid record gives the town about 240 mm of precipitation a year, against about 360 mm at Lehman Caves, about 460 m higher, and 163 mm on the valley floor at Eskdale. Fremont farmers built a village here in the 1200s, ranchers and orchardists followed, and the cave above town has drawn visitors since 1885. The grid record suggests the fan’s winter nights are milder than those on the valley floor at Eskdale, where the January mean minimum is about −9 °C, but no station in town has measured that difference.",
+  "history": [
+   "People have lived in the Great Basin for an estimated 10,000 years. Between about 1220 and 1295 CE, Fremont farmers occupied a planned village just north of today’s Baker, with small pit houses and granaries around a main big house. The NPS names the Western Shoshone, Goshute, Ute, Paiute and Washoe as the historic tribes of the Great Basin, peoples who hunted, gathered pine nuts and farmed small plots where the land allowed. The town itself is named for an early settler, George W. Baker.",
+   "Absalom Lehman, a rancher, began guiding visitors into the cave above town in 1885 and started an orchard of apricot, pear, peach and apple trees below it. Forest Service administration of the land around the cave began in 1909, President Harding proclaimed Lehman Caves National Monument in 1922, and the monument passed to the National Park Service in 1933. In 1986 it became part of the new Great Basin National Park, and the Great Basin Visitor Center in Baker was completed in 2005.",
+   "Baker counted 41 residents at the 2020 census. Its school teaches grades 3 to 6, and Eskdale High School across the Utah line serves Eskdale, Garrison, Burbank and Baker. Garrison, about 12 km southeast, takes its name from a family who farmed and later ran a livestock and hay ranch there. In January 1997 a Late Show with David Letterman segment toured the town and ended by calling it quiet, peaceful and beautiful."
+  ],
+  "deepTitle": "Peaks, pines, digs",
+  "deep": [
+   "Wheeler Peak has carried several names. In 1854–1855 Lieutenant Colonel Edward Steptoe named it for Jefferson Davis, then Secretary of War; in 1859 James H. Simpson suggested “Union”; and in 1869 the Wheeler Survey proposed George Wheeler’s name, which in the end went to the highest summit. Davis’s name stayed on the neighbouring peak until 2019, when Nevada and then the federal Board on Geographic Names approved Doso Doyabi, Shoshone for “White Mountain”.",
+   "In 1964 a graduate student working with U.S. Forest Service personnel cut down a Great Basin bristlecone pine near the Wheeler Peak treeline for research. Nicknamed Prometheus, it was more than 4,800 years old, the oldest known non-clonal organism. The national park that now protects the surviving groves was designated in 1986, following the advocacy of Congressman Harry Reid.",
+   "In 2014 an NPS archaeologist found an 1882 Winchester rifle leaning against a juniper near Strawberry Creek Campground; the rifle is now displayed in the Great Basin Visitor Center. Less than two years later, the Strawberry Fire burned the tree it had stood against.",
+   "Baker Village was excavated by Brigham Young University’s Office of Public Archaeology, working with the Bureau of Land Management, from 1991 to 1994, and then backfilled to protect what remained. The walls visible today are modern, built in 2002, and the recovered artifacts are stored at BYU’s Museum of People and Cultures in Provo, Utah."
+  ]
+ },
+ "hero": {
+  "file": "2014-08-09 14 25 43 View west along Nevada State Route 488 (Lehman Caves Road) about 4.1 miles east of Great Basin National Park near Baker, Nevada.JPG",
+  "alt": "View west along Nevada State Route 488 (Lehman Caves Road) near Baker, Nevada, toward Great Basin National Park"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Baker is a census-designated place in White Pine County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baker,_Nevada",
+    "quote": "Baker is a census-designated place in southeastern White Pine County, Nevada, United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Published elevation 1,618 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baker,_Nevada",
+    "quote": "Elevation 5,309 ft (1,618 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Coordinates 39.0144, −114.1264",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baker,_Nevada",
+    "quote": "Coordinates: 39°00′52″N 114°07′35″W 39.01444°N 114.12639°W",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Population 41 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baker,_Nevada",
+    "quote": "As of the 2020 census, Baker had a population of 41.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Main Street is State Route 487; school for grades 3 to 6",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baker,_Nevada",
+    "quote": "Baker 3-6 Elementary school is the only school in Baker. Main Street (State Route 487) in Baker",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Junction of SR 487 and 488; named for George W. Baker",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baker,_Nevada",
+    "quote": "at the junction of State Routes 487 and 488. The town is named after an early settler, George W. Baker.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "January 1997 Late Show segment",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baker,_Nevada",
+    "quote": "In January 1997, Late Show with David Letterman produced a segment on the town",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Wheeler Peak 3,982 m; about 16 km west (computed 16.5 km, 259°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wheeler_Peak_(Nevada)",
+    "quote": "The summit elevation of 13,065 feet (3,982 m) makes it the second-highest peak in Nevada",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Almost 2,400 m between Wheeler Peak and the valley floor",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/planyourvisit/weather.htm",
+    "quote": "There is almost an 8,000 ft (2,400 m) difference in elevation between Wheeler Peak and the valley floor.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Eskdale (Snake Valley floor) at 1,519 m; about 18 km northeast (computed 18.2 km, 55°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eskdale,_Utah",
+    "quote": "Elevation 4,984 ft (1,519 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Eskdale 1991–2020: 163 mm a year, January mean minimum −9.0 °C, 45 cm snowfall, record low −35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eskdale,_Utah",
+    "quote": "Climate data for EskDale, Utah, 1991–2020 normals ... Mean daily minimum 15.8 (−9.0) ... 6.42 (163) ... 17.9 (45)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lehman Caves Visitor Center 1991–2020: 362 mm, 169 cm snowfall, January mean minimum −6.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Basin_National_Park",
+    "quote": "Average precipitation ... 14.25 (362) ... Average snowfall ... 66.7 (169) ... Mean daily minimum 19.7 (−6.8)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lehman Caves Visitor Center at 2,080 m, about 460 m above Baker",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/planyourvisit/weather.htm",
+    "quote": "Lehman Caves Visitor Center (Elevation 6,825 ft) - At the terminus of Highway 488",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Sagebrush, saltbush, single-leaf pinyon, Utah juniper; white fir, aspen, Engelmann spruce; alpine area at treeline",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Basin_National_Park",
+    "quote": "The area around the Visitor Center is dominated by plants such as sagebrush, saltbush, single-leaf pinyon, and Utah juniper.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Wheeler Peak Glacier is Nevada’s only glacier",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/nature/glaciers.htm",
+    "quote": "Great Basin National Park is home to the only glacier in Nevada, and one of the southernmost glaciers in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Glacier in a cirque at about 3,500 m, about 0.85 ha in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/nature/glaciers.htm",
+    "quote": "in a protected cirque around 11,500 feet in elevation ... as of 2020 its size is estimated to be just 2.1 acres",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Glacier could disappear in as little as 20 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/nature/glaciers.htm",
+    "quote": "it is likely the glacier will disappear in as little as 20 years",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Bristlecone/Glacier Trail 7.4 km round trip, climbs about 335 m; late autumn best for ice",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/nature/glaciers.htm",
+    "quote": "The Bristlecone/Glacier Trail (4.6 miles roundtrip) ... climbs another 1,100 feet ... late fall is best",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Small rockslides common from the cliffs above the glacier",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/nature/glaciers.htm",
+    "quote": "the boulders may not be stable, and small rockslides are common from the cliffs above",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Wildfire size and frequency increasing; cheatgrass spreading; pinyon–juniper expanding",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/nature/fire.htm",
+    "quote": "Pinyon and juniper woodlands are expanding into areas once dominated by sagebrush ... Wildfire size and frequency is increasing",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Flash floods scour stream channels",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/nature/fire.htm",
+    "quote": "Flash floods scour stream channels, avalanches roar through spruce forests",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Strawberry Fire: lightning, August 2016, 1,908 ha, 60% in the park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Strawberry_Fire_(2016)",
+    "quote": "It burned 4,714 acres (1,908 ha) of land, of which sixty percent is part of Great Basin National Park.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Strawberry Fire seen from the Great Basin Visitor Center in Baker",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Strawberry_Fire_(2016)",
+    "quote": "The Strawberry Fire, seen from the Great Basin Visitor Center in Baker on August 9",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Winchester found near Strawberry Creek Campground; the tree burned in the fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Strawberry_Fire_(2016)",
+    "quote": "found a 134-year-old Winchester rifle leaning against a juniper tree near Strawberry Creek Campground. The tree was destroyed by the fire.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Thunderstorms on 17 July 2024 ignited at least two fires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/news/2024-07-18-lightning-fires.htm",
+    "quote": "Lightning from a series of strong thunderstorms which passed over Great Basin National Park on the afternoon of July 17 ignited at least two wildfires",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Fierce afternoon thunderstorms common in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/planyourvisit/weather.htm",
+    "quote": "In the summer, fierce afternoon thunderstorms are common.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Cedar City airport 142 miles (about 230 km), Salt Lake City 234 miles (about 380 km); no public transportation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/planyourvisit/directions.htm",
+    "quote": "The nearest commercial airports are Cedar City Regional Airport, Utah, (142 miles) ... No public transportation is available",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Limited services, little to no cell coverage, long stretches between gas and groceries",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/planyourvisit/directions.htm",
+    "quote": "limited services, little to no cell coverage, and large stretches between gas and grocery services",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Gold Tier International Dark Sky Park in 2016; programs Thursday–Sunday, Memorial Day to Labor Day; season ends in October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/planyourvisit/astronomy-programs.htm",
+    "quote": "Gold Tier International Dark Sky Park in 2016 ... every Thursday through Sunday ... until the Astronomy season ends in October",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Paved 19 km road gaining more than 1,200 m to above 3,000 m; closed at Upper Lehman Creek Campground in winter; usually open by Memorial Day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/planyourvisit/wheeler-peak-scenic-drive.htm",
+    "quote": "a paved 12 mile, out and back road to an elevation exceeding 10,000 feet ... gain over 4,000 feet",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Longest cave system in Nevada; guided tours only, up to 20 people; closed three holidays; regularly sold out",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/planyourvisit/lehman-caves-tours.htm",
+    "quote": "Lehman Caves is the longest cave system in the state of Nevada ... Cave tours are limited to 20 visitors each, and are regularly sold out.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Fremont village 1220–1295 CE; BLM; cutoff half a mile north of the Great Basin Visitor Center; no water",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/historyculture/baker-archeological-site.htm",
+    "quote": "a Fremont Indian village occupied from approximately 1220 to 1295 CE ... The cutoff is one-half mile north of the Great Basin Visitor Center.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "BYU excavation with BLM 1991–1994; backfilled; modern walls 2002; artifacts at BYU museum",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/historyculture/baker-archeological-site.htm",
+    "quote": "excavated by Brigham Young University's Office of Public Archaeology, in cooperation with the BLM, from 1991 to 1994 ... walls ... built in 2002",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Lehman Orchard: apricot, pear, peach, apple; some trees over 100 years; water-wise irrigation; personal picking",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/historyculture/lehman-orchard.htm",
+    "quote": "included apricot, pear, peach, and apple trees ... a water-wise irrigation system was installed",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1885 tours; 1909 Forest Service; 1922 monument; 1933 NPS; 1986 park; 2005 Great Basin Visitor Center",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/historyculture/great-basin-timeline.htm",
+    "quote": "1933-Lehman Caves National Monument is transferred to the National Park Service ... 2005 - Great Basin Visitor Center in Baker, Nevada, was completed.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Settled an estimated 10,000 years ago",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/historyculture/great-basin-timeline.htm",
+    "quote": "10,000 years ago is the estimated date that Native American settled the Great Basin area.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Western Shoshone, Goshute, Ute, Paiute and Washoe; pine nuts; small plots",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grba/learn/historyculture/historic-tribes-of-the-great-basin.htm",
+    "quote": "They are the Western Shoshone ... the Goshute, the Ute, the Paiute ... and the Washoe.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Absalom Lehman, a rancher, guided tours from 1885",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Basin_National_Park",
+    "quote": "In 1885, Absalom Lehman, a rancher in the area, began guiding tours into the cave.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Prometheus cut in 1964 by a graduate student and Forest Service personnel; park 1986 after Harry Reid’s advocacy",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Basin_National_Park",
+    "quote": "It was cut down in 1964 by a graduate student and U.S. Forest Service personnel for research purposes.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Prometheus at least 4,862 years old",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wheeler_Peak_(Nevada)",
+    "quote": "A bristlecone pine named Prometheus, which was at least 4,862 years old and the oldest known non-clonal organism",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Steptoe 1854–1855 named it for Jefferson Davis; Simpson 1859 “Union”; Wheeler Survey 1869; Doso Doyabi 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wheeler_Peak_(Nevada)",
+    "quote": "In January 2019 the Nevada State Board on Geographic Names approved changing the name of Jeff Davis Peak to Doso Doyabi, which means White Mountain in Shoshone",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Forgotten Winchester (1882), found 2014, displayed in the Great Basin Visitor Center on SR 487",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Basin_National_Park",
+    "quote": "The Forgotten Winchester, a rifle manufactured in 1882 that was found leaning against a juniper tree in the park in 2014, is on display",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Great Basin drainage is endorheic",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Basin_National_Park",
+    "quote": "All precipitation in this region evaporates, sinks underground, or flows into lakes — i.e., it is endorheic.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Garrison: Millard County; some farms in Nevada; UDOT yard, no other services; named for the Garrison family",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Garrison,_Utah",
+    "quote": "It is home to a Utah Department of Transportation yard and office, but other than that, offers no services.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Eskdale founded 1955 by House of Aaron; dairy; Eskdale High School serves Baker",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eskdale,_Utah",
+    "quote": "The town is home to Eskdale High School, which serves the communities of Eskdale, Garrison, Burbank, and Baker (Nevada)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Ely: county seat, only city, 3,924 (2020), stagecoach station, copper",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ely,_Nevada",
+    "quote": "Ely is the only city in and the county seat of White Pine County ... As of the 2020 census, the population was 3,924.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "SNWA pipeline from Snake Valley to Las Vegas opposed by ranchers and environmentalists",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Snake_Valley_(Great_Basin)",
+    "quote": "Local ranchers and environmentalists have objected to this removal of water from local aquifers, comparing the situation to Owens Valley, California",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "BLM plan spared Snake Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ksl.com/article/21550278/blm-spares-snake-valley-in-nevada-pipeline-plan",
+    "quote": "BLM spares Snake Valley in Nevada pipeline plan",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "May 2020 board vote ended the project after about 30 years",
+    "verdict": "supported",
+    "sourceUrl": "https://biologicaldiversity.org/w/news/press-releases/decades-long-campaign-forces-nevada-board-kill-huge-las-vegas-groundwater-pipeline-2020-05-21/",
+    "quote": "Southern Nevada Water Authority board voted to terminate permitting and end its pursuit of the project after a 31-year fight",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Nevada warmed; Southwest heat waves more common; rainfall more likely to decrease; droughts more severe",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nv.pdf",
+    "quote": "Annual rainfall is more likely to decrease than increase. So soils are likely to be drier, and periods without rain are likely to become longer, making droughts more severe.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "About 5 percent of Nevada burned per decade since 1984; wildfires more severe, frequent and extensive",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nv.pdf",
+    "quote": "likely to increase the severity, frequency, and extent of wildfires in Nevada ... about 5 percent of the land in Nevada has burned per decade since 1984.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "April snowpack decreased at most sites, 1955–2013",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nv.pdf",
+    "quote": "Trends in April snowpack in Nevada and the Colorado River Basin, 1955–2013. Snowpack has decreased at most monitoring sites.",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "USDA 2023 zone 6a around Baker, 6b just west (map reading)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NV300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Nevada; legend 6a −23.3 to −20.6 °C; Baker's pixel matches the 6a colour",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Baker listed in zone 6a (second source)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.plantmaps.com/en/clim/c/us/nevada/baker/climate-data",
+    "quote": "The town's listed zone is 6a ... average annual extreme minimum at -23.3°C to -20.6°C",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Lehman Caves Visitor Center is 6b",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Basin_National_Park",
+    "quote": "The plant hardiness zone at Lehman Caves Visitor Center is 6b",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "claim": "Frost-free period sets the window for crops that are not frost-tolerant",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.unr.edu/publication.aspx?PubID=3168",
+    "quote": "the frost-free period, from last spring frost to first fall frost, defines the window for vegetables that are not frost-tolerant",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk: 239 mm against an aridity threshold of about 360 mm (mean 11.0 °C, 45% of precipitation Apr–Sep); above half the threshold, so steppe not desert",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 239.2; monthly highs and lows give a mean annual temperature near 11 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 240 mm a year, July highs near 34 °C, January lows near −7 °C, frost on about 148 nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm 239.2; highC Jul 33.9; lowC Jan −7; frostDays 148.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter highs near 7 °C, lows near −7 °C; summer highs near 32 °C, lows near 14 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 6.7 meanLowC −6.5; summer meanHighC 32.1 meanLowC 13.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Snow on the ground on about 39 days; coldest night of an average year about −19 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "snowpackDays 39.2; coldestNightOfAnAverageYearC −19.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 20 days above 35 °C; nights above 20 °C rare",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 19.5; nightsAbove20C 1.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest dry spell about 51 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 51.1; precipMm 239.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Spring highs 13–23 °C, lows −2 to 6 °C, about 70 mm, wettest season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "spring precipMm 69.7; winter 66.1; summer 48.4; autumn 55",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 145 frost-free days; about 50 mm June–August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 145; summer precipMm 48.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file CC BY-SA 4.0 by Famartin; description names Baker, Nevada",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-08-09_14_25_43_View_west_along_Nevada_State_Route_488_(Lehman_Caves_Road)_about_4.1_miles_east_of_Great_Basin_National_Park_near_Baker,_Nevada.JPG",
+    "quote": "View west along Nevada State Route 488 (Lehman Caves Road) about 4.1 miles east of Great Basin National Park near Baker, Nevada",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Services are thin and phone coverage patchy, but the national park next door keeps some of the clearest night skies",
+    "now": "Services are thin and cell coverage is little to none, but the national park to the west has some of the least polluted and clearest night skies",
+    "why": "The park boundary is about 8 km west of town, not next door; NPS wording is “little to no cell coverage”."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The grid places Baker between the two, at about 240 mm and −7 °C;",
+    "now": "The grid gives Baker about 240 mm, between the two, and January nights near −7 °C, much like the slope station’s;",
+    "why": "At −7.0 °C the grid’s January low is not between −9.0 °C (Eskdale) and −6.8 °C (Lehman Caves); only precipitation falls between them."
+   },
+   {
+    "field": "place.biome",
+    "was": "to bristlecone pine and alpine tundra on the South Snake Range.",
+    "now": "to bristlecone pine near treeline and low alpine plants above it on the South Snake Range.",
+    "why": "Sources describe “an alpine area of low, delicate plants” at treeline, not tundra."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "high-desert-escape, basin-inversion",
+    "now": "high-desert-escape",
+    "why": "basin-inversion describes an enclosed basin where cold air and fog settle for days; Baker sits on the fan above the valley floor, and no source reports multi-day inversions or fog there. The pooling on the floor is an inference from two stations."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Gravelly, loamy alluvium on the fan below the South Snake Range (general setting; the town’s own soil map unit was not confirmed)",
+    "now": "Alluvium washed down from the South Snake Range onto the fan (general setting; the texture of the town’s own soil map unit was not confirmed)",
+    "why": "“Gravelly, loamy” had no source."
+   },
+   {
+    "field": "place.growability.growsWell[3]",
+    "was": "Frost-tolerant cool-season vegetables, which UNR Extension advises starting and ending the season with",
+    "now": "Frost-tolerant cool-season vegetables such as peas, lettuce, spinach and kale, which Nevada extension guidance suggests starting and ending the season with",
+    "why": "Attribution narrowed to what the search results show (a UNR-linked Grow Your Own Nevada presentation)."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "Tomatoes, peppers, eggplant and squash set out before the last frost, which UNR Extension places in May to early June in Nevada",
+    "now": "Tomatoes, peppers, eggplant and squash set out before the last spring frost: UNR Extension notes that the frost-free period sets the window for crops that are not frost-tolerant",
+    "why": "No source found placing Nevada’s last frost in “May to early June”; Reno sources give about 15 May."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "as UNR Extension advises for Nevada gardens.",
+    "now": "as Nevada extension guidance advises.",
+    "why": "Attribution matched to the source found."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "pinyon–juniper woodland thickens",
+    "now": "pinyon–juniper woodland expands into sagebrush",
+    "why": "NPS says pinyon and juniper woodlands are expanding into areas once dominated by sagebrush."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "Eskdale, on the valley floor, has recorded −35 °C since 1966.",
+    "now": "Eskdale, on the valley floor, has a record low of −35 °C in its record since 1966.",
+    "why": "Clarified that −35 °C is the record low for the period since 1966."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "a storm on 17 July 2024 started at least two fires",
+    "now": "thunderstorms on 17 July 2024 started at least two fires",
+    "why": "NPS: “a series of strong thunderstorms”."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "yet its January nights are no colder than Baker’s.",
+    "now": "and its January mean minimum, about −7 °C, matches Baker’s grid estimate.",
+    "why": "States the figures being compared instead of a comparison across different data sets."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "Another Nevada sky island, in the Spring Mountains above Las Vegas; there the village sits high on the range itself, while Baker sits on the desert fan at the foot of its mountain.",
+    "now": "Mount Charleston village sits high on the Spring Mountains above Las Vegas, on the range itself, while Baker sits on the desert fan at the foot of its mountain.",
+    "why": "“Another Nevada sky island” implied Baker is a sky island; Baker is on the valley-edge fan, not on an isolated range."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Low humidity lets the heat drain away after dark,",
+    "now": "The NPS notes low humidity and sharp drops in temperature at night,",
+    "why": "Causal wording replaced with what the NPS states."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "could disappear within about 20 years",
+    "now": "could disappear in as little as 20 years",
+    "why": "NPS wording is “in as little as 20 years”."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "EPA expects more severe droughts and more frequent, intense wildfires, which can let non-native grasses replace native shrubs.",
+    "now": "EPA expects more severe droughts and more frequent, intense wildfires, and warns that where drought, grazing or fire destroy the natural cover, non-native grasses may replace native plants.",
+    "why": "EPA says “native plants”, and names drought, grazing or fire as the trigger."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "EPA reports declining April snowpack at most Nevada monitoring sites since the 1950s, and earlier melt.",
+    "now": "EPA reports that April snowpack fell at most monitoring sites in Nevada and the Colorado River Basin from 1955 to 2013, and that snow is melting earlier.",
+    "why": "The EPA trend map covers Nevada and the Colorado River Basin, 1955–2013."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the grid cell is 8 m above the site elevation",
+    "now": "the grid cell, at about 1,633 m, lies about 15 m above the town’s published elevation",
+    "why": "The 8 m difference is against the 1,625 m terrain-tile anchor, not the published 1,618 m."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "That groundwater has been fought over. The Southern Nevada Water Authority long pursued a pipeline to pump groundwater from eastern Nevada valleys toward Las Vegas, and Snake Valley ranchers warned it would dry up the springs they depend on. Federal review dropped Snake Valley from the plan, and in May 2020, after a decades-long campaign by ranchers, rural counties, tribes and environmental groups, the project was killed, as the Center for Biological Diversity reported. EPA expects droughts in Nevada to become more severe as warming raises evaporation.",
+    "now": "That groundwater has been fought over. The Southern Nevada Water Authority long pursued a pipeline to pump groundwater from Snake Valley and Spring Valley toward Las Vegas, and local ranchers and environmentalists objected, comparing the case to California’s Owens Valley. The Bureau of Land Management’s decision on the pipeline left Snake Valley out, and in May 2020 the authority’s board voted to end its pursuit of the project after a fight of about 30 years, as the Center for Biological Diversity reported. EPA expects droughts in Nevada to become more severe as warming raises evaporation.",
+    "why": "“Warned it would dry up the springs” and the list of campaigners (ranchers, rural counties, tribes, environmental groups) were not found in a source read; “federal review dropped” replaced with the BLM decision reported by KSL."
+   },
+   {
+    "field": "history.why",
+    "was": "Station normals suggest the fan’s nights are milder than the valley floor’s",
+    "now": "The grid record suggests the fan’s winter nights are milder than those on the valley floor at Eskdale",
+    "why": "No station measures the fan; the comparison is grid estimate against Eskdale’s normal."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "Later nicknamed Prometheus",
+    "now": "Nicknamed Prometheus",
+    "why": "Sources give the nickname but not when it was given."
+   },
+   {
+    "field": "hero.alt",
+    "was": "View west along Nevada State Route 488 (Lehman Caves Road) toward Great Basin National Park, near Baker, Nevada",
+    "now": "View west along Nevada State Route 488 (Lehman Caves Road) near Baker, Nevada, toward Great Basin National Park",
+    "why": "Matched to the Commons description, which places the view about 4.1 miles (about 6.6 km) east of the park."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "Bigwash series described as a nearby soil of Snake Range drainageways; Steptoe series moderately or strongly alkaline",
+    "why": "The Bigwash official series description is a frigid mountain soil established in Great Basin National Park (about 450 mm precipitation), not the Baker fan; the Steptoe link was not found in any source."
+   }
+  ]
+ }
+}
