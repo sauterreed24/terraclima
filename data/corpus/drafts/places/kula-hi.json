@@ -1,30 +1,32 @@
 {
  "id": "kula-hi",
  "group": "usa-8",
- "draft": {
-  "mechanism": "Leeward Haleakalā slope: cool, dry upland farms above the trade-wind inversion's reach",
-  "wikipedia": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
-  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 9 m below the site elevation. Owner check (round 16): the nearest long-record station, Kula Branch Station (USC00515000, 3.8 km), stands at 953 m, about 230 m above Kula's published 719 m, so it cannot check the grid. Rain on Haleakalā's slopes changes quickly with height and position; say so.",
-  "todo": "Writer fills every TODO; delete this draft block when done."
- },
  "place": {
   "id": "kula-hi",
   "tier": "A",
   "country": "USA",
   "region": "Hawaii",
-  "municipality": "TODO",
+  "municipality": "Maui County (unincorporated; Hawaiʻi has no town governments below the county)",
   "name": "Kula (Upcountry Maui)",
   "lat": 20.7922,
   "lon": -156.3269,
   "elevationM": 719,
-  "reliefContext": "TODO",
-  "biome": "TODO",
-  "koppen": "TODO (computed class is checked by npm run sanity)",
-  "archetypes": [],
-  "drivers": [],
-  "summaryShort": "TODO",
-  "summaryImmersive": "TODO",
-  "whyDistinct": "TODO",
+  "reliefContext": "Kula spreads across the west-facing slopes of Haleakalā, whose summit rises to an elevation of 3,055 m about 12 km to the southeast; most homes lie between about 500 and 1,100 m, and Kula’s published elevation is 719 m. Below, the slope runs down through kiawe scrub to the isthmus of Central Maui and the Kīhei coast.",
+  "biome": "Leeward dry to mesic upland: pasture, eucalyptus and jacaranda groves and farm plots, with kiawe scrub below about 300 m; koa, māmane and ʻōhiʻa forest once covered the Polipoli area higher on the mountain",
+  "koppen": "As / Csb margin",
+  "archetypes": [
+   "eternal-spring-highland",
+   "volcanic-upland",
+   "rain-shadow-sanctuary"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "rain-shadow",
+   "trade-wind"
+  ],
+  "summaryShort": "Farm roads and jacaranda on Haleakalā’s dry western slope, at an elevation of 719 m, where height keeps the tropics mild and the mountain blocks much of the trade-wind rain.",
+  "summaryImmersive": "From Kula’s slope the view runs down over the isthmus of Central Maui to both coasts. Late most mornings a band of cloud gathers along the slope, and around sunset breezes off the summit clear it again. The air is mild in every month: the grid estimate gives afternoons of about 22 °C in winter and 26 °C in late summer, with nights between about 14 and 17 °C, and it has no frost. Rain is modest for Hawaiʻi, about 860 mm a year in the grid, most of it from November to March, and June, the driest month, brings about 20 mm. Onion fields, protea and lavender farms, pasture and eucalyptus share the slope with gentleman estates. The trade-offs are water that runs short in droughts, fire on dry grass in strong winds, and a long drive to most services.",
+  "whyDistinct": "Two things set Kula apart from the coast below. Height: at about 700 m the air is cooler than on the coast at Kīhei, about 14 km away at sea level, and coastal residents drive up for the cool. Position: the northeast trade winds drop most of their rain on Haleakalā’s windward side, leaving the western slope in a rain shadow. Kula sits below the trade-wind inversion, usually at 1,500–2,100 m, and its late-morning cloud comes instead from the “Maui vortex”, trade winds that curl around the mountain and back up the slope. The figures are a grid estimate: no long-record station stands at Kula’s own height.",
   "climate": {
    "tempHighC": [
     22.4,
@@ -71,128 +73,1212 @@
    "annualPrecipMm": 857.1,
    "frostFreeDays": 365,
    "gdd10": 3611,
-   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "hardinessZone": "12a",
    "diurnalSummerC": 8.5,
    "diurnalWinterC": 8.3
   },
   "soil": {
-   "texture": "TODO",
-   "drainage": "TODO",
+   "texture": "Deep cobbly loam formed in volcanic ash over weathered basalt and andesite (Kula series, an Andisol)",
+   "drainage": "good",
    "phRange": [
-    0,
-    0
+    6.1,
+    7.3
    ],
-   "waterHolding": "TODO",
-   "notes": "TODO"
+   "waterHolding": "moderate",
+   "notes": "The USDA official series description, read through search results because the page could not be opened, describes Kula soils as deep and well drained, on upland slopes of 4–40%; the University of Hawaiʻi’s Maui soil guide gives them about 3,560 ha on Maui, at elevations of about 610–1,070 m in the uplands near Waiakoa, with 635–1,015 mm of rain a year, and calls them slightly acid to neutral. The pH range is the editor’s conversion of that class to its USDA definition (6.1–7.3), not a measured range, and “moderate” water holding is also an editor’s estimate. Which series lies under a given lot was not checked against the county soil map."
   },
   "growability": {
-   "score": 0,
-   "hardinessZone": "TODO",
-   "growsWell": [],
-   "tricky": [],
-   "orchard": "TODO",
-   "homeGarden": "TODO"
+   "score": 80,
+   "hardinessZone": "12a",
+   "growsWell": [
+    "Sweet onions (the Kula, or Maui, onion), grown mostly below Highway 37",
+    "Lettuce, cabbage and other cool-season vegetables",
+    "Potatoes, shipped to California during the Gold Rush",
+    "Proteas, of which Kula grows most of Hawaiʻi’s crop",
+    "Carnations, nearly all of those used in Hawaiʻi’s leis",
+    "Fuyu persimmons, which ripen in the fall",
+    "Lavender, at Aliʻi Kula Lavender higher on the slope"
+   ],
+   "tricky": [
+    "Persimmons, melons and vegetables in fruit-fly years: in 2026 flies hit a bumper Fuyu crop on a Kula family farm",
+    "Thirsty crops on a new lot: the county’s Upcountry water-meter list closed to new applicants at the end of 2012",
+    "Vegetables after heavy rain, when Kula growers say pests become almost impossible to control"
+   ],
+   "orchard": "Persimmons are Kula’s signature tree crop, many of them around Pulehuiki, where one family has grown Fuyu persimmons on Haleakalā’s slopes for more than a century. Fruit flies are the main orchard pest, and irrigation water is the main constraint.",
+   "homeGarden": "About 3,600 growing degree days (base 10 °C) and no frost allow vegetables in every month, and the mild climate often yields as many as three or four harvests a year. Summer is dry, so gardens usually need irrigation."
   },
   "risks": {
    "wildfire": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "high",
+    "trend": "worsening",
+    "note": "On 8 August 2023, under a red flag warning, a fire near Olinda Road in Kula burned about 400 ha by the next day and burned 16 of some 544 exposed structures; that night the Pūlehu fire burned toward Kīhei."
    },
    "flood": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "stable",
+    "note": "Kula sits on open slopes above the gulches; the grid’s wettest five days in an average year bring about 115 mm, and the wettest months are in winter, when Kona storms and fronts pass."
    },
    "drought": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Upcountry relies on East Maui stream water and county wells; in October 2025 a historic drought put it under Stage 3 mandatory restrictions, and about 1,424 applicants still wait for water meters."
    },
    "extremeHeat": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "The grid shows no days above 35 °C and less than one night a year above 20 °C; the highest reading in the Kula Branch Station’s record is 32 °C."
    },
    "extremeCold": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 11 °C in the grid; frost is virtually unknown below about 2,100 m on Haleakalā."
    },
    "smoke": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "mixed",
+    "note": "No chronic smoke source was found; brush fires such as those of August 2023 bring short episodes when they burn upwind."
    },
    "storm": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Strong downslope “Kula winds” occur on the lower west slope of Haleakalā, and in August 2023 county officials reported gusts up to 130 km/h in Upcountry Maui."
    },
    "landslide": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "stable",
+    "note": "Open, moderate slopes on deep ash soils; no landslide record for the residential belt was found in the sources read."
    },
    "coastal": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland, at an elevation of 719 m; sea-level rise and tsunami affect the Kīhei and Kahului coasts below, not Kula itself."
    }
   },
-  "nearbyContrasts": [],
+  "nearbyContrasts": [
+   {
+    "label": "Kīhei",
+    "note": "About 14 km west-southwest on the leeward coast at sea level, in the dry, kiawe-covered range below Kula, where the town is artificially irrigated; the coast is hotter and busier, with the beaches and services Kula lacks."
+   },
+   {
+    "label": "Haleakalā summit",
+    "note": "About 12 km southeast and 2,300 m higher, at an elevation of 3,055 m, above the trade-wind inversion, where the air is dry and cold; in February 2019 snow closed Haleakalā National Park for several days."
+   },
+   {
+    "label": "Makawao",
+    "note": "About 7 km north, the hub of Upcountry, near where the rainforest of East Maui once began; its name is usually glossed “forest beginning”."
+   }
+  ],
   "scores": {
-   "hiddenGem": 0,
-   "microclimateUniqueness": 0,
-   "comfort": 0,
-   "resilience": 0,
-   "growability": 0,
-   "tradeoff": 0
+   "hiddenGem": 40,
+   "microclimateUniqueness": 82,
+   "comfort": 84,
+   "resilience": 44,
+   "growability": 80,
+   "tradeoff": 46
   },
-  "settlementsWithinZone": [],
-  "thingsToDo": [],
+  "settlementsWithinZone": [
+   {
+    "name": "Kula",
+    "role": "village",
+    "population": "6,942 (2020)",
+    "note": "Census-designated place spread along Kula Highway and Lower Kula Road; there are no town limits, and the wider Kula census division counted 12,864."
+   },
+   {
+    "name": "Keokea",
+    "role": "hamlet",
+    "note": "Southern end of Kula, once home to a Chinese community of more than 700; Kula Hospital, founded as a sanatorium in 1909, stands above the road."
+   },
+   {
+    "name": "Pukalani",
+    "role": "town",
+    "population": "8,299 (2020)",
+    "note": "About 6 km north-northwest at an elevation of 465 m; the last place to buy fuel on the way to Haleakalā’s summit."
+   },
+   {
+    "name": "Makawao",
+    "role": "hub",
+    "population": "7,297 (2020)",
+    "note": "About 7 km north at an elevation of 481 m; the hub of Upcountry Maui, a part of the island given mostly to farms and ranch land."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Drive to the summit of Haleakalā National Park",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The road climbs through Kula on Routes 377 and 378 to the summit at an elevation of 3,055 m; there is no fuel in the park and no public transport."
+   },
+   {
+    "label": "Visit Holy Ghost Catholic Church in Waiakoa",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Octagonal wooden church begun in 1894 by Portuguese immigrants and dedicated in 1899, the oldest known octagonal building in Hawaiʻi."
+   },
+   {
+    "label": "Sun Yat-sen Memorial Park near Keokea",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "County park at an elevation of about 730 m honouring Sun Yat-sen, who grew up in the area in the late 19th century with his brother Sun Mei."
+   },
+   {
+    "label": "Walk the Kula Botanical Garden on Kekaulike Avenue",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "One of the few businesses on the upper road, among vegetable and flower farms."
+   },
+   {
+    "label": "Aliʻi Kula Lavender farm",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Lavender farm on Kekaulike Avenue at an elevation of about 1,200 m, above most of Kula’s homes."
+   },
+   {
+    "label": "Hike the Polipoli Spring State Recreation Area",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "At an elevation of about 1,900 m in the Kula Forest Reserve, with redwoods and other conifers planted in the 1930s; nights can drop below freezing and a four-wheel-drive vehicle is recommended."
+   },
+   {
+    "label": "Buy Kula persimmons in season",
+    "kind": "seasonal",
+    "season": "autumn",
+    "note": "The Pulehuiki area is known for persimmons, which ripen in the fall."
+   }
+  ],
   "liveSignals": {
-   "costPressure": 0,
-   "accessFriction": 0,
-   "note": "TODO",
-   "sources": []
+   "costPressure": 80,
+   "accessFriction": 52,
+   "note": "In 2020 Kula’s rental vacancy rate was 2.0% and its homeowner vacancy rate 0.5%, so little comes on the market, and new building is limited above all by water: the county’s Upcountry meter list has been closed since 2012.",
+   "sources": [
+    {
+     "label": "Wikipedia — Kula, Hawaii (2020 census housing; water as the limit on development)",
+     "url": "https://en.wikipedia.org/wiki/Kula,_Hawaii"
+    },
+    {
+     "label": "The Maui News — Relief in the works for applicants on Upcountry water-meter waitlist (October 2025)",
+     "url": "https://www.mauinews.com/news/local-news/2025/10/relief-in-the-works-for-applicants-on-upcountry-water-meter-waitlist/"
+    },
+    {
+     "label": "NPS — Haleakalā National Park driving directions (no public transport; last fuel in Pukalani)",
+     "url": "https://www.nps.gov/hale/planyourvisit/directions.htm"
+    },
+    {
+     "label": "Maui Now — DWS to stop accepting new requests for Upcountry water meters (read through search results)",
+     "url": "https://mauinow.com/?p=86997"
+    }
+   ]
   },
-  "relocationFit": [],
-  "travelFit": [],
-  "whoWouldLove": "TODO",
-  "whoMightNot": "TODO",
+  "relocationFit": [
+   "retirees",
+   "small farmers",
+   "remote workers",
+   "gardeners"
+  ],
+  "travelFit": [
+   "Haleakalā summit trips",
+   "farm and garden visits",
+   "cool upland base",
+   "summit cycling"
+  ],
+  "whoWouldLove": "People who want mild air every month, wide views over Central Maui, and land for vegetables, proteas or fruit trees, and who are happy far from beaches and shops.",
+  "whoMightNot": "Anyone who needs reliable water for a new home or farm, short drives to work and services, or low fire exposure; housing is scarce and drought brings restrictions.",
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "TODO",
+  "feel": "Mild and fresh in every month. Afternoons run from about 22 °C in winter to 26 °C in late summer, nights from about 14 to 17 °C, because height takes the edge off the tropical heat that the coast below keeps.",
   "seasons": {
-   "winter": "TODO",
-   "spring": "TODO",
-   "summer": "TODO",
-   "autumn": "TODO"
+   "winter": "Afternoons near 22 °C and nights near 14 °C. This is the wet season: December and January each bring about 110–120 mm in the grid, much of it from fronts and Kona storms, whose winds blow from the usually leeward side.",
+   "spring": "March is as wet as midwinter, then the rain eases to about 60 mm in May. April afternoons near 23 °C, and jacaranda colours the upper road in late spring as the drier trade-wind months approach.",
+   "summer": "Afternoons near 26 °C and nights near 17 °C. June is the driest month, about 20 mm in the grid, because the trades drop their rain on the windward side and Kula lies in the lee.",
+   "autumn": "September afternoons still near 26 °C, and October brings only about 60 mm of rain before the wet season returns in November. This is persimmon season around Pulehuiki and, in a dry year, the season of water restrictions."
   },
-  "travelerFit": "TODO",
-  "residentFit": "TODO",
-  "texture": "TODO"
+  "travelerFit": "Visitors pass through on the way to Haleakalā’s summit and stop for farm stands, lavender and protea farms, the octagonal Holy Ghost church, Sun Yat-sen Memorial Park and the conifer trails of Polipoli.",
+  "residentFit": "It suits retirees, gardeners and small farmers who want a mild upland climate and a rural setting, and who can accept long drives to Kahului and the coast, water limits and fire season.",
+  "texture": "The dryness that keeps Kula sunny and frost-free also sets its limits. Water comes from East Maui streams and county wells and runs short in droughts; dry fuels and strong winds drove the August 2023 fire; and new houses wait years for a water meter."
  },
  "profile": {
-  "citations": [],
-  "confidenceNotes": "TODO",
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid estimate, not checked against a station; the grid cell lies at an elevation of 687 m, about 30 m below Kula’s published elevation.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Kula Branch Station (USC00515000)",
+    "kind": "noaa",
+    "note": "Station at an elevation of 945 m, 3.8 km south of Kula; annual precipitation normal about 584 mm.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00515000&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,DJF-PRCP-NORMAL,JJA-PRCP-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Kula Hospital (USC00515004)",
+    "kind": "noaa",
+    "note": "Station at an elevation of 924 m, about 11 km south-southwest; annual precipitation normal about 787 mm.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00515004&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,DJF-PRCP-NORMAL,JJA-PRCP-NORMAL&includeStationName=true&includeStationLocation=1"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Hawaii",
+    "kind": "usda",
+    "note": "Kula’s coordinates fall in zone 12a, close to the 11b boundary upslope.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Kula, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kula,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Climate of Hawaii (trade-wind inversion, Kula winds, Kona storms)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_of_Hawaii"
+   },
+   {
+    "label": "Wikipedia — 2023 Hawaii wildfires (Kula fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Hawaii_wildfires"
+   },
+   {
+    "label": "Wikipedia — Haleakalā (rift zones, last eruption)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Haleakal%C4%81"
+   },
+   {
+    "label": "NPS — Haleakalā National Park, directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/hale/planyourvisit/directions.htm"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Hawaii (August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf"
+   },
+   {
+    "label": "Longman, Diaz and Giambelluca — Sustained increases in lower-tropospheric subsidence drive a decline in high-elevation rainfall in Hawaii (Journal of Climate, 2015; read through search results)",
+    "kind": "academic",
+    "url": "https://repository.library.noaa.gov/view/noaa/14575"
+   },
+   {
+    "label": "USDA NRCS official series description — Kula (read through search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KULA.html"
+   },
+   {
+    "label": "University of Hawaiʻi CTAHR — Maui soils: Andisols (read through search results)",
+    "kind": "academic",
+    "url": "https://www.ctahr.hawaii.edu/MauiSoil/b_andisol.aspx"
+   },
+   {
+    "label": "Maui Now — Upcountry Maui enters Stage 3 water shortage (October 2025)",
+    "kind": "other",
+    "url": "https://mauinow.com/2025/10/17/upcountry-maui-enters-stage-3-water-shortage-mandatory-restrictions-in-place/"
+   },
+   {
+    "label": "The Maui News — Upcountry water-meter waitlist (October 2025)",
+    "kind": "other",
+    "url": "https://www.mauinews.com/news/local-news/2025/10/relief-in-the-works-for-applicants-on-upcountry-water-meter-waitlist/"
+   },
+   {
+    "label": "Journal of Field Archaeology — household labour in the Kula dryland field system (2023; read through search results)",
+    "kind": "academic",
+    "url": "https://doi.org/10.1080/00934690.2023.2263698"
+   },
+   {
+    "label": "Wikipedia — Holy Ghost Catholic Church (Kula, Hawaii)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Holy_Ghost_Catholic_Church_(Kula,_Hawaii)"
+   },
+   {
+    "label": "Wikipedia — Polipoli Spring State Recreation Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Polipoli_Spring_State_Recreation_Area"
+   },
+   {
+    "label": "Wikimedia Commons — aerial view from Lower Kula (Forest & Kim Starr)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Starr-180305-2104-Prosopis_pallida-aerial_view_toward_Makena_Molokini_and_Kahoolawe-Lower_Kula-Maui_(26364989247).jpg"
+   },
+   {
+    "label": "Maui Now — fruit flies hit Kula persimmons (November 2026; read through search results)",
+    "kind": "other",
+    "url": "https://mauinow.com/?p=544600"
+   },
+   {
+    "label": "Maui Now — Stage 1 water shortage now in effect for Upcountry Maui (April 2025; read through search results)",
+    "kind": "other",
+    "url": "https://mauinow.com/2025/04/14/stage-1-water-shortage-now-in-effect-for-upcountry-maui/"
+   },
+   {
+    "label": "Maui downgrades Upcountry water shortage from Stage 3 to Stage 2 (October 2025; read through search results)",
+    "kind": "other",
+    "url": "https://www.yahoo.com/news/articles/maui-downgrades-upcountry-water-shortage-160900835.html"
+   },
+   {
+    "label": "Maui Now — DWS to stop accepting new requests for Upcountry water meters (read through search results)",
+    "kind": "other",
+    "url": "https://mauinow.com/?p=86997"
+   },
+   {
+    "label": "The Maui News — Maui vegetable farmers fighting Mother Nature (April 2018; read through search results)",
+    "kind": "other",
+    "url": "https://www.mauinews.com/news/local-news/2018/04/maui-vegetable-farmers-fighting-mother-nature/"
+   },
+   {
+    "label": "Hawaiʻi Tourism Authority — Aliʻi Kula Lavender (read through search results)",
+    "kind": "other",
+    "url": "https://www.gohawaii.com/alii-kula-lavender"
+   },
+   {
+    "label": "Wikipedia — Makawao, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Makawao,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Pukalani, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pukalani,_Hawaii"
+   },
+   {
+    "label": "Wikipedia — Kihei, Hawaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kihei,_Hawaii"
+   },
+   {
+    "label": "Images of Old Hawaiʻi — Makawao (“forest beginning”; read through search results)",
+    "kind": "other",
+    "url": "https://imagesofoldhawaii.com/makawao"
+   }
+  ],
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of Kula’s elevation, and the grid cell lies at an elevation of 687 m, about 30 m below Kula’s published 719 m. The nearest, Kula Branch Station (USC00515000, 3.8 km south), stands at about 945 m, some 230 m higher, so it cannot check the grid. Rain on Haleakalā’s slopes changes quickly with height and position: that station’s 1991–2020 normal is about 584 mm a year and Kula Hospital’s about 787 mm, both below the grid’s 857 mm, so treat rainfall as approximate. The hardiness zone is read from the USDA map at Kula’s coordinates, which lie close to the 11b boundary. Soil pH, risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "TODO",
-   "outlook2100": "TODO",
-   "keyShifts": [],
-   "resilienceNote": "TODO"
+   "outlook2050": "EPA reports that Hawaiʻi warmed by about 0.3–0.6 °C over the last century and that rainfall decreased, though scientists do not know whether the drying will continue. For Kula the practical question is water: a drier trend would lengthen restrictions on a system already short of supply.",
+   "outlook2100": "EPA expects El Niño to keep dominating year-to-year rainfall and its swings to grow harder to predict. Kula’s height will keep it cooler than the coast, but warmer air lets mosquitoes and the bird diseases they carry spread to higher elevations on the islands.",
+   "keyShifts": [
+    {
+     "variable": "Temperature",
+     "direction": "up",
+     "note": "About 0.3–0.6 °C of warming in Hawaiʻi over the last century (EPA); the grid shows summer highs 0.1 °C above the 1991–2020 mean."
+    },
+    {
+     "variable": "Rainfall",
+     "direction": "down",
+     "note": "Statewide rainfall fell over the last century (EPA); the grid record here is about 2% drier than 1991–2020, and the future trend is uncertain."
+    },
+    {
+     "variable": "Trade-wind inversion",
+     "direction": "up",
+     "note": "A study found the inversion stronger and more frequent from 1973 to 2013, with less rain at high-elevation sites since 1990."
+    },
+    {
+     "variable": "Fire weather and water shortage",
+     "direction": "up",
+     "note": "Dry spells raise fire risk on grassy slopes, as in August 2023, and push the Upcountry water system into restrictions, as in 2025."
+    }
+   ],
+   "resilienceNote": "Kula will not flood from the sea or bake in heat waves, and its height keeps nights mild. Its weak points are water and fire: both depend on rainfall the islands are losing, and on wind events like that of August 2023."
   },
-  "deepSections": []
+  "deepSections": [
+   {
+    "id": "below-the-inversion",
+    "title": "Under the inversion, in the lee",
+    "paragraphs": [
+     "Under trade-wind conditions a temperature inversion caps the moist air over the islands, usually between 1,500 and 2,100 m, and is present 50–70% of the time. Below it the air is moist; above it, dry. Kula, at an elevation of 719 m, lies well below that lid, so it is not the inversion that keeps Kula dry but the mountain: the northeast trades rise over Haleakalā’s windward face and drop their rain there, and the western slope lies in the shadow.",
+     "The daily rhythm comes from the slope. Winds usually blow upslope by day and downslope by night, and the Kula page describes the “Maui vortex”: trades bending around the northwest corner of Haleakalā, running south over Māʻalaea Bay and curling back up over Kīhei, bring a “lei of clouds” to Kula late most mornings, and breezes off the summit clear them around sunset. Leeward areas are cloudiest in winter, when fronts and Kona storms pass, while windward slopes are cloudiest in the summer trade-wind season; Kula’s rain follows the leeward pattern, wettest from November to March."
+    ]
+   },
+   {
+    "id": "water-sets-the-limit",
+    "title": "Water sets the limit",
+    "paragraphs": [
+     "Kula’s own rain does not supply Kula. Upcountry typically uses up to about 38,000 m³ of water a day, roughly 26,500 m³ of it from East Maui streams carried by ditches and the rest from county wells. In dry years that supply fails first. In 2025 the county moved Upcountry from a Stage 1 water shortage in April to Stage 2 in September and, in October, to the first Stage 3 the area had seen, with mandatory restrictions, before rain let it drop back to Stage 2 at the end of October. The system is isolated and cannot draw on the county’s other water systems.",
+     "The shortage also shapes who can live here. The county stopped taking new applicants for its Upcountry water-meter list on 31 December 2012, and in 2025 about 1,424 applicants were still waiting; the Kula page names lack of water as the major limit on development, and the Upcountry Community Plan gives highest priority to the water supply of agriculture and the Hawaiian Homelands project. Anyone buying land should establish the water source before anything else."
+    ]
+   },
+   {
+    "id": "fire-on-the-slope",
+    "title": "Fire on the slope: August 2023",
+    "paragraphs": [
+     "On 7 August 2023 the National Weather Service issued a red flag warning for the leeward parts of all the islands: very dry fuels, low humidity and strong easterly winds. A high-pressure system to the north and Hurricane Dora far to the south steepened the pressure gradient, and county officials reported gusts up to 130 km/h in Upcountry Maui.",
+     "The first significant fire was reported at 12:22 a.m. on 8 August near Olinda Road in the community of Kula. By the next day it had burned about 400 ha; some 544 structures were exposed and 16 burned, and a downed power line may have started it. The same night the Pūlehu fire ran toward Kīhei, and the Lahaina fire burned on Maui’s northwest coast. Afterwards an unsafe-water advisory covered parts of the Upper Kula system."
+    ]
+   }
+  ]
  },
  "history": {
-  "history": [],
-  "deepTitle": "TODO",
-  "deep": []
+  "why": "Kula means “dry, open country” in Hawaiian, and the name still fits. Haleakalā takes the trade-wind rain on its windward face and leaves the western slope in its lee, while height keeps the air mild: afternoons of 22–26 °C and nights that never frost. That combination made the slope a farm belt, from dryland fields before contact to potatoes in the Gold Rush and onions, proteas and persimmons today. It also explains the slope’s hazards. Dry grass and downslope winds feed fires, and the same dry air that makes Kula pleasant leaves it waiting on water piped from the wet side of the mountain.",
+  "history": [
+   "Kula was one of Maui’s twelve ancient districts, or moku, and the island’s largest, running from the dry coast to the high pastures and from Keokea to near Makawao. Native Hawaiians farmed its uplands in what archaeologists call the Kula dryland field system; a 2023 study of one terrace complex dates its use to about 1400–1820 and found food cultivation, forestry, pig husbandry and bird hunting there.",
+   "In the 19th century the slope turned to cash crops. During the California Gold Rush Kula shipped so many potatoes that it was nicknamed “Nu Kaleponi”, New California. Three large ranches, Haleakala, Erewhon and Ulupalakua, still hold the high pasture, while the farm belt below grows onions, lettuce, cabbage, proteas and most of the carnations used in Hawaiʻi’s leis. Kula Highway was finished in 1964.",
+   "In the late 19th century Portuguese and Chinese immigrants who had finished sugar-plantation contracts settled in Kula, and Japanese farmers followed. Keokea held a Chinese community of more than 700, and Sun Yat-sen grew up there with his brother Sun Mei. Portuguese parishioners built Holy Ghost Church from 1894. In 2020 Kula counted 6,942 people with a median age of 50.3, and newer “gentleman estates” have joined the old farms."
+  ],
+  "deepTitle": "Dry, open country",
+  "deep": [
+   "Holy Ghost Church grew from the masses that the priest James Beissel began offering after he reached Makawao in 1879 or 1882; its builders were his parishioners, Portuguese who had come to work on the sugar plantations. Built on about 0.8 ha in Waiakoa, it was mostly complete in 1895 and dedicated in January 1899 by Bishop Gulstan Ropert. Six of its eight walls carry stained glass windows, and its Stations of the Cross, captioned in Portuguese, were carved in Austria by Ferdinand Stufflesser and shipped to Hawaiʻi.",
+   "Kula Hospital in Keokea began in 1909 as a tuberculosis sanatorium and now serves the community as a critical access hospital. Kula Elementary School opened in September 1964, merging the Kealahou, Keokea, Makena and Ulupalakua schools.",
+   "Higher on the mountain, the Kula Forest Reserve covers about 85 km². The Polipoli area within it was once dense koa, māmane and ʻōhiʻa forest, but when the park was established it was treeless, and in the 1930s it was replanted with pines, eucalyptus, tropical ash, cypress, China-fir and coast redwood, the trees walkers see today.",
+   "Haleakalā is not extinct. It has erupted about ten times in the past thousand years, along its southwest and east rift zones. The last eruption was long dated to about 1790, but in 1999 the U.S. Geological Survey reported radiocarbon dates putting it between 1480 and 1600, in the lava fields around La Perouse Bay in South Maui."
+  ]
  },
  "hero": {
-  "file": "TODO",
-  "alt": "TODO"
+  "file": "Starr-180305-2104-Prosopis_pallida-aerial_view_toward_Makena_Molokini_and_Kahoolawe-Lower_Kula-Maui_(26364989247).jpg",
+  "alt": "Aerial view toward Mākena, Molokini and Kahoʻolawe at Lower Kula, Maui, March 2018"
+ },
+ "verification": {
+  "checkedOn": "2026-12-09",
+  "claims": [
+   {
+    "field": "place.elevationM / reliefContext",
+    "claim": "Kula’s published elevation is 719 m (2,360 ft)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "Elevation 2,360 ft (720 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "Kula coordinates 20.7922, −156.3269 (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "Coordinates: 20°47′32″N 156°19′37″W 20.79222°N 156.32694°W",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Most homes lie between about 500 and 1,100 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "Most residential areas lie between about 500 to 1,100 m (1,600 to 3,600 ft) in elevation.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / nearbyContrasts[1] / thingsToDo[0]",
+    "claim": "Haleakalā summit at 3,055 m, about 12 km southeast (11.9 km, 140°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haleakal%C4%81",
+    "quote": "The tallest peak of Haleakalā (“house of the sun”), at 10,023 feet (3,055 m), is Puʻu ʻUlaʻula (Red Hill).",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Kiawe covers the dry zone to about 300 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "is covered with kiawe trees to an elevation of about 1,000 feet (300 m) on the volcano's slopes",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Eucalyptus groves, jacaranda and pastures along the upper road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "leads up through usually green pastures, silver eucalyptus tree groves (and blue jacaranda trees in late spring)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome / history.deep[2]",
+    "claim": "Polipoli once koa, māmane and ʻōhiʻa forest; treeless when established, replanted in the 1930s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Polipoli_Spring_State_Recreation_Area",
+    "quote": "When the park was established, it was devoid of trees and was subsequently reforested in the 1930s with pines, eucalyptus, tropical ash, cypress, China-fir, and coast redwood.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb given for Kula; grid February mean 18.0 °C puts it on the As margin",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "Kula displays a warm summer Mediterranean Climate (Köppen climate classification Csb)",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Census-designated place of Maui County; Hawaiʻi towns have no city limits",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "Hawaii's towns do not have specific boundaries or “city limits”",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Rain shadow: trades from the northeast and east, Kula in their shadow",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "the prevailing trade-winds are from the north-east and east and Kula is in the “shadow” of these winds",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / nearbyContrasts[0]",
+    "claim": "Coastal residents visit Upper Kula for cooler temperatures; coast hotter and busier",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "residents near the shore sometimes visit Upper Kula to enjoy cooler temperatures",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / deepSections[0]",
+    "claim": "Trade-wind inversion usually 1,500–2,100 m, present 50–70% of the time",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Hawaii",
+    "quote": "The inversion is present 50 to 70 percent of the time; its height ... usually between 5,000 and 7,000 feet (1,500 and 2,100 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / whyDistinct / deepSections[0]",
+    "claim": "Maui vortex brings a lei of clouds late most mornings; downslope breezes clear them at sunset",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "bringing a “lei of clouds” late most mornings over Kula. Around sunset, the downward breezes from the summit wipe out these clouds.",
+    "via": "page"
+   },
+   {
+    "field": "deepSections[0]",
+    "claim": "Winds upslope by day, downslope by night; leeward areas cloudier in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Hawaii",
+    "quote": "Usually winds blow upslope by day and downslope by night.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Kona storms bring winds from the usually leeward side in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Hawaii",
+    "quote": "Kona storms are features of the winter season. The name comes from winds out of the “kona” or usually leeward direction.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter / feel / summaryImmersive",
+    "claim": "Winter afternoons near 22 °C, nights near 14 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal winter meanHighC 22.5, meanLowC 14.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 26 °C, nights near 17 °C; June about 20 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "seasonal summer meanHighC 25.5, meanLowC 17; June precipMm 22",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring / autumn",
+    "claim": "March 118 mm, May about 60 mm, April high 23 °C, September high 26 °C, October about 60 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Mar 118.1, May 57.5, Oct 58.9; highC Apr 23.1, Sep 25.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 860 mm a year, most from November to March; no frost",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 857.1; frostDays 0; frostFreeDays 365",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood / extremeHeat / extremeCold",
+    "claim": "Wettest five days about 115 mm; no days above 35 °C; 0.7 warm nights; coldest night about 11 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest5DayMm 115; daysAbove35C 0; nightsAbove20C 0.7; coldestNightOfAnAverageYearC 10.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 3,600 growing degree days (base 10 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual growing degree days base 10 °C: 3611",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer highs 0.1 °C above 1991–2020; about 2% drier",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "change since 1991–2020: JJA high +0.1 °C; annual precipitation −2%",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Highest reading in the Kula Branch record is 32 °C (89 °F)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "Climate data for Kula, Hawaii (1991–2020 normals, extremes 1978–present) ... Record high °F (°C) ... 89 (32)",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Frost virtually unknown below about 2,100 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "Frosts are virtually unknown except at much higher elevations (7,000 ft or 2,100 m) on Haleakala.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Kula winds: strong downslope winds on the lower west slope",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Hawaii",
+    "quote": "The Kula winds are strong downslope winds on the lower slopes of the west side of Haleakalā.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm / deepSections[2]",
+    "claim": "Gusts up to 130 km/h Upcountry; red flag warning 7 August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Hawaii_wildfires",
+    "quote": "In Maui County, officials reported gusts up to 80 miles per hour (130 km/h) in the Upcountry Maui area.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire / deepSections[2]",
+    "claim": "Kula fire 12:22 a.m. 8 Aug near Olinda Road; about 400 ha; 544 exposed, 16 burned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Hawaii_wildfires",
+    "quote": "As of August 9, the fire had burned approximately 1,000 acres (400 ha). Approximately 544 structures were exposed ... and 16 burned.",
+    "via": "page"
+   },
+   {
+    "field": "deepSections[2]",
+    "claim": "Downed power line may have caused the Kula fire; unsafe-water advisory for Upper Kula",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Hawaii_wildfires",
+    "quote": "a downed power line, hit by a tree, may have caused this fire",
+    "via": "page"
+   },
+   {
+    "field": "deepSections[2]",
+    "claim": "High pressure to the north and Hurricane Dora to the south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Hawaii_wildfires",
+    "quote": "dry, gusty conditions created by a strong high-pressure area north of Hawaii and Hurricane Dora to the south",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought / deepSections[1]",
+    "claim": "Upcountry uses up to 10 MGD (about 38,000 m³ a day): 7 from East Maui surface water, 3 from wells",
+    "verdict": "supported",
+    "sourceUrl": "https://mauinow.com/2025/10/17/upcountry-maui-enters-stage-3-water-shortage-mandatory-restrictions-in-place/",
+    "quote": "Upcountry uses up to 10 million gallons per day ... 3 MGD from county wells and 7 MGD from East Maui surface water",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought / deepSections[1]",
+    "claim": "Stage 3 water shortage from 17 October 2025, a first for Upcountry",
+    "verdict": "supported",
+    "sourceUrl": "https://mauinow.com/2025/10/17/upcountry-maui-enters-stage-3-water-shortage-mandatory-restrictions-in-place/",
+    "quote": "Stage 3 water shortage is effective Oct. 17, 2025 ... A Stage 3 water shortage has not been issued before.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "deepSections[1]",
+    "claim": "Stage 1 from 17 April 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://mauinow.com/2025/04/14/stage-1-water-shortage-now-in-effect-for-upcountry-maui/",
+    "quote": "The Stage 1 water shortage went into effect on April 17, 2025.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "deepSections[1]",
+    "claim": "Downgraded to Stage 2 on 28 October 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.yahoo.com/news/articles/maui-downgrades-upcountry-water-shortage-160900835.html",
+    "quote": "the Stage 2 downgrade is effective Oct. 28, 2025, until further notice.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought / deepSections[1]",
+    "claim": "About 1,424 applicants on the Upcountry water-meter waitlist (2025)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mauinews.com/news/local-news/2025/10/relief-in-the-works-for-applicants-on-upcountry-water-meter-waitlist/",
+    "quote": "some 1,424 applicants are on the waitlist for water meters in Upcountry",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals / growability.tricky / deepSections[1]",
+    "claim": "No new applications for the Upcountry priority list from 1 January 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://mauinow.com/?p=86997",
+    "quote": "firm and definitive priority list as of January 1, 2013, with no additions thereafter",
+    "via": "search-snippet"
+   },
+   {
+    "field": "deepSections[1] / liveSignals",
+    "claim": "Lack of water is the major limit on development; Upcountry Community Plan priority",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "The major limit on the further development in the whole Kula area is the significant lack of water.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2020 homeowner vacancy 0.5%, rental vacancy 2.0%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "The homeowner vacancy rate was 0.5% and the rental vacancy rate was 2.0%.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0] / history.history[2]",
+    "claim": "Kula CDP 6,942 (2020); Kula CCD 12,864; median age 50.3",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "The population of the Kula CDP at the 2020 Census was 6,942, while the larger Kula Census County Division ... had a population of 12,864.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1] / history.deep[1]",
+    "claim": "Keokea Chinese community over 700; Kula Hospital a 1909 sanatorium, now critical access hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "Originally a tuberculosis treatment sanatorium built in 1909, Kula Hospital now serves the community as a critical access hospital.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Pukalani 8,299 (2020), elevation 465 m, about 6 km north-northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pukalani,_Hawaii",
+    "quote": "The population was 8,299 at the 2020 census. Elevation 1,526 ft (465 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3] / nearbyContrasts[2]",
+    "claim": "Makawao 7,297 (2020), 481 m, hub of Upcountry, about 7 km north",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Makawao,_Hawaii",
+    "quote": "The population was 7,297 at the 2020 census ... the community is known for being the hub of Upcountry Maui",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Makawao glossed “forest beginning”",
+    "verdict": "supported",
+    "sourceUrl": "https://imagesofoldhawaii.com/makawao",
+    "quote": "modern district of Makawao ('forest beginning.')",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Kīhei at 3 m, about 14 km west-southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kihei,_Hawaii",
+    "quote": "Elevation 9.8 ft (3 m); Coordinates 20°45′33″N 156°27′26″W",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Snow in February 2019 closed Haleakalā National Park for several days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Hawaii",
+    "quote": "snow was observed at 6,200 feet (1,900 m) and fell at higher elevations in amounts large enough to force Haleakalā National Park to close for several days",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2] / thingsToDo[0]",
+    "claim": "Last fuel in Pukalani; no fuel in the park; no public transport; Routes 37, 377, 378",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/hale/planyourvisit/directions.htm",
+    "quote": "The last place to get gas in route to the Summit Area is in the town of Pukalani.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell / thingsToDo[6]",
+    "claim": "Onions below Highway 37; persimmons ripen in fall around Pulehuiki",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "The Maui onion mostly grows at the lower levels of Kula (below Highway 37). It is also known for its persimmons that ripen during the fall",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Most of Hawaiʻi’s proteas and nearly all lei carnations come from Kula",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "Most of Hawaii's proteas, as well as nearly all the carnations used in leis, come from Kula.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell / history.history[1]",
+    "claim": "Gold Rush potatoes, “Nu Kaleponi”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "during the California gold rush the farmers in Kula shipped so many potatoes that it was nicknamed “Nu Kaleponi”",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Three or four harvests a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "The moderate climate often yields as many as three or four harvests per year.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.orchard / tricky[0]",
+    "claim": "Fuyu persimmons grown by one family on Haleakalā’s slopes for over 100 years; fruit flies hit the 2026 crop",
+    "verdict": "supported",
+    "sourceUrl": "https://mauinow.com/?p=544600",
+    "quote": "had a bumper year for Fuyu persimmons, which his family has grown for over 100 years on the slopes of Haleakalā. Then the fruit flies arrived.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Kula grower: pests almost impossible to control after storms",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mauinews.com/news/local-news/2018/04/maui-vegetable-farmers-fighting-mother-nature/",
+    "quote": "recent heavy rains, flooding ruin crops, breed pests",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell / thingsToDo[4]",
+    "claim": "Aliʻi Kula Lavender at about 4,000 ft (1,200 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.gohawaii.com/alii-kula-lavender",
+    "quote": "resides at an elevation of roughly 4000 ft",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Kula series: deep, well drained, upland slopes of 4–40%, Humic Haplustands",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KULA.html",
+    "quote": "The Kula series consists of deep, well drained soils ... Kula soils are on uplands and have slopes of 4 to 40 percent.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Kula series about 8,800 acres, 2,000–3,500 ft near Waiakoa, 25–40 in rain, slightly acid",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ctahr.hawaii.edu/MauiSoil/b_andisol.aspx",
+    "quote": "The Kula series can be found in the uplands near Waiakoa. In total, this series occupies approximately 8,800 acres of land on Maui Island.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[1] / history.deep[0]",
+    "claim": "Holy Ghost begun 1894 on two acres in Waiakoa, mostly complete 1895, dedicated January 1899 by Bishop Gulstan Ropert",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Holy_Ghost_Catholic_Church_(Kula,_Hawaii)",
+    "quote": "Construction was mostly complete in 1895 ... The church was dedicated in January 1899 by Gulstan Ropert, the Bishop of Honolulu.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1] / history.deep[0]",
+    "claim": "Oldest known octagonal building in Hawaiʻi; six of eight walls with stained glass",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Holy_Ghost_Catholic_Church_(Kula,_Hawaii)",
+    "quote": "the oldest-known octagonal building in Hawaii ... Six of the eight walls have stained glass windows.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Beissel arrived in Makawao in 1879 or 1882 and began offering masses; Stufflesser Stations of the Cross",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Holy_Ghost_Catholic_Church_(Kula,_Hawaii)",
+    "quote": "In 1879 or 1882, James Beissel arrived in Makawao and began offering masses.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Sun Yat-sen park at 730 m beyond Keokea; grew up there with Sun Mei",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "At 2,400 feet (730 m), a mile or so beyond Keokea ... is the county park dedicated to Maui's former resident, Sun Yat-sen",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Kula Botanical Garden and Aliʻi Kula Lavender among the few businesses on Kekaulike Avenue",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "There is little commercial development along Kekaulike except Kula Botanical Garden and Aliʻi Kula Lavender Farm.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5] / history.deep[2]",
+    "claim": "Polipoli at about 1,900 m in the 85 km² Kula Forest Reserve; nights below freezing; 4WD recommended",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Polipoli_Spring_State_Recreation_Area",
+    "quote": "the 21,000-acre (85 km2) Kula Forest Reserve. Located at about 6,200 feet (1,900 m) above sea level",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Kula one of Maui’s 12 moku, the island’s largest; means “dry, open country”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "The Kula district is the island's largest, extending from dry coastal areas to the wetter high pasture lands of three major ranches",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Terrace complex in the Kula dryland field system used about 1400–1820: food cultivation, forestry, pig husbandry, bird hunting",
+    "verdict": "supported",
+    "sourceUrl": "https://doi.org/10.1080/00934690.2023.2263698",
+    "quote": "a range of specialized upland activities took place, including food cultivation, forestry, pig husbandry, and bird-hunting",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Kula Highway finished in 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "the old county road that once spanned the region before Kula Highway was finished in 1964",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Portuguese and Chinese immigrants after plantation contracts; Japanese farmers later",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "Portuguese and Chinese immigrants, who fulfilled labor contracts with the sugarcane plantations, moved to this area. Later, Japanese farmers moved into the area",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Kula Elementary opened September 1964 from four schools",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kula,_Hawaii",
+    "quote": "Its September 1964 opening stemmed from a combination of Kealahou, Keokea, and Makena, and Ulupalakua schools.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Ten eruptions in the past 1,000 years along southwest and east rift zones",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haleakal%C4%81",
+    "quote": "including ten eruptions in the past 1,000 years ... This volcanic activity has been along two rift zones: the southwest and east.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "USGS 1999 radiocarbon dates put the last eruption at 1480–1600; La Perouse Bay flows",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haleakal%C4%81",
+    "quote": "In 1999, the U.S. Geological Survey published in a column that radiocarbon dating indicated that the last eruption was more likely ... between 1480 and 1600.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Hawaiʻi warmed 0.5–1 °F (0.3–0.6 °C) last century; rainfall fell; future trend unknown",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf",
+    "quote": "In the last century, air temperatures have increased between one-half and one degree (F).",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "El Niño keeps dominating rainfall; mosquitoes and avian malaria move upslope",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-hi.pdf",
+    "quote": "Rainfall in Hawaii has been decreasing, but scientists do not know whether that trend will continue. El Niño will probably continue to dominate precipitation patterns",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "Inversion strength and frequency increased 1973–2013; high-elevation rain lower after 1990",
+    "verdict": "supported",
+    "sourceUrl": "https://repository.library.noaa.gov/view/noaa/14575",
+    "quote": "consistent increases in the strength and frequency of occurrence of the trade wind inversion (TWI) across a ~40-yr period (1973–2013)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.citations[1] / confidenceNotes",
+    "claim": "Kula Branch Stn (USC00515000) at 944.9 m; annual precipitation normal 23.00 in (about 584 mm)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00515000&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,DJF-PRCP-NORMAL,JJA-PRCP-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "USC00515000, KULA BRANCH STN 324.5, HI US, 20.7583, -156.3211, 944.9, 23.00",
+    "via": "page"
+   },
+   {
+    "field": "profile.citations[2] / confidenceNotes",
+    "claim": "Kula Hospital (USC00515004) at 923.5 m; annual precipitation normal 30.98 in (about 787 mm)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00515004&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,DJF-PRCP-NORMAL,JJA-PRCP-NORMAL&includeStationName=true&includeStationLocation=1",
+    "quote": "USC00515004, KULA HOSPITAL 267, HI US, 20.7008, -156.3561, 923.5, 30.98",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 12a: 2023 USDA Hawaii map band at Kula, consistent with grid coldest night 10.7 °C (12a = 10 to 12.8 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/HI300_HS.png",
+    "quote": "Average Annual Extreme Minimum Temperature 1991-2020 ... 50 to 55, 12a, 10 to 12.8",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file: aerial view toward Makena, Molokini and Kahoolawe at Lower Kula; CC BY 3.0 US, Forest & Kim Starr",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180305-2104-Prosopis_pallida-aerial_view_toward_Makena_Molokini_and_Kahoolawe-Lower_Kula-Maui_(26364989247).jpg",
+    "quote": "Aerial view toward Makena Molokini and Kahoolawe at Lower Kula, Maui, Hawaii. ... Creative Commons Attribution 3.0 United States",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.biome",
+    "was": "koa, māmane and ʻōhiʻa forest once covered the higher slopes",
+    "now": "koa, māmane and ʻōhiʻa forest once covered the Polipoli area higher on the mountain",
+    "why": "The Polipoli page says the original koa, māmane and ʻōhiʻa forest covered the Polipoli area; no source gives it for all the higher slopes."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and June is nearly dry.",
+    "now": "and June, the driest month, brings about 20 mm.",
+    "why": "The grid gives June 22 mm; “nearly dry” overstated it."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "so its daytime cloud comes from the slope itself.",
+    "now": "and its late-morning cloud comes instead from the “Maui vortex”, trade winds that curl around the mountain and back up the slope.",
+    "why": "Being below the inversion does not make the cloud come from the slope; the Kula page attributes the late-morning cloud to the Maui vortex."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "describes Kula soils as deep and well drained, on upland slopes of 4–40%, covering about 3,560 ha; the University of Hawaiʻi’s Maui soil guide places them at elevations of about 610–1,070 m near Waiakoa,",
+    "now": "describes Kula soils as deep and well drained, on upland slopes of 4–40%; the University of Hawaiʻi’s Maui soil guide gives them about 3,560 ha on Maui, at elevations of about 610–1,070 m in the uplands near Waiakoa,",
+    "why": "The 8,800-acre (about 3,560 ha) extent is stated by the CTAHR Maui soil page; the OSD excerpt read gives no extent."
+   },
+   {
+    "field": "place.growability.growsWell[5]",
+    "was": "Fuyu persimmons, ripening from late September to early December",
+    "now": "Fuyu persimmons, which ripen in the fall",
+    "why": "No source read gives a late-September to early-December season; the Kula page says the persimmons ripen in the fall."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "Persimmons, melons and vegetables in fruit-fly years: flies stung much of a Kula persimmon harvest in 2026",
+    "now": "Persimmons, melons and vegetables in fruit-fly years: in 2026 flies hit a bumper Fuyu crop on a Kula family farm",
+    "why": "The Maui Now report says a bumper crop was then hit by fruit flies; it gives no share of the harvest."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "one family farm keeps about 350–400 trees on roughly 1.2 ha",
+    "now": "one family has grown Fuyu persimmons on Haleakalā’s slopes for more than a century",
+    "why": "Tree count and area conflict between sources (a Star-Advertiser piece gives several hundred trees on about 2 ha); the century of growing is what Maui Now states."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "in the dry, kiawe-covered range below Kula, where irrigation makes the town possible;",
+    "now": "in the dry, kiawe-covered range below Kula, where the town is artificially irrigated;",
+    "why": "The Kula page says “artificially irrigated Kihei”; that irrigation makes the town possible is not stated."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 7 km north, the hub of Upcountry and a ranching town at the edge of the old windward forest; its name means “edge of the forest”.",
+    "now": "About 7 km north, the hub of Upcountry, near where the rainforest of East Maui once began; its name is usually glossed “forest beginning”.",
+    "why": "No source gives “edge of the forest”; sources gloss Makawao as “forest beginning” (or “eye of the forest”), and the Kula page puts the old rainforest edge near Makawao."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "the hub of Upcountry Maui, with a ranching and paniolo tradition.",
+    "now": "the hub of Upcountry Maui, a part of the island given mostly to farms and ranch land.",
+    "why": "The Makawao page does not mention a paniolo tradition; it describes Upcountry as mostly agriculture and ranch land."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "to the 3,055 m summit;",
+    "now": "to the summit at an elevation of 3,055 m;",
+    "why": "House units rule: a bare height needs a cue word."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "At about 1,900 m in",
+    "now": "At an elevation of about 1,900 m in",
+    "why": "House units rule: a bare height needs a cue word."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "which usually ripen from late September to early December.",
+    "now": "which ripen in the fall.",
+    "why": "No source read gives the late-September to early-December window; the Kula page says fall."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "In 2020 only 2% of Kula’s rentals and 0.5% of its owner homes stood vacant,",
+    "now": "In 2020 Kula’s rental vacancy rate was 2.0% and its homeowner vacancy rate 0.5%,",
+    "why": "Restated as the census vacancy rates the source gives."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "the grid cell is 9 m below the site",
+    "now": "the grid cell lies at an elevation of 687 m, about 30 m below Kula’s published elevation",
+    "why": "The datasheet’s 9 m difference is measured from 696 m; the place’s published elevation is 719 m."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and the grid cell is 9 m below the site.",
+    "now": "and the grid cell lies at an elevation of 687 m, about 30 m below Kula’s published 719 m.",
+    "why": "The datasheet compares the grid cell with 696 m, not the published 719 m."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "Dry spells raise fire risk on grassy slopes and push the Upcountry water system into restrictions, as in 2023 and 2025.",
+    "now": "Dry spells raise fire risk on grassy slopes, as in August 2023, and push the Upcountry water system into restrictions, as in 2025.",
+    "why": "No Upcountry water restriction in 2023 was confirmed; the 2023 event was the fire."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "In dry years that supply fails first: the county declared Upcountry water shortages in June 2022 and October 2023, and in 2025 moved from Stage 1 in April to Stage 3 in October, with a fine for each violation, before rain allowed a downgrade in November.",
+    "now": "In dry years that supply fails first. In 2025 the county moved Upcountry from a Stage 1 water shortage in April to Stage 2 in September and, in October, to the first Stage 3 the area had seen, with mandatory restrictions, before rain let it drop back to Stage 2 at the end of October. The system is isolated and cannot draw on the county’s other water systems.",
+    "why": "The June 2022 and October 2023 shortages and the per-violation fine were not confirmed by any source read; the first downgrade (to Stage 2) took effect on 28 October 2025, not in November."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "In the 19th century the slope turned to cash crops and cattle.",
+    "now": "In the 19th century the slope turned to cash crops.",
+    "why": "No source read dates the ranches’ cattle to the 19th century."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Holy Ghost Church grew from masses that the priest James Beissel began offering to Portuguese plantation families in Makawao. Built on two acres in Waiakoa,",
+    "now": "Holy Ghost Church grew from the masses that the priest James Beissel began offering after he reached Makawao in 1879 or 1882; its builders were his parishioners, Portuguese who had come to work on the sugar plantations. Built on about 0.8 ha in Waiakoa,",
+    "why": "The page says Beissel arrived in Makawao in 1879 or 1882 and began offering masses; two acres converted to metric."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Its eight walls carry stained glass,",
+    "now": "Six of its eight walls carry stained glass windows,",
+    "why": "The church page says six of the eight walls have stained glass windows."
+   },
+   {
+    "field": "hero.alt",
+    "was": "…at Lower Kula, Maui, with kiawe (Prosopis pallida), March 2018",
+    "now": "Aerial view toward Mākena, Molokini and Kahoʻolawe at Lower Kula, Maui, March 2018",
+    "why": "The Commons description names the view and Lower Kula but not kiawe."
+   },
+   {
+    "field": "profile.citations[1–2].note",
+    "was": "23.00 in (about 584 mm); 30.98 in (about 787 mm)",
+    "now": "about 584 mm; about 787 mm",
+    "why": "House rule: imperial figures converted to metric in citation notes too."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "to both coasts, and from Lower Kula out to Molokini and Kahoʻolawe.",
+    "why": "A view from Lower Kula to Molokini and Kahoʻolawe is shown only by an aerial photograph; the Kula page supports only bi-coastal views of the isthmus."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "claim": "Pincushion proteas (Leucospermum), on which scab caused by an Elsinoe fungus was the main disease in a Maui survey",
+    "why": "No Maui survey naming Elsinoe scab as the main protea disease was found; sources only say Leucospermum is susceptible to scab in Hawaiʻi."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "mandatory restrictions with fines,",
+    "why": "No county source read confirms the fine; only one secondary report gives it."
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Maui’s dryland fields centred on ʻuala, sweet potato.",
+    "why": "Not stated in the study abstract or any page read."
+   }
+  ]
  }
 }

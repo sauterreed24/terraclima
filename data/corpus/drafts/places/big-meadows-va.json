@@ -1,30 +1,29 @@
 {
  "id": "big-meadows-va",
  "group": "usa-9",
- "draft": {
-  "mechanism": "Blue Ridge crest meadow: fog, rime ice, and summers 5–8 °C cooler than the valley",
-  "wikipedia": "https://en.wikipedia.org/wiki/Big_Meadows",
-  "climateBasis": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 7 m above the site elevation.",
-  "todo": "Writer fills every TODO; delete this draft block when done."
- },
  "place": {
   "id": "big-meadows-va",
   "tier": "A",
   "country": "USA",
   "region": "Virginia",
-  "municipality": "TODO",
+  "municipality": "Shenandoah National Park (Madison and Page counties)",
   "name": "Big Meadows (Shenandoah)",
   "lat": 38.5222,
   "lon": -78.4369,
   "elevationM": 1076,
-  "reliefContext": "TODO",
-  "biome": "TODO",
-  "koppen": "TODO (computed class is checked by npm run sanity)",
-  "archetypes": [],
-  "drivers": [],
-  "summaryShort": "TODO",
-  "summaryImmersive": "TODO",
-  "whyDistinct": "TODO",
+  "reliefContext": "Big Meadows is a broad, gently rolling clearing on the Blue Ridge crest at an elevation of 1,076 m, near mile 51 of Skyline Drive. Hawksbill Mountain, the park’s highest summit at 1,234 m, stands about 5 km northeast, and the crest rises more than 800 m above Luray, at an elevation of 263 m in the Page Valley about 16 km north-northwest.",
+  "biome": "Appalachian oak forest within the eastern hardwood forest (Küchler type 104), opened here by an upland meadow of grasses, shrubs and two mafic fens on greenstone; balsam fir survives on nearby Hawksbill’s summit.",
+  "koppen": "Dfb",
+  "archetypes": [
+   "humidity-refuge"
+  ],
+  "drivers": [
+   "elevation-lapse-rate",
+   "orographic-lift"
+  ],
+  "summaryShort": "A broad meadow on the Blue Ridge crest, at an elevation of 1,076 m, where the Park Service says July afternoons run about 6 °C cooler than the park’s lowlands.",
+  "summaryImmersive": "Skyline Drive comes out of the trees at mile 51 and the forest simply stops. Big Meadows is an open, gently rolling clearing on the crest of the Blue Ridge, with the Byrd Visitor Center’s plate glass on one side and grass, shrubs and wet fens on the other. The Park Service says the exact reasons the meadow exists remain unclear; it now keeps it open with prescribed fire. Height is the point. At an elevation of 1,076 m, summer afternoons average about 25 °C and nights about 15 °C, and the Park Service warns that dense fog can form on any day of the year. Winter is real: frost on about 120 nights a year, snow on the ground on about 80 days, and rain in the valley can arrive up here as ice. Deer graze the edges; in early morning black bears are sometimes seen around the meadow, which they often strip of ripe berries before hikers arrive.",
+  "whyDistinct": "Air cools as it rises, and Big Meadows sits more than 800 m above the Page Valley. NOAA’s 1991–2020 normals show the effect: a July normal high of about 24 °C at the Big Meadows station, against about 30 °C at the Luray 5 E station, at an elevation of about 427 m on the valley side. Air forced up over the ridge also cools, and when it is moist it can condense into fog on the crest; the Park Service warns that dense fog is possible on any day. What sets the meadow apart from the forested crest on either side is ground rather than climate: an unusual treeless opening with mafic fens on greenstone, which the Park Service keeps open with fire.",
   "climate": {
    "tempHighC": [
     3.2,
@@ -71,128 +70,1139 @@
    "annualPrecipMm": 1524.2,
    "frostFreeDays": 169,
    "gdd10": 1460,
-   "hardinessZone": "TODO (USDA 2023 map, cited)",
+   "hardinessZone": "6b",
    "diurnalSummerC": 11.3,
    "diurnalWinterC": 10.2
   },
   "soil": {
-   "texture": "TODO",
-   "drainage": "TODO",
+   "texture": "Moderately deep, medium-textured upland soils weathered from Catoctin greenstone, with saturated fen soils in the meadow’s wet ground; no soil series confirmed",
+   "drainage": "moderate",
    "phRange": [
-    0,
-    0
+    5.0,
+    6.5
    ],
-   "waterHolding": "TODO",
-   "notes": "TODO"
+   "waterHolding": "moderate",
+   "notes": "The Park Service says comprehensive soil information for the park is lacking; its Forest Service summary describes moderately deep, medium-textured soils, with Rhodudults over mafic rock. The meadow’s fens sit on soils weathered from Catoctin metabasalt. A federal vegetation classification describes the fen soils as strongly to slightly acidic; the pH range is an editor’s estimate, not a published survey figure."
   },
   "growability": {
-   "score": 0,
-   "hardinessZone": "TODO",
-   "growsWell": [],
-   "tricky": [],
-   "orchard": "TODO",
-   "homeGarden": "TODO"
+   "score": 38,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Blueberries and blackberries, which ripen wild in the meadow",
+    "Kale, cabbage, broccoli, turnips and mustard as fall crops, which Virginia Cooperative Extension says withstand light frosts",
+    "Spinach, which Extension lists among cool-season crops that can withstand some cold",
+    "Apples, which mountain families once grew in orchards whose trees still stand in the park"
+   ],
+   "tricky": [
+    "Cauliflower in spring, which Extension says does poorly in mountain areas because it cannot mature before cool weather ends",
+    "Long-season Chinese cabbage in spring, for the same reason",
+    "Long-season warm crops such as melons, in the editor’s reading of only about 1,390 growing degree-days (base 10 °C)",
+    "Plants rated only for zone 7a or warmer"
+   ],
+   "orchard": "Mountain families once kept orchards on land that is now park, and clusters of their apple trees survive along trails; in the editor’s reading, about 170 frost-free days and frost on about 120 nights make blossom frost a steady risk at this height.",
+   "homeGarden": "No one gardens at the meadow itself, which is federal parkland. On comparable crest ground the 2023 USDA map’s zone 6b applies, and Extension’s cool-season crops in spring and fall suit the short mountain season best."
   },
   "risks": {
    "wildfire": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The Quaker Run Fire of autumn 2023, contained on 17 November, burned about 1,590 ha, about 280 ha of it inside the park, and closed trails around Rapidan Camp; the park now burns part of the meadow under prescription to reduce wildfire potential."
    },
    "flood": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "worsening",
+    "note": "On the crest water drains away quickly, but the June 1995 storm sent the Rapidan River below to a major flood crest at Culpeper, and EPA reports that rain in very heavy Southeastern storms rose 27% from 1958 to 2012."
    },
    "drought": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "low",
+    "trend": "mixed",
+    "note": "Rain averages about 90–165 mm in every month, though the drought of 1930 devastated apple and peach crops and killed many fruit trees in these mountains."
    },
    "extremeHeat": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-low",
+    "trend": "worsening",
+    "note": "The station-corrected record averages well under one day a year above 35 °C and about three nights above 20 °C; the station’s highest reading, 35.0 °C, came on 24 July 1991."
    },
    "extremeCold": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −20 °C in the station-corrected record, frost comes on about 120 nights, and the Big Meadows station recorded −32.2 °C on 18 January 1994."
    },
    "smoke": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "In November 2023 the park warned of smoky conditions from several Virginia wildfires; ozone, sulfur and visibility measured at the monitoring station near Big Meadows are improving, the Park Service says."
    },
    "storm": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "The Park Service says occasional major snow or ice storms damage trees and that Skyline Drive can close for days; Big Meadows set Virginia’s greatest 24-hour snowfall in 1962."
    },
    "landslide": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "A June 1995 storm triggered hundreds of rock, debris and soil slides on Madison County’s steep east-flank slopes, USGS reports; in the editor’s reading the meadow itself, on the gentler crest, is far less exposed."
    },
    "coastal": {
-    "level": "TODO",
-    "trend": "TODO",
-    "note": "TODO"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland on the Blue Ridge crest; no coastal exposure."
    }
   },
-  "nearbyContrasts": [],
+  "nearbyContrasts": [
+   {
+    "label": "Luray, VA",
+    "note": "The Page County seat lies at an elevation of 263 m in the valley about 16 km north-northwest, home to Luray Caverns, with the park’s headquarters just east of town. The Luray 5 E station’s 1991–2020 July normal high is about 30 °C, some 6 °C above the Big Meadows station."
+   },
+   {
+    "placeId": "canaan-valley-wv",
+    "label": "Canaan Valley, WV",
+    "note": "A high valley floor at an elevation of about 980 m, about 105 km away in West Virginia: barely 100 m lower than Big Meadows yet colder, because chilled air pools there. The atlas record gives about 146 frost-free days there against about 170 here."
+   },
+   {
+    "label": "Skyland, VA",
+    "note": "About 9 km north-northeast in a straight line, on Skyline Drive, the resort George Freeman Pollock opened in 1895 stands at an elevation of about 1,120 m, at what later became the highest point of the drive."
+   }
+  ],
   "scores": {
-   "hiddenGem": 0,
-   "microclimateUniqueness": 0,
-   "comfort": 0,
-   "resilience": 0,
-   "growability": 0,
-   "tradeoff": 0
+   "hiddenGem": 28,
+   "microclimateUniqueness": 74,
+   "comfort": 66,
+   "resilience": 60,
+   "growability": 38,
+   "tradeoff": 62
   },
-  "settlementsWithinZone": [],
-  "thingsToDo": [],
+  "settlementsWithinZone": [
+   {
+    "name": "Big Meadows",
+    "role": "resort",
+    "note": "Park developed area at Skyline Drive mile 51 with the Byrd Visitor Center, Big Meadows Lodge and cabins, a wayside, and a campground of about 200 sites."
+   },
+   {
+    "name": "Skyland",
+    "role": "resort",
+    "note": "Opened in 1895 as Stony Man Camp by George Freeman Pollock; its lodging was expanded rather than removed when the park was created."
+   },
+   {
+    "name": "Stanley",
+    "role": "town",
+    "population": "1,703 (2020)",
+    "note": "Page County town about 8 km northwest of Big Meadows, at an elevation of 331 m in the valley below the crest."
+   },
+   {
+    "name": "Luray",
+    "role": "hub",
+    "population": "4,831 (2020)",
+    "note": "Largest town and county seat of Page County, about 16 km north-northwest; the park’s headquarters are just east of town."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Dark Hollow Falls",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "From mile 50.7 near the Byrd Visitor Center, a trail of about 1.1 km follows Hogcamp Branch down to a cascade about 21 m high; steep on the return, and no dogs allowed."
+   },
+   {
+    "label": "Lewis Falls",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A round trip of about 3 km from near mile 51.4, just south of Big Meadows, to falls about 25 m high."
+   },
+   {
+    "label": "Rapidan Camp (Camp Hoover)",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Herbert and Lou Henry Hoover’s 1929–1933 retreat, reached by a round trip of about 6.6 km on the Mill Prong Trail from Milam Gap (mile 52.8), or by NPS guided van trips from the Byrd Center."
+   },
+   {
+    "label": "Blackrock summit",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The highest point at Big Meadows, near Big Meadows Lodge and about 0.5 km from the main campground, with a view over the Shenandoah Valley."
+   },
+   {
+    "label": "Night sky over the meadow",
+    "kind": "stargazing",
+    "season": "summer",
+    "note": "The Park Service lists stargazing among the reasons to visit the open meadow, where the sky is not screened by forest."
+   },
+   {
+    "label": "Wildlife at the meadow edge",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "White-tailed deer graze around the campground and meadow; black bears are sometimes seen at the edges on early mornings, especially when berries ripen."
+   },
+   {
+    "label": "Hawksbill summit",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "The park’s highest point, 1,234 m, about 5 km northeast, with a stone observation platform reached by a short hike from Upper Hawksbill parking."
+   }
+  ],
   "liveSignals": {
-   "costPressure": 0,
-   "accessFriction": 0,
-   "note": "TODO",
-   "sources": []
+   "costPressure": 32,
+   "accessFriction": 72,
+   "note": "There is no private housing at Big Meadows: stays are concession lodge rooms, cabins and campsites, and the nearest homes are in Page Valley towns such as Stanley and Luray, while Skyline Drive, the only public road through the park, closes in snow and ice.",
+   "sources": [
+    {
+     "label": "NPS — Shenandoah lodging (Big Meadows Lodge, concessionaire)",
+     "url": "https://www.nps.gov/shen/planyourvisit/lodging.htm"
+    },
+    {
+     "label": "NPS — Operating dates and hours (Skyline Drive closures, seasonal facilities)",
+     "url": "https://www.nps.gov/shen/planyourvisit/hours.htm"
+    },
+    {
+     "label": "Wikipedia — Stanley, Virginia (2020 census)",
+     "url": "https://en.wikipedia.org/wiki/Stanley,_Virginia"
+    }
+   ]
   },
-  "relocationFit": [],
-  "travelFit": [],
-  "whoWouldLove": "TODO",
-  "whoMightNot": "TODO",
+  "relocationFit": [
+   "no private land",
+   "seasonal park work",
+   "valley-town base",
+   "summer volunteering"
+  ],
+  "travelFit": [
+   "summer cool-down",
+   "waterfall hikes",
+   "stargazing",
+   "wildlife watching",
+   "presidential history"
+  ],
+  "whoWouldLove": "Hikers, birders and stargazers who want cool summer nights, open sky and waterfalls within walking distance, and anyone curious about Hoover’s retreat, the Civilian Conservation Corps and the families displaced to make the park.",
+  "whoMightNot": "Anyone hoping to settle: there is no private land, most services close from late November to March, cell coverage is unreliable, and snow, ice and road closures can cut the crest off for days.",
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "TODO",
+  "feel": "Cool, damp and bright by turns. Summer afternoons near 25 °C and nights near 15 °C make the crest a refuge from lowland heat, but the same height brings frost on about 120 nights, fog at any hour and winters that close the road.",
   "seasons": {
-   "winter": "TODO",
-   "spring": "TODO",
-   "summer": "TODO",
-   "autumn": "TODO"
+   "winter": "Afternoons near 4 °C and nights near −5 °C, with snow on the ground on about 80 days. What falls as rain in the valley can arrive up here as ice and snow, the Park Service says; Skyline Drive closes in snow or ice, and the Park Service says reopening can take crews several days.",
+   "spring": "Afternoons climb from about 10 °C in March to 19 °C in May and nights from about −2 °C to 9 °C, with about 375 mm of rain. Most park facilities begin opening in March, and the crest’s frost-free season lasts only about 170 days.",
+   "summer": "Afternoons near 25 °C and nights near 15 °C, with only about three nights a year above 20 °C. Summer is the wettest season, about 455 mm, and the Park Service warns that dense fog is possible on Skyline Drive on any day of the year.",
+   "autumn": "Afternoons ease from about 22 °C in September to 10 °C in November, nights from 12 °C to near 0 °C. Thunderstorms peak in September, by the Park Service’s account, and after leaf fall the cooler, clearer air opens views to the valley."
   },
-  "travelerFit": "TODO",
-  "residentFit": "TODO",
-  "texture": "TODO"
+  "travelerFit": "Visitors come to escape lowland heat, walk to Dark Hollow and Lewis falls, visit Hoover’s Rapidan Camp, watch deer and bears at the meadow’s edge and look at stars from open grass; most services run from March to late November.",
+  "residentFit": "Nobody buys a home here, because Big Meadows lies inside a national park. It suits seasonal park and concession staff and volunteers, or people in Page Valley towns such as Stanley and Luray who want the crest within reach.",
+  "texture": "The height that cools summer also isolates winter. Skyline Drive can close for days after snow or ice, cell coverage is unreliable, the park has a single gas station, at Big Meadows, and most facilities close from late November until March."
  },
  "profile": {
-  "citations": [],
-  "confidenceNotes": "TODO",
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Big Meadows station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Big Meadows, VA (USC00440720), monthly maximum temperature",
+    "kind": "noaa",
+    "note": "July normal high about 23.8 °C; station at an elevation of 1,079 m.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00440720&format=csv&dataTypes=MLY-TMAX-NORMAL"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Luray 5 E, VA (USC00445096), monthly maximum temperature",
+    "kind": "noaa",
+    "note": "July normal high about 29.7 °C; station at an elevation of about 427 m.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00445096&format=csv&dataTypes=MLY-TMAX-NORMAL"
+   },
+   {
+    "label": "NPS — Shenandoah National Park weather (Big Meadows temperatures, precipitation and snow)",
+    "kind": "other",
+    "url": "https://www.nps.gov/shen/learn/nature/weather.htm"
+   },
+   {
+    "label": "NPS — Winter in Shenandoah (road closures, ice, valley contrast)",
+    "kind": "other",
+    "url": "https://www.nps.gov/shen/planyourvisit/winter.htm"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Virginia",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/VA300_HS.png",
+    "note": "The crest near Big Meadows reads mostly zone 6b, with small 6a patches."
+   },
+   {
+    "label": "USGS — Debris-flow hazards in areas affected by the June 27, 1995, storm in Madison County, Virginia",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/debris-flow-hazards-areas-affected-june-27-1995-storm-madison-county-virginia"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Virginia (August 2016)",
+    "kind": "epa",
+    "url": "https://archive.epa.gov/epa/production/files/2016-08/documents/climate-change-va.pdf"
+   },
+   {
+    "label": "NPS — Big Meadows Cultural Landscape",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/big-meadows-300117.htm"
+   },
+   {
+    "label": "NPS — Wetlands, marshes and swamps of Shenandoah (Big Meadows mafic fens)",
+    "kind": "other",
+    "url": "https://www.nps.gov/shen/learn/nature/wetlands.htm"
+   },
+   {
+    "label": "NPS — Quaker Run Fire information (November 2023)",
+    "kind": "other",
+    "url": "https://www.nps.gov/shen/planyourvisit/quaker-run-fire-information.htm"
+   },
+   {
+    "label": "Wikipedia — Big Meadows (station records and snowstorms)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_Meadows"
+   },
+   {
+    "label": "NPS — Shenandoah frequently asked questions (dense fog possible any day)",
+    "kind": "other",
+    "url": "https://www.nps.gov/shen/faqs.htm"
+   },
+   {
+    "label": "NPS — Big Meadows (exact reasons for the meadow remain unclear; stargazing)",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/big-meadows.htm"
+   },
+   {
+    "label": "NPS — Shenandoah plans prescribed burn in Big Meadows (17 November 2025)",
+    "kind": "other",
+    "url": "https://www.nps.gov/shen/learn/news/shenandoah-national-park-plans-prescribed-burn-in-big-meadows.htm"
+   },
+   {
+    "label": "NPS — Operating dates and hours (only public road, seasonal facilities, one gas station)",
+    "kind": "other",
+    "url": "https://www.nps.gov/shen/planyourvisit/hours.htm"
+   },
+   {
+    "label": "NPS — Shenandoah lodging (concessionaire, Big Meadows Lodge)",
+    "kind": "other",
+    "url": "https://www.nps.gov/shen/planyourvisit/lodging.htm"
+   },
+   {
+    "label": "NPS — Shenandoah soils",
+    "kind": "other",
+    "url": "https://www.nps.gov/shen/learn/nature/soils.htm"
+   },
+   {
+    "label": "NPS — Shenandoah air quality (monitoring station near Big Meadows)",
+    "kind": "other",
+    "url": "https://www.nps.gov/shen/learn/nature/airquality.htm"
+   },
+   {
+    "label": "NPS — People of Shenandoah (9,000 years; settlers; orchards)",
+    "kind": "other",
+    "url": "https://www.nps.gov/shen/learn/historyculture/people.htm"
+   },
+   {
+    "label": "NPS — Native Americans in the Shenandoah Valley (Iroquois; 1722 Treaty of Albany)",
+    "kind": "other",
+    "url": "https://www.nps.gov/articles/000/native-americans-in-the-shenandoah-valley.htm"
+   },
+   {
+    "label": "NWS Middle Atlantic River Forecast Center — Flood event of 27–30 June 1995",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/marfc/Flood_Events_2016/1995/Jun27-30%2C1995.pdf"
+   },
+   {
+    "label": "Wikipedia — Shenandoah National Park (history, trails, Küchler vegetation, Köppen)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shenandoah_National_Park"
+   },
+   {
+    "label": "Wikipedia — Hawksbill Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hawksbill_Mountain"
+   },
+   {
+    "label": "Wikipedia — Luray, Virginia (2020 census; Luray 5 E normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Luray,_Virginia"
+   },
+   {
+    "label": "Wikipedia — Stanley, Virginia (2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stanley,_Virginia"
+   },
+   {
+    "label": "Wikipedia — Skyland Resort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Skyland_Resort"
+   },
+   {
+    "label": "Wikipedia — Rapidan Camp",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rapidan_Camp"
+   },
+   {
+    "label": "USGS — US National Vegetation Classification, Northern Blue Ridge Mafic Fen (Big Meadows; Catoctin metabasalt; acidic soils)",
+    "kind": "usgs",
+    "url": "https://www1.usgs.gov/csas/nvcs/unitDetails/738585"
+   },
+   {
+    "label": "Virginia Cooperative Extension — Fall Vegetable Gardening (426-334)",
+    "kind": "academic",
+    "url": "https://pubs.ext.vt.edu/426/426-334/426-334.html"
+   },
+   {
+    "label": "Visit Skyline Drive — Fog ocean (orographic and valley fog)",
+    "kind": "other",
+    "url": "https://visitskylinedrive.org/discover-skyline-drive/top-10/fog-ocean/"
+   },
+   {
+    "label": "Wikimedia Commons — View southeast across Big Meadows (Famartin, CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:2016-10-25_10_31_25_View_southeast_across_Big_Meadows_from_Shenandoah_National_Park%27s_Skyline_Drive_in_Madison_County,_Virginia.jpg"
+   }
+  ],
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, corrected to the Big Meadows cooperative station (GHCN-Daily USC00440720, 0.1 km away, 11 overlapping years, below the usual 15); the grid cell is 7 m above the site. Station normals quoted are NOAA 1991–2020. The hardiness zone, 6b, is read from the USDA 2023 state map, where the crest near Big Meadows shows small 6a patches, and matches the record’s coldest night of an average year, about −20 °C. Soil pH, risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "TODO",
-   "outlook2100": "TODO",
-   "keyShifts": [],
-   "resilienceNote": "TODO"
+   "outlook2050": "EPA reports that most of Virginia warmed by about 0.6 °C in the last century, the west less than the east, and expects more hot days and heavier rainstorms. Big Meadows’ 1996–2025 summer afternoons already average about 0.6 °C warmer than the 1991–2020 mean; no downscaled projection has been loaded for this place.",
+   "outlook2100": "EPA expects about 20–40 days a year above 35 °C across the southeastern half of Virginia within about seventy years, against about 10 now. The crest averages well under one such day today, so in the editor’s reading it should stay a cool refuge, though the balance of snow, rain and ice in winter is uncertain.",
+   "keyShifts": [
+    {
+     "variable": "Heavy rainstorms",
+     "direction": "up",
+     "note": "EPA reports that rain in very heavy Southeastern storms rose 27% from 1958 to 2012 and expects the trend to continue; the 1995 debris flows show what intense rain does to the flanks."
+    },
+    {
+     "variable": "Summer afternoon warmth",
+     "direction": "up",
+     "note": "The station-corrected record’s 1996–2025 summer highs average about 0.6 °C above the 1991–2020 mean."
+    },
+    {
+     "variable": "Ozone and haze",
+     "direction": "mixed",
+     "note": "The Park Service reports ozone, sulfur and visibility improving at the station near Big Meadows, but EPA says warmer temperatures can increase ground-level ozone."
+    }
+   ],
+   "resilienceNote": "In the editor’s reading the cooling comes from height, more than 800 m above the valley, and will persist as the region warms; the vulnerabilities are fire on dry slopes, debris flows on the steep flanks after extreme rain, and ice storms on the forest."
   },
-  "deepSections": []
+  "deepSections": [
+   {
+    "id": "six-degrees-above-the-valley",
+    "title": "Six degrees above the valley",
+    "paragraphs": [
+     "The Park Service’s summary is blunt: the mountain is usually about 5.5 °C cooler than the valley below, and July maximum temperatures at Big Meadows average about 6 °C below the park’s lowland areas. NOAA’s 1991–2020 normals agree. The Big Meadows cooperative station has a July normal high of about 24 °C; the Luray 5 E station, at an elevation of about 427 m on the valley side, has about 30 °C.",
+     "Height does more than cool. Air pushed up and over the ridge expands and cools, and when it is moist it can condense into cloud, so the crest may sit in fog while the valleys are clear; on other mornings fog fills the valleys and leaves the summits in sun. The Park Service warns that dense fog is possible on any day of the year, and that rain in the valley can fall on the mountain as ice and snow."
+    ]
+   },
+   {
+    "id": "snow-ice-and-the-1995-storm",
+    "title": "Snow, ice and the storm of 1995",
+    "paragraphs": [
+     "The Big Meadows station averaged about 93 cm of snowfall a year in 1981–2010, and its record holds Virginia’s extremes: during the Ash Wednesday Storm of 1962 it measured about 84 cm in 24 hours, the state’s greatest, and about 107 cm for the storm, and in the Blizzard of 1996 about 119 cm, the state’s greatest storm total. The Park Service says snow and ice usually melt quickly, but occasional major snow or ice storms do considerable damage to trees.",
+     "Rain is the sharper hazard for the slopes below. On 27 June 1995 a severe storm over Madison County, on the eastern flank of the Blue Ridge, dropped more than 500 mm of rain in 12 hours at high elevations, the National Weather Service says, and triggered hundreds of rock, debris and soil slides; USGS reports that most turned into debris flows that damaged structures, roads, utilities, livestock and crops. The Rapidan River, which forms at Hoover’s camp below Big Meadows, reached a major flood crest downstream at Culpeper, and EPA expects heavy rainstorms to keep intensifying."
+    ]
+   },
+   {
+    "id": "keeping-the-meadow-open",
+    "title": "Keeping the meadow open",
+    "paragraphs": [
+     "The Park Service says the exact reasons for the meadow’s existence remain unclear. It is the park’s most visible and studied wetland: two mafic fens hold globally rare plant communities believed to be endemic to the park, along with eight plants rare in Virginia, and a rare snake, a rare insect and several salamanders and birds live in its wet ground. Its cultural landscape plan calls restoring the meadow’s former extent impractical.",
+     "Fire now helps keep it open. The park burns part of the meadow across from the Byrd Visitor Center to keep the vista open and reduce wildfire potential by stopping small trees and shrubs from encroaching; about 59 ha were planned for 17 November 2025. Uncontrolled fire comes too: the Quaker Run Fire of autumn 2023 burned about 1,590 ha in all, about 280 ha of it inside the park, and closed trails around Rapidan Camp."
+    ]
+   }
+  ]
  },
  "history": {
-  "history": [],
-  "deepTitle": "TODO",
-  "deep": []
+  "why": "Big Meadows feels different because height and openness work together. At an elevation of 1,076 m the crest sits more than 800 m above the Page Valley, and air cools as it rises, so the Park Service puts July afternoons here about 6 °C below the park’s lowlands. Moist air forced over the ridge condenses into fog, and in winter valley rain can arrive as ice. The meadow is the other half: an unusual treeless opening on the crest, with fens on greenstone soils, whose origin the Park Service calls unclear and which it now keeps open with prescribed fire, so sun, wind and night chill reach the ground unscreened.",
+  "history": [
+   "People have lived in the Blue Ridge for at least 9,000 years, the Park Service says, hunting and gathering game, fruit, nuts and berries on the upland slopes, while permanent villages stood lower in the Piedmont and the Shenandoah Valley. By the 1600s the Iroquois dominated the valley as a hunting ground, and in the 1722 Treaty of Albany they and Virginia’s governor agreed on the Blue Ridge as the dividing line. European settlers reached the foothills by the 1750s.",
+   "Settlers worked upward in search of land to farm, graze and plant in orchards. In the mid and late 1800s buyers took the mountains for copper, lumber, tanning bark and mill water, and resorts such as Skyland sold the views. By the late 1920s, when the park was being planned, chestnut blight had killed about half the trees, and the drought of 1930 devastated the apple and peach harvests that had given mountain families seasonal paid work.",
+   "Shenandoah National Park was assembled from more than 5,000 parcels; evictions began in late 1933, and most of the families who resisted came from the central counties of Madison, Page and Rappahannock. About 40 people were allowed to live out their lives in the park. At Big Meadows a Civilian Conservation Corps camp of about 200 men built trails and facilities, and President Roosevelt dedicated the park there on 3 July 1936. Under segregation the concessionaire set aside Lewis Mountain, opened in 1939, for Black visitors, and park facilities were fully desegregated only in early 1950."
+  ],
+  "deepTitle": "Gliders and the CCC",
+  "deep": [
+   "Hoover wanted a retreat within about 160 km of Washington, at least 760 m above sea level to avoid mosquitoes, and near a good trout stream. In 1929 he chose a site a few kilometres below Big Meadows, where Mill Prong and Laurel Prong join to form the Rapidan River. Marines built thirteen buildings, including the cabin the family called the “Brown House”, and the camp is now restored to its 1930s configuration.",
+   "In the early 1930s Big Meadows was designated a national soaring site for the new sport of gliding, and the CCC built a runway and a temporary hangar in the meadow. The same crews ran a nursery at the meadow’s northeastern edge, growing native plants to stabilise cut and fill slopes, and they removed the dead chestnuts whose skeletons still stood behind the wayside in the late 1930s.",
+   "The concessionaire, the Virginia Sky-Line Company, opened Big Meadows Lodge and the wayside in 1939. Facilities closed for most of the Second World War, and in the Mission 66 building programme the Park Service added the Byrd Visitor Center, a split-level building with plate glass overlooking the meadow. The Big Meadows Site was listed on the National Register of Historic Places in 1985.",
+   "Interpretation changed too. In the 1990s the park surveyed the remains of mountain homesteads, and descendants of displaced families, organised as the Children of Shenandoah, pressed for a more balanced story; questionable displays were removed, and hikes and tours now explain the social history of the people who left."
+  ]
  },
  "hero": {
-  "file": "TODO",
-  "alt": "TODO"
+  "file": "2016-10-25 10 31 25 View southeast across Big Meadows from Shenandoah National Park's Skyline Drive in Madison County, Virginia.jpg",
+  "alt": "View southeast across Big Meadows from Shenandoah National Park’s Skyline Drive in Madison County, Virginia"
+ },
+ "verification": {
+  "checkedOn": "2026-12-09",
+  "claims": [
+   {
+    "field": "place.summaryImmersive / experience.seasons.summer",
+    "claim": "Summer afternoons about 25 °C, nights about 15 °C; summer about 455 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 25, meanLowC 14.5, precipMm 452.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 4 °C, nights near −5 °C, snow on the ground on about 80 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 4.5, meanLowC −5.2; snowpackDays 82.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March afternoons about 10 °C to May 19 °C; nights −2 °C to 9 °C; about 375 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 9.6, May 19.4; lowC Mar −2.1, May 8.6; spring precipMm 375.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September afternoons about 22 °C to November 10 °C; nights 12 °C to near 0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Sep 21.6, Nov 10.2; lowC Sep 11.5, Nov 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel / risks",
+    "claim": "Frost on about 120 nights; about 170 frost-free days; about 3 nights above 20 °C; 0.3 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 121.3; frostFreeDays 170; nightsAbove20C 3.1; daysAbove35C 0.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold / drought",
+    "claim": "Coldest night of an average year about −20 °C; months 90–165 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC −19.8; precipMm min 91.3, max 163.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.tricky / profile.climateChange",
+    "claim": "About 1,390 growing degree-days; summer highs 0.6 °C above 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 1392; jjaHighDeltaC 0.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb: coldest month mean below 0 °C, warmest below 22 °C, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 2.9 low −6.5 (mean −1.8); Jul high 26.1 low 15.5 (mean 20.8); every month above 90 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.municipality / reliefContext",
+    "claim": "Big Meadows in Madison and Page counties at Skyline Drive milepost 51",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Meadows",
+    "quote": "Big Meadows is a recreational area of the Shenandoah National Park in Madison County and Page County … located on the Skyline Drive at Milepost 51",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "1962 Ash Wednesday Storm 33 in (about 84 cm) in 24 h, 42 in storm; 1996 blizzard 47 in",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Meadows",
+    "quote": "Big Meadows recorded Virginia's greatest 24-hour snowfall with 33 inches … In the Blizzard of 1996 … 47 inches",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Annual snowfall about 93 cm, 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Meadows",
+    "quote": "Average snowfall inches (cm) … 36.5 (93.01) … snow/snow days/snow depth 1981–2010",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat / extremeCold",
+    "claim": "Record 35.0 °C on 24 July 1991; −32.2 °C on 18 January 1994",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Meadows",
+    "quote": "hottest temperature recorded in Big Meadows was 95 °F (35.0 °C) on July 24, 1991 … −26 °F (−32.2 °C) on January 18, 1994",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Blackrock summit 0.5 km from main campground, by the lodge, highest point at Big Meadows",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Meadows",
+    "quote": "Blackrock Mountain is located 0.3 mile (0.5 km) from the main campground and adjacent to the Big Meadows Lodge. It is the highest point",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / thingsToDo[5] / growsWell",
+    "claim": "Blueberries and blackberries; bears forage berries; seen at meadow edges early",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Meadows",
+    "quote": "looking for blueberries and blackberries. Usually, bears have already foraged the ripe berries before hikers arrive",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Campground of about 200 sites",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Meadows",
+    "quote": "Big Meadows Wayside has a campground with some 200 lots",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Big Meadows Site on the National Register in 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Meadows",
+    "quote": "Big Meadows Site was added to the National Register of Historic Places in 1985",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Rapidan Camp, Hoover’s 1929–1933 retreat, restored to its 1930s configuration",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Meadows",
+    "quote": "fishing retreat of President Herbert Hoover from 1929–1933, which is now restored to its 1930s configuration",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / thingsToDo[6] / biome",
+    "claim": "Hawksbill 1,234 m, highest in park; balsam fir; stone platform; Upper Hawksbill parking",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hawksbill_Mountain",
+    "quote": "highest point in Shenandoah National Park … one of the few places … where one can find balsam fir",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext / settlements[3]",
+    "claim": "Luray at 263 m, county seat, population 4,831 (2020), headquarters just east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Luray,_Virginia",
+    "quote": "Luray is the largest town and county seat of Page County … Luray had a population of 4,831 at the 2020 census",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Stanley population 1,703 (2020), elevation 331 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stanley,_Virginia",
+    "quote": "As of the 2020 census, Stanley had a population of 1,703 … 1,086 ft (331 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[2] / settlements[1]",
+    "claim": "Skyland opened 1895 as Stony Man Camp by Pollock at about 1,120 m; accommodations expanded",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Skyland_Resort",
+    "quote": "originally called Stony Man Camp, was built in 1895 at what later became the highest point on the Skyline Drive … 3,680 feet",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Hoover’s criteria: 100 mi, 2,500 ft, trout stream; Mill and Laurel prongs; Marines built thirteen buildings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rapidan_Camp",
+    "quote": "within 100 miles (160 km) of Washington, D.C., at least 2,500 feet (760 m) above sea level to avoid mosquitoes",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Küchler Appalachian oak (104) within eastern hardwood forest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shenandoah_National_Park",
+    "quote": "Kuchler's potential natural vegetation type for the park is Appalachian oak (104) within an eastern hardwood forest",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Dark Hollow Falls from mile 50.7, 1.1 km, 21 m cascade, steep, no dogs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shenandoah_National_Park",
+    "quote": "Dark Hollow Falls Trail leads downhill beside Hogcamp Branch to Dark Hollow Falls, a 70 ft (21 m) cascade … 0.7 mi (1.1 km)",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Lewis Falls 25 m, mile 51.4, 3 km round trip",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shenandoah_National_Park",
+    "quote": "Lewis Falls 81 ft (25 m) Mile 51.4, parking lot just south of Big Meadows … 2 mile (3 km) round trip hike",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Mill Prong Trail from Milam Gap mile 52.8, 6.6 km round trip; van trips from Byrd Center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shenandoah_National_Park",
+    "quote": "accessed by a 4.1-mile (6.6 km) round-trip hike on Mill Prong Trail, which begins on the Skyline Drive at Milam Gap (Mile 52.8)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1] / risks.drought",
+    "claim": "Chestnut blight about half the trees; drought of 1930 devastated apple and peach crops",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shenandoah_National_Park",
+    "quote": "the drought of 1930 devastated those crops and killed many fruit trees",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "More than 5,000 parcels; central counties; evictions from late 1933; about 40 allowed to stay; opened 3 July 1936",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shenandoah_National_Park",
+    "quote": "Most of the reluctant families came from the park's central counties (Madison, Page, and Rappahannock)",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Lewis Mountain separate facility opened 1939; desegregation complete early 1950",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shenandoah_National_Park",
+    "quote": "a separate facility for African Americans at Lewis Mountain … The site opened in 1939 … by early 1950, the mandate was fully accomplished",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Survey of Rural Mountain Settlement; Children of Shenandoah; displays removed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shenandoah_National_Park",
+    "quote": "agitation from a descendant's organization known as the Children of Shenandoah, which resulted in the removal of questionable interpretive displays",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryShort / whyDistinct / history.why",
+    "claim": "July maximums about 6 °C cooler at Big Meadows than the park’s lowlands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/learn/nature/weather.htm",
+    "quote": "Mean maximum daily temperatures in July average about 6 degrees C cooler at Big Meadows then in the lowland areas of the park",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Mountain usually 10 °F (about 5.5 °C) cooler than the valley",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/learn/nature/weather.htm",
+    "quote": "The mountains are usually 10 degrees cooler than the valley below",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Occasional major snow or ice storms damage trees",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/learn/nature/weather.htm",
+    "quote": "Occasional major snow or ice storms can cause considerable damage to the trees within the park",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Thunderstorms peak in September",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/learn/nature/weather.htm",
+    "quote": "Thunderstorms occur in all months of the year, with a maximum in September and minimum in February",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter / texture",
+    "claim": "Rain in valley can be ice and snow on mountain; reopening takes crews several days; cell coverage unreliable",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/planyourvisit/winter.htm",
+    "quote": "What comes down as rain in the valley below can be ice and snow on the mountain",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Leaf fall and cooler temperatures improve visibility",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/planyourvisit/winter.htm",
+    "quote": "As leaves fall off the trees and cooler temperatures improve visibility, the valley below and mountains beyond are more spectacular",
+    "via": "page"
+   },
+   {
+    "field": "experience.texture / liveSignals.note",
+    "claim": "Only public road; facilities open March to late November; one gas station",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/planyourvisit/hours.htm",
+    "quote": "Most facilities in Shenandoah begin opening in March and close by late November … There is only one gas station",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Lodging run by the park concessionaire; Big Meadows Lodge rooms and cabins",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/planyourvisit/lodging.htm",
+    "quote": "All lodging facilities in Shenandoah National Park are operated by Delaware North, the Park concessionaire",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.summer / summaryImmersive",
+    "claim": "Dense fog possible any day of the year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/faqs.htm",
+    "quote": "Dense fog is possible any day of the year at any time of the day",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive / thingsToDo[4]",
+    "claim": "Exact reasons for the meadow remain unclear; visitors stargaze",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/big-meadows.htm",
+    "quote": "While the exact reasons for its existence remain unclear, Big Meadows provides … opportunities for visitors to view wildlife, stargaze",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2] / summaryImmersive",
+    "claim": "Burn across from Byrd Visitor Center to keep vista open and reduce wildfire; about 145 acres (59 ha) on 17 November 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/learn/news/shenandoah-national-park-plans-prescribed-burn-in-big-meadows.htm",
+    "quote": "plan to burn approximately 145 acres of Big Meadows Monday, November 17, 2025",
+    "via": "page"
+   },
+   {
+    "field": "place.biome / profile.deepSections[2]",
+    "claim": "Two mafic fens, globally rare communities, eight state-rare plants, rare snake and insect",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/learn/nature/wetlands.htm",
+    "quote": "two Mafic Fens … contain globally rare plant communities believed to be endemic to the Park and support eight state rare plant species",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Soil information lacking; moderately deep, medium textured; Rhodudults over mafic rock",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/learn/nature/soils.htm",
+    "quote": "Rhodudults have formed over rocks with a high content of mafic minerals. Soils are generally moderately deep and medium textured",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.smoke / keyShifts[2]",
+    "claim": "Ozone, sulfur and visibility improving; monitoring station near Big Meadows",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/learn/nature/airquality.htm",
+    "quote": "Most parameters including ozone, sulfur, and visibility are showing improving trends",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0] / growability.orchard",
+    "claim": "9,000 years; upland hunting; settlers by 1750s; copper, lumber, bark, mill water; apple trees that were once orchards",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/learn/historyculture/people.htm",
+    "quote": "People have lived in the Blue Ridge Mountains for at least 9,000 years",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Iroquois dominated the Valley by the 1600s; 1722 Treaty of Albany",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/000/native-americans-in-the-shenandoah-valley.htm",
+    "quote": "In the 1722 Treaty of Albany, the Iroquois and Virginia Governor Spotswood agreed to use the Blue Ridge Mountains as the dividing line",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2] / history.deep[1–2]",
+    "claim": "CCC camp of about 200 men; Roosevelt dedicated park at Big Meadows 3 July 1936",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/big-meadows-300117.htm",
+    "quote": "On July 3, 1936, President Roosevelt dedicated the new national park at Big Meadows",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "National soaring site; runway and hangar; nursery at northeastern edge",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/big-meadows-300117.htm",
+    "quote": "Big Meadows was designated a national soaring, or gliding, site … The CCC constructed a runway and a temporary hangar",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2] / summaryImmersive",
+    "claim": "Lodge and Wayside 1939 by Virginia Sky-Line Company; Mission 66 Byrd Visitor Center with plate glass",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/big-meadows-300117.htm",
+    "quote": "The Visitor Center building was designed as a split-level structure with large plate glass windows overlooking the meadow",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Restoring the meadow to its former extent is impractical",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/articles/big-meadows-300117.htm",
+    "quote": "While it is impractical to restore the meadow to its former extent",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.wildfire / smoke",
+    "claim": "Quaker Run Fire 3,937 acres, about 700 inside the park; contained 17 November; smoke from several fires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/shen/planyourvisit/quaker-run-fire-information.htm",
+    "quote": "affected 3,937 acres on private, state, and federal lands. About 700 acres were within Shenandoah’s boundary",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.landslide / deepSections[1]",
+    "claim": "June 27, 1995 storm triggered hundreds of slides on Madison County hillsides, most became debris flows",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/publications/debris-flow-hazards-areas-affected-june-27-1995-storm-madison-county-virginia",
+    "quote": "A severe storm on June 27, 1995 triggered hundreds of rock, debris and soil slides from the steep hillsides of Madison County",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood / deepSections[1]",
+    "claim": "More than 500 mm in 12 hours at high elevations; Rapidan major flood at Culpeper",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/marfc/Flood_Events_2016/1995/Jun27-30%2C1995.pdf",
+    "quote": "Madison County experienced the most severe flooding with rainfall exceeding 20 inches in 12 hours at high elevations",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Big Meadows station July normal high 74.8 °F (about 23.8 °C), 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00440720&format=csv&dataTypes=MLY-TMAX-NORMAL",
+    "quote": "\"USC00440720\",\"07\",,\"    74.8\" (monthly maximum temperature normal)",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct / nearbyContrasts[0]",
+    "claim": "Luray 5 E July normal high 85.4 °F (about 29.7 °C), 1991–2020, station at 1,400 ft (about 427 m)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00445096&format=csv&dataTypes=MLY-TMAX-NORMAL",
+    "quote": "\"USC00445096\",\"07\",,\"    85.4\" (monthly maximum temperature normal)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Zone 6b on the 2023 USDA map at the crest near Big Meadows",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/VA300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Virginia; 6b −20.6 to −17.8 °C (map colour at the crest)",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Most of Virginia warmed about 1 °F; 20–40 days above 95 °F in southeastern half within seventy years",
+    "verdict": "supported",
+    "sourceUrl": "https://archive.epa.gov/epa/production/files/2016-08/documents/climate-change-va.pdf",
+    "quote": "temperatures are likely to rise above 95°F approximately 20 to 40 days per year in the southeastern half of Virginia",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood / keyShifts[0]",
+    "claim": "Very heavy storm precipitation up 27% in the Southeast, 1958–2012",
+    "verdict": "supported",
+    "sourceUrl": "https://archive.epa.gov/epa/production/files/2016-08/documents/climate-change-va.pdf",
+    "quote": "The amount of precipitation during very heavy storms increased by 27 percent between 1958 and 2012 in the Southeast",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Cauliflower and long-season Chinese cabbage fail in mountain areas in spring",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.ext.vt.edu/426/426-334/426-334.html",
+    "quote": "Cauliflower and long-season Chinese cabbage are two examples of crops that do not produce well in mountain areas in spring",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Kale, turnip, mustard, broccoli, cabbage withstand light frosts in fall",
+    "verdict": "supported",
+    "sourceUrl": "https://pubs.ext.vt.edu/426/426-334/426-334.html",
+    "quote": "Cool-season crops, such as kale, turnip, mustard, broccoli, and cabbage, grow well during the cool fall days and withstand light frosts",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes / biome",
+    "claim": "Fens on soils weathered from Catoctin metabasalt (greenstone), strongly to slightly acidic",
+    "verdict": "supported",
+    "sourceUrl": "https://www1.usgs.gov/csas/nvcs/unitDetails/738585",
+    "quote": "similar to a calcareous fen but occurs on soils weathered from Catoctin metabasalt (greenstone)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0] / whyDistinct",
+    "claim": "Moist air forced over the ridge cools and condenses into fog",
+    "verdict": "supported",
+    "sourceUrl": "https://visitskylinedrive.org/discover-skyline-drive/top-10/fog-ocean/",
+    "quote": "the mountain ridge causes fog because air has to rise over the ridge, cool, and condense if it is moist",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "Commons file, CC BY-SA 4.0, description names Big Meadows",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-10-25_10_31_25_View_southeast_across_Big_Meadows_from_Shenandoah_National_Park%27s_Skyline_Drive_in_Madison_County,_Virginia.jpg",
+    "quote": "View southeast across Big Meadows from Shenandoah National Park's Skyline Drive in Madison County, Virginia",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Canaan Valley about 146 frost-free days at 980 m",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "canaan-valley-wv frostFreeDays 146; authoredM 980",
+    "via": "datasheet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.archetypes",
+    "was": "[\"cloud-forest\"]",
+    "now": "[\"humidity-refuge\"]",
+    "why": "A cloud forest is a forest standing in cloud for much of the year; Big Meadows is a treeless meadow in Appalachian oak forest, and no source says it is in cloud for much of the year (the Park Service says only that dense fog is possible on any day). The datasheet’s July and August means (about 20–21 °C at about 72% humidity) imply dew points near 15 °C, lower than the valley’s; this tag is the editor’s inference from that record."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Skyline Drive comes out of the trees at mile 51 and the forest simply stops. Big Meadows is an open, gently rolling clearing on the crest of the Blue Ridge, with the Byrd Visitor Center’s plate glass on one side and grass, shrubs and wet fens on the other. The Park Service says the exact reasons the meadow exists remain unclear; it now keeps it open with prescribed fire. Height is the point. At an elevation of 1,076 m, summer afternoons average about 25 °C and nights about 15 °C, and moist air pushed over the ridge often condenses into fog. Winter is real: frost on about 120 nights a year, snow on the ground on about 80 days, and rain in the valley can arrive up here as ice. Deer graze the edges; in early morning black bears are sometimes seen around the meadow, which they often strip of ripe berries before hikers arrive.",
+    "now": "Skyline Drive comes out of the trees at mile 51 and the forest simply stops. Big Meadows is an open, gently rolling clearing on the crest of the Blue Ridge, with the Byrd Visitor Center’s plate glass on one side and grass, shrubs and wet fens on the other. The Park Service says the exact reasons the meadow exists remain unclear; it now keeps it open with prescribed fire. Height is the point. At an elevation of 1,076 m, summer afternoons average about 25 °C and nights about 15 °C, and the Park Service warns that dense fog can form on any day of the year. Winter is real: frost on about 120 nights a year, snow on the ground on about 80 days, and rain in the valley can arrive up here as ice. Deer graze the edges; in early morning black bears are sometimes seen around the meadow, which they often strip of ripe berries before hikers arrive.",
+    "why": "No source says fog forms “often” at the meadow; the Park Service FAQ says dense fog is possible any day of the year."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Air cools as it rises, and Big Meadows sits more than 800 m above the Page Valley. NOAA’s 1991–2020 normals show the effect: a July normal high of about 24 °C at the Big Meadows station, against about 30 °C at the Luray 5 E station, at an elevation of about 427 m on the valley side. The ridge also lifts passing air, so cloud and fog form on the crest itself. What sets the meadow apart from the forested crest on either side is ground rather than climate: an unusual treeless opening with mafic fens on greenstone, which the Park Service keeps open with fire.",
+    "now": "Air cools as it rises, and Big Meadows sits more than 800 m above the Page Valley. NOAA’s 1991–2020 normals show the effect: a July normal high of about 24 °C at the Big Meadows station, against about 30 °C at the Luray 5 E station, at an elevation of about 427 m on the valley side. Air forced up over the ridge also cools, and when it is moist it can condense into fog on the crest; the Park Service warns that dense fog is possible on any day. What sets the meadow apart from the forested crest on either side is ground rather than climate: an unusual treeless opening with mafic fens on greenstone, which the Park Service keeps open with fire.",
+    "why": "Stated as a mechanism that can happen, with the Park Service’s own wording, rather than as a constant local fact."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The Park Service says comprehensive soil information for the park is lacking; its Forest Service summary describes moderately deep, medium-textured soils, with Rhodudults over mafic rock. The meadow’s fens sit on soils weathered from Catoctin metabasalt. The pH range is an editor’s estimate, not a published survey figure.",
+    "now": "The Park Service says comprehensive soil information for the park is lacking; its Forest Service summary describes moderately deep, medium-textured soils, with Rhodudults over mafic rock. The meadow’s fens sit on soils weathered from Catoctin metabasalt. A federal vegetation classification describes the fen soils as strongly to slightly acidic; the pH range is an editor’s estimate, not a published survey figure.",
+    "why": "Added the one published acidity description found for the fen soils; the range itself remains an estimate."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "6a",
+    "now": "6b",
+    "why": "The 6a figure comes from Wikipedia, which cites the 2012 USDA map (average extreme minimum −21.7 °C). On the 2023 USDA Virginia map the crest at Big Meadows reads mostly 6b (−20.6 to −17.8 °C) with small 6a patches, and the datasheet’s coldest night of an average year, −19.8 °C, is also 6b."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "6a",
+    "now": "6b",
+    "why": "Same as growability.hardinessZone: 2023 USDA map and the datasheet both give 6b; 6a was the 2012 map."
+   },
+   {
+    "field": "place.growability.growsWell[2]",
+    "was": "Spinach, an Extension cool-season crop for spring or fall",
+    "now": "Spinach, which Extension lists among cool-season crops that can withstand some cold",
+    "why": "Extension’s fall-gardening page lists spinach among cool-season crops that withstand some cold; no opened source says spring or fall for spinach."
+   },
+   {
+    "field": "place.growability.tricky[3]",
+    "was": "Plants rated only for zone 6b or warmer",
+    "now": "Plants rated only for zone 7a or warmer",
+    "why": "Follows the corrected 2023 zone, 6b."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "No one gardens at the meadow itself, which is federal parkland. On comparable crest ground the 2023 USDA map’s zone 6a applies, and Extension’s cool-season crops in spring and fall suit the short mountain season best.",
+    "now": "No one gardens at the meadow itself, which is federal parkland. On comparable crest ground the 2023 USDA map’s zone 6b applies, and Extension’s cool-season crops in spring and fall suit the short mountain season best.",
+    "why": "2023 USDA map reads 6b at the crest near Big Meadows."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The Quaker Run Fire of November 2023 burned 3,937 acres (about 1,590 ha), about 280 ha of it inside the park, and closed trails around Rapidan Camp; the park now burns part of the meadow under prescription to reduce wildfire potential.",
+    "now": "The Quaker Run Fire of autumn 2023, contained on 17 November, burned about 1,590 ha, about 280 ha of it inside the park, and closed trails around Rapidan Camp; the park now burns part of the meadow under prescription to reduce wildfire potential.",
+    "why": "The acre figure was left unconverted, and the fire did not belong only to November: the park page gives containment on 17 November; no opened page gives its start date."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "On the crest water drains away quickly, but the June 1995 storm flooded the Rapidan valleys below, and EPA reports Southeastern heavy-rainstorm totals rose 27% from 1958 to 2012.",
+    "now": "On the crest water drains away quickly, but the June 1995 storm sent the Rapidan River below to a major flood crest at Culpeper, and EPA reports that rain in very heavy Southeastern storms rose 27% from 1958 to 2012.",
+    "why": "Gave the river and gauge the National Weather Service summary names, and EPA’s wording (very heavy storms) for the 27% figure."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "In November 2023 the park warned of smoky conditions from several Virginia wildfires; long-term ozone, sulfur and visibility measurements at the Big Meadows station are improving, the Park Service says.",
+    "now": "In November 2023 the park warned of smoky conditions from several Virginia wildfires; ozone, sulfur and visibility measured at the monitoring station near Big Meadows are improving, the Park Service says.",
+    "why": "The Park Service says the station is near Big Meadows and gives trends, not “long-term” measurements at the station itself."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "The Page County seat lies at an elevation of 263 m in the valley about 16 km north-northwest, home to Luray Caverns and the park headquarters. The Luray 5 E station’s 1991–2020 July normal high is about 30 °C, some 6 °C above the Big Meadows station.",
+    "now": "The Page County seat lies at an elevation of 263 m in the valley about 16 km north-northwest, home to Luray Caverns, with the park’s headquarters just east of town. The Luray 5 E station’s 1991–2020 July normal high is about 30 °C, some 6 °C above the Big Meadows station.",
+    "why": "Wikipedia places the park headquarters just east of the town, not in it."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 4 °C and nights near −5 °C, with snow on the ground on about 80 days. Height turns valley rain into ice and snow up here; Skyline Drive closes in snow or ice, and the Park Service says reopening can take crews several days.",
+    "now": "Afternoons near 4 °C and nights near −5 °C, with snow on the ground on about 80 days. What falls as rain in the valley can arrive up here as ice and snow, the Park Service says; Skyline Drive closes in snow or ice, and the Park Service says reopening can take crews several days.",
+    "why": "The Park Service says rain in the valley “can be” ice and snow on the mountain, not that it always is."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 25 °C and nights near 15 °C, with only about three nights a year above 20 °C. Summer is the wettest season, about 455 mm, and moist air lifted over the ridge often condenses into fog around the meadow.",
+    "now": "Afternoons near 25 °C and nights near 15 °C, with only about three nights a year above 20 °C. Summer is the wettest season, about 455 mm, and the Park Service warns that dense fog is possible on Skyline Drive on any day of the year.",
+    "why": "No source says fog is frequent “around the meadow”; replaced with the Park Service’s own warning."
+   },
+   {
+    "field": "profile.citations (NOAA notes)",
+    "was": "July normal high 74.8 °F (about 23.8 °C). / July normal high 85.4 °F (about 29.7 °C)",
+    "now": "July normal high about 23.8 °C / about 29.7 °C",
+    "why": "House rule: imperial figures converted to metric everywhere, including citation notes."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "EPA expects about 20–40 days a year above 35 °C across southeastern Virginia within seventy years, against about 10 now. The crest averages well under one such day today, so in the editor’s reading it should stay a cool refuge, though the balance of snow, rain and ice in winter is uncertain.",
+    "now": "EPA expects about 20–40 days a year above 35 °C across the southeastern half of Virginia within about seventy years, against about 10 now. The crest averages well under one such day today, so in the editor’s reading it should stay a cool refuge, though the balance of snow, rain and ice in winter is uncertain.",
+    "why": "EPA’s projection is for the southeastern half of the state."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "Southeastern heavy-rainstorm totals rose 27% from 1958 to 2012, and EPA expects the trend to continue; the 1995 debris flows show what intense rain does to the flanks.",
+    "now": "EPA reports that rain in very heavy Southeastern storms rose 27% from 1958 to 2012 and expects the trend to continue; the 1995 debris flows show what intense rain does to the flanks.",
+    "why": "EPA’s wording is “very heavy storms”, not all heavy rainstorms."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "The Park Service reports ozone, sulfur and visibility improving at Big Meadows, but EPA warns warmer temperatures make further ozone progress harder.",
+    "now": "The Park Service reports ozone, sulfur and visibility improving at the station near Big Meadows, but EPA says warmer temperatures can increase ground-level ozone.",
+    "why": "EPA’s Virginia page says warmer temperatures can increase ozone formation; it does not say progress gets harder."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, corrected to the Big Meadows cooperative station (GHCN-Daily USC00440720, 0.1 km away, 11 overlapping years, below the usual 15); the grid cell is 7 m above the site. Station normals quoted are NOAA 1991–2020. The hardiness zone is read from the USDA 2023 state map. Soil pH, risk levels and scores are editorial.",
+    "now": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, corrected to the Big Meadows cooperative station (GHCN-Daily USC00440720, 0.1 km away, 11 overlapping years, below the usual 15); the grid cell is 7 m above the site. Station normals quoted are NOAA 1991–2020. The hardiness zone, 6b, is read from the USDA 2023 state map, where the crest near Big Meadows shows small 6a patches, and matches the record’s coldest night of an average year, about −20 °C. Soil pH, risk levels and scores are editorial.",
+    "why": "Zone corrected from 6a (2012 map) to 6b."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Height does more than cool. Air pushed up and over the ridge expands and cools, and when it is moist it condenses into cloud, so the crest can sit in fog while the valleys are clear; on other mornings an inversion fills the valleys with fog and leaves the summits in sun. The Park Service warns that dense fog is possible on any day of the year, and that rain in the valley can fall on the mountain as ice and snow.",
+    "now": "Height does more than cool. Air pushed up and over the ridge expands and cools, and when it is moist it can condense into cloud, so the crest may sit in fog while the valleys are clear; on other mornings fog fills the valleys and leaves the summits in sun. The Park Service warns that dense fog is possible on any day of the year, and that rain in the valley can fall on the mountain as ice and snow.",
+    "why": "Orographic fog stated as a possibility (the only source is a Skyline Drive visitor site read as a search snippet), not a regular local fact."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The Big Meadows station’s 1991–2020 normal snowfall is about 93 cm a year, and the record holds Virginia’s extremes: during the Ash Wednesday Storm of 1962 it measured about 84 cm in 24 hours, the state’s greatest, and about 107 cm for the storm, and in the Blizzard of 1996 about 119 cm, the state’s greatest storm total. The Park Service says snow and ice usually melt quickly, but occasional major snow or ice storms do considerable damage to trees.",
+    "now": "The Big Meadows station averaged about 93 cm of snowfall a year in 1981–2010, and its record holds Virginia’s extremes: during the Ash Wednesday Storm of 1962 it measured about 84 cm in 24 hours, the state’s greatest, and about 107 cm for the storm, and in the Blizzard of 1996 about 119 cm, the state’s greatest storm total. The Park Service says snow and ice usually melt quickly, but occasional major snow or ice storms do considerable damage to trees.",
+    "why": "NOAA publishes no 1991–2020 snowfall normal for this station; the 36.5 in (about 93 cm) figure in the Wikipedia table is a 1981–2010 average."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Rain is the sharper hazard for the slopes below. On 27 June 1995 a severe storm over Madison County, on the eastern flank of the Blue Ridge, triggered hundreds of rock, debris and soil slides; USGS reports that most turned into debris flows that damaged structures, roads, utilities, livestock and crops. The area lies in the upper Rapidan basin, the same headwaters where Hoover built his camp, and EPA expects heavy rainstorms to keep intensifying.",
+    "now": "Rain is the sharper hazard for the slopes below. On 27 June 1995 a severe storm over Madison County, on the eastern flank of the Blue Ridge, dropped more than 500 mm of rain in 12 hours at high elevations, the National Weather Service says, and triggered hundreds of rock, debris and soil slides; USGS reports that most turned into debris flows that damaged structures, roads, utilities, livestock and crops. The Rapidan River, which forms at Hoover’s camp below Big Meadows, reached a major flood crest downstream at Culpeper, and EPA expects heavy rainstorms to keep intensifying.",
+    "why": "“The area lies in the upper Rapidan basin” had no opened source; replaced with the Weather Service’s rainfall and Rapidan flood crest."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "Fire now helps keep it open. The park burns part of the meadow across from the Byrd Visitor Center to keep the vista open and reduce wildfire potential by stopping small trees and shrubs from encroaching; about 59 ha were planned for 17 November 2025. Uncontrolled fire comes too: the Quaker Run Fire of November 2023 burned about 1,590 ha in all, about 280 ha of it inside the park, and closed trails around Rapidan Camp.",
+    "now": "Fire now helps keep it open. The park burns part of the meadow across from the Byrd Visitor Center to keep the vista open and reduce wildfire potential by stopping small trees and shrubs from encroaching; about 59 ha were planned for 17 November 2025. Uncontrolled fire comes too: the Quaker Run Fire of autumn 2023 burned about 1,590 ha in all, about 280 ha of it inside the park, and closed trails around Rapidan Camp.",
+    "why": "Only its containment date (17 November) is confirmed; the fire began before November."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Settlers worked upward in search of land to farm, graze and plant in orchards. In the mid and late 1800s buyers took the mountains for copper, lumber, tanning bark and mill water, and resorts such as Skyland sold the views. By the 1920s chestnut blight had killed about half the trees, and the drought of 1930 devastated the apple and peach harvests that had given mountain families seasonal paid work.",
+    "now": "Settlers worked upward in search of land to farm, graze and plant in orchards. In the mid and late 1800s buyers took the mountains for copper, lumber, tanning bark and mill water, and resorts such as Skyland sold the views. By the late 1920s, when the park was being planned, chestnut blight had killed about half the trees, and the drought of 1930 devastated the apple and peach harvests that had given mountain families seasonal paid work.",
+    "why": "Wikipedia gives the half-the-trees figure for the land at the time of park planning (late 1920s), not for the start of the decade."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Shenandoah National Park was assembled from more than 5,000 parcels, and evictions from late 1933 fell hardest on Madison, Page and Rappahannock counties; about 40 people were allowed to live out their lives in the park. At Big Meadows a Civilian Conservation Corps camp of about 200 men built trails and facilities, and President Roosevelt dedicated the park there on 3 July 1936. Black visitors could picnic and camp only at Lewis Mountain until desegregation officially came in 1950.",
+    "now": "Shenandoah National Park was assembled from more than 5,000 parcels; evictions began in late 1933, and most of the families who resisted came from the central counties of Madison, Page and Rappahannock. About 40 people were allowed to live out their lives in the park. At Big Meadows a Civilian Conservation Corps camp of about 200 men built trails and facilities, and President Roosevelt dedicated the park there on 3 July 1936. Under segregation the concessionaire set aside Lewis Mountain, opened in 1939, for Black visitors, and park facilities were fully desegregated only in early 1950.",
+    "why": "Wikipedia says most reluctant families came from the central counties, not that evictions fell hardest there; and Pinnacles picnic ground was integrated before 1950, so Lewis Mountain was not literally the only place Black visitors could picnic."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Hoover wanted a retreat within about 160 km of Washington, at least 760 m above sea level to avoid mosquitoes, and beside a good trout stream. He found it in 1929 a few kilometres below Big Meadows, where Mill Prong and Laurel Prong join to form the Rapidan River. Marines built thirteen buildings, including the cabin the family called the “Brown House”; it is now restored to its 1930s look.",
+    "now": "Hoover wanted a retreat within about 160 km of Washington, at least 760 m above sea level to avoid mosquitoes, and near a good trout stream. In 1929 he chose a site a few kilometres below Big Meadows, where Mill Prong and Laurel Prong join to form the Rapidan River. Marines built thirteen buildings, including the cabin the family called the “Brown House”, and the camp is now restored to its 1930s configuration.",
+    "why": "The sources say the camp, not the cabin alone, is restored to its 1930s configuration; Virginia’s Will Carson recommended the site, so “chose” rather than “found”."
+   }
+  ],
+  "removed": []
  }
 }
