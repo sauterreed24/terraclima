@@ -6,12 +6,6 @@
     "Large authored-vs-Daymet deltas are a review queue, not automatic proof either value is wrong. Daymet V2 remains the runtime source of truth once overlaid."
   ],
   "exceptions": {
-    "hood-river-gorge": {
-      "status": "reviewed-exception",
-      "stations": [],
-      "exceptionReason": "elevation-mismatch",
-      "notes": "Columbia Gorge gap corridor: Daymet 1 km pixel elevation +343 m vs authored river-level reference. Climate-anchor override documents zone-floor semantics; do not retune lat/lon merely to shrink grid delta."
-    },
     "redfield-ny": {
       "status": "reviewed-exception",
       "stations": [],

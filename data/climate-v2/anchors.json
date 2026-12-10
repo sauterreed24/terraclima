@@ -420,19 +420,18 @@
     },
     {
       "id": "hood-river-gorge",
-      "name": "Columbia Gorge Gap Corridor",
+      "name": "Lyle & the Rowena Gap",
       "country": "USA",
       "tier": "C",
-      "lat": 45.695,
-      "lon": -121.238,
-      "elevationM": 70,
-      "region": "Oregon",
+      "lat": 45.69556,
+      "lon": -121.28056,
+      "elevationM": 108,
+      "region": "Washington",
       "climateAnchor": {
-        "lat": 45.695,
-        "lon": -121.238,
-        "elevationM": 70,
-        "note": "Represents the Columbia Gorge gap-wind corridor near river level, not the surrounding plateau pixel.",
-        "overrideReason": "Retain zone-floor coordinate despite Daymet grid elevation +343 m; pixel samples steeper canyon wall. Documented elevation mismatch — do not retune lat/lon merely to shrink grid delta."
+        "lat": 45.69556,
+        "lon": -121.28056,
+        "elevationM": 108,
+        "note": "Lyle, Washington (Wikipedia/GNIS coordinates and 354 ft elevation), round 23: moved 3.3 km west from a hillside point that sat about 340 m above the river and was labelled Hood River, 22 km away."
       }
     },
     {

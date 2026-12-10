@@ -39,7 +39,7 @@
     "forks-wa": "7e7f155f07a74efd471eb861d815311ddc845058b447f61bda1e54c8eb4237d0",
     "astoria-or": "f3ae00d6b9425e8eccd62db059981ff3cd86aae29ae111157aea847dbf51b5fe",
     "port-townsend-wa": "5b04fa5b0434c4e8dc3ccd184d0a22f65b4a6e7727ada65bc745a8644a4134fc",
-    "hood-river-gorge": "0a86b7ccc7b4ae66ca76b532cc31bb0534ea039d9b570a91d675ce228124dbfe",
+    "hood-river-gorge": "00324f7e613da9f2e040aa213faa9b7b33b0643c7eb99b067b1ba3344e9ff4a4",
     "eureka-ca": "7a9102085f33f17b08c63368e4edc83d2ac5ececd6fdc553b5e3409c6c7aff3b",
     "point-reyes-ca": "4d7fec4a4a31d8f2e1744038a8a418ac899fac92e445d5dc41c10b969bc817f4",
     "truckee-ca": "eb77d867042fdfb46b52622817b7f9fb6cf4f7b285b87a1380d470a89cc7ce91",
@@ -316,7 +316,7 @@
     "forks-wa": "3e688aa039caa7e7fb656dea1af1d5378b3cdc2a373a5ce3e733ddb421392b2e",
     "astoria-or": "1f3902eb8080ac88f9dc28b842b27ba5fc6a595c00404c46b86d19f339fe0f21",
     "port-townsend-wa": "8f1bb34c241449ef6265a459cf3f82929afdf56f2ebd0c2da33026c2ef572591",
-    "hood-river-gorge": "16a3514795f249e5402517faf4208dc8384399516d86cf30b1c30e048dbb9085",
+    "hood-river-gorge": "37059455849e626cf164d9b50cc172eb0fc1b663b090b11672773d57b9fa2d62",
     "eureka-ca": "aafb5b715e3f48b6a3d2440d6eaa3b8467933624fbd104500ef020f910b4247b",
     "point-reyes-ca": "11be6596d46a4ef15003a9507984e6bf70e61a39602f9de425bc468120de584b",
     "truckee-ca": "a56e3f098a95a0ba8fcf30053e611600652416f93447fb35971a1fa70d6230af",
@@ -568,12 +568,6 @@
   },
   "elevOutliers": [
     {
-      "id": "hood-river-gorge",
-      "authored": 70,
-      "grid": 413,
-      "delta": 343
-    },
-    {
       "id": "redfield-ny",
       "authored": 540,
       "grid": 288,
@@ -586,5 +580,5 @@
     "Daymet SWE is exposed as snowpack/SWE metrics only — never as snowfall cm.",
     "Humidity is estimated from vapor pressure."
   ],
-  "manifestHash": "1dec023c98bf1be397921ccb91379e7e6d7502575e60011071dc337eac907b46"
+  "manifestHash": "1ba565bf1831efeb6c1e5829e58478876f9d9f334f462ca5770837d889f0612d"
 }
