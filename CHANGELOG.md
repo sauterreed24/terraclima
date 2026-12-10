@@ -4,6 +4,13 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The older places, upgraded: fifth six (Port Townsend, Lyle, Eureka, Point Reyes, Truckee, Mammoth Lakes)
+
+- **Six more places brought up to the flagship standard:** **Port Townsend**, **Lyle** in the Columbia Gorge, **Eureka**, **Point Reyes Station**, **Truckee** and **Mammoth Lakes**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (448 statements; 154 corrected, 23 removed), with all 34 stated distances and directions recomputed from coordinates. 85 of the 275 places are now at this depth.
+- **The east Columbia Gorge entry is now Lyle, Washington.** It had been labelled Hood River, Oregon, although its map point sat on a Washington hillside 22 km from Hood River and about 340 m above the river, so its figures described neither town. It now sits in Lyle (108 m). Its climate was recomputed for the town, with temperatures checked against Dallesport airport 12 km away. Its rain is the grid’s figure, about 600 mm a year, and the profile says this is likely high, since Dallesport gets about 350 mm. Its housing figures are now Klickitat County’s, not Hood River’s.
+- **Other corrections:** Port Townsend’s elevation is now the published 47 m, and Truckee’s profile notes that its river flats lie lower than the town’s published 1,875 m. Eureka’s figures were confirmed against its own weather station.
+- **Checked a third time:** a separate pass re-verified 36 randomly chosen statements and found none wrong and 3 worded too loosely: who made a flood study, a reconstructed fence on the Earthquake Trail, and what kind of publication a source was. It also spotted four nearby overstatements, such as an earthquake called the area’s largest. All seven are corrected, and a closure note no longer gives an end date that is weeks away.
+
 ### The older places, upgraded: fourth six (Grand Marais MI, Apalachicola, Felton, Wenatchee, Forks, Astoria)
 
 - **Six more places brought up to the flagship standard:** **Grand Marais** on Michigan’s Lake Superior shore, **Apalachicola**, **Felton** in the Santa Cruz Mountains, **Wenatchee**, **Forks** and **Astoria**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (526 statements; 138 corrected, 19 removed), with all 26 stated distances and directions recomputed from coordinates. 79 of the 275 places are now at this depth.
