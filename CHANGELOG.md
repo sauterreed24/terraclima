@@ -4,6 +4,15 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### The older places, upgraded: seventh six (Gunnison, Crested Butte, Leadville, Durango, Cody, Missoula)
+
+- **Six more places brought up to the flagship standard:** **Gunnison**, **Crested Butte**, **Leadville**, **Durango**, **Cody** and **Missoula**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (511 statements; 126 corrected, 16 removed), with all 23 stated distances and directions that the script reads, and the rest by hand, recomputed from coordinates. 97 of the 275 places are now at this depth.
+- **Corrections include:**
+  - **Gunnison:** no longer tagged as alpine tundra or a high-desert escape; it is a sagebrush valley floor whose winter mornings are among the coldest in the United States. Its record low is −44 °C, its university’s name changes are dated correctly, the 2023 Lowline Fire is given its final size, and Blue Mesa is called the largest lake entirely within Colorado.
+  - **Gunnison and Crested Butte:** Crested Butte is about 370 m higher than Gunnison.
+  - **Photos:** Gunnison’s photo is now its Main Street. The old one was taken 22 km away.
+- **Garden zones on a line** keep the colder reading and say so: Durango 6a where it meets 6b, Missoula 5b at the 6a edge, Leadville 5a with 4b possible.
+
 ### The older places, upgraded: sixth six (Borrego Springs, Fort Davis, Marfa, Sedona, Cloudcroft, Taos), and a lighter start
 
 - **Six more places brought up to the flagship standard:** **Borrego Springs**, **Fort Davis**, **Marfa**, **Sedona**, **Cloudcroft** and **Taos**. Each was rewritten from opened sources and checked claim by claim by a second, independent pass (448 statements; 92 corrected, 14 removed), with all 42 stated distances and directions recomputed from coordinates. 91 of the 275 places are now at this depth.
