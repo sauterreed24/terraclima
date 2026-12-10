@@ -15236,8 +15236,8 @@
     },
     {
       "placeId": "borrego-springs-ca",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "borrego-springs-ca-src-daymet-v4r1",
@@ -15245,7 +15245,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=33.2559 lon=-116.3748 placeId=borrego-springs-ca",
@@ -15258,7 +15258,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for borrego-springs-ca",
@@ -15270,7 +15270,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Borrego Springs (Anza-Borrego) · California · 33.2559,-116.3748",
           "geography": "municipality"
         },
@@ -15280,7 +15280,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 33.2559,-116.3748",
           "geography": "point"
         },
@@ -15290,45 +15290,336 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "California National Risk Index context for borrego-springs-ca",
           "geography": "county"
         },
         {
           "id": "borrego-springs-ca-src-cite-0",
-          "title": "NOAA — Borrego Desert Park",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Grid-only; station validation pending.",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Borrego Desert Park (USC00040983)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00040983&format=csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Annual precipitation about 132 mm; June–August afternoons about 40.9°C; December–February afternoons about 21.2°C and nights about 7.8°C; about 177 days a year at or above 32°C.",
           "geography": "region"
         },
         {
           "id": "borrego-springs-ca-src-cite-2",
-          "title": "Anza-Borrego Desert State Park — California State Parks",
+          "title": "Wikipedia — Borrego Springs, California (station records, population, dark-sky status)",
           "publisher": "OTHER",
-          "url": "https://www.parks.ca.gov/?page_id=638",
+          "url": "https://en.wikipedia.org/wiki/Borrego_Springs,_California",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
-          "id": "borrego-springs-ca-src-lived-0",
-          "title": "International Dark-Sky Association — Borrego Springs",
-          "publisher": "Lived indicator source",
-          "url": "https://darksky.org/places/borrego-springs-dark-sky-community/",
+          "id": "borrego-springs-ca-src-cite-3",
+          "title": "Wikipedia — Anza-Borrego Desert State Park (geology, fossils, plants, peoples)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Anza-Borrego_Desert_State_Park",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "borrego-springs-ca-src-lived-1",
-          "title": "San Diego County — Borrego Springs community plan",
-          "publisher": "Lived indicator source",
-          "url": "https://www.sandiegocounty.gov/content/sdc/pds/borrego-springs.html",
+          "id": "borrego-springs-ca-src-cite-4",
+          "title": "USGS California Water Science Center — Borrego Valley groundwater conditions",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/centers/california-water-science-center/science/borrego-valley-groundwater-conditions",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-5",
+          "title": "USGS — Groundwater study assists crucial sustainable water management in Borrego Valley",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/news/state-news-release/groundwater-study-assists-crucial-sustainable-water-management-borrego",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-6",
+          "title": "National Park Service — Anza Trail historic sites in California",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/juba/learn/historyculture/california-anza-trail-sites.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-7",
+          "title": "National Park Service — Anza-Borrego Desert State Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/places/anza-borrego-desert-state-park.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-8",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Borrego Valley floor shaded 10a; surrounding slopes 9b.",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-9",
+          "title": "EPA — What climate change means for California (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-10",
+          "title": "Wikipedia — Julian, California (station normals, dark-sky status)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Julian,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-11",
+          "title": "Wikipedia — Shelter Valley, California (2011–2012 wildfires)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Shelter_Valley,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-12",
+          "title": "Wikipedia — Pegleg Smith",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pegleg_Smith",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-13",
+          "title": "Wikipedia — Ricardo Breceda",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ricardo_Breceda",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-14",
+          "title": "Wikipedia — Santa Rosa Mountains (California)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Santa_Rosa_Mountains_(California)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-15",
+          "title": "Wikipedia — Juan Bautista de Anza National Historic Trail",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Juan_Bautista_de_Anza_National_Historic_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-16",
+          "title": "HCAI — Borrego Medical Clinic facility profile",
+          "publisher": "OTHER",
+          "url": "https://oshpd.ca.gov/facility/borrego-medical-clinic/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-17",
+          "title": "Borrego Sun (2022) — closest hospital for ground transport",
+          "publisher": "OTHER",
+          "url": "https://borregosun.com/story/2022/02/01/news/abdnha-webinar-highlights-issues-updates/6891.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-18",
+          "title": "Borrego Sun (2021) — stipulated judgment and 75% pumping cut by 2040",
+          "publisher": "OTHER",
+          "url": "https://borregosun.com/story/2021/04/01/news/significant-ruling-for-borrego-springs-sub-basin/6284.html?m=false",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-19",
+          "title": "San Diego County — Borrego Valley groundwater basin (judgment approved 8 April 2021)",
+          "publisher": "OTHER",
+          "url": "https://www.sandiegocounty.gov/content/sdc/pds/SGMA/borrego-valley.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-20",
+          "title": "Borrego Sun (2016) — about 2,000 acres of citrus in the north valley",
+          "publisher": "OTHER",
+          "url": "https://borregosun.com/story/2016/01/13/news/borrego-springs-water-part-ii/1676.html?m=false",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-21",
+          "title": "San Diego County — land fallowing presentation",
+          "publisher": "OTHER",
+          "url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/SGMA/Land-Fallowing-Presentation.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-22",
+          "title": "UC Master Gardener Program — time of planting (desert valleys)",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/program/uc-master-gardener-program/time-planting",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-23",
+          "title": "NWS San Diego — Hilary impact narratives (2023)",
+          "publisher": "NOAA",
+          "url": "https://weather.gov/media/sgx/TropicalEventSummary/PSHSGX_2023EP09_Hilary_ImpactNarratives.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-24",
+          "title": "Borrego Sun (Sept 2023) — Hilary brings the rain and wind",
+          "publisher": "OTHER",
+          "url": "https://borregosun.com/story/2023/09/01/news/hilary-brings-the-rain-wind/8048.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-25",
+          "title": "The Weather Network — wind advisory listing for Borrego Springs",
+          "publisher": "OTHER",
+          "url": "https://www.theweathernetwork.com/en/city/us/california/borrego-springs/alerts",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-26",
+          "title": "California Office of Historic Preservation — Peg Leg Smith Monument, landmark No. 750",
+          "publisher": "OTHER",
+          "url": "https://ohp.parks.ca.gov/ListedResources/Detail/750",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-27",
+          "title": "Anza-Borrego Foundation — Fonts Point",
+          "publisher": "OTHER",
+          "url": "https://www.abdnha.org/pages/06_exploring/north/roads/022/fontspoint.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-28",
+          "title": "DesertUSA — Anza-Borrego Desert State Park timeline (1957 consolidation)",
+          "publisher": "OTHER",
+          "url": "https://www.desertusa.com/anza_borrego/du_abp_desc.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-29",
+          "title": "DesertUSA — the serpent sculpture in Borrego Springs",
+          "publisher": "OTHER",
+          "url": "https://www.desertusa.com/dusablog/a-350-foot-serpent-rises-from-the-sand-in-borrego-springs-ca/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-30",
+          "title": "Borrego Dark Sky Coalition — how Borrego Springs became a Dark Sky Community (2015)",
+          "publisher": "OTHER",
+          "url": "https://abdnha.org/wp-content/uploads/2026/05/UPDATED-How-did-Borrego-Springs-become-an-International-Dark-Sky-Community-Oct-2015-by-Maris-Brancheau.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-31",
+          "title": "East County Magazine (2009) — one of only two Dark Sky Communities worldwide",
+          "publisher": "OTHER",
+          "url": "https://www.eastcountymagazine.org/node/1723",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-32",
+          "title": "Plantmaps — Borrego Springs hardiness zone",
+          "publisher": "OTHER",
+          "url": "https://plantmaps.com/en/clim/f/us/california/borrego-springs/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-33",
+          "title": "Wikimedia Commons — hero photo file page",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Borrego_Springs,_California_as_seen_from_County_Route_S2.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-34",
+          "title": "Wikipedia — Ranchita, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ranchita,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "borrego-springs-ca-src-cite-35",
+          "title": "Wikipedia — Ocotillo Wells, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ocotillo_Wells,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -15347,7 +15638,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -15362,7 +15653,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -15381,7 +15672,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -15394,7 +15685,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -15410,7 +15701,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "borrego-springs-ca-claim-risks",
@@ -15430,7 +15721,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "borrego-springs-ca-claim-lived",
@@ -15440,13 +15731,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -15464,7 +15753,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -15474,13 +15763,11 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15490,13 +15777,11 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15506,13 +15791,11 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15522,13 +15805,11 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15538,13 +15819,11 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15554,13 +15833,11 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15570,13 +15847,11 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15586,13 +15861,11 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15602,13 +15875,11 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15618,13 +15889,11 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15634,13 +15903,11 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15650,13 +15917,11 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -15666,44 +15931,51 @@
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "borrego-springs-ca-claim-deep-borrego-springs-anza-borrego-basin-and-sonoran-heat",
+          "id": "borrego-springs-ca-claim-deep-borrego-springs-valley-in-the-lee",
           "fieldPaths": [
-            "deepSections.borrego-springs-anza-borrego-basin-and-sonoran-heat"
+            "deepSections.borrego-springs-valley-in-the-lee"
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "borrego-springs-ca-claim-deep-borrego-springs-tourism-water-and-summer-isolation",
+          "id": "borrego-springs-ca-claim-deep-borrego-springs-one-aquifer",
           "fieldPaths": [
-            "deepSections.borrego-springs-tourism-water-and-summer-isolation"
+            "deepSections.borrego-springs-one-aquifer"
           ],
           "sourceIds": [
             "borrego-springs-ca-src-gnis-or-census",
-            "borrego-springs-ca-src-daymet-v4r1",
-            "borrego-springs-ca-src-lived-0",
-            "borrego-springs-ca-src-lived-1"
+            "borrego-springs-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "borrego-springs-ca-claim-deep-borrego-springs-winter-town",
+          "fieldPaths": [
+            "deepSections.borrego-springs-winter-town"
+          ],
+          "sourceIds": [
+            "borrego-springs-ca-src-gnis-or-census",
+            "borrego-springs-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -25225,8 +25497,8 @@
     },
     {
       "placeId": "cloudcroft-nm",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "cloudcroft-nm-src-daymet-v4r1",
@@ -25234,7 +25506,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=32.9548 lon=-105.7420 placeId=cloudcroft-nm",
@@ -25247,7 +25519,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for cloudcroft-nm",
@@ -25259,7 +25531,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Cloudcroft (Sacramento Mountains) · New Mexico · 32.9548,-105.7420",
           "geography": "municipality"
         },
@@ -25269,7 +25541,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 32.9548,-105.7420",
           "geography": "point"
         },
@@ -25279,45 +25551,370 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "New Mexico National Risk Index context for cloudcroft-nm",
           "geography": "county"
         },
         {
           "id": "cloudcroft-nm-src-cite-0",
-          "title": "NOAA — Cloudcroft coop",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, grid-only)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "cloudcroft-nm-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Cloudcroft, NM (USC00291931), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00291931&format=csv",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Annual precipitation normal about 723 mm; annual snowfall normal about 170 cm; mean annual extreme minimum −18.7 °C (Wikipedia climate table from the same normals).",
           "geography": "region"
         },
         {
-          "id": "cloudcroft-nm-src-lived-0",
-          "title": "Village of Cloudcroft — community profile",
-          "publisher": "Lived indicator source",
-          "url": "https://www.villageofcloudcroft.com/",
+          "id": "cloudcroft-nm-src-cite-2",
+          "title": "Wikipedia — Cloudcroft, New Mexico (history, GNIS elevation, station climate table, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cloudcroft,_New_Mexico",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "cloudcroft-nm-src-lived-1",
-          "title": "Gerald Champion Regional Medical Center — Alamogordo",
-          "publisher": "Lived indicator source",
-          "url": "https://www.gcrmc.org/",
+          "id": "cloudcroft-nm-src-cite-3",
+          "title": "Wikipedia — Alamogordo and Sacramento Mountain Railway",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Alamogordo_and_Sacramento_Mountain_Railway",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-4",
+          "title": "Wikipedia — Mexican Canyon Trestle",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mexican_Canyon_Trestle",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-5",
+          "title": "Wikipedia — Sacramento Mountains (New Mexico): geology, recharge, endemic plants",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sacramento_Mountains_(New_Mexico)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-6",
+          "title": "Wikipedia — Alamogordo, New Mexico (station normals 1991–2020)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Alamogordo,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-7",
+          "title": "USDA Forest Service, Lincoln National Forest — Discover History",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r03/lincoln/recreation/discover-history",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-8",
+          "title": "USDA Forest Service, Lincoln National Forest — Trestle Vista Observation Site",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r03/lincoln/recreation/trestle-vista-observation-site",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-9",
+          "title": "National Weather Service Albuquerque — monsoon and flash floods",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/abq/northamericanmonsoon-flashfloods",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-10",
+          "title": "EPA — What Climate Change Means for New Mexico (EPA 430-F-16-033, August 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-11",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, New Mexico",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-12",
+          "title": "Wikipedia — South Fork Fire (New Mexico)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/South_Fork_Fire_(New_Mexico)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-13",
+          "title": "Wikipedia — Sunspot Solar Observatory",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sunspot_Solar_Observatory",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-14",
+          "title": "Wikipedia — Sunspot, New Mexico",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sunspot,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-15",
+          "title": "National Park Service — White Sands National Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/whsa/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-16",
+          "title": "Wikipedia — Mescalero",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mescalero",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-17",
+          "title": "Wikipedia — High Rolls, New Mexico",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/High_Rolls,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-18",
+          "title": "Wikipedia — Mayhill, New Mexico",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mayhill,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-19",
+          "title": "Wikipedia — Weed, New Mexico",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Weed,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-20",
+          "title": "Wikipedia — Timberon, New Mexico",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Timberon,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-21",
+          "title": "Wikipedia — Ruidoso, New Mexico",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ruidoso,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-22",
+          "title": "Wikipedia — Ski Cloudcroft",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ski_Cloudcroft",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-23",
+          "title": "Wikipedia — U.S. Route 82 in New Mexico",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/U.S._Route_82_in_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-24",
+          "title": "Wikipedia — White Sands National Park (gypsum source, closed basin)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/White_Sands_National_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-25",
+          "title": "USDA Forest Service — Trestle Recreation Area",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r03/lincoln/recreation/trestle-recreation-area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-26",
+          "title": "USDA Forest Service — Lincoln National Forest hiking (Osha Trail)",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r03/lincoln/recreation/opportunities/hiking",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-27",
+          "title": "Wikimedia Commons — Cloudcroft NM 07-04-05.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Cloudcroft_NM_07-04-05.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-28",
+          "title": "Plantmaps — Cloudcroft climate data (zone 6b)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/new-mexico/cloudcroft/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-29",
+          "title": "Village of Ruidoso — Three Lives Lost in Historic Ruidoso Flash Flooding",
+          "publisher": "OTHER",
+          "url": "https://www.ruidoso-nm.gov/news-info/8egamy65xdhr8ly9ptyepyn8xsenle",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-30",
+          "title": "NM Fire Info — Moser Fire update, 25 May 2024",
+          "publisher": "OTHER",
+          "url": "https://nmfireinfo.com/2024/05/25/moser-fire-update-may-25-2024/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-31",
+          "title": "NM Fire Info — Gail Fire final update, 21 March 2025",
+          "publisher": "OTHER",
+          "url": "https://nmfireinfo.com/2025/03/21/wildfire-update-final-gail/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-32",
+          "title": "KOB — rockslide closes US 82, August 2023",
+          "publisher": "OTHER",
+          "url": "https://www.kob.com/new-mexico/rockslide-closes-portion-of-us-highway-82/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-33",
+          "title": "Albuquerque Journal, 28 December 2015 (PressReader)",
+          "publisher": "OTHER",
+          "url": "https://www.pressreader.com/usa/albuquerque-journal/20151228/281479275383922",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-34",
+          "title": "Rails-to-Trails Conservancy — Cloud-Climbing Trestle Trail",
+          "publisher": "OTHER",
+          "url": "https://www.railstotrails.org/trailblog/2021/july/26/southern-new-mexico-s-cloud-climbing-trestle-trail-preserves-unique-piece-of-railroad-history",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-35",
+          "title": "TableAgent — Rebecca’s Restaurant at the Lodge",
+          "publisher": "OTHER",
+          "url": "https://tableagent.com/las-cruces/rebeccas-restaurant-at-the-lodge/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-36",
+          "title": "USDA NRCS — Official Series Description, Gaines",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GAINES.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-37",
+          "title": "NMSU Circular 457 — home vegetable gardening",
+          "publisher": "OTHER",
+          "url": "https://pubs.nmsu.edu/_circulars/CR457/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-38",
+          "title": "NMSU Circular 701 — fruit tree freeze and frost damage",
+          "publisher": "OTHER",
+          "url": "https://pubs.nmsu.edu/_circulars/CR701/index.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "cloudcroft-nm-src-cite-39",
+          "title": "Orange Pippin — Cadwallader Mountain Farms",
+          "publisher": "OTHER",
+          "url": "https://www.orangepippin.com/orchards/united-states/new-mexico/cadwallader-mountain-farms",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -25336,7 +25933,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -25351,7 +25948,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -25370,7 +25967,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -25383,7 +25980,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -25399,7 +25996,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "cloudcroft-nm-claim-risks",
@@ -25419,7 +26016,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "cloudcroft-nm-claim-lived",
@@ -25429,13 +26026,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -25453,7 +26048,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -25463,13 +26058,11 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -25479,13 +26072,11 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -25495,13 +26086,11 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -25511,13 +26100,11 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -25527,13 +26114,11 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -25543,13 +26128,11 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -25559,13 +26142,11 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -25575,13 +26156,11 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -25591,13 +26170,11 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -25607,13 +26184,11 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -25623,13 +26198,11 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -25639,13 +26212,11 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -25655,14 +26226,51 @@
           ],
           "sourceIds": [
             "cloudcroft-nm-src-gnis-or-census",
-            "cloudcroft-nm-src-daymet-v4r1",
-            "cloudcroft-nm-src-lived-0",
-            "cloudcroft-nm-src-lived-1"
+            "cloudcroft-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "cloudcroft-nm-claim-deep-forest-island-over-the-basin",
+          "fieldPaths": [
+            "deepSections.forest-island-over-the-basin"
+          ],
+          "sourceIds": [
+            "cloudcroft-nm-src-gnis-or-census",
+            "cloudcroft-nm-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "cloudcroft-nm-claim-deep-monsoon-storms-on-the-crest",
+          "fieldPaths": [
+            "deepSections.monsoon-storms-on-the-crest"
+          ],
+          "sourceIds": [
+            "cloudcroft-nm-src-gnis-or-census",
+            "cloudcroft-nm-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "cloudcroft-nm-claim-deep-fire-in-the-mixed-conifer",
+          "fieldPaths": [
+            "deepSections.fire-in-the-mixed-conifer"
+          ],
+          "sourceIds": [
+            "cloudcroft-nm-src-gnis-or-census",
+            "cloudcroft-nm-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -44146,8 +44754,8 @@
     },
     {
       "placeId": "fort-davis-tx",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "fort-davis-tx-src-daymet-v4r1",
@@ -44155,7 +44763,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=30.5882 lon=-103.8955 placeId=fort-davis-tx",
@@ -44168,7 +44776,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for fort-davis-tx",
@@ -44180,7 +44788,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Fort Davis & the Davis Mountains · Texas · 30.5882,-103.8955",
           "geography": "municipality"
         },
@@ -44190,7 +44798,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 30.5882,-103.8955",
           "geography": "point"
         },
@@ -44200,45 +44808,231 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Texas National Risk Index context for fort-davis-tx",
           "geography": "county"
         },
         {
           "id": "fort-davis-tx-src-cite-0",
-          "title": "NOAA — Fort Davis coop",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Reviewed exception awaiting a station mapping; grid cell at an elevation of 1,493 m.",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Fort Davis, TX (USC00413262), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00413262&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Annual precipitation about 394 mm; mean maximum 25.4 °C, mean minimum 8.7 °C.",
           "geography": "region"
         },
         {
           "id": "fort-davis-tx-src-cite-2",
-          "title": "NOAA NCEI 1991-2020 U.S. Climate Normals",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+          "title": "Wikipedia — Fort Davis, Texas (GNIS elevation, 2020 population, station climate table 1991–2020)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Elevation 1,512 m; snowfall normal about 6 cm; record high 42 °C, record low −18 °C.",
           "geography": "region"
         },
         {
-          "id": "fort-davis-tx-src-lived-0",
-          "title": "Jeff Davis County - local government context",
-          "publisher": "Lived indicator source",
-          "url": "https://www.jeffdaviscounty.texas.gov/",
+          "id": "fort-davis-tx-src-cite-3",
+          "title": "Wikipedia — Davis Mountains (sky island, vegetation zones, Mount Locke normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Davis_Mountains",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Mount Locke 1991–2020: about 483 mm of precipitation, July mean high 29.4 °C.",
+          "geography": "region"
         },
         {
-          "id": "fort-davis-tx-src-lived-1",
-          "title": "Texas Parks and Wildlife - Davis Mountains State Park",
-          "publisher": "Lived indicator source",
-          "url": "https://tpwd.texas.gov/state-parks/davis-mountains",
+          "id": "fort-davis-tx-src-cite-4",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, West Texas",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/TX_W300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Fort Davis area shaded 8a; higher Davis Mountains 7b.",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-5",
+          "title": "EPA — What Climate Change Means for Texas (EPA 430-F-16-045, August 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-6",
+          "title": "NWS Midland/Odessa — Summary of Area Wildfire Impacts, Spring 2011",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/maf/2011_02_27_WildFires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-7",
+          "title": "NPS — Climate and Groundwater Monitoring at Fort Davis National Historic Site (WY2021)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/000/foda-climate-water-monitoring-wy2021.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-8",
+          "title": "NPS — Geodiversity Atlas, Fort Davis National Historic Site",
+          "publisher": "USGS",
+          "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-fort-davis-national-historic-site-texas.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Rhyolite cliffs, columnar jointing, rockfall and flash-flood geohazards.",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-9",
+          "title": "Wikipedia — 2011 Texas wildfires (Rock House Fire)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2011_Texas_wildfires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-10",
+          "title": "Wikipedia — Fort Davis National Historic Site",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Davis_National_Historic_Site",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-11",
+          "title": "Wikipedia — McDonald Observatory",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/McDonald_Observatory",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-12",
+          "title": "Wikipedia — Texas Davis Mountains AVA",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Texas_Davis_Mountains_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-13",
+          "title": "Wikipedia — Jeff Davis County, Texas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Jeff_Davis_County,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-14",
+          "title": "Wikipedia — Davis Mountains State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Davis_Mountains_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-15",
+          "title": "Wikipedia — Presidio, Texas (climate table, 1927–2013)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Presidio,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-16",
+          "title": "Wikipedia — Henry Ossian Flipper",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Henry_Ossian_Flipper",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-17",
+          "title": "Wikipedia — United States Camel Corps",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/United_States_Camel_Corps",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-18",
+          "title": "Wikipedia — Victorio",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Victorio",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-19",
+          "title": "Wikipedia — Marfa, Texas (2020 population, county seat, art foundations)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Marfa,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-20",
+          "title": "Wikipedia — Alpine, Texas (hospital, Amtrak, 2020 population)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Alpine,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-21",
+          "title": "Wikipedia — Valentine, Texas (2020 population, founding, 1931 earthquake)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Valentine,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-22",
+          "title": "USDA NRCS — Official Series Description, Musquiz series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MUSQUIZ.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "fort-davis-tx-src-cite-23",
+          "title": "Wikimedia Commons — A scenic view from outside Fort Davis, Texas (USDA NRCS Texas, 2009)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:A_scenic_view_from_outside_Fort_Davis,_Texas._(24745840379).jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -44257,7 +45051,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -44272,7 +45066,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -44291,7 +45085,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -44304,7 +45098,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -44320,7 +45114,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "fort-davis-tx-claim-risks",
@@ -44340,7 +45134,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "fort-davis-tx-claim-lived",
@@ -44350,13 +45144,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -44374,7 +45166,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -44384,13 +45176,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44400,13 +45190,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44416,13 +45204,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44432,13 +45218,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44448,13 +45232,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44464,13 +45246,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44480,13 +45260,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44496,13 +45274,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44512,13 +45288,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44528,13 +45302,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44544,13 +45316,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44560,13 +45330,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44576,13 +45344,11 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -44592,28 +45358,37 @@
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "fort-davis-tx-claim-deep-fort-davis-dark-sky-water",
+          "id": "fort-davis-tx-claim-deep-fort-davis-storms-drought-fire",
           "fieldPaths": [
-            "deepSections.fort-davis-dark-sky-water"
+            "deepSections.fort-davis-storms-drought-fire"
           ],
           "sourceIds": [
             "fort-davis-tx-src-gnis-or-census",
-            "fort-davis-tx-src-daymet-v4r1",
-            "fort-davis-tx-src-lived-0",
-            "fort-davis-tx-src-lived-1"
+            "fort-davis-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "fort-davis-tx-claim-deep-fort-davis-dark-sky-small-town",
+          "fieldPaths": [
+            "deepSections.fort-davis-dark-sky-small-town"
+          ],
+          "sourceIds": [
+            "fort-davis-tx-src-gnis-or-census",
+            "fort-davis-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -75819,8 +76594,8 @@
     },
     {
       "placeId": "marfa-tx",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "marfa-tx-src-daymet-v4r1",
@@ -75828,7 +76603,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=30.3094 lon=-104.0205 placeId=marfa-tx",
@@ -75841,7 +76616,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for marfa-tx",
@@ -75853,7 +76628,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Marfa · Texas · 30.3094,-104.0205",
           "geography": "municipality"
         },
@@ -75863,7 +76638,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 30.3094,-104.0205",
           "geography": "point"
         },
@@ -75873,46 +76648,358 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Texas National Risk Index context for marfa-tx",
           "geography": "county"
         },
         {
           "id": "marfa-tx-src-cite-0",
-          "title": "NOAA — Marfa 1991–2020",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Marfa 3W station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Validated against GHCN-Daily USC00415596 (Marfa 3W, 5 km, 11 overlapping years); high-desert nights 2–4 °C colder than the raw grid.",
           "geography": "region"
         },
         {
           "id": "marfa-tx-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Marfa 3W, TX (USC00415596), monthly normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00415596&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL,MLY-SNOW-NORMAL",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "locator": "Cross-checks the high-desert aridity and the late-summer monsoon pulse.",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of 1,460 m; January normal high about 15.2 °C and low about −4.2 °C, July high about 32.0 °C and low about 15.9 °C.",
           "geography": "region"
         },
         {
-          "id": "marfa-tx-src-lived-0",
-          "title": "City of Marfa - local government",
-          "publisher": "Lived indicator source",
-          "url": "https://www.cityofmarfa.com/",
+          "id": "marfa-tx-src-cite-2",
+          "title": "Wikipedia — Marfa, Texas (GNIS elevation, history, 2020 census, Western Regional Climate Center summary for Marfa #2)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Marfa,_Texas",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Marfa #2 station records: 41 °C in June, −19 °C in January; snowfall a few centimetres a year.",
+          "geography": "region"
         },
         {
-          "id": "marfa-tx-src-lived-1",
-          "title": "Presidio County - services context",
-          "publisher": "Lived indicator source",
-          "url": "https://www.co.presidio.tx.us/",
+          "id": "marfa-tx-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, West Texas",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/TX_W300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Marfa sits on the edge of a small 7b patch on the plateau, inside the 8a that covers most of the region; a third-party lookup (PlantMaps) lists the town as 8a.",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-4",
+          "title": "USDA NRCS — Official Series Description, Marfa series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MARFA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Fine, mixed, superactive, thermic Pachic Argiustolls; type location about 0.5 km north of Marfa; very deep, well drained; slightly to moderately alkaline (read through search excerpts; page not reachable from here).",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-5",
+          "title": "NWS Midland — June 26–30, 2021 high-impact flooding write-up",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/maf/events/2021/June2021FloodWriteup.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-6",
+          "title": "NWS Midland — Storm Data, October 2006",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/maf/stormdata/2006/October_2006.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "14 October 2006: an estimated gust of about 93 km/h blew the roof off a mobile home, and hail up to about 25 mm fell in Marfa.",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-7",
+          "title": "EPA — What Climate Change Means for Texas (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-8",
+          "title": "NASA Earth Observatory — Rockhouse Fire, Texas (2011)",
+          "publisher": "OTHER",
+          "url": "https://earthobservatory.nasa.gov/images/50431/rockhouse-fire-texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "At least 26 homes and 2 businesses destroyed, citing local news (search excerpt).",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-9",
+          "title": "NPS — Air Quality in Big Bend National Park",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/learn/nature/airquality.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-10",
+          "title": "NPS — The BRAVO Study (Big Bend haze sources and seasons)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/bibe/learn/nature/aq_bravo.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-11",
+          "title": "Big Bend Sentinel — Exceptional drought hits hard during typical monsoon season (2020)",
+          "publisher": "OTHER",
+          "url": "https://bigbendsentinel.com/2020/09/02/exceptional-drought-hits-hard-during-typical-monsoon-season/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-12",
+          "title": "Big Bend Sentinel — Commissioners talk support for ranchers during exceptional drought (2025)",
+          "publisher": "OTHER",
+          "url": "https://bigbendsentinel.com/2025/05/14/commissioners-talk-support-for-ranchers-during-exceptional-drought/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-13",
+          "title": "Big Bend Sentinel — El Cosmico expansion raises questions of groundwater conservation (2023)",
+          "publisher": "OTHER",
+          "url": "https://bigbendsentinel.com/2023/04/12/el-cosmico-expansion-raises-questions-of-groundwater-conservation/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-14",
+          "title": "Wikipedia — Presidio County, Texas (history, Marfa Plateau, climate zones)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Presidio_County,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-15",
+          "title": "Wikipedia — Marfa lights",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Marfa_lights",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-16",
+          "title": "Wikipedia — Fort D. A. Russell (Texas)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_D._A._Russell_(Texas)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-17",
+          "title": "Wikipedia — Chinati Foundation",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chinati_Foundation",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-18",
+          "title": "Wikipedia — Blackwell School",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Blackwell_School",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-19",
+          "title": "Wikipedia — Hotel Paisano",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hotel_Paisano",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-20",
+          "title": "Wikipedia — Prada Marfa",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Prada_Marfa",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-21",
+          "title": "Wikipedia — Presidio County Courthouse",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Presidio_County_Courthouse",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-22",
+          "title": "Native Plant Society of Texas — Big Bend Gardener’s Guide, 2nd edition",
+          "publisher": "OTHER",
+          "url": "https://npsot.org/wp-content/uploads/2023/02/gardenersguide-2nd_edition.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-23",
+          "title": "Wikimedia Commons — The Chinati Foundation La Fundación Chinati, Marfa, Texas 06.JPG (CC BY-SA 3.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Chinati_Foundation_La_Fundaci%C3%B3n_Chinati,_Marfa,_Texas_06.JPG",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-24",
+          "title": "Wikipedia — Presidio, Texas (elevation, 2020 population)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Presidio,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-25",
+          "title": "Wikipedia — Alpine, Texas (elevation, hospital, Sul Ross, 2020 population)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Alpine,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-26",
+          "title": "Wikipedia — Fort Davis, Texas (elevation, 2020 population)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Davis,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-27",
+          "title": "Wikipedia — Valentine, Texas (1931 earthquake, 2020 population)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Valentine,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-28",
+          "title": "Wikipedia — Shafter, Texas",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Shafter,_Texas",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-29",
+          "title": "Wikipedia — McDonald Observatory",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/McDonald_Observatory",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-30",
+          "title": "Wikipedia — Davis Mountains State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Davis_Mountains_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-31",
+          "title": "Wikipedia — Big Bend Ranch State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Big_Bend_Ranch_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-32",
+          "title": "NWS Midland — Drought statement, 7 June 2025 (all of Presidio County in exceptional drought)",
+          "publisher": "OTHER",
+          "url": "https://www.weather.gov/media/maf/DGT/DGT_MAF_06072025.txt",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-33",
+          "title": "Texas Water Development Board — Igneous Aquifer (silica and fluoride; Alpine, Fort Davis and Marfa supply)",
+          "publisher": "OTHER",
+          "url": "https://www.twdb.texas.gov/groundwater/aquifer/minors/igneous.asp",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-34",
+          "title": "Garden Design — A garden in Marfa, Texas",
+          "publisher": "OTHER",
+          "url": "https://www.gardendesign.com/texas/marfa.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-35",
+          "title": "Marfa Public Radio — Rock House Fire one-year anniversary (2012)",
+          "publisher": "OTHER",
+          "url": "https://www.marfapublicradio.org/2012-04-09/rock-house-fire-one-year-anniversary",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-36",
+          "title": "Marfa Public Radio — Native Plant Society guide is a companion for cultivating a high-desert garden (2019)",
+          "publisher": "OTHER",
+          "url": "https://www.marfapublicradio.org/show/nature-notes/2019-09-05/native-plant-society-guide-is-a-companion-for-cultivating-a-high-desert-garden",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "marfa-tx-src-cite-37",
+          "title": "PlantMaps — Marfa, Texas climate data (hardiness zone 8a, 2012 map 7b)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/texas/marfa/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -75931,7 +77018,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -75946,7 +77033,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -75965,7 +77052,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -75978,7 +77065,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -75994,7 +77081,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "marfa-tx-claim-risks",
@@ -76014,7 +77101,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "marfa-tx-claim-lived",
@@ -76024,13 +77111,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -76048,7 +77133,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -76058,13 +77143,11 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76074,13 +77157,11 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76090,13 +77171,11 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76106,13 +77185,11 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76122,13 +77199,11 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76138,13 +77213,11 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76154,13 +77227,11 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76170,13 +77241,11 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76186,13 +77255,11 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76202,13 +77269,11 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76218,13 +77283,11 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76234,13 +77297,11 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -76250,44 +77311,64 @@
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "marfa-tx-claim-deep-marfa-sky-and-distance",
+          "id": "marfa-tx-claim-deep-marfa-thin-air-wide-swings",
           "fieldPaths": [
-            "deepSections.marfa-sky-and-distance"
+            "deepSections.marfa-thin-air-wide-swings"
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "marfa-tx-claim-deep-marfa-services-water-and-cost",
+          "id": "marfa-tx-claim-deep-marfa-summer-storms-dry-spring",
           "fieldPaths": [
-            "deepSections.marfa-services-water-and-cost"
+            "deepSections.marfa-summer-storms-dry-spring"
           ],
           "sourceIds": [
             "marfa-tx-src-gnis-or-census",
-            "marfa-tx-src-daymet-v4r1",
-            "marfa-tx-src-lived-0",
-            "marfa-tx-src-lived-1"
+            "marfa-tx-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "marfa-tx-claim-deep-marfa-water-services-distance",
+          "fieldPaths": [
+            "deepSections.marfa-water-services-distance"
+          ],
+          "sourceIds": [
+            "marfa-tx-src-gnis-or-census",
+            "marfa-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "marfa-tx-claim-deep-marfa-grass-fire-desert",
+          "fieldPaths": [
+            "deepSections.marfa-grass-fire-desert"
+          ],
+          "sourceIds": [
+            "marfa-tx-src-gnis-or-census",
+            "marfa-tx-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -116375,8 +117456,8 @@
     },
     {
       "placeId": "sedona-az",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "sedona-az-src-daymet-v4r1",
@@ -116384,7 +117465,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=34.8697 lon=-111.7610 placeId=sedona-az",
@@ -116397,7 +117478,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for sedona-az",
@@ -116409,7 +117490,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Sedona (Red Rock Country) · Arizona · 34.8697,-111.7610",
           "geography": "municipality"
         },
@@ -116419,7 +117500,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 34.8697,-111.7610",
           "geography": "point"
         },
@@ -116429,55 +117510,421 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Arizona National Risk Index context for sedona-az",
           "geography": "county"
         },
         {
           "id": "sedona-az-src-cite-0",
-          "title": "NOAA — Sedona RS",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Sedona station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "sedona-az-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Sedona, AZ (USC00027708), annual and seasonal normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00027708&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL,JJA-TMIN-NORMAL",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "locator": "Cross-checks the bimodal winter-and-monsoon precipitation across the Verde watershed.",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of 1,286 m; annual precipitation about 435 mm; December–February highs near 15.1 °C and lows near 1.3 °C; June–August highs near 35.1 °C and lows near 18.5 °C.",
           "geography": "region"
         },
         {
-          "id": "sedona-az-src-lived-0",
-          "title": "City of Sedona — housing & community development",
-          "publisher": "Lived indicator source",
-          "url": "https://www.sedonaaz.gov/your-government/departments/community-development/housing",
+          "id": "sedona-az-src-cite-2",
+          "title": "NWS Flagstaff — Monsoon information for northern Arizona",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/fgz/MonsoonInfo",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Monsoon moisture usually arrives in the first week of July; the Mogollon Rim triggers storms; fire season peaks near the end of June.",
+          "geography": "region"
         },
         {
-          "id": "sedona-az-src-lived-1",
-          "title": "Coconino National Forest — Slide Fire recovery",
-          "publisher": "Lived indicator source",
-          "url": "https://www.fs.usda.gov/detail/coconino/home/?cid=fseprd555444",
+          "id": "sedona-az-src-cite-3",
+          "title": "NWS Flagstaff — Sedona flood, 10 September 2009",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/fgz/SedonaFlood2009",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "sedona-az-src-lived-2",
-          "title": "Verde Valley Medical Center",
-          "publisher": "Lived indicator source",
-          "url": "https://www.nahealth.com/location/verde-valley-medical-center/",
+          "id": "sedona-az-src-cite-4",
+          "title": "NWS Phoenix — Arizona historic storms (1980 and 1993 Oak Creek records)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/psr/Arizona_historic_storms",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-5",
+          "title": "EPA — What Climate Change Means for Arizona (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-6",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Arizona",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "At state-map scale the Sedona area reads in or near zone 8b; the record’s coldest night of an average year (about −7.9 °C) is 8b.",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-7",
+          "title": "Coconino National Forest — Evacuations of Oak Creek Canyon ordered due to Pocket Fire (19 June 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r03/coconino/newsroom/releases/evacuations-oak-creek-canyon-ordered-due-pocket-fire-north-sedona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-8",
+          "title": "Coconino National Forest — West Fork temporary area closure, extended to February 2027",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r03/coconino/alerts/west-fork-temporary-area-closure-extension-2-27-27",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-9",
+          "title": "Coconino National Forest — Red Rock Ranger District affected by severe flooding",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r03/coconino/alerts/red-rock-ranger-district-affected-severe-flooding-many-closures-effect",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-10",
+          "title": "NPS Tonto National Monument — Yavapai and Tonto Apaches (the Exodus of 1875)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/tont/learn/historyculture/yavapai_and_apache.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-11",
+          "title": "Wikipedia — Sedona, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-12",
+          "title": "Wikipedia — Oak Creek Canyon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Oak_Creek_Canyon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-13",
+          "title": "Wikipedia — Palatki Heritage Site",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Palatki_Heritage_Site",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-14",
+          "title": "University of Arizona Extension, Yavapai County — Verde Valley soils",
+          "publisher": "ACADEMIC",
+          "url": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/verdevalleysoils2011.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results; the page itself could not be opened from this environment. Alkaline soils, yearly compost, caliche.",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-15",
+          "title": "University of Arizona Extension, Yavapai County — Establishing a home fruit orchard (2019)",
+          "publisher": "ACADEMIC",
+          "url": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/orchardsite2019.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results; the page itself could not be opened from this environment. Verde Valley 600–750 chill hours; east and north slopes for early-blooming fruit; late freezes rarer than in Prescott and Flagstaff.",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-16",
+          "title": "Wikipedia — Lapse rate",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lapse_rate",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-17",
+          "title": "Wikipedia — Sinagua",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sinagua",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-18",
+          "title": "Wikipedia — Slide Rock State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Slide_Rock_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-19",
+          "title": "Wikipedia — Red Rock State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Red_Rock_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-20",
+          "title": "Wikipedia — Cathedral Rock",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cathedral_Rock",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-21",
+          "title": "Wikipedia — Chapel of the Holy Cross (Sedona, Arizona)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chapel_of_the_Holy_Cross_(Sedona,_Arizona)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-22",
+          "title": "Wikipedia — Montezuma Castle National Monument",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Montezuma_Castle_National_Monument",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-23",
+          "title": "Wikipedia — Village of Oak Creek, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Village_of_Oak_Creek,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-24",
+          "title": "Wikipedia — Cottonwood, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cottonwood,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-25",
+          "title": "Wikipedia — Camp Verde, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Camp_Verde,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-26",
+          "title": "Wikipedia — Jerome, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Jerome,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-27",
+          "title": "Wikipedia — Sedona Schnebly",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sedona_Schnebly",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-28",
+          "title": "Wikipedia — Yavapai–Apache Nation",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Yavapai%E2%80%93Apache_Nation",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-29",
+          "title": "Wikipedia — Yavapai people",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Yavapai_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-30",
+          "title": "Wikipedia — Max Ernst",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Max_Ernst",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-31",
+          "title": "National Gallery of Art — Max Ernst, Capricorn",
+          "publisher": "OTHER",
+          "url": "https://www.nga.gov/artworks/57105-capricorn",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results: cast in bronze only in 1964.",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-32",
+          "title": "Wikipedia — Cowboy Artists of America",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cowboy_Artists_of_America",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-33",
+          "title": "Historical Marker Database — The Artists of Sedona (Oak Creek Tavern, June 1965)",
+          "publisher": "OTHER",
+          "url": "https://www.hmdb.org/m.asp?m=133573",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-34",
+          "title": "Wikipedia — Harmonic Convergence",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Harmonic_Convergence",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-35",
+          "title": "AZFamily — Pocket Fire fully contained after scorching 27,000+ acres (30 July 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.azfamily.com/2026/07/30/pocket-fire-fully-contained-over-month-after-scorching-27k-acres-near-sedona/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results: 27,393 acres, about 110 km².",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-36",
+          "title": "AZFamily — 19 homes evacuated as Oak Creek floods parts of Sedona (1 November 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.azfamily.com/2026/11/01/flash-flooding-triggers-immediate-evacuations-parts-sedona/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-37",
+          "title": "AZFamily — Sedona flash flood rips out driveways, opens sinkholes (3 November 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.azfamily.com/2026/11/03/sedona-flash-flood-rips-out-driveways-opens-massive-sinkholes-near-sedona/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-38",
+          "title": "NWS Flagstaff flash flood warning, 1 November 2026, as archived by a third-party alert site",
+          "publisher": "NOAA",
+          "url": "https://www.defconlevel.com/alert/2026-11-01-nws-noaa-weather-flash-flood-warning-issued-november-1-at-12-34pm-mst-until-november-1-at-4-15pm-mst-by-nws-flagstaff-az",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results: Cornville gauge past its 1993 record stage; 2.5–4 inches (about 64–100 mm) of rain on the upper basin. Provisional.",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-39",
+          "title": "ADOT — Repairing SR 89A through Oak Creek Canyon; closure continues (November 2026)",
+          "publisher": "OTHER",
+          "url": "https://azdot.gov/news/adot-repairing-sr-89a-through-oak-creek-canyon-closure-continues",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-40",
+          "title": "KJZZ — State Route 89A partially reopens south of Slide Rock State Park (7 November 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.kjzz.org/text/fronteras-desk/2026-11-07/state-route-89a-partially-reopens-south-of-slide-rock-state-park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-41",
+          "title": "University of Arizona Extension, Yavapai County — Growing edible figs (2017)",
+          "publisher": "ACADEMIC",
+          "url": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/growingfigs.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-42",
+          "title": "University of Arizona Extension — Coping with soil alkalinity (most Arizona soils pH 7–8.5)",
+          "publisher": "ACADEMIC",
+          "url": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/soilalkalinity.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results.",
+          "geography": "region"
+        },
+        {
+          "id": "sedona-az-src-cite-43",
+          "title": "University of Arizona Extension, Yavapai County — Fruit varieties: old standards and new picks (2000)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.cales.arizona.edu/yavapai/anr/hort/byg/archive/deciduousfruitvarieties.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results: Pink Lady for warmer Verde Valley microclimates.",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -116496,7 +117943,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -116511,7 +117958,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -116530,7 +117977,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -116543,7 +117990,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -116559,7 +118006,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "sedona-az-claim-risks",
@@ -116579,7 +118026,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "sedona-az-claim-lived",
@@ -116589,14 +118036,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "sedona-az-src-gnis-or-census",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1",
-            "sedona-az-src-lived-2"
+            "sedona-az-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -116614,7 +118058,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -116624,13 +118068,11 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -116640,13 +118082,11 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -116656,13 +118096,11 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -116672,13 +118110,11 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -116688,13 +118124,11 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -116704,13 +118138,11 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -116720,13 +118152,11 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -116736,13 +118166,11 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -116752,13 +118180,11 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -116768,13 +118194,11 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -116784,13 +118208,11 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -116800,13 +118222,11 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -116816,14 +118236,51 @@
           ],
           "sourceIds": [
             "sedona-az-src-gnis-or-census",
-            "sedona-az-src-daymet-v4r1",
-            "sedona-az-src-lived-0",
-            "sedona-az-src-lived-1"
+            "sedona-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "sedona-az-claim-deep-seven-degrees-below-the-rim",
+          "fieldPaths": [
+            "deepSections.seven-degrees-below-the-rim"
+          ],
+          "sourceIds": [
+            "sedona-az-src-gnis-or-census",
+            "sedona-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "sedona-az-claim-deep-two-wet-seasons-and-a-dry-spring",
+          "fieldPaths": [
+            "deepSections.two-wet-seasons-and-a-dry-spring"
+          ],
+          "sourceIds": [
+            "sedona-az-src-gnis-or-census",
+            "sedona-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "sedona-az-claim-deep-fire-on-the-slopes-water-in-the-creek",
+          "fieldPaths": [
+            "deepSections.fire-on-the-slopes-water-in-the-creek"
+          ],
+          "sourceIds": [
+            "sedona-az-src-gnis-or-census",
+            "sedona-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -127135,8 +128592,8 @@
     },
     {
       "placeId": "taos-nm",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "taos-nm-src-daymet-v4r1",
@@ -127144,7 +128601,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=36.4072 lon=-105.5734 placeId=taos-nm",
@@ -127157,7 +128614,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for taos-nm",
@@ -127169,7 +128626,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Taos · New Mexico · 36.4072,-105.5734",
           "geography": "municipality"
         },
@@ -127179,7 +128636,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 36.4072,-105.5734",
           "geography": "point"
         },
@@ -127189,46 +128646,290 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "New Mexico National Risk Index context for taos-nm",
           "geography": "county"
         },
         {
           "id": "taos-nm-src-cite-0",
-          "title": "NOAA — Taos 1991–2020",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, grid-only)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "taos-nm-src-cite-1",
-          "title": "PRISM Climate Group — gridded 1991–2020 normals",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Taos, NM (USC00298668), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00298668&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "locator": "Cross-checks the monsoon-weighted summer precipitation and high-plateau aridity.",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at an elevation of 2,123 m; precipitation about 323 mm, snowfall about 72 cm a year.",
           "geography": "region"
         },
         {
-          "id": "taos-nm-src-lived-0",
-          "title": "Town of Taos — housing & community development",
-          "publisher": "Lived indicator source",
-          "url": "https://www.taosgov.com/170/Housing",
+          "id": "taos-nm-src-cite-2",
+          "title": "Wikipedia — Taos, New Mexico (history, geography, station extremes, 2020 census, transport)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Taos,_New_Mexico",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "taos-nm-src-lived-1",
-          "title": "Holy Cross Medical Center — Taos",
-          "publisher": "Lived indicator source",
-          "url": "https://www.holycrossmedicalcenter.org/",
+          "id": "taos-nm-src-cite-3",
+          "title": "Wikipedia — Taos Pueblo",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Taos_Pueblo",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-4",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, New Mexico",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Taos dot in zone 5b; foothill slopes to the east in 6a.",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-5",
+          "title": "EPA — What Climate Change Means for New Mexico (EPA 430-F-16-033, August 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-6",
+          "title": "NWS Albuquerque — North American Monsoon introduction",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/abq/northamericanmonsoon-intro",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-7",
+          "title": "NWS Albuquerque — Monsoon flash floods",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/abq/northamericanmonsoon-flashfloods",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-8",
+          "title": "NWS Albuquerque — Monsoon lightning",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/abq/northamericanmonsoon-lightning",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-9",
+          "title": "BLM — Río Grande del Norte National Monument",
+          "publisher": "OTHER",
+          "url": "https://www.blm.gov/programs/national-conservation-lands/new-mexico/rio-grande-del-norte-national-monument",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-10",
+          "title": "USGS — Surface fire to crown fire: fire history in the Taos Valley watersheds (2019)",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/surface-fire-crown-fire-fire-history-taos-valley-watersheds-new-mexico-usa",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-11",
+          "title": "Wikipedia — Calf Canyon/Hermits Peak Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Calf_Canyon/Hermits_Peak_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-12",
+          "title": "USDA NRCS — Official Series Description: Fernando (read via search summary)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FERNANDO.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-13",
+          "title": "NMSU Guide H-310 — Fruits and Nuts for New Mexico Orchards (read via search summary)",
+          "publisher": "ACADEMIC",
+          "url": "https://pubs.nmsu.edu/_h/H310/",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-14",
+          "title": "NMSU Circular 701 — Fruit Tree Freeze and Frost Damage and Its Management (read via search summary)",
+          "publisher": "ACADEMIC",
+          "url": "https://pubs.nmsu.edu/_circulars/CR701/index.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-15",
+          "title": "Wikipedia — Taos Ski Valley, New Mexico (Taos Powderhorn SNOTEL normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Taos_Ski_Valley,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-16",
+          "title": "Wikipedia — Rio Grande Gorge Bridge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rio_Grande_Gorge_Bridge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-17",
+          "title": "Wikipedia — Ernest L. Blumenschein",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ernest_L._Blumenschein",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-18",
+          "title": "Harwood Museum of Art — Early 20th century and the Taos Society of Artists (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://harwoodmuseum.org/?p=54",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-19",
+          "title": "Wikipedia — Taos Society of Artists",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Taos_Society_of_Artists",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-20",
+          "title": "Wikipedia — Taos art colony",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Taos_art_colony",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-21",
+          "title": "Wikipedia — Mabel Dodge Luhan",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mabel_Dodge_Luhan",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-22",
+          "title": "Wikipedia — D. H. Lawrence Ranch",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/D._H._Lawrence_Ranch",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-23",
+          "title": "Wikipedia — Pueblo Revolt",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pueblo_Revolt",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-24",
+          "title": "Wikipedia — Ranchos de Taos, New Mexico",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ranchos_de_Taos,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-25",
+          "title": "Wikipedia — Arroyo Seco, New Mexico",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Arroyo_Seco,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-26",
+          "title": "Wikipedia — Taos County, New Mexico",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Taos_County,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-27",
+          "title": "Holy Cross Medical Center — mission, vision and history (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://holycrossmedicalcenter.org/about-us/mission-vision-history/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-28",
+          "title": "Wikimedia Commons — File:Taos plaza la fonda.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Taos_plaza_la_fonda.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-29",
+          "title": "NOAA NCEI — Taos, NM (USC00298668) station location and elevation",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00298668&format=csv&dataTypes=ANN-PRCP-NORMAL&includeStationLocation=1&includeStationName=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "taos-nm-src-cite-30",
+          "title": "Plantmaps — Taos, New Mexico hardiness zone (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/new-mexico/taos/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -127247,7 +128948,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -127262,7 +128963,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -127281,7 +128982,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -127294,7 +128995,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -127310,7 +129011,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "taos-nm-claim-risks",
@@ -127330,7 +129031,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "taos-nm-claim-lived",
@@ -127340,13 +129041,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "taos-nm-src-gnis-or-census",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -127364,7 +129063,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -127374,13 +129073,11 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127390,13 +129087,11 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127406,13 +129101,11 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127422,13 +129115,11 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127438,13 +129129,11 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127454,13 +129143,11 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127470,13 +129157,11 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127486,13 +129171,11 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127502,13 +129185,11 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127518,13 +129199,11 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127534,13 +129213,11 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127550,13 +129227,11 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -127566,14 +129241,64 @@
           ],
           "sourceIds": [
             "taos-nm-src-gnis-or-census",
-            "taos-nm-src-daymet-v4r1",
-            "taos-nm-src-lived-0",
-            "taos-nm-src-lived-1"
+            "taos-nm-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "taos-nm-claim-deep-warm-afternoons-cold-nights",
+          "fieldPaths": [
+            "deepSections.warm-afternoons-cold-nights"
+          ],
+          "sourceIds": [
+            "taos-nm-src-gnis-or-census",
+            "taos-nm-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "taos-nm-claim-deep-monsoon-and-dry-months",
+          "fieldPaths": [
+            "deepSections.monsoon-and-dry-months"
+          ],
+          "sourceIds": [
+            "taos-nm-src-gnis-or-census",
+            "taos-nm-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "taos-nm-claim-deep-fire-smoke-mountain-water",
+          "fieldPaths": [
+            "deepSections.fire-smoke-mountain-water"
+          ],
+          "sourceIds": [
+            "taos-nm-src-gnis-or-census",
+            "taos-nm-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "taos-nm-claim-deep-gorge-on-the-plateau",
+          "fieldPaths": [
+            "deepSections.gorge-on-the-plateau"
+          ],
+          "sourceIds": [
+            "taos-nm-src-gnis-or-census",
+            "taos-nm-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []

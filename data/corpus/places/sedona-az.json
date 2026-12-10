@@ -10,23 +10,22 @@
   "name": "Sedona (Red Rock Country)",
   "lat": 34.8697,
   "lon": -111.761,
-  "elevationM": 1372,
-  "reliefContext": "Mogollon Rim escarpment; red-rock canyon country where the Colorado Plateau drops to the Verde Valley.",
-  "biome": "Pinyon-juniper / riparian-canyon",
-  "koppen": "BSk / Csa margin",
+  "elevationM": 1330,
+  "reliefContext": "Sedona lies at an elevation of 1,330 m on a red-rock bench where the Mogollon Rim, the southern edge of the Colorado Plateau, breaks down to the Verde Valley. Oak Creek leaves its canyon at the north end of town and runs south toward the Verde River.",
+  "biome": "Interior chaparral, semi-desert grassland and pinyon–juniper woodland, with cottonwood, sycamore and alder along Oak Creek",
+  "koppen": "BSk",
   "archetypes": [
-   "canyon-sheltered",
-   "high-desert-escape",
-   "thermal-belt"
+   "monsoon-edge",
+   "high-desert-escape"
   ],
   "drivers": [
-   "aspect-slope",
-   "cold-air-drainage",
-   "monsoon-lift"
+   "elevation-lapse-rate",
+   "monsoon-lift",
+   "aspect-slope"
   ],
-  "summaryShort": "Red-rock canyon town in the sweet spot between Phoenix heat and Flagstaff snow — an elevation-tuned Goldilocks.",
-  "summaryImmersive": "Sedona sits at 1372 m in the shelter of the Mogollon Rim's red-rock cliffs. It's high enough to escape Phoenix's 45°C summers (Sedona tops out around 35°C) and low enough to avoid Flagstaff's real winter (rare snow, occasional freezes). The canyon geometry channels cool upslope afternoon breezes in summer and drains cool air into Oak Creek at night. The monsoon delivers dramatic thunderstorms against the cliffs — one of the most photogenic weather shows in the West.",
-  "whyDistinct": "Mid-elevation position between desert and plateau; canyon geometry modulates both solar exposure and airflow.",
+  "summaryShort": "A red-rock town below the Mogollon Rim, 7–9 °C warmer than Flagstaff in the atlas records, where monsoon storms, wildfire and Oak Creek floods share the same slopes.",
+  "summaryImmersive": "Sedona begins where Oak Creek and SR 89A leave their canyon, under cliffs of Schnebly Hill sandstone that glow pink at sunrise and sunset. The town lies on a bench below the Mogollon Rim, the plateau edge where Flagstaff stands, and the difference in height shows in every season: winter afternoons here are near 15 °C and nights near freezing, while summer afternoons reach about 35 °C. Spring is the dry season. May and June together bring less than 20 mm of rain, and the air turns very dry before the monsoon reaches northern Arizona, usually in the first week of July. Then storms come most afternoons and evenings, and the rim helps set them off. The same ground has burned and flooded within months: the Pocket Fire burned through Oak Creek Canyon from June 2026, and in early November floodwater forced evacuations along the creek. Trails, cliff dwellings and a creek that runs all year draw the visitors; the hazards come with them.",
+  "whyDistinct": "Sedona is largely a matter of height. At an elevation of 1,330 m it sits about 750 m below Flagstaff on the plateau, and in the atlas records it runs 7–8 °C warmer than Flagstaff in winter and summer alike. The standard lapse rate of about 6.5 °C per km would explain only about 5 °C of that gap; no measurement found here accounts for the rest. Below town the Verde Valley falls lower still. The Weather Service names the Mogollon Rim as a trigger for showers and thunderstorms on most monsoon days, so the town sits at the foot of a storm trigger. Canyon walls may shade and channel air locally, but no measurements of that were found; any canyon effect here is inferred from terrain.",
   "climate": {
    "tempHighC": [
     13.8,
@@ -100,77 +99,97 @@
    ],
    "annualPrecipMm": 542,
    "frostFreeDays": 230,
-   "hardinessZone": "7b"
+   "hardinessZone": "8b"
   },
   "soil": {
-   "texture": "Red sandy loam over sandstone/basalt",
+   "texture": "Mostly sandy to sandy loam soils, as Extension describes the upper and middle Verde Valley, with alluvium on Oak Creek terraces and caliche layers in places",
    "drainage": "good",
    "phRange": [
     7,
-    7.8
+    8.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "low",
+   "notes": "University of Arizona Extension describes Verde Valley soils as alkaline, with organic matter breaking down quickly so compost must be added every year, and warns of caliche, a cemented calcium carbonate layer that blocks roots and water and raises soil pH. Extension says most Arizona soils have a pH between 7 and 8.5; that statewide range is used here as an editor’s estimate, since no published range for Sedona soils was found. Test before planting."
   },
   "growability": {
    "score": 62,
-   "hardinessZone": "7b",
+   "hardinessZone": "8b",
    "growsWell": [
-    "Drought-tolerant fruit",
-    "Herbs",
-    "Peaches (warm pocket)"
+    "Figs, which Yavapai County Extension calls generally easy to grow in the Verde Valley",
+    "Apples suited to the Verde Valley’s roughly 600–750 chill hours; Extension has suggested low-chill Pink Lady for warmer spots",
+    "Apples along Oak Creek, as in the Pendley orchard at Slide Rock, planted in 1912",
+    "Peaches and apricots on east- or north-facing slopes, which Extension prefers for early-blooming fruit"
    ],
    "tricky": [
-    "Humidity lovers"
-   ]
+    "Fruit varieties needing more than about 750 chill hours",
+    "Early-blooming apricots and peaches in valley bottoms where late frost settles",
+    "Acid-loving plants in alkaline soil with caliche",
+    "Anything needing rain in May and June, when less than 20 mm falls in an average year"
+   ],
+   "orchard": "Orchards are the oldest farming here: Oak Creek Canyon was known early for its peach and apple orchards, and Frank Pendley planted the apple orchard at Slide Rock in 1912. Extension favours east- and north-facing slopes for apricots, peaches, nectarines and plums, which break dormancy early, and notes that the Verde Valley rarely loses its fruit crop to a late spring freeze, while Prescott and Flagstaff often do.",
+   "homeGarden": "The 2023 USDA map shades the Sedona area in or near zone 8b, and the station-corrected record’s coldest night of an average year, about −7.9 °C, falls in 8b; choosing plants hardy to 8a leaves a margin on cold sites. Plan watering around a long dry spring and about 457 mm of rain a year, and add compost every year."
   },
   "risks": {
    "wildfire": {
     "level": "high",
     "trend": "worsening",
-    "note": "2014 Slide Fire."
+    "note": "The Brins Fire burned about 17 km² north of town in 2006 and the Slide Fire about 86 km² of Oak Creek Canyon in 2014. In June 2026 the Pocket Fire forced evacuations of the canyon and grew to about 110 km² before it was contained on 30 July."
    },
    "flood": {
-    "level": "moderate",
+    "level": "high",
     "trend": "worsening",
-    "note": "Oak Creek flash floods."
+    "note": "On 1–2 November 2026 Oak Creek flooded parts of Sedona: at least 19 homes were evacuated and a Weather Service warning reported the automated gauge near Cornville past its 1993 record (provisional). In September 2009 a cluster of storms dropped about 13–76 mm in under an hour and flooded Tlaquepaque and West Sedona."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "May and June bring less than 20 mm of rain together, and the longest dry spell of an average year is about 68 days. EPA reports that Arizona’s annual precipitation fell over the last century and expects more severe droughts."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The station-corrected record averages about 58 days a year above 35 °C and July afternoons near 36 °C; EPA notes that Arizona has warmed about 1.1 °C in the last century."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −7.9 °C and frost comes on about 48 nights, mild for northern Arizona, though cold enough to damage frost-tender plants."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Large fires have burned in and around Oak Creek Canyon, just north of town, in 2006, 2014 and 2026; EPA warns that wildfire smoke reduces air quality and increases medical visits for chest pains, respiratory problems and heart problems."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Monsoon rain comes most days as afternoon and evening thunderstorms, and the Weather Service notes that dry lightning commonly starts fires early in the season; storms on the day of the 2009 Sedona flood also produced small hail in northern Arizona."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The Forest Service has closed the West Fork of Oak Creek through February 2027 for rockfall and flood-debris hazards after the Pocket Fire, and the November 2026 flood opened sinkholes and tore out driveways near Sedona."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, far from any coast; there is no coastal or storm-surge exposure."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Verde Valley floor",
-    "note": "Downvalley toward Cottonwood the red-rock benches give way to hotter, drier basin air and milder winter nights."
+    "placeId": "flagstaff-az",
+    "label": "Flagstaff, AZ",
+    "note": "About 38 km north-northeast on the plateau, which rises about 750 m above Sedona: the atlas record gives winter nights near −7 °C, snow on the ground on about 84 days a year and summer afternoons near 28 °C."
    },
    {
-    "label": "Mogollon Rim",
-    "note": "A short climb north flips the country to cool ponderosa forest with genuine winter snow."
+    "placeId": "prescott-az",
+    "label": "Prescott, AZ",
+    "note": "About 74 km west-southwest, at an elevation of about 1,620 m: winter nights near −2 °C and summer afternoons near 31 °C in the atlas record, cooler than Sedona and, by Extension’s account, more prone to losing fruit to late freezes."
+   },
+   {
+    "label": "Cottonwood, AZ",
+    "note": "About 28 km west-southwest on the Verde River, at an elevation of 1,055 m, roughly 275 m lower than Sedona; home of Verde Valley Medical Center, of which Sedona’s emergency campus is a part."
    }
   ],
   "scores": {
@@ -184,99 +203,1150 @@
   "liveSignals": {
    "costPressure": 76,
    "accessFriction": 52,
-   "note": "Red-rock tourism and second-home demand keep housing tight; the 2014 Slide Fire and ongoing Oak Creek flash-flood risk sharpen wildfire-insurance and parcel checks. Verde Valley Medical Center covers acute care, but Phoenix remains the specialty-care anchor.",
+   "note": "At the 2020 census a quarter of Sedona’s housing units were vacant, which in the editor’s reading reflects second homes, and 43.7% of residents were 65 or older. The Verde Valley Medical Center Sedona campus offers 24-hour emergency care; the full hospital is in Cottonwood, and Flagstaff Pulliam is the nearest commercial airport. After the November 2026 floods ADOT closed SR 89A, the road through Oak Creek Canyon to Flagstaff; by 7 November it had reopened only between Sedona and Slide Rock State Park.",
    "sources": [
     {
-     "label": "City of Sedona — housing & community development",
-     "url": "https://www.sedonaaz.gov/your-government/departments/community-development/housing"
+     "label": "Wikipedia — Sedona, Arizona (2020 census, healthcare and transport)",
+     "url": "https://en.wikipedia.org/wiki/Sedona,_Arizona"
     },
     {
-     "label": "Coconino National Forest — Slide Fire recovery",
-     "url": "https://www.fs.usda.gov/detail/coconino/home/?cid=fseprd555444"
+     "label": "Coconino National Forest — Red Rock Ranger District affected by severe flooding",
+     "url": "https://www.fs.usda.gov/r03/coconino/alerts/red-rock-ranger-district-affected-severe-flooding-many-closures-effect"
     },
     {
-     "label": "Verde Valley Medical Center",
-     "url": "https://www.nahealth.com/location/verde-valley-medical-center/"
+     "label": "AZFamily — 19 homes evacuated as Oak Creek floods parts of Sedona (1 November 2026)",
+     "url": "https://www.azfamily.com/2026/11/01/flash-flooding-triggers-immediate-evacuations-parts-sedona/"
+    },
+    {
+     "label": "ADOT — Repairing SR 89A through Oak Creek Canyon; closure continues (November 2026)",
+     "url": "https://azdot.gov/news/adot-repairing-sr-89a-through-oak-creek-canyon-closure-continues"
+    },
+    {
+     "label": "KJZZ — State Route 89A partially reopens south of Slide Rock State Park (7 November 2026)",
+     "url": "https://www.kjzz.org/text/fronteras-desk/2026-11-07/state-route-89a-partially-reopens-south-of-slide-rock-state-park"
     }
    ]
   },
   "relocationFit": [
-   "wellness retreat life",
-   "retirees"
+   "retirees",
+   "second homes",
+   "outdoor recreation",
+   "arts community"
   ],
   "travelFit": [
-   "red rock hiking",
-   "vortex tourism"
+   "red-rock hiking",
+   "cliff dwellings",
+   "creek swimming",
+   "scenic drives",
+   "monsoon storms"
   ],
-  "whoWouldLove": "Elevation-tuned Southwest lovers.",
-  "whoMightNot": "Those seeking anonymity — tourism crowded.",
-  "confidence": "high"
+  "whoWouldLove": "Hikers and painters who want red rock outside the door, mild sunny winters with afternoons near 15 °C, a creek that runs all year, and an arts and retirement town with trails in every direction.",
+  "whoMightNot": "Anyone who dislikes summer afternoons near 35 °C, crowds at every trailhead, a town where a quarter of homes stood empty in 2020, or a lot exposed to both wildfire and flash floods.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Sedona",
+    "role": "hub",
+    "population": "9,684 (2020)",
+    "note": "Straddles the Coconino–Yavapai county line; founded as a post office in 1902 and incorporated in 1988. The median age at the 2020 census was 62.6."
+   },
+   {
+    "name": "Village of Oak Creek (Big Park)",
+    "role": "town",
+    "population": "6,128 (2020)",
+    "note": "Unincorporated community about 10 km south of Sedona, at an elevation of 1,251 m, among red-rock buttes; the Bell Rock scenic area adjoins its north end."
+   },
+   {
+    "name": "Cottonwood",
+    "role": "town",
+    "population": "12,029 (2020)",
+    "note": "On the Verde River about 28 km west-southwest; Verde Valley Medical Center, parent of Sedona’s emergency campus, is here."
+   },
+   {
+    "name": "Camp Verde",
+    "role": "town",
+    "population": "12,147 (2020)",
+    "note": "About 35 km south-southwest; seat of the Yavapai–Apache Nation, whose two largest reservation parcels lie within the town."
+   },
+   {
+    "name": "Jerome",
+    "role": "village",
+    "population": "464 (2020)",
+    "note": "Former mining town on Cleopatra Hill about 34 km west-southwest, where Sedona Schnebly arrived by train in 1901 on her way to Oak Creek."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Slide Rock State Park",
+    "kind": "water",
+    "season": "summer",
+    "note": "About 8 km north in Oak Creek Canyon: a natural water slide over the creek bed and the Pendley homestead apple farm, co-managed by Arizona State Parks and the Forest Service. Check closures after the November 2026 floods."
+   },
+   {
+    "label": "Palatki Heritage Site",
+    "kind": "historic",
+    "season": "spring and autumn",
+    "note": "Sinagua cliff dwellings built under south-facing overhangs about 14 km west-northwest, with rock art up to several thousand years older; visits are by guided tour, booked ahead."
+   },
+   {
+    "label": "Red Rock State Park",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "About 9 km southwest: a stretch of Oak Creek kept for its riparian habitat, part of the Lower Oak Creek Important Bird Area, with trails linking to Forest Service land."
+   },
+   {
+    "label": "Cathedral Rock",
+    "kind": "vista",
+    "season": "shoulder seasons",
+    "note": "A Schnebly Hill sandstone butte about 6 km south-southwest, one of Arizona’s most photographed sights; its summit stands at an elevation of 1,514 m."
+   },
+   {
+    "label": "Chapel of the Holy Cross",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A Catholic chapel built in 1954–56 into the red buttes about 4 km south, commissioned by rancher and sculptor Marguerite Brunswig Staude."
+   },
+   {
+    "label": "Montezuma Castle National Monument",
+    "kind": "historic",
+    "season": "winter",
+    "note": "A five-storey Sinagua cliff dwelling above Beaver Creek, about 30 km south-southwest near Camp Verde, run by the National Park Service."
+   }
+  ]
  },
  "experience": {
-  "feel": "Sedona feels like red-rock Goldilocks — 1372 m in canyon country high enough to escape Phoenix's 45°C summers but low enough to avoid Flagstaff's real winter, with monsoon thunderstorms building against the cliffs in one of the West's most photogenic weather shows.",
+  "feel": "Dry, bright and walled in red: winter afternoons near 15 °C, summer afternoons near 35 °C, and about 457 mm of rain a year, split between winter storms and July–August thunderstorms.",
   "seasons": {
-   "winter": "Mild by Arizona standards — afternoons near 14°C, nights near freezing, rare snow on the red rocks, and Oak Creek quiet between tourist peaks.",
-   "spring": "Perfect hiking weather — afternoons climbing through the high teens to low 20s, wildflowers in the canyons, and the last comfortable window before summer heat builds.",
-   "summer": "Hot but not Phoenix-hot — highs near 35°C, afternoon monsoon cells building against the Mogollon Rim, and canyon breezes channeling cool upslope air by evening.",
-   "autumn": "The sweet return — highs easing back through the 20s, tourist crowds thinning, and red-rock light at its most dramatic in October."
+   "winter": "Afternoons near 15 °C and nights near 0 °C, with frost on about 48 nights a year and snow on the ground on only about 4 days. December to February is the wettest quarter, with about 160 mm.",
+   "spring": "Afternoons climb from about 19 °C in March to 29 °C in May, nights from 3 °C to 11 °C. April to June bring only about 36 mm of rain, and by June average relative humidity is near 21%; the Weather Service says the fire season peaks near the end of June.",
+   "summer": "Afternoons near 35 °C, peaking near 36 °C in July, and nights near 18 °C; about 58 days a year top 35 °C. Monsoon moisture usually arrives in the first week of July, and July and August bring about 106 mm, mostly in afternoon storms.",
+   "autumn": "Afternoons ease from about 32 °C in September to 20 °C in November, nights from 15 °C to 4 °C. The Weather Service notes that as the monsoon winds down, Pacific troughs meeting lingering moisture can bring severe weather."
   },
-  "travelerFit": "Visitors come for red-rock hiking, vortex tourism, and monsoon storms against the cliffs — one of the Southwest's most photographed weather stages.",
-  "residentFit": "It rewards elevation-tuned Southwest lovers and wellness retreat seekers who accept tourism crowding, Slide Fire-era wildfire diligence, and Phoenix as specialty-care backup.",
-  "texture": "Mid-elevation canyon sweet spot — the main things to weigh are second-home housing pressure, Oak Creek flash-flood risk, and high wildfire exposure on the urban-wildland edge."
+  "travelerFit": "Visitors come for red-rock trails, Sinagua cliff dwellings at Palatki and Montezuma Castle, swimming at Slide Rock and the view from Cathedral Rock, ideally in spring or autumn rather than at midsummer.",
+  "residentFit": "It suits retirees, artists and outdoor people who accept summer heat, heavy tourism, homes priced by second-home demand and the work of living with fire and flood on the canyon edge.",
+  "texture": "The rim that helps trigger the storms also frames the risk. Large fires burned in and around Oak Creek Canyon in 2006, 2014 and 2026, and in November 2026 the creek flooded homes downstream in Sedona. Buyers should check flood zones, wildfire defensible space and evacuation routes."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Sedona RS",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Sedona station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/",
-    "note": "Cross-checks the bimodal winter-and-monsoon precipitation across the Verde watershed."
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Sedona, AZ (USC00027708), annual and seasonal normals",
+    "kind": "noaa",
+    "note": "Station at an elevation of 1,286 m; annual precipitation about 435 mm; December–February highs near 15.1 °C and lows near 1.3 °C; June–August highs near 35.1 °C and lows near 18.5 °C.",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00027708&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL,JJA-TMIN-NORMAL"
+   },
+   {
+    "label": "NWS Flagstaff — Monsoon information for northern Arizona",
+    "kind": "noaa",
+    "note": "Monsoon moisture usually arrives in the first week of July; the Mogollon Rim triggers storms; fire season peaks near the end of June.",
+    "url": "https://www.weather.gov/fgz/MonsoonInfo"
+   },
+   {
+    "label": "NWS Flagstaff — Sedona flood, 10 September 2009",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/fgz/SedonaFlood2009"
+   },
+   {
+    "label": "NWS Phoenix — Arizona historic storms (1980 and 1993 Oak Creek records)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/psr/Arizona_historic_storms"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Arizona (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Arizona",
+    "kind": "usda",
+    "note": "At state-map scale the Sedona area reads in or near zone 8b; the record’s coldest night of an average year (about −7.9 °C) is 8b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png"
+   },
+   {
+    "label": "Coconino National Forest — Evacuations of Oak Creek Canyon ordered due to Pocket Fire (19 June 2026)",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r03/coconino/newsroom/releases/evacuations-oak-creek-canyon-ordered-due-pocket-fire-north-sedona"
+   },
+   {
+    "label": "Coconino National Forest — West Fork temporary area closure, extended to February 2027",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r03/coconino/alerts/west-fork-temporary-area-closure-extension-2-27-27"
+   },
+   {
+    "label": "Coconino National Forest — Red Rock Ranger District affected by severe flooding",
+    "kind": "other",
+    "url": "https://www.fs.usda.gov/r03/coconino/alerts/red-rock-ranger-district-affected-severe-flooding-many-closures-effect"
+   },
+   {
+    "label": "NPS Tonto National Monument — Yavapai and Tonto Apaches (the Exodus of 1875)",
+    "kind": "other",
+    "url": "https://www.nps.gov/tont/learn/historyculture/yavapai_and_apache.htm"
+   },
+   {
+    "label": "Wikipedia — Sedona, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sedona,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Oak Creek Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oak_Creek_Canyon"
+   },
+   {
+    "label": "Wikipedia — Palatki Heritage Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palatki_Heritage_Site"
+   },
+   {
+    "label": "University of Arizona Extension, Yavapai County — Verde Valley soils",
+    "kind": "academic",
+    "note": "Read through search results; the page itself could not be opened from this environment. Alkaline soils, yearly compost, caliche.",
+    "url": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/verdevalleysoils2011.html"
+   },
+   {
+    "label": "University of Arizona Extension, Yavapai County — Establishing a home fruit orchard (2019)",
+    "kind": "academic",
+    "note": "Read through search results; the page itself could not be opened from this environment. Verde Valley 600–750 chill hours; east and north slopes for early-blooming fruit; late freezes rarer than in Prescott and Flagstaff.",
+    "url": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/orchardsite2019.html"
+   },
+   {
+    "label": "Wikipedia — Lapse rate",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lapse_rate"
+   },
+   {
+    "label": "Wikipedia — Sinagua",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sinagua"
+   },
+   {
+    "label": "Wikipedia — Slide Rock State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Slide_Rock_State_Park"
+   },
+   {
+    "label": "Wikipedia — Red Rock State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Red_Rock_State_Park"
+   },
+   {
+    "label": "Wikipedia — Cathedral Rock",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cathedral_Rock"
+   },
+   {
+    "label": "Wikipedia — Chapel of the Holy Cross (Sedona, Arizona)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chapel_of_the_Holy_Cross_(Sedona,_Arizona)"
+   },
+   {
+    "label": "Wikipedia — Montezuma Castle National Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Montezuma_Castle_National_Monument"
+   },
+   {
+    "label": "Wikipedia — Village of Oak Creek, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Village_of_Oak_Creek,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Cottonwood, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cottonwood,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Camp Verde, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Camp_Verde,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Jerome, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jerome,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Sedona Schnebly",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sedona_Schnebly"
+   },
+   {
+    "label": "Wikipedia — Yavapai–Apache Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yavapai%E2%80%93Apache_Nation"
+   },
+   {
+    "label": "Wikipedia — Yavapai people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yavapai_people"
+   },
+   {
+    "label": "Wikipedia — Max Ernst",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Max_Ernst"
+   },
+   {
+    "label": "National Gallery of Art — Max Ernst, Capricorn",
+    "kind": "other",
+    "url": "https://www.nga.gov/artworks/57105-capricorn",
+    "note": "Read through search results: cast in bronze only in 1964."
+   },
+   {
+    "label": "Wikipedia — Cowboy Artists of America",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cowboy_Artists_of_America"
+   },
+   {
+    "label": "Historical Marker Database — The Artists of Sedona (Oak Creek Tavern, June 1965)",
+    "kind": "other",
+    "url": "https://www.hmdb.org/m.asp?m=133573",
+    "note": "Read through search results."
+   },
+   {
+    "label": "Wikipedia — Harmonic Convergence",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harmonic_Convergence"
+   },
+   {
+    "label": "AZFamily — Pocket Fire fully contained after scorching 27,000+ acres (30 July 2026)",
+    "kind": "other",
+    "url": "https://www.azfamily.com/2026/07/30/pocket-fire-fully-contained-over-month-after-scorching-27k-acres-near-sedona/",
+    "note": "Read through search results: 27,393 acres, about 110 km²."
+   },
+   {
+    "label": "AZFamily — 19 homes evacuated as Oak Creek floods parts of Sedona (1 November 2026)",
+    "kind": "other",
+    "url": "https://www.azfamily.com/2026/11/01/flash-flooding-triggers-immediate-evacuations-parts-sedona/",
+    "note": "Read through search results."
+   },
+   {
+    "label": "AZFamily — Sedona flash flood rips out driveways, opens sinkholes (3 November 2026)",
+    "kind": "other",
+    "url": "https://www.azfamily.com/2026/11/03/sedona-flash-flood-rips-out-driveways-opens-massive-sinkholes-near-sedona/",
+    "note": "Read through search results."
+   },
+   {
+    "label": "NWS Flagstaff flash flood warning, 1 November 2026, as archived by a third-party alert site",
+    "kind": "noaa",
+    "url": "https://www.defconlevel.com/alert/2026-11-01-nws-noaa-weather-flash-flood-warning-issued-november-1-at-12-34pm-mst-until-november-1-at-4-15pm-mst-by-nws-flagstaff-az",
+    "note": "Read through search results: Cornville gauge past its 1993 record stage; 2.5–4 inches (about 64–100 mm) of rain on the upper basin. Provisional."
+   },
+   {
+    "label": "ADOT — Repairing SR 89A through Oak Creek Canyon; closure continues (November 2026)",
+    "kind": "other",
+    "url": "https://azdot.gov/news/adot-repairing-sr-89a-through-oak-creek-canyon-closure-continues",
+    "note": "Read through search results."
+   },
+   {
+    "label": "KJZZ — State Route 89A partially reopens south of Slide Rock State Park (7 November 2026)",
+    "kind": "other",
+    "url": "https://www.kjzz.org/text/fronteras-desk/2026-11-07/state-route-89a-partially-reopens-south-of-slide-rock-state-park",
+    "note": "Read through search results."
+   },
+   {
+    "label": "University of Arizona Extension, Yavapai County — Growing edible figs (2017)",
+    "kind": "academic",
+    "url": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/growingfigs.html",
+    "note": "Read through search results."
+   },
+   {
+    "label": "University of Arizona Extension — Coping with soil alkalinity (most Arizona soils pH 7–8.5)",
+    "kind": "academic",
+    "url": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/soilalkalinity.html",
+    "note": "Read through search results."
+   },
+   {
+    "label": "University of Arizona Extension, Yavapai County — Fruit varieties: old standards and new picks (2000)",
+    "kind": "academic",
+    "url": "https://www.cales.arizona.edu/yavapai/anr/hort/byg/archive/deciduousfruitvarieties.html",
+    "note": "Read through search results: Pink Lady for warmer Verde Valley microclimates."
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 with temperature corrected to the Sedona co-op station (GHCN-Daily USC00027708, 20 overlapping years), which runs milder at night than the raw grid; the grid cell sits about 50 m below the authored point. The station’s own 1991–2020 normals are given separately. Snow is snow on the ground, not snowfall, and sunshine is not measured. Canyon airflow effects are inferred from terrain, the 2026 flood figures are provisional, and risk levels are the editor’s judgment.",
   "climateChange": {
-   "outlook2050": "Warmer, more fire pressure, uncertain monsoon.",
-   "outlook2100": "Prolonged drought stress.",
+   "outlook2050": "EPA reports that Arizona has warmed about 1.1 °C in the last century and that annual precipitation has decreased; it expects longer dry periods, more severe droughts and more frequent, intense wildfires. The station-corrected record already shows summer highs about 0.4 °C above the 1991–2020 mean and about 5% less rain.",
+   "outlook2100": "No downscaled projection for Sedona is in the atlas. EPA expects a warmer, drier climate to extend the Sonoran and Chihuahuan deserts to higher elevations, which in the editor’s reading would bear on the chaparral and pinyon–juniper slopes around town.",
    "keyShifts": [
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "June–August highs in the 1996–2025 record are about 0.4 °C above the 1991–2020 mean; EPA reports heat waves becoming more common in the Southwest."
     },
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "Wildfire",
+     "direction": "up",
+     "note": "EPA expects a changing climate to increase the frequency and intensity of wildfires in Arizona."
+    },
+    {
+     "variable": "Drought",
+     "direction": "up",
+     "note": "EPA: Arizona’s annual precipitation fell over the last century and periods without rain are likely to grow longer."
+    },
+    {
+     "variable": "Snowpack on the rim",
+     "direction": "down",
+     "note": "EPA reports April snowpack declining at all measured sites in Arizona since the 1950s."
     }
    ],
-   "resilienceNote": "Elevation helps but water stress is real."
-  }
+   "resilienceNote": "Oak Creek runs all year and the town’s height spares it the worst desert heat, but in the editor’s reading the fire-then-flood sequence of 2026 shows where its exposure lies: burned slopes above homes on the creek."
+  },
+  "deepSections": [
+   {
+    "id": "seven-degrees-below-the-rim",
+    "title": "Warmer below the rim",
+    "paragraphs": [
+     "Drive SR 89A south from Flagstaff and the road drops off the plateau through hairpin turns into Oak Creek Canyon, then follows the creek down to Sedona. Flagstaff, about 38 km north-northeast, stands on the plateau that rises about 750 m above the town. In the atlas records the difference is steady through the year: Flagstaff’s winter nights average near −7 °C and Sedona’s near 0 °C, and summer afternoons near 28 °C there are near 35 °C here.",
+     "That gap of 7–8 °C is more than the roughly 5 °C that the standard lapse rate of about 6.5 °C per km would give over 750 m, so height explains most but not all of it; the editor files Sedona under elevation because no measurement found points to any other single cause. The town’s co-op station, at an elevation of 1,286 m, records winter highs near 15 °C and summer highs near 35 °C in its 1991–2020 normals, close to the atlas record. Canyon shade and night drainage of cold air may shape individual lots, but no measurements of them were found.",
+     "For growers the height places Sedona near the top of the Verde Valley band. Extension gives the valley about 600–750 hours of winter chill, enough for many apples and peaches, and notes that the valley rarely loses its fruit to a late freeze while Prescott and Flagstaff often do. It favours east- and north-facing slopes for apricots, peaches and plums, which break dormancy early, and notes that cold air drains down slopes and canyons toward the valley floor."
+    ]
+   },
+   {
+    "id": "two-wet-seasons-and-a-dry-spring",
+    "title": "Two wet seasons and a dry spring",
+    "paragraphs": [
+     "Sedona’s rain comes in two seasons. December to February bring about 160 mm in the atlas record, and July to September about 147 mm. Between them is a long dry spring: April, May and June together average about 36 mm, June’s relative humidity is near 21%, and the longest dry spell of an average year runs about 68 days.",
+     "The Weather Service explains the summer half. Heating over Mexico and the Southwest shifts the winds and draws moisture north from the Gulf of California and the eastern Pacific, usually reaching northern Arizona in the first week of July. The Mogollon Rim acts as a trigger for showers and storms on most monsoon days, and the rain comes in the afternoon and evening rather than as steady rain.",
+     "The timing sets the fire calendar. The Weather Service says northern Arizona’s fire season peaks near the end of June, the warmest and driest time of year, and that the first monsoon storms often bring dry lightning that starts fires before the rain arrives. Once one or two weeks of widespread rain have fallen in July, the fire threat usually drops."
+    ]
+   },
+   {
+    "id": "fire-on-the-slopes-water-in-the-creek",
+    "title": "Fire on the slopes, water in the creek",
+    "paragraphs": [
+     "Three large fires have burned in and around Oak Creek Canyon in twenty years. The Brins Fire of June 2006 covered about 17 km² of Brins Mesa, Wilson Mountain and the canyon. The Slide Fire began at Slide Rock State Park in May 2014 and burned about 86 km²; afterwards the Sedona Fire District put up nine outdoor warning sirens in the canyon. In June 2026 the Pocket Fire forced evacuations of the canyon and grew to about 110 km² before containment at the end of July.",
+     "The burned slopes add to the flood hazard. On 1–2 November 2026, after about 64–100 mm of rain on the upper Oak Creek basin, the creek flooded parts of Sedona; at least 19 homes were evacuated, a Weather Service warning reported the automated gauge near Cornville past its 1993 record (a provisional reading), and the Forest Service closed many sites on the Red Rock Ranger District. The West Fork of Oak Creek, in the watershed burned by the Pocket Fire, is closed through February 2027 for rockfall and flood-debris hazards.",
+     "Floods here are not only a creek problem. On 10 September 2009 a cluster of thunderstorms dropped about 13–76 mm on most of Sedona in under an hour; water rushed off the rim and other high ground and converged at the Tlaquepaque shopping village, where Soldier Pass Wash overflowed, left water about 0.6 m high and carried parked cars downstream. In 1980 and again in 1993, winter floods set record flows on Oak Creek."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Sedona occupies a bench where the Colorado Plateau breaks off the Mogollon Rim into the Verde Valley. At 1372 m it sits between Phoenix heat and Flagstaff snow. Red-rock canyons steer sun and shade: south faces bake, creek bottoms drain cold air at night, and summer upslope breezes slide along the cliffs. Monsoon cells stack against the sandstone and turn into the photogenic storms. The Goldilocks reputation is elevation plus canyon geometry, not a spiritual climate unique to vortex maps.",
-  "immersive": "Sedona sits at 1372 m in the shelter of the Mogollon Rim's red-rock cliffs. It is high enough to escape Phoenix's 45°C summers — Sedona tops out around 35°C — and low enough to avoid Flagstaff's real winter, with only rare snow and occasional freezes. The canyon geometry channels cool upslope afternoon breezes in summer and drains cool air into Oak Creek at night, so a south-facing wall and a creek bottom can be different climates a short walk apart. The monsoon delivers thunderstorms against the cliffs, one of the West's most photogenic weather shows, and also the flash-flood risk the photographs omit. Oak Creek is the desert rarity that made farms, then wells, then a crowded trail town.",
-  "seasons": {
-   "summer": "Hot and bright — June afternoons near 35°C under a hard sky, the red rock radiating heat into the evening, and swimming holes along Oak Creek crowded by noon. The monsoon arrives in July: storms tower over the Mogollon Rim, lightning flickers across the cliffs, and flash floods can roar down washes that were dry an hour before. Nights cool to around 16°C."
-  },
+  "why": "Sedona’s climate is set largely by height. The town lies at an elevation of 1,330 m on a bench below the Mogollon Rim, about 750 m lower than Flagstaff on the plateau, and the atlas records show it 7–9 °C warmer in every season: winter afternoons near 15 °C rather than near 8 °C, and nights near freezing rather than well below it. The rim also shapes the rain. The Weather Service names it as a trigger for showers and thunderstorms on most monsoon days, which follow a long dry spring. Ordinary cooling with height explains only part of the gap with Flagstaff, and effects of the canyons themselves are inferred, not measured.",
   "history": [
-   "In 1902 a Missouri couple named Carl and Sedona Schnebly applied to open a post office in their farmhouse on Oak Creek. Carl's suggestions — Oak Creek Crossing, Schnebly Station — were rejected as too long to fit on a cancellation stamp. His brother told him to name it after his wife, and the postmaster general approved it. Few American towns owe their name to the size of a rubber stamp.",
-   "The red-rock country had been home to people for far longer. Between about 1150 and 1300, Sinagua farmers built cliff dwellings in the alcoves at Palatki and Honanki and painted the rock walls around them; Hopi tradition remembers a red-rock place called Palatkwapi. Later the Yavapai and Western Apache hunted and farmed along Oak Creek, until the army forced them out. In the winter of 1875 about 1,500 Yavapai and Apache people were marched some 300 km from the Verde Valley to the San Carlos reservation; many died on the way. The Yavapai-Apache Nation, which later won back land near Camp Verde, remembers the march each year as Exodus Day.",
-   "Homesteaders planted apple and peach orchards along the creek, and the cliffs soon caught Hollywood's eye: dozens of westerns were shot here from the 1920s on. The surrealist painter Max Ernst lived in Sedona with Dorothea Tanning after the Second World War, and in 1956 the Chapel of the Holy Cross was built into the rocks south of town. In August 1987 thousands of people gathered on the red rocks for the Harmonic Convergence, and Sedona's reputation as a centre of energy vortexes took off. The town incorporated in 1988 and now hosts millions of visitors a year — its building rules so strict that the local McDonald's arches are turquoise instead of gold."
+   "People lived in the red-rock country long before the town. The Sinagua built cliff dwellings under south-facing overhangs at Palatki and Honanki, among the largest in the area between about 1150 and 1300, and left the Verde Valley by the early 1400s. Later Yavapai and Tonto Apache people lived in the region; one Yavapai band, the Wipukepa, lived in Oak Creek Canyon and often intermarried with the Tonto Apache. In 1875 the government forced about 1,450 Yavapai and Apache people from the Verde Valley to San Carlos. The Yavapai–Apache Nation, based in Camp Verde, marks Exodus Day each February.",
+   "The first Euro-American settler, John J. Thompson, came to Oak Creek Canyon in 1876, and farmers and ranchers followed with apple and peach orchards. Theodore Carleton Schnebly and his wife Sedona, both from Gorin, Missouri, settled on Oak Creek in 1901. When T. C. applied for a post office, his names “Oak Creek Crossing” and “Schnebly Station” were rejected as too long; his brother suggested Sedona, approved in June 1902. The settlement then had 55 residents, and parts of the area had no electricity until the 1960s.",
+   "Hollywood found the rocks early. From 1923 into the 1970s more than sixty productions filmed here, among them Johnny Guitar, Broken Arrow and 3:10 to Yuma, usually passing the scenery off as somewhere else. Tourism, vacation homes and retirees came from the 1950s, and most of today’s town was built in the 1980s and 1990s. Sedona incorporated in 1988 across two counties; at the 2020 census it had 9,684 residents with a median age of 62.6."
   ],
-  "deepTitle": "Red rock to vortex",
+  "deepTitle": "Red rock, many lives",
   "deep": [
-   "The Sinagua — the name is Spanish for without water — were dry farmers who made the most of thin soils and seasonal rain. Their alcove villages at Palatki and Honanki were tucked into cliffs where the rock stored warmth in winter and shaded the rooms in summer, and their pictographs layer over even older rock art. Montezuma Castle, a five-storey cliff dwelling down the Verde Valley, belongs to the same people.",
-   "The 1875 removal was ordered over the objections of the army officers on the ground, and the march was made in winter, across swollen rivers, with little food. The Yavapai and Apache were not allowed to return to the Verde Valley for decades; when families began coming back around 1900, the best land had been taken. Today the Yavapai-Apache Nation runs a casino and businesses near Camp Verde, and its members are among the few residents of the area whose ties to the red rocks go back before the post office.",
-   "Max Ernst and Dorothea Tanning built a small house in West Sedona in 1946 and lived there for several years, painting the strange rock formations into their work; Ernst's sculpture Capricorn was made there. They were part of a trickle of artists who settled in the town, later joined by the Cowboy Artists of America, founded in Sedona in 1965 by a group of western painters in a local bar.",
-   "Sedona's vortex reputation dates largely from the 1980s, when psychics identified spots where the earth's energy supposedly swirled — Bell Rock, Cathedral Rock, Airport Mesa. The Harmonic Convergence of 1987 brought international attention and a wave of crystal shops, healers and tour jeeps. Geologists point instead to the layered sandstone of the Supai and Schnebly Hill formations, stained red by iron oxide. Either way, the visitors keep coming, the trailheads overflow, and Oak Creek — a rare year-round stream in the desert — remains the reason anyone could live here at all."
+   "The name Sinagua was coined in 1939 by Harold S. Colton of the Museum of Northern Arizona, from the Spanish for “without water”. At Palatki, Hopi for “red house”, two pueblos sit in the cliff, perhaps one for each of two kin groups, and the pictographs around them include some made 3,000 to 6,000 years ago. Photographs from the early 1900s suggest that 70 to 90 percent of the original structures have since been lost to visitors and settlers. Several Hopi clans trace their ancestry to the Sinagua.",
+   "The removal of 1875 followed success, not failure. By 1874 the Yavapai and Tonto Apache on the Rio Verde reservation had dug irrigation ditches and were selling hay and produce to the army, and contractors who profited from supplying the army pressed to close it. The Park Service records the Exodus as a two-week march in February and March, by a fairly direct but very difficult trail of about 240 km through the Tonto Basin, with a hard crossing of the Salt River in high, cold water; of about 1,450 who set out, at least 100 died. By 1900 most Yavapai had left San Carlos to return to the Verde Valley and nearby homelands.",
+   "Artists came after the Second World War. Max Ernst and Dorothea Tanning made their home in Sedona from 1946 to 1953; there Ernst made his sculpture Capricorn in cement, cast in bronze only in 1964. In June 1965 four western artists founded the Cowboy Artists of America at the Oak Creek Tavern. The Chapel of the Holy Cross was built in 1954–56 for Marguerite Brunswig Staude on Coconino National Forest land, with Senator Barry Goldwater’s help in obtaining the permit.",
+   "The spiritual Sedona is tied to August 1987, when José Argüelles organized the Harmonic Convergence, a worldwide synchronized meditation, and a New Age tourist industry now operates in the town. Its proponents describe “vortices” at Bell Rock, Airport Mesa, Cathedral Rock and Boynton Canyon. Geologists describe the same rocks as the Permian Schnebly Hill Formation, sandstone laid down in coastal dunes and found only around Sedona."
   ]
  },
  "hero": {
   "file": "Cathedral Rock - Sedona AZ-1.jpg",
-  "alt": "Cathedral Rock at sunset in Sedona's red-rock country",
+  "alt": "Cathedral Rock, a red sandstone butte in Sedona, at sunset from the edge of Oak Creek in March 2013",
   "focusY": 35
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.summaryImmersive / experience.seasons.winter",
+    "claim": "Winter afternoons near 15 °C, nights near 0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet winter (Dec–Feb) mean high 14.9 °C, mean low 0.3 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 35 °C, July near 36 °C, nights near 18 °C, about 58 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet summer mean high 35.2 °C, low 17.9 °C; July high 36.1 °C; daysAbove35C 57.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring/autumn",
+    "claim": "March 19 °C to May 29 °C; September 32 °C to November 20 °C; June humidity near 21%",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Monthly highs 19.4, 28.7, 31.6, 19.5 °C; June humidity 20.6%",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel / homeGarden",
+    "claim": "About 457 mm of rain a year; Dec–Feb about 160 mm; Apr–Jun about 36 mm; Jul–Aug about 106 mm; Jul–Sep about 147 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Annual 457.3 mm; winter 158.5 mm; Apr–Jun 18.7+10+7.2 mm; Jul 49.9, Aug 56.6, Sep 40.2 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter / risks.extremeCold",
+    "claim": "Frost on about 48 nights; snow on the ground on about 4 days; coldest night of an average year about −7.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 48.1; snowpackDays 4.4; coldestNightOfAnAverageYearC −7.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "risks.drought / deepSections",
+    "claim": "Longest dry spell of an average year about 68 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Datasheet annual longest dry spell: 68.2 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Summer highs about 0.4 °C above the 1991–2020 mean; about 5% less rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.4; annualPrecipDeltaPct −5.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "summaryShort / history.why / nearbyContrasts",
+    "claim": "Sedona 7–9 °C warmer than Flagstaff in every season; Flagstaff winter nights near −7 °C, afternoons near 8 °C, summer afternoons near 28 °C, snow on the ground about 84 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Flagstaff sheet: winter 7.8/−7.4 °C, summer 27.6 °C, snowpackDays 83.9; season gaps 7.1–8.7 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts (Prescott)",
+    "claim": "Prescott winter nights near −2 °C, summer afternoons near 31 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Prescott sheet: winter mean low −2.0 °C, summer mean high 31.0 °C",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk (cold semi-arid)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "Sedona has a cold semi-arid climate (BSk) and is a high desert.",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM / reliefContext",
+    "claim": "Elevation 1,330 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "Elevation 4,360 ft (1,330 m)",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone (Sedona)",
+    "claim": "9,684 residents in 2020, median age 62.6, 43.7% aged 65+",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "As of the 2020 census, Sedona had a population of 9,684. The median age was 62.6 years.",
+    "via": "page"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "25.1% of housing units vacant in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "There were 6,671 housing units, of which 25.1% were vacant.",
+    "via": "page"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "VVMC Sedona campus 24/7 emergency; part of VVMC in Cottonwood; Flagstaff Pulliam nearest commercial airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "outpatient facility providing 24/7 emergency services ... a subdivision of Verde Valley Medical Center in the nearby city of Cottonwood",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Interior chaparral, semi-desert grassland and Great Basin (pinyon–juniper) woodland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "Sedona is located in the interior chaparral, semi-desert grassland, Great Basin conifer woodland biomes of northern Arizona.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Pink sandstone glows at sunrise and sunset",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "The formations appear to glow in pink when illuminated by the rising or setting sun.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Schnebly Hill Formation, Permian sandstone found only near Sedona",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "a thick layer of pink colored sandstone found only in the Sedona vicinity ... deposited during the Permian Period",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Thompson 1876; peach and apple orchards; 55 residents in 1902; electricity in the 1960s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "John J. Thompson, moved to Oak Creek Canyon in 1876 ... In 1902, when the Sedona post office was established, there were 55 residents.",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "More than sixty productions from 1923 into the 1970s, including Johnny Guitar, Broken Arrow, 3:10 to Yuma",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "Sedona played host to more than sixty Hollywood productions from the first years of movies into the 1970s. Stretching as far back as 1923",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Tourism from the 1950s; most development 1980s–1990s; incorporated 1988; two counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "Sedona began to develop as a tourist destination, vacation-home and retirement center in the 1950s.",
+    "via": "page"
+   },
+   {
+    "field": "risks.wildfire / deepSections",
+    "claim": "Brins Fire June 2006, about 17 km² of Brins Mesa, Wilson Mountain and Oak Creek Canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "The Brins Fire covered 4,317 acres (17 km2) on Brins Mesa, Wilson Mountain and in Oak Creek Canyon",
+    "via": "page"
+   },
+   {
+    "field": "risks.wildfire / deepSections",
+    "claim": "Slide Fire began 20 May 2014 at Slide Rock and burned about 86 km²",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "On May 20, 2014, a wildfire ... began north of Sedona at Slide Rock State Park. The Slide Fire spread across 21,227 acres (86 km2)",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Harmonic Convergence 1987; vortices at Bell Rock, Airport Mesa, Cathedral Rock, Boynton Canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona,_Arizona",
+    "quote": "José Arguelles organized the Harmonic Convergence in 1987 ... Bell Rock, Airport Mesa, Cathedral Rock, and Boynton Canyon",
+    "via": "page"
+   },
+   {
+    "field": "deepSections",
+    "claim": "SR 89A enters Oak Creek Canyon by hairpin turns and follows it to Sedona; Oak Creek perennial",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oak_Creek_Canyon",
+    "quote": "State Route 89A enters the canyon on its north end via a series of hairpin turns",
+    "via": "page"
+   },
+   {
+    "field": "deepSections",
+    "claim": "Nine outdoor warning sirens installed after the Slide Fire",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oak_Creek_Canyon",
+    "quote": "After the fire, the Sedona Fire District installed nine outdoor warning sirens throughout the canyon.",
+    "via": "page"
+   },
+   {
+    "field": "history.history / history.deep",
+    "claim": "Palatki and Honanki largest cliff dwellings 1150–1300; south-facing overhangs; two pueblos; Palatki ‘red house’",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palatki_Heritage_Site",
+    "quote": "Palatki and Honanki ... had the largest cliff dwellings in the Red Rock formation area from 1150 to 1300 CE.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep / thingsToDo",
+    "claim": "Rock art 3,000–6,000 years old; 70–90% of structures lost; guided tours only",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palatki_Heritage_Site",
+    "quote": "an estimated 70 to 90 percent of the original structures have disappeared since then",
+    "via": "page"
+   },
+   {
+    "field": "history.deep / history.history",
+    "claim": "Sinagua named in 1939 by Colton; left the Verde Valley by the early 15th century; Hopi clans trace ancestry",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sinagua",
+    "quote": "The name Sinagua was coined in 1939 by archaeologist Harold S. Colton",
+    "via": "page"
+   },
+   {
+    "field": "growability / thingsToDo",
+    "claim": "Pendley apple orchard planted 1912; natural water slide; co-managed by Arizona State Parks and USFS",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Slide_Rock_State_Park",
+    "quote": "Pendley developed an irrigation system ... and planted an apple orchard in 1912.",
+    "via": "page"
+   },
+   {
+    "field": "place.biome / thingsToDo",
+    "claim": "Fremont cottonwood, Arizona sycamore, Arizona alder along Oak Creek; Important Bird Area; trails to USFS land",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_Rock_State_Park",
+    "quote": "Trees in this habitat include Fremont cottonwood, Arizona sycamore, velvet ash, and Arizona alder.",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo",
+    "claim": "Cathedral Rock: Schnebly Hill sandstone, most-photographed, summit 1,514 m, coastal dunes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cathedral_Rock",
+    "quote": "one of the most-photographed sights in the state ... Elevation 4,967 ft (1,514 m)",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo / history.deep",
+    "claim": "Chapel of the Holy Cross built 1954–56, commissioned by Staude; Goldwater helped with Forest Service permit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chapel_of_the_Holy_Cross_(Sedona,_Arizona)",
+    "quote": "Roman Catholic chapel built from 1954 to 1956 ... commissioned by local rancher and sculptor Marguerite Brunswig Staude",
+    "via": "page"
+   },
+   {
+    "field": "thingsToDo",
+    "claim": "Montezuma Castle five storeys above Beaver Creek, Southern Sinagua, near Camp Verde",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Montezuma_Castle_National_Monument",
+    "quote": "immense scale of floor space across five stories ... facing the adjacent Beaver Creek",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone",
+    "claim": "Village of Oak Creek 6,128 (2020), elevation 1,251 m, Bell Rock scenic area adjoins north end",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Village_of_Oak_Creek,_Arizona",
+    "quote": "The Bell Rock scenic area adjoins the north end of VOC",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone / nearbyContrasts",
+    "claim": "Cottonwood 12,029 (2020), on the Verde River, elevation 1,055 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cottonwood,_Arizona",
+    "quote": "Cottonwood had a population of 12,029. It is located on the Verde River.",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone",
+    "claim": "Camp Verde 12,147 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Camp_Verde,_Arizona",
+    "quote": "Population (2020) Total 12,147",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone",
+    "claim": "Yavapai–Apache Nation capital Camp Verde; two largest parcels in the town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yavapai%E2%80%93Apache_Nation",
+    "quote": "The two largest sections ... almost 90 percent of the reservation's territory, are in the town of Camp Verde",
+    "via": "page"
+   },
+   {
+    "field": "settlementsWithinZone",
+    "claim": "Jerome 464 (2020), on Cleopatra Hill",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jerome,_Arizona",
+    "quote": "population_total 464; Cleopatra Hill and the J, viewed from Jerome Avenue",
+    "via": "page"
+   },
+   {
+    "field": "history.history / settlementsWithinZone",
+    "claim": "Post office names rejected as too long; Sedona approved 26 June 1902; Gorin, Missouri; arrived via Jerome 1901",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sedona_Schnebly",
+    "quote": "Both were rejected as too long. Ellsworth, Theodore's brother, suggested that he submit Sedona as the name. On June 26, 1902",
+    "via": "page"
+   },
+   {
+    "field": "history.history / history.deep",
+    "claim": "Wipukepa lived in Oak Creek Canyon; most Yavapai returned by 1900",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yavapai_people",
+    "quote": "The Wipukepa lived in the northeast, in Oak Creek Canyon ... By 1900, most Yavapai left the San Carlos Reservation to return",
+    "via": "page"
+   },
+   {
+    "field": "history.history / history.deep",
+    "claim": "Exodus 1875: 1,450 set out, at least 100 died; 150-mile trail; Salt River crossing; Tucson Ring; Exodus Day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/tont/learn/historyculture/yavapai_and_apache.htm",
+    "quote": "Of the 1,450 Apaches and Yavapais who began the journey, at least 100 died along the way.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Ernst and Tanning in Sedona 1946–1953; Capricorn made in Sedona",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Max_Ernst",
+    "quote": "The couple made their home in Sedona, Arizona from 1946 to 1953",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Capricorn cast in bronze only in 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nga.gov/artworks/57105-capricorn",
+    "quote": "It was not until 1964 that the work was cast in bronze in an edition of six",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Cowboy Artists of America founded 1965 in Sedona by four western artists",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cowboy_Artists_of_America",
+    "quote": "It was founded in 1965 by four prominent western artists",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Founding meeting at the Oak Creek Tavern, 23 June 1965",
+    "verdict": "supported",
+    "sourceUrl": "https://www.hmdb.org/m.asp?m=133573",
+    "quote": "Cowboy Artists of America organizational meeting at the Oak Creek Tavern on June 23, 1965",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Harmonic Convergence August 1987, synchronized global meditation, organized by Argüelles",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Harmonic_Convergence",
+    "quote": "the world's first synchronized global peace meditation ... on August 16–17, 1987",
+    "via": "page"
+   },
+   {
+    "field": "whyDistinct / deepSections",
+    "claim": "Standard lapse rate about 6.5 °C per km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lapse_rate",
+    "quote": "the lapse rate in the troposphere is reduced to around 6.5 °C/km",
+    "via": "page"
+   },
+   {
+    "field": "summaryImmersive / deepSections",
+    "claim": "Monsoon moisture first week of July; Mogollon Rim trigger; Gulf of California and eastern Pacific moisture",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/MonsoonInfo",
+    "quote": "in northern Arizona, monsoonal moisture typically does not reach the region until the first week of July",
+    "via": "page"
+   },
+   {
+    "field": "whyDistinct / history.why",
+    "claim": "Mogollon Rim triggers showers and storms on most monsoon days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/MonsoonInfo",
+    "quote": "This land feature acts as a trigger for showers and thunderstorms on most days during the monsoon season.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring / deepSections",
+    "claim": "Fire season peaks near end of June; dry lightning; one to two weeks of rain reduce threat",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/MonsoonInfo",
+    "quote": "The fire weather season in northern Arizona peaks near the end of June; as this is normally the warmest and driest period",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Pacific troughs with lingering moisture bring severe weather as monsoon winds down",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/MonsoonInfo",
+    "quote": "this period can be where we see our most severe weather with cooler Pacific Ocean troughs combining with lingering monsoonal moisture",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood / deepSections",
+    "claim": "10 Sept 2009: 0.5–3 in (13–76 mm) in under an hour; Tlaquepaque and West Sedona; 2 ft of water; cars carried downstream",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/SedonaFlood2009",
+    "quote": "Most of Sedona received between 0.5 to 3 inches of rain in less than one hour.",
+    "via": "page"
+   },
+   {
+    "field": "deepSections",
+    "claim": "Water off the Mogollon Rim converged at Tlaquepaque; Soldier Pass Wash overflowed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/fgz/SedonaFlood2009",
+    "quote": "Water rushed off the Mogollon Rim and areas of other high terrain before converging in Sedona at Tlaquepaque Village.",
+    "via": "page"
+   },
+   {
+    "field": "deepSections",
+    "claim": "1980 and 1993 record flows on Oak Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/psr/Arizona_historic_storms",
+    "quote": "Record discharges (which were later broken in 1993) were recorded ... as well as on Oak Creek in north central Arizona.",
+    "via": "page"
+   },
+   {
+    "field": "deepSections / profile.citations",
+    "claim": "Sedona co-op station normals 1991–2020 at 1,286 m: annual 435 mm; DJF 15.1/1.3 °C; JJA 35.1/18.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00027708&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL,DJF-TMAX-NORMAL,DJF-TMIN-NORMAL,JJA-TMAX-NORMAL,JJA-TMIN-NORMAL",
+    "quote": "USC00027708, SEDONA, AZ US, ELEVATION 1286.3, ANN-PRCP-NORMAL 17.12, DJF-TMAX-NORMAL 59.1, JJA-TMAX-NORMAL 95.1",
+    "via": "page"
+   },
+   {
+    "field": "risks / climateChange",
+    "claim": "Arizona warmed about 2 °F (1.1 °C); precipitation decreased; longer dry periods, more severe droughts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "The state has warmed about two degrees (F) in the last century ... Annual precipitation has decreased in Arizona during the last century",
+    "via": "page"
+   },
+   {
+    "field": "climateChange.keyShifts",
+    "claim": "April snowpack decreased at all sites in Arizona; heat waves more common; deserts to higher elevations",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "Snowpack has decreased at most sites in the basin and all sites in Arizona.",
+    "via": "page"
+   },
+   {
+    "field": "risks.smoke",
+    "claim": "Wildfire smoke reduces air quality and increases medical visits",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "Wildfire smoke can reduce air quality and increase medical visits for chest pains, respiratory problems, and heart problems.",
+    "via": "page"
+   },
+   {
+    "field": "summaryImmersive / risks",
+    "claim": "Pocket Fire evacuations of Oak Creek Canyon, 19 June 2026, about 11 km north of Sedona",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r03/coconino/newsroom/releases/evacuations-oak-creek-canyon-ordered-due-pocket-fire-north-sedona",
+    "quote": "Evacuations have been ordered due to the Pocket Fire, a 100-acre wildfire located 7 miles north of Sedona in the Oak Creek Canyon area.",
+    "via": "page"
+   },
+   {
+    "field": "risks.wildfire / deepSections",
+    "claim": "Pocket Fire 27,393 acres (about 110 km²), fully contained 30 July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.azfamily.com/2026/07/30/pocket-fire-fully-contained-over-month-after-scorching-27k-acres-near-sedona/",
+    "quote": "Pocket Fire fully contained over a month after scorching 27K+ acres near Sedona",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.landslide / deepSections",
+    "claim": "West Fork closed through February 2027 for rockfall and flood-debris hazards after the Pocket Fire",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r03/coconino/alerts/west-fork-temporary-area-closure-extension-2-27-27",
+    "quote": "rockfall and flood debris hazards within the West Fork watershed affected by the Pocket Fire. Alert End Date: February 28, 2027",
+    "via": "page"
+   },
+   {
+    "field": "deepSections / thingsToDo",
+    "claim": "Many Red Rock Ranger District sites closed by severe flooding",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fs.usda.gov/r03/coconino/alerts/red-rock-ranger-district-affected-severe-flooding-many-closures-effect",
+    "quote": "Parts of the Red Rock Ranger District, including Oak Creek Canyon, are currently affected by severe flooding. Many recreation sites and other areas are closed",
+    "via": "page"
+   },
+   {
+    "field": "risks.flood / summaryImmersive",
+    "claim": "At least 19 homes evacuated as Oak Creek flooded parts of Sedona, 1 November 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.azfamily.com/2026/11/01/flash-flooding-triggers-immediate-evacuations-parts-sedona/",
+    "quote": "19 homes evacuated as Oak Creek floods parts of Sedona",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.flood / deepSections",
+    "claim": "Cornville gauge past 1993 record; 2.5–4 in of rain on upper basin (provisional)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.defconlevel.com/alert/2026-11-01-nws-noaa-weather-flash-flood-warning-issued-november-1-at-12-34pm-mst-until-november-1-at-4-15pm-mst-by-nws-flagstaff-az",
+    "quote": "an automated stream gauge on Oak Creek near Cornville has surpassed its previous record set in 1993",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.landslide",
+    "claim": "Flood opened sinkholes and tore out driveways near Sedona",
+    "verdict": "supported",
+    "sourceUrl": "https://www.azfamily.com/2026/11/03/sedona-flash-flood-rips-out-driveways-opens-massive-sinkholes-near-sedona/",
+    "quote": "Sedona flash flood rips out driveways, opens massive sinkholes near Sedona",
+    "via": "search-snippet"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "SR 89A closed 1 November 2026 through Oak Creek Canyon after flood damage",
+    "verdict": "supported",
+    "sourceUrl": "https://azdot.gov/news/adot-repairing-sr-89a-through-oak-creek-canyon-closure-continues",
+    "quote": "The highway was closed Sunday, Nov. 1, as heavy rainfall in the region caused Oak Creek to rise above flood stage, undermining portions of the roadway",
+    "via": "search-snippet"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "By 7 November SR 89A open only between Sedona and Slide Rock State Park",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kjzz.org/text/fronteras-desk/2026-11-07/state-route-89a-partially-reopens-south-of-slide-rock-state-park",
+    "quote": "travel between Sedona and Slide Rock State Park is open, but the roadway to Oak Creek Scenic Vista north of the park remains closed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "soil.notes",
+    "claim": "Verde Valley soils alkaline; yearly compost; caliche blocks roots and water",
+    "verdict": "supported",
+    "sourceUrl": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/verdevalleysoils2011.html",
+    "quote": "Yearly additions of compost are required due to our warm summers and alkaline soils, which cause the organic matter to break down quickly.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "soil.phRange",
+    "claim": "Most Arizona soils pH 7 to 8.5 (used as editor’s estimate)",
+    "verdict": "supported",
+    "sourceUrl": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/soilalkalinity.html",
+    "quote": "most soils in Arizona are alkaline and have a pH of between 7 and 8.5",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability / deepSections",
+    "claim": "Verde Valley 600–750 chill hours; rarely loses crop to late freeze unlike Prescott and Flagstaff; east and north slopes for early-blooming fruit",
+    "verdict": "supported",
+    "sourceUrl": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/orchardsite2019.html",
+    "quote": "The Verde Valley rarely loses its fruit crop to a late spring freeze, but cooler locations such as Prescott and Flagstaff often do.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.growsWell",
+    "claim": "Pink Lady for warmer Verde Valley microclimates",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cales.arizona.edu/yavapai/anr/hort/byg/archive/deciduousfruitvarieties.html",
+    "quote": "Pink Lady ... has already performed well in the Verde Valley ... if you are in a warmer microclimate",
+    "via": "search-snippet"
+   },
+   {
+    "field": "growability.growsWell",
+    "claim": "Figs generally easy to grow in the Verde Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://cales.arizona.edu/yavapai/anr/hort/byg/archive/growingfigs.html",
+    "quote": "figs are generally easy to grow in the Verde Valley of central Arizona",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 8b: coldest night of an average year −7.9 °C (8b is −9.4 to −6.7 °C); Sedona listed 8b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png",
+    "quote": "Legend: 8b, 15 to 20 °F, −9.4 to −6.7 °C; datasheet coldest night −7.9 °C",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "Cathedral Rock at sunset from the edge of Oak Creek, March 2013; CC BY-SA 3.0; caption names Sedona",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cathedral_Rock_-_Sedona_AZ-1.jpg",
+    "quote": "Red sandstone Catedral Rock in Sedona, Arizona ... Picture taken at sunset from edge of Oak Creek in March, 2013",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort / history.why",
+    "was": "7–8 °C warmer than Flagstaff ... in every season",
+    "now": "7–9 °C warmer",
+    "why": "Season gaps on the two datasheets run 7.1–8.7 °C (autumn nights 8.7 °C)."
+   },
+   {
+    "field": "place.whyDistinct / deepSections[0] / history.why",
+    "was": "7–8 °C gap is close to what ordinary cooling with height predicts",
+    "now": "standard lapse rate of about 6.5 °C per km explains only about 5 °C of the gap",
+    "why": "750 m × 6.5 °C/km ≈ 4.9 °C; the claim overstated the mechanism."
+   },
+   {
+    "field": "place.whyDistinct / history.why",
+    "was": "Mogollon Rim is the trigger for most summer thunderstorms",
+    "now": "a trigger for showers and thunderstorms on most monsoon days",
+    "why": "NWS wording: acts as a trigger on most days during the monsoon season."
+   },
+   {
+    "field": "place.soil.phRange / notes",
+    "was": "[7.0, 7.8] as Yavapai County topsoil average; alluvial 7.9–8.4",
+    "now": "[7, 8.5], Extension’s statewide range, stated as an editor’s estimate",
+    "why": "Search showed the 7.0–7.8 figure comes from Big Chino Valley, not the Verde Valley; 7.9–8.4 could not be found."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Thin, sandy and gravelly soils over red sandstone on the benches",
+    "now": "Mostly sandy to sandy loam soils, as Extension describes the upper and middle Verde Valley",
+    "why": "No source for the original description."
+   },
+   {
+    "field": "place.growability.growsWell / orchard",
+    "was": "Apples matched to 600–750 chill hours, such as Pink Lady; keep stone fruit out of valley bottoms and creek terraces",
+    "now": "Pink Lady named as Extension’s low-chill pick for warm spots; east- and north-facing slopes for early-blooming fruit",
+    "why": "Extension gives Pink Lady about 400–500 chill hours; its siting advice is about slope aspect."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Theodore Carlton Schnebly",
+    "now": "Theodore Carleton Schnebly",
+    "why": "Spelling on the Sedona Schnebly page."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "a cold, high crossing of the Salt River; families began returning around 1900",
+    "now": "a hard crossing of the Salt River in high, cold water; by 1900 most Yavapai had returned",
+    "why": "NPS: water both high and cold; Wikipedia: by 1900 most had left San Carlos."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "the bronze Capricorn (1948); four western painters; chapel became a landmark",
+    "now": "Capricorn made in cement, cast in bronze only in 1964; four western artists; Goldwater’s help with the permit",
+    "why": "NGA: bronze cast in 1964; CAA page says artists; landmark wording unsourced."
+   },
+   {
+    "field": "deepSections[2] / risks.flood",
+    "was": "a single storm dropped about 13–75 mm; runoff converged on Soldier Pass Wash",
+    "now": "a cluster of thunderstorms dropped about 13–76 mm; water converged at Tlaquepaque where Soldier Pass Wash overflowed",
+    "why": "NWS 2009 summary: cluster of storms, 0.5–3 inches (13–76 mm)."
+   },
+   {
+    "field": "risks.storm",
+    "was": "monsoon thunderstorms bring lightning most summer afternoons; the 2009 Sedona storm brought small hail",
+    "now": "rain comes most days as afternoon and evening storms; storms that day produced small hail in northern Arizona",
+    "why": "NWS pages do not say the Sedona storm itself hailed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "SR 89A ... was closed",
+    "now": "ADOT closed SR 89A; by 7 November it reopened only between Sedona and Slide Rock",
+    "why": "ADOT and KJZZ reports."
+   },
+   {
+    "field": "nearbyContrasts / settlements (Cottonwood)",
+    "was": "the Verde Valley’s main hospital is here",
+    "now": "home of Verde Valley Medical Center, of which Sedona’s emergency campus is a part",
+    "why": "‘Main’ unsourced."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Cathedral Rock ... south-southwest of Sedona, photographed in March 2013",
+    "now": "Cathedral Rock ... in Sedona, at sunset from the edge of Oak Creek in March 2013",
+    "why": "Alt now follows the Commons description."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "push desert vegetation to higher elevations",
+    "now": "extend the Sonoran and Chihuahuan deserts to higher elevations",
+    "why": "EPA wording."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[2] / experience.texture",
+    "claim": "Burned slopes shed water fast; the creek flooded homes below the scar",
+    "why": "No source links the November 2026 flood to the burn scar; softened to the Forest Service’s flood-debris hazard."
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Yavapai and Tonto Apache people hunted and gathered along Oak Creek",
+    "why": "Not stated on the pages checked; replaced with the Wipukepa band’s documented presence."
+   },
+   {
+    "field": "place.whyDistinct / deepSections[0]",
+    "claim": "Canyon walls surely shade and channel air",
+    "why": "No measurement; now ‘may’."
+   }
+  ]
  }
 }

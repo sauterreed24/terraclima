@@ -929,18 +929,12 @@
       "placeId": "borrego-springs-ca",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -953,16 +947,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
+      "sourceCount": 41,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=47"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=40"
     },
     {
       "placeId": "boulder-co",
@@ -1677,18 +1669,12 @@
       "placeId": "cloudcroft-nm",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1701,16 +1687,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
+      "sourceCount": 45,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=45"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=31"
     },
     {
       "placeId": "coatepec-mx",
@@ -3009,18 +2993,12 @@
       "placeId": "fort-davis-tx",
       "country": "USA",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -3033,16 +3011,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
+      "sourceCount": 29,
+      "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=4"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=5"
     },
     {
       "placeId": "friday-harbor-wa",
@@ -5103,18 +5079,12 @@
       "placeId": "marfa-tx",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -5127,16 +5097,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=85"
+      "sourceCount": 43,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=54"
     },
     {
       "placeId": "marquette-mi",
@@ -8071,18 +8039,12 @@
       "placeId": "sedona-az",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8095,16 +8057,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=91"
+      "sourceCount": 49,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=94"
     },
     {
       "placeId": "sequim-wa",
@@ -8795,18 +8755,12 @@
       "placeId": "taos-nm",
       "country": "USA",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8819,16 +8773,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
+      "sourceCount": 36,
+      "claimCount": 25,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=74"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=89"
     },
     {
       "placeId": "tapalpa-mx",
