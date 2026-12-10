@@ -125,7 +125,7 @@ describe("composePlaceExperience", () => {
 
   it("keeps hand-written Sequim seasons", () => {
     const sequim = composePlaceExperience(PLACES_BY_ID["sequim-wa"]);
-    expect(sequim.seasons.find(s => s.key === "summer")!.detail).toMatch(/Strait of Juan de Fuca/i);
+    expect(sequim.seasons.find(s => s.key === "summer")!.detail).toMatch(/breezes off the strait/i);
     expect(sequim.seasons.find(s => s.key === "summer")!.authored).toBe(true);
   });
 

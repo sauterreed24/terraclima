@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import profileAuthored from "../../data/generated/corpus/profile-authored.json";
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { PLACES_BY_ID } from "../../data/places";
@@ -380,7 +381,9 @@ describe("PlaceDetail header accessibility", () => {
   it("moves deep-link focus to the shared field-dossier chapter", () => {
     const place = PLACES_BY_ID["sequim-wa"];
     expect(place).toBeTruthy();
-    window.history.replaceState(null, "", "/?p=sequim-wa#deep-sequim-hydrology");
+    // An authored In depth chapter of Sequim's (its ids follow the corpus file).
+    const chapterId = (profileAuthored as unknown as Record<string, { deepSections: { id: string }[] }>)["sequim-wa"]!.deepSections[1]!.id;
+    window.history.replaceState(null, "", `/?p=sequim-wa#deep-${chapterId}`);
     const scrollTo = vi.fn();
     Object.defineProperty(HTMLElement.prototype, "scrollTo", {
       configurable: true,
@@ -393,7 +396,7 @@ describe("PlaceDetail header accessibility", () => {
       </UnitProvider>,
     );
 
-    const target = document.getElementById("deep-sequim-hydrology");
+    const target = document.getElementById(`deep-${chapterId}`);
     const heading = target?.querySelector("[data-deep-chapter-title]");
     expect(target).toHaveAttribute("aria-labelledby", heading?.id);
     expect(heading).toHaveAttribute("tabindex", "-1");

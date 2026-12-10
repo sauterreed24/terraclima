@@ -774,18 +774,12 @@
       "placeId": "bishop-ca",
       "country": "USA",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -798,16 +792,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 11,
+      "sourceCount": 51,
       "claimCount": 24,
-      "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=71"
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=38"
     },
     {
       "placeId": "bismarck-nd",
@@ -852,18 +844,12 @@
       "placeId": "black-mountain-nc",
       "country": "USA",
       "tier": "A",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -876,16 +862,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 26,
+      "sourceCount": 35,
+      "claimCount": 25,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=46"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=40"
     },
     {
       "placeId": "block-island-ri",
@@ -3993,18 +3977,12 @@
       "placeId": "huachuca-az",
       "country": "USA",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -4017,16 +3995,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
+      "sourceCount": 39,
       "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=7"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=22"
     },
     {
       "placeId": "idyllwild-ca",
@@ -5738,18 +5714,12 @@
       "placeId": "monterey-ca",
       "country": "USA",
       "tier": "A",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -5762,16 +5732,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 12,
-      "claimCount": 26,
-      "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=99"
+      "sourceCount": 52,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=93"
     },
     {
       "placeId": "monterrey-mx",
@@ -7312,18 +7280,12 @@
       "placeId": "portal-az",
       "country": "USA",
       "tier": "A",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -7336,16 +7298,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 12,
+      "sourceCount": 39,
       "claimCount": 25,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=25"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=26"
     },
     {
       "placeId": "prescott-az",
@@ -8310,18 +8270,12 @@
       "placeId": "sequim-wa",
       "country": "USA",
       "tier": "A",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8334,16 +8288,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 11,
-      "claimCount": 26,
-      "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=54"
+      "sourceCount": 48,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=68"
     },
     {
       "placeId": "shawnee-hills-il",

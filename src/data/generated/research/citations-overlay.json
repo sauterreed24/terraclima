@@ -1935,34 +1935,252 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA Climate Normals — Bishop AP",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Temperature and precipitation corrected to GHCN-Daily USW00023157 (Bishop AP, 3.4 km away, 35 overlapping years).",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Bishop AP (USW00023157)",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Annual precipitation normal about 123 mm; about 29 days a year at or above about 38 °C and 139 nights at or below freezing.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00023157&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMAX-AVGNDS-GRTH090,ANN-TMIN-AVGNDS-LSTH032,ANN-TMAX-AVGNDS-GRTH100&includeStationName=true&includeStationLocation=1"
       },
       {
-        "label": "USGS Owens Valley studies",
-        "kind": "usgs",
-        "url": "https://www.usgs.gov/"
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+        "kind": "usda",
+        "note": "The Owens Valley floor around Bishop is shaded 8a, with 7b nearby; the airport station’s 1991–2020 mean annual minimum of about −14 °C would fall in 7b.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
       },
       {
-        "label": "City of Bishop - 2021-2029 Housing Element",
+        "label": "US EPA — What Climate Change Means for California (EPA 430-F-16-007, 2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+      },
+      {
+        "label": "Wikipedia — Bishop, California (history, station climate table, 2020 census)",
         "kind": "other",
-        "url": "https://cms9files1.revize.com/bishopca/Document%20Center/Department/Planning/General%20Plan/FINAL%202021-2029%20HOUSING%20ELEMENT.pdf"
+        "url": "https://en.wikipedia.org/wiki/Bishop,_California"
       },
       {
-        "label": "Inyo County - Community Health Assessment Report (2024)",
+        "label": "Wikipedia — Owens Valley (rain shadow, geology, water diversion)",
         "kind": "other",
-        "url": "https://www.inyocounty.us/sites/default/files/2025-05/Inyo%20County%20Community%20Health%20Assessment%20Report_5.29.2024_0.pdf"
+        "url": "https://en.wikipedia.org/wiki/Owens_Valley"
       },
       {
-        "label": "Northern Inyo Healthcare District - Emergency Services",
+        "label": "Wikipedia — California water wars",
         "kind": "other",
-        "url": "https://www.nih.org/services/hospital-services/emergency/"
+        "url": "https://en.wikipedia.org/wiki/California_water_wars"
       },
       {
-        "label": "Eastern Sierra Transit Authority - Routes & Schedules",
+        "label": "Wikipedia — Owens Lake",
         "kind": "other",
-        "url": "https://www.estransit.com/routes-schedules"
+        "url": "https://en.wikipedia.org/wiki/Owens_Lake"
+      },
+      {
+        "label": "Wikipedia — Mono people (Owens Valley Paiute districts and names)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mono_people"
+      },
+      {
+        "label": "Wikipedia — Owens Valley Indian War",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Owens_Valley_Indian_War"
+      },
+      {
+        "label": "Wikipedia — Bishop Paiute Tribe",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bishop_Paiute_Tribe"
+      },
+      {
+        "label": "Wikipedia — Ancient Bristlecone Pine Forest",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ancient_Bristlecone_Pine_Forest"
+      },
+      {
+        "label": "Wikipedia — Bishop Mule Days",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bishop_Mule_Days"
+      },
+      {
+        "label": "Wikipedia — Swall Meadows, California (Round Fire, 2015)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Swall_Meadows,_California"
+      },
+      {
+        "label": "Wikipedia — Mammoth Lakes, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California"
+      },
+      {
+        "label": "Wikipedia — Bishop Tuff",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bishop_Tuff"
+      },
+      {
+        "label": "Wikipedia — Los Angeles Aqueduct",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Los_Angeles_Aqueduct"
+      },
+      {
+        "label": "Wikipedia — Owens River Gorge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Owens_River_Gorge"
+      },
+      {
+        "label": "Wikipedia — Mount Tom, Mount Humphreys and White Mountain Peak (coordinates and elevations)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Tom_(California)"
+      },
+      {
+        "label": "BLM — Happy Boulders, Volcanic Tableland",
+        "kind": "other",
+        "url": "https://www.blm.gov/visit/happy-boulders"
+      },
+      {
+        "label": "BLM — Fish Slough Petroglyphs",
+        "kind": "other",
+        "url": "https://www.blm.gov/visit/fish-slough-petroglyphs"
+      },
+      {
+        "label": "NPS — Manzanar National Historic Site, directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/manz/planyourvisit/directions.htm"
+      },
+      {
+        "label": "Wikimedia Commons — Downtown Bishop with the Sierra Nevada Mountains in the background.jpg (CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Downtown_Bishop_with_the_Sierra_Nevada_Mountains_in_the_background.jpg"
+      },
+      {
+        "label": "UC Master Gardeners of Inyo and Mono Counties — local fruit information",
+        "kind": "academic",
+        "note": "Read as a search result; the site could not be opened from here.",
+        "url": "https://ucanr.edu/blog/backyard-gardener/article/local-fruit-information"
+      },
+      {
+        "label": "UC Master Gardeners of Inyo and Mono Counties — fruit chill hours",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/fruit-chill-hours"
+      },
+      {
+        "label": "UC Master Gardeners of Inyo and Mono Counties — Owens Valley tomatoes guide",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/article/ov-tomatoes-guide"
+      },
+      {
+        "label": "UC Cooperative Extension — West Bishop soils table",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://class.ucanr.edu/sites/default/files/2020-04/323602.pdf"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Dehy",
+        "kind": "usda",
+        "note": "Read as search results.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DEHY.html"
+      },
+      {
+        "label": "Inyo County — joint press release on storm impacts, 10 March 2023",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://Inyocounty.us/sites/default/files/2023-04/JOINT%20PRESS%20RELEASE%20-%20Storm%20Impacts%201%2003.10.23.pdf"
+      },
+      {
+        "label": "Zhong, Li and Whiteman (2008), high-wind events in the Owens Valley, Monthly Weather Review",
+        "kind": "academic",
+        "note": "Read as a search result (abstract).",
+        "url": "https://home.chpc.utah.edu/~whiteman/homepage/articles/Zhong2008Mon. Wea. Rev.pdf"
+      },
+      {
+        "label": "ABC30 — Creek Fire: air quality impacted as fire continues to grow (September 2020)",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://abc30.com/creek-fire-air-quality-impacted-as-fire-continues-to-grow/6413172/"
+      },
+      {
+        "label": "National Research Council — Alluvial Fan Flooding (1996), table of fan flood accounts",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://www.nap.edu/read/5364/chapter/8"
+      },
+      {
+        "label": "Wikipedia — The Land of Little Rain (Mary Austin, 1903)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/The_Land_of_Little_Rain"
+      },
+      {
+        "label": "Wikipedia — Mount Humphreys",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Humphreys"
+      },
+      {
+        "label": "Wikipedia — White Mountain Peak",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/White_Mountain_Peak"
+      },
+      {
+        "label": "Wikipedia — West Bishop, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/West_Bishop,_California"
+      },
+      {
+        "label": "Wikipedia — Dixon Lane-Meadow Creek, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dixon_Lane-Meadow_Creek,_California"
+      },
+      {
+        "label": "Wikipedia — Big Pine, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Big_Pine,_California"
+      },
+      {
+        "label": "Wikipedia — Eastern Sierra Regional Airport",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Sierra_Regional_Airport"
+      },
+      {
+        "label": "NPS — Manzanar National Historic Site",
+        "kind": "other",
+        "url": "https://www.nps.gov/manz/index.htm"
+      },
+      {
+        "label": "Laws Railroad Museum — The story of Laws",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://lawsmuseum.org/story-laws"
+      },
+      {
+        "label": "Northern Inyo Healthcare District — Emergency Department",
+        "kind": "other",
+        "note": "Read as a search result.",
+        "url": "https://www.nih.org/services/emergency-department/"
+      },
+      {
+        "label": "UC Master Gardeners of Inyo and Mono Counties — growing guide (last frost)",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://ucanr.edu/node/139459"
+      },
+      {
+        "label": "UC Master Gardeners of Inyo and Mono Counties — soils",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://ucanr.edu/node/139429"
+      },
+      {
+        "label": "Plantmaps — Bishop, California climate data (hardiness zone)",
+        "kind": "other",
+        "note": "Read as a search result; second source for zone 8a.",
+        "url": "https://www.plantmaps.com/en/clim/c/us/california/bishop/climate-data"
+      },
+      {
+        "label": "Haverstock et al. (2022), Horton Creek irrigation system (eScholarship)",
+        "kind": "academic",
+        "note": "Read as a search result.",
+        "url": "https://escholarship.org/uc/item/2jd034xj"
       }
     ],
     "bismarck-nd": [
@@ -2016,7 +2234,7 @@
       {
         "label": "U.S. place identity — Black Mountain, North Carolina",
         "kind": "usgs",
-        "note": "Black Mountain & the Swannanoa Thermal Belt · North Carolina · 35.6176,−82.3217",
+        "note": "Black Mountain & the Swannanoa Valley · North Carolina · 35.6176,−82.3217",
         "url": "https://www.census.gov/quickfacts/"
       },
       {
@@ -2032,24 +2250,156 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA Climate Normals 1991–2020 — Asheville Regional AP",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "USDA Plant Hardiness Zone Map 2023",
-        "kind": "usda",
-        "url": "https://planthardiness.ars.usda.gov/"
-      },
-      {
-        "label": "FEMA National Risk Index (Buncombe County)",
-        "kind": "fema",
-        "url": "https://www.fema.gov/flood-maps"
-      },
-      {
-        "label": "Niche — Black Mountain NC",
+        "label": "Wikipedia — Black Mountain, North Carolina (elevation 711 m, 2020 census, geography, Helene)",
         "kind": "other",
-        "url": "https://www.niche.com/places-to-live/black-mountain-buncombe-nc/"
+        "url": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina"
+      },
+      {
+        "label": "NWS Greenville-Spartanburg — 26–27 September 2024 flood event summary (Helene)",
+        "kind": "noaa",
+        "note": "Swannanoa River at Biltmore Village crested at a stage of about 8.33 m on 27 September 2024; previous record about 6.31 m, 16 July 1916.",
+        "url": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum"
+      },
+      {
+        "label": "USGS — Hurricane Helene’s Deadly Landslide Legacy",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/news/featured-story/hurricane-helenes-landslide-legacy"
+      },
+      {
+        "label": "Wikipedia — Mount Mitchell (summit climate, 1991–2020 normals; Cherokee name; spruce–fir forest)",
+        "kind": "other",
+        "note": "July mean daily maximum 19.3°C; annual precipitation about 2,060 mm; 2018 total about 3,555 mm.",
+        "url": "https://en.wikipedia.org/wiki/Mount_Mitchell"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
+        "kind": "usda",
+        "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png"
+      },
+      {
+        "label": "U.S. EPA — What Climate Change Means for North Carolina (2016)",
+        "kind": "epa",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf"
+      },
+      {
+        "label": "NPS — Blue Ridge Parkway reopens final 11-mile stretch closed by Hurricane Helene (21 November 2026)",
+        "kind": "other",
+        "url": "https://www.nps.gov/blri/learn/news/blue-ridge-parkway-reopens-final-11-mile-stretch-closed-by-hurricane-helene.htm"
+      },
+      {
+        "label": "Wikipedia — Swannanoa Gap (Cherokee name, Rutherford 1776, railway and tunnel)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Swannanoa_Gap"
+      },
+      {
+        "label": "Wikipedia — Black Mountain College",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Black_Mountain_College"
+      },
+      {
+        "label": "Wikipedia — Elisha Mitchell",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Elisha_Mitchell"
+      },
+      {
+        "label": "Wikipedia — 2016 Southeastern United States wildfires",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires"
+      },
+      {
+        "label": "Wikipedia — Montreat, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Montreat,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Swannanoa River",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Swannanoa_River"
+      },
+      {
+        "label": "Wikipedia — Blue Ridge Assembly Historic District",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Blue_Ridge_Assembly_Historic_District"
+      },
+      {
+        "label": "NC State Extension, Buncombe County — Last Frost in the Garden? (Asheville last frost about 20 April)",
+        "kind": "other",
+        "url": "https://buncombe.ces.ncsu.edu/2025/03/last-frost-in-the-garden"
+      },
+      {
+        "label": "NC State Extension Gardener — Soil Testing and Choices of Amendments (native soil pH 4.5–5.5)",
+        "kind": "other",
+        "url": "https://extensiongardener.ces.ncsu.edu/news/soil-testing-and-choices-of-amendments/"
+      },
+      {
+        "label": "USDA NRCS — Official Series Description, Tate series",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TATE.html"
+      },
+      {
+        "label": "NC State Extension Gardener Handbook — Tree Fruit and Nuts",
+        "kind": "other",
+        "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/15-tree-fruit-and-nuts/"
+      },
+      {
+        "label": "NC State Extension — North Carolina Production Guide for Smaller Orchard Plantings",
+        "kind": "other",
+        "url": "https://content.ces.ncsu.edu/north-carolina-production-guide-for-smaller-orchard-plantings"
+      },
+      {
+        "label": "NC State Extension apple disease alerts — 2026 blossom blight infection alert",
+        "kind": "other",
+        "url": "https://apples.ces.ncsu.edu/news/2026-blossom-blight-infection-alert/"
+      },
+      {
+        "label": "Plantmaps — Black Mountain, North Carolina (2023 USDA zone 7b)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/north-carolina/black-mountain/climate-data"
+      },
+      {
+        "label": "NC DNCR — Swannanoa Tunnel highway marker P-46",
+        "kind": "other",
+        "url": "https://dncr.nc.gov/blog/2024/01/22/swannanoa-tunnel-p-46"
+      },
+      {
+        "label": "NC DNCR — Mount Mitchell State Park reopens (15 September 2025)",
+        "kind": "other",
+        "url": "https://www.dncr.nc.gov/news/press-releases/2025/09/15/mount-mitchell-state-park-reopens"
+      },
+      {
+        "label": "Komoot — Lake Tomahawk loop",
+        "kind": "other",
+        "url": "https://blog.komoot.de/smarttour/e1190350170/lake-tomahawk-loop"
+      },
+      {
+        "label": "Explore Asheville — Lookout Trail hike, Montreat",
+        "kind": "other",
+        "url": "https://www.exploreasheville.com/article/lookout-trail-hike-montreat"
+      },
+      {
+        "label": "Explore Asheville — Swannanoa Valley Museum Seven Sisters hike",
+        "kind": "other",
+        "url": "https://www.exploreasheville.com/black-mountain/events/trails-less-traveled-seven-sisters-hike"
+      },
+      {
+        "label": "Wikipedia — Swannanoa, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Swannanoa,_North_Carolina"
+      },
+      {
+        "label": "Wikipedia — Ridgecrest, North Carolina",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Ridgecrest,_North_Carolina"
+      },
+      {
+        "label": "Wikimedia Commons — Black Mountain NC downtown.jpg (hero photo, CC BY-SA 4.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Black_Mountain_NC_downtown.jpg"
       }
     ],
     "block-island-ri": [
@@ -7374,29 +7724,176 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA — Sierra Vista / Fort Huachuca coop",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "Wikipedia — Sierra Vista, Arizona (history, climate table from NOAA 1991–2020 normals and NWS extremes, 2020 census, healthcare)",
+        "kind": "other",
+        "note": "Station record high 43°C (20 June 2017) and record low −16°C (3 February 2011); published elevation 1,412 m.",
+        "url": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Huachuca Mountains (vegetation, peak and base climate from a University of Arizona study)",
+        "kind": "other",
+        "note": "Peaks: about 510 mm of precipitation a year; base: about 380 mm; the study puts summer maxima on the peaks about 11°C below the base.",
+        "url": "https://en.wikipedia.org/wiki/Huachuca_Mountains"
+      },
+      {
+        "label": "Wikipedia — Fort Huachuca (founding, Buffalo Soldiers, Second World War, National Historic Landmark)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Huachuca"
+      },
+      {
+        "label": "Wikipedia — San Pedro Riparian National Conservation Area",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/San_Pedro_Riparian_National_Conservation_Area"
+      },
+      {
+        "label": "U.S. Geological Survey — Water levels declining in areas along the San Pedro River near Sierra Vista",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/news/water-levels-declining-areas-along-san-pedro-river-near-sierra-vista-arizona"
+      },
+      {
+        "label": "U.S. Geological Survey — Probability and volume of potential postwildfire debris flows in the 2011 Monument burn area",
+        "kind": "usgs",
+        "url": "https://www.usgs.gov/publications/probability-and-volume-potential-postwildfire-debris-flows-2011-monument-burn-area"
+      },
+      {
+        "label": "National Park Service — Fuels treatments help save homes and park buildings from wildfire (Monument Fire, 2011)",
+        "kind": "other",
+        "url": "https://www.nps.gov/articles/wildland-fire-fuels-treatments-help-save-homes-buildings-coro.htm"
+      },
+      {
+        "label": "National Park Service — Coronado National Memorial directions",
+        "kind": "other",
+        "url": "https://www.nps.gov/coro/planyourvisit/directions.htm"
+      },
+      {
+        "label": "Wikipedia — Miller Peak (Arizona)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Miller_Peak_(Arizona)"
+      },
+      {
+        "label": "Wikipedia — Murray Springs Clovis Site",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Murray_Springs_Clovis_Site"
+      },
+      {
+        "label": "Wikipedia — Climate change in Arizona (quoting EPA’s Arizona fact sheet)",
+        "kind": "epa",
+        "url": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona"
+      },
+      {
+        "label": "NWS Tucson — Monsoon",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "url": "https://www.weather.gov/twc/monsoon"
       },
       {
-        "label": "San Pedro Riparian NCA — BLM",
+        "label": "Wikimedia Commons — Huachuca Mountains after Monsoon (hero photo, CC BY-SA 4.0)",
         "kind": "other",
-        "url": "https://www.blm.gov/programs/national-conservation-lands/arizona/san-pedro"
+        "url": "https://commons.wikimedia.org/wiki/File:Huachuca_Mountains_after_Monsoon.jpg"
       },
       {
-        "label": "City of Sierra Vista - Municipal Airport",
+        "label": "Wikipedia — Sierra Vista Southeast, Arizona",
         "kind": "other",
-        "url": "https://www.sierravistaaz.gov/our-city/departments/airport"
+        "url": "https://en.wikipedia.org/wiki/Sierra_Vista_Southeast,_Arizona"
       },
       {
-        "label": "Canyon Vista Medical Center - Sierra Vista hospital services",
+        "label": "Wikipedia — Huachuca City, Arizona",
         "kind": "other",
-        "url": "https://www.canyonvistamedicalcenter.com/home"
+        "url": "https://en.wikipedia.org/wiki/Huachuca_City,_Arizona"
       },
       {
-        "label": "Cochise County - Community Wildfire Protection Plan update",
+        "label": "Wikipedia — Tombstone, Arizona",
         "kind": "other",
-        "url": "https://www.cochise.az.gov/m/newsflash/Home/Detail/412"
+        "url": "https://en.wikipedia.org/wiki/Tombstone,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Bisbee, Arizona",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Bisbee,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Palominas, Arizona",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Palominas,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Naco, Arizona",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Naco,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Coronado National Memorial",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Coronado_National_Memorial"
+      },
+      {
+        "label": "Wikipedia — Kartchner Caverns State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Kartchner_Caverns_State_Park"
+      },
+      {
+        "label": "Wikipedia — Tucson, Arizona (published elevation)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona"
+      },
+      {
+        "label": "Frommer’s — Ramsey Canyon Preserve (busiest and best months, read via search summary)",
+        "kind": "other",
+        "url": "https://www.frommers.com/destinations/san-pedro-valley/attractions/ramsey-canyon-preserve"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description, Sierravista (read via search summary)",
+        "kind": "other",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SIERRAVISTA.html"
+      },
+      {
+        "label": "University of Arizona Cooperative Extension — Managing caliche in the home yard",
+        "kind": "other",
+        "url": "https://extension.arizona.edu/publication/managing-caliche-home-yard"
+      },
+      {
+        "label": "University of Arizona Cooperative Extension — Recommended plants for Sierra Vista",
+        "kind": "other",
+        "url": "https://extension.arizona.edu/publication/recommended-plants-sierra-vista"
+      },
+      {
+        "label": "Cochise County Master Gardeners — newsletter, March 2018 (early bloom and cold snaps)",
+        "kind": "other",
+        "url": "https://cales.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/Mar18.pdf"
+      },
+      {
+        "label": "PlantMaps — Sierra Vista, Arizona hardiness zone (read via search summary)",
+        "kind": "other",
+        "url": "https://plantmaps.com/en/clim/f/us/arizona/sierra-vista/climate-data"
+      },
+      {
+        "label": "U.S. Geological Survey — Open-File Report 2011-1181 (Miller Creek debris flow, read via search summary)",
+        "kind": "usgs",
+        "url": "https://pubs.usgs.gov/of/2011/1181/OF11-1181.pdf"
+      },
+      {
+        "label": "Arizona Geological Survey blog — Flooding and debris flows from Monument fire area, July 2011 (read via search summary)",
+        "kind": "other",
+        "url": "https://arizonageology.blogspot.com/2011/07/flooding-and-debris-flows-from-monument.html"
+      },
+      {
+        "label": "Wikipedia — Lehner Mammoth-Kill Site",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Lehner_Mammoth-Kill_Site"
+      },
+      {
+        "label": "City of Sierra Vista visitor site — Ramsey Canyon Preserve (days closed, read via search summary)",
+        "kind": "other",
+        "url": "https://visit.sierravistaaz.gov/explore/preserves-conservation-areas/ramsey-canyon-preserve"
+      },
+      {
+        "label": "Arizona Daily Star — Sierra Vista is USDA Zone 8b (gardening column, 2023, read via search summary)",
+        "kind": "other",
+        "url": "https://tucson.com/life-entertainment/local/home-gardening/article_3e9ea546-7824-11ee-9447-0ff5a9b4cd26.html"
       }
     ],
     "idyllwild-ca": [
@@ -11092,39 +11589,252 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA Climate Normals 1991–2020 — Monterey Peninsula AP",
-        "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00045795 (Monterey) (generated climate record)",
+        "kind": "daymet",
+        "note": "Corrected over 31 overlapping years; the grid ran summer afternoons about 2 °C warm on this fog coast.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "NOAA Coastal Upwelling Index (PFEL)",
-        "kind": "noaa",
-        "url": "https://www.pfeg.noaa.gov/products/PFEL/modeled/indices/upwelling/upwelling.html"
+        "label": "Wikipedia — Monterey, California (history, ecology, soils, climate table from NOAA 1991–2020 normals, Monterey WFO)",
+        "kind": "other",
+        "note": "July mean high 18.8 °C; annual precipitation 435 mm; about 1.3 days a year at 32 °C or above; record low −3.3 °C.",
+        "url": "https://en.wikipedia.org/wiki/Monterey,_California"
       },
       {
-        "label": "NOAA Office for Coastal Management — Sea Level Rise Viewer",
-        "kind": "noaa",
-        "url": "https://coast.noaa.gov/slr/"
+        "label": "Wikipedia — Salinas, California (climate table, Salinas Municipal Airport, 1991–2020 normals)",
+        "kind": "other",
+        "note": "July mean high 21.5 °C; annual precipitation about 320 mm.",
+        "url": "https://en.wikipedia.org/wiki/Salinas,_California"
       },
       {
-        "label": "USDA Hardiness Zone Map 2023",
+        "label": "Wikipedia — King City, California (climate table, 1991–2020 normals)",
+        "kind": "other",
+        "note": "July mean high 29.4 °C; record high 46–47 °C (the table’s annual and September figures differ).",
+        "url": "https://en.wikipedia.org/wiki/King_City,_California"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
         "kind": "usda",
-        "url": "https://planthardiness.ars.usda.gov/"
+        "note": "Monterey Peninsula shaded zone 10a.",
+        "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png"
       },
       {
-        "label": "Salary.com — Monterey CA cost of living (May 2026 snapshot)",
-        "kind": "other",
-        "url": "https://www.salary.com/research/cost-of-living/monterey-ca"
+        "label": "USGS — Sand mining impacts on long-term dune erosion in southern Monterey Bay",
+        "kind": "usgs",
+        "note": "Dune recession about 0.5 m a year at Monterey and 1.5 m a year mid-bay; 1997–98 El Niño loss about seven times the annual mean.",
+        "url": "https://www.usgs.gov/publications/sand-mining-impacts-long-term-dune-erosion-southern-monterey-bay"
       },
       {
-        "label": "Niche — Monterey County cost-of-living comparison",
-        "kind": "other",
-        "url": "https://www.niche.com/places-to-live/search/cost-of-living/c/monterey-county-ca/"
+        "label": "EPA — What Climate Change Means for California (August 2016)",
+        "kind": "epa",
+        "note": "Sea level likely to rise about 0.3–1.2 m within a century; more severe droughts and wildfires; chilling insufficient for many fruit trees.",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
       },
       {
-        "label": "Home & Money — Pros & Cons of Living in Monterey CA 2026",
+        "label": "NWS San Francisco Bay Area/Monterey — Atmospheric rivers, 26 December 2022 – 17 January 2023",
+        "kind": "noaa",
+        "note": "Surf more than 9 m high, gusts above 160 km/h, widespread flooding.",
+        "url": "https://www.weather.gov/mtr/AtmosphericRivers_12_2022-01_2023"
+      },
+      {
+        "label": "NOAA Monterey Bay National Marine Sanctuary — upwelling and climate pages",
+        "kind": "noaa",
+        "note": "Read through search results: northwesterly winds drive upwelling; plumes off Point Año Nuevo and Point Sur; upwelling zones 3–5 °C colder than water 100 km offshore; spring transition can cut sea-surface temperature by up to 5 °C in days; upwelling usually ends in August or September.",
+        "url": "https://montereybay.noaa.gov/sitechar/phys23.html"
+      },
+      {
+        "label": "NOAA Monterey Bay National Marine Sanctuary — Climate & Meteorology",
+        "kind": "noaa",
+        "note": "Read through search results: sea-breeze circulation driven by heating differences between the Central Valley and the marine air.",
+        "url": "https://montereybay.noaa.gov/sitechar/clim1.html"
+      },
+      {
+        "label": "Wikipedia — Cannery Row",
         "kind": "other",
-        "url": "https://homeandmoney.com/blog/moving-to-monterey-ca/"
+        "url": "https://en.wikipedia.org/wiki/Cannery_Row"
+      },
+      {
+        "label": "Wikipedia — Monterey Bay Aquarium",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Monterey_Bay_Aquarium"
+      },
+      {
+        "label": "Wikipedia — Monterey Canyon",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Monterey_Canyon"
+      },
+      {
+        "label": "Wikipedia — Monterey Bay National Marine Sanctuary",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Monterey_Bay_National_Marine_Sanctuary"
+      },
+      {
+        "label": "Wikipedia — Carmel Mission",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Carmel_Mission"
+      },
+      {
+        "label": "Wikipedia — Soberanes Fire",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Soberanes_Fire"
+      },
+      {
+        "label": "Wikipedia — Point Lobos",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Point_Lobos"
+      },
+      {
+        "label": "California State Water Resources Control Board — California American Water Company current issues",
+        "kind": "other",
+        "note": "Read through search results: Order WR 2009-0060 and its amendments.",
+        "url": "https://www.waterboards.ca.gov/waterrights/water_issues/projects/california_american_water_company/index.html"
+      },
+      {
+        "label": "USDA NRCS Official Series Description — Baywood series",
+        "kind": "usda",
+        "note": "Read through search results: neutral to strongly acid; typical pedon pH 6.0 near the surface.",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BAYWOOD.html"
+      },
+      {
+        "label": "Johnstone & Dawson (2010), PNAS — summer fog decline in the coast redwood region",
+        "kind": "academic",
+        "note": "Read through search results; fog record from Arcata and Monterey airport cloud ceilings since 1951, extended by the coast–inland temperature contrast.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2822705"
+      },
+      {
+        "label": "Wikimedia Commons — DowntownMonterey&Harbor.jpg (public domain)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:DowntownMonterey%26Harbor.jpg"
+      },
+      {
+        "label": "Wikipedia — Salinas Municipal Airport",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Salinas_Municipal_Airport"
+      },
+      {
+        "label": "Wikipedia — Pacific Grove, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Pacific_Grove,_California"
+      },
+      {
+        "label": "Wikipedia — Seaside, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Seaside,_California"
+      },
+      {
+        "label": "Wikipedia — Carmel-by-the-Sea, California",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea,_California"
+      },
+      {
+        "label": "Wikipedia — Monterey Bay Coastal Recreation Trail",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Monterey_Bay_Coastal_Recreation_Trail"
+      },
+      {
+        "label": "Wikipedia — Monterey State Historic Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Monterey_State_Historic_Park"
+      },
+      {
+        "label": "Wikipedia — Monterey Jazz Festival",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Monterey_Jazz_Festival"
+      },
+      {
+        "label": "Wikipedia — Fort Ord",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Fort_Ord"
+      },
+      {
+        "label": "Wikipedia — Naval Postgraduate School",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Naval_Postgraduate_School"
+      },
+      {
+        "label": "Wikipedia — Walter Colton",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Walter_Colton"
+      },
+      {
+        "label": "Wikipedia — Colton Hall",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Colton_Hall"
+      },
+      {
+        "label": "Wikipedia — Santa Lucia Highlands AVA",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Santa_Lucia_Highlands_AVA"
+      },
+      {
+        "label": "Wikipedia — Salinas Valley",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Salinas_Valley"
+      },
+      {
+        "label": "Wikipedia — Monterey Bay",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Monterey_Bay"
+      },
+      {
+        "label": "BLM — Fort Ord National Monument",
+        "kind": "other",
+        "url": "https://www.blm.gov/visit/fort-ord-national-monument"
+      },
+      {
+        "label": "USDA NRCS Official Series Description — Narlon series (read through search results)",
+        "kind": "usda",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NARLON.html"
+      },
+      {
+        "label": "State Water Board — notice of hearing on modifying the Cal-Am order, June 2026 (read through search results)",
+        "kind": "other",
+        "url": "https://www.waterboards.ca.gov/waterrights/water_issues/projects/california_american_water_company/docs/cal-am-hearing-and-workshop-notice-06192026.pdf"
+      },
+      {
+        "label": "EPA — Pure Water Monterey Groundwater Replenishment Project (read through search results)",
+        "kind": "epa",
+        "url": "https://epa.gov/wifia/pure-water-monterey-groundwater-replenishment-project"
+      },
+      {
+        "label": "ABC7 — Monterey Peninsula could ‘become an island’ (January 2023; read through search results)",
+        "kind": "other",
+        "url": "https://abc7news.com/amp/post/monterey-peninsula-island-salinas-river-flooding-1995-flood-floods/12693909/"
+      },
+      {
+        "label": "Monterey County Now — smoke puts Monterey Bay at moderate to unhealthy level (August 2020; read through search results)",
+        "kind": "other",
+        "url": "https://www.montereycountynow.com/blogs/news_blog/smoke-filled-air-puts-monterey-bay-at-the-moderate-to-unhealthy-level/article_66d8f448-e1a1-11ea-b23a-3b7afdce5bb8.html"
+      },
+      {
+        "label": "See Monterey — whale watching (read through search results)",
+        "kind": "other",
+        "url": "https://www.seemonterey.com/things-to-do/outdoors/whale-watching/"
+      },
+      {
+        "label": "Monterey Bay Whale Watch — spring humpbacks (read through search results)",
+        "kind": "other",
+        "url": "https://montereybaywhalewatch.com/blog/spring-brings-humpback-whales-to-feed-in-monterey-bay/"
+      },
+      {
+        "label": "UC Master Gardeners of Monterey, San Benito & Santa Cruz Counties (read through search results)",
+        "kind": "other",
+        "url": "https://ucanr.edu/site/uc-master-gardeners-monterey-san-benito-santa-cruz-counties"
+      },
+      {
+        "label": "UC Master Gardeners of San Mateo & San Francisco — Tomatoes for our coastal climate (read through search results)",
+        "kind": "other",
+        "url": "https://ucanr.edu/blog/uc-master-gardeners-san-mateo-san-francisco-counties/article/tomatoes-our-coastal-climate"
+      },
+      {
+        "label": "UC Central Coast fruit and nuts — Growing avocados on the Central Coast (read through search results)",
+        "kind": "other",
+        "url": "https://ccfruitandnuts.ucanr.edu/node/152370/printable/print"
+      },
+      {
+        "label": "Plantmaps — Monterey, California climate data (read through search results)",
+        "kind": "other",
+        "url": "https://www.plantmaps.com/en/clim/c/us/california/monterey/climate-data"
       }
     ],
     "monterrey-mx": [
@@ -13801,39 +14511,204 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA RAWS — Portal 4 SW",
-        "kind": "noaa",
-        "url": "https://raws.dri.edu/"
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+        "kind": "daymet",
+        "note": "Grid cell at 1,452 m, 1 m above the published elevation of 1,451 m; validation is a reviewed exception awaiting a station mapping, confidence moderate.",
+        "url": "https://daymet.ornl.gov/single-pixel/"
       },
       {
-        "label": "PRISM gridded climate",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/"
+        "label": "Wikipedia — Portal, Arizona (GNIS elevation, Köppen BSk, Portal 4 SW 1991–2020 normals)",
+        "kind": "other",
+        "note": "Elevation 1,451 m; station normals about 498 mm of precipitation and about 10 cm of snowfall a year; record low −24 °C.",
+        "url": "https://en.wikipedia.org/wiki/Portal,_Arizona"
       },
       {
-        "label": "USFS Southwestern Region sky-island vegetation surveys",
+        "label": "Wikipedia — Chiricahua Mountains (relief, geology, history, wildlife)",
+        "kind": "other",
+        "note": "Range rises from valleys at about 1,100 m to 2,975 m; Turkey Creek Caldera; Cochise culture sites in Cave Creek Canyon; about 375 bird species.",
+        "url": "https://en.wikipedia.org/wiki/Chiricahua_Mountains"
+      },
+      {
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Arizona",
+        "kind": "usda",
+        "note": "The Portal area appears shaded 8a on the state map (visual reading); the datasheet’s coldest night of an average year (−9.7 °C) is also within 8a (−12.2 to −9.4 °C).",
+        "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png"
+      },
+      {
+        "label": "NPS Chiricahua — Horseshoe Two Fire, 2011",
+        "kind": "other",
+        "note": "Started 8 May 2011 on the east side of the range near Portal; burned about 223,000 acres (about 90,000 ha).",
+        "url": "https://www.nps.gov/chir/learn/nature/horseshoe-two-fire-2011.htm"
+      },
+      {
+        "label": "NPS — Sky Island Fire Ecology",
+        "kind": "other",
+        "note": "Three fire regimes; lightning frequency extremely high in the sky islands; vegetation mosaic.",
+        "url": "https://www.nps.gov/articles/sky-island-fire-ecology.htm"
+      },
+      {
+        "label": "Wikipedia — Horseshoe 2 Fire",
+        "kind": "other",
+        "note": "8 May–25 June 2011; 90,226 ha; fifth-largest wildfire in Arizona history by 17 June.",
+        "url": "https://en.wikipedia.org/wiki/Horseshoe_2_Fire"
+      },
+      {
+        "label": "USDA Forest Service, Coronado NF — South Fork Trail #243",
+        "kind": "other",
+        "note": "Riparian walnut, sycamore and cypress; elegant trogon; Maple Camp about 2.6 km from the trailhead; road directions from Portal.",
+        "url": "https://www.fs.usda.gov/r03/coronado/recreation/south-fork-243"
+      },
+      {
+        "label": "NPS — Chiricahua National Monument becomes America’s newest national park (20 October 2026)",
+        "kind": "other",
+        "url": "https://www.nps.gov/chir/learn/news/chiricahua-national-monument-becomes-america-s-newest-national-park.htm"
+      },
+      {
+        "label": "NPS Chiricahua — Directions",
+        "kind": "other",
+        "note": "One entrance on the west side; Pinery Canyon (FR 42) is a winding, rocky dirt road.",
+        "url": "https://www.nps.gov/chir/planyourvisit/directions.htm"
+      },
+      {
+        "label": "EPA — What Climate Change Means for Arizona (2016)",
+        "kind": "epa",
+        "note": "About 2 °F (about 1.1 °C) of warming in the last century; precipitation down; more severe droughts and wildfires expected.",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
+      },
+      {
+        "label": "Wikipedia — North American monsoon",
+        "kind": "other",
+        "note": "Monsoon rain reaches New Mexico and southeast Arizona in early July after a hot, dry late spring.",
+        "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+      },
+      {
+        "label": "Cook and Seager (2013), The response of the North American Monsoon to increased greenhouse gas forcing",
         "kind": "academic",
-        "url": "https://www.fs.usda.gov/r3/"
+        "note": "Read via search summary: CMIP5 models under RCP8.5 shift monsoon rain from June–July to September–October with small change in the total.",
+        "url": "https://ocp.ldeo.columbia.edu/res/div/ocp/drought/PDFS/Cook_Seager_2013.pdf"
       },
       {
-        "label": "Arizona OEO - ZCTA 85632 population profile",
+        "label": "Wikipedia — Chiricahua (Apache)",
         "kind": "other",
-        "url": "https://www.azcommerce.com/media/1544608/pop-sdc-azzcta-service-area-statistics.pdf"
+        "url": "https://en.wikipedia.org/wiki/Chiricahua"
       },
       {
-        "label": "Portal Rescue - volunteer fire and EMS",
+        "label": "Wikipedia — Paradise, Arizona",
         "kind": "other",
-        "url": "https://www.portalrescue.com/"
+        "url": "https://en.wikipedia.org/wiki/Paradise,_Arizona"
       },
       {
-        "label": "Cochise County - community wildfire protection plan",
+        "label": "Wikipedia — Skeleton Canyon",
         "kind": "other",
-        "url": "https://www.cochise.az.gov/288/County-Emergency-Plans"
+        "url": "https://en.wikipedia.org/wiki/Skeleton_Canyon"
       },
       {
-        "label": "Northern Cochise Community Hospital - Willcox services",
+        "label": "American Museum of Natural History — Southwestern Research Station",
         "kind": "other",
-        "url": "https://www.ncch.com/en"
+        "note": "Station at about 1,650 m in riparian habitat surrounded by oak–juniper–piñon woodland (read via search summary).",
+        "url": "https://www.amnh.org/our-research/southwestern-research-station/"
+      },
+      {
+        "label": "Wikipedia — Chiricahua Peak",
+        "kind": "other",
+        "note": "Coordinates used for the 16 km west-southwest distance.",
+        "url": "https://en.wikipedia.org/wiki/Chiricahua_Peak"
+      },
+      {
+        "label": "Wikipedia — Lapse rate",
+        "kind": "other",
+        "note": "International standard atmosphere lapse rate of 6.5 °C per km.",
+        "url": "https://en.wikipedia.org/wiki/Lapse_rate"
+      },
+      {
+        "label": "Wikipedia — Elegant trogon",
+        "kind": "other",
+        "note": "With the eared quetzal the northernmost trogon; breeds in southeast Arizona canyons.",
+        "url": "https://en.wikipedia.org/wiki/Elegant_trogon"
+      },
+      {
+        "label": "Wikipedia — Galeyville, Arizona",
+        "kind": "other",
+        "note": "Founded 1881.",
+        "url": "https://en.wikipedia.org/wiki/Galeyville,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Rodeo, New Mexico",
+        "kind": "other",
+        "note": "108 (2020); founded 1902 as a rail stop.",
+        "url": "https://en.wikipedia.org/wiki/Rodeo,_New_Mexico"
+      },
+      {
+        "label": "Wikipedia — Animas, New Mexico",
+        "kind": "other",
+        "note": "180 (2020); post office 1909.",
+        "url": "https://en.wikipedia.org/wiki/Animas,_New_Mexico"
+      },
+      {
+        "label": "Wikipedia — San Simon, Arizona",
+        "kind": "other",
+        "note": "158 (2020); ZIP 85632; second-smallest AIA high school.",
+        "url": "https://en.wikipedia.org/wiki/San_Simon,_Arizona"
+      },
+      {
+        "label": "Wikipedia — Willcox, Arizona",
+        "kind": "other",
+        "note": "3,213 (2020); 74 per cent of Arizona’s wine grapes; Willcox Playa.",
+        "url": "https://en.wikipedia.org/wiki/Willcox,_Arizona"
+      },
+      {
+        "label": "USGS — Postwildfire debris flows in the 2011 Horseshoe II burn area",
+        "kind": "other",
+        "note": "Debris-flow probabilities up to 100 per cent for a 10-year, 30-minute storm.",
+        "url": "https://www.usgs.gov/publications/probability-and-volume-potential-postwildfire-debris-flows-2011-horseshoe-ii-burn-area"
+      },
+      {
+        "label": "Arizona Daily Star — debris flows block Forest Road 42 (2011)",
+        "kind": "other",
+        "note": "Read via search summary.",
+        "url": "https://tucson.com/news/local/article_8c00c007-0095-59f4-8801-bc141a69825c.html"
+      },
+      {
+        "label": "Cochise County Master Gardener newsletter, October 2001",
+        "kind": "other",
+        "note": "Read via search summary: soils alkaline below about 510 mm of rain; caliche hardpan.",
+        "url": "https://ag.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/Oct01.pdf"
+      },
+      {
+        "label": "Cochise County Master Gardener newsletter, February 2003",
+        "kind": "other",
+        "note": "Read via search summary: late-blooming fruit varieties; hard frost until 1 April.",
+        "url": "https://ag.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/Feb03.pdf"
+      },
+      {
+        "label": "Portal Rescue — about us",
+        "kind": "other",
+        "note": "Read via search summary: all-volunteer; donations, fundraisers, state wildland-fire income.",
+        "url": "https://www.portalrescue.com/about-us/"
+      },
+      {
+        "label": "Astronomy magazine — Arizona Sky Village (April 2004)",
+        "kind": "other",
+        "note": "Read via search summary: Jack Newton and Gene Turner its first residents.",
+        "url": "https://www.astronomy.com/observing/arizona-sky-village-2/"
+      },
+      {
+        "label": "Portal–Rodeo community history — Southwestern Research Station",
+        "kind": "other",
+        "note": "Read via search summary: station 1955 to date.",
+        "url": "https://portalrodeo.com/southwestern-reserarch-station.html"
+      },
+      {
+        "label": "USPS ZIP data — 85632 (San Simon; Portal acceptable)",
+        "kind": "other",
+        "note": "Read via search summary.",
+        "url": "https://www.zip-codes.com/zip-code/85632/zip-code-85632.asp"
+      },
+      {
+        "label": "Northern Cochise Community Hospital (Willcox)",
+        "kind": "other",
+        "note": "Read via search summary: critical access hospital in Willcox.",
+        "url": "https://crh.arizona.edu/northern-cochise-community-hospital"
       }
     ],
     "prescott-az": [
@@ -15322,34 +16197,222 @@
         "url": "https://hazards.fema.gov/nri/"
       },
       {
-        "label": "NOAA Climate Normals 1991–2020 — Sequim 2 E",
+        "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Sequim 2 E station (generated climate record)",
+        "kind": "daymet",
+        "url": "https://daymet.ornl.gov/single-pixel/"
+      },
+      {
+        "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Sequim 2 E, WA (USC00457544), annual normals",
         "kind": "noaa",
-        "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+        "note": "Annual precipitation about 428 mm; annual snowfall about 36 mm; annual mean maximum about 14.1 °C and minimum about 4.7 °C.",
+        "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00457544&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL"
       },
       {
-        "label": "PRISM 30-year normals precipitation grid",
-        "kind": "prism",
-        "url": "https://prism.oregonstate.edu/normals/"
-      },
-      {
-        "label": "USDA Plant Hardiness Zone Map 2023",
+        "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
         "kind": "usda",
-        "url": "https://planthardiness.ars.usda.gov/"
+        "note": "Read from the state map; Sequim falls in zone 8b (−9.4 to −6.7°C).",
+        "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
       },
       {
-        "label": "Washington State Climatologist — Olympic rain-shadow notes",
-        "kind": "academic",
-        "url": "https://climate.washington.edu/"
-      },
-      {
-        "label": "Niche — Sequim WA reviews",
+        "label": "Wikipedia — Sequim, Washington (climate table, history, 2020 census, soils)",
         "kind": "other",
-        "url": "https://www.niche.com/places-to-live/sequim-clallam-wa/"
+        "url": "https://en.wikipedia.org/wiki/Sequim,_Washington"
       },
       {
-        "label": "Clallam County — housing & demographics",
+        "label": "Wikipedia — Olympic Mountains (precipitation gradient, glaciers)",
         "kind": "other",
-        "url": "https://www.clallamcountywa.gov/"
+        "url": "https://en.wikipedia.org/wiki/Olympic_Mountains"
+      },
+      {
+        "label": "Wikipedia — Hoh Rainforest",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hoh_Rainforest"
+      },
+      {
+        "label": "Wikipedia — Manis Mastodon site",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Manis_Mastodon_site"
+      },
+      {
+        "label": "Wikipedia — Jamestown S’Klallam Tribe",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Jamestown_S%27Klallam_Tribe"
+      },
+      {
+        "label": "Wikipedia — Treaty of Point No Point",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Point_No_Point"
+      },
+      {
+        "label": "U.S. Fish and Wildlife Service — Dungeness National Wildlife Refuge",
+        "kind": "other",
+        "url": "https://www.fws.gov/refuge/dungeness"
+      },
+      {
+        "label": "Wikipedia — Dungeness Spit",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dungeness_Spit"
+      },
+      {
+        "label": "EPA — Salish Sea indicators: stream flow",
+        "kind": "epa",
+        "note": "Dungeness and Elwha wells, summer low-flow trends, Olympic snowpack decline 1900–2009.",
+        "url": "https://www.epa.gov/salish-sea/stream-flow"
+      },
+      {
+        "label": "Washington Department of Ecology — Dungeness water management",
+        "kind": "other",
+        "url": "https://ecology.wa.gov/water-shorelines/water-supply/protecting-stream-flows/instream-flow-implementation/dungeness-water-management"
+      },
+      {
+        "label": "Washington Department of Ecology — Measuring bluff erosion in Clallam County",
+        "kind": "other",
+        "url": "https://ecology.wa.gov/research-data/monitoring-assessment/coastal-monitoring-assessment/projects/clallam-county-bluffs"
+      },
+      {
+        "label": "Sequim Gazette — Geologists map 9.0 magnitude quake’s impact on Olympic Peninsula (2022)",
+        "kind": "other",
+        "url": "https://www.sequimgazette.com/2022/02/16/geologists-map-9-0-magnitude-quakes-impact-on-olympic-peninsula/"
+      },
+      {
+        "label": "Wikipedia — Olympic Discovery Trail",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Olympic_Discovery_Trail"
+      },
+      {
+        "label": "Wikipedia — Sequim Bay State Park",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Sequim_Bay_State_Park"
+      },
+      {
+        "label": "Wikipedia — Hurricane Ridge",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Hurricane_Ridge"
+      },
+      {
+        "label": "Wikimedia Commons — Sequim WA Lavender Farm.JPG (hero photo, CC BY-SA 3.0)",
+        "kind": "other",
+        "url": "https://commons.wikimedia.org/wiki/File:Sequim_WA_Lavender_Farm.JPG"
+      },
+      {
+        "label": "Wikipedia — Mount Olympus (Washington)",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)"
+      },
+      {
+        "label": "Wikipedia — Carlsborg, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Carlsborg,_Washington"
+      },
+      {
+        "label": "Wikipedia — Blyn, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Blyn,_Washington"
+      },
+      {
+        "label": "Wikipedia — Dungeness, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Dungeness,_Washington"
+      },
+      {
+        "label": "Wikipedia — Diamond Point, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Diamond_Point,_Washington"
+      },
+      {
+        "label": "Wikipedia — Port Angeles, Washington",
+        "kind": "other",
+        "url": "https://en.wikipedia.org/wiki/Port_Angeles,_Washington"
+      },
+      {
+        "label": "USDA NRCS — Official soil series description: Sequim",
+        "kind": "other",
+        "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SEQUIM.html"
+      },
+      {
+        "label": "Sequim Lavender Festival — Why Sequim lavender",
+        "kind": "other",
+        "url": "https://lavenderfestival.com/lavender"
+      },
+      {
+        "label": "WSU Extension Clallam County — Growing tomatoes well here (2025)",
+        "kind": "other",
+        "url": "https://extension.wsu.edu/clallam/event/digging-deeper-2025-growing-tomatoes-well-here/"
+      },
+      {
+        "label": "Plantmaps — Sequim, Washington climate data",
+        "kind": "other",
+        "url": "https://plantmaps.com/en/clim/f/us/washington/sequim/climate-data"
+      },
+      {
+        "label": "Sequim Gazette — wildfire danger, September 2020",
+        "kind": "other",
+        "url": "https://www.sequimgazette.com/?p=37230"
+      },
+      {
+        "label": "Clallam County — Dungeness/Towne Road levee updates",
+        "kind": "other",
+        "url": "https://clallamcountywa.gov/1764/DungenessTowne-Rd-Levee-Updates"
+      },
+      {
+        "label": "Peninsula Daily News — Dungeness River water system at its limits (2026)",
+        "kind": "other",
+        "url": "https://www.peninsuladailynews.com/2026/07/27/dungeness-river-water-system-at-its-limits/"
+      },
+      {
+        "label": "Peninsula Daily News — Eastern Washington fires blanket Peninsula in smoke (2020)",
+        "kind": "other",
+        "url": "https://www.peninsuladailynews.com/news/eastern-washington-fires-blanket-peninsula-in-smoke/"
+      },
+      {
+        "label": "Sequim Gazette — Bear Gulch Fire smoke (2025)",
+        "kind": "other",
+        "url": "https://www.sequimgazette.com/?p=101844"
+      },
+      {
+        "label": "Sequim Gazette — Bomb cyclone causes outages across Sequim, Clallam County (2024)",
+        "kind": "other",
+        "url": "https://www.sequimgazette.com/?p=96495"
+      },
+      {
+        "label": "GSA 2018 abstract — bluff recession in the Elwha and Dungeness littoral cells",
+        "kind": "other",
+        "url": "https://gsa.confex.com/gsa/2018AM/webprogram/Paper317291.html"
+      },
+      {
+        "label": "Clallam County Code — geologically hazardous areas",
+        "kind": "other",
+        "url": "https://clallam.county.codes/CCC/27.12.315"
+      },
+      {
+        "label": "Washington Emergency Management Division — Sequim tsunami exposure fact sheet",
+        "kind": "other",
+        "url": "https://mil.wa.gov/asset/5ba420a822c5a"
+      },
+      {
+        "label": "Washington State Register — Dungeness instream flow rule (WSR 12-23-054)",
+        "kind": "other",
+        "url": "https://lawfilesext.leg.wa.gov/law/wsr/2012/23/12-23-054.htm"
+      },
+      {
+        "label": "Sequim Gazette — The curious case of ‘Crazy’ Callen",
+        "kind": "other",
+        "url": "https://www.sequimgazette.com/?p=3868"
+      },
+      {
+        "label": "Spokesman-Review — Lavender fields forever (2022)",
+        "kind": "other",
+        "url": "https://www.spokesman.com/stories/2022/aug/06/lavender-fields-forever-sequim-in-the-olympic-peni/"
+      },
+      {
+        "label": "Port of Port Angeles — John Wayne Marina",
+        "kind": "other",
+        "url": "https://portofpa.com/marine/john-wayne-marina/"
+      },
+      {
+        "label": "AirportGuide — Sequim Valley Airport",
+        "kind": "other",
+        "url": "https://airportguide.com/airport/info/SQV"
       }
     ],
     "shawnee-hills-il": [

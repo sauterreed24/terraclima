@@ -11389,8 +11389,8 @@
     },
     {
       "placeId": "bishop-ca",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "bishop-ca-src-daymet-v4r1",
@@ -11398,7 +11398,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=37.3614 lon=-118.3950 placeId=bishop-ca",
@@ -11411,7 +11411,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for bishop-ca",
@@ -11423,7 +11423,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Bishop & the Owens Valley · California · 37.3614,-118.3950",
           "geography": "municipality"
         },
@@ -11433,7 +11433,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 37.3614,-118.3950",
           "geography": "point"
         },
@@ -11443,63 +11443,441 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "California National Risk Index context for bishop-ca",
           "geography": "county"
         },
         {
           "id": "bishop-ca-src-cite-0",
-          "title": "NOAA Climate Normals — Bishop AP",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Temperature and precipitation corrected to GHCN-Daily USW00023157 (Bishop AP, 3.4 km away, 35 overlapping years).",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-1",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Bishop AP (USW00023157)",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00023157&format=csv&dataTypes=ANN-SNOW-NORMAL,ANN-PRCP-NORMAL,ANN-TMIN-NORMAL,ANN-TMAX-NORMAL,ANN-TMAX-AVGNDS-GRTH090,ANN-TMIN-AVGNDS-LSTH032,ANN-TMAX-AVGNDS-GRTH100&includeStationName=true&includeStationLocation=1",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Annual precipitation normal about 123 mm; about 29 days a year at or above about 38 °C and 139 nights at or below freezing.",
           "geography": "region"
         },
         {
           "id": "bishop-ca-src-cite-2",
-          "title": "USGS Owens Valley studies",
-          "publisher": "USGS",
-          "url": "https://www.usgs.gov/",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "The Owens Valley floor around Bishop is shaded 8a, with 7b nearby; the airport station’s 1991–2020 mean annual minimum of about −14 °C would fall in 7b.",
           "geography": "region"
         },
         {
-          "id": "bishop-ca-src-lived-0",
-          "title": "City of Bishop - 2021-2029 Housing Element",
-          "publisher": "Lived indicator source",
-          "url": "https://cms9files1.revize.com/bishopca/Document%20Center/Department/Planning/General%20Plan/FINAL%202021-2029%20HOUSING%20ELEMENT.pdf",
+          "id": "bishop-ca-src-cite-3",
+          "title": "US EPA — What Climate Change Means for California (EPA 430-F-16-007, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "bishop-ca-src-lived-1",
-          "title": "Inyo County - Community Health Assessment Report (2024)",
-          "publisher": "Lived indicator source",
-          "url": "https://www.inyocounty.us/sites/default/files/2025-05/Inyo%20County%20Community%20Health%20Assessment%20Report_5.29.2024_0.pdf",
+          "id": "bishop-ca-src-cite-4",
+          "title": "Wikipedia — Bishop, California (history, station climate table, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bishop,_California",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "bishop-ca-src-lived-2",
-          "title": "Northern Inyo Healthcare District - Emergency Services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.nih.org/services/hospital-services/emergency/",
+          "id": "bishop-ca-src-cite-5",
+          "title": "Wikipedia — Owens Valley (rain shadow, geology, water diversion)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Owens_Valley",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "bishop-ca-src-lived-3",
-          "title": "Eastern Sierra Transit Authority - Routes & Schedules",
-          "publisher": "Lived indicator source",
-          "url": "https://www.estransit.com/routes-schedules",
+          "id": "bishop-ca-src-cite-6",
+          "title": "Wikipedia — California water wars",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/California_water_wars",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-7",
+          "title": "Wikipedia — Owens Lake",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Owens_Lake",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-8",
+          "title": "Wikipedia — Mono people (Owens Valley Paiute districts and names)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mono_people",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-9",
+          "title": "Wikipedia — Owens Valley Indian War",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Owens_Valley_Indian_War",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-10",
+          "title": "Wikipedia — Bishop Paiute Tribe",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bishop_Paiute_Tribe",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-11",
+          "title": "Wikipedia — Ancient Bristlecone Pine Forest",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ancient_Bristlecone_Pine_Forest",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-12",
+          "title": "Wikipedia — Bishop Mule Days",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bishop_Mule_Days",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-13",
+          "title": "Wikipedia — Swall Meadows, California (Round Fire, 2015)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Swall_Meadows,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-14",
+          "title": "Wikipedia — Mammoth Lakes, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mammoth_Lakes,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-15",
+          "title": "Wikipedia — Bishop Tuff",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bishop_Tuff",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-16",
+          "title": "Wikipedia — Los Angeles Aqueduct",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Aqueduct",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-17",
+          "title": "Wikipedia — Owens River Gorge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Owens_River_Gorge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-18",
+          "title": "Wikipedia — Mount Tom, Mount Humphreys and White Mountain Peak (coordinates and elevations)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Tom_(California)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-19",
+          "title": "BLM — Happy Boulders, Volcanic Tableland",
+          "publisher": "OTHER",
+          "url": "https://www.blm.gov/visit/happy-boulders",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-20",
+          "title": "BLM — Fish Slough Petroglyphs",
+          "publisher": "OTHER",
+          "url": "https://www.blm.gov/visit/fish-slough-petroglyphs",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-21",
+          "title": "NPS — Manzanar National Historic Site, directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/manz/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-22",
+          "title": "Wikimedia Commons — Downtown Bishop with the Sierra Nevada Mountains in the background.jpg (CC BY-SA 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Downtown_Bishop_with_the_Sierra_Nevada_Mountains_in_the_background.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-23",
+          "title": "UC Master Gardeners of Inyo and Mono Counties — local fruit information",
+          "publisher": "ACADEMIC",
+          "url": "https://ucanr.edu/blog/backyard-gardener/article/local-fruit-information",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result; the site could not be opened from here.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-24",
+          "title": "UC Master Gardeners of Inyo and Mono Counties — fruit chill hours",
+          "publisher": "ACADEMIC",
+          "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/fruit-chill-hours",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-25",
+          "title": "UC Master Gardeners of Inyo and Mono Counties — Owens Valley tomatoes guide",
+          "publisher": "ACADEMIC",
+          "url": "https://ucanr.edu/site/uc-master-gardeners-inyo-and-mono-counties/article/ov-tomatoes-guide",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-26",
+          "title": "UC Cooperative Extension — West Bishop soils table",
+          "publisher": "ACADEMIC",
+          "url": "https://class.ucanr.edu/sites/default/files/2020-04/323602.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-27",
+          "title": "USDA NRCS — Official soil series description: Dehy",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DEHY.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as search results.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-28",
+          "title": "Inyo County — joint press release on storm impacts, 10 March 2023",
+          "publisher": "OTHER",
+          "url": "https://Inyocounty.us/sites/default/files/2023-04/JOINT%20PRESS%20RELEASE%20-%20Storm%20Impacts%201%2003.10.23.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-29",
+          "title": "Zhong, Li and Whiteman (2008), high-wind events in the Owens Valley, Monthly Weather Review",
+          "publisher": "ACADEMIC",
+          "url": "https://home.chpc.utah.edu/~whiteman/homepage/articles/Zhong2008Mon. Wea. Rev.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result (abstract).",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-30",
+          "title": "ABC30 — Creek Fire: air quality impacted as fire continues to grow (September 2020)",
+          "publisher": "OTHER",
+          "url": "https://abc30.com/creek-fire-air-quality-impacted-as-fire-continues-to-grow/6413172/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-31",
+          "title": "National Research Council — Alluvial Fan Flooding (1996), table of fan flood accounts",
+          "publisher": "ACADEMIC",
+          "url": "https://www.nap.edu/read/5364/chapter/8",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-32",
+          "title": "Wikipedia — The Land of Little Rain (Mary Austin, 1903)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/The_Land_of_Little_Rain",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-33",
+          "title": "Wikipedia — Mount Humphreys",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Humphreys",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-34",
+          "title": "Wikipedia — White Mountain Peak",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/White_Mountain_Peak",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-35",
+          "title": "Wikipedia — West Bishop, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/West_Bishop,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-36",
+          "title": "Wikipedia — Dixon Lane-Meadow Creek, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Dixon_Lane-Meadow_Creek,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-37",
+          "title": "Wikipedia — Big Pine, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Big_Pine,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-38",
+          "title": "Wikipedia — Eastern Sierra Regional Airport",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Eastern_Sierra_Regional_Airport",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-39",
+          "title": "NPS — Manzanar National Historic Site",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/manz/index.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-40",
+          "title": "Laws Railroad Museum — The story of Laws",
+          "publisher": "OTHER",
+          "url": "https://lawsmuseum.org/story-laws",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-41",
+          "title": "Northern Inyo Healthcare District — Emergency Department",
+          "publisher": "OTHER",
+          "url": "https://www.nih.org/services/emergency-department/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-42",
+          "title": "UC Master Gardeners of Inyo and Mono Counties — growing guide (last frost)",
+          "publisher": "ACADEMIC",
+          "url": "https://ucanr.edu/node/139459",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-43",
+          "title": "UC Master Gardeners of Inyo and Mono Counties — soils",
+          "publisher": "ACADEMIC",
+          "url": "https://ucanr.edu/node/139429",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-44",
+          "title": "Plantmaps — Bishop, California climate data (hardiness zone)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/california/bishop/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result; second source for zone 8a.",
+          "geography": "region"
+        },
+        {
+          "id": "bishop-ca-src-cite-45",
+          "title": "Haverstock et al. (2022), Horton Creek irrigation system (eScholarship)",
+          "publisher": "ACADEMIC",
+          "url": "https://escholarship.org/uc/item/2jd034xj",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -11518,7 +11896,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -11533,7 +11911,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -11552,7 +11930,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -11565,7 +11943,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -11581,7 +11959,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "bishop-ca-claim-risks",
@@ -11601,7 +11979,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "bishop-ca-claim-lived",
@@ -11611,15 +11989,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1",
-            "bishop-ca-src-lived-2",
-            "bishop-ca-src-lived-3"
+            "bishop-ca-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -11637,7 +12011,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -11647,13 +12021,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11663,13 +12035,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11679,13 +12049,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11695,13 +12063,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11711,13 +12077,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11727,13 +12091,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11743,13 +12105,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11759,13 +12119,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11775,13 +12133,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11791,13 +12147,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11807,13 +12161,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11823,13 +12175,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11839,13 +12189,11 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -11855,43 +12203,37 @@
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "bishop-ca-claim-deep-bishop-los-angeles-aqueduct",
+          "id": "bishop-ca-claim-deep-bishop-water-and-land",
           "fieldPaths": [
-            "deepSections.bishop-los-angeles-aqueduct"
+            "deepSections.bishop-water-and-land"
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "bishop-ca-claim-deep-bishop-eastside-wind",
+          "id": "bishop-ca-claim-deep-bishop-day-night-swing",
           "fieldPaths": [
-            "deepSections.bishop-eastside-wind"
+            "deepSections.bishop-day-night-swing"
           ],
           "sourceIds": [
             "bishop-ca-src-gnis-or-census",
-            "bishop-ca-src-daymet-v4r1",
-            "bishop-ca-src-lived-0",
-            "bishop-ca-src-lived-1"
+            "bishop-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -12331,8 +12673,8 @@
     },
     {
       "placeId": "black-mountain-nc",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "black-mountain-nc-src-daymet-v4r1",
@@ -12340,7 +12682,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=35.6176 lon=-82.3217 placeId=black-mountain-nc",
@@ -12353,7 +12695,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for black-mountain-nc",
@@ -12365,8 +12707,8 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "locator": "Black Mountain & the Swannanoa Thermal Belt · North Carolina · 35.6176,-82.3217",
+          "accessedOn": "2026-12-10",
+          "locator": "Black Mountain & the Swannanoa Valley · North Carolina · 35.6176,-82.3217",
           "geography": "municipality"
         },
         {
@@ -12375,7 +12717,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 35.6176,-82.3217",
           "geography": "point"
         },
@@ -12385,45 +12727,281 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "North Carolina National Risk Index context for black-mountain-nc",
           "geography": "county"
         },
         {
           "id": "black-mountain-nc-src-cite-0",
-          "title": "NOAA Climate Normals 1991–2020 — Asheville Regional AP",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "black-mountain-nc-src-cite-1",
-          "title": "USDA Plant Hardiness Zone Map 2023",
-          "publisher": "USDA",
-          "url": "https://planthardiness.ars.usda.gov/",
+          "title": "Wikipedia — Black Mountain, North Carolina (elevation 711 m, 2020 census, geography, Helene)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Black_Mountain,_North_Carolina",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-2",
+          "title": "NWS Greenville-Spartanburg — 26–27 September 2024 flood event summary (Helene)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/gsp/20240926-20240927_flood_eventSum",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Swannanoa River at Biltmore Village crested at a stage of about 8.33 m on 27 September 2024; previous record about 6.31 m, 16 July 1916.",
           "geography": "region"
         },
         {
           "id": "black-mountain-nc-src-cite-3",
-          "title": "FEMA National Risk Index (Buncombe County)",
-          "publisher": "FEMA",
-          "url": "https://www.fema.gov/flood-maps",
+          "title": "USGS — Hurricane Helene’s Deadly Landslide Legacy",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/news/featured-story/hurricane-helenes-landslide-legacy",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
-          "id": "black-mountain-nc-src-lived-0",
-          "title": "Niche — Black Mountain NC",
-          "publisher": "Lived indicator source",
-          "url": "https://www.niche.com/places-to-live/black-mountain-buncombe-nc/",
+          "id": "black-mountain-nc-src-cite-4",
+          "title": "Wikipedia — Mount Mitchell (summit climate, 1991–2020 normals; Cherokee name; spruce–fir forest)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Mitchell",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "July mean daily maximum 19.3°C; annual precipitation about 2,060 mm; 2018 total about 3,555 mm.",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-5",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-6",
+          "title": "U.S. EPA — What Climate Change Means for North Carolina (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-7",
+          "title": "NPS — Blue Ridge Parkway reopens final 11-mile stretch closed by Hurricane Helene (21 November 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/blri/learn/news/blue-ridge-parkway-reopens-final-11-mile-stretch-closed-by-hurricane-helene.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-8",
+          "title": "Wikipedia — Swannanoa Gap (Cherokee name, Rutherford 1776, railway and tunnel)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Swannanoa_Gap",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-9",
+          "title": "Wikipedia — Black Mountain College",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Black_Mountain_College",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-10",
+          "title": "Wikipedia — Elisha Mitchell",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Elisha_Mitchell",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-11",
+          "title": "Wikipedia — 2016 Southeastern United States wildfires",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/2016_Southeastern_United_States_wildfires",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-12",
+          "title": "Wikipedia — Montreat, North Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Montreat,_North_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-13",
+          "title": "Wikipedia — Swannanoa River",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Swannanoa_River",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-14",
+          "title": "Wikipedia — Blue Ridge Assembly Historic District",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Blue_Ridge_Assembly_Historic_District",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-15",
+          "title": "NC State Extension, Buncombe County — Last Frost in the Garden? (Asheville last frost about 20 April)",
+          "publisher": "OTHER",
+          "url": "https://buncombe.ces.ncsu.edu/2025/03/last-frost-in-the-garden",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-16",
+          "title": "NC State Extension Gardener — Soil Testing and Choices of Amendments (native soil pH 4.5–5.5)",
+          "publisher": "OTHER",
+          "url": "https://extensiongardener.ces.ncsu.edu/news/soil-testing-and-choices-of-amendments/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-17",
+          "title": "USDA NRCS — Official Series Description, Tate series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TATE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-18",
+          "title": "NC State Extension Gardener Handbook — Tree Fruit and Nuts",
+          "publisher": "OTHER",
+          "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/15-tree-fruit-and-nuts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-19",
+          "title": "NC State Extension — North Carolina Production Guide for Smaller Orchard Plantings",
+          "publisher": "OTHER",
+          "url": "https://content.ces.ncsu.edu/north-carolina-production-guide-for-smaller-orchard-plantings",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-20",
+          "title": "NC State Extension apple disease alerts — 2026 blossom blight infection alert",
+          "publisher": "OTHER",
+          "url": "https://apples.ces.ncsu.edu/news/2026-blossom-blight-infection-alert/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-21",
+          "title": "Plantmaps — Black Mountain, North Carolina (2023 USDA zone 7b)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/north-carolina/black-mountain/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-22",
+          "title": "NC DNCR — Swannanoa Tunnel highway marker P-46",
+          "publisher": "OTHER",
+          "url": "https://dncr.nc.gov/blog/2024/01/22/swannanoa-tunnel-p-46",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-23",
+          "title": "NC DNCR — Mount Mitchell State Park reopens (15 September 2025)",
+          "publisher": "OTHER",
+          "url": "https://www.dncr.nc.gov/news/press-releases/2025/09/15/mount-mitchell-state-park-reopens",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-24",
+          "title": "Komoot — Lake Tomahawk loop",
+          "publisher": "OTHER",
+          "url": "https://blog.komoot.de/smarttour/e1190350170/lake-tomahawk-loop",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-25",
+          "title": "Explore Asheville — Lookout Trail hike, Montreat",
+          "publisher": "OTHER",
+          "url": "https://www.exploreasheville.com/article/lookout-trail-hike-montreat",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-26",
+          "title": "Explore Asheville — Swannanoa Valley Museum Seven Sisters hike",
+          "publisher": "OTHER",
+          "url": "https://www.exploreasheville.com/black-mountain/events/trails-less-traveled-seven-sisters-hike",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-27",
+          "title": "Wikipedia — Swannanoa, North Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Swannanoa,_North_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-28",
+          "title": "Wikipedia — Ridgecrest, North Carolina",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Ridgecrest,_North_Carolina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "black-mountain-nc-src-cite-29",
+          "title": "Wikimedia Commons — Black Mountain NC downtown.jpg (hero photo, CC BY-SA 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Black_Mountain_NC_downtown.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -12442,7 +13020,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -12457,7 +13035,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -12476,7 +13054,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -12489,7 +13067,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -12505,7 +13083,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "black-mountain-nc-claim-risks",
@@ -12525,7 +13103,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "black-mountain-nc-claim-lived",
@@ -12535,12 +13113,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -12558,7 +13135,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -12568,12 +13145,11 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -12583,12 +13159,11 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -12598,12 +13173,11 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -12613,12 +13187,11 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -12628,12 +13201,11 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -12643,12 +13215,11 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -12658,12 +13229,11 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -12673,12 +13243,11 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -12688,12 +13257,11 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -12703,12 +13271,11 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -12718,12 +13285,11 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -12733,12 +13299,11 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -12748,27 +13313,25 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "black-mountain-nc-claim-deep-black-mountain-drainage",
+          "id": "black-mountain-nc-claim-deep-black-mountain-inferred-belt",
           "fieldPaths": [
-            "deepSections.black-mountain-drainage"
+            "deepSections.black-mountain-inferred-belt"
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "black-mountain-nc-claim-deep-black-mountain-orographic",
@@ -12777,54 +13340,37 @@
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "black-mountain-nc-claim-deep-black-mountain-hydro",
+          "id": "black-mountain-nc-claim-deep-black-mountain-helene",
           "fieldPaths": [
-            "deepSections.black-mountain-hydro"
+            "deepSections.black-mountain-helene"
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "black-mountain-nc-claim-deep-black-mountain-horticulture",
+          "id": "black-mountain-nc-claim-deep-black-mountain-gardening",
           "fieldPaths": [
-            "deepSections.black-mountain-horticulture"
+            "deepSections.black-mountain-gardening"
           ],
           "sourceIds": [
             "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
+            "black-mountain-nc-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
-        },
-        {
-          "id": "black-mountain-nc-claim-deep-black-mountain-asheville-metro",
-          "fieldPaths": [
-            "deepSections.black-mountain-asheville-metro"
-          ],
-          "sourceIds": [
-            "black-mountain-nc-src-gnis-or-census",
-            "black-mountain-nc-src-daymet-v4r1",
-            "black-mountain-nc-src-lived-0"
-          ],
-          "method": "editorial-synthesis",
-          "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -52797,8 +53343,8 @@
     },
     {
       "placeId": "huachuca-az",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "huachuca-az-src-daymet-v4r1",
@@ -52806,7 +53352,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=31.5455 lon=-110.3069 placeId=huachuca-az",
@@ -52819,7 +53365,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for huachuca-az",
@@ -52831,7 +53377,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Huachuca Sky Island · Arizona · 31.5455,-110.3069",
           "geography": "municipality"
         },
@@ -52841,7 +53387,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 31.5455,-110.3069",
           "geography": "point"
         },
@@ -52851,54 +53397,317 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Arizona National Risk Index context for huachuca-az",
           "geography": "county"
         },
         {
           "id": "huachuca-az-src-cite-0",
-          "title": "NOAA — Sierra Vista / Fort Huachuca coop",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-1",
+          "title": "Wikipedia — Sierra Vista, Arizona (history, climate table from NOAA 1991–2020 normals and NWS extremes, 2020 census, healthcare)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station record high 43°C (20 June 2017) and record low −16°C (3 February 2011); published elevation 1,412 m.",
           "geography": "region"
         },
         {
           "id": "huachuca-az-src-cite-2",
-          "title": "San Pedro Riparian NCA — BLM",
+          "title": "Wikipedia — Huachuca Mountains (vegetation, peak and base climate from a University of Arizona study)",
           "publisher": "OTHER",
-          "url": "https://www.blm.gov/programs/national-conservation-lands/arizona/san-pedro",
+          "url": "https://en.wikipedia.org/wiki/Huachuca_Mountains",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Peaks: about 510 mm of precipitation a year; base: about 380 mm; the study puts summer maxima on the peaks about 11°C below the base.",
           "geography": "region"
         },
         {
-          "id": "huachuca-az-src-lived-0",
-          "title": "City of Sierra Vista - Municipal Airport",
-          "publisher": "Lived indicator source",
-          "url": "https://www.sierravistaaz.gov/our-city/departments/airport",
+          "id": "huachuca-az-src-cite-3",
+          "title": "Wikipedia — Fort Huachuca (founding, Buffalo Soldiers, Second World War, National Historic Landmark)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Huachuca",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "huachuca-az-src-lived-1",
-          "title": "Canyon Vista Medical Center - Sierra Vista hospital services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.canyonvistamedicalcenter.com/home",
+          "id": "huachuca-az-src-cite-4",
+          "title": "Wikipedia — San Pedro Riparian National Conservation Area",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/San_Pedro_Riparian_National_Conservation_Area",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "huachuca-az-src-lived-2",
-          "title": "Cochise County - Community Wildfire Protection Plan update",
-          "publisher": "Lived indicator source",
-          "url": "https://www.cochise.az.gov/m/newsflash/Home/Detail/412",
+          "id": "huachuca-az-src-cite-5",
+          "title": "U.S. Geological Survey — Water levels declining in areas along the San Pedro River near Sierra Vista",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/news/water-levels-declining-areas-along-san-pedro-river-near-sierra-vista-arizona",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-6",
+          "title": "U.S. Geological Survey — Probability and volume of potential postwildfire debris flows in the 2011 Monument burn area",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/probability-and-volume-potential-postwildfire-debris-flows-2011-monument-burn-area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-7",
+          "title": "National Park Service — Fuels treatments help save homes and park buildings from wildfire (Monument Fire, 2011)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/wildland-fire-fuels-treatments-help-save-homes-buildings-coro.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-8",
+          "title": "National Park Service — Coronado National Memorial directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/coro/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-9",
+          "title": "Wikipedia — Miller Peak (Arizona)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Miller_Peak_(Arizona)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-10",
+          "title": "Wikipedia — Murray Springs Clovis Site",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Murray_Springs_Clovis_Site",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-11",
+          "title": "Wikipedia — Climate change in Arizona (quoting EPA’s Arizona fact sheet)",
+          "publisher": "EPA",
+          "url": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-12",
+          "title": "NWS Tucson — Monsoon",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/twc/monsoon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-13",
+          "title": "Wikimedia Commons — Huachuca Mountains after Monsoon (hero photo, CC BY-SA 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Huachuca_Mountains_after_Monsoon.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-14",
+          "title": "Wikipedia — Sierra Vista Southeast, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sierra_Vista_Southeast,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-15",
+          "title": "Wikipedia — Huachuca City, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Huachuca_City,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-16",
+          "title": "Wikipedia — Tombstone, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tombstone,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-17",
+          "title": "Wikipedia — Bisbee, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Bisbee,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-18",
+          "title": "Wikipedia — Palominas, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Palominas,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-19",
+          "title": "Wikipedia — Naco, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Naco,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-20",
+          "title": "Wikipedia — Coronado National Memorial",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Coronado_National_Memorial",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-21",
+          "title": "Wikipedia — Kartchner Caverns State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kartchner_Caverns_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-22",
+          "title": "Wikipedia — Tucson, Arizona (published elevation)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-23",
+          "title": "Frommer’s — Ramsey Canyon Preserve (busiest and best months, read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://www.frommers.com/destinations/san-pedro-valley/attractions/ramsey-canyon-preserve",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-24",
+          "title": "USDA NRCS — Official soil series description, Sierravista (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SIERRAVISTA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-25",
+          "title": "University of Arizona Cooperative Extension — Managing caliche in the home yard",
+          "publisher": "OTHER",
+          "url": "https://extension.arizona.edu/publication/managing-caliche-home-yard",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-26",
+          "title": "University of Arizona Cooperative Extension — Recommended plants for Sierra Vista",
+          "publisher": "OTHER",
+          "url": "https://extension.arizona.edu/publication/recommended-plants-sierra-vista",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-27",
+          "title": "Cochise County Master Gardeners — newsletter, March 2018 (early bloom and cold snaps)",
+          "publisher": "OTHER",
+          "url": "https://cales.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/Mar18.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-28",
+          "title": "PlantMaps — Sierra Vista, Arizona hardiness zone (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://plantmaps.com/en/clim/f/us/arizona/sierra-vista/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-29",
+          "title": "U.S. Geological Survey — Open-File Report 2011-1181 (Miller Creek debris flow, read via search summary)",
+          "publisher": "USGS",
+          "url": "https://pubs.usgs.gov/of/2011/1181/OF11-1181.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-30",
+          "title": "Arizona Geological Survey blog — Flooding and debris flows from Monument fire area, July 2011 (read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://arizonageology.blogspot.com/2011/07/flooding-and-debris-flows-from-monument.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-31",
+          "title": "Wikipedia — Lehner Mammoth-Kill Site",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lehner_Mammoth-Kill_Site",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-32",
+          "title": "City of Sierra Vista visitor site — Ramsey Canyon Preserve (days closed, read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://visit.sierravistaaz.gov/explore/preserves-conservation-areas/ramsey-canyon-preserve",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "huachuca-az-src-cite-33",
+          "title": "Arizona Daily Star — Sierra Vista is USDA Zone 8b (gardening column, 2023, read via search summary)",
+          "publisher": "OTHER",
+          "url": "https://tucson.com/life-entertainment/local/home-gardening/article_3e9ea546-7824-11ee-9447-0ff5a9b4cd26.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -52917,7 +53726,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -52932,7 +53741,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -52951,7 +53760,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -52964,7 +53773,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -52980,7 +53789,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "huachuca-az-claim-risks",
@@ -53000,7 +53809,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "huachuca-az-claim-lived",
@@ -53010,14 +53819,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1",
-            "huachuca-az-src-lived-2"
+            "huachuca-az-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -53035,7 +53841,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -53045,13 +53851,11 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -53061,13 +53865,11 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -53077,13 +53879,11 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -53093,13 +53893,11 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -53109,13 +53907,11 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -53125,13 +53921,11 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -53141,13 +53935,11 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -53157,13 +53949,11 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -53173,13 +53963,11 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -53189,13 +53977,11 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -53205,13 +53991,11 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -53221,13 +54005,11 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -53237,59 +54019,51 @@
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "huachuca-az-claim-deep-huachuca-san-pedro",
+          "id": "huachuca-az-claim-deep-huachuca-san-pedro-groundwater",
           "fieldPaths": [
-            "deepSections.huachuca-san-pedro"
+            "deepSections.huachuca-san-pedro-groundwater"
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "huachuca-az-claim-deep-huachuca-urban-military",
+          "id": "huachuca-az-claim-deep-huachuca-monument-fire",
           "fieldPaths": [
-            "deepSections.huachuca-urban-military"
+            "deepSections.huachuca-monument-fire"
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "huachuca-az-claim-deep-huachuca-biogeography",
+          "id": "huachuca-az-claim-deep-huachuca-elevation-contrast",
           "fieldPaths": [
-            "deepSections.huachuca-biogeography"
+            "deepSections.huachuca-elevation-contrast"
           ],
           "sourceIds": [
             "huachuca-az-src-gnis-or-census",
-            "huachuca-az-src-daymet-v4r1",
-            "huachuca-az-src-lived-0",
-            "huachuca-az-src-lived-1"
+            "huachuca-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -77007,8 +77781,8 @@
     },
     {
       "placeId": "monterey-ca",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "monterey-ca-src-daymet-v4r1",
@@ -77016,7 +77790,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=36.6002 lon=-121.8947 placeId=monterey-ca",
@@ -77029,7 +77803,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for monterey-ca",
@@ -77041,7 +77815,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Monterey & the Fog Coast · California · 36.6002,-121.8947",
           "geography": "municipality"
         },
@@ -77051,7 +77825,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 36.6002,-121.8947",
           "geography": "point"
         },
@@ -77061,72 +77835,445 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "California National Risk Index context for monterey-ca",
           "geography": "county"
         },
         {
           "id": "monterey-ca-src-cite-0",
-          "title": "NOAA Climate Normals 1991–2020 — Monterey Peninsula AP",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to GHCN-Daily USC00045795 (Monterey) (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Corrected over 31 overlapping years; the grid ran summer afternoons about 2 °C warm on this fog coast.",
           "geography": "region"
         },
         {
           "id": "monterey-ca-src-cite-1",
-          "title": "NOAA Coastal Upwelling Index (PFEL)",
-          "publisher": "NOAA",
-          "url": "https://www.pfeg.noaa.gov/products/PFEL/modeled/indices/upwelling/upwelling.html",
+          "title": "Wikipedia — Monterey, California (history, ecology, soils, climate table from NOAA 1991–2020 normals, Monterey WFO)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Monterey,_California",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "July mean high 18.8 °C; annual precipitation 435 mm; about 1.3 days a year at 32 °C or above; record low −3.3 °C.",
           "geography": "region"
         },
         {
           "id": "monterey-ca-src-cite-2",
-          "title": "NOAA Office for Coastal Management — Sea Level Rise Viewer",
-          "publisher": "NOAA",
-          "url": "https://coast.noaa.gov/slr/",
+          "title": "Wikipedia — Salinas, California (climate table, Salinas Municipal Airport, 1991–2020 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Salinas,_California",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "July mean high 21.5 °C; annual precipitation about 320 mm.",
           "geography": "region"
         },
         {
           "id": "monterey-ca-src-cite-3",
-          "title": "USDA Hardiness Zone Map 2023",
-          "publisher": "USDA",
-          "url": "https://planthardiness.ars.usda.gov/",
+          "title": "Wikipedia — King City, California (climate table, 1991–2020 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/King_City,_California",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "July mean high 29.4 °C; record high 46–47 °C (the table’s annual and September figures differ).",
           "geography": "region"
         },
         {
-          "id": "monterey-ca-src-lived-0",
-          "title": "Salary.com — Monterey CA cost of living (May 2026 snapshot)",
-          "publisher": "Lived indicator source",
-          "url": "https://www.salary.com/research/cost-of-living/monterey-ca",
+          "id": "monterey-ca-src-cite-4",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Monterey Peninsula shaded zone 10a.",
+          "geography": "region"
         },
         {
-          "id": "monterey-ca-src-lived-1",
-          "title": "Niche — Monterey County cost-of-living comparison",
-          "publisher": "Lived indicator source",
-          "url": "https://www.niche.com/places-to-live/search/cost-of-living/c/monterey-county-ca/",
+          "id": "monterey-ca-src-cite-5",
+          "title": "USGS — Sand mining impacts on long-term dune erosion in southern Monterey Bay",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/publications/sand-mining-impacts-long-term-dune-erosion-southern-monterey-bay",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Dune recession about 0.5 m a year at Monterey and 1.5 m a year mid-bay; 1997–98 El Niño loss about seven times the annual mean.",
+          "geography": "region"
         },
         {
-          "id": "monterey-ca-src-lived-2",
-          "title": "Home & Money — Pros & Cons of Living in Monterey CA 2026",
-          "publisher": "Lived indicator source",
-          "url": "https://homeandmoney.com/blog/moving-to-monterey-ca/",
+          "id": "monterey-ca-src-cite-6",
+          "title": "EPA — What Climate Change Means for California (August 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Sea level likely to rise about 0.3–1.2 m within a century; more severe droughts and wildfires; chilling insufficient for many fruit trees.",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-7",
+          "title": "NWS San Francisco Bay Area/Monterey — Atmospheric rivers, 26 December 2022 – 17 January 2023",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/mtr/AtmosphericRivers_12_2022-01_2023",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Surf more than 9 m high, gusts above 160 km/h, widespread flooding.",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-8",
+          "title": "NOAA Monterey Bay National Marine Sanctuary — upwelling and climate pages",
+          "publisher": "NOAA",
+          "url": "https://montereybay.noaa.gov/sitechar/phys23.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results: northwesterly winds drive upwelling; plumes off Point Año Nuevo and Point Sur; upwelling zones 3–5 °C colder than water 100 km offshore; spring transition can cut sea-surface temperature by up to 5 °C in days; upwelling usually ends in August or September.",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-9",
+          "title": "NOAA Monterey Bay National Marine Sanctuary — Climate & Meteorology",
+          "publisher": "NOAA",
+          "url": "https://montereybay.noaa.gov/sitechar/clim1.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results: sea-breeze circulation driven by heating differences between the Central Valley and the marine air.",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-10",
+          "title": "Wikipedia — Cannery Row",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Cannery_Row",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-11",
+          "title": "Wikipedia — Monterey Bay Aquarium",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Monterey_Bay_Aquarium",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-12",
+          "title": "Wikipedia — Monterey Canyon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Monterey_Canyon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-13",
+          "title": "Wikipedia — Monterey Bay National Marine Sanctuary",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Monterey_Bay_National_Marine_Sanctuary",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-14",
+          "title": "Wikipedia — Carmel Mission",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Carmel_Mission",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-15",
+          "title": "Wikipedia — Soberanes Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Soberanes_Fire",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-16",
+          "title": "Wikipedia — Point Lobos",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Point_Lobos",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-17",
+          "title": "California State Water Resources Control Board — California American Water Company current issues",
+          "publisher": "OTHER",
+          "url": "https://www.waterboards.ca.gov/waterrights/water_issues/projects/california_american_water_company/index.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results: Order WR 2009-0060 and its amendments.",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-18",
+          "title": "USDA NRCS Official Series Description — Baywood series",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BAYWOOD.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results: neutral to strongly acid; typical pedon pH 6.0 near the surface.",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-19",
+          "title": "Johnstone & Dawson (2010), PNAS — summer fog decline in the coast redwood region",
+          "publisher": "ACADEMIC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2822705",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search results; fog record from Arcata and Monterey airport cloud ceilings since 1951, extended by the coast–inland temperature contrast.",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-20",
+          "title": "Wikimedia Commons — DowntownMonterey&Harbor.jpg (public domain)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:DowntownMonterey%26Harbor.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-21",
+          "title": "Wikipedia — Salinas Municipal Airport",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Salinas_Municipal_Airport",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-22",
+          "title": "Wikipedia — Pacific Grove, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Pacific_Grove,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-23",
+          "title": "Wikipedia — Seaside, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Seaside,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-24",
+          "title": "Wikipedia — Carmel-by-the-Sea, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-25",
+          "title": "Wikipedia — Monterey Bay Coastal Recreation Trail",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Monterey_Bay_Coastal_Recreation_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-26",
+          "title": "Wikipedia — Monterey State Historic Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Monterey_State_Historic_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-27",
+          "title": "Wikipedia — Monterey Jazz Festival",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Monterey_Jazz_Festival",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-28",
+          "title": "Wikipedia — Fort Ord",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Fort_Ord",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-29",
+          "title": "Wikipedia — Naval Postgraduate School",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Naval_Postgraduate_School",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-30",
+          "title": "Wikipedia — Walter Colton",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Walter_Colton",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-31",
+          "title": "Wikipedia — Colton Hall",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Colton_Hall",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-32",
+          "title": "Wikipedia — Santa Lucia Highlands AVA",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Santa_Lucia_Highlands_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-33",
+          "title": "Wikipedia — Salinas Valley",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Salinas_Valley",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-34",
+          "title": "Wikipedia — Monterey Bay",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Monterey_Bay",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-35",
+          "title": "BLM — Fort Ord National Monument",
+          "publisher": "OTHER",
+          "url": "https://www.blm.gov/visit/fort-ord-national-monument",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-36",
+          "title": "USDA NRCS Official Series Description — Narlon series (read through search results)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NARLON.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-37",
+          "title": "State Water Board — notice of hearing on modifying the Cal-Am order, June 2026 (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.waterboards.ca.gov/waterrights/water_issues/projects/california_american_water_company/docs/cal-am-hearing-and-workshop-notice-06192026.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-38",
+          "title": "EPA — Pure Water Monterey Groundwater Replenishment Project (read through search results)",
+          "publisher": "EPA",
+          "url": "https://epa.gov/wifia/pure-water-monterey-groundwater-replenishment-project",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-39",
+          "title": "ABC7 — Monterey Peninsula could ‘become an island’ (January 2023; read through search results)",
+          "publisher": "OTHER",
+          "url": "https://abc7news.com/amp/post/monterey-peninsula-island-salinas-river-flooding-1995-flood-floods/12693909/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-40",
+          "title": "Monterey County Now — smoke puts Monterey Bay at moderate to unhealthy level (August 2020; read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.montereycountynow.com/blogs/news_blog/smoke-filled-air-puts-monterey-bay-at-the-moderate-to-unhealthy-level/article_66d8f448-e1a1-11ea-b23a-3b7afdce5bb8.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-41",
+          "title": "See Monterey — whale watching (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.seemonterey.com/things-to-do/outdoors/whale-watching/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-42",
+          "title": "Monterey Bay Whale Watch — spring humpbacks (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://montereybaywhalewatch.com/blog/spring-brings-humpback-whales-to-feed-in-monterey-bay/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-43",
+          "title": "UC Master Gardeners of Monterey, San Benito & Santa Cruz Counties (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/site/uc-master-gardeners-monterey-san-benito-santa-cruz-counties",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-44",
+          "title": "UC Master Gardeners of San Mateo & San Francisco — Tomatoes for our coastal climate (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/blog/uc-master-gardeners-san-mateo-san-francisco-counties/article/tomatoes-our-coastal-climate",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-45",
+          "title": "UC Central Coast fruit and nuts — Growing avocados on the Central Coast (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://ccfruitandnuts.ucanr.edu/node/152370/printable/print",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "monterey-ca-src-cite-46",
+          "title": "Plantmaps — Monterey, California climate data (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/california/monterey/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -77145,7 +78292,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -77160,7 +78307,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -77179,7 +78326,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -77192,7 +78339,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -77208,7 +78355,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "monterey-ca-claim-risks",
@@ -77228,7 +78375,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "monterey-ca-claim-lived",
@@ -77238,14 +78385,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1",
-            "monterey-ca-src-lived-2"
+            "monterey-ca-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -77263,7 +78407,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -77273,13 +78417,11 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -77289,13 +78431,11 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -77305,13 +78445,11 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -77321,13 +78459,11 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -77337,13 +78473,11 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -77353,13 +78487,11 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -77369,13 +78501,11 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -77385,13 +78515,11 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -77401,13 +78529,11 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -77417,13 +78543,11 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -77433,13 +78557,11 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -77449,13 +78571,11 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -77465,89 +78585,51 @@
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "monterey-ca-claim-deep-monterey-upwelling",
+          "id": "monterey-ca-claim-deep-cold-water-northwest-wind",
           "fieldPaths": [
-            "deepSections.monterey-upwelling"
+            "deepSections.cold-water-northwest-wind"
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "monterey-ca-claim-deep-monterey-diurnal-marine-layer",
+          "id": "monterey-ca-claim-deep-one-summer-three-towns",
           "fieldPaths": [
-            "deepSections.monterey-diurnal-marine-layer"
+            "deepSections.one-summer-three-towns"
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "monterey-ca-claim-deep-monterey-fog-ecology",
+          "id": "monterey-ca-claim-deep-sand-storms-water",
           "fieldPaths": [
-            "deepSections.monterey-fog-ecology"
+            "deepSections.sand-storms-water"
           ],
           "sourceIds": [
             "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
+            "monterey-ca-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
-        },
-        {
-          "id": "monterey-ca-claim-deep-monterey-coastal-hazards",
-          "fieldPaths": [
-            "deepSections.monterey-coastal-hazards"
-          ],
-          "sourceIds": [
-            "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
-          ],
-          "method": "editorial-synthesis",
-          "verification": "primary-only",
-          "checkedOn": "2026-08-10"
-        },
-        {
-          "id": "monterey-ca-claim-deep-monterey-salinas-coupling",
-          "fieldPaths": [
-            "deepSections.monterey-salinas-coupling"
-          ],
-          "sourceIds": [
-            "monterey-ca-src-gnis-or-census",
-            "monterey-ca-src-daymet-v4r1",
-            "monterey-ca-src-lived-0",
-            "monterey-ca-src-lived-1"
-          ],
-          "method": "editorial-synthesis",
-          "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -97382,8 +98464,8 @@
     },
     {
       "placeId": "portal-az",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "portal-az-src-daymet-v4r1",
@@ -97391,7 +98473,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=31.9133 lon=-109.1414 placeId=portal-az",
@@ -97404,7 +98486,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for portal-az",
@@ -97416,7 +98498,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Portal & the Chiricahua Sky Island · Arizona · 31.9133,-109.1414",
           "geography": "municipality"
         },
@@ -97426,7 +98508,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 31.9133,-109.1414",
           "geography": "point"
         },
@@ -97436,72 +98518,345 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Arizona National Risk Index context for portal-az",
           "geography": "county"
         },
         {
           "id": "portal-az-src-cite-0",
-          "title": "NOAA RAWS — Portal 4 SW",
-          "publisher": "NOAA",
-          "url": "https://raws.dri.edu/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Grid cell at 1,452 m, 1 m above the published elevation of 1,451 m; validation is a reviewed exception awaiting a station mapping, confidence moderate.",
           "geography": "region"
         },
         {
           "id": "portal-az-src-cite-1",
-          "title": "PRISM gridded climate",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/",
+          "title": "Wikipedia — Portal, Arizona (GNIS elevation, Köppen BSk, Portal 4 SW 1991–2020 normals)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Portal,_Arizona",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Elevation 1,451 m; station normals about 498 mm of precipitation and about 10 cm of snowfall a year; record low −24 °C.",
           "geography": "region"
         },
         {
           "id": "portal-az-src-cite-2",
-          "title": "USFS Southwestern Region sky-island vegetation surveys",
-          "publisher": "ACADEMIC",
-          "url": "https://www.fs.usda.gov/r3/",
-          "sourceType": "academic",
-          "accessedOn": "2026-08-10",
+          "title": "Wikipedia — Chiricahua Mountains (relief, geology, history, wildlife)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chiricahua_Mountains",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Range rises from valleys at about 1,100 m to 2,975 m; Turkey Creek Caldera; Cochise culture sites in Cave Creek Canyon; about 375 bird species.",
           "geography": "region"
         },
         {
-          "id": "portal-az-src-lived-0",
-          "title": "Arizona OEO - ZCTA 85632 population profile",
-          "publisher": "Lived indicator source",
-          "url": "https://www.azcommerce.com/media/1544608/pop-sdc-azzcta-service-area-statistics.pdf",
+          "id": "portal-az-src-cite-3",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Arizona",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "The Portal area appears shaded 8a on the state map (visual reading); the datasheet’s coldest night of an average year (−9.7 °C) is also within 8a (−12.2 to −9.4 °C).",
+          "geography": "region"
         },
         {
-          "id": "portal-az-src-lived-1",
-          "title": "Portal Rescue - volunteer fire and EMS",
-          "publisher": "Lived indicator source",
-          "url": "https://www.portalrescue.com/",
+          "id": "portal-az-src-cite-4",
+          "title": "NPS Chiricahua — Horseshoe Two Fire, 2011",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/chir/learn/nature/horseshoe-two-fire-2011.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Started 8 May 2011 on the east side of the range near Portal; burned about 223,000 acres (about 90,000 ha).",
+          "geography": "region"
         },
         {
-          "id": "portal-az-src-lived-2",
-          "title": "Cochise County - community wildfire protection plan",
-          "publisher": "Lived indicator source",
-          "url": "https://www.cochise.az.gov/288/County-Emergency-Plans",
+          "id": "portal-az-src-cite-5",
+          "title": "NPS — Sky Island Fire Ecology",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/articles/sky-island-fire-ecology.htm",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "Three fire regimes; lightning frequency extremely high in the sky islands; vegetation mosaic.",
+          "geography": "region"
         },
         {
-          "id": "portal-az-src-lived-3",
-          "title": "Northern Cochise Community Hospital - Willcox services",
-          "publisher": "Lived indicator source",
-          "url": "https://www.ncch.com/en",
+          "id": "portal-az-src-cite-6",
+          "title": "Wikipedia — Horseshoe 2 Fire",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Horseshoe_2_Fire",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "locator": "8 May–25 June 2011; 90,226 ha; fifth-largest wildfire in Arizona history by 17 June.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-7",
+          "title": "USDA Forest Service, Coronado NF — South Fork Trail #243",
+          "publisher": "OTHER",
+          "url": "https://www.fs.usda.gov/r03/coronado/recreation/south-fork-243",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Riparian walnut, sycamore and cypress; elegant trogon; Maple Camp about 2.6 km from the trailhead; road directions from Portal.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-8",
+          "title": "NPS — Chiricahua National Monument becomes America’s newest national park (20 October 2026)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/chir/learn/news/chiricahua-national-monument-becomes-america-s-newest-national-park.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-9",
+          "title": "NPS Chiricahua — Directions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/chir/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "One entrance on the west side; Pinery Canyon (FR 42) is a winding, rocky dirt road.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-10",
+          "title": "EPA — What Climate Change Means for Arizona (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "About 2 °F (about 1.1 °C) of warming in the last century; precipitation down; more severe droughts and wildfires expected.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-11",
+          "title": "Wikipedia — North American monsoon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/North_American_monsoon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Monsoon rain reaches New Mexico and southeast Arizona in early July after a hot, dry late spring.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-12",
+          "title": "Cook and Seager (2013), The response of the North American Monsoon to increased greenhouse gas forcing",
+          "publisher": "ACADEMIC",
+          "url": "https://ocp.ldeo.columbia.edu/res/div/ocp/drought/PDFS/Cook_Seager_2013.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read via search summary: CMIP5 models under RCP8.5 shift monsoon rain from June–July to September–October with small change in the total.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-13",
+          "title": "Wikipedia — Chiricahua (Apache)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chiricahua",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-14",
+          "title": "Wikipedia — Paradise, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Paradise,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-15",
+          "title": "Wikipedia — Skeleton Canyon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Skeleton_Canyon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-16",
+          "title": "American Museum of Natural History — Southwestern Research Station",
+          "publisher": "OTHER",
+          "url": "https://www.amnh.org/our-research/southwestern-research-station/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Station at about 1,650 m in riparian habitat surrounded by oak–juniper–piñon woodland (read via search summary).",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-17",
+          "title": "Wikipedia — Chiricahua Peak",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Chiricahua_Peak",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Coordinates used for the 16 km west-southwest distance.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-18",
+          "title": "Wikipedia — Lapse rate",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lapse_rate",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "International standard atmosphere lapse rate of 6.5 °C per km.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-19",
+          "title": "Wikipedia — Elegant trogon",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Elegant_trogon",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "With the eared quetzal the northernmost trogon; breeds in southeast Arizona canyons.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-20",
+          "title": "Wikipedia — Galeyville, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Galeyville,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Founded 1881.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-21",
+          "title": "Wikipedia — Rodeo, New Mexico",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Rodeo,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "108 (2020); founded 1902 as a rail stop.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-22",
+          "title": "Wikipedia — Animas, New Mexico",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Animas,_New_Mexico",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "180 (2020); post office 1909.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-23",
+          "title": "Wikipedia — San Simon, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/San_Simon,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "158 (2020); ZIP 85632; second-smallest AIA high school.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-24",
+          "title": "Wikipedia — Willcox, Arizona",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Willcox,_Arizona",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "3,213 (2020); 74 per cent of Arizona’s wine grapes; Willcox Playa.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-25",
+          "title": "USGS — Postwildfire debris flows in the 2011 Horseshoe II burn area",
+          "publisher": "OTHER",
+          "url": "https://www.usgs.gov/publications/probability-and-volume-potential-postwildfire-debris-flows-2011-horseshoe-ii-burn-area",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Debris-flow probabilities up to 100 per cent for a 10-year, 30-minute storm.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-26",
+          "title": "Arizona Daily Star — debris flows block Forest Road 42 (2011)",
+          "publisher": "OTHER",
+          "url": "https://tucson.com/news/local/article_8c00c007-0095-59f4-8801-bc141a69825c.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read via search summary.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-27",
+          "title": "Cochise County Master Gardener newsletter, October 2001",
+          "publisher": "OTHER",
+          "url": "https://ag.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/Oct01.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read via search summary: soils alkaline below about 510 mm of rain; caliche hardpan.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-28",
+          "title": "Cochise County Master Gardener newsletter, February 2003",
+          "publisher": "OTHER",
+          "url": "https://ag.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/Feb03.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read via search summary: late-blooming fruit varieties; hard frost until 1 April.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-29",
+          "title": "Portal Rescue — about us",
+          "publisher": "OTHER",
+          "url": "https://www.portalrescue.com/about-us/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read via search summary: all-volunteer; donations, fundraisers, state wildland-fire income.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-30",
+          "title": "Astronomy magazine — Arizona Sky Village (April 2004)",
+          "publisher": "OTHER",
+          "url": "https://www.astronomy.com/observing/arizona-sky-village-2/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read via search summary: Jack Newton and Gene Turner its first residents.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-31",
+          "title": "Portal–Rodeo community history — Southwestern Research Station",
+          "publisher": "OTHER",
+          "url": "https://portalrodeo.com/southwestern-reserarch-station.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read via search summary: station 1955 to date.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-32",
+          "title": "USPS ZIP data — 85632 (San Simon; Portal acceptable)",
+          "publisher": "OTHER",
+          "url": "https://www.zip-codes.com/zip-code/85632/zip-code-85632.asp",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read via search summary.",
+          "geography": "region"
+        },
+        {
+          "id": "portal-az-src-cite-33",
+          "title": "Northern Cochise Community Hospital (Willcox)",
+          "publisher": "OTHER",
+          "url": "https://crh.arizona.edu/northern-cochise-community-hospital",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read via search summary: critical access hospital in Willcox.",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -97520,7 +98875,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -97535,7 +98890,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -97554,7 +98909,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -97567,7 +98922,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -97583,7 +98938,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "portal-az-claim-risks",
@@ -97603,7 +98958,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "portal-az-claim-lived",
@@ -97613,15 +98968,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "portal-az-src-gnis-or-census",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1",
-            "portal-az-src-lived-2",
-            "portal-az-src-lived-3"
+            "portal-az-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -97639,7 +98990,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -97649,13 +99000,11 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -97665,13 +99014,11 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -97681,13 +99028,11 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -97697,13 +99042,11 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -97713,13 +99056,11 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -97729,13 +99070,11 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -97745,13 +99084,11 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -97761,13 +99098,11 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -97777,13 +99112,11 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -97793,13 +99126,11 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -97809,13 +99140,11 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -97825,13 +99154,11 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -97841,14 +99168,25 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "portal-az-claim-deep-portal-vertical",
+          "fieldPaths": [
+            "deepSections.portal-vertical"
+          ],
+          "sourceIds": [
+            "portal-az-src-gnis-or-census",
+            "portal-az-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "portal-az-claim-deep-portal-monsoon",
@@ -97857,58 +99195,37 @@
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "portal-az-claim-deep-portal-vertical-climate",
+          "id": "portal-az-claim-deep-portal-fire",
           "fieldPaths": [
-            "deepSections.portal-vertical-climate"
+            "deepSections.portal-fire"
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "portal-az-claim-deep-portal-research",
+          "id": "portal-az-claim-deep-portal-geology",
           "fieldPaths": [
-            "deepSections.portal-research"
+            "deepSections.portal-geology"
           ],
           "sourceIds": [
             "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
+            "portal-az-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
-        },
-        {
-          "id": "portal-az-claim-deep-portal-borderlands-water",
-          "fieldPaths": [
-            "deepSections.portal-borderlands-water"
-          ],
-          "sourceIds": [
-            "portal-az-src-gnis-or-census",
-            "portal-az-src-daymet-v4r1",
-            "portal-az-src-lived-0",
-            "portal-az-src-lived-1"
-          ],
-          "method": "editorial-synthesis",
-          "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -109750,8 +111067,8 @@
     },
     {
       "placeId": "sequim-wa",
-      "reviewedOn": "2026-08-10",
-      "status": "verified",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
       "sources": [
         {
           "id": "sequim-wa-src-daymet-v4r1",
@@ -109759,7 +111076,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1996-01-01/2025-12-31",
           "version": "V4 R1",
           "locator": "pixel lat=48.0793 lon=-123.1081 placeId=sequim-wa",
@@ -109772,7 +111089,7 @@
           "publisher": "ORNL DAAC",
           "url": "https://daymet.ornl.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "dataPeriod": "1991-01-01/2020-12-31",
           "version": "V4 R1",
           "locator": "WMO comparison period for sequim-wa",
@@ -109784,7 +111101,7 @@
           "publisher": "U.S. Census Bureau / USGS GNIS",
           "url": "https://www.census.gov/quickfacts/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Sequim · Washington · 48.0793,-123.1081",
           "geography": "municipality"
         },
@@ -109794,7 +111111,7 @@
           "publisher": "USDA",
           "url": "https://websoilsurvey.nrcs.usda.gov/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "SSURGO context near 48.0793,-123.1081",
           "geography": "point"
         },
@@ -109804,63 +111121,399 @@
           "publisher": "FEMA",
           "url": "https://hazards.fema.gov/nri/",
           "sourceType": "official-dataset",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "locator": "Washington National Risk Index context for sequim-wa",
           "geography": "county"
         },
         {
           "id": "sequim-wa-src-cite-0",
-          "title": "NOAA Climate Normals 1991–2020 — Sequim 2 E",
-          "publisher": "NOAA",
-          "url": "https://www.ncei.noaa.gov/access/us-climate-normals/",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Sequim 2 E station (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
           "id": "sequim-wa-src-cite-1",
-          "title": "PRISM 30-year normals precipitation grid",
-          "publisher": "PRISM",
-          "url": "https://prism.oregonstate.edu/normals/",
+          "title": "NOAA NCEI — U.S. Climate Normals 1991–2020, Sequim 2 E, WA (USC00457544), annual normals",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USC00457544&format=csv&dataTypes=ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-TMAX-NORMAL,ANN-TMIN-NORMAL",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Annual precipitation about 428 mm; annual snowfall about 36 mm; annual mean maximum about 14.1 °C and minimum about 4.7 °C.",
           "geography": "region"
         },
         {
           "id": "sequim-wa-src-cite-2",
-          "title": "USDA Plant Hardiness Zone Map 2023",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
           "publisher": "USDA",
-          "url": "https://planthardiness.ars.usda.gov/",
+          "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from the state map; Sequim falls in zone 8b (−9.4 to −6.7°C).",
           "geography": "region"
         },
         {
           "id": "sequim-wa-src-cite-3",
-          "title": "Washington State Climatologist — Olympic rain-shadow notes",
-          "publisher": "ACADEMIC",
-          "url": "https://climate.washington.edu/",
-          "sourceType": "academic",
-          "accessedOn": "2026-08-10",
+          "title": "Wikipedia — Sequim, Washington (climate table, history, 2020 census, soils)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
           "geography": "region"
         },
         {
-          "id": "sequim-wa-src-lived-0",
-          "title": "Niche — Sequim WA reviews",
-          "publisher": "Lived indicator source",
-          "url": "https://www.niche.com/places-to-live/sequim-clallam-wa/",
+          "id": "sequim-wa-src-cite-4",
+          "title": "Wikipedia — Olympic Mountains (precipitation gradient, glaciers)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Olympic_Mountains",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         },
         {
-          "id": "sequim-wa-src-lived-1",
-          "title": "Clallam County — housing & demographics",
-          "publisher": "Lived indicator source",
-          "url": "https://www.clallamcountywa.gov/",
+          "id": "sequim-wa-src-cite-5",
+          "title": "Wikipedia — Hoh Rainforest",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hoh_Rainforest",
           "sourceType": "official-page",
-          "accessedOn": "2026-08-10",
-          "geography": "municipality"
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-6",
+          "title": "Wikipedia — Manis Mastodon site",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Manis_Mastodon_site",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-7",
+          "title": "Wikipedia — Jamestown S’Klallam Tribe",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Jamestown_S%27Klallam_Tribe",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-8",
+          "title": "Wikipedia — Treaty of Point No Point",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Point_No_Point",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-9",
+          "title": "U.S. Fish and Wildlife Service — Dungeness National Wildlife Refuge",
+          "publisher": "OTHER",
+          "url": "https://www.fws.gov/refuge/dungeness",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-10",
+          "title": "Wikipedia — Dungeness Spit",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Dungeness_Spit",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-11",
+          "title": "EPA — Salish Sea indicators: stream flow",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/salish-sea/stream-flow",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Dungeness and Elwha wells, summer low-flow trends, Olympic snowpack decline 1900–2009.",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-12",
+          "title": "Washington Department of Ecology — Dungeness water management",
+          "publisher": "OTHER",
+          "url": "https://ecology.wa.gov/water-shorelines/water-supply/protecting-stream-flows/instream-flow-implementation/dungeness-water-management",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-13",
+          "title": "Washington Department of Ecology — Measuring bluff erosion in Clallam County",
+          "publisher": "OTHER",
+          "url": "https://ecology.wa.gov/research-data/monitoring-assessment/coastal-monitoring-assessment/projects/clallam-county-bluffs",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-14",
+          "title": "Sequim Gazette — Geologists map 9.0 magnitude quake’s impact on Olympic Peninsula (2022)",
+          "publisher": "OTHER",
+          "url": "https://www.sequimgazette.com/2022/02/16/geologists-map-9-0-magnitude-quakes-impact-on-olympic-peninsula/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-15",
+          "title": "Wikipedia — Olympic Discovery Trail",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Olympic_Discovery_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-16",
+          "title": "Wikipedia — Sequim Bay State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Sequim_Bay_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-17",
+          "title": "Wikipedia — Hurricane Ridge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Ridge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-18",
+          "title": "Wikimedia Commons — Sequim WA Lavender Farm.JPG (hero photo, CC BY-SA 3.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Sequim_WA_Lavender_Farm.JPG",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-19",
+          "title": "Wikipedia — Mount Olympus (Washington)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-20",
+          "title": "Wikipedia — Carlsborg, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Carlsborg,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-21",
+          "title": "Wikipedia — Blyn, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Blyn,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-22",
+          "title": "Wikipedia — Dungeness, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Dungeness,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-23",
+          "title": "Wikipedia — Diamond Point, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Diamond_Point,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-24",
+          "title": "Wikipedia — Port Angeles, Washington",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Port_Angeles,_Washington",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-25",
+          "title": "USDA NRCS — Official soil series description: Sequim",
+          "publisher": "OTHER",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SEQUIM.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-26",
+          "title": "Sequim Lavender Festival — Why Sequim lavender",
+          "publisher": "OTHER",
+          "url": "https://lavenderfestival.com/lavender",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-27",
+          "title": "WSU Extension Clallam County — Growing tomatoes well here (2025)",
+          "publisher": "OTHER",
+          "url": "https://extension.wsu.edu/clallam/event/digging-deeper-2025-growing-tomatoes-well-here/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-28",
+          "title": "Plantmaps — Sequim, Washington climate data",
+          "publisher": "OTHER",
+          "url": "https://plantmaps.com/en/clim/f/us/washington/sequim/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-29",
+          "title": "Sequim Gazette — wildfire danger, September 2020",
+          "publisher": "OTHER",
+          "url": "https://www.sequimgazette.com/?p=37230",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-30",
+          "title": "Clallam County — Dungeness/Towne Road levee updates",
+          "publisher": "OTHER",
+          "url": "https://clallamcountywa.gov/1764/DungenessTowne-Rd-Levee-Updates",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-31",
+          "title": "Peninsula Daily News — Dungeness River water system at its limits (2026)",
+          "publisher": "OTHER",
+          "url": "https://www.peninsuladailynews.com/2026/07/27/dungeness-river-water-system-at-its-limits/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-32",
+          "title": "Peninsula Daily News — Eastern Washington fires blanket Peninsula in smoke (2020)",
+          "publisher": "OTHER",
+          "url": "https://www.peninsuladailynews.com/news/eastern-washington-fires-blanket-peninsula-in-smoke/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-33",
+          "title": "Sequim Gazette — Bear Gulch Fire smoke (2025)",
+          "publisher": "OTHER",
+          "url": "https://www.sequimgazette.com/?p=101844",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-34",
+          "title": "Sequim Gazette — Bomb cyclone causes outages across Sequim, Clallam County (2024)",
+          "publisher": "OTHER",
+          "url": "https://www.sequimgazette.com/?p=96495",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-35",
+          "title": "GSA 2018 abstract — bluff recession in the Elwha and Dungeness littoral cells",
+          "publisher": "OTHER",
+          "url": "https://gsa.confex.com/gsa/2018AM/webprogram/Paper317291.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-36",
+          "title": "Clallam County Code — geologically hazardous areas",
+          "publisher": "OTHER",
+          "url": "https://clallam.county.codes/CCC/27.12.315",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-37",
+          "title": "Washington Emergency Management Division — Sequim tsunami exposure fact sheet",
+          "publisher": "OTHER",
+          "url": "https://mil.wa.gov/asset/5ba420a822c5a",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-38",
+          "title": "Washington State Register — Dungeness instream flow rule (WSR 12-23-054)",
+          "publisher": "OTHER",
+          "url": "https://lawfilesext.leg.wa.gov/law/wsr/2012/23/12-23-054.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-39",
+          "title": "Sequim Gazette — The curious case of ‘Crazy’ Callen",
+          "publisher": "OTHER",
+          "url": "https://www.sequimgazette.com/?p=3868",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-40",
+          "title": "Spokesman-Review — Lavender fields forever (2022)",
+          "publisher": "OTHER",
+          "url": "https://www.spokesman.com/stories/2022/aug/06/lavender-fields-forever-sequim-in-the-olympic-peni/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-41",
+          "title": "Port of Port Angeles — John Wayne Marina",
+          "publisher": "OTHER",
+          "url": "https://portofpa.com/marine/john-wayne-marina/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "sequim-wa-src-cite-42",
+          "title": "AirportGuide — Sequim Valley Airport",
+          "publisher": "OTHER",
+          "url": "https://airportguide.com/airport/info/SQV",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
         }
       ],
       "claims": [
@@ -109879,7 +111532,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Place identity and coordinates from official geographic naming / census products."
         },
         {
@@ -109894,7 +111547,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
         },
         {
@@ -109913,7 +111566,7 @@
           ],
           "method": "direct",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
         },
         {
@@ -109926,7 +111579,7 @@
           ],
           "method": "calculated",
           "verification": "derived",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
         },
         {
@@ -109942,7 +111595,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "sequim-wa-claim-risks",
@@ -109962,7 +111615,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
           "id": "sequim-wa-claim-lived",
@@ -109972,13 +111625,11 @@
             "liveSignals.note"
           ],
           "sourceIds": [
-            "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-gnis-or-census"
           ],
           "method": "calculated",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
         },
         {
@@ -109996,7 +111647,7 @@
           ],
           "method": "editorial-synthesis",
           "verification": "unresolved",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
         },
         {
@@ -110006,13 +111657,11 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -110022,13 +111671,11 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -110038,13 +111685,11 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -110054,13 +111699,11 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -110070,13 +111713,11 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -110086,13 +111727,11 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -110102,13 +111741,11 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -110118,13 +111755,11 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -110134,13 +111769,11 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -110150,13 +111783,11 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -110166,13 +111797,11 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -110182,13 +111811,11 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
@@ -110198,89 +111825,64 @@
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10",
+          "checkedOn": "2026-12-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
         },
         {
-          "id": "sequim-wa-claim-deep-sequim-air-masses",
+          "id": "sequim-wa-claim-deep-sequim-rain-shadow",
           "fieldPaths": [
-            "deepSections.sequim-air-masses"
+            "deepSections.sequim-rain-shadow"
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "sequim-wa-claim-deep-sequim-hydrology",
+          "id": "sequim-wa-claim-deep-sequim-water",
           "fieldPaths": [
-            "deepSections.sequim-hydrology"
+            "deepSections.sequim-water"
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "sequim-wa-claim-deep-sequim-ecology",
+          "id": "sequim-wa-claim-deep-sequim-soil-lavender",
           "fieldPaths": [
-            "deepSections.sequim-ecology"
+            "deepSections.sequim-soil-lavender"
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         },
         {
-          "id": "sequim-wa-claim-deep-sequim-methods",
+          "id": "sequim-wa-claim-deep-sequim-shore",
           "fieldPaths": [
-            "deepSections.sequim-methods"
+            "deepSections.sequim-shore"
           ],
           "sourceIds": [
             "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
+            "sequim-wa-src-daymet-v4r1"
           ],
           "method": "editorial-synthesis",
           "verification": "primary-only",
-          "checkedOn": "2026-08-10"
-        },
-        {
-          "id": "sequim-wa-claim-deep-sequim-strait-ventilation",
-          "fieldPaths": [
-            "deepSections.sequim-strait-ventilation"
-          ],
-          "sourceIds": [
-            "sequim-wa-src-gnis-or-census",
-            "sequim-wa-src-daymet-v4r1",
-            "sequim-wa-src-lived-0",
-            "sequim-wa-src-lived-1"
-          ],
-          "method": "editorial-synthesis",
-          "verification": "primary-only",
-          "checkedOn": "2026-08-10"
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []

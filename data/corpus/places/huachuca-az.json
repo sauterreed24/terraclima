@@ -24,8 +24,8 @@
    "monsoon-lift",
    "orographic-lift"
   ],
-  "summaryShort": "Sierra Vista sits at an elevation of 1,412 m below the Huachuca Mountains, a sky island rising to 2,885 m whose canyons draw bird watchers from around the world; July and August bring about half its yearly rain.",
-  "summaryImmersive": "Summer here opens with heat and dust: June afternoons average about 34°C on the gravel apron below the Huachuca Mountains. Then the North American Monsoon arrives, and July and August together bring about half of Sierra Vista’s roughly 380 mm year, much of it in short, violent storms. The range climbs from about 1,200 m at its base to 2,885 m on Miller Peak, and its canyons hold oak woodland, pine and birds whose ranges centre farther south: Ramsey Canyon’s list runs to 15 hummingbird species. East of town the San Pedro, often called the last major undammed desert river in the American Southwest, threads a riparian corridor where USGS counts 389 bird species. Winters are dry and bright, with afternoons near 17°C and frost on about 47 nights a year. The trade-offs are a fire-prone mountain front, debris flows after fire, and one aquifer shared by a city, an Army post and a river.",
+  "summaryShort": "Sierra Vista sits at an elevation of 1,412 m below the Huachuca Mountains, a sky island rising to 2,885 m; July and August bring about half its yearly rain.",
+  "summaryImmersive": "Summer here opens with heat and dust: June afternoons average about 34°C below the Huachuca Mountains. Then the North American Monsoon arrives, and July and August together bring about half of Sierra Vista’s roughly 380 mm year, much of it in short, violent storms. The range climbs from about 1,200 m at its base to 2,885 m on Miller Peak, and its canyons hold oak woodland, pine and birds whose ranges centre farther south: Ramsey Canyon’s list runs to 15 hummingbird species. East of town the San Pedro, often called the last major undammed desert river in the American Southwest, threads a riparian corridor where USGS counts 389 bird species. Winters are dry and bright, with afternoons near 17°C and frost on about 47 nights a year. The trade-offs are a fire-prone mountain front, debris flows after fire, and one aquifer shared by a city, an Army post and a river.",
   "whyDistinct": "Two things set this place apart from the desert basins around it. Elevation comes first: at 1,412 m the city sits about 680 m above Tucson, and the datasheets give it summer afternoons about 5°C cooler, with about 29 days a year above 35°C against about 124. Relief comes second: the Huachucas rise about 1,470 m above the city, and a University of Arizona study quoted by Wikipedia puts summer highs on the peaks about 11°C below those at the base and yearly precipitation at about 510 mm against 380 mm. Wikipedia says the ranges here trap rainfall; in the editor’s reading, the monsoon’s moist air is forced up this wall in summer. How much extra rain the town itself gets from the range has not been measured; that part is inference from terrain.",
   "climate": {
    "tempHighC": [
@@ -132,24 +132,22 @@
     3
    ],
    "waterHolding": "low",
-   "notes": "The official description of the Sierra Vista soil series, whose type location is in Cochise County, gives horizons from pH 7.4 to 8.2 with gravel and calcium carbonate coatings on rock fragments; it was read through search summaries, not opened, and no series-wide range was confirmed, so the range here is an editor’s estimate built on those horizons. University of Arizona extension warns that caliche can raise pH enough to make iron unavailable. Organic matter and water holding are an editor’s estimate."
+   "notes": "The official description of the Sierra Vista soil series, whose type location is in Cochise County, gives a moderately alkaline horizon at pH 8.2 and a calcium carbonate equivalent above 15%; it was read through search summaries, not opened, and no series-wide pH range was confirmed, so the range here is an editor’s estimate. University of Arizona extension warns that caliche can raise pH enough to make iron unavailable. Organic matter and water holding are an editor’s estimate."
   },
   "growability": {
    "score": 58,
    "hardinessZone": "8b",
    "growsWell": [
     "Native and desert-adapted landscape plants on the University of Arizona’s Sierra Vista list, which with a few exceptions are hardy to about −9°C",
-    "Low-chill, self-fruitful apricots such as Katy, which University of Arizona extension rates at about 400 chill hours",
-    "Late-blooming fruit varieties, which Cochise County Master Gardeners recommend because hard frosts come into April",
+    "Later-blooming fruit varieties, an editor’s suggestion given that frost can be expected until mid- to late April",
     "Warm-season vegetables over a frost-free season of about 238 days"
    ],
    "tricky": [
     "Fruit trees that wake in a brief late-winter warm spell and then meet a cold snap, a pattern Cochise County Master Gardeners say happens frequently here",
     "Iron-hungry plants on caliche, where high pH can make iron unavailable",
-    "Lawns over caliche, which extension says need at least 20 cm of topsoil",
     "Plants rated only for zone 9 or warmer; Sierra Vista recorded −16°C in February 2011"
    ],
-   "orchard": "Spring frost matters more here than winter cold. The datasheet’s coldest night of an average year is about −7.5°C, yet frost still comes on about 47 nights, and Cochise County Master Gardeners warn that a brief warm spell followed by a cold snap can wake trees too early. In the editor’s reading, later-blooming varieties chosen with the University of Arizona’s chill ratings are the safer bet, with drip irrigation through a dry spring whose longest rainless spell averages about 72 days.",
+   "orchard": "Spring frost matters more here than winter cold. The datasheet’s coldest night of an average year is about −7.5°C, yet frost still comes on about 47 nights, and Cochise County Master Gardeners warn that a brief warm spell followed by a cold snap can wake trees too early. In the editor’s reading, later-blooming varieties are the safer bet, with drip irrigation through a dry spring whose longest rainless spell averages about 72 days.",
    "homeGarden": "The 2023 USDA map puts Sierra Vista in zone 8b. Alkaline, often gravelly soil with caliche at depth calls for raised beds or generous compost and a soil test before planting. Most rain falls in July and August, so spring and early-summer beds depend on irrigation; the University of Arizona’s Sierra Vista plant list is the place to start for low-water landscaping."
   },
   "risks": {
@@ -161,7 +159,7 @@
    "flood": {
     "level": "elevated",
     "trend": "mixed",
-    "note": "Monsoon storms send flash floods down the canyon washes; in July 2011 floodwater from the Monument burn area burst the banks of Miller Creek and spilled across Miller Canyon Road, and access to Miller and Carr canyons was restricted."
+    "note": "Monsoon storms send flash floods down the canyon washes; in July 2011 floodwater from the Monument burn area burst the banks of Miller Creek and spilled across Miller Canyon Road."
    },
    "drought": {
     "level": "elevated",
@@ -181,7 +179,7 @@
    "smoke": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "The 2011 Monument Fire forced evacuations of homes south of Sierra Vista and Hereford, and EPA expects climate change to make Arizona wildfires, which worsen air quality, more frequent and intense."
+    "note": "No local smoke record was checked; the 2011 Monument Fire burned north through the Huachucas and down into nearby towns, and EPA expects climate change to make Arizona wildfires, which worsen air quality, more frequent and intense."
    },
    "storm": {
     "level": "moderate",
@@ -191,7 +189,7 @@
    "landslide": {
     "level": "elevated",
     "trend": "mixed",
-    "note": "USGS put the chance of post-fire debris flows from Monument burn basins at 26–100% depending on storm size, with volumes up to more than 200,000 m³; a debris flow ran down Miller Creek on 10 July 2011."
+    "note": "USGS put the chance of post-fire debris flows from Monument burn basins at 26–100% depending on basin and storm size, with volumes of more than 200,000 cubic metres; a debris flow ran down Miller Creek on 10 July 2011."
    },
    "coastal": {
     "level": "very-low",
@@ -259,7 +257,7 @@
    "frontier and Clovis history",
    "cave touring"
   ],
-  "whoWouldLove": "Birders after Mexican specialties, hikers who want Miller Peak, at an elevation of 2,885 m, within 17 km of town, and retirees or Army families who want a full-service small city with cooler summers than Tucson.",
+  "whoWouldLove": "Birders after hummingbirds such as the berylline and violet-crowned, which breed far to the south, hikers who want Miller Peak, at an elevation of 2,885 m, within 17 km of town, and retirees or Army families who want a full-service small city with cooler summers than Tucson.",
   "whoMightNot": "People who need green lawns, steady humidity or big-city culture, and anyone uneasy living where wildfire, flash floods and a falling water table are part of ordinary planning.",
   "confidence": "moderate",
   "settlementsWithinZone": [
@@ -310,7 +308,7 @@
    {
     "label": "Watch hummingbirds at Ramsey Canyon Preserve",
     "kind": "wildlife",
-    "season": "spring and summer; May and August are often named the best months",
+    "season": "spring and summer; Frommer’s names May and August as the best months",
     "note": "The Nature Conservancy’s preserve at the end of Ramsey Canyon Road has two short loop trails, a 1902 log cabin and 15 hummingbird species on its list; it is closed on Tuesdays and Wednesdays."
    },
    {
@@ -367,8 +365,8 @@
   "feel": "Dry, bright and high: winter afternoons near 17°C with frost on clear nights, then a hot, dusty June before the monsoon turns July and August stormy and green. Days and nights run about 16°C apart in both summer and winter, so even the hottest months end in cool evenings.",
   "seasons": {
    "winter": "Afternoons near 17°C and nights near 1°C, with frost on about 47 nights a year and snow on the ground on fewer than one day in the datasheet; Wikipedia notes snow on Miller and Carr peaks is a common sight for four to five months. About 59 mm of precipitation falls over December to February.",
-   "spring": "The driest season, with about 24 mm from March to May. Afternoons warm from about 21°C in March to 30°C in May and nights from 4°C to 11°C, and April and May are among Ramsey Canyon’s busiest months for hummingbird watchers.",
-   "summer": "June is hottest, with afternoons near 34–35°C and about 20 mm of rain. Then the monsoon brings about 107 mm in July and 88 mm in August, afternoons ease to about 32–33°C and nights stay near 18°C. August is often named one of the best months for hummingbirds in Ramsey Canyon.",
+   "spring": "The driest season, with about 24 mm from March to May. Afternoons warm from about 21°C in March to 30°C in May and nights from 4°C to 11°C, and Frommer’s calls April and May Ramsey Canyon’s busiest months.",
+   "summer": "June is hottest, with afternoons near 34–35°C and about 20 mm of rain. Then the monsoon brings about 107 mm in July and 88 mm in August, afternoons ease to about 32–33°C and nights stay near 18°C. Frommer’s names August, with May, as one of the best months for hummingbirds in Ramsey Canyon.",
    "autumn": "Afternoons fall from about 31°C in September to 21°C in November and nights from 15°C to 4°C. September still brings about 46 mm as the monsoon fades; October and November are dry, with only about 35 mm between them."
   },
   "travelerFit": "Visitors come for Ramsey Canyon’s hummingbirds, the Miller Peak and Crest trails, Montezuma Pass at Coronado National Memorial, the San Pedro River, Kartchner Caverns, and frontier history at Fort Huachuca and Tombstone.",
@@ -495,12 +493,7 @@
     "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona"
    },
    {
-    "label": "The Nature Conservancy — Ramsey Canyon Preserve (hours, read via search summary)",
-    "kind": "other",
-    "url": "https://nature.org/en-us/get-involved/how-to-help/places-we-protect/ramsey-canyon-preserve/"
-   },
-   {
-    "label": "Frommers — Ramsey Canyon Preserve (best months, read via search summary)",
+    "label": "Frommer’s — Ramsey Canyon Preserve (busiest and best months, read via search summary)",
     "kind": "other",
     "url": "https://www.frommers.com/destinations/san-pedro-valley/attractions/ramsey-canyon-preserve"
    },
@@ -520,19 +513,9 @@
     "url": "https://extension.arizona.edu/publication/recommended-plants-sierra-vista"
    },
    {
-    "label": "University of Arizona Cooperative Extension — Deciduous fruit and nuts for the low desert (AZ1269)",
-    "kind": "other",
-    "url": "https://extension.arizona.edu/publication/deciduous-fruit-and-nuts-low-desert"
-   },
-   {
     "label": "Cochise County Master Gardeners — newsletter, March 2018 (early bloom and cold snaps)",
     "kind": "other",
     "url": "https://cales.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/Mar18.pdf"
-   },
-   {
-    "label": "Cochise County Master Gardeners — newsletter, February 1995 (late-blooming varieties)",
-    "kind": "other",
-    "url": "https://cales.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/february-1995.pdf"
    },
    {
     "label": "PlantMaps — Sierra Vista, Arizona hardiness zone (read via search summary)",
@@ -550,9 +533,19 @@
     "url": "https://arizonageology.blogspot.com/2011/07/flooding-and-debris-flows-from-monument.html"
    },
    {
-    "label": "Arizona Daily Star — Monument Fire evacuations, June 2011 (read via search summary)",
+    "label": "Wikipedia — Lehner Mammoth-Kill Site",
     "kind": "other",
-    "url": "https://tucson.com/news/local/wildfire/article_86e9c838-9e2c-11e0-bd5a-001cc4c03286.html"
+    "url": "https://en.wikipedia.org/wiki/Lehner_Mammoth-Kill_Site"
+   },
+   {
+    "label": "City of Sierra Vista visitor site — Ramsey Canyon Preserve (days closed, read via search summary)",
+    "kind": "other",
+    "url": "https://visit.sierravistaaz.gov/explore/preserves-conservation-areas/ramsey-canyon-preserve"
+   },
+   {
+    "label": "Arizona Daily Star — Sierra Vista is USDA Zone 8b (gardening column, 2023, read via search summary)",
+    "kind": "other",
+    "url": "https://tucson.com/life-entertainment/local/home-gardening/article_3e9ea546-7824-11ee-9447-0ff5a9b4cd26.html"
    }
   ],
   "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the grid cell lies at an elevation of 1,424 m, 12 m above the town’s published elevation, and the record still awaits a reviewed station mapping, so its confidence is moderate. Station extremes come from the Sierra Vista NOAA/NWS record as tabulated by Wikipedia, and the peak-versus-base contrast from a University of Arizona study quoted there. How much extra rain the range gives the town is inferred from terrain, not measured. Hazard levels, scores, the soil’s organic matter and water holding, and the orchard advice are editorial.",
@@ -588,7 +581,7 @@
     "id": "huachuca-san-pedro-groundwater",
     "title": "The San Pedro and the groundwater ledger",
     "paragraphs": [
-     "The San Pedro runs north out of Sonora along the east side of Sierra Vista, and Congress set aside about 64 km of its upper valley as the San Pedro Riparian National Conservation Area on 18 November 1988. The Bureau of Land Management counts 84 mammal species, 41 reptiles and amphibians, 100 breeding birds and habitat for about 250 migrant and wintering birds along it, and USGS puts the bird list for a stretch of about 48 km at 389 species.",
+     "The north-flowing San Pedro crosses the border from Mexico and passes just east of Sierra Vista’s city limits, and Congress set aside about 64 km of its upper valley as the San Pedro Riparian National Conservation Area on 18 November 1988. The Bureau of Land Management counts 84 mammal species, 41 reptiles and amphibians, 100 breeding birds and habitat for about 250 migrant and wintering birds along it, and USGS puts the bird list for a stretch of about 48 km at 389 species.",
      "What keeps that stretch alive is groundwater seeping into the channel. A USGS study of the Sierra Vista subwatershed found that pumping, most intensive around Fort Huachuca and Sierra Vista, captures water that would otherwise reach the river and has reduced flow toward some reaches of it and of the Babocomari. The same study found conditions stable or improving where farm pumping near Hereford ended and where treated wastewater is recharged near Charleston. In April 2022 the San Pedro was named one of America’s Most Endangered Rivers."
     ]
    },
@@ -597,7 +590,7 @@
     "title": "The Monument Fire and what came down the canyons",
     "paragraphs": [
      "In June 2011 a fire started in the southeast corner of Coronado National Memorial. The Park Service says drought and a severe freeze the previous winter had left brush and grass extremely flammable; the fire escaped initial attack and burned north through the Huachucas and down into nearby communities. Over two weeks it covered more than 12,000 ha and destroyed 84 structures, many of them homes and businesses. Thinning and prescribed burns around the memorial’s buildings, begun in 2007, helped them survive.",
-     "The danger did not end with containment. USGS modelled the burned basins and estimated a 26% chance of debris flows from a common two-year storm and up to 100% from a ten-year storm, with volumes from about 2,000 m³ to more than 200,000 m³, because of steep slopes and wide areas burned at moderate to high severity. A debris flow ran down Miller Creek on 10 July 2011, and Miller Peak’s older pine forest has largely given way to scrub oak since the fire."
+     "The danger did not end with containment. USGS modelled the burned basins and put the chance of debris flows at 26% in the least likely basin under a two-year, 30-minute storm and up to 100% under a ten-year storm, with volumes from about 2,000 m³ to more than 200,000 m³, because of steep slopes and wide areas burned at moderate to high severity. A debris flow ran down Miller Creek on 10 July 2011, and on Miller Peak most of the pines burned, with scrub oak beginning to replace them."
     ]
    },
    {
@@ -611,7 +604,7 @@
   ]
  },
  "history": {
-  "why": "Sierra Vista sits on the gravel apron below the Huachuca Mountains at an elevation of 1,412 m, high enough that its summer afternoons run about 5°C cooler than Tucson’s. Above it the range climbs to 2,885 m on Miller Peak, and a University of Arizona study puts summer highs on the peaks about 11°C below the base. Each July the monsoon pushes moist air against that wall, and the mountains trap rainfall that feeds canyon streams and oak and pine woodland. East of town the San Pedro, fed by groundwater, keeps a ribbon of riparian forest alive. The fort, the city and the birds are all here because water gathers here.",
+  "why": "Sierra Vista sits below the Huachuca Mountains at an elevation of 1,412 m, high enough that its summer afternoons run about 5°C cooler than Tucson’s. Above it the range climbs to 2,885 m on Miller Peak, and a University of Arizona study puts summer highs on the peaks about 11°C below the base and yearly precipitation about a third higher. Wikipedia says mountains like these trap rainfall; how much that adds in town has not been measured. East of town the San Pedro, fed by groundwater, keeps a ribbon of riparian forest alive. The fort’s site was chosen in 1877 for its perennial stream, and today city, post and river draw on one aquifer.",
   "history": [
    "People have lived along this stretch of the San Pedro for more than 11,000 years. At the Lehner and Murray Springs sites, both now National Historic Landmarks, Clovis hunters killed mammoths, bison and horses. Much later the Sobaipuri O’odham built a large settlement near Fairbank, and the Spanish raised the presidio of Santa Cruz de Terrenate on the river’s west bank. The range takes its name from a Pima village that stood north of it near today’s Elgin, and Francisco Vázquez de Coronado’s 1540 expedition may have entered what is now Arizona through Montezuma Pass at its southern end.",
    "The valley became American territory with the Gadsden Purchase of 1854. On 3 March 1877 Captain Samuel Whitside led two companies of the 6th Cavalry to a site at the foot of the Huachucas with sheltering hills and a perennial stream, to counter the Chiricahua Apache and guard the border. Camp Huachuca became a fort in 1882, and after Geronimo’s surrender in 1886 the end of the Apache Wars and new railroads brought settlers into the valley. From 1913 to 1933 the post was home to the 10th Cavalry’s Buffalo Soldiers, and Charles Young, the first African American promoted to colonel, commanded it in 1916–1917.",
@@ -619,8 +612,8 @@
   ],
   "deepTitle": "Fort, town, river",
   "deep": [
-   "Murray Springs was found in 1966 by the archaeologists C. Vance Haynes and Peter Mehringer of the University of Arizona while they were extending maps of the Lehner site, 19 km to the south. Excavations from 1967 to 1971 uncovered five buried kill and butchering areas with bones of mammoth, bison, horse and camel, along with hearths, stone points and a bone tool thought to be a shaft straightener. A single potsherd from about 1300–1450 CE shows that people kept using the spring long after the Clovis hunters had gone.",
-   "Fort Huachuca nearly died more than once. It was closed in 1947 and handed to the Arizona Game and Fish Department, reclaimed for the Air Force on 1 February 1951 during the Korean War build-up, reopened by the Army that May to train airfield engineers, who built what is now Libby Army Airfield, and put on caretaker status again in 1953. Its revival on 1 February 1954 as the Army’s Electronic Proving Ground began the intelligence and signals era that continues today, and in 1976 the fort was declared a National Historic Landmark.",
+   "Murray Springs was found in 1966 by the archaeologists C. Vance Haynes and Peter Mehringer of the University of Arizona while they were extending maps of the Lehner site, which lies about 17 km to the south-southeast. Excavations from 1967 to 1971 uncovered five buried kill and butchering areas with bones of mammoth, bison, horse and camel, along with hearths, stone points and a bone tool thought to be a shaft straightener. A single potsherd from about 1300–1450 CE shows that people kept using the spring long after the Clovis hunters had gone.",
+   "Fort Huachuca nearly died more than once. It was closed in 1947 and handed to the Arizona Game and Fish Department, reclaimed for the Air Force on 1 February 1951 during the Korean War build-up, reopened by the Army that May to train airfield engineers, who built what is now Libby Army Airfield, and put on caretaker status again in 1953. Its reactivation on 1 February 1954, with the Army’s Electronic Proving Ground opening that year, began a new era focused on electronic warfare; the post is now home to the Army’s Intelligence Center, and in 1976 the fort was declared a National Historic Landmark.",
    "The town outside the gate went through many names: Papingo, Overton, Garden Canyon, Buena and Fry. When residents petitioned to incorporate in 1956, they left out about 1.3 km² owned by the Fry family, which held the district known as the White City and off-post housing for the families of Black officers; Fry remains an unincorporated enclave inside the city. The name Sierra Vista came from a radio contest whose entries were kept by Nola Walker, a friend of the city clerk, who named her own suggestion the winner without counting the votes; in 1973 Ethel Berger became the first woman mayor in Arizona.",
    "Water runs through every chapter. Whitside chose the fort’s site for its perennial stream, and today the city and the post both pump from the aquifer that feeds the San Pedro. USGS has found that this pumping captures water that would otherwise reach the river, even as ended farm pumping near Hereford and recharge of treated wastewater have steadied some reaches. In 2022 the river was named one of America’s Most Endangered Rivers, a reminder that the bargain is still open."
   ]
@@ -641,67 +634,59 @@
     "via": "page"
    },
    {
-    "field": "place.municipality",
-    "claim": "Sierra Vista is a city in Cochise County, Arizona",
-    "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "Sierra Vista is a city in Cochise County, Arizona, United States.",
-    "via": "page"
-   },
-   {
     "field": "place.lat/lon",
-    "claim": "Coordinates near Sierra Vista (31.5455, −110.3069)",
+    "claim": "Coordinates lie within Sierra Vista, about 2.9 km west of the Wikipedia point",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "31.54556°N 110.27639°W (place lon lies about 2.9 km west of this point)",
+    "quote": "Sierra Vista is in southwestern Cochise County at … 31.54556°N 110.27639°W",
+    "via": "page"
+   },
+   {
+    "field": "place.municipality",
+    "claim": "Sierra Vista is a city in Cochise County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
+    "quote": "Sierra Vista … is a city in Cochise County, Arizona, United States.",
     "via": "page"
    },
    {
     "field": "place.koppen",
-    "claim": "BSk",
+    "claim": "Wikipedia classes Sierra Vista as BSk",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "Sierra Vista falls within the typical cold semi-arid climate (BSk) of mid-altitude Arizona",
+    "quote": "Sierra Vista falls within the typical cold semi-arid climate ( BSk ) of mid-altitude Arizona.",
     "via": "page"
    },
    {
     "field": "place.koppen",
-    "claim": "BSk supported by the sheet: mean annual temperature about 17 °C, 378 mm with 72% in Apr–Sep (dry threshold about 622 mm)",
+    "claim": "Sheet supports BSk: mean annual temperature about 17.1 °C (below 18 °C), 378 mm against a dry threshold of about 622 mm and above its half, 311 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 377.9; monthly highs/lows average 25.3/8.9 °C",
+    "quote": "monthly highs average 25.3 °C, lows 8.9 °C; annual precipMm 377.9; Apr–Sep 270.8 mm (72%)",
     "via": "datasheet"
    },
    {
     "field": "place.reliefContext",
-    "claim": "Miller Peak at an elevation of 2,885 m tops the Huachucas; Carr Peak 2,815 m",
+    "claim": "Miller Peak 2,885 m and Carr Peak south of the city; San Pedro just east of the city limits",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "Miller Peak rising to 9,466 feet (2,885 m) and Carr Peak to 9,236 feet (2,815 m), both south of the city limits",
+    "quote": "Miller Peak rising to 9,466 feet (2,885 m) … both south of the city limits … The San Pedro River flows just east of the city limits.",
     "via": "page"
    },
    {
     "field": "place.reliefContext",
-    "claim": "Miller Peak about 17 km south (straight line from place coordinates); highest in the range",
+    "claim": "Miller Peak about 17 km south (straight line 17.0 km, bearing 176° from place coordinates); highest in the range",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Miller_Peak_(Arizona)",
-    "quote": "31.3928781°N 110.2928573°W … approximately 10 miles south of Sierra Vista … highest mountain in the Huachuca mountain range",
+    "quote": "31.3928781°N 110.2928573°W … it is the highest mountain in the Huachuca mountain range",
     "via": "page"
    },
    {
     "field": "place.reliefContext",
-    "claim": "Range runs about 61 km north to south; base about 1,200 m",
+    "claim": "Range 61 km north to south; base about 1,200 m; rises about 1,470 m above the city (2,885 − 1,412)",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Huachuca_Mountains",
-    "quote": "Length 38 mi (61 km) North to South … 3,934 feet (1,199 m) at the base to 9,466 feet (2,885 m)",
-    "via": "page"
-   },
-   {
-    "field": "place.reliefContext",
-    "claim": "San Pedro River flows just east of the city limits",
-    "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "The San Pedro River flows just east of the city limits.",
+    "quote": "Length 38 mi (61 km) North to South … from 3,934 feet (1,199 m) at the base to 9,466 feet (2,885 m)",
     "via": "page"
    },
    {
@@ -709,7 +694,7 @@
     "claim": "Whitethorn scrub and semi-desert grassland to encinal oak, ponderosa and Apache pine",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Huachuca_Mountains",
-    "quote": "varies from Chihuahua whitethorn scrub and semi-desert mixed grass/mixed scrub … to Encinal mixed oak … ponderosa pine and Apache pine",
+    "quote": "varies from Chihuahua whitethorn scrub and semi-desert mixed grass/mixed scrub … to Encinal mixed oak, and transitions to ponderosa pine and Apache pine",
     "via": "page"
    },
    {
@@ -717,36 +702,36 @@
     "claim": "Riparian forest along the San Pedro",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/San_Pedro_Riparian_National_Conservation_Area",
-    "quote": "Riparian forest (photo caption); one of the most important riparian areas in the United States",
+    "quote": "One of the most important riparian areas in the United States … Riparian forest",
     "via": "page"
    },
    {
     "field": "place.archetypes",
-    "claim": "Huachucas are a Madrean sky island range rising from arid surroundings",
+    "claim": "The Huachucas are a Madrean sky island range",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Huachuca_Mountains",
-    "quote": "Madrean Sky Islands mountain ranges",
+    "quote": "Region Madrean Sky Islands",
     "via": "page"
    },
    {
     "field": "place.whyDistinct",
-    "claim": "Mountains trap rainfall and create island-like biodiverse areas",
+    "claim": "Mountains rising from arid surroundings trap rainfall",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "the mountains that rise from the arid surroundings … trap rainfall and create island-like biodiverse areas",
+    "quote": "the mountains that rise from the arid surroundings of this part of southeastern Arizona trap rainfall and create island-like biodiverse areas",
     "via": "page"
    },
    {
     "field": "place.whyDistinct",
-    "claim": "University of Arizona study: about 510 mm on peaks vs 380 mm at base; summer highs about 11 °C lower on peaks",
+    "claim": "Study (University of Arizona WildFire Alternatives): about 510 mm on peaks vs 380 mm at base; summer highs about 11 °C lower on peaks",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Huachuca_Mountains",
-    "quote": "Average precipitation: 20 in on peaks; 15 in at base … summer temperatures (°F): 75/50 on peaks; 95/65 at base",
+    "quote": "Average precipitation: 20″ on peaks; 15″ at base … summer temperatures (°F): 75/50 on peaks; 95/65 at base",
     "via": "page"
    },
    {
     "field": "place.whyDistinct",
-    "claim": "Tucson’s published elevation 728 m, so Sierra Vista is about 680 m higher",
+    "claim": "Tucson’s published elevation 728 m, about 680 m below Sierra Vista",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
     "quote": "Elevation 2,388 ft (728 m)",
@@ -757,12 +742,12 @@
     "claim": "Summer afternoons about 5 °C cooler than Tucson; about 29 vs 124 days above 35 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "summer meanHighC 33.2 vs Tucson 38.6; daysAbove35C 29.2 vs 123.5",
+    "quote": "Sierra Vista summer meanHighC 33.2, daysAbove35C 29.2; Tucson 38.6 and 123.5",
     "via": "datasheet"
    },
    {
     "field": "place.summaryImmersive",
-    "claim": "June afternoons about 34 °C; July+August about half of a 380 mm year; winter afternoons near 17 °C; frost on about 47 nights",
+    "claim": "June about 34 °C; Jul+Aug about half of 378 mm; winter afternoons near 17 °C; frost on about 47 nights",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "June high 34.5; Jul 107.4 + Aug 87.9 of 377.9 mm; winter meanHighC 16.8; frostDays 46.9",
@@ -770,10 +755,10 @@
    },
    {
     "field": "place.summaryImmersive",
-    "claim": "Ramsey Canyon reserve home to 15 hummingbird species",
+    "claim": "Ramsey Canyon reserve home to 15 hummingbird species; bird watchers from all over the world; Hummingbird Capital",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "the Ramsey Canyon wildlife reserve is home to 15 hummingbird species",
+    "quote": "Nicknamed the “Hummingbird Capital of the United States”, the city sees bird watchers from all over the world … home to 15 hummingbird species",
     "via": "page"
    },
    {
@@ -786,18 +771,10 @@
    },
    {
     "field": "place.summaryImmersive",
-    "claim": "USGS: a 30-mile (about 48 km) stretch supports 389 bird species",
+    "claim": "USGS: the 30-mile (about 48 km) stretch supports 389 bird species",
     "verdict": "supported",
     "sourceUrl": "https://www.usgs.gov/news/water-levels-declining-areas-along-san-pedro-river-near-sierra-vista-arizona",
     "quote": "The 30-mile stretch of the San Pedro River and riparian area supports 389 species of birds",
-    "via": "page"
-   },
-   {
-    "field": "place.summaryShort",
-    "claim": "Bird watchers from all over the world; Hummingbird Capital of the United States",
-    "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "Nicknamed the “Hummingbird Capital of the United States”, the city sees bird watchers from all over the world",
     "via": "page"
    },
    {
@@ -809,8 +786,16 @@
     "via": "page"
    },
    {
+    "field": "place.whoWouldLove",
+    "claim": "Berylline and violet-crowned hummingbirds breed farther south and reach only the Southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
+    "quote": "beryline and violet-crowned hummingbirds, which breed in Central America but only migrate as far north as the southwestern United States",
+    "via": "page"
+   },
+   {
     "field": "experience.seasons.winter",
-    "claim": "Afternoons near 17 °C, nights near 1 °C, about 59 mm, frost on about 47 nights, snow on the ground under one day",
+    "claim": "Highs near 17 °C, lows near 1 °C, about 59 mm, frost on about 47 nights, snow on the ground under one day",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "winter meanHighC 16.8, meanLowC 0.7, precipMm 58.8; frostDays 46.9; snowpackDays 0.4",
@@ -821,7 +806,7 @@
     "claim": "Snow-capped Miller and Carr peaks common for four to five months",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "a snow-capped Miller Peak and Carr Peak … is a common sight for four to five months every year",
+    "quote": "a snow-capped Miller Peak and Carr Peak in the Huachuca Mountains is a common sight for four to five months every year",
     "via": "page"
    },
    {
@@ -829,12 +814,12 @@
     "claim": "About 24 mm; highs 21 °C (Mar) to 30 °C (May); lows 4–11 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "spring precipMm 23.6; Mar 21.3/4.0, May 29.7/11.0",
+    "quote": "spring precipMm 23.6; Mar 21.3/4.0; May 29.7/11.0",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons.spring",
-    "claim": "April and May are Ramsey Canyon’s busiest months",
+    "claim": "Frommer’s: April and May busiest; May and August best for hummingbirds",
     "verdict": "supported",
     "sourceUrl": "https://www.frommers.com/destinations/san-pedro-valley/attractions/ramsey-canyon-preserve",
     "quote": "April and May are the busiest times here, while May and August are the best times to see hummingbirds",
@@ -842,10 +827,10 @@
    },
    {
     "field": "experience.seasons.summer",
-    "claim": "June 34–35 °C and about 20 mm; July 107 mm, August 88 mm; afternoons 32–33 °C, nights near 18 °C",
+    "claim": "June 34–35 °C, about 20 mm; July 107 mm, August 88 mm; highs 32–33 °C; lows near 18 °C (season mean 17.6)",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "Jun 34.5, 19.5 mm; Jul 33.1/18.6, 107.4 mm; Aug 31.9/17.7, 87.9 mm",
+    "quote": "Jun 34.5, 19.5 mm; Jul 33.1/18.6, 107.4 mm; Aug 31.9/17.7, 87.9 mm; summer meanLowC 17.6",
     "via": "datasheet"
    },
    {
@@ -865,11 +850,19 @@
     "via": "datasheet"
    },
    {
+    "field": "experience.texture",
+    "claim": "Fort Huachuca one of Arizona’s largest employers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
+    "quote": "Fort Huachuca, a U.S. military base, one of the largest employers in Arizona",
+    "via": "page"
+   },
+   {
     "field": "place.risks.extremeHeat",
     "claim": "Record 43 °C on 20 June 2017; record low −16 °C on 3 February 2011",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "110 °F (43 °C) on June 20, 2017 … 4 °F (−16 °C) on February 3, 2011",
+    "quote": "The highest recorded temperature was 110 °F (43 °C) on June 20, 2017. The lowest recorded temperature was 4 °F (−16 °C) on February 3, 2011.",
     "via": "page"
    },
    {
@@ -877,15 +870,15 @@
     "claim": "Coronado National Memorial recorded about −17 °C on 3 February 2011",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Coronado_National_Memorial",
-    "quote": "coldest temperature recorded was 1 °F (−17.2 °C) on December 8, 1978, and February 3, 2011",
+    "quote": "the coldest temperature recorded was 1 °F (−17.2 °C) on December 8, 1978, and February 3, 2011",
     "via": "page"
    },
    {
     "field": "place.risks.wildfire",
-    "claim": "Monument Fire June 2011 began in the memorial, burned over 30,000 acres (about 12,000 ha) in two weeks, destroyed 84 structures",
+    "claim": "Monument Fire June 2011 began in the memorial’s southeast corner, burned over 30,000 acres (about 12,100 ha) in two weeks, destroyed 84 structures, ran north into nearby towns",
     "verdict": "supported",
     "sourceUrl": "https://www.nps.gov/articles/wildland-fire-fuels-treatments-help-save-homes-buildings-coro.htm",
-    "quote": "Over two weeks, it burned over 30,000 acres and destroyed 84 structures, including many homes and businesses.",
+    "quote": "burned northward through the Huachuca Mountains and down into nearby towns. Over two weeks, it burned over 30,000 acres and destroyed 84 structures",
     "via": "page"
    },
    {
@@ -898,7 +891,7 @@
    },
    {
     "field": "profile.deepSections[1]",
-    "claim": "Fuels treatments began in 2007 and helped buildings survive",
+    "claim": "Fuels treatments began in 2007 and helped save structures",
     "verdict": "supported",
     "sourceUrl": "https://www.nps.gov/articles/wildland-fire-fuels-treatments-help-save-homes-buildings-coro.htm",
     "quote": "Fuels treatments began there in 2007.",
@@ -906,10 +899,10 @@
    },
    {
     "field": "place.risks.landslide",
-    "claim": "Debris-flow probability 26–100%; volumes about 2,000 to over 200,000 m³; steep slopes, moderate-to-high severity",
+    "claim": "Debris-flow probability 26–100% across basins and storms; volumes about 2,000 to over 200,000 m³; steep slopes, moderate-to-high burn severity",
     "verdict": "supported",
     "sourceUrl": "https://www.usgs.gov/publications/probability-and-volume-potential-postwildfire-debris-flows-2011-monument-burn-area",
-    "quote": "ranged from a low of 26 percent … to 100 percent … about 2,000 cubic meters to a high of greater than 200,000 cubic meters",
+    "quote": "ranged from a low of 26 percent in response to the 2-year-recurrence … to 100 percent … about 2,000 cubic meters to a high of greater than 200,000 cubic meters",
     "via": "page"
    },
    {
@@ -922,26 +915,18 @@
    },
    {
     "field": "place.risks.flood",
-    "claim": "July 2011 floodwater burst Miller Creek’s banks across Miller Canyon Road; access to Miller and Carr canyons restricted",
+    "claim": "July 2011 floodwater burst Miller Creek’s banks and spilled across Miller Canyon Road",
     "verdict": "supported",
     "sourceUrl": "https://arizonageology.blogspot.com/2011/07/flooding-and-debris-flows-from-monument.html",
-    "quote": "floodwater … burst the banks of Miller Creek and spilled across Miller Canyon Road",
-    "via": "search-snippet"
-   },
-   {
-    "field": "place.risks.smoke",
-    "claim": "Evacuations of homes south of Sierra Vista and Hereford",
-    "verdict": "supported",
-    "sourceUrl": "https://tucson.com/news/local/wildfire/article_86e9c838-9e2c-11e0-bd5a-001cc4c03286.html",
-    "quote": "mandatory evacuations covered areas south of Hereford Road",
+    "quote": "funneled by Miller Canyon during an afternoon thunderstorm burst the banks of Miller Creek and spilled across Miller Canyon Road",
     "via": "search-snippet"
    },
    {
     "field": "place.risks.drought",
-    "claim": "EPA: Arizona precipitation decreased; drier soils and longer rainless periods, more severe droughts",
+    "claim": "EPA: Arizona precipitation decreased; drier soils, longer rainless periods, more severe droughts",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona",
-    "quote": "Annual precipitation has decreased in Arizona … soils are likely to be drier, and periods without rain are likely to become longer",
+    "quote": "Annual precipitation has decreased in Arizona during the last century … soils are likely to be drier, and periods without rain are likely to become longer, making droughts more severe",
     "via": "page"
    },
    {
@@ -949,23 +934,39 @@
     "claim": "Longest dry spell about 72 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "longestDrySpellDays 71.8",
+    "quote": "annual longestDrySpellDays 71.8 (1996–2025 mean)",
     "via": "datasheet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "EPA: more frequent and intense wildfires; wildfires worsen air quality",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona",
+    "quote": "increase the frequency and intensity of wildfires … Wildfires have numerous negative impacts on human health by worsening air quality",
+    "via": "page"
    },
    {
     "field": "place.risks.storm",
     "claim": "NWS Tucson lightning charts for the season ending 30 September",
     "verdict": "supported",
     "sourceUrl": "https://www.weather.gov/twc/monsoon",
-    "quote": "cloud-to-ground lightning strikes … total for the entire season ending September 30th",
+    "quote": "(cloud-to-ground) lightning strikes … as well as the total for the entire season ending September 30th",
     "via": "page"
    },
    {
     "field": "profile.climateChange",
-    "claim": "EPA: Arizona warmed about two degrees F (1.1 °C); heat waves more common; deserts to higher elevations; fire or grazing speed grassland-to-desert; burned area doubled 1984–2015",
+    "claim": "EPA: Arizona warmed about two degrees F (1.1 °C); Southwest heat waves more common; deserts to higher elevations; fire or grazing may speed grassland-to-desert",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona",
-    "quote": "has warmed about two degrees (F) in the last century … extend the Sonoran and Chihuahuan deserts to higher elevations",
+    "quote": "has warmed about two degrees (F) in the last century. Throughout the southwestern United States, heat waves are becoming more common",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Deserts extend to higher elevations; fires or grazing accelerate grassland conversion; burned area doubled 1984–2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Arizona",
+    "quote": "extend the Sonoran and Chihuahuan deserts to higher elevations … fires or livestock grazing may accelerate the conversion of grassland to desert",
     "via": "page"
    },
    {
@@ -978,55 +979,87 @@
    },
    {
     "field": "profile.deepSections[0]",
-    "claim": "Pumping most intensive near Fort Huachuca and Sierra Vista captures groundwater; Hereford pumping ended and Charleston recharge help",
+    "claim": "Pumping most intensive near Fort Huachuca and Sierra Vista captures river water; reduced flow toward reaches of the San Pedro and Babocomari; Hereford pumping ended and Charleston recharge help",
     "verdict": "supported",
     "sourceUrl": "https://www.usgs.gov/news/water-levels-declining-areas-along-san-pedro-river-near-sierra-vista-arizona",
     "quote": "Pumping … most intensive in the Fort Huachuca and Sierra Vista areas, captures groundwater that would otherwise go to the river",
     "via": "page"
    },
    {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "USGS expects groundwater discharge to keep declining in some areas, stable or improving elsewhere",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usgs.gov/news/water-levels-declining-areas-along-san-pedro-river-near-sierra-vista-arizona",
+    "quote": "Future groundwater discharge into the San Pedro River … will likely continue to decline in some areas. In other areas, however, water-management measures have resulted in stable or improving",
+    "via": "page"
+   },
+   {
     "field": "profile.deepSections[0]",
-    "claim": "SPRNCA about 64 km, designated 18 November 1988; 84 mammals, 41 reptiles and amphibians, 100 breeding, 250 migrant birds; Most Endangered 2022",
+    "claim": "SPRNCA: about 64 km; 18 November 1988; 84 mammals, 41 reptiles and amphibians, 100 breeding birds, 250 migrant and wintering birds; Most Endangered April 2022",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/San_Pedro_Riparian_National_Conservation_Area",
-    "quote": "some 40 miles (64 km) … designated … on November 18, 1988 … 84 species of mammals … 41 species of reptiles and amphibians",
+    "quote": "some 40 miles (64 km) … designated by Congress … on November 18, 1988 … 84 species of mammals … 41 species of reptiles and amphibians",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "North-flowing San Pedro; conservation area from the Mexican border",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kartchner_Caverns_State_Park",
+    "quote": "west of the north-flowing San Pedro River",
     "via": "page"
    },
    {
     "field": "place.thingsToDo",
-    "claim": "San Pedro House is a restored 1930s ranch house used as visitor centre east of Sierra Vista",
+    "claim": "San Pedro House, restored 1930s ranch house east of Sierra Vista, visitor centre",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/San_Pedro_Riparian_National_Conservation_Area",
     "quote": "located along the river to the east of Sierra Vista and is a fully restored historic ranch house dating to the 1930s",
     "via": "page"
    },
    {
-    "field": "place.soil.phRange",
-    "claim": "Sierra Vista series horizons pH 7.4 and 8.2 with calcium carbonate coatings",
+    "field": "place.soil.notes",
+    "claim": "Sierra Vista series: horizon at pH 8.2; calcium carbonate equivalent above 15%",
     "verdict": "supported",
     "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SIERRAVISTA.html",
-    "quote": "surface horizon … slightly alkaline at pH 7.4 … deeper horizon … pH 8.2 … calcium carbonate coatings on rock fragments",
+    "quote": "Calcium carbonate equivalent: greater than 15 percent … moderately alkaline (pH 8.2)",
     "via": "search-snippet"
    },
    {
     "field": "place.soil.notes",
-    "claim": "Caliche can raise pH enough to make iron unavailable; lawns need at least 8 inches (about 20 cm) of topsoil",
+    "claim": "Caliche can raise pH enough to make iron unavailable",
     "verdict": "supported",
     "sourceUrl": "https://extension.arizona.edu/publication/managing-caliche-home-yard",
-    "quote": "the pH may be high enough to cause iron to be unavailable to plants … at least eight inches of topsoil",
+    "quote": "where caliche is present the pH may be high enough to cause iron to be unavailable to plants",
     "via": "search-snippet"
    },
    {
     "field": "place.growability.hardinessZone",
-    "claim": "Sierra Vista is in USDA zone 8b (2023 map), and the sheet’s coldest night of −7.5 °C sits in 8b",
+    "claim": "Sierra Vista in USDA zone 8b (15–20 °F, about −9.4 to −6.7 °C)",
     "verdict": "supported",
     "sourceUrl": "https://plantmaps.com/en/clim/f/us/arizona/sierra-vista/climate-data",
-    "quote": "PlantMaps places Sierra Vista in USDA Plant Hardiness Zone 8b, with a range of 15°F to 20°F",
+    "quote": "Zone 8b … with a range of 15°F to 20°F",
     "via": "search-snippet"
    },
    {
+    "field": "place.growability.hardinessZone",
+    "claim": "Second source: Sierra Vista is USDA Zone 8b",
+    "verdict": "supported",
+    "sourceUrl": "https://tucson.com/life-entertainment/local/home-gardening/article_3e9ea546-7824-11ee-9447-0ff5a9b4cd26.html",
+    "quote": "Sierra Vista, on the other hand, is USDA Zone 8b and Sunset Zone 10",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Sheet’s coldest night of an average year −7.5 °C lies in 8b",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC −7.5 (1996–2025 mean)",
+    "via": "datasheet"
+   },
+   {
     "field": "place.growability.growsWell",
-    "claim": "Sierra Vista plant list: plants, with a few exceptions, hardy to at least 15 °F (about −9 °C)",
+    "claim": "Sierra Vista plant list: with a few exceptions hardy to at least 15 °F (about −9 °C)",
     "verdict": "supported",
     "sourceUrl": "https://extension.arizona.edu/publication/recommended-plants-sierra-vista",
     "quote": "native and desert adapted plants that are, with a few exceptions, hardy to at least 15 degrees F",
@@ -1034,34 +1067,26 @@
    },
    {
     "field": "place.growability.growsWell",
-    "claim": "Katy apricot requires 400 chill hours, self-fruitful",
+    "claim": "Frost can be expected to stop in mid- to late April",
     "verdict": "supported",
-    "sourceUrl": "https://extension.arizona.edu/publication/deciduous-fruit-and-nuts-low-desert",
-    "quote": "Katy … A favorite apricot for warm-winter climates … Requires 400 chill hours. Self-fruitful.",
-    "via": "search-snippet"
-   },
-   {
-    "field": "place.growability.growsWell",
-    "claim": "Choose late-blooming fruit varieties because of frequent hard frosts into April",
-    "verdict": "supported",
-    "sourceUrl": "https://cales.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/february-1995.pdf",
-    "quote": "advises choosing late-blooming fruit varieties because of the area’s frequent hard frosts into April",
-    "via": "search-snippet"
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
+    "quote": "frost can be expected to stop in mid- to late April",
+    "via": "page"
    },
    {
     "field": "place.growability.tricky",
-    "claim": "A brief warm period then a cold snap, common in the county, can kill early buds",
+    "claim": "Warm spell then cold snap kills early buds, frequently in Cochise County",
     "verdict": "supported",
     "sourceUrl": "https://cales.arizona.edu/cochise/mg/sites/cals.arizona.edu.cochise.mg/files/newsletter/Mar18.pdf",
-    "quote": "Trees that wake too early after a brief warm period can be hit by a cold snap … a pattern the newsletter calls common locally",
+    "quote": "the buds will die during the subsequent cold snap … this frequently happens here in Cochise County",
     "via": "search-snippet"
    },
    {
     "field": "place.growability",
-    "claim": "Frost-free season about 238 days; coldest night of an average year −7.5 °C",
+    "claim": "Frost-free season about 238 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 238; coldestNightOfAnAverageYearC −7.5",
+    "quote": "annual frostFreeDays 238 (1996–2025 mean)",
     "via": "datasheet"
    },
    {
@@ -1074,7 +1099,7 @@
    },
    {
     "field": "place.nearbyContrasts",
-    "claim": "Portal: same summer highs, nights 1–2 °C colder, frost on about 81 vs 47 nights",
+    "claim": "Portal: same summer highs, nights 1–2 °C colder, frost on about 81 vs 47 nights; 118 km ENE (117.6 km, 69°)",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "Portal summer 33.2/16.4, winter low −1.5, frostDays 80.9",
@@ -1082,15 +1107,15 @@
    },
    {
     "field": "place.nearbyContrasts",
-    "claim": "Tombstone founded 1879 by Ed Schieffelin; most productive silver district in Arizona; O.K. Corral",
+    "claim": "Tombstone founded 1879 by Ed Schieffelin; most productive silver district; O.K. Corral; 1,308 (2020); 30 km NE (29.9 km, 44°)",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Tombstone,_Arizona",
-    "quote": "founded in 1879 by Ed Schieffelin … The most productive silver mining district in Arizona … gunfight at the O.K. Corral",
+    "quote": "It was founded in 1879 by Ed Schieffelin … The most productive silver mining district in Arizona … population of 1,308",
     "via": "page"
    },
    {
     "field": "place.settlementsWithinZone",
-    "claim": "Sierra Vista 45,308 (2020); largest in Cochise County; incorporated 1956; annexed Fort Huachuca 1971",
+    "claim": "Sierra Vista 45,308 (2020); largest of seven incorporated cities; incorporated 1956; annexed the fort 1971",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
     "quote": "population of 45,308 … the largest of seven incorporated cities in Cochise County … annexed into the city in 1971",
@@ -1098,7 +1123,7 @@
    },
    {
     "field": "place.settlementsWithinZone",
-    "claim": "Sierra Vista Southeast 14,428 (2020), also Hereford or Nicksville, includes Ramsey Canyon, along the San Pedro",
+    "claim": "Sierra Vista Southeast 14,428 (2020), Hereford/Nicksville, includes Ramsey Canyon, along the San Pedro; 9.5 km SE",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista_Southeast,_Arizona",
     "quote": "often referred to as Hereford or Nicksville … The population was 14,428 at the 2020 census. It includes the neighborhoods Ramsey Canyon",
@@ -1106,23 +1131,15 @@
    },
    {
     "field": "place.settlementsWithinZone",
-    "claim": "Huachuca City 1,626 (2020), at the north exit of Fort Huachuca, its major employer",
+    "claim": "Huachuca City 1,626 (2020) at the fort’s north exit, the fort its main employer; 9.7 km NNW",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Huachuca_City,_Arizona",
-    "quote": "population was 1,626 … located at the north exit of Fort Huachuca, the major employment for the town",
+    "quote": "As of the 2020 census, the population was 1,626 … located at the north exit of Fort Huachuca, the major employment for the town",
     "via": "page"
    },
    {
     "field": "place.settlementsWithinZone",
-    "claim": "Tombstone 1,308 (2020)",
-    "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Tombstone,_Arizona",
-    "quote": "the city had a permanent population of 1,308",
-    "via": "page"
-   },
-   {
-    "field": "place.settlementsWithinZone",
-    "claim": "Bisbee 4,923 (2020), county seat, Mule Mountains",
+    "claim": "Bisbee 4,923 (2020), county seat, Mule Mountains; 37.5 km ESE",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Bisbee,_Arizona",
     "quote": "Bisbee is a city in and the county seat of Cochise County … population of the town was 4,923",
@@ -1130,18 +1147,18 @@
    },
    {
     "field": "place.settlementsWithinZone",
-    "claim": "Palominas 222 (2020), along the San Pedro and SR 92",
+    "claim": "Palominas 222 (2020), CDP along the San Pedro near SR 92; 25.3 km SE",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Palominas,_Arizona",
-    "quote": "census-designated place located along the San Pedro River … along Arizona State Route 92 … 222",
+    "quote": "Palominas is a census-designated place located along the San Pedro River … along Arizona State Route 92",
     "via": "page"
    },
    {
     "field": "place.settlementsWithinZone",
-    "claim": "Naco 824 (2020), across from Naco, Sonora",
+    "claim": "Naco 824 (2020) across from Naco, Sonora; 42 km ESE",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Naco,_Arizona",
-    "quote": "Located directly across the United States–Mexico border from its sister city of Naco, Sonora … 2020 824",
+    "quote": "Population (2020) Total 824 … directly across the United States–Mexico border from its sister city of Naco, Sonora",
     "via": "page"
    },
    {
@@ -1149,7 +1166,7 @@
     "claim": "Naco is the closest port of entry to Mexico",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "The closest port of entry to Mexico is Naco",
+    "quote": "The closest port of entry to Mexico is Naco in the Mexican state of Sonora",
     "via": "page"
    },
    {
@@ -1157,23 +1174,15 @@
     "claim": "Ramsey Canyon Preserve: end of Ramsey Canyon Road, two loop trails, 1902 log cabin",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "at the end of Ramsey Canyon Road … two loop trails … James Cabin, a log cabin dating to 1902",
+    "quote": "Ramsey Canyon Preserve is at the end of Ramsey Canyon Road … two loop trails … James Cabin, a log cabin dating to 1902",
     "via": "page"
    },
    {
     "field": "place.thingsToDo",
-    "claim": "Ramsey Canyon Preserve is The Nature Conservancy’s and is closed Tuesdays and Wednesdays",
+    "claim": "Ramsey Canyon Preserve closed Tuesdays and Wednesdays",
     "verdict": "supported",
-    "sourceUrl": "https://nature.org/en-us/get-involved/how-to-help/places-we-protect/ramsey-canyon-preserve/",
-    "quote": "Closed Tuesday/Wednesday, open March 1-October 31 from 8 a.m. to 5 p.m.",
-    "via": "search-snippet"
-   },
-   {
-    "field": "place.thingsToDo",
-    "claim": "May and August are the best months for hummingbirds",
-    "verdict": "supported",
-    "sourceUrl": "https://www.frommers.com/destinations/san-pedro-valley/attractions/ramsey-canyon-preserve",
-    "quote": "May and August are the best times to see hummingbirds",
+    "sourceUrl": "https://visit.sierravistaaz.gov/explore/preserves-conservation-areas/ramsey-canyon-preserve",
+    "quote": "open all year, closed Tuesdays and Wednesdays and Thanksgiving, Christmas, and New Year’s Day",
     "via": "search-snippet"
    },
    {
@@ -1182,6 +1191,14 @@
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Miller_Peak_(Arizona)",
     "quote": "approximately 3,500 feet (1,100 m) in elevation gain and 9 to 11 miles (14 to 18 km) distance round-trip",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Most pines on Miller Peak burned in 2011; scrub oak beginning to replace them",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Miller_Peak_(Arizona)",
+    "quote": "most of the pine trees seen in older photographs were burned and destroyed. Scrub oak are beginning to replace the areas",
     "via": "page"
    },
    {
@@ -1194,7 +1211,7 @@
    },
    {
     "field": "place.thingsToDo",
-    "claim": "Montezuma Pass where the Coronado expedition entered modern Arizona; about 13 km of trails; Coronado Cave 180 m explored independently",
+    "claim": "Montezuma Pass Coronado entry; about 13 km of trails; Coronado Cave 180 m explored independently",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Coronado_National_Memorial",
     "quote": "overlook at Montezuma Pass where the Coronado expedition entered modern Arizona … eight miles (13 km) of hiking trails … 600-foot-long cavern (180 m)",
@@ -1202,26 +1219,34 @@
    },
    {
     "field": "place.thingsToDo",
-    "claim": "Murray Springs: Clovis camp about 11,000 years BP, NHL 2012, parking and interpretive trail",
+    "claim": "Murray Springs: Clovis camp about 11,000 years BP, NHL, parking and interpretive trail; 12.5 km ENE (77°)",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Murray_Springs_Clovis_Site",
-    "quote": "Clovis hunting camp approximately 11,000 years BP … in 2012 … National Historic Landmark … a parking area and an interpretive trail",
+    "quote": "Clovis hunting camp approximately 11,000 years BP … declared the site a National Historic Landmark. The site has a parking area and an interpretive trail.",
     "via": "page"
    },
    {
     "field": "place.thingsToDo",
-    "claim": "Fort Huachuca Museum in the 1880 headquarters; free; background check for civilians without DoD ID",
+    "claim": "Fort Huachuca Museum in the 1880 headquarters on Old Post; free; background check",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Huachuca",
-    "quote": "The original Headquarters building from 1880 is now the Fort Huachuca Museum … free of charge … must pass a criminal background check",
+    "quote": "The original Headquarters building from 1880 is now the Fort Huachuca Museum … free of charge. Civilian visitors without a DoD ID card must pass a criminal background check",
     "via": "page"
    },
    {
     "field": "place.thingsToDo",
-    "claim": "Kartchner Caverns: 3.9 km of passages, Whetstone Mountains, limestone, still growing, found 1974, secret 14 years",
+    "claim": "Kartchner Caverns: 3.9 km passages, Whetstone Mountains, limestone, still growing, found 1974, secret 14 years; 32.4 km N",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Kartchner_Caverns_State_Park",
     "quote": "show cave with 2.4 miles (3.9 km) of passages … discovered in 1974 … kept the location a secret for 14 years",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Allen Street, Earps and Clantons in Tombstone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tombstone,_Arizona",
+    "quote": "Lots were immediately sold on Allen Street … Earp brothers … had ongoing conflicts with Cowboys Ike and Billy Clanton",
     "via": "page"
    },
    {
@@ -1229,7 +1254,7 @@
     "claim": "Canyon Vista Medical Center, Bliss Army Health Center, VA clinic; no commercial flights at FHU; vacancy 7.9%, rental 9.6%",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "There are no commercial flights arriving to or departing from FHU … 7.9% were vacant … rental vacancy rate was 9.6%",
+    "quote": "There are no commercial flights arriving to or departing from FHU … 7.9% were vacant … the rental vacancy rate was 9.6%",
     "via": "page"
    },
    {
@@ -1241,16 +1266,8 @@
     "via": "page"
    },
    {
-    "field": "experience.texture",
-    "claim": "Fort Huachuca one of Arizona’s largest employers",
-    "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "Fort Huachuca, a U.S. military base, one of the largest employers in Arizona",
-    "via": "page"
-   },
-   {
     "field": "place.relocationFit",
-    "claim": "Amateur astronomy centre; community college",
+    "claim": "Amateur astronomy centre; Cochise College",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
     "quote": "chosen center of amateur astronomy in Arizona … Cochise College",
@@ -1258,15 +1275,23 @@
    },
    {
     "field": "history.history",
-    "claim": "Clovis sites more than 11,000 years ago; Sobaipuri pueblo near Fairbank; Terrenate on the west bank; Gadsden Purchase 1854",
+    "claim": "Clovis-era sites more than 11,000 years ago, both NHLs; Sobaipuri pueblo near Fairbank; Terrenate on the west bank; Gadsden Purchase 1854",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "occupied the area more than 11,000 years ago … large Sobaipuri Pueblo near Fairbank … on the west bank of the San Pedro River",
+    "quote": "more than 11,000 years ago … a large Sobaipuri Pueblo near Fairbank … Presidio Santa Cruz de Terrenate … on the west bank",
     "via": "page"
    },
    {
     "field": "history.history",
-    "claim": "Range named for a Pima village near Elgin; Montezuma Pass possible Coronado entry in 1540",
+    "claim": "Mammoths killed at Lehner by Paleo-Indians; Lehner NHL",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lehner_Mammoth-Kill_Site",
+    "quote": "evidence that mammoths were killed here by Paleo-Indians 11,000 to 12,000 years before present",
+    "via": "page"
+   },
+   {
+    "field": "history.history",
+    "claim": "Range named for a Pima village near Elgin; Montezuma Pass possible Coronado entry 1540",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Huachuca_Mountains",
     "quote": "named by the Spanish for a Pima village … near the present location of Elgin … a possible entry point of Francisco Vázquez de Coronado",
@@ -1274,34 +1299,66 @@
    },
    {
     "field": "history.history",
-    "claim": "Whitside, 3 March 1877, two companies of 6th Cavalry, perennial stream; fort 1882; Geronimo 1886; 10th Cavalry 1913–1933; Charles Young 1916–1917; 92nd and 93rd; 25,000 quarters",
+    "claim": "Whitside, 3 March 1877, two companies of 6th Cavalry, sheltering hills and perennial stream; fort 1882",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Huachuca",
-    "quote": "On 3 March 1877, Captain Samuel Marmaduke Whitside led two companies of the 6th Cavalry … perennial stream … In 1882, Camp Huachuca was redesignated a fort.",
+    "quote": "On 3 March 1877, Captain Samuel Marmaduke Whitside led two companies of the 6th Cavalry … sheltering hills and a perennial stream. In 1882 … redesignated a fort.",
     "via": "page"
    },
    {
-    "field": "history.deep",
-    "claim": "Fort closed 1947 to Game and Fish; Air Force 1 February 1951; Army reopened May 1951; Libby; inactive 1953; reactivated 1 February 1954; NHL 1976",
+    "field": "history.history",
+    "claim": "Geronimo 1886; 10th Cavalry 1913–1933; Charles Young first African American colonel commanded 1916–1917; 92nd and 93rd; quarters for more than 25,000",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Huachuca",
-    "quote": "On 1 February 1951, the U.S. Air Force took official possession … reopened the post in May 1951 … On 1 February 1954, Huachuca was reactivated",
+    "quote": "From 1913 to 1933, the fort was the base for the “Buffalo Soldiers” … commanded by Charles Young, the first African American to be promoted to colonel",
     "via": "page"
    },
    {
-    "field": "history.deep",
-    "claim": "Murray Springs found 1966 by Haynes and Mehringer; Lehner 19 km south; excavations 1967–1971; five kill areas; shaft straightener; potsherd 1300–1450 CE",
-    "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Murray_Springs_Clovis_Site",
-    "quote": "In 1966, archaeologists C. Vance Haynes and Peter Mehringer … Lehner Mammoth Kill Site 19 kilometers to the south … 1967 to 1971",
-    "via": "page"
-   },
-   {
-    "field": "history.deep",
-    "claim": "Names Papingo, Overton, Garden Canyon, Buena, Fry; Fry excluded; radio contest; Nola Walker; Ethel Berger 1973",
+    "field": "history.history",
+    "claim": "End of Apache Wars and railroads brought settlers",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
-    "quote": "without counting the votes she told them her personal entry of “Sierra Vista” was the winner … In 1973 Ethel Berger became the first female mayor in Arizona",
+    "quote": "At the end of the Apache Wars in 1886, with the protection of the fort and the completion of the Southern Pacific and El Paso & Southwestern railroads",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Fort closed 1947 to Game and Fish; Air Force 1 February 1951; Army reopened May 1951 for airfield engineers who built Libby; inactive 1 May 1953; reactivated 1 February 1954; NHL 1976",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Huachuca",
+    "quote": "On 1 February 1954, Huachuca was reactivated … It was the beginning of a new era focused on electronic warfare. The army’s Electronic Proving Ground opened in 1954",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Murray Springs found 1966 by Haynes and Mehringer; excavations 1967–1971; five kill areas; mammoth, bison, horse, camel; shaft straightener; potsherd 1300–1450 CE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Murray_Springs_Clovis_Site",
+    "quote": "In 1966, archaeologists C. Vance Haynes and Peter Mehringer … excavations from 1967 to 1971 … bones of mammoth, bison, horses, camels",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Lehner site about 17 km SSE of Murray Springs (17.0 km, 154° between Wikipedia coordinates)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lehner_Mammoth-Kill_Site",
+    "quote": "Lehner Mammoth-Kill Site … Coordinates 31.433°N 110.100°W; Murray Springs 31.570804°N 110.178697°W",
+    "via": "page"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Names Papingo, Overton, Garden Canyon, Buena, Fry; half-square-mile Fry enclave excluded; radio contest; Nola Walker; Ethel Berger 1973",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Vista,_Arizona",
+    "quote": "excluding the half-square-mile owned by Fry that included the local red light district called “the White City” … In 1973 Ethel Berger became the first female mayor in Arizona",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Tucson about 98 km northwest (straight line from Wikipedia coordinates, bearing about 320°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+    "quote": "Tucson, Arizona … Coordinates 32.22194°N 110.97139°W",
     "via": "page"
    },
    {
@@ -1309,118 +1366,136 @@
     "claim": "Commons file: description “Huachuca Mountains after Monsoon”, 5 August 2021, CC BY-SA 4.0",
     "verdict": "supported",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huachuca_Mountains_after_Monsoon.jpg",
-    "quote": "English: Huachuca Mountains after Monsoon … Date 5 August 2021 … Creative Commons Attribution-Share Alike 4.0",
+    "quote": "English: Huachuca Mountains after Monsoon … 5 August 2021 … Creative Commons Attribution-Share Alike 4.0",
     "via": "page"
    }
   ],
   "corrected": [
    {
     "field": "place.summaryShort",
-    "was": "Sierra Vista sits at an elevation of 1,412 m below the Huachuca Mountains, a sky island rising to 2,885 m whose canyons draw Mexican hummingbirds and summer monsoon storms.",
-    "now": "Sierra Vista sits at an elevation of 1,412 m below the Huachuca Mountains, a sky island rising to 2,885 m whose canyons draw bird watchers from around the world; July and August bring about half its yearly rain.",
-    "why": "“Canyons draw … monsoon storms” stated an inference about the terrain as fact, and “Mexican hummingbirds” was not in the source (Wikipedia names species that breed farther south); replaced with sourced claims."
+    "was": "… a sky island rising to 2,885 m whose canyons draw bird watchers from around the world; July and August …",
+    "now": "… a sky island rising to 2,885 m; July and August …",
+    "why": "The gate allows 16–30 words; the draft had 38. The bird-watcher clause stays in summaryImmersive and history."
    },
    {
-    "field": "place.biome",
-    "was": "Semi-desert grassland and scrub below Madrean oak woodland and ponderosa and Apache pine, with riparian forest along the San Pedro",
-    "now": "Semi-desert grassland and whitethorn scrub below encinal oak woodland and ponderosa and Apache pine, with riparian forest along the San Pedro",
-    "why": "Wikipedia’s Huachuca Mountains page names Chihuahuan whitethorn scrub and encinal mixed oak; “Madrean oak woodland” was not the source’s wording."
+    "field": "place.summaryImmersive",
+    "was": "June afternoons average about 34°C on the gravel apron below the Huachuca Mountains",
+    "now": "June afternoons average about 34°C below the Huachuca Mountains",
+    "why": "No source describes the town’s ground as a gravel apron."
    },
    {
-    "field": "place.whyDistinct",
-    "was": "In summer the monsoon’s moist air is forced up this wall, and the mountains trap rainfall.",
-    "now": "Wikipedia says the ranges here trap rainfall; in the editor’s reading, the monsoon’s moist air is forced up this wall in summer.",
-    "why": "The lifting mechanism is not described by a source; labelled as the editor’s reading."
-   },
-   {
-    "field": "place.soil.notes",
-    "was": "The official description of the Sierra Vista soil series, whose type location is in Cochise County, gives pH 7.4–8.2 with calcium carbonate coatings in the deeper layers; it was read through a search summary, not opened. Cochise County Master Gardeners note that lower-elevation soils here are alkaline from calcium carbonate, and University of Arizona extension warns that caliche can raise pH enough to make iron unavailable. Organic matter and water holding are an editor’s estimate.",
-    "now": "The official description of the Sierra Vista soil series, whose type location is in Cochise County, gives horizons from pH 7.4 to 8.2 with gravel and calcium carbonate coatings on rock fragments; it was read through search summaries, not opened, and no series-wide range was confirmed, so the range here is an editor’s estimate built on those horizons. University of Arizona extension warns that caliche can raise pH enough to make iron unavailable. Organic matter and water holding are an editor’s estimate.",
-    "why": "The Cochise County Master Gardener claim about lower-elevation alkaline soils was not found; only individual horizon pH values, not a published series range, were confirmed."
-   },
-   {
-    "field": "place.growability.growsWell",
-    "was": "[\"Native and desert-adapted landscape plants on the University of Arizona’s Sierra Vista list, most of them hardy to about −9°C\", \"Low-chill fruit varieties of about 250 chill hours, which University of Arizona extension says set a crop almost every year\", \"Self-fruitful apricots such as Katy, rated at about 400 chill hours\", \"Warm-season vegetables over a frost-free season of about 238 days\"]",
-    "now": "[\"Native and desert-adapted landscape plants on the University of Arizona’s Sierra Vista list, which with a few exceptions are hardy to about −9°C\", \"Low-chill, self-fruitful apricots such as Katy, which University of Arizona extension rates at about 400 chill hours\", \"Late-blooming fruit varieties, which Cochise County Master Gardeners recommend because hard frosts come into April\", \"Warm-season vegetables over a frost-free season of about 238 days\"]",
-    "why": "No source found for 250-chill-hour varieties setting “a crop almost every year”; removed. Added a sourced late-bloom recommendation."
+    "field": "place.whoWouldLove",
+    "was": "Birders after Mexican specialties",
+    "now": "Birders after hummingbirds such as the berylline and violet-crowned, which breed far to the south",
+    "why": "“Mexican specialties” is not in a source; Wikipedia names these two species as breeding in Central America and reaching only the American Southwest."
    },
    {
     "field": "place.risks.flood",
-    "was": "Monsoon storms send flash floods down the canyon washes; in July 2011 a storm over the Monument burn area flooded a Hereford neighbourhood, and Cochise County warned of higher flash-flood risk below the burned Miller and Ash canyons.",
-    "now": "Monsoon storms send flash floods down the canyon washes; in July 2011 floodwater from the Monument burn area burst the banks of Miller Creek and spilled across Miller Canyon Road, and access to Miller and Carr canyons was restricted.",
-    "why": "No source found for a Cochise County warning naming Miller and Ash canyons or for the flooded neighbourhood being in Hereford; rewritten to what the July 2011 reports describe."
+    "was": ", and access to Miller and Carr canyons was restricted.",
+    "now": ".",
+    "why": "No source reached says access to Miller and Carr canyons was restricted."
    },
    {
     "field": "place.risks.smoke",
-    "was": "The 2011 Monument Fire forced about 10,000 people south of Sierra Vista to evacuate, and EPA expects climate change to make Arizona wildfires, a source of poor air quality, more frequent and intense.",
-    "now": "The 2011 Monument Fire forced evacuations of homes south of Sierra Vista and Hereford, and EPA expects climate change to make Arizona wildfires, which worsen air quality, more frequent and intense.",
-    "why": "The figure of about 10,000 evacuees was not found; contemporary reports give evacuations in homes, with varying daily counts."
+    "was": "The 2011 Monument Fire forced evacuations of homes south of Sierra Vista and Hereford, and EPA expects climate change to make Arizona wildfires, which worsen air quality, more frequent and intense.",
+    "now": "No local smoke record was checked; the 2011 Monument Fire burned north through the Huachucas and down into nearby towns, and EPA expects climate change to make Arizona wildfires, which worsen air quality, more frequent and intense.",
+    "why": "The evacuation wording rested on a newspaper search snippet whose zones (north of Hereford Road) did not match “south of Sierra Vista and Hereford”; replaced with the National Park Service account of the fire’s path."
+   },
+   {
+    "field": "place.risks.landslide",
+    "was": "at 26–100% depending on storm size",
+    "now": "at 26–100% depending on basin and storm size",
+    "why": "USGS gives 26% as the lowest basin under a two-year storm and 100% under a ten-year storm, so the range spans basins as well as storms."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "was": "Native and desert-adapted landscape plants on the University of Arizona’s Sierra Vista list, which with a few exceptions are hardy to about −9°C / Low-chill, self-fruitful apricots such as Katy, which University of Arizona extension rates at about 400 chill hours / Late-blooming fruit varieties, which Cochise County Master Gardeners recommend because hard frosts come into April / Warm-season vegetables over a frost-free season of about 238 days",
+    "now": "Native and desert-adapted landscape plants on the University of Arizona’s Sierra Vista list, which with a few exceptions are hardy to about −9°C / Later-blooming fruit varieties, an editor’s suggestion given that frost can be expected until mid- to late April / Warm-season vegetables over a frost-free season of about 238 days",
+    "why": "The Katy figure comes from a University of Arizona guide for the low desert, and a low-chill tree blooms early in a place with spring frost, so it is not evidence that Katy grows well here. The February 1995 Master Gardener recommendation could not be found; the late-bloom point is now an editor’s suggestion resting on Wikipedia’s statement that frost stops in mid- to late April."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "later-blooming varieties chosen with the University of Arizona’s chill ratings are the safer bet",
+    "now": "later-blooming varieties are the safer bet",
+    "why": "The University of Arizona chill ratings reached are for the low desert, not for Sierra Vista."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The official description of the Sierra Vista soil series, whose type location is in Cochise County, gives horizons from pH 7.4 to 8.2 with gravel and calcium carbonate coatings on rock fragments; it was read through search summaries, not opened, and no series-wide range was confirmed, so the range here is an editor’s estimate built on those horizons. University of Arizona extension warns that caliche can raise pH enough to make iron unavailable. Organic matter and water holding are an editor’s estimate.",
+    "now": "The official description of the Sierra Vista soil series, whose type location is in Cochise County, gives a moderately alkaline horizon at pH 8.2 and a calcium carbonate equivalent above 15%; it was read through search summaries, not opened, and no series-wide pH range was confirmed, so the range here is an editor’s estimate. University of Arizona extension warns that caliche can raise pH enough to make iron unavailable. Organic matter and water holding are an editor’s estimate.",
+    "why": "Only the pH 8.2 horizon and the carbonate equivalent could be confirmed by search; the pH 7.4 surface value was not seen."
    },
    {
     "field": "place.thingsToDo[0].season",
-    "was": "April–September; peak in August",
-    "now": "spring and summer; May and August are often named the best months",
-    "why": "Sources disagree on a single peak; Frommers names May and August as the best months."
-   },
-   {
-    "field": "place.thingsToDo[5].note",
-    "was": "about 11,000 radiocarbon years ago",
-    "now": "about 11,000 years before present",
-    "why": "The source says 11,000 years BP; it does not say radiocarbon years."
-   },
-   {
-    "field": "experience.seasons.spring",
-    "was": "while Ramsey Canyon’s hummingbird season begins in April",
-    "now": "and April and May are among Ramsey Canyon’s busiest months for hummingbird watchers",
-    "why": "No source gives April as the start of the hummingbird season; Frommers calls April and May the busiest times."
+    "was": "spring and summer; May and August are often named the best months",
+    "now": "spring and summer; Frommer’s names May and August as the best months",
+    "why": "Only one guidebook (Frommer’s, via a search summary) names those months; attributed to it."
    },
    {
     "field": "experience.seasons.summer",
-    "was": "August is the peak month for hummingbirds in Ramsey Canyon",
-    "now": "August is often named one of the best months for hummingbirds in Ramsey Canyon",
-    "why": "Sources disagree on the peak; August is named among the best months, not the single peak."
+    "was": "August is often named one of the best months for hummingbirds in Ramsey Canyon",
+    "now": "Frommer’s names August, with May, as one of the best months for hummingbirds in Ramsey Canyon",
+    "why": "Only one guidebook was found naming the month; attributed."
    },
    {
-    "field": "history.history[0]",
-    "was": "Clovis hunters killed mammoths, bison and horses at springs on the valley floor",
-    "now": "Clovis hunters killed mammoths, bison and horses",
-    "why": "No source places both kill sites at springs on the valley floor."
+    "field": "experience.seasons.spring",
+    "was": "and April and May are among Ramsey Canyon’s busiest months for hummingbird watchers",
+    "now": "and Frommer’s calls April and May Ramsey Canyon’s busiest months",
+    "why": "Attributed to the single guidebook that says it."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The San Pedro runs north out of Sonora along the east side of Sierra Vista",
+    "now": "The north-flowing San Pedro crosses the border from Mexico and passes just east of Sierra Vista’s city limits",
+    "why": "No page reached names Sonora as the source; Wikipedia gives a north-flowing river whose conservation area begins at the Mexican border and flows just east of the city limits."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "USGS modelled the burned basins and estimated a 26% chance of debris flows from a common two-year storm and up to 100% from a ten-year storm",
+    "now": "USGS modelled the burned basins and put the chance of debris flows at 26% in the least likely basin under a two-year, 30-minute storm and up to 100% under a ten-year storm",
+    "why": "USGS reports 26% as the low end across basins for the two-year storm, not a single figure for that storm."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "and Miller Peak’s older pine forest has largely given way to scrub oak since the fire.",
+    "now": "and on Miller Peak most of the pines burned, with scrub oak beginning to replace them.",
+    "why": "Wikipedia says scrub oak is “beginning to replace” the burned pines, not that it has largely replaced them."
+   },
+   {
+    "field": "history.why",
+    "was": "Sierra Vista sits on the gravel apron below the Huachuca Mountains at an elevation of 1,412 m, high enough that its summer afternoons run about 5°C cooler than Tucson’s. Above it the range climbs to 2,885 m on Miller Peak, and a University of Arizona study puts summer highs on the peaks about 11°C below the base. Each July the monsoon pushes moist air against that wall, and the mountains trap rainfall that feeds canyon streams and oak and pine woodland. East of town the San Pedro, fed by groundwater, keeps a ribbon of riparian forest alive. The fort, the city and the birds are all here because water gathers here.",
+    "now": "Sierra Vista sits below the Huachuca Mountains at an elevation of 1,412 m, high enough that its summer afternoons run about 5°C cooler than Tucson’s. Above it the range climbs to 2,885 m on Miller Peak, and a University of Arizona study puts summer highs on the peaks about 11°C below the base and yearly precipitation about a third higher. Wikipedia says mountains like these trap rainfall; how much that adds in town has not been measured. East of town the San Pedro, fed by groundwater, keeps a ribbon of riparian forest alive. The fort’s site was chosen in 1877 for its perennial stream, and today city, post and river draw on one aquifer.",
+    "why": "The draft stated the monsoon’s lift against the range and the claim that everything is here “because water gathers here” as fact; both are inference. Replaced with sourced statements and an explicit note that the rain effect in town is unmeasured."
    },
    {
     "field": "history.deep[0]",
-    "was": "the geologist C. Vance Haynes and Peter Mehringer",
-    "now": "the archaeologists C. Vance Haynes and Peter Mehringer",
-    "why": "Wikipedia’s Murray Springs page calls both archaeologists."
+    "was": "while they were extending maps of the Lehner site, 19 km to the south.",
+    "now": "while they were extending maps of the Lehner site, which lies about 17 km to the south-southeast.",
+    "why": "Wikipedia’s text says 19 km south, but the two sites’ Wikipedia coordinates are about 17 km apart on a bearing of about 154°, south-southeast."
    },
    {
     "field": "history.deep[1]",
-    "was": "in February 1951 at the start of the Korean War",
-    "now": "on 1 February 1951 during the Korean War build-up",
-    "why": "The Korean War began in June 1950; the Air Force took possession on 1 February 1951."
+    "was": "Its revival on 1 February 1954 as the Army’s Electronic Proving Ground began the intelligence and signals era that continues today",
+    "now": "Its reactivation on 1 February 1954, with the Army’s Electronic Proving Ground opening that year, began a new era focused on electronic warfare; the post is now home to the Army’s Intelligence Center",
+    "why": "Wikipedia describes the 1954 reactivation as the start of an era focused on electronic warfare, with the Electronic Proving Ground opening that year; the fort was not revived as the proving ground."
    },
    {
-    "field": "history.deep[2]",
-    "was": "the half-square-mile … off-post housing for the families of Black soldiers",
-    "now": "about 1.3 km² … off-post housing for the families of Black officers",
-    "why": "Imperial area converted to metric; Wikipedia says the housing was for Buffalo Soldier officers’ families."
-   },
-   {
-    "field": "hero.alt",
-    "was": "The Huachuca Mountains after a monsoon storm, photographed on 5 August 2021",
-    "now": "The Huachuca Mountains after the monsoon, photographed on 5 August 2021",
-    "why": "The Commons description says only “Huachuca Mountains after Monsoon”."
+    "field": "place.risks.landslide.note",
+    "was": "with volumes up to more than 200,000 m³",
+    "now": "with volumes of more than 200,000 cubic metres",
+    "why": "Unit check (round 19): written out so imperial display does not leave a bare metre figure."
    }
   ],
   "removed": [
    {
-    "field": "place.growability.growsWell",
-    "claim": "Low-chill fruit varieties of about 250 chill hours, which University of Arizona extension says set a crop almost every year",
-    "why": "Not found in any University of Arizona extension text reached by search."
+    "field": "place.growability.tricky",
+    "claim": "Lawns over caliche, which extension says need at least 20 cm of topsoil",
+    "why": "No University of Arizona extension text reached gives an eight-inch (about 20 cm) topsoil depth; the caliche handout’s snippet speaks of two feet of rooting depth where caliche cannot be broken."
    },
    {
-    "field": "place.risks.smoke",
-    "claim": "The Monument Fire forced about 10,000 people south of Sierra Vista to evacuate",
-    "why": "Not supported by any report reached; contemporary sources count evacuated homes, not people."
+    "field": "place.growability.growsWell",
+    "claim": "Low-chill, self-fruitful apricots such as Katy, which University of Arizona extension rates at about 400 chill hours",
+    "why": "The 400-hour rating is from a low-desert guide; nothing reached says Katy suits Sierra Vista, where early bloom meets spring frost."
    }
   ]
  }

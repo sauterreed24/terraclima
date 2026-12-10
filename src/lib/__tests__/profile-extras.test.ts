@@ -41,7 +41,7 @@ describe("experience copy (feel, seasons, fit, texture) is profile-only", () => 
   });
 
   it("finds places by words that only their experience copy uses", () => {
-    for (const [query, id] of [["jacarandas", "cuernavaca-mx"], ["lavender light", "sequim-wa"]] as const) {
+    for (const [query, id] of [["jacarandas", "cuernavaca-mx"], ["wet by local standards", "sequim-wa"]] as const) {
       const ids = [...searchPlaces(PLACES, query).rankByPlace.keys()].map(p => p.id);
       expect(ids, query).toContain(id);
     }
