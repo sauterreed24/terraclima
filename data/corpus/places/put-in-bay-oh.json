@@ -1,0 +1,1200 @@
+{
+ "id": "put-in-bay-oh",
+ "group": "usa-8",
+ "place": {
+  "id": "put-in-bay-oh",
+  "tier": "A",
+  "country": "USA",
+  "region": "Ohio",
+  "municipality": "Village of Put-in-Bay, Put-in-Bay Township, Ottawa County",
+  "name": "Put-in-Bay (South Bass Island)",
+  "lat": 41.6531,
+  "lon": -82.8172,
+  "elevationM": 178,
+  "reliefContext": "Put-in-Bay lies at an elevation of 178 m on South Bass Island, a low island of Silurian dolomite about 6 km long and 2.4 km wide in Lake Erie’s western basin. The lake’s mean surface stands at 174 m, and the basin around the islands averages only about 8–9 m deep.",
+  "biome": "Eastern broadleaf forest of the Lake Erie lake plain; on the island now mostly village, vineyard and second-growth woodland over thin soils on dolomite",
+  "koppen": "Dfa",
+  "archetypes": [
+   "lake-moderated"
+  ],
+  "drivers": [
+   "lake-effect"
+  ],
+  "summaryShort": "A low dolomite island in Lake Erie’s shallow western basin, where the grid estimate gives about 202 frost-free days a year and the 2023 USDA map shades zone 7a.",
+  "summaryImmersive": "Perry’s Victory and International Peace Memorial, a granite column 107 m high on the island’s narrow isthmus, looks out over almost nothing but water: Middle and North Bass to the north, Kelleys Island to the southeast, the Catawba and Marblehead shore to the south. Put-in-Bay sits at an elevation of 178 m, about 4 m above the lake’s mean level, on an island of Silurian dolomite cut through with caves. Lake Erie is the shallowest and warmest of the Great Lakes, and the water around the island stores summer heat into autumn; grapes have grown here since the 1800s, and the grid estimate gives the village about 202 frost-free days. From roughly April to October ferries and private boats fill the harbor. In winter, when the ferries stop, islanders fly to the mainland.",
+  "whyDistinct": "South Bass Island is small and low, and it is surrounded by the shallowest and warmest of the Great Lakes. Water that has stored summer heat delays the first autumn frost, and the federal petition for the Isle St. George vineyard area on neighboring North Bass Island credited the lake with a 206-day frost-free period, the longest in Ohio. Port Clinton, 19 km away on the mainland, has land at its back; here every wind crosses open water first. No temperature station on the island checks the grid, so the size of the effect at Put-in-Bay itself is an estimate.",
+  "climate": {
+   "tempHighC": [
+    0.6,
+    2.4,
+    7.6,
+    14.3,
+    20.5,
+    25.9,
+    28.1,
+    27,
+    23.8,
+    17,
+    9.7,
+    3.6
+   ],
+   "tempLowC": [
+    -6.5,
+    -5.7,
+    -1.5,
+    3.9,
+    10.3,
+    16.1,
+    18.2,
+    17.4,
+    13.8,
+    7.6,
+    1.8,
+    -2.9
+   ],
+   "precipMm": [
+    58.8,
+    51.9,
+    61,
+    85.9,
+    91,
+    97.7,
+    94.6,
+    88.6,
+    81.8,
+    68.9,
+    63.6,
+    62
+   ],
+   "annualPrecipMm": 905.8,
+   "frostFreeDays": 202,
+   "gdd10": 1715,
+   "hardinessZone": "7a",
+   "diurnalSummerC": 9.8,
+   "diurnalWinterC": 7.2
+  },
+  "soil": {
+   "texture": "Thin, stony loams and sandy and silty loams over dolomite and limestone bedrock, such as the Castalia series mapped on the Lake Erie Islands",
+   "drainage": "good",
+   "phRange": [
+    6.8,
+    8.4
+   ],
+   "waterHolding": "low",
+   "notes": "Castalia soils, found on the Lake Erie Islands, are moderately deep, well drained and extremely channery, with limestone or dolostone at about 61 cm in the typical pedon; the 1979 soil survey cited for the North Bass vineyards found bedrock 51–76 cm down. No published numeric pH range was found; the series description is reported as effervescent and moderately alkaline, and the range given is an editor’s estimate for soils formed among limestone and dolostone fragments."
+  },
+  "growability": {
+   "score": 66,
+   "hardinessZone": "7a",
+   "growsWell": [
+    "Concord grapes",
+    "Catawba grapes",
+    "Niagara grapes",
+    "Delaware grapes",
+    "Ives grapes",
+    "Riesling",
+    "Pinot noir"
+   ],
+   "tricky": [
+    "Acid-loving blueberries (Ohio State’s current fact sheet gives an ideal soil pH of 4.0–5.2; island soils form over dolomite)",
+    "Deep-rooted trees and crops where bedrock is 51–76 cm down or shallower",
+    "Cold-tender Vitis vinifera in the rare hard winter (the island station’s record low is −28 °C)",
+    "Thirsty vegetables in dry spells on thin, stony soil"
+   ],
+   "orchard": "Grapes are the island’s orchard crop. Heineman’s and other growers farm about 20 ha of vines on South Bass, mainly Concord and Catawba with Niagara, Delaware and Ives, and North Bass has grown Catawba, Riesling and Pinot noir for its appellation.",
+   "homeGarden": "About 202 frost-free days and roughly 1,700 growing degree days (base 10 °C) in the grid estimate leave room for warm-season vegetables, but thin, stony soil over dolomite means raised beds and added organic matter for most gardens."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "A small island of village, vineyard and woodland with rain in every month; no wildfire record was found in the sources."
+   },
+   "flood": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "Flooding comes mainly from the lake (see coastal); the grid’s wettest five days of an average year bring about 80 mm, and EPA reports rain on the four wettest days of the year up about 35% across the Midwest."
+   },
+   "drought": {
+    "level": "low",
+    "trend": "mixed",
+    "note": "Rain falls in every month (about 50–100 mm), but soils are thin over dolomite and the longest dry spell of an average year is about 17 days in the grid; EPA expects more severe summer droughts in Ohio."
+   },
+   "extremeHeat": {
+    "level": "low",
+    "trend": "worsening",
+    "note": "The grid shows almost no days above 35 °C but about 22 nights a year above 20 °C; EPA expects Ohio to gain 5–15 days a year above 35 °C within 70 years."
+   },
+   "extremeCold": {
+    "level": "low",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −19 °C in the grid estimate; the Put-in-Bay station’s record low, as tabulated on Wikipedia, is −28 °C."
+   },
+   "smoke": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In June 2023 Canadian wildfire smoke brought Ohio EPA’s first statewide air quality advisory, and Toledo, the nearest large city, reached the “very unhealthy” range on 29 June."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Thunderstorm winds late on 24 August 2023 blew down several large trees blocking roads on Put-in-Bay; on 10 November 2002 an F2 tornado crossed Port Clinton and ended on Catawba Island."
+   },
+   "landslide": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "No landslide record was found; the ground hazard here is karst, with caves such as Crystal Cave about 9 m down, rather than steep slopes."
+   },
+   "coastal": {
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "In May 2019 Lake Erie’s monthly average stood about 8 cm higher than its 1986 record, and storms that spring flooded the Perry memorial grounds and halted island ferries; east or northeast winds can pile water into the western basin."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Port Clinton (mainland)",
+    "note": "Ottawa County seat 19 km south-southwest at the mouth of the Portage River, with 6,025 people (2020) and the Jet Express ferry; the 2023 USDA map shades the mainland around it mostly 6b, half a zone colder than the islands."
+   },
+   {
+    "placeId": "leamington-on",
+    "label": "Leamington and Point Pelee, Ontario",
+    "note": "About 48 km north-northeast across the lake, the Canadian north shore around Leamington also draws on Lake Erie’s warmth and is known as Canada’s tomato capital."
+   },
+   {
+    "placeId": "geneva-on-the-lake-oh",
+    "label": "Geneva-on-the-Lake, Ohio",
+    "note": "About 157 km east on the same lake, a mainland shore town that sits in the Lake Erie snowbelt; the island lies at the shallow western end, the first part of the lake to freeze."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 34,
+   "microclimateUniqueness": 70,
+   "comfort": 62,
+   "resilience": 50,
+   "growability": 66,
+   "tradeoff": 58
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Put-in-Bay",
+    "role": "resort",
+    "population": "154 (2020)",
+    "note": "Village incorporated in 1877; the island’s only incorporated community, with the harbor, ferries, wineries and the Perry memorial."
+   },
+   {
+    "name": "Put-in-Bay Township",
+    "role": "town",
+    "population": "813 (2020)",
+    "note": "Township of the Bass Islands and several smaller islands; of its 437 km², about 13 km² is land."
+   },
+   {
+    "name": "Middle Bass",
+    "role": "hamlet",
+    "note": "Unincorporated community on Middle Bass Island, about 3 km north; the old Lonz Winery there became Middle Bass Island State Park in 2001."
+   },
+   {
+    "name": "Isle St. George",
+    "role": "hamlet",
+    "note": "Community on North Bass Island, about 8 km north, at the heart of Ohio’s first wine appellation (1982); grapes are its main crop."
+   },
+   {
+    "name": "Kelleys Island",
+    "role": "village",
+    "population": "256 (2020)",
+    "note": "Erie County village about 11 km east-southeast, on the largest American island in Lake Erie; known for glacial grooves and Inscription Rock."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit Perry’s Victory and International Peace Memorial",
+    "kind": "historic",
+    "season": "tourist season (roughly April to October)",
+    "note": "Visitor center exhibits and a 15-minute film on the Battle of Lake Erie; the observation deck is closed for the 2026 and 2027 seasons during the Upper Plaza rehabilitation."
+   },
+   {
+    "label": "Tour Crystal Cave at Heineman’s Winery",
+    "kind": "nature",
+    "season": "tourist season",
+    "note": "Celestine crystals up to about 1 m across line a cavity about 9 m below the winery, found in 1897 when a well was dug."
+   },
+   {
+    "label": "See the Hotel Victory ruins at South Bass Island State Park",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A state park of about 13 ha with a campground on part of the old Hotel Victory grounds; remnants such as the hotel’s pool can still be seen."
+   },
+   {
+    "label": "Take a summer tour of Gibraltar Island and Stone Lab",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Ohio State’s Stone Laboratory offers public guided tours of Gibraltar Island, home of Perry’s Lookout and Cooke Castle; check the current schedule."
+   },
+   {
+    "label": "Walk the South Bass Island Lighthouse grounds",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The only university-owned lighthouse in the United States; Ohio Sea Grant and Stone Lab open the tower for free public tours on summer science days. Check the current schedule."
+   },
+   {
+    "label": "Fish for walleye off Green Island",
+    "kind": "water",
+    "season": "spring to autumn",
+    "note": "The National Park Service describes the waters around Green Island, just off the island’s western tip, as some of the best walleye fishing on the Great Lakes."
+   },
+   {
+    "label": "Ferry to Middle Bass Island State Park",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The Sonny-S passenger ferry links The Boardwalk in Put-in-Bay with Middle Bass, where the state park keeps the old Lonz Winery site."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 62,
+   "accessFriction": 80,
+   "note": "Housing is shaped by a resort economy (in 2010 the village had 263 housing units for 138 residents), and in winter, when the ferries stop, the link to the mainland is by small plane; the island has no hospital, and critical patients go out by Life Flight helicopter.",
+   "sources": [
+    {
+     "label": "Wikipedia — Put-in-Bay, Ohio (2010 census housing; services; transportation)",
+     "url": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio"
+    },
+    {
+     "label": "NPS — Perry’s Victory: Directions & Transportation",
+     "url": "https://www.nps.gov/pevi/planyourvisit/directions.htm"
+    },
+    {
+     "label": "Ideastream — Tourists leave and islanders take over as winter arrives at Put-in-Bay (2016)",
+     "url": "https://ideastream.org/news/environment-energy/2016-12-15/tourists-leave-and-islanders-take-over-as-winter-arrives-at-put-in-bay"
+    }
+   ]
+  },
+  "relocationFit": [
+   "seasonal residents",
+   "island-life seekers",
+   "small vineyard growers",
+   "remote workers who can travel by air"
+  ],
+  "travelFit": [
+   "War of 1812 history",
+   "island hopping by ferry",
+   "wineries and caves",
+   "boating and walleye fishing",
+   "summer nightlife"
+  ],
+  "whoWouldLove": "People who want long, warm lake summers, vineyards and boats, a walkable village, and a small year-round community that has the island largely to itself once the tourist season ends.",
+  "whoMightNot": "Anyone who needs a hospital, a daily ferry in winter, quiet summer weekends or deep garden soil; in winter the mainland link is a small plane, and services shrink to a few essentials.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Mild and damp at the edges of the year, warm and humid in summer. July afternoons average about 28 °C and nights about 18 °C, about 22 nights a year stay above 20 °C, and winter afternoons average about 2 °C, just above freezing, while the lake stays open.",
+  "seasons": {
+   "winter": "Afternoons near 2 °C and nights near −5 °C, with January the coldest month. Snow lies on the ground on about 50 days in the grid estimate, and the island station’s 1981–2010 normals gave about 51 cm of snowfall a year. Once the shallow western basin freezes, the lake stops softening the cold.",
+   "spring": "Slow and cool by the water. April afternoons average about 14 °C and nights about 4 °C, May about 21 °C and 10 °C. The lake is still cold from winter, and the 1981 Isle St. George petition counted the delayed bud break among the islands’ advantages for grapes.",
+   "summer": "Afternoons near 27 °C and nights near 17 °C, with July a degree warmer and about 22 nights a year above 20 °C as the warm lake holds the night air up. June is the wettest month, at about 100 mm.",
+   "autumn": "The lake gives its heat back slowly: September afternoons still average about 24 °C and October about 17 °C. First frost comes late, which is why neighboring Isle St. George was credited with Ohio’s longest frost-free period."
+  },
+  "travelerFit": "Visitors come by ferry from Catawba Island, Port Clinton, Sandusky or Kelleys Island for the Perry memorial and its War of 1812 story, wineries and caves, harbor nightlife, boating and walleye fishing; the tourist season runs roughly April to October.",
+  "residentFit": "It suits people who want a small walkable community and long warm lake summers, and who accept winter travel by small plane, one grocery store, no hospital, and wells drawn from karst rock.",
+  "texture": "The lake that lengthens the season also sets the limits. Summer brings crowds and noise to a village of 154 people (2020); in winter the island’s only bank opens one day a week and supplies come in by plane. Groundwater moves through fractured dolomite, and in 2004 about 1,450 residents and visitors fell ill after it was contaminated."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid estimate, not checked against a temperature station; no long-record station lies within 15 km and 100 m of elevation.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA 1981–2010 normals for the Put-in-Bay station (USC00336882), as tabulated on Wikipedia",
+    "kind": "noaa",
+    "note": "Annual precipitation 843 mm; snowfall about 51 cm; record low −28 °C (the table mixes NOAA normals with Weatherbase records).",
+    "url": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Ohio",
+    "kind": "usda",
+    "note": "The Lake Erie islands are shaded 7a; the Ottawa County mainland near Port Clinton is mostly 6b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/OH300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Isle St. George AVA (1981 petition and 1982 ATF rule)",
+    "kind": "other",
+    "note": "206-day frost-free period on North Bass Island, the longest in Ohio; shallow sandy and silty loams with bedrock 51–76 cm down.",
+    "url": "https://en.wikipedia.org/wiki/Isle_St._George_AVA"
+   },
+   {
+    "label": "Wikipedia — Lake Erie AVA (citing Visher, Climatic Atlas of the United States, 1954)",
+    "kind": "other",
+    "note": "The Great Lakes add about 30–40 days to the frost-free season on their southern and eastern sides.",
+    "url": "https://en.wikipedia.org/wiki/Lake_Erie_AVA"
+   },
+   {
+    "label": "Wikipedia — Lake Erie",
+    "kind": "other",
+    "note": "Shallowest and warmest Great Lake, first to freeze; western basin depths average 7.6–9.1 m; mean elevation 174 m.",
+    "url": "https://en.wikipedia.org/wiki/Lake_Erie"
+   },
+   {
+    "label": "NWS Cleveland — Lake Erie high water, May 2019",
+    "kind": "noaa",
+    "note": "May 2019 average about 8 cm above the 1986 record; seiches on the western basin; Toledo minor flooding at about 1.8 m above low water datum.",
+    "url": "https://www.weather.gov/cle/event_20190511_Lake_HighWater"
+   },
+   {
+    "label": "NWS Cleveland — Severe storms of 24–25 August 2023 (storm reports)",
+    "kind": "noaa",
+    "note": "Several large trees blown down blocking roads on Put-in-Bay.",
+    "url": "https://www.weather.gov/cle/event_20230824_severe"
+   },
+   {
+    "label": "NWS Cleveland — Port Clinton tornado, 10 November 2002",
+    "kind": "noaa",
+    "note": "F2 tornado through Port Clinton dissipated on Catawba Island after a 16 km damage path.",
+    "url": "https://www.weather.gov/cle/event_20021002_tornado_outbreak_portclinton"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Ohio (EPA 430-F-16-037, 2016)",
+    "kind": "epa",
+    "note": "Great Lakes ice forming later or melting sooner; lakes to warm 1.7–3.9 °C in 70 years; 5–15 more days above 35 °C; more algal blooms.",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-oh.pdf"
+   },
+   {
+    "label": "NPS — Perry’s Victory: Directions & Transportation",
+    "kind": "other",
+    "note": "Ferries from Port Clinton, Sandusky, Catawba Island, Kelleys and Middle Bass; year-round flights from Port Clinton.",
+    "url": "https://www.nps.gov/pevi/planyourvisit/directions.htm"
+   },
+   {
+    "label": "NPS — Perry’s Victory: Operating Hours & Seasons",
+    "kind": "other",
+    "note": "Observation deck closed for the 2026 and 2027 seasons for the Upper Plaza rehabilitation.",
+    "url": "https://www.nps.gov/pevi/planyourvisit/hours.htm"
+   },
+   {
+    "label": "NPS — Lake Erie Islands (view from the memorial)",
+    "kind": "other",
+    "url": "https://www.nps.gov/pevi/planyourvisit/lake_erie_islands.htm"
+   },
+   {
+    "label": "Wikipedia — Perry’s Victory and International Peace Memorial",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Perry%27s_Victory_and_International_Peace_Memorial"
+   },
+   {
+    "label": "Wikipedia — Gibraltar Island (Stone Laboratory)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gibraltar_Island"
+   },
+   {
+    "label": "Wikipedia — Crystal Cave (Ohio)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crystal_Cave_(Ohio)"
+   },
+   {
+    "label": "Fong et al., Environmental Health Perspectives 2007 — groundwater contamination and the 2004 South Bass Island outbreak",
+    "kind": "academic",
+    "note": "Read through search-result abstracts, not the full paper.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1892145"
+   },
+   {
+    "label": "Wikimedia Commons — Perry’s Monument & Put-in-Bay (James St. John, CC BY 2.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Perry%27s_Monument_%26_Put-in-Bay_(South_Bass_Island,_Lake_Erie,_Ohio,_USA)_(48627794541).jpg"
+   },
+   {
+    "label": "Wikipedia — South Bass Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Bass_Island"
+   },
+   {
+    "label": "Wikipedia — Put-in-Bay Township",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Put-in-Bay_Township,_Ottawa_County,_Ohio"
+   },
+   {
+    "label": "Wikipedia — Port Clinton, Ohio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Clinton,_Ohio"
+   },
+   {
+    "label": "Wikipedia — Kelleys Island, Ohio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kelleys_Island,_Ohio"
+   },
+   {
+    "label": "Wikipedia — Middle Bass Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Middle_Bass_Island"
+   },
+   {
+    "label": "Wikipedia — Middle Bass, Ohio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Middle_Bass,_Ohio"
+   },
+   {
+    "label": "Wikipedia — Isle St. George, Ohio",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Isle_St._George,_Ohio"
+   },
+   {
+    "label": "Wikipedia — Put-in-Bay Dolomite",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Put-in-Bay_Dolomite"
+   },
+   {
+    "label": "Janssens, The Bass Islands Formation in its Type Region (Ohio Journal of Science)",
+    "kind": "academic",
+    "url": "https://kb.osu.edu/items/1f43c34e-dc8d-59a6-95f4-c39ed5932fd3"
+   },
+   {
+    "label": "NPS — Perry’s Victory: Nearby Attractions",
+    "kind": "other",
+    "url": "https://www.nps.gov/pevi/planyourvisit/nearbyattractions.htm"
+   },
+   {
+    "label": "USDA NRCS — Official Series Description: Castalia (read through search results)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CASTALIA.html"
+   },
+   {
+    "label": "Ohioline HYG-1422 — Growing Blueberries in the Home Garden (read through search results)",
+    "kind": "academic",
+    "url": "https://ohioline.osu.edu/factsheet/HYG-1422"
+   },
+   {
+    "label": "Ohio Wine Hall of Fame — Lou Heineman (read through search results)",
+    "kind": "other",
+    "url": "https://www.ohiowines.org/hall-of-fame/lou-heineman"
+   },
+   {
+    "label": "Toledo Blade — Toledo air quality hits “very unhealthy” (29 June 2023; read through search results)",
+    "kind": "other",
+    "url": "https://toledoblade.com/local/environment/2023/06/29/toledo-air-quality-hits-very-unhealthy-ranks-among-worst-in-u-s"
+   },
+   {
+    "label": "Cleveland 19 — Port Clinton declares state of emergency over Lake Erie flooding (May 2019; read through search results)",
+    "kind": "other",
+    "url": "https://www.cleveland19.com/2019/05/16/port-clinton-mayor-declares-state-emergency-due-flooding-high-water-levels-lake-erie/"
+   },
+   {
+    "label": "PlantMaps — Put-in-Bay climate data (read through search results)",
+    "kind": "other",
+    "url": "https://plantmaps.com/en/clim/f/us/ohio/put-in-bay/climate-data"
+   },
+   {
+    "label": "Ideastream — Tourists leave and islanders take over as winter arrives at Put-in-Bay (2016; read through search results)",
+    "kind": "other",
+    "url": "https://ideastream.org/news/environment-energy/2016-12-15/tourists-leave-and-islanders-take-over-as-winter-arrives-at-put-in-bay"
+   }
+  ],
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a temperature station: none with a long record lies within 15 km and 100 m of elevation, and the grid cell is 1 m above the site. The old Put-in-Bay station’s 1981–2010 normals, as tabulated on Wikipedia, gave 843 mm of precipitation a year against the grid’s 906 mm for 1996–2025; the periods differ. The long frost-free season is documented for Isle St. George by the 1982 federal rule; its size at Put-in-Bay is inferred from the grid. The soil pH range, risk levels and scores are editorial.",
+  "climateChange": {
+   "outlook2050": "EPA expects Ohio’s springs to get wetter, severe rainstorms to intensify and summer droughts to become more severe, while Great Lakes ice forms later or melts sooner. Less ice should let the open lake soften more of each winter, but warmer water also tends to bring more algal blooms.",
+   "outlook2100": "EPA expects the Great Lakes to warm by a further 1.7–3.9 °C within 70 years and Ohio to gain 5–15 days a year above 35 °C. Open water should keep blunting the hottest afternoons on the island, while warm nights, algal blooms and swings in lake level are likely to matter more.",
+   "keyShifts": [
+    {
+     "variable": "Great Lakes ice cover",
+     "direction": "down",
+     "note": "Ice is forming later or melting sooner (EPA)."
+    },
+    {
+     "variable": "Heavy rainfall",
+     "direction": "up",
+     "note": "Rain on the four wettest days of the year has risen about 35% across the Midwest in the last half century (EPA)."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "EPA: 5–15 more a year in Ohio within 70 years."
+    },
+    {
+     "variable": "Algal blooms",
+     "direction": "up",
+     "note": "Warmer water tends to cause more algal blooms in Lake Erie (EPA)."
+    },
+    {
+     "variable": "Frost-free season",
+     "direction": "up",
+     "note": "EPA expects longer frost-free growing seasons in Ohio."
+    }
+   ],
+   "resilienceNote": "Open water on every side should keep buffering both heat waves and deep cold, but an island of about 6.4 km² with private wells, no hospital and boat-dependent supply has little slack when storms, high water or contaminated groundwater arrive."
+  },
+  "deepSections": [
+   {
+    "id": "shallow-lake-long-season",
+    "title": "A shallow lake and a long season",
+    "paragraphs": [
+     "Lake Erie is the shallowest of the Great Lakes, and its western basin, where the Bass Islands sit, averages only about 8–9 m deep. Shallow water warms readily, which makes Erie the warmest of the five lakes and also the first to freeze. For a low island surrounded by that water, the lake stores heat into autumn: the federal record of the Isle St. George vineyard area, on North Bass Island about 8 km north of the village, likens the lake to a giant radiator that delays the first frost.",
+     "The 1981 petition from Meier’s Wine Cellars, accepted by the federal government in 1982, credited North Bass Island with a 206-day frost-free period, longer than anywhere else in Ohio. No temperature station checks the effect at Put-in-Bay itself, but the Daymet grid gives the village about 202 frost-free days and an average coldest night near −19 °C, and the 2023 USDA map shades the islands zone 7a while the mainland around Port Clinton is mostly 6b. Stephen Visher’s 1954 climatic atlas, cited in the record of the wider Lake Erie viticultural area, credits the Great Lakes with adding about 30 to 40 days to the frost-free season on their southern and eastern sides.",
+     "The effect weakens once the lake freezes over, because ice cuts the water off from the air. EPA notes that in a typical year nearly the entire surface of Lake Erie freezes, especially at the western end, and that Great Lakes ice is now forming later or melting sooner. Less ice would leave the open lake working on more of the winter, though the island’s record low of −28 °C at the old station shows that hard cold still reaches it."
+    ]
+   },
+   {
+    "id": "caves-wells-groundwater",
+    "title": "Caves, wells and fragile groundwater",
+    "paragraphs": [
+     "The Bass Islands are the type region of the Upper Silurian Bass Islands Formation, and the dolomite beneath Put-in-Bay is riddled with solution openings. In 1897, digging a well beneath his winery, Gustav Heineman broke into a cavity about 9 m down lined with celestine crystals up to about 1 m wide. Much of the mineral was mined for red fireworks before he turned the cave into the attraction now called Crystal Cave, and its tours helped the winery survive Prohibition.",
+     "The same openings carry water quickly from the surface to the wells. Between July and September 2004 about 1,450 residents and visitors fell ill in a waterborne outbreak; investigators linked it to wastewater and septic effluent reaching the karst aquifers, which have thin or absent soil cover, after extreme rain from May to July. The village system draws treated water from Lake Erie, but many businesses and most residents then used untreated water from their own wells."
+    ]
+   },
+   {
+    "id": "high-water-and-seiches",
+    "title": "High water, seiches and the shoreline",
+    "paragraphs": [
+     "Lake Erie’s level moves on several clocks. It is usually lowest in January and February and highest in June or July, and over wet years it can climb to records: in May 2019 its monthly average stood about 8 cm higher than the previous record, set in May 1986. That spring, rain and strong winds flooded the grounds of the Perry memorial and halted ferry service to the islands, and Port Clinton declared a state of emergency.",
+     "Wind adds a faster surge. Sustained east or northeast winds push water toward the shallow western end of the lake, a seiche, and in an extreme case the water at one end can stand more than 3 m higher than at the other, between Toledo and Buffalo. The National Weather Service watches the Toledo gauge: minor flooding usually begins when it reads about 1.8 m above low water datum. The memorial’s aging sea wall was rebuilt between 2022 and 2024."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Put-in-Bay feels different because of the water around it. Lake Erie is the warmest of the Great Lakes because it is the shallowest, and on a low island with no land upwind, the heat the lake stores through summer reaches every vineyard and yard into autumn. Neighboring Isle St. George was credited in 1982 with a 206-day frost-free period, the longest in Ohio, and the grid estimate gives Put-in-Bay about 202 days. The same lake sets the island’s rhythm: busy with boats and ferries from spring to autumn, reached by small plane when winter closes in.",
+  "history": [
+   "The first known users of the island were Native peoples including the Odawa (Ottawa), Miami, Shawnee, Seneca, Iroquois and Erie, for whom it gave shelter on crossings of Lake Erie; remains have been found where ground was plowed. The Erie, who gave the lake its name, were absorbed by the Iroquois Confederacy during the Beaver Wars of 1651–1657. The first known white resident, Alexander Ewen, had about 1,000 hogs roaming the island in 1810, and on 16 August 1813 Oliver Hazard Perry brought his squadron into the bay, sailing out on 10 September to win the Battle of Lake Erie.",
+   "Grapes built the island economy. In the late nineteenth century the Bass Islands were known as the wine islands; John Brown Jr., son of the abolitionist, grew grapes here for the Chicago market from 1862 until his death in 1895, and Gustav Heineman, who came from Baden-Baden in 1887, established the winery that still operates. Tourism followed: the 625-room Hotel Victory, one of the world’s largest hotels, opened in 1892 and burned on 14 August 1919.",
+   "The village was incorporated in 1877 and counted 154 people in 2020; the whole township, which takes in the other Bass Islands, had 813. A single school teaches kindergarten to grade 12 for South, Middle and North Bass, its pupils arriving by plane, boat or ATV across the ice depending on the season. The island has one grocery store, a post office and no hospital; its emergency service can call a Life Flight helicopter to reach mainland hospitals."
+  ],
+  "deepTitle": "Column and cellars",
+  "deep": [
+   "Perry’s Victory and International Peace Memorial, a Doric column 107 m high faced with pink granite, was built by a multi-state commission from 1912 to 1915 and dedicated on 31 July 1931. Three British and three American officers killed in the battle lie beneath its rotunda floor. It became a national monument in 1936 and took its present name in 1972; it drew 124,327 visitors in 2025.",
+   "Keeping a granite column sound on a lake island takes work. In June 2006 a piece of granite weighing about 230 kg fell about 96 m from the observation deck to the plaza; the memorial closed again from 2009 to 2012 for repairs, and the observation deck is closed through the 2026 and 2027 seasons for the Upper Plaza rehabilitation.",
+   "Just offshore in the harbor, on 2.6 ha Gibraltar Island, Ohio State University’s Stone Laboratory was dedicated on 22 June 1929, making it the oldest freshwater field station in the United States. Julius Stone, an Ohio State trustee, acquired the island from Jay Cooke’s descendants in 1925; Cooke’s 1865 Victorian-Gothic mansion, Cooke Castle, still stands. The lab is one of the places where scientists study the lake’s condition.",
+   "Wine left its largest monument on Middle Bass Island, about 3 km north. Its Golden Eagle Winery was reputed by 1875 to be the largest wine producer in the United States, and the Lonz family ran it from 1884 until 1968. A terrace collapse there on 1 July 2000 killed one person and injured dozens; the state bought the winery and established Middle Bass Island State Park in 2001."
+  ]
+ },
+ "hero": {
+  "file": "Perry's_Monument_&_Put-in-Bay_(South_Bass_Island,_Lake_Erie,_Ohio,_USA)_(48627794541).jpg",
+  "alt": "Perry’s Monument and the village of Put-in-Bay on South Bass Island, Lake Erie, Ohio, photographed in June 2007"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.koppen",
+    "claim": "Dfa: coldest month mean about −3.0 °C (below 0 °C), warmest about 23.2 °C (≥22 °C), rain every month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 0.6, low −6.5; Jul high 28.1, low 18.2; driest month Feb 51.9 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Put-in-Bay is classified Dfa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+    "quote": "Put-in-Bay has a hot-summer humid continental climate (Köppen: Dfa) with warm to hot summers and cold winters.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 2 °C, nights near −5 °C; January coldest; snow on the ground about 50 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 2.2, meanLowC −5; Jan high 0.6 low −6.5; snowpackDays 50.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Summer afternoons near 27 °C, nights near 17 °C; July a degree warmer; about 22 nights above 20 °C; June wettest at about 100 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 27, meanLowC 17.2; Jul 28.1/18.2; nightsAbove20C 21.8; Jun 97.7 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April about 14/4 °C, May about 21/10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Apr high 14.3 low 3.9; May high 20.5 low 10.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September afternoons about 24 °C, October about 17 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep high 23.8; Oct high 17.0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "About 202 frost-free days; coldest night of an average year about −19 °C; about 1,700 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 202; coldestNightOfAnAverageYearC −18.7; growingDegreeDaysBase10C 1715",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Wettest five days about 80 mm; longest dry spell about 17 days; almost no days above 35 °C; monthly rain about 50–100 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest5DayMm 81.3; longestDrySpellDays 17.2; daysAbove35C 0.1; monthly precip 51.9–97.7 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Put-in-Bay elevation 178 m (GNIS), coordinates 41.653, −82.817",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+    "quote": "Elevation[3] 584 ft (178 m) … 41.65306°N 82.81722°W",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Village incorporated 1877; 154 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+    "quote": "Incorporated 1877 … The population was 154 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Station 1981–2010 normals: 19.9 in (about 51 cm) snowfall; 843 mm precipitation; record low −28 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+    "quote": "Average snowfall inches (cm) … 19.9 (51) … 33.19 (843) … Record low −19 (−28)",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "In 2010 the village had 263 housing units for 138 people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+    "quote": "As of the census of 2010, there were 138 people … There were 263 housing units",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "One K–12 school for South, Middle and North Bass; pupils by plane, boat or ATV; bank one day a week in winter",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+    "quote": "single school that is used for grades kindergarten through 12 … arrive by plane, boat, or ATV across the frozen lake",
+    "via": "page"
+   },
+   {
+    "field": "place.whoMightNot",
+    "claim": "No hospital; Life Flight helicopter; one grocery store",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+    "quote": "The island does not have a hospital, but does have an Emergency Medical Service that can use a Life Flight helicopter",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Native peoples used the island for shelter on crossings; Ewen’s 1,000 hogs in 1810; Perry arrived 16 August 1813",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+    "quote": "Ottawas, Miamis, Shawnee, Senecas, Iroquois, and the Eries. The island provided shelter during crossings of Lake Erie.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "John Brown Jr. grew grapes for the Chicago market 1862–1895; Hotel Victory 625 rooms opened 1892, burned 14 August 1919",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+    "quote": "Hotel Victory, opened its 625 rooms to the public in 1892 … on August 14, 1919, the giant hotel burned",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Tourist season runs roughly April to October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+    "quote": "The tourist season runs roughly between April and October.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "South Bass Island about 6.0 km long and 2.4 km wide, 642.8 ha; Put-in-Bay the only incorporated community",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Bass_Island",
+    "quote": "Approximately 3.7 miles (6.0 km) long and 1.5 miles (2.4 km) wide and comprises 1,588.3 acres (642.8 hectares)",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Lake Erie mean elevation 174 m; western basin depths average 7.6–9.1 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Erie",
+    "quote": "western basin where depths average only 25 to 30 feet (7.6 to 9.1 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Lake Erie is the shallowest and warmest Great Lake and the first to freeze",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Erie",
+    "quote": "Because Erie is the shallowest, it is also the warmest of the Great Lakes … it is the first to freeze",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Lake’s warming effect is reduced once it freezes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Erie",
+    "quote": "The effects of the warmer lake water is reduced when the lake freezes over.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Lake Erie lowest in January–February, highest June or July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Erie",
+    "quote": "Generally, the lowest levels are in January and February and the highest in June or July",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Erie absorbed by the Iroquois Confederacy 1651–1657 in the Beaver Wars",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Erie",
+    "quote": "assimilated by their hostile eastern neighbors, the Iroquois Confederacy, between 1651 and 1657 during the Beaver Wars.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Leamington area known as Canada’s tomato capital from the lake’s microclimate",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Erie",
+    "quote": "particularly in the area around Leamington, is known as Canada’s “tomato capital”.",
+    "via": "page"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Isle St. George credited with a 206-day frost-free period, the longest in Ohio",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Isle_St._George_AVA",
+    "quote": "Isle St. George has a frost-free period of 206 days, longer than any other area in the State of Ohio.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Isle St. George is Ohio’s first wine appellation (20 August 1982); grape growing the main occupation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Isle_St._George_AVA",
+    "quote": "established as the nation’s eighteenth and Ohio’s initial wine appellation on August 20, 1982",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "North Bass vineyard soils shallow sandy and silty loams, bedrock 51–76 cm down (1979 survey)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Isle_St._George_AVA",
+    "quote": "limestone bedrock is in some areas only 20 to 30 inches (510 to 760 mm) deep",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Delayed spring bud break helps nurture the island’s grapes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Isle_St._George_AVA",
+    "quote": "the delayed spring “bud break” all help nurture along the island’s 350 acres of grapes",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Catawba, Delaware, Pinot noir and Riesling most important on Isle St. George",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Isle_St._George_AVA",
+    "quote": "Catawba, Delaware, Gewürztraminer, Pinot noir, and Riesling are the most important in Isle St. George",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Lake Erie acts as a giant radiator that delays first frost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Isle_St._George_AVA",
+    "quote": "The “lake effect” causes Lake Erie to act as a giant radiator.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Visher: Great Lakes add 30–40 frost-free days on their eastern and southern sides",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Erie_AVA",
+    "quote": "They increase the average length of the frost-free season about 30 to 40 days on their eastern and southern sides.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Cold lake water cools adjacent land in early spring",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Erie_AVA",
+    "quote": "In the early spring, the accumulated ice and the very cold water of the Lake serve to cool the climate of the adjacent land",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "107 m Doric column on an isthmus, built 1912–1915, dedicated 31 July 1931",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Perry%27s_Victory_and_International_Peace_Memorial",
+    "quote": "It was constructed … by a multi-state commission from 1912 to 1915 … The official dedication was celebrated on July 31, 1931.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Three British and three American officers interred; national monument 1936, renamed 1972; 124,327 visitors in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Perry%27s_Victory_and_International_Peace_Memorial",
+    "quote": "Visitors 124,327 (in 2025) … the remains of the six naval officers are of three Britons and three Americans",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "230 kg granite fell 96 m in June 2006; closed 2009–2012",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Perry%27s_Victory_and_International_Peace_Memorial",
+    "quote": "a 500-pound (230 kg) piece of granite broke off … falling 315 feet (96 m) … closed on September 30, 2009",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Memorial sea wall rebuilt 2022–2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Perry%27s_Victory_and_International_Peace_Memorial",
+    "quote": "The aging sea wall surrounding the monument was rebuilt between 2022–2024.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Stone Lab dedicated 22 June 1929, oldest freshwater field station in the US; Stone acquired the island in 1925; Cooke Castle 1865; island 2.6 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gibraltar_Island",
+    "quote": "Stone Lab) was dedicated on June 22, 1929, making it the oldest freshwater field station in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Heineman dug a well in 1897 and found a cavity 9 m down lined with celestine crystals up to 1 m wide; mined for fireworks; helped winery survive Prohibition",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crystal_Cave_(Ohio)",
+    "quote": "In 1897 he dug a well beneath his winery and discovered a large vug at a depth of 30 feet (9.1 m).",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Gustav Heineman came from Baden-Baden in 1887 and established a winery",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crystal_Cave_(Ohio)",
+    "quote": "In 1887, Gustav Heineman emigrated from Baden-Baden, Germany, to Put-in-Bay, Ohio, where he established a winery.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Golden Eagle Winery largest US wine producer by 1875; Lonz family 1884–1968; terrace collapse 1 July 2000; state park 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Middle_Bass_Island",
+    "quote": "Lonz Winery was purchased by the state of Ohio and Middle Bass Island State Park established in 2001.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Middle Bass about 3 km north (2.9 km at 8°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Middle_Bass,_Ohio",
+    "quote": "Coordinates: 41°40′44″N 82°48′44″W … only community on Middle Bass Island in Lake Erie",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Isle St. George about 8 km north (7.6 km at 358°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Isle_St._George,_Ohio",
+    "quote": "Coordinates: 41°43′18″N 82°49′13″W … It is the only community on North Bass Island in Lake Erie.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Kelleys Island village, Erie County, largest American island in Lake Erie, 256 (2020); 11.0 km at 120° (east-southeast)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kelleys_Island,_Ohio",
+    "quote": "Kelleys Island is a village in Erie County, Ohio, located on the largest American island in Lake Erie.",
+    "via": "page"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Port Clinton county seat at mouth of Portage River, 6,025 (2020); 19.1 km at 212° (south-southwest)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Clinton,_Ohio",
+    "quote": "county seat of Ottawa County … located at the mouth of the Portage River on Lake Erie. The population was 6,025",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Township 813 people (2020); 437.2 km² total, 13.0 km² land",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay_Township,_Ottawa_County,_Ohio",
+    "quote": "The 2020 census found 813 people in the township.",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Island of Silurian dolomite; type locality of the Put-in-Bay Dolomite",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Put-in-Bay_Dolomite",
+    "quote": "It preserves fossils dating back to the Silurian period. The type locality is South Bass Island in western Lake Erie.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Bass Islands are the type region of the Upper Silurian Bass Islands Formation",
+    "verdict": "supported",
+    "sourceUrl": "https://kb.osu.edu/items/1f43c34e-dc8d-59a6-95f4-c39ed5932fd3",
+    "quote": "The Bass Islands Formation in its Type Region",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "2023 USDA map shades the Lake Erie islands 7a and the Ottawa County mainland 6b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/OH300_HS.png",
+    "quote": "Island pixels (188,222,135) match the light 7a swatch (171,214,105); mainland (134,197,107) matches 6b (120,199,86)",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Put-in-Bay is in USDA zone 7a (was 6b in 2012)",
+    "verdict": "supported",
+    "sourceUrl": "https://plantmaps.com/en/clim/f/us/ohio/put-in-bay/climate-data",
+    "quote": "Put-in-Bay in USDA Plant Hardiness Zone 7a",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "View from the memorial: Middle and North Bass north, Kelleys southeast, Catawba Point and Marblehead south; Green Island off the western tip, best walleye fishing; wine islands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pevi/planyourvisit/lake_erie_islands.htm",
+    "quote": "Kelleys Island to the southeast … Green Island … the scene of some of the best walleye fishing on the Great Lakes.",
+    "via": "page"
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "Ferries from Port Clinton, Sandusky, Kelleys, Catawba and Middle Bass (Sonny-S); year-round flights from Port Clinton",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pevi/planyourvisit/directions.htm",
+    "quote": "Griffing Island Flying Service: Year round transit to Put-in-Bay and all of the Lake Erie Islands from Port Clinton.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "15-minute film; observation deck closed for the 2026 and 2027 seasons",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pevi/planyourvisit/hours.htm",
+    "quote": "The Observation Deck is not accessible for the 2026 and 2027 seasons due to the Upper Plaza Rehabilitation.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "South Bass Island State Park 33 acres (about 13 ha) with campground; Hotel Victory remnants remain",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pevi/planyourvisit/nearbyattractions.htm",
+    "quote": "South Bass Island State Park has 33 acres on the west side of South Bass Island.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Lighthouse is the only university-owned lighthouse in the US; summer tours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pevi/planyourvisit/nearbyattractions.htm",
+    "quote": "The South Bass Island Lighthouse … is the only university-owned lighthouse in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "May 2019 average Lake Erie level 3 in (about 8 cm) above the 1986 record; east/northeast winds cause seiches on the western lakeshore",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_20190511_Lake_HighWater",
+    "quote": "Provisional data places the average May Lake Erie water level above the previous record from 1986 by 3 inches.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Toledo–Buffalo levels can differ by more than 3 m; minor flooding at Toledo at 72 in (about 1.8 m) above Low Water Datum",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_20190511_Lake_HighWater",
+    "quote": "Minor flooding usually develops when the water level at Toledo reaches 72 inches above Low Water Datum.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Several large trees blown down blocking roads on Put-in-Bay, 24 August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_20230824_severe",
+    "quote": "1125 PM Tstm Wnd Dmg … Several large trees blown down blocking roads on Put-in-Bay.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "10 November 2002 F2 tornado through Port Clinton dissipated on Catawba Island after a 10-mile path",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cle/event_20021002_tornado_outbreak_portclinton",
+    "quote": "November 10, 2002 - Port Clinton … moved northeast over Lake Erie to Catawba Island where it finally dissipated",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Four wettest days up about 35% in the Midwest; summer droughts more severe; Great Lakes warm 3–7 °F (1.7–3.9 °C); 5–15 more days above 95 °F (35 °C); more algal blooms; ice forms later",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-oh.pdf",
+    "quote": "rainfall during the four wettest days of the year has increased about 35 percent",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "In a typical year nearly the entire lake surface freezes, particularly at the western end",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-oh.pdf",
+    "quote": "ice forming on Lake Erie, particularly at the western end. In a typical year, nearly the entire surface of the lake freezes.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "About 1,450 ill July–September 2004; karst aquifers with thin soil; village uses treated lake water, most residents untreated wells",
+    "verdict": "supported",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1892145",
+    "quote": "many businesses and the majority of residents on the island use untreated groundwater pumped from wells on their premises",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "June 2023 first-ever Ohio EPA statewide air quality advisory; Toledo very unhealthy 29 June",
+    "verdict": "supported",
+    "sourceUrl": "https://toledoblade.com/local/environment/2023/06/29/toledo-air-quality-hits-very-unhealthy-ranks-among-worst-in-u-s",
+    "quote": "Toledo’s air quality entered the “very unhealthy” range on Thursday morning",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "2019: Perry memorial grounds flooded, island ferries suspended, Port Clinton state of emergency",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cleveland19.com/2019/05/16/port-clinton-mayor-declares-state-emergency-due-flooding-high-water-levels-lake-erie/",
+    "quote": "Port Clinton mayor declares state of emergency due to flooding, high-water levels in Lake Erie",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Heineman’s and other growers cultivate 50 acres (about 20 ha) of grapes on the island; Concord and Catawba main, with Ives, Delaware, Niagara",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ohiowines.org/hall-of-fame/lou-heineman",
+    "quote": "Heineman’s and other local growers cultivate 50 acres of grapes on the island",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "claim": "Ohio State fact sheet: ideal blueberry soil pH 4.0–5.2",
+    "verdict": "supported",
+    "sourceUrl": "https://ohioline.osu.edu/factsheet/HYG-1422",
+    "quote": "ideal at a soil pH between 4.0–5.2",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Castalia: moderately deep, well drained, extremely channery loam, Lake Erie Islands, bedrock about 61 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CASTALIA.html",
+    "quote": "Northern Ohio, including the Lake Erie Islands; MLRA 99 … moderately deep and well drained",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "In winter ice shuts the ferries and small planes are the link to the mainland",
+    "verdict": "supported",
+    "sourceUrl": "https://ideastream.org/news/environment-energy/2016-12-15/tourists-leave-and-islanders-take-over-as-winter-arrives-at-put-in-bay",
+    "quote": "until the cold and the ice finally shut it down too",
+    "via": "search-snippet"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY 2.0 photo by James St. John of Perry’s Monument & Put-in-Bay, taken 11 June 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perry%27s_Monument_%26_Put-in-Bay_(South_Bass_Island,_Lake_Erie,_Ohio,_USA)_(48627794541).jpg",
+    "quote": "Perry’s Monument & Put-in-Bay (South Bass Island, Lake Erie, Ohio, USA) … Creative Commons Attribution 2.0 Generic",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.storm.note",
+    "was": "on 2 October 2002 a tornado crossed Port Clinton and ended on Catawba Island",
+    "now": "on 10 November 2002 an F2 tornado crossed Port Clinton and ended on Catawba Island",
+    "why": "NWS Cleveland event page is titled “November 10, 2002 – Port Clinton” and rates the tornado F2; 2 October was wrong"
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "Ohio State advises soil pH 4.5–5.5",
+    "now": "Ohio State’s current fact sheet gives an ideal soil pH of 4.0–5.2",
+    "why": "Current Ohioline HYG-1422 gives 4.0–5.2; 4.5–5.5 came from the 1998 edition’s sulfur table"
+   },
+   {
+    "field": "place.soil.phRange",
+    "was": "[6.6, 7.8]",
+    "now": "[6.8, 8.4]",
+    "why": "The Castalia series description is reported as effervescent and moderately alkaline (USDA class 7.9–8.4); an upper bound of 7.8 understated that. Still an editor’s estimate"
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "No published pH range was found: the range given is an editor’s estimate for soils formed among limestone and dolostone fragments.",
+    "now": "No published numeric pH range was found; the series description is reported as effervescent and moderately alkaline, and the range given is an editor’s estimate for soils formed among limestone and dolostone fragments.",
+    "why": "Note aligned with the new estimate"
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "about 200,000 people visit each year",
+    "now": "it drew 124,327 visitors in 2025",
+    "why": "The memorial article’s infobox (NPS visitor statistics) gives 124,327 visitors in 2025; the round 200,000 a year in its body is older and unsourced"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "Grounds open dawn to dusk; in 2026 Stone Lab offered self-guided tours on Fridays and Saturdays from 12 June to 15 August.",
+    "now": "The only university-owned lighthouse in the United States; Ohio Sea Grant and Stone Lab open the tower for free public tours on summer science days. Check the current schedule.",
+    "why": "Dawn-to-dusk hours and the Friday–Saturday 12 June–15 August pattern could not be confirmed; NPS confirms summer tours and the university ownership"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "Ohio State’s Stone Laboratory has run guided walks past Perry’s Lookout and Cooke Castle in past summers; check the current schedule.",
+    "now": "Ohio State’s Stone Laboratory offers public guided tours of Gibraltar Island, home of Perry’s Lookout and Cooke Castle; check the current schedule.",
+    "why": "The route of the walks rested on a search snippet only; NPS confirms guided tours and Wikipedia the island’s sites"
+   },
+   {
+    "field": "experience.feel",
+    "was": "winter afternoons hover just above freezing because open water surrounds the island.",
+    "now": "winter afternoons average about 2 °C, just above freezing, while the lake stays open.",
+    "why": "Causal “because open water surrounds the island” overstated: the western basin often freezes, which ends the moderation"
+   },
+   {
+    "field": "experience.texture",
+    "was": "winter shrinks services to a grocery, a school and a bank open one day a week.",
+    "now": "in winter the island’s only bank opens one day a week and supplies come in by plane.",
+    "why": "Wikipedia says the bank is staffed one day a week in winter and supplies are flown in; it does not say services shrink to a grocery and a school"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Stephen Visher’s 1954 climatic atlas, quoted in the petition for the wider Lake Erie viticultural area,",
+    "now": "Stephen Visher’s 1954 climatic atlas, cited in the record of the wider Lake Erie viticultural area,",
+    "why": "Wikipedia’s Lake Erie AVA page cites Visher but does not show that the petition quoted him"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "the 1981 petition for the Isle St. George vineyard area, on North Bass Island about 8 km north of the village, likened the lake to a giant radiator that delays the first frost.",
+    "now": "the federal record of the Isle St. George vineyard area, on North Bass Island about 8 km north of the village, likens the lake to a giant radiator that delays the first frost.",
+    "why": "Wikipedia attributes the “giant radiator” passage to both the 1981 petition and the 1982 ATF rule; not the petition alone"
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "CoCoRaHS gauge Put-in-Bay 1.1 SSW averaged about 845 mm over 2013–2025",
+    "why": "Writer’s own computation from a host that could not be reached; no page states it"
+   },
+   {
+    "field": "profile.citations[1].note",
+    "claim": "This station has no 1991–2020 normals",
+    "why": "Not checked against any page"
+   }
+  ]
+ }
+}

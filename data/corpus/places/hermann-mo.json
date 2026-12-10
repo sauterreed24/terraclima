@@ -1,0 +1,1405 @@
+{
+ "id": "hermann-mo",
+ "group": "usa-9",
+ "place": {
+  "id": "hermann-mo",
+  "tier": "A",
+  "country": "USA",
+  "region": "Missouri",
+  "municipality": "Hermann, Gasconade County",
+  "name": "Hermann",
+  "lat": 38.6992,
+  "lon": -91.4392,
+  "elevationM": 161,
+  "reliefContext": "Hermann lies at an elevation of 161 m on the south bank of the Missouri River, where the northernmost hills of the Ozark Plateau meet the river’s floodplain; the federal rule that created the Hermann wine area draws its northern edge along the bluff line between those hills and the bottomland. Berger, on the Berger Bottom floodplain about 9 km east-southeast, is listed at an elevation of 158 m.",
+  "biome": "Oak–hickory forest on steep Ozark border hills, vineyards on the slopes, farmed Missouri River bottomland below",
+  "koppen": "Cfa / Dfa margin",
+  "archetypes": [
+   "thermal-belt",
+   "river-valley-moderation"
+  ],
+  "drivers": [
+   "cold-air-drainage",
+   "aspect-slope",
+   "river-moderation"
+  ],
+  "summaryShort": "German river town where vineyards climb the first Ozark hills above the Missouri; the slopes are said to shed frosty night air, though no local measurement confirms it.",
+  "summaryImmersive": "Hermann’s old streets climb from the Missouri River toward Stone Hill, where a winery founded in 1847 keeps its stone-lined aging cellars. Below town the river runs wide past the old boat landing; above it, rows of Norton and other hardy grapes cover the northernmost Ozark hills. German settlers founded Hermann in 1837 and sold tracts on condition that they be planted as vineyards. The federal rule that made this a viticultural area in 1983 credits its creek and river boundaries with good air drainage from the difference in elevation; that cold spring nights pool on the bottomland rather than among the vines is inferred from terrain, not measured here. A 1 km grid puts July afternoons near 31°C and nights near 20°C, January days near 5°C and nights near −6°C, with about 1,100 mm of rain a year.",
+  "whyDistinct": "The defining effect is cold air moving downhill. Hermann’s vineyards sit on loess-capped slopes between the Missouri River bottomland and the Ozark hills, and the 1983 rule creating the Hermann viticultural area chose its side boundaries for the air drainage their elevation differences give, reporting temperature differences of as much as about 14 °C outside the area in early spring and winter. Berger and the other bottomland settlements sit on the flat floodplain where that cold air is expected to collect. This entry’s 1 km grid cannot separate slope from bottom, so the mechanism is described from the rule and the terrain, not from a local measurement.",
+  "climate": {
+   "tempHighC": [
+    4.5,
+    7.5,
+    13.7,
+    19.8,
+    24.6,
+    29.3,
+    31.3,
+    30.6,
+    27.2,
+    20.4,
+    13.3,
+    7
+   ],
+   "tempLowC": [
+    -6,
+    -4.3,
+    1.1,
+    6.6,
+    12.5,
+    17.5,
+    19.8,
+    18.7,
+    14,
+    7.5,
+    1.5,
+    -3.4
+   ],
+   "precipMm": [
+    63,
+    59.1,
+    89.2,
+    115.6,
+    124.3,
+    118.7,
+    117.6,
+    103.1,
+    78.7,
+    90.9,
+    80.3,
+    58
+   ],
+   "annualPrecipMm": 1098.5,
+   "frostFreeDays": 194,
+   "gdd10": 2261,
+   "hardinessZone": "6b",
+   "diurnalSummerC": 11.7,
+   "diurnalWinterC": 10.9
+  },
+  "soil": {
+   "texture": "Silt loam formed in loess on ridgetops and upper slopes (Menfro series, a series-level description rather than a parcel survey)",
+   "drainage": "good",
+   "phRange": [
+    5.6,
+    7.3
+   ],
+   "waterHolding": "high",
+   "notes": "The 1983 federal rule for the Hermann viticultural area names the Menfro, Crider and Minnith series inside its boundary and the Union, Marion and Bucklick series beyond it; those facts and the official Menfro description were read as search results, not opened. Menfro, Missouri’s state soil, is deep, well drained and moderately permeable, formed in loess about 1.8–6.1 m thick on ridgetops, backslopes and benches near the Missouri and Mississippi rivers. The pH range is the official description’s reaction class for the upper part, moderately acid to neutral (about 5.6–7.3), and some lower horizons reach slightly alkaline; the typical pedon also lists strongly acid subsurface layers, so the range is an upper-profile guide, not a parcel measurement. The high water-holding rating is an editor’s estimate from the deep silt loam texture, not a published figure. The floodplain below town is alluvium, described as up to about 9 m deep."
+  },
+  "growability": {
+   "score": 70,
+   "hardinessZone": "6b",
+   "growsWell": [
+    "Norton grapes",
+    "Vidal blanc grapes",
+    "Seyval blanc grapes",
+    "Traminette grapes",
+    "Vignoles grapes",
+    "Concord and Catawba grapes"
+   ],
+   "tricky": [
+    "Chambourcin grapes (late ripening; heavy bud loss in the 2022–23 freezes)",
+    "Chardonel grapes (same freeze damage)",
+    "European wine grapes (Vitis vinifera), which lack the hardiness for consistent crops in Missouri",
+    "Peaches (bloom-time frost)",
+    "Highbush blueberries (need soil pH near 4.7–5.2)"
+   ],
+   "orchard": "Grapes are the proven crop here, and French-American hybrids and native types such as Norton are the reliable ones. Missouri State’s home fruit guide names peaches among the crops most sensitive to spring frost and stresses good air drainage for them, which is the logic of the slopes. Its grape hardiness guide says European vinifera vines lack the hardiness for consistent crops in Missouri.",
+   "homeGarden": "About 194 frost-free days and roughly 2,260 growing degree days (base 10°C) on the grid suit warm-season vegetables. A soil test before planting is sensible: blueberries, for one, need far more acid soil (about pH 4.7–5.2, Missouri State) than the loess slopes usually give."
+  },
+  "risks": {
+   "wildfire": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Humid hardwood and farm country with rain in every month; no large wildfire near Hermann was found in the sources consulted."
+   },
+   "flood": {
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Applies to the riverfront and bottomland, not the hillside vineyards. The Missouri at Hermann set its record crest, a gauge reading of about 11.3 m, on 31 July 1993, and reached about 10.2 m on 7 June 2019, its eighth-highest crest (NWS). Flood stage at the Hermann gauge is about 6.4 m, and the NWS impact list for the gauge includes closure of Route 100 in Hermann between Route 19 and Washington Street. EPA expects floods in Missouri to become more frequent."
+   },
+   "drought": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Rain falls in every month (about 1,100 mm a year), but EPA expects Missouri’s summer droughts to become more severe, and the 2012–2013 drought threatened municipal and industrial water users along the Missouri River."
+   },
+   "extremeHeat": {
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The grid averages about 8 days a year above 35°C and about 38 nights above 20°C, with humid air. EPA expects Missouri to have more than 25 days a year above 35°C about seventy years after 2016, against 5–15 today."
+   },
+   "extremeCold": {
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −19°C on the grid (zone 6b). Cold still costs crops: after a killing frost on 22–23 October 2022 and the winter that followed, Chambourcin canes sampled in Gasconade County in January 2023 had 63% of primary buds dead."
+   },
+   "smoke": {
+    "level": "low",
+    "trend": "stable",
+    "note": "No recurring local smoke source was found in the sources consulted."
+   },
+   "storm": {
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Missouri averages about 50 tornadoes a year, and EPA notes that scientists do not yet know how their frequency and severity will change; spring and summer bring about 60% of the year’s rain."
+   },
+   "landslide": {
+    "level": "low",
+    "trend": "stable",
+    "note": "Steep bluffs and hillside lots, but no slide events were found in the sources consulted."
+   },
+   "coastal": {
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inland, far from any coast."
+   }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Berger Bottom (Missouri River floodplain)",
+    "note": "Berger lies about 9 km east-southeast on the Berger Bottom floodplain, listed at an elevation of 158 m. The 1983 rule drew the wine area’s northern edge along the bluff line, leaving the bottomland outside. By inference from the terrain, this flat ground is where cold spring nights settle; no local measurement of the difference was found."
+   },
+   {
+    "placeId": "eminence-mo",
+    "label": "Eminence (Ozark karst hollows)",
+    "note": "About 172 km south, deep in the Ozarks, microclimates come from spring-fed rivers and narrow hollows rather than a broad river and loess slopes. Its grid frost-free season, about 191 days, is close to Hermann’s 194."
+   },
+   {
+    "placeId": "madison-in",
+    "label": "Madison, IN (Ohio River bluffs)",
+    "note": "About 524 km east, another nineteenth-century river town under bluffs, on the Ohio. Both sit on the Cfa / Dfa boundary, but Madison’s story is canyons and waterfalls where Hermann’s is vineyards on loess."
+   }
+  ],
+  "scores": {
+   "hiddenGem": 58,
+   "microclimateUniqueness": 60,
+   "comfort": 58,
+   "resilience": 56,
+   "growability": 70,
+   "tradeoff": 42
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Hermann",
+    "role": "hub",
+    "population": "2,185 (2020)",
+    "note": "Seat of Gasconade County since 1842 and commercial centre of the Hermann wine area."
+   },
+   {
+    "name": "McKittrick",
+    "role": "village",
+    "population": "77 (2020)",
+    "note": "Small city about 4 km north, across the Missouri River, where the Katy Trail passes; Route 19 links it to Hermann."
+   },
+   {
+    "name": "Berger",
+    "role": "village",
+    "population": "256 (2020)",
+    "note": "Small city about 9 km east-southeast on the Berger Bottom floodplain; its post office dates from 1856."
+   },
+   {
+    "name": "Gasconade",
+    "role": "village",
+    "population": "172 (2020)",
+    "note": "About 11 km west-southwest at the mouth of the Gasconade River; the county’s original seat, platted in 1857."
+   },
+   {
+    "name": "New Haven",
+    "role": "town",
+    "population": "2,414 (2020)",
+    "note": "About 22 km east-southeast in Franklin County, above the Missouri River valley; platted as Miller’s Landing in 1855."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Tour the Stone Hill Winery cellars",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Missouri’s largest winery, founded in 1847; its stone-lined aging cellars belong to the Old Stone Hill Historic District, listed on the National Register in 1969."
+   },
+   {
+    "label": "Visit Deutschheim State Historic Site",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Houses, a barn and a winery built by German immigrants in the mid-1800s, with grapes in one of the original vineyards; owned by the state since 1978."
+   },
+   {
+    "label": "Ride the Katy Trail from McKittrick",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "The rail trail crosses McKittrick, across the river from Hermann; the state park runs about 390 km, largely along the north bank of the Missouri."
+   },
+   {
+    "label": "Maifest and Oktoberfest",
+    "kind": "seasonal",
+    "season": "May and October",
+    "note": "Maifest falls on the third weekend of May; Oktoberfest runs the first four weekends of October."
+   },
+   {
+    "label": "Walk the Hermann Historic District",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A National Register district; the Concert Hall and Barrel Tavern on East 1st Street dates from 1878."
+   },
+   {
+    "label": "Taste at Adam Puchta Winery",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "South of town off Route 100, under the same family’s ownership since 1855."
+   }
+  ],
+  "liveSignals": {
+   "costPressure": 36,
+   "accessFriction": 50,
+   "note": "The 2020 census counted 1,139 housing units in Hermann, 14.6% of them vacant, with a rental vacancy rate of 13.4%; the town has an Amtrak stop and is reached by Routes 19 and 100, with the Christopher S. Bond Bridge carrying Route 19 over the Missouri.",
+   "sources": [
+    {
+     "label": "Wikipedia — Hermann, Missouri (2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Hermann,_Missouri"
+    },
+    {
+     "label": "Wikipedia — Hermann station (Missouri)",
+     "url": "https://en.wikipedia.org/wiki/Hermann_station_(Missouri)"
+    },
+    {
+     "label": "Wikipedia — Hermann Bridge (Route 19 crossing)",
+     "url": "https://en.wikipedia.org/wiki/Hermann_Bridge"
+    }
+   ]
+  },
+  "relocationFit": [
+   "wine-country retirees",
+   "historic-house restorers",
+   "home vineyard growers",
+   "small-town remote workers"
+  ],
+  "travelFit": [
+   "winery weekends",
+   "German heritage",
+   "Katy Trail cycling",
+   "autumn festivals"
+  ],
+  "whoWouldLove": "People who want a walkable historic river town with working vineyards on the hills, a train to the cities, four distinct seasons and a garden that can grow grapes.",
+  "whoMightNot": "Anyone who dislikes humid summer heat, festival-weekend crowds or a small, older town (median age 49.6 in 2020), and anyone considering riverfront or bottomland property in a flood-prone valley.",
+  "confidence": "moderate"
+ },
+ "experience": {
+  "feel": "Humid river air in the valley and a dry rustle of vine leaves on the hill above: a German river town on the Missouri whose slopes, by long local practice, are where the grapes go.",
+  "seasons": {
+   "winter": "Afternoons average about 6°C and nights about −5°C from December to February, so the ground freezes most nights and thaws most days. The grid shows snow on the ground on about 35 days a year. Dormant vines face the season’s real hazard, a sudden deep cold spell.",
+   "spring": "Afternoons climb from about 14°C in March to 25°C in May, and spring brings about 330 mm of rain. Budbreak is the anxious time: growers rely on slopes that let frosty air drain to the bottomland, the reason the vineyards are on the hills.",
+   "summer": "Highs near 30°C and nights near 19°C, with humid air (relative humidity near 70% on the grid). About 8 days a year pass 35°C on the grid, and thunderstorms bring roughly 340 mm across June, July and August.",
+   "autumn": "Afternoons fall from about 27°C in September to 13°C in November as the oak–hickory hills colour. Late grapes such as Norton ripen in the shortening days, and Oktoberfest fills the first four weekends of October; in 2022 a killing frost on 22–23 October caught the late varieties."
+  },
+  "travelerFit": "A weekend town: winery cellars and tastings, a German historic district, Maifest and Oktoberfest, and the Katy Trail across the river, reachable by Amtrak.",
+  "residentFit": "Full-time life is small-town and older, with a working wine economy, an Amtrak stop and a long growing season; summers are humid and winters cold enough to test fruit buds.",
+  "texture": "The trade-off is a valley climate in two halves: the slopes that make the wine are well drained and shed cold air, while the river that made the town floods its lower streets in big years and keeps summers humid."
+ },
+ "profile": {
+  "citations": [
+   {
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Grid estimate for the town cell, not checked against a station; the grid cell is 7 m above the climate anchor."
+   },
+   {
+    "label": "USDA 2023 Plant Hardiness Zone Map — Missouri state map",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MO300_HS.png",
+    "note": "Hermann plots in zone 6b (−20.6 to −17.8°C)."
+   },
+   {
+    "label": "NWS Central Region Technical Attachment 21-02: Comparison of Two Major Floods, 1993 and 2019, on the Missouri River at Hermann",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/crh/publications/TA/TA_2102.pdf",
+    "note": "Record crest about 11.3 m on 31 July 1993; eighth-highest crest about 10.2 m on 7 June 2019; drainage above Hermann about 99% of the Missouri basin."
+   },
+   {
+    "label": "NWS St. Louis — The Great Flood of 1993",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lsx/93flood"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Missouri (2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf"
+   },
+   {
+    "label": "Wikipedia — Hermann, Missouri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hermann,_Missouri"
+   },
+   {
+    "label": "Wikipedia — Hermann AVA (citing the 1983 ATF final rule)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hermann_AVA"
+   },
+   {
+    "label": "Wikipedia — Menfro (Missouri state soil)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Menfro"
+   },
+   {
+    "label": "Wikipedia — Treaty of Fort Clark (1808)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Clark"
+   },
+   {
+    "label": "Wikimedia Commons — Stone Hill Winery and Hermann AVA.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Stone_Hill_Winery_and_Hermann_AVA.jpg"
+   },
+   {
+    "label": "Wikipedia — Stone Hill Winery",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stone_Hill_Winery"
+   },
+   {
+    "label": "Wikipedia — Missouri Rhineland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Missouri_Rhineland"
+   },
+   {
+    "label": "Wikipedia — Berger, Missouri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Berger,_Missouri"
+   },
+   {
+    "label": "Wikipedia — McKittrick, Missouri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/McKittrick,_Missouri"
+   },
+   {
+    "label": "Wikipedia — Gasconade, Missouri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gasconade,_Missouri"
+   },
+   {
+    "label": "Wikipedia — New Haven, Missouri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_Haven,_Missouri"
+   },
+   {
+    "label": "Wikipedia — Gasconade County, Missouri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gasconade_County,_Missouri"
+   },
+   {
+    "label": "Wikipedia — Hermann station (Missouri)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hermann_station_(Missouri)"
+   },
+   {
+    "label": "Wikipedia — Hermann Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hermann_Bridge"
+   },
+   {
+    "label": "Wikipedia — Katy Trail State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Katy_Trail_State_Park"
+   },
+   {
+    "label": "Wikipedia — Deutschheim State Historic Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Deutschheim_State_Historic_Site"
+   },
+   {
+    "label": "Wikipedia — Augusta AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Augusta_AVA"
+   },
+   {
+    "label": "NPS Lewis and Clark trail — The Osage",
+    "kind": "other",
+    "url": "https://www.nps.gov/jeff/learn/historyculture/osage.htm"
+   },
+   {
+    "label": "ATF 1983 final rule, Establishment of the Hermann Viticultural Area (read as search result)",
+    "kind": "other",
+    "url": "https://www.ttb.gov/media/68797/download"
+   },
+   {
+    "label": "USDA NRCS Official Series Description — Menfro (read as search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MENFRO.html"
+   },
+   {
+    "label": "University of Missouri Grape and Wine Institute — Cold-Temperature Damage to the 2023 Missouri Wine Grape Crop (read as search result)",
+    "kind": "academic",
+    "url": "https://gwi.missouri.edu/2023-coldreport"
+   },
+   {
+    "label": "Missouri State University — Cold Hardiness of Grapes (read as search result)",
+    "kind": "academic",
+    "url": "https://ag.missouristate.edu/winery/hardiness"
+   },
+   {
+    "label": "Missouri State University — Growing Fruit for Home Use (read as search result)",
+    "kind": "academic",
+    "url": "https://ag.MissouriState.edu/MtnGrv/_Files/MS18GFFHUweb.pdf"
+   },
+   {
+    "label": "Missouri State University — Growing Blueberries (read as search result)",
+    "kind": "academic",
+    "url": "https://ag.MissouriState.edu/MtnGrv/_Files/B44GrowingBlueberries.pdf"
+   },
+   {
+    "label": "Missouri River at Hermann gauge impacts, NWS data mirror (read as search result)",
+    "kind": "noaa",
+    "url": "https://www.weatherforyou.com/rivers-lakes/lyon-mo/hrnm7"
+   },
+   {
+    "label": "BikeKatyTrail — McKittrick (Route 19 to Hermann; read as search result)",
+    "kind": "other",
+    "url": "https://bikekatytrail.com/mckittrick.aspx"
+   },
+   {
+    "label": "PlantMaps — Hermann, Missouri hardiness zone (read as search result)",
+    "kind": "other",
+    "url": "https://plantmaps.com/en/clim/f/us/missouri/hermann/climate-data"
+   }
+  ],
+  "confidenceNotes": "Nothing here is measured at the site. All climate figures are the Daymet 1 km grid (1996–2025), not checked against a station because no long-record station lies within 15 km and 100 m of elevation; the grid cell is 7 m above the climate anchor. Inferred, not measured: the slope-versus-bottom air drainage, which rests on the 1983 federal rule and the terrain. Estimated: soil water holding and the parcel-level soil. Editorial: all risk levels, scores and fit tags. The rule’s boundary and soil wording, the Menfro reaction class, the cold-damage figures, the grape and fruit guides and the gauge impact list were read as search results whose pages could not be opened.",
+  "climateChange": {
+   "outlook2050": "EPA’s state summary expects Missouri to get more very hot days, wetter springs and heavier downpours, more frequent floods and more severe summer droughts. It notes that Missouri has warmed less than most of the country, and this site’s grid shows almost no change from the 1991–2020 means. No downscaled projection for Hermann was consulted.",
+   "outlook2100": "About seventy years after 2016, EPA expects more than 25 days a year above 35°C in Missouri, against 5–15 today, and greater river flows that could increase threats to riverfront communities. Treat these as regional expectations, not a forecast for this valley.",
+   "keyShifts": [
+    {
+     "variable": "Heavy rainfall and river flooding",
+     "direction": "up",
+     "note": "Rain on the four wettest days of the year has risen about 35% in the Midwest over the last half century (EPA); NWS hydrologists find average Missouri River flow at Hermann rising about 0.6% a year."
+    },
+    {
+     "variable": "Days above 35°C",
+     "direction": "up",
+     "note": "EPA: more than 25 a year in Missouri about seventy years after 2016, against 5–15 today."
+    },
+    {
+     "variable": "Summer drought severity",
+     "direction": "up",
+     "note": "Higher evaporation and lower summer rainfall are likely to reduce river flows (EPA)."
+    },
+    {
+     "variable": "Forest composition",
+     "direction": "mixed",
+     "note": "EPA expects pines to become more abundant and hickory less so in Missouri’s oak–hickory forests."
+    }
+   ],
+   "resilienceNote": "Flood exposure falls on the riverfront and the bottomland, not the hillside vineyards; the main climate risks for growers are spring and autumn freezes, summer drought and heavier downpours on steep loess slopes."
+  },
+  "deepSections": [
+   {
+    "id": "slopes-and-cold-air",
+    "title": "Why the vines are on the slopes",
+    "paragraphs": [
+     "The Hermann viticultural area, established on 18 August 1983 as the country’s 36th, takes in about 207 km² of the northern parts of Gasconade and Franklin counties. Its northern edge follows the railroad along the bluff line that separates the hills from the Missouri River bottomland. The federal rule says its western and eastern edges were drawn along creek and river valleys for the air drainage their elevation differences give, and it reports temperature differences of as much as about 14 °C outside the area in early spring and winter.",
+     "That figure is the petitioners’ finding from 1982–83, not a measurement made for this entry. The physics is ordinary: on calm, clear nights air cooled against the ground becomes denser and slides downhill, pooling on flat bottomland while the slopes above stay a few degrees milder. The 1 km grid behind this entry is too coarse to separate a vineyard slope from the floodplain beside it, so the town’s numbers describe the general valley climate and the slope effect remains inferred from terrain and the rule."
+    ]
+   },
+   {
+    "id": "river-at-hermann",
+    "title": "A gauge for the whole Missouri basin",
+    "paragraphs": [
+     "Hermann stands about 158 km upstream of the Missouri’s mouth near St. Louis, and nearly all the runoff of the basin, about 99% of its drainage area, passes the town’s gauge. That makes the gauge a reference point for the river. The record crest came on 31 July 1993, a reading of about 11.3 m with a flow of about 21,200 m³ per second, after months of record summer rainfall, some states receiving three to four times their normal amounts.",
+     "The 2019 flood came from spring rain on frozen ground and rapid snowmelt and crested at Hermann on 7 June at about 10.2 m, only the eighth-highest stage on record. NWS hydrologists comparing the two floods found average annual flow at Hermann rising by about 0.6% a year and wrote that there will be more record floods. For anyone choosing a house here, the useful question is height above the river: the riverfront and the bottomland take the water first, while the vineyards stand on the hills behind."
+    ]
+   },
+   {
+    "id": "norton-and-hard-winters",
+    "title": "Norton, Chambourcin and a hard winter",
+    "paragraphs": [
+     "Hermann’s growers plant mostly native and French-American hybrid grapes: Norton, Chambourcin, Seyval blanc, Traminette, Vidal blanc and Vignoles, with Concord and Catawba among the American types. Riesling and Cabernet Sauvignon are grown too, but Missouri State University’s grape hardiness guide says European vinifera vines lack the hardiness for consistent crops in Missouri. A Norton vine credited to the nineteenth-century grower George Husmann, estimated at about 170 years old, still bears fruit at OakGlenn Winery.",
+     "The 2022–23 season showed the limits. A University of Missouri Grape and Wine Institute report records a killing frost on 22–23 October 2022 that caught late-ripening Norton and Chambourcin, followed by cold that damaged primary buds across many varieties. Chambourcin canes sampled in Gasconade County on 19 January 2023 had 63% of their primary buds dead, and the report notes that damage also depended on vineyard site, which is the same reasoning that put the vineyards on the slopes."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Hermann sits where the Missouri River runs along the northern edge of the Ozark hills, on loess slopes that German settlers found better suited to grapes than to most crops. The 1983 federal rule that made it a viticultural area credits those slopes with air drainage that keeps the coldest spring and winter air on the bottomland below. That effect is inferred, not measured here. A 1 km grid puts January near 5°C by day and −6°C by night, July near 31°C and 20°C, with about 1,100 mm of rain a year.",
+  "history": [
+   "At the time of Lewis and Clark the Osage were the most powerful nation in the lower Midwest, according to the National Park Service. In the Treaty of Fort Clark, signed on 10 November 1808, the Great and Little Osage ceded to the United States the land east of a line running south from Fort Clark, which took in this valley. French-speaking settlers named the Gasconade River, and Gasconade County was organized in 1820.",
+   "The German Settlement Society of Philadelphia bought about 4,500 ha of land here and founded Hermann in 1837, in country promoted by Gottfried Duden’s account of his journey to the American West. The hillsides proved poor for most farming but good for grapes, so the trustees sold land on condition it be planted as vineyards, and by 1852 more than 190 ha were under vine. Around 1900 Stone Hill was among the largest wineries in the world; Prohibition closed it in 1920, its cellars grew mushrooms, and wine returned only in 1965.",
+   "The town was named for Hermann der Cherusker, the Germanic leader who defeated three Roman legions in 9 CE, and it became the county seat in 1842. German speech lasted for generations; a 2014 recording made in McKittrick captures a farmer speaking the local Hermanndeutsch. The population peaked at 2,754 in 1990 and was 2,185 in 2020, with a median age of 49.6."
+  ],
+  "deepTitle": "Wine on the Bluff",
+  "deep": [
+   "The Gasconade Bridge train disaster of 1 November 1855 happened near Hermann, the nearest town, which took in the wounded: the Leimer Hotel served as a temporary hospital. A railroad still runs along the foot of the bluffs, and the 1983 wine-area rule used it as the area’s northern boundary.",
+   "The Hermann wine area was established in August 1983 on a petition from Jim Bias of Bias Vineyards and Jim Held of Stone Hill, the second in Missouri after Augusta in 1980. Hermannhof reopened in 1974 and Adam Puchta in 1989, and a 1999 guide put about 81 ha under vine.",
+   "Across the river, the Missouri–Kansas–Texas railroad abandoned its line after floodwater from the Missouri damaged the track on 4 October 1986. The state turned the corridor into the Katy Trail, and the 1993 flood damaged about 121 km of the original trail before the St. Charles to Sedalia section opened in 1996.",
+   "Trains still stop in Hermann: it became a permanent Amtrak stop on 28 September 1991, after years when trains halted only for Maifest and Oktoberfest, and a rebuilt depot on a stone base opened on 12 September 2014. The 1930 cantilever truss bridge that carried Route 19 over the river closed on 23 July 2007, when the Christopher S. Bond Bridge opened to traffic."
+  ]
+ },
+ "hero": {
+  "file": "Stone Hill Winery and Hermann AVA.jpg",
+  "alt": "Stone Hill Winery in the lower left corner, with vineyards and the wider Hermann AVA among the Ozark hills"
+ },
+ "verification": {
+  "checkedOn": "2026-12-10",
+  "claims": [
+   {
+    "field": "place.municipality",
+    "claim": "Hermann is the seat of Gasconade County, since 1842",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "Hermann is a city in and the county seat of Gasconade County ... It has been the county seat since 1842.",
+    "via": "page"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 161 m (GNIS)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "Elevation 528 ft (161 m)",
+    "via": "page"
+   },
+   {
+    "field": "place.lat/lon",
+    "claim": "38.6992, −91.4392 match the article coordinates",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "Coordinates: 38°41′57″N 91°26′21″W / 38.69917°N 91.43917°W",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Wine area spans the northernmost hills of the Ozark Plateau",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann_AVA",
+    "quote": "The AVA expands across the northernmost hills of the Ozark Plateau",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Northern boundary follows the railroad along the bluff line separating hills from bottomland",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ttb.gov/media/68797/download",
+    "quote": "The northern boundary is the Missouri Pacific Railroad, which identifies the bluff line which separates the hills from the bottom land along the Missouri River.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Berger on the Berger Bottom floodplain at 158 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Berger,_Missouri",
+    "quote": "Elevation 518 ft (158 m) ... located on the Berger Bottom, a floodplain south of the Missouri River",
+    "via": "page"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Berger about 9 km east-southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Berger,_Missouri",
+    "quote": "38.67500; -91.33750 (9.2 km at 107° from Hermann’s coordinates)",
+    "via": "page"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Missouri forests dominated by oak and hickory",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+    "quote": "Forests cover about one-third of the state, dominated by oak and hickory trees.",
+    "via": "page"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa / Dfa margin: coldest month mean about −0.8 °C, warmest above 22 °C, rain every month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jan high 4.5, low −6 (mean −0.75); Jul high 31.3, low 19.8; driest month 58 mm",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Side boundaries chosen for air drainage; temperature differences up to 25 °F (about 14 °C) in early spring and winter",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ttb.gov/media/68797/download",
+    "quote": "provide natural boundaries which afford ideal air drainage patterns created by the difference in elevation ... temperature variances of as much as 25 degrees F.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Stone Hill Winery founded 1847, stone-lined aging cellars",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Hill_Winery",
+    "quote": "Established by German immigrants in 1847 ... barn and stone-lined aging cellars.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Trustees sold land on condition it be planted as vineyards",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missouri_Rhineland",
+    "quote": "Hermann's trustees decided to sell tracts of land with the agreement that they be planted as vineyards.",
+    "via": "page"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July 31/20 °C, January 5/−6 °C, about 1,100 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Jul high 31.3, low 19.8; Jan high 4.5, low −6; annual precipMm 1098.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Zone 6b on the USDA 2023 map",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MO300_HS.png",
+    "quote": "Map colour at Hermann matches the 6b swatch (−20.6 to −17.8 °C); grid coldest night of an average year −19 °C",
+    "via": "page"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Second source: Hermann in zone 6b (2012 map: 6a)",
+    "verdict": "supported",
+    "sourceUrl": "https://plantmaps.com/en/clim/f/us/missouri/hermann/climate-data",
+    "quote": "Hermann is located in USDA Plant Hardiness Zone 6b.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Menfro, Crider and Minnith inside the area; Union, Marion and Bucklick outside",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ttb.gov/media/68797/download",
+    "quote": "from Menfro, Crider and Minnith soils inside the area to Union, Marion and Bucklick soils outside it",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Menfro: deep, well drained, moderately permeable, loess 1.8–6.1 m thick, state soil",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Menfro",
+    "quote": "deep, well drained, moderately permeable soils formed in 6-to-20-foot (1.8 to 6.1 m) thick loess deposits ... Menfro is the state soil of Missouri",
+    "via": "page"
+   },
+   {
+    "field": "place.soil.phRange",
+    "claim": "Moderately acid to neutral in the upper part (about 5.6–7.3)",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MENFRO.html",
+    "quote": "reaction is moderately acid to neutral in the upper part and ranges to slightly alkaline in the lower part of some pedons",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Floodplain alluvium up to about 9 m deep",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann_AVA",
+    "quote": "The area is a flood plain with alluvial soil deposits up to 30 feet (9.1 m) deep.",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Norton, Seyval blanc, Traminette, Vidal blanc, Vignoles, Concord and Catawba grown in Hermann",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann_AVA",
+    "quote": "the Vitis labrusca Concord and Catawba, the Vitis aestivalis variety Norton ... Chambourcin, Seyval blanc ... Traminette, Vidal blanc, Vignoles, Chardonel",
+    "via": "page"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Chambourcin 63% and Chardonel 60% primary bud death, Gasconade County, January 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://gwi.missouri.edu/2023-coldreport",
+    "quote": "Chambourcin at 63% dead primary buds, from cane wood sampled January 19, 2023 in Gasconade County ... Chardonel showed 60%",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Vinifera lacks hardiness for consistent production in Missouri",
+    "verdict": "supported",
+    "sourceUrl": "https://ag.missouristate.edu/winery/hardiness",
+    "quote": "two groups of grapes, vinifera and muscadine, lack sufficient hardiness for consistent production in Missouri",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Peaches among the crops most sensitive to spring frost; air drainage important",
+    "verdict": "supported",
+    "sourceUrl": "https://ag.MissouriState.edu/MtnGrv/_Files/MS18GFFHUweb.pdf",
+    "quote": "adequate air drainage is important for all fruit crops, but especially for crops sensitive to spring frosts and cold injury, such as peaches",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Blueberry target pH 4.7–5.2",
+    "verdict": "supported",
+    "sourceUrl": "https://ag.MissouriState.edu/MtnGrv/_Files/B44GrowingBlueberries.pdf",
+    "quote": "target pH of 4.7-5.2",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "194 frost-free days, about 2,260 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 194; growingDegreeDaysBase10C 2261",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Record crest 36.97 ft (about 11.3 m) on 31 July 1993",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/crh/publications/TA/TA_2102.pdf",
+    "quote": "crested at Hermann, at a stage of 36.97 feet on July 31, 1993. This was an all-time record",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Eighth-highest crest 33.52 ft (about 10.2 m) on 7 June 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/crh/publications/TA/TA_2102.pdf",
+    "quote": "culminating with the 8th-highest crest for Hermann on June 7, 2019 at 33.52 feet",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "1993 record crest listed by NWS St. Louis",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lsx/93flood",
+    "quote": "Missouri River at Hermann Record Crest: 36.97ft on 07/31/1993",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Flood stage 21 ft (about 6.4 m); Route 100 closure in the impact list",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weatherforyou.com/rivers-lakes/lyon-mo/hrnm7",
+    "quote": "21' - Flood ... Missouri State Highway 100 in Hermann between State Route 19 and Washington Street will be closed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Floods becoming more frequent in Missouri",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+    "quote": "floods are becoming more frequent",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Summer droughts likely more severe; 2012–2013 drought threatened water users",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+    "quote": "summer droughts are likely to be more severe ... The drought of 2012–2013 also threatened municipal and industrial water users along the Missouri River.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 8 days above 35 °C and 38 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 8.4; nightsAbove20C 38.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "More than 25 days above 95 °F (35 °C) seventy years from now vs 5–15 today",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+    "quote": "Seventy years from now, Missouri is likely to have more than 25 days per year with temperatures above 95°F, compared with 5 to 15 today.",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −19 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual coldestNightOfAnAverageYearC: −19 (°C)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "About 50 tornadoes a year; future frequency unknown",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+    "quote": "Scientists do not know how the frequency and severity of tornadoes will change ... Missouri experiences about 50 tornadoes a year",
+    "via": "page"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Spring and summer bring about 60% of the rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "spring 329.1 + summer 339.4 of 1098.5 mm (61%)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Eminence about 172 km south; frost-free about 191 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "eminence-mo coordinates 37.1506, −91.3579: 172 km at 178°; eminence-mo datasheet frostFreeDays 191",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Madison, Indiana about 524 km east; Cfa / Dfa margin",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "madison-in coordinates 38.7583, −85.3972: 524 km at 87°; madison-in koppen “Cfa / Dfa margin”",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Population 2,185 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "The population was 2,185 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Commercial centre of the Hermann wine area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "the city is the commercial center of the Hermann American Viticultural Area",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "McKittrick 77 (2020), about 4 km north (4.4 km at 354°)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McKittrick,_Missouri",
+    "quote": "McKittrick is a city in Montgomery County ... The population was 77 at the 2020 census.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Route 19 links McKittrick to Hermann",
+    "verdict": "supported",
+    "sourceUrl": "https://bikekatytrail.com/mckittrick.aspx",
+    "quote": "ride the Route 19 shoulder south, then cross the Missouri River on ... the Christopher S. Bond Bridge",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Berger 256 (2020); post office since 1856",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Berger,_Missouri",
+    "quote": "The population was 256 at the 2020 census. A post office called Berger has been in operation since 1856.",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Gasconade 172 (2020); original county seat; platted 1857; mouth of the Gasconade; 11 km at 253°",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gasconade,_Missouri",
+    "quote": "Gasconade was the original county seat of Gasconade County. The city was platted in 1857. It is situated at the mouth of the Gasconade River",
+    "via": "page"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "New Haven 2,414 (2020); Miller’s Landing platted 1855; above the valley; 22 km at 119°",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/New_Haven,_Missouri",
+    "quote": "New Haven was originally called Miller's Landing, and under the latter name was platted in 1855 ... above the Missouri River Valley",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Stone Hill largest winery in the state; Old Stone Hill Historic District NRHP 1969 with aging cellars",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Hill_Winery",
+    "quote": "it is the largest winery in the state ... The Old Stone Hill Historic District was listed on the National Register of Historic Places in 1969.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Deutschheim: houses, barn and winery by German immigrants; grapes in an original vineyard; 1978",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Deutschheim_State_Historic_Site",
+    "quote": "preserving historic houses and other structures, such as a barn and winery ... includes grapes planted in one of the original vineyards",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Katy Trail passes McKittrick across from Hermann",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "The Katy Trail ... passes through McKittrick, a town on the northern side of the Missouri River across from Hermann.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Katy Trail State Park about 390 km, largely along the north bank",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Katy_Trail_State_Park",
+    "quote": "It runs 240 miles (390 km), largely along the northern bank of the Missouri River",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Maifest third weekend in May; Oktoberfest first four weekends of October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "Hermann holds a Maifest during the third weekend in May and an Oktoberfest the first four weekends in October.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Hermann Historic District on the National Register; Concert Hall and Barrel Tavern 1878",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "The Hermann Historic District ... listed on the National Register ... The Concert Hall and Barrel Tavern on East 1st Street ... built in 1878.",
+    "via": "page"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Adam Puchta south of town off Route 100; family-owned since 1855",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "2 miles (3.2 km) south of town off Missouri Highway 100 West is Adam Puchta Winery ... under direct family ownership since 1855",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "1,139 housing units, 14.6% vacant; rental vacancy 13.4%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "There were 1,139 housing units, of which 14.6% were vacant. The homeowner vacancy rate was 2.6% and the rental vacancy rate was 13.4%.",
+    "via": "page"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Amtrak stop; Bond Bridge carries Route 19",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann_Bridge",
+    "quote": "The bridge formerly carried Route 19 traffic and was closed on July 23, 2007, when the Christopher S. Bond Bridge was opened to traffic.",
+    "via": "page"
+   },
+   {
+    "field": "place.whoMightNot",
+    "claim": "Median age 49.6 (2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "As of the 2020 census, Hermann had a population of 2,185. The median age was 49.6 years.",
+    "via": "page"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Dec–Feb afternoons about 6 °C, nights about −5 °C; snow on the ground about 35 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 6.3, meanLowC −4.6; snowpackDays 34.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March 14 °C to May 25 °C; about 330 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Mar high 13.7, May 24.6; spring precipMm 329.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "claim": "Highs near 30 °C, nights near 19 °C, RH near 70%, 8 days over 35 °C, about 340 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 30.4, meanLowC 18.7; humidity Jun–Aug 69.2–70.1; daysAbove35C 8.4; summer precipMm 339.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "September 27 °C to November 13 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Sep high 27.2, Nov high 13.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Killing frost 22–23 October 2022 on late Norton and Chambourcin",
+    "verdict": "supported",
+    "sourceUrl": "https://gwi.missouri.edu/2023-coldreport",
+    "quote": "Late maturing cultivars such as Norton and Chambourcin experienced an early killing frost on Oct. 22 and 23",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Missouri warmed less than most of the US; wetter springs, more severe summer droughts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+    "quote": "Missouri has warmed less than most of the United States ... springtime in Missouri is likely to be wetter, summer droughts are likely to be more severe",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Grid change from 1991–2020 near zero",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.1; janLowDeltaC 0.1; annualPrecipDeltaPct −0.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Four wettest days rainfall up about 35% in the Midwest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+    "quote": "rainfall during the four wettest days of the year has increased about 35 percent",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Average flow at Hermann rising about 0.6% a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/crh/publications/TA/TA_2102.pdf",
+    "quote": "The annual average increase in discharge appears to be about 0.6% per year.",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Pines more abundant, hickory less",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+    "quote": "the abundance of pines in Missouri’s forests is likely to increase, while the population of hickory trees is likely to decrease",
+    "via": "page"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Greater river flows could increase threats to riverfront communities",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+    "quote": "Flooding occasionally threatens navigation and riverfront communities, and greater river flows could increase these threats.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Established 18 August 1983, nation’s 36th; northern Gasconade and Franklin counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann_AVA",
+    "quote": "established as the nation's 36th and the state's second AVA on August 18, 1983",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "About 207 km² (51,200 acres)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann_AVA",
+    "quote": "Total area 51,200 acres (80 sq mi)",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Hermann at river mile 97.9 (about 158 km); drainage about 99% of the basin",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/crh/publications/TA/TA_2102.pdf",
+    "quote": "Hermann is at river mile 97.9 ... Drainage area above Hermann is 522,500 square miles, about 99% of the total basin.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "1993 discharge 750,000 cfs (about 21,200 m³/s)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/crh/publications/TA/TA_2102.pdf",
+    "quote": "The record crest at Hermann, Missouri occurred on July 31st at 36.97 feet and a discharge of 750,000 CFS.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "2019 from spring rain on frozen soil and rapid snowmelt; more record floods to come",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/crh/publications/TA/TA_2102.pdf",
+    "quote": "The 2019 flood was the result of heavy spring rains on frozen soil combined with rapid snowmelt ... there will be more record floods in the future.",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Riesling and Cabernet Sauvignon grown; Husmann Norton vine about 170 years old at OakGlenn",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann_AVA",
+    "quote": "estimated 170-year-old Norton (Cynthiana) vine cultivated by ... George Hussman ... now cultivated by OakGlenn Winery",
+    "via": "page"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Damage depended on vineyard site",
+    "verdict": "supported",
+    "sourceUrl": "https://gwi.missouri.edu/2023-coldreport",
+    "quote": "damage was also dependent on vineyard site",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Osage the most powerful tribe in the lower Midwest at the time of Lewis and Clark",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/jeff/learn/historyculture/osage.htm",
+    "quote": "At the time of Lewis and Clark, the Osage were the most powerful tribe in the lower Midwest.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Treaty of Fort Clark, 10 November 1808: Great and Little Osage cede land east of a line south from Fort Clark",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Clark",
+    "quote": "signed at Fort Osage (then called Fort Clark) on November 10, 1808 ... beginning at fort Clark ... running thence a due south course",
+    "via": "page"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "River named by French-speaking settlers; county organized 1820",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gasconade_County,_Missouri",
+    "quote": "The county was organized on 25 November 1820 ... received its name from French-speaking settlers.",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "German Settlement Society of Philadelphia founded Hermann in 1837; promoted by Duden",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "The city was founded by the ... German Settlement Society of Philadelphia in 1837. It was promoted by Gottfried Duden",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "About 4,500 ha bought",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missouri_Rhineland",
+    "quote": "George Bayer ... purchased 11,000 acres (4,500 ha) of land along the Missouri River",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "More than 190 ha by 1852; Stone Hill third largest winery in the world c.1900",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann_AVA",
+    "quote": "by 1852 there were more than 470 acres (190 ha) planted ... Stone Hill Winery was the third largest winery in the world",
+    "via": "page"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Closed 1920; mushrooms until 1965",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Hill_Winery",
+    "quote": "the winery was closed in 1920 ... using its wine cellars to grow mushrooms for sale until 1965",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Named for Hermann der Cherusker, who defeated three legions in 9 CE",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "named after Hermann der Cherusker, a Germanic leader who defeated the Romans in the Battle of the Teutoburg Forest in 9 CE",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "2014 Hermanndeutsch recording in McKittrick",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missouri_Rhineland",
+    "quote": "Hermann German (“Hermanndeutsch”) - Missouri German speaker, McKittrick, Missouri, 2014",
+    "via": "page"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Population 2,754 in 1990 (peak), 2,185 in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "1990 2,754 ... 2000 2,674 ... 2020 2,185",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Gasconade Bridge train disaster 1 November 1855; Leimer Hotel a temporary hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+    "quote": "Hermann was the nearest town to the Gasconade Bridge train disaster, November 1, 1855. The Leimer Hotel ... used as a temporary hospital",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Petition by Jim Bias and Jim Held; Missouri’s second AVA",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann_AVA",
+    "quote": "petition submitted by Jim Bias, president of Bias Vineyards & Winery, and Jim Held, president of Stone Hill Wine Co.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Augusta the first AVA, 1980",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Augusta_AVA",
+    "quote": "It was established on June 20, 1980 ... and was the initial appellation designated in the United States.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Hermannhof reopened 1974, Adam Puchta 1989; about 81 ha under vine (Dufur 1999)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann_AVA",
+    "quote": "Stone Hill in 1965, Hermannhof in 1974 and Adam Puchta in 1989. Today, there is around 200 acres (81 ha) under vine",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "MKT track damaged 4 October 1986; 1993 flood damaged 121 km; St. Charles–Sedalia opened 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Katy_Trail_State_Park",
+    "quote": "On October 4, 1986, floodwater ... the Great Flood of 1993 damaged 75 miles (121 km) ... from St. Charles to Sedalia was finally opened in 1996",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Permanent Amtrak stop 28 September 1991; earlier only for Maifest and Octoberfest; rebuilt 12 September 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann_station_(Missouri)",
+    "quote": "Hermann became a permanent stop on September 28, 1991 ... Trains had previously stopped only during Hermann's annual Maifest and Octoberfest.",
+    "via": "page"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "1930 cantilever truss bridge closed 23 July 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermann_Bridge",
+    "quote": "The Hermann Bridge was a cantilevered truss bridge ... closed on July 23, 2007 ... The bridge was built in 1930.",
+    "via": "page"
+   },
+   {
+    "field": "hero",
+    "claim": "CC BY 2.0; description names Stone Hill Winery and the Hermann AVA",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_Hill_Winery_and_Hermann_AVA.jpg",
+    "quote": "Missouri winery Stone Hill Winery in the lower left corner with vineyards and the greater Hermann AVA among the Ozark hills.",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "German settlers platted Hermann in 1837",
+    "now": "German settlers founded Hermann in 1837",
+    "why": "Sources say the town was founded in 1837; no opened source gives a platting date."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "a winery founded in 1847 still ages wine in stone-lined cellars",
+    "now": "a winery founded in 1847 keeps its stone-lined aging cellars",
+    "why": "The Stone Hill page lists stone-lined aging cellars in the historic district; current use for aging is not stated."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The federal rule that made this a viticultural area in 1983 credits the hills with good air drainage, so cold spring nights pool on the bottomland rather than among the vines. That effect is a petitioners’ finding and inferred from terrain, not measured here.",
+    "now": "The federal rule that made this a viticultural area in 1983 credits its creek and river boundaries with good air drainage from the difference in elevation; that cold spring nights pool on the bottomland rather than among the vines is inferred from terrain, not measured here.",
+    "why": "The 1983 rule (search result) credits the western and eastern boundaries, not the hills generally, with air drainage; the pooling is an inference and is now stated as one."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Menfro, Missouri’s state soil, is very deep, well drained",
+    "now": "Menfro, Missouri’s state soil, is deep, well drained",
+    "why": "Wikipedia’s Menfro article says deep, not very deep."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "and some lower horizons reach slightly alkaline.",
+    "now": "and some lower horizons reach slightly alkaline; the typical pedon also lists strongly acid subsurface layers, so the range is an upper-profile guide, not a parcel measurement.",
+    "why": "The official series description (search result) shows strongly acid E and lower Bt horizons in the typical pedon; the note now says so."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "European wine grapes (Vitis vinifera), the least hardy type",
+    "now": "European wine grapes (Vitis vinifera), which lack the hardiness for consistent crops in Missouri",
+    "why": "Missouri State’s grape hardiness guide (search result) says vinifera lacks sufficient hardiness for consistent production in Missouri; it does not call it the least hardy type."
+   },
+   {
+    "field": "place.growability.tricky[4]",
+    "was": "Highbush blueberries (need soil pH 4.8–5.2)",
+    "now": "Highbush blueberries (need soil pH near 4.7–5.2)",
+    "why": "Missouri State’s blueberry bulletin (search result) gives a target pH of 4.7–5.2."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Missouri State’s fruit guide calls peaches the most sensitive tree fruit to late frost and advises sites where cold air can drain away, which is the logic of the slopes. Its grape hardiness guide calls European vinifera vines the least hardy type.",
+    "now": "Missouri State’s home fruit guide names peaches among the crops most sensitive to spring frost and stresses good air drainage for them, which is the logic of the slopes. Its grape hardiness guide says European vinifera vines lack the hardiness for consistent crops in Missouri.",
+    "why": "The guides (search results) name peaches among the most frost-sensitive crops, not the most sensitive, and say vinifera lacks hardiness rather than calling it the least hardy type."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": " MU Extension says most fruit does best at pH 6.0–6.5, that blueberries need 4.8–5.2, and that nearly all Missouri soils are low in phosphorus, so test before planting.",
+    "now": " A soil test before planting is sensible: blueberries, for one, need far more acid soil (about pH 4.7–5.2, Missouri State) than the loess slopes usually give.",
+    "why": "The MU Extension G6005 statements (fruit pH 6.0–6.5, Missouri soils low in phosphorus) could not be confirmed by any opened page or search result."
+   },
+   {
+    "field": "place.risks.flood",
+    "was": "Gauge impact lists put flood stage near 6.4 m and close Route 100 in Hermann near 10.4 m; MoDOT once shut Route 19 to trucks for backwater flooding in town.",
+    "now": "Flood stage at the Hermann gauge is about 6.4 m, and the NWS impact list for the gauge includes closure of Route 100 in Hermann between Route 19 and Washington Street.",
+    "why": "The gauge impact list (search result) gives flood stage 21 ft (about 6.4 m) and lists the Route 100 closure without a clear stage; 34 ft (about 10.4 m) is where the Union Pacific tracks flood. The MoDOT Route 19 truck closure could not be confirmed."
+   },
+   {
+    "field": "place.nearbyContrasts[2].label",
+    "was": "Madison, Indiana (Ohio River bluffs)",
+    "now": "Madison, IN (Ohio River bluffs)",
+    "why": "The bearing check resolved “Madison, Indiana” to Madison, Missouri; the state code makes it resolve to Madison, Indiana, which lies 524 km east (87°) by coordinates."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "after a summer of rain that the National Weather Service calls unmatched in the central United States.",
+    "now": "after months of record summer rainfall, some states receiving three to four times their normal amounts.",
+    "why": "The NWS paper says “months of record summer rainfall (some states received 300 to 400% of normal amounts)”; no opened NWS page calls the rain unmatched in the central United States."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "but Missouri State University’s grape hardiness guide calls European vinifera vines the least hardy type, needing warm summers and mild winters.",
+    "now": "but Missouri State University’s grape hardiness guide says European vinifera vines lack the hardiness for consistent crops in Missouri.",
+    "why": "The guide (search result) says vinifera lacks sufficient hardiness for consistent production in Missouri."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "A Missouri Grape and Wine Institute report",
+    "now": "A University of Missouri Grape and Wine Institute report",
+    "why": "The report is published by the Grape and Wine Institute at the University of Missouri (gwi.missouri.edu)."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "and the report notes that site and shelter changed the outcome, which is the same reasoning that put the vineyards on the slopes.",
+    "now": "and the report notes that damage also depended on vineyard site, which is the same reasoning that put the vineyards on the slopes.",
+    "why": "The report (search result) says damage was dependent on vineyard site; it does not mention shelter."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "The Missouri and Osage peoples lived in this part of the lower Missouri valley long before European settlement, according to the Gasconade County Historical Society, and the Osage came to dominate it.",
+    "now": "At the time of Lewis and Clark the Osage were the most powerful nation in the lower Midwest, according to the National Park Service.",
+    "why": "The Gasconade County Historical Society claim about the Missouri people could not be confirmed; the NPS page opened says the Osage were the most powerful tribe in the lower Midwest at the time of Lewis and Clark."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "bought about 4,600 ha of land here",
+    "now": "bought about 4,500 ha of land here",
+    "why": "Wikipedia’s Missouri Rhineland article: George Bayer bought 11,000 acres (4,500 ha) for the society."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "and a new stone-based depot opened in 2014.",
+    "now": "and a rebuilt depot on a stone base opened on 12 September 2014.",
+    "why": "The station page describes a rebuilt one-story depot with a random rubble stone veneer base, opened 12 September 2014."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid estimate for the town cell; rainfall checked against the Hermann cooperative gauge, temperatures not checked against a station.",
+    "now": "Grid estimate for the town cell, not checked against a station; the grid cell is 7 m above the climate anchor.",
+    "why": "The datasheet records this place as grid-only; no gauge comparison exists in the repository."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Measured: annual rainfall only … cooperative rain gauge (USC00233793 HERMANN) … ratio of 0.99 …",
+    "now": "Nothing here is measured at the site. All climate figures are the Daymet 1 km grid (1996–2025), not checked against a station because no long-record station lies within 15 km and 100 m of elevation; the grid cell is 7 m above the climate anchor. Inferred, not measured: the slope-versus-bottom air drainage, which rests on the 1983 federal rule and the terrain. Estimated: soil water holding and the parcel-level soil. Editorial: all risk levels, scores and fit tags. The rule’s boundary and soil wording, the Menfro reaction class, the cold-damage figures, the grape and fruit guides and the gauge impact list were read as search results whose pages could not be opened.",
+    "why": "No record of a Hermann gauge comparison exists in the repository’s station files; the datasheet marks the place grid-only. MoDOT closure removed."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": ", which the town’s own gauge confirms",
+    "why": "The datasheet records this place as grid-only, not checked against a station; no repository record or opened source for a Hermann cooperative gauge comparison was found."
+   },
+   {
+    "field": "history.why",
+    "claim": "with about 1,100 mm of rain a year that the town’s own gauge confirms.",
+    "why": "No station comparison is recorded for this place; the datasheet says grid-only."
+   }
+  ]
+ }
+}

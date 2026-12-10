@@ -5664,6 +5664,648 @@
       "unresolved": []
     },
     {
+      "placeId": "avalon-ca",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "avalon-ca-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=33.3408 lon=-118.3278 placeId=avalon-ca",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "avalon-ca-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for avalon-ca",
+          "geography": "point"
+        },
+        {
+          "id": "avalon-ca-src-gnis-or-census",
+          "title": "U.S. place identity — Avalon, California",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Avalon (Santa Catalina Island) · California · 33.3408,-118.3278",
+          "geography": "municipality"
+        },
+        {
+          "id": "avalon-ca-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 33.3408,-118.3278",
+          "geography": "point"
+        },
+        {
+          "id": "avalon-ca-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "California National Risk Index context for avalon-ca",
+          "geography": "county"
+        },
+        {
+          "id": "avalon-ca-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record, grid only)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-1",
+          "title": "USDA ARS 2023 Plant Hardiness Zone Map, Southern California state map",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read from the map image: Catalina’s southeast end shows a mix of 10b and 11a, with 11a on the lower slopes.",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-2",
+          "title": "Wikipedia — Avalon, California (history, Pleasure Pier gauge 1909–1988, 2020 census, transport)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Avalon,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-3",
+          "title": "Wikipedia — Santa Catalina Island (Tongva history, Catalina Airport climate 1981–2010, flora, Conservancy)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-4",
+          "title": "Wikipedia — Catalina eddy",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Catalina_eddy",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-5",
+          "title": "Wikipedia — Catalina Airport",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Catalina_Airport",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-6",
+          "title": "Wikipedia — Catalina Casino",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Catalina_Casino",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-7",
+          "title": "Wikipedia — Trans-Catalina Trail",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Trans-Catalina_Trail",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-8",
+          "title": "EPA — What Climate Change Means for California (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-9",
+          "title": "USDA NRCS Official Series Description — Purser series (search result; page not opened)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PURSER.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-10",
+          "title": "Southern California Edison, Catalina water presentation by Ron Hite (September 2016, search result)",
+          "publisher": "OTHER",
+          "url": "https://www.slideshare.net/CCCASTAFF/ron-hite",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Stage 3 from 6 September 2016; reservoir near 13% of capacity on 8 September 2016; second desalination plant supplying Avalon from 2016.",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-11",
+          "title": "The Log — Avalon sea level rise vulnerability assessment report released (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.thelog.com/local/avalon-sea-level-rise-vulnerability-assessment-report-released/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Beaches below the Avalon Bay and Descanso Bay seawalls submerged at high tide with seas about 1.2 m higher.",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-12",
+          "title": "Wikipedia — Two Harbors, California",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Two_Harbors,_California",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-13",
+          "title": "Wikimedia Commons — hero photo file page",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Avalon_Catalina_Island_California_by_Don_Ramey_Logan.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-14",
+          "title": "Water Online — California island running out of water (2016, search result)",
+          "publisher": "OTHER",
+          "url": "https://www.wateronline.com/doc/california-island-running-out-of-water-0001",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-15",
+          "title": "Southern California Edison — Catalina water (search result)",
+          "publisher": "OTHER",
+          "url": "https://sce.com/catalina",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-16",
+          "title": "ABC7 — Catalina Island desalination plant (search result)",
+          "publisher": "OTHER",
+          "url": "https://abc7.com/post/catalina-island-drought-water-conservancy/11963003/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-17",
+          "title": "Scientific American — Catalina damage from Hurricane Marie (2014, search result)",
+          "publisher": "OTHER",
+          "url": "https://www.scientificamerican.com/article/catalina-island-in-california-suffers-damage-from-hurricane-marie/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-18",
+          "title": "LAist — Rock slide damages building on Catalina (search result)",
+          "publisher": "OTHER",
+          "url": "https://laist.com/news/rock-slide-damages-building-on-cata",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-19",
+          "title": "California Coastal Commission staff report W13a, February 2022 (search result)",
+          "publisher": "OTHER",
+          "url": "https://documents.coastal.ca.gov/reports/2022/2/W13a/W13a-2-2022-report.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-20",
+          "title": "The Log — Avalon seawall emergency funds (search result)",
+          "publisher": "OTHER",
+          "url": "https://www.thelog.com/local/avalon-city-council-releases-emergency-funds-to-stabilize-collapsed-seawall/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-21",
+          "title": "UC Master Gardeners — Alternatives to citrus: fruit trees to plant (search result)",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/site/alternatives-citrus-fight-against-acp-hlb/fruit-trees-what-plant",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "avalon-ca-src-cite-22",
+          "title": "UC ANR Topics in Subtropics — Fruit and nut trees for coastal California (search result)",
+          "publisher": "OTHER",
+          "url": "https://ucanr.edu/blog/topics-subtropics/article/fruit-and-nut-trees-coastal-california",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "avalon-ca-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "avalon-ca-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "avalon-ca-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "avalon-ca-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "avalon-ca-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "avalon-ca-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "avalon-ca-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "avalon-ca-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-daymet-v4r1",
+            "avalon-ca-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "avalon-ca-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "avalon-ca-claim-deep-one-grid-two-gauges",
+          "fieldPaths": [
+            "deepSections.one-grid-two-gauges"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "avalon-ca-claim-deep-water-on-a-dry-island",
+          "fieldPaths": [
+            "deepSections.water-on-a-dry-island"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "avalon-ca-claim-deep-fire-swell-and-rock",
+          "fieldPaths": [
+            "deepSections.fire-swell-and-rock"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "avalon-ca-claim-deep-a-town-built-for-small-cars",
+          "fieldPaths": [
+            "deepSections.a-town-built-for-small-cars"
+          ],
+          "sourceIds": [
+            "avalon-ca-src-gnis-or-census",
+            "avalon-ca-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "bacalar-mx",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -46256,6 +46898,716 @@
           "method": "editorial-synthesis",
           "verification": "primary-only",
           "checkedOn": "2026-12-07"
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "hermann-mo",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "hermann-mo-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=38.6992 lon=-91.4392 placeId=hermann-mo",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "hermann-mo-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for hermann-mo",
+          "geography": "point"
+        },
+        {
+          "id": "hermann-mo-src-gnis-or-census",
+          "title": "U.S. place identity — Hermann, Gasconade County, Missouri",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Hermann · Missouri · 38.6992,-91.4392",
+          "geography": "municipality"
+        },
+        {
+          "id": "hermann-mo-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 38.6992,-91.4392",
+          "geography": "point"
+        },
+        {
+          "id": "hermann-mo-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "Missouri National Risk Index context for hermann-mo",
+          "geography": "county"
+        },
+        {
+          "id": "hermann-mo-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Grid estimate for the town cell, not checked against a station; the grid cell is 7 m above the climate anchor.",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-1",
+          "title": "USDA 2023 Plant Hardiness Zone Map — Missouri state map",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/MO300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Hermann plots in zone 6b (−20.6 to −17.8°C).",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-2",
+          "title": "NWS Central Region Technical Attachment 21-02: Comparison of Two Major Floods, 1993 and 2019, on the Missouri River at Hermann",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/crh/publications/TA/TA_2102.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Record crest about 11.3 m on 31 July 1993; eighth-highest crest about 10.2 m on 7 June 2019; drainage above Hermann about 99% of the Missouri basin.",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-3",
+          "title": "NWS St. Louis — The Great Flood of 1993",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/lsx/93flood",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-4",
+          "title": "EPA — What Climate Change Means for Missouri (2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-5",
+          "title": "Wikipedia — Hermann, Missouri",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hermann,_Missouri",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-6",
+          "title": "Wikipedia — Hermann AVA (citing the 1983 ATF final rule)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hermann_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-7",
+          "title": "Wikipedia — Menfro (Missouri state soil)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Menfro",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-8",
+          "title": "Wikipedia — Treaty of Fort Clark (1808)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Clark",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-9",
+          "title": "Wikimedia Commons — Stone Hill Winery and Hermann AVA.jpg",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Stone_Hill_Winery_and_Hermann_AVA.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-10",
+          "title": "Wikipedia — Stone Hill Winery",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Stone_Hill_Winery",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-11",
+          "title": "Wikipedia — Missouri Rhineland",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Missouri_Rhineland",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-12",
+          "title": "Wikipedia — Berger, Missouri",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Berger,_Missouri",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-13",
+          "title": "Wikipedia — McKittrick, Missouri",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/McKittrick,_Missouri",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-14",
+          "title": "Wikipedia — Gasconade, Missouri",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gasconade,_Missouri",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-15",
+          "title": "Wikipedia — New Haven, Missouri",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/New_Haven,_Missouri",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-16",
+          "title": "Wikipedia — Gasconade County, Missouri",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gasconade_County,_Missouri",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-17",
+          "title": "Wikipedia — Hermann station (Missouri)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hermann_station_(Missouri)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-18",
+          "title": "Wikipedia — Hermann Bridge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Hermann_Bridge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-19",
+          "title": "Wikipedia — Katy Trail State Park",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Katy_Trail_State_Park",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-20",
+          "title": "Wikipedia — Deutschheim State Historic Site",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Deutschheim_State_Historic_Site",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-21",
+          "title": "Wikipedia — Augusta AVA",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Augusta_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-22",
+          "title": "NPS Lewis and Clark trail — The Osage",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/jeff/learn/historyculture/osage.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-23",
+          "title": "ATF 1983 final rule, Establishment of the Hermann Viticultural Area (read as search result)",
+          "publisher": "OTHER",
+          "url": "https://www.ttb.gov/media/68797/download",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-24",
+          "title": "USDA NRCS Official Series Description — Menfro (read as search result)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MENFRO.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-25",
+          "title": "University of Missouri Grape and Wine Institute — Cold-Temperature Damage to the 2023 Missouri Wine Grape Crop (read as search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://gwi.missouri.edu/2023-coldreport",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-26",
+          "title": "Missouri State University — Cold Hardiness of Grapes (read as search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://ag.missouristate.edu/winery/hardiness",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-27",
+          "title": "Missouri State University — Growing Fruit for Home Use (read as search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://ag.MissouriState.edu/MtnGrv/_Files/MS18GFFHUweb.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-28",
+          "title": "Missouri State University — Growing Blueberries (read as search result)",
+          "publisher": "ACADEMIC",
+          "url": "https://ag.MissouriState.edu/MtnGrv/_Files/B44GrowingBlueberries.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-29",
+          "title": "Missouri River at Hermann gauge impacts, NWS data mirror (read as search result)",
+          "publisher": "NOAA",
+          "url": "https://www.weatherforyou.com/rivers-lakes/lyon-mo/hrnm7",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-30",
+          "title": "BikeKatyTrail — McKittrick (Route 19 to Hermann; read as search result)",
+          "publisher": "OTHER",
+          "url": "https://bikekatytrail.com/mckittrick.aspx",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "hermann-mo-src-cite-31",
+          "title": "PlantMaps — Hermann, Missouri hardiness zone (read as search result)",
+          "publisher": "OTHER",
+          "url": "https://plantmaps.com/en/clim/f/us/missouri/hermann/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "hermann-mo-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "hermann-mo-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "hermann-mo-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "hermann-mo-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "hermann-mo-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "hermann-mo-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "hermann-mo-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "hermann-mo-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-daymet-v4r1",
+            "hermann-mo-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "hermann-mo-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "hermann-mo-claim-deep-slopes-and-cold-air",
+          "fieldPaths": [
+            "deepSections.slopes-and-cold-air"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "hermann-mo-claim-deep-river-at-hermann",
+          "fieldPaths": [
+            "deepSections.river-at-hermann"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "hermann-mo-claim-deep-norton-and-hard-winters",
+          "fieldPaths": [
+            "deepSections.norton-and-hard-winters"
+          ],
+          "sourceIds": [
+            "hermann-mo-src-gnis-or-census",
+            "hermann-mo-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []
@@ -96436,6 +97788,753 @@
       "unresolved": []
     },
     {
+      "placeId": "put-in-bay-oh",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "put-in-bay-oh-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=41.6531 lon=-82.8172 placeId=put-in-bay-oh",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "put-in-bay-oh-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for put-in-bay-oh",
+          "geography": "point"
+        },
+        {
+          "id": "put-in-bay-oh-src-gnis-or-census",
+          "title": "U.S. place identity — Village of Put-in-Bay, Put-in-Bay Township, Ottawa County, Ohio",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Put-in-Bay (South Bass Island) · Ohio · 41.6531,-82.8172",
+          "geography": "municipality"
+        },
+        {
+          "id": "put-in-bay-oh-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 41.6531,-82.8172",
+          "geography": "point"
+        },
+        {
+          "id": "put-in-bay-oh-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "Ohio National Risk Index context for put-in-bay-oh",
+          "geography": "county"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Grid estimate, not checked against a temperature station; no long-record station lies within 15 km and 100 m of elevation.",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-1",
+          "title": "NOAA 1981–2010 normals for the Put-in-Bay station (USC00336882), as tabulated on Wikipedia",
+          "publisher": "NOAA",
+          "url": "https://en.wikipedia.org/wiki/Put-in-Bay,_Ohio",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Annual precipitation 843 mm; snowfall about 51 cm; record low −28 °C (the table mixes NOAA normals with Weatherbase records).",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-2",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Ohio",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/OH300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "The Lake Erie islands are shaded 7a; the Ottawa County mainland near Port Clinton is mostly 6b.",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-3",
+          "title": "Wikipedia — Isle St. George AVA (1981 petition and 1982 ATF rule)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Isle_St._George_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "206-day frost-free period on North Bass Island, the longest in Ohio; shallow sandy and silty loams with bedrock 51–76 cm down.",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-4",
+          "title": "Wikipedia — Lake Erie AVA (citing Visher, Climatic Atlas of the United States, 1954)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Erie_AVA",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "The Great Lakes add about 30–40 days to the frost-free season on their southern and eastern sides.",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-5",
+          "title": "Wikipedia — Lake Erie",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lake_Erie",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Shallowest and warmest Great Lake, first to freeze; western basin depths average 7.6–9.1 m; mean elevation 174 m.",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-6",
+          "title": "NWS Cleveland — Lake Erie high water, May 2019",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/cle/event_20190511_Lake_HighWater",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "May 2019 average about 8 cm above the 1986 record; seiches on the western basin; Toledo minor flooding at about 1.8 m above low water datum.",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-7",
+          "title": "NWS Cleveland — Severe storms of 24–25 August 2023 (storm reports)",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/cle/event_20230824_severe",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Several large trees blown down blocking roads on Put-in-Bay.",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-8",
+          "title": "NWS Cleveland — Port Clinton tornado, 10 November 2002",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/cle/event_20021002_tornado_outbreak_portclinton",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "F2 tornado through Port Clinton dissipated on Catawba Island after a 16 km damage path.",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-9",
+          "title": "EPA — What Climate Change Means for Ohio (EPA 430-F-16-037, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-oh.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Great Lakes ice forming later or melting sooner; lakes to warm 1.7–3.9 °C in 70 years; 5–15 more days above 35 °C; more algal blooms.",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-10",
+          "title": "NPS — Perry’s Victory: Directions & Transportation",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pevi/planyourvisit/directions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Ferries from Port Clinton, Sandusky, Catawba Island, Kelleys and Middle Bass; year-round flights from Port Clinton.",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-11",
+          "title": "NPS — Perry’s Victory: Operating Hours & Seasons",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pevi/planyourvisit/hours.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Observation deck closed for the 2026 and 2027 seasons for the Upper Plaza rehabilitation.",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-12",
+          "title": "NPS — Lake Erie Islands (view from the memorial)",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pevi/planyourvisit/lake_erie_islands.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-13",
+          "title": "Wikipedia — Perry’s Victory and International Peace Memorial",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Perry%27s_Victory_and_International_Peace_Memorial",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-14",
+          "title": "Wikipedia — Gibraltar Island (Stone Laboratory)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Gibraltar_Island",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-15",
+          "title": "Wikipedia — Crystal Cave (Ohio)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Crystal_Cave_(Ohio)",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-16",
+          "title": "Fong et al., Environmental Health Perspectives 2007 — groundwater contamination and the 2004 South Bass Island outbreak",
+          "publisher": "ACADEMIC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1892145",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read through search-result abstracts, not the full paper.",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-17",
+          "title": "Wikimedia Commons — Perry’s Monument & Put-in-Bay (James St. John, CC BY 2.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:Perry%27s_Monument_%26_Put-in-Bay_(South_Bass_Island,_Lake_Erie,_Ohio,_USA)_(48627794541).jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-18",
+          "title": "Wikipedia — South Bass Island",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/South_Bass_Island",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-19",
+          "title": "Wikipedia — Put-in-Bay Township",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Put-in-Bay_Township,_Ottawa_County,_Ohio",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-20",
+          "title": "Wikipedia — Port Clinton, Ohio",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Port_Clinton,_Ohio",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-21",
+          "title": "Wikipedia — Kelleys Island, Ohio",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Kelleys_Island,_Ohio",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-22",
+          "title": "Wikipedia — Middle Bass Island",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Middle_Bass_Island",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-23",
+          "title": "Wikipedia — Middle Bass, Ohio",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Middle_Bass,_Ohio",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-24",
+          "title": "Wikipedia — Isle St. George, Ohio",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Isle_St._George,_Ohio",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-25",
+          "title": "Wikipedia — Put-in-Bay Dolomite",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Put-in-Bay_Dolomite",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-26",
+          "title": "Janssens, The Bass Islands Formation in its Type Region (Ohio Journal of Science)",
+          "publisher": "ACADEMIC",
+          "url": "https://kb.osu.edu/items/1f43c34e-dc8d-59a6-95f4-c39ed5932fd3",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-27",
+          "title": "NPS — Perry’s Victory: Nearby Attractions",
+          "publisher": "OTHER",
+          "url": "https://www.nps.gov/pevi/planyourvisit/nearbyattractions.htm",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-28",
+          "title": "USDA NRCS — Official Series Description: Castalia (read through search results)",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CASTALIA.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-29",
+          "title": "Ohioline HYG-1422 — Growing Blueberries in the Home Garden (read through search results)",
+          "publisher": "ACADEMIC",
+          "url": "https://ohioline.osu.edu/factsheet/HYG-1422",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-30",
+          "title": "Ohio Wine Hall of Fame — Lou Heineman (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.ohiowines.org/hall-of-fame/lou-heineman",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-31",
+          "title": "Toledo Blade — Toledo air quality hits “very unhealthy” (29 June 2023; read through search results)",
+          "publisher": "OTHER",
+          "url": "https://toledoblade.com/local/environment/2023/06/29/toledo-air-quality-hits-very-unhealthy-ranks-among-worst-in-u-s",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-32",
+          "title": "Cleveland 19 — Port Clinton declares state of emergency over Lake Erie flooding (May 2019; read through search results)",
+          "publisher": "OTHER",
+          "url": "https://www.cleveland19.com/2019/05/16/port-clinton-mayor-declares-state-emergency-due-flooding-high-water-levels-lake-erie/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-33",
+          "title": "PlantMaps — Put-in-Bay climate data (read through search results)",
+          "publisher": "OTHER",
+          "url": "https://plantmaps.com/en/clim/f/us/ohio/put-in-bay/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "put-in-bay-oh-src-cite-34",
+          "title": "Ideastream — Tourists leave and islanders take over as winter arrives at Put-in-Bay (2016; read through search results)",
+          "publisher": "OTHER",
+          "url": "https://ideastream.org/news/environment-energy/2016-12-15/tourists-leave-and-islanders-take-over-as-winter-arrives-at-put-in-bay",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "put-in-bay-oh-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "put-in-bay-oh-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "put-in-bay-oh-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "put-in-bay-oh-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "put-in-bay-oh-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "put-in-bay-oh-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "put-in-bay-oh-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "put-in-bay-oh-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-daymet-v4r1",
+            "put-in-bay-oh-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "put-in-bay-oh-claim-deep-shallow-lake-long-season",
+          "fieldPaths": [
+            "deepSections.shallow-lake-long-season"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "put-in-bay-oh-claim-deep-caves-wells-groundwater",
+          "fieldPaths": [
+            "deepSections.caves-wells-groundwater"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "put-in-bay-oh-claim-deep-high-water-and-seiches",
+          "fieldPaths": [
+            "deepSections.high-water-and-seiches"
+          ],
+          "sourceIds": [
+            "put-in-bay-oh-src-gnis-or-census",
+            "put-in-bay-oh-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        }
+      ],
+      "unresolved": []
+    },
+    {
       "placeId": "qualicum-bc",
       "reviewedOn": "2026-08-10",
       "status": "verified",
@@ -112263,6 +114362,750 @@
           "verification": "primary-only",
           "checkedOn": "2026-08-10",
           "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "placeId": "stowe-vt",
+      "reviewedOn": "2026-12-10",
+      "status": "needs-review",
+      "sources": [
+        {
+          "id": "stowe-vt-src-daymet-v4r1",
+          "title": "Daymet V4 R1 daily surface weather — climatology overlay",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1996-01-01/2025-12-31",
+          "version": "V4 R1",
+          "locator": "pixel lat=44.4656 lon=-72.6850 placeId=stowe-vt",
+          "geography": "point",
+          "licenseOrTerms": "ORNL DAAC data-use policy"
+        },
+        {
+          "id": "stowe-vt-src-daymet-wmo-compare",
+          "title": "Daymet V4 R1 WMO comparison period climatology",
+          "publisher": "ORNL DAAC",
+          "url": "https://daymet.ornl.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "dataPeriod": "1991-01-01/2020-12-31",
+          "version": "V4 R1",
+          "locator": "WMO comparison period for stowe-vt",
+          "geography": "point"
+        },
+        {
+          "id": "stowe-vt-src-gnis-or-census",
+          "title": "U.S. place identity — Town of Stowe, Vermont",
+          "publisher": "U.S. Census Bureau / USGS GNIS",
+          "url": "https://www.census.gov/quickfacts/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Stowe (Mount Mansfield) · Vermont · 44.4656,-72.6850",
+          "geography": "municipality"
+        },
+        {
+          "id": "stowe-vt-src-soil-us",
+          "title": "USDA SSURGO / Web Soil Survey",
+          "publisher": "USDA",
+          "url": "https://websoilsurvey.nrcs.usda.gov/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "SSURGO context near 44.4656,-72.6850",
+          "geography": "point"
+        },
+        {
+          "id": "stowe-vt-src-hazards-us",
+          "title": "U.S. hazard context — FEMA / NOAA / USGS products",
+          "publisher": "FEMA",
+          "url": "https://hazards.fema.gov/nri/",
+          "sourceType": "official-dataset",
+          "accessedOn": "2026-12-10",
+          "locator": "Vermont National Risk Index context for stowe-vt",
+          "geography": "county"
+        },
+        {
+          "id": "stowe-vt-src-cite-0",
+          "title": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+          "publisher": "DAYMET",
+          "url": "https://daymet.ornl.gov/single-pixel/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Grid estimate, not station-corrected; compared with NCEI daily data for Morrisville–Stowe State Airport (USW00054771) and the village CoCoRaHS gauge (US1VTLM0001).",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-1",
+          "title": "NWS Burlington — Using the Froude Number to Improve Westerly Flow Upslope Snow Forecasts in the Green Mountains of Vermont",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/btv/froude",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-2",
+          "title": "NWS Eastern Region Technical Attachment 2015-05 (Muccilli) — Using the Froude Number to Improve Orographic Snow Forecasts in the Green Mountains of Vermont",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/media/erh/ta/ta2015-05.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Twenty-five northwest-flow cases, 2007–2012; unblocked flow favours the spine and the towns immediately east, Waterbury and Stowe.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-3",
+          "title": "NWS Burlington — The Great Vermont Flood of 10–11 July 2023: Preliminary Meteorological Summary",
+          "publisher": "NOAA",
+          "url": "https://www.weather.gov/btv/The-Great-Vermont-Flood-of-10-11-July-2023-Preliminary-Meteorological-Summary",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "48-hour totals of about 100–200 mm commonplace along the Green Mountain spine.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-4",
+          "title": "USDA ARS — 2023 Plant Hardiness Zone Map, Vermont",
+          "publisher": "USDA",
+          "url": "https://planthardiness.ars.usda.gov/system/files/VT300_HS.png",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Village and Little River valley floor shaded 4b; the slope farther up the Mountain Road shaded 5a.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-5",
+          "title": "EPA — What Climate Change Means for Vermont (EPA 430-F-16-047, 2016)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-6",
+          "title": "EPA — New England continues to experience poor air quality due to smoke from Canadian wildfires (29 June 2023)",
+          "publisher": "EPA",
+          "url": "https://www.epa.gov/newsreleases/new-england-continues-experience-poor-air-quality-due-smoke-canadian-wildfires-friday",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-7",
+          "title": "Wikipedia — Stowe, Vermont (history, geography, PRISM-based climate and vegetation summaries, 2020 census)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Stowe,_Vermont",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-8",
+          "title": "Wikipedia — Mount Mansfield (elevation, alpine tundra, Abenaki name, soils, summit climate)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Mount_Mansfield",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-9",
+          "title": "Wikipedia — Stowe Mountain Resort",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Stowe_Mountain_Resort",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-10",
+          "title": "Wikipedia — Trapp Family Lodge",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Trapp_Family_Lodge",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-11",
+          "title": "Wikipedia — Smugglers’ Notch Resort (Notch road and smuggling history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Smugglers%27_Notch_Resort",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-12",
+          "title": "Wikipedia — Waterbury, Vermont (2020 census, Waterbury Dam, Irene)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Waterbury,_Vermont",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-13",
+          "title": "Wikipedia — Morrisville, Vermont",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Morrisville,_Vermont",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-14",
+          "title": "Wikipedia — Lamoille County, Vermont (2020 census housing, Abenaki history)",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Lamoille_County,_Vermont",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-15",
+          "title": "Wikipedia — Stowe (CDP), Vermont",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Stowe_(CDP),_Vermont",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-16",
+          "title": "USDA NRCS — Official soil series description: Tunbridge",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TUNBRIDGE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result; the site could not be opened from here.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-17",
+          "title": "Green Mountain Club / UVM FEMC — 2004 Mount Mansfield alpine photomonitoring report",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uvm.edu/femc/attachments/project/1231/2004_Photomonitoring_Full_Final_Report_Low_Resolution.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-18",
+          "title": "Vermont Fish and Wildlife — Alpine Meadow natural community fact sheet (Bigelow’s sedge)",
+          "publisher": "OTHER",
+          "url": "https://www.vtfishandwildlife.com/conserve/conservation-planning/natural-community-fact-sheets/alpine-meadow",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-19",
+          "title": "UVM Extension — Site Selection and Preparation in Vermont Apple Orchards",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uvm.edu/d10-files/documents/2024-06/Site-Selection-and-Preparation-in-Vermont-Apple-Orchards.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-20",
+          "title": "UVM Extension Master Gardener — Getting Started with Vegetable Gardening (soil temperatures for planting)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uvm.edu/d10-files/documents/2024-10/GettingStartedVeg.pdf",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-21",
+          "title": "NCEI daily summaries — Stowe 0.2 SW CoCoRaHS gauge US1VTLM0001, precipitation 2011–2025",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=US1VTLM0001&dataTypes=PRCP&startDate=2011-01-01&endDate=2025-12-31&units=metric&format=csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Complete years 2011–2025 average about 1,245 mm.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-22",
+          "title": "NCEI daily summaries — Morrisville–Stowe State Airport USW00054771, precipitation 2011–2025",
+          "publisher": "NOAA",
+          "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00054771&dataTypes=PRCP&startDate=2011-01-01&endDate=2025-12-31&units=metric&format=csv",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Years 2011–2025 average about 900 mm.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-23",
+          "title": "Wikipedia — Moscow, Vermont",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Moscow,_Vermont",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-24",
+          "title": "Wikipedia — Vermont Ski and Snowboard Museum",
+          "publisher": "OTHER",
+          "url": "https://en.wikipedia.org/wiki/Vermont_Ski_and_Snowboard_Museum",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-25",
+          "title": "Green Mountain Club — Vermont’s alpine zones",
+          "publisher": "OTHER",
+          "url": "https://www.greenmountainclub.org/conservation/vermonts-alpine-zones/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result: about 45 ha of tundra on Mansfield.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-26",
+          "title": "VTDigger — Mansfield summit is a last refuge for rare Vermont species, but it’s fragile (20 August 2023)",
+          "publisher": "OTHER",
+          "url": "https://vtdigger.org/2023/08/20/mansfield-summit-is-a-last-refuge-for-rare-vermont-species-but-its-fragile/",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-27",
+          "title": "UVM — Measuring Mansfield’s alpine plants, one square meter at a time",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uvm.edu/news/ovpr/measuring-mansfields-alpine-plants-one-square-meter-time",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-28",
+          "title": "VTDigger — Widespread flooding déjà vu for Lamoille County (22 December 2023)",
+          "publisher": "OTHER",
+          "url": "https://vtdigger.org/2023/12/22/widespread-flooding-deja-vu-for-lamoille-county",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-29",
+          "title": "Plantmaps — Stowe, Vermont climate data (2023 hardiness zone 4b)",
+          "publisher": "OTHER",
+          "url": "https://www.plantmaps.com/en/clim/c/us/vermont/stowe/climate-data",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Third-party lookup, read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-30",
+          "title": "USDA NRCS — Official soil series description: Stowe",
+          "publisher": "USDA",
+          "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/STOWE.html",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-31",
+          "title": "UVM Apple Program — Orchard primer introduction (Vermont varieties)",
+          "publisher": "ACADEMIC",
+          "url": "https://www.uvm.edu/~orchard/fruit/treefruit/tf_horticulture/AppleHortBasics/OrchardPrimerIntro.html",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-32",
+          "title": "UVM Food Feed — posts tagged tomatoes (Vermont field tomato season)",
+          "publisher": "ACADEMIC",
+          "url": "https://learn.uvm.edu/foodsystemsblog/tag/tomatoes",
+          "sourceType": "academic",
+          "accessedOn": "2026-12-10",
+          "locator": "Read as a search result.",
+          "geography": "region"
+        },
+        {
+          "id": "stowe-vt-src-cite-33",
+          "title": "Wikimedia Commons — View east-southeast towards Stowe Ski Resort from the Long Trail on Mount Mansfield (CC BY-SA 4.0)",
+          "publisher": "OTHER",
+          "url": "https://commons.wikimedia.org/wiki/File:2017-09-11_13_10_01_View_east-southeast_towards_Stowe_Ski_Resort_from_the_Long_Trail_between_the_Nose_and_the_Chin_of_Mount_Mansfield_within_Mount_Mansfield_State_Forest_in_Stowe,_Lamoille_County,_Vermont.jpg",
+          "sourceType": "official-page",
+          "accessedOn": "2026-12-10",
+          "geography": "region"
+        }
+      ],
+      "claims": [
+        {
+          "id": "stowe-vt-claim-identity",
+          "fieldPaths": [
+            "name",
+            "municipality",
+            "region",
+            "country",
+            "lat",
+            "lon"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Place identity and coordinates from official geographic naming / census products."
+        },
+        {
+          "id": "stowe-vt-claim-elevation",
+          "fieldPaths": [
+            "elevationM",
+            "reliefContext"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Authored elevation cross-checked against Daymet pixel elevation in Climate V2 audit."
+        },
+        {
+          "id": "stowe-vt-claim-climate-monthly",
+          "fieldPaths": [
+            "climate.tempHighC",
+            "climate.tempLowC",
+            "climate.precipMm",
+            "climate.humidity",
+            "climate.solarEnergyMjM2Day",
+            "climate.frostFreeDays",
+            "climate.gdd10"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "direct",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Runtime climate from Climate Data V2 Daymet overlay (1996–2025 Now)."
+        },
+        {
+          "id": "stowe-vt-claim-climate-annual-precip",
+          "fieldPaths": [
+            "climate.annualPrecipMm"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "calculated",
+          "verification": "derived",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Annual precipitation equals sum of monthly precipMm within rounding tolerance."
+        },
+        {
+          "id": "stowe-vt-claim-soil",
+          "fieldPaths": [
+            "soil.texture",
+            "soil.drainage",
+            "soil.phRange",
+            "soil.waterHolding"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-soil-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "stowe-vt-claim-risks",
+          "fieldPaths": [
+            "risks.wildfire",
+            "risks.flood",
+            "risks.drought",
+            "risks.extremeHeat",
+            "risks.extremeCold",
+            "risks.smoke",
+            "risks.storm",
+            "risks.landslide",
+            "risks.coastal"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "stowe-vt-claim-lived",
+          "fieldPaths": [
+            "liveSignals.housingPressureIndex",
+            "liveSignals.accessRemotenessIndex",
+            "liveSignals.note"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census"
+          ],
+          "method": "calculated",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "housingPressureIndex is within-country percentile of available housing inputs; accessRemotenessIndex uses hospital/airport minutes when present, else transitional access axis pending factual fill."
+        },
+        {
+          "id": "stowe-vt-claim-scores",
+          "fieldPaths": [
+            "scores.hiddenGem",
+            "scores.comfort",
+            "scores.resilience",
+            "scores.growability",
+            "scores.tradeoff"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-daymet-v4r1",
+            "stowe-vt-src-hazards-us"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "unresolved",
+          "checkedOn": "2026-12-10",
+          "calculationOrReasoning": "Editor's ratings, entered by hand after reading the climate, risk and growability figures. They are opinions, not the output of a formula."
+        },
+        {
+          "id": "stowe-vt-claim-nar-summaryShort",
+          "fieldPaths": [
+            "summaryShort"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-nar-summaryImmersive",
+          "fieldPaths": [
+            "summaryImmersive"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-nar-whyDistinct",
+          "fieldPaths": [
+            "whyDistinct"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-nar-experience-feel",
+          "fieldPaths": [
+            "experience.feel"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-nar-experience-seasons-winter",
+          "fieldPaths": [
+            "experience.seasons.winter"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-nar-experience-seasons-spring",
+          "fieldPaths": [
+            "experience.seasons.spring"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-nar-experience-seasons-summer",
+          "fieldPaths": [
+            "experience.seasons.summer"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-nar-experience-seasons-autumn",
+          "fieldPaths": [
+            "experience.seasons.autumn"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-nar-experience-travelerFit",
+          "fieldPaths": [
+            "experience.travelerFit"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-nar-experience-residentFit",
+          "fieldPaths": [
+            "experience.residentFit"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-nar-experience-texture",
+          "fieldPaths": [
+            "experience.texture"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-nar-whoWouldLove",
+          "fieldPaths": [
+            "whoWouldLove"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-nar-whoMightNot",
+          "fieldPaths": [
+            "whoMightNot"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10",
+          "note": "Authored narrative grounded in Climate V2 numbers and identity/hazard sources; not lived first-person observation."
+        },
+        {
+          "id": "stowe-vt-claim-deep-snow-from-the-west",
+          "fieldPaths": [
+            "deepSections.snow-from-the-west"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "stowe-vt-claim-deep-tundra-on-the-ridge",
+          "fieldPaths": [
+            "deepSections.tundra-on-the-ridge"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "id": "stowe-vt-claim-deep-rivers-and-the-dam",
+          "fieldPaths": [
+            "deepSections.rivers-and-the-dam"
+          ],
+          "sourceIds": [
+            "stowe-vt-src-gnis-or-census",
+            "stowe-vt-src-daymet-v4r1"
+          ],
+          "method": "editorial-synthesis",
+          "verification": "primary-only",
+          "checkedOn": "2026-12-10"
         }
       ],
       "unresolved": []

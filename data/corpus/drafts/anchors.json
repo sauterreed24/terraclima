@@ -17,22 +17,6 @@
    }
   },
   {
-   "id": "avalon-ca",
-   "name": "Avalon (Santa Catalina Island)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 33.3408,
-   "lon": -118.3278,
-   "elevationM": 9,
-   "region": "California",
-   "climateAnchor": {
-    "lat": 33.3408,
-    "lon": -118.3278,
-    "elevationM": 9,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
    "id": "baker-nv",
    "name": "Baker (Great Basin)",
    "country": "USA",
@@ -45,38 +29,6 @@
     "lat": 39.0144,
     "lon": -114.1264,
     "elevationM": 1625,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "put-in-bay-oh",
-   "name": "Put-in-Bay (South Bass Island)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 41.6531,
-   "lon": -82.8172,
-   "elevationM": 178,
-   "region": "Ohio",
-   "climateAnchor": {
-    "lat": 41.6531,
-    "lon": -82.8172,
-    "elevationM": 178,
-    "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "hermann-mo",
-   "name": "Hermann",
-   "country": "USA",
-   "tier": "A",
-   "lat": 38.6992,
-   "lon": -91.4392,
-   "elevationM": 167,
-   "region": "Missouri",
-   "climateAnchor": {
-    "lat": 38.6992,
-    "lon": -91.4392,
-    "elevationM": 167,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
    }
   },
@@ -94,22 +46,6 @@
     "lon": -93.6447,
     "elevationM": 837,
     "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
-   }
-  },
-  {
-   "id": "stowe-vt",
-   "name": "Stowe (Mount Mansfield)",
-   "country": "USA",
-   "tier": "A",
-   "lat": 44.4656,
-   "lon": -72.685,
-   "elevationM": 219,
-   "region": "Vermont",
-   "climateAnchor": {
-    "lat": 44.4656,
-    "lon": -72.685,
-    "elevationM": 219,
-    "note": "Stowe village (Stowe CDP) Wikipedia coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12). Moved from the town survey point 4.5 km up the Mountain Road (round 17)."
    }
   },
   {

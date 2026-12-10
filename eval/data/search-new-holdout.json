@@ -299,6 +299,30 @@
    "expect": [
     "lewiston-id"
    ]
+  },
+  {
+   "q": "catalina island harbor town",
+   "expect": [
+    "avalon-ca"
+   ]
+  },
+  {
+   "q": "german wine town on the missouri river",
+   "expect": [
+    "hermann-mo"
+   ]
+  },
+  {
+   "q": "lake erie island village",
+   "expect": [
+    "put-in-bay-oh"
+   ]
+  },
+  {
+   "q": "vermont ski village under mount mansfield",
+   "expect": [
+    "stowe-vt"
+   ]
   }
  ],
  "note": "Search set 3, HELD-OUT half: never tune against these."
