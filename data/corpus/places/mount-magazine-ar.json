@@ -187,7 +187,7 @@
     "name": "Magazine",
     "role": "town",
     "population": "740 (2020)",
-    "note": "Small city named for the mountain, about 15 km west of the summit; platted in 1900."
+    "note": "Small city named for the mountain, about 15 km west of the summit; it grew from a store opened on the site about 1870."
    },
    {
     "name": "Havana",
@@ -492,7 +492,7 @@
   "why": "Mount Magazine is the place where Arkansas runs out of up. A broad mesa left standing by erosion lifts its top about 700 m above the Petit Jean valley, and that height trims summer afternoons by roughly 5 °C compared with the valley floor. The nights are less different, probably because cold air slides off the mountain and settles below. Height also brings ice, fog and wind, and the rocky rim shelters a snail and an oak found almost nowhere else. It is a summit for visiting; the towns lie in the valleys below.",
   "history": [
    "Native Americans used the mountain seasonally and settled more permanently in the Arkansas River Valley around it. The sources found do not name the nations involved. Settlers arrived from the 1850s, and the Homestead Act of 1862 opened the mountain to more. The mountain lies in Logan County, which the legislature created in 1871 as Sarber County and renamed in 1875 for James Logan, an early settler who had served in the territorial legislature.",
-   "Settlers farmed nearly all the flat ground on top, and a Summer Home School opened in the late 1800s; the town of Magazine was platted below in 1900. The Great Depression drove many off, and in 1934 the Resettlement Administration bought all private land on the mountain. In 1938 Franklin Roosevelt transferred it to the Forest Service, and in 1941 it became part of the Ozark National Forest.",
+   "Settlers farmed nearly all the flat ground on top, and a Summer Home School opened in the late 1800s. The Great Depression drove many off, and in 1934 the Resettlement Administration bought all private land on the mountain. In 1938 Franklin Roosevelt transferred it to the Forest Service, and in 1941 it became part of the Ozark National Forest.",
    "Work crews of the Works Progress Administration (WPA) and the Civilian Conservation Corps (CCC) built a lodge, the road that became the scenic byway, trails, an amphitheater and the dams for Cove Lake and Spring Lake. The lodge burned in 1971. Arkansas Act 884 of 1983 began a conversion from Forest Service land that took about 22 years; the state park opened in 1998 in partnership with the Forest Service, and a new 60-room lodge followed in 2006. The park now covers about 904 ha and hosts the annual Mount Magazine International Butterfly Festival."
   ],
   "deepTitle": "Mountaintop farms",
@@ -1039,6 +1039,18 @@
     "was": "Native Americans used the mountain seasonally and settled more permanently in the Arkansas River Valley around it. The sources found do not name the nations involved. Settlers arrived from the 1850s, and the Homestead Act of 1862 opened the mountain to more.",
     "now": "Native Americans used the mountain seasonally and settled more permanently in the Arkansas River Valley around it. The sources found do not name the nations involved. Settlers arrived from the 1850s, and the Homestead Act of 1862 opened the mountain to more. The mountain lies in Logan County, which the legislature created in 1871 as Sarber County and renamed in 1875 for James Logan, an early settler who had served in the territorial legislature.",
     "why": "Owner addition (round 18) to reach the Overview's paragraph floor with sourced detail from the Logan County, Arkansas article."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "Small city named for the mountain, about 15 km west of the summit; platted in 1900.",
+    "now": "Small city named for the mountain, about 15 km west of the summit; it grew from a store opened on the site about 1870.",
+    "why": "Third pass (round 18): the 1900 plat was for the resort laid out on top of the mountain; the city grew from Eli D. Hooper's store of about 1870 (Encyclopedia of Arkansas, via search)."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "; the town of Magazine was platted below in 1900.",
+    "now": ".",
+    "why": "Third pass (round 18): sources conflict on what was platted in 1900 (Wikipedia: the town; Encyclopedia of Arkansas: the resort on the summit), so the claim is removed."
    }
   ],
   "removed": [

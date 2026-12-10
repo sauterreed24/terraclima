@@ -135,7 +135,7 @@
    "smoke": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Smoke from the 2020 fires reached the county: in mid-September 2020 a local paper called it the first day in nearly a month with decent air quality in large parts of Mendocino, while inland Ukiah and Willits read unhealthy."
+    "note": "Smoke from the 2020 fires reached the county: on 16 September 2020 a local paper called it the first day in nearly a month with decent air quality in large parts of Mendocino, after inland Willits had reached a hazardous air quality index of 456 on 9 September."
    },
    "storm": {
     "level": "moderate",
@@ -1468,6 +1468,12 @@
     "was": "(no citation for the correction station)",
     "now": "NOAA NCEI — GHCN-Daily station USC00043161, FT Bragg 5 N (temperature correction station)",
     "why": "Coastal stand-in (round 18): the station the temperatures are corrected to is now cited."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke from the 2020 fires reached the county: in mid-September 2020 a local paper called it the first day in nearly a month with decent air quality in large parts of Mendocino, while inland Ukiah and Willits read unhealthy.",
+    "now": "Smoke from the 2020 fires reached the county: on 16 September 2020 a local paper called it the first day in nearly a month with decent air quality in large parts of Mendocino, after inland Willits had reached a hazardous air quality index of 456 on 9 September.",
+    "why": "Third pass (round 18): the same-day Ukiah and Willits readings could not be confirmed; Willits' 9 September AQI of 456 is reported."
    }
   ],
   "removed": []

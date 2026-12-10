@@ -405,7 +405,7 @@
     "note": "Read from search results."
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation (the nearest usable record, Indian Mills 2 W, is about 21 km away), and the grid cell is 3 m above the site. The cold-night contrast comes from a published NOAA study as summarised in secondary sources, not from a measurement here, and the grid likely understates it. Soil, zone and risk evidence is from agency material; scores and risk levels are editorial.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of elevation (the nearest usable record, Indian Mills 2 W, is about 21 km away), and the grid cell is 3 m above the site. Rain checks out against that gauge: Indian Mills 2 W averaged about 1,290 mm a year over 24 complete years since 1996, within about 3% of the grid’s 1,335 mm. The cold-night contrast comes from a published NOAA study as summarised in secondary sources, not from a measurement here, and the grid likely understates it. Soil, zone and risk evidence is from agency material; scores and risk levels are editorial.",
   "climateChange": {
    "outlook2050": "EPA reports that New Jersey warmed by about 1.7 °C in the last century and that precipitation from extremely heavy storms in the Northeast rose 70% from 1958. In the editor’s reading of EPA’s outlook, Chatsworth should expect hotter summers, more rain in winter and spring and more frequent heavy downpours, and drier soils in summer and autumn by mid-century.",
    "outlook2100": "EPA expects annual precipitation and heavy downpours to keep rising through the century, while earlier snowmelt and greater evaporation intensify summer and autumn drought. On excessively drained sand that holds little water, the editor expects drier late-season fuels and more days when fire can spread.",
@@ -1189,6 +1189,12 @@
     "was": "Lebanon State Forest, north of Chatsworth,",
     "now": "Lebanon State Forest, north-northwest of Chatsworth,",
     "why": "Bearing from Chatsworth to the forest’s coordinates on its Wikipedia article is about 335°, north-northwest."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "is about 21 km away), and the grid cell is 3 m above the site.",
+    "now": "is about 21 km away), and the grid cell is 3 m above the site. Rain checks out against that gauge: Indian Mills 2 W averaged about 1,290 mm a year over 24 complete years since 1996, within about 3% of the grid’s 1,335 mm.",
+    "why": "Third pass side issue (round 18): PRISM's 1981–2010 figure near Batsto (1,166 mm) covers an earlier period; the owner checked the grid against NOAA GHCN-Daily USC00284229 (Indian Mills 2 W) for 1996–2019 complete years."
    }
   ],
   "removed": [
